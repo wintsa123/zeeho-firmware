@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_construct、strings::SubstituteAndAppend 的调用。
+// 功能：实现 DebugString：输出日志或调试信息；调用 google::protobuf::EnumDescriptor::DebugString、std::__cxx11::string::_M_construct、strings::SubstituteAndAppend、FUN_0006439c、EnumValueDescriptor::DebugString，使用字符串 "$0enum $1 { "，根据条件分支处理，包含循环遍历。
 // 名称：DebugString
 // 地址：0x64858
 // 组件：libprotobuf.so.8.0.0

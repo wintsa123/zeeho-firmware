@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_is_host_device 的调用。
+// 功能：遍历 target 下所有 scsi_device 并对其调用回调函数。
 // 名称：__starget_for_each_device
 // 地址：0xc0595538
 // 组件：Linux

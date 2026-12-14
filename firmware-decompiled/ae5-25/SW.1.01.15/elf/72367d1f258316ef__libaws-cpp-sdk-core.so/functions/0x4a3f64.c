@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_004a3d48、FUN_004fbab4。
+// 功能：把连接记录分片策略设为吞吐优先，增大读缓冲
 // 名称：s2n_connection_prefer_throughput
 // 地址：0x4a3f64
 // 组件：libaws-cpp-sdk-core.so

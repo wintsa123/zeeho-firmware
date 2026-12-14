@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 64 · 未确认 9 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 64 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x118cc → 0x118fc → 0x11920 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x118cc → 0x10fa4 → 0x1198c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -62,21 +62,21 @@
 | [0x10f7c](0x10f7c.c) | `<EXTERNAL>::exit` | 通过过程链接表转发对 exit 的调用。 | 已注释 | — |
 | [0x10f88](0x10f88.c) | `<EXTERNAL>::__errno_location` | 通过过程链接表转发对 \_\_errno\_location 的调用。 | 已注释 | — |
 | [0x10f98](0x10f98.c) | `<EXTERNAL>::fputs` | 通过过程链接表转发对 fputs 的调用。 | 已注释 | — |
-| [0x10fa4](0x10fa4.c) | `FUN_00010fa4` | 功能未能确认；可见对 android\_log\_format\_new、strcmp 的调用。 | 待确认 | — |
+| [0x10fa4](0x10fa4.c) | `FUN_00010fa4` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 android\_log\_format\_new、strcmp、logprint\_run\_tests、FUN\_000119b8、getopt，使用字符串 "--test"，并访问全局量 DAT\_000230ec，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
 | [0x118cc](0x118cc.c) | `entry` | 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。 | 已注释 | — |
 | [0x118fc](0x118fc.c) | `FUN_000118fc` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x11920](0x11920.c) | `FUN_00011920` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11944](0x11944.c) | `FUN_00011944` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11970](0x11970.c) | `_FINI_0` | ELF 退出清理，0x230e8 标记非零时直接返回，否则调用 0x11920 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x11988](0x11988.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1198c](0x1198c.c) | `FUN_0001198c` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
+| [0x1198c](0x1198c.c) | `FUN_0001198c` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_000119b2，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x119b8](0x119b8.c) | `FUN_000119b8` | 调用 fprintf 向文件流写入格式化内容。 | 已注释 | — |
-| [0x119fc](0x119fc.c) | `FUN_000119fc` | 功能未能确认；可见对 android\_log\_formatFromString、android\_log\_setPrintFormat 的调用。 | 待确认 | — |
-| [0x11a20](0x11a20.c) | `FUN_00011a20` | 功能未能确认；可见对 snprintf、strlen 的调用。 | 待确认 | — |
+| [0x119fc](0x119fc.c) | `FUN_000119fc` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 android\_log\_formatFromString、android\_log\_setPrintFormat，操作全局量 DAT\_000230ec，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11a20](0x11a20.c) | `FUN_00011a20` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 snprintf、strlen、write、perror、exit，使用字符串 "--------- beginning of %s "，并访问全局量 DAT\_000230f4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x11a94](0x11a94.c) | `FUN_00011a94` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x11ab4](0x11ab4.c) | `FUN_00011ab4` | 功能未能确认；可见对 android\_log\_processLogBuffer、android\_log\_processBinaryLogBuffer 的调用。 | 待确认 | — |
-| [0x11c4c](0x11c4c.c) | `FUN_00011c4c` | 功能未能确认；可见对 write、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x11c78](0x11c78.c) | `FUN_00011c78` | 功能未能确认；函数体调用了 FUN\_00011a20、FUN\_00011ab4。 | 待确认 | — |
-| [0x11ca8](0x11ca8.c) | `FUN_00011ca8` | 功能未能确认；可见对 \_DT\_INIT 的调用。 | 待确认 | — |
-| [0x11cec](0x11cec.c) | `FUN_00011cec` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x11ab4](0x11ab4.c) | `FUN_00011ab4` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 android\_log\_processLogBuffer、android\_log\_processBinaryLogBuffer、android\_log\_shouldPrintLine、android\_log\_printLogLine、perror，使用字符串 "output error"，并访问全局量 DAT\_000230f8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11c4c](0x11c4c.c) | `FUN_00011c4c` | 内部函数：作为内部辅助例程执行数据处理；调用 write、\_\_errno\_location，操作全局量 DAT\_000230e4，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x11c78](0x11c78.c) | `FUN_00011c78` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00011a20、FUN\_00011ab4、FUN\_00011c4c、FUN\_00011a94，操作全局量 DAT\_000230fc，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11ca8](0x11ca8.c) | `FUN_00011ca8` | 内部函数：作为内部辅助例程执行数据处理；调用 \_DT\_INIT，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x11cec](0x11cec.c) | `FUN_00011cec` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_00010e10。 | 已确认（静态）、重点复核 | — |
 | [0x11cf8](0x11cf8.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

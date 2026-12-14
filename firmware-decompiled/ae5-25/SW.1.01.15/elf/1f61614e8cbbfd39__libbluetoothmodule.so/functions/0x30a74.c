@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：检查 HID 连接状态：取 QByteArray 数据后查询 HID 连接状态并调用 btSendHidConnected(this) 上报。
 // 名称：btCheckHidConnected
 // 地址：0x30a74
 // 组件：libbluetoothmodule.so

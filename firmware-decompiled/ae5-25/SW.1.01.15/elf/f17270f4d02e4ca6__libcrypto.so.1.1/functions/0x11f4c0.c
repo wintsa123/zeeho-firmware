@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 < 0x10。
+// 功能：实现 CRYPTO_ofb128_encrypt：转换、编码或序列化数据；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0xfffffff0。
 // 名称：CRYPTO_ofb128_encrypt
 // 地址：0x11f4c0
 // 组件：libcrypto.so.1.1

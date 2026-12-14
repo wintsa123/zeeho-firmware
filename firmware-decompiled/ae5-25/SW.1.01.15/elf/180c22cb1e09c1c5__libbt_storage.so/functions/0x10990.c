@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logsystem_get_level、BT_GL_SemaphoreCreate 的调用。
+// 功能：实现 BT_NVM_FS_Init：初始化、分配或创建对象并建立所需关联；调用 logsystem_get_level、printf、FUN_00011140、BT_GL_SemaphoreCreate、puts，使用字符串 "[Bt_Stack][BT_NVMFS]%s "，并访问全局量 DAT_00022080，根据条件分支处理。
 // 名称：BT_NVM_FS_Init
 // 地址：0x10990
 // 组件：libbt_storage.so

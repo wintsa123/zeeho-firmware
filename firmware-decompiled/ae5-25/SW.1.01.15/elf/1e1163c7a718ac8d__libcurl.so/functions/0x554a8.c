@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_clear_error、SSL_connect 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_00057120、ERR_clear_error、SSL_connect、FUN_00054f9c、SSL_get_version，使用字符串 "SSL connection using %s / %s"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000554a8
 // 地址：0x554a8
 // 组件：libcurl.so

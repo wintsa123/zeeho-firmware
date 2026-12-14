@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_sprintf 的调用。
+// 功能：实现 core_auth_mqtt_username：处理相关业务逻辑；调用 core_sprintf，使用字符串 "%s&%s"。
 // 名称：core_auth_mqtt_username
 // 地址：0x33b6c
 // 组件：libaiot.so

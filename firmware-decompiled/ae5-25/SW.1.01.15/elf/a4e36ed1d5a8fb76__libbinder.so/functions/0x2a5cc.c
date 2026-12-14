@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_assert、CARRY4 的调用。
+// 功能：实现 remove：清理、释放相关资源或注销对象；调用 android::Parcel::remove、__android_log_assert、Parcel::remove、CARRY4、memcpy，使用字符串 "Parcel"，根据条件分支处理，读写参数对象字段。
 // 名称：remove
 // 地址：0x2a5cc
 // 组件：libbinder.so

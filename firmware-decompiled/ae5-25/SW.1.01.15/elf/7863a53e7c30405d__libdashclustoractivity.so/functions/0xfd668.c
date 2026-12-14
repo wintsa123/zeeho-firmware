@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::app_keyFnLong：Fn 键长按回调（基类默认实现）；仅输出带时间戳日志 [BaseWidget] ... app_keyFnLong keylong03s: 0xe。
 // 名称：app_keyFnLong
 // 地址：0xfd668
 // 组件：libdashclustoractivity.so

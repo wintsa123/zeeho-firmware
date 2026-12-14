@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_create、wmemcpy 的调用。
+// 功能：实现 _M_mutate：处理相关业务逻辑；调用 std::__cxx11::wstring::_M_mutate、_M_create、wmemcpy、operator_delete，操作全局量 LAB_41d18662，根据条件分支处理，读写参数对象字段。
 // 名称：_M_mutate
 // 地址：0x41d185c4
 // 组件：libstdc++.so.6.0.28

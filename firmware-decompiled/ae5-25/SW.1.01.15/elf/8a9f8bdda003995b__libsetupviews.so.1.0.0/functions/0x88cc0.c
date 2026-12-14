@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::translate、QWidget::setWindowTitle 的调用。
+// 功能：Ui_SetupVersionForm::retranslateUi：设置版本信息界面标题、Return 按钮文本以及 GPL 许可的 HTML 文本。
 // 名称：retranslateUi
 // 地址：0x88cc0
 // 组件：libsetupviews.so.1.0.0

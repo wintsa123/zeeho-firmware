@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：原子置位指定位：读取旧值、置位并通过独占访问写回
 // 名称：_set_bit
 // 地址：0xc052e04c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、SBORROW4 的调用。
+// 功能：等待 regmap 异步写全部完成：关中断循环检查 async 计数并 prepare_to_wait/schedule 等待。
 // 名称：regmap_async_complete.part.0
 // 地址：0xc058d318
 // 组件：Linux

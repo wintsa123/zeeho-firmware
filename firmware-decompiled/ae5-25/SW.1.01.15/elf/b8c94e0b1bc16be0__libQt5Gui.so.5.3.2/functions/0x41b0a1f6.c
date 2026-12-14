@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFontPrivate::engineForScript、QFontDatabase::parseFontName 的调用。
+// 功能：实现 exactMatch：检查条件或比较数据并返回判断结果；调用 QFontInfo::exactMatch、QFontPrivate::engineForScript、QFontDatabase::parseFontName、QFontDatabase::resolveFontFamilyAlias、FUN_41ad6ade，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：exactMatch
 // 地址：0x41b0a1f6
 // 组件：libQt5Gui.so.5.3.2

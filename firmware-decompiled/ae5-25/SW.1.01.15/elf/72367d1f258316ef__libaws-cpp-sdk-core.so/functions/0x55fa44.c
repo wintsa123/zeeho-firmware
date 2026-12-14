@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：缓存删除入口：断言缓存非空，调用虚函数表偏移0xc的 remove 回调按键删除条目。
 // 名称：aws_cache_remove
 // 地址：0x55fa44
 // 组件：libaws-cpp-sdk-core.so

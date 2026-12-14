@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_ssl_prepare_handshake_record、mbedtls_debug_print_msg 的调用。
+// 功能：实现 mbedtls_ssl_handle_message_type：输出日志或调试信息；调用 mbedtls_ssl_prepare_handshake_record、mbedtls_debug_print_msg、FUN_0002771a、message，使用字符串 "external/mbedtls/library/ssl_tls.c"，并访问全局量 LAB_00028d6a，根据条件分支处理。
 // 名称：mbedtls_ssl_handle_message_type
 // 地址：0x28c1c
 // 组件：libaiot.so

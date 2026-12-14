@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::mid、QString::chop 的调用。
+// 功能：实现 stripDelimiters：处理相关业务逻辑；调用 QSqlDriver::stripDelimiters、QString::mid、FUN_0001f4a6、QString::chop，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：stripDelimiters
 // 地址：0x2227a
 // 组件：libQt5Sql.so.5.3.2

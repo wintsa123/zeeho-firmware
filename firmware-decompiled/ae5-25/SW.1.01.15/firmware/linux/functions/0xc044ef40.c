@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clockevents_switch_state、ktime_get 的调用。
+// 功能：恢复单次 tick：把当前设备切回 ONESHOT，读取当前时间并立即编程下一次事件，允许重试。
 // 名称：tick_resume_oneshot
 // 地址：0xc044ef40
 // 组件：Linux

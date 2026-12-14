@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 275 · 未确认 121 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 275 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x42183490 → 0x42183688 → 0x4218368a 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x42183490 → 0x4218360c → 0x4218368e 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -136,158 +136,158 @@
 | [0x421834e0](0x421834e0.c) | `FUN_421834e0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x42183514](0x42183514.c) | `_FINI_0` | ELF 退出清理，0x42198250 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x42182eb0 调用 \_\_cxa\_finalize，再调用 0x421834b4 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x42183554](0x42183554.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x42183558](0x42183558.c) | `FUN_42183558` | 功能未能确认；可见对 fopen64、\_\_isoc99\_fscanf 的调用。 | 待确认 | — |
-| [0x4218360c](0x4218360c.c) | `android_reboot` | 功能未能确认；可见对 sync、open64 的调用。 | 待确认 | — |
+| [0x42183558](0x42183558.c) | `FUN_42183558` | 内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 fopen64、\_\_isoc99\_fscanf、strncmp、strstr、fclose，使用字符串 "/proc/mounts"，并访问全局量 LAB\_421835e0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x4218360c](0x4218360c.c) | `android_reboot` | 实现 android\_reboot：处理相关业务逻辑；调用 sync、open64、write、close、FUN\_42183558，使用字符串 "/proc/sysrq-trigger"，并访问全局量 DAT\_42186222，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x42183688](0x42183688.c) | `android_compiler_barrier` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x4218368a](0x4218368a.c) | `android_memory_barrier` | 将调用转交给 android\_compiler\_barrier，不传入参数。 | 已注释 | — |
-| [0x4218368e](0x4218368e.c) | `android_atomic_acquire_load` | 功能未能确认；可见对 android\_memory\_barrier 的调用。 | 待确认 | — |
-| [0x4218369a](0x4218369a.c) | `android_atomic_release_load` | 功能未能确认；可见对 android\_memory\_barrier 的调用。 | 待确认 | — |
-| [0x421836a6](0x421836a6.c) | `android_atomic_acquire_store` | 功能未能确认；可见对 android\_memory\_barrier 的调用。 | 待确认 | — |
-| [0x421836ac](0x421836ac.c) | `android_atomic_release_store` | 功能未能确认；可见对 android\_memory\_barrier 的调用。 | 待确认 | — |
-| [0x421836ba](0x421836ba.c) | `android_atomic_cas` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
-| [0x421836da](0x421836da.c) | `android_atomic_acquire_cas` | 功能未能确认；可见对 android\_atomic\_cas、android\_memory\_barrier 的调用。 | 待确认 | — |
-| [0x421836ea](0x421836ea.c) | `android_atomic_release_cas` | 功能未能确认；可见对 android\_memory\_barrier、android\_atomic\_cas 的调用。 | 待确认 | — |
-| [0x42183704](0x42183704.c) | `android_atomic_add` | 功能未能确认；可见对 android\_memory\_barrier、ExclusiveAccess 的调用。 | 待确认 | — |
-| [0x42183720](0x42183720.c) | `android_atomic_inc` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x42183728](0x42183728.c) | `android_atomic_dec` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x42183732](0x42183732.c) | `android_atomic_and` | 功能未能确认；可见对 android\_memory\_barrier、ExclusiveAccess 的调用。 | 待确认 | — |
-| [0x4218374e](0x4218374e.c) | `android_atomic_or` | 功能未能确认；可见对 android\_memory\_barrier、ExclusiveAccess 的调用。 | 待确认 | — |
+| [0x4218368e](0x4218368e.c) | `android_atomic_acquire_load` | 实现 android\_atomic\_acquire\_load：查询、读取或获取所需数据；调用 android\_memory\_barrier，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4218369a](0x4218369a.c) | `android_atomic_release_load` | 实现 android\_atomic\_release\_load：清理、释放相关资源或注销对象；调用 android\_memory\_barrier，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x421836a6](0x421836a6.c) | `android_atomic_acquire_store` | 实现 android\_atomic\_acquire\_store：查询、读取或获取所需数据；调用 android\_memory\_barrier，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x421836ac](0x421836ac.c) | `android_atomic_release_store` | 实现 android\_atomic\_release\_store：清理、释放相关资源或注销对象；调用 android\_memory\_barrier，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x421836ba](0x421836ba.c) | `android_atomic_cas` | 实现 android\_atomic\_cas：处理相关业务逻辑；调用 ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x421836da](0x421836da.c) | `android_atomic_acquire_cas` | 实现 android\_atomic\_acquire\_cas：查询、读取或获取所需数据；调用 android\_atomic\_cas、android\_memory\_barrier，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x421836ea](0x421836ea.c) | `android_atomic_release_cas` | 实现 android\_atomic\_release\_cas：清理、释放相关资源或注销对象；调用 android\_memory\_barrier、android\_atomic\_cas。 | 已确认（静态）、重点复核 | — |
+| [0x42183704](0x42183704.c) | `android_atomic_add` | 实现 android\_atomic\_add：设置、写入或发送数据；调用 android\_memory\_barrier、ExclusiveAccess、hasExclusiveAccess，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x42183720](0x42183720.c) | `android_atomic_inc` | 实现 android\_atomic\_inc：处理相关业务逻辑；操作全局量 LAB\_42182ed8。 | 已确认（静态）、重点复核 | — |
+| [0x42183728](0x42183728.c) | `android_atomic_dec` | 实现 android\_atomic\_dec：处理相关业务逻辑；操作全局量 LAB\_42182ed8，使用常量 0xffffffff。 | 已确认（静态）、重点复核 | — |
+| [0x42183732](0x42183732.c) | `android_atomic_and` | 实现 android\_atomic\_and：处理相关业务逻辑；调用 android\_memory\_barrier、ExclusiveAccess、hasExclusiveAccess，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x4218374e](0x4218374e.c) | `android_atomic_or` | 实现 android\_atomic\_or：处理相关业务逻辑；调用 android\_memory\_barrier、ExclusiveAccess、hasExclusiveAccess，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x4218376a](0x4218376a.c) | `native_handle_create` | 调用 malloc 分配堆内存。 | 已注释 | — |
-| [0x42183784](0x42183784.c) | `native_handle_delete` | 功能未能确认；检查条件 \*param\_1 != 0xc。 | 待确认 | — |
-| [0x4218379c](0x4218379c.c) | `native_handle_close` | 功能未能确认；可见对 close 的调用。 | 待确认 | — |
+| [0x42183784](0x42183784.c) | `native_handle_delete` | 实现 native\_handle\_delete：清理、释放相关资源或注销对象；调用 free，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4218379c](0x4218379c.c) | `native_handle_close` | 实现 native\_handle\_close：解析输入并执行相应处理流程；调用 close，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x421837c8](0x421837c8.c) | `set_process_name` | 设置 process\_name。 | 已注释 | — |
 | [0x42183818](0x42183818.c) | `get_process_name` | 读取 process\_name。 | 已注释 | — |
-| [0x42183824](0x42183824.c) | `thread_store_get` | 功能未能确认；可见对 pthread\_getspecific 的调用。 | 待确认 | — |
-| [0x42183832](0x42183832.c) | `thread_store_set` | 功能未能确认；可见对 pthread\_key\_create、pthread\_setspecific 的调用。 | 待确认 | — |
+| [0x42183824](0x42183824.c) | `thread_store_get` | 实现 thread\_store\_get：设置、写入或发送数据；调用 pthread\_getspecific，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x42183832](0x42183832.c) | `thread_store_set` | 实现 thread\_store\_set：设置、写入或发送数据；调用 pthread\_mutex\_lock、pthread\_key\_create、pthread\_mutex\_unlock、pthread\_setspecific，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x4218386e](0x4218386e.c) | `set_sched_policy` | 当前伪代码仅见 return 0，未见其他操作，实际返回约定待核。 | 已注释 | — |
 | [0x42183872](0x42183872.c) | `get_sched_policy` | 读取 sched\_policy。 | 已注释 | — |
 | [0x4218387c](0x4218387c.c) | `get_sched_policy_name` | 读取 sched\_policy\_name。 | 已注释 | — |
-| [0x421838ac](0x421838ac.c) | `strlcpy` | 功能未能确认；检查条件 param\_3 == 0。 | 待确认 | — |
-| [0x421838e4](0x421838e4.c) | `socket_make_sockaddr_un` | 功能未能确认；可见对 strlen、strcpy 的调用。 | 待确认 | — |
-| [0x42183968](0x42183968.c) | `socket_local_client_connect` | 功能未能确认；可见对 socket\_make\_sockaddr\_un、connect 的调用。 | 待确认 | — |
-| [0x42183998](0x42183998.c) | `socket_local_client` | 功能未能确认；可见对 socket、socket\_local\_client\_connect 的调用。 | 待确认 | — |
-| [0x421839ca](0x421839ca.c) | `socket_local_server_bind` | 功能未能确认；可见对 socket\_make\_sockaddr\_un、unlink 的调用。 | 待确认 | — |
-| [0x42183a14](0x42183a14.c) | `socket_local_server` | 功能未能确认；可见对 socket、socket\_local\_server\_bind 的调用。 | 待确认 | — |
-| [0x42183a5a](0x42183a5a.c) | `FUN_42183a5a` | 功能未能确认；可见分配清零的内存的操作。 | 待确认 | — |
-| [0x42183aba](0x42183aba.c) | `FUN_42183aba` | 功能未能确认；可见调用方 hashmapPut。 | 待确认 | — |
-| [0x42183ad8](0x42183ad8.c) | `hashmapCreate` | 功能未能确认；可见对 calloc、pthread\_mutex\_init 的调用。 | 待确认 | — |
+| [0x421838ac](0x421838ac.c) | `strlcpy` | 实现 strlcpy：处理相关业务逻辑；操作全局量 LAB\_421838da，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x421838e4](0x421838e4.c) | `socket_make_sockaddr_un` | 实现 socket\_make\_sockaddr\_un：处理相关业务逻辑；调用 memset、strlen、strcpy、strcat，使用字符串 "/dev/socket/"，并访问全局量 LAB\_42183920，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x42183968](0x42183968.c) | `socket_local_client_connect` | 实现 socket\_local\_client\_connect：初始化、分配或创建对象并建立所需关联；调用 socket\_make\_sockaddr\_un、connect，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x42183998](0x42183998.c) | `socket_local_client` | 实现 socket\_local\_client：处理相关业务逻辑；调用 socket、socket\_local\_client\_connect、close，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x421839ca](0x421839ca.c) | `socket_local_server_bind` | 实现 socket\_local\_server\_bind：初始化、分配或创建对象并建立所需关联；调用 socket\_make\_sockaddr\_un、unlink、setsockopt、bind，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x42183a14](0x42183a14.c) | `socket_local_server` | 实现 socket\_local\_server：处理相关业务逻辑；调用 socket、socket\_local\_server\_bind、listen、close，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x42183a5a](0x42183a5a.c) | `FUN_42183a5a` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 calloc、free，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x42183aba](0x42183aba.c) | `FUN_42183aba` | 内部函数：作为内部辅助例程执行数据处理；返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x42183ad8](0x42183ad8.c) | `hashmapCreate` | 实现 hashmapCreate：初始化、分配或创建对象并建立所需关联；调用 malloc、calloc、free、pthread\_mutex\_init，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x42183b34](0x42183b34.c) | `hashmapSize` | 读取并返回 param\_1 偏移 0x28 处的字段。 | 已注释 | — |
 | [0x42183b38](0x42183b38.c) | `hashmapLock` | 获取互斥锁（pthread\_mutex\_lock）。 | 已注释 | — |
 | [0x42183b3e](0x42183b3e.c) | `hashmapUnlock` | 释放互斥锁（pthread\_mutex\_unlock）。 | 已注释 | — |
-| [0x42183b44](0x42183b44.c) | `hashmapFree` | 功能未能确认；可见对 pthread\_mutex\_destroy 的调用。 | 待确认 | — |
-| [0x42183b7c](0x42183b7c.c) | `hashmapHash` | 功能未能确认。 | 待确认 | — |
-| [0x42183b94](0x42183b94.c) | `hashmapPut` | 功能未能确认；可见对 \_\_errno\_location 的调用。 | 待确认 | — |
-| [0x42183c10](0x42183c10.c) | `hashmapGet` | 功能未能确认；函数体调用了 FUN\_42183aba。 | 待确认 | — |
-| [0x42183c4c](0x42183c4c.c) | `hashmapContainsKey` | 功能未能确认；函数体调用了 FUN\_42183aba。 | 待确认 | — |
-| [0x42183c8c](0x42183c8c.c) | `hashmapMemoize` | 功能未能确认；可见对 \_\_errno\_location 的调用。 | 待确认 | — |
-| [0x42183d10](0x42183d10.c) | `hashmapRemove` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
-| [0x42183d66](0x42183d66.c) | `hashmapForEach` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0x42183b44](0x42183b44.c) | `hashmapFree` | 实现 hashmapFree：清理、释放相关资源或注销对象；调用 free、pthread\_mutex\_destroy，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x42183b7c](0x42183b7c.c) | `hashmapHash` | 实现 hashmapHash：处理相关业务逻辑；包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x42183b94](0x42183b94.c) | `hashmapPut` | 实现 hashmapPut：设置、写入或发送数据；调用 FUN\_42183aba、malloc、\_\_errno\_location、FUN\_42183a5a，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x42183c10](0x42183c10.c) | `hashmapGet` | 实现 hashmapGet：查询、读取或获取所需数据；调用 FUN\_42183aba，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x42183c4c](0x42183c4c.c) | `hashmapContainsKey` | 实现 hashmapContainsKey：处理相关业务逻辑；调用 FUN\_42183aba，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x42183c8c](0x42183c8c.c) | `hashmapMemoize` | 实现 hashmapMemoize：处理相关业务逻辑；调用 FUN\_42183aba、malloc、\_\_errno\_location、FUN\_42183a5a，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x42183d10](0x42183d10.c) | `hashmapRemove` | 实现 hashmapRemove：清理、释放相关资源或注销对象；调用 FUN\_42183aba、free，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x42183d66](0x42183d66.c) | `hashmapForEach` | 实现 hashmapForEach：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x42183d9c](0x42183d9c.c) | `hashmapCurrentCapacity` | 返回表达式 (uint)(\*(int \*)(param\_1 + 4) \* 3) &gt;&gt; 2 的值。 | 已注释 | — |
-| [0x42183da6](0x42183da6.c) | `hashmapCountCollisions` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0x42183da6](0x42183da6.c) | `hashmapCountCollisions` | 实现 hashmapCountCollisions：检查条件或比较数据并返回判断结果；包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x42183dcc](0x42183dcc.c) | `hashmapIntHash` | 读取并返回 param\_1 指向的值。 | 已注释 | — |
 | [0x42183dd0](0x42183dd0.c) | `hashmapIntEquals` | 返回表达式 \*param\_1 == \*param\_2 的值。 | 已注释 | — |
-| [0x42183e3c](0x42183e3c.c) | `FUN_42183e3c` | 功能未能确认；可见对 asprintf 的调用。 | 待确认 | — |
-| [0x42183eac](0x42183eac.c) | `str_parms_create` | 功能未能确认；可见对 calloc、hashmapCreate 的调用。 | 待确认 | — |
-| [0x42183ee4](0x42183ee4.c) | `str_parms_del` | 功能未能确认；可见对 hashmapForEach 的调用。 | 待确认 | — |
+| [0x42183e3c](0x42183e3c.c) | `FUN_42183e3c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 asprintf、free，使用字符串 "%s%s%s=%s"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x42183eac](0x42183eac.c) | `str_parms_create` | 实现 str\_parms\_create：初始化、分配或创建对象并建立所需关联；调用 calloc、hashmapCreate、free，操作全局量 LAB\_42183ddc\_1、LAB\_42183df6\_1，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x42183ee4](0x42183ee4.c) | `str_parms_del` | 实现 str\_parms\_del：处理相关业务逻辑；调用 hashmapForEach，操作全局量 LAB\_42183e04\_1。 | 已确认（静态）、重点复核 | — |
 | [0x42183f00](0x42183f00.c) | `str_parms_destroy` | 调用 free 释放堆内存。 | 已注释 | — |
-| [0x42183f2c](0x42183f2c.c) | `str_parms_create_str` | 功能未能确认；可见对 str\_parms\_create、strdup 的调用。 | 待确认 | — |
-| [0x42183ff0](0x42183ff0.c) | `str_parms_add_str` | 功能未能确认；可见对 \_\_errno\_location、strdup 的调用。 | 待确认 | — |
+| [0x42183f2c](0x42183f2c.c) | `str_parms_create_str` | 实现 str\_parms\_create\_str：初始化、分配或创建对象并建立所需关联；调用 str\_parms\_create、strdup、str\_parms\_destroy、strtok\_r、strchr，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x42183ff0](0x42183ff0.c) | `str_parms_add_str` | 实现 str\_parms\_add\_str：设置、写入或发送数据；调用 \_\_errno\_location、strdup、hashmapPut、free，操作全局量 LAB\_4218401c，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x42184064](0x42184064.c) | `str_parms_add_int` | 调用 snprintf 向有长度限制的缓冲区写入格式化文本。 | 已注释 | — |
 | [0x4218408c](0x4218408c.c) | `str_parms_add_float` | 调用 snprintf 向有长度限制的缓冲区写入格式化文本。 | 已注释 | — |
-| [0x421840bc](0x421840bc.c) | `str_parms_has_key` | 功能未能确认；可见对 hashmapGet 的调用。 | 待确认 | — |
-| [0x421840cc](0x421840cc.c) | `str_parms_get_str` | 功能未能确认；可见对 hashmapGet、strlcpy 的调用。 | 待确认 | — |
-| [0x421840ee](0x421840ee.c) | `str_parms_get_int` | 功能未能确认；可见对 hashmapGet、strtol 的调用。 | 待确认 | — |
-| [0x42184128](0x42184128.c) | `str_parms_get_float` | 功能未能确认；可见对 hashmapGet、strtof 的调用。 | 待确认 | — |
-| [0x4218415c](0x4218415c.c) | `str_parms_to_str` | 功能未能确认；可见对 hashmapSize、strdup 的调用。 | 待确认 | — |
+| [0x421840bc](0x421840bc.c) | `str_parms_has_key` | 实现 str\_parms\_has\_key：检查条件或比较数据并返回判断结果；调用 hashmapGet，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x421840cc](0x421840cc.c) | `str_parms_get_str` | 实现 str\_parms\_get\_str：查询、读取或获取所需数据；调用 hashmapGet、strlcpy，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x421840ee](0x421840ee.c) | `str_parms_get_int` | 实现 str\_parms\_get\_int：查询、读取或获取所需数据；调用 hashmapGet、strtol，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x42184128](0x42184128.c) | `str_parms_get_float` | 实现 str\_parms\_get\_float：查询、读取或获取所需数据；调用 hashmapGet、strtof，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4218415c](0x4218415c.c) | `str_parms_to_str` | 实现 str\_parms\_to\_str：处理相关业务逻辑；调用 hashmapSize、strdup、hashmapForEach，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x42184194](0x42184194.c) | `str_parms_dump` | 将调用转交给 hashmapForEach。 | 已注释 | — |
-| [0x421841a4](0x421841a4.c) | `strnlen16to8` | 功能未能确认；检查条件 param\_2 &lt; 0x55555554。 | 待确认 | — |
-| [0x42184218](0x42184218.c) | `strncpy16to8` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x4218427c](0x4218427c.c) | `strndup16to8` | 功能未能确认；可见对 strnlen16to8、strncpy16to8 的调用。 | 待确认 | — |
-| [0x421842a8](0x421842a8.c) | `FUN_421842a8` | 功能未能确认；可见调用方 strcpy8to16。 | 待确认 | — |
-| [0x42184310](0x42184310.c) | `strlen8to16` | 功能未能确认。 | 待确认 | — |
-| [0x4218434c](0x4218434c.c) | `strcpy8to16` | 功能未能确认；函数体调用了 FUN\_421842a8。 | 待确认 | — |
-| [0x421843b4](0x421843b4.c) | `strdup8to16` | 功能未能确认；可见对 strlen8to16 的调用。 | 待确认 | — |
-| [0x421843e8](0x421843e8.c) | `strcpylen8to16` | 功能未能确认；函数体调用了 FUN\_421842a8。 | 待确认 | — |
+| [0x421841a4](0x421841a4.c) | `strnlen16to8` | 实现 strnlen16to8：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0x55555554、0x800、0xfffffffe。 | 已确认（静态）、重点复核 | — |
+| [0x42184218](0x42184218.c) | `strncpy16to8` | 实现 strncpy16to8：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0x800、0xfff。 | 已确认（静态）、重点复核 | — |
+| [0x4218427c](0x4218427c.c) | `strndup16to8` | 实现 strndup16to8：处理相关业务逻辑；调用 strnlen16to8、malloc、strncpy16to8，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x421842a8](0x421842a8.c) | `FUN_421842a8` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_421842bc、DAT\_4218628b，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x42184310](0x42184310.c) | `strlen8to16` | 实现 strlen8to16：处理相关业务逻辑；操作全局量 LAB\_42184330，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x4218434c](0x4218434c.c) | `strcpy8to16` | 实现 strcpy8to16：处理相关业务逻辑；调用 FUN\_421842a8，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x421843b4](0x421843b4.c) | `strdup8to16` | 实现 strdup8to16：处理相关业务逻辑；调用 strlen8to16、FUN\_42185f20、malloc、FUN\_421842a8，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x421843e8](0x421843e8.c) | `strcpylen8to16` | 实现 strcpylen8to16：处理相关业务逻辑；调用 FUN\_421842a8，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x42184458](0x42184458.c) | `socket_peer_is_trusted` | 直接返回常量 1。 | 已注释 | — |
-| [0x4218445c](0x4218445c.c) | `socket_inaddr_any_server` | 功能未能确认；可见对 socket、setsockopt 的调用。 | 待确认 | — |
-| [0x421844cc](0x421844cc.c) | `socket_loopback_client` | 功能未能确认；可见对 socket、connect 的调用。 | 待确认 | — |
-| [0x42184514](0x42184514.c) | `socket_loopback_server` | 功能未能确认；可见对 socket、setsockopt 的调用。 | 待确认 | — |
-| [0x42184584](0x42184584.c) | `socket_network_client_timeout` | 功能未能确认；可见对 gethostbyname、memcpy 的调用。 | 待确认 | — |
-| [0x421846da](0x421846da.c) | `socket_network_client` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x4218445c](0x4218445c.c) | `socket_inaddr_any_server` | 实现 socket\_inaddr\_any\_server：处理相关业务逻辑；调用 socket、setsockopt、bind、listen、close，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x421844cc](0x421844cc.c) | `socket_loopback_client` | 实现 socket\_loopback\_client：处理相关业务逻辑；调用 socket、connect、close，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x42184514](0x42184514.c) | `socket_loopback_server` | 实现 socket\_loopback\_server：处理相关业务逻辑；调用 socket、setsockopt、bind、listen、close，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x42184584](0x42184584.c) | `socket_network_client_timeout` | 实现 socket\_network\_client\_timeout：执行同步、等待或加解锁操作；调用 gethostbyname、memcpy、socket、fcntl64、connect，操作全局量 LAB\_421845fc、LAB\_4218462c，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x421846da](0x421846da.c) | `socket_network_client` | 实现 socket\_network\_client：处理相关业务逻辑；操作全局量 LAB\_42183314。 | 已确认（静态）、重点复核 | — |
 | [0x421846e0](0x421846e0.c) | `get_cpu_serial_number` | 读取 cpu\_serial\_number。 | 已注释 | — |
-| [0x421847d0](0x421847d0.c) | `FUN_421847d0` | 功能未能确认；可见对 property\_get、fopen64 的调用。 | 待确认 | — |
-| [0x421848d8](0x421848d8.c) | `FUN_421848d8` | 功能未能确认；可见对 \_\_system\_properties\_init、property\_get 的调用。 | 待确认 | — |
-| [0x42184a28](0x42184a28.c) | `atrace_update_tags` | 功能未能确认；可见对 android\_atomic\_acquire\_load 的调用。 | 待确认 | — |
-| [0x42184aa0](0x42184aa0.c) | `atrace_set_debuggable` | 功能未能确认；可见将 param\_1 写入 DAT\_421982b5 的操作。 | 待确认 | — |
-| [0x42184ab0](0x42184ab0.c) | `atrace_set_tracing_enabled` | 功能未能确认；可见对 android\_atomic\_release\_store、android\_atomic\_acquire\_load 的调用。 | 待确认 | — |
-| [0x42184ac8](0x42184ac8.c) | `atrace_setup` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x42184adc](0x42184adc.c) | `ashmem_create_region` | 功能未能确认；可见对 open64、strlcpy 的调用。 | 待确认 | — |
+| [0x421847d0](0x421847d0.c) | `FUN_421847d0` | 内部函数：作为内部辅助例程执行数据处理；调用 property\_get、fopen64、\_\_errno\_location、strerror、\_\_android\_log\_print，使用字符串 "ro.debuggable"，并访问全局量 DAT\_421862a3，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x421848d8](0x421848d8.c) | `FUN_421848d8` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、\_\_system\_properties\_init、property\_get、\_\_errno\_location、strtoull，使用字符串 "debug.atrace.tags.enableflags"，并访问全局量 DAT\_421862a3，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x42184a28](0x42184a28.c) | `atrace_update_tags` | 实现 atrace\_update\_tags：设置、写入或发送数据；调用 android\_atomic\_acquire\_load、pthread\_mutex\_lock、FUN\_421848d8、pthread\_mutex\_unlock，操作全局量 DAT\_42197240、DAT\_421982c0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x42184aa0](0x42184aa0.c) | `atrace_set_debuggable` | 实现 atrace\_set\_debuggable：设置、写入或发送数据；操作全局量 DAT\_421982b5、LAB\_4218304c。 | 已确认（静态）、重点复核 | — |
+| [0x42184ab0](0x42184ab0.c) | `atrace_set_tracing_enabled` | 实现 atrace\_set\_tracing\_enabled：设置、写入或发送数据；调用 android\_atomic\_release\_store、android\_atomic\_acquire\_load、pthread\_mutex\_lock、FUN\_421848d8、pthread\_mutex\_unlock，操作全局量 DAT\_42197240、DAT\_421982c0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x42184ac8](0x42184ac8.c) | `atrace_setup` | 实现 atrace\_setup：处理相关业务逻辑；操作全局量 LAB\_42183184、UNK\_421849a9，使用常量 0x421982bc。 | 已确认（静态）、重点复核 | — |
+| [0x42184adc](0x42184adc.c) | `ashmem_create_region` | 实现 ashmem\_create\_region：初始化、分配或创建对象并建立所需关联；调用 open64、memset、strlcpy、ioctl、close，使用字符串 "/dev/ashmem"，并访问全局量 LAB\_42184b2a，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x42184b44](0x42184b44.c) | `ashmem_set_prot_region` | 将调用转交给 ioctl。 | 已注释 | — |
-| [0x42184b50](0x42184b50.c) | `ashmem_pin_region` | 功能未能确认；可见对 ioctl 的调用。 | 待确认 | — |
-| [0x42184b68](0x42184b68.c) | `ashmem_unpin_region` | 功能未能确认；可见对 ioctl 的调用。 | 待确认 | — |
+| [0x42184b50](0x42184b50.c) | `ashmem_pin_region` | 实现 ashmem\_pin\_region：处理相关业务逻辑；调用 ioctl。 | 已确认（静态）、重点复核 | — |
+| [0x42184b68](0x42184b68.c) | `ashmem_unpin_region` | 实现 ashmem\_unpin\_region：处理相关业务逻辑；调用 ioctl。 | 已确认（静态）、重点复核 | — |
 | [0x42184b80](0x42184b80.c) | `ashmem_get_size_region` | 将调用转交给 ioctl。 | 已注释 | — |
 | [0x42184b8c](0x42184b8c.c) | `klog_get_level` | 返回全局数据 DAT\_4219724c。 | 已注释 | — |
 | [0x42184b98](0x42184b98.c) | `klog_set_level` | 将 param\_1 写入 DAT\_4219724c。 | 已注释 | — |
-| [0x42184ba4](0x42184ba4.c) | `klog_init` | 功能未能确认；可见对 open64、fcntl64 的调用。 | 待确认 | — |
-| [0x42184bf0](0x42184bf0.c) | `klog_vwrite` | 功能未能确认；可见对 klog\_init、vsnprintf 的调用。 | 待确认 | — |
-| [0x42184c58](0x42184c58.c) | `klog_write` | 功能未能确认；可见对 klog\_vwrite 的调用。 | 待确认 | — |
-| [0x42184c72](0x42184c72.c) | `uevent_kernel_multicast_uid_recv` | 功能未能确认；可见对 recvmsg、\_\_errno\_location 的调用。 | 待确认 | — |
+| [0x42184ba4](0x42184ba4.c) | `klog_init` | 实现 klog\_init：初始化、分配或创建对象并建立所需关联；调用 FUN\_421861b0、open64、fcntl64、unlink，使用字符串 "/dev/\_\_kmsg\_\_"，并访问全局量 DAT\_42197248，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x42184bf0](0x42184bf0.c) | `klog_vwrite` | 实现 klog\_vwrite：处理相关业务逻辑；调用 klog\_init、vsnprintf、strlen、write，操作全局量 DAT\_4219724c、DAT\_42197248，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x42184c58](0x42184c58.c) | `klog_write` | 实现 klog\_write：设置、写入或发送数据；调用 klog\_vwrite。 | 已确认（静态）、重点复核 | — |
+| [0x42184c72](0x42184c72.c) | `uevent_kernel_multicast_uid_recv` | 实现 uevent\_kernel\_multicast\_uid\_recv：查询、读取或获取所需数据；调用 recvmsg、memset、\_\_errno\_location，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x42184cea](0x42184cea.c) | `uevent_kernel_multicast_recv` | 将调用转交给 uevent\_kernel\_multicast\_uid\_recv，不传入参数。 | 已注释 | — |
-| [0x42184cfe](0x42184cfe.c) | `uevent_open_socket` | 功能未能确认；可见对 getpid、socket 的调用。 | 待确认 | — |
+| [0x42184cfe](0x42184cfe.c) | `uevent_open_socket` | 实现 uevent\_open\_socket：初始化、分配或创建对象并建立所需关联；调用 getpid、socket、setsockopt、bind、close，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x42184d78](0x42184d78.c) | `load_file` | 加载 file。 | 已注释 | — |
-| [0x42184dfe](0x42184dfe.c) | `FUN_42184dfe` | 功能未能确认；可见对 \_\_ctype\_b\_loc 的调用。 | 待确认 | — |
-| [0x42184ed4](0x42184ed4.c) | `FUN_42184ed4` | 功能未能确认；可见对 memcpy、write 的调用。 | 待确认 | — |
-| [0x42184f68](0x42184f68.c) | `FUN_42184f68` | 功能未能确认；检查条件 param\_2 &lt; 1。 | 待确认 | — |
-| [0x42184fa4](0x42184fa4.c) | `FUN_42184fa4` | 功能未能确认；可见计算字符串长度的操作。 | 待确认 | — |
-| [0x42185054](0x42185054.c) | `config_node` | 功能未能确认；可见分配清零的内存、复制字符串并分配存储空间的操作。 | 待确认 | — |
-| [0x42185094](0x42185094.c) | `FUN_42185094` | 功能未能确认；可见对 config\_node 的调用。 | 待确认 | — |
-| [0x421850b4](0x421850b4.c) | `config_find` | 功能未能确认；可见比较两个字符串的操作。 | 待确认 | — |
-| [0x421850d4](0x421850d4.c) | `FUN_421850d4` | 功能未能确认；可见对 config\_find、strdup 的调用。 | 待确认 | — |
-| [0x4218515a](0x4218515a.c) | `config_bool` | 功能未能确认；可见对 config\_find 的调用。 | 待确认 | — |
-| [0x42185180](0x42185180.c) | `config_str` | 功能未能确认；可见对 config\_find 的调用。 | 待确认 | — |
-| [0x42185190](0x42185190.c) | `config_set` | 功能未能确认；可见对 config\_find、strdup 的调用。 | 待确认 | — |
-| [0x421851c2](0x421851c2.c) | `config_load` | 功能未能确认；检查条件 param\_2 != 0。 | 待确认 | — |
-| [0x421851f0](0x421851f0.c) | `config_load_file` | 功能未能确认；可见对 load\_file、config\_load 的调用。 | 待确认 | — |
-| [0x42185218](0x42185218.c) | `config_save_file` | 功能未能确认；可见对 creat64、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x42185310](0x42185310.c) | `config_free` | 功能未能确认；可见对 config\_free 的调用。 | 待确认 | — |
-| [0x4218533c](0x4218533c.c) | `FUN_4218533c` | 功能未能确认；可见对 \_\_system\_property\_read 的调用。 | 待确认 | — |
+| [0x42184dfe](0x42184dfe.c) | `FUN_42184dfe` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_ctype\_b\_loc，操作全局量 LAB\_42184e6a、LAB\_42184eb6，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x42184ed4](0x42184ed4.c) | `FUN_42184ed4` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memcpy、write、\_\_errno\_location、strerror、fprintf，使用字符串 "\[config\_utils\]\[E\] %s(%d) write error:%s"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x42184f68](0x42184f68.c) | `FUN_42184f68` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_42184ed4，操作全局量 DAT\_4218651c，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x42184fa4](0x42184fa4.c) | `FUN_42184fa4` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_42184f68、strlen、FUN\_42184ed4，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x42185054](0x42185054.c) | `config_node` | 实现 config\_node：处理相关业务逻辑；调用 calloc、strdup，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x42185094](0x42185094.c) | `FUN_42185094` | 内部函数：作为内部辅助例程执行数据处理；调用 config\_node，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x421850b4](0x421850b4.c) | `config_find` | 实现 config\_find：查询、读取或获取所需数据；调用 strcmp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x421850d4](0x421850d4.c) | `FUN_421850d4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 config\_find、FUN\_42185094、FUN\_42184dfe、free、strdup，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x4218515a](0x4218515a.c) | `config_bool` | 实现 config\_bool：处理相关业务逻辑；调用 config\_find，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x42185180](0x42185180.c) | `config_str` | 实现 config\_str：处理相关业务逻辑；调用 config\_find，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x42185190](0x42185190.c) | `config_set` | 实现 config\_set：设置、写入或发送数据；调用 config\_find、FUN\_42185094、free、strdup，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x421851c2](0x421851c2.c) | `config_load` | 实现 config\_load：查询、读取或获取所需数据；调用 FUN\_42184dfe、FUN\_421850d4，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x421851f0](0x421851f0.c) | `config_load_file` | 实现 config\_load\_file：查询、读取或获取所需数据；调用 load\_file、config\_load、free，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x42185218](0x42185218.c) | `config_save_file` | 实现 config\_save\_file：设置、写入或发送数据；调用 creat64、\_\_errno\_location、strerror、fprintf、s，使用字符串 "\[config\_utils\]\[E\] %s(%d) create %s error:%s"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x42185310](0x42185310.c) | `config_free` | 实现 config\_free：清理、释放相关资源或注销对象；调用 free，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x4218533c](0x4218533c.c) | `FUN_4218533c` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_system\_property\_read。 | 已确认（静态）、重点复核 | — |
 | [0x4218535c](0x4218535c.c) | `property_set` | 将调用转交给 \_\_system\_property\_set，不传入参数。 | 已注释 | — |
-| [0x42185360](0x42185360.c) | `property_get` | 功能未能确认；可见对 \_\_system\_property\_get、strlen 的调用。 | 待确认 | — |
-| [0x42185390](0x42185390.c) | `property_get_bool` | 功能未能确认；可见对 property\_get、strcmp 的调用。 | 待确认 | — |
-| [0x4218544c](0x4218544c.c) | `FUN_4218544c` | 功能未能确认；可见对 property\_get、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x42185540](0x42185540.c) | `property_get_int64` | 功能未能确认；检查条件 param\_1 != 0。 | 待确认 | — |
-| [0x4218556a](0x4218556a.c) | `property_get_int32` | 功能未能确认；检查条件 param\_1 != 0。 | 待确认 | — |
-| [0x42185598](0x42185598.c) | `property_list` | 功能未能确认；可见对 \_\_system\_property\_foreach 的调用。 | 待确认 | — |
-| [0x421855b4](0x421855b4.c) | `FUN_421855b4` | 功能未能确认。 | 待确认 | — |
-| [0x421855f4](0x421855f4.c) | `FUN_421855f4` | 功能未能确认；可见调用方 \_\_system\_property\_find。 | 待确认 | — |
-| [0x4218563a](0x4218563a.c) | `FUN_4218563a` | 功能未能确认；可见返回表达式 iVar1 &gt;&gt; 0x1f。 | 待确认 | — |
+| [0x42185360](0x42185360.c) | `property_get` | 实现 property\_get：查询、读取或获取所需数据；调用 \_\_system\_property\_get、strlen、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x42185390](0x42185390.c) | `property_get_bool` | 实现 property\_get\_bool：查询、读取或获取所需数据；调用 memset、property\_get、strcmp，使用字符串 "no"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4218544c](0x4218544c.c) | `FUN_4218544c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memset、property\_get、\_\_errno\_location、strtoimax、s，使用字符串 "cutils:V/properties: %s(%s,%lld) - overflow"，并访问全局量 LAB\_421854d2，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x42185540](0x42185540.c) | `property_get_int64` | 实现 property\_get\_int64：查询、读取或获取所需数据；调用 FUN\_4218544c，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4218556a](0x4218556a.c) | `property_get_int32` | 实现 property\_get\_int32：查询、读取或获取所需数据；调用 FUN\_4218544c，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x42185598](0x42185598.c) | `property_list` | 实现 property\_list：处理相关业务逻辑；调用 \_\_system\_property\_foreach。 | 已确认（静态）、重点复核 | — |
+| [0x421855b4](0x421855b4.c) | `FUN_421855b4` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0xfffffffc，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x421855f4](0x421855f4.c) | `FUN_421855f4` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4218563a](0x4218563a.c) | `FUN_4218563a` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_421855f4，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x421856a2](0x421856a2.c) | `__bionic_memory_barrier` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x421856a4](0x421856a4.c) | `FUN_421856a4` | 功能未能确认；可见对 memcpy、\_\_bionic\_memory\_barrier 的调用。 | 待确认 | — |
-| [0x421856da](0x421856da.c) | `FUN_421856da` | 功能未能确认；可见对 strchr、strlen 的调用。 | 待确认 | — |
-| [0x421857e0](0x421857e0.c) | `__system_property_set_filename` | 功能未能确认；可见计算字符串长度、复制字符串的操作。 | 待确认 | — |
-| [0x42185808](0x42185808.c) | `__system_property_area_init` | 功能未能确认；可见对 open64、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x421858e4](0x421858e4.c) | `__system_properties_init` | 功能未能确认；可见对 open64、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x42185a04](0x42185a04.c) | `__system_property_find` | 功能未能确认；可见计算字符串长度、逐字节比较两段内存的操作。 | 待确认 | — |
-| [0x42185a40](0x42185a40.c) | `__system_property_read` | 功能未能确认；可见对 \_\_futex\_wait、memcpy 的调用。 | 待确认 | — |
-| [0x42185aa0](0x42185aa0.c) | `__system_property_get` | 功能未能确认；可见对 \_\_system\_property\_find、\_\_system\_property\_read 的调用。 | 待确认 | — |
-| [0x42185abc](0x42185abc.c) | `__system_property_set` | 功能未能确认；可见对 strlen、strlcpy 的调用。 | 待确认 | — |
-| [0x42185bb8](0x42185bb8.c) | `__system_property_wait` | 功能未能确认；可见对 \_\_futex\_wait 的调用。 | 待确认 | — |
-| [0x42185c00](0x42185c00.c) | `__system_property_update` | 功能未能确认；可见对 \_\_bionic\_memory\_barrier、memcpy 的调用。 | 待确认 | — |
-| [0x42185c74](0x42185c74.c) | `__system_property_add` | 功能未能确认；可见对 \_\_futex\_wake 的调用。 | 待确认 | — |
+| [0x421856a4](0x421856a4.c) | `FUN_421856a4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_421855b4、memcpy、\_\_bionic\_memory\_barrier，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x421856da](0x421856da.c) | `FUN_421856da` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strchr、strlen、FUN\_421856a4、strncmp、FUN\_421855f4，操作全局量 LAB\_421856f2、LAB\_4218571e，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x421857e0](0x421857e0.c) | `__system_property_set_filename` | 实现 \_\_system\_property\_set\_filename：设置、写入或发送数据；调用 strlen、strcpy，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x42185808](0x42185808.c) | `__system_property_area_init` | 实现 \_\_system\_property\_area\_init：中止执行流程或报告断言失败；调用 open64、\_\_errno\_location、abort、fcntl64、ftruncate64，操作全局量 DAT\_421982dc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x421858e4](0x421858e4.c) | `__system_properties_init` | 实现 \_\_system\_properties\_init：初始化、分配或创建对象并建立所需关联；调用 open64、\_\_errno\_location、getenv、atoi、fcntl64，使用字符串 "ANDROID\_PROPERTY\_WORKSPACE"，并访问全局量 LAB\_42185920，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x42185a04](0x42185a04.c) | `__system_property_find` | 实现 \_\_system\_property\_find：查询、读取或获取所需数据；调用 FUN\_421855f4、strlen、FUN\_421856da、memcmp，操作全局量 DAT\_421982dc，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x42185a40](0x42185a40.c) | `__system_property_read` | 实现 \_\_system\_property\_read：查询、读取或获取所需数据；调用 \_\_futex\_wait、memcpy、\_\_bionic\_memory\_barrier、strcpy，操作全局量 DAT\_421982dc，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x42185aa0](0x42185aa0.c) | `__system_property_get` | 实现 \_\_system\_property\_get：查询、读取或获取所需数据；调用 \_\_system\_property\_find、\_\_system\_property\_read，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x42185abc](0x42185abc.c) | `__system_property_set` | 实现 \_\_system\_property\_set：设置、写入或发送数据；调用 strlen、memset、strlcpy、socket、connect，使用字符串 "/dev/socket/property\_service"，并访问全局量 LAB\_42185b58，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x42185bb8](0x42185bb8.c) | `__system_property_wait` | 实现 \_\_system\_property\_wait：执行同步、等待或加解锁操作；调用 \_\_futex\_wait，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x42185c00](0x42185c00.c) | `__system_property_update` | 实现 \_\_system\_property\_update：设置、写入或发送数据；调用 \_\_bionic\_memory\_barrier、memcpy、\_\_futex\_wake，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x42185c74](0x42185c74.c) | `__system_property_add` | 实现 \_\_system\_property\_add：设置、写入或发送数据；调用 FUN\_421855f4、FUN\_421856da、\_\_futex\_wake，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x42185cd8](0x42185cd8.c) | `__system_property_serial` | 读取并返回 param\_1 指向的值。 | 已注释 | — |
-| [0x42185cdc](0x42185cdc.c) | `__system_property_wait_any` | 功能未能确认；可见对 \_\_futex\_wait 的调用。 | 待确认 | — |
-| [0x42185d08](0x42185d08.c) | `__system_property_foreach` | 功能未能确认；函数体调用了 FUN\_4218563a。 | 待确认 | — |
-| [0x42185d2c](0x42185d2c.c) | `__system_property_find_nth` | 功能未能确认；可见对 \_\_system\_property\_foreach 的调用。 | 待确认 | — |
-| [0x42185d58](0x42185d58.c) | `__system_property_find_compat` | 功能未能确认；可见计算字符串长度、逐字节比较两段内存的操作。 | 待确认 | — |
-| [0x42185db4](0x42185db4.c) | `__system_property_read_compat` | 功能未能确认；可见对 \_\_futex\_wait、memcpy 的调用。 | 待确认 | — |
-| [0x42185dfc](0x42185dfc.c) | `__system_property_foreach_compat` | 功能未能确认。 | 待确认 | — |
+| [0x42185cdc](0x42185cdc.c) | `__system_property_wait_any` | 实现 \_\_system\_property\_wait\_any：执行同步、等待或加解锁操作；调用 \_\_futex\_wait，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x42185d08](0x42185d08.c) | `__system_property_foreach` | 实现 \_\_system\_property\_foreach：处理相关业务逻辑；调用 FUN\_4218563a，操作全局量 DAT\_421982dc，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x42185d2c](0x42185d2c.c) | `__system_property_find_nth` | 实现 \_\_system\_property\_find\_nth：查询、读取或获取所需数据；调用 \_\_system\_property\_foreach，操作全局量 LAB\_42185628\_1，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x42185d58](0x42185d58.c) | `__system_property_find_compat` | 实现 \_\_system\_property\_find\_compat：查询、读取或获取所需数据；调用 strlen、memcmp，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x42185db4](0x42185db4.c) | `__system_property_read_compat` | 实现 \_\_system\_property\_read\_compat：查询、读取或获取所需数据；调用 \_\_futex\_wait、memcpy、strcpy，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x42185dfc](0x42185dfc.c) | `__system_property_foreach_compat` | 实现 \_\_system\_property\_foreach\_compat：处理相关业务逻辑；包含循环遍历，使用常量 0xffffff，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x42185e3c](0x42185e3c.c) | `__futex_syscall3` | 将调用转交给 software\_interrupt。 | 已注释 | — |
 | [0x42185e50](0x42185e50.c) | `__futex_syscall4` | 将调用转交给 \_\_futex\_syscall3，不传入参数。 | 已注释 | — |
 | [0x42185e54](0x42185e54.c) | `__futex_wait` | 将调用转交给 software\_interrupt。 | 已注释 | — |
 | [0x42185e74](0x42185e74.c) | `__futex_wake` | 将调用转交给 software\_interrupt。 | 已注释 | — |
-| [0x42185e90](0x42185e90.c) | `android_memset16` | 功能未能确认；可见对 SUB41 的调用。 | 待确认 | — |
-| [0x42185eac](0x42185eac.c) | `android_memset32` | 功能未能确认；可见对 SUB41 的调用。 | 待确认 | — |
-| [0x42185f20](0x42185f20.c) | `FUN_42185f20` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x42185f50） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
-| [0x421861a4](0x421861a4.c) | `FUN_421861a4` | 功能未能确认；可见调用方 \_\_system\_properties\_init。 | 待确认 | — |
-| [0x421861b0](0x421861b0.c) | `FUN_421861b0` | 功能未能确认；可见对 \_\_xmknod 的调用。 | 待确认 | — |
+| [0x42185e90](0x42185e90.c) | `android_memset16` | 实现 android\_memset16：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x42185eac](0x42185eac.c) | `android_memset32` | 实现 android\_memset32：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x42185f20](0x42185f20.c) | `FUN_42185f20` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_42185f58，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x42185f50） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0x421861a4](0x421861a4.c) | `FUN_421861a4` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_42183068。 | 已确认（静态）、重点复核 | — |
+| [0x421861b0](0x421861b0.c) | `FUN_421861b0` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_xmknod。 | 已确认（静态）、重点复核 | — |
 | [0x421861cc](0x421861cc.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

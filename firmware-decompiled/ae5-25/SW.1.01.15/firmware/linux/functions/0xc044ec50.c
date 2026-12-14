@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tick_check_percpu_constprop_0、tick_check_preferred 的调用。
+// 功能：检查新注册的时钟事件设备是否优于当前设备；满足条件时获取模块引用、交换设备、初始化 tick 并通知 oneshot 用户。
 // 名称：tick_check_new_device
 // 地址：0xc044ec50
 // 组件：Linux

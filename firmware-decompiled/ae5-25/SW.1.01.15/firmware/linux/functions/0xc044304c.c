@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：处理当前 CPU 的 RCU 回调：执行已过宽限期的 callback 并释放无用的批处理数据
 // 名称：__rcu_process_callbacks
 // 地址：0xc044304c
 // 组件：Linux

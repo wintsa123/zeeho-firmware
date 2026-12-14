@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：析构客户端引导对象：释放事件循环组和主机解析器并调用销毁回调
 // 名称：FUN_00454ce6
 // 地址：0x454ce6
 // 组件：libaws-cpp-sdk-core.so

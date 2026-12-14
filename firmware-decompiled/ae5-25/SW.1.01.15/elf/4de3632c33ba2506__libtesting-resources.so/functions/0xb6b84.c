@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、testing::internal::posix::FOpen 的调用。
+// 功能：读取 gtest_flagfile 指定的文件并逐行拆分为标志参数解析，失败时设置 g_help_flag。
 // 名称：FUN_000b6b84
 // 地址：0xb6b84
 // 组件：libtesting-resources.so

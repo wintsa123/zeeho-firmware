@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlTextWriterWriteDTDAttlist 的调用。
+// 功能：实现 xmlTextWriterWriteVFormatDTDAttlist：转换、编码或序列化数据；调用 FUN_000b95a4、xmlTextWriterWriteDTDAttlist，根据条件分支处理。
 // 名称：xmlTextWriterWriteVFormatDTDAttlist
 // 地址：0xbb634
 // 组件：libxml2.so.2.9.4

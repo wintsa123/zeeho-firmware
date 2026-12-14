@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 type、__aeabi_l2d 的调用。
+// 功能：Json::Value::asDouble：将 null、整数、无符号整数、double、布尔转换为 double；非数值类型抛出 LogicError "Value is not convertible to double."。
 // 名称：asDouble
 // 地址：0x7418c
 // 组件：libECSDKFramework.so

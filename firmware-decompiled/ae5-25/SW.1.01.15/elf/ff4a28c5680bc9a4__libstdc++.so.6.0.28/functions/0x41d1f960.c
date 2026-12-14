@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _V2::generic_category、__cxx11::filesystem_error::filesystem_error 的调用。
+// 功能：实现 absolute：构造异常对象并抛出异常；调用 std::filesystem::absolute、__cxa_allocate_exception、FUN_41c9a030、_V2::generic_category、__cxx11::filesystem_error::filesystem_error，使用字符串 "cannot make absolute path"，并访问全局量 LAB_41d1f9ac，根据条件分支处理。
 // 名称：absolute
 // 地址：0x41d1f960
 // 组件：libstdc++.so.6.0.28

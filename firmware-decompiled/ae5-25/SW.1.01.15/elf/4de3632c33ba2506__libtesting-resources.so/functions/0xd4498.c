@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_extract、__detail::_Identity::operator 的调用。
+// 功能：尝试向 unordered_set<string> 插入右值 string：先计算哈希码和桶索引并查找已有键，不存在时分配结点插入，返回 pair(迭代器,是否插入)。
 // 名称：_M_insert<std::__cxx11::string,std::__detail::_AllocNode<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>>
 // 地址：0xd4498
 // 组件：libtesting-resources.so

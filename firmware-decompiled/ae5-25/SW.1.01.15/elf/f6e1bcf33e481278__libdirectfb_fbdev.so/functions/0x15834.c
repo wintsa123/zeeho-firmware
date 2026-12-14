@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_core_shmpool、dfb_core_shmpool_data 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dfb_core_shmpool、dfb_core_shmpool_data、direct_calloc、direct_messages_warn、fusion_shcalloc，使用字符串 "system_initialize"，并访问全局量 LAB_00015ae8，根据条件分支处理。
 // 名称：FUN_00015834
 // 地址：0x15834
 // 组件：libdirectfb_fbdev.so

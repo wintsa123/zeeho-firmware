@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsNumber、__assert_fail 的调用。
+// 功能：JsonView::AsInt64：把 JsonView 节点转换为 int64，类型不符返回 0。
 // 名称：AsInt64
 // 地址：0x36949c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_callback_opened、__android_log_print 的调用。
+// 功能：实现 acl_af_connect_complete：初始化、分配或创建对象并建立所需关联；调用 dm_acl_callback_opened、ap_is_log_enable、get_log_level、__android_log_print、send_hci_write_auth_enable，使用字符串 "DM_ACL_UNSET:0x%x"，并访问全局量 DAT_002fd634，按多分支选择处理路径。
 // 名称：acl_af_connect_complete
 // 地址：0x26346c
 // 组件：libGbtsTask.so

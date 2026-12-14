@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、SCT_free 的调用。
+// 功能：实现 o2i_SCT：处理相关业务逻辑；调用 ERR_put_error、SCT_free、SCT_new、CRYPTO_memdup、FUN_000a3928，使用字符串 "crypto/ct/ct_oct.c"，并访问全局量 LAB_000a3b5a，根据条件分支处理。
 // 名称：o2i_SCT
 // 地址：0xa39d8
 // 组件：libcrypto.so.1.1

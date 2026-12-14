@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x2aac 处的操作。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_0003cd9c、FUN_00029abc、FUN_0003ded8、FUN_0002a628、FUN_0002a6a4，使用字符串 "uDNS_ReceiveNATPacket: zero length packet"，并访问全局量 LAB_0002d6f2，根据条件分支处理。
 // 名称：FUN_0002d4c4
 // 地址：0x2d4c4
 // 组件：mdnsd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断当前是否正在下载电话本/通话记录（状态4且类型在2..6之间）。
 // 名称：pbapc_is_callhistory_downloading
 // 地址：0x4f378
 // 组件：libbt-ipc.so

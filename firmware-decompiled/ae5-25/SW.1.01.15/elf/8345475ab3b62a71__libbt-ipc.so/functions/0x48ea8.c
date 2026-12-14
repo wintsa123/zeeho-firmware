@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reverse_bd_addr、bd_addr_to_str 的调用。
+// 功能：处理 AVRCP 封面事件：通道打开/关闭/下载完成事件，完成时校验 JPEG 并保存或删除无效图片。
 // 名称：coverart_evt_callback
 // 地址：0x48ea8
 // 组件：libbt-ipc.so

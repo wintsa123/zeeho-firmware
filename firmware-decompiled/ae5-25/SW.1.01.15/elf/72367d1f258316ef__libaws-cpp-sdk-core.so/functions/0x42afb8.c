@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_connection_get_channel、aws_channel_thread_is_callers_thread 的调用。
+// 功能：启动响应首字节超时计时：标记 +0x128，记录高精度时钟，计算距请求开始 +0x38 的耗时并写入 +0x48，按流配置安排定时任务等待首字节
 // 名称：FUN_0042afb8
 // 地址：0x42afb8
 // 组件：libaws-cpp-sdk-core.so

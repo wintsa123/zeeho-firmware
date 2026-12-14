@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGesture::gestureType、QHashData::detach_helper 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41890666、FUN_4188fae8、FUN_41890076、QGesture::gestureType、QHashData::detach_helper，操作全局量 LAB_41890222_1、LAB_4188fb40_1，根据条件分支处理，包含循环遍历。
 // 名称：FUN_4188e036
 // 地址：0x4188e036
 // 组件：libQt5Widgets.so.5.3.2

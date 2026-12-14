@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_gfxcard_start_drawing、gAcquire 的调用。
+// 功能：实现 dfb_gfxcard_texture_triangles：处理相关业务逻辑；调用 pthread_mutex_lock、dfb_gfxcard_start_drawing、FUN_00048ab8、FUN_000490d0、gAcquire，操作全局量 LAB_000313dc，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_gfxcard_texture_triangles
 // 地址：0x4dd1c
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_write_u8 的调用。
+// 功能：Huffman 编码写位辅助：把待编码符号按 code 与 bit 长度写入状态缓冲，容量不足时经错误桩返回错误；入参 param_1、param_2、param_3，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00544aaa
 // 地址：0x544aaa
 // 组件：libaws-cpp-sdk-core.so

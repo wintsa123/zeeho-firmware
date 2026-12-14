@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算前导零位数的操作。
+// 功能：实现 QStringList_sort：复制、移动或整理数据；调用 QtPrivate::QStringList_sort、FUN_414e7c44、FUN_41513190、FUN_41513630、LZCOUNT，操作全局量 LAB_41512ac4_1，根据条件分支处理，包含循环遍历。
 // 名称：QStringList_sort
 // 地址：0x41513034
 // 组件：libQt5Core.so.5.3.2

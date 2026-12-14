@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：实现 proc_set_txpwr_total_dbm_dump：输出日志或调试信息；调用 CARRY4、arm_copy_from_user、sscanf、rtw_get_center_ch、dump_txpwr_total_dbm，使用字符串 "%hhu %hhu %hhu"，根据条件分支处理，读写参数对象字段。
 // 名称：proc_set_txpwr_total_dbm_dump
 // 地址：0x896e6
 // 组件：8821cs.ko

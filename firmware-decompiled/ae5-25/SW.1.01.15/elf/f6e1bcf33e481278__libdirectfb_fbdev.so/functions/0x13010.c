@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 munmap、close 的调用。
+// 功能：实现 dfb_agp_leave：处理相关业务逻辑；调用 FUN_000126a0、munmap、FUN_00012818、close、direct_free，操作全局量 DAT_0002a32c，根据条件分支处理，返回处理结果。
 // 名称：dfb_agp_leave
 // 地址：0x13010
 // 组件：libdirectfb_fbdev.so

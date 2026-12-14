@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：实现IP_ADD_MEMBERSHIP：根据ip_mreqn解析接口与组地址，必要时分配socket级组播过滤结构，加入硬件过滤并ip_mc_inc_group。
 // 名称：ip_mc_join_group
 // 地址：0xc067bfe0
 // 组件：Linux

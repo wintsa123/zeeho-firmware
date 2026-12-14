@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSimpleDrag::QSimpleDrag 的调用。
+// 功能：实现 drag：处理相关业务逻辑；调用 QPlatformIntegration::drag、operator_new、QSimpleDrag::QSimpleDrag，操作全局量 DAT_41bfa7a8，根据条件分支处理，返回处理结果。
 // 名称：drag
 // 地址：0x41adad64
 // 组件：libQt5Gui.so.5.3.2

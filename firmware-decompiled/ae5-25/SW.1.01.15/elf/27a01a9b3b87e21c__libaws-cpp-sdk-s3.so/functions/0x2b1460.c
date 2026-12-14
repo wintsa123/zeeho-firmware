@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Make_ready::_Make_ready、std::__throw_future_error 的调用。
+// 功能：实现 _M_set_delayed_result：设置、写入或发送数据；调用 std::__future_base::_State_baseV2::_M_set_delayed_result、operator_new、_Make_ready::_Make_ready、std::default_delete<std::__future_base::_State_baseV2::_Make_ready>,void>、__addressof<bool>，根据条件分支处理，返回处理结果。
 // 名称：_M_set_delayed_result
 // 地址：0x2b1460
 // 组件：libaws-cpp-sdk-s3.so

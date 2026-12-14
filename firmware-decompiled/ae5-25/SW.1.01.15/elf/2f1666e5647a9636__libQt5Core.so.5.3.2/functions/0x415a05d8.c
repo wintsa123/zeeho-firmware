@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 this 分派处理分支。
+// 功能：实现 sizeOf：检查条件或比较数据并返回判断结果；调用 QMetaType::sizeOf、FUN_4159f700、FUN_4159fa20、FUN_4159f6ae、FUN_4159f6cc，按多分支选择处理路径，返回处理结果。
 // 名称：sizeOf
 // 地址：0x415a05d8
 // 组件：libQt5Core.so.5.3.2

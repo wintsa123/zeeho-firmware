@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、__rawmemchr 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_001a0fa8、strchr、__rawmemchr、memcpy，操作全局量 DAT_003624dc，根据条件分支处理，包含循环遍历。
 // 名称：FUN_001a59f0
 // 地址：0x1a59f0
 // 组件：libECSDK.so

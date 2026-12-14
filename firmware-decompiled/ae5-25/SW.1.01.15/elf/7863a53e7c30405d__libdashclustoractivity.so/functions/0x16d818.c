@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：布局车速单位：若父对象 +0xbc 的文本项存在则 addItem、setPos(946,56)、设 Alibaba PuHuiTi 字体与颜色索引 3。
 // 名称：NewSpeedUnitTxt
 // 地址：0x16d818
 // 组件：libdashclustoractivity.so

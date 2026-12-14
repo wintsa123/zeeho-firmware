@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_4 偏移 0x5c 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；使用字符串 "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrs…"，并访问全局量 LAB_0019dbf8，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0019db40
 // 地址：0x19db40
 // 组件：libECSDK.so

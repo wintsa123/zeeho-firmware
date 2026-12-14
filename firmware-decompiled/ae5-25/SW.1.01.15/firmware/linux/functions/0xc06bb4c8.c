@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：按sidx对xfrm_state模板数组排序：用比较函数做插入排序。
 // 名称：__xfrm6_sort
 // 地址：0xc06bb4c8
 // 组件：Linux

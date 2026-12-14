@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBrush::QBrush、QPainter::setBrush 的调用。
+// 功能：GraphicsRoundRect::paint：用成员 +0x18 的颜色构造画刷并设置到 painter，画笔置空后绘制圆角矩形。
 // 名称：paint
 // 地址：0x50150
 // 组件：libcfeasyconnect.so

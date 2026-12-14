@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrchr、xmlBufferCCat 的调用。
+// 功能：实现 xmlBufferWriteQuotedString：设置、写入或发送数据；调用 xmlStrchr、xmlBufferCCat、xmlBufferAdd、xmlBufferCat，使用字符串 """，并访问全局量 DAT_000e1748，根据条件分支处理。
 // 名称：xmlBufferWriteQuotedString
 // 地址：0x4d8fc
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的设置路径（irq_set_irq_wake），调用 __irq_get_desc_lock、warn_slowpath_fmt、set_irq_wake_real。
+// 功能：持锁启用或禁用 IRQ 唤醒功能，维护 wake_depth 并对不平衡的唤醒禁用发出 WARN
 // 名称：irq_set_irq_wake
 // 地址：0xc043f110
 // 组件：Linux

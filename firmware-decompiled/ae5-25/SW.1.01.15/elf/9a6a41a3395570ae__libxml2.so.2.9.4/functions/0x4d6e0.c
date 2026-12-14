@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrlen、xmlBufferResize 的调用。
+// 功能：实现 xmlBufferAdd：设置、写入或发送数据；调用 xmlStrlen、xmlBufferResize、__xmlSimpleError、memmove，使用字符串 "growing buffer"，根据条件分支处理，读写参数对象字段。
 // 名称：xmlBufferAdd
 // 地址：0x4d6e0
 // 组件：libxml2.so.2.9.4

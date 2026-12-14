@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x23b4 处的操作。
+// 功能：实现 SOBJ_Reset_ReadFailInfo：清理、释放相关资源或注销对象；根据条件分支处理，读写参数对象字段，使用常量 0xfffffffa、0x23b4、0x23b8，返回处理结果。
 // 名称：SOBJ_Reset_ReadFailInfo
 // 地址：0x1dad0
 // 组件：libpregine.so

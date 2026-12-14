@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AlibabaCloud::OSS::SelectObjectRequest::dispose、allocator 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00189188、AlibabaCloud::OSS::SelectObjectRequest::dispose、FUN_0019334c、FUN_001934f2、FUN_00195588，使用字符串 "SelectObjectError"，根据条件分支处理，返回处理结果。
 // 名称：FUN_0018dc68
 // 地址：0x18dc68
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_CsrUartDrvRegister 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 driver_CsrUartDrvRegister，使用字符串 "h4_reassemble"。
 // 名称：FUN_0002a374
 // 地址：0x2a374
 // 组件：libGbtsDriver.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00043774。
+// 功能：实现 rtnl_pktloc_foreach：处理相关业务逻辑；调用 FUN_00043774，操作全局量 DAT_00073494、DAT_00073c94，包含循环遍历。
 // 名称：rtnl_pktloc_foreach
 // 地址：0x439e0
 // 组件：libnl-route-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 match_tcp 的调用。
+// 功能：IPv6 ECN 匹配器：先判断 IPv6 头 TC 字段的 ECN 位是否匹配（按取反标志），未启用 TCP 标志检查时匹配返回 1，否则调用 match_tcp 检查 TCP ECE/CWR 标志。
 // 名称：ecn_mt6
 // 地址：0xc064ed28
 // 组件：Linux

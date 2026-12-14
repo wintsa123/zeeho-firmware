@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_policy_lookup_bytype_constprop_0、xfrm_expand_policies_constprop_0 的调用。
+// 功能：为流创建 xfrm bundle：查策略、展开策略动作、分配 dst 并解析 SA 链。
 // 名称：xfrm_bundle_lookup
 // 地址：0xc068d03c
 // 组件：Linux

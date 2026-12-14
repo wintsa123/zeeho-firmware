@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QModelIndex::isValid、QImage::operator_cast_to_QVariant 的调用。
+// 功能：ComListModel::data：按角色返回图片、字符串或前景色，无效索引返回空 QVariant。
 // 名称：data
 // 地址：0x41e9f35c
 // 组件：libcomviews.so.1.0.0

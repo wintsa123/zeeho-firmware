@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、HintPreloadData 的调用。
+// 功能：释放 inet6_ifaddr 的收尾函数：取消 DAD 工作、释放地址目的项与 inet6_dev 引用，并通过 RCU 回调完成结构释放。
 // 名称：inet6_ifa_finish_destroy
 // 地址：0xc069f6e8
 // 组件：Linux

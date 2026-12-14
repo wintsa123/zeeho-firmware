@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ProfileConnectManager::getInstance、ProfileConnectManager::btSrv_getConnectionState 的调用。
+// 功能：实现 btSrv_getConnectionState：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btSrv_getConnectionState、ProfileConnectManager::getInstance、ProfileConnectManager::btSrv_getConnectionState、__android_log_print、pstBtAddr，使用字符串 "BlueToothImpl"，根据条件分支处理，返回处理结果。
 // 名称：btSrv_getConnectionState
 // 地址：0x3c9f8
 // 组件：libbluetooth_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、s_get_active_stream_for_incoming_frame 的调用。
+// 功能：处理入站 PUSH_PROMISE：断言客户端角色及被承诺流 ID 为偶数，要求新 ID 大于已记录的最大承诺 ID（conn+0x19c），更新记录后查找父流（帧类型 5）并调用 aws_h2_stream_on_decoder_push_promise；ID 不大于旧值时记录日志并返回协议错误
 // 名称：FUN_00436152
 // 地址：0x436152
 // 组件：libaws-cpp-sdk-core.so

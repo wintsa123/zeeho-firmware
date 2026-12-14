@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_opt_get_int、av_opt_flag_is_set 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_opt_get_int、av_opt_flag_is_set，使用字符串 "payload_type"，并访问全局量 UNK_000c61c8，根据条件分支处理。
 // 名称：FUN_000856f0
 // 地址：0x856f0
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dev_printk 的调用。
+// 功能：设备紧急级别日志宏实现：以 KERN_EMERG 级别调用 __dev_printk。
 // 名称：dev_emerg
 // 地址：0xc0583844
 // 组件：Linux

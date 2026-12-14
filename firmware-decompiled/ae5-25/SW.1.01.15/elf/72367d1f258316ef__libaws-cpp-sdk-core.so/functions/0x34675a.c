@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、WithInt64 的调用。
+// 功能：Document::WithInt64(const string&, long long)：键取 c_str 后转调 char* 键的 WithInt64。
 // 名称：WithInt64
 // 地址：0x34675a
 // 组件：libaws-cpp-sdk-core.so

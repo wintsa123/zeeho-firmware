@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __skb_checksum_complete、skb_copy_datagram_iter 的调用。
+// 功能：向 recvmsg 的 msg 拷贝数据报并核算校验和：若 skb 校验和未验证先 __skb_checksum_complete，再调用 skb_copy_and_csum_datagram 写入 msg_iter；校验失败返回 -EINVAL。
 // 名称：skb_copy_and_csum_datagram_msg
 // 地址：0xc06209e8
 // 组件：Linux

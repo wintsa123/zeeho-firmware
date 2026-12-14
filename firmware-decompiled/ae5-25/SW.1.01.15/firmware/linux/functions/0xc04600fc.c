@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、flush_delayed_work 的调用。
+// 功能：刷新 static key 延迟工作：检查 jump_label_init 已调用，再 flush_delayed_work 等待延迟更新完成。
 // 名称：static_key_deferred_flush
 // 地址：0xc04600fc
 // 组件：Linux

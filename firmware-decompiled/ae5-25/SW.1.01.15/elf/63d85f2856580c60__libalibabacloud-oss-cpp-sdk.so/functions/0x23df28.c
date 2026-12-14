@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、_M_add_char 的调用。
+// 功能：实现 operator()：处理相关业务逻辑；调用 std::__cxx11::regex_traits<char> >::_M_expression_term<false, false>、lambda、TEMPNAMEPLACEHOLDERVALUE、std::__cxx11::regex_traits<char>>:: _M_expression_term<false,false>、operator，根据条件分支处理。
 // 名称：operator()
 // 地址：0x23df28
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 1 处的操作。
+// 功能：实现 CsrBtHcishimInsertLengthByOpcode：设置、写入或发送数据；调用 __stack_chk_fail，操作全局量 DAT_0031d5a8、DAT_0031d514，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHcishimInsertLengthByOpcode
 // 地址：0x254e88
 // 组件：libGbtsTask.so

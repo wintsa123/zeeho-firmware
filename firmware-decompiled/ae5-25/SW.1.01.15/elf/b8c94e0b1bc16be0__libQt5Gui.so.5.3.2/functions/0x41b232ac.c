@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFormat::type 的调用。
+// 功能：实现 operator<<：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、FUN_41ad6b32、QTextFormat、QTextFormat::FormatType、QTextFormat::type，使用字符串 "QTextFormat(QTextFormat::FormatType("，并访问全局量 DAT_41bc6d0f，读写参数对象字段。
 // 名称：operator<<
 // 地址：0x41b232ac
 // 组件：libQt5Gui.so.5.3.2

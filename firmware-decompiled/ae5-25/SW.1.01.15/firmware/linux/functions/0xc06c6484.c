@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、skb_put 的调用。
+// 功能：把 xfrm_state 编码为 SADB_SA* 消息：按地址族、算法数量、sec_ctx、replay、NAT-T/encap 地址计算 skb 长度，分配后写 sadb_msg 头与 SA 负载(SPI、协议、模式、状态、重放窗口、生命周期、reqid)，用 xfrm_*alg_get_byname 填算法扩展及密钥，按需填地址/安全上下文扩展，返回 skb 或错误码。
 // 名称：__pfkey_xfrm_state2msg
 // 地址：0xc06c6484
 // 组件：Linux

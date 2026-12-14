@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RtbQueueInit、h5_alloc_data_retrans_timer 的调用。
+// 功能：实现 hci_h5_int_init：初始化、分配或创建对象并建立所需关联；调用 FUN_0001c3a0、memset、RtbQueueInit、h5_alloc_data_retrans_timer、h5_alloc_sync_retrans_timer，使用字符串 "hci_h5_int_init"，并访问全局量 DAT_00048ebc，根据条件分支处理。
 // 名称：hci_h5_int_init
 // 地址：0x1ec70
 // 组件：librtkvnd.so

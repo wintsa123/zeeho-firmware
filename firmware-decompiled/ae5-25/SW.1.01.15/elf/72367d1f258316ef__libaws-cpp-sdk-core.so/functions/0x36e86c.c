@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：从 ECS IAM Service 的元数据 HTTP 端点重新拉取凭据 JSON，解析 AccessKeyId、SecretAccessKey、Token 与 Expiration 并更新缓存及 token，失败时记录日志。
 // 名称：Reload
 // 地址：0x36e86c
 // 组件：libaws-cpp-sdk-core.so

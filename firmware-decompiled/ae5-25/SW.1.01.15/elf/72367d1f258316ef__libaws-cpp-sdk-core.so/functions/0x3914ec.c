@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fpos 的调用。
+// 功能：seekpos：禁止随机定位，返回传入的流位置。
 // 名称：seekpos
 // 地址：0x3914ec
 // 组件：libaws-cpp-sdk-core.so

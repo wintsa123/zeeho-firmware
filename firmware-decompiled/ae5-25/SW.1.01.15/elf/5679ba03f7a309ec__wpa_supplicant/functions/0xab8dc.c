@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000ab808、FUN_000b079c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000ab808、FUN_000b079c、FUN_000ab79a，操作全局量 DAT_0013beac、DAT_0013bed3，根据条件分支处理。
 // 名称：FUN_000ab8dc
 // 地址：0xab8dc
 // 组件：wpa_supplicant

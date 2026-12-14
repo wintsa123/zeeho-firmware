@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::Tokenizer::Next、std::__cxx11::string::_M_assign 的调用。
+// 功能：实现 SkipField：处理相关业务逻辑；调用 google::protobuf::TextFormat::Parser::ParserImpl::SkipField、io::Tokenizer::Next、operator_delete、std::__cxx11::string::_M_assign、std::__cxx11::string::_M_create，使用字符串 "google/protobuf/text_format.cc"，并访问全局量 DAT_00000014，根据条件分支处理。
 // 名称：SkipField
 // 地址：0x8fc0c
 // 组件：libprotobuf.so.8.0.0

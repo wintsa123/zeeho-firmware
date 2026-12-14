@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41b570dc、HintPreloadData、CONCAT46、CONCAT24、SBORROW4，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：FUN_41bae12e
 // 地址：0x41bae12e
 // 组件：libQt5Gui.so.5.3.2

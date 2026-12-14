@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_shutdown、SSL_free 的调用。
+// 功能：实现 idevice_connection_disable_ssl：清理、释放相关资源或注销对象；调用 SSL_shutdown、SSL_free、SSL_CTX_free、free、debug_info_real，使用字符串 "idevice_connection_disable_ssl"，根据条件分支处理，读写参数对象字段。
 // 名称：idevice_connection_disable_ssl
 // 地址：0x20534
 // 组件：libimobiledevice.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dragMoveEvent 的调用。
+// 功能：实现 dragEnterEvent：处理相关业务逻辑；调用 QLineEdit::dragEnterEvent、dragMoveEvent，返回处理结果。
 // 名称：dragEnterEvent
 // 地址：0x418e2da0
 // 组件：libQt5Widgets.so.5.3.2

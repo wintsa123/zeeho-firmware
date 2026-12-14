@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_add_internal、kobject_uevent 的调用。
+// 功能：注册 kset：初始化 kobject 并添加到父 kset 后发送 uevent
 // 名称：kset_register
 // 地址：0xc052fd94
 // 组件：Linux

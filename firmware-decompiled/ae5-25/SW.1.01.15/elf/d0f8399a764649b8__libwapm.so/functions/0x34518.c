@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：实现 WebRtcNs_set_feature_extraction_parameters：设置、写入或发送数据；调用 VectorSignedToFloat，读写参数对象字段。
 // 名称：WebRtcNs_set_feature_extraction_parameters
 // 地址：0x34518
 // 组件：libwapm.so

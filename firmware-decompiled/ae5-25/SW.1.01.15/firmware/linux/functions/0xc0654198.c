@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __skb_warn_lro_forwarding、__xfrm_policy_check 的调用。
+// 功能：IPv4 转发处理：检查 TTL 并在耗尽时发 ICMP 超时，处理源路由与 router alert，必要时更新重定向并做 PMTU 处理，最后交给 ip_forward_finish。
 // 名称：ip_forward
 // 地址：0xc0654198
 // 组件：Linux

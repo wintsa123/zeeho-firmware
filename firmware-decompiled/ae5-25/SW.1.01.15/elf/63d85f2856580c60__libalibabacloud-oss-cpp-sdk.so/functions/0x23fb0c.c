@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 uninitialized_copy<std::__detail::_State<char>const*,std::__detail::_State<char>*>：处理相关业务逻辑；调用 std::__detail::_State<char> const*, std::__detail::_State<char>*>、std::__detail::_State<char>const*,std::__detail::_State<char>*>。
 // 名称：uninitialized_copy<std::__detail::_State<char>const*,std::__detail::_State<char>*>
 // 地址：0x23fb0c
 // 组件：libalibabacloud-oss-cpp-sdk.so

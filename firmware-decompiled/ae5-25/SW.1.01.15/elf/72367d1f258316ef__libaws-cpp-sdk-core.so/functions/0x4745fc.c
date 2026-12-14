@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_tls_signature_algorithm_str 的调用。
+// 功能：执行 PKCS#11 ECDSA 签名，校验算法后调用通用签名，并把 DER 结果转换为 r||s
 // 名称：FUN_004745fc
 // 地址：0x4745fc
 // 组件：libaws-cpp-sdk-core.so

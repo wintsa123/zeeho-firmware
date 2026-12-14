@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、FirstBaseWidget::GetTitleRow 的调用。
+// 功能：RideSet::slot_setItem3_updata：解析 _tStrInfo_SetIt3 刷新 FCW 行（param_4 低字节）、DAT_0019f05f 行（param_4>>24）、DAT_0019f075 行（(param_4>>8)&0xff）、DAT_0019f082 行（(param_4>>16)&0xff）；当 DAT_0019f075 行存在时，依据其状态值 1/非 1 切换 DAT_0019f09e 与 DAT_0019f082 两行的隐藏/显示（互斥）；UpdateSelectRow 后若当前选中行被隐藏，则选中 DAT_0019f075 行。
 // 名称：slot_setItem3_updata
 // 地址：0x13ba28
 // 组件：libdashclustoractivity.so

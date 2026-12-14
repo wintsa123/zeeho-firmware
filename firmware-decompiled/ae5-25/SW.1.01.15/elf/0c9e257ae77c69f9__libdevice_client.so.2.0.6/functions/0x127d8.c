@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_atexit、pthread_mutex_init 的调用。
+// 功能：实现 entry：初始化全局对象并登记析构回调；调用 __aeabi_atexit、pthread_mutex_init，操作全局量 DAT_00024114、DAT_000240ec。
 // 名称：entry
 // 地址：0x127d8
 // 组件：libdevice_client.so.2.0.6

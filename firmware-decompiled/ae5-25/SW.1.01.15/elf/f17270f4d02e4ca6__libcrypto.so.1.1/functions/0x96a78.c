@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_priv_rand、BN_CTX_start 的调用。
+// 功能：实现 BN_X931_generate_Xpq：处理相关业务逻辑；调用 BN_priv_rand、BN_CTX_start、BN_CTX_get、BN_sub、BN_num_bits，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：BN_X931_generate_Xpq
 // 地址：0x96a78
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_for_each 的调用。
+// 功能：在全局 loop idr 中遍历查找第一个可用的 loop 设备并返回其编号。
 // 名称：loop_lookup.part.0
 // 地址：0xc05924b4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_ALGOR_new、OBJ_nid2obj 的调用。
+// 功能：实现 CMS_add_simple_smimecap：设置、写入或发送数据；调用 X509_ALGOR_new、OBJ_nid2obj、ASN1_INTEGER_new、ASN1_INTEGER_set、ASN1_INTEGER_free，操作全局量 LAB_00219498，根据条件分支处理，返回处理结果。
 // 名称：CMS_add_simple_smimecap
 // 地址：0x219458
 // 组件：libECSDK.so

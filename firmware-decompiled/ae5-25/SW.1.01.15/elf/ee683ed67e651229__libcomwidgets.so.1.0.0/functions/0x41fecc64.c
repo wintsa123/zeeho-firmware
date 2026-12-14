@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、SpIconButton::btnPressed 的调用。
+// 功能：SpIconButton 的 moc 静态元调用分发器：action 0 按索引 0..4 分发 btnPressed/btnReleased/btnClicked/btnLongPress/btnLongRelease，case 5 调 longPressSlot，action 10 映射信号索引。
 // 名称：FUN_41fecc64
 // 地址：0x41fecc64
 // 组件：libcomwidgets.so.1.0.0

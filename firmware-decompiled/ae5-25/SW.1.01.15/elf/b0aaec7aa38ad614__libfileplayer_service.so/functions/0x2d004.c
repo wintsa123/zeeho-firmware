@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 FILE_GetLoadingProgress：查询、读取或获取所需数据；调用 spfileplayer::FilePlayer::FILE_GetLoadingProgress、__android_log_print，使用字符串 "FilePlayerServer"，并访问全局量 DAT_0002f679，返回处理结果。
 // 名称：FILE_GetLoadingProgress
 // 地址：0x2d004
 // 组件：libfileplayer_service.so

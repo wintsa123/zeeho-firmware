@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nlmsg_populate_fdb_fill_constprop_0 的调用。
+// 功能：批量填充 FDB 条目消息：遍历 skb 中待输出的 fdb 条目数组，对每个条目调用 nlmsg_populate_fdb_fill 生成 netlink 消息，直到不需要更多或填满。
 // 名称：nlmsg_populate_fdb
 // 地址：0xc06355b4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 path_mountpoint、restore_nameidata 的调用。
+// 功能：把用户路径解析到挂载点：getname_flags 复制路径名，path_mountpoint 按 LOOKUP_MOUNTPOINT 解析，restore_nameidata 恢复名字上下文并 putname。
 // 名称：filename_mountpoint
 // 地址：0xc049c000
 // 组件：Linux

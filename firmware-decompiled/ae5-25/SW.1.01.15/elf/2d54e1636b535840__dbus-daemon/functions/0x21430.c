@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0002ad24、FUN_0002ac18、FUN_0002ab68、FUN_00020e58、FUN_0002ab60，使用字符串 "Connection was disconnected before a reply wa…"，并访问全局量 LAB_000214a8，根据条件分支处理。
 // 名称：FUN_00021430
 // 地址：0x21430
 // 组件：dbus-daemon

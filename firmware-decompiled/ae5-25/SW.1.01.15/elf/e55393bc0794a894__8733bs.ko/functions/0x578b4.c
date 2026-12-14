@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_stainfo、printk 的调用。
+// 功能：实现 rtw_mgmt_xmitframe_enqueue：设置、写入或发送数据；调用 rtw_get_stainfo、printk、state、rtw_is_list_empty、rtw_list_insert_tail，使用字符串 "%s%sRTW: rtw_xmit_classifier: psta == NULL "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_mgmt_xmitframe_enqueue
 // 地址：0x578b4
 // 组件：8733bs.ko

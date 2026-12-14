@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：允许设备 runtime PM 自动挂起：设置 runtime_auto 标志并递减 usage_count，计数归零时调用 rpm_idle 触发自动挂起。
 // 名称：pm_runtime_allow
 // 地址：0xc058b0f4
 // 组件：Linux

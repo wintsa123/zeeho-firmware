@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、printk 的调用。
+// 功能：配置开漏输出的当前值：value==0 时调用 chip 回调（+0x20）驱动低电平，成功后置位 desc 方向标志（输出）；value!=0 时调用 +0x1c 回调（转为输入/高阻），成功后清除方向标志；回调返回负值时用 printk 打印 GPIO 编号、标签、函数名与错误码。
 // 名称：_gpio_set_open_drain_value
 // 地址：0xc0545fc8
 // 组件：Linux

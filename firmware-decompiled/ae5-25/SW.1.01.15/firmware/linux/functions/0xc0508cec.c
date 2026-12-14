@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_alg_extsize 的调用。
+// 功能：计算 ahash 扩展大小：shash 类型使用 crypto_alg_extsize，其余返回 4。
 // 名称：crypto_ahash_extsize
 // 地址：0xc0508cec
 // 组件：Linux

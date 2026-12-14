@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、cvsd_plc_crop_sample 的调用。
+// 功能：执行 CVSD 丢包隐藏处理：正常帧复制并更新历史，丢包帧利用历史做模式匹配、幅度匹配和余弦窗淡入淡出生成长度匹配的补偿 PCM。
 // 名称：lib_cvsd_plc_process_data
 // 地址：0x9203c
 // 组件：libbt-ipc.so

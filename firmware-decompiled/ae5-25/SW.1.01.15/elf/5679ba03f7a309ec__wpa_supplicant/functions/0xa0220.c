@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存、向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memcmp、FUN_0007320a、FUN_0007494c、snprintf，使用字符串 "wpsUuid=%s wpsPrimaryDeviceType=%s wpsDeviceN…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000a0220
 // 地址：0xa0220
 // 组件：wpa_supplicant

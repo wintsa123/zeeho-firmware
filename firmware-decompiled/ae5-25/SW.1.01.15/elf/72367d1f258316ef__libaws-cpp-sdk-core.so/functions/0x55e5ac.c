@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_is_valid、aws_fatal_assert 的调用。
+// 功能：从字节游标读取指定长度数据到目标缓冲区：调用 nospec 推进游标，长度不足返回0，否则 memcpy 到目标并返回1。
 // 名称：aws_byte_cursor_read
 // 地址：0x55e5ac
 // 组件：libaws-cpp-sdk-core.so

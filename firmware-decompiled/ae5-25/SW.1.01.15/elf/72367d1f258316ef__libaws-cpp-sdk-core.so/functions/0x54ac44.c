@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire、aws_ref_count_init 的调用。
+// 功能：合并证书/配置两组 profile 集合并返回新的引用计数集合；入参 param_1、param_2、param_3，主要调用 aws_mem_acquire、aws_ref_count_init、aws_hash_table_get_entry_count、aws_hash_table_init，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_profile_collection_new_from_merge
 // 地址：0x54ac44
 // 组件：libaws-cpp-sdk-core.so

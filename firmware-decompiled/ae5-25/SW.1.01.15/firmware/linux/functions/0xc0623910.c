@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：获取网络设备的 iflink 索引：若 netdev_ops 定义了 ndo_get_iflink 则调用它，否则返回 dev->ifindex。
 // 名称：dev_get_iflink
 // 地址：0xc0623910
 // 组件：Linux

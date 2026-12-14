@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 8 处的函数指针间接调用。
+// 功能：CRC32C::Calculate(string)：取内部 Hash 实现并通过虚表偏移 8 的 Calculate(const string&) 委托返回 CRC32C 结果。
 // 名称：Calculate
 // 地址：0x34ee76
 // 组件：libaws-cpp-sdk-core.so

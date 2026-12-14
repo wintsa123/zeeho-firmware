@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_nhm_th_update_chk 的调用。
+// 功能：实现 phydm_nhm_init：初始化、分配或创建对象并建立所需关联；调用 printk、phydm_nhm_th_update_chk、phydm_nhm_set_th_reg，使用字符串 "%s%sRTW: [PHYDM] [%s]===> "，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_nhm_init
 // 地址：0xe3720
 // 组件：8733bs.ko

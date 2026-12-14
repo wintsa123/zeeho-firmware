@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::startTimer、QMessageLogger::warning 的调用。
+// 功能：实现 _q_startDelayedEventTimer：初始化、分配或创建对象并建立所需关联；调用 QStateMachinePrivate::_q_startDelayedEventTimer、FUN_414de02c、FUN_415c7634、FUN_415c770c、QObject::startTimer，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，并访问全局量 LAB_415c24b0，根据条件分支处理。
 // 名称：_q_startDelayedEventTimer
 // 地址：0x415c240e
 // 组件：libQt5Core.so.5.3.2

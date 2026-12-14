@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、DataMemoryBarrier 的调用。
+// 功能：实现 stop：清理、释放相关资源或注销对象；调用 CarbitECSDK::P2CService::stop、ecLog、DataMemoryBarrier、std::condition_variable::notify_all、releaseThread，使用字符串 "INFO"，根据条件分支处理，读写参数对象字段。
 // 名称：stop
 // 地址：0x115a94
 // 组件：libECSDK.so

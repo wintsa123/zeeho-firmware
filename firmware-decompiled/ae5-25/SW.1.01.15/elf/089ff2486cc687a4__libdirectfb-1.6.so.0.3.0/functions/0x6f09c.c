@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、fusion_ref_up 的调用。
+// 功能：实现 IDirectFBEventBuffer_AttachSurface：处理相关业务逻辑；调用 direct_calloc、fusion_ref_up、fusion_reactor_attach_channel、direct_messages_warn、direct_clock_get_time，使用字符串 "IDirectFBEventBuffer_AttachSurface"，根据条件分支处理，读写参数对象字段。
 // 名称：IDirectFBEventBuffer_AttachSurface
 // 地址：0x6f09c
 // 组件：libdirectfb-1.6.so.0.3.0

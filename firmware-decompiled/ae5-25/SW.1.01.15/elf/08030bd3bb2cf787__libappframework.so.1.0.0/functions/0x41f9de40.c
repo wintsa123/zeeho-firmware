@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSharedPointer::~QSharedPointer。
+// 功能：QSharedPointer 外部引用数据析构辅助：引用计数归零时触发自定义删除器，弱计数归零时释放数据块。
 // 名称：FUN_41f9de40
 // 地址：0x41f9de40
 // 组件：libappframework.so.1.0.0

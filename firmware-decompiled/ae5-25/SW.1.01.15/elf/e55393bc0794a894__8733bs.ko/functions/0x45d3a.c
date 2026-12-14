@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_zmalloc、printk 的调用。
+// 功能：实现 op_class_pref_init：初始化、分配或创建对象并建立所需关联；调用 _rtw_zmalloc、printk、hal_chk_band_cap、rtw_get_center_ch、rtw_get_op_chs_by_cch_bw，使用字符串 "%s%sRTW: ERROR %s alloc rfctl->spt_op_class_c…"，并访问全局量 LAB_00045ebe，按多分支选择处理路径。
 // 名称：op_class_pref_init
 // 地址：0x45d3a
 // 组件：8733bs.ko

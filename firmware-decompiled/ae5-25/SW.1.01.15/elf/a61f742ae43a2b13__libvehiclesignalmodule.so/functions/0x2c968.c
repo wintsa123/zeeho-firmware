@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：把 std::vector<unsigned char> 转换为 Qt 顺序可迭代接口：填入元素类型 0x25、数据指针及对应回调函数表并返回成功。
 // 名称：convert
 // 地址：0x2c968
 // 组件：libvehiclesignalmodule.so

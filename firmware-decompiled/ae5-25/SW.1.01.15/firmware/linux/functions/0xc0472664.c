@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、shmem_get_inode 的调用。
+// 功能：创建 shmem 符号链接：短目标存入 inode 内联区，长目标分配页保存并标脏。
 // 名称：shmem_symlink
 // 地址：0xc0472664
 // 组件：Linux

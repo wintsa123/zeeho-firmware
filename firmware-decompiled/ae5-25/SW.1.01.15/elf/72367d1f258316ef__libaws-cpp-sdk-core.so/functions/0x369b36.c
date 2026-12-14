@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsNumber、__aeabi_d2lz 的调用。
+// 功能：判断节点是否为 cJSON 数值且包含小数/浮点表示。
 // 名称：IsFloatingPointType
 // 地址：0x369b36
 // 组件：libaws-cpp-sdk-core.so

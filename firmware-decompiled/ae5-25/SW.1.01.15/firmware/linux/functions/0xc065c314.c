@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_recv_skb、tcp_rcv_space_adjust 的调用。
+// 功能：以回调方式读取 TCP 接收队列：遍历 skb 调用 desc->actor 拷贝数据，记录读取长度，更新空间统计并清理已读 skb。
 // 名称：tcp_read_sock
 // 地址：0xc065c314
 // 组件：Linux

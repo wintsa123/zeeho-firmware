@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 puVar1 偏移 0x28 处的操作。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_ram_02d73ade、FUN_ram_02d10b6c、FUN_ram_02d1a7ec、FUN_ram_02d1acd0、FUN_ram_02d19f98，使用字符串 "-VR Queue"，并访问全局量 LAB_ram_02d6ec9a，根据条件分支处理。
 // 名称：FUN_ram_02d6c868
 // 地址：0x2d6c868
 // 组件：eCos

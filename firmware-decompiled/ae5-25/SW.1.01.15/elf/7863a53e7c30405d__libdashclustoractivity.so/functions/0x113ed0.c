@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：油耗单位换算：升/100km 转美制 mpg，以 23520.0 除以输入值后截断取整。
 // 名称：conversion_L100km_to_mpg_US
 // 地址：0x113ed0
 // 组件：libdashclustoractivity.so

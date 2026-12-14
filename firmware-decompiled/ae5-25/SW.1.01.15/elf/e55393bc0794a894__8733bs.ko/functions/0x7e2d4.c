@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_mi_scan_abort 的调用。
+// 功能：实现 cfg80211_rtw_start_ap：初始化、分配或创建对象并建立所需关联；调用 printk、s、FUN_0007e1fa、rtw_mi_scan_abort、rtw_mi_buddy_set_scan_deny，使用字符串 "%s%sRTW: %s(%s) hidden_ssid:%d, auth_type:%d "，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_rtw_start_ap
 // 地址：0x7e2d4
 // 组件：8733bs.ko

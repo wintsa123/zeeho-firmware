@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0x1c 处的函数指针间接调用。
+// 功能：实现 error：输出日志或调试信息；调用 playback::ClientPlayer::error，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：error
 // 地址：0x15274
 // 组件：libplayback.so

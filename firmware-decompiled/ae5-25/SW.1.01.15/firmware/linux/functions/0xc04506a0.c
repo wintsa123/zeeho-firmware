@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、iput 的调用。
+// 功能：释放 futex_key 持有的引用：文件 inode 调用 iput，匿名共享映射递减 mm 引用并按需 __mmdrop，非共享键不处理。
 // 名称：drop_futex_key_refs
 // 地址：0xc04506a0
 // 组件：Linux

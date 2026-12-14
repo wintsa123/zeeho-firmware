@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Tp_allocator、_S_check_init_len 的调用。
+// 功能：用 string 指针区间 [first,last) 初始化 vector：计算长度、检查上限、分配连续存储并逐个拷贝构造元素。
 // 名称：_M_range_initialize<std::__cxx11::string_const*>
 // 地址：0x3bbf68
 // 组件：libaws-cpp-sdk-core.so

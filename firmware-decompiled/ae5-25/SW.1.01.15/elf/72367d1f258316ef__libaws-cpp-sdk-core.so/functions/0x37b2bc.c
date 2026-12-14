@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::empty、Utils::Logging::GetLogSystem 的调用。
+// 功能：Client 的 ComputeUserAgentString 实现：组装 SDK User-Agent 字符串：附加语言/平台标识、配置附加 UA 和用户自定义令牌并规范化分隔。
 // 名称：ComputeUserAgentString[abi:cxx11]
 // 地址：0x37b2bc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_mallocz、memcmp 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_mallocz、FUN_00034da0、FUN_00039910、FUN_0004ab90、memcmp，使用字符串 "svq3 memory allocation failed "，并访问全局量 DAT_00089778，按多分支选择处理路径。
 // 名称：FUN_0004a578
 // 地址：0x4a578
 // 组件：libavcodec.so.56.13.100

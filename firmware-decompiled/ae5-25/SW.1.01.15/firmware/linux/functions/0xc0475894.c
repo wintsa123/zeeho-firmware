@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pcpu_size_to_slot 的调用。
+// 功能：计算 percpu chunk 的 slot：小 chunk 取尺寸 slot，否则按空闲字节与 slot 阈值计算。
 // 名称：pcpu_chunk_slot
 // 地址：0xc0475894
 // 组件：Linux

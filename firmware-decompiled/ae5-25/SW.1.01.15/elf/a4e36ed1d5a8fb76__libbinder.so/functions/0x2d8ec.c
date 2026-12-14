@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Parcel::read、Parcel::Parcel 的调用。
+// 功能：实现 executeCommand：解析输入并执行相应处理流程；调用 android::IPCThreadState::executeCommand、Parcel::read、Parcel::Parcel、Parcel::ipcSetDataReference、getpriority，使用字符串 "*** BAD COMMAND %d received from Binder drive…"，并访问全局量 DAT_00048864，按多分支选择处理路径。
 // 名称：executeCommand
 // 地址：0x2d8ec
 // 组件：libbinder.so

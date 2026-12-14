@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_2 偏移 0x1b0 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8，使用字符串 "TDLS: No supported WMM capabilities received"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0003d94c
 // 地址：0x3d94c
 // 组件：wpa_supplicant

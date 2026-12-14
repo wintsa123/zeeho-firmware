@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：Ui_SetupEqForm::setupUi：构建设置 EQ 界面：背景图、返回按钮、低音/均衡器/音效切换按钮、SpSetupSlider 滑块与 SpSetupSliderContainer、各类图标和标签、复位按钮，并连接滑块值变化与保存数据信号。
 // 名称：setupUi
 // 地址：0x7a3e4
 // 组件：libsetupviews.so.1.0.0

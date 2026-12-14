@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、SBORROW4 的调用。
+// 功能：查找指定硬件类型（ARPHRD_*）的第一个网络设备：遍历网络命名空间设备链表，匹配 dev->type 后返回该设备并增加引用；未找到返回 NULL。
 // 名称：dev_getfirstbyhwtype
 // 地址：0xc06239a8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prepare_to_wait_exclusive、schedule_timeout 的调用。
+// 功能：等待 unix 对端就绪：在 peer 等待队列上可中断睡眠，直到对端状态/缓冲区满足或超时。
 // 名称：unix_wait_for_peer
 // 地址：0xc0695024
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_percpu、warn_slowpath_null 的调用。
+// 功能：释放 SRCU 结构的 per-CPU 数据与初始化状态，检测仍被使用的情况并告警
 // 名称：cleanup_srcu_struct
 // 地址：0xc0442dfc
 // 组件：Linux

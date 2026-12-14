@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 check_clock 的调用。
+// 功能：返回 CPU clock 的分辨率，取时钟粒度对应的 timespec
 // 名称：posix_cpu_clock_getres
 // 地址：0xc044758c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DummyMatchResultListener::DummyMatchResultListener、MatchAndExplain 的调用。
+// 功能：构造 DummyMatchResultListener 并调用 MatchAndExplain 判断输入字符串是否匹配，丢弃解释信息。
 // 名称：Matches
 // 地址：0xbf0da
 // 组件：libtesting-resources.so

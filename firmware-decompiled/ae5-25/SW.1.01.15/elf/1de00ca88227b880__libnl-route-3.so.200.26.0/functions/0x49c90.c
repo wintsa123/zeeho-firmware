@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_route_alloc、nlmsg_parse 的调用。
+// 功能：实现 rtnl_route_parse：解析输入并执行相应处理流程；调用 rtnl_route_alloc、nlmsg_parse、nlmsg_data、nl_addr_alloc、nl_addr_set_family，操作全局量 LAB_00049e44、DAT_000728ac，根据条件分支处理，包含循环遍历。
 // 名称：rtnl_route_parse
 // 地址：0x49c90
 // 组件：libnl-route-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_6 与掩码 1 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d10b6c、FUN_ram_02d31168、FUN_ram_02d10cf4、FUN_ram_02d10cc4，使用字符串 "assertion failed: ( order & 1 ) == 0"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_ram_02d3c7de
 // 地址：0x2d3c7de
 // 组件：eCos

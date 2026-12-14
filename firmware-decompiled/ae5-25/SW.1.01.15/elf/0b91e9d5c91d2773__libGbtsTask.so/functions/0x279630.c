@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 att_attr_isaux、att_attr_perm_ext 的调用。
+// 功能：实现 att_attr_perm：处理相关业务逻辑；调用 att_attr_isaux、att_attr_perm_ext、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：att_attr_perm
 // 地址：0x279630
 // 组件：libGbtsTask.so

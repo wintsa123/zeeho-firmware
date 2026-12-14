@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 update_curr_rt、requeue_rt_entity_constprop_0 的调用。
+// 功能：RT 调度 tick：update_curr_rt 更新运行时间；对 SCHED_RR 任务在时间片耗尽时 requeue_rt_entity 并 resched_curr，FIFO 任务不轮转。
 // 名称：task_tick_rt
 // 地址：0xc0438fe4
 // 组件：Linux

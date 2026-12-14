@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、input_unregister_device 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 printk、input_unregister_device、input_free_device，使用字符串 "qmi8658%s L%d %s called "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00010bbc
 // 地址：0x10bbc
 // 组件：qmi8658.ko

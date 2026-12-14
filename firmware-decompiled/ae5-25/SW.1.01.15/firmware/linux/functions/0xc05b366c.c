@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SPI 总线的等待路径（spi_nand_trigger_and_wait_dma），调用 init_wait_entry、prepare_to_wait_event、finish_wait。
+// 功能：触发 SPI NAND 控制器 DMA 传输并等待完成：设置中断状态/命令寄存器，等待完成事件（带超时），超时则复位控制器并返回错误。
 // 名称：spi_nand_trigger_and_wait_dma
 // 地址：0xc05b366c
 // 组件：Linux

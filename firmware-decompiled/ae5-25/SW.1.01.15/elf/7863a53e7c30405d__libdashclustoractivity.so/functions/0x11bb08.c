@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractListModel::index 的调用。
+// 功能：ListModel::index：调用 QAbstractListModel::index(row,column,parent) 构造模型索引并返回该索引。
 // 名称：index
 // 地址：0x11bb08
 // 组件：libdashclustoractivity.so

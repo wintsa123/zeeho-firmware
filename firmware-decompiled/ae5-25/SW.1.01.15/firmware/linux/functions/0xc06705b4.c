@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、software_udf 的调用。
+// 功能：TCP GSO 分段：校验 TCP 头与 gso_size/mss，处理 GSO 部分标记并调用 skb_segment 切分为多个段，同时为各段重算 TCP 校验和。
 // 名称：tcp_gso_segment
 // 地址：0xc06705b4
 // 组件：Linux

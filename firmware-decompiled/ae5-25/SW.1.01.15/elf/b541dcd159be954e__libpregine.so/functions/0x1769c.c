@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 4 处的操作。
+// 功能：实现 IPC_MwCallBk_FILE_ExeCICallback_Handler：处理相关业务逻辑；调用 printf、type，使用字符串 "%s:%d eCos -> Linux IPC callbk type(%d) is no…"，根据条件分支处理，读写参数对象字段。
 // 名称：IPC_MwCallBk_FILE_ExeCICallback_Handler
 // 地址：0x1769c
 // 组件：libpregine.so

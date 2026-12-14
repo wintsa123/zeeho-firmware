@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、snprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 av_log、FUN_00086348、FUN_000adb1c、snprintf、FUN_0008f9d4，使用字符串 "hello state=%d "，并访问全局量 LAB_000907ca，根据条件分支处理。
 // 名称：FUN_00090740
 // 地址：0x90740
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：返回 inquiry 扫描发现的远程设备数量。
 // 名称：BTSrv_getRemoteDevicesNum
 // 地址：0x34a24
 // 组件：libbt-ipc.so

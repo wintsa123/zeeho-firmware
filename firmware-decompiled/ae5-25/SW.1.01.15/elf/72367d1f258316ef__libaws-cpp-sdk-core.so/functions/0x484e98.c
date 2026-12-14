@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：从 stuffer 取 4 字节并转换为大端 32 位整数写回输出
 // 名称：FUN_00484e98
 // 地址：0x484e98
 // 组件：libaws-cpp-sdk-core.so

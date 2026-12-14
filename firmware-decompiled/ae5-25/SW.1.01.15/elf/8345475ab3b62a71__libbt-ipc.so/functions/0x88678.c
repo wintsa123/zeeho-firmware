@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorCopyLong、FixedToFP 的调用。
+// 功能：执行噪声抑制核心处理：对近端/参考帧做加窗、实数 DFT、噪声估计、语音概率计算、谱增益抑制与逆 DFT 输出。
 // 名称：WebRtcNs_ProcessCore
 // 地址：0x88678
 // 组件：libbt-ipc.so

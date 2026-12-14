@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的申请路径（blk_complete_request），调用 __blk_complete_request。
+// 功能：为完成请求做标记：原子置位 REQ_ATOM_COMPLETE，若此前未完成则调用 __blk_complete_request 走软中断完成路径。
 // 名称：blk_complete_request
 // 地址：0xc051fff0
 // 组件：Linux

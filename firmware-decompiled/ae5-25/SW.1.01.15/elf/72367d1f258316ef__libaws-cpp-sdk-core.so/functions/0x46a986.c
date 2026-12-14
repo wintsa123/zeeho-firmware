@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、__tls_get_addr 的调用。
+// 功能：记录 s2n 错误信息并设置通用 TLS 错误
 // 名称：FUN_0046a986
 // 地址：0x46a986
 // 组件：libaws-cpp-sdk-core.so

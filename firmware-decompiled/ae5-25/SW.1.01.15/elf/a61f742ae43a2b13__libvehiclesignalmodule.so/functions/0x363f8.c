@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock、TransferHandle::Cancel 的调用。
+// 功能：TransferManager::CancelAll：在锁内复制整个任务表并清空，然后逐个调用 TransferHandle::Cancel 取消任务。
 // 名称：CancelAll
 // 地址：0x363f8
 // 组件：libvehiclesignalmodule.so

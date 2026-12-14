@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、wcsnlen 的调用。
+// 功能：实现 wcsnrtombs：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、wcsnlen、FUN_41dd7ad8、_dl_mcount_wrapper_check、__assert_fail，使用字符串 "status == __GCONV_OK || status == __GCONV_EMP…"，并访问全局量 DAT_41e62fd0，根据条件分支处理。
 // 名称：wcsnrtombs
 // 地址：0x41dd0f04
 // 组件：libc-2.30.so

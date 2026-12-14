@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_read_u8 的调用。
+// 功能：解码 HPACK 整数：按前缀位数读取首字节并逐字节读取 7 位延续组，在上下文状态中累积 64 位值并检测溢出，结束时通过输出参数标记是否完成
 // 名称：aws_hpack_decode_integer
 // 地址：0x443f10
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::chrono::_V2::steady_clock::now 的调用。
+// 功能：带超时的条件等待：将 duration 转 steady_clock 时间点后调用 3a0136 等待，返回谓词 39344c 的结果。
 // 名称：FUN_0039f1e6
 // 地址：0x39f1e6
 // 组件：libaws-cpp-sdk-core.so

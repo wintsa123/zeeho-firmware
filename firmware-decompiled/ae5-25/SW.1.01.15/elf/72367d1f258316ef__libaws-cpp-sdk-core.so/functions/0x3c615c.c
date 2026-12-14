@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_pointer、_M_clone 的调用。
+// 功能：管理 std::function 中 Profile const 字符串属性读取成员函数指针的拷贝/销毁等操作，支持按 __op 分派。
 // 名称：_M_manager
 // 地址：0x3c615c
 // 组件：libaws-cpp-sdk-core.so

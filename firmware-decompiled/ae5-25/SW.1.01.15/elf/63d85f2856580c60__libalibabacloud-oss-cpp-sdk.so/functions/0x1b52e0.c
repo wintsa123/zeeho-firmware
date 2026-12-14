@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AlibabaCloud::OSS::ContentCryptoMaterial::ContentIV 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00221f44、AlibabaCloud::OSS::MultipartUploadCryptoContext::ContentMaterial、AlibabaCloud::OSS::ContentCryptoMaterial::ContentIV，读写参数对象字段。
 // 名称：FUN_001b52e0
 // 地址：0x1b52e0
 // 组件：libalibabacloud-oss-cpp-sdk.so

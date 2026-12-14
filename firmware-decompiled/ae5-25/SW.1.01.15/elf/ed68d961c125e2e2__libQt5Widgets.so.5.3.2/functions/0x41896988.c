@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、QPainter::pen 的调用。
+// 功能：实现 qDrawPlainRect：处理相关业务逻辑；调用 QMessageLogger::warning、QPainter::pen、QPen::QPen、QPainter::brush、QBrush::QBrush，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，包含循环遍历。
 // 名称：qDrawPlainRect
 // 地址：0x41896988
 // 组件：libQt5Widgets.so.5.3.2

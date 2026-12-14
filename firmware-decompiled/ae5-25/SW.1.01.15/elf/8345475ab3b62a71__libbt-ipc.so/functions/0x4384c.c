@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 puVar2 偏移 2 处的操作。
+// 功能：把参数节点的副本作为引用节点加入 cJSON 数组，复制结构而不复制其内容。
 // 名称：cJSON_AddItemReferenceToArray
 // 地址：0x4384c
 // 组件：libbt-ipc.so

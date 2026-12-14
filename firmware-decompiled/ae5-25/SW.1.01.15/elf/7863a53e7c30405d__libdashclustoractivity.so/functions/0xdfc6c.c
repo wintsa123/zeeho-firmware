@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::QTimer、Connection 的调用。
+// 功能：KeyDelegate::InitSignals：按键计时器信号初始化；对两组各 5 个长按/连发使能标志指针（this+0x58+i 与 this+0x5d+i），凡非空者 new QTimer(this) 分别存入 this+0x30+i*4 与 this+0x44+i*4，并把 timeout 连接到槽指针表 this+0x6c+i*8 与 this+0x94+i*8。
 // 名称：InitSignals
 // 地址：0xdfc6c
 // 组件：libdashclustoractivity.so

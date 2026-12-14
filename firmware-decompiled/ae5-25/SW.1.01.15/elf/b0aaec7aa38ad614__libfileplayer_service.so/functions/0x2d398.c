@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 FILE_ProgramZap：处理相关业务逻辑；调用 spfileplayer::FilePlayer::FILE_ProgramZap，操作全局量 LAB_00022da8，返回处理结果。
 // 名称：FILE_ProgramZap
 // 地址：0x2d398
 // 组件：libfileplayer_service.so

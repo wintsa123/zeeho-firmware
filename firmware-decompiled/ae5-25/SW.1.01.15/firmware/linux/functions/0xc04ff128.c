@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec 的调用。
+// 功能：sysvipc proc 整型参数处理：权限检查后调用 proc_dointvec 读写对应 IPC 命名空间的系统参数。
 // 名称：proc_ipc_dointvec
 // 地址：0xc04ff128
 // 组件：Linux

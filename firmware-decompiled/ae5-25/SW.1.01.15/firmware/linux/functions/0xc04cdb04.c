@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_put_open_node、seq_release 的调用。
+// 功能：kernfs 文件 release 实现：从 file->private_data 取出 kernfs_open_file，调用 kernfs_put_open_node 释放节点打开计数；调用 seq_release 释放 seq_file；kfree 释放 of->prealloc_buf 和 of 结构，返回 0。
 // 名称：kernfs_fop_release
 // 地址：0xc04cdb04
 // 组件：Linux

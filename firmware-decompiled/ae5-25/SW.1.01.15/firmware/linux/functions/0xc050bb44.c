@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_drop_spawn、kfree 的调用。
+// 功能：释放 CBC 模板实例：丢弃内嵌的底层 cipher spawn（偏移 0x140），再 kfree 整个实例内存。
 // 名称：crypto_cbc_free
 // 地址：0xc050bb44
 // 组件：Linux

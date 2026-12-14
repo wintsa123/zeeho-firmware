@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_new_fp、ERR_print_errors_cb 的调用。
+// 功能：实现 ERR_print_errors_fp：输出日志或调试信息；调用 BIO_new_fp、ERR_print_errors_cb、BIO_free，操作全局量 LAB_00100f8c_1，根据条件分支处理。
 // 名称：ERR_print_errors_fp
 // 地址：0x101098
 // 组件：libcrypto.so.1.1

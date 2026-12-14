@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、mnt_copy_fs 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、mnt_copy_fs、mnt_table_add_fs、mnt_unref_fs、FUN_00022d44，使用字符串 "upd"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002314c
 // 地址：0x2314c
 // 组件：libmount.so.1.1.0

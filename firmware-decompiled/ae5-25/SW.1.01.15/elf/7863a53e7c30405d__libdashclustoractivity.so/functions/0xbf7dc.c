@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DashTheme01 ConnectOtaSignal 中可见建立信号连接，间接调用目标待核。
+// 功能：DashTheme01::ConnectOtaSignal：向 ModuleManager 取 ota 模块并转为 OTAModulePlugin，调 getOTAModule 取接口；接口有效时连接 startPhoneAppOta(int) 到 slot_startPhoneAppOta(int)、usedWallpaper(std::string) 到 slots_useWallpaper(std::string)，接口为空则打印日志，函数返回 true。
 // 名称：ConnectOtaSignal
 // 地址：0xbf7dc
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectModuleImpl::requestDialog：记录日志后对传入的 QString 增加引用计数并调用 showDialog 显示提示对话框。
 // 名称：requestDialog
 // 地址：0x2e268
 // 组件：libeasyconnectmodule.so

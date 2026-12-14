@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ENGINE_init、CRYPTO_malloc 的调用。
+// 功能：实现 EVP_PKEY_CTX_dup：处理相关业务逻辑；调用 ENGINE_init、CRYPTO_malloc、ERR_put_error、EVP_PKEY_up_ref、EVP_PKEY_CTX_free，使用字符串 "crypto/evp/pmeth_lib.c"，根据条件分支处理，读写参数对象字段。
 // 名称：EVP_PKEY_CTX_dup
 // 地址：0x110c3c
 // 组件：libcrypto.so.1.1

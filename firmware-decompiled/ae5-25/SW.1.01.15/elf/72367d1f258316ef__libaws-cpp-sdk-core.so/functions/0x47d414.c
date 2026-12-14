@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：把 s2n 哈希算法枚举转换为 OpenSSL NID
 // 名称：FUN_0047d414
 // 地址：0x47d414
 // 组件：libaws-cpp-sdk-core.so

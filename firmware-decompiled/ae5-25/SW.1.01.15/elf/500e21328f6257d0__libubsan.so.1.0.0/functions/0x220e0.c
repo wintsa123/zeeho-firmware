@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sched_getaffinity、VectorShiftRight 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 sched_getaffinity、VectorShiftRight、FUN_0002a528、__sched_cpucount，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，根据条件分支处理。
 // 名称：FUN_000220e0
 // 地址：0x220e0
 // 组件：libubsan.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_geterror、nlmsg_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000204c8、hx、FUN_000d8aa4、FUN_00080b80、FUN_000d8404，使用字符串 "macsec_linux: %s: create_receive_sc -> %02x:%…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000d92a0
 // 地址：0xd92a0
 // 组件：wpa_supplicant

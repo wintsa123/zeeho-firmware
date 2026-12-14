@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、__kmalloc 的调用。
+// 功能：设置 config_item 名称：用 vsnprintf 格式化到临时缓冲，超长时 kmalloc 重新分配，替换旧名称字符串。
 // 名称：config_item_set_name
 // 地址：0xc04d184c
 // 组件：Linux

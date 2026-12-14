@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_3 分派处理分支。
+// 功能：实现 cfg80211_check_station_change：检查条件或比较数据并返回判断结果；操作全局量 LAB_00017c4e、LAB_00017c6c，按多分支选择处理路径，读写参数对象字段，使用常量 0xffffffea、0xffffffbf、0xfffffffb。
 // 名称：cfg80211_check_station_change
 // 地址：0x17c44
 // 组件：cfg80211.ko

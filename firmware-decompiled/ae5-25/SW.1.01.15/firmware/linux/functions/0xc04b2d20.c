@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 filemap_write_and_wait 的调用。
+// 功能：块设备同步：未传入 bdev 时直接返回，否则调用 filemap_write_and_wait 写回并等待块设备 inode 的页缓存
 // 名称：sync_blockdev
 // 地址：0xc04b2d20
 // 组件：Linux

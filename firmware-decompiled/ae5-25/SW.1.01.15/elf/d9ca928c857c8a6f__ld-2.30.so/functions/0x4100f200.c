@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 _dl_exception_create_format。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4100bef4、FUN_41012038，使用字符串 "Fatal error: length accounting in _dl_excepti…"。
 // 名称：FUN_4100f200
 // 地址：0x4100f200
 // 组件：ld-2.30.so

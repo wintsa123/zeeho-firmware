@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ping_get_idx 的调用。
+// 功能：/proc/net/ping序列遍历起点：根据protocol/family参数调ping_get_idx定位首个socket。
 // 名称：ping_seq_start
 // 地址：0xc0681b4c
 // 组件：Linux

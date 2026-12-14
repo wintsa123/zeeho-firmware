@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset 的调用。
+// 功能：初始化 usb-storage 的 scsi_host_template：设置队列命令、EH 与设备配置回调，以及 cmd_per_lun、SG 大小、proc_name 等默认值。
 // 名称：usb_stor_host_template_init
 // 地址：0xc05cbfcc
 // 组件：Linux

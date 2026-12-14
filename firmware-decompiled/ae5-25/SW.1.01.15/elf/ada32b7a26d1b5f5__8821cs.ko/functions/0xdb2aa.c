@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_bb_reg、phydm_dig_up_bound_lmt_en 的调用。
+// 功能：实现 phydm_edcca_thre_calc：处理相关业务逻辑；调用 odm_set_bb_reg、phydm_dig_up_bound_lmt_en、printk、phydm_set_edcca_threshold，使用字符串 "%s%sRTW: [PHYDM] adapt_igi_up=0x%x, l2h_lb = …"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_edcca_thre_calc
 // 地址：0xdb2aa
 // 组件：8821cs.ko

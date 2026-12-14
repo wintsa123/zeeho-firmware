@@ -9,7 +9,7 @@
     "external": 16,
     "entries": 51,
     "functions": 35,
-    "unconfirmed": 14,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -206,9 +206,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x108d4.c",
-      "sha256": "5545deffc19c6bd07160845c68fd4a8c5098d248363086353e5f33b4d6ef4c65",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e4426a5754b6ac2e817605b55a910ed0774682ebf675f6c948d4031fa44a1f78",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 logsystem_get_level、puts、BT_GL_Malloc、printf；使用字符串 \"[Bt_Stack][BT_UTIL_BTADDR]addr NULL\"；根据条件分支处理"
     },
     {
       "address": "0x10928",
@@ -216,9 +217,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10928.c",
-      "sha256": "df2e44a0b8a5bedd9f1618a21e68a9a396b58e7f903df0551cf11f965b358f25",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "08ea457ba5049b5786ef3f1e29a8b035299d5653daa9f37e8ff77707dc39d367",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memcmp、logsystem_get_level、puts；使用字符串 \"[Bt_Stack][BT_UTIL_BTADDR]src or tgt NULL\"；根据条件分支处理"
     },
     {
       "address": "0x10954",
@@ -226,9 +228,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10954.c",
-      "sha256": "308f96b386a4c110257bfd672b6776414bb27d820ab71d465289266bacee548a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a7b1e8887e3775d0ab1f6b0df2451bc0d8560ba77ee4f60a248ee447f7cbd8bc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 logsystem_get_level、puts；使用字符串 \"[Bt_Stack][BT_UTIL_BTADDR]src or tgt NULL\"；根据条件分支处理"
     },
     {
       "address": "0x10980",
@@ -236,9 +239,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10980.c",
-      "sha256": "480a00331ede59c39e0b4a1dde5e118fff1f099ae8f61753c8059915cfe4e23f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eddc7175c8ee290228b87308e423d04ecee45a1f8952fb74012d34f7a5dd28e2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 logsystem_get_level、puts、strtoul；使用字符串 \"[Bt_Stack][BT_UTIL_BTADDR]src or addr NULL\"；根据条件分支处理"
     },
     {
       "address": "0x109c8",
@@ -246,9 +250,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x109c8.c",
-      "sha256": "19fbd13ff686f6e4d8651041fe08c216c38ea67277a64c29399cba7fdc0ac4ce",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ba09d77f1693f6474c598b96ab29eb0963a410fac95164f2fa62ba2176903ff8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 logsystem_get_level、puts、sprintf；使用字符串 \"[Bt_Stack][BT_UTIL_BTADDR]bdstr or addr NULL\"；根据条件分支处理"
     },
     {
       "address": "0x10a14",
@@ -256,9 +261,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10a14.c",
-      "sha256": "281348b7b397d09e4a457e69cab70f9ae2fe5bed8cffe49480b271713e120a03",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d300f759f5b95ad3e7ec1ff9f88e5f5dbad564cb467602fffb2863b4f6cfbf47",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 logsystem_get_level、puts、memcmp；使用字符串 \"[Bt_Stack][BT_UTIL_BTADDR]why paddr is null p…\"；根据条件分支处理"
     },
     {
       "address": "0x10a5c",
@@ -266,9 +272,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10a5c.c",
-      "sha256": "dede1a3f6ecc27601317a18122904f46b6d84a5db2baff6e3454f034fe54918c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "776fae0cc9680de2ee44deb54edcd9470ef55f42496f57b0f66bc52c0cff6711",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：读写参数对象字段"
     },
     {
       "address": "0x10a68",
@@ -276,9 +283,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10a68.c",
-      "sha256": "f7c2cd8d7eb28b157dcdabd4afc287b468ab8751c5590f7d2c187c695745a627",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "14eac4de4812786e6e4af13a581161986ed47e2e19ea73b2d5e87821ffb0d1a1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __ctype_toupper_loc；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x10ae2",
@@ -286,9 +294,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10ae2.c",
-      "sha256": "946b1b0a303b9b63651ddb1be35faa7fe4e3fba4f42866b6c2463a1ec8ec0ce4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "57c0a9f3375fbee558fa155ed0dbb7e0713ccbff348773c7b9f91a9a05837d4c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x10b00",
@@ -296,9 +305,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10b00.c",
-      "sha256": "3757665be369e0ac5babe4d1dfa130ec35bc39971b9787f66c327096ca2de361",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dd9987981cb802eb02da8386df6b9f7a6a02325c5b14cc519290c98b568f7a76",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x10b14",
@@ -306,9 +316,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10b14.c",
-      "sha256": "e023e89b2fb96f3c61299cd57067927717c411cb410a446dfa4dba4ea83e893a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "54e6aedb9e11ddc8af0813a92989bee79d69ef1093abfb865c3e4c8b774de027",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 bdcmp"
     },
     {
       "address": "0x10b38",
@@ -325,9 +336,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10b58.c",
-      "sha256": "8acd1266182cc0c8145b5603b28d9125ed0f89542f3c4e6bc95e5452a6ada615",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "07c36a07fcea668837b8f466673de9f0951f70f16ac51314e1b656b04a3c3496",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 logsystem_get_level、puts、memset、printf；使用字符串 \"[Bt_Stack][BT_UTIL_BTADDR]Got a invalid UTF8 …\"；并访问全局量 LAB_00010b90"
     },
     {
       "address": "0x10c70",
@@ -335,9 +347,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10c70.c",
-      "sha256": "3c33337e995b018bd2550478751c422d2c2e8e5f629897a24d3cf97ac307cd3d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5ce33ed09c36a06013293e2a66f64c171024bf97a814b13596542758f173d5ef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __isoc99_sscanf；使用字符串 \"%08x-%04hx-%04hx-%04hx-%08x%04hx\"；读写参数对象字段"
     },
     {
       "address": "0x10ccc",
@@ -345,9 +358,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10ccc.c",
-      "sha256": "309f056f84d58e73c6b3365c7a0dcb0a829e26224ecd9a1456e156136d11e9fc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "72083974c2bae7cf0b3f08df0d41023d7345c0085c184eb768c366f5e573d7eb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sprintf；使用字符串 \"%.8x-%.4x-%.4x-%.4x-%.8x%.4x\"；读写参数对象字段"
     },
     {
       "address": "0x10d0c",

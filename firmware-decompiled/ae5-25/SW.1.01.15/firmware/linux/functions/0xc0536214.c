@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf 的调用。
+// 功能：有界 vsnprintf：最多写入 size-1 字节并保证零终止，返回实际写入长度
 // 名称：vscnprintf
 // 地址：0xc0536214
 // 组件：Linux

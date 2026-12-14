@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSharedPointer::~QSharedPointer。
+// 功能：释放 Qt 外部引用计数控制块：强引用归零时调用自定义 deleter，弱引用归零时释放控制块内存。
 // 名称：FUN_00030cf4
 // 地址：0x30cf4
 // 组件：libvehiclesignalmodule.so

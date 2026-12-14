@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4194af5c、FUN_41948f12。
+// 功能：实现 row：处理相关业务逻辑；调用 QListWidget::row、FUN_4194af5c、FUN_41948f12，读写参数对象字段，返回处理结果。
 // 名称：row
 // 地址：0x41948fbc
 // 组件：libQt5Widgets.so.5.3.2

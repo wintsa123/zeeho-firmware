@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_gatt_by_gattId、__android_log_print 的调用。
+// 功能：实现 gattGetSvrchandle：查询、读取或获取所需数据；调用 get_gatt_by_gattId、ap_is_log_enable、get_log_level、__android_log_print、CsrCmnListElementGetFirst，使用字符串 "gattGetGattDb_By_Gattid gatt not found inst g…"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：gattGetSvrchandle
 // 地址：0x2cb09c
 // 组件：libGbtsTask.so

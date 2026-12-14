@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pset_prop_get、pset_prop_find 的调用。
+// 功能：读取 property set 的 u16 数组属性，校验类型与长度后通过 mmiocpy 复制数据。
 // 名称：fwnode_property_read_u16_array
 // 地址：0xc05886d0
 // 组件：Linux

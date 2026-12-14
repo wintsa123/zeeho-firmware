@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、mmiocpy 的调用。
+// 功能：初始化 blkcipher walk 的第一段：设置块大小、IV 长度与对齐要求，检查相邻页并分配必要的临时内存，然后调用 blkcipher_walk_next。
 // 名称：blkcipher_walk_first
 // 地址：0xc0507c8c
 // 组件：Linux

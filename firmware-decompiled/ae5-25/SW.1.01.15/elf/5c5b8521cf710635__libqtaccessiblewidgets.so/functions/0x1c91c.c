@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QProgressBar::value、QVariant::QVariant 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_0001c8f4、QProgressBar::value、QVariant::QVariant，返回处理结果。
 // 名称：FUN_0001c91c
 // 地址：0x1c91c
 // 组件：libqtaccessiblewidgets.so

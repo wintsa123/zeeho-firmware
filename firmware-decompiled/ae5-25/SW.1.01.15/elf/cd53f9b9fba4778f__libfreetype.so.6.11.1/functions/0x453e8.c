@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x424c1 写入 param_1 偏移 0x78 处的操作。
+// 功能：实现 af_property_get_face_globals：查询、读取或获取所需数据；调用 FUN_0004253c，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：af_property_get_face_globals
 // 地址：0x453e8
 // 组件：libfreetype.so.6.11.1

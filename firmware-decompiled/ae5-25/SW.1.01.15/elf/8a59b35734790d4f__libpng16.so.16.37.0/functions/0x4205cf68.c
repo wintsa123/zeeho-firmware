@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、__errno_location 的调用。
+// 功能：实现 png_image_begin_read_from_file：查询、读取或获取所需数据；调用 FUN_42057878、fopen、__errno_location、strerror、FUN_4205ccdc，使用字符串 "png_image_begin_read_from_file: incorrect PNG…"，并访问全局量 LAB_4205b470_1，根据条件分支处理。
 // 名称：png_image_begin_read_from_file
 // 地址：0x4205cf68
 // 组件：libpng16.so.16.37.0

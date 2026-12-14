@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、SPNetworkMsgListenerImpl::registNetDevMsgListener 的调用。
+// 功能：实现 registNetDevMsgListener：中止执行流程或报告断言失败；调用 spnetwork::SPNetworkManagerImpl::registNetDevMsgListener、FUN_000131f4、__assert_fail、SPNetworkMsgListenerImpl::registNetDevMsgListener、FUN_000132d8，使用字符串 "SPNetworkManagerImpl"，根据条件分支处理，返回处理结果。
 // 名称：registNetDevMsgListener
 // 地址：0x13db8
 // 组件：libspnetwork_manager.so.1.1.2

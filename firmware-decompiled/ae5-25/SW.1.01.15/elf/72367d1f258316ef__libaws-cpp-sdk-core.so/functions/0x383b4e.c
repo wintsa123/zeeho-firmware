@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::empty、std::__cxx11::string::rfind 的调用。
+// 功能：BuiltInParameters 的 SetFromClientConfiguration 实现：从 ClientConfiguration 提取区域、端点、代理、TLS 等字段并写入 BuiltInParameters。
 // 名称：SetFromClientConfiguration
 // 地址：0x383b4e
 // 组件：libaws-cpp-sdk-core.so

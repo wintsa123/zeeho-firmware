@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getCurUiObj、QWidget::setFocus 的调用。
+// 功能：让当前活动界面重新获得焦点：取当前 UI 对象，非空时调用 QWidget::setFocus。
 // 名称：noifytActivityGetFocus
 // 地址：0x41fa1af6
 // 组件：libappframework.so.1.0.0

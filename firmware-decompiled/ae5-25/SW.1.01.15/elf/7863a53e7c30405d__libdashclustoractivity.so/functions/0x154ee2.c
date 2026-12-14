@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：QList<WifiStaInfo> 释放辅助：调用 FUN_00154ebe 清理元素后 QListData::dispose。
 // 名称：FUN_00154ee2
 // 地址：0x154ee2
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：返回 CLOCK_REALTIME 的整秒部分，避免不必要的纳秒计算
 // 名称：ktime_get_real_seconds
 // 地址：0xc04487a0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、DataMemoryBarrier 的调用。
+// 功能：实现 copyfmt：构造异常对象并抛出异常；调用 block、std::ios::copyfmt、__cxa_throw_bad_array_new_length、operator_new__、DataMemoryBarrier，操作全局量 LAB_41cead14，根据条件分支处理，包含循环遍历。
 // 名称：copyfmt
 // 地址：0x41ceab64
 // 组件：libstdc++.so.6.0.28

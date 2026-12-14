@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、__aeabi_uldivmod 的调用。
+// 功能：按新旧频率换算 64 位计时值：先求商与其频率乘积，再对余数做乘除并相加以降低溢出，可选把余数写入 param_7；频率为 0 时触发断言
 // 名称：FUN_00428c2c
 // 地址：0x428c2c
 // 组件：libaws-cpp-sdk-core.so

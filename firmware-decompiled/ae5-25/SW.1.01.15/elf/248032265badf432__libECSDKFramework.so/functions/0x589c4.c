@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::AEvent、builtin_strncpy 的调用。
+// 功能：上报传感器错误事件（type 17），携带传感器类型与错误类型枚举。
 // 名称：uploadSensorError
 // 地址：0x589c4
 // 组件：libECSDKFramework.so

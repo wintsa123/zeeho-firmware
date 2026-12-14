@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：实现 mbedtls_internal_sha512_process：解析输入并执行相应处理流程；调用 CARRY4，操作全局量 DAT_000408f8，包含循环遍历，读写参数对象字段。
 // 名称：mbedtls_internal_sha512_process
 // 地址：0x31634
 // 组件：libaiot.so

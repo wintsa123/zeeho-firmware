@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size 的调用。
+// 功能：返回测试套件总数（test_suites 向量大小）。
 // 名称：total_test_suite_count
 // 地址：0xa7da0
 // 组件：libtesting-resources.so

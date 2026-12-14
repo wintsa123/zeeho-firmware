@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、printk 的调用。
+// 功能：实现 validate_mp_recv_frame：检查条件或比较数据并返回判断结果；调用 builtin_strncpy、printk、_rtw_memcmp、_rtw_memset、_rtw_memcpy，使用字符串 "RealLoveTek"，并访问全局量 LAB_0004c862，根据条件分支处理。
 // 名称：validate_mp_recv_frame
 // 地址：0x4c718
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 truncate_inode_pages_final、fat_truncate_blocks 的调用。
+// 功能：驱逐 FAT inode：截断页缓存，释放簇链与目录缓存，写回 inode（如需要），清理缓冲并 detach inode。
 // 名称：fat_evict_inode
 // 地址：0xc04da2e8
 // 组件：Linux

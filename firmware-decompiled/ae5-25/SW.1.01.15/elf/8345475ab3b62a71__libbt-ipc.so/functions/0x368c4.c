@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、send_at_cmd 的调用。
+// 功能：通过 AT+HFPSW 应答来电（HFP 接听）并返回失败标志。
 // 名称：BTPhoneMgr_BTPhone_acceptCall
 // 地址：0x368c4
 // 组件：libbt-ipc.so

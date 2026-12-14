@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 libusb_get_device_descriptor、libusb_error_name 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 libusb_get_device_descriptor、libusb_error_name、__android_log_print、FUN_0001f9e8、FUN_0001f7a4，使用字符串 "[%s:%d] Error getting device descriptor[%s] "，并访问全局量 LAB_0001fe68，根据条件分支处理。
 // 名称：FUN_0001fe14
 // 地址：0x1fe14
 // 组件：device_server

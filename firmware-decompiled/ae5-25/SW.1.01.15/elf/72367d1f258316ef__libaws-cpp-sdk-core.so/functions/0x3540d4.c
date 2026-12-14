@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：SHA256 全局工厂惰性初始化：检查 guard DAT_00688eac，首次进入时释放 guard 并为 DAT_00688ea4 的 shared_ptr<HashFactory> 注册 atexit 析构，返回其引用。
 // 名称：FUN_003540d4
 // 地址：0x3540d4
 // 组件：libaws-cpp-sdk-core.so

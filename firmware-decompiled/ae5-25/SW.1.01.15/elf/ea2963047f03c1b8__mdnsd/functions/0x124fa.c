@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 close、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 free、close、FUN_000124f4、__assert_fail，使用字符串 "intf != NULL"，并访问全局量 DAT_0007ab74，根据条件分支处理。
 // 名称：FUN_000124fa
 // 地址：0x124fa
 // 组件：mdnsd

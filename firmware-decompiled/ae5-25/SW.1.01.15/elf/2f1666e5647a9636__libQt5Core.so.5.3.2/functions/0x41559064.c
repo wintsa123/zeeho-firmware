@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIODevice::read 的调用。
+// 功能：实现 peek：查询、读取或获取所需数据；调用 QIODevicePrivate::peek、QIODevice::read、FUN_41559b5c，根据条件分支处理，返回处理结果。
 // 名称：peek
 // 地址：0x41559064
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_noretry_cmd、scsi_queue_insert 的调用。
+// 功能：错误处理中的命令中止：尝试中止命令，失败时按 noretry 完成或重新入队并继续 EH。
 // 名称：scmd_eh_abort_handler
 // 地址：0xc0598310
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 audioPrint、exit 的调用。
+// 功能：实现 write：设置、写入或发送数据；调用 SpMainAudio::write、audioPrint、exit、memcpy、plf_cache_clean，使用字符串 "<4>[%s %s %s %d] BUG:"，并访问全局量 LAB_000252a2，根据条件分支处理。
 // 名称：write
 // 地址：0x25184
 // 组件：libadriver.so.2.14.4

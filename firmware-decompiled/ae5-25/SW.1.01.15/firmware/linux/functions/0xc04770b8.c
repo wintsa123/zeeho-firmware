@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_mapping 的调用。
+// 功能：判断页是否可迁移：页需非 LRU 且 mapping 的 a_ops 提供 isolatepage。
 // 名称：PageMovable
 // 地址：0xc04770b8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isVisible、QWidgetPrivate::nearestGraphicsProxyWidget 的调用。
+// 功能：实现 scroll：处理相关业务逻辑；调用 QWidget::scroll、FUN_41876afe、FUN_4188ac06、isVisible、QWidgetPrivate::nearestGraphicsProxyWidget，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：scroll
 // 地址：0x41883ce2
 // 组件：libQt5Widgets.so.5.3.2

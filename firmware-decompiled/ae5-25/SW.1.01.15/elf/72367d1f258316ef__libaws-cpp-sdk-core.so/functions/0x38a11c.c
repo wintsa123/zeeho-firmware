@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLNode::Value、XMLText::CData 的调用。
+// 功能：取文本节点的 Value 并以普通转义文本方式 PushText 输出。
 // 名称：Visit
 // 地址：0x38a11c
 // 组件：libaws-cpp-sdk-core.so

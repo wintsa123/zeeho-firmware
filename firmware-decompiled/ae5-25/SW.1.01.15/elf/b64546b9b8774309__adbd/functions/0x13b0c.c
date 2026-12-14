@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 umask、signal 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 umask、FUN_0001f3fc、signal、FUN_00016218、getenv，使用字符串 "ADB_EXTERNAL_STORAGE"，并访问全局量 LAB_000128a8_1，根据条件分支处理。
 // 名称：FUN_00013b0c
 // 地址：0x13b0c
 // 组件：adbd

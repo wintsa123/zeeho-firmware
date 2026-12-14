@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hal_chk_wl_func、build_probe_req_wfd_ie 的调用。
+// 功能：实现 rtw_append_probe_req_wfd_ie：设置、写入或发送数据；调用 hal_chk_wl_func、build_probe_req_wfd_ie、_rtw_memcpy，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_append_probe_req_wfd_ie
 // 地址：0x5dc6a
 // 组件：8821cs.ko

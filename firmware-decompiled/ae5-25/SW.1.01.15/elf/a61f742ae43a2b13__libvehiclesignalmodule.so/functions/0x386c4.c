@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、_M_deallocate_buckets 的调用。
+// 功能：std::_Hashtable<shared_ptr<TransferHandle>,...>::_M_rehash：按新桶数重新分配桶数组并把所有节点按哈希重新挂链。
 // 名称：_M_rehash
 // 地址：0x386c4
 // 组件：libvehiclesignalmodule.so

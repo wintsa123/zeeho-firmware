@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、ExtensionGenerator::GenerateRegistration 的调用。
+// 功能：实现 GenerateDefaultInstanceInitializer：处理相关业务逻辑；调用 google::protobuf::compiler::cpp::MessageGenerator::GenerateDefaultInstanceInitializer、google::protobuf::io::Printer::Print、InitAsDefaultInstance、ExtensionGenerator::GenerateRegistration，使用字符串 "$classname$::d…
 // 名称：GenerateDefaultInstanceInitializer
 // 地址：0x49cf0
 // 组件：libprotoc.so.8.0.0

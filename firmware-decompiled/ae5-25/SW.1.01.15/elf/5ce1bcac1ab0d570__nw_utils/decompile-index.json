@@ -9,7 +9,7 @@
     "external": 16,
     "entries": 42,
     "functions": 26,
-    "unconfirmed": 5,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -160,9 +160,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x107c4.c",
-      "sha256": "89643d0cd1ac8a739b9637619da4ebb22b49bd7ff47aa2b33d6fce04a0cba850",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7f8ae3ed840f58d5eeb913b4bb5562c107b7ef87180addbeb6d7a7c35f25c0c2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 getopt_long、exit、FUN_00010a9c、Network_getLocalAddrIpv4、__android_log_print；使用字符串 \"network_utils\"；并访问全局量 DAT_00021e70"
     },
     {
       "address": "0x109bc",
@@ -226,9 +227,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10a7c.c",
-      "sha256": "b08b68227d737bf0ece909d73a2dab3d713f1a3ae6866b64e5d0244fe745dde6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a59dc1e46f59e78517d756a9c1d05477929bb3bf1018e2ea16658c8241e85b89",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用字符串 \"Usage: nw_utils [options] [value] Options:  -…\"；并访问全局量 LAB_000107b8"
     },
     {
       "address": "0x10a9c",
@@ -236,9 +238,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10a9c.c",
-      "sha256": "42a5ea7a07a484629c9e50999b08d7a33ccb0c0d5d5dd025f75e4b44a1c47cd3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6e74b25d1c2bab5917e16b3d126a53c087784edf48ef0c2712e95e04c6318b83",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String8::String8、__android_log_print、gettimeofday、__assert_fail、AutoTrace::AutoTrace；使用字符串 \"tag\"；根据条件分支处理"
     },
     {
       "address": "0x10b98",
@@ -246,9 +249,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10b98.c",
-      "sha256": "c0e798ae9153774303436ffbfaa34f1ae0586086e78085978a29b4d689728eff",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9eed3a07c2c654c7deeb904cc79828107f4dc3f5c1bffb8f86c6b7471007cebc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __android_log_print、gettimeofday、android::String8::~String8；使用字符串 \"[%s][%s] [-OUT-] \"；根据条件分支处理"
     },
     {
       "address": "0x10c0c",
@@ -256,9 +260,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10c0c.c",
-      "sha256": "c61ee42cca3f47dffebe8fd8c6e846b7659aff555851511e4cedede80231bece",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9b9d10d5b6e3d84090119d56e694c01af85ad827f2fa74622284da607894aa99",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x10c50",

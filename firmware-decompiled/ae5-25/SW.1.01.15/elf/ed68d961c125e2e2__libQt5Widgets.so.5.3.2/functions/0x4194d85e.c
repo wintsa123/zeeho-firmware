@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::selectionModel、QItemSelectionModel::selection 的调用。
+// 功能：实现 selectedRanges：处理相关业务逻辑；调用 QTableWidget::selectedRanges、QAbstractItemView::selectionModel、QItemSelectionModel::selection、FUN_4192972e、FUN_4192985c，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：selectedRanges
 // 地址：0x4194d85e
 // 组件：libQt5Widgets.so.5.3.2

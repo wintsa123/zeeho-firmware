@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nf_logger_put、software_udf 的调用。
+// 功能：释放 nf_logger 的模块引用：NFPROTO_INET(1) 时先递归释放 INET 槽并对 IPv4/IPv6 槽分别处理；槽为空时 software_udf 断言，否则 module_put(logger->module)。
 // 名称：nf_logger_put
 // 地址：0xc064a540
 // 组件：Linux

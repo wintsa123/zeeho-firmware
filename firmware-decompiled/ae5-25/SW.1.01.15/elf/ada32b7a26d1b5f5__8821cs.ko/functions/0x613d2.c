@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 iVar1 偏移 0x438f 处的操作。
+// 功能：实现 rtw_odm_adaptivity_parm_set：设置、写入或发送数据；读写参数对象字段，使用常量 0x4558、0x438f、0x4390。
 // 名称：rtw_odm_adaptivity_parm_set
 // 地址：0x613d2
 // 组件：8821cs.ko

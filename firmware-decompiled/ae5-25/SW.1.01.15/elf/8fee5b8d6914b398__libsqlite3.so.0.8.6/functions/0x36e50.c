@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 uVar12 偏移 0x2c 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000369d4、FUN_0001ffd0、FUN_000355e4、FUN_00036a94、FUN_00036b28，使用字符串 "a GROUP BY clause is required before HAVING"，并访问全局量 LAB_00036eb8，根据条件分支处理。
 // 名称：FUN_00036e50
 // 地址：0x36e50
 // 组件：libsqlite3.so.0.8.6

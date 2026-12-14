@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_runtime_error、getrusage 的调用。
+// 功能：实现 _gfortran_dtime_sub：处理相关业务逻辑；调用 _gfortran_runtime_error、pthread_mutex_lock、getrusage、VectorSignedToFloat、pthread_mutex_unlock，使用字符串 "Insufficient number of elements in TARRAY."，并访问全局量 DAT_000c492c，根据条件分支处理。
 // 名称：_gfortran_dtime_sub
 // 地址：0xa3c00
 // 组件：libgfortran.so.5.0.0

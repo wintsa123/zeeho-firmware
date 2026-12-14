@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_erase、DataMemoryBarrier 的调用。
+// 功能：递归销毁 AEvent::Item 红黑树节点及其 string、shared_ptr 成员。
 // 名称：_M_erase
 // 地址：0x3ee28
 // 组件：libECSDKFramework.so

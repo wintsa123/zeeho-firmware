@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_is_host_device、mutex_lock 的调用。
+// 功能：扫描指定 host 的 channel/target：加 scan_mutex、自动电源管理后按 LUN 范围扫描。
 // 名称：scsi_scan_target
 // 地址：0xc059cb64
 // 组件：Linux

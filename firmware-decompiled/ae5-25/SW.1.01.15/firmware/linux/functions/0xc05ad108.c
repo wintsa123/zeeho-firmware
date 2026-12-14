@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_mtd_chip_driver、__request_module 的调用。
+// 功能：探测并实例化 MTD 映射驱动：按名称查找已注册映射驱动，未找到时 request_module 尝试加载模块，再调用驱动 probe，失败后 module_put 释放模块引用。
 // 名称：do_map_probe
 // 地址：0xc05ad108
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lchown、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 lchown、FUN_00018790、__errno_location、strerror、sprintf，使用字符串 "warning: cannot set UID %lu and/or GID %lu f…"，并访问全局量 DAT_000d2aec，根据条件分支处理。
 // 名称：FUN_0002416c
 // 地址：0x2416c
 // 组件：unzip

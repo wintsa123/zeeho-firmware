@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、_regmap_raw_write 的调用。
+// 功能：raw 写路径包装：校验 raw_write 回调后调用 _regmap_raw_write。
 // 名称：_regmap_bus_raw_write
 // 地址：0xc058df54
 // 组件：Linux

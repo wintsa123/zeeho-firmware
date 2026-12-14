@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_DebugStatus2Name 的调用。
+// 功能：实现 gcoSURF_Unlock：执行同步、等待或加解锁操作；调用 FUN_00020798、gcoOS_DebugStatus2Name，操作全局量 DAT_00055534，根据条件分支处理，返回处理结果。
 // 名称：gcoSURF_Unlock
 // 地址：0x2139c
 // 组件：libGAL.so

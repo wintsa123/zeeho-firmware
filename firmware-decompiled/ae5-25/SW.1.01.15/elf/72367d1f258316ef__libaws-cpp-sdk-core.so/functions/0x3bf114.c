@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_next 的调用。
+// 功能：将保存 CRT string_view 键到 string_view 列表映射的哈希节点迭代器递增到下一链表节点。
 // 名称：_M_incr
 // 地址：0x3bf114
 // 组件：libaws-cpp-sdk-core.so

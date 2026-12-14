@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、cgroup_get 的调用。
+// 功能：把新建的 css_set 关联到 cgroup：初始化 cset 与任务链表，挂入 cgroup 的 css_set 链并建立双向链接，必要时增加 cgroup 引用。
 // 名称：link_css_set
 // 地址：0xc04575d4
 // 组件：Linux

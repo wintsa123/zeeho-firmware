@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Glyph、QHashData::nextNode 的调用。
+// 功能：实现 clear：清理、释放相关资源或注销对象；调用 QFontEngineFT::QGlyphSet::clear、Glyph::~Glyph、operator_delete、QHashData::nextNode、FUN_0001e9b0，操作全局量 LAB_0001c420，根据条件分支处理，包含循环遍历。
 // 名称：clear
 // 地址：0x1c3ac
 // 组件：libqoffscreen.so

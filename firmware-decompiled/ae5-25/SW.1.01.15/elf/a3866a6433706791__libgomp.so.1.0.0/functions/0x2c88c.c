@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 acc_shutdown：清理、释放相关资源或注销对象；调用 FUN_0002881c、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_000258e4，使用字符串 "shutdown in \'acc data\' region"，并访问全局量 DAT_000423fc，根据条件分支处理。
 // 名称：acc_shutdown
 // 地址：0x2c88c
 // 组件：libgomp.so.1.0.0

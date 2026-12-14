@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get、_M_ptr 的调用。
+// 功能：unique_ptr<unsigned char, ArrayDeleter>::release：取内部指针并将保存的指针置空，返回原数组地址且不释放。
 // 名称：release
 // 地址：0x33e0c6
 // 组件：libaws-cpp-sdk-core.so

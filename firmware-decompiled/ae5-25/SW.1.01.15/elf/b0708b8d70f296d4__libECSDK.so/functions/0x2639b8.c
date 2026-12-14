@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_logic_error、std::string::string 的调用。
+// 功能：实现 __money_put<char>：设置、写入或发送数据；调用 block、std::char_traits<char> > std::__facet_shims::__money_put<char>、std::__facet_shims::__money_put<char>、__throw_logic_error、std::string::string，使用字符串 "uninitialized __any_string"，根据条件分支处理，包含循环遍历。
 // 名称：__money_put<char>
 // 地址：0x2639b8
 // 组件：libECSDK.so

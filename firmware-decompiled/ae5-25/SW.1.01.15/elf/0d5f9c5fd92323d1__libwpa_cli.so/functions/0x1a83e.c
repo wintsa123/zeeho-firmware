@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 os_zalloc、strdup 的调用。
+// 功能：实现 cli_txt_list_array：处理相关业务逻辑；调用 os_zalloc、strdup，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：cli_txt_list_array
 // 地址：0x1a83e
 // 组件：libwpa_cli.so

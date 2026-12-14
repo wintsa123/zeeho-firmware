@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 de_get_element_type、de_get_header_size 的调用。
+// 功能：将 SDP 记录中符合 AttributeIDList 的属性筛选复制到输出缓冲区，返回输出长度。
 // 名称：sdp_filter_attributes_in_attributeIDList
 // 地址：0x61980
 // 组件：libbt-ipc.so

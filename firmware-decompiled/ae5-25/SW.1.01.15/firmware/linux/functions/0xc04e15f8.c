@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x140 处的操作。
+// 功能：仅当挂载未启用 noatime 时清零 inode 属性有效期，让后续访问刷新 atime。
 // 名称：fuse_invalidate_atime
 // 地址：0xc04e15f8
 // 组件：Linux

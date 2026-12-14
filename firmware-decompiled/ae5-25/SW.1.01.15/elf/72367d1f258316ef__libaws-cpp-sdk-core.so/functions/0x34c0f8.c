@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、vector 的调用。
+// 功能：StringUtils::SplitWithSpaces(const string&, char)：循环查找分隔符并用 substr 取出片段、erase 已处理部分，按空片段过滤后返回保留内部空格的切分结果。
 // 名称：SplitWithSpaces
 // 地址：0x34c0f8
 // 组件：libaws-cpp-sdk-core.so

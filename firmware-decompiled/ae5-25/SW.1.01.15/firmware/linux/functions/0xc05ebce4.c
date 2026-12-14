@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2c_for_each_dev、driver_unregister 的调用。
+// 功能：注销 I2C 驱动：先遍历 I2C 设备执行清理回调处理该驱动下的客户端，再调用 driver_unregister 注销驱动。
 // 名称：i2c_del_driver
 // 地址：0xc05ebce4
 // 组件：Linux

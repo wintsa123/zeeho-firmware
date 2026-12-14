@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：xt target 列表的 seq show 回调：遍历状态有效且当前项 name 非空时用 seq_printf('%s\n') 输出 target 名称，否则不输出并返回 0。
 // 名称：xt_target_seq_show
 // 地址：0xc064db24
 // 组件：Linux

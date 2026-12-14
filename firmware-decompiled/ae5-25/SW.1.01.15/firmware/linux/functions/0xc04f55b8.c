@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的获取路径（yaffs_get_n_free_chunks），调用 yaffs_calc_checkpt_blocks_required。
+// 功能：获取可用空闲 chunk 数：从 dev 统计值出发扣除缓存中待写回的 chunk 数、保留块与 checkpoint 所需块数，结果小于 0 时返回 0。
 // 名称：yaffs_get_n_free_chunks
 // 地址：0xc04f55b8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断文件是否指向指定 tty：检查 inode 的 f_op 魔数及 file->private_data，匹配时返回计数+1 否则返回 0
 // 名称：this_tty
 // 地址：0xc05514cc
 // 组件：Linux

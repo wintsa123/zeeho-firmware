@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_skip、__isoc99_sscanf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 avio_skip、FUN_0002f020、__isoc99_sscanf、avformat_new_stream、FUN_0009f264，使用字符串 "%d %d %d"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0007a720
 // 地址：0x7a720
 // 组件：libavformat.so.56.15.102

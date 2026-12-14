@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 dbus_connection_get_server_id：查询、读取或获取所需数据；调用 FUN_4202c04c、FUN_42029b3c、FUN_4202a21c、FUN_4202c0b8、FUN_42019184，使用字符串 "dbus_connection_get_server_id"，并访问全局量 DAT_42049414，根据条件分支处理。
 // 名称：dbus_connection_get_server_id
 // 地址：0x420199a4
 // 组件：libdbus-1.so.3.8.12

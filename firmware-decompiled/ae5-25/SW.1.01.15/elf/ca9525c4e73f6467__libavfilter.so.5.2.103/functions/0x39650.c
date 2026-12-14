@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 avfilter_init_dict：初始化、分配或创建对象并建立所需关联；调用 av_opt_set_dict、av_log，使用字符串 "Error applying generic filter options. "，并访问全局量 LAB_00039684，根据条件分支处理。
 // 名称：avfilter_init_dict
 // 地址：0x39650
 // 组件：libavfilter.so.5.2.103

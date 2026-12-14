@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SetMessageBox TC_OpenACCmode 中可见启动定时器。
+// 功能：TC(定速巡航) 打开 ACC 模式槽：取 setItem2/setItem3 原值并 saveBefore 备份，置位相关字节后 saveSetting 并写回两个 IPC 配置项，最后启动 this+0x14 的定时器。
 // 名称：TC_OpenACCmode
 // 地址：0x173d4c
 // 组件：libdashclustoractivity.so

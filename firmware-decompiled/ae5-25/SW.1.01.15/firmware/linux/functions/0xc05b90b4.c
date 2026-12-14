@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：通过 HCD 操作读取当前 USB 帧号。
 // 名称：usb_get_current_frame_number
 // 地址：0xc05b90b4
 // 组件：Linux

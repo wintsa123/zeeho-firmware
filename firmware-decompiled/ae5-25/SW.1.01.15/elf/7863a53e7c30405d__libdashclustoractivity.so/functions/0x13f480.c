@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、FirstBaseWidget::GetTitleRow 的调用。
+// 功能：蓝牙电话双连接槽：按标题名找到对应设置行并启用该项，然后刷新选中行。
 // 名称：slot_btphone_both_connect
 // 地址：0x13f480
 // 组件：libdashclustoractivity.so

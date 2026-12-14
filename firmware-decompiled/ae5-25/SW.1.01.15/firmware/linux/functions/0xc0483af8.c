@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 remove_vm_area、vunmap_page_range_part_0 的调用。
+// 功能：释放 vm_struct 区域：取 area->addr 后调用 __vunmap(addr, 0) 解除映射并释放 vm_struct（不释放 pages）。
 // 名称：free_vm_area
 // 地址：0xc0483af8
 // 组件：Linux

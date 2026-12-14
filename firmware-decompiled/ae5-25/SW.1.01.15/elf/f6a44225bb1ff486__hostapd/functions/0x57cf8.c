@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000342de、ioctl、__errno_location、strerror、FUN_000337a0，使用字符串 "%s: Invalid HW-addr family 0x%04x"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00057cf8
 // 地址：0x57cf8
 // 组件：hostapd

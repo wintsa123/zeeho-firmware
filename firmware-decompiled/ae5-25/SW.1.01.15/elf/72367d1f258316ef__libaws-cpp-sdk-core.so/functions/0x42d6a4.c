@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_error_name 的调用。
+// 功能：通道关闭回调：按读/写方向设置连接关闭标志并记录日志；写方向还会以错误码结束全部入站/出站流，最后调用 aws_channel_slot_on_handler_shutdown_complete 通知槽
 // 名称：FUN_0042d6a4
 // 地址：0x42d6a4
 // 组件：libaws-cpp-sdk-core.so

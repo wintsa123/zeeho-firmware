@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_get_data、BIO_next 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BIO_get_data、BIO_next、BIO_ctrl、OPENSSL_die、FUN_001010dc，使用字符串 "assertion failed: ctx->buf_len >= ctx->buf_of…"，并访问全局量 LAB_00101636，按多分支选择处理路径。
 // 名称：FUN_001014d4
 // 地址：0x1014d4
 // 组件：libcrypto.so.1.1

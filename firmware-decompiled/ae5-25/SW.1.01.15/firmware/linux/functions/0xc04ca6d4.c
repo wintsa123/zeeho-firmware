@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按 sysctl 表项 mode 检查当前进程权限：若当前处于初始用户命名空间（cred+0x14 为 0）则取 owner 位，否则若 in_egroup_p(0) 成立取 group 位、不成立取 other 位；将请求掩码 param_2 与对应权限位比较，缺少权限返回 -EACCES（0xfffffff3），否则返回 0。
 // 名称：test_perm
 // 地址：0xc04ca6d4
 // 组件：Linux

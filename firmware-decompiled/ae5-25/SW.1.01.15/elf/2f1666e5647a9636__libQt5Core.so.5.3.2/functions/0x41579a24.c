@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 select、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 select、__errno_location、FUN_4157841c、FUN_415799bc，操作全局量 DAT_4178d700，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41579a24
 // 地址：0x41579a24
 // 组件：libQt5Core.so.5.3.2

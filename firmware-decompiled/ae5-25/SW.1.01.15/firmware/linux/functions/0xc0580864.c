@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnsignedSaturate、UnsignedDoesSaturate 的调用。
+// 功能：把单个 RGB 像素转换为 YUV：套用 BT.601 系数并分别做 8 位无符号饱和。
 // 名称：_rgb2yuv_by_pixel
 // 地址：0xc0580864
 // 组件：Linux

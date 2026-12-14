@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存、计算字符串长度的操作。
+// 功能：实现 FindCurrentCmdFromPayload：查询、读取或获取所需数据；调用 memcmp、__stack_chk_fail、strlen，使用字符串 "AT+VGM"，并访问全局量 DAT_00465858，根据条件分支处理。
 // 名称：FindCurrentCmdFromPayload
 // 地址：0x1780b8
 // 组件：libGbtsTask.so

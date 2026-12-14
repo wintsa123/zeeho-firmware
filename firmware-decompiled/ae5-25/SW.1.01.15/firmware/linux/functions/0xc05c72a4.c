@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：usbfs 设备的 poll 回调：先调用用户提供的 poll_wait 回调，再根据异步完成链表和设备断开状态返回 POLLIN/POLLOUT/POLLERR/POLLHUP。
 // 名称：usbdev_poll
 // 地址：0xc05c72a4
 // 组件：Linux

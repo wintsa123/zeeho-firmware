@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、mnt_context_get_status 的调用。
+// 功能：实现 mnt_reset_context：清理、释放相关资源或注销对象；调用 getpid、fprintf、mnt_context_get_status、FUN_000264f4、mnt_unref_fs，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_00058808，根据条件分支处理。
 // 名称：mnt_reset_context
 // 地址：0x27524
 // 组件：libmount.so.1.1.0

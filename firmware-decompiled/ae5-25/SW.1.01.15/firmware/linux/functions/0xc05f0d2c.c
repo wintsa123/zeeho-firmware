@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpufreq_cpu_get、mmiocpy 的调用。
+// 功能：获取指定 CPU 的 policy 快照：取得并引用 policy 后把 0xe0 字节复制到调用者缓冲区，再释放引用。
 // 名称：cpufreq_get_policy
 // 地址：0xc05f0d2c
 // 组件：Linux

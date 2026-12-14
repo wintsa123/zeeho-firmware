@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextDocument::rootFrame、QTextFrame::firstPosition 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QTextDocument::rootFrame、FUN_41b367b0、FUN_41b35b1c、FUN_41b35b36、QTextFrame::firstPosition，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_41b3700a
 // 地址：0x41b3700a
 // 组件：libQt5Gui.so.5.3.2

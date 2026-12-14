@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_420fdabc、__clone，使用字符串 "*stopped_start"，并访问全局量 LAB_420f509e，根据条件分支处理。
 // 名称：FUN_420f4fe8
 // 地址：0x420f4fe8
 // 组件：libpthread-2.30.so

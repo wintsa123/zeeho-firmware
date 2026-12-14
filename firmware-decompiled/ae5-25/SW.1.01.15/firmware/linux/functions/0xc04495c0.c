@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：返回当前时钟源换算后的最小分辨率纳秒值，即 timekeeper.mult 按 shift 右移的结果，用于时钟精度查询。
 // 名称：ktime_get_resolution_ns
 // 地址：0xc04495c0
 // 组件：Linux

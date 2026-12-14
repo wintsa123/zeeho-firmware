@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：解析对 cgroup.subtree_control 的写入：按空格拆分 +/-controller 指令，校验与更新目标 cgroup 的控制字段，调用 cgroup_apply_control 应用或回滚并解锁。
 // 名称：cgroup_subtree_control_write
 // 地址：0xc04594d8
 // 组件：Linux

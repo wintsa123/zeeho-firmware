@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、up_write 的调用。
+// 功能：关闭 configfs 目录：写锁下摘除并释放 dirent 链表，put_fragment 释放 fragment，最后释放分配对象。
 // 名称：configfs_dir_close
 // 地址：0xc04d03e4
 // 组件：Linux

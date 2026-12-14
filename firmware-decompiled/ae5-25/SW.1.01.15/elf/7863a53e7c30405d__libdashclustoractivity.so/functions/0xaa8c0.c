@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::Init::Init、__aeabi_atexit 的调用。
+// 功能：C++ 全局 iostream 初始化入口：构造 std::ios_base::Init 静态对象，并注册其析构函数以便进程退出时清理。
 // 名称：entry
 // 地址：0xaa8c0
 // 组件：libdashclustoractivity.so

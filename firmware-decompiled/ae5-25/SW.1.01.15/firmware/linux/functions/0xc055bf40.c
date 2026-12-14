@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vcs_poll_data_get_part_0 的调用。
+// 功能：vcs 的 poll 实现：取用或创建 poll 数据并向 poll_table 注册等待队列，VC 切换就绪时返回 POLLIN|POLLRDNORM，否则返回 POLLOUT。
 // 名称：vcs_poll
 // 地址：0xc055bf40
 // 组件：Linux

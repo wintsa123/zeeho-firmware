@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getname_flags、filename_lookup 的调用。
+// 功能：从用户态按 dirfd + 路径查找文件：getname_flags（AT_FDCWD 或指定 fd）复制路径，filename_lookup 解析并输出 path；空路径由 getname_flags 返回错误。
 // 名称：user_path_at_empty
 // 地址：0xc049bfdc
 // 组件：Linux

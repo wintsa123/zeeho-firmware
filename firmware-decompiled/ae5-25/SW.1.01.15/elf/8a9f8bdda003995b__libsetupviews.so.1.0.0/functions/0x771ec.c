@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::hide、QWidget::show 的调用。
+// 功能：SetupEqView::subBtnClicked：切换到子功能页，隐藏原页、显示对应控件并同步两个图标按钮的按下状态。
 // 名称：subBtnClicked
 // 地址：0x771ec
 // 组件：libsetupviews.so.1.0.0

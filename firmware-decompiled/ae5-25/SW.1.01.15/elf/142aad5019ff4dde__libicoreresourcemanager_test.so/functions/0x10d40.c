@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、fusion_get_fusionee_path 的调用。
+// 功能：实现 ICoreResourceClient_test_Construct：检查条件或比较数据并返回判断结果；调用 memset、direct_calloc、fusion_get_fusionee_path、direct_messages_info，使用字符串 "ICoreResourceClient/test: Adding ID %lu - \'%…"，并访问全局量 LAB_00010a60_1，根据条件分支处理。
 // 名称：ICoreResourceClient_test_Construct
 // 地址：0x10d40
 // 组件：libicoreresourcemanager_test.so

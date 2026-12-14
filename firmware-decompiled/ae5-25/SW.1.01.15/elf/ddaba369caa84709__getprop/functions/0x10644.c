@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __system_properties_init、property_list 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __system_properties_init、property_list、FUN_00010864、puts、FUN_0001083e，操作全局量 DAT_000108fe，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00010644
 // 地址：0x10644
 // 组件：getprop

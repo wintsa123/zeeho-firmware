@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_delack_timer_handler、disableIRQinterrupts 的调用。
+// 功能：延迟 ACK 定时器入口：先保护套接字引用并计入 bh 锁，若套接字未被用户占用则直接执行 tcp_delack_timer_handler，否则置异步处理标志；最后释放引用，归零时 sk_free。
 // 名称：tcp_delack_timer
 // 地址：0xc066a968
 // 组件：Linux

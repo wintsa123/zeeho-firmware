@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、Persistent::insertMultiAtEnd 的调用。
+// 功能：实现 movePersistentIndexes：复制、移动或整理数据；调用 QAbstractItemModelPrivate::movePersistentIndexes、FUN_4157cb18、FUN_4157ffec、FUN_4157fe2c、FUN_4157fc0e，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，并访问全局量 DAT_4167f08a，根据条件分支处理。
 // 名称：movePersistentIndexes
 // 地址：0x4157f330
 // 组件：libQt5Core.so.5.3.2

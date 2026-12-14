@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 POLICY_CONSTRAINTS_new、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 POLICY_CONSTRAINTS_new、ERR_put_error、OPENSSL_sk_num、OPENSSL_sk_value、strcmp，使用字符串 "crypto/x509v3/v3_pcons.c"，并访问全局量 LAB_0016de88，根据条件分支处理。
 // 名称：FUN_0016de24
 // 地址：0x16de24
 // 组件：libcrypto.so.1.1

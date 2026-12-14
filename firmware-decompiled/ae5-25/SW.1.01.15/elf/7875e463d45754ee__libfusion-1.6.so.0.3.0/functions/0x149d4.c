@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettimeofday、pthread_cond_timedwait 的调用。
+// 功能：实现 fusion_skirmish_wait：执行同步、等待或加解锁操作；调用 gettimeofday、pthread_cond_timedwait、pthread_cond_wait、__errno_location、errno2result，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：fusion_skirmish_wait
 // 地址：0x149d4
 // 组件：libfusion-1.6.so.0.3.0

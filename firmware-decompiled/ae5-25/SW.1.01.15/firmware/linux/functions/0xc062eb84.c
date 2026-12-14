@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_cache_destroy、kfree 的调用。
+// 功能：释放 metadata_dst：先调用 dst_cache_destroy 销毁其内嵌的 dst_cache（偏移 0x90），再 kfree 整个对象。
 // 名称：metadata_dst_free
 // 地址：0xc062eb84
 // 组件：Linux

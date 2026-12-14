@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_task_init、aws_channel_schedule_task_now 的调用。
+// 功能：创建并调度增加读窗口任务，沿槽位链通知处理程序扩大接收窗口
 // 名称：aws_channel_slot_increment_read_window
 // 地址：0x453e6c
 // 组件：libaws-cpp-sdk-core.so

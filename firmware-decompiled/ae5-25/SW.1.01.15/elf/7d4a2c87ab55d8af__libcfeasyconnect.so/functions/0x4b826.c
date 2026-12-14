@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：QList<CCallbacllAdapter<BoardTopBar,void>>::node_copy：拷贝区间内每个顶栏回调适配器节点（new 0xc，复制三字段）。
 // 名称：node_copy
 // 地址：0x4b826
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WriteMethodDocComment、GenerateMethodSignature 的调用。
+// 功能：实现 GenerateAbstractMethods：处理相关业务逻辑；调用 google::protobuf::compiler::java::ServiceGenerator::GenerateAbstractMethods、WriteMethodDocComment、GenerateMethodSignature、google::protobuf::io::Printer::Print，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：GenerateAbstractMethods
 // 地址：0x65570
 // 组件：libprotoc.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ep_call_nested_constprop_0、printk 的调用。
+// 功能：反向路径检查（epoll 嵌套环检测的回调）：遍历 ep->rdllist 引用到的 epitem，取出其目标文件；若目标是 eventpoll 文件且其 rdllist 为空，则对全局路径表按当前 cookie 计数并比较上限，超过返回 -1，否则递归调用嵌套检查；非 eventpoll 目标打印告警，成功返回 0
 // 名称：reverse_path_check_proc
 // 地址：0xc04ba4e0
 // 组件：Linux

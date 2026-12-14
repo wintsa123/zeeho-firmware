@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：实现 sm_encode_key_size_and_mitm：转换、编码或序列化数据；调用 __stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：sm_encode_key_size_and_mitm
 // 地址：0x268ee8
 // 组件：libGbtsTask.so

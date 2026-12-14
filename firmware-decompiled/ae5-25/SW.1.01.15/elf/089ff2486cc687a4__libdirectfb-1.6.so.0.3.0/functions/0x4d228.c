@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_gfxcard_start_drawing、__aeabi_idivmod 的调用。
+// 功能：实现 dfb_gfxcard_tileblit：处理相关业务逻辑；调用 pthread_mutex_lock、dfb_gfxcard_start_drawing、__aeabi_idivmod、FUN_00048ab8、dfb_clip_blit，操作全局量 LAB_0004d29e、LAB_0004d3ba，根据条件分支处理，包含循环遍历。
 // 名称：dfb_gfxcard_tileblit
 // 地址：0x4d228
 // 组件：libdirectfb-1.6.so.0.3.0

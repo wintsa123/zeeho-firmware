@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_KEY_get_key_method_data、CRYPTO_malloc 的调用。
+// 功能：实现 ecdsa_check：检查条件或比较数据并返回判断结果；调用 EC_KEY_get_key_method_data、CRYPTO_malloc、ECDSA_get_default_method、ENGINE_get_default_ECDSA、ENGINE_get_ECDSA，使用字符串 "ecs_lib.c"，并访问全局量 DAT_002088c5，根据条件分支处理。
 // 名称：ecdsa_check
 // 地址：0x2089a0
 // 组件：libECSDK.so

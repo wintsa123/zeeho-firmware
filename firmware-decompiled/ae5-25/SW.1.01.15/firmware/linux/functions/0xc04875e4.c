@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_open 的调用。
+// 功能：/proc/swaps 的 open 回调：调用 seq_open 绑定 swap_seq_ops（start/next/stop/show），初始化 seq_file 私有状态并返回结果。
 // 名称：swaps_open
 // 地址：0xc04875e4
 // 组件：Linux

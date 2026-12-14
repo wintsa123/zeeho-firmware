@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QtSharedPointer::ExternalRefCountData::getAndRef、FUN_414d7b82、FUN_414d552c、operator_delete、FUN_414d5726，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_414d7c78
 // 地址：0x414d7c78
 // 组件：libQt5Core.so.5.3.2

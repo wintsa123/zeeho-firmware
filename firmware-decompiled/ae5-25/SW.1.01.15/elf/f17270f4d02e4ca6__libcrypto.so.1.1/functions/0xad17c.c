@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x10 处的操作。
+// 功能：实现 DH_meth_set_init：初始化、分配或创建对象并建立所需关联；读写参数对象字段，返回处理结果。
 // 名称：DH_meth_set_init
 // 地址：0xad17c
 // 组件：libcrypto.so.1.1

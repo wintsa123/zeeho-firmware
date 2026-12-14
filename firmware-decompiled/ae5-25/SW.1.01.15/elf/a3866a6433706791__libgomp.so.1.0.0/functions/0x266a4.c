@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 syscall、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 syscall、__errno_location，操作全局量 DAT_0004223c、DAT_00042238，根据条件分支处理。
 // 名称：FUN_000266a4
 // 地址：0x266a4
 // 组件：libgomp.so.1.0.0

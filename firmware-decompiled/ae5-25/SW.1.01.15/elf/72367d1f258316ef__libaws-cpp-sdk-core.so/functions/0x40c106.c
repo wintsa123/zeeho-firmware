@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_release 的调用。
+// 功能：清理 aws_array_list：校验后释放数据内存并把列表结构清零。
 // 名称：FUN_0040c106
 // 地址：0x40c106
 // 组件：libaws-cpp-sdk-core.so

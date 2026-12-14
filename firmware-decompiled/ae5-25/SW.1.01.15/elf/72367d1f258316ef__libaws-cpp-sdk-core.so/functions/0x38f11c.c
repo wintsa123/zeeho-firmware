@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetLength、Logging::GetLogSystem 的调用。
+// 功能：AES-KeyWrap FinalizeDecryption：调用 EVP_DecryptFinal_ex 校验完整性并返回解包后的密钥字节。
 // 名称：FinalizeDecryption
 // 地址：0x38f11c
 // 组件：libaws-cpp-sdk-core.so

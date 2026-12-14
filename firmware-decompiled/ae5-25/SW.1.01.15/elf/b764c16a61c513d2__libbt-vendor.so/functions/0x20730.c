@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Rtk_Service_Vendorcmd_Hook、poll_timer_flush 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 pthread_mutex_lock、pthread_mutex_unlock、malloc、Rtk_Service_Vendorcmd_Hook、free，使用字符串 "host stack: heartbeat hw error: %d:%d:%d:%d "，并访问全局量 DAT_0003d7dc，根据条件分支处理。
 // 名称：FUN_00020730
 // 地址：0x20730
 // 组件：libbt-vendor.so

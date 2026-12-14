@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_lock、X509_PURPOSE_get_by_id 的调用。
+// 功能：实现 X509_check_purpose：检查条件或比较数据并返回判断结果；调用 CRYPTO_lock、FUN_001ee8f4、X509_PURPOSE_get_by_id、X509_PURPOSE_get0，使用字符串 "v3_purp.c"，根据条件分支处理，返回处理结果。
 // 名称：X509_check_purpose
 // 地址：0x1eed74
 // 组件：libECSDK.so

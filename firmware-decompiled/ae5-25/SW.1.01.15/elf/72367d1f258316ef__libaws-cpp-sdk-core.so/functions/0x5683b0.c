@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_new_from_cursor、cJSON_IsObject 的调用。
+// 功能：判断 JSON 对象是否包含指定键：把键游标转为临时字符串并销毁，目标为对象且存在该键返回1，否则0。
 // 名称：aws_json_value_has_key
 // 地址：0x5683b0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_stop_cck_pd_th 的调用。
+// 功能：实现 phydm_cck_pd_th：处理相关业务逻辑；调用 printk、phydm_stop_cck_pd_th、phydm_cckpd_type4、phydm_cckpd_type5，使用字符串 "%s%sRTW: [PHYDM] [%s] ======> "，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_cck_pd_th
 // 地址：0xea5d2
 // 组件：8733bs.ko

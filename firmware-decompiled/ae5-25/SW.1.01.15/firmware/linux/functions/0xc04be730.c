@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 flock64_to_posix_lock 的调用。
+// 功能：传统 flock 结构转换适配：把 32 位 flock 的 l_type、l_whence、l_start、l_len 符号扩展为 64 位（l_pid 置 0）构造 flock64 传给 flock64_to_posix_lock，忽略返回值
 // 名称：flock_to_posix_lock
 // 地址：0xc04be730
 // 组件：Linux

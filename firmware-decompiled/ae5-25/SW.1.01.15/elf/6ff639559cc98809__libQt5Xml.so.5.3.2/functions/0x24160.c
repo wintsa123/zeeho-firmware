@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0002a186、FUN_00029c28。
+// 功能：实现 uri：处理相关业务逻辑；调用 QXmlNamespaceSupport::uri、FUN_0002a186、FUN_00029c28、FUN_0002a1d0、FUN_00021dbe，根据条件分支处理，返回处理结果。
 // 名称：uri
 // 地址：0x24160
 // 组件：libQt5Xml.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::createData、copy 的调用。
+// 功能：QMap<int,QString> 写时复制 detach：共享计数大于 1 时新建数据块并用 QMapNode<int,QString>::copy 深拷贝整棵树，旧数据引用归零时销毁，最后重算最左节点。
 // 名称：detach
 // 地址：0x122a0a
 // 组件：libdashclustoractivity.so

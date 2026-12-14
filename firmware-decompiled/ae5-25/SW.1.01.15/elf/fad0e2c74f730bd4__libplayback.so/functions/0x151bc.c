@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0x14 处的函数指针间接调用。
+// 功能：实现 streamChanged：处理相关业务逻辑；调用 playback::ClientPlayer::streamChanged，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：streamChanged
 // 地址：0x151bc
 // 组件：libplayback.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_init、EVP_MD_CTX_copy_ex 的调用。
+// 功能：实现 EVP_DigestSignFinal：转换、编码或序列化数据；调用 EVP_MD_CTX_init、EVP_MD_CTX_copy_ex、EVP_MD_CTX_cleanup、EVP_DigestFinal_ex、EVP_PKEY_sign，根据条件分支处理，返回处理结果。
 // 名称：EVP_DigestSignFinal
 // 地址：0x1d618c
 // 组件：libECSDK.so

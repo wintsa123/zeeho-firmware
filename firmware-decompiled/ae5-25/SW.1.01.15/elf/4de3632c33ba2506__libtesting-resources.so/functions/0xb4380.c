@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TestProperty::TestProperty、internal::UnitTestImpl::RecordProperty 的调用。
+// 功能：以键值构造 TestProperty 并转交 UnitTestImpl::RecordProperty 记录测试属性。
 // 名称：RecordProperty
 // 地址：0xb4380
 // 组件：libtesting-resources.so

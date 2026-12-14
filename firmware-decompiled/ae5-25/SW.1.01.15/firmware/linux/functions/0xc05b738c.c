@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cdrom_get_last_written、arm_copy_to_user 的调用。
+// 功能：处理 CDROMLASTWRITABLE：调用 cdrom_get_last_written 查询最后可写地址并复制结果给用户态。
 // 名称：mmc_ioctl_cdrom_last_written
 // 地址：0xc05b738c
 // 组件：Linux

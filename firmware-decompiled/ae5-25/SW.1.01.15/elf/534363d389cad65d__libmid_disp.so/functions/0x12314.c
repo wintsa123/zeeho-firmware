@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、IPC_FunctionCall 的调用。
+// 功能：实现 MID_DISP_SetDmixPlane：设置、写入或发送数据；调用 __android_log_print、Start、Res、IPC_FunctionCall，使用字符串 "DispMiddleware"，根据条件分支处理。
 // 名称：MID_DISP_SetDmixPlane
 // 地址：0x12314
 // 组件：libmid_disp.so

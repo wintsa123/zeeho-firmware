@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetBitFieldName_abi_cxx11_ 的调用。
+// 功能：实现 GetBitFieldNameForBit[abi:cxx11]：查询、读取或获取所需数据；调用 google::protobuf::compiler::java::GetBitFieldNameForBit_abi_cxx11_、GetBitFieldName_abi_cxx11_，返回处理结果。
 // 名称：GetBitFieldNameForBit[abi:cxx11]
 // 地址：0x59a84
 // 组件：libprotoc.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pthread_mutex_lock、coprocessor_movefromRt 的调用。
+// 功能：实现 _nss_db_getprotoent_r：处理相关业务逻辑；调用 __pthread_mutex_lock、FUN_0001393c、coprocessor_movefromRt、rawmemchr、memcpy，使用字符串 "/var/db/protocols.db"，并访问全局量 DAT_000260d8，根据条件分支处理。
 // 名称：_nss_db_getprotoent_r
 // 地址：0x114f0
 // 组件：libnss_db-2.30.so

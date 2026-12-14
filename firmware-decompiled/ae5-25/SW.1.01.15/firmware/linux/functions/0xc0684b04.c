@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_netdevice_queue 的调用。
+// 功能：删除隧道设备（dellink）：调用unregister_netdevice_queue注销设备。
 // 名称：ip_tunnel_dellink
 // 地址：0xc0684b04
 // 组件：Linux

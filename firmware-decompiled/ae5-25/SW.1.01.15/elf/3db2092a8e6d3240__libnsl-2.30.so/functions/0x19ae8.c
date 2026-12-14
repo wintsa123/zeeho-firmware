@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pthread_mutex_lock、coprocessor_movefromRt 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 __pthread_mutex_lock、coprocessor_movefromRt、__rpc_thread_svc_max_pollfd、__rpc_thread_svc_pollfd、__poll，使用字符串 "NIS+: callback timed out"，并访问全局量 DAT_0002e6d0，根据条件分支处理。
 // 名称：FUN_00019ae8
 // 地址：0x19ae8
 // 组件：libnsl-2.30.so

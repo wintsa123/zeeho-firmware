@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlInitParser、xmlStrlen 的调用。
+// 功能：实现 htmlSAXParseDoc：解析输入并执行相应处理流程；调用 xmlInitParser、xmlStrlen、htmlCreateMemoryParserCtxt、xmlStrdup、xmlParseCharEncoding，使用字符串 "Unsupported encoding %s "，根据条件分支处理，读写参数对象字段。
 // 名称：htmlSAXParseDoc
 // 地址：0x60bb8
 // 组件：libxml2.so.2.9.4

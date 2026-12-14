@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AlibabaCloud::OSS::HttpResponse::request、AlibabaCloud::OSS::HttpRequest::hasCheckCrc64 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001a0468、AlibabaCloud::OSS::HttpResponse::request、AlibabaCloud::OSS::HttpRequest::hasCheckCrc64、allocator、std::__cxx11::string::string，使用字符串 "x-oss-hash-crc64ecma"，并访问全局量 LAB_00187a30，根据条件分支处理。
 // 名称：FUN_00187940
 // 地址：0x187940
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_destroy_tfm、crypto_put_default_null_skcipher 的调用。
+// 功能：释放 geniv AEAD 的底层 tfm 并归还默认 null skcipher 的引用。
 // 名称：aead_exit_geniv
 // 地址：0xc0506b70
 // 组件：Linux

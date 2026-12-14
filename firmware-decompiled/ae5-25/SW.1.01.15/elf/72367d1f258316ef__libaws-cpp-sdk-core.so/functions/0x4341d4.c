@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_fatal_assert 的调用。
+// 功能：同时获取 H2 连接锁和流锁：先锁 connection offset 0x138 的 aws_mutex，再锁 stream offset 0x238 的 aws_mutex，任一失败断言
 // 名称：FUN_004341d4
 // 地址：0x4341d4
 // 组件：libaws-cpp-sdk-core.so

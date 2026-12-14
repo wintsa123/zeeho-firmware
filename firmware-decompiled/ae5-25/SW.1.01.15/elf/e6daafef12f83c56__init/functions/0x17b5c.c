@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sync、open64 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 sync、open64、write、close、FUN_00017aa8，使用字符串 "/proc/sysrq-trigger"，并访问全局量 DAT_00018aac，根据条件分支处理。
 // 名称：FUN_00017b5c
 // 地址：0x17b5c
 // 组件：init

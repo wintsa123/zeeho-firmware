@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：由 PGD/PMD 项计算 fixmap 区 PTE 虚拟地址
 // 名称：pte_offset_late_fixmap
 // 地址：0xc04138e4
 // 组件：Linux

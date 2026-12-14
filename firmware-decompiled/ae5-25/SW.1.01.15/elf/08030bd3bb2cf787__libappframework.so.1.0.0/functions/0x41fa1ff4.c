@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getCurActivityPeriod、detach 的调用。
+// 功能：当前活动周期为 0 时清空运行名队列并压入当前活动名，维护默认活动的运行记录。
 // 名称：pushCurActivityInRunQue
 // 地址：0x41fa1ff4
 // 组件：libappframework.so.1.0.0

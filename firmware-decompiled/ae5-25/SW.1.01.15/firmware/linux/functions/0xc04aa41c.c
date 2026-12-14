@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfs_kern_mount、mntget 的调用。
+// 功能：单例挂载管理 simple_pin_fs：若 *param_2 为空则调用 vfs_kern_mount(param_1,0x400000,*param_1) 挂载文件系统并保存 mnt 指针；随后 mntget 增加自身引用、*param_3 计数加一、mntput 释放临时引用；挂载失败返回负错误码。
 // 名称：simple_pin_fs
 // 地址：0xc04aa41c
 // 组件：Linux

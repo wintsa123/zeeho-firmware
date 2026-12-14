@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capacity、SharedBuffer::editResize 的调用。
+// 功能：实现 _shrink：处理相关业务逻辑；调用 android::VectorImpl::_shrink、capacity、SharedBuffer::editResize、SharedBuffer::alloc、_do_copy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_shrink
 // 地址：0x1e2fc
 // 组件：libutils.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 uVar1 + iVar4。
+// 功能：实现 DomainNameHashValue：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0x100。
 // 名称：DomainNameHashValue
 // 地址：0x153680
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QList::append。
+// 功能：QList 节点拷贝辅助（供 QList::append 使用）：分配 0x28 字节节点并复制 40 字节元素内容，把节点指针写入 *param_1。
 // 名称：FUN_0002f2e2
 // 地址：0x2f2e2
 // 组件：libdashclustormodule.so

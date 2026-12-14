@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wcscmp 的调用。
+// 功能：String::WideCStringEquals：比较两个宽字符串是否相等。
 // 名称：WideCStringEquals
 // 地址：0xaa08c
 // 组件：libtesting-resources.so

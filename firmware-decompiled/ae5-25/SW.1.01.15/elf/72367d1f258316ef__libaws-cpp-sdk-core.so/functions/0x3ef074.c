@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_release 的调用。
+// 功能：销毁 CredentialsProvider 包装对象：调用 ~CredentialsProvider 清理底层 provider/allocator 引用后 aws_mem_release 归还内存。
 // 名称：Delete<Aws::Crt::Auth::CredentialsProvider>
 // 地址：0x3ef074
 // 组件：libaws-cpp-sdk-core.so

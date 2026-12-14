@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write、__errno_location 的调用。
+// 功能：实现 RTK_btservice_send_close_signal：执行同步、等待或加解锁操作；调用 write、__errno_location，操作全局量 DAT_0003d7c0，根据条件分支处理，包含循环遍历。
 // 名称：RTK_btservice_send_close_signal
 // 地址：0x1e498
 // 组件：libbt-vendor.so

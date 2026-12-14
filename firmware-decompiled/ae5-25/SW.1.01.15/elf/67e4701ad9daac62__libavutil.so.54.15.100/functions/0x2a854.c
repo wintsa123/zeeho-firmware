@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、av_get_bits_per_pixel 的调用。
+// 功能：实现 av_get_pix_fmt_string：查询、读取或获取所需数据；调用 snprintf、av_get_bits_per_pixel，使用字符串 "name nb_components nb_bits"，根据条件分支处理，返回处理结果。
 // 名称：av_get_pix_fmt_string
 // 地址：0x2a854
 // 组件：libavutil.so.54.15.100

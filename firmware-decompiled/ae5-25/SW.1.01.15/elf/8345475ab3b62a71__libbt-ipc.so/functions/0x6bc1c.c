@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_request_can_send_now_event、libMessageCancel 的调用。
+// 功能：RFCOMM 发送轮询：为指定会话检查各 DLC 的可发送条件，处理信用流控并请求 L2CAP 发送机会或发送延迟。
 // 名称：FUN_0006bc1c
 // 地址：0x6bc1c
 // 组件：libbt-ipc.so

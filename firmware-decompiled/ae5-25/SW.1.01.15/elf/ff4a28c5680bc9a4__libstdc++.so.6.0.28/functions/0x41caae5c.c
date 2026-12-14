@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_replace_facet 的调用。
+// 功能：实现 _M_replace_category：处理相关业务逻辑；调用 std::locale::_Impl::_M_replace_category、_M_replace_facet，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：_M_replace_category
 // 地址：0x41caae5c
 // 组件：libstdc++.so.6.0.28

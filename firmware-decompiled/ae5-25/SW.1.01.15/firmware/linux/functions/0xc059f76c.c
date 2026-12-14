@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、sdev_format_header_constprop_0 的调用。
+// 功能：带 SCSI 命令上下文的日志输出：分配缓冲拼出设备头和格式化消息后通过 dev_printk 打印。
 // 名称：scmd_printk
 // 地址：0xc059f76c
 // 组件：Linux

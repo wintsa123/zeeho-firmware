@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arch_remove_reservations、CARRY4 的调用。
+// 功能：在父资源中查找满足起始、对齐、最小与最大尺寸约束的空闲区间，返回找到的窗口。
 // 名称：__find_resource
 // 地址：0xc04221d4
 // 组件：Linux

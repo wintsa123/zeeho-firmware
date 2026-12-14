@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__resolv_context_get 的调用。
+// 功能：实现 _nss_dns_getnetbyaddr_r：处理相关业务逻辑；调用 coprocessor_movefromRt、__resolv_context_get、sprintf、__res_context_query、free，使用字符串 "0.%u.%u.%u.in-addr.arpa"，按多分支选择处理路径，包含循环遍历。
 // 名称：_nss_dns_getnetbyaddr_r
 // 地址：0x12324
 // 组件：libnss_dns-2.30.so

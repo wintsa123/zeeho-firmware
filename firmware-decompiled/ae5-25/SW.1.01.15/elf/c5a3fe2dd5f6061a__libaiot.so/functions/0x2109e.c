@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_md_free、mbedtls_platform_zeroize 的调用。
+// 功能：实现 mbedtls_ssl_cookie_free：清理、释放相关资源或注销对象；调用 mbedtls_md_free、mbedtls_platform_zeroize。
 // 名称：mbedtls_ssl_cookie_free
 // 地址：0x2109e
 // 组件：libaiot.so

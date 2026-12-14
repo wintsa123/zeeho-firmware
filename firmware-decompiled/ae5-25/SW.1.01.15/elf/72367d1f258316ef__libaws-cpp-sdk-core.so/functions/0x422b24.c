@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_channel_shutdown 的调用。
+// 功能：释放 HTTP 连接引用：原子减一，计数归零时记录日志并关闭 channel、释放 channel hold；若此前计数为 0 触发断言。
 // 名称：aws_http_connection_release
 // 地址：0x422b24
 // 组件：libaws-cpp-sdk-core.so

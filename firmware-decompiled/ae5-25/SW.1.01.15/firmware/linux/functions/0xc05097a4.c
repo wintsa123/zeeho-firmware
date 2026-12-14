@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 try_module_get、kmem_cache_alloc 的调用。
+// 功能：crypto 算法探测通知处理：按 larval 状态查找或创建算法测试请求，分配 larial 结构并启动 cryptomgr_test/cryptomgr_probe 内核线程，等待测试完成。
 // 名称：cryptomgr_notify
 // 地址：0xc05097a4
 // 组件：Linux

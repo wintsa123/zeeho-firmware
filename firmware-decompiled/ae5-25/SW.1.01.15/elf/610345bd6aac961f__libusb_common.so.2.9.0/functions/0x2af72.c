@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::SortedVectorImpl::remove、sp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::SortedVectorImpl::remove、sp，返回处理结果。
 // 名称：FUN_0002af72
 // 地址：0x2af72
 // 组件：libusb_common.so.2.9.0

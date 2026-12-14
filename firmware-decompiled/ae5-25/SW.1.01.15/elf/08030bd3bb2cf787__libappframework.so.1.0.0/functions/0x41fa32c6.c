@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::createData、copy 的调用。
+// 功能：QMap<int,QSharedPointer<ImplicitRule>> 写时复制分离：引用计数大于 1 时新建 QMapData 并递归复制节点树，递减旧数据引用计数并按需销毁，最后重算最左节点。
 // 名称：detach
 // 地址：0x41fa32c6
 // 组件：libappframework.so.1.0.0

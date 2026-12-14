@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、mount_nodev 的调用。
+// 功能：挂载 rootfs：原子检测并设置已挂载标志，未挂载时按 rootfs 类型调用 mount_nodev，重复挂载返回 -EBUSY
 // 名称：rootfs_mount
 // 地址：0xc0409534
 // 组件：Linux

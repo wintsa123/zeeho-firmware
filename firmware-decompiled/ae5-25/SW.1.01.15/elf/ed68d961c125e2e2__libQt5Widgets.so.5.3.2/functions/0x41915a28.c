@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 textCursor、QTextCursor::position 的调用。
+// 功能：实现 centerCursor：处理相关业务逻辑；调用 QPlainTextEdit::centerCursor、textCursor、QTextCursor::position、FUN_4191561e、QTextCursor::~QTextCursor，返回处理结果。
 // 名称：centerCursor
 // 地址：0x41915a28
 // 组件：libQt5Widgets.so.5.3.2

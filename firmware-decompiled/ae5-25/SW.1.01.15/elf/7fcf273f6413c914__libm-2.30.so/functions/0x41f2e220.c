@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 totalordermagf64：处理相关业务逻辑；根据条件分支处理，使用常量 0x7fffffff，返回处理结果。
 // 名称：totalordermagf64
 // 地址：0x41f2e220
 // 组件：libm-2.30.so

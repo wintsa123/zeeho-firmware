@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：实现 _M_remove_reference：清理、释放相关资源或注销对象；调用 block、std::locale::facet::_M_remove_reference、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：_M_remove_reference
 // 地址：0x25ecbc
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、复制字符串的操作。
+// 功能：实现 __system_property_set_filename：设置、写入或发送数据；调用 strlen、strcpy，根据条件分支处理，返回处理结果。
 // 名称：__system_property_set_filename
 // 地址：0x421857e0
 // 组件：libcutils.so

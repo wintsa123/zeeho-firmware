@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、disableIRQinterrupts 的调用。
+// 功能：标记页为 mlocked：在页锁保护下设置 PG_mlocked，若此前未标记则更新 zone 的 NR_MLOCK 计数，并在页位于 LRU 时通过 isolate_lru_page/putback_lru_page 移到 unevictable 链表。
 // 名称：mlock_vma_page
 // 地址：0xc047d368
 // 组件：Linux

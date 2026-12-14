@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 csrBtScMapScResult、CsrBtScNotifyUpperBondIndSimple 的调用。
+// 功能：实现 CsrBtScBondReqCancelHandler：处理相关业务逻辑；调用 csrBtScMapScResult、CsrBtScNotifyUpperBondIndSimple、CsrPmemAlloc、tbdaddr_copy_from_bd_addr、CsrSchedMessagePut，操作全局量 LAB_0018bf78、LAB_0018c010，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScBondReqCancelHandler
 // 地址：0x18bedc
 // 组件：libGbtsTask.so

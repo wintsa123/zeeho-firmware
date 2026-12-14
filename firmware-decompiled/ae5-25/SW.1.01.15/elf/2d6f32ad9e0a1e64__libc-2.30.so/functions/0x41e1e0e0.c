@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 DAT_41e63fa4 的操作。
+// 功能：实现 __nss_disable_nscd：清理、释放相关资源或注销对象；调用 FUN_41e1dd7c，使用字符串 "passwd"，并访问全局量 DAT_41e63fa8。
 // 名称：__nss_disable_nscd
 // 地址：0x41e1e0e0
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jpeg_suppress_tables、jinit_c_master_control 的调用。
+// 功能：实现 jpeg_write_coefficients：设置、写入或发送数据；调用 jpeg_suppress_tables、jinit_c_master_control、jinit_huff_encoder、jinit_phuff_encoder、jinit_arith_encoder，操作全局量 LAB_00022d90_1、LAB_00022de0_1，根据条件分支处理，读写参数对象字段。
 // 名称：jpeg_write_coefficients
 // 地址：0x2320c
 // 组件：libjpeg.so.62.2.0

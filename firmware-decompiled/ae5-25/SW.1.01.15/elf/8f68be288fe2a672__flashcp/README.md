@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 35 · 未确认 11 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 35 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
 原件路径 `filesystems/spsdk/bin/flashcp`
 
@@ -17,12 +17,12 @@
 用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x10d08](functions/0x10d08.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x10d38](functions/0x10d38.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x10d5c](functions/0x10d5c.c) 直接返回，伪代码中未见其他操作。
+- [0x107e0](functions/0x107e0.c) 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 getopt\_long、FUN\_000115ac、open、ioctl、FUN\_00010dec，使用字符串 "This doesn\\'t seem to be a valid MTD flash de…"，并访问全局量 DAT\_00011670，根据条件分支处理。
+- [0x10dec](functions/0x10dec.c) 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 vfprintf、fflush，根据条件分支处理。
 
 ## 调用线索
 
-[0x106e0](functions/0x106e0.c) → [0x10d38](functions/0x10d38.c) · [0x107e0](functions/0x107e0.c) → [0x115ac](functions/0x115ac.c) · [0x107e0](functions/0x107e0.c) → [0x10dec](functions/0x10dec.c) · [0x107e0](functions/0x107e0.c) → [0x10ef0](functions/0x10ef0.c) · [0x107e0](functions/0x107e0.c) → [0x11168](functions/0x11168.c)
+[0x107e0](functions/0x107e0.c) → [0x115ac](functions/0x115ac.c) · [0x107e0](functions/0x107e0.c) → [0x10dec](functions/0x10dec.c) · [0x107e0](functions/0x107e0.c) → [0x10ef0](functions/0x10ef0.c) · [0x107e0](functions/0x107e0.c) → [0x11168](functions/0x11168.c) · [0x107e0](functions/0x107e0.c) → [0x10e60](functions/0x10e60.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

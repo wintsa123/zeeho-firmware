@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlPathToURI、xmlSetNsProp 的调用。
+// 功能：实现 xmlNodeSetBase：设置、写入或发送数据；调用 xmlPathToURI、FUN_00047698、xmlSetNsProp，使用字符串 "http://www.w3.org/XML/1998/namespace"，按多分支选择处理路径，读写参数对象字段。
 // 名称：xmlNodeSetBase
 // 地址：0x4d00c
 // 组件：libxml2.so.2.9.4

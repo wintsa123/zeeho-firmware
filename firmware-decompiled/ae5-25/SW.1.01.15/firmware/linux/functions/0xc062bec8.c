@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dev_get_by_name、__memzero 的调用。
+// 功能：ethtool 系统调用主分发器：按 ETHTOOL_* 命令号选择设置/读取分支，拷贝对应结构、执行 CAP_NET_ADMIN 权限检查，并调用各 ethtool helper 完成操作后回写结果。
 // 名称：dev_ethtool
 // 地址：0xc062bec8
 // 组件：Linux

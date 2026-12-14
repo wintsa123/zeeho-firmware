@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_rd_chunk_nand、__sw_hweight8 的调用。
+// 功能：查询 YAFFS1 块状态：读取块首两个 chunk 的 OOB 标签，若 0xff 与标签字节的汉明距离小于 7 视为空块，否则比较是否为上次查询到的标签（数据块）或新块。
 // 名称：yaffs_tags_compat_query_block
 // 地址：0xc04f6648
 // 组件：Linux

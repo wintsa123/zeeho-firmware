@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFontInfo::styleName、QFontInfo::weight 的调用。
+// 功能：实现 styleString：处理相关业务逻辑；调用 QFontDatabase::styleString、QFontInfo::styleName、QFontInfo::weight、QFontInfo::style、FUN_41b14c8c，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：styleString
 // 地址：0x41b14e20
 // 组件：libQt5Gui.so.5.3.2

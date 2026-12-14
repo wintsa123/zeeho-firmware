@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 91 · 未确认 52 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 91 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/rootfs/lib/libnss_compat-2.30.so`
 
@@ -16,9 +16,9 @@
 
 共享库。以下功能依据静态注释推断。
 
-- [0x10cd8](functions/0x10cd8.c) 直接返回，伪代码中未见其他操作。
-- [0x10d04](functions/0x10d04.c) 直接返回，伪代码中未见其他操作。
-- [0x10d78](functions/0x10d78.c) 直接返回，伪代码中未见其他操作。
+- [0x10d7c](functions/0x10d7c.c) 内部函数：作为内部辅助例程执行数据处理；调用 fclose，根据条件分支处理，读写参数对象字段，返回处理结果。
+- [0x10da8](functions/0x10da8.c) 内部函数：作为内部辅助例程执行数据处理；调用 \_\_nss\_database\_lookup2、\_\_nss\_lookup\_function，使用字符串 "group\_compat"，并访问全局量 DAT\_00013bdc，根据条件分支处理。
+- [0x10e2c](functions/0x10e2c.c) 内部函数：作为内部辅助例程执行数据处理；调用 fopen、coprocessor\_movefromRt、rewind，使用字符串 "/etc/group"，并访问全局量 DAT\_00025198，根据条件分支处理。
 
 ## 调用线索
 

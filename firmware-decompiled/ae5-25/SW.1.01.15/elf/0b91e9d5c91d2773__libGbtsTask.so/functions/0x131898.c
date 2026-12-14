@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrGeneralExceptionWithInfo 的调用。
+// 功能：实现 CsrBtSdAppEventHandler：处理相关业务逻辑；调用 CsrGeneralExceptionWithInfo、__stack_chk_fail，使用字符串 "BT_GAP_SD"，并访问全局量 PTR_FUN_00131578_1_00465254，根据条件分支处理。
 // 名称：CsrBtSdAppEventHandler
 // 地址：0x131898
 // 组件：libGbtsTask.so

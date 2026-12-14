@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_pages_check_bad、disableIRQinterrupts 的调用。
+// 功能：释放页到 buddy 的慢路径：逐页检查坏状态、处理复合页拆分，遍历页块并调用 free_one_page 归还，更新计数。
 // 名称：__free_pages_ok
 // 地址：0xc0465f30
 // 组件：Linux

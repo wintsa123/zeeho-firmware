@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：实现 _gfortran_second_sub：处理相关业务逻辑；调用 FUN_000a335c、VectorSignedToFloat，读写参数对象字段。
 // 名称：_gfortran_second_sub
 // 地址：0xa3400
 // 组件：libgfortran.so.5.0.0

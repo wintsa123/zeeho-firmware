@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：连接层流关闭入口：断言通道线程、流处于 CLOSED 状态（+0xf8==6）且流 ID 非 0，调用 FUN_00437648 完成并移除流，再调用 FUN_00437930 把流 ID/状态写入最近关闭流缓存，缓存失败返回 -1
 // 名称：aws_h2_connection_on_stream_closed
 // 地址：0x437870
 // 组件：libaws-cpp-sdk-core.so

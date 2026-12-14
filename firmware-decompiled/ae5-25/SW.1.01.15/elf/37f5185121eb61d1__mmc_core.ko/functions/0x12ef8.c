@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmc_hs400_to_hs200、mmc_execute_tuning 的调用。
+// 功能：实现 mmc_retune：处理相关业务逻辑；调用 mmc_hs400_to_hs200、mmc_execute_tuning、mmc_hs200_to_hs400，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mmc_retune
 // 地址：0x12ef8
 // 组件：mmc_core.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::mouseMoveEvent 的调用。
+// 功能：SpMaskBackground::mouseMoveEvent 重写：仅当偏移 0x34 的 holdMouseEvent 标志为 0 时转调 QWidget::mouseMoveEvent，否则忽略本次移动。
 // 名称：mouseMoveEvent
 // 地址：0x41fe6aac
 // 组件：libcomwidgets.so.1.0.0

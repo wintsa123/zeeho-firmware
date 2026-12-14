@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：判断密码算法编号是否属于允许表：遍历 DAT_00614810 的 4 项，匹配 param_1 时把 *param_2 置 1，始终返回 0。
 // 名称：FUN_0050ded0
 // 地址：0x50ded0
 // 组件：libaws-cpp-sdk-core.so

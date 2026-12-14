@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardTopBar::NewAutoLight：输出 "NewAutoLight" 调试日志后返回（自动大灯控件占位实现）。
 // 名称：NewAutoLight
 // 地址：0x4dee4
 // 组件：libcfeasyconnect.so

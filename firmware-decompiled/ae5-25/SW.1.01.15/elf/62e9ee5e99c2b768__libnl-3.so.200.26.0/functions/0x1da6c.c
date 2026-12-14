@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、__assert_fail 的调用。
+// 功能：实现 nl_object_put：中止执行流程或报告断言失败；调用 __errno_location、fprintf、__assert_fail、nl_object_free，使用字符串 "DBG<4>%20s:%-4u %s: Returned object reference…"，根据条件分支处理，读写参数对象字段。
 // 名称：nl_object_put
 // 地址：0x1da6c
 // 组件：libnl-3.so.200.26.0

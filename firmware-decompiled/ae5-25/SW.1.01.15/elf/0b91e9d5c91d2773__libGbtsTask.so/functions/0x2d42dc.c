@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、fsm_32bit_run 的调用。
+// 功能：实现 CsrBtGattDispatchCm：解析输入并执行相应处理流程；调用 CsrCmnListSearch、fsm_32bit_run、CsrStateEventExceptionWithInfo、CsrCmnListIterate、CsrBtGattDisconnectReq_struct，使用字符串 "GATT FSM invalid state"，并访问全局量 LAB_002d4396，按多分支选择处理路径。
 // 名称：CsrBtGattDispatchCm
 // 地址：0x2d42dc
 // 组件：libGbtsTask.so

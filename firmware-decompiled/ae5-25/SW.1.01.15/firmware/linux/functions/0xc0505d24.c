@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_spawn_alg、__crypto_alloc_tfm 的调用。
+// 功能：由 spawn 派生并分配 TFM：调用 crypto_spawn_alg 取得派生算法，检查其类型/掩码兼容性（不匹配返回 -EINVAL），调用 __crypto_alloc_tfm 创建 TFM，最后 crypto_mod_put 释放算法引用并返回 TFM 或错误。
 // 名称：crypto_spawn_tfm
 // 地址：0xc0505d24
 // 组件：Linux

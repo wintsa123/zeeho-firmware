@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractProxyModelPrivate::_q_sourceModelDestroyed 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QAbstractProxyModelPrivate::_q_sourceModelDestroyed、FUN_4158b898、FUN_4158b084，读写参数对象字段。
 // 名称：FUN_41587f18
 // 地址：0x41587f18
 // 组件：libQt5Core.so.5.3.2

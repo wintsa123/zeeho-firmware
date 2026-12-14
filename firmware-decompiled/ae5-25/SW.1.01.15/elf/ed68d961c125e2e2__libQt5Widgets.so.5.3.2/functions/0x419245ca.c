@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar1 偏移 0x25c 处的操作。
+// 功能：实现 scrollDirtyRegion：处理相关业务逻辑；调用 QAbstractItemView::scrollDirtyRegion、FUN_41929630，读写参数对象字段，返回处理结果。
 // 名称：scrollDirtyRegion
 // 地址：0x419245ca
 // 组件：libQt5Widgets.so.5.3.2

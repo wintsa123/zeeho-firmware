@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把毫秒整数时长转换为整秒时长，底层调用整数除法转换实现。
 // 名称：duration_cast<std::chrono::duration<long_long,std::ratio<1ll,1ll>>,long_long,std::ratio<1ll,1000ll>>
 // 地址：0x3b4bc2
 // 组件：libaws-cpp-sdk-core.so

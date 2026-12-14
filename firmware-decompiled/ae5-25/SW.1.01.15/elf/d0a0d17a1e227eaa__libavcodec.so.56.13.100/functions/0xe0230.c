@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strcmp、strlen、av_log，使用字符串 "Unknown data type %s for header variable %s. "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000e0230
 // 地址：0xe0230
 // 组件：libavcodec.so.56.13.100

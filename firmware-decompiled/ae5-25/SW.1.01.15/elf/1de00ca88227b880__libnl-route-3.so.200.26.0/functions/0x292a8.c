@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、rtnl_tc_msg_build 的调用。
+// 功能：实现 rtnl_class_build_add_request：中止执行流程或报告断言失败；调用 fprintf、TC_H_MAJ、__assert_fail、rtnl_tc_msg_build，使用字符串 "APPLICATION BUG: %s:%d:%s: %s "，根据条件分支处理，读写参数对象字段。
 // 名称：rtnl_class_build_add_request
 // 地址：0x292a8
 // 组件：libnl-route-3.so.200.26.0

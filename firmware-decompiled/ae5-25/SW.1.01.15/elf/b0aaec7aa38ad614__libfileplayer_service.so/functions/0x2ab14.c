@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：实现 _M_clear：清理、释放相关资源或注销对象；调用 operator_delete，包含循环遍历，返回处理结果。
 // 名称：_M_clear
 // 地址：0x2ab14
 // 组件：libfileplayer_service.so

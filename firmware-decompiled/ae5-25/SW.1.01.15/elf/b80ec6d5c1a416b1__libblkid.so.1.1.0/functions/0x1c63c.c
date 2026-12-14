@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、blkid_get_cache 的调用。
+// 功能：实现 blkid_get_tag_value：查询、读取或获取所需数据；调用 getpid、fprintf、FUN_0001c604、blkid_get_cache、blkid_get_dev，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_0004f5b4，根据条件分支处理。
 // 名称：blkid_get_tag_value
 // 地址：0x1c63c
 // 组件：libblkid.so.1.1.0

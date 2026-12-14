@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00024054。
+// 功能：实现 __ieee_exceptions_MOD_ieee_get_flag：查询、读取或获取所需数据；调用 FUN_00024054，读写参数对象字段。
 // 名称：__ieee_exceptions_MOD_ieee_get_flag
 // 地址：0xa53fc
 // 组件：libgfortran.so.5.0.0

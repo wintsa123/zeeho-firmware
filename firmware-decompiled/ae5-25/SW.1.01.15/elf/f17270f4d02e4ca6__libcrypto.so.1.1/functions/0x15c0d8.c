@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0xc 处的操作。
+// 功能：实现 X509_LOOKUP_meth_set_init：查询、读取或获取所需数据；读写参数对象字段，返回处理结果。
 // 名称：X509_LOOKUP_meth_set_init
 // 地址：0x15c0d8
 // 组件：libcrypto.so.1.1

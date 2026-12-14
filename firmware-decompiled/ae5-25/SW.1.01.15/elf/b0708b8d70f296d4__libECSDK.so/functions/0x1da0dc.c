@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 asn1_item_combine_free 的调用。
+// 功能：实现 ASN1_item_free：清理、释放相关资源或注销对象；调用 asn1_item_combine_free。
 // 名称：ASN1_item_free
 // 地址：0x1da0dc
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 PFC_Get_BT_MAC：查询、读取或获取所需数据；调用 spplfctrl::SPPlatformControlImpl::PFC_Get_BT_MAC、__android_log_print，使用字符串 "SPPlatformControl"，根据条件分支处理，读写参数对象字段。
 // 名称：PFC_Get_BT_MAC
 // 地址：0x15c28
 // 组件：libsppfc.so

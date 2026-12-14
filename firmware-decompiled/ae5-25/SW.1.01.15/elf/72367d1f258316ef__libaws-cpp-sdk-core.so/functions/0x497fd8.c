@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：把证书链与私钥加入配置的证书存储
 // 名称：s2n_config_add_cert_chain_and_key_to_store
 // 地址：0x497fd8
 // 组件：libaws-cpp-sdk-core.so

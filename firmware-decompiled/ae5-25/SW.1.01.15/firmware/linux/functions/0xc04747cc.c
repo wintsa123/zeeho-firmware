@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、seq_printf 的调用。
+// 功能：输出各阶的外部碎片指数，按 zone 与阶遍历。
 // 名称：extfrag_show
 // 地址：0xc04747cc
 // 组件：Linux

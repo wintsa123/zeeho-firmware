@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor 的调用。
+// 功能：实现 pfc_vre_disable：清理、释放相关资源或注销对象；调用 BpPlatformControl::pfc_vre_disable、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，返回处理结果。
 // 名称：pfc_vre_disable
 // 地址：0x1dc7c
 // 组件：libpfc_service.so

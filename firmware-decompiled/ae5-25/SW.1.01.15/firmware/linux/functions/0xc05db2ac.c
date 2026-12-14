@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__wake_up 的调用。
+// 功能：断开 gserial 端口：清端口打开标志并保存未完成计数、唤醒等待队列并挂断 tty，禁用 IN/OUT 端点，若端口空闲则释放缓冲并复位状态。
 // 名称：gserial_disconnect
 // 地址：0xc05db2ac
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 queue_work_on 的调用。
+// 功能：控制台上滚回看：按半个屏幕调整全局 scrollback 偏移并排队 console 工作。
 // 名称：scrollback
 // 地址：0xc0561ad8
 // 组件：Linux

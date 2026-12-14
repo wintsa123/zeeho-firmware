@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、ipv6_chk_mcast_addr 的调用。
+// 功能：IPv6 组播输入：更新 MIB，校验报文目的地址是否加入组播组，否则丢弃，否则进 ip6_input。
 // 名称：ip6_mc_input
 // 地址：0xc069ca2c
 // 组件：Linux

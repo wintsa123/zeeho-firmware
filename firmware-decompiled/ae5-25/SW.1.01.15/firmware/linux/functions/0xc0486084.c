@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memblock_remove_region 的调用。
+// 功能：裁剪 memory 区域到 [min_addr, max_addr]：按 alignment 对边界向下/向上对齐，遍历各 memory region，对超出范围的部分 memblock_remove_region 或在 region 内调整 base/size。
 // 名称：memblock_trim_memory
 // 地址：0xc0486084
 // 组件：Linux

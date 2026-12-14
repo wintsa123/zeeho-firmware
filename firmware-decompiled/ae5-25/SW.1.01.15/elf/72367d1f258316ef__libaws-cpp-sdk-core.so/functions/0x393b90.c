@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 External::tinyxml2::XMLNode::GetDocument、__assert_fail 的调用。
+// 功能：检查文档一致性后创建指定名称的子元素并挂到当前节点，返回包装后的 XmlNode。
 // 名称：CreateChildElement
 // 地址：0x393b90
 // 组件：libaws-cpp-sdk-core.so

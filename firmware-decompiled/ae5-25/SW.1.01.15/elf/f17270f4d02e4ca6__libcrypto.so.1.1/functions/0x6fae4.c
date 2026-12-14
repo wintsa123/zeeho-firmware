@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_next、BIO_gets 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BIO_next、BIO_gets，根据条件分支处理。
 // 名称：FUN_0006fae4
 // 地址：0x6fae4
 // 组件：libcrypto.so.1.1

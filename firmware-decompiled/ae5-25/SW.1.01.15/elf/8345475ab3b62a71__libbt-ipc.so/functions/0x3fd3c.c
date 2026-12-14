@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_gap_get_remote_device_name、bd_addr_to_str 的调用。
+// 功能：设备配对完成指示：输出 0x17 号配对 AT 文本（含地址与设备名），上报绑定结果并按需启动 0x20/0x1f 延时消息。
 // 名称：AT_INDICATE_DEVICE_PAIRED
 // 地址：0x3fd3c
 // 组件：libbt-ipc.so

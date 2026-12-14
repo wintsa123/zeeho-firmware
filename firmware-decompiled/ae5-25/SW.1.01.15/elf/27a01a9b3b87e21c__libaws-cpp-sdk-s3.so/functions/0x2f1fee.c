@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_copy_a<std::move_iterator<Aws::S3::Model::MetricsConfiguration*>,Aws::S3::Model::…：复制、移动或整理数据；使用常量 0x002f2002。
 // 名称：__uninitialized_copy_a<std::move_iterator<Aws::S3::Model::MetricsConfiguration*>,Aws::S3::Model::MetricsConfiguration*,Aws::S3::Model::MetricsConfiguration>
 // 地址：0x2f1fee
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_Get_Video_Luma 的调用。
+// 功能：实现 Get_Video_Luma：查询、读取或获取所需数据；调用 dispctrl::DispControl::Get_Video_Luma、MID_DISP_Get_Video_Luma，返回处理结果。
 // 名称：Get_Video_Luma
 // 地址：0x206a4
 // 组件：libdisp_service.so

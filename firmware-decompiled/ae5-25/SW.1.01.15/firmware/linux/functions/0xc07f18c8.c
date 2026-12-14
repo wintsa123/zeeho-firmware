@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __mutex_init、xfrm_state_init 的调用。
+// 功能：初始化网络命名空间的 xfrm 状态：设置锁、分配状态哈希表、创建 xfrm_dst_cache、初始化策略哈希表、注册通知器、sysctl 与流缓存，失败时逐级释放。
 // 名称：xfrm_net_init
 // 地址：0xc07f18c8
 // 组件：Linux

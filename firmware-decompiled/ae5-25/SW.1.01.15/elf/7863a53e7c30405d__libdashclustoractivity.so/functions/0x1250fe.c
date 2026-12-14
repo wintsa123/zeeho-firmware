@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：QList<configListItem> 私有节点析构：对节点区间调用 FUN_001250da 删除配置项，然后释放 QList 数据块。
 // 名称：FUN_001250fe
 // 地址：0x1250fe
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00019b04。
+// 功能：实现 hwaddr_compact_aton：处理相关业务逻辑；调用 FUN_00019b04，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：hwaddr_compact_aton
 // 地址：0x19be2
 // 组件：libwpa_cli.so

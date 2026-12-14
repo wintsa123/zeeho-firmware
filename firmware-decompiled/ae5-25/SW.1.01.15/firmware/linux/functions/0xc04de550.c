@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 utf32_to_utf8_part_0 的调用。
+// 功能：UTF-32 到 UTF-8 包装：检查剩余长度后调用 utf32_to_utf8.part.0 完成编码。
 // 名称：utf32_to_utf8
 // 地址：0xc04de550
 // 组件：Linux

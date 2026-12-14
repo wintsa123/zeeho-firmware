@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree_skb 的调用。
+// 功能：NDISC 错误报告回调：释放构造邻居请求时余下的 skb。
 // 名称：ndisc_error_report
 // 地址：0xc06aa2e4
 // 组件：Linux

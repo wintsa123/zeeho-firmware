@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：生成 128 位 UUID 的服务搜索模式模板。
 // 名称：sdp_service_search_pattern_for_uuid128
 // 地址：0x61e3c
 // 组件：libbt-ipc.so

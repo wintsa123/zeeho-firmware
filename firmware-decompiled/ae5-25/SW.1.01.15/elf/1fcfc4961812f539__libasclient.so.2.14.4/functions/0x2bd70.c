@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 audioPrint、strcmp 的调用。
+// 功能：实现 mute：处理相关业务逻辑；调用 ClientVolumeSetting::mute、audioPrint、strcmp、RemoteCall::callFuncId，使用字符串 "<3>[%s %s %s %d] ERR:"，并访问全局量 DAT_00032020，根据条件分支处理。
 // 名称：mute
 // 地址：0x2bd70
 // 组件：libasclient.so.2.14.4

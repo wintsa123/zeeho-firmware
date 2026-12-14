@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LoadConfig、QMessageLogger::debug 的调用。
+// 功能：TcTouchConfig::LoadDevice：先读取配置文件，失败则使用内置 24 字节初始标定数据（拷贝到 this+0x1c 缓冲）；检查缓冲区大小不小于 0x18，否则打印 ERROR 日志并返回 0。
 // 名称：LoadDevice
 // 地址：0x822d8
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、memcpy 的调用。
+// 功能：向数组列表压入元素：校验元素大小和指针后扩容并拷贝，更新长度；入参 param_1、param_2、param_3，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_005485ec
 // 地址：0x5485ec
 // 组件：libaws-cpp-sdk-core.so

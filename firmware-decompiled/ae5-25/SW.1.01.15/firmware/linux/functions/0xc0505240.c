@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blocking_notifier_call_chain、__request_module 的调用。
+// 功能：通知加密算法探测事件：blocking_notifier_call_chain 发送事件，若无监听者处理则 __request_module("cryptomgr") 并再次通知。
 // 名称：crypto_probing_notify
 // 地址：0xc0505240
 // 组件：Linux

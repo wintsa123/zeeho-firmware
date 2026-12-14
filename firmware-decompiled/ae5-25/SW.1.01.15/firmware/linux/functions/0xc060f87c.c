@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、seq_puts 的调用。
+// 功能：binder stats 的 seq_file 展示：输出全局统计表及每个 proc 的线程、节点、引用与事务计数，持有全局锁读取。
 // 名称：binder_stats_show
 // 地址：0xc060f87c
 // 组件：Linux

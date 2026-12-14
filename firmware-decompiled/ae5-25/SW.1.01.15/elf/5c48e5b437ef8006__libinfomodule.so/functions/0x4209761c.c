@@ -1,4 +1,4 @@
-// 功能：功能未能确认；信息服务 initial 中可见建立信号连接，间接调用目标待核。
+// 功能：InfoModule 初始化：创建 InfoModuleImpl 并连接其 entryChangedSig 信号。
 // 名称：initial
 // 地址：0x4209761c
 // 组件：libinfomodule.so

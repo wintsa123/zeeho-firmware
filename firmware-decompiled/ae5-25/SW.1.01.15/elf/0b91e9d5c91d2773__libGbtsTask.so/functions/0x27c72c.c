@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 att_conn_find、att_pkt_create 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 att_conn_find、att_pkt_create、write_uint16、att_pkt_send、__stack_chk_fail，操作全局量 LAB_0027c770、LAB_0027c822，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0027c72c
 // 地址：0x27c72c
 // 组件：libGbtsTask.so

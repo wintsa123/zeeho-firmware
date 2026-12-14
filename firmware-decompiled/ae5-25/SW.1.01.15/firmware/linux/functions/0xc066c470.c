@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：判断 TIME_WAIT 套接字复用：检查 twsk 的 reuse/timestamp 标志与当前时间戳条件，满足时允许绑定并记录相关信息，返回布尔结果。
 // 名称：tcp_twsk_unique
 // 地址：0xc066c470
 // 组件：Linux

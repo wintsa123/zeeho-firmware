@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、abort 的调用。
+// 功能：实现 BTAudioCbk：中止执行流程或报告断言失败；调用 spbt::BTUTF8CharCheck::BTAudioCbk、__android_log_print、abort、changeUTF8CharEndToValid，使用字符串 "BtUtf8CharCheck"，并访问全局量 LAB_000478c8，按多分支选择处理路径。
 // 名称：BTAudioCbk
 // 地址：0x47890
 // 组件：libbluetooth_service.so

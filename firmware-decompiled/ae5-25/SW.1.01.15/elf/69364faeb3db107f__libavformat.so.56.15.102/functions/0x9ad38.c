@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、av_strerror 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __errno_location、av_strerror、av_log，使用字符串 "%s: %s "。
 // 名称：FUN_0009ad38
 // 地址：0x9ad38
 // 组件：libavformat.so.56.15.102

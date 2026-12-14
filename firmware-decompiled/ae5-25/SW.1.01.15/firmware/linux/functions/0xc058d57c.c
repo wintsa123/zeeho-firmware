@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regmap_readable、regmap_check_range_table 的调用。
+// 功能：判断寄存器是否易变（volatile）：查 volatile range 表、volatile_reg 回调与 cache 设置。
 // 名称：regmap_volatile
 // 地址：0xc058d57c
 // 组件：Linux

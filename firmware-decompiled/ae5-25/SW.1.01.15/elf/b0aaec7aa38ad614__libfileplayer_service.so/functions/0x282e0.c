@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、__android_log_print 的调用。
+// 功能：实现 Open：初始化、分配或创建对象并建立所需关联；调用 BpFilePlayer::Open、android::Parcel::Parcel、__android_log_print、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "FilePlayerServer"，并访问全局量 DAT_0002f002，根据条件分支处理。
 // 名称：Open
 // 地址：0x282e0
 // 组件：libfileplayer_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_release、aws_ref_count_release 的调用。
+// 功能：指数退避令牌销毁：释放内部回调、令牌结构及策略引用
 // 名称：FUN_00459738
 // 地址：0x459738
 // 组件：libaws-cpp-sdk-core.so

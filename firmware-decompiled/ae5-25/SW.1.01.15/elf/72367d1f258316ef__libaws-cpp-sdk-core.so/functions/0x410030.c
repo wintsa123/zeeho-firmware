@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_init 的调用。
+// 功能：构建最终 Authorization 值：初始化缓冲，SigV4 时拼接 Credential/SignedHeaders 前缀，计算签名并追加，记录到 signing_result 属性列表。
 // 名称：aws_signing_build_authorization_value
 // 地址：0x410030
 // 组件：libaws-cpp-sdk-core.so

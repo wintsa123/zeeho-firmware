@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::SimpleItoa_abi_cxx11_、google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 GenerateSerializeOneExtensionRange：转换、编码或序列化数据；调用 google::protobuf::compiler::java::MessageGenerator::GenerateSerializeOneExtensionRange、google::protobuf::SimpleItoa_abi_cxx11_、google::protobuf::io::Printer::Print、writeUntil、operator_delete，使用字符串 "extens…
 // 名称：GenerateSerializeOneExtensionRange
 // 地址：0x5b610
 // 组件：libprotoc.so.8.0.0

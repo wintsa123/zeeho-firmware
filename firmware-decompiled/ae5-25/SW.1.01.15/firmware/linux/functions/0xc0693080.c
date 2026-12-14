@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_state_flush、km_state_notify 的调用。
+// 功能：处理用户态 flush SA 请求：按协议/地址族清理状态表并发送 SA 通知。
 // 名称：xfrm_flush_sa
 // 地址：0xc0693080
 // 组件：Linux

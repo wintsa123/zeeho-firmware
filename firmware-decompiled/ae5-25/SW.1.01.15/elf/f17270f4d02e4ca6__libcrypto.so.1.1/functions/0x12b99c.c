@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PKCS8_pkey_get0_attrs、PKCS12_get_attr_gen 的调用。
+// 功能：实现 PKCS8_get_attr：查询、读取或获取所需数据；调用 PKCS8_pkey_get0_attrs、PKCS12_get_attr_gen。
 // 名称：PKCS8_get_attr
 // 地址：0x12b99c
 // 组件：libcrypto.so.1.1

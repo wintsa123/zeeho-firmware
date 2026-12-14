@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DMA的分配路径（__dma_alloc_buffer.constprop.0），调用 __alloc_pages_nodemask、split_page、__free_pages。
+// 功能：分配 DMA 连续缓冲的物理页：按请求长度取整数阶页、拆分并释放多余尾页，再清零缓冲
 // 名称：__dma_alloc_buffer.constprop.0
 // 地址：0xc04127c8
 // 组件：Linux

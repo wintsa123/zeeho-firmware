@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00014c7c。
+// 功能：调用 0x14c7c 把 this+4、this+0xc、this+0x14 三个成员地址依次追加到 this+0x1c 处的指针向量。
 // 名称：FUN_00014c9e
 // 地址：0x14c9e
 // 组件：ec_manager_service

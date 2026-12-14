@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BitStream_free 的调用。
+// 功能：释放 QRinput 单个数据段：free 数据指针(+8)、调用 BitStream_free 释放位流指针(+0xc)，再 free 段结构，空指针返回。
 // 名称：FUN_0017a96a
 // 地址：0x17a96a
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：实现 avcodec_register：初始化、分配或创建对象并建立所需关联；调用 FUN_0003ddf0、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess，操作全局量 DAT_00a29e14、DAT_005c920c，根据条件分支处理，包含循环遍历。
 // 名称：avcodec_register
 // 地址：0x4c044
 // 组件：libavcodec.so.56.13.100

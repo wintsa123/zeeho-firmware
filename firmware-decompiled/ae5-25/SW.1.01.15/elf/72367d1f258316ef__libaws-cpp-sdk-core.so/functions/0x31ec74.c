@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__shared_ptr::operator_cast_to_bool、__assert_fail 的调用。
+// 功能：断言 HTTP 客户端工厂可用后，用字符串 URI 创建 HttpRequest 并返回其共享指针
 // 名称：CreateHttpRequest
 // 地址：0x31ec74
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_GROUP_method_of、EC_GROUP_get_curve_name 的调用。
+// 功能：实现 ec_curve_nid_from_params：处理相关业务逻辑；调用 EC_GROUP_method_of、EC_GROUP_get_curve_name、EC_METHOD_get_field_type、EC_GROUP_get_seed_len、EC_GROUP_get0_seed，使用字符串 "ec_curve.c"，并访问全局量 LAB_00200bba，根据条件分支处理。
 // 名称：ec_curve_nid_from_params
 // 地址：0x200afc
 // 组件：libECSDK.so

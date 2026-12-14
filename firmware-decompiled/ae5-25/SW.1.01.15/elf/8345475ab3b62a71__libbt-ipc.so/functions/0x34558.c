@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、start_main 的调用。
+// 功能：初始化蓝牙服务：打印配置、启动主流程，并最多重试 10 次经 host control 例程打开 BT 串口直到成功。
 // 名称：BTSrv_initBTService
 // 地址：0x34558
 // 组件：libbt-ipc.so

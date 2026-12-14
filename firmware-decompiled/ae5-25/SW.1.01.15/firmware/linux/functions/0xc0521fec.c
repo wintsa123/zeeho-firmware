@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的入队路径（blk_mq_queue_reinit_dead），调用 blk_mq_queue_reinit_work。
+// 功能：CPU 下线时触发的 mq 重初始化回调，直接调用 blk_mq_queue_reinit_work 重建全部队列映射。
 // 名称：blk_mq_queue_reinit_dead
 // 地址：0xc0521fec
 // 组件：Linux

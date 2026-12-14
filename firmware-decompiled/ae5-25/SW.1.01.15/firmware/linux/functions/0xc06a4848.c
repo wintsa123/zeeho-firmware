@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、__memzero 的调用。
+// 功能：把 RTM_NEWROUTE/DELROUTE 的 netlink 属性解析为 fib6_config：目的前缀、网关、设备、优先级、表 ID 与 metric 等。
 // 名称：rtm_to_fib6_config
 // 地址：0xc06a4848
 // 组件：Linux

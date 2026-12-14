@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_interruptible、hid_disconnect 的调用。
+// 功能：移除 HID 设备驱动：获取设备锁后调用 hid_disconnect 与 hid_close_report，再释放锁。
 // 名称：hid_device_remove
 // 地址：0xc0605e04
 // 组件：Linux

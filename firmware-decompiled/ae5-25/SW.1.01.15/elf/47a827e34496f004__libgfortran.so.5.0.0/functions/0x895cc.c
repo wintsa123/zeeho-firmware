@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向文件流写入数据、分配清零的内存的操作。
+// 功能：实现 CFI_allocate：初始化、分配或创建对象并建立所需关联；调用 fwrite、fprintf、rank、calloc，使用字符串 "CFI_allocate: C Descriptor is NULL. "，并访问全局量 DAT_000c49cc，根据条件分支处理。
 // 名称：CFI_allocate
 // 地址：0x895cc
 // 组件：libgfortran.so.5.0.0

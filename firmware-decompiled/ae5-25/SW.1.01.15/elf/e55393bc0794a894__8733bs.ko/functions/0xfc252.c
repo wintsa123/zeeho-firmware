@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_set_kfree_to_rf_8814a、phydm_set_kfree_to_rf_8821c 的调用。
+// 功能：实现 phydm_set_kfree_to_rf：设置、写入或发送数据；调用 phydm_set_kfree_to_rf_8814a、phydm_set_kfree_to_rf_8821c、phydm_set_kfree_to_rf_8822b、phydm_set_kfree_to_rf_8710b、phydm_set_kfree_to_rf_8198f，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_set_kfree_to_rf
 // 地址：0xfc252
 // 组件：8733bs.ko

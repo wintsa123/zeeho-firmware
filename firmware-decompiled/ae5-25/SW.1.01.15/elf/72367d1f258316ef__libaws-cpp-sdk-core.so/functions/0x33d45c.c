@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetUnderlyingSocket、sendto 的调用。
+// 功能：SimpleUDP::SendDataTo：未连接时使用给定 sockaddr 调用 sendto；已连接时改用 send 发送数据。
 // 名称：SendDataTo
 // 地址：0x33d45c
 // 组件：libaws-cpp-sdk-core.so

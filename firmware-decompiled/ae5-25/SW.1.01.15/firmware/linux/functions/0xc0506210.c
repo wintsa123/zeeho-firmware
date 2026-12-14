@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、strcmp 的调用。
+// 功能：在 larval 列表中按名称匹配刚测试完毕的算法：成功则挂入全局算法链表并唤醒所有等待者，失败则移除并释放 larval。
 // 名称：crypto_alg_tested
 // 地址：0xc0506210
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsTrue、GTestLog::GTestLog 的调用。
+// 功能：MatcherBase<string const&>::MatchAndExplain：校验 vtable_ 非空后经虚表首槽调用匹配实现并返回匹配结果。
 // 名称：MatchAndExplain
 // 地址：0xc41d8
 // 组件：libtesting-resources.so

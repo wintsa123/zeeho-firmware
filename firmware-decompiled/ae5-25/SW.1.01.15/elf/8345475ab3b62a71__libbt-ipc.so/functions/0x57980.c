@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle 的调用。
+// 功能：读取指定连接的对端 SSP 支持标志，取自连接标志 +0x5c 的 bit2。
 // 名称：hci_remote_ssp_supported
 // 地址：0x57980
 // 组件：libbt-ipc.so

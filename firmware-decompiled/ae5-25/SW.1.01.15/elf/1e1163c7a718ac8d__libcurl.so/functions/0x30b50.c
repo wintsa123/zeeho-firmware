@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memchr、VectorShiftRight 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 memchr、thunk_FUN_00023ad8、FUN_00023c6c、FUN_00023c74、FUN_0002d7a0，使用字符串 "Received HTTP/0.9 when not allowed"，并访问全局量 LAB_000312ce，根据条件分支处理。
 // 名称：FUN_00030b50
 // 地址：0x30b50
 // 组件：libcurl.so

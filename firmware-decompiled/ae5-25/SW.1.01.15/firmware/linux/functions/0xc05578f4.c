@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、disableIRQinterrupts 的调用。
+// 功能：注销 line discipline：校验编号，若引用计数为 0 清空全局表项返回 0，否则返回 -EBUSY
 // 名称：tty_unregister_ldisc
 // 地址：0xc05578f4
 // 组件：Linux

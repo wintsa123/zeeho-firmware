@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dma_cache_maint_page 的调用。
+// 功能：DMA 单缓冲设备方向同步：按设备 DMA offset 换算页并调用 cache clean 操作
 // 名称：arm_dma_sync_single_for_device
 // 地址：0xc0411e10
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tbdaddr_is_private_resolvable、tbdaddr_is_static 的调用。
+// 功能：实现 tbdaddr_is_valid：检查条件或比较数据并返回判断结果；调用 tbdaddr_is_private_resolvable、tbdaddr_is_static、tbdaddr_is_private_nonresolvable、__stack_chk_fail，操作全局量 LAB_0025978a、LAB_002597d8，根据条件分支处理，读写参数对象字段。
 // 名称：tbdaddr_is_valid
 // 地址：0x259770
 // 组件：libGbtsTask.so

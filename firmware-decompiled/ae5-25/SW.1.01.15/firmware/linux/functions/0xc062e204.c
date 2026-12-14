@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __hw_addr_unsync_one 的调用。
+// 功能：解除目标硬件地址表与源表的同步关系：遍历源列表，对已共享的条目调用 __hw_addr_unsync_one 减少引用并清理。
 // 名称：__hw_addr_unsync
 // 地址：0xc062e204
 // 组件：Linux

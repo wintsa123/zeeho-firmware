@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x300 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02dc2b74、FUN_ram_02dc2c56，使用字符串 "[PE CDDA] PE_CDDA_MAX_DTS_CDDA_GAP change to …"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_ram_02dc2e60
 // 地址：0x2dc2e60
 // 组件：eCos

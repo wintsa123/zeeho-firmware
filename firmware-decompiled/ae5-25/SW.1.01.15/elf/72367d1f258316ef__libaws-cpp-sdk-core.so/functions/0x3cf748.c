@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在 std::thread::id→std::thread 的指定桶链中查找给定节点的前驱节点（用于删除时修正桶/链指针）。
 // 名称：_M_get_previous_node
 // 地址：0x3cf748
 // 组件：libaws-cpp-sdk-core.so

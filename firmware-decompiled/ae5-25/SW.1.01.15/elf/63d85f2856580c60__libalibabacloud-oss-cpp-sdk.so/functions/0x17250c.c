@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UploadPartCopyRequest::UploadPartCopyRequest、Runnable::Runnable 的调用。
+// 功能：实现 UploadPartCopyCallable：复制、移动或整理数据；调用 AlibabaCloud::OSS::OssClient::UploadPartCopyCallable、UploadPartCopyRequest::UploadPartCopyRequest、FUN_00172ea0、FUN_00172496、FUN_0017cf3a，返回处理结果。
 // 名称：UploadPartCopyCallable
 // 地址：0x17250c
 // 组件：libalibabacloud-oss-cpp-sdk.so

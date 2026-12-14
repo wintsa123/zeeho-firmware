@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 audio::SPAudioSetting::createApp、audio::SPAudioSetting::destroy 的调用。
+// 功能：读取麦克风自检结果：调用 App 虚表 +0x2c 取得 8 个 ushort 值，成功时清空并重填 QList<int>，失败时输出错误日志。
 // 名称：getMicrophoneTest
 // 地址：0x487b4
 // 组件：libapis.so.1.0.0

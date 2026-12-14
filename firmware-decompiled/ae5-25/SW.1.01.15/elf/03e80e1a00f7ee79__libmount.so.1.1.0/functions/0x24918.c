@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkid_parse_tag_string 的调用。
+// 功能：实现 mnt_tag_is_valid：检查条件或比较数据并返回判断结果；调用 free、blkid_parse_tag_string、FUN_000248ac，根据条件分支处理，返回处理结果。
 // 名称：mnt_tag_is_valid
 // 地址：0x24918
 // 组件：libmount.so.1.1.0

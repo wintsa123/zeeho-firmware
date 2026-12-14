@@ -1,4 +1,4 @@
-// 功能：功能未能确认；低功耗蓝牙 adapterDeviceId 中可见停止定时器。
+// 功能：BLE 适配阶段的设备 ID 识别：把 param_1[0x12..0x15] 拼成十六进制字符串，按设备 ID 在 QMap<QString,AdapterPressure> 中记录压力与出现次数（1次新建，已有则压力<=旧值时计数+1）；计数>1 时把 ID 写入前轮 this[0x10..0x13] 或后轮 this[0x14..0x17]，调用 setBleDeviceId、清空 map 并停掉定时器。
 // 名称：adapterDeviceId
 // 地址：0x3de1c
 // 组件：libdashclustormodule.so

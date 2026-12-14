@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 bpf_prog 附加到 SO_REUSEPORT 组：分配重用端口程序结构并调用 reuseport_attach_prog 挂载。
 // 名称：sk_reuseport_attach_bpf
 // 地址：0xc0638904
 // 组件：Linux

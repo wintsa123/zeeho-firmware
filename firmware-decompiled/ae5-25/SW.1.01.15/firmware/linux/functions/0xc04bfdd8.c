@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfs_lock_file 的调用。
+// 功能：删除指定属主在某文件上的 POSIX 锁：在栈上清零构造 FL_POSIX|0x40（fl_flags=0x41）、F_UNLCK(2)、fl_owner=param_2、fl_file=param_1、区间 0..LLONG_MAX 的临时锁，调用 vfs_lock_file(param_1, F_SETLK(6), &fl)，并在临时锁 fl_ops 带 fl_release_private 回调（+4）时调用之
 // 名称：locks_remove_posix.part.0
 // 地址：0xc04bfdd8
 // 组件：Linux

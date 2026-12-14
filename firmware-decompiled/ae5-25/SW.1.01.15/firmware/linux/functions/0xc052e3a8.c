@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_valid_bugaddr、find_bug_part_0 的调用。
+// 功能：报告内核 BUG/WARN：验证地址、查 bug 表后打印并触发警告或陷入
 // 名称：report_bug
 // 地址：0xc052e3a8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_by_bd_addr 的调用。
+// 功能：实现 dm_acl_get_cod_by_bd_addr：查询、读取或获取所需数据；调用 dm_acl_find_by_bd_addr、__stack_chk_fail，根据条件分支处理。
 // 名称：dm_acl_get_cod_by_bd_addr
 // 地址：0x264634
 // 组件：libGbtsTask.so

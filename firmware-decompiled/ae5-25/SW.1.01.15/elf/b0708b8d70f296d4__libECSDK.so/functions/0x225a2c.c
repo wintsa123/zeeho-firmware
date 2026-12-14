@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_f_buffer、BIO_new 的调用。
+// 功能：实现 SMIME_crlf_copy：复制、移动或整理数据；调用 BIO_f_buffer、BIO_new、BIO_push、BIO_read、BIO_write，使用字符串 "Content-Type: text/plain\r \r "，并访问全局量 LAB_00225a98，根据条件分支处理。
 // 名称：SMIME_crlf_copy
 // 地址：0x225a2c
 // 组件：libECSDK.so

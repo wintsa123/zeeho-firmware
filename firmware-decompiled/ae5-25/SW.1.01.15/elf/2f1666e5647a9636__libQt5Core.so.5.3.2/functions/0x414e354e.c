@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isspace、QByteArray 的调用。
+// 功能：实现 trimmed：处理相关业务逻辑；调用 QByteArray::trimmed、isspace、FUN_414d5462、FUN_414e5188、QByteArray，操作全局量 LAB_414e3592、LAB_414e35a0，根据条件分支处理，包含循环遍历。
 // 名称：trimmed
 // 地址：0x414e354e
 // 组件：libQt5Core.so.5.3.2

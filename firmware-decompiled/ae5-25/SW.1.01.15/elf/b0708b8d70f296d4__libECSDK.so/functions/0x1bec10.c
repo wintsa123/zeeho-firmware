@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_is_mem_check_on、CRYPTO_mem_ctrl 的调用。
+// 功能：实现 CRYPTO_push_info_：设置、写入或发送数据；调用 CRYPTO_is_mem_check_on、CRYPTO_mem_ctrl、CRYPTO_malloc、lh_new、CRYPTO_free，使用字符串 "mem_dbg.c"，并访问全局量 DAT_0037274c，根据条件分支处理。
 // 名称：CRYPTO_push_info_
 // 地址：0x1bec10
 // 组件：libECSDK.so

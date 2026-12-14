@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 < 0x18。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 buffer、FUN_00046efc、FUN_00044ab8、FUN_000467dc、FUN_00044b00，使用字符串 "RSN: Too short IE buffer (%lu bytes)"，并访问全局量 LAB_00044b5e，根据条件分支处理。
 // 名称：FUN_00044b26
 // 地址：0x44b26
 // 组件：wpa_supplicant

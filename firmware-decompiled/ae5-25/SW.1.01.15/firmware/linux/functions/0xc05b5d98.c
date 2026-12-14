@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：加载或弹出光盘：发送 LOAD/UNLOAD 介质命令并处理状态结果。
 // 名称：cdrom_load_unload
 // 地址：0xc05b5d98
 // 组件：Linux

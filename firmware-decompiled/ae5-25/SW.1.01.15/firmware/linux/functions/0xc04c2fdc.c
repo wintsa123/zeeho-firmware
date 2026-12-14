@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x2c 处的操作。
+// 功能：m_cache_vma.part.0：maps 迭代的 vma 位置缓存；若私有缓存 vma 等于当前 vma 或两者均空，则把位置设为 -1，否则把缓存 vma 的起始地址写到 seq_file 的位置字段。
 // 名称：m_cache_vma.part.0
 // 地址：0xc04c2fdc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutexattr_init、pthread_mutexattr_settype 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread_mutexattr_init、pthread_mutexattr_settype、pthread_mutex_init、pthread_mutexattr_destroy、__stack_chk_fail，根据条件分支处理，返回处理结果。
 // 名称：FUN_00073c70
 // 地址：0x73c70
 // 组件：gocsdk

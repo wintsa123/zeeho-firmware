@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 200 · 未确认 134 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
+正文 200 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
 
 原件路径 `filesystems/spsdk/lib/libexpat.so.1.6.0`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · XML\_ParserCreate\_MM、XML\_ParserCreate、XML\_UseParserAsHandlerArg。以下功能依据静态注释推断。
+共享库 · XML\_ParserReset、XML\_SetEncoding、XML\_ParserFree。以下功能依据静态注释推断。
 
-- [0x1750c](functions/0x1750c.c) 将调用转交给 FUN\_00017300，不传入参数。
-- [0x17510](functions/0x17510.c) 将调用转交给 XML\_ParserCreate\_MM。
-- [0x17958](functions/0x17958.c) 将 param\_1 写入 param\_1 偏移 4 处的字段。
+- [0x16ee8](functions/0x16ee8.c) 实现 XML\_ParserReset：清理、释放相关资源或注销对象；调用 FUN\_00013b64，操作全局量 LAB\_00016f8c、LAB\_00016fb8，根据条件分支处理，包含循环遍历。
+- [0x1714c](functions/0x1714c.c) 实现 XML\_SetEncoding：设置、写入或发送数据；调用 FUN\_00013b30，根据条件分支处理，读写参数对象字段，返回处理结果。
+- [0x17180](functions/0x17180.c) 实现 XML\_ParserFree：清理、释放相关资源或注销对象；调用 FUN\_00012874、FUN\_00012848，操作全局量 LAB\_000171c4、LAB\_000171e2，根据条件分支处理，包含循环遍历。
 
 ## 调用线索
 
-[0x1750c](functions/0x1750c.c) → [0x17300](functions/0x17300.c) · [0x1225c](functions/0x1225c.c) → [0x12398](functions/0x12398.c) · [0x1241c](functions/0x1241c.c) → [0x123bc](functions/0x123bc.c) · [0x12534](functions/0x12534.c) → [0x124b8](functions/0x124b8.c) · [0x126fc](functions/0x126fc.c) → [0x124b8](functions/0x124b8.c)
+[0x16ee8](functions/0x16ee8.c) → [0x13b64](functions/0x13b64.c) · [0x1714c](functions/0x1714c.c) → [0x13b30](functions/0x13b30.c) · [0x17180](functions/0x17180.c) → [0x12874](functions/0x12874.c) · [0x17180](functions/0x17180.c) → [0x12848](functions/0x12848.c) · [0x1225c](functions/0x1225c.c) → [0x12398](functions/0x12398.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

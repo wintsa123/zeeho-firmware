@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 direct_serial_wait：执行同步、等待或加解锁操作；调用 ExclusiveAccess、hasExclusiveAccess、direct_futex_wait，操作全局量 LAB_0001a656，根据条件分支处理，包含循环遍历。
 // 名称：direct_serial_wait
 // 地址：0x1a60c
 // 组件：libdirect-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iap_get_state、spp_get_state 的调用。
+// 功能：断开指定设备的 profile 连接：按当前状态与类型发送 AT+HFPDISC/AT+A2DPDISC/AT+IAPDISC，HFP 与 A2DP 同时需要断开时改发 AT+DSCA。
 // 名称：BTSrv_disconnect
 // 地址：0x3538c
 // 组件：libbt-ipc.so

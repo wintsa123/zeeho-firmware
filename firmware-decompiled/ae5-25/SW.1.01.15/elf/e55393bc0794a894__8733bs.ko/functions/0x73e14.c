@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_read16、printk 的调用。
+// 功能：实现 rtw_dbg_port：处理相关业务逻辑；调用 _rtw_read16、printk、rtw_read16、_rtw_read32、rtw_read32，使用字符串 "%s%sRTW: rtw_read16(0x%x)=0x%04x "，按多分支选择处理路径，包含循环遍历。
 // 名称：rtw_dbg_port
 // 地址：0x73e14
 // 组件：8733bs.ko

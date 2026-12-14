@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 serio_reconnect_driver、serio_disconnect_port 的调用。
+// 功能：递归重连 serio 端口子树：对当前端口尝试驱动重连，失败则先断开再重新匹配，并沿子端口链表处理所有子端口。
 // 名称：serio_reconnect_subtree
 // 地址：0xc05e3d6c
 // 组件：Linux

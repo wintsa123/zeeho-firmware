@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_malloc、ERR_put_error、memcpy、OBJ_nid2obj，使用字符串 "crypto/cms/cms_enc.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0009b994
 // 地址：0x9b994
 // 组件：libcrypto.so.1.1

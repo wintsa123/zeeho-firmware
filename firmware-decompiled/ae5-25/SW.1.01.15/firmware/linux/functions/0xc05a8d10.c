@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sget、put_mtd_device 的调用。
+// 功能：挂载 MTD 文件系统辅助：调用 sget 获取或新建超级块，执行 fill_super 回调挂载，失败时释放超级块并归还 MTD 设备引用。
 // 名称：mount_mtd_aux.constprop.0
 // 地址：0xc05a8d10
 // 组件：Linux

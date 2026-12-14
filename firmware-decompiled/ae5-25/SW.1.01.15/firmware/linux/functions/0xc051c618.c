@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_flush_plug_list 的调用。
+// 功能：结束当前任务 plug：匹配 current->plug 后刷新所有待处理请求链表并清除 plug 指针，使后续 I/O 不再批量延迟。
 // 名称：blk_finish_plug
 // 地址：0xc051c618
 // 组件：Linux

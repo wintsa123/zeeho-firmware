@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CONF_parse_list、ERR_put_error 的调用。
+// 功能：实现 ENGINE_set_default_string：设置、写入或发送数据；调用 CONF_parse_list、ERR_put_error、ERR_add_error_data、ENGINE_set_default，使用字符串 "crypto/engine/eng_fat.c"，并访问全局量 DAT_001970d8，根据条件分支处理。
 // 名称：ENGINE_set_default_string
 // 地址：0xfd574
 // 组件：libcrypto.so.1.1

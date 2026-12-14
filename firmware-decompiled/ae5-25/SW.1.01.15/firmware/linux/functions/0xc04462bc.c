@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_sys_settimeofday64 的调用。
+// 功能：设置 CLOCK_REALTIME：检查权限后调用 do_sys_settimeofday64 注入时间
 // 名称：posix_clock_realtime_set
 // 地址：0xc04462bc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；Upgrade ConnectSignal 中可见建立信号连接，间接调用目标待核。
+// 功能：升级页信号连接：取 "ota" 插件，连接 appPhoneDownloadProgress、appPrepareTransfer、transferDataProgress、startVerifyDownloadMd5File 等信号到本页槽。
 // 名称：ConnectSignal
 // 地址：0x16044c
 // 组件：libdashclustoractivity.so

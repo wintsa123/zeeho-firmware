@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、d_hash_and_lookup 的调用。
+// 功能：任务退出时清理 proc pid 目录缓存：遍历 task 的 struct pid 各级 pid 命名空间（pid+0x224 开始、每级 0x10 字节，数量由 pid+4 的 level 决定），对每级 pid 编号用 snprintf("%d") 格式在父目录 dcache 中查找 /proc/<pid> 及 /proc/<pid>/task/<pid> 的 dentry，命中则 d_invalidate 并 dput。
 // 名称：proc_flush_task
 // 地址：0xc04c6828
 // 组件：Linux

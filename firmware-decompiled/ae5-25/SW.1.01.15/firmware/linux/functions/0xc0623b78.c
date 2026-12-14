@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0。
+// 功能：查找指定 lower 设备对应的 private 私有数据：遍历设备的 lower 邻接链表，比较目标 lower_dev 后返回其 private 指针，未找到返回 NULL。
 // 名称：netdev_lower_dev_get_private
 // 地址：0xc0623b78
 // 组件：Linux

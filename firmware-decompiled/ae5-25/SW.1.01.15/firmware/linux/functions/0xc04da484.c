@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__mutex_init 的调用。
+// 功能：挂载 FAT 主流程：读取 boot sector 与 BPB，计算簇数/FAT 起始和大小，解析挂载选项与字符集，分配 sb_info，初始化根 inode、缓存与 NFS 导出操作。
 // 名称：fat_fill_super
 // 地址：0xc04da484
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrlen、xmlReaderForMemory 的调用。
+// 功能：实现 xmlReaderForDoc：处理相关业务逻辑；调用 xmlStrlen、xmlReaderForMemory，根据条件分支处理。
 // 名称：xmlReaderForDoc
 // 地址：0xab508
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 attribute_container_unregister、software_udf 的调用。
+// 功能：注销匿名 transport class：调用 attribute_container_unregister 移除其容器。
 // 名称：anon_transport_class_unregister
 // 地址：0xc0587f3c
 // 组件：Linux

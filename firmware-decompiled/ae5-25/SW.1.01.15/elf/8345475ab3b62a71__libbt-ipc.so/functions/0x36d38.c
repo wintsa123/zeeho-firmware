@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：发送 BVRA 语音识别 AT 命令的接口占位实现，仅打印 [IF] 日志并返回 0。
 // 名称：BTPhoneMgr_SendATCmd_BVRA
 // 地址：0x36d38
 // 组件：libbt-ipc.so

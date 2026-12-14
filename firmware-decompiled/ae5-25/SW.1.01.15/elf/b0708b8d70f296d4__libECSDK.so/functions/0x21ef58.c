@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_MONT_CTX_free、BN_free 的调用。
+// 功能：实现 ec_GFp_mont_group_set_curve：设置、写入或发送数据；调用 BN_MONT_CTX_free、BN_free、BN_CTX_new、BN_MONT_CTX_new、BN_MONT_CTX_set，使用字符串 "ecp_mont.c"，并访问全局量 LAB_0021f032，根据条件分支处理。
 // 名称：ec_GFp_mont_group_set_curve
 // 地址：0x21ef58
 // 组件：libECSDK.so

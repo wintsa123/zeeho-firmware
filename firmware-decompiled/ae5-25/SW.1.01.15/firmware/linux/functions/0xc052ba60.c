@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：原子翻转位图中的指定位：基于 ARM ldrex/strex 独占访问实现。
 // 名称：_change_bit
 // 地址：0xc052ba60
 // 组件：Linux

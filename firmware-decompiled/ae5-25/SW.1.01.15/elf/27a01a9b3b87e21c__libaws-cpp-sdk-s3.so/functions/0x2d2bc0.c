@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _Destroy<Aws::Endpoint::EndpointParameter*,Aws::Endpoint::EndpointParameter>：清理、释放相关资源或注销对象；调用 _Destroy<Aws::Endpoint::EndpointParameter*>。
 // 名称：_Destroy<Aws::Endpoint::EndpointParameter*,Aws::Endpoint::EndpointParameter>
 // 地址：0x2d2bc0
 // 组件：libaws-cpp-sdk-s3.so

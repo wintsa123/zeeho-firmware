@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtGattResetPrivateCentralTimer、attlib_disconnect_req 的调用。
+// 功能：实现 CsrBtGattConnFsmPrivateCentralCancelReq：处理相关业务逻辑；调用 CsrBtGattResetPrivateCentralTimer、attlib_disconnect_req、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtGattConnFsmPrivateCentralCancelReq
 // 地址：0x2d7b1c
 // 组件：libGbtsTask.so

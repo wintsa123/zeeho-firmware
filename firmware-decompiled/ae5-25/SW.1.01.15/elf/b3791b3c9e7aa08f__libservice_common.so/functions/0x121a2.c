@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement、std::_Rb_tree_insert_and_rebalance 的调用。
+// 功能：实现 _M_insert_unique<int_const&>：设置、写入或发送数据；调用 std::less<int>, std::allocator<int> >::_M_insert_unique<int const&>、std::allocator<int>>:: _M_insert_unique<int_const&>、std::_Rb_tree_decrement、operator_new、std::_Rb_tree_insert_and_rebalance，操作全局量 LAB_000121dc、…
 // 名称：_M_insert_unique<int_const&>
 // 地址：0x121a2
 // 组件：libservice_common.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、strncmp 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 strchr、strncmp、i2d_X509_NAME、memcmp、strlen，操作全局量 LAB_0016cf54、LAB_0016cd80，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_0016cc90
 // 地址：0x16cc90
 // 组件：libcrypto.so.1.1

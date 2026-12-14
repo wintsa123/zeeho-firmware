@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_mtd_device、printk 的调用。
+// 功能：重新挂载处理：get_mtd_device 获取 MTD 设备并校验类型，按 MS_RDONLY 变化在读写模式间切换：转只读时停后台线程并 yaffs_guts_cleanup，转读写时 yaffs_bg_start 重新启动。
 // 名称：yaffs_remount_fs
 // 地址：0xc04ef8f8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、usb_autopm_get_interface_no_resume 的调用。
+// 功能：唤醒 USB hub 事件线程：置位事件标志并唤醒等待队列，必要时取得接口自动挂起引用。
 // 名称：kick_khubd
 // 地址：0xc05b94d4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::app_keyFnLong：FN 键长按处理——仅打印带时间戳的调试日志，并输出 "keylong03s: 14"。
 // 名称：app_keyFnLong
 // 地址：0x69c78
 // 组件：libcfeasyconnect.so

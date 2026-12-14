@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：从用户空间复制字符串并解析为 u16，带长度上限与补零，返回错误码。
 // 名称：kstrtou16_from_user
 // 地址：0xc053e3d4
 // 组件：Linux

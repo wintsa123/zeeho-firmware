@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_MulDiv、VectorSignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FT_MulDiv、FUN_0001af80、VectorSignedToFloat、FUN_0001e862、QPainterPath::moveTo，操作全局量 LAB_0001b9fc、LAB_0001b9c4，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001b7c0
 // 地址：0x1b7c0
 // 组件：libqoffscreen.so

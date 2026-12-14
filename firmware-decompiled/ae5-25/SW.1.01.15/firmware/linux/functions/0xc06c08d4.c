@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_queue_purge、warn_slowpath_null 的调用。
+// 功能：销毁packet_sock：skb_queue_purge清空接收队列并检查引用与统计，异常时打印告警。
 // 名称：packet_sock_destruct
 // 地址：0xc06c08d4
 // 组件：Linux

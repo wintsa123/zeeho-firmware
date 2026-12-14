@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_INTEGER_set、X509_get_issuer_name 的调用。
+// 功能：实现 PKCS7_RECIP_INFO_set：设置、写入或发送数据；调用 ASN1_INTEGER_set、X509_get_issuer_name、X509_NAME_set、ASN1_STRING_free、X509_get_serialNumber，使用字符串 "pk7_lib.c"，并访问全局量 LAB_001bbe5e，根据条件分支处理。
 // 名称：PKCS7_RECIP_INFO_set
 // 地址：0x1bbdc0
 // 组件：libECSDK.so

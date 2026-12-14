@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_set_ie、rtw_set_supported_rate 的调用。
+// 功能：实现 rtw_generate_ie：处理相关业务逻辑；调用 rtw_set_ie、rtw_set_supported_rate、rtw_get_rateset_len，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtw_generate_ie
 // 地址：0x23ad6
 // 组件：8733bs.ko

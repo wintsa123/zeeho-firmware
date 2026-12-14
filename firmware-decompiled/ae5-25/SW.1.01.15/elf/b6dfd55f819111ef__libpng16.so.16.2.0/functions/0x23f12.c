@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、png_error 的调用。
+// 功能：实现 png_write_row：设置、写入或发送数据；调用 FUN_000265c8、memcpy、FUN_000267c0、FUN_000250ec、FUN_000251da，使用字符串 "png_write_info was never called before png_wr…"，并访问全局量 LAB_00023f34，按多分支选择处理路径。
 // 名称：png_write_row
 // 地址：0x23f12
 // 组件：libpng16.so.16.2.0

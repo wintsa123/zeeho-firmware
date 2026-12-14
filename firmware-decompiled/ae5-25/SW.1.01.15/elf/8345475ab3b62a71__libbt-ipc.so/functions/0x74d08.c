@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle、libMessageSendLater 的调用。
+// 功能：按句柄发起长写：保存目标句柄、长度和数据，置状态 0x2b 并驱动 Prepare Write/Execute Write 流程。
 // 名称：lib_gatt_client_write_using_handle
 // 地址：0x74d08
 // 组件：libbt-ipc.so

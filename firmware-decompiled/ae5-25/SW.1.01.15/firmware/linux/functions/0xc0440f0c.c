@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：处理带 dev_id 的 per-CPU 中断：校验 action 的 dev_id，执行 per-CPU handler 并在异常时打印未处理告警
 // 名称：handle_percpu_devid_irq
 // 地址：0xc0440f0c
 // 组件：Linux

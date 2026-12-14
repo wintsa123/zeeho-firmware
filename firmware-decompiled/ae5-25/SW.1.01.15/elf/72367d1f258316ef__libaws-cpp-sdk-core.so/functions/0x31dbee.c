@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：cJSON 默认 malloc 包装：调用全局分配钩子或 malloc 分配指定字节数
 // 名称：cJSON_AS4CPP_malloc
 // 地址：0x31dbee
 // 组件：libaws-cpp-sdk-core.so

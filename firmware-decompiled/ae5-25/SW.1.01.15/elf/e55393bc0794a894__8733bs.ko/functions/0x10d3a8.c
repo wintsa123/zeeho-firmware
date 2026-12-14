@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halwifionly_phy_set_bb_reg 的调用。
+// 功能：实现 ex_hal8733b_wifi_only_hw_config：处理相关业务逻辑；调用 halwifionly_phy_set_bb_reg。
 // 名称：ex_hal8733b_wifi_only_hw_config
 // 地址：0x10d3a8
 // 组件：8733bs.ko

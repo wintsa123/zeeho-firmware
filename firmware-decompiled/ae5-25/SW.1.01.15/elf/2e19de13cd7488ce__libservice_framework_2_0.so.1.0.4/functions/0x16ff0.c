@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sem_destroy 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 sem_destroy，返回处理结果。
 // 名称：FUN_00016ff0
 // 地址：0x16ff0
 // 组件：libservice_framework_2_0.so.1.0.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、__android_log_print 的调用。
+// 功能：实现 CsrBtHfAppHandler：处理相关业务逻辑；调用 CsrSchedMessageGet、ap_is_log_enable、get_log_level、__android_log_print、CsrPmemAlloc，使用字符串 "Send connect request to: %04X:%02X:%06X"，并访问全局量 LAB_001217de，根据条件分支处理。
 // 名称：CsrBtHfAppHandler
 // 地址：0x121768
 // 组件：libGbtsTask.so

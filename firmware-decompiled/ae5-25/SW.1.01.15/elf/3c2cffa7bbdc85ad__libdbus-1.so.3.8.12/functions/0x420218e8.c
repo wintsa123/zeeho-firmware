@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4201eafc。
+// 功能：实现 dbus_message_lock：输出日志或调试信息；调用 FUN_4201eafc，根据条件分支处理，读写参数对象字段。
 // 名称：dbus_message_lock
 // 地址：0x420218e8
 // 组件：libdbus-1.so.3.8.12

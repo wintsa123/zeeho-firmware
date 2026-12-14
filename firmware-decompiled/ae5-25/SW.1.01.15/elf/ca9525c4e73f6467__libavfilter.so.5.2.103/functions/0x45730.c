@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 VectorSignedToFloat、FUN_0007cfe0，操作全局量 LAB_000457ca，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00045730
 // 地址：0x45730
 // 组件：libavfilter.so.5.2.103

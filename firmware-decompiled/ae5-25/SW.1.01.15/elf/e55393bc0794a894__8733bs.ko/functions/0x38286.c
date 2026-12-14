@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_reset_continual_no_rx_packet、rtw_inc_and_chk_continual_no_rx_packet 的调用。
+// 功能：实现 rtw_delba_check：检查条件或比较数据并返回判断结果；调用 rtw_reset_continual_no_rx_packet、rtw_inc_and_chk_continual_no_rx_packet、issue_del_ba_ex、FUN_00031936、printk，使用字符串 "%s%sRTW: %s(%s) ra=%02x:%02x:%02x:%02x:%02x:%…"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_delba_check
 // 地址：0x38286
 // 组件：8733bs.ko

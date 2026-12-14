@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_mutex_init、__aeabi_atexit 的调用。
+// 功能：实现 _INIT_2：初始化全局对象并登记析构回调；调用 direct_mutex_init、__aeabi_atexit，操作全局量 DAT_000c0c1c、DAT_000c0c18。
 // 名称：_INIT_2
 // 地址：0x33c20
 // 组件：libdirectfb-1.6.so.0.3.0

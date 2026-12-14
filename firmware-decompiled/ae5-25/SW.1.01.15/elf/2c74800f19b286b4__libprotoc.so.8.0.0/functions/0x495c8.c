@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_length_error、memmove 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 std::__throw_length_error、__cxa_begin_catch、operator_delete、__cxa_rethrow、operator_new，使用字符串 "vector::_M_realloc_insert"，并访问全局量 LAB_00049736，根据条件分支处理。
 // 名称：FUN_000495c8
 // 地址：0x495c8
 // 组件：libprotoc.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__tasklet_schedule 的调用。
+// 功能：gserial 读完成回调：把请求挂回读完成链表，关中断置位端口标志并调度 RX tasklet 将数据推送到 tty 层。
 // 名称：gs_read_complete
 // 地址：0xc05da9e4
 // 组件：Linux

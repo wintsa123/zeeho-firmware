@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reuseport_detach_sock、__local_bh_enable_ip 的调用。
+// 功能：UDP 套接字重哈希：根据新的端口哈希值切换 ehash 桶，必要时解除 reuseport 关联，从旧地址桶摘除并插入新桶，同步桶计数。
 // 名称：udp_lib_rehash
 // 地址：0xc0672dbc
 // 组件：Linux

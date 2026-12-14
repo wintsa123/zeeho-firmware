@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::slots_lamp_acc_switch_status：ACC 开关状态槽；配置字 bit2 使能时经 vtable+0x4c0 显示开关状态，param_1==1 置 this[0x1d8]=1 并读取弹窗信息调用 slots_lamp_acc_function_status 与 slots_lamp_acc_dest_speed，否则清 0 并刷新 CCS/CSS 灯；未使能时用配置位恢复 this[0x1d8] 并同步 CCS/CSS 后调用 vtable+0x4bc。
 // 名称：slots_lamp_acc_switch_status
 // 地址：0x109a14
 // 组件：libdashclustoractivity.so

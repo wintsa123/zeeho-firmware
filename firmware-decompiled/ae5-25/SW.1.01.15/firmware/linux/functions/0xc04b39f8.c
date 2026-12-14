@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_super、shrink_dcache_sb 的调用。
+// 功能：使指定块设备的缓存失效：若设备已挂载则收缩超级块 dcache、invalidate_inodes 清理 inode 并 drop_super，随后 invalidate_bdev 清空页缓存，返回 inode 清理结果
 // 名称：__invalidate_device
 // 地址：0xc04b39f8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put_64bit、__local_bh_enable_ip 的调用。
+// 功能：把队列统计（qlen、backlog、drops）写入 netlink 统计块：根据是否提供 per-CPU 统计累加或直取，用 nla_put_64bit 填充 TCA_STATS_QUEUE 属性，失败时 kfree 并返回 -1。
 // 名称：gnet_stats_copy_queue
 // 地址：0xc062166c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_put、skb_queue_tail 的调用。
+// 功能：USB Ethernet 接收完成回调：status 为 0 时对 skb_put 设置接收长度；若未安装自定义接收回调则把 skb 入接收队列，否则关中断调用 rx 回调处理；随后从队列取出 skb 经 eth_type_trans 转换协议类型并 netif_rx 上交协议栈，重新 rx_submit 提交请求，失败则释放 skb 并 defer_kevent 延迟恢复。
 // 名称：rx_complete
 // 地址：0xc05e0b98
 // 组件：Linux

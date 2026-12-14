@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_net_sysctl_table、kfree 的调用。
+// 功能：注销 IPv4 分片 netns sysctl：取 net+0x124(sysctl 头)对应的 ctl_table_arg，unregister_net_sysctl_table 注销后 kfree 释放该表参数。
 // 名称：ip4_frags_ns_ctl_unregister
 // 地址：0xc06cc510
 // 组件：Linux

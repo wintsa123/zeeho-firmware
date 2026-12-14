@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、dfb_wm_attach 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 direct_calloc、dfb_wm_attach、direct_messages_derror、dfb_wm_detach、direct_free，使用字符串 "IDirectFBWindows_RegisterWatcher: dfb_wm_atta…"，并访问全局量 LAB_00010878_1，根据条件分支处理。
 // 名称：FUN_00010a40
 // 地址：0x10a40
 // 组件：libidirectfbwindows_default.so

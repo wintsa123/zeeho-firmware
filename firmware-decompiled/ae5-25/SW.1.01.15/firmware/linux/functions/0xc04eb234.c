@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ovl_override_creds、prepare_creds 的调用。
+// 功能：创建 upper 对象或硬链接：以覆盖凭证基础上构造新 creds 并将 fsuid/fsgid 设为父目录对应值，必要时创建/链接真实 inode、复制属性并设置 opaque/redirect xattr。
 // 名称：ovl_create_or_link.part.0
 // 地址：0xc04eb234
 // 组件：Linux

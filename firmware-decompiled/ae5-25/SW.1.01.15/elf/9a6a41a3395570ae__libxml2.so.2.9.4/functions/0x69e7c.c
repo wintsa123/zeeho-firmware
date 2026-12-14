@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、xmlXPathNodeSetCreate 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00067464、memcpy、xmlXPathNodeSetCreate、xmlStrEqual、xmlXPathNodeSetFreeNs，使用字符串 "merging nodeset hit limit "，并访问全局量 LAB_00069eb2，根据条件分支处理。
 // 名称：FUN_00069e7c
 // 地址：0x69e7c
 // 组件：libxml2.so.2.9.4

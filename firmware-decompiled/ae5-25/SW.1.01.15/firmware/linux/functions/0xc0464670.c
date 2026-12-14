@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_wait_entry、prepare_to_wait_event 的调用。
+// 功能：OOM 回收线程主循环：等待 oom_reaper_list 就绪，取出待回收任务调用 __oom_reap_task_mm 释放其地址空间，处理冻结调度，并 put_task_struct 释放任务引用。
 // 名称：oom_reaper
 // 地址：0xc0464670
 // 组件：Linux

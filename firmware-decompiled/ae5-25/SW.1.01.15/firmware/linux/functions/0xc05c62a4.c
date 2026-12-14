@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：显示设备连接速度名称，按 dev->speed 查速度字符串表，越界显示 unknown。
 // 名称：speed_show
 // 地址：0xc05c62a4
 // 组件：Linux

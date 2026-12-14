@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_self、std::thread::detach 的调用。
+// 功能：实现 releaseThread：清理、释放相关资源或注销对象；调用 CarbitECSDK::P2CService::releaseThread、pthread_self、std::thread::detach、std::thread::join、std::terminate，根据条件分支处理，返回处理结果。
 // 名称：releaseThread
 // 地址：0x109d7c
 // 组件：libECSDK.so

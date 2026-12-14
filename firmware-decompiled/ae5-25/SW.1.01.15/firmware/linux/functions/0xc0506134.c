@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blocking_notifier_call_chain、crypto_remove_spawns 的调用。
+// 功能：在写锁保护下把指定算法从全局算法链表摘除，向 crypto 通知链发送移除事件，并调用 crypto_remove_spawns 清理相关实例。
 // 名称：crypto_remove_alg
 // 地址：0xc0506134
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 count 的调用。
+// 功能：duration_cast 的底层换算实现：按 ratio 处理溢出/截断并返回目标 duration
 // 名称：__cast<long_long,std::ratio<1ll,1000ll>>
 // 地址：0x31e1fc
 // 组件：libaws-cpp-sdk-core.so

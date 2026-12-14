@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 network::NMSReplyCommon::NMSReplyCommon、android::RefBase::incStrong 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 operator_new、network::NMSReplyCommon::NMSReplyCommon、android::RefBase::incStrong、std::__cxx11::string::_M_assign、std::__cxx11::string::_M_dispose，操作全局量 LAB_0001896a、LAB_0001898a，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_000188f6
 // 地址：0x188f6
 // 组件：networkmanager

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idiv 的调用。
+// 功能：swap::MPG_to_Lkm()：MPG 转升/百公里，param_1<1 时返回固定值 0xb1c（2844），否则返回 0xb09/param_1（2825/MPG）。
 // 名称：MPG_to_Lkm
 // 地址：0x3f150
 // 组件：libapis.so.1.0.0

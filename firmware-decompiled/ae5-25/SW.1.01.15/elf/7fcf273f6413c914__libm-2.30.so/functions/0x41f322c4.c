@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nextupf64、SUB84 的调用。
+// 功能：实现 nextdownl：处理相关业务逻辑；调用 nextupf64，返回处理结果。
 // 名称：nextdownl
 // 地址：0x41f322c4
 // 组件：libm-2.30.so

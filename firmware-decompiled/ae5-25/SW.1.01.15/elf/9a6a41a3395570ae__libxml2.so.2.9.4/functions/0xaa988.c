@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlTextReaderRead 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlTextReaderRead，操作全局量 LAB_000aaa0a、LAB_000aa9f4，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000aa988
 // 地址：0xaa988
 // 组件：libxml2.so.2.9.4

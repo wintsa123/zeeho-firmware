@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString 的调用。
+// 功能：QString 重置辅助：目标非 shared_null 时先置为 shared_null，再析构原字符串。
 // 名称：FUN_00154de4
 // 地址：0x154de4
 // 组件：libdashclustoractivity.so

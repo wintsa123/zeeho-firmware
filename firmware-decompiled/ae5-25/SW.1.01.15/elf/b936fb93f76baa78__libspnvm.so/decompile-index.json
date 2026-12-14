@@ -9,7 +9,7 @@
     "external": 26,
     "entries": 73,
     "functions": 47,
-    "unconfirmed": 18,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -297,9 +297,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10ba0.c",
-      "sha256": "197f10d6d5dc08c4b2c109fe781e1097d2514e828a4de34a808fda84303ed706",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b7a5f2ea760747eac0eee6bcdf7c4cb13f5e158d6691058f864759ff86c43094",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x10bf0",
@@ -307,9 +308,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10bf0.c",
-      "sha256": "70d7f1d374c5c444e11c5077997ed30551b9c951a77c4201ca5d99f675cb3b1c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "541bb5886dd047d33e62178a45c12523cd5e1fca03fb384d3ea1a71cea31274e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历"
     },
     {
       "address": "0x10c14",
@@ -317,9 +319,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10c14.c",
-      "sha256": "d8dc1084c4b75adbecbd56a79129cdcca7a0e5f374c8b56d49848973e9743c4f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3368601e2f7dc76abe1765c6145d04e78473b8f41705d0862a53e7b40e4068bc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sprintf、strcpy、strcat；使用字符串 \"%04d.nfs\"；读写参数对象字段"
     },
     {
       "address": "0x10c98",
@@ -327,9 +330,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10c98.c",
-      "sha256": "80b3d32f81c5b23b0e44bc3fbadfd48f292dbfefefeed1b9ea3792898a94c4a8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c73a16a0869da605d17b85652b398975220bed732c8a8819aa2835fba9939a76",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sprintf、strcpy、strcat；使用字符串 \"%04d.nfsbkp\"；读写参数对象字段"
     },
     {
       "address": "0x10d1c",
@@ -337,9 +341,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10d1c.c",
-      "sha256": "0ef9218d2f256f6f851da3c930384e44052f57b6e6fe73b74cfffeab6e04ff09",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "862e106cc68f707142e1596bc580f45e77396f7bc3a15b0db6c53f63497c7c3a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __android_log_print、open64、ftruncate64、malloc、close；使用字符串 \"PFC_NVM\"；根据条件分支处理"
     },
     {
       "address": "0x10e70",
@@ -347,9 +352,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10e70.c",
-      "sha256": "5bf99ff286bd87319dc1d2fb469336c12522b0abe51fa5e6fb680cb3b2264c66",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "84dabaf0b2b1db41e426fa9cb0a3eb64288b69249e0b0014e64d6f4999fe4543",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 open64；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x10e8c",
@@ -357,9 +363,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10e8c.c",
-      "sha256": "0b394deacb742baa260339eea9acc05b46c6015aa9a8ccb7aa8b54fc912e3648",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e3ec8c3339cdf96a6ee89ff4d1fd5331e3e1c38de79f7049f18ac8beb55ce2f2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __android_log_print、FUN_00010c14、FUN_00010e70、FUN_00011fcc、close；使用字符串 \"PFC_NVM\"；并访问全局量 LAB_0001109e"
     },
     {
       "address": "0x1148c",
@@ -367,9 +374,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1148c.c",
-      "sha256": "7aa369fffbe6249524c3556abd97683e5cf36303857de7059f12a3b1b4db1e77",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "20398ca8a00b9173436371c05f65fac2462ddf62bf3be5f04f92677bbcdd0d1b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、strcpy、__android_log_print、GL_SemaphoreCreate；使用字符串 \"/media/flash/nvm\"；根据条件分支处理"
     },
     {
       "address": "0x11508",
@@ -377,9 +385,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11508.c",
-      "sha256": "98842d7e9cf606e76976d131c83b382be65755a42f2a4959ab5adf27d0d7ea3d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c6303521f7646a372dccd76905a0ef5965095dd23a87bcebe2750c8afcc62a29",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 GL_SemaphoreTake、FUN_00010bf0、malloc、memset、sync；使用字符串 \"PFC_NVM\"；并访问全局量 LAB_00011616"
     },
     {
       "address": "0x11758",
@@ -387,9 +396,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11758.c",
-      "sha256": "b56933df205823e271141799429db8b08608c1e01efc0d583f1796f493302415",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cebeaae2e275b727c0445dba40c14fd16635ac1edae59b2f559c3ecf94779ea0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 GL_SemaphoreTake、FUN_00010bf0、FUN_00010e8c、GL_SemaphoreGive、__android_log_print；使用字符串 \"PFC_NVM\"；根据条件分支处理"
     },
     {
       "address": "0x117e0",
@@ -397,9 +407,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x117e0.c",
-      "sha256": "15cc99d0f3ddc69dba935baf2412b725c4a8fa1bf5a3c07eeb7cbf0f567e0566",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b5050cb7c64f9bd14f09cab1c374fc42ef93fb95cffdf0cf79cee980cd49d448",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 GL_SemaphoreTake、FUN_00010bf0、memcpy、__android_log_print、FUN_00010c14；使用字符串 \"PFC_NVM\"；并访问全局量 LAB_00011996"
     },
     {
       "address": "0x11c44",
@@ -407,9 +418,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11c44.c",
-      "sha256": "84f0e1590a1628c682f3638f99c0e3df7681bcdd35f6f9eb7cd54d1c7cb8b76e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cea666c20b7641e7b2ac7b26d3eb9930741889ba11eb33b57975015c55bb1f5f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 GL_SemaphoreTake、FUN_00010bf0、memcpy、GL_SemaphoreGive、__android_log_print；使用字符串 \"PFC_NVM\"；根据条件分支处理"
     },
     {
       "address": "0x11cfc",
@@ -417,9 +429,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11cfc.c",
-      "sha256": "27b04fc8b3e064a799c6815d4489c5963937850c855f85cd7c81e160522010fa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "420f619ea402f432a392dfe336b8f470de8c6addff84001c6fdd14d3a6e54610",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 GL_SemaphoreTake、FUN_00010bf0、__android_log_print、GL_SemaphoreGive；使用字符串 \"PFC_NVM\"；根据条件分支处理"
     },
     {
       "address": "0x11d64",
@@ -427,9 +440,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11d64.c",
-      "sha256": "f32d066b4724ed22403d4113daa1f2e10256300c7f5005059ea681b7c884c089",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6eca3c471b00fd231a9b3b427027b982f3333d842329a8926dbf49dc50210863",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、GL_SemaphoreTake、__android_log_print、FUN_00010c14、sprintf；使用字符串 \"PFC_NVM\"；并访问全局量 LAB_00011e34"
     },
     {
       "address": "0x11ed8",
@@ -437,9 +451,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11ed8.c",
-      "sha256": "40e6c1c43d7c341f3d181ff09de334f41172b94987ea3513fcd53241174c9c19",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "41648ec13aa205c0ea14140e79b16457c2522bbb5a1bbcce957da9a67a32098e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __android_log_print、IPC_FunctionCall；使用字符串 \"TCON_IPC\""
     },
     {
       "address": "0x11f20",
@@ -447,9 +462,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11f20.c",
-      "sha256": "42084b316935179b1a34a5f5f25c5f36671bf6c101e9054232ddf52f3a02bec8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6cc9d9a4c864a6fd2b31c74a2d4bf61a8d1ea4c7cff56d1a2c949ae9ca09a91d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __android_log_print、IPC_FunctionCall；使用字符串 \"TCON_IPC\"；读写参数对象字段"
     },
     {
       "address": "0x11f80",
@@ -457,9 +473,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11f80.c",
-      "sha256": "8c6e5a110a4331db7b82761a178ebe46e3c0490b262c0d67461ae9d7c633262f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "17f029c901b327be581126d83fcede341e751e7cec4e517663af7a02249b18cf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __android_log_print、IPC_FunctionCall；使用字符串 \"TCON_IPC\""
     },
     {
       "address": "0x11fcc",
@@ -467,9 +484,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11fcc.c",
-      "sha256": "0b4bab7cd85cc6de4087a4df9e886be52d72a9d153f026a4a745316b2aea0a64",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ae4b3f235f32253e968980156d9c2bcbec2730a687b7c73e0f68367af07eac70",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00010a18"
     },
     {
       "address": "0x11fd8",

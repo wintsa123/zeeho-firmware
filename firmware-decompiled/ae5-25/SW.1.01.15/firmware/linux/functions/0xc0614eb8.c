@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、driver_remove_file 的调用。
+// 功能：注销 USB 驱动：移除驱动的 debugfs/属性文件、调用 driver_unregister，并遍历释放动态设备 ID 列表节点。
 // 名称：usb_deregister
 // 地址：0xc0614eb8
 // 组件：Linux

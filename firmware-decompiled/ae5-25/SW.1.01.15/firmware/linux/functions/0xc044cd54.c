@@ -1,4 +1,4 @@
-// 功能：功能未能确认；内核定时器的生成输出路径（timer_list_show），调用 tick_get_device、print_tickdevice、print_cpu。
+// 功能：timer_list 序列文件的 show 回调：根据迭代器阶段输出版本头、CPU 定时器详情或 tick 设备信息，完成一页内容的组装。
 // 名称：timer_list_show
 // 地址：0xc044cd54
 // 组件：Linux

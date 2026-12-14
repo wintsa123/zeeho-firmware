@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::SortedVectorImpl::remove、sp 的调用。
+// 功能：实现 remove：清理、释放相关资源或注销对象；调用 service_utils::UeventObserver::remove、pthread_mutex_lock、android::SortedVectorImpl::remove、sp、android::Mutex::Autolock::~Autolock，读写参数对象字段，返回处理结果。
 // 名称：remove
 // 地址：0x13618
 // 组件：libuevent_observer.so.2.0.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_pernet_subsys、inet6_register_protosw 的调用。
+// 功能：注册 IPv6 ping socket：设置 ICMPv6 ping 协议操作表、注册 pernet 子系统和 protosw，失败时注销。
 // 名称：pingv6_init
 // 地址：0xc07f2cc4
 // 组件：Linux

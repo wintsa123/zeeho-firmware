@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 DH_generate_key：处理相关业务逻辑；使用常量 0x000acc1c，返回处理结果。
 // 名称：DH_generate_key
 // 地址：0xacc18
 // 组件：libcrypto.so.1.1

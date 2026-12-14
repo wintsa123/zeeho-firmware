@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、CRYPTO_malloc 的调用。
+// 功能：实现 OPENSSL_hexstr2buf：处理相关业务逻辑；调用 strlen、CRYPTO_malloc、ERR_put_error、OPENSSL_hexchar2int、CRYPTO_free，使用字符串 "crypto/o_str.c"，根据条件分支处理，包含循环遍历。
 // 名称：OPENSSL_hexstr2buf
 // 地址：0x120340
 // 组件：libcrypto.so.1.1

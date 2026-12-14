@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_trylock、printk 的调用。
+// 功能：接收 HID 输入报告：校验驱动存在并取得 report，调用 hid_report_raw_event 解析，若驱动提供 raw_event 回调则调用，并做调试转储。
 // 名称：hid_input_report
 // 地址：0xc0606430
 // 组件：Linux

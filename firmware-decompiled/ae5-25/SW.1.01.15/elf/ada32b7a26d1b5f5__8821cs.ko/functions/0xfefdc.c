@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_read_4byte、odm_write_4byte 的调用。
+// 功能：实现 _dpk_set_dpk_pa_scan：解析输入并执行相应处理流程；调用 odm_read_4byte、odm_write_4byte、odm_set_rf_reg、odm_get_rf_reg、printk，使用字符串 "s, %d/%d in %u ms "，并访问全局量 LAB_000ff24e，根据条件分支处理。
 // 名称：_dpk_set_dpk_pa_scan
 // 地址：0xfefdc
 // 组件：8821cs.ko

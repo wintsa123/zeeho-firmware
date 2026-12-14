@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_3 == 4。
+// 功能：实现 mDNS_AddressIsLocalSubnet：检查条件或比较数据并返回判断结果；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0x157、0x1fd4、0x50b。
 // 名称：mDNS_AddressIsLocalSubnet
 // 地址：0x15a84c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bn_expand2、HintPreloadData 的调用。
+// 功能：实现 bn_mod_sub_fixed_top：处理相关业务逻辑；调用 bn_expand2、HintPreloadData、CARRY4，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：bn_mod_sub_fixed_top
 // 地址：0x1fc5fc
 // 组件：libECSDK.so

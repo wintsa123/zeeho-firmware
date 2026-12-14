@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach 的调用。
+// 功能：QList<QString>::last()：detach 保证独占后返回最后一个 QString 元素的地址。
 // 名称：last
 // 地址：0x33c34
 // 组件：libapis.so.1.0.0

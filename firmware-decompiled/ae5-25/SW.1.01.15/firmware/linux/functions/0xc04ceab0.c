@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_find_and_get_ns、warn_slowpath_null 的调用。
+// 功能：从 sysfs 删除文件并允许自删除：在 kobj->sd 下按 attr->name 查找 kernfs_node；未找到时 warn_slowpath_null("fs/sysfs/file.c",0x1e5) 一次并返回 0；找到则调用 kernfs_remove_self(node) 同步摘除节点，随后 kernfs_put 释放引用并返回 kernfs_remove_self 的结果。
 // 名称：sysfs_remove_file_self
 // 地址：0xc04ceab0
 // 组件：Linux

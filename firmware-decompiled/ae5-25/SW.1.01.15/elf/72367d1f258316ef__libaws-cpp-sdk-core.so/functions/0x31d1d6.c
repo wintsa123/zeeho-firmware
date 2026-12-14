@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_CreateArray、cJSON_AS4CPP_CreateNumber 的调用。
+// 功能：由 double 数组创建 cJSON 数值数组并串成链表
 // 名称：cJSON_AS4CPP_CreateDoubleArray
 // 地址：0x31d1d6
 // 组件：libaws-cpp-sdk-core.so

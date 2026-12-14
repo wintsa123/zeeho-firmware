@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_priority_queue_backpointers_valid 的调用。
+// 功能：校验优先队列整体：要求比较器非空、容器数组列表合法且反向索引结构合法，全部满足返回 1
 // 名称：aws_priority_queue_is_valid
 // 地址：0x579eda
 // 组件：libaws-cpp-sdk-core.so

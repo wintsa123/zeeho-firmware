@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 CsrBtBnepHandler。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001bbb48、__stack_chk_fail，操作全局量 DAT_0047f2a8、LAB_001bc088，根据条件分支处理，包含循环遍历。
 // 名称：FUN_001bc010
 // 地址：0x1bc010
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的获取路径（fuse_get_parent），调用 fuse_lookup_name、d_obtain_alias、fuse_invalidate_entry_cache。
+// 功能：获取父目录 dentry：通过 FUSE_LOOKUP 查询名为 .. 的条目并用 d_obtain_alias 生成 dentry，若结果非根目录则失效目录项缓存，不支持时返回 ENOTDIR 类似错误。
 // 名称：fuse_get_parent
 // 地址：0xc04e7018
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 net_ratelimit、printk 的调用。
+// 功能：报告接收校验和故障：通过 net_ratelimit 限速后打印设备名（空指针用 <unknown> 替代）并 dump_stack 输出调用栈，帮助定位校验和硬件/驱动错误。
 // 名称：netdev_rx_csum_fault
 // 地址：0xc062827c
 // 组件：Linux

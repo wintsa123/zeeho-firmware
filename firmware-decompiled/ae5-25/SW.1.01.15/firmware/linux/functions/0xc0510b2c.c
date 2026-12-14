@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_authenc_esn_genicv_tail_constprop_0 的调用。
+// 功能：ESN geniv 认证摘要完成回调：摘要成功后调用 crypto_authenc_esn_genicv_tail 写入认证标签，并把该结果交给请求完成回调；失败时直接回调错误码。
 // 名称：authenc_esn_geniv_ahash_done
 // 地址：0xc0510b2c
 // 组件：Linux

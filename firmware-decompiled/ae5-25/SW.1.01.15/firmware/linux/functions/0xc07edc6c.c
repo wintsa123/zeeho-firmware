@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_alloc_inum 的调用。
+// 功能：初始化网络命名空间的 proc inode 编号：清零相关字段并调用 proc_alloc_inum 分配 inode 号。
 // 名称：net_ns_net_init
 // 地址：0xc07edc6c
 // 组件：Linux

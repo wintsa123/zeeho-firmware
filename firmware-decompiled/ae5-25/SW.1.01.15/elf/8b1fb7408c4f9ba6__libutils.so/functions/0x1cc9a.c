@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setTo、SharedBuffer::editResize 的调用。
+// 功能：实现 append：设置、写入或发送数据；调用 android::String16::append、FUN_0001c9ee、setTo、SharedBuffer::editResize、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：append
 // 地址：0x1cc9a
 // 组件：libutils.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、recvmsg 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00030b08、__errno_location、FUN_00030a18、memset、recvmsg，操作全局量 LAB_0003256e、LAB_00032576，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000324bc
 // 地址：0x324bc
 // 组件：dbus-daemon

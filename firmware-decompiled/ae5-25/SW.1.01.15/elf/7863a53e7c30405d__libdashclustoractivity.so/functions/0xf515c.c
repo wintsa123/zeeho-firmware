@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：BaseTheme::viewHidePairingReqDialog：隐藏蓝牙配对请求对话框；打日志后若 this+0x1b8 非空则调用 hideBluetoothPairingDialog，再经 vtable+0x10 释放该对话框并置空指针。
 // 名称：viewHidePairingReqDialog
 // 地址：0xf515c
 // 组件：libdashclustoractivity.so

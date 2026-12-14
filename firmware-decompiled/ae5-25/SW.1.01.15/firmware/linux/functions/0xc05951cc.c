@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的分配路径（scsi_host_alloc_command），调用 kmem_cache_alloc、kmem_cache_free。
+// 功能：从 host 命令缓存分配一个 scsi_cmnd，清零并初始化 host/sense 缓冲等字段，失败释放。
 // 名称：scsi_host_alloc_command
 // 地址：0xc05951cc
 // 组件：Linux

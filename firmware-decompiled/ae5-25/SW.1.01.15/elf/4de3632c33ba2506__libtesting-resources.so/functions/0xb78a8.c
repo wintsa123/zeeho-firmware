@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::internal::TestFactoryBase::TestFactoryBase 的调用。
+// 功能：构造内部测试工厂对象（TestFactoryBase 派生，保存测试名与代码位置），用于按需创建测试实例。
 // 名称：FUN_000b78a8
 // 地址：0xb78a8
 // 组件：libtesting-resources.so

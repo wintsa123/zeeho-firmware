@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、CARRY4 的调用。
+// 功能：FUSE 兼容直接 IO 路径：普通读写委托 fuse_direct_io 或 __fuse_direct_read，结合 inode 大小处理追加/截断语义，并通过 fuse_do_setattr 更新文件大小、支持异步完成对象。
 // 名称：fuse_direct_IO
 // 地址：0xc04e5db0
 // 组件：Linux

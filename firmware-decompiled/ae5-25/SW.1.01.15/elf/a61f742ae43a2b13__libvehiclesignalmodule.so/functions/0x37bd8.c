@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Malloc、DataMemoryBarrier 的调用。
+// 功能：为分片下载创建底层流：按资源管理器中缓冲区的偏移与长度构造 PreallocatedStreamBuf，并包裹成 DefaultUnderlyingStream 存入任务状态。
 // 名称：FUN_00037bd8
 // 地址：0x37bd8
 // 组件：libvehiclesignalmodule.so

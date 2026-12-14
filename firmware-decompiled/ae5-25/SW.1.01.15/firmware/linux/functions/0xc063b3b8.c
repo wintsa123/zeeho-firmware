@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_trylock、speed_show_part_0 的调用。
+// 功能：sysfs 读取物理端口名 phys_port_name：rtnl 锁保护下注册状态小于 2 时调用 dev_get_phys_port_name 取最多 16 字节名称并以 %s 输出，否则返回 -EINVAL。
 // 名称：phys_port_name_show
 // 地址：0xc063b3b8
 // 组件：Linux

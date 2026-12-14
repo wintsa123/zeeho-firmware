@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Int32FromEnvOrDie、Message::Message 的调用。
+// 功能：读取并校验 GTEST_TOTAL_SHARDS 与 GTEST_SHARD_INDEX 环境变量，判断当前是否启用分片运行。
 // 名称：ShouldShard
 // 地址：0xb549c
 // 组件：libtesting-resources.so

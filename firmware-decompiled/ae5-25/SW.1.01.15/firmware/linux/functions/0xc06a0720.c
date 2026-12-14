@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、extract_addr 的调用。
+// 功能：处理 RTM_DELADDR netlink 请求：nla_parse 解析属性，extract_addr 提取地址与前缀后调用 inet6_addr_del 删除。
 // 名称：inet6_rtm_deladdr
 // 地址：0xc06a0720
 // 组件：Linux

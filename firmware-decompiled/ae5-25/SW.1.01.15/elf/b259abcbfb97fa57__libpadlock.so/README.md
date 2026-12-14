@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 9 · 未确认 2 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 9 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/engines/libpadlock.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · bind\_engine。以下功能依据静态注释推断。
+共享库 · v\_check、bind\_engine。以下功能依据静态注释推断。
 
+- [0x1068c](functions/0x1068c.c) 实现 v\_check：检查条件或比较数据并返回判断结果；根据条件分支处理，使用常量 0x20000，返回处理结果。
+- [0x1063c](functions/0x1063c.c) 实现 \_INIT\_0：初始化、分配或创建对象并建立所需关联；调用 block、\_Jv\_RegisterClasses，操作全局量 DAT\_00018710，根据条件分支处理。
 - [0x10684](functions/0x10684.c) 直接返回常量 0。
-- [0x104c8](functions/0x104c8.c) 调用 entry 并返回其结果。
-- [0x10524](functions/0x10524.c) 直接返回，伪代码中未见其他操作。
 
 ## 调用线索
 

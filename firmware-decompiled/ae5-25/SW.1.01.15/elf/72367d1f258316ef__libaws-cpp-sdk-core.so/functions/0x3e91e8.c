@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 c_str、NewArray 的调用。
+// 功能：向当前 JSON 对象写入对象数组：键 CrtString 经 c_str() 转成 char*，对右值 vector<JsonObject> 调用 std::move 后交给 NewArray(&&) 转换为 aws_json_value 数组（移动元素），再经 WithNewKeyValue 插入。
 // 名称：WithArray
 // 地址：0x3e91e8
 // 组件：libaws-cpp-sdk-core.so

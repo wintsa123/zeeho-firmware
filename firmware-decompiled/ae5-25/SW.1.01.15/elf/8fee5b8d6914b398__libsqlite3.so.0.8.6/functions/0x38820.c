@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、sqlite3_strnicmp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strlen、sqlite3_strnicmp、FUN_000355e4，使用字符串 "sqlite_"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00038820
 // 地址：0x38820
 // 组件：libsqlite3.so.0.8.6

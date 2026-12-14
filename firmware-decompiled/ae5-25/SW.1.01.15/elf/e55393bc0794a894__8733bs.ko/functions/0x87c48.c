@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dump_macaddr_acl 的调用。
+// 功能：实现 proc_get_macaddr_acl：查询、读取或获取所需数据；调用 dump_macaddr_acl，读写参数对象字段。
 // 名称：proc_get_macaddr_acl
 // 地址：0x87c48
 // 组件：8733bs.ko

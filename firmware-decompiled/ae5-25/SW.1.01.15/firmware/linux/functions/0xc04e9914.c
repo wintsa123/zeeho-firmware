@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：获取 overlay dentry 的路径类型编码：无 upper 时按 lower 层数返回 0（单层）或 4（多层），有 upper 且存在下层目录返回 6（合并目录），其余按 split/redirect 标记返回 2 或 3。
 // 名称：ovl_path_type
 // 地址：0xc04e9914
 // 组件：Linux

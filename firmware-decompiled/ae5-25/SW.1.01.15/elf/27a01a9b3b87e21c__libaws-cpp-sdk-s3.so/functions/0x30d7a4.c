@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr 的调用。
+// 功能：实现 _M_value：处理相关业务逻辑；调用 _M_ptr。
 // 名称：_M_value
 // 地址：0x30d7a4
 // 组件：libaws-cpp-sdk-s3.so

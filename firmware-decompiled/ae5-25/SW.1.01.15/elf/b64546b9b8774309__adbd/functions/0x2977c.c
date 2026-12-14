@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 abort 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_0002973c、s、abort，使用字符串 "%s(%d): OpenSSL internal error, assertion fai…"。
 // 名称：FUN_0002977c
 // 地址：0x2977c
 // 组件：adbd

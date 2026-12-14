@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_DigestFinal_ex、EVP_MD_CTX_copy_ex 的调用。
+// 功能：实现 HMAC_Final：处理相关业务逻辑；调用 EVP_DigestFinal_ex、EVP_MD_CTX_copy_ex、EVP_DigestUpdate，根据条件分支处理，返回处理结果。
 // 名称：HMAC_Final
 // 地址：0x1fa6b4
 // 组件：libECSDK.so

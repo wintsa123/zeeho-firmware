@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、QMessageLogger::debug 的调用。
+// 功能：ECAudioPlayer::start：加锁记录音频参数并计算缓冲区大小（channels×sampleRate×16/1000 存 this+0x14），调用 ECIntegration::setAudioMode(1)，按类型 8 创建主音频输出与 main 轨道，其他类型创建 alternative 轨道，失败时打印 client track 相关错误。
 // 名称：start
 // 地址：0x26f3c
 // 组件：libeasyconnectmodule.so

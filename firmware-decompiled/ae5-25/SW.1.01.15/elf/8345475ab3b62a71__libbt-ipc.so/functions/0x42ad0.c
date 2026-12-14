@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_Delete 的调用。
+// 功能：递归删除 cJSON 节点及其子节点、键名和值字符串，再释放节点本身。
 // 名称：cJSON_Delete
 // 地址：0x42ad0
 // 组件：libbt-ipc.so

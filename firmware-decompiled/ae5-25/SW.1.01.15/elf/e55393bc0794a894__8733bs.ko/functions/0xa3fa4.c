@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MRateToHwRate、phy_get_txpwr_total_mbm 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 MRateToHwRate、phy_get_txpwr_total_mbm、phy_get_txpwr_single_mbm，操作全局量 LAB_000a410a、LAB_000a413c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000a3fa4
 // 地址：0xa3fa4
 // 组件：8733bs.ko

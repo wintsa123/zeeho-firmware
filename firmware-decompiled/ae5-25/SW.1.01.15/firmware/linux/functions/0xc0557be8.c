@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的加锁路径（tty_ldisc_lock），调用 __wake_up、ldsem_down_write。
+// 功能：锁定 tty 线路规程：设置 TTY_LDISC_HALTED 标志并唤醒相关等待队列，写锁 ldsem，成功后再设置 TTY_LDISC_CHANGING
 // 名称：tty_ldisc_lock
 // 地址：0xc0557be8
 // 组件：Linux

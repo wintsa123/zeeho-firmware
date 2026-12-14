@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_new、EVP_MD_size 的调用。
+// 功能：实现 DH_KDF_X9_42：处理相关业务逻辑；调用 EVP_MD_CTX_new、EVP_MD_size、CMS_SharedInfo_encode、ASN1_get_object、CRYPTO_memcmp，操作全局量 DAT_001db934、LAB_000ac91c，根据条件分支处理，包含循环遍历。
 // 名称：DH_KDF_X9_42
 // 地址：0xac720
 // 组件：libcrypto.so.1.1

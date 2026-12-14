@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、__task_pid_nr_ns 的调用。
+// 功能：tkill 系统调用实现：填充 siginfo（含 pid/uid），校验目标 pid 后调用 do_send_specific 向指定线程发送信号。
 // 名称：do_tkill
 // 地址：0xc042624c
 // 组件：Linux

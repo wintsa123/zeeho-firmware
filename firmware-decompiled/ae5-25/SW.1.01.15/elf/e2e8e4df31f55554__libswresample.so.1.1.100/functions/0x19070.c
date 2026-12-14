@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、swr_convert 的调用。
+// 功能：实现 swr_drop_output：处理相关业务逻辑；调用 av_log、swr_convert，使用字符串 "discarding %d audio samples "，根据条件分支处理，读写参数对象字段。
 // 名称：swr_drop_output
 // 地址：0x19070
 // 组件：libswresample.so.1.1.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach、QMapNodeBase::nextNode 的调用。
+// 功能：ModuleManagerImpl::finalModule：分离模块映射后遍历所有模块节点，调用各模块的终结虚方法。
 // 名称：finalModule
 // 地址：0x41f996ca
 // 组件：libappframework.so.1.0.0

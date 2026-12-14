@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、get_user_pages_remote 的调用。
+// 功能：访问其他进程地址空间：get_task_mm 后在 mmap_sem 下逐页调用 get_user_pages_remote/follow_page_mask，处理缺页并复制内核 buffer 与目标进程内存，返回读写字节数。
 // 名称：__access_remote_vm
 // 地址：0xc047c96c
 // 组件：Linux

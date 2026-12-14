@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的设置路径（clk_set_phase），调用 clk_prepare_lock、clk_prepare_unlock。
+// 功能：设置时钟相位：句柄为空返回 -EINVAL(-0x16)；将相位对 360 取模并规范到 0–359 度，在 prepare 锁内若 clk_hw_ops->set_phase（ops+0x44）存在则用 clk_hw 调用它配置硬件，成功则更新 core+0x50 缓存相位并返回 0；无回调时保持 -EINVAL。
 // 名称：clk_set_phase
 // 地址：0xc054df40
 // 组件：Linux

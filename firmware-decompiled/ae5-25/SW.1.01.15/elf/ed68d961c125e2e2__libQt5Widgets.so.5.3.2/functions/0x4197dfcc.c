@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMutex::lock、QMutex::unlock 的调用。
+// 功能：实现 style：处理相关业务逻辑；调用 QGraphicsWidget::style、FUN_4197d140、QMutex::lock、FUN_4197f356、QMutex::unlock，操作全局量 LAB_4197dfe8，根据条件分支处理，返回处理结果。
 // 名称：style
 // 地址：0x4197dfcc
 // 组件：libQt5Widgets.so.5.3.2

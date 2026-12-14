@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x40 处的操作。
+// 功能：实现 gcoSURF_SetOrientation：设置、写入或发送数据；操作全局量 DAT_00055534，读写参数对象字段，返回处理结果。
 // 名称：gcoSURF_SetOrientation
 // 地址：0x21cf8
 // 组件：libGAL.so

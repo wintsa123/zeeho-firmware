@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00079de0、FUN_00079a40、xmlSchemaGetFreshAttrInfo、xmlStrEqual，使用字符串 "xmlSchemaPushAttribute"，并访问全局量 DAT_000b563f，根据条件分支处理。
 // 名称：FUN_0007b4fc
 // 地址：0x7b4fc
 // 组件：libxml2.so.2.7.8

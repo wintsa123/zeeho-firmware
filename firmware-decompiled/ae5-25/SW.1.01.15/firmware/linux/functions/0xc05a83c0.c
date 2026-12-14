@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 try_module_get、module_put 的调用。
+// 功能：获取 MTD 设备引用：尝试获取所属模块引用（try_module_get），为驱动调用获取设备回调并递增使用计数，失败时回滚模块引用返回空。
 // 名称：__get_mtd_device
 // 地址：0xc05a83c0
 // 组件：Linux

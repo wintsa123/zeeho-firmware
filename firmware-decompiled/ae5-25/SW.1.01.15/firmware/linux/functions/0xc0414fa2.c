@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 v7_invalidate_l1、coprocessor_moveto 的调用。
+// 功能：v7 CPU 初始化入口：保存处理器信息，使 L1 失效，写 CP15 配置并调用 __v7_setup_cont
 // 名称：__v7_setup
 // 地址：0xc0414fa2
 // 组件：Linux

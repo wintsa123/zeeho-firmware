@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_end、_S_key 的调用。
+// 功能：实现 _M_insert_node：设置、写入或发送数据；调用 _M_end、_S_key、AlibabaCloud::OSS::caseSensitiveLess::operator、std::_Rb_tree_insert_and_rebalance、_Rb_tree_iterator，操作全局量 LAB_0017fc18，根据条件分支处理，读写参数对象字段。
 // 名称：_M_insert_node
 // 地址：0x17fbce
 // 组件：libalibabacloud-oss-cpp-sdk.so

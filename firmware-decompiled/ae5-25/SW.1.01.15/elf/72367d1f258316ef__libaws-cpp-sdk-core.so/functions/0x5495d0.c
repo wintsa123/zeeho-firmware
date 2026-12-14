@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_from_array 的调用。
+// 功能：把当前 DER TLV 内容转换为字节游标并校验非 NULL 标签；入参 param_1、param_2，返回无返回值。
 // 名称：FUN_005495d0
 // 地址：0x5495d0
 // 组件：libaws-cpp-sdk-core.so

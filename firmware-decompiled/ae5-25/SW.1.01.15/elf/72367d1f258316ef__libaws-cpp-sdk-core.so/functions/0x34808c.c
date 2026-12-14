@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、get 的调用。
+// 功能：Array<Document>::GetItem(unsigned int) const：断言 index < m_size，返回底层数组按 0x20 字节步长定位的只读 Document 引用。
 // 名称：GetItem
 // 地址：0x34808c
 // 组件：libaws-cpp-sdk-core.so

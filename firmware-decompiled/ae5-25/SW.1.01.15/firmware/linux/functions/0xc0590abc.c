@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idivmod、warn_slowpath_null 的调用。
+// 功能：对 loop 的 bvec 数据按密钥逐字节异或，实现内置 XOR 加解密传输。
 // 名称：transfer_xor
 // 地址：0xc0590abc
 // 组件：Linux

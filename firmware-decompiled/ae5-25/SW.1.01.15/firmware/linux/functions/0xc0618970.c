@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：分配用于发送的带页 skb：检查发送缓冲名额，必要时在 sk_sleep 等待并处理信号/超时，分配 pskb 与 frags，失败返回错误码，成功设置写所有者。
 // 名称：sock_alloc_send_pskb
 // 地址：0xc0618970
 // 组件：Linux

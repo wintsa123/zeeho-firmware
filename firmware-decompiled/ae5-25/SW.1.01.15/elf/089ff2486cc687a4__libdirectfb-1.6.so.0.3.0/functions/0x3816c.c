@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectFB::ICore_Real::ClipboardGetTimestamp、DirectFB::ICore_Requestor::ClipboardGetTimestamp 的调用。
+// 功能：实现 CoreDFB_ClipboardGetTimestamp：查询、读取或获取所需数据；调用 DirectFB::ICore_Real::ClipboardGetTimestamp、DirectFB::ICore_Requestor::ClipboardGetTimestamp，操作全局量 PTR_Initialize_000bd638、PTR_Initialize_000bd5f4，根据条件分支处理，读写参数对象字段。
 // 名称：CoreDFB_ClipboardGetTimestamp
 // 地址：0x3816c
 // 组件：libdirectfb-1.6.so.0.3.0

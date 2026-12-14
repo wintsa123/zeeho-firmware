@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 waitpid、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 waitpid、__errno_location、FUN_00031f58、FUN_0002f488、check_babysit_events，使用字符串 "unexpected waitpid() failure in check_babysit…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0003702c
 // 地址：0x3702c
 // 组件：dbus-daemon

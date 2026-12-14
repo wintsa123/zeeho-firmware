@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_rfctl_is_tx_blocked_by_ch_waiting、rtw_buf_free 的调用。
+// 功能：实现 _issue_assocreq：处理相关业务逻辑；调用 memset、rtw_rfctl_is_tx_blocked_by_ch_waiting、rtw_buf_free、_alloc_mgtxmitframe、update_mgntframe_attrib，使用字符串 "%s%sRTW: network.SupportedRates[%d]=%02X "，并访问全局量 LAB_00033668，根据条件分支处理。
 // 名称：_issue_assocreq
 // 地址：0x3363c
 // 组件：8821cs.ko

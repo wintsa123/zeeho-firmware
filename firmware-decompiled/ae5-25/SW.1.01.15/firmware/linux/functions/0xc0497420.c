@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：管道 poll 回调：根据文件读写端与 pipe 的缓冲区状态、写者/读者计数返回 EPOLLIN/EPOLLOUT/EPOLLHUP，并调用 poll_table 注册等待
 // 名称：pipe_poll
 // 地址：0xc0497420
 // 组件：Linux

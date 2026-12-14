@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_List_Find、FT_List_Remove 的调用。
+// 功能：实现 FT_Done_Size：检查条件或比较数据并返回判断结果；调用 FT_List_Find、FT_List_Remove、ft_mem_free、FUN_0001b0f4，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FT_Done_Size
 // 地址：0x1be0c
 // 组件：libfreetype.so.6.11.1

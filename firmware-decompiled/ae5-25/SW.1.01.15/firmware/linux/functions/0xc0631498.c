@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _set_bit、call_netevent_notifiers 的调用。
+// 功能：邻居 sysctl 参数变更后的统一收尾：在对应 neighbor_table 的更新位图中标记字段，对特定字段发送 NETEVENT_NEIGH_UPDATE(3) 通知，并把新值同步到其他邻居表同名参数。
 // 名称：neigh_proc_update
 // 地址：0xc0631498
 // 组件：Linux

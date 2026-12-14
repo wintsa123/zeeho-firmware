@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPersistentModelIndex::operator_cast_to_QModelIndex_、rowViewportPosition 的调用。
+// 功能：实现 visualRect：处理相关业务逻辑；调用 QTableView::visualRect、FUN_418cd89c、QPersistentModelIndex::operator_cast_to_QModelIndex_、FUN_418cd874、FUN_419296cc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：visualRect
 // 地址：0x4193786e
 // 组件：libQt5Widgets.so.5.3.2

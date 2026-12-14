@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PropertyLogError、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 PropertyLogError、strlen、mxmlFindElement、PropertyLog、mxmlNewElement，使用字符串 "Property"，并访问全局量 LAB_00010f58，根据条件分支处理。
 // 名称：FUN_00010f14
 // 地址：0x10f14
 // 组件：libproperty.so.2.1.0

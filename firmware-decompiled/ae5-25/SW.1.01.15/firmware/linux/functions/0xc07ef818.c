@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 udp_table_init、proto_register 的调用。
+// 功能：注册 UDP-Lite 协议：初始化专用 hash 表、注册 proto 与 IP 协议号 0x88，登记 protosw 和 pernet 子系统，失败时逐项回滚。
 // 名称：udplite4_register
 // 地址：0xc07ef818
 // 组件：Linux

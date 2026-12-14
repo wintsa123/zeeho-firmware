@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _find_next_bit_le、regcache_read 的调用。
+// 功能：同步 LZO 压缩缓存中选中的寄存器：按位图遍历并写回硬件。
 // 名称：regcache_lzo_sync
 // 地址：0xc058f710
 // 组件：Linux

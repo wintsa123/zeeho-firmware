@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_printf、ASN1_INTEGER_get 的调用。
+// 功能：实现 TS_STATUS_INFO_print_bio：输出日志或调试信息；调用 BIO_printf、ASN1_INTEGER_get、OPENSSL_sk_num、BIO_puts、OPENSSL_sk_value，使用字符串 "Status:"，并访问全局量 PTR_s_Granted__001d4ed0，根据条件分支处理。
 // 名称：TS_STATUS_INFO_print_bio
 // 地址：0x152550
 // 组件：libcrypto.so.1.1

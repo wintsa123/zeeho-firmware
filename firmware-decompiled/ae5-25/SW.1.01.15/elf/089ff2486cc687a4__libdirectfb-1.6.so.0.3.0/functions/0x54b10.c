@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_core_create_palette、dfb_core_shmpool 的调用。
+// 功能：实现 dfb_palette_create：初始化、分配或创建对象并建立所需关联；调用 dfb_core_create_palette、dfb_core_shmpool、fusion_shcalloc、fusion_object_destroy、direct_messages_warn，使用字符串 "dfb_palette_create"，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_palette_create
 // 地址：0x54b10
 // 组件：libdirectfb-1.6.so.0.3.0

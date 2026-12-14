@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 btPhoneMgr_BTPhone_acceptCall：处理相关业务逻辑；调用 spbt::BpBlueTooth::btPhoneMgr_BTPhone_acceptCall、__android_log_print，使用字符串 "IBlueTooth"，返回处理结果。
 // 名称：btPhoneMgr_BTPhone_acceptCall
 // 地址：0x48e90
 // 组件：libbluetooth_service.so

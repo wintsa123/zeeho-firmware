@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：Json::OurReader::match，匹配当前位置指定字面量并推进流指针。
 // 名称：match
 // 地址：0x6bc9c
 // 组件：libECSDKFramework.so

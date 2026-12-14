@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 uVar2 分派处理分支。
+// 功能：实现 _S_construct_pattern：处理相关业务逻辑；调用 std::money_base::_S_construct_pattern，按多分支选择处理路径，返回处理结果。
 // 名称：_S_construct_pattern
 // 地址：0x2968dc
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 feraiseexcept、__y1f_finite 的调用。
+// 功能：实现 y1f32：处理相关业务逻辑；调用 feraiseexcept、FUN_41f1b7b4、__y1f_finite，操作全局量 LAB_41f1ae34，根据条件分支处理，返回处理结果。
 // 名称：y1f32
 // 地址：0x41f1ae00
 // 组件：libm-2.30.so

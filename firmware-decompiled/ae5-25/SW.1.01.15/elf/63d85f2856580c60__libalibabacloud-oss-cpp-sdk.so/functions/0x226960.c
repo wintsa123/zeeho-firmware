@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、begin 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__cxx11::stringstream::stringstream、begin、end、std::__cxx11::stringstream::str、std::__cxx11::string::~string，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00226960
 // 地址：0x226960
 // 组件：libalibabacloud-oss-cpp-sdk.so

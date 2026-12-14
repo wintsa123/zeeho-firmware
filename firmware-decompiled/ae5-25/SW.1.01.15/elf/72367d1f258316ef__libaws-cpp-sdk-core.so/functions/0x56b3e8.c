@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rename、__errno_location 的调用。
+// 功能：移动文件或目录：把源与目标路径转为 C 串调用 rename，失败时读取 errno 并通过 aws_translate_and_raise_io_error 上报，成功返回 0。
 // 名称：aws_directory_or_file_move
 // 地址：0x56b3e8
 // 组件：libaws-cpp-sdk-core.so

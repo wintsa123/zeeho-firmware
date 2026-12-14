@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::activate、QMagicsoundAudioOutput::timerStart 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QMetaObject::activate、QMagicsoundAudioOutput::timerStart、QMagicsoundAudioOutput::timerStop、QMutexLocker::QMutexLocker、QMagicsoundAudioOutput::deviceReady，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_0001a7a4
 // 地址：0x1a7a4
 // 组件：libqtaudio_magicsound.so.1.0.0

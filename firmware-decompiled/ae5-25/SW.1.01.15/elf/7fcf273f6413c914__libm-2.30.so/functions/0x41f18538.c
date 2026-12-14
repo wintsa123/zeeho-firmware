@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB84、__lgamma_r_finite 的调用。
+// 功能：实现 lgammal：处理相关业务逻辑；调用 __lgamma_r_finite、ABS、floorl、FUN_41f185e0，根据条件分支处理，返回处理结果。
 // 名称：lgammal
 // 地址：0x41f18538
 // 组件：libm-2.30.so

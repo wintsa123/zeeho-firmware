@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 allocate_shared<NavAudioSinkCallbacks,std::allocator<NavAudioSinkCallbacks>,OALAudioSink*>：初始化、分配或创建对象并建立所需关联；调用 std::allocator<NavAudioSinkCallbacks>, OALAudioSink*>、std::allocator<NavAudioSinkCallbacks>,OALAudioSink*>、shared_ptr<std::allocator<NavAudio…
 // 名称：allocate_shared<NavAudioSinkCallbacks,std::allocator<NavAudioSinkCallbacks>,OALAudioSink*>
 // 地址：0x5a702
 // 组件：libECSink.so

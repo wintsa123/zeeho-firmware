@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bio_disassociate_task、__memzero 的调用。
+// 功能：复位 bio 供复用：先解除任务/cgroup 关联，清零主体字段，保留 bi_flags 的高位（如对象池标记），并恢复引用/剩余计数为 1。
 // 名称：bio_reset
 // 地址：0xc0517dac
 // 组件：Linux

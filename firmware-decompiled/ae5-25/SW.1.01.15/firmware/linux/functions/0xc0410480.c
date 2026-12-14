@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 handle_fiq_as_nmi 的调用。
+// 功能：Abort 模式 FIQ 入口：除常规现场外额外保存 lr 与 0 到栈，再交 handle_fiq_as_nmi 处理
 // 名称：__fiq_abt
 // 地址：0xc0410480
 // 组件：Linux

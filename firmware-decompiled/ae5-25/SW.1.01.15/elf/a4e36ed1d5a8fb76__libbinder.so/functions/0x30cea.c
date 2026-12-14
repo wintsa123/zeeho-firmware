@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp 的调用。
+// 功能：实现 offset：处理相关业务逻辑；调用 android::IMemory::offset、sp，返回处理结果。
 // 名称：offset
 // 地址：0x30cea
 // 组件：libbinder.so

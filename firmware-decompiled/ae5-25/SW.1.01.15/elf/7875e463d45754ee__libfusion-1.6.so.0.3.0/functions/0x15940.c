@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_mutex_lock、direct_messages_bug 的调用。
+// 功能：实现 fusion_ref_down：处理相关业务逻辑；调用 direct_mutex_lock、direct_messages_bug、direct_mutex_unlock、pthread_cond_broadcast、__errno_location，使用字符串 "fusion_ref_down"，根据条件分支处理，读写参数对象字段。
 // 名称：fusion_ref_down
 // 地址：0x15940
 // 组件：libfusion-1.6.so.0.3.0

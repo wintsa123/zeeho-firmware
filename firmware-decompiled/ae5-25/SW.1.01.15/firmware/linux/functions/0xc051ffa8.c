@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的申请路径（__blk_complete_request），调用 software_udf、raise_softirq_irqoff。
+// 功能：把已完成的请求挂到当前 CPU 的 blk_cpu_done 链表；若队列未注册 softirq_done_fn 则触发 software_udf 异常，链表由空变非空时触发 BLOCK_SOFTIRQ。
 // 名称：__blk_complete_request
 // 地址：0xc051ffa8
 // 组件：Linux

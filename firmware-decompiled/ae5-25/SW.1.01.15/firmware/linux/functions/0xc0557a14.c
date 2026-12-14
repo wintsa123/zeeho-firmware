@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的等待路径（tty_ldisc_ref_wait），调用 ldsem_down_read、ldsem_up_read。
+// 功能：等待并获取 tty 线路规程引用：down_read ldisc_sem，若 tty->ldisc 为空则释放信号量返回 NULL，否则返回 ldisc 指针
 // 名称：tty_ldisc_ref_wait
 // 地址：0xc0557a14
 // 组件：Linux

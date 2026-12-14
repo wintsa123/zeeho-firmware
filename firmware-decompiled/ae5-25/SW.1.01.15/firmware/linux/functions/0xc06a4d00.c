@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nlmsg_put、nla_put 的调用。
+// 功能：构造 IPv6 路由 netlink 响应：填充目的/源地址、网关、设备、优先级、metric、表 ID 与缓存信息等属性。
 // 名称：rt6_fill_node.constprop.0
 // 地址：0xc06a4d00
 // 组件：Linux

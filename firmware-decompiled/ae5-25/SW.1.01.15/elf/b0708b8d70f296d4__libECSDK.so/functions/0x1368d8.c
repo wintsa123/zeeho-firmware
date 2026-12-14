@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MD5::MD5、fopen 的调用。
+// 功能：实现 computeFileMd5：处理相关业务逻辑；调用 CarbitECSDK::OTAManager::computeFileMd5、MD5::MD5、fopen、ecLog、fseek，使用字符串 "rb"，并访问全局量 LAB_00136996，根据条件分支处理。
 // 名称：computeFileMd5
 // 地址：0x1368d8
 // 组件：libECSDK.so

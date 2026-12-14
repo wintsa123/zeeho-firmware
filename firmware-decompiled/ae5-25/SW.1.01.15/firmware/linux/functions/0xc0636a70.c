@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、linkwatch_do_dev 的调用。
+// 功能：从 linkwatch 队列中移除设备：清除 pending 标志、调用 linkwatch_do_dev 处理/清理，并确保设备不再被延迟工作引用。
 // 名称：linkwatch_forget_dev
 // 地址：0xc0636a70
 // 组件：Linux

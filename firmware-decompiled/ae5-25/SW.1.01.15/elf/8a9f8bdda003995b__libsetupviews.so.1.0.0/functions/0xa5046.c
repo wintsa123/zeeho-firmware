@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：Qt 元类型删除辅助：析构并释放 QSequentialIterableImpl 对象。
 // 名称：Delete
 // 地址：0xa5046
 // 组件：libsetupviews.so.1.0.0

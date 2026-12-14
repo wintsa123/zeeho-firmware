@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的初始化路径（tty_ldisc_init），调用 tty_ldisc_get_part_0。
+// 功能：初始化 tty 默认线路规程：获取 N_TTY(0) 的 tty_ldisc 并赋给 tty->ldisc，失败返回错误码
 // 名称：tty_ldisc_init
 // 地址：0xc0557fec
 // 组件：Linux

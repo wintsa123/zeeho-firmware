@@ -1,4 +1,4 @@
-// 功能：功能未能确认；Upgrade slot_finishedVerifyDownloadMd5File 中可见请求重绘。
+// 功能：MD5 校验完成槽：界面可见时按结果显示校验进度，失败则调用 slot_vertifyFailed。
 // 名称：slot_finishedVerifyDownloadMd5File
 // 地址：0x161aa8
 // 组件：libdashclustoractivity.so

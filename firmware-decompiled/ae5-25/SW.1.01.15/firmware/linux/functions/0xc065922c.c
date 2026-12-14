@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_clone、skb_pull 的调用。
+// 功能：将收到的 ICMP 错误报文排入 socket 错误队列：克隆 skb、剥去 IP 头并补充 sockaddr_in 与错误信息后调用 sock_queue_err_skb。
 // 名称：ip_icmp_error
 // 地址：0xc065922c
 // 组件：Linux

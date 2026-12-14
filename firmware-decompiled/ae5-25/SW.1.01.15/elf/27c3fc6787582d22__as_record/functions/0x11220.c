@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AudioThread::AudioThread、time 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 AudioThread::AudioThread、time、srand、printf、open，使用字符串 "file %s will be writen "，并访问全局量 PTR_FUN_000111c8_1_00022eb8，根据条件分支处理。
 // 名称：FUN_00011220
 // 地址：0x11220
 // 组件：as_record

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；PasswordULFB70 slot_POWER_ON_PASSWD_CHECK_PASSWD 中可见停止定时器。
+// 功能：PasswordULFB70::slot_POWER_ON_PASSWD_CHECK_PASSWD(int)：上电密码校验结果槽；等待标志 this[0x224] 为 0 时仅打印调试日志；否则清标志、若计时器有效则停止，校验码 param_1==4 视为失败调用 VertifyFailed，否则调用 PasswordUL::PowerOn。
 // 名称：slot_POWER_ON_PASSWD_CHECK_PASSWD
 // 地址：0xde3fc
 // 组件：libdashclustoractivity.so

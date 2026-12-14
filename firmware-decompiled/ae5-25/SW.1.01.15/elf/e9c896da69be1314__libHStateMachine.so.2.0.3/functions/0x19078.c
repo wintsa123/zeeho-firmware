@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、shared_ptr 的调用。
+// 功能：实现 getCurrentState：查询、读取或获取所需数据；调用 HierarchicalStateMachine::SmHandler::getCurrentState、AutoTrace::AutoTrace、shared_ptr、AutoTrace::~AutoTrace，使用字符串 "SmHandler"，返回处理结果。
 // 名称：getCurrentState
 // 地址：0x19078
 // 组件：libHStateMachine.so.2.0.3

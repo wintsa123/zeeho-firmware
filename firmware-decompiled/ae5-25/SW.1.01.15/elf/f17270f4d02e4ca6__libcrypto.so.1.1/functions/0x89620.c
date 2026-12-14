@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PolynomialMultiply、SUB168 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00089520、PolynomialMultiply、SUB168，操作全局量 DAT_001dc920，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00089620
 // 地址：0x89620
 // 组件：libcrypto.so.1.1

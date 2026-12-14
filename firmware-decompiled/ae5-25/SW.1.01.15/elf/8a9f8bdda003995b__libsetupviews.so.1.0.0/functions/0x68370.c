@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SetupListView::specialItemClicked：当关联的 QStandardItem 非空时打印日志，用其模型索引及传入值发出 itemClicked 信号。
 // 名称：specialItemClicked
 // 地址：0x68370
 // 组件：libsetupviews.so.1.0.0

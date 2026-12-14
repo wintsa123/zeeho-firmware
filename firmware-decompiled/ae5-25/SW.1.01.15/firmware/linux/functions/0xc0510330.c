@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_ahash_digest、crypto_authenc_decrypt_tail_constprop_0 的调用。
+// 功能：authenc 解密入口：根据关联数据长度设置 ahash 请求的输入/认证上下文，调用 crypto_ahash_digest 计算摘要，异步时返回 -EINPROGRESS，完成后由 verify 回调执行标签校验与解密。
 // 名称：crypto_authenc_decrypt
 // 地址：0xc0510330
 // 组件：Linux

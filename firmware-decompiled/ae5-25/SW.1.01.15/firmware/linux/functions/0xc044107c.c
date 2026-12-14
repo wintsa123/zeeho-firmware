@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：调用父级 irq_chip 的 irq_set_affinity 回调设置 CPU 亲和性并返回结果
 // 名称：irq_chip_set_affinity_parent
 // 地址：0xc044107c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_ssl_get_max_frag_len、mbedtls_ssl_get_record_expansion 的调用。
+// 功能：实现 mbedtls_ssl_get_max_out_record_payload：查询、读取或获取所需数据；调用 mbedtls_ssl_get_max_frag_len、mbedtls_ssl_get_record_expansion、mbedtls_debug_print_msg，使用字符串 "external/mbedtls/library/ssl_tls.c"，根据条件分支处理，读写参数对象字段。
 // 名称：mbedtls_ssl_get_max_out_record_payload
 // 地址：0x27586
 // 组件：libaiot.so

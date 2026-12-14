@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、std::__cxx11::string::c_str 的调用。
+// 功能：DocumentView::GetInt64(const string&) const：断言 m_json 非空，按键查找数值子项，优先读取 int64 字段，缺失时转为数值/字符串再 ConvertToInt64。
 // 名称：GetInt64
 // 地址：0x3470a8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_replace、ClassName_abi_cxx11_ 的调用。
+// 功能：实现 ClassName[abi:cxx11]：处理相关业务逻辑；调用 google::protobuf::compiler::cpp::ClassName_abi_cxx11_、std::__cxx11::string::_M_construct<char*>、FUN_00047b1c、std::__cxx11::string::_M_replace、operator_delete，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：ClassName[abi:cxx11]
 // 地址：0x48044
 // 组件：libprotoc.so.8.0.0

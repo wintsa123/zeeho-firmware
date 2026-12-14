@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VCD_GetSerial 的调用。
+// 功能：实现 VCD_Get_Serial：查询、读取或获取所需数据；调用 spdiscplayer::DiscPlayer::VCD_Get_Serial、VCD_GetSerial，返回处理结果。
 // 名称：VCD_Get_Serial
 // 地址：0x375ac
 // 组件：libdiscplayer_service.so

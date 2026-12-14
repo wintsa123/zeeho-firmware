@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、std::ofstream::ofstream 的调用。
+// 功能：AWSConfigFileProfileConfigLoader 的 PersistInternal 实现：把当前 profiles 映射格式化为配置文件内容并写出到目标文件，记录持久化结果。
 // 名称：PersistInternal
 // 地址：0x380f2c
 // 组件：libaws-cpp-sdk-core.so

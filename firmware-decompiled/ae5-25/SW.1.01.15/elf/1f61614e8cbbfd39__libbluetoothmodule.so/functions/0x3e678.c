@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：设置麦克风静音开关。
 // 名称：BTPhoneIMPL_muteMic
 // 地址：0x3e678
 // 组件：libbluetoothmodule.so

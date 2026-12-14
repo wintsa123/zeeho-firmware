@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、crypto_remove_alg 的调用。
+// 功能：写锁下调用 crypto_remove_alg 摘除算法，解锁并断言算法引用计数为 1，随后执行 crypto_remove_final 释放资源并递减导出符号计数。
 // 名称：crypto_unregister_alg
 // 地址：0xc050647c
 // 组件：Linux

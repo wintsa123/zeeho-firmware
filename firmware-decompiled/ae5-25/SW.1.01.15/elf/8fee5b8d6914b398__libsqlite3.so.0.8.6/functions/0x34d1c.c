@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_value_type、sqlite3_bind_int64 的调用。
+// 功能：实现 sqlite3_bind_value：初始化、分配或创建对象并建立所需关联；调用 sqlite3_value_type、sqlite3_bind_int64、FUN_00034a90、sqlite3_bind_zeroblob、sqlite3_bind_blob，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：sqlite3_bind_value
 // 地址：0x34d1c
 // 组件：libsqlite3.so.0.8.6

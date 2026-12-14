@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::app_phone_status：手机状态通知；记录状态到 this+0x1e0，状态 2 时以 this+0x78 对象偏移 0x90 的 BtMusicInfo 调用 update_music_info 并经 vtable+0x12c 更新界面，其他状态先经 vtable+0x114 再经 vtable+0x130。
 // 名称：app_phone_status
 // 地址：0xff54c
 // 组件：libdashclustoractivity.so

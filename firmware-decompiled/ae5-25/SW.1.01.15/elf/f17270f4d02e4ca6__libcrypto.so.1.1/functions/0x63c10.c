@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB168、vrev 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 undefined1、SUB168、vrev、VectorTableLookup、VectorTest，包含循环遍历。
 // 名称：FUN_00063c10
 // 地址：0x63c10
 // 组件：libcrypto.so.1.1

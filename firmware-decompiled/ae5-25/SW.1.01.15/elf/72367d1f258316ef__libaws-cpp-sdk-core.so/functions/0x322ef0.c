@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::ostringstream::ostringstream、std::__cxx11::ostringstream::str 的调用。
+// 功能：用 ostringstream 把 int 转为十进制 std::string 返回
 // 名称：to_string<int>
 // 地址：0x322ef0
 // 组件：libaws-cpp-sdk-core.so

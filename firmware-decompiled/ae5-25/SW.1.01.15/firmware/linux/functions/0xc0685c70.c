@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、xfrm_output_resume 的调用。
+// 功能：ESN模式ESP输出完成回调：恢复/释放临时数据后xfrm_output_resume继续处理。
 // 名称：esp_output_done_esn
 // 地址：0xc0685c70
 // 组件：Linux

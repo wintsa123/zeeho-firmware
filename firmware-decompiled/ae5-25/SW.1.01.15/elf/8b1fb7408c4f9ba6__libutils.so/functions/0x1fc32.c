@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 clear：清理、释放相关资源或注销对象；调用 android::CallStack::clear，返回处理结果。
 // 名称：clear
 // 地址：0x1fc32
 // 组件：libutils.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSub、VectorUnsignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 VectorSub、FUN_0008a950、FUN_00059590、FUN_00011e30、FUN_0009d99a，使用字符串 " %-11s CPU %%usr %%nice %%sys %%iowa…"，并访问全局量 DAT_000d9a80，根据条件分支处理。
 // 名称：FUN_00011e88
 // 地址：0x11e88
 // 组件：busybox

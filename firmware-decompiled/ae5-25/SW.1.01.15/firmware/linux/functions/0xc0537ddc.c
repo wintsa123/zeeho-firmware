@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_1 != 0。
+// 功能：释放 scatterlist 表：清空链并释放分配的内存
 // 名称：__sg_free_table
 // 地址：0xc0537ddc
 // 组件：Linux

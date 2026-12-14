@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 deflateInit2_ 的调用。
+// 功能：实现 Init：初始化、分配或创建对象并建立所需关联；调用 google::protobuf::io::GzipOutputStream::Init、operator_new、deflateInit2_，使用字符串 "1.2.11"，根据条件分支处理，读写参数对象字段。
 // 名称：Init
 // 地址：0x94538
 // 组件：libprotobuf.so.8.0.0

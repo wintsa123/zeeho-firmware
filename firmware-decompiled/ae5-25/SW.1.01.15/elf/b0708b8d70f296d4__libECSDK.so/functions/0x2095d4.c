@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RAND_seed、ECDSA_do_sign_ex 的调用。
+// 功能：实现 ECDSA_sign_ex：转换、编码或序列化数据；调用 RAND_seed、ECDSA_do_sign_ex、i2d_ECDSA_SIG、ECDSA_SIG_free，根据条件分支处理，返回处理结果。
 // 名称：ECDSA_sign_ex
 // 地址：0x2095d4
 // 组件：libECSDK.so

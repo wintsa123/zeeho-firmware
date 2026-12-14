@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_freq2band 的调用。
+// 功能：实现 rtw_freq_consecutive：处理相关业务逻辑；调用 rtw_freq2band，根据条件分支处理，返回处理结果。
 // 名称：rtw_freq_consecutive
 // 地址：0x457d4
 // 组件：8821cs.ko

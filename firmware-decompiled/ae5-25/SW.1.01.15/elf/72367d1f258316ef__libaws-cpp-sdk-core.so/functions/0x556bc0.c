@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_split_on_char_n、aws_byte_cursor_eq_c_str 的调用。
+// 功能：解析 ARN 资源名字符串：按冒号最多切成5段，校验首段为 arn 后依次填充分区、服务、区域、账号和资源游标字段，任一步失败返回错误码 0x24。
 // 名称：aws_resource_name_init_from_cur
 // 地址：0x556bc0
 // 组件：libaws-cpp-sdk-core.so

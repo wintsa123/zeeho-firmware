@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_get_state、CRYPTO_free 的调用。
+// 功能：实现 ERR_set_error_data：输出日志或调试信息；调用 ERR_get_state、CRYPTO_free，根据条件分支处理。
 // 名称：ERR_set_error_data
 // 地址：0x1b9038
 // 组件：libECSDK.so

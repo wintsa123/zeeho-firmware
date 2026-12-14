@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextLayout::preeditAreaText、updatePasswordEchoEditing 的调用。
+// 功能：实现 processInputMethodEvent：解析输入并执行相应处理流程；调用 QWidgetLineControl::processInputMethodEvent、QTextLayout::preeditAreaText、FUN_4186e0ca、updatePasswordEchoEditing、removeSelectedText，操作全局量 LAB_419102d0，根据条件分支处理，包含循环遍历。
 // 名称：processInputMethodEvent
 // 地址：0x4191024c
 // 组件：libQt5Widgets.so.5.3.2

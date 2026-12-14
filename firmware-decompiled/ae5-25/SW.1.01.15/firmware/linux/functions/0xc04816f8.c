@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：为首次建立映射的匿名页设置 rmap：校验 VMA 有 anon_vma，把 page->mapping 设为 anon_vma 并带 PAGE_MAPPING_ANON 标记，index 写为 vm_pgoff+(addr-vm_start)>>12，仅对 head 页且 mapcount 为初值时执行。
 // 名称：__page_set_anon_rmap
 // 地址：0xc04816f8
 // 组件：Linux

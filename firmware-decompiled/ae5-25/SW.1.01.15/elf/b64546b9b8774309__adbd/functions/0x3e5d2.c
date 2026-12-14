@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fread、ferror 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 fread、ferror、__errno_location、FUN_00020326，使用字符串 "bss_file.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0003e5d2
 // 地址：0x3e5d2
 // 组件：adbd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Malloc 的调用。
+// 功能：NewArray<unsigned char>：count 为 0 时返回空指针，否则用 Aws::Malloc 按分配标签申请 count 字节并返回数组首地址。
 // 名称：NewArray<unsigned_char>
 // 地址：0x33ddc0
 // 组件：libaws-cpp-sdk-core.so

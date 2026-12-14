@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 41 · 未确认 9 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 41 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libusb_usbdisc_upgrade.so`
 
@@ -16,9 +16,9 @@
 
 USB 服务。以下功能依据静态注释推断。
 
-- [0x10c60](functions/0x10c60.c) 打开 seek。
-- [0x10cc0](functions/0x10cc0.c) 检查 CARDPort。
-- [0x10d44](functions/0x10d44.c) 检查 USBPort。
+- [0x109dc](functions/0x109dc.c) 实现 UsbDisc\_Upgrade\_Data：处理相关业务逻辑；调用 atapiInitRequest、getODDdrv\_fd、puts、ioctl、printf，使用字符串 "open ODD drv fail."，根据条件分支处理，返回处理结果。
+- [0x10a64](functions/0x10a64.c) 实现 UsbDisc\_Upgrade\_Start：初始化、分配或创建对象并建立所需关联；调用 atapiInitRequest、printf、getODDdrv\_fd、puts、ioctl，使用字符串 "Size= 0x %lx "，根据条件分支处理，返回处理结果。
+- [0x10aec](functions/0x10aec.c) 实现 UsbDisc\_Upgrade\_Status：处理相关业务逻辑；调用 atapiInitRequest、getODDdrv\_fd、puts、ioctl，使用字符串 "open ODD drv fail."，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 

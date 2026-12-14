@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、memcpy 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_0001623c、coprocessor_movefromRt、FUN_00016dc4、FUN_00014200、FUN_000161d0，使用字符串 "aborting"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000157d0
 // 地址：0x157d0
 // 组件：libitm.so.1.0.0

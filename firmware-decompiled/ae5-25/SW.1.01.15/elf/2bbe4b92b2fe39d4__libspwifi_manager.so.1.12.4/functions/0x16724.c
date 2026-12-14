@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00016324、FUN_00016408。
+// 功能：实现 staScan：解析输入并执行相应处理流程；调用 spnetwork::SPWifiManagerImpl::staScan、FUN_00016324、FUN_00016408，使用字符串 "SPWifiManagerImpl"，返回处理结果。
 // 名称：staScan
 // 地址：0x16724
 // 组件：libspwifi_manager.so.1.12.4

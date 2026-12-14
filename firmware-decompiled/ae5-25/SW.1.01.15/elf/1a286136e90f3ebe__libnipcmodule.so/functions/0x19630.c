@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::IpcModule、QtSharedPointer::ExternalRefCountData::setQObjectShared 的调用。
+// 功能：IpcModulePlugin::initial：首次创建 IpcModule（0x1a4 字节）并包装为 QSharedPointer 存入插件，重复调用直接返回0。
 // 名称：initial
 // 地址：0x19630
 // 组件：libnipcmodule.so

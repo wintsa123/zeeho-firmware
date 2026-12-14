@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get、update_ts_time_stats_constprop_0 的调用。
+// 功能：进入中断上下文时结算 nohz 空闲统计；若周期 tick 已停止，则记录退出时间并更新 jiffies，必要时恢复 tick。
 // 名称：tick_irq_enter
 // 地址：0xc044f9fc
 // 组件：Linux

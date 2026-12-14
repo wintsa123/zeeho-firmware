@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_secure_zero 的调用。
+// 功能：安全销毁 aws_string：对象非空时校验有效性，取其字符数据地址调用 aws_secure_zero 擦除长度为字符串长度的内容，再用保存的分配器释放对象。
 // 名称：aws_string_destroy_secure
 // 地址：0x56e098
 // 组件：libaws-cpp-sdk-core.so

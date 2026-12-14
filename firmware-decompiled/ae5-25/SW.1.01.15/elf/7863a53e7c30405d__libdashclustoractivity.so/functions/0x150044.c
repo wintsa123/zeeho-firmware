@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QWidget::isVisible 的调用。
+// 功能：进入 Wi-Fi 连接页槽：界面可见时调用 NewSkipConnectionView 创建并切换 Wi-Fi 连接视图，记录状态日志。
 // 名称：slots_enterWificonnect
 // 地址：0x150044
 // 组件：libdashclustoractivity.so

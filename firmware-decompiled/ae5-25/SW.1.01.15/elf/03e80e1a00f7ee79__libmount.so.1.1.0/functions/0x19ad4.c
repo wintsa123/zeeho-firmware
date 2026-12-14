@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、strcmp 的调用。
+// 功能：实现 mnt_cache_read_tags：查询、读取或获取所需数据；调用 getpid、fprintf、FUN_000194b0、strcmp、blkid_new_probe_from_filename，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_000586d8，根据条件分支处理。
 // 名称：mnt_cache_read_tags
 // 地址：0x19ad4
 // 组件：libmount.so.1.1.0

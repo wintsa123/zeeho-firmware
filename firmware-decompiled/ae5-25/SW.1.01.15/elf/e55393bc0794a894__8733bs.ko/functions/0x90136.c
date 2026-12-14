@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 trx_num_to_rf_type 的调用。
+// 功能：实现 rtw_chip_rftype_to_hal_rftype：处理相关业务逻辑；调用 trx_num_to_rf_type，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_chip_rftype_to_hal_rftype
 // 地址：0x90136
 // 组件：8733bs.ko

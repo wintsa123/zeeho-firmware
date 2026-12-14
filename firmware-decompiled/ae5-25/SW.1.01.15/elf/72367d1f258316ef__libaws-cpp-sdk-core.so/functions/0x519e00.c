@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2nsetupmiddleboxcompat 用于 early data；入参 param_1，主要调用 FUN_004e2f84、FUN_004b1d3e、FUN_004fbab4，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00519e00
 // 地址：0x519e00
 // 组件：libaws-cpp-sdk-core.so

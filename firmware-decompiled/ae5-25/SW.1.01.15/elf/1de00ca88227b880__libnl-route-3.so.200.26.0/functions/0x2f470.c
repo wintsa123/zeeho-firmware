@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_rwlock_wrlock、pthread_rwlock_unlock 的调用。
+// 功能：实现 rtnl_link_info_ops_lookup：查询、读取或获取所需数据；调用 pthread_rwlock_wrlock、FUN_0002f430、pthread_rwlock_unlock，操作全局量 DAT_000733c0，根据条件分支处理，读写参数对象字段。
 // 名称：rtnl_link_info_ops_lookup
 // 地址：0x2f470
 // 组件：libnl-route-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、tcp_fragment 的调用。
+// 功能：判断 skb 是否部分落在 SACK 区间内，必要时按边界调用 tcp_fragment 拆分并返回匹配类型。
 // 名称：tcp_match_skb_to_sack
 // 地址：0xc065fd20
 // 组件：Linux

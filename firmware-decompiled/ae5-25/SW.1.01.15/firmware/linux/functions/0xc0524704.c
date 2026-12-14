@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 显示磁盘事件位：根据 ev->events 输出 media_change、eject_request 标志字符串。
 // 名称：__disk_events_show
 // 地址：0xc0524704
 // 组件：Linux

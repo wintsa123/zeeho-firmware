@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、__aeabi_uldivmod 的调用。
+// 功能：按给定频率进行时间换算：把 param_1 表示的时间从旧频率缩放到新频率，带溢出检测并可通过 param_7 返回比例余数。
 // 名称：FUN_004083a4
 // 地址：0x4083a4
 // 组件：libaws-cpp-sdk-core.so

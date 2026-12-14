@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的设置路径（usb_hub_level_set_write），调用 __memzero、arm_copy_from_user、simple_strtoull。
+// 功能：设置 USB hub 调试级别：限制输入 64 字节，copy_from_user 后用 simple_strtoull 转十进制并写入全局字节 DAT_c0825024。
 // 名称：usb_hub_level_set_write
 // 地址：0xc0614c2c
 // 组件：Linux

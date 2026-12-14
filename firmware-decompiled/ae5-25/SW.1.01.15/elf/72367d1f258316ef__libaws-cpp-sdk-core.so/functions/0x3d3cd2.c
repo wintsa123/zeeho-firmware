@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_cget 的调用。
+// 功能：返回 std::string→std::string 哈希表的键哈希仿函数 std::hash<std::string> 引用（_M_hash 成员）。
 // 名称：_M_h1
 // 地址：0x3d3cd2
 // 组件：libaws-cpp-sdk-core.so

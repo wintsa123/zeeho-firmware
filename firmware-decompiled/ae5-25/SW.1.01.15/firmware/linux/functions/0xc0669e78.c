@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、sk_forced_mem_schedule 的调用。
+// 功能：发送 TCP FIN：写队列为空时分配新 skb，否则复用末尾 skb（必要时复制）；设置 FIN/ACK 标志、序号与内存计费，挂入发送队列后按当前 MSS 推送待发帧。
 // 名称：tcp_send_fin
 // 地址：0xc0669e78
 // 组件：Linux

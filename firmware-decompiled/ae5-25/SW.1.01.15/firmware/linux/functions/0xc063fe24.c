@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qdisc_lookup_ops、nla_strlcpy 的调用。
+// 功能：按类型名创建 qdisc 实例：查找 qdisc_ops（缺失时请求加载 sch_%s 模块），qdisc_alloc 分配，设置句柄（显式或自动生成 0x8000 起的唯一 handle）与类标志，调用 ops->init 初始化；分配 per-CPU 统计、获取 stab、创建 estimator 并加入散列表；失败逐项释放并返回错误码，qdisc 指针通过出参返回。
 // 名称：qdisc_create
 // 地址：0xc063fe24
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、QList 的调用。
+// 功能：QList<QPoint>::mid(int,int)：返回从指定起点截取的子列表，先按列表长度修正越界参数；整段时直接拷贝，否则新建 QListData 并 node_copy 指定区间。
 // 名称：mid
 // 地址：0xbabb4
 // 组件：libdashclustoractivity.so

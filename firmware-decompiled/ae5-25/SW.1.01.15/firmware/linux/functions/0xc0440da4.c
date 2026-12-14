@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的设置路径（irq_set_chip_and_handler_name），调用 irq_set_chip、__irq_set_handler。
+// 功能：一次性为 IRQ 设置 irq_chip、流控处理函数与 handler 名称
 // 名称：irq_set_chip_and_handler_name
 // 地址：0xc0440da4
 // 组件：Linux

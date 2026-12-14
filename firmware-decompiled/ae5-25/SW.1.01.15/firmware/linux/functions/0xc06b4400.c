@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_mc_reset、mld_del_delrec 的调用。
+// 功能：设备up时恢复IPv6组播：ipv6_mc_reset复位接口状态，mld_del_delrec清延迟记录，遍历组调用igmp6_group_added重新加入。
 // 名称：ipv6_mc_up
 // 地址：0xc06b4400
 // 组件：Linux

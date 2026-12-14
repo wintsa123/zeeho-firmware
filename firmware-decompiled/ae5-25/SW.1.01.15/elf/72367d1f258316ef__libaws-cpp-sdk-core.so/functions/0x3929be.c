@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::streambuf::setp、std::streambuf::setg 的调用。
+// 功能：str()：用传入字符串重置缓冲内容、容量和读写指针（清空并载入新内容）。
 // 名称：str
 // 地址：0x3929be
 // 组件：libaws-cpp-sdk-core.so

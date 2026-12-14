@@ -1,4 +1,4 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：初始化辅助代码片段（反编译严重失真、指令地址重叠）：内含 iostream 初始化、std::string::append 及 __aeabi_atexit 注册；可见对全局 Init 对象与字符串对象的构造和退出清理登记。
 // 名称：FUN_000aab20
 // 地址：0xaab20
 // 组件：libdashclustoractivity.so

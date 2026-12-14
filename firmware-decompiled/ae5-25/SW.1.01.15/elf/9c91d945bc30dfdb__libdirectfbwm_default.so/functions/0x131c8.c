@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_bug、dfb_gfxcard_blit 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 direct_messages_bug、dfb_gfxcard_blit，使用字符串 "dfb_region_from_rotated"，并访问全局量 LAB_00013202，根据条件分支处理。
 // 名称：FUN_000131c8
 // 地址：0x131c8
 // 组件：libdirectfbwm_default.so

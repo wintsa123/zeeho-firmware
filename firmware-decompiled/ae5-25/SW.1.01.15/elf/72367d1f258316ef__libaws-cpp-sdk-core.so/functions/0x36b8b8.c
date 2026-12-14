@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetCredentialsProfileFilename_abi_cxx11_、std::__cxx11::string::find_last_of 的调用。
+// 功能：ProfileConfigFileAWSCredentialsProvider 的 GetProfileDirectory 实现：确定 AWS 配置/凭据 profile 目录，优先使用环境变量配置，否则使用用户主目录下的 .aws。
 // 名称：GetProfileDirectory[abi:cxx11]
 // 地址：0x36b8b8
 // 组件：libaws-cpp-sdk-core.so

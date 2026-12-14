@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lseek 的调用。
+// 功能：实现 getdirentries：处理相关业务逻辑；调用 lseek、FUN_41de1908，根据条件分支处理，返回处理结果。
 // 名称：getdirentries
 // 地址：0x41de2018
 // 组件：libc-2.30.so

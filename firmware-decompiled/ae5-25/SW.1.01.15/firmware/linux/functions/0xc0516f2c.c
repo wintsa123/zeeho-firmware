@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 flush_dcache_page、__memzero 的调用。
+// 功能：把 bio 对应的全部数据区清零：按 bvec 迭代器逐段计算页地址和长度，用 __memzero 清零每个片段并 flush_dcache_page，直到 bio 剩余字节数为零。
 // 名称：zero_fill_bio
 // 地址：0xc0516f2c
 // 组件：Linux

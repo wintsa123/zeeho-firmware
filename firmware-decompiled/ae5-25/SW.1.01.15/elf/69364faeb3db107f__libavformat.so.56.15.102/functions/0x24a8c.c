@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_feof、avio_seek 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avio_feof、avio_seek、av_log、av_new_packet、avio_read，使用字符串 "invalid packet size: %d "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00024a8c
 // 地址：0x24a8c
 // 组件：libavformat.so.56.15.102

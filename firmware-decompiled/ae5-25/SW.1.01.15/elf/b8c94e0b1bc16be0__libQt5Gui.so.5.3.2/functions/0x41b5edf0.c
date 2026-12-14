@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、QImage::QImage 的调用。
+// 功能：内部函数：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、__cxa_guard_acquire、QImage::QImage、FUN_41b5fcac、__cxa_guard_release，操作全局量 DAT_41bfac00、DAT_41bfac04，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41b5edf0
 // 地址：0x41b5edf0
 // 组件：libQt5Gui.so.5.3.2

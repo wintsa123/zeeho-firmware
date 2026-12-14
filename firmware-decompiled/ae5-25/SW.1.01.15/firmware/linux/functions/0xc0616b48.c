@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__get_user_4 的调用。
+// 功能：把内核 sockaddr 复制到用户空间：长度上限 128，读取用户传入长度，截断为实际地址长度，copy_to_user 并用 put_user 回写长度。
 // 名称：move_addr_to_user
 // 地址：0xc0616b48
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、_setjmp 的调用。
+// 功能：实现 tjDecompressHeader3：处理相关业务逻辑；调用 builtin_strncpy、_setjmp、FUN_0004a358、FUN_00022330、FUN_0003efa0，使用字符串 "Invalid h"，并访问全局量 DAT_000621d4，按多分支选择处理路径。
 // 名称：tjDecompressHeader3
 // 地址：0x40e88
 // 组件：libturbojpeg.so.0.1.0

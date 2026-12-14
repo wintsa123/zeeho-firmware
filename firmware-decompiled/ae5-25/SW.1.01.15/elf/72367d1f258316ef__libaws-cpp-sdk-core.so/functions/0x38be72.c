@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gmtime_r 的调用。
+// 功能：调用 gmtime_r 将给定 Unix 时间戳转换为 UTC 时间 tm 结构。
 // 名称：GMTime
 // 地址：0x38be72
 // 组件：libaws-cpp-sdk-core.so

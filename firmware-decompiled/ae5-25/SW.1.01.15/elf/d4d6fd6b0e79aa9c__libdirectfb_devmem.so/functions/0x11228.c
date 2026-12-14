@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_error、direct_calloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 direct_messages_error、direct_calloc、core_arena_get_shared_field、FUN_00011100、dfb_surface_pool_join，使用字符串 "System/DevMem: Please supply \'video-phys = 0…"，并访问全局量 DAT_00023118，根据条件分支处理。
 // 名称：FUN_00011228
 // 地址：0x11228
 // 组件：libdirectfb_devmem.so

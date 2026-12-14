@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：互斥锁快速路径(mutex_lock)：原子递减锁计数，结果非负(1→0)表示成功获取并直接返回；若结果为负(锁已被占用或有等待者)则调用 __mutex_lock_slowpath 进入慢路径睡眠等待。
 // 名称：mutex_lock
 // 地址：0xc06cdc88
 // 组件：Linux

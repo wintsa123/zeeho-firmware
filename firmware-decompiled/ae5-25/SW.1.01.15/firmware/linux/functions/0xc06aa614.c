@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_put、__memzero 的调用。
+// 功能：向 NDISC 报文追加地址选项（源/目标链路层地址），按选项长度写入并填充对齐字节。
 // 名称：__ndisc_fill_addr_option
 // 地址：0xc06aa614
 // 组件：Linux

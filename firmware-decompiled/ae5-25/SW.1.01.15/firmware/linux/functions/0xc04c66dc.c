@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、proc_fill_cache 的调用。
+// 功能：读取 /proc/pid 下静态条目目录：输出 . 与 ..，通过 get_pid_task 获取 task，按 dir_context.pos 计算 pid_entry 数组偏移（去掉前两项），逐条以 proc_pident_instantiate 作为回调调用 proc_fill_cache 输出条目名；结束释放 task。
 // 名称：proc_pident_readdir
 // 地址：0xc04c66dc
 // 组件：Linux

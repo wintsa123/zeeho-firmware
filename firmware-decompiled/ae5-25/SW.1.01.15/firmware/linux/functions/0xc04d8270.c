@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __getblk_gfp、CARRY4 的调用。
+// 功能：把 FAT 表写入镜像到所有 FAT 副本：逐副本获取 buffer、加锁拷贝数据、标记脏并同步，释放旧 buffer。
 // 名称：fat_mirror_bhs
 // 地址：0xc04d8270
 // 组件：Linux

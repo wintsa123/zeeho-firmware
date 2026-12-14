@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::split、QListData::erase 的调用。
+// 功能：实现 create：初始化、分配或创建对象并建立所需关联；调用 block、QPlatformInputContextFactory::create、QString::split、FUN_41adab00、FUN_41ad6a76，操作全局量 DAT_41bfa79c、LAB_41ada876，根据条件分支处理，返回处理结果。
 // 名称：create
 // 地址：0x41ada7dc
 // 组件：libQt5Gui.so.5.3.2

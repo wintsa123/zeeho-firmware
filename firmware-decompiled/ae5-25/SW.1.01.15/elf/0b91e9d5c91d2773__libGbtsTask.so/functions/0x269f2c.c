@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_by_tbdaddr_acl_type、dm_acl_close 的调用。
+// 功能：实现 sm_unlock_acl_delayed_disconnect：清理、释放相关资源或注销对象；调用 dm_acl_find_by_tbdaddr_acl_type、dm_acl_close、__stack_chk_fail，根据条件分支处理。
 // 名称：sm_unlock_acl_delayed_disconnect
 // 地址：0x269f2c
 // 组件：libGbtsTask.so

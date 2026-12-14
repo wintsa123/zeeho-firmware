@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 close、setError 的调用。
+// 功能：实现 stop：清理、释放相关资源或注销对象；调用 QMagicsoundAudioInput::stop、close、setError、setState，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：stop
 // 地址：0x19b34
 // 组件：libqtaudio_magicsound.so.1.0.0

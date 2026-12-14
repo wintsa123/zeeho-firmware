@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsStructurallyValidUTF8、LogMessage::LogMessage 的调用。
+// 功能：实现 VerifyUTF8StringFallback：检查条件或比较数据并返回判断结果；调用 google::protobuf::internal::WireFormat::VerifyUTF8StringFallback、IsStructurallyValidUTF8、LogMessage::LogMessage、LogMessage::~LogMessage，使用字符串 "parsing"，根据条件分支处理，返回处理结果。
 // 名称：VerifyUTF8StringFallback
 // 地址：0x93e74
 // 组件：libprotobuf.so.8.0.0

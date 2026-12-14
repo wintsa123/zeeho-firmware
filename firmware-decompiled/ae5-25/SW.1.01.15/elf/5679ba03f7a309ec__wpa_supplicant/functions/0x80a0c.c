@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x12a 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0007ecb4、FUN_00020f7a、FUN_0007f0ec、FUN_000204c8、FUN_0007f798，使用字符串 "KaY: My OLPN exhaustion"，并访问全局量 LAB_00080ab6，根据条件分支处理。
 // 名称：FUN_00080a0c
 // 地址：0x80a0c
 // 组件：wpa_supplicant

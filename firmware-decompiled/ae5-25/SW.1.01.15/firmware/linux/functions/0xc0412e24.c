@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 flush_icache_alias、v7_coherent_user_range 的调用。
+// 功能：uprobe xol 访问后的缓存同步：存在指令别名时走 flush_icache_alias，否则用 v7_coherent_user_range 刷新用户 I-cache
 // 名称：flush_uprobe_xol_access
 // 地址：0xc0412e24
 // 组件：Linux

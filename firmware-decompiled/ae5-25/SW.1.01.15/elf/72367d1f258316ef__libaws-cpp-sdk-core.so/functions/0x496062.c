@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s2n_config_new_minimal、__tls_get_addr 的调用。
+// 功能：分配并初始化 s2n_config，加载默认密码套件偏好、分配器和工作回调
 // 名称：s2n_config_new
 // 地址：0x496062
 // 组件：libaws-cpp-sdk-core.so

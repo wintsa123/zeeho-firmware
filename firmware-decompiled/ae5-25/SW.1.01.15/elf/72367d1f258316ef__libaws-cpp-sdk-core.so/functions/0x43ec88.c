@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_h2_validate_stream_id 的调用。
+// 功能：创建 HEADERS 或 PUSH_PROMISE 帧对象：校验流 ID、关联流 ID，分配 0x4c 字节结构与 0x80 字节头块缓冲，保存头列表引用、END_STREAM/PUSH 参数及 priority 字段，失败时释放
 // 名称：FUN_0043ec88
 // 地址：0x43ec88
 // 组件：libaws-cpp-sdk-core.so

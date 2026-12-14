@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4 的调用。
+// 功能：实现 MemoryPool_Alloc：初始化、分配或创建对象并建立所需关联；调用 pthread_mutex_lock、CARRY4、pthread_mutex_unlock、malloc，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：MemoryPool_Alloc
 // 地址：0x16fce4
 // 组件：libECSDK.so

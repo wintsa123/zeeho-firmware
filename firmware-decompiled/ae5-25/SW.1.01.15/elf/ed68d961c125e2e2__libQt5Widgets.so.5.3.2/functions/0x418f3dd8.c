@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QLineEdit::cursorPosition、QVariant::toDouble 的调用。
+// 功能：实现 valueFromText：处理相关业务逻辑；调用 QDoubleSpinBox::valueFromText、FUN_4186dff2、QLineEdit::cursorPosition、FUN_418f39b6、QVariant::toDouble，返回处理结果。
 // 名称：valueFromText
 // 地址：0x418f3dd8
 // 组件：libQt5Widgets.so.5.3.2

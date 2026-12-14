@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 push_back 的调用。
+// 功能：Directory::GetAllFilePathsInDirectory：构造该目录的 DirectoryTree，初始化结果 vector，用收集回调执行广度优先遍历后返回全部文件路径。
 // 名称：FUN_00342074
 // 地址：0x342074
 // 组件：libaws-cpp-sdk-core.so

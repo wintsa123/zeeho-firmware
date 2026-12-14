@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的移除路径（usb_hub_remove_port_device），调用 warn_slowpath_fmt、__pm_runtime_resume、sysfs_remove_link。
+// 功能：移除 hub 端口设备：解除 peer 链接与 PM 关联、注销 device 并清端口数组。
 // 名称：usb_hub_remove_port_device
 // 地址：0xc05cb8e8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_zalloc、ERR_put_error 的调用。
+// 功能：实现 BN_BLINDING_new：初始化、分配或创建对象并建立所需关联；调用 CRYPTO_zalloc、ERR_put_error、CRYPTO_THREAD_lock_new、CRYPTO_free、BN_BLINDING_set_current_thread，使用字符串 "crypto/bn/bn_blind.c"，并访问全局量 LAB_0008ba4a，根据条件分支处理。
 // 名称：BN_BLINDING_new
 // 地址：0x8b9d0
 // 组件：libcrypto.so.1.1

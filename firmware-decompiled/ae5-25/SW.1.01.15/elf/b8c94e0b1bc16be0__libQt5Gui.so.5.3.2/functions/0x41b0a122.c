@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFontPrivate::engineForScript 的调用。
+// 功能：实现 family：处理相关业务逻辑；调用 QFontInfo::family、QFontPrivate::engineForScript、FUN_41ad6a76，返回处理结果。
 // 名称：family
 // 地址：0x41b0a122
 // 组件：libQt5Gui.so.5.3.2

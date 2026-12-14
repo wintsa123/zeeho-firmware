@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 CsrHciExtractAclHeader：查询、读取或获取所需数据；读写参数对象字段。
 // 名称：CsrHciExtractAclHeader
 // 地址：0x2961c8
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：重新初始化 tag set 中的全部请求：当 tag_set 提供 init_request 回调时，遍历各 hw 队列已分配的每个请求并调用该回调，返回错误码或 0。
 // 名称：blk_mq_reinit_tagset
 // 地址：0xc05229c0
 // 组件：Linux

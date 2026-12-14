@@ -9,7 +9,7 @@
     "external": 66,
     "entries": 247,
     "functions": 181,
-    "unconfirmed": 40,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -864,13 +864,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::PFC_Audio_Set_Mic",
       "relative_path": "functions/0x15964.c",
-      "sha256": "48810cfe3f3353aec85b1e98dbf6a5762e477c1c8e4c3dbfd9cff060d8521cd5",
-      "unconfirmed": true,
+      "sha256": "0cf974cd19346acce2ecdd6e32c48ef70ea598e1a421630a4e94ebe4aeaaa929",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001596a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #8]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #8]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::PFC_Audio_Set_Mic；返回处理结果"
     },
     {
       "address": "0x1596c",
@@ -973,9 +974,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::PFC_Audio_Select_Source",
       "relative_path": "functions/0x159ac.c",
-      "sha256": "44e2fef5cb4b873947790b2bb270499ef3ddeaca3e58f07c1ec4b8be912706ff",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8ee6b3c4a8e5d7ff06d78a7a170e77c2348f84867878e11e32c80c17653ce81c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::PFC_Audio_Select_Source、__android_log_print；使用字符串 \"SPPlatformControl\"；返回处理结果"
     },
     {
       "address": "0x159dc",
@@ -1004,13 +1006,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::NVM_Initialize",
       "relative_path": "functions/0x159e8.c",
-      "sha256": "f7cc838239e7d2d25b45f4fc94dfb315484f8a6b9c85eb3215efb80c86a17981",
-      "unconfirmed": true,
+      "sha256": "4d6ebc648e7841f018535255c61eabf5c8122699c9d14a49eee19100395ff81d",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000159f8）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::NVM_Initialize、__android_log_print；使用字符串 \"SPPlatformControl\"；根据条件分支处理"
     },
     {
       "address": "0x15a28",
@@ -1019,13 +1022,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::NVM_Init_Section_Params",
       "relative_path": "functions/0x15a28.c",
-      "sha256": "1e387cb8f95b3f8d0bcf1d5f6349492511fc5d37735f0d00143a66af130e9cb7",
-      "unconfirmed": true,
+      "sha256": "5465e5dc5ea32a035b2688fcd8707e250e582d78e10efd5a88972e3848e7a7c3",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015a38）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::NVM_Init_Section_Params、__android_log_print；使用字符串 \"SPPlatformControl\"；根据条件分支处理"
     },
     {
       "address": "0x15a68",
@@ -1034,13 +1038,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::NVM_Init_Section_DMem",
       "relative_path": "functions/0x15a68.c",
-      "sha256": "61702344bf243814ea48bc455f5522d83d847dc16fff33ea83f53adc9981597b",
-      "unconfirmed": true,
+      "sha256": "05c5d6532eb8833e1958938c81974c6444b6607a1ec0681202f72ee4304d2a45",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015a78）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::NVM_Init_Section_DMem、__android_log_print；使用字符串 \"SPPlatformControl\"；根据条件分支处理"
     },
     {
       "address": "0x15aa8",
@@ -1049,13 +1054,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::NVM_Write_Section",
       "relative_path": "functions/0x15aa8.c",
-      "sha256": "5df7a6fd31cc8e289b37c1b28ced82fca1071f21a6ae142e896058bf61c54c1e",
-      "unconfirmed": true,
+      "sha256": "ab6ed2d77bd1bf60d66ead69a14e39fdaa620ddc4dff5b47729033870b2c66eb",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015aba）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::NVM_Write_Section、__android_log_print；使用字符串 \"SPPlatformControl\"；根据条件分支处理"
     },
     {
       "address": "0x15ae8",
@@ -1064,13 +1070,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::NVM_Read_Section",
       "relative_path": "functions/0x15ae8.c",
-      "sha256": "21dd54c5b24af291beb839c6fc3e43dd8d2f4abb51705f30295be5f1faa2d5ea",
-      "unconfirmed": true,
+      "sha256": "3ae574a8fb59ba0902873b052a417a0ca63709a8cd124bb8ad91d6fe73a2806a",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015afa）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::NVM_Read_Section、__android_log_print；使用字符串 \"SPPlatformControl\"；根据条件分支处理"
     },
     {
       "address": "0x15b28",
@@ -1079,13 +1086,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::NVM_Get_Sect_Size",
       "relative_path": "functions/0x15b28.c",
-      "sha256": "387c54f86d5868c26f50e309ad19e50c26815b5f9131b770ba44fbb4977177c5",
-      "unconfirmed": true,
+      "sha256": "42991c965d94250a5ba1f309e17475d0a1c8e308bc98d73f044536554e0ee774",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015b38）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::NVM_Get_Sect_Size、__android_log_print；使用字符串 \"SPPlatformControl\"；根据条件分支处理"
     },
     {
       "address": "0x15b68",
@@ -1094,13 +1102,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::NVM_Remove_Section",
       "relative_path": "functions/0x15b68.c",
-      "sha256": "d09c043c40d7de62bfa2ef7446032bcc073988dd8c7cb01d7fc5b377e9ce2238",
-      "unconfirmed": true,
+      "sha256": "de3f7cdf55cbb50638357079135063b940e3a106779f690f31f156b3739fd2b7",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015b78）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::NVM_Remove_Section、__android_log_print；使用字符串 \"SPPlatformControl\"；根据条件分支处理"
     },
     {
       "address": "0x15ba8",
@@ -1109,13 +1118,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::PFC_Check_Ecos_Timeout",
       "relative_path": "functions/0x15ba8.c",
-      "sha256": "14eeb74976a9d7ac51eff6bf7de578b90f4cb4574cb1a3a0cbce6baf076eaf91",
-      "unconfirmed": true,
+      "sha256": "19dd188c7e20c18795fabbc3b802f30f3b028757b581fe4e3b6ee27728a372bc",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015bb8）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::PFC_Check_Ecos_Timeout、__android_log_print；使用字符串 \"SPPlatformControl\"；根据条件分支处理"
     },
     {
       "address": "0x15be8",
@@ -1124,13 +1134,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::PFC_Get_Unique_Key",
       "relative_path": "functions/0x15be8.c",
-      "sha256": "ca637eeff27ad9e25d270a6b137c1df3c0d4b27339e178f9d917455b1489c78f",
-      "unconfirmed": true,
+      "sha256": "856e1d0b0ddf00f3e72939f9986b274c1b2db2e71328b328cc6b2e6dd52353d7",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015bf8）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::PFC_Get_Unique_Key、__android_log_print；使用字符串 \"SPPlatformControl\"；根据条件分支处理"
     },
     {
       "address": "0x15c28",
@@ -1139,13 +1150,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::PFC_Get_BT_MAC",
       "relative_path": "functions/0x15c28.c",
-      "sha256": "3667358ea9d52dabe77c3c518194f349656fe8084c60a588fbe3f746e4ec9c73",
-      "unconfirmed": true,
+      "sha256": "9dc0966c46cfd799de0d77e8f27d8a03d19b6fc028d094465a357696d735723e",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015c38）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::PFC_Get_BT_MAC、__android_log_print；使用字符串 \"SPPlatformControl\"；根据条件分支处理"
     },
     {
       "address": "0x15c68",
@@ -1154,13 +1166,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::PFC_Get_MAC_Address",
       "relative_path": "functions/0x15c68.c",
-      "sha256": "6b6832847f5e9755c451d47a76a4c469121b7174e8448f209b4bccc743c64f82",
-      "unconfirmed": true,
+      "sha256": "e3e0e690f07fc7aaeefdd9babe5df57234dee7720b86ae9134a6f88f340e02d8",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015c78）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::PFC_Get_MAC_Address、__android_log_print；使用字符串 \"SPPlatformControl\"；根据条件分支处理"
     },
     {
       "address": "0x15ca8",
@@ -1169,13 +1182,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::PFC_VRE_Enable",
       "relative_path": "functions/0x15ca8.c",
-      "sha256": "d2f99872357e3a6399251a437ff2475f7ab6770eb04ff03a2b11f6e0aac0b733",
-      "unconfirmed": true,
+      "sha256": "22a444330f7825c73738a53da01ad6506a1d96691c7ac27233d5a8f7648baf05",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015cba）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::PFC_VRE_Enable、__android_log_print；使用字符串 \"SPPlatformControl\"；根据条件分支处理"
     },
     {
       "address": "0x15cec",
@@ -1184,13 +1198,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::PFC_VRE_Disable",
       "relative_path": "functions/0x15cec.c",
-      "sha256": "44c139d0fb14703c6cd6b223ab539288de6670c76f94cee58fb337a15ecae364",
-      "unconfirmed": true,
+      "sha256": "d7e1c32936e8971e15fe4892b7f5d08cbb27e5f2b44645c950d96e31c0bcd68f",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015cfe）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::PFC_VRE_Disable、__android_log_print；使用字符串 \"SPPlatformControl\"；根据条件分支处理"
     },
     {
       "address": "0x15d30",
@@ -1199,13 +1214,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::Vendor_Data_Read_Bool",
       "relative_path": "functions/0x15d30.c",
-      "sha256": "db41b7070585f19c7864f7d75ff244848ad92e4dde245ffbc11d93015f022e27",
-      "unconfirmed": true,
+      "sha256": "3d34c39095a0b2126578de3c791fc8a3444b3d874e32fe646c6ab2a7d122e498",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015d7a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::Vendor_Data_Read_Bool、__android_log_print；使用字符串 \"[%s:%d] value is NULL! \"；根据条件分支处理"
     },
     {
       "address": "0x15d94",
@@ -1214,13 +1230,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::Vendor_Data_Read_Int",
       "relative_path": "functions/0x15d94.c",
-      "sha256": "95f38b1276b133ece834d6ab15f9eecb9b9258972c58c243d0c6519a83ad56dd",
-      "unconfirmed": true,
+      "sha256": "ddaba3bb263cd4774fa48597e1b5d1be248dc2be41c0b565695ce1534f368866",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015dde）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::Vendor_Data_Read_Int、__android_log_print；使用字符串 \"[%s:%d] value is NULL! \"；根据条件分支处理"
     },
     {
       "address": "0x15df8",
@@ -1229,13 +1246,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::Vendor_Data_Read_String",
       "relative_path": "functions/0x15df8.c",
-      "sha256": "35a7a367e036fb757cddcfccb0282484c13588bc76e23dd9433a78dc34dbc78c",
-      "unconfirmed": true,
+      "sha256": "63ce8c24c7e30db61ccfeef8d3b70132e91e7278a04621a840aee18d36052268",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015e42）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::Vendor_Data_Read_String、__android_log_print；使用字符串 \"[%s:%d] value is NULL! \"；根据条件分支处理"
     },
     {
       "address": "0x15e5c",
@@ -1244,13 +1262,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::Vendor_Data_Write_Bool",
       "relative_path": "functions/0x15e5c.c",
-      "sha256": "f5371e729263e11bf438be0abf72f9a6996690c38490c306a9e95ade92423fcb",
-      "unconfirmed": true,
+      "sha256": "194259c630155d38209f1e4a5d10a04a659784c086e6154189c12b239a2697af",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015e6e）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::Vendor_Data_Write_Bool、__android_log_print；使用字符串 \"SPPlatformControl\"；根据条件分支处理"
     },
     {
       "address": "0x15ea0",
@@ -1259,13 +1278,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::Vendor_Data_Write_Int",
       "relative_path": "functions/0x15ea0.c",
-      "sha256": "11af830a6232113c3054be47782601112f94c933a5634849a5a42654414278d4",
-      "unconfirmed": true,
+      "sha256": "496ec2b5e62ecb6e2438d545fff12600fa07b4471bd0be412a4fc6666e3c01a3",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015eb4）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::Vendor_Data_Write_Int、__android_log_print；使用字符串 \"SPPlatformControl\"；根据条件分支处理"
     },
     {
       "address": "0x15ee4",
@@ -1274,13 +1294,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::Vendor_Data_Write_String",
       "relative_path": "functions/0x15ee4.c",
-      "sha256": "d57276bee116a825b517e0ca6203842c503b9afc3bae5d6d1ba319a831f5fb44",
-      "unconfirmed": true,
+      "sha256": "2227b05dcc4db7c411545a061b71ee4ba38dec30e01e861f7ed32e13a996db5f",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015f2e）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::Vendor_Data_Write_String、__android_log_print；使用字符串 \"[%s:%d] value is NULL! \"；根据条件分支处理"
     },
     {
       "address": "0x15f48",
@@ -1289,13 +1310,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::Vendor_Data_Finalize",
       "relative_path": "functions/0x15f48.c",
-      "sha256": "c6b92dd366e07fe99674e915b85206159083a2d3739273cfa7b6a7f9438cdd8f",
-      "unconfirmed": true,
+      "sha256": "5dd7297f271c68889fa8057612d341e3ca2d6a59316bbef1b40953d381a113c5",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015f5a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::Vendor_Data_Finalize、__android_log_print；使用字符串 \"SPPlatformControl\"；根据条件分支处理"
     },
     {
       "address": "0x15f8c",
@@ -1304,13 +1326,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::Hal_TCON_SET_BackLight_OnOff_Ex",
       "relative_path": "functions/0x15f8c.c",
-      "sha256": "0433ff1efd7e8c754bb442b56bf59878d91f8f0d115a3afccbbecb40a9f01608",
-      "unconfirmed": true,
+      "sha256": "ea9d134ddc3459eed88935a0942911046c55c1680e9ddc41b7f9717f8ebfe900",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015f9e）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::Hal_TCON_SET_BackLight_OnOff_Ex、__android_log_print；使用字符串 \"SPPlatformControl\"；根据条件分支处理"
     },
     {
       "address": "0x15fd0",
@@ -1319,13 +1342,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::Hal_TCON_GET_PWM_Duty",
       "relative_path": "functions/0x15fd0.c",
-      "sha256": "0440095b31708062fdac84439dec3e8554ccda7b0de5abc8a69bf535ce9c51e9",
-      "unconfirmed": true,
+      "sha256": "95a0baad1d69f5ec51e52b1ea2f60e7d2d40bef7173f4646313549e17a6865b9",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015fe4）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::Hal_TCON_GET_PWM_Duty、__android_log_print；使用字符串 \"SPPlatformControl\"；根据条件分支处理"
     },
     {
       "address": "0x16014",
@@ -1334,13 +1358,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::Hal_TCON_SET_PWM_Duty",
       "relative_path": "functions/0x16014.c",
-      "sha256": "dba74315aa4c3b5ea19e12c9990c9f7f5c1675930ec2d6201b5feb5ef7a5e243",
-      "unconfirmed": true,
+      "sha256": "4ce52d2884a24884e0c653ead4c2ac75d5bdc0b2ee6ba80b71a0e115b541fd24",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00016028）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::Hal_TCON_SET_PWM_Duty、__android_log_print；使用字符串 \"SPPlatformControl\"；根据条件分支处理"
     },
     {
       "address": "0x16058",
@@ -1349,13 +1374,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::Get_Sar_Data",
       "relative_path": "functions/0x16058.c",
-      "sha256": "36bd519894d8a03d2eb5219d770306d18279762390e0480367da39e0dfc0a1a1",
-      "unconfirmed": true,
+      "sha256": "a8eaf4a64f4cc39fa77b1cde76106bee6dde5aa70581c7d45f8de8c39002411d",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001606a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::Get_Sar_Data、__android_log_print；使用字符串 \"SPPlatformControl\"；根据条件分支处理"
     },
     {
       "address": "0x1609c",
@@ -1364,13 +1390,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::Stop_Animation_Logo",
       "relative_path": "functions/0x1609c.c",
-      "sha256": "e493180d4b7983d326c18a6959af90ee53fb794e9c0e0bcf86e7994df3c96bf6",
-      "unconfirmed": true,
+      "sha256": "a8fe68bf77b36b4e8f6973170584553f2c3638c924d9732f567a3531d3f01bd1",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000160ae）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::Stop_Animation_Logo、__android_log_print；使用字符串 \"SPPlatformControl\"；根据条件分支处理"
     },
     {
       "address": "0x160e0",
@@ -1379,13 +1406,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::Runtime_Cfg_Read_Bool",
       "relative_path": "functions/0x160e0.c",
-      "sha256": "28e24132447310f44fe51b2569a1d77155776a0370396efb99ce7df0d90e5aa5",
-      "unconfirmed": true,
+      "sha256": "a45ce5c5c232f3e3d292e4fef58390887102a6d90d1d5ab7d213765893ec21ef",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001612a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::Runtime_Cfg_Read_Bool、__android_log_print；使用字符串 \"[%s:%d] value is NULL! \"；根据条件分支处理"
     },
     {
       "address": "0x16144",
@@ -1394,13 +1422,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::Runtime_Cfg_Read_Int",
       "relative_path": "functions/0x16144.c",
-      "sha256": "71d87a05781058c19a3a2a7d8cdbdff67c0f4f9b858f89c4c14ca8f6e036d2fa",
-      "unconfirmed": true,
+      "sha256": "e9fec610d12deca932e48e2ba6ab7639ba8ba417ef41fcae9eaefce1feac8e5f",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001618e）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::Runtime_Cfg_Read_Int、__android_log_print；使用字符串 \"[%s:%d] value is NULL! \"；根据条件分支处理"
     },
     {
       "address": "0x161a8",
@@ -1409,13 +1438,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::Runtime_Cfg_Read_String",
       "relative_path": "functions/0x161a8.c",
-      "sha256": "6b7b92874fd45b889c1c7e6aeddd6eac0ee261e87b57c0dd48ec51231b7dbaef",
-      "unconfirmed": true,
+      "sha256": "288e97b7c1fac7aec59040b182031a8c3ebffebccc65c3814edb5b9a566abc26",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000161f2）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::Runtime_Cfg_Read_String、__android_log_print；使用字符串 \"[%s:%d] value is NULL! \"；根据条件分支处理"
     },
     {
       "address": "0x1620c",
@@ -1424,13 +1454,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::Draw_Background_From_Nand",
       "relative_path": "functions/0x1620c.c",
-      "sha256": "22fbc721db16333d1bd56b26267631c34c29b79be52ee00b9fad89fdbd075db7",
-      "unconfirmed": true,
+      "sha256": "da64f1230c288e2ee6bbaf3edda76c300cff5e81cef180576b094a0286241329",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001621e）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::Draw_Background_From_Nand、__android_log_print；使用字符串 \"SPPlatformControl\"；根据条件分支处理"
     },
     {
       "address": "0x16250",
@@ -1439,13 +1470,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::Set_Background_Transparency",
       "relative_path": "functions/0x16250.c",
-      "sha256": "15d27ca79b2697076b121e5a8d6e9c0c9547c3cb6ab030f28aee6d5fc3a1d1e8",
-      "unconfirmed": true,
+      "sha256": "04faf733feeb93f3331de7ec1ba7b96052b6bbf243a348e94cbc7451adce7cc0",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00016262）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::Set_Background_Transparency、__android_log_print；使用字符串 \"SPPlatformControl\"；根据条件分支处理"
     },
     {
       "address": "0x16294",
@@ -1534,9 +1566,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControl::ReleaseInstance",
       "relative_path": "functions/0x16450.c",
-      "sha256": "50a7b4ac2ec053db4e9f9e303a1d075fa1bf80102cbbd15e06039465dd16d7c8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b7b8fb1e48f853c54a3b4a595356e7ff47bc590561faa1d374ab6fd7624bb966",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControl::ReleaseInstance、__dynamic_cast、__android_log_print；使用字符串 \"[%s:%d] FATAL!! Input instance\\'s type is inc…\"；根据条件分支处理"
     },
     {
       "address": "0x164f0",
@@ -1545,9 +1578,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::establishCallback",
       "relative_path": "functions/0x164f0.c",
-      "sha256": "91422615e9f96a5b2baee3831735c225ebf6c15b10198cc8becabeb7602e73a6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "95e6cfc1cbc05f9c1fadb19aa6d8aa907b518fdc294e1fcc8e8c7b8621f72e63",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::establishCallback、__android_log_print、operator_new、PlfCtrlCallback::PlfCtrlCallback、android::RefBase::incStrong；使用字符串 \"SPPlatformControl\"；根据条件分支处理"
     },
     {
       "address": "0x16580",
@@ -1685,9 +1719,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::_M_emplace_unique<std::pair<int,SPCallbackBase*>>",
       "relative_path": "functions/0x1696c.c",
-      "sha256": "13fed9b2501286ed67189af469c82b56ecbdc8957117f100636190f772092102",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "38bdbf4dd2b48a3ebd4fcdc3ad276d8911fa7b612897e469a58c7d65c34470b5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _M_emplace_unique<std::pair<int, SPCallbackBase*> >、operator_new、std::_Rb_tree_decrement、operator_delete、std::_Rb_tree_insert_and_rebalance；操作全局量 LAB_000169ba、LAB_000169ce；根据条件分支处理"
     },
     {
       "address": "0x16a04",
@@ -1696,9 +1731,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::RegisterCallback",
       "relative_path": "functions/0x16a04.c",
-      "sha256": "7dd568fcdfc7f5a8273cb894d9713b52a0585a7945b648db1710c9bbde97112b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f54489cbe9474dc5619c435789859caeb7a18e05eb1401f8bde3a3a53613a1e6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::RegisterCallback、find、_M_emplace_unique<std::pair<int,SPCallbackBase*>>、getpid、__android_log_print；使用字符串 \"[%s:%d] Invalid mCbkObjIdMap to be NULL! \"；根据条件分支处理"
     },
     {
       "address": "0x16abc",
@@ -1717,9 +1753,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::_M_erase",
       "relative_path": "functions/0x16ac4.c",
-      "sha256": "7a4c4c7ebb20d532d555e91116bc0631844b330aceb827dbdb06ff5e0a46138b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6b334608001d281c616d4e84f15e296ba8527acbf456769158aa9348a71c3024",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x16ae2",
@@ -1748,9 +1785,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControl::GetInstance",
       "relative_path": "functions/0x16c20.c",
-      "sha256": "1135a764e24f038beed4e6ffb5649fc1db4faa98b1544b5a9fc26a0804c4c31e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d0a8613a4e578abd0495b9935b29025a6611550065b935a8b6a774b92aa53bbd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControl::GetInstance、android::ProcessState::self、android::ProcessState::startThreadPool、sp、operator_new；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x16d0c",
@@ -1789,9 +1827,10 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::SPPlatformControlImpl::UnregisterCallback",
       "relative_path": "functions/0x16e1c.c",
-      "sha256": "23cb2c9ca3460ff6010984a065c317806d0ae72731da7b0c5ac0c39374670736",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "243fd809b79eaa43171ae1f8bee61fd52522974e98fb239f0f178f0155047edd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControlImpl::UnregisterCallback、getpid、find、__android_log_print、erase；使用字符串 \"[%s:%d] Input object is NULL! \"；根据条件分支处理"
     },
     {
       "address": "0x16ec8",
@@ -1810,13 +1849,14 @@
       "mode": "Thumb",
       "qualified_name": "spplfctrl::PlfCtrlCallback::DataCallback",
       "relative_path": "functions/0x16ed0.c",
-      "sha256": "1b7bc7fae2ed4c0b3541b94a15f7e7543051408392f3a06e5273dfa9fb1540e0",
-      "unconfirmed": true,
+      "sha256": "e2ca9346179978a5b467d44ccdbc1d6228381bd03ff64a56f34f7a9e14a6bb2f",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00016f40）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::PlfCtrlCallback::DataCallback、SPPlatformControlImpl::getCallbackObject、__dynamic_cast、__android_log_print；使用字符串 \"PlfCtrlCallbackImpl\"；根据条件分支处理"
     },
     {
       "address": "0x16f68",

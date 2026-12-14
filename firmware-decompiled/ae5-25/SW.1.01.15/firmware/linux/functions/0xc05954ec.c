@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、scsi_device_get 的调用。
+// 功能：在 host 设备链表中迭代：从游标开始找下一个可成功 get 的设备，支持调用方释放旧引用。
 // 名称：__scsi_iterate_devices
 // 地址：0xc05954ec
 // 组件：Linux

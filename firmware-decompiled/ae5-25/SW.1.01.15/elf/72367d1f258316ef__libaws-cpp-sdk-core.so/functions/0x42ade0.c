@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_current_clock_time 的调用。
+// 功能：维护入站流活跃时间：同样在 0→非 0 时记录时钟到 +0x160，在非 0→0 时累计持续时间到 +0x148 统计并更新 +0xe4 计数
 // 名称：FUN_0042ade0
 // 地址：0x42ade0
 // 组件：libaws-cpp-sdk-core.so

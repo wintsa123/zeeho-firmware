@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_item_new 的调用。
+// 功能：实现 X509_CERT_PAIR_new：初始化、分配或创建对象并建立所需关联；调用 ASN1_item_new，返回处理结果。
 // 名称：X509_CERT_PAIR_new
 // 地址：0x1d8ed8
 // 组件：libECSDK.so

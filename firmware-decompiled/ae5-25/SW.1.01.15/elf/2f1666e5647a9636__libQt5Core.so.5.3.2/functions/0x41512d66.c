@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRegExp::exactMatch 的调用。
+// 功能：实现 QStringList_lastIndexOf：处理相关业务逻辑；调用 QtPrivate::QStringList_lastIndexOf、FUN_41513156、FUN_414f55d0、QRegExp::exactMatch，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：QStringList_lastIndexOf
 // 地址：0x41512d66
 // 组件：libQt5Core.so.5.3.2

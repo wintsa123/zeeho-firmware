@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 bVar1 与掩码 0x80 按位与的结果是否为零。
+// 功能：实现 ASN1_PRINTABLE_type：处理相关业务逻辑；根据条件分支处理，包含循环遍历，使用常量 0xffffffdf，返回处理结果。
 // 名称：ASN1_PRINTABLE_type
 // 地址：0x20dc7c
 // 组件：libECSDK.so

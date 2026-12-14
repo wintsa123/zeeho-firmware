@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 coprocessor_movefromRt、FUN_0002514c，操作全局量 DAT_0004243c、DAT_00042460，根据条件分支处理。
 // 名称：FUN_00027a80
 // 地址：0x27a80
 // 组件：libgomp.so.1.0.0

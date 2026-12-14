@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见分配内存的操作。
+// 功能：实现 CsrMessageQueuePush：输出日志或调试信息；调用 CsrPmemAlloc、__stack_chk_fail，操作全局量 LAB_002b5d08、LAB_002b5cf8，根据条件分支处理，包含循环遍历。
 // 名称：CsrMessageQueuePush
 // 地址：0x2b5cb8
 // 组件：libGbtsTask.so

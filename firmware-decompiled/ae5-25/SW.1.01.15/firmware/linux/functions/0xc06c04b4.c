@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：packet mmap的VMA打开回调：递增packet socket的mapped计数。
 // 名称：packet_mm_open
 // 地址：0xc06c04b4
 // 组件：Linux

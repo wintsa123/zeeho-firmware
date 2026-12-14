@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的变更路径（fuse_change_attributes_common），调用 set_nlink。
+// 功能：按 fuse_attr 更新 inode 公共属性：递增属性版本并保存，复制 mode、nlink、uid/gid、size、blocks、时间戳及 rdev，并按文件类型/缓存模式更新缓存相关字段。
 // 名称：fuse_change_attributes_common
 // 地址：0xc04e78d4
 // 组件：Linux

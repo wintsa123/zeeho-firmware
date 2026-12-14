@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02ddbd6c、FUN_ram_02e6ac52。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02ddbd6c、FUN_ram_02e6ac52、FUN_ram_02e6a5da，使用字符串 "[%s:%d] VI header is NULL "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02d2a220
 // 地址：0x2d2a220
 // 组件：eCos

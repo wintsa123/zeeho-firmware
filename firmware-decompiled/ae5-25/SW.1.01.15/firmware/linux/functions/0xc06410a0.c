@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、__alloc_percpu_gfp 的调用。
+// 功能：创建通用 tcf 动作对象：按 ops->size 分配并初始化引用计数（+0x24=1）及绑定计数（+0x28），按需分配每 CPU 统计内存，未提供索引时生成新索引，按需通过 gen_new_estimator 建立估算器，最后写入 ops 并初始化动作链表头；失败返回 -ENOMEM。
 // 名称：tcf_hash_create
 // 地址：0xc06410a0
 // 组件：Linux

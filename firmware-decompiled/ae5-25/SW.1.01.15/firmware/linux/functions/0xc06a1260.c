@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、__local_bh_enable_ip 的调用。
+// 功能：DAD 工作项主体：按状态机发送 NS 探测、处理冲突失败与重试、更新地址状态并重新调度或结束 DAD 流程。
 // 名称：addrconf_dad_work
 // 地址：0xc06a1260
 // 组件：Linux

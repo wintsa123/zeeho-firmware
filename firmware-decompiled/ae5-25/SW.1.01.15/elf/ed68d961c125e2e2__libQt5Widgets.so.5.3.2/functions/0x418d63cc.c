@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDockWidgetLayout::QDockWidgetLayout、QLayout::setSizeConstraint 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 operator_new、QDockWidgetLayout::QDockWidgetLayout、QLayout::setSizeConstraint、FUN_418d4d88、QString::fromLatin1_helper，使用字符串 "qt_dockwidget_floatbutton"，读写参数对象字段。
 // 名称：FUN_418d63cc
 // 地址：0x418d63cc
 // 组件：libQt5Widgets.so.5.3.2

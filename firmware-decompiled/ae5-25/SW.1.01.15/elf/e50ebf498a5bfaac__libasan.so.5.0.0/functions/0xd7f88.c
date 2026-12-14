@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_0015e324 是否为空。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __sanitizer_acquire_crash_state、FUN_000da9e0、FUN_000e3a54、FUN_000e9954、__asan_on_error，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 DAT_0015ddc8，按多分支选择处理路径。
 // 名称：FUN_000d7f88
 // 地址：0xd7f88
 // 组件：libasan.so.5.0.0

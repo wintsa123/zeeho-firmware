@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 GetMessage：输出日志或调试信息；调用 google::protobuf::internal::ExtensionSet::GetMessage，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：GetMessage
 // 地址：0x821b0
 // 组件：libprotobuf.so.8.0.0

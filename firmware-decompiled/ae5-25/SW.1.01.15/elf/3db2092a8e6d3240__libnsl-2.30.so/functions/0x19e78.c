@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xprt_unregister、close 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xprt_unregister、close、xdr_free、free，操作全局量 DAT_000174a5，返回处理结果。
 // 名称：FUN_00019e78
 // 地址：0x19e78
 // 组件：libnsl-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、disableIRQinterrupts 的调用。
+// 功能：/proc/scsi/sg/debug 显示：输出 max_active_device 与 def_reserved_size，并遍历各 sg 设备打印编号、状态、打开计数、队列深度、请求与缓冲使用情况等调试信息。
 // 名称：sg_proc_seq_show_debug
 // 地址：0xc05a59cc
 // 组件：Linux

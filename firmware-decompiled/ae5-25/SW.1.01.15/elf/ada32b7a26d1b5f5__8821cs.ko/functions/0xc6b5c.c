@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dl_rsvd_page_88xx、set_h2c_pkt_hdr_88xx 的调用。
+// 功能：实现 fw_snding_88xx：处理相关业务逻辑；调用 event、idle、dl_rsvd_page_88xx、snd、set_h2c_pkt_hdr_88xx，使用字符串 "[TRACE]Wait event(snd) "，并访问全局量 LAB_000c6bb4，根据条件分支处理。
 // 名称：fw_snding_88xx
 // 地址：0xc6b5c
 // 组件：8821cs.ko

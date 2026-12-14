@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ap_get_module、CsrPmemAlloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 ap_get_module、CsrPmemAlloc、sdp_uint16_w、sdp_uint32_w、memcpy，操作全局量 DAT_0047f2ec、DAT_0047f312，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_002557fc
 // 地址：0x2557fc
 // 组件：libGbtsTask.so

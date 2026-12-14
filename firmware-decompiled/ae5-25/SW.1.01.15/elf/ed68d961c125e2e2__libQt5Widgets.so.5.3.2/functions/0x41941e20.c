@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTreeViewPrivate::viewIndex、indexRowSizeHint 的调用。
+// 功能：实现 dataChanged：处理相关业务逻辑；调用 QTreeView::dataChanged、QTreeViewPrivate::viewIndex、indexRowSizeHint、QTreeViewPrivate::itemHeight、FUN_4194304a，操作全局量 LAB_4186cc8c、PTR_LAB_41929560_1_41a2ce2c，根据条件分支处理，包含循环遍历。
 // 名称：dataChanged
 // 地址：0x41941e20
 // 组件：libQt5Widgets.so.5.3.2

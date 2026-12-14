@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 TakeOwnershipOfPayload：处理相关业务逻辑；调用 std::move<Aws::Utils::Stream::ResponseStream&>，返回处理结果。
 // 名称：TakeOwnershipOfPayload
 // 地址：0x2bec32
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：创建内核 netlink socket：sock_create_lite/__netlink_create 建立 socket，初始化端口 ID、groups 位图、回调与模块引用，插入协议表并挂到内核 socket 链表，失败时释放资源。
 // 名称：__netlink_kernel_create
 // 地址：0xc0647ae0
 // 组件：Linux

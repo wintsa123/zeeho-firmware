@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：Qt 的 qSortHelper 模板实例，使用 compare 回调对 QList<BtPhonebookRecord>::iterator 区间做三数取中快速排序。
 // 名称：qSortHelper<QList<BtPhonebookRecord>::iterator,BtPhonebookRecord,bool(*)(BtPhonebookRecord,BtPhonebookRecord)>
 // 地址：0x30ec2
 // 组件：libdashclustormodule.so

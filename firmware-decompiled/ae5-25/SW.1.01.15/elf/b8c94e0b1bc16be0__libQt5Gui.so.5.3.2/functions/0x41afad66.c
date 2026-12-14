@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGuiApplication::primaryScreen、QScreen::depth 的调用。
+// 功能：实现 defaultDepth：处理相关业务逻辑；调用 QPixmap::defaultDepth、QGuiApplication::primaryScreen、QScreen::depth，返回处理结果。
 // 名称：defaultDepth
 // 地址：0x41afad66
 // 组件：libQt5Gui.so.5.3.2

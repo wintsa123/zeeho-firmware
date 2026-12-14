@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：HFP 电量指示：经 mBTPhoneCBK 以 0x7000 事件上报手机剩余电量。
 // 名称：AT_INDICATE_HFP_BATT
 // 地址：0x4009c
 // 组件：libbt-ipc.so

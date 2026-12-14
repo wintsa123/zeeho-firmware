@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _dl_signal_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41012620、_dl_signal_error，使用字符串 "unexpected reloc type 0x"，读写参数对象字段。
 // 名称：FUN_410086b0
 // 地址：0x410086b0
 // 组件：ld-2.30.so

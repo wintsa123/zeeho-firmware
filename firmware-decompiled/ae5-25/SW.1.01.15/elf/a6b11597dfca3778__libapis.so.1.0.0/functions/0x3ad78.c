@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 videoSourceFromDisplayToQt、QMessageLogger::debug 的调用。
+// 功能：DisplayControlPrivate::secondDisplayMode()：调用底层虚函数（vtable+200，第二参数 1）查询副屏显示源并转换为 Qt 显示模式，失败返回 9。
 // 名称：secondDisplayMode
 // 地址：0x3ad78
 // 组件：libapis.so.1.0.0

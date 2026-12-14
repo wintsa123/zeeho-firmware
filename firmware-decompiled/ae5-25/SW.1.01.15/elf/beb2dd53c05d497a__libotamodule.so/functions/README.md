@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 377 · 未确认 26 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 377 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
 建议从 0x16f9c → 0x16fb4 → 0x19888 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -230,7 +230,7 @@
 | [0x16dd4](0x16dd4.c) | `<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef` | 通过过程链接表转发对 QtSharedPointer::ExternalRefCountData::getAndRef 的调用。 | 已注释 | — |
 | [0x16de0](0x16de0.c) | `<EXTERNAL>::spappframework::ModuleManager::self` | 通过过程链接表转发对 spappframework::ModuleManager::self 的调用。 | 已注释 | — |
 | [0x16dec](0x16dec.c) | `OTAModule::slots_finishedVerifyPackBinFile` | 通过过程链接表转发对 OTAModule::slots\_finishedVerifyPackBinFile 的调用。 | 已注释 | — |
-| [0x16df8](0x16df8.c) | `entry` | 功能未能确认；可见对 std::ios\_base::Init::Init、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0x16df8](0x16df8.c) | `entry` | C++ 全局 iostream 初始化入口：构造 std::ios\_base::Init 对象并注册进程退出时的析构。 | 已确认（静态） | — |
 | [0x16e30](0x16e30.c) | `_INIT_2` | 执行静态对象初始化，调用 \_\_aeabi\_atexit 登记退出清理。 | 已注释 | — |
 | [0x16e68](0x16e68.c) | `FUN_00016e68` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x16e8c](0x16e8c.c) | `FUN_00016e8c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -245,27 +245,27 @@
 | [0x16f9c](0x16f9c.c) | `OTAModule::slots_verifyDownloadMd5FileTimeout` | 每次定时回调增加 15 点下载文件校验显示进度，超过 90 时封顶并停表，进度不代表校验结果。 | 已注释、重点复核 | — |
 | [0x16fb4](0x16fb4.c) | `OTAModule::slots_verifyPackBinFileTimeout` | 定时模拟升级包校验进度，每次加 15，不超过 90 时通知。超出时把对象 +0x38 设为 90，停止 +0x34 的定时器，不发送完成信号。 | 已注释、重点复核 | — |
 | [0x16fcc](0x16fcc.c) | `OTAModule::slots_zipPro` | 升级服务 slots\_zipPro 中可见上报解压进度、停止定时器。 | 已注释 | — |
-| [0x16fe4](0x16fe4.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<OTAModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016fec） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
-| [0x16ff0](0x16ff0.c) | `QtPrivate::QSlotObject<void(OTAModule::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已注释 | unresolved 跳转目标未完全恢复（0x00017020） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x16fe4](0x16fe4.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<OTAModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00016fec） Capstone 反汇编原始 ELF Thumb（vaddr=索引地址-0x10000）：0x6fe4 ldr r0,\[r0,#0xc\]；0x6fe6 cbz r0,0x6fee；0x6fe8 ldr r3,\[r0\]；0x6fea ldr r3,\[r3,#0x10\]；0x6fec bx r3；0x6fee bx lr。0x16fec 不是缺失跳转表，而是经对象虚表槽 +0x10 的间接尾跳，目标由 OTAModule 实际动态类型决定。 |
+| [0x16ff0](0x16ff0.c) | `QtPrivate::QSlotObject<void(OTAModule::*)(),QtPrivate::List<>,void>::impl` | 管理 Qt 槽对象的调用与释放，间接目标需结合连接时保存的成员函数指针确认。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00017020） Capstone 反汇编原始 ELF Thumb（vaddr=索引地址-0x10000）：0x6ffa 分支到 param\_1==1 槽调用路径，0x7006 b.w 0x16670 跳 operator delete；槽路径 0x700a ldrd r3,r1,\[r1,#8\] 后按成员函数指针取实际目标，0x7020 bx r3。0x17020 不是缺失跳转表，而是经 QSlotObject 保存的槽函数指针间接尾跳，目标取决于连接时注册的成员函数。 |
 | [0x1704c](0x1704c.c) | `QString::QString` | 构造 QString 对象。 | 已注释 | — |
 | [0x1706e](0x1706e.c) | `QDebug::maybeSpace` | 检查调试流的自动空格标志，启用时追加一个空格并返回当前流。 | 已注释 | — |
-| [0x17084](0x17084.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
-| [0x170ac](0x170ac.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
-| [0x170c0](0x170c0.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
+| [0x17084](0x17084.c) | `QDebug::operator<<` | 向 QDebug 输出流写入布尔值对应的 true/false 文本并补分隔空格。 | 已确认（静态） | — |
+| [0x170ac](0x170ac.c) | `QDebug::operator<<` | 向 QDebug 输出流写入整数并补分隔空格。 | 已确认（静态） | — |
+| [0x170c0](0x170c0.c) | `QDebug::operator<<` | 以双引号包裹的形式向 QDebug 输出流写入 QString 并补分隔空格。 | 已确认（静态） | — |
 | [0x170e4](0x170e4.c) | `OTAModule::OTAModule` | 构造 OTAModule 对象。 | 已注释 | — |
 | [0x17124](0x17124.c) | `OTAModule::reportCheckingUpdate` | 将调用转交给 checkingUpdate。 | 已注释 | — |
 | [0x17128](0x17128.c) | `OTAModule::sendUpdateInfo` | OTAModule：发送 UpdateInfo。 | 已注释 | — |
 | [0x17154](0x17154.c) | `OTAModule::sendDownloadState` | OTAModule：发送 DownloadState。 | 已注释 | — |
 | [0x17168](0x17168.c) | `OTAModule::slots_errorUnZIP` | 解压出错时检查对象 +0x18 的定时器及其状态，活动时停表。所有路径都转发 errorUnZIP，未发出 0x17184 成功路径的 100% 通知。 | 已确认（静态）、重点复核 | — |
 | [0x17184](0x17184.c) | `OTAModule::slots_finishedUnZIP` | 升级服务 slots\_finishedUnZIP 中可见停止定时器、上报解压进度。 | 已注释 | — |
-| [0x171a8](0x171a8.c) | `OTAModule::slots_startUpgrade` | 功能未能确认；可见对 MCUCOMModule::getInstance、MCUCOMModule::mcucom\_set\_Tbox\_update\_complate 的调用。 | 待确认 | — |
+| [0x171a8](0x171a8.c) | `OTAModule::slots_startUpgrade` | OTA 开始升级槽函数：通知 MCUCOMModule 置位 T-Box 升级完成标志。 | 已确认（静态） | — |
 | [0x171b8](0x171b8.c) | `OTAModulePlugin::getModuleObj` | OTAModulePlugin：读取 ModuleObj。 | 已注释 | — |
 | [0x171bc](0x171bc.c) | `QBasicAtomicInteger<int>::ref` | 通过独占访问更新原子值，失败时按循环条件重试，操作为 ref。 | 已注释 | — |
-| [0x171d6](0x171d6.c) | `QtPrivate::RefCount::ref` | 功能未能确认；可见对 ref 的调用。 | 待确认 | — |
+| [0x171d6](0x171d6.c) | `QtPrivate::RefCount::ref` | 增加 Qt 引用计数：计数为 0（静态数据）时不递增并返回 0，计数为 -1（永久共享）时返回 1，否则原子递增并返回 1。 | 已确认（静态） | — |
 | [0x171ec](0x171ec.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<WifiControl::WifiApP2pInfo,true>::Create` | 为 Qt 元类型实例创建存储并初始化。 | 已注释 | — |
 | [0x17230](0x17230.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<WifiControl::WifiApP2pInfo,true>::Construct` | 在调用方提供的存储中构造 Qt 元类型实例。 | 已注释 | — |
-| [0x17268](0x17268.c) | `OTAModulePlugin::getProperty` | 功能未能确认；可见对 ref 的调用。 | 待确认 | — |
-| [0x1727e](0x1727e.c) | `OTAModulePlugin::getOTAModule` | 功能未能确认；可见对 ref 的调用。 | 待确认 | — |
+| [0x17268](0x17268.c) | `OTAModulePlugin::getProperty` | 返回 OTAModulePlugin 属性对象的 QSharedPointer（对象指针与控制块两字），并增加共享引用计数。 | 已确认（静态） | — |
+| [0x1727e](0x1727e.c) | `OTAModulePlugin::getOTAModule` | 返回 OTAModulePlugin 持有的 OTAModule 的 QSharedPointer 副本并增加共享引用计数。 | 已确认（静态） | — |
 | [0x1729c](0x1729c.c) | `QObject::connect<void(QTimer::*)(QTimer::QPrivateSignal),void(OTAModule::*)()>` | 连接 Qt 信号与接收端。 | 已注释 | — |
 | [0x172f8](0x172f8.c) | `OTAModule::slots_startUnZIP` | 升级服务 slots\_startUnZIP 中可见启动定时器、上报解压进度。 | 已注释 | — |
 | [0x17384](0x17384.c) | `QSharedPointer<QStringList>::QSharedPointer` | 构造 QSharedPointer 对象。 | 已注释 | — |
@@ -273,12 +273,12 @@
 | [0x173d6](0x173d6.c) | `QBasicAtomicOps<4>::deref<int>` | 通过独占访问更新原子值，失败时按循环条件重试，操作为 deref&lt;int&gt;。 | 已注释 | — |
 | [0x173f0](0x173f0.c) | `QtPrivate::RefCount::deref` | 原子递减引用计数，对零值和静态引用标记 -1 单独处理。 | 已注释 | — |
 | [0x17404](0x17404.c) | `QString::~QString` | 析构 QString 对象。 | 已注释 | — |
-| [0x1741e](0x1741e.c) | `QDebug::operator<<` | 功能未能确认；可见对 strlen、QString::fromUtf8\_helper 的调用。 | 待确认 | — |
+| [0x1741e](0x1741e.c) | `QDebug::operator<<` | 向 QDebug 输出流写入 UTF-8 C 字符串并补分隔空格。 | 已确认（静态） | — |
 | [0x17464](0x17464.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<WifiControl::WifiApP2pInfo,true>::Delete` | 释放 Qt 元类型实例的存储。 | 已注释 | — |
 | [0x17482](0x17482.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<WifiControl::WifiApP2pInfo,true>::Destruct` | 执行 Qt 元类型实例的析构处理。 | 已注释 | — |
 | [0x17496](0x17496.c) | `QByteArray::~QByteArray` | 析构 QByteArray 对象。 | 已注释 | — |
-| [0x174b0](0x174b0.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见对 QtPrivate::RefCount::deref、QString 的调用。 | 待确认 | — |
-| [0x174f0](0x174f0.c) | `FUN_000174f0` | 功能未能确认；可见调用方 QSharedPointer::\~QSharedPointer。 | 待确认 | — |
+| [0x174b0](0x174b0.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter` | QSharedPointer&lt;QStringList&gt; 的自定义删除器：递减并释放目标 QStringList（逐项析构 QString、销毁列表存储），并释放删除器参数。 | 已确认（静态） | — |
+| [0x174f0](0x174f0.c) | `FUN_000174f0` | 释放 QSharedPointer 控制块：先递减强引用计数并在归零时调用对象删除器，再递减弱引用计数并在归零时释放控制块本身。 | 已确认（静态） | — |
 | [0x17516](0x17516.c) | `QSharedPointer<spappframework::ModuleManager>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x17526](0x17526.c) | `QSharedPointer<spappframework::Module>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x17536](0x17536.c) | `QSharedPointer<InfoModulePlugin>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
@@ -286,28 +286,28 @@
 | [0x17556](0x17556.c) | `QSharedPointer<MCUCOMModule>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x17566](0x17566.c) | `QSharedPointer<BT936Plugin>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x17576](0x17576.c) | `QSharedPointer<QStringList>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
-| [0x17586](0x17586.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleProperty,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见对 QSharedPointer、QString 的调用。 | 待确认 | — |
+| [0x17586](0x17586.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleProperty,QtSharedPointer::NormalDeleter>::deleter` | QSharedPointer&lt;spappframework::ModuleProperty&gt; 的删除器：析构并释放 ModuleProperty 对象。 | 已确认（静态） | — |
 | [0x175ac](0x175ac.c) | `QBasicAtomicOps<4>::testAndSetRelaxed<int>` | 通过独占访问更新原子值，失败时按循环条件重试，操作为 testAndSetRelaxed&lt;int&gt;。 | 已注释 | — |
-| [0x175c8](0x175c8.c) | `qSharedPointerDynamicCast<MCUCOMPlugin,spappframework::Module>` | 功能未能确认；可见对 \_\_dynamic\_cast、ref 的调用。 | 待确认 | — |
-| [0x17664](0x17664.c) | `qSharedPointerDynamicCast<BT936Plugin,spappframework::Module>` | 功能未能确认；可见对 \_\_dynamic\_cast、ref 的调用。 | 待确认 | — |
-| [0x17700](0x17700.c) | `QSharedPointer<spappframework::ModuleProperty>::deref` | 功能未能确认；函数体调用了 FUN\_000174f0。 | 待确认 | — |
+| [0x175c8](0x175c8.c) | `qSharedPointerDynamicCast<MCUCOMPlugin,spappframework::Module>` | 将 QSharedPointer&lt;spappframework::Module&gt; 动态向下转换为 QSharedPointer&lt;MCUCOMPlugin&gt;，类型不匹配时返回空共享指针。 | 已确认（静态） | — |
+| [0x17664](0x17664.c) | `qSharedPointerDynamicCast<BT936Plugin,spappframework::Module>` | 将 QSharedPointer&lt;spappframework::Module&gt; 动态向下转换为 QSharedPointer&lt;BT936Plugin&gt;，类型不匹配时返回空共享指针。 | 已确认（静态） | — |
+| [0x17700](0x17700.c) | `QSharedPointer<spappframework::ModuleProperty>::deref` | 释放 QSharedPointer&lt;spappframework::ModuleProperty&gt; 的控制块引用，空控制块直接返回。 | 已确认（静态） | — |
 | [0x17708](0x17708.c) | `OTAModule::~OTAModule` | 析构 OTAModule 对象。 | 已注释 | — |
 | [0x17730](0x17730.c) | `OTAModule::~OTAModule` | 析构 OTAModule 对象。 | 已注释 | — |
-| [0x17742](0x17742.c) | `QSharedPointer<OTAModule>::deref` | 功能未能确认；函数体调用了 FUN\_000174f0。 | 待确认 | — |
-| [0x1774c](0x1774c.c) | `OTAModulePlugin::initial` | 功能未能确认；可见对 OTAModule::OTAModule、QtSharedPointer::ExternalRefCountData::setQObjectShared 的调用。 | 待确认 | — |
+| [0x17742](0x17742.c) | `QSharedPointer<OTAModule>::deref` | 释放 QSharedPointer&lt;OTAModule&gt; 的控制块引用，空控制块直接返回。 | 已确认（静态） | — |
+| [0x1774c](0x1774c.c) | `OTAModulePlugin::initial` | 延迟创建 OTAModule 对象并保存到 OTAModulePlugin 的共享指针成员，已存在时直接返回 0。 | 已确认（静态） | — |
 | [0x177a0](0x177a0.c) | `OTAModulePlugin::~OTAModulePlugin` | 析构 OTAModulePlugin 对象。 | 已注释 | — |
 | [0x177e8](0x177e8.c) | `OTAModulePlugin::~OTAModulePlugin` | 析构 OTAModulePlugin 对象。 | 已注释 | — |
 | [0x177fc](0x177fc.c) | `std::__cxx11::string::_M_construct<char_const*>` | string：构造内部数据。 | 已注释 | — |
 | [0x17844](0x17844.c) | `FUN_00017844` | 调用 strlen 计算字符串长度。 | 已注释 | — |
 | [0x17868](0x17868.c) | `QDebug::~QDebug` | 析构 QDebug 对象。 | 已注释 | — |
 | [0x178d4](0x178d4.c) | `OTAModule::ecModuleInit` | 通过模块管理器取得 EasyConnect 接口并连接手机镜像控制能力信号。 | 已注释、重点复核 | — |
-| [0x17a80](0x17a80.c) | `OTAModule::slot_ecPhoneControlMirrorSigal` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x17afc](0x17afc.c) | `OTAModule::slot_MoudleEConnect` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x17a80](0x17a80.c) | `OTAModule::slot_ecPhoneControlMirrorSigal` | 处理手机控制后视镜信号槽：打印调试日志并把布尔参数写入 OTAModule 偏移 0x3c 的状态字节。 | 已确认（静态） | — |
+| [0x17afc](0x17afc.c) | `OTAModule::slot_MoudleEConnect` | 处理模块连接状态槽：打印调试日志，当模块名为 easyconnect 且状态值为 2 时调用 ecModuleInit 初始化 EC 模块。 | 已确认（静态） | — |
 | [0x17ba4](0x17ba4.c) | `OTAModule::initConnectSlotEcModule` | OTAModule：初始化 ConnectSlotEcModule。 | 已注释 | — |
 | [0x17ddc](0x17ddc.c) | `OTAModule::initial` | 获取 OTAControl 并连接升级过程的 Qt 事件，建立模块的进度与状态通知路径。 | 已注释、重点复核 | — |
-| [0x18438](0x18438.c) | `OTAModulePlugin::startup` | 功能未能确认；OTAModulePlugin startup 中可见建立信号连接。 | 待确认 | — |
-| [0x18448](0x18448.c) | `OTAModule::slots_useWallpaper` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x184e0](0x184e0.c) | `OTAModule::slots_startWallpaper` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x18438](0x18438.c) | `OTAModulePlugin::startup` | 启动 OTA 模块：获取 OTAControl 并连接升级/下载/解压/注册等信号，创建版本检查定时器与 LinkPhoneManager（192.168.0.1）电话服务，连接 OTA 传输、校验、壁纸和 WiFi P2P 信号。 | 已确认（静态） | — |
+| [0x18448](0x18448.c) | `OTAModule::slots_useWallpaper` | 记录使用壁纸调试日志，并把收到的 std::string 参数转发为 signal\_usedWallpaper 信号。 | 已确认（静态） | — |
+| [0x184e0](0x184e0.c) | `OTAModule::slots_startWallpaper` | 记录开始设置壁纸的调试日志并打印参数值，无其他业务动作。 | 已确认（静态） | — |
 | [0x18558](0x18558.c) | `OTAModule::slots_startOta` | 响应升级开始事件，通知 OTA 状态变化，并按条件发出停止镜像和退出投屏界面的信号。 | 已注释、重点复核 | — |
 | [0x185f4](0x185f4.c) | `OTAModule::slots_downloadProgress` | 记录下载进度并把输入直接传给手机端进度信号。此处没有换算或封顶操作。 | 已确认（静态）、重点复核 | — |
 | [0x18674](0x18674.c) | `OTAModule::slots_preprareTransfer` | 升级服务 slots\_preprareTransfer 中可见发出升级状态信号、通知显示界面。 | 已注释 | — |
@@ -322,13 +322,13 @@
 | [0x18c78](0x18c78.c) | `OTAModule::slots_otaCancelOtaReq` | 处理取消升级请求，转发取消通知并更新升级状态及显示信号。 | 已注释、重点复核 | — |
 | [0x18d04](0x18d04.c) | `OTAModule::slots_apP2pNetlinkEventHandle` | 升级服务 slots\_apP2pNetlinkEventHandle 中可见向 MCU 提交系统通知。 | 已注释 | — |
 | [0x18e70](0x18e70.c) | `OTAModule::final` | 查询 OTA 线程运行状态，按条件请求结束升级服务。 | 已注释、重点复核 | — |
-| [0x18f14](0x18f14.c) | `OTAModulePlugin::final` | 功能未能确认；可见对 OTAModule::final 的调用。 | 待确认 | — |
+| [0x18f14](0x18f14.c) | `OTAModulePlugin::final` | 插件结束清理：若已创建 OTAModule，则调用 OTAModule::final 执行模块收尾并返回 0。 | 已确认（静态） | — |
 | [0x18f24](0x18f24.c) | `OTAModule::checkRegister` | OTAModule：检查 Register。 | 已注释 | — |
 | [0x194cc](0x194cc.c) | `OTAModule::checkIfRegister` | OTAModule：检查 IfRegister。 | 已注释 | — |
 | [0x1978c](0x1978c.c) | `OTAModule::emit_registerDeviceSuccess` | OTAModule：发出 registerDeviceSuccess。 | 已注释 | — |
 | [0x19804](0x19804.c) | `OTAModule::sendDownloadProgress` | OTAModule：发送 DownloadProgress。 | 已注释 | — |
 | [0x19888](0x19888.c) | `OTAModule::bt960DFUProgress` | 处理 BT960 升级进度。100 和 -1 均走结束通知，其他值原样发送进度，单凭结束信号不能判断升级成功。 | 已确认（静态）、重点复核 | — |
-| [0x199d4](0x199d4.c) | `OTAModule::upgradeSystem` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x199d4](0x199d4.c) | `OTAModule::upgradeSystem` | 执行系统升级：通过 SPPlatformControl 虚表偏移 0x84 写入常量 0x6e6560（参数 0、3）并记录返回值，调用 upgradingSystem 后通知 OTAControl::upgradeSystem。 | 已确认（静态） | — |
 | [0x19b64](0x19b64.c) | `OTAModule::registerDev` | OTAModule：注册 Dev。 | 已注释 | — |
 | [0x19c14](0x19c14.c) | `OTAModule::connect_to_checkVersion_timeout` | 升级服务 connect\_to\_checkVersion\_timeout（版本） 中可见停止定时器、向 MCU 提交系统通知，间接调用目标待核。 | 已注释 | — |
 | [0x19e10](0x19e10.c) | `OTAModule::startOTA` | OTAModule：启动 OTA。 | 已注释 | — |
@@ -386,8 +386,8 @@
 | [0x1ba54](0x1ba54.c) | `FUN_0001ba54` | 由 OTAModule::qt\_metacall（0x1c358）转入，按元方法编号分派调用，支持按信号指针反查编号。 | 已注释 | — |
 | [0x1c1d8](0x1c1d8.c) | `QWeakPointer<QObject>::~QWeakPointer` | 析构 QWeakPointer 对象。 | 已注释 | — |
 | [0x1c1f2](0x1c1f2.c) | `QPointer<QObject>::~QPointer` | 析构 QPointer 对象。 | 已注释 | — |
-| [0x1c1fe](0x1c1fe.c) | `QWeakPointer<QObject>::assign<QObject>` | 功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、QWeakPointer 的调用。 | 待确认 | — |
-| [0x1c248](0x1c248.c) | `qt_plugin_instance` | 功能未能确认；可见对 DataMemoryBarrier、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0x1c1fe](0x1c1fe.c) | `QWeakPointer<QObject>::assign<QObject>` | 把 QWeakPointer&lt;QObject&gt; 重新绑定到指定 QObject：取得并引用其共享控制块，释放旧控制块，更新对象/控制块指针并清理临时引用。 | 已确认（静态） | — |
+| [0x1c248](0x1c248.c) | `qt_plugin_instance` | Qt 插件实例入口：线程安全初始化静态 QPointer&lt;QObject&gt;，按需创建 OTAModulePlugin 并返回其 QObject 指针，实例不存在时返回空。 | 已确认（静态） | — |
 | [0x1c2e8](0x1c2e8.c) | `OTAModulePlugin::qt_metacast` | OTAModulePlugin：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x1c324](0x1c324.c) | `OTAModule::qt_metacast` | OTAModule：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x1c354](0x1c354.c) | `OTAModulePlugin::qt_metacall` | OTAModulePlugin：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |

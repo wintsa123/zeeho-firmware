@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nmea_time_now 的调用。
+// 功能：实现 nmea_igen_static_loop：处理相关业务逻辑；调用 nmea_time_now，读写参数对象字段，返回处理结果。
 // 名称：nmea_igen_static_loop
 // 地址：0x129cc
 // 组件：libnmea.so.0.5.3

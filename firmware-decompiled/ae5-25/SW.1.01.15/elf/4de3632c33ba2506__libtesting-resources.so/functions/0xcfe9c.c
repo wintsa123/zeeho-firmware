@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Get、DescribeNegationTo 的调用。
+// 功能：MatcherBase<const string&>::DescribeImpl：根据 bool 选择调用 EqMatcher 的 DescribeNegationTo 或 DescribeTo，写入 ostream。
 // 名称：DescribeImpl<testing::internal::MatcherBase<std::__cxx11::string_const&>::ValuePolicy<testing::internal::EqMatcher<std::__cxx11::string>,false>>
 // 地址：0xcfe9c
 // 组件：libtesting-resources.so

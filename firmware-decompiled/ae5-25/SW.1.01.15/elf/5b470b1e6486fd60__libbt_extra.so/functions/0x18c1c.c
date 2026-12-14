@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 start：初始化、分配或创建对象并建立所需关联；调用 ImplAudioRecorderAdapter::start，返回处理结果。
 // 名称：start
 // 地址：0x18c1c
 // 组件：libbt_extra.so

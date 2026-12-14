@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：实现 cfg80211_join_ibss：处理相关业务逻辑；调用 rtnl_is_locked、printk、dump_stack、mutex_lock、FUN_00028798，使用字符串 "net/wireless/ibss.c"，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_join_ibss
 // 地址：0x28a80
 // 组件：cfg80211.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 htmlParseCharRef、htmlParseEntityRef 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 htmlParseCharRef、htmlParseEntityRef、FUN_0005251a、xmlStrlen，操作全局量 LAB_00053850、DAT_000abb9d，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0005382c
 // 地址：0x5382c
 // 组件：libxml2.so.2.7.8

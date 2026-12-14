@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strlen、malloc、snprintf、memcpy、FUN_00020a34，使用字符串 "%s-%d:%s needed for SSID"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000d4ef0
 // 地址：0xd4ef0
 // 组件：wpa_supplicant

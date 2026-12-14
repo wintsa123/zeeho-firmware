@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __lower_bound<unsigned_int**,unsigned_int,__gnu_cxx::free_list::_LT_pointer_compare>：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：__lower_bound<unsigned_int**,unsigned_int,__gnu_cxx::free_list::_LT_pointer_compare>
 // 地址：0x41ca513c
 // 组件：libstdc++.so.6.0.28

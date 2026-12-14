@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、write 的调用。
+// 功能：实现 aosp_socket_on_spp_data：处理相关业务逻辑；调用 __stack_chk_fail、pthread_mutex_lock、ap_is_log_enable、get_log_level、__android_log_print，使用字符串 "%s error, socket not connected"，并访问全局量 DAT_00485d70，根据条件分支处理。
 // 名称：aosp_socket_on_spp_data
 // 地址：0x2ba97c
 // 组件：libGbtsTask.so

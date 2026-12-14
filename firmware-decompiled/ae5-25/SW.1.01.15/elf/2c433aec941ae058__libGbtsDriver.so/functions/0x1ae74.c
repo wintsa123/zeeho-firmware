@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_enc_pwdtype、driver_get_module 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、get_enc_pwdtype、driver_get_module、driver_get_log_level，使用字符串 " "，并访问全局量 LAB_0001b05a，根据条件分支处理。
 // 名称：FUN_0001ae74
 // 地址：0x1ae74
 // 组件：libGbtsDriver.so

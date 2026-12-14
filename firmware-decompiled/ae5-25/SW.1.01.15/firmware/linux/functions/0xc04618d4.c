@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 radix_tree_lookup 的调用。
+// 功能：在页缓存中向后查找第一个空洞：从 param_2 起最多检查 param_3 个位置，radix_tree_lookup 为 NULL 即返回该 index，否则返回 0。
 // 名称：page_cache_next_hole
 // 地址：0xc04618d4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_append_dynamic、aws_logger_get 的调用。
+// 功能：IMDS HTTP 响应体回调：把数据追加到响缓冲区，若总长度达到 64KB 则中止并报错误码 0x181c。
 // 名称：FUN_00408a3e
 // 地址：0x408a3e
 // 组件：libaws-cpp-sdk-core.so

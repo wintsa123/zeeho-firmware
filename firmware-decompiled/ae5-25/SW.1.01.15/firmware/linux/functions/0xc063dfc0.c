@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、c06cee8c 的调用。
+// 功能：批量停用网络设备调度：遍历设备列表，对每个 tx 队列 qdisc 调用 qdisc_reset 并替换为 noop、标记队列停用、清空 trans_start、删除看门狗定时器并调整引用计数，随后重新调度队列；必要时 synchronize_net，并等待所有队列的 qdisc 运行标志清空（不空则 yield）。
 // 名称：dev_deactivate_many
 // 地址：0xc063dfc0
 // 组件：Linux

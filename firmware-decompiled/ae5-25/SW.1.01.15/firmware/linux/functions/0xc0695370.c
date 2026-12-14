@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_recv_datagram、skb_free_datagram 的调用。
+// 功能：接受 unix 连接：从监听队列取已连接 socket，取出新 sock 并唤醒监听者。
 // 名称：unix_accept
 // 地址：0xc0695370
 // 组件：Linux

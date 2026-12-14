@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrSchedTimerCancel 的调用。
+// 功能：实现 download_timeout：执行同步、等待或加解锁操作；调用 ap_is_log_enable、get_log_level、__android_log_print、CsrSchedTimerCancel、pbap_abort，使用字符串 "pbap inst is null"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：download_timeout
 // 地址：0x137570
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、append 的调用。
+// 功能：CfEasyConnectProperty::getDependModules：构造只含 "easyconnect" 的 QStringList，包装为带自定义 deleter 的 QSharedPointer 并通过返回值返回。
 // 名称：getDependModules
 // 地址：0x49520
 // 组件：libcfeasyconnect.so

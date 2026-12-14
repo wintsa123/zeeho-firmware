@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OTAModule::OTAModule、QtSharedPointer::ExternalRefCountData::setQObjectShared 的调用。
+// 功能：延迟创建 OTAModule 对象并保存到 OTAModulePlugin 的共享指针成员，已存在时直接返回 0。
 // 名称：initial
 // 地址：0x1774c
 // 组件：libotamodule.so

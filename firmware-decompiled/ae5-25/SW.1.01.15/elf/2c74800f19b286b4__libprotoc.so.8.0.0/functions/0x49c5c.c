@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FieldGeneratorMap::get、google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 GenerateDefaultInstanceAllocator：处理相关业务逻辑；调用 google::protobuf::compiler::cpp::MessageGenerator::GenerateDefaultInstanceAllocator、FieldGeneratorMap::get、google::protobuf::io::Printer::Print、$classname$，使用字符串 "$classname$::default_instance_ = new $classna……
 // 名称：GenerateDefaultInstanceAllocator
 // 地址：0x49c5c
 // 组件：libprotoc.so.8.0.0

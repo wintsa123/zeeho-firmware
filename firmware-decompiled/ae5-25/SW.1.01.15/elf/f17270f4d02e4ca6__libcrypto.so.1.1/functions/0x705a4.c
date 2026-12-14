@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_TYPE_pack_sequence 的调用。
+// 功能：实现 ASN1_TYPE_set_int_octetstring：设置、写入或发送数据；调用 ASN1_TYPE_pack_sequence，操作全局量 DAT_001c60e4，返回处理结果。
 // 名称：ASN1_TYPE_set_int_octetstring
 // 地址：0x705a4
 // 组件：libcrypto.so.1.1

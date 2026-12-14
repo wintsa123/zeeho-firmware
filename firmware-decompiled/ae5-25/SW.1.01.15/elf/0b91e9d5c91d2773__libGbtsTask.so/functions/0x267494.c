@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tbdaddr_copy_from_public_bd_addr、dm_acl_find_by_tbdaddr_acl_type 的调用。
+// 功能：实现 dm_sm_hci_link_key_request：处理相关业务逻辑；调用 tbdaddr_copy_from_public_bd_addr、dm_acl_find_by_tbdaddr_acl_type、FUN_0026620c、dm_sm_current_link_key_acceptable、CsrBtMemCpyUnpack，操作全局量 LAB_00267566，根据条件分支处理，读写参数对象字段。
 // 名称：dm_sm_hci_link_key_request
 // 地址：0x267494
 // 组件：libGbtsTask.so

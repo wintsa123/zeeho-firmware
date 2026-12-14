@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nis_local_directory、strlen 的调用。
+// 功能：实现 nis_getnames：处理相关业务逻辑；调用 nis_local_directory、strlen、malloc、strdup、free，使用字符串 "NIS_PATH"，并访问全局量 LAB_00014726，根据条件分支处理。
 // 名称：nis_getnames
 // 地址：0x14494
 // 组件：libnsl-2.30.so

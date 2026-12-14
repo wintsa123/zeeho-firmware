@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_lock、RSA_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_0001323c、CRYPTO_lock、RSA_new、RSA_free、ERR_get_next_error_library，使用字符串 "e_chil.c"，并访问全局量 DAT_0001c654，根据条件分支处理。
 // 名称：FUN_000137e4
 // 地址：0x137e4
 // 组件：libchil.so

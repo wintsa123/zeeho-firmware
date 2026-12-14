@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_killable、ptrace_may_access 的调用。
+// 功能：do_io_accounting：/proc/pid/io 统计输出；读取 task 的 ioac 计数，mutex_lock_killable 加锁并 ptrace_may_access 检查，__lock_task_sighand 后累加 signal->ioac 及线程组各线程 io 计数，seq_printf 打印 rchar/wchar/syscr/syscw/read_bytes/write_bytes/cancelled_write_bytes。
 // 名称：do_io_accounting
 // 地址：0xc04c4458
 // 组件：Linux

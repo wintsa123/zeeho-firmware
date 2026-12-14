@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wios::clear、sentry::sentry 的调用。
+// 功能：实现 putback：处理相关业务逻辑；调用 std::wistream::putback、wios::clear、sentry::sentry，操作全局量 LAB_41cef092、LAB_41cef0a2，根据条件分支处理，读写参数对象字段。
 // 名称：putback
 // 地址：0x41cef030
 // 组件：libstdc++.so.6.0.28

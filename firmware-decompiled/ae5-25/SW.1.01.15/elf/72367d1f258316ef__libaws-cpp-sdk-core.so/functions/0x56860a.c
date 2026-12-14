@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_IsArray、cJSON_GetArraySize 的调用。
+// 功能：删除 JSON 数组指定下标元素：校验对象为数组且下标未越界，调用 cJSON_DeleteItemFromArray 删除并返回 0；类型错误上报 0x22，越界上报错误 10。
 // 名称：aws_json_value_remove_array_element
 // 地址：0x56860a
 // 组件：libaws-cpp-sdk-core.so

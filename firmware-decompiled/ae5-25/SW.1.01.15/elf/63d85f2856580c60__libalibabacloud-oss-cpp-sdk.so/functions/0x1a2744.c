@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、vector 的调用。
+// 功能：实现 GenerateIV：处理相关业务逻辑；调用 AlibabaCloud::OSS::SymmetricCipher::GenerateIV、allocator、vector、data、RAND_bytes，返回处理结果。
 // 名称：GenerateIV
 // 地址：0x1a2744
 // 组件：libalibabacloud-oss-cpp-sdk.so

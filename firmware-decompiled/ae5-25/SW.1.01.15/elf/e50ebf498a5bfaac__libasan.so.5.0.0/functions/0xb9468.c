@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 open_memstream。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000cfaec、FUN_000ed6e4、created、FUN_000cfdac，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 DAT_0015b4ec，根据条件分支处理。
 // 名称：FUN_000b9468
 // 地址：0xb9468
 // 组件：libasan.so.5.0.0

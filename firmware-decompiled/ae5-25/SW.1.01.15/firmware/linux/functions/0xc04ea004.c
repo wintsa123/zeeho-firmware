@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、generic_permission 的调用。
+// 功能：overlay inode 权限检查：从 +0x120 取出真实 inode（为空返回 EIO），先做 generic_permission，再以覆盖凭证对真实 inode 执行 inode_permission，并对非目录/普通/链接类型调整权限掩码。
 // 名称：ovl_permission
 // 地址：0xc04ea004
 // 组件：Linux

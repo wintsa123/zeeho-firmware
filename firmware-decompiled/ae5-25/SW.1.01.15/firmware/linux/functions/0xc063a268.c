@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reuseport_alloc、__reuseport_alloc 的调用。
+// 功能：把 socket 加入 reuseport 组：必要时把组容量翻倍并复制成员、更新各 sk 的组指针；将新 socket 追加到数组末尾，旧组经 call_rcu 回收；socket 已属其他组时返回 -EBUSY。
 // 名称：reuseport_add_sock
 // 地址：0xc063a268
 // 组件：Linux

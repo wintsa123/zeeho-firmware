@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fat_generic_ioctl、__put_user_2 的调用。
+// 功能：FAT 目录 ioctl：处理 VFAT_IOCTL_READDIR 类请求，调用 fat_generic_ioctl 或遍历目录填充用户缓冲并写回结果。
 // 名称：fat_dir_ioctl
 // 地址：0xc04d7d80
 // 组件：Linux

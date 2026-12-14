@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_ReadRegisterEx 的调用。
+// 功能：识别 GPU 硬件：读取设备 ID/版本寄存器，判定核心型号、特性位、页表类型和命令/事件参数并填充 HAL 能力表。
 // 名称：_IdentifyHardware
 // 地址：0xc057b784
 // 组件：Linux

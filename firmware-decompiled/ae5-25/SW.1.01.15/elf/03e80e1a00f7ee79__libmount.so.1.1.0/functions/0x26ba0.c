@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制字符串并分配存储空间的操作。
+// 功能：实现 mnt_context_set_target_prefix：设置、写入或发送数据；调用 strdup、free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mnt_context_set_target_prefix
 // 地址：0x26ba0
 // 组件：libmount.so.1.1.0

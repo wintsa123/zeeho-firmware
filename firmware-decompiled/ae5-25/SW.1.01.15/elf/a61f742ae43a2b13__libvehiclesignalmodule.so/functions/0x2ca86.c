@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：释放 std::vector<int> 常量迭代器拥有者持有的堆上迭代器对象。
 // 名称：destroy
 // 地址：0x2ca86
 // 组件：libvehiclesignalmodule.so

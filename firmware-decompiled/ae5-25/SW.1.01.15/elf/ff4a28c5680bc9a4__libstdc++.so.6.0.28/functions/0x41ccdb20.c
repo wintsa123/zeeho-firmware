@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_bad_cast、_M_widen_init 的调用。
+// 功能：实现 getline<char,std::char_traits<char>,std::allocator<char>>：处理相关业务逻辑；调用 std::getline<char, std::char_traits<char>, std::allocator<char> >、std::getline<char,std::char_traits<char>,std::allocator<char>>、__throw_bad_cast、_M_widen_init、istream::sentry::sentry，…
 // 名称：getline<char,std::char_traits<char>,std::allocator<char>>
 // 地址：0x41ccdb20
 // 组件：libstdc++.so.6.0.28

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtc_read_offset、sprintf 的调用。
+// 功能：sysfs offset 显示回调：调用 rtc_read_offset 读取当前时钟偏移，通过 sprintf 输出整数 ppb 值。
 // 名称：offset_show
 // 地址：0xc05eb204
 // 组件：Linux

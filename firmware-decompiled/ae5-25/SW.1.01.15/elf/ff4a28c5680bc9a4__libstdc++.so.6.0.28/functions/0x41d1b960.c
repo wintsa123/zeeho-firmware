@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _V2::system_category、pop 的调用。
+// 功能：实现 pop：构造异常对象并抛出异常；调用 std::filesystem::__cxx11::recursive_directory_iterator::pop、_V2::system_category、__cxa_allocate_exception、std::__cxx11::string::string<std::allocator<char>>、filesystem_error::filesystem_error，使用字符串 "non-dereferenceable recursive direct…
 // 名称：pop
 // 地址：0x41d1b960
 // 组件：libstdc++.so.6.0.28

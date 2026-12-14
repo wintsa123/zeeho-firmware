@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_next、_M_bucket_index 的调用。
+// 功能：把新结点挂入 unordered_set<string> 的指定桶：处理桶为空的头插与桶非空时插入桶首结点之前，并更新首结点指针与桶指针。
 // 名称：_M_insert_bucket_begin
 // 地址：0xd4f72
 // 组件：libtesting-resources.so

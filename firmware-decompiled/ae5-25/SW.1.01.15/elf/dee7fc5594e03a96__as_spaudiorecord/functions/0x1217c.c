@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、FUN_00012060，使用字符串 "[AST][ERR]Failed to seek to %d from %d, ret=%…"，并访问全局量 PTR_FUN_0001217c_1_00024e58，根据条件分支处理。
 // 名称：FUN_0001217c
 // 地址：0x1217c
 // 组件：as_spaudiorecord

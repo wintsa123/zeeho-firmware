@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、strndup 的调用。
+// 功能：实现 if_nameindex：处理相关业务逻辑；调用 FUN_41e18c3c、FUN_41e189b8、malloc、coprocessor_movefromRt、strndup，操作全局量 LAB_41e18888、LAB_41e188f6，根据条件分支处理，包含循环遍历。
 // 名称：if_nameindex
 // 地址：0x41e18770
 // 组件：libc-2.30.so

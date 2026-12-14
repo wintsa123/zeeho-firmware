@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、printk 的调用。
+// 功能：准备每 CPU 的 flow cache 哈希表：若尚未分配则按 1<<bits 个桶大小 kmalloc 并初始化对应 tasklet，失败打印日志并返回 -ENOMEM。
 // 名称：flow_cache_cpu_prepare.constprop.0
 // 地址：0xc063a914
 // 组件：Linux

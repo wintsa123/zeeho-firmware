@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：取消 OTA 请求槽：界面可见时清零状态字段并调用 SystemUpgradeBaseView::otaCancelOtaReq 取消 OTA。
 // 名称：slot_otaCancelOtaReq
 // 地址：0x160a5c
 // 组件：libdashclustoractivity.so

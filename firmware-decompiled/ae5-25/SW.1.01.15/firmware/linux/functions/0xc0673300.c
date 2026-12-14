@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：UDP 序列遍历停止：比较 seq 状态中的表大小与当前序号，遍历到达末尾时通过 __local_bh_enable_ip 重新使能下半部，否则直接返回。
 // 名称：udp_seq_stop
 // 地址：0xc0673300
 // 组件：Linux

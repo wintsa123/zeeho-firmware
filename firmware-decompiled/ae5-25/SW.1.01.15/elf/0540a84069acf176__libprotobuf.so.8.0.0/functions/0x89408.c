@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::OstreamOutputStream::OstreamOutputStream、MessageLite::SerializePartialToZeroCopyStream 的调用。
+// 功能：实现 SerializePartialToOstream：转换、编码或序列化数据；调用 google::protobuf::Message::SerializePartialToOstream、io::OstreamOutputStream::OstreamOutputStream、MessageLite::SerializePartialToZeroCopyStream、io::OstreamOutputStream::~OstreamOutputStream，返回处理结果。
 // 名称：SerializePartialToOstream
 // 地址：0x89408
 // 组件：libprotobuf.so.8.0.0

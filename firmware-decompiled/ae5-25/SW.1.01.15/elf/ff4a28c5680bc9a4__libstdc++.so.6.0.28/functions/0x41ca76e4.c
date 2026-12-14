@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、_S_get_pool 的调用。
+// 功能：实现 _M_set_options：设置、写入或发送数据；调用 DataMemoryBarrier、_S_get_pool、__cxa_guard_acquire、getenv、__cxa_guard_release，使用字符串 "GLIBCXX_FORCE_NEW"，根据条件分支处理。
 // 名称：_M_set_options
 // 地址：0x41ca76e4
 // 组件：libstdc++.so.6.0.28

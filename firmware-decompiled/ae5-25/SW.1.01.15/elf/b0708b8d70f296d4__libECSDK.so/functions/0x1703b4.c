@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecQueue_lock、ecQueue_unlock 的调用。
+// 功能：实现 ecQueue_get：查询、读取或获取所需数据；调用 ecQueue_lock、free、ecQueue_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：ecQueue_get
 // 地址：0x1703b4
 // 组件：libECSDK.so

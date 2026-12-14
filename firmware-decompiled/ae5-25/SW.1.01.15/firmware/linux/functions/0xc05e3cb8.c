@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 add_uevent_var 的调用。
+// 功能：serio 设备 uevent 生成：通过 add_uevent_var 暴露 SERIO_TYPE/PROTO/ID/EXTRA、MODALIAS 及固件 ID 环境变量。
 // 名称：serio_uevent
 // 地址：0xc05e3cb8
 // 组件：Linux

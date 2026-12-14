@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __put_user_4、unix_inq_len 的调用。
+// 功能：unix 套接字 ioctl：SIOCINQ 类请求调用 unix_inq_len 并返回队列长度。
 // 名称：unix_ioctl
 // 地址：0xc06949d8
 // 组件：Linux

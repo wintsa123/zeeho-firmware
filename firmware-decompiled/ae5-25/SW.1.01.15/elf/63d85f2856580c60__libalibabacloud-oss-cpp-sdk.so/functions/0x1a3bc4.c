@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 param_1 + param_2。
+// 功能：实现 __fill_n_a<unsigned_int,unsigned_char>：处理相关业务逻辑；调用 std::__fill_n_a<unsigned int, unsigned char>、std::__fill_n_a<unsigned_int,unsigned_char>、__fill_a<unsigned_char>，读写参数对象字段，返回处理结果。
 // 名称：__fill_n_a<unsigned_int,unsigned_char>
 // 地址：0x1a3bc4
 // 组件：libalibabacloud-oss-cpp-sdk.so

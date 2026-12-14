@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pm_runtime_enable 的调用。
+// 功能：实现 mmc_sd_resume：处理相关业务逻辑；调用 pm_runtime_enable，读写参数对象字段，返回处理结果。
 // 名称：mmc_sd_resume
 // 地址：0x15cd8
 // 组件：mmc_core.ko

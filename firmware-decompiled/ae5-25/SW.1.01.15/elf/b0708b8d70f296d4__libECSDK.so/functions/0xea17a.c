@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetFirstActiveInterface、GetRRDisplayString_rdb 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 GetFirstActiveInterface、GetRRDisplayString_rdb、debugf_、DNSTypeName、LogMsgWithLevel，使用字符串 "Sending %d%% cache expiration query for %s"，并访问全局量 LAB_000ea2a0，根据条件分支处理。
 // 名称：FUN_000ea17a
 // 地址：0xea17a
 // 组件：libECSDK.so

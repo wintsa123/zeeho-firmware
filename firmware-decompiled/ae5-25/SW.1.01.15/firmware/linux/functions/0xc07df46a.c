@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memblock_start_of_DRAM、memblock_end_of_DRAM 的调用。
+// 功能：解析 mem= 启动参数(early_mem)：首次调用时先 memblock_remove 清空现有 DRAM 范围，再记标志；用 memparse 解析大小，若后跟 '@' 解析自定义起始地址，否则起始地址取0；调用 arm_add_memory 登记这段保留/可用内存，返回0。
 // 名称：early_mem
 // 地址：0xc07df46a
 // 组件：Linux

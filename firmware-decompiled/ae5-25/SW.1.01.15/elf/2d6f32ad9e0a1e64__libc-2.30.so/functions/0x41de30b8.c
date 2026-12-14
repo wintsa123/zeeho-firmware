@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nss_group_lookup2、DataMemoryBarrier 的调用。
+// 功能：实现 getgrnam_r：处理相关业务逻辑；调用 FUN_41e282e4、__nss_group_lookup2、DataMemoryBarrier、coprocessor_movefromRt、_dl_mcount_wrapper_check，使用字符串 "getgrnam_r"，并访问全局量 DAT_41e64744，根据条件分支处理。
 // 名称：getgrnam_r
 // 地址：0x41de30b8
 // 组件：libc-2.30.so

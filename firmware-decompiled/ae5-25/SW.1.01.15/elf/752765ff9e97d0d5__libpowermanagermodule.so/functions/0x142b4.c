@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_S_copy_chars 的调用。
+// 功能：构造指向 “wlan0” 的 std::string 对象：把数据指针设为对象内联缓冲区(param_1+2)，用 _S_copy_chars 拷贝 5 个字符，设置长度 5 并写结尾 0；用于无线网卡名。
 // 名称：FUN_000142b4
 // 地址：0x142b4
 // 组件：libpowermanagermodule.so

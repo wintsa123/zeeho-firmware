@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_thread_current_thread_id、aws_string_destroy 的调用。
+// 功能：线程启动入口：记录当前线程 ID，若配置了线程名则设置名称后销毁字符串；把启动上下文复制到局部变量并写入 TLS；在指定 CPU 亲和性且系统支持时调用 set_mempolicy 设置 MPOL_PREFERRED 并记录失败；执行用户线程函数与退出回调链表，按状态决定是否自销毁包装，清理 TLS，必要时加入待 join 链表。
 // 名称：FUN_0056cf3e
 // 地址：0x56cf3e
 // 组件：libaws-cpp-sdk-core.so

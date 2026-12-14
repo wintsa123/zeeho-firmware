@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IInterface::asBinder、HeapCache::find_heap 的调用。
+// 功能：实现 assertMapped：处理异常、断言或终止执行流程；调用 android::BpMemoryHeap::assertMapped、IInterface::asBinder、HeapCache::find_heap、android::RefBase::incStrong、sp，操作全局量 DAT_000488d0，根据条件分支处理，读写参数对象字段。
 // 名称：assertMapped
 // 地址：0x319a4
 // 组件：libbinder.so

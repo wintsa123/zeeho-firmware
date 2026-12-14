@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_run_queue、msleep_interruptible 的调用。
+// 功能：设备层 quiesce 回调：实现 SCSI 设备静默并等待未完成请求。
 // 名称：device_quiesce_fn
 // 地址：0xc0599eac
 // 组件：Linux

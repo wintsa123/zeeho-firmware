@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bt_create_socket、bw_debug 的调用。
+// 功能：创建并登记 bw_gatt 本地 socket，重置 FIFO 槽0x18/0x19并加入主循环事件处理。
 // 名称：FUN_0004c594
 // 地址：0x4c594
 // 组件：libbt-ipc.so

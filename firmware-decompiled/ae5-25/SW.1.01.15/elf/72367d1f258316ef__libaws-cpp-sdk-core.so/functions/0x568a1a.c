@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_IsInvalid、cJSON_Print 的调用。
+// 功能：把 JSON 值序列化为带缩进格式文本并追加到字节缓冲区：类型无效或 cJSON_Print 失败时报错 0x22，成功后通过动态安全追加写入缓冲区并释放 cJSON 生成的文本。
 // 名称：aws_byte_buf_append_json_string_formatted
 // 地址：0x568a1a
 // 组件：libaws-cpp-sdk-core.so

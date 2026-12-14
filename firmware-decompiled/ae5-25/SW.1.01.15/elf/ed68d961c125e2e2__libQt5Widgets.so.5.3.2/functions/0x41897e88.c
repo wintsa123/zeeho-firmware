@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPixmap::height、QGuiApplication::layoutDirection 的调用。
+// 功能：实现 itemPixmapRect：处理相关业务逻辑；调用 QStyle::itemPixmapRect、QPixmap::height、QGuiApplication::layoutDirection、QPixmap::width，操作全局量 LAB_41897ed2、LAB_41897f20，根据条件分支处理，读写参数对象字段。
 // 名称：itemPixmapRect
 // 地址：0x41897e88
 // 组件：libQt5Widgets.so.5.3.2

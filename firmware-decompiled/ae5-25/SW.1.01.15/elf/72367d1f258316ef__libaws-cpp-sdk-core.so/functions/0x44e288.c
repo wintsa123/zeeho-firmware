@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_is_valid 的调用。
+// 功能：按头名称和值精确删除一条头：顺序查找首个名称与值均匹配的条目并删除，未找到返回错误 0x801
 // 名称：aws_http_headers_erase_value
 // 地址：0x44e288
 // 组件：libaws-cpp-sdk-core.so

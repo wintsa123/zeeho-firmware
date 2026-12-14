@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：按握手选定组填充 KeyShareServerHello，写入服务端公钥/密文数据和组号
 // 名称：FUN_0048c0f8
 // 地址：0x48c0f8
 // 组件：libaws-cpp-sdk-core.so

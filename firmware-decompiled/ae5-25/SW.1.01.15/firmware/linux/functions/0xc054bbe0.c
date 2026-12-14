@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、simple_strtoul 的调用。
+// 功能：sysfs 属性 bits_per_pixel 的 store 回调：拷贝当前 var，用 simple_strtoul 解析输入写入 var.bits_per_pixel（+0x18），再调用 activate 强制应用新显示参数；成功返回写入字节数 count，失败返回错误码。
 // 名称：store_bpp
 // 地址：0xc054bbe0
 // 组件：Linux

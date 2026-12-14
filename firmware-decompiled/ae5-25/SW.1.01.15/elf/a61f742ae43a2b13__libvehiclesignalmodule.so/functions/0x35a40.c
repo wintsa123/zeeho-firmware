@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shared_ptr、__shared_count 的调用。
+// 功能：按操作类型克隆或销毁基于 PartState 共享指针的 0x20 字节下载分片回调状态，析构时删除其共享计数控制块。
 // 名称：FUN_00035a40
 // 地址：0x35a40
 // 组件：libvehiclesignalmodule.so

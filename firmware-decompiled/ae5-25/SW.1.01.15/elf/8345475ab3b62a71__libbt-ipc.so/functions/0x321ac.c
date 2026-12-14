@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_global_config 的调用。
+// 功能：根据全局配置第 7 项是否为空返回 BPIO 实例虚表指针或 NULL。
 // 名称：hal_get_bpio_instance
 // 地址：0x321ac
 // 组件：libbt-ipc.so

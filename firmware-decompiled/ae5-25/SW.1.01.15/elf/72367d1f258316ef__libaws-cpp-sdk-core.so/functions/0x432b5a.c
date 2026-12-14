@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_connection_get_next_stream_id 的调用。
+// 功能：为入站请求创建服务端 H1 流：构造流对象后分配下一个 HTTP 流 ID，标记流状态为打开，设置已接收头/消息的回调指针并递增连接当前流计数
 // 名称：aws_h1_stream_new_request_handler
 // 地址：0x432b5a
 // 组件：libaws-cpp-sdk-core.so

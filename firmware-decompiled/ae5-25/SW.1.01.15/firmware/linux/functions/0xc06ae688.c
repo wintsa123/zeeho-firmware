@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x270 处的操作。
+// 功能：初始化 UDP-Lite socket：把 udp_sock 的 pcflag 置为 UDPLITE_BIT，启用 UDP-Lite 校验和覆盖语义。
 // 名称：udplite_sk_init
 // 地址：0xc06ae688
 // 组件：Linux

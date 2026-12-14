@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、png_calloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 VectorSignedToFloat、png_calloc、png_malloc、FUN_42056c7c、VectorUnsignedToFloat，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_420570c8
 // 地址：0x420570c8
 // 组件：libpng16.so.16.37.0

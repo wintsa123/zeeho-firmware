@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 xmlTextReaderExpand：处理相关业务逻辑；调用 FUN_000a8894，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：xmlTextReaderExpand
 // 地址：0xa8c38
 // 组件：libxml2.so.2.9.4

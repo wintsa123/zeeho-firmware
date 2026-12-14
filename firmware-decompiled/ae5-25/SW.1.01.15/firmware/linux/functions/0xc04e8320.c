@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的写入路径（fuse_conn_congestion_threshold_write），调用 fuse_conn_limit_write_constprop_0、fuse_ctl_file_conn_get、fuse_conn_put。
+// 功能：写入 congestion_threshold 控制项：调用连接数值限制写入函数解析并校验输入，成功后把值写入连接 fc+0x80 并释放连接引用。
 // 名称：fuse_conn_congestion_threshold_write
 // 地址：0xc04e8320
 // 组件：Linux

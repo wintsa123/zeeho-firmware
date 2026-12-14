@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、memblock_insert_region_constprop_0 的调用。
+// 功能：把 [base,size) 加入 memblock_type：与现有 region 求交并处理覆盖/合并/拆分，按 flags 插入新区域，必要时 memblock_double_array 扩容，更新 total_size 并合并相邻项；失败返回错误码。
 // 名称：memblock_add_range
 // 地址：0xc04859dc
 // 组件：Linux

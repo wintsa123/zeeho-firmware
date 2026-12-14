@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 trie_state_copy：复制、移动或整理数据；读写参数对象字段。
 // 名称：trie_state_copy
 // 地址：0x11cf4
 // 组件：libdatrie.so.1.0.2

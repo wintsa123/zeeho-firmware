@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 this 分派处理分支。
+// 功能：实现 typeName：处理相关业务逻辑；调用 QMetaType::typeName、FUN_4159f700、FUN_4159fa20、FUN_4159f6ae、FUN_4159f6cc，使用字符串 "bool"，并访问全局量 DAT_4178d908，按多分支选择处理路径。
 // 名称：typeName
 // 地址：0x4159fbb4
 // 组件：libQt5Core.so.5.3.2

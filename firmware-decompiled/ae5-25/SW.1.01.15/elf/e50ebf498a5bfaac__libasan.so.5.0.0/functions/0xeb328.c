@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x34 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000eb2f0、FUN_000e2b5c、FUN_000de424、FUN_000ed6e4，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 LAB_000eb38e，根据条件分支处理。
 // 名称：FUN_000eb328
 // 地址：0xeb328
 // 组件：libasan.so.5.0.0

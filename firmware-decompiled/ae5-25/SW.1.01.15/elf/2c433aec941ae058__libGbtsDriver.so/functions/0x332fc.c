@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrAbcspCancelBcspTimer 的调用。
+// 功能：实现 CsrAbcspTxMsgInit：初始化、分配或创建对象并建立所需关联；调用 CsrAbcspCancelBcspTimer，包含循环遍历。
 // 名称：CsrAbcspTxMsgInit
 // 地址：0x332fc
 // 组件：libGbtsDriver.so

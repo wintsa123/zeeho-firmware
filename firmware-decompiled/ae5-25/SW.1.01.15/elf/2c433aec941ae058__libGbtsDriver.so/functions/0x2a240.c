@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_log_level 的调用。
+// 功能：实现 CsrH4Event：处理相关业务逻辑；调用 driver_get_log_level、fprintf，使用字符串 "[GOC-E] EVT_INITIATED%s"，按多分支选择处理路径。
 // 名称：CsrH4Event
 // 地址：0x2a240
 // 组件：libGbtsDriver.so

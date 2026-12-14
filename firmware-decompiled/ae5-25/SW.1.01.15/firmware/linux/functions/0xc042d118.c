@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、wq_sysfs_prep_attrs 的调用。
+// 功能：sysfs 写工作队列 nice 值：解析并校验整数，持锁准备属性副本并设置 nice，调用 apply_workqueue_attrs_locked 生效。
 // 名称：wq_nice_store
 // 地址：0xc042d118
 // 组件：Linux

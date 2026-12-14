@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：退出 OOM 受害者状态：清除任务 TIF_MEMDIE 标志，递减 oom_victims 计数，计数归零时唤醒等待 OOM killer 禁用的队列。
 // 名称：exit_oom_victim
 // 地址：0xc0464d70
 // 组件：Linux

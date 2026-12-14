@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_init_packet、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_init_packet、av_log、av_buffer_unref，使用字符串 "PES packet size mismatch "，并访问全局量 DAT_00032000，根据条件分支处理。
 // 名称：FUN_00062d10
 // 地址：0x62d10
 // 组件：libavformat.so.56.15.102

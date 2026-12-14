@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：KEYCTL_SESSION_TO_PARENT 实现：查找待切换的会话 keyring，cred_alloc_blank 构造新凭据并设置其为新会话 keyring，通过 task_work_add 把切换工作挂到父进程返回用户态时执行，处理引用计数与失败回滚。
 // 名称：keyctl_session_to_parent
 // 地址：0xc0501d78
 // 组件：Linux

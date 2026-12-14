@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_eq、_M_extract 的调用。
+// 功能：在 std::string→std::reference_wrapper<Aws::Config::Profile::SsoSession const> 中比较候选键与给定节点：先比较缓存的哈希码，再调用 std::equal_to<std::string> 比较键，供桶内查找使用。
 // 名称：_M_equals
 // 地址：0x3d351c
 // 组件：libaws-cpp-sdk-core.so

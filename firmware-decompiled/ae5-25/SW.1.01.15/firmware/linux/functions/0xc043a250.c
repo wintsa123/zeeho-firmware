@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bit_waitqueue、__wake_up_bit 的调用。
+// 功能：唤醒等待某位变化的进程：bit_waitqueue 根据地址和位号定位等待队列，再调用 __wake_up_bit 唤醒等待者。
 // 名称：wake_up_bit
 // 地址：0xc043a250
 // 组件：Linux

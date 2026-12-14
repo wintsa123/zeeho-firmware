@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、DataSynchronizationBarrier 的调用。
+// 功能：检查 GPIO first 标志位：pin<=0x7f 时关中断读取 regs[0xcb9+(pin>>5)] 的 (pin&31) 位，置位返回 0、清零返回 -EINVAL；pin 越界返回 -EINVAL。
 // 名称：gpio_check_first
 // 地址：0xc0548bbc
 // 组件：Linux

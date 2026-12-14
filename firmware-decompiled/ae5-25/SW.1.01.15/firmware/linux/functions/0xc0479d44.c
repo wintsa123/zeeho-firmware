@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__lock_page 的调用。
+// 功能：写保护缺页时调用文件系统的 page_mkwrite：准备 vm_fault、调用 vm_ops->page_mkwrite 通知允许写，按返回值处理 VM_FAULT_LOCKED/NOPAGE/ERROR，并确保页锁与 mapping/index 完整。
 // 名称：do_page_mkwrite
 // 地址：0xc0479d44
 // 组件：Linux

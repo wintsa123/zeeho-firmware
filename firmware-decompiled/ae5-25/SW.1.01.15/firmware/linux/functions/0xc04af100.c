@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clear_inode 的调用。
+// 功能：nsfs inode 回收：取 inode->i_private(inode+0x120) 的命名空间对象，先 clear_inode 清理通用 inode，再调用 ns_ops->put(ns)(ops+0xc) 递减/释放命名空间引用。
 // 名称：nsfs_evict
 // 地址：0xc04af100
 // 组件：Linux

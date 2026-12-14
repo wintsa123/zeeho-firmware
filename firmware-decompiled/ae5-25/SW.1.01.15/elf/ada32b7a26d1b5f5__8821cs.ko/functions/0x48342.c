@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_chbw_to_freq_range、rtw_chset_is_dfs_range 的调用。
+// 功能：实现 rtw_chset_is_dfs_chbw：检查条件或比较数据并返回判断结果；调用 rtw_chbw_to_freq_range、rtw_chset_is_dfs_range，根据条件分支处理。
 // 名称：rtw_chset_is_dfs_chbw
 // 地址：0x48342
 // 组件：8821cs.ko

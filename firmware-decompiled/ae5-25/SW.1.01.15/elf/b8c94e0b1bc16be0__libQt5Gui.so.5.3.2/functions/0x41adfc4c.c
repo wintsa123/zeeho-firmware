@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGuiApplication::topLevelWindows、QWindow::isVisible 的调用。
+// 功能：实现 shouldQuitInternal：检查条件或比较数据并返回判断结果；调用 QGuiApplicationPrivate::shouldQuitInternal、QGuiApplication::topLevelWindows、FUN_41ae3670、FUN_41ae3660、FUN_41ae36aa，操作全局量 LAB_41adfc9a，根据条件分支处理，包含循环遍历。
 // 名称：shouldQuitInternal
 // 地址：0x41adfc4c
 // 组件：libQt5Gui.so.5.3.2

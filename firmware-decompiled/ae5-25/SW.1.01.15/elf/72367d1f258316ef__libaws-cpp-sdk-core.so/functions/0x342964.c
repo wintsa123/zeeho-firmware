@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0034294e、FUN_00342e38。
+// 功能：取出 std::function 保存的 DeepCopyDirectory 复制回调目标，转调 FUN_00341aa2 执行实际文件复制。
 // 名称：FUN_00342964
 // 地址：0x342964
 // 组件：libaws-cpp-sdk-core.so

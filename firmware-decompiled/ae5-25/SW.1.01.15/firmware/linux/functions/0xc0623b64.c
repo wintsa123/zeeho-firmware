@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：RCU 版本地遍历设备的 all_lower 邻接列表（偏移 0x7c），返回下一个关联的 net_device 指针，表尾返回 NULL。
 // 名称：netdev_all_lower_get_next_rcu
 // 地址：0xc0623b64
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QToolBar::orientation、QToolBar::setOrientation 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418e7078、QToolBar::orientation、QToolBar::setOrientation、QWidget::maximumSize、QWidget::minimumSize，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_418e5328
 // 地址：0x418e5328
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_set_error_const 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dbus_set_error_const，使用字符串 "org.freedesktop.DBus.Error.NotSupported"，返回处理结果。
 // 名称：FUN_4202ff4c
 // 地址：0x4202ff4c
 // 组件：libdbus-1.so.3.8.12

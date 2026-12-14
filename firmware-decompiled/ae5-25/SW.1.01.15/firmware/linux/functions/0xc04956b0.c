@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fdget_raw、vfs_getattr_nosec 的调用。
+// 功能：按文件描述符查询 stat：__fdget_raw 取 file，调用 vfs_getattr_nosec 填充 kstat，带引用时 fput
 // 名称：vfs_fstat
 // 地址：0xc04956b0
 // 组件：Linux

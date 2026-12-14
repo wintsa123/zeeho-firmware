@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cfcp_get_mempool_buff、printk 的调用。
+// 功能：实现 cfcp_enqueue_addr_fifo：设置、写入或发送数据；调用 cfcp_get_mempool_buff、printk、memcpy、cfcp_ret_mempool_buff、__kfifo_in，使用字符串 "cfcp_enqueue_addr_fifo"，根据条件分支处理，返回处理结果。
 // 名称：cfcp_enqueue_addr_fifo
 // 地址：0x10f58
 // 组件：rcar-taurus-cfcp.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_insert_unique_pos、std::_Rb_tree_decrement 的调用。
+// 功能：为 ECAudioType 到 unsigned int 的映射插入唯一节点。
 // 名称：FUN_00040d7c
 // 地址：0x40d7c
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、up_read 的调用。
+// 功能：判断 dentry 是否为当前进程挂载命名空间内的本地挂载点：先检查 DCACHE_MOUNTED，随后持 namespace_sem 读锁遍历当前命名空间 mountpoint 链表比对 dentry，命中返回 1，否则返回 0
 // 名称：__is_local_mountpoint
 // 地址：0xc04a6298
 // 组件：Linux

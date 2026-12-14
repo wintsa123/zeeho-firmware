@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_max_le_mtu、hci_connection_for_handle 的调用。
+// 功能：向指定句柄发送无响应 GATT 写：在连接已绑定且发送窗口可用时，按 MTU 限制构造 0x52 ATT 报文提交；忙或超长则返回错误码。
 // 名称：lib_gatt_client_write_without_response
 // 地址：0x748cc
 // 组件：libbt-ipc.so

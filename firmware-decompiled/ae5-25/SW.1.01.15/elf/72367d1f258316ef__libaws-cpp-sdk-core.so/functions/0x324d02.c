@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将 URI 的 authority 字段赋值为传入字符串
 // 名称：SetAuthority
 // 地址：0x324d02
 // 组件：libaws-cpp-sdk-core.so

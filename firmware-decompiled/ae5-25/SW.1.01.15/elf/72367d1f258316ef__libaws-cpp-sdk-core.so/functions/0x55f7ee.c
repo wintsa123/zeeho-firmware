@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断字节是否为 ASCII 十六进制字符（数字、a-f、A-F），是返回1否则0。
 // 名称：aws_isxdigit
 // 地址：0x55f7ee
 // 组件：libaws-cpp-sdk-core.so

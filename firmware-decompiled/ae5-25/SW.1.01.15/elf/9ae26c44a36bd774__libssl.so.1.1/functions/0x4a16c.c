@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_new、d2i_X509_NAME 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 OPENSSL_sk_new、FUN_00042048、d2i_X509_NAME、OPENSSL_sk_push、OPENSSL_sk_pop_free，使用字符串 "ssl/statem/statem_lib.c"，并访问全局量 LAB_00047e2c_1，根据条件分支处理。
 // 名称：FUN_0004a16c
 // 地址：0x4a16c
 // 组件：libssl.so.1.1

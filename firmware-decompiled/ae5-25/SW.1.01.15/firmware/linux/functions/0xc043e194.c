@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：触发所有已注册 kmsg dumper：关中断遍历 dumpers 链表，逐个调用 dump 回调处理当前日志（panic 时带 panic 标志）。
 // 名称：kmsg_dump
 // 地址：0xc043e194
 // 组件：Linux

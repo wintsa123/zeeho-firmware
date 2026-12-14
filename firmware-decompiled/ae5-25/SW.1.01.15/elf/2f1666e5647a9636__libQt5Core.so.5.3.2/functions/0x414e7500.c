@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 errorText、exit 的调用。
+// 功能：实现 process：解析输入并执行相应处理流程；调用 QCommandLineParser::process、FUN_414e66b0、errorText、FUN_414d7b6e、fprintf，使用字符串 "%s "，并访问全局量 LAB_414e754a，根据条件分支处理。
 // 名称：process
 // 地址：0x414e7500
 // 组件：libQt5Core.so.5.3.2

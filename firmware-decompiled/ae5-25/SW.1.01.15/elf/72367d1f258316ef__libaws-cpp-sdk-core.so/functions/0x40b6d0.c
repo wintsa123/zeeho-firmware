@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_byte_cursor_from_c_str 的调用。
+// 功能：异步获取祖先 AMI ID 列表：分配回调上下文，以换行分割转换器查询 /ancestor-ami-ids。
 // 名称：aws_imds_client_get_ancestor_ami_ids
 // 地址：0x40b6d0
 // 组件：libaws-cpp-sdk-core.so

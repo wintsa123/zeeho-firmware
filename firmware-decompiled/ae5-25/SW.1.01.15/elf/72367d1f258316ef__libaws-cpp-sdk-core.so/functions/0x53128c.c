@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2nClientHello 获取压缩方法；入参 param_1、param_2，并写入 p1+0x234 字段，返回状态码（0 成功、-1 失败等）。
 // 名称：s2n_client_hello_get_legacy_protocol_version
 // 地址：0x53128c
 // 组件：libaws-cpp-sdk-core.so

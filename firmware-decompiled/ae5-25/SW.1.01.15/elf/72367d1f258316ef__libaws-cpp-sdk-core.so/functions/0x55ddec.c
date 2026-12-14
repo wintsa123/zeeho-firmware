@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_is_valid、aws_fatal_assert 的调用。
+// 功能：使用查找表映射后按字典序比较两个字节游标：断言查找表非空，逐字节用 lookup_table 转换后比较，返回负/零/正结果。
 // 名称：aws_byte_cursor_compare_lookup
 // 地址：0x55ddec
 // 组件：libaws-cpp-sdk-core.so

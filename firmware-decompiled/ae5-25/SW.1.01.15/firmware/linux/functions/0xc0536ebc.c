@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_random_bytes、prandom_seed 的调用。
+// 功能：prandom 定期重播种定时器回调：读取随机种子并重置所有状态，然后重设定时器
 // 名称：__prandom_timer
 // 地址：0xc0536ebc
 // 组件：Linux

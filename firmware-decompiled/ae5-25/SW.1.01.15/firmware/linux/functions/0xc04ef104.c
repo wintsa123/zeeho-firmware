@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs_readpage_nolock 的调用。
+// 功能：读页入口：调用 yaffs_readpage_nolock 读取数据，随后 unlock_page 释放页锁并返回结果。
 // 名称：yaffs_readpage
 // 地址：0xc04ef104
 // 组件：Linux

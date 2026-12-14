@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、sg_next 的调用。
+// 功能：结束 ablkcipher walk 当前段：回写处理后数据、推进偏移与剩余长度，释放临时缓冲并按需重新调度下一段。
 // 名称：ablkcipher_walk_done
 // 地址：0xc050714c
 // 组件：Linux

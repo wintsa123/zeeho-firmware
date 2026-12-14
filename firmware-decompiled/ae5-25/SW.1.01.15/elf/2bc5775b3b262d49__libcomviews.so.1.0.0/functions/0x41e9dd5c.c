@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setState、refreshIconGrid 的调用。
+// 功能：IconGrid 改变单个图标状态：setState 成功时刷新网格布局。
 // 名称：changeState
 // 地址：0x41e9dd5c
 // 组件：libcomviews.so.1.0.0

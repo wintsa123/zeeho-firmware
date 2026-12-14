@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_printk、printk 的调用。
+// 功能：NCM ep0 控制请求处理：解析 GET_INTERFACE/SET_INTERFACE、GET_NTB_PARAMETERS、SET/GET_NTB_INPUT_SIZE 等 NCM 类请求，更新 alternate setting、NTB 输入大小等状态并返回。
 // 名称：ncm_setup
 // 地址：0xc05dbed8
 // 组件：Linux

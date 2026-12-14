@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 slab_is_available、calculate_slab_order 的调用。
+// 功能：初始化 kmem_cache 结构：校验对象大小与对齐，设置 SLAB_HWCACHE_ALIGN 等标志，计算 order/对象数并完成 CPU 缓存与 sysfs 初始化，失败时回滚释放
 // 名称：__kmem_cache_create
 // 地址：0xc048b70c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_verify_blk、printk 的调用。
+// 功能：调试校验已回收块：调用 yaffs_verify_blk 做基础校验后，确认块状态为回收中(0x80)或空(0x30)，否则在调试标志开启时打印块状态异常信息。
 // 名称：yaffs_verify_collected_blk
 // 地址：0xc04fa3c8
 // 组件：Linux

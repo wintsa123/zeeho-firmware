@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把传入的字符串映射赋值保存为错误的响应头字段。
 // 名称：SetResponseHeaders
 // 地址：0x3b5ed2
 // 组件：libaws-cpp-sdk-core.so

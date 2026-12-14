@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、__aeabi_uidivmod 的调用。
+// 功能：实现 _INIT_5：初始化全局对象并登记析构回调；调用 strlen、std::__cxx11::string::_M_construct<char_const*>、__aeabi_uidivmod、memcmp、operator_new，使用字符串 "and"，并访问全局量 DAT_000a0450，根据条件分支处理。
 // 名称：_INIT_5
 // 地址：0x35fa0
 // 组件：libprotoc.so.8.0.0

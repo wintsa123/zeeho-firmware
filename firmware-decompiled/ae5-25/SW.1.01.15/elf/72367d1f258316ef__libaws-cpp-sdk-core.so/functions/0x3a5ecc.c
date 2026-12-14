@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 load 的调用。
+// 功能：原子加载并返回签名器保存的时钟偏差时长。
 // 名称：GetClockSkewOffset
 // 地址：0x3a5ecc
 // 组件：libaws-cpp-sdk-core.so

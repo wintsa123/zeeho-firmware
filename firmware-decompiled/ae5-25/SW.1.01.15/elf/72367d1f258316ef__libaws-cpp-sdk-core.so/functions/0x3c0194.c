@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_next 的调用。
+// 功能：将组件注册表的哈希节点迭代器推进到下一节点，供遍历 void*→ComponentDescriptor 映射使用。
 // 名称：_M_incr
 // 地址：0x3c0194
 // 组件：libaws-cpp-sdk-core.so

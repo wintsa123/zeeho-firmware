@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_headers_count、aws_http_headers_get_index 的调用。
+// 功能：把 HTTP 头集合序列化到字节缓冲：逐项写入头名、": "、头和 "\r\n"，累积每次写入结果并在任一写入失败时断言
 // 名称：FUN_00430168
 // 地址：0x430168
 // 组件：libaws-cpp-sdk-core.so

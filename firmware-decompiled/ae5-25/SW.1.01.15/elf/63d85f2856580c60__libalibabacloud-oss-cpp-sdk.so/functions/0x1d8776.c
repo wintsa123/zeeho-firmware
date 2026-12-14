@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::condition_variable::notify_all 的调用。
+// 功能：实现 disable：清理、释放相关资源或注销对象；调用 AlibabaCloud::OSS::HttpClient::disable、std::condition_variable::notify_all，返回处理结果。
 // 名称：disable
 // 地址：0x1d8776
 // 组件：libalibabacloud-oss-cpp-sdk.so

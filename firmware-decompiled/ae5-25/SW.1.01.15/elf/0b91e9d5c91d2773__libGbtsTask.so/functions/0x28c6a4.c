@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtUtilSdpExtractUint、CsrBtUtilSdpExtractDataElementSequence 的调用。
+// 功能：实现 CsrBtUtilSdpExtractServiceClassIdList：查询、读取或获取所需数据；调用 CsrBtUtilSdpExtractUint、CsrBtUtilSdpExtractDataElementSequence、CsrBtUtilSdpExtractUintRuuidlen、CsrPmemAlloc、ap_is_log_enable，使用字符串 " xxxxxxxxxxxxxxxxxxxxx malloc err xxxxxxxxxxx…"，并访问全局量 LAB_0028c6de，…
 // 名称：CsrBtUtilSdpExtractServiceClassIdList
 // 地址：0x28c6a4
 // 组件：libGbtsTask.so

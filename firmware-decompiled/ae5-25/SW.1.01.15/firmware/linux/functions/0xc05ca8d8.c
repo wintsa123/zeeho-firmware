@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x74 处的操作。
+// 功能：usbfs devices 文件的 poll：调用用户 poll_wait 回调，并比较设备列表变更计数，有变化时返回 POLLIN。
 // 名称：usb_device_poll
 // 地址：0xc05ca8d8
 // 组件：Linux

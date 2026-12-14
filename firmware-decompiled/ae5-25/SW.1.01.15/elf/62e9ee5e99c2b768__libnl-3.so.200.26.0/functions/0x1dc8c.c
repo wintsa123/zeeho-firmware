@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 lVar2 == 0。
+// 功能：实现 nl_object_match_filter：检查条件或比较数据并返回判断结果；调用 FUN_0001d6c4，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：nl_object_match_filter
 // 地址：0x1dc8c
 // 组件：libnl-3.so.200.26.0

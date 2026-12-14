@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CreateSecureRandomBytesImplementation、CryptoBuffer::CryptoBuffer 的调用。
+// 功能：GenerateXRandomBytes：构造指定长度 CryptoBuffer 并取全局 SecureRandomBytes 通过虚接口填充；param_2 为真时只填充 3/4 长度（测试模式），随机源无效时记录 'Random Number generation failed. Abort all crypto operations.' 并断言失败。
 // 名称：GenerateXRandomBytes
 // 地址：0x34f914
 // 组件：libaws-cpp-sdk-core.so

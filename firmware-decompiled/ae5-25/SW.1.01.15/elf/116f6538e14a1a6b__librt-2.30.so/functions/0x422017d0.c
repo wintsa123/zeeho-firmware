@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __libc_dlopen_mode、__libc_dlsym 的调用。
+// 功能：实现 entry：处理相关业务逻辑；调用 __libc_dlopen_mode、__libc_dlsym、__libc_fatal，使用字符串 "libgcc_s.so.1"，并访问全局量 DAT_4221524c，根据条件分支处理。
 // 名称：entry
 // 地址：0x422017d0
 // 组件：librt-2.30.so

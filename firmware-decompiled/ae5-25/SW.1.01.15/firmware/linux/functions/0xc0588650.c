@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fwnode_property_read_u8_array 的调用。
+// 功能：从设备 fwnode 指定属性读取 6 字节 MAC 地址，校验非全零且首字节非组播位后返回缓冲区指针。
 // 名称：device_get_mac_addr
 // 地址：0xc0588650
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、arm_copy_to_user 的调用。
+// 功能：读取中断合并配置：清零操作结构、调用驱动 get_coalesce（cmd=0xe）并把 0x5c 字节结果拷贝给用户。
 // 名称：ethtool_get_coalesce
 // 地址：0xc062a894
 // 组件：Linux

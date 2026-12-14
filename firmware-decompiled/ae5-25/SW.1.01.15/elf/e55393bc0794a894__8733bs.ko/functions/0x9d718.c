@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PHY_GetRateValuesOfTxPowerByRate、phy_get_rate_idx_of_txpwr_by_rate 的调用。
+// 功能：实现 PHY_StoreTxPowerByRateNew：设置、写入或发送数据；调用 PHY_GetRateValuesOfTxPowerByRate、phy_get_rate_idx_of_txpwr_by_rate、printk，使用字符串 "%s%sRTW: Invalid RfPath %d "，根据条件分支处理，包含循环遍历。
 // 名称：PHY_StoreTxPowerByRateNew
 // 地址：0x9d718
 // 组件：8733bs.ko

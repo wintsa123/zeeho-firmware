@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB21 的调用。
+// 功能：InputStream C 回调 s_GetStatus：转调 GetStatusImpl 并读取 aws_stream_status 状态结构。
 // 名称：s_GetStatus
 // 地址：0x3ff4fa
 // 组件：libaws-cpp-sdk-core.so

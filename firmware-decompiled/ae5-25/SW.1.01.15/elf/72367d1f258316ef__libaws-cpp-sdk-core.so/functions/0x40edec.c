@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_signable_get_property、aws_trim_padded_sigv4a_signature 的调用。
+// 功能：构造 SigV4 分块签名第三种串：上一签名 + 日期头哈希 + 当前分块负载哈希。
 // 名称：FUN_0040edec
 // 地址：0x40edec
 // 组件：libaws-cpp-sdk-core.so

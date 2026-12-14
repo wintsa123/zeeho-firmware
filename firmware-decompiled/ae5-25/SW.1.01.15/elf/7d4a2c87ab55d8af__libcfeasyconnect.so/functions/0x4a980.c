@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFont::QFont、QFont::setFamily 的调用。
+// 功能：构造 QFont 对象并配置字体族、像素大小和字重。
 // 名称：FUN_0004a980
 // 地址：0x4a980
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的归还路径（fuse_put_request），调用 __wake_up、fuse_drop_waiting、fuse_request_free。
+// 功能：递减请求引用计数，归零时按后台或强制标志唤醒等待者并扣减等待计数，最后执行请求的 end 回调，或在无回调时释放请求对象。
 // 名称：fuse_put_request
 // 地址：0xc04df7a0
 // 组件：Linux

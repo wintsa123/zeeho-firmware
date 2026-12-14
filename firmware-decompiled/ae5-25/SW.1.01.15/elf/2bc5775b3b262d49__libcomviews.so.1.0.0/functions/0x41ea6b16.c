@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::setCurrentIndex、QWidget::repaint 的调用。
+// 功能：更新当前索引：保存索引到 this+0x1c，设置视图 currentIndex，可选立即重绘。
 // 名称：refreshCurrentIndex
 // 地址：0x41ea6b16
 // 组件：libcomviews.so.1.0.0

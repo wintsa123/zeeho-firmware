@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、printk 的调用。
+// 功能：实现 spsdc_request：处理相关业务逻辑；调用 block、mutex_lock_interruptible、printk、FUN_00010248、DataSynchronizationBarrier，使用字符串 "SPSDC [VERBOSE] %s > cmd:%d, arg:0x%08x, data…"，并访问全局量 LAB_00010f3a，根据条件分支处理。
 // 名称：spsdc_request
 // 地址：0x10d94
 // 组件：spsdc.ko

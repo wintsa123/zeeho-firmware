@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：softnet_stat 序列的 start 回调：位置为 0 时返回静态占位项（单条记录输出），其他位置返回 NULL 结束。
 // 名称：softnet_seq_start
 // 地址：0xc063bb10
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __detail::_List_node_base::_M_transfer、__detail::_List_node_base::swap 的调用。
+// 功能：实现 sort：复制、移动或整理数据；调用 __detail::_List_node_base::_M_transfer、__detail::_List_node_base::swap、merge、_M_clear，操作全局量 LAB_00140e08，根据条件分支处理，包含循环遍历。
 // 名称：sort
 // 地址：0x140d70
 // 组件：libECSDK.so

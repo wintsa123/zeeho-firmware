@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、QPaintEngine::syncState 的调用。
+// 功能：实现 endNativePainting：处理相关业务逻辑；调用 QPainter::endNativePainting、QMessageLogger::warning、QPaintEngine::syncState，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，返回处理结果。
 // 名称：endNativePainting
 // 地址：0x41b86614
 // 组件：libQt5Gui.so.5.3.2

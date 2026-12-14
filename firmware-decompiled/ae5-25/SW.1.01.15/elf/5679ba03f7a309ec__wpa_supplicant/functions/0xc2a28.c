@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00020a34、FUN_000ccbc0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00020a34、FUN_000ccbc0、FUN_000257a0、FUN_000256e6，使用字符串 "SME: Allow pending authentication to proceed …"，并访问全局量 DAT_000c0f69，读写参数对象字段。
 // 名称：FUN_000c2a28
 // 地址：0xc2a28
 // 组件：wpa_supplicant

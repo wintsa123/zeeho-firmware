@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：X.509 证书验证器：校验服务端 stapling 的 OCSP 响应；先检查 param_3 是否为空；主要调用 OCSP_response_status、OCSP_response_get1_basic、X509_STORE_CTX_get1_chain、X509_check_issued；通过循环遍历或分批处理数据；失败返回 -1，成功返回 0。
 // 名称：FUN_004f0d44
 // 地址：0x4f0d44
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：分配 shared_ptr 控制块并用给定的 char 路径与 ios::openmode 就地构造 std::ofstream，返回文件流共享指针。
 // 名称：allocate_shared<std::ofstream,std::allocator<std::ofstream>,char_const*,std::_Ios_Openmode>
 // 地址：0x3c0374
 // 组件：libaws-cpp-sdk-core.so

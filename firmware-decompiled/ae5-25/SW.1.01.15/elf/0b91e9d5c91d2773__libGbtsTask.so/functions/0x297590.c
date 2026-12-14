@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrTmBlueCoreTransportStop、CsrCmnListDeinit 的调用。
+// 功能：实现 CsrTmBlueCoreDeinit：清理、释放相关资源或注销对象；调用 CsrTmBlueCoreTransportStop、CsrCmnListDeinit、CsrSchedMessageGet、CsrHciPrivateFreeUpstreamMessageContents、CsrBccmdFreeUpstreamMessageContents，根据条件分支处理，包含循环遍历。
 // 名称：CsrTmBlueCoreDeinit
 // 地址：0x297590
 // 组件：libGbtsTask.so

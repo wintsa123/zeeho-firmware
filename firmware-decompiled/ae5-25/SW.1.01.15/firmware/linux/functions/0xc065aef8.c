@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_route_output_flow、dst_release 的调用。
+// 功能：为新接受的子连接查找输出路由：依据子 sock 与请求 sock 的地址端口构造 flowi4，再调用 ip_route_output_flow。
 // 名称：inet_csk_route_child_sock
 // 地址：0xc065aef8
 // 组件：Linux

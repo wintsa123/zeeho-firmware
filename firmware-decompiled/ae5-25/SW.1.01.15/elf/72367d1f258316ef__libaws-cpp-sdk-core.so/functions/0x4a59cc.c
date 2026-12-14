@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：将 TLS 签名方案值映射为底层签名算法枚举
 // 名称：FUN_004a59cc
 // 地址：0x4a59cc
 // 组件：libaws-cpp-sdk-core.so

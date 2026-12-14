@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、sdio_unregister_driver 的调用。
+// 功能：实现 cleanup_module：清理、释放相关资源或注销对象；调用 printk、sdio_unregister_driver、platform_wifi_power_off、rtw_suspend_lock_uninit、rtw_drv_proc_deinit，使用字符串 "%s%sRTW: module exit start "，并访问全局量 DAT_0017fed0，根据条件分支处理。
 // 名称：cleanup_module
 // 地址：0x117178
 // 组件：8821cs.ko

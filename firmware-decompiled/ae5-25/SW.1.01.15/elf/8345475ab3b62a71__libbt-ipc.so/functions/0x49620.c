@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AT_INDICATE_HFP_AT_ACK、lib_hfp_hf_general_operations 的调用。
+// 功能：HFP 发送 DTMF 接口：已连接通话时把字符通过 lib_hfp_hf_general_operations(10) 发送。
 // 名称：btAPI_HFP_SNK_Call_Send_DTMF
 // 地址：0x49620
 // 组件：libbt-ipc.so

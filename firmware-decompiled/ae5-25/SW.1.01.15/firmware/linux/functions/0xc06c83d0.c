@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wireless_send_event、CARRY4 的调用。
+// 功能：处理标准无线扩展 ioctl：按命令号(0x8b00-0x8b36)查 iw_handler 描述表，对无固定结构命令直接调用 handler(param_5)；否则按表项 size 用 __kmalloc 分配缓冲并由 arm_copy_from_user 拷入用户参数，调用 handler 后在需回写时 arm_copy_to_user 拷回；若命令带事件标志且 handler 返回成功或-EOPNOTSUPP，则调 wireless_send_event 广播事件；未知命令返回-EOPNOTSUPP。
 // 名称：ioctl_standard_call
 // 地址：0xc06c83d0
 // 组件：Linux

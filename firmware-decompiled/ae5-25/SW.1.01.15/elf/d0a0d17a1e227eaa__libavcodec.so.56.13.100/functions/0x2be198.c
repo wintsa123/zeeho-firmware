@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inflateInit_、av_log 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_002c2df4、FUN_002bc924、inflateInit_、av_log、abort，使用字符串 "1.2.11"，并访问全局量 LAB_002bbf9c_1，根据条件分支处理。
 // 名称：FUN_002be198
 // 地址：0x2be198
 // 组件：libavcodec.so.56.13.100

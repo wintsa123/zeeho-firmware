@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathErr、xmlXPathStringFunction 的调用。
+// 功能：实现 xmlXPathContainsFunction：处理相关业务逻辑；调用 xmlXPathErr、xmlXPathStringFunction、valuePop、xmlStrstr、FUN_0006b9c8，操作全局量 LAB_0006c804，根据条件分支处理，读写参数对象字段。
 // 名称：xmlXPathContainsFunction
 // 地址：0x6c7a0
 // 组件：libxml2.so.2.9.4

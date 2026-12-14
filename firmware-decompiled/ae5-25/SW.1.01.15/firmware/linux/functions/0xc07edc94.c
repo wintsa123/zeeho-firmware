@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 net_alloc_generic、panic 的调用。
+// 功能：初始化初始网络命名空间：分配通用 netns 结构，初始化 idr、安全随机数、rtnl 与各协议子系统并注册 pernet，失败时触发 panic。
 // 名称：net_ns_init
 // 地址：0xc07edc94
 // 组件：Linux

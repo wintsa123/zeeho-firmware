@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xdr_enum、xdr_unixcred 的调用。
+// 功能：实现 xdr_getcredres：处理相关业务逻辑；调用 xdr_enum、xdr_unixcred，根据条件分支处理，返回处理结果。
 // 名称：xdr_getcredres
 // 地址：0x41e21894
 // 组件：libc-2.30.so

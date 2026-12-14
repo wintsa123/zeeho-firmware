@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018b574。
+// 功能：实现 GetBucketPolicy：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::OssClient::GetBucketPolicy、FUN_0017cf3a、FUN_0018b574，返回处理结果。
 // 名称：GetBucketPolicy
 // 地址：0x170134
 // 组件：libalibabacloud-oss-cpp-sdk.so

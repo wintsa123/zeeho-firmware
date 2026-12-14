@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 may_delete、lockref_get 的调用。
+// 功能：删除目录：may_delete 检查父目录权限与目标合法性，确认目录为空且非挂载点，取目录 i_rwsem 写锁调用 i_op->rmdir，shrink_dcache_parent、__detach_mounts、d_delete、dput。
 // 名称：vfs_rmdir
 // 地址：0xc049afd4
 // 组件：Linux

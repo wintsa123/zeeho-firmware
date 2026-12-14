@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_bb_reg、ODM_delay_us 的调用。
+// 功能：实现 phydm_get_psd_data：查询、读取或获取所需数据；调用 odm_set_bb_reg、ODM_delay_us、odm_get_bb_reg、odm_convert_to_db，操作全局量 LAB_000e6370，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_get_psd_data
 // 地址：0xe6298
 // 组件：8821cs.ko

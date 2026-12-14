@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、nla_put 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 __errno_location、fprintf、nla_put、nla_nest_start、nla_nest_end，使用字符串 "DBG<2>%20s:%-4u %s: Nexthop encap type not im…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00043328
 // 地址：0x43328
 // 组件：libnl-route-3.so.200.26.0

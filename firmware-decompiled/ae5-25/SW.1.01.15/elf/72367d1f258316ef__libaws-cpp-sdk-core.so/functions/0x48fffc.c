@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：解析 supported_versions 扩展中的版本列表，与本地支持版本协商并更新连接协议版本
 // 名称：FUN_0048fffc
 // 地址：0x48fffc
 // 组件：libaws-cpp-sdk-core.so

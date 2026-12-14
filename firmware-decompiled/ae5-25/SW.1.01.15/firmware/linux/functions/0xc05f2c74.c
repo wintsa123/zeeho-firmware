@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpufreq_boost_enabled 的调用。
+// 功能：根据频率表计算 policy 的 min/max 频率：跳过无效项、按 boost 使能状态过滤 boost 频率并统计表项数。
 // 名称：cpufreq_frequency_table_cpuinfo
 // 地址：0xc05f2c74
 // 组件：Linux

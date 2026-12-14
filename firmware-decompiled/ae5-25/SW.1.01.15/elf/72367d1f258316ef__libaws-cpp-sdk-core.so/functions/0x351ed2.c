@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：std::uninitialized_copy：把 const 指针区间转交 __uninitialized_copy<true>::__uninit_copy，在原始存储中逐个复制。
 // 名称：uninitialized_copy<Aws::Utils::Array<unsigned_char>*const*,Aws::Utils::Array<unsigned_char>**>
 // 地址：0x351ed2
 // 组件：libaws-cpp-sdk-core.so

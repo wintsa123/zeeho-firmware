@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_strtoul、disableIRQinterrupts 的调用。
+// 功能：写事件属性：0/1 清/置 sdev 事件位图中的 INQUIRY 数据变化位（bit2）。
 // 名称：sdev_store_evt_inquiry_change_reported
 // 地址：0xc059d8e4
 // 组件：Linux

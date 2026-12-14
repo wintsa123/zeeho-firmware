@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_ahash_op 的调用。
+// 功能：检查算法是否支持 digest 标志后，调用 crypto_ahash_op 执行 digest 操作并返回结果。
 // 名称：crypto_ahash_digest
 // 地址：0xc0508ad4
 // 组件：Linux

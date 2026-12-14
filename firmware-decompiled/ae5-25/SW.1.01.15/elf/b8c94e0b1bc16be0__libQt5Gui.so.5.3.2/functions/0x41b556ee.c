@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 platformLoadFromData：查询、读取或获取所需数据；调用 QRawFontPrivate::platformLoadFromData、ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：platformLoadFromData
 // 地址：0x41b556ee
 // 组件：libQt5Gui.so.5.3.2

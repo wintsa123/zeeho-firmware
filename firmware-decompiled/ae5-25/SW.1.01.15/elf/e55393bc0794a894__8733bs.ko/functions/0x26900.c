@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mi_update_iface_status、_rtw_spinlock_init 的调用。
+// 功能：实现 _rtw_init_mlme_priv：初始化、分配或创建对象并建立所需关联；调用 rtw_mi_update_iface_status、_rtw_spinlock_init、_rtw_init_queue、__local_bh_enable_ip、_rtw_memset，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：_rtw_init_mlme_priv
 // 地址：0x26900
 // 组件：8733bs.ko

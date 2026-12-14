@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：用标准分配器构造默认 AWS 凭据提供器链共享对象，返回 shared_ptr。
 // 名称：allocate_shared<Aws::Auth::DefaultAWSCredentialsProviderChain,std::allocator<Aws::Auth::DefaultAWSCredentialsProviderChain>>
 // 地址：0x3ba224
 // 组件：libaws-cpp-sdk-core.so

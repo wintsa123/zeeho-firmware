@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的归还路径（clk_put），调用 warn_slowpath_null、clk_prepare_lock、clk_core_set_rate_nolock。
+// 功能：释放 clk 句柄：NULL 直接返回；IS_ERR 指针则仅首次 warn_slowpath_null("drivers/clk/clk.c",0xb54) 告警后返回；否则 clk_prepare_lock 加锁，把句柄从 core 的 clk 列表（+0x14/+0x18）摘除并清零，若 core 当前频率超出句柄记录的 prepare 时范围（handle[3]/handle[4]）则调用 clk_core_set_rate_nolock 恢复，原子递减 core 引用计数（减为 0 时 __clk_release），解锁后 module_put(owner) 释放模块引用并 kfree 句柄。
 // 名称：clk_put
 // 地址：0xc054d048
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IPC_FunctionCall、__android_log_print 的调用。
+// 功能：实现 MID_DISP_GetDTGFormat：转换、编码或序列化数据；调用 IPC_FunctionCall、__android_log_print，使用字符串 "DispMiddleware"，并访问全局量 LAB_00012c90，按多分支选择处理路径。
 // 名称：MID_DISP_GetDTGFormat
 // 地址：0x12c48
 // 组件：libmid_disp.so

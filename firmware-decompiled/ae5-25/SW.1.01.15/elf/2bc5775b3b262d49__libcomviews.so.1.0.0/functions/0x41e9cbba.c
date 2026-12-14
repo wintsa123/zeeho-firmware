@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：销毁 QList 数据区：对每个非空指针元素 operator_delete(...,8) 后释放列表数据头。
 // 名称：FUN_41e9cbba
 // 地址：0x41e9cbba
 // 组件：libcomviews.so.1.0.0

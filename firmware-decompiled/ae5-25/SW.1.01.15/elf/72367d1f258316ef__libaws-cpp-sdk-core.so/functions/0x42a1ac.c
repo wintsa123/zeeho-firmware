@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：H1 连接更新读窗口：根据写回压或下游窗口算出可补充字节数，累加到连接窗口统计并调用 aws_channel_slot_increment_read_window；失败时打日志并返回 -1
 // 名称：FUN_0042a1ac
 // 地址：0x42a1ac
 // 组件：libaws-cpp-sdk-core.so

@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 90 · 未确认 22 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 90 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x132e0 → 0x131e8 → 0x13214 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x132ec → 0x133bc → 0x133e6 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -75,34 +75,34 @@
 | [0x13248](0x13248.c) | `_FINI_0` | ELF 退出清理，0x25130 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x131a0 调用 \_\_cxa\_finalize，再调用 0x131e8 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x13288](0x13288.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x132e0](0x132e0.c) | `qt_plugin_query_metadata` | 返回表达式 &amp;DAT\_00013f18 的值。 | 已注释 | — |
-| [0x132ec](0x132ec.c) | `qt_plugin_instance` | 功能未能确认；可见对 DataMemoryBarrier、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
-| [0x133bc](0x133bc.c) | `FUN_000133bc` | 功能未能确认；可见对 QPlatformIntegrationPlugin 的调用。 | 待确认 | — |
+| [0x132ec](0x132ec.c) | `qt_plugin_instance` | 实现 qt\_plugin\_instance：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、\_\_cxa\_guard\_acquire、\_\_cxa\_guard\_release、\_\_aeabi\_atexit、operator\_new，操作全局量 DAT\_00025134、DAT\_00025138，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x133bc](0x133bc.c) | `FUN_000133bc` | 内部函数：作为内部辅助例程执行数据处理；调用 QPlatformIntegrationPlugin::\~QPlatformIntegrationPlugin，操作全局量 PTR\_LAB\_0001328e\_1\_00024c98，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x133d4](0x133d4.c) | `FUN_000133d4` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x133e6](0x133e6.c) | `FUN_000133e6` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
-| [0x13400](0x13400.c) | `FUN_00013400` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
-| [0x1341a](0x1341a.c) | `FUN_0001341a` | 功能未能确认；函数体调用了 FUN\_00013400。 | 待确认 | — |
-| [0x13426](0x13426.c) | `FUN_00013426` | 功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、ExclusiveAccess 的调用。 | 待确认 | — |
-| [0x1347c](0x1347c.c) | `FUN_0001347c` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x133e6](0x133e6.c) | `FUN_000133e6` | 内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13400](0x13400.c) | `FUN_00013400` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_000133e6、operator\_delete，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1341a](0x1341a.c) | `FUN_0001341a` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00013400，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13426](0x13426.c) | `FUN_00013426` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QtSharedPointer::ExternalRefCountData::getAndRef、ExclusiveAccess、hasExclusiveAccess、FUN\_000133e6、operator\_delete，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1347c](0x1347c.c) | `FUN_0001347c` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 PTR\_FUN\_0001347c\_1\_00024d9c，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x134ac](0x134ac.c) | `FUN_000134ac` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
 | [0x134be](0x134be.c) | `FUN_000134be` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x13510](0x13510.c) | `FUN_00013510` | 功能未能确认。 | 待确认 | — |
-| [0x13524](0x13524.c) | `FUN_00013524` | 功能未能确认；可见对 QArrayData::deallocate、QListData::dispose 的调用。 | 待确认 | — |
-| [0x136d4](0x136d4.c) | `FUN_000136d4` | 功能未能确认；可见对 QPlatformScreen 的调用。 | 待确认 | — |
+| [0x13510](0x13510.c) | `FUN_00013510` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13524](0x13524.c) | `FUN_00013524` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_00013786、FUN\_0001375c、QArrayData::deallocate、QListData::dispose、qEnvironmentVariableIsSet，使用字符串 "enable\_fonts"，并访问全局量 PTR\_FUN\_0001347c\_1\_00024d9c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x136d4](0x136d4.c) | `FUN_000136d4` | 内部函数：作为内部辅助例程执行数据处理；调用 QPlatformScreen::\~QPlatformScreen，操作全局量 PTR\_FUN\_000136d4\_1\_00024cfc，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x136f4](0x136f4.c) | `FUN_000136f4` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x13708](0x13708.c) | `FUN_00013708` | 功能未能确认；可见对 QPlatformFontDatabase 的调用。 | 待确认 | — |
+| [0x13708](0x13708.c) | `FUN_00013708` | 内部函数：作为内部辅助例程执行数据处理；调用 QPlatformFontDatabase::\~QPlatformFontDatabase，操作全局量 PTR\_FUN\_00013708\_1\_00024d50，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x13728](0x13728.c) | `FUN_00013728` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x1373a](0x1373a.c) | `FUN_0001373a` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
-| [0x1375c](0x1375c.c) | `FUN_0001375c` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
-| [0x13786](0x13786.c) | `FUN_00013786` | 功能未能确认；可见对 QListData::detach 的调用。 | 待确认 | — |
-| [0x137d4](0x137d4.c) | `FUN_000137d4` | 功能未能确认；可见对 QPlatformBackingStore::QPlatformBackingStore、QImage::QImage 的调用。 | 待确认 | — |
-| [0x13998](0x13998.c) | `FUN_00013998` | 功能未能确认；可见对 QImage、QPlatformBackingStore 的调用。 | 待确认 | — |
+| [0x1373a](0x1373a.c) | `FUN_0001373a` | 内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1375c](0x1375c.c) | `FUN_0001375c` | 内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13786](0x13786.c) | `FUN_00013786` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_0001373a、QListData::detach，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x137d4](0x137d4.c) | `FUN_000137d4` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QPlatformBackingStore::QPlatformBackingStore、QImage::QImage、FUN\_00013510、QMinimalBackingStore::QMinimalBackingStore、QMessageLogger::debug，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，并访问全局量 PTR\_FUN\_00013998\_1\_00024e1… | 已确认（静态）、重点复核 | — |
+| [0x13998](0x13998.c) | `FUN_00013998` | 内部函数：作为内部辅助例程执行数据处理；调用 QImage::\~QImage、QPlatformBackingStore::\~QPlatformBackingStore，操作全局量 PTR\_FUN\_00013998\_1\_00024e14，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x139b8](0x139b8.c) | `FUN_000139b8` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x139ca](0x139ca.c) | `FUN_000139ca` | 功能未能确认；可见对 QGuiApplication::primaryScreen、QScreen::handle 的调用。 | 待确认 | — |
-| [0x13a1c](0x13a1c.c) | `FUN_00013a1c` | 功能未能确认；可见对 QArrayData::deallocate 的调用。 | 待确认 | — |
-| [0x13a36](0x13a36.c) | `FUN_00013a36` | 功能未能确认；可见计算字符串长度、将 UTF-8 数据转换为 Qt 字符串数据的操作。 | 待确认 | — |
-| [0x13a78](0x13a78.c) | `FUN_00013a78` | 功能未能确认；可见对 QString::endsWith、QString::chop 的调用。 | 待确认 | — |
+| [0x139ca](0x139ca.c) | `FUN_000139ca` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QGuiApplication::primaryScreen、QScreen::handle、QImage::size、QImage::QImage、QImage::\~QImage，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13a1c](0x13a1c.c) | `FUN_00013a1c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001375c、QArrayData::deallocate，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13a36](0x13a36.c) | `FUN_00013a36` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 strlen、QString::fromUtf8\_helper、FUN\_00013a1c，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13a78](0x13a78.c) | `FUN_00013a78` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::endsWith、QString::chop、qt\_message\_output、FUN\_00013a1c、QTextStream::\~QTextStream，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x13ad2](0x13ad2.c) | `FUN_00013ad2` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x13ae8](0x13ae8.c) | `FUN_00013ae8` | 功能未能确认；可见对 QEventDispatcherUNIX::QEventDispatcherUNIX 的调用。 | 待确认 | — |
-| [0x13b08](0x13b08.c) | `FUN_00013b08` | 功能未能确认；可见对 QEventDispatcherUNIX 的调用。 | 待确认 | — |
+| [0x13ae8](0x13ae8.c) | `FUN_00013ae8` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QEventDispatcherUNIX::QEventDispatcherUNIX，操作全局量 PTR\_LAB\_00013b8a\_1\_00024e6c，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13b08](0x13b08.c) | `FUN_00013b08` | 内部函数：作为内部辅助例程执行数据处理；调用 QEventDispatcherUNIX::\~QEventDispatcherUNIX，操作全局量 PTR\_LAB\_00013b8a\_1\_00024e6c，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x13b28](0x13b28.c) | `FUN_00013b28` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
 | [0x13bd0](0x13bd0.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrCmnListInit 的调用。
+// 功能：实现 CsrHqInit：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、CsrCmnListInit、CsrHciRegisterVendorSpecificEventHandlerReq_struct、CsrSchedMessagePut，读写参数对象字段。
 // 名称：CsrHqInit
 // 地址：0x2978b8
 // 组件：libGbtsTask.so

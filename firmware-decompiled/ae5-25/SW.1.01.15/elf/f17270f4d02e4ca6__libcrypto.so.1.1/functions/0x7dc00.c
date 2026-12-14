@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x28 处的操作。
+// 功能：实现 BIO_meth_set_destroy：清理、释放相关资源或注销对象；读写参数对象字段，返回处理结果。
 // 名称：BIO_meth_set_destroy
 // 地址：0x7dc00
 // 组件：libcrypto.so.1.1

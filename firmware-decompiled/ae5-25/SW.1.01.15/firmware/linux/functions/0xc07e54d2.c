@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swap_setup、kswapd_run 的调用。
+// 功能：初始化内存回收守护线程：调用 swap_setup 设置交换参数，并对节点 0 调用 kswapd_run 启动 kswapd 内核线程。
 // 名称：kswapd_init
 // 地址：0xc07e54d2
 // 组件：Linux

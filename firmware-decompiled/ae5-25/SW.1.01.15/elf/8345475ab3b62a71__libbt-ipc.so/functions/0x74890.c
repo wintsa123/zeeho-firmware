@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle 的调用。
+// 功能：检查指定 LE 连接上的 GATT 客户端是否就绪：已跟踪且无活动请求返回 true，否则在空闲时绑定连接并设置默认 MTU 0x17。
 // 名称：lib_gatt_client_is_ready
 // 地址：0x74890
 // 组件：libbt-ipc.so

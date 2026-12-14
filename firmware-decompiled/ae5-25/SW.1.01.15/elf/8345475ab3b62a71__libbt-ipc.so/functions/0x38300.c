@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：设置 BLE GATT 事件掩码的占位实现：记录 gattId 与掩码日志后返回 0。
 // 名称：BleGattMgr_SetEventMask
 // 地址：0x38300
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QWidgetTextControl::setTextCursor。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_419092e6、FUN_4190960e。
 // 名称：FUN_41909770
 // 地址：0x41909770
 // 组件：libQt5Widgets.so.5.3.2

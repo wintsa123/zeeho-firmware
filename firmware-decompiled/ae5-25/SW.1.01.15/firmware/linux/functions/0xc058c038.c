@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DMA的释放路径（dma_common_free_remap），调用 find_vm_area、warn_slowpath_fmt、unmap_kernel_range。
+// 功能：释放 DMA 内核一致区域的 vmalloc 映射：校验 vma 与调用者后 unmap_kernel_range、vunmap，非法时告警。
 // 名称：dma_common_free_remap
 // 地址：0xc058c038
 // 组件：Linux

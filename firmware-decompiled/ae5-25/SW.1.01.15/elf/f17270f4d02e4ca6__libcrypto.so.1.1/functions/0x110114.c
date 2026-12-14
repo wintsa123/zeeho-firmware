@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 EVP_PKEY_encrypt：转换、编码或序列化数据；调用 ERR_put_error、EVP_PKEY_size，使用字符串 "crypto/evp/pmeth_fn.c"，并访问全局量 LAB_00110144，根据条件分支处理。
 // 名称：EVP_PKEY_encrypt
 // 地址：0x110114
 // 组件：libcrypto.so.1.1

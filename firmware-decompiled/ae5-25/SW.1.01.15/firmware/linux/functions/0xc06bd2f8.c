@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipip6_netlink_encap_parms、ip_tunnel_encap_setup 的调用。
+// 功能：处理SIT隧道netlink修改：解析参数与encap，设置ip_tunnel_encap并调用ipip6_tunnel_update更新。
 // 名称：ipip6_changelink
 // 地址：0xc06bd2f8
 // 组件：Linux

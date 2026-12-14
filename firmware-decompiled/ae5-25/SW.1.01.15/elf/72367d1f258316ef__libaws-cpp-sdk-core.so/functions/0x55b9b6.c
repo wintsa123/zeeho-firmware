@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_is_valid、aws_fatal_assert 的调用。
+// 功能：清理字节缓冲区：校验有效性，若分配器和数据指针存在则释放内存，并把长度、数据指针、容量、分配器全部清零。
 // 名称：aws_byte_buf_clean_up
 // 地址：0x55b9b6
 // 组件：libaws-cpp-sdk-core.so

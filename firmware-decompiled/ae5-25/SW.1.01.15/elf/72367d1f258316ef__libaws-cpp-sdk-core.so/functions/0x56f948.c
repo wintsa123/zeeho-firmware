@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_priority_queue_is_valid 的调用。
+// 功能：校验任务调度器结构：调度器指针、分配器非空，优先级队列有效且两个内嵌链表结构有效时返回1，否则返回0。
 // 名称：aws_task_scheduler_is_valid
 // 地址：0x56f948
 // 组件：libaws-cpp-sdk-core.so

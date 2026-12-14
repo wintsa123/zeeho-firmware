@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_printf、X509v3_get_ext_count 的调用。
+// 功能：实现 TS_ext_print_bio：输出日志或调试信息；调用 BIO_printf、X509v3_get_ext_count、X509v3_get_ext、X509_EXTENSION_get_object、i2a_ASN1_OBJECT，使用字符串 "Extensions: "，根据条件分支处理，包含循环遍历。
 // 名称：TS_ext_print_bio
 // 地址：0x152174
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 dump_regsty_rx_ampdu_size_limit：检查条件或比较数据并返回判断结果；调用 printk、seq_printf，使用字符串 "%s%sRTW: %-3s %-3s %-3s %-3s %-4s "，根据条件分支处理，包含循环遍历。
 // 名称：dump_regsty_rx_ampdu_size_limit
 // 地址：0x1da92
 // 组件：8821cs.ko

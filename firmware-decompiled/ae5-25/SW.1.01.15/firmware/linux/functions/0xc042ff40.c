@@ -1,4 +1,4 @@
-// 功能：功能未能确认；内核线程的探测路径（kthread_probe_data），调用 probe_kernel_read。
+// 功能：安全探测 kthread 数据：用 probe_kernel_read 从 worker 任务结构读取标志字段，读取失败返回错误，供调试路径使用。
 // 名称：kthread_probe_data
 // 地址：0xc042ff40
 // 组件：Linux

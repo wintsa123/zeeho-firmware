@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、memcmp 的调用。
+// 功能：实现 _M_insert<std::__cxx11::string_const&,std::__detail::_AllocNode<std::allocator<std::__detail::_Ha…：设置、写入或发送数据；调用 std::__detail::_Hash_node<std::__cxx11::string, true> > > >、std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>>、__aeabi_ui…
 // 名称：_M_insert<std::__cxx11::string_const&,std::__detail::_AllocNode<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>>
 // 地址：0x6f2bc
 // 组件：libprotobuf.so.8.0.0

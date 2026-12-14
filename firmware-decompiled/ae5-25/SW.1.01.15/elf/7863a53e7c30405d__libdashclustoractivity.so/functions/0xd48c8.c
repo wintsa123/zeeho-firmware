@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：platformtheme::slot_startAnimation_finish：进场动画结束回调；日志输出 this+0x580 值，若 this[0x5d8] 为 0 则调用 MASKobj_showInit(this,0) 关闭遮罩，清 this+0x580，若场景状态 this+0x57c 不等于 4 则调用 updateSence 并置 4。
 // 名称：slot_startAnimation_finish
 // 地址：0xd48c8
 // 组件：libdashclustoractivity.so

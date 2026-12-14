@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_halmac_self_verify、printk 的调用。
+// 功能：实现 rtl8733b_mac_verify：检查条件或比较数据并返回判断结果；调用 rtw_halmac_self_verify、printk，使用字符串 "%s%sRTW: %s successful "，根据条件分支处理，读写参数对象字段。
 // 名称：rtl8733b_mac_verify
 // 地址：0xace68
 // 组件：8733bs.ko

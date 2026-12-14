@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 iVar2 偏移 0x4c 处的操作。
+// 功能：把待迁移任务的 css_set 加入 cgroup_taskset 的源/目标迁移链表，并将任务挂入对应 css_set 的迁移任务链表。
 // 名称：cgroup_taskset_add.part.0
 // 地址：0xc0457440
 // 组件：Linux

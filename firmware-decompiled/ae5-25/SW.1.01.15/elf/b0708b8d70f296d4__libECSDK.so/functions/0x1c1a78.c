@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bn_cmp_words 的调用。
+// 功能：实现 bn_cmp_part_words：处理相关业务逻辑；调用 bn_cmp_words，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：bn_cmp_part_words
 // 地址：0x1c1a78
 // 组件：libECSDK.so

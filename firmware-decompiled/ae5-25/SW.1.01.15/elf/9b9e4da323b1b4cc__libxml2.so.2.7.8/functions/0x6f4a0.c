@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlOutputBufferCreateFilename、xmlC14NDocSaveTo 的调用。
+// 功能：实现 xmlC14NDocSave：设置、写入或发送数据；调用 FUN_0006dee8、xmlOutputBufferCreateFilename、FUN_0006e13c、xmlC14NDocSaveTo、xmlOutputBufferClose，使用字符串 "saving doc"，根据条件分支处理。
 // 名称：xmlC14NDocSave
 // 地址：0x6f4a0
 // 组件：libxml2.so.2.7.8

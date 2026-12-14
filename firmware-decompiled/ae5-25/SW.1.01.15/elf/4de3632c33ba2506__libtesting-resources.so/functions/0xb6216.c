@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetUnitTestImpl、UnitTestImpl::CurrentOsStackTraceExceptTop_abi_cxx11_ 的调用。
+// 功能：获取排除指定栈顶帧数后的当前 OS 调用栈字符串（通过 UnitTestImpl）。
 // 名称：GetCurrentOsStackTraceExceptTop[abi:cxx11]
 // 地址：0xb6216
 // 组件：libtesting-resources.so

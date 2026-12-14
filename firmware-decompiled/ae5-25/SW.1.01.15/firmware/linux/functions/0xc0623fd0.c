@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：RCU 下获取设备的 master 上层设备：遍历 upper 邻接链表，找到标记为 master 的邻接项并返回对应 net_device 指针，找不到返回 NULL。
 // 名称：netdev_master_upper_dev_get_rcu
 // 地址：0xc0623fd0
 // 组件：Linux

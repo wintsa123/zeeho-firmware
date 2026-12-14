@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见执行内存屏障的操作。
+// 功能：实现 thunk_FUN_4157951c：处理相关业务逻辑；调用 DataMemoryBarrier、__cxa_guard_acquire、__cxa_guard_release、FUN_414de02c、operator_new，操作全局量 DAT_4178d798、DAT_4178d79c，根据条件分支处理，返回处理结果。
 // 名称：thunk_FUN_4157951c
 // 地址：0x41579594
 // 组件：libQt5Core.so.5.3.2

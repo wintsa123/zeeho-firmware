@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __hw_addr_create_ex、__dev_set_rx_mode 的调用。
+// 功能：以独占方式向设备单播列表添加地址：设备原本没有该地址时新增并发送 NETDEV_CHANGEADDR，已存在则不重复添加。
 // 名称：dev_uc_add_excl
 // 地址：0xc062dc40
 // 组件：Linux

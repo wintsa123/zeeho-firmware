@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cbegin、begin 的调用。
+// 功能：在 vector<string> 指定位置插入右值 string：按位置决定是否扩容，或后移尾元素并 move_backward 后在插入点赋值。
 // 名称：_M_insert_rval
 // 地址：0xd312c
 // 组件：libtesting-resources.so

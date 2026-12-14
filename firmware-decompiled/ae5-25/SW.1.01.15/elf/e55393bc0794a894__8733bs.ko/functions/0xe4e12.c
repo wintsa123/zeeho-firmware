@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_ccx_hw_restart 的调用。
+// 功能：实现 phydm_fahm_racing_ctrl：处理相关业务逻辑；调用 printk、phydm_ccx_hw_restart，使用字符串 "%s%sRTW: [PHYDM] fahm_ongoing=%d, lv:(%d)->(%…"，并访问全局量 LAB_000e4e68，根据条件分支处理。
 // 名称：phydm_fahm_racing_ctrl
 // 地址：0xe4e12
 // 组件：8733bs.ko

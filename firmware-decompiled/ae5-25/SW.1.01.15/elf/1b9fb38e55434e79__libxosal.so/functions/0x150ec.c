@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：实现 msgName：处理相关业务逻辑；调用 XOSAL::Listener::msgName，使用字符串 "connected"，按多分支选择处理路径，返回处理结果。
 // 名称：msgName
 // 地址：0x150ec
 // 组件：libxosal.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02e2a44c。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 FUN_ram_02e6869e、FUN_ram_02e2a44c、FUN_ram_02e2b9fc，使用字符串 "[TCON]header token NG!! "，并访问全局量 LAB_ram_02e2bf18，根据条件分支处理。
 // 名称：FUN_ram_02e2be3c
 // 地址：0x2e2be3c
 // 组件：eCos

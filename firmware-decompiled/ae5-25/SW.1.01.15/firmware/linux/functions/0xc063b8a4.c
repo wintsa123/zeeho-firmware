@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_init_and_add、sysfs_create_group 的调用。
+// 功能：更新发送队列 kobject 集合：对新增区间 [old,new) 用 kobject_init_and_add 创建 tx-%u 节点、sysfs_create_group 并发送 uevent，失败回滚 kobject_put；减少时移除多余队列的 sysfs 组并 kobject_put。
 // 名称：netdev_queue_update_kobjects
 // 地址：0xc063b8a4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、android::defaultServiceManager 的调用。
+// 功能：实现 disconnectToServcie：清理、释放相关资源或注销对象；调用 accessory::ServiceClientUtilBinder::disconnectToServcie、AutoTrace::AutoTrace、android::defaultServiceManager、__android_log_print、android::String16::String16，使用字符串 "ServiceNotifyListenerUtilBinder"，并访问全局量 LAB_00024fee，…
 // 名称：disconnectToServcie
 // 地址：0x24fbc
 // 组件：libservice_framework_1_0.so.0.0.0

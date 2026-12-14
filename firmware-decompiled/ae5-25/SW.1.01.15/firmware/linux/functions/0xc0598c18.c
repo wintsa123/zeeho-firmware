@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_get_request、blk_rq_set_block_pc 的调用。
+// 功能：同步执行单条 SCSI CDB：构造块请求、映射缓冲/数据、调用 blk_execute_rq，返回结果并拷回 sense。
 // 名称：scsi_execute
 // 地址：0xc0598c18
 // 组件：Linux

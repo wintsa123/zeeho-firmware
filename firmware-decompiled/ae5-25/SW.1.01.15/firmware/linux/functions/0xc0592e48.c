@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 zcomp_available_algorithm、kmem_cache_alloc 的调用。
+// 功能：创建压缩器：检查算法可用，分配 zcomp 结构并初始化默认算法字段，创建 per-cpu 流。
 // 名称：zcomp_create
 // 地址：0xc0592e48
 // 组件：Linux

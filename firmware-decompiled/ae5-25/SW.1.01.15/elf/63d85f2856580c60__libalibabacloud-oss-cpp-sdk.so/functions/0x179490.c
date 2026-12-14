@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_ptr 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00179f60、FUN_00179f82、unique_ptr。
 // 名称：FUN_00179490
 // 地址：0x179490
 // 组件：libalibabacloud-oss-cpp-sdk.so

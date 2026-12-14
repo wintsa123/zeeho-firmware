@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_ALGOR_get0、OBJ_obj2nid 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 X509_ALGOR_get0、OBJ_obj2nid、BIO_find_type、ERR_put_error、BIO_ctrl，使用字符串 "crypto/cms/cms_lib.c"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0009daf8
 // 地址：0x9daf8
 // 组件：libcrypto.so.1.1

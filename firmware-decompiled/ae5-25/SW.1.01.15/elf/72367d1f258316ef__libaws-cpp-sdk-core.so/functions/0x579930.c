@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_priority_queue_is_valid、aws_fatal_assert 的调用。
+// 功能：优先队列向上调整堆：从 index 向父节点比较，若父节点小于当前节点则交换并继续上浮，返回是否发生交换
 // 名称：FUN_00579930
 // 地址：0x579930
 // 组件：libaws-cpp-sdk-core.so

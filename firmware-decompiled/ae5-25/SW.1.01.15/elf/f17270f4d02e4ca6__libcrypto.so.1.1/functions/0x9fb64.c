@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CMS_get0_type、OBJ_obj2nid 的调用。
+// 功能：实现 CMS_data：处理相关业务逻辑；调用 CMS_get0_type、OBJ_obj2nid、CMS_dataInit、FUN_0009fa74、BIO_free_all，使用字符串 "crypto/cms/cms_smime.c"，根据条件分支处理，返回处理结果。
 // 名称：CMS_data
 // 地址：0x9fb64
 // 组件：libcrypto.so.1.1

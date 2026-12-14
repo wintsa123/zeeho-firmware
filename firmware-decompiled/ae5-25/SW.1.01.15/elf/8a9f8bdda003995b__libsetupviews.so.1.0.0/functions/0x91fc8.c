@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 value、QString::QString 的调用。
+// 功能：SetupTimeCorrection::changeDelay：根据按钮文本是否含 Add 对延迟值 ±0.5 并限幅到 0..20，更新标签与控件显示，记录当前通道 this+0x34 并写回通道延迟表。
 // 名称：changeDelay
 // 地址：0x91fc8
 // 组件：libsetupviews.so.1.0.0

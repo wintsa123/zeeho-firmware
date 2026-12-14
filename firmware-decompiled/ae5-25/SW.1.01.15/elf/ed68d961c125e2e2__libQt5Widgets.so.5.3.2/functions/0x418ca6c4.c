@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPersistentModelIndex::operator_cast_to_QModelIndex_ 的调用。
+// 功能：实现 itemIcon：处理相关业务逻辑；调用 QComboBox::itemIcon、QPersistentModelIndex::operator_cast_to_QModelIndex_、FUN_418ca3a4，返回处理结果。
 // 名称：itemIcon
 // 地址：0x418ca6c4
 // 组件：libQt5Widgets.so.5.3.2

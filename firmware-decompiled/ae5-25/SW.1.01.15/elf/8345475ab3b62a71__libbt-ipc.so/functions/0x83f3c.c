@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtc_CreateBuffer、WebRtc_CreateDelayEstimatorFarend 的调用。
+// 功能：创建 AEC 核心：分配 0xd904 字节结构并建立 6 个环形缓冲及双向延迟估计器。
 // 名称：WebRtcAec_CreateAec
 // 地址：0x83f3c
 // 组件：libbt-ipc.so

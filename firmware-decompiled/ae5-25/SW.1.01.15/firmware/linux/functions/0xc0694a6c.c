@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、sock_i_ino 的调用。
+// 功能：seq_file 展示 unix 套接字：输出表头后逐 socket 打印引用、协议、标志、类型、状态、inode 与路径。
 // 名称：unix_seq_show
 // 地址：0xc0694a6c
 // 组件：Linux

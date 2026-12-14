@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_cipher、EVP_CIPHER_flags 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000235d8、FUN_000235c0、EVP_CIPHER_CTX_cipher、EVP_CIPHER_flags、EVP_MD_CTX_md，操作全局量 LAB_000471a4、LAB_0004702c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00046fbc
 // 地址：0x46fbc
 // 组件：libssl.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、disableIRQinterrupts 的调用。
+// 功能：阻塞磁盘事件处理：加锁取消 check_events 延迟工作并递增事件阻塞计数，防止并发处理。
 // 名称：disk_block_events
 // 地址：0xc0525350
 // 组件：Linux

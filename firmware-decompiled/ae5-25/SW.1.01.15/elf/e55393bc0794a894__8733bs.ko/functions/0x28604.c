@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ATOMIC_READ 的调用。
+// 功能：实现 rtw_is_scan_deny：解析输入并执行相应处理流程；调用 ATOMIC_READ，读写参数对象字段，返回处理结果。
 // 名称：rtw_is_scan_deny
 // 地址：0x28604
 // 组件：8733bs.ko

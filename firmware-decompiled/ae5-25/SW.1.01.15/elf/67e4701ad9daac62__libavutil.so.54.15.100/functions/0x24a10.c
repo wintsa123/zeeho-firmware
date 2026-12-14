@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_realloc、av_freep 的调用。
+// 功能：实现 av_dynarray_add：设置、写入或发送数据；调用 av_realloc、av_freep，操作全局量 LAB_00024a42，根据条件分支处理，读写参数对象字段。
 // 名称：av_dynarray_add
 // 地址：0x24a10
 // 组件：libavutil.so.54.15.100

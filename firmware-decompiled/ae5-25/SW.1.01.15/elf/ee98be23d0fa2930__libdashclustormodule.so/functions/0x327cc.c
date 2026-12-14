@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothModule::btPhoneDial、QMessageLogger::debug 的调用。
+// 功能：api_btphone_dial，调用 BlueToothModule::btPhoneDial 拨打 param_2 号码并打印成功/失败日志。
 // 名称：api_btphone_dial
 // 地址：0x327cc
 // 组件：libdashclustormodule.so

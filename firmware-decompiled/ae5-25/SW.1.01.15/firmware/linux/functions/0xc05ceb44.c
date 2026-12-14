@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy 的调用。
+// 功能：按顺序把描述符数组中各描述符拷贝到连续缓冲区并返回总长度，空间不足返回 -ENOMEM。
 // 名称：usb_descriptor_fillbuf.part.0
 // 地址：0xc05ceb44
 // 组件：Linux

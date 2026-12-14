@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathErr、xmlXPathNumberFunction 的调用。
+// 功能：实现 xmlXPathFloorFunction：处理相关业务逻辑；调用 xmlXPathErr、xmlXPathNumberFunction、fmod、VectorSignedToFloat，操作全局量 LAB_0006db18，根据条件分支处理，读写参数对象字段。
 // 名称：xmlXPathFloorFunction
 // 地址：0x6dab0
 // 组件：libxml2.so.2.9.4

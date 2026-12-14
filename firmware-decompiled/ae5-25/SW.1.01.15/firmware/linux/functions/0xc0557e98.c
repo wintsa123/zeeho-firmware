@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的配置路径（tty_ldisc_setup），调用 tty_ldisc_open、tty_ldisc_close。
+// 功能：初始化 tty 与对端的线路规程：先 open 主 tty 的 ldisc，若存在 slave tty 也 open，失败时回滚关闭主 tty ldisc
 // 名称：tty_ldisc_setup
 // 地址：0xc0557e98
 // 组件：Linux

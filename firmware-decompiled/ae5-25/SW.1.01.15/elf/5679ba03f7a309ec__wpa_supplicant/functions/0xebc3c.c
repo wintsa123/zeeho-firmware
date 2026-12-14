@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本、计算字符串长度的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 memset、FUN_000204c8、snprintf、strlen、FUN_000ebb10，使用字符串 "%s: Entry"。
 // 名称：FUN_000ebc3c
 // 地址：0xebc3c
 // 组件：wpa_supplicant

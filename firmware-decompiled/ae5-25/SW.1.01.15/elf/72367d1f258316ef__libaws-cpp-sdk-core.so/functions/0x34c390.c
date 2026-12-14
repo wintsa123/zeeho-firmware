@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、std::ios::fill 的调用。
+// 功能：StringUtils::UTF8Escape(const char*)：遍历字节，可打印 ASCII（0x20-0x7e）原样输出，其余字节转义为 \xNN 两位十六进制形式并返回。
 // 名称：UTF8Escape[abi:cxx11]
 // 地址：0x34c390
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、rtnl_is_locked 的调用。
+// 功能：批量注销设备的回滚流程：在 RTNL 下关闭设备并停用收发，清除单播/组播地址与 vlan 列表，拆除 kobject/sysfs，发送 NETDEV_UNREGISTER 通知，等待工作队列完成并 synchronize_net，最后释放相关资源。
 // 名称：rollback_registered_many
 // 地址：0xc0626090
 // 组件：Linux

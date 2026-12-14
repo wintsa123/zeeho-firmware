@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jent_measure_jitter、jent_unbiased_bit 的调用。
+// 功能：Jitterentropy 熵生成：按配置模式（FIPS 开关、健康测试）循环测量抖动位或使用无偏比特，将比特异或/拼接进 64 位状态，并按需搅拌池。
 // 名称：jent_gen_entropy
 // 地址：0xc0511d44
 // 组件：Linux

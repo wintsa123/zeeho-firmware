@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrBtGattResetPrivateCentralTimer 的调用。
+// 功能：实现 CsrBtGattDeinit：清理、释放相关资源或注销对象；调用 CsrSchedMessageGet、CsrBtGattResetPrivateCentralTimer、CsrCmnListDeinit、CsrBtUtilSdcRfcDeinit、CsrPmemFree，使用字符串 "GATT deinit - unknown event class"，并访问全局量 LAB_002dabc0，根据条件分支处理。
 // 名称：CsrBtGattDeinit
 // 地址：0x2dab78
 // 组件：libGbtsTask.so

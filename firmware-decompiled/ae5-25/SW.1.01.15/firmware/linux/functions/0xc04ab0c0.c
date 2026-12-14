@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wb_io_lists_depopulated、wb_io_lists_populated_part_0 的调用。
+// 功能：在持锁状态下移动 inode 的 i_io_list：先解链 inode+0x80 节点并插入目标链表 param_3 头；若目标是 wb->b_dirty? 对应的 wb+0x24 链表则调用 wb_io_lists_depopulated 返回 0；否则当 WB_has_dirty_io 未置位时调用 wb_io_lists_populated_part_0 并返回 1，已置位返回 0。
 // 名称：inode_io_list_move_locked
 // 地址：0xc04ab0c0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[0x5c] == 0x50a61。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000204c8、FUN_0004886c、FUN_00054642、FUN_00056c10、FUN_0004e4e8，使用字符串 "P2P: Request to cancel group formation"，并访问全局量 LAB_00048946_1，根据条件分支处理。
 // 名称：FUN_0004ef0c
 // 地址：0x4ef0c
 // 组件：wpa_supplicant

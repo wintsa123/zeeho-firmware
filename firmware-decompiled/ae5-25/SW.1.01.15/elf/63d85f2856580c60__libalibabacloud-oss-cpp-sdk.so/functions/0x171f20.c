@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ListObjectsRequest::ListObjectsRequest、Runnable::Runnable 的调用。
+// 功能：实现 ListObjectsCallable：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssClient::ListObjectsCallable、ListObjectsRequest::ListObjectsRequest、FUN_00172c60、FUN_00171eaa、FUN_0017cf3a，返回处理结果。
 // 名称：ListObjectsCallable
 // 地址：0x171f20
 // 组件：libalibabacloud-oss-cpp-sdk.so

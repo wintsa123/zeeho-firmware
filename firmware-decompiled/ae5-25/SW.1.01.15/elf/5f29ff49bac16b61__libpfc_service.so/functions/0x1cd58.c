@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_atexit 的调用。
+// 功能：实现 _INIT_3：初始化全局对象并登记析构回调；调用 __aeabi_atexit，操作全局量 DAT_00038360、DAT_00038350。
 // 名称：_INIT_3
 // 地址：0x1cd58
 // 组件：libpfc_service.so

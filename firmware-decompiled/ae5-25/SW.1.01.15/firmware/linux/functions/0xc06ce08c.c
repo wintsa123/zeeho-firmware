@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：非阻塞尝试获取实时互斥锁(rt_mutex_trylock)：检查抢占/中断状态合法性(不合法时一次性 warn_slowpath_null("kernel/locking/rtmutex.c",0x622) 返回0)；用原子 CAS 把锁 owner 从0改成当前任务，成功返回1；若已有 owner且非等待状态则关闭中断调用 try_to_take_rt_mutex 尝试抢锁(返回其结果，并在锁空闲时 fixup_rt_mutex_waiters 修复等待者标记)；否则返回0。
 // 名称：rt_mutex_trylock
 // 地址：0xc06ce08c
 // 组件：Linux

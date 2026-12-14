@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtAvGetServiceCap、__aeabi_uidiv 的调用。
+// 功能：实现 csrBtAvCalculateStreamBitRate：处理相关业务逻辑；调用 CsrBtAvGetServiceCap、__aeabi_uidiv、CsrBtCmA2dpBitRateReq_struct、CsrBtCmPutMessageDownstream、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：csrBtAvCalculateStreamBitRate
 // 地址：0x16aa74
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：预共享密钥（PSK）管理：判断服务端 PSK 列表是否还有下一项；先检查 param_1、param_2 是否为空；把结果写入输出参数 *param_2；主要调用 s2n_offered_psk_list_has_next；返回计算结果或状态码。
 // 名称：s2n_offered_psk_list_next
 // 地址：0x4c1d24
 // 组件：libaws-cpp-sdk-core.so

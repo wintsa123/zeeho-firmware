@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、mmioset 的调用。
+// 功能：打印 memblock 类型区域表：输出总数并逐条打印 region 的 base/end/size 与标志信息
 // 名称：memblock_dump
 // 地址：0xc0490574
 // 组件：Linux

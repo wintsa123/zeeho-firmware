@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0038fffc。
+// 功能：条件等待核心（谓词 38fffc）：在 unique_lock 下循环调用 condition_variable::wait_until 直到谓词为真或到达 deadline，返回谓词结果。
 // 名称：FUN_0039feaa
 // 地址：0x39feaa
 // 组件：libaws-cpp-sdk-core.so

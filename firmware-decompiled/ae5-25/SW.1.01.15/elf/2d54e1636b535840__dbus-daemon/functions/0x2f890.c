@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0002d130、FUN_000333f8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002d130、FUN_000333f8、FUN_0002f4dc、FUN_00023fb4、FUN_0002f60c，使用字符串 "D-Bus library appears to be incorrectly set u…"，并访问全局量 DAT_00059360，根据条件分支处理。
 // 名称：FUN_0002f890
 // 地址：0x2f890
 // 组件：dbus-daemon

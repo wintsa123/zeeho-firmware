@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__tasklet_schedule 的调用。
+// 功能：在指定 CPU 上触发 flow cache 刷新：把任务参数写入 per-cpu 结构并置位刷新标志，若原先未排队则调度 tasklet 执行清理。
 // 名称：flow_cache_flush_per_cpu
 // 地址：0xc063a370
 // 组件：Linux

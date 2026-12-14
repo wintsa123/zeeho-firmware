@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devm_gpio_request_one、gpio_to_desc 的调用。
+// 功能：实现 mmc_gpio_request_cd：处理相关业务逻辑；调用 devm_gpio_request_one、gpio_to_desc、gpiod_set_debounce，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mmc_gpio_request_cd
 // 地址：0x19ae0
 // 组件：mmc_core.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：oops 期间的 die_lock 获取与延时：禁用中断后对 spinlock 自旋，已持有时忙等计数，与 die_chain 配合。
 // 名称：do_oops_enter_exit.part.0
 // 地址：0xc041ef7c
 // 组件：Linux

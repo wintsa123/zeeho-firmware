@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、HintPreloadData 的调用。
+// 功能：按 SPI 查找 SA：遍历地址哈希桶匹配 spi/proto/family 并原子加引用。
 // 名称：xfrm_state_lookup_byspi
 // 地址：0xc068f918
 // 组件：Linux

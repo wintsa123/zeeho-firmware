@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 param_2 偏移 0xc 处的操作。
+// 功能：把 vma 插入 mm 的 vma 链表：处理 prev/next 及红黑树链接。
 // 名称：__vma_link_list
 // 地址：0xc04740c4
 // 组件：Linux

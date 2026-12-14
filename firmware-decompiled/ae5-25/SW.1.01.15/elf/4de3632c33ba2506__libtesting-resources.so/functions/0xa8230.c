@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::String::ShowWideCString_abi_cxx11_、string 的调用。
+// 功能：testing::Message::operator<<(wchar_t const*)：把宽字符串经 ShowWideCString 转为可见文本后写入消息。
 // 名称：operator<<
 // 地址：0xa8230
 // 组件：libtesting-resources.so

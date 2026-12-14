@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::append 的调用。
+// 功能：实现两个 std::string 的拼接：复制左侧字符串到新对象后追加右侧内容并返回。
 // 名称：operator+
 // 地址：0x3b2b4c
 // 组件：libaws-cpp-sdk-core.so

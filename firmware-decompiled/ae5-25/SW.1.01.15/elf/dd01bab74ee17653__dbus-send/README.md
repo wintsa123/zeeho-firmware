@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 76 · 未确认 8 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 76 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/bin/dbus-send`
 
@@ -17,12 +17,12 @@
 用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x11ae0](functions/0x11ae0.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x11b10](functions/0x11b10.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x11b34](functions/0x11b34.c) 直接返回，伪代码中未见其他操作。
+- [0x11368](functions/0x11368.c) 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strcmp、strncmp、strchr、fwrite、fprintf，使用字符串 "--system"，并访问全局量 DAT\_00023114，根据条件分支处理。
+- [0x11ba0](functions/0x11ba0.c) 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 dbus\_message\_iter\_get\_arg\_type、printf、dbus\_message\_iter\_recurse、malloc、dbus\_message\_iter\_get\_basic，使用字符串 "array of bytes "%s" "，并访问全局量 LAB\_00011d04，按多分支选择处理路径。
 
 ## 调用线索
 
-[0x11074](functions/0x11074.c) → [0x11b10](functions/0x11b10.c) · [0x11368](functions/0x11368.c) → [0x1217c](functions/0x1217c.c) · [0x11368](functions/0x11368.c) → [0x12074](functions/0x12074.c) · [0x11368](functions/0x11368.c) → [0x121a8](functions/0x121a8.c) · [0x11368](functions/0x11368.c) → [0x12364](functions/0x12364.c)
+[0x11368](functions/0x11368.c) → [0x1217c](functions/0x1217c.c) · [0x11368](functions/0x11368.c) → [0x12074](functions/0x12074.c) · [0x11368](functions/0x11368.c) → [0x121a8](functions/0x121a8.c) · [0x11368](functions/0x11368.c) → [0x12364](functions/0x12364.c) · [0x11ba0](functions/0x11ba0.c) → [0x126cc](functions/0x126cc.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

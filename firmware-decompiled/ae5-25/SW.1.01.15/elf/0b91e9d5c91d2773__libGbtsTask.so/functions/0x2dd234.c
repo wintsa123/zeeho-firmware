@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrBtCmSetEventMaskReqSend 的调用。
+// 功能：实现 CsrBtGattSdsRestoreHandler：处理相关业务逻辑；调用 CsrCmnListSearch、CsrBtCmSetEventMaskReqSend、CsrBtGattQueueRestoreHandler、CsrPmemAlloc、CsrBtCmSdsRegisterReqExtSend，使用字符串 "CharacDescriptorsIndSizeof"，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtGattSdsRestoreHandler
 // 地址：0x2dd234
 // 组件：libGbtsTask.so

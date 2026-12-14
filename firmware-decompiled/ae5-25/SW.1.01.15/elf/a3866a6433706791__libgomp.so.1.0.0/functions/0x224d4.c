@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、GOMP_taskgroup_start 的调用。
+// 功能：实现 GOMP_taskloop：处理相关业务逻辑；调用 coprocessor_movefromRt、FUN_0002fc08、FUN_0002fbec、GOMP_taskgroup_start、GOMP_taskgroup_reduction_register，操作全局量 LAB_0002281a、LAB_00022570，根据条件分支处理，包含循环遍历。
 // 名称：GOMP_taskloop
 // 地址：0x224d4
 // 组件：libgomp.so.1.0.0

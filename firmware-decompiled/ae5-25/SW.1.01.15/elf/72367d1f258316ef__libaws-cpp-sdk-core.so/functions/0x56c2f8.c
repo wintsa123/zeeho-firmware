@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 backtrace 的调用。
+// 功能：采集当前调用栈：把请求的最大帧数与 INT_MAX 取较小值，调用 libc backtrace 填充地址数组并返回实际帧数。
 // 名称：aws_backtrace
 // 地址：0x56c2f8
 // 组件：libaws-cpp-sdk-core.so

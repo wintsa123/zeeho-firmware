@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 L2CA_AutoConnectRsp、CsrMutexLock 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 L2CA_AutoConnectRsp、CsrMutexLock、ap_is_log_enable、get_log_level、__android_log_print，使用字符串 "+++++ %s %d id=%04X cmMsgQueueRemain=%d +++++"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：FUN_001a9fa0
 // 地址：0x1a9fa0
 // 组件：libGbtsTask.so

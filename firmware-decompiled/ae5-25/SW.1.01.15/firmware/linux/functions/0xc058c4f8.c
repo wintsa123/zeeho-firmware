@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断 regmap 是否支持 raw 写：要求 bus write、format 与 write 回调均存在。
 // 名称：regmap_can_raw_write
 // 地址：0xc058c4f8
 // 组件：Linux

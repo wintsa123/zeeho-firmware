@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、direct_messages_warn 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 direct_calloc、direct_messages_warn、direct_mutex_init，使用字符串 "dfb_colorhash_core_join"，并访问全局量 DAT_000c0c24，根据条件分支处理。
 // 名称：FUN_00045110
 // 地址：0x45110
 // 组件：libdirectfb-1.6.so.0.3.0

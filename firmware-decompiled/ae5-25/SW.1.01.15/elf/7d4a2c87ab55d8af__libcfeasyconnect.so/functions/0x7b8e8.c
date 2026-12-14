@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 changeHandlebar 的调用。
+// 功能：设置项2数据槽：功能弹窗打开且当前页签为2时，调用 changeHandlebar 切换车把设置。
 // 名称：setting_item2
 // 地址：0x7b8e8
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 I_BDEV、blk_get_backing_dev_info 的调用。
+// 功能：判断 VMA 是否启用共享可写映射的写通知：要求 vm_flags 同时含 VM_SHARED|VM_WRITE、文件无 anon_vma 或仅一个映射、保护位匹配，以及 backing_dev_info 具备 WRITENOTIFY 能力。
 // 名称：vma_wants_writenotify
 // 地址：0xc047eadc
 // 组件：Linux

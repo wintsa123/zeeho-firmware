@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::decStrong、ServiceClientUtilBinder::getServiceClient 的调用。
+// 功能：实现 bindTo：中止执行流程或报告断言失败；调用 accessory::ServiceDiscovererUtilBinder::bindTo、servicename、android::RefBase::decStrong、ServiceClientUtilBinder::getServiceClient、protocol，使用字符串 "(serviceInfo!=NULL)"，根据条件分支处理，返回处理结果。
 // 名称：bindTo
 // 地址：0x25a04
 // 组件：libservice_framework_1_0.so.0.0.0

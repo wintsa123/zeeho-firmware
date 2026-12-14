@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __mmc_switch、printk 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __mmc_switch、printk、mmc_set_timing、mmc_set_clock、FUN_00012fe4，使用字符串 "mmc_select_hs400"，并访问全局量 LAB_0001301a，根据条件分支处理。
 // 名称：FUN_00013000
 // 地址：0x13000
 // 组件：mmc_core.ko

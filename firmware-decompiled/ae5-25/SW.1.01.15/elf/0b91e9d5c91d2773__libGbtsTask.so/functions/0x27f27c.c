@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfc_timer_cancel 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 rfc_timer_cancel、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0027f27c
 // 地址：0x27f27c
 // 组件：libGbtsTask.so

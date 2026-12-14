@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 memset、FUN_00063748、FUN_000337a0、FUN_0005f19c、FUN_00064004，使用字符串 "DPP: Failed to parse own netAccessKey"，并访问全局量 LAB_0005f252，根据条件分支处理。
 // 名称：FUN_0005f208
 // 地址：0x5f208
 // 组件：hostapd

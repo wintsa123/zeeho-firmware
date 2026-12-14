@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：在 raw 通知链注册回调：按 priority 找到插入位置并把 notifier_block 串入链表，返回 0。
 // 名称：raw_notifier_chain_register
 // 地址：0xc0430668
 // 组件：Linux

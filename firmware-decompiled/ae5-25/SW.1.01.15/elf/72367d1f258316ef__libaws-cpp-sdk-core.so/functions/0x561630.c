@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：把日期时间格式化为 UTC 时间字符串：按格式编号选模板作用于 tm 的 UTC 缓存，自动检测格式触发断言，非法编号返回错误。
 // 名称：aws_date_time_to_utc_time_str
 // 地址：0x561630
 // 组件：libaws-cpp-sdk-core.so

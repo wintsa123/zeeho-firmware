@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对迭代器区间 [first,last) 的 Aws::Utils::Threading::ThreadTask* 指针元素调用 _Destroy_aux 执行析构；指针元素为平凡析构，实际为空操作，不释放内存。
 // 名称：_Destroy<Aws::Utils::Threading::ThreadTask**>
 // 地址：0x3c9478
 // 组件：libaws-cpp-sdk-core.so

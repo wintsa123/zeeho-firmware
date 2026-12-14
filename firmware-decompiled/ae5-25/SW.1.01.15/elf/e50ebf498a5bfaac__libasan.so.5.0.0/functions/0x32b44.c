@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sanitizer_free_hook、DataMemoryBarrier 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 __sanitizer_free_hook、FUN_000de5f0、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess，操作全局量 LAB_00032b86、DAT_0015ae94，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00032b44
 // 地址：0x32b44
 // 组件：libasan.so.5.0.0

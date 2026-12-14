@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_regd_exc_list_free、rtw_txpwr_lmt_list_free 的调用。
+// 功能：实现 phy_load_tx_power_limit：查询、读取或获取所需数据；调用 rtw_regd_exc_list_free、rtw_txpwr_lmt_list_free、printk、s、PHY_ConfigRFWithPowerLimitTableParaFile，使用字符串 "%s%sRTW: ERROR %s():Read Tx power limit befor…"，并访问全局量 LAB_000a49bc，根据条件分支处理。
 // 名称：phy_load_tx_power_limit
 // 地址：0xa469c
 // 组件：8821cs.ko

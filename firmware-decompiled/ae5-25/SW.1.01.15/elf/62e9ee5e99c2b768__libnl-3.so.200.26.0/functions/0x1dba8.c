@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 iVar3 + 0x34 处的函数指针间接调用。
+// 功能：实现 nl_object_identical：处理相关业务逻辑；调用 FUN_0001d6c4，操作全局量 LAB_0001dbdc、LAB_0001dbe4，根据条件分支处理，读写参数对象字段。
 // 名称：nl_object_identical
 // 地址：0x1dba8
 // 组件：libnl-3.so.200.26.0

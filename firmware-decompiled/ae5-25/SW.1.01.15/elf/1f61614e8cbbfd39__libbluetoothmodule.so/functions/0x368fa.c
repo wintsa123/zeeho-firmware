@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000368ec。
+// 功能：QSequentialIterableImpl::atImpl：把容器数据指针与下标打包后计算并返回指定元素地址。
 // 名称：atImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>
 // 地址：0x368fa
 // 组件：libbluetoothmodule.so

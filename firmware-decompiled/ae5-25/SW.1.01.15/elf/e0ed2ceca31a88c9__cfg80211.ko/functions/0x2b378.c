@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__cfg80211_join_ocb 的调用。
+// 功能：实现 cfg80211_join_ocb：处理相关业务逻辑；调用 mutex_lock、__cfg80211_join_ocb、mutex_unlock，读写参数对象字段，返回处理结果。
 // 名称：cfg80211_join_ocb
 // 地址：0x2b378
 // 组件：cfg80211.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 ap_send_le_client_unregister：清理、释放相关资源或注销对象；调用 ap_is_log_enable、get_log_level、__android_log_print、__stack_chk_fail，使用字符串 "send_le_client_register is NULL,maybe crash"，并访问全局量 DAT_0048925c，根据条件分支处理。
 // 名称：ap_send_le_client_unregister
 // 地址：0x2d026c
 // 组件：libGbtsTask.so

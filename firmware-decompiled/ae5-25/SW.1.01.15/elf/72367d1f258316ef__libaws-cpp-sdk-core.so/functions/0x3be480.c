@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_next 的调用。
+// 功能：把保存 string→reference_wrapper<const SsoSession> 的哈希节点迭代器推进到 _M_next 所指的下一节点。
 // 名称：_M_incr
 // 地址：0x3be480
 // 组件：libaws-cpp-sdk-core.so

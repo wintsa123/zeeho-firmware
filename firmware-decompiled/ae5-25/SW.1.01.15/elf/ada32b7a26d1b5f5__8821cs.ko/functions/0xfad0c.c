@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 get_delta_swing_table_8821c：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，使用常量 0x2bcb、0x2be9、0x2c07。
 // 名称：get_delta_swing_table_8821c
 // 地址：0xfad0c
 // 组件：8821cs.ko

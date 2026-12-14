@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UpgradeHostIFClientSendData 的调用。
+// 功能：实现 UpgradeHostIFDataSendError：输出日志或调试信息；调用 malloc、UpgradeHostIFClientSendData、free，根据条件分支处理。
 // 名称：UpgradeHostIFDataSendError
 // 地址：0x12510
 // 组件：libgocdfu.so

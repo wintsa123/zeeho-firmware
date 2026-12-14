@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ActivityInfo_ 的调用。
+// 功能：释放 QList<ActivityInfo_*>：逆序析构非空 ActivityInfo_ 对象并按 0xc 字节释放。
 // 名称：FUN_41f9de06
 // 地址：0x41f9de06
 // 组件：libappframework.so.1.0.0

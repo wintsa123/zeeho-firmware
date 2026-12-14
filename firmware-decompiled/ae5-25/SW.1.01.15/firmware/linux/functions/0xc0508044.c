@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：skcipher 到 ablkcipher 的加密适配：填充 ablkcipher_request（IV、源、目的、长度等）并调用底层 encrypt。
 // 名称：skcipher_encrypt_ablkcipher
 // 地址：0xc0508044
 // 组件：Linux

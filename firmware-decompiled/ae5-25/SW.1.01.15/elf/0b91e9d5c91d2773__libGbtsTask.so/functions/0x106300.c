@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrBtPanAppHandlePanPrim 的调用。
+// 功能：实现 CsrBtPanAppHandler：处理相关业务逻辑；调用 CsrSchedMessageGet、CsrBtPanAppHandlePanPrim、CsrGeneralExceptionWithInfo、CsrSchedTaskQueueGet、CsrBtGapAppGetSelectedDeviceReq_struct，使用字符串 "CSR_BT_PAN_APP"，并访问全局量 LAB_0010632c，根据条件分支处理。
 // 名称：CsrBtPanAppHandler
 // 地址：0x106300
 // 组件：libGbtsTask.so

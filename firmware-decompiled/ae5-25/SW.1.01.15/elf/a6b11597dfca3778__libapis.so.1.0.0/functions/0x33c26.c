@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、QtPrivate::RefCount::ref 的调用。
+// 功能：QList<QString>::detach()：当共享计数大于 1 时执行 detach_helper 逻辑重新分配并复制元素引用。
 // 名称：detach
 // 地址：0x33c26
 // 组件：libapis.so.1.0.0

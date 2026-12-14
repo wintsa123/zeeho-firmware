@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、operator_new__ 的调用。
+// 功能：实现 EC_ParseH264Header：构造异常对象并抛出异常；调用 CarbitECSDK::EC_ParseH264Header、ecLog、FUN_00181924、FUN_001819ac、__cxa_throw_bad_array_new_length，使用字符串 "DEBUG"，根据条件分支处理，包含循环遍历。
 // 名称：EC_ParseH264Header
 // 地址：0x1819dc
 // 组件：libECSDK.so

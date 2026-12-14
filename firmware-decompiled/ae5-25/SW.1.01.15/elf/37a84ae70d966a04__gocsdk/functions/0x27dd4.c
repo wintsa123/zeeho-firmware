@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gap_get_local_address、__tls_get_addr 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 gap_get_local_address、__tls_get_addr、builtin_strncpy、snprintf、memset，使用字符串 "null"，并访问全局量 PTR_000b0340，根据条件分支处理。
 // 名称：FUN_00027dd4
 // 地址：0x27dd4
 // 组件：gocsdk

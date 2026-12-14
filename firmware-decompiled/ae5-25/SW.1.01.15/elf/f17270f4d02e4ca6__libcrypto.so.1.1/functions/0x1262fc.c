@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、BIO_snprintf 的调用。
+// 功能：实现 PEM_proc_type：处理相关业务逻辑；调用 strlen、BIO_snprintf，使用字符串 "ENCRYPTED"，根据条件分支处理。
 // 名称：PEM_proc_type
 // 地址：0x1262fc
 // 组件：libcrypto.so.1.1

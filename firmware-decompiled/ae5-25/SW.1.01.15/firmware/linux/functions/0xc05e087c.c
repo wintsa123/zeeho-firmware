@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__aeabi_uidivmod 的调用。
+// 功能：USB Ethernet 提交接收请求：检查 netdev 与接收端点，按 MTU、端点 maxpacket 计算并 __alloc_skb 分配接收 sk_buff；把 skb 数据缓冲设置到 usb_request，关中断复位请求长度与状态后 usb_ep_queue 投递到 OUT 端点，失败时释放 skb 并 defer_kevent 延迟重试，返回 0 或错误码。
 // 名称：rx_submit
 // 地址：0xc05e087c
 // 组件：Linux

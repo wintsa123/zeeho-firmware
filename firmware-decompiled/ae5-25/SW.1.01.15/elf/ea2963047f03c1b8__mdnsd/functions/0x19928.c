@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_2 偏移 1 处的操作。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_000324dc、FUN_0003debc、FUN_000158cc、FUN_00031c48、FUN_00030fde，使用字符串 "mDNS_Deregister_internal: ERROR!! cannot inse…"，并访问全局量 LAB_000199c6，根据条件分支处理。
 // 名称：FUN_00019928
 // 地址：0x19928
 // 组件：mdnsd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、allocate 的调用。
+// 功能：为 Credentials 的 counted-deleter 控制块分配存储：allocator_traits<allocator<void>> 申请 1 个 _Sp_counted_deleter，返回 __allocated_ptr 守卫供异常安全构造。
 // 名称：__allocate_guarded<std::allocator<std::_Sp_counted_deleter<Aws::Crt::Auth::Credentials*,Aws::Crt::MakeShared<Aws::Crt::Auth::Credentials,aws_credentials*&>(aws_allocator*,aws_credentials*&)::{lambda(Aws::Crt::Auth::Credentials*)#1},std::allocator<void>,(__gnu_cxx::_Lock_policy)2>>>
 // 地址：0x3f0c18
 // 组件：libaws-cpp-sdk-core.so

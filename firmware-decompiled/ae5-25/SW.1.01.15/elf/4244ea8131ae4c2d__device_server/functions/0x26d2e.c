@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::RefBase、service_utils::MessageQueue::MessageQueue 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 block、android::RefBase::RefBase、operator_new、memset、FUN_000269c4，使用字符串 "VolumeDetectorQueue"，并访问全局量 DAT_00042b7c，根据条件分支处理。
 // 名称：FUN_00026d2e
 // 地址：0x26d2e
 // 组件：device_server

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2n TLS 1.3 更新 application 流量密钥；入参 param_1、param_2、param_3，主要调用 FUN_0051427c，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00518004
 // 地址：0x518004
 // 组件：libaws-cpp-sdk-core.so

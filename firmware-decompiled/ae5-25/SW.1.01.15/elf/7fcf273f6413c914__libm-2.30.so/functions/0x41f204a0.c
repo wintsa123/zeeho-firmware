@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、SUB84 的调用。
+// 功能：实现 __atanh_finite：处理相关业务逻辑；调用 ABS、FUN_41f26da0，根据条件分支处理。
 // 名称：__atanh_finite
 // 地址：0x41f204a0
 // 组件：libm-2.30.so

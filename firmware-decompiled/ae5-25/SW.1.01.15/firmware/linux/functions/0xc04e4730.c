@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的写入路径（fuse_write_file_get.constprop.0），调用 warn_slowpath_null。
+// 功能：获取 inode 写链表中的首个可写文件引用：从 write_files 链表取出第一个 fuse_file 并原子递增其引用计数，链表为空时告警返回空。
 // 名称：fuse_write_file_get.constprop.0
 // 地址：0xc04e4730
 // 组件：Linux

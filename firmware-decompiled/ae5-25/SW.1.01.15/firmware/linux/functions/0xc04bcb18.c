@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：为 kiocb 注册取消回调：关中断下若 kiocb 尚未加入取消链表（+0x38 为空），则把该链表节点插入 file->f_kiocb_list（file+0x80）头部，并把回调 param_2 写入 kiocb->ki_cancel（+0x24）；已链接时仅更新回调
 // 名称：kiocb_set_cancel_fn
 // 地址：0xc04bcb18
 // 组件：Linux

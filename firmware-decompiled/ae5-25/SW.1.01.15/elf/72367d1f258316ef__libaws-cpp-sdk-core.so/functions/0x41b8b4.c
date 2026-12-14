@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_destroy 的调用。
+// 功能：销毁 STS Web Identity 提供者上下文：释放三个字符串，连接为空时走完整销毁 0x41b90e，否则调用连接关闭回调（vtable +4）。
 // 名称：FUN_0041b8b4
 // 地址：0x41b8b4
 // 组件：libaws-cpp-sdk-core.so

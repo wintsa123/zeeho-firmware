@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 cJSON_ParseWithLengthOpts。
+// 功能：跳过 JSON 空白字符：当解析游标未到末尾且当前字节小于 0x21 时前进，遇到末尾回退一字节，返回解析器指针
 // 名称：FUN_005749b4
 // 地址：0x5749b4
 // 组件：libaws-cpp-sdk-core.so

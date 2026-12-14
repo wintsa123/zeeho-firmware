@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、hex_dump_to_buffer 的调用。
+// 功能：以十六进制转储形式把内存数据输出到 seq_file：按行先输出前缀地址（不同类型 1/2/3 的后缀格式不同），再用 hex_dump_to_buffer 生成每行十六进制内容并追加换行，空间满时提前结束
 // 名称：seq_hex_dump
 // 地址：0xc04a892c
 // 组件：Linux

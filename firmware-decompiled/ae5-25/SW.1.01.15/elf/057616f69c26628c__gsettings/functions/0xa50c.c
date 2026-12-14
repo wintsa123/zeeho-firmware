@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_settings_get_value、g_variant_print 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g_settings_get_value、g_variant_print、g_print、g_variant_unref、g_free，使用字符串 "%s: %s "。
 // 名称：FUN_0000a50c
 // 地址：0xa50c
 // 组件：gsettings

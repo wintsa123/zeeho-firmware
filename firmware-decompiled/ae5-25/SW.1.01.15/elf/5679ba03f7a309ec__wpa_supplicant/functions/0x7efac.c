@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000204c8、FUN_0007ef92。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_0007ef92，使用字符串 "Live Peer List parameter set"，并访问全局量 LAB_0007efd8，根据条件分支处理。
 // 名称：FUN_0007efac
 // 地址：0x7efac
 // 组件：wpa_supplicant

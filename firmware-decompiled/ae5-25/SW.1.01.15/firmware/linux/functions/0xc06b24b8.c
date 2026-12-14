@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、add_grec 的调用。
+// 功能：发送初始MLDv2组成员报告：禁用BH遍历组播组，add_grec收集报告记录后由mld_sendpack发出，并处理skb分配失败补偿。
 // 名称：mld_send_initial_cr.part.0
 // 地址：0xc06b24b8
 // 组件：Linux

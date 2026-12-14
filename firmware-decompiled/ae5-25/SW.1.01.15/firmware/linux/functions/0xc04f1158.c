@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_get_temp_buffer、yaffs_rd_chunk_tags_nand 的调用。
+// 功能：读取对象扩展属性：取临时缓冲并读取对象头 chunk，将对象头之后的数据区交给 nval_list/nval_get 解析，缓存“有扩展属性”标志，最后归还缓冲。
 // 名称：yaffs_do_xattrib_fetch
 // 地址：0xc04f1158
 // 组件：Linux

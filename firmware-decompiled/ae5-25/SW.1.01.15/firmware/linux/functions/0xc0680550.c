@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_create_info、fib_find_alias 的调用。
+// 功能：向FIB表插入路由核心：查找可复用fib_info或fib_create_info创建，定位/插入fib_alias到trie，合并已有项；随后rt_cache_flush、notifier与rtmsg_fib通知，失败时回收资源。
 // 名称：fib_table_insert
 // 地址：0xc0680550
 // 组件：Linux

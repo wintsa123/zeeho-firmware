@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 itemize、findItem 的调用。
+// 功能：实现 justify：处理相关业务逻辑；调用 QTextEngine::justify、itemize、findItem、FUN_41b1dfc0、attributes，操作全局量 LAB_41b1cf4c，按多分支选择处理路径，包含循环遍历。
 // 名称：justify
 // 地址：0x41b1cb74
 // 组件：libQt5Gui.so.5.3.2

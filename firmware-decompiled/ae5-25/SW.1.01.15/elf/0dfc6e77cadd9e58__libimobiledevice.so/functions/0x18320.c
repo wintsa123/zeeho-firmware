@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debug_info_real、userpref_get_config_dir 的调用。
+// 功能：实现 userpref_get_paired_udids：查询、读取或获取所需数据；调用 debug_info_real、userpref_get_config_dir、opendir、readdir64、strstr，使用字符串 "userpref_get_paired_udids"，根据条件分支处理，包含循环遍历。
 // 名称：userpref_get_paired_udids
 // 地址：0x18320
 // 组件：libimobiledevice.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_increment 的调用。
+// 功能：ValueIteratorBase::increment：沿 Json::Value 内部红黑树调用 std::_Rb_tree_increment 前进到下一个成员或数组元素节点。
 // 名称：increment
 // 地址：0x73574
 // 组件：libECSDKFramework.so

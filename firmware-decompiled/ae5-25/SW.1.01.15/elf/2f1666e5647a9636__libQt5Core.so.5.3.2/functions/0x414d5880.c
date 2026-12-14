@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::constData 的调用。
+// 功能：实现 interpolated：处理相关业务逻辑；调用 QVariantAnimation::interpolated、QVariant::constData，读写参数对象字段，返回处理结果。
 // 名称：interpolated
 // 地址：0x414d5880
 // 组件：libQt5Core.so.5.3.2

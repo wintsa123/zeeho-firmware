@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextEngine::findItem、QTextEngine::attributes 的调用。
+// 功能：实现 layout_helper：处理相关业务逻辑；调用 QTextLine::layout_helper、FUN_41b22946、FUN_41b18394、FUN_41b22784、QTextEngine::findItem，操作全局量 LAB_41b214ce、LAB_41b2154a，根据条件分支处理，包含循环遍历。
 // 名称：layout_helper
 // 地址：0x41b21234
 // 组件：libQt5Gui.so.5.3.2

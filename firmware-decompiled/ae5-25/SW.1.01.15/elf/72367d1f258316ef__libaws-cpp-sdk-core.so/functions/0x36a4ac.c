@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在 map<string, JsonView> 中就地构造 pair<string, JsonView> 节点并按唯一键插入，返回指示插入结果的迭代器-布尔对。
 // 名称：emplace<std::pair<std::__cxx11::string,Aws::Utils::Json::JsonView>>
 // 地址：0x36a4ac
 // 组件：libaws-cpp-sdk-core.so

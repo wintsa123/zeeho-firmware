@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：实现 spp_get_server_connection_by_uuid：查询、读取或获取所需数据；调用 memcmp、__stack_chk_fail，操作全局量 LAB_00143476，根据条件分支处理，包含循环遍历。
 // 名称：spp_get_server_connection_by_uuid
 // 地址：0x143430
 // 组件：libGbtsTask.so

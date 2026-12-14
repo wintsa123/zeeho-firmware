@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CountLabels、debugf_ 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 CountLabels、debugf_、LogMsgWithLevel、a、PenaltyTime，使用字符串 "GetBestServer: ValidDNSServer bits 0x%x%x"，并访问全局量 LAB_00159de2，根据条件分支处理。
 // 名称：FUN_00159d10
 // 地址：0x159d10
 // 组件：libECSDK.so

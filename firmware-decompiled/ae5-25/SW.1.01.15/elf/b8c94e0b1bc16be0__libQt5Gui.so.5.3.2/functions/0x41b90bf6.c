@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach 的调用。
+// 功能：实现 cubicTo：处理相关业务逻辑；调用 QPainterPath::cubicTo、FUN_41b8f290、FUN_41b93282、detach、FUN_41b93302，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：cubicTo
 // 地址：0x41b90bf6
 // 组件：libQt5Gui.so.5.3.2

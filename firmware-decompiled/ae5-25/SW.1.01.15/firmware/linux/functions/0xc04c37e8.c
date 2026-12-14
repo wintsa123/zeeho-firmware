@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：proc_reg_unlocked_ioctl：proc 文件 unlocked_ioctl 操作包装；原子获取 pde 引用后调用 proc_fops+0x24 的 unlocked_ioctl，若回调为空返回 -ENOTTY，最后 unuse_pde。
 // 名称：proc_reg_unlocked_ioctl
 // 地址：0xc04c37e8
 // 组件：Linux

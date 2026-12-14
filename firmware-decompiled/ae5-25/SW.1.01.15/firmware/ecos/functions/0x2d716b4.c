@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d6e9e4、FUN_ram_02e6869e、FUN_ram_02d1aff2、FUN_ram_02d6ec8a、FUN_ram_02d6cbce，使用字符串 "[UOP]: Invalid UO @Line [%d] "，并访问全局量 LAB_ram_02d7170e，按多分支选择处理路径。
 // 名称：FUN_ram_02d716b4
 // 地址：0x2d716b4
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：蓝牙模式管理发送包类型设置的接口占位实现，仅打印 [IF] 日志并返回 0。
 // 名称：BTModeMgr_setTxPackageType
 // 地址：0x35ccc
 // 组件：libbt-ipc.so

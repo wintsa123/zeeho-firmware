@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_msleep_os 的调用。
+// 功能：实现 rtw_stadel_event_callback：处理相关业务逻辑；调用 printk、s、rtw_msleep_os、rtw_sta_mstatus_disc_rpt、rtw_get_stainfo，使用字符串 "%s%sRTW: %s(mac_id=%d)=%02x:%02x:%02x:%02x:%0…"，并访问全局量 LAB_0002a916，根据条件分支处理。
 // 名称：rtw_stadel_event_callback
 // 地址：0x2a878
 // 组件：8821cs.ko

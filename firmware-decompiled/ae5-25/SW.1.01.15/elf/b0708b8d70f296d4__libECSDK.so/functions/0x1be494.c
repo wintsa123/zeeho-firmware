@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 CRYPTO_get_mem_debug_functions：输出日志或调试信息；操作全局量 DAT_00372724、DAT_00372728，根据条件分支处理。
 // 名称：CRYPTO_get_mem_debug_functions
 // 地址：0x1be494
 // 组件：libECSDK.so

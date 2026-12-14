@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_channel_layout_extract_channel 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0003ffb8、FUN_000402b8、FUN_0003fff4、FUN_00040220、FUN_0003fef0，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_0002f3f8
 // 地址：0x2f3f8
 // 组件：libavfilter.so.5.2.103

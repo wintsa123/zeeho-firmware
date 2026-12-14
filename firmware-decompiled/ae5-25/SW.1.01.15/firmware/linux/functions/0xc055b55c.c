@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kill_pid、reset_vc 的调用。
+// 功能：发起控制台切换：校验目标控制台与切换中状态，必要时向前台进程发信号并 reset_vc，之后调用 complete_change_console 完成重绘与事件通知。
 // 名称：change_console
 // 地址：0xc055b55c
 // 组件：Linux

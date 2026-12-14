@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_rtw_memcmp 的调用。
+// 功能：实现 _update_beacon：设置、写入或发送数据；调用 printk、_rtw_memcmp、rtw_get_wps_ie、dbg_rtw_malloc、_rtw_memcpy，使用字符串 "%s%sRTW: %s "，并访问全局量 LAB_000514bc，按多分支选择处理路径。
 // 名称：_update_beacon
 // 地址：0x50c60
 // 组件：8821cs.ko

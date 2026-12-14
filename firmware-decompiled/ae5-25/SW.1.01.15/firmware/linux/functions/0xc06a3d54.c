@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib6_lookup、HintPreloadData 的调用。
+// 功能：在 FIB 中查找重定向目标路由：按目的与网关匹配更具体的路由项，返回匹配项或进行重定向处理。
 // 名称：__ip6_route_redirect
 // 地址：0xc06a3d54
 // 组件：Linux

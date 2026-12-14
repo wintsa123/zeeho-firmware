@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41ad7294。
+// 功能：实现 acquireId：查询、读取或获取所需数据；调用 QAccessibleCache::acquireId、FUN_41ad7294，操作全局量 DAT_41bf7cf8，根据条件分支处理，包含循环遍历。
 // 名称：acquireId
 // 地址：0x41ad6fd0
 // 组件：libQt5Gui.so.5.3.2

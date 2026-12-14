@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_ap_restore_network 的调用。
+// 功能：实现 sreset_restore_network_status：处理相关业务逻辑；调用 printk、s、rtw_ap_restore_network、sreset_restore_network_station，使用字符串 "%s%sRTW: %s(%s) fwstate:0x%08x - ??? "，根据条件分支处理，读写参数对象字段。
 // 名称：sreset_restore_network_status
 // 地址：0x608a8
 // 组件：8821cs.ko

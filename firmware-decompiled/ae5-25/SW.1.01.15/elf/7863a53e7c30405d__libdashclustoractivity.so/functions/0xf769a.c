@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000f768a。
+// 功能：QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<int>>：取 vector 第 param_2 个元素的地址；以局部迭代器 local_c 指向 *(this) 的数据并调用 FUN_000f768a 前进后返回 local_c。
 // 名称：atImpl<std::vector<int,std::allocator<int>>>
 // 地址：0xf769a
 // 组件：libdashclustoractivity.so

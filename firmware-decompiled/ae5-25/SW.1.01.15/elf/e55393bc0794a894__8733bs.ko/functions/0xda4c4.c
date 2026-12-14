@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x15c0 处的操作。
+// 功能：实现 phydm_dfs_segment_distinguish：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x2004000、0x15c0。
 // 名称：phydm_dfs_segment_distinguish
 // 地址：0xda4c4
 // 组件：8733bs.ko

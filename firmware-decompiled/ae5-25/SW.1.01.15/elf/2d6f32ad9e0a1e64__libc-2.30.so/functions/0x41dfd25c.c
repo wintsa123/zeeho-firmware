@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open、__fortify_fail 的调用。
+// 功能：实现 __open_2：初始化、分配或创建对象并建立所需关联；调用 open、__fortify_fail，使用字符串 "invalid open call: O_CREAT or O_TMPFILE witho…"，根据条件分支处理。
 // 名称：__open_2
 // 地址：0x41dfd25c
 // 组件：libc-2.30.so

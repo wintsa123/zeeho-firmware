@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ApiHandle::GetOrCreateStaticDefaultClientBootstrap、Io::ClientBootstrap::GetUnderlyingHandle 的调用。
+// 功能：创建 IMDS 凭证提供器：获取默认 ClientBootstrap 句柄填入 options，调用 aws_credentials_provider_new_imds，返回包装后的共享指针。
 // 名称：CreateCredentialsProviderImds
 // 地址：0x3ed5b8
 // 组件：libaws-cpp-sdk-core.so

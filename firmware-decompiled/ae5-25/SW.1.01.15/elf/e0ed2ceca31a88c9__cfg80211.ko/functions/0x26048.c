@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__alloc_skb 的调用。
+// 功能：实现 nl80211_notify_iface：处理相关业务逻辑；调用 warn_slowpath_null、__alloc_skb、FUN_0001cfe4、kfree_skb、netlink_broadcast，使用字符串 "net/wireless/nl80211.c"，并访问全局量 DAT_00035410，根据条件分支处理。
 // 名称：nl80211_notify_iface
 // 地址：0x26048
 // 组件：cfg80211.ko

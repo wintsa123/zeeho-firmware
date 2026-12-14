@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：转发前轮学习状态：记录日志后发出 m_signal_bleTireFrontIsLearn 信号。
 // 名称：dashclustorModule_tireFrontIsLearn
 // 地址：0x2e078
 // 组件：libdashclustormodule.so

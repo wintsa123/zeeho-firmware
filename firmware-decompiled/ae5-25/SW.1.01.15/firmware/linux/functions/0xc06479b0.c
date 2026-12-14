@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __task_pid_nr_ns、_cond_resched 的调用。
+// 功能：为未绑定 netlink socket 自动分配端口 ID：以当前进程 pid 为首选，冲突时用 prandom_u32 随机递增重试并调用 netlink_insert 注册，全部冲突返回 -EADDRINUSE。
 // 名称：netlink_autobind
 // 地址：0xc06479b0
 // 组件：Linux

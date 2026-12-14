@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardTopBar::NewReadyTxt：若 Ready 文本项存在，将其加入场景并定位到 (296,0)。
 // 名称：NewReadyTxt
 // 地址：0x4e44c
 // 组件：libcfeasyconnect.so

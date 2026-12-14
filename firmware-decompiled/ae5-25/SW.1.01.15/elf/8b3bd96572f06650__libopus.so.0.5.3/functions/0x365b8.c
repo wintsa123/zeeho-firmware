@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB168、SUB1612 的调用。
+// 功能：实现 celt_pitch_xcorr_neon：处理相关业务逻辑；调用 SUB168、undefined1、FUN_000364e0、SUB1612、VectorMax，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：celt_pitch_xcorr_neon
 // 地址：0x365b8
 // 组件：libopus.so.0.5.3

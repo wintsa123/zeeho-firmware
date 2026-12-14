@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::String8::clear 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000145a8、FUN_0001fb74、FUN_0001f87c、FUN_0001ec30、FUN_0001f01c，使用字符串 "childUnborrow"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001fbb0
 // 地址：0x1fbb0
 // 组件：resourcemanager

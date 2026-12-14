@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::empty、std::__cxx11::string::front 的调用。
+// 功能：清空旧查询串，根据字符串是否已带 ? 补齐前缀后设置新的查询串
 // 名称：SetQueryString
 // 地址：0x32420e
 // 组件：libaws-cpp-sdk-core.so

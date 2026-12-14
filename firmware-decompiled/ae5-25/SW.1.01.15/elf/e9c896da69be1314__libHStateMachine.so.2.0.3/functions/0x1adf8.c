@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HierarchicalStateMachine::LogRec::LogRec 的调用。
+// 功能：实现 __uninit_copy<HierarchicalStateMachine::LogRec_const*,HierarchicalStateMachine::LogRec*>：清理、释放相关资源或注销对象；调用 HierarchicalStateMachine::LogRec::LogRec，包含循环遍历，读写参数对象字段。
 // 名称：__uninit_copy<HierarchicalStateMachine::LogRec_const*,HierarchicalStateMachine::LogRec*>
 // 地址：0x1adf8
 // 组件：libHStateMachine.so.2.0.3

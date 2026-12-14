@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、OBJ_nid2ln 的调用。
+// 功能：实现 TS_X509_ALGOR_print_bio：输出日志或调试信息；调用 OBJ_obj2nid、OBJ_nid2ln、BIO_printf，使用字符串 "UNKNOWN"，根据条件分支处理。
 // 名称：TS_X509_ALGOR_print_bio
 // 地址：0x152258
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sem_getvalue、sem_post 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread_mutex_lock、sem_getvalue、sem_post、FUN_0003a7c0、sem_destroy，使用字符串 "<3>[%s %s %s %d] ERR:"，并访问全局量 PTR_LAB_000317a0_1_00057c7c，根据条件分支处理。
 // 名称：FUN_00031a68
 // 地址：0x31a68
 // 组件：as_server

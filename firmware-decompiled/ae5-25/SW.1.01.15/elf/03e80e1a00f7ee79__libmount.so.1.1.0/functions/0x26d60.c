@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_ref_cache、mnt_unref_cache 的调用。
+// 功能：实现 mnt_context_set_cache：设置、写入或发送数据；调用 mnt_ref_cache、mnt_unref_cache、mnt_table_set_cache，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mnt_context_set_cache
 // 地址：0x26d60
 // 组件：libmount.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、device_destroy 的调用。
+// 功能：销毁 IAP 字符设备：设备已注册时清零会话/设备标志，调用 device_destroy 与 class_destroy 注销设备节点和设备类，并复位全局类指针。
 // 名称：iap_dev_distroy
 // 地址：0xc05e1d4c
 // 组件：Linux

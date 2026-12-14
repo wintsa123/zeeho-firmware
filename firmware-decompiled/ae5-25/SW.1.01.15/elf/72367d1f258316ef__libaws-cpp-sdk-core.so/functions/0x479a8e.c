@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_KEY_free 的调用。
+// 功能：EC_KEY_free 包装，释放 EC 密钥对象
 // 名称：FUN_00479a8e
 // 地址：0x479a8e
 // 组件：libaws-cpp-sdk-core.so

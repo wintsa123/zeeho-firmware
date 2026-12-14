@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、NAN 的调用。
+// 功能：实现 csqrt：处理相关业务逻辑；调用 block、ABS、NAN、SQRT、FUN_41f2d838，操作全局量 LAB_41f31a0c、LAB_41f31c22，根据条件分支处理，返回处理结果。
 // 名称：csqrt
 // 地址：0x41f319c8
 // 组件：libm-2.30.so

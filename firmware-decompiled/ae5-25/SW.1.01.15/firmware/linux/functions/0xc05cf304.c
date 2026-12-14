@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的探测路径（usb_composite_probe），调用 usb_gadget_probe_driver。
+// 功能：USB 复合 Gadget 驱动探测入口：校验 composite_driver 参数与名称、探针指针后补默认名 composite，填充 usb_composite_driver 的驱动字段并调用 usb_gadget_probe_driver 注册驱动。
 // 名称：usb_composite_probe
 // 地址：0xc05cf304
 // 组件：Linux

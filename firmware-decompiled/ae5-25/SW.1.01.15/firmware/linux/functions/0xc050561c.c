@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cipher_crypt_unaligned 的调用。
+// 功能：cipher_encrypt 包装：若输入/输出地址符合对齐要求则直接调用底层 encrypt，否则通过 cipher_crypt_unaligned 完成对齐拷贝后加密。
 // 名称：cipher_encrypt_unaligned
 // 地址：0xc050561c
 // 组件：Linux

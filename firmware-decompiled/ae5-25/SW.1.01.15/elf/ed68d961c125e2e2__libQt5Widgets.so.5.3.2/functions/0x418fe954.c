@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QUrl::QUrl、QUrl 的调用。
+// 功能：实现 reload：处理相关业务逻辑；调用 QTextBrowser::reload、QUrl::QUrl、QUrl::~QUrl，读写参数对象字段，返回处理结果。
 // 名称：reload
 // 地址：0x418fe954
 // 组件：libQt5Widgets.so.5.3.2

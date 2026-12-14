@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ATOMIC_INC 的调用。
+// 功能：实现 mlme_evt_hdl：处理相关业务逻辑；调用 ATOMIC_INC，操作全局量 DAT_0011bb9c、DAT_0011bba0，根据条件分支处理，读写参数对象字段。
 // 名称：mlme_evt_hdl
 // 地址：0x3a9e4
 // 组件：8733bs.ko

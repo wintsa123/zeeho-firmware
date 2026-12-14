@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Get_Char_Index、FT_Get_Advance 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FT_Get_Char_Index、FT_Get_Advance，操作全局量 LAB_00044812，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000447c0
 // 地址：0x447c0
 // 组件：libfreetype.so.6.11.1

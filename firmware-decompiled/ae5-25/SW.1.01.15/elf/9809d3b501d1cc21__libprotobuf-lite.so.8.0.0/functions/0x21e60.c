@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedOutputStream::WriteVarint32、io::CodedOutputStream::WriteVarint64 的调用。
+// 功能：实现 WriteSInt64：设置、写入或发送数据；调用 google::protobuf::internal::WireFormatLite::WriteSInt64、io::CodedOutputStream::WriteVarint32、io::CodedOutputStream::WriteVarint64，返回处理结果。
 // 名称：WriteSInt64
 // 地址：0x21e60
 // 组件：libprotobuf-lite.so.8.0.0

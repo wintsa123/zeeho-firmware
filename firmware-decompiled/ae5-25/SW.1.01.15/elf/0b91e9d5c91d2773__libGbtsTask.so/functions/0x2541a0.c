@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rdpdu_struct、num_octets_for_struct 的调用。
+// 功能：实现 hcievt_cmd_comp_deserialise：处理相关业务逻辑；调用 rdpdu_struct、num_octets_for_struct、hcievt_array_deserialise_got_count、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：hcievt_cmd_comp_deserialise
 // 地址：0x2541a0
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImage::copy、QImage 的调用。
+// 功能：实现 copy：复制、移动或整理数据；调用 QRasterPlatformPixmap::copy、QImage::copy、QImage::~QImage，读写参数对象字段，返回处理结果。
 // 名称：copy
 // 地址：0x41afed6e
 // 组件：libQt5Gui.so.5.3.2

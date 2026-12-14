@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 destroySubTree、QMapDataBase::freeTree 的调用。
+// 功能：QMapData<QString,SpHomeIcon*> 销毁：递归销毁红黑树节点并释放 QMap 数据头。
 // 名称：destroy
 // 地址：0x41e9d22c
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、yaffs2_do_endian_tnode 的调用。
+// 功能：需要端序转换时复制 tnode 到临时缓冲区：dev+0xf0 置位则 mmiocpy 到 dev+0xc8 缓冲并做端序转换后返回缓冲地址，否则原样返回输入指针。
 // 名称：yaffs2_do_endian_tnode_copy
 // 地址：0xc04f8624
 // 组件：Linux

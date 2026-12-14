@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的探测路径（usb_probe_device），调用 usb_autoresume_device。
+// 功能：设备 probe 回调：若驱动未禁用 autosuspend 则先 usb_autoresume_device，成功后再调用驱动的 probe 回调。
 // 名称：usb_probe_device
 // 地址：0xc05c45dc
 // 组件：Linux

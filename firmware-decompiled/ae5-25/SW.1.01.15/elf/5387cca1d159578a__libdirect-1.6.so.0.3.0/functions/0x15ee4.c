@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SCARRY4、SBORROW4 的调用。
+// 功能：实现 direct_armasm_memcpy：处理相关业务逻辑；调用 SCARRY4、SBORROW4，操作全局量 LAB_000161c4、LAB_000162e4，根据条件分支处理，包含循环遍历。
 // 名称：direct_armasm_memcpy
 // 地址：0x15ee4
 // 组件：libdirect-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar2 偏移 0x38 处的操作。
+// 功能：实现 FLOW_BusyReq：处理相关业务逻辑；调用 FUN_00276838、FUN_00276888、__stack_chk_fail，操作全局量 LAB_00276efa，根据条件分支处理，读写参数对象字段。
 // 名称：FLOW_BusyReq
 // 地址：0x276e7c
 // 组件：libGbtsTask.so

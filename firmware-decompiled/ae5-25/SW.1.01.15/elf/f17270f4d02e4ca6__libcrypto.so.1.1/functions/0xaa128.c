@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 DES_set_key_unchecked：设置、写入或发送数据；操作全局量 DAT_00181a80、DAT_00181cc0，根据条件分支处理，包含循环遍历，使用常量 0xf0f0f0f、0xcccc0000、0x55555555。
 // 名称：DES_set_key_unchecked
 // 地址：0xaa128
 // 组件：libcrypto.so.1.1

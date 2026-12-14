@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ByteCursorFromString、aws_base64_compute_decoded_len 的调用。
+// 功能：Base64 解码：将输入字符串转 ByteCursor，先用 aws_base64_compute_decoded_len 计算长度并分配 vector<uint8_t>，再调用 aws_base64_decode 解码并返回字节数组。
 // 名称：Base64Decode
 // 地址：0x3ec672
 // 组件：libaws-cpp-sdk-core.so

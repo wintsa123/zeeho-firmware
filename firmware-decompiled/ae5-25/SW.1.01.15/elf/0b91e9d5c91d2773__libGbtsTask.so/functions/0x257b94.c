@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 SDS_Dataread_Indication。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_002579e0、FUN_00257a64、FUN_00257928、FUN_00257b38、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00257b94
 // 地址：0x257b94
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、ceilf 的调用。
+// 功能：实现 frameForTime：处理相关业务逻辑；调用 QTimeLine::frameForTime、VectorSignedToFloat、ceilf，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：frameForTime
 // 地址：0x41514330
 // 组件：libQt5Core.so.5.3.2

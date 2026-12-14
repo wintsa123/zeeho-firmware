@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：把 pipe_buffer 数据经 sendpage 发送到输出文件：从 splice_desc 的 u.file(param_2[3]) 取 f_op->sendpage(ops+0x48)，为空返回 -EINVAL；flags 由 sd->flags&4(SPLICE_F_MORE) 映射 0x8000(MSG_MORE)，当 sd->len 小于 buffer 长度且 pipe->nrbufs(param_1+0x14)>1 时附加 0x20000(MSG_SENDPAGE_NOTLAST)；以 (file, buf->page, buf->offset, sd->len, &sd->pos, flags) 调用 sendpage 并返回其返回值。
 // 名称：pipe_to_sendpage
 // 地址：0xc04ac7ec
 // 组件：Linux

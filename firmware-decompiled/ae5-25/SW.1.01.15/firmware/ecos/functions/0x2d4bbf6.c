@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_ram_02e6869e、builtin_strncpy、FUN_ram_02d1adfc、FUN_ram_02d1adb8、FUN_ram_02ddc4a2，使用字符串 "%s:%d "，并访问全局量 LAB_ram_02d4bfcc，根据条件分支处理。
 // 名称：FUN_ram_02d4bbf6
 // 地址：0x2d4bbf6
 // 组件：eCos

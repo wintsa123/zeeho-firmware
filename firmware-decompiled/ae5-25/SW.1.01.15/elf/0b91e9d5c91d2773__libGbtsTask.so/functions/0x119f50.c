@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 filtersSetConfig：设置、写入或发送数据；调用 ap_is_log_enable、get_log_level、__android_log_print、__stack_chk_fail，使用字符串 "Did not find a codec filter that supports \'s…"，并访问全局量 LAB_00119f8c，根据条件分支处理。
 // 名称：filtersSetConfig
 // 地址：0x119f50
 // 组件：libGbtsTask.so

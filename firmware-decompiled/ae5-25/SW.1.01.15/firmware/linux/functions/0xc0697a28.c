@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unix_gc、init_wait_entry 的调用。
+// 功能：等待 unix GC 完成：在 GC 事件上睡眠直到 GC 不再运行或被唤醒。
 // 名称：wait_for_unix_gc
 // 地址：0xc0697a28
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time_since_epoch、count 的调用。
+// 功能：DateTime::Millis：把内部 time_point 的 epoch 时长 duration_cast 为毫秒并返回 long long。
 // 名称：Millis
 // 地址：0x340ad0
 // 组件：libaws-cpp-sdk-core.so

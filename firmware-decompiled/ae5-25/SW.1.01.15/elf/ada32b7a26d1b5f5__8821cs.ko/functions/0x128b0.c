@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_zmalloc、_rtw_memcpy 的调用。
+// 功能：实现 rtw_roch_cmd：处理相关业务逻辑；调用 dbg_rtw_zmalloc、_rtw_memcpy、rtw_roch_wk_cmd，使用字符串 "rtw_alloc_roch_parm"，根据条件分支处理。
 // 名称：rtw_roch_cmd
 // 地址：0x128b0
 // 组件：8821cs.ko

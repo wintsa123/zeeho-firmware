@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create 的调用。
+// 功能：创建 proc_inode_cache slab 缓存，用于分配 proc 文件系统的 inode 对象。
 // 名称：proc_init_inodecache
 // 地址：0xc07e8310
 // 组件：Linux

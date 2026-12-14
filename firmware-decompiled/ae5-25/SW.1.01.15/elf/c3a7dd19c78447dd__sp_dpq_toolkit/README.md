@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 35 · 未确认 5 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 35 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/bin/sp_dpq_toolkit`
 
@@ -17,12 +17,12 @@
 用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x10a40](functions/0x10a40.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x10a70](functions/0x10a70.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x10a94](functions/0x10a94.c) 直接返回，伪代码中未见其他操作。
+- [0x10b00](functions/0x10b00.c) 内部函数：作为内部辅助例程执行数据处理；调用 tcgetattr、\_\_android\_log\_print、cfmakeraw、cfsetispeed、cfsetospeed，使用字符串 "DPQToolkit"，根据条件分支处理，返回处理结果。
+- [0x10b80](functions/0x10b80.c) 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 malloc、\_\_android\_log\_print、FUN\_00010b7c、write、read，使用字符串 "DPQToolkit"，并访问全局量 DAT\_00022078，根据条件分支处理。
 
 ## 调用线索
 
-[0x10838](functions/0x10838.c) → [0x10a70](functions/0x10a70.c) · [0x10ae4](functions/0x10ae4.c) → [0x10a94](functions/0x10a94.c) · [0x10b80](functions/0x10b80.c) → [0x10b7c](functions/0x10b7c.c) · [0x10cb4](functions/0x10cb4.c) → [0x10cb0](functions/0x10cb0.c) · [0x10de4](functions/0x10de4.c) → [0x10b00](functions/0x10b00.c)
+[0x10b80](functions/0x10b80.c) → [0x10b7c](functions/0x10b7c.c) · [0x10838](functions/0x10838.c) → [0x10a70](functions/0x10a70.c) · [0x10ae4](functions/0x10ae4.c) → [0x10a94](functions/0x10a94.c) · [0x10cb4](functions/0x10cb4.c) → [0x10cb0](functions/0x10cb0.c) · [0x10de4](functions/0x10de4.c) → [0x10b00](functions/0x10b00.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

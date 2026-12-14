@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_remove_file、kthread_stop 的调用。
+// 功能：实现 ohci_platform_remove：清理、释放相关资源或注销对象；调用 device_remove_file、kthread_stop、usb_unregister_notify、usb_remove_hcd、iounmap，操作全局量 DAT_00017464，读写参数对象字段。
 // 名称：ohci_platform_remove
 // 地址：0x1436c
 // 组件：ohci-hcd.ko

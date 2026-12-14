@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CID_DisconnectCleanup、L2CA_DisconnectCfm 的调用。
+// 功能：实现 CID_FsmDisconnectCfmTimeout：清理、释放相关资源或注销对象；调用 CID_DisconnectCleanup、L2CA_DisconnectCfm、CID_StandardDestroy、__stack_chk_fail，根据条件分支处理。
 // 名称：CID_FsmDisconnectCfmTimeout
 // 地址：0x273910
 // 组件：libGbtsTask.so

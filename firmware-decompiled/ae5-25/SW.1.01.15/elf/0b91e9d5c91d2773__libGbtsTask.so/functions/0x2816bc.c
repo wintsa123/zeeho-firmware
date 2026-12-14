@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfc_get_reg_server_chan、CsrPmemAlloc 的调用。
+// 功能：实现 rfc_handle_register_req：初始化、分配或创建对象并建立所需关联；调用 rfc_get_reg_server_chan、FUN_00281624、CsrPmemAlloc、__stack_chk_fail、CsrSchedMessagePut，操作全局量 LAB_002816e8、LAB_000e87c4，根据条件分支处理，包含循环遍历。
 // 名称：rfc_handle_register_req
 // 地址：0x2816bc
 // 组件：libGbtsTask.so

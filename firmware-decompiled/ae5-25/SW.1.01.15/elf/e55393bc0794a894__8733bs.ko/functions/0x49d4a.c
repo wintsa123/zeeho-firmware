@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_alloc_recvframe、__local_bh_enable_ip 的调用。
+// 功能：实现 rtw_alloc_recvframe：初始化、分配或创建对象并建立所需关联；调用 _rtw_alloc_recvframe、__local_bh_enable_ip，返回处理结果。
 // 名称：rtw_alloc_recvframe
 // 地址：0x49d4a
 // 组件：8733bs.ko

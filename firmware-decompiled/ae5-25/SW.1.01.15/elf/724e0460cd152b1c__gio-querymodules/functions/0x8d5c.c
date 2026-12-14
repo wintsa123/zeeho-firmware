@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_str_has_prefix、g_str_has_suffix 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 g_str_has_prefix、g_str_has_suffix，操作全局量 DAT_000091b0、DAT_000091b4，根据条件分支处理，返回处理结果。
 // 名称：FUN_00008d5c
 // 地址：0x8d5c
 // 组件：gio-querymodules

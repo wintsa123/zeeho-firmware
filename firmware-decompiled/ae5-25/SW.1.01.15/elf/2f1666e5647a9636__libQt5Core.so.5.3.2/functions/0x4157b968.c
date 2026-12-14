@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::append、qgetenv 的调用。
+// 功能：实现 standardLocations：处理相关业务逻辑；调用 QStandardPaths::standardLocations、FUN_4157ab9e、FUN_41552960、FUN_414dac86、FUN_414f58b6，使用字符串 "/applications"，按多分支选择处理路径，包含循环遍历。
 // 名称：standardLocations
 // 地址：0x4157b968
 // 组件：libQt5Core.so.5.3.2

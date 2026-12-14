@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_insufficient_space、__concat_size_t 的调用。
+// 功能：实现 __snprintf_lite：处理相关业务逻辑；调用 __gnu_cxx::__snprintf_lite、__throw_insufficient_space、__concat_size_t，操作全局量 LAB_41cbae4c、LAB_41cbadc6，根据条件分支处理，包含循环遍历。
 // 名称：__snprintf_lite
 // 地址：0x41cbadac
 // 组件：libstdc++.so.6.0.28

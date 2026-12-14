@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 map、begin 的调用。
+// 功能：返回 StandardHttpResponse 内部头字段 map 的拷贝。
 // 名称：GetHeaders[abi:cxx11]
 // 地址：0x38a7c4
 // 组件：libaws-cpp-sdk-core.so

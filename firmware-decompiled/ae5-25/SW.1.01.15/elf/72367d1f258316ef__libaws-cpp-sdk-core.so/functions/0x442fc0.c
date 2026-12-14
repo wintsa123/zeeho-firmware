@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：处理解码 DATA 开始：校验流状态，累计接收负载长度并与 content-length 比较，超限时记录日志并以 PROTOCOL_ERROR 重置流；随后按接收窗口余量自动发送流 WINDOW_UPDATE（补偿 padding）
 // 名称：aws_h2_stream_on_decoder_data_begin
 // 地址：0x442fc0
 // 组件：libaws-cpp-sdk-core.so

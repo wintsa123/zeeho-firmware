@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_str_has_suffix、strcmp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 g_str_has_suffix、strcmp，使用字符串 ".enums.xml"，根据条件分支处理，返回处理结果。
 // 名称：FUN_0000feec
 // 地址：0xfeec
 // 组件：glib-compile-schemas

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettimeofday、xdrmem_create 的调用。
+// 功能：实现 authunix_create：中止执行流程或报告断言失败；调用 malloc、gettimeofday、xdrmem_create、xdr_authunix_parms、abort，使用字符串 "out of memory "，并访问全局量 PTR_LAB_41e23a68_1_41e610cc，根据条件分支处理。
 // 名称：authunix_create
 // 地址：0x41e23c20
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DSO_METHOD_openssl、CRYPTO_zalloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 DSO_METHOD_openssl、CRYPTO_zalloc、ERR_put_error、OPENSSL_sk_new_null、CRYPTO_free，使用字符串 "crypto/dso/dso_lib.c"，并访问全局量 DAT_001dc9a8，根据条件分支处理。
 // 名称：FUN_000b0f00
 // 地址：0xb0f00
 // 组件：libcrypto.so.1.1

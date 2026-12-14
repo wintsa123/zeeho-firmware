@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__put_mtd_device 的调用。
+// 功能：释放 MTD 设备引用：持全局 mtd 锁调用 __put_mtd_device 后解锁。
 // 名称：put_mtd_device
 // 地址：0xc05a88ac
 // 组件：Linux

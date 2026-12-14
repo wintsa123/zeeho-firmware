@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPlatformScreen::QPlatformScreen、VectorSignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QPlatformScreen::QPlatformScreen、FUN_0001b078、FUN_0001b0a4、FUN_0001b14c、VectorSignedToFloat，操作全局量 PTR_FUN_0001cf18_1_00033b74，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001cde8
 // 地址：0x1cde8
 // 组件：libqdirectfb.so

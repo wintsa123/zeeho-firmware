@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timerfd_triggered 的调用。
+// 功能：timerfd 的 hrtimer 定时器到期回调：调用 timerfd_triggered 递增到期计数并唤醒等待者，返回 0（供普通 hrtimer 时钟使用）
 // 名称：timerfd_tmrproc
 // 地址：0xc04bbaf4
 // 组件：Linux

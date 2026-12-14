@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inc_ucount、kmem_cache_alloc 的调用。
+// 功能：分配 mount namespace：kmem_cache_alloc 取对象，inc_ucount 计 ucounts，proc_alloc_inum 分配 inode 号，初始化 list、poll 等待队列与 seq 等字段，失败回滚释放。
 // 名称：alloc_mnt_ns
 // 地址：0xc04a5024
 // 组件：Linux

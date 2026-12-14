@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_is_valid、aws_fatal_assert 的调用。
+// 功能：判断字节游标是否以指定前缀开头：输入长度短于前缀返回0，否则构造等长临时游标调用 aws_byte_cursor_eq 比较。
 // 名称：aws_byte_cursor_starts_with
 // 地址：0x55cdb0
 // 组件：libaws-cpp-sdk-core.so

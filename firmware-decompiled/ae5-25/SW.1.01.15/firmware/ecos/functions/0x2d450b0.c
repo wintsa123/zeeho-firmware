@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 4 写入 param_1 偏移 0x129f 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d454cc、FUN_ram_02d4685e、FUN_ram_02d31168、FUN_ram_02d45f1a、FUN_ram_02d447d4，使用字符串 "assertion failed: psEncC->indices.NLSFInterpC…"，并访问全局量 LAB_ram_02d451a2，根据条件分支处理。
 // 名称：FUN_ram_02d450b0
 // 地址：0x2d450b0
 // 组件：eCos

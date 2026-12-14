@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：完成 IPv4 GRO 聚合：按聚合后总长度重写 IP 总长并更新 IP 校验和，按 GSO 标记设置 skb 的 gso_size/gso_header 信息，再按 IP 协议查 inet_protos 并调用其 gro_complete。
 // 名称：inet_gro_complete
 // 地址：0xc067a1b8
 // 组件：Linux

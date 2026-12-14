@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 mbedtls_ssl_conf_max_frag_len：处理相关业务逻辑；操作全局量 DAT_0003f58c，根据条件分支处理，读写参数对象字段，使用常量 0x4001、0xfe3f、0xffff8f00。
 // 名称：mbedtls_ssl_conf_max_frag_len
 // 地址：0x272a6
 // 组件：libaiot.so

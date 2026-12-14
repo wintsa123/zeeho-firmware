@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、blk_queue_rq_timeout 的调用。
+// 功能：sysfs timeout 写回调：用 sscanf 读取十进制超时值并乘以 100 后设置请求队列的 rq_timeout。
 // 名称：sdev_store_timeout
 // 地址：0xc059daac
 // 组件：Linux

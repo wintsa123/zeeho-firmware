@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_queue_empty、__local_bh_enable_ip 的调用。
+// 功能：实现 select_and_dequeue_pending_xmitbuf：查询、读取或获取所需数据；调用 _rtw_queue_empty、__local_bh_enable_ip、rtw_xmit_ac_blocked、dequeue_pending_xmitbuf，操作全局量 LAB_00059ef2，根据条件分支处理，包含循环遍历。
 // 名称：select_and_dequeue_pending_xmitbuf
 // 地址：0x59e9a
 // 组件：8821cs.ko

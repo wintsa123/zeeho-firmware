@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、mmiocpy 的调用。
+// 功能：校验密钥长度范围，按对齐要求准备密钥缓冲后调用底层 setkey，失败时在 tfm flags 中设置 ERROR 位。
 // 名称：skcipher_setkey
 // 地址：0xc05081c8
 // 组件：Linux

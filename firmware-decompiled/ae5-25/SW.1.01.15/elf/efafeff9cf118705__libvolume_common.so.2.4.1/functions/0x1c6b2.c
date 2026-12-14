@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IVolumeManager::getInterfaceDescriptor 的调用。
+// 功能：实现 startup：处理相关业务逻辑；调用 volume::BpVolumeManager::startup、android::Parcel::Parcel、IVolumeManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readExceptionCode，返回处理结果。
 // 名称：startup
 // 地址：0x1c6b2
 // 组件：libvolume_common.so.2.4.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __gpiod_free 的调用。
+// 功能：释放 GPIO 芯片的 hog（板级预留）描述符：遍历 0..ngpio-1 所有线，若 desc->flags 中 hog 标志（(flags&0xfff)>>0xb 非 0）则调用 __gpiod_free 释放，直到全部处理完。
 // 名称：gpiochip_free_hogs
 // 地址：0xc0545d84
 // 组件：Linux

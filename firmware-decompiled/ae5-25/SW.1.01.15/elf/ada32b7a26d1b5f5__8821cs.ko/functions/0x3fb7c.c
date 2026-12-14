@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_mi_get_ap_mesh_ifbmp 的调用。
+// 功能：实现 process_csa_ie：解析输入并执行相应处理流程；调用 printk、rtw_mi_get_ap_mesh_ifbmp、rtw_set_ap_csa_cmd、mod_timer，使用字符串 "%s%sRTW: ERROR %s : receive the same channel …"，根据条件分支处理，包含循环遍历。
 // 名称：process_csa_ie
 // 地址：0x3fb7c
 // 组件：8821cs.ko

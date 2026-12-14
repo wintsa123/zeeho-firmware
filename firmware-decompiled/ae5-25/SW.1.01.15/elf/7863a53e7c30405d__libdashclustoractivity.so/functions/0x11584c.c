@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：Ui_Menu::setupUi：对象名为空时设置对象名，将窗口尺寸设为 1024x600，设置窗口标题并按名称连接信号槽。
 // 名称：setupUi
 // 地址：0x11584c
 // 组件：libdashclustoractivity.so

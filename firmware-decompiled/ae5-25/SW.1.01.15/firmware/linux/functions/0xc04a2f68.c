@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dispose_list、inode_lru_list_del 的调用。
+// 功能：淘汰超级块中未使用的 inode：遍历 sb->s_inodes，跳过仍有引用或正脏的 inode，把可回收项从 LRU 摘下放入 dispose 链表并批量 evict。
 // 名称：evict_inodes
 // 地址：0xc04a2f68
 // 组件：Linux

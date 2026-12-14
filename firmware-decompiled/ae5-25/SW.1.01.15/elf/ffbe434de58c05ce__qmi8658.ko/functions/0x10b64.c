@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、nonseekable_open 的调用。
+// 功能：实现 qmi8658_open：初始化、分配或创建对象并建立所需关联；调用 printk、nonseekable_open，使用字符串 "qmi8658%s "，根据条件分支处理，读写参数对象字段。
 // 名称：qmi8658_open
 // 地址：0x10b64
 // 组件：qmi8658.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、dev_err 的调用。
+// 功能：将 GPIO 线锁定为中断用途：offset<ngpio 且 desc 有效时，若芯片未标记跳过且提供方向回调(+0x18) 则调用以刷新输出方向位；若该线为输出（flags bit1 置位）则 dev_err 告警 "tried to flag a GPIO set as output for IRQ" 并返回 -EAGAIN，否则置位 desc 的 IRQ 使用标志 0x200 并返回方向值；越界返回 -EINVAL。
 // 名称：gpiochip_lock_as_irq
 // 地址：0xc0545eec
 // 组件：Linux

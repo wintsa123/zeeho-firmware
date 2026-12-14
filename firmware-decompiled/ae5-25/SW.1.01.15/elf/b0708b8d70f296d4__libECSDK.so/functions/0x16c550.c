@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNS_vsnprintf、mDNSPlatformWriteDebugMsg 的调用。
+// 功能：实现 verbosedebugf_：处理相关业务逻辑；调用 mDNS_vsnprintf、mDNSPlatformWriteDebugMsg，根据条件分支处理。
 // 名称：verbosedebugf_
 // 地址：0x16c550
 // 组件：libECSDK.so

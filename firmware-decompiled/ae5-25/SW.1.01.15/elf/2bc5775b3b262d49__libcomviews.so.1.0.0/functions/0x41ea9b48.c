@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRinput_isSplittableMode 的调用。
+// 功能：返回普通 QR 指定模式/版本的长度指示位数（仅可拆分模式有效，否则 0）。
 // 名称：QRspec_lengthIndicator
 // 地址：0x41ea9b48
 // 组件：libcomviews.so.1.0.0

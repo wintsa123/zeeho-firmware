@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、sprintf 的调用。
+// 功能：加锁显示设备当前配置描述符的 bmAttributes 字段，无配置时不输出。
 // 名称：bmAttributes_show
 // 地址：0xc05c66a0
 // 组件：Linux

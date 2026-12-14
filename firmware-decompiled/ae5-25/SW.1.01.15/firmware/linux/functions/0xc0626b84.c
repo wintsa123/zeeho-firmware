@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __napi_alloc_skb 的调用。
+// 功能：为 NAPI frag 收包路径分配 skb：读取 napi->skb，若为空或需重整则调用 __napi_alloc_skb 申请带 frag 缓冲的 skb 并初始化字段，将其返回给上层构建报文。
 // 名称：napi_get_frags
 // 地址：0xc0626b84
 // 组件：Linux

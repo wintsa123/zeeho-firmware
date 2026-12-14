@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 adler32 的调用。
+// 功能：实现 inflateSetDictionary：设置、写入或发送数据；调用 adler32、FUN_00014910，操作全局量 LAB_0001594e，根据条件分支处理，读写参数对象字段。
 // 名称：inflateSetDictionary
 // 地址：0x1592c
 // 组件：libz.so.1.2.8

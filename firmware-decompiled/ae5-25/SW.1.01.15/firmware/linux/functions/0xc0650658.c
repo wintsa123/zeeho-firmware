@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nlmsg_put、nla_put 的调用。
+// 功能：构造 rtnetlink 路由消息（RTM_NEWROUTE/GETROUTE 响应）：__nlmsg_put 建立 rtmsg 头并填写 family、dst_len/src_len/tos/table/protocol/scope/type/flags，nla_put 追加 RTA_DST/SRC/GATEWAY/OIF/IIF/PREFSRC/PRIORITY/METRICS/CACHEINFO/MARK 等属性，空间不足时 skb_trim 并返回 -EMSGSIZE。
 // 名称：rt_fill_info.constprop.0
 // 地址：0xc0650658
 // 组件：Linux

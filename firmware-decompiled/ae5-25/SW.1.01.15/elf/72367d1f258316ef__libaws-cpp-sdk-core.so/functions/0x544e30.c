@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_read_u8 的调用。
+// 功能：Huffman 解码读位辅助：调用游标读取一个输入字节并推进位缓冲，更新偏移 0x10/+0xc；入参 param_1，返回无返回值。
 // 名称：FUN_00544e30
 // 地址：0x544e30
 // 组件：libaws-cpp-sdk-core.so

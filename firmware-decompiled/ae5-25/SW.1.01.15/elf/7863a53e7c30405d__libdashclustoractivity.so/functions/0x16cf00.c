@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：布局底部栏时间文本：若父对象 +0xf4 的文本项存在则 addItem、setPos(930,546)、设字体 Alibaba PuHuiTi 0x1e 与颜色索引 3、顶部边距清零。
 // 名称：NewTimeTxt
 // 地址：0x16cf00
 // 组件：libdashclustoractivity.so

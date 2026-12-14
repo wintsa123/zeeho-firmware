@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、usb_ep_free_request 的调用。
+// 功能：释放 IAP usb_request：kfree 请求的数据缓冲，再调用 usb_ep_free_request 把请求归还给端点。
 // 名称：free_iap_ep_req
 // 地址：0xc05e17c0
 // 组件：Linux

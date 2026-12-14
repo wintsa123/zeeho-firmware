@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_node 的调用。
+// 功能：为 string→string 红黑树分配节点并用两个 string 参数 forward 构造 pair<const string,string> 键值对，返回节点地址。
 // 名称：_M_create_node<std::__cxx11::string,std::__cxx11::string>
 // 地址：0x3c833c
 // 组件：libaws-cpp-sdk-core.so

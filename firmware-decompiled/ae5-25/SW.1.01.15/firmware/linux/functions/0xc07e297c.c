@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create 的调用。
+// 功能：创建 sigqueue 的 slab 缓存，为信号排队结构提供分配池。
 // 名称：signals_init
 // 地址：0xc07e297c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：实现 _rx_bcn_time_calculate：处理相关业务逻辑；根据条件分支处理，使用常量 0xffff，返回处理结果。
 // 名称：_rx_bcn_time_calculate
 // 地址：0x41086
 // 组件：8821cs.ko

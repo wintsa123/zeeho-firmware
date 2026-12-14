@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：CPAA 获取本机地址并上报：分配 6 字节缓冲调 btGetLocalAddress，成功则构造 QByteArray 调 btSendLocalAddress，最后释放缓冲。
 // 名称：CPAAGetLocalAddress
 // 地址：0x30800
 // 组件：libbluetoothmodule.so

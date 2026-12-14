@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的获取路径（devm_gpiod_get_index_optional），调用 devm_gpiod_get_index。
+// 功能：可选 GPIO 获取（带索引）：调用 devm_gpiod_get_index 并透传参数，若返回 -ENOENT(-2) 则转换为 0（表示该 GPIO 未配置），其他结果原样返回。
 // 名称：devm_gpiod_get_index_optional
 // 地址：0xc0545804
 // 组件：Linux

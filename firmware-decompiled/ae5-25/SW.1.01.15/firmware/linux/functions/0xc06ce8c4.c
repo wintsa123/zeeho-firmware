@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 schedule_timeout 的调用。
+// 功能：可杀超时睡眠(schedule_timeout_killable)：把当前任务状态置为 TASK_KILLABLE(0x82)，再调用 schedule_timeout 等待，被 SIGKILL 信号可提前唤醒。
 // 名称：schedule_timeout_killable
 // 地址：0xc06ce8c4
 // 组件：Linux

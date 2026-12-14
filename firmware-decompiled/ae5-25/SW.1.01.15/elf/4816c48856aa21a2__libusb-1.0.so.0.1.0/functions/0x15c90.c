@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 libusb_exit。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 pthread_mutex_lock、FUN_00013230、free、pthread_mutex_unlock，使用字符串 "usbi_hotplug_deregister"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00015c90
 // 地址：0x15c90
 // 组件：libusb-1.0.so.0.1.0

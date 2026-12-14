@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_mpi_init、mbedtls_mpi_read_binary 的调用。
+// 功能：实现 mbedtls_rsa_public：处理相关业务逻辑；调用 FUN_000213a4、mbedtls_mpi_init、mbedtls_mpi_read_binary、mbedtls_mpi_cmp_mpi、mbedtls_mpi_exp_mod，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mbedtls_rsa_public
 // 地址：0x21a4c
 // 组件：libaiot.so

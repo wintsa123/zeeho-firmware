@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ostream::seekp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 AlibabaCloud::OSS::DownloadObjectRequest::TempFilePath_abi_cxx11_、AlibabaCloud::OSS::DownloadObjectRequest::TempFilePathW_abi_cxx11_、FUN_002256da、std::ostream::seekp，读写参数对象字段。
 // 名称：FUN_0021a30c
 // 地址：0x21a30c
 // 组件：libalibabacloud-oss-cpp-sdk.so

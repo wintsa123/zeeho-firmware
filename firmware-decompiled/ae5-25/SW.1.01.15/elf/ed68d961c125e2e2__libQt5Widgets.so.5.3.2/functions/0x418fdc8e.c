@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 canInsertFromMimeData：设置、写入或发送数据；调用 QTextEdit::canInsertFromMimeData，操作全局量 LAB_41869460，读写参数对象字段，返回处理结果。
 // 名称：canInsertFromMimeData
 // 地址：0x418fdc8e
 // 组件：libQt5Widgets.so.5.3.2

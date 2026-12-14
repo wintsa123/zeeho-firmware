@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_is_profile_enabled、browsing_init 的调用。
+// 功能：初始化 AVRCP 控制器：按 profile 开关清零状态、读取封面路径/浏览配置，注册 browsing 与 coverart 子模块。
 // 名称：avrcp_ct_init
 // 地址：0x48620
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_memcpy 的调用。
+// 功能：实现 nl80211_tx_mgmt_cancel_wait：执行同步、等待或加解锁操作；调用 nla_memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：nl80211_tx_mgmt_cancel_wait
 // 地址：0x18558
 // 组件：cfg80211.ko

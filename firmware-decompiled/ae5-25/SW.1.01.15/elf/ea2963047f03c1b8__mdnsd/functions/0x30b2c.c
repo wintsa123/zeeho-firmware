@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar4 偏移 0xf4 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00033258、FUN_0003cd9c、FUN_00030a7c、FUN_00028b10、FUN_0003330c，使用字符串 "DNSPushNotificationGotZoneData"，并访问全局量 LAB_00030b70，根据条件分支处理。
 // 名称：FUN_00030b2c
 // 地址：0x30b2c
 // 组件：mdnsd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_crt_statistics_socket_cleanup、aws_mem_release 的调用。
+// 功能：销毁 socket 处理程序统计信息并释放处理程序内存
 // 名称：FUN_0046c46e
 // 地址：0x46c46e
 // 组件：libaws-cpp-sdk-core.so

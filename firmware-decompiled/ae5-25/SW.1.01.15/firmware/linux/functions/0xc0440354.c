@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __report_bad_irq、HintPreloadData 的调用。
+// 功能：处理 IRQ 异常与伪中断：累计未处理动作次数，达到阈值后启用轮询或禁用中断，并报告坏 IRQ
 // 名称：note_interrupt
 // 地址：0xc0440354
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：实现 contentOffset：处理相关业务逻辑；调用 QPlainTextEdit::contentOffset、FUN_4191774c、FUN_41914b38、VectorSignedToFloat，返回处理结果。
 // 名称：contentOffset
 // 地址：0x41914eea
 // 组件：libQt5Widgets.so.5.3.2

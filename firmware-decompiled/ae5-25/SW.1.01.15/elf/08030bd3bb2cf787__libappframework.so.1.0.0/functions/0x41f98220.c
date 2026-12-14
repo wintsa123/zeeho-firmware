@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：SysEvent::getPriData：返回事件私有数据（偏移 0x24 数据指针与 0x28 引用数据），并递增强/弱引用计数。
 // 名称：getPriData
 // 地址：0x41f98220
 // 组件：libappframework.so.1.0.0

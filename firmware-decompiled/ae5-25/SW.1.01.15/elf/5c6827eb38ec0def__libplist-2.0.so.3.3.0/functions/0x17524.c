@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_node_type、strlen 的调用。
+// 功能：实现 plist_dict_get_item：中止执行流程或报告断言失败；调用 plist_get_node_type、strlen、FUN_00011fec、FUN_0001832c、__assert_fail，使用字符串 "PLIST_KEY == plist_get_node_type(current)"，根据条件分支处理，包含循环遍历。
 // 名称：plist_dict_get_item
 // 地址：0x17524
 // 组件：libplist-2.0.so.3.3.0

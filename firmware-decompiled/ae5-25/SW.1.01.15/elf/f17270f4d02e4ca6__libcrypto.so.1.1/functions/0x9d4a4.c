@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_key_length、EVP_CIPHER_CTX_cipher 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_CIPHER_key_length、EVP_CIPHER_CTX_cipher、EVP_CIPHER_type、EVP_des_ede3_wrap、EVP_aes_128_wrap，使用字符串 "crypto/cms/cms_kari.c"，并访问全局量 DAT_001c7370，根据条件分支处理。
 // 名称：FUN_0009d4a4
 // 地址：0x9d4a4
 // 组件：libcrypto.so.1.1

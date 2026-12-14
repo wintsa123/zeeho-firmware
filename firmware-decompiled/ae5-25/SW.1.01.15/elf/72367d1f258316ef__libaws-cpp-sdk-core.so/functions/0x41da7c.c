@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0041d824。
+// 功能：初始化凭据提供者基类：保存分配器、vtable 与实现对象指针，并把引用计数初始化为 1。
 // 名称：aws_credentials_provider_init_base
 // 地址：0x41da7c
 // 组件：libaws-cpp-sdk-core.so

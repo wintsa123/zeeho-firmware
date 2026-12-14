@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlcpy、scnprintf 的调用。
+// 功能：实现 rtw_ethtool_get_drvinfo：查询、读取或获取所需数据；调用 strlcpy、scnprintf，使用字符串 "v5.14.1.1-29-ga4429ac3f.20230614_COEX20211210…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_ethtool_get_drvinfo
 // 地址：0x687ba
 // 组件：8733bs.ko

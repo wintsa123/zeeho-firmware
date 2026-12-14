@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ExclusiveAccess 的调用。
+// 功能：实现 acc_set_device_type：设置、写入或发送数据；调用 coprocessor_movefromRt、FUN_0002881c、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier，使用字符串 "acc_set_device_type in \'acc data\' region"，并访问全局量 DAT_000423fc，根据条件分支处理。
 // 名称：acc_set_device_type
 // 地址：0x2cba0
 // 组件：libgomp.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__dynamic_cast 的调用。
+// 功能：实现 ReleaseInstance：清理、释放相关资源或注销对象；调用 spbt::SPBlueTooth::ReleaseInstance、AutoCheckApiTime::AutoCheckApiTime、__dynamic_cast、__android_log_print、AutoCheckApiTime::~AutoCheckApiTime，使用字符串 "ReleaseInstance"，并访问全局量 LAB_0003704c，根据条件分支处理。
 // 名称：ReleaseInstance
 // 地址：0x36ff4
 // 组件：libspbluetooth.so

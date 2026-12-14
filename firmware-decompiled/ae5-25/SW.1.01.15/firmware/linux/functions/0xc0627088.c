@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、netif_tx_wake_queue 的调用。
+// 功能：重新挂载设备：设置 __LINK_STATE_PRESENT 位，若设备处于运行状态则恢复队列并调用 netif_tx_wake_queue 唤醒发送，同时通过 __netdev_watchdog_up 启动看门狗。
 // 名称：netif_device_attach
 // 地址：0xc0627088
 // 组件：Linux

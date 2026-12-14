@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::GetInstance 的调用。
+// 功能：Music::UpOperator：读取 ConfigWord 单例配置字节 +0x19 的位（移位 0x1e 判符号）；未置位时调用控件 this+0xb4 所指对象虚表 +0x30 的上键处理，置位时直接返回。
 // 名称：UpOperator
 // 地址：0x11ddd4
 // 组件：libdashclustoractivity.so

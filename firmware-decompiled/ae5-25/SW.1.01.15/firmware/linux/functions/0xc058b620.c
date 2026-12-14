@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_set_irq_wake 的调用。
+// 功能：武装设备唤醒中断：若设备具备唤醒能力则 irq_set_irq_wake 使能中断唤醒。
 // 名称：dev_pm_arm_wake_irq
 // 地址：0xc058b620
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、wb_queue_work 的调用。
+// 功能：提交并等待一个 super_block 的指定数量 inode 写回：由 sb->s_bdi(0x70) 取 bdi/wb；若 bdi 无回写线程返回；在栈上构造 writeback_work(nr_to_write=param_2、sb=param_1、older_than_this=param_3、sync_mode WB_SYNC_NONE) 并校验 sb 的 wb 错误计数(0x44，为 0 时 warn)；满足条件时清除 WB_SYNC_ALL 位并 wb_queue_work(wb+0x30,&work) 提交；随后 wb_wait_for_completion 等待完成。
 // 名称：__writeback_inodes_sb_nr
 // 地址：0xc04ab7dc
 // 组件：Linux

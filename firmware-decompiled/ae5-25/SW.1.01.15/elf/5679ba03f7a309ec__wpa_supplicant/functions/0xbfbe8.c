@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 snprintf、strlen、FUN_000bf4b6、sendmsg、__errno_location，使用字符串 "<%d>"，并访问全局量 DAT_000f0ce6，根据条件分支处理。
 // 名称：FUN_000bfbe8
 // 地址：0xbfbe8
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的获取路径（__fuse_get_req），调用 init_wait_entry、prepare_to_wait_event、finish_wait。
+// 功能：获取 FUSE 请求对象：递增 num_waiting 并在连接阻塞时睡眠等待，再检查连接已断开为 -ENOTCONN，分配请求并初始化上下文；失败时回滚等待计数。
 // 名称：__fuse_get_req
 // 地址：0xc04dec50
 // 组件：Linux

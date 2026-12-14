@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 use_count 的调用。
+// 功能：给 weak_ptr<ICredentialsProvider> 赋新观察目标：调用 use_count 判空，若当前无强引用则写入裸指针并把 __shared_count 复制到弱计数。
 // 名称：_M_assign
 // 地址：0x3f0e1e
 // 组件：libaws-cpp-sdk-core.so

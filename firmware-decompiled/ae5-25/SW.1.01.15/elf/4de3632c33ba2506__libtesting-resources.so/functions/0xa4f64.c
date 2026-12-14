@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、posix::GetEnv 的调用。
+// 功能：从 gtest 环境变量读取字符串开关，未设置时返回默认 C 字符串。
 // 名称：StringFromGTestEnv
 // 地址：0xa4f64
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_setsockopt、CARRY4 的调用。
+// 功能：原始套接字 setsockopt：非 IPPROTO_RAW 转交 ip_setsockopt；IP_HDRINCL 选项从用户拷贝最多 4 字节到 inet 私有区并处理缺页清零。
 // 名称：raw_setsockopt
 // 地址：0xc067166c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_wait_entry、prepare_to_wait_event 的调用。
+// 功能：EAN 字符设备读：关中断检查完成请求队列 +0x138，为空时按非阻塞标志 0x800 返回 -EAGAIN 或在等待队列 +0x15c 睡眠；设备关闭标志 +0x168 置位返回 0，否则取出完成请求拷贝数据给用户并重新排入 usb_ep_queue/queue_work_on 接收链路。
 // 名称：ean_read
 // 地址：0xc05ddad4
 // 组件：Linux

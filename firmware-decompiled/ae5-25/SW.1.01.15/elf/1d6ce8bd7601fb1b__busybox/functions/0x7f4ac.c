@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 DAT_000d9a98 与掩码 1 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0009ec7e、FUN_000974c8、denied、FUN_000911ba、FUN_00024bd4，使用字符串 "permission denied (are you root?)"，并访问全局量 DAT_000bc559，根据条件分支处理。
 // 名称：FUN_0007f4ac
 // 地址：0x7f4ac
 // 组件：busybox

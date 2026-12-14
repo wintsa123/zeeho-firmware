@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：创建 HTTP/2 请求消息：协议版本置为 3，其余字段与普通请求相同
 // 名称：aws_http2_message_new_request
 // 地址：0x44ec88
 // 组件：libaws-cpp-sdk-core.so

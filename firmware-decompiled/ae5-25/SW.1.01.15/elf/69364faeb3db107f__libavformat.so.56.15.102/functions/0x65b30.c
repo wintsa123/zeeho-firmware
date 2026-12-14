@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avcodec_is_open、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avcodec_is_open、av_log、avpriv_request_sample、FUN_0009f3a4、av_dict_set，使用字符串 "cannot set stream info, codec is open "，并访问全局量 UNK_000bdb74，按多分支选择处理路径。
 // 名称：FUN_00065b30
 // 地址：0x65b30
 // 组件：libavformat.so.56.15.102

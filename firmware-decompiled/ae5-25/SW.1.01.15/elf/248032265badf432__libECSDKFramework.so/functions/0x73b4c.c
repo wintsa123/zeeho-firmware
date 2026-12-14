@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value::CZString::data、Value::CZString::length 的调用。
+// 功能：ValueIteratorBase::memberName(char const** end)：返回成员名起始指针，并通过 end 输出结束指针（data+length）；非字符串键时返回空并把 end 置空。
 // 名称：memberName
 // 地址：0x73b4c
 // 组件：libECSDKFramework.so

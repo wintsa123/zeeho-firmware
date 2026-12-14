@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 thunk_FUN_0009dc40：处理相关业务逻辑；调用 thunk_FUN_000a8ab8，根据条件分支处理。
 // 名称：thunk_FUN_0009dc40
 // 地址：0x9dc6c
 // 组件：libfdk-aac.so.2.0.1

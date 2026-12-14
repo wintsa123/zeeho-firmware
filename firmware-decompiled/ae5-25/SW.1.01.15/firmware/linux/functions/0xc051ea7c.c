@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、__blk_recalc_rq_segments 的调用。
+// 功能：重新统计请求物理段数：若请求只有一个 bio 且具备快速标记则用预计算值快速更新，否则调用 __blk_recalc_rq_segments 全量计算并标记结果。
 // 名称：blk_recount_segments
 // 地址：0xc051ea7c
 // 组件：Linux

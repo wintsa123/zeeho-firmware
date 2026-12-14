@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_log_enable、__android_log_print 的调用。
+// 功能：实现 BTSrv_GattaddAllService：处理相关业务逻辑；调用 block、is_log_enable、get_log_level、__android_log_print、sprintf，使用字符串 "goc-ipc"，根据条件分支处理。
 // 名称：BTSrv_GattaddAllService
 // 地址：0x1fb8c
 // 组件：libbt-ipc.so

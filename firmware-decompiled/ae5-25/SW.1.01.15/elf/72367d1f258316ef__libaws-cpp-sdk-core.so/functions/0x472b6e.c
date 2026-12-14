@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_array、aws_byte_cursor_right_trim_pred 的调用。
+// 功能：把字节数组包装为游标，并调用 aws_byte_cursor_right_trim_pred 修剪末尾空白
 // 名称：FUN_00472b6e
 // 地址：0x472b6e
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc 的调用。
+// 功能：分配并初始化 worker：从 worker 缓存取对象，初始化工作链表头、当前工作指针、flags 与任务字段，失败返回空。
 // 名称：alloc_worker.constprop.0
 // 地址：0xc042b73c
 // 组件：Linux

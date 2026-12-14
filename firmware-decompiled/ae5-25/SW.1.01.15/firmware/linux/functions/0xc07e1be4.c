@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、memblock_reserve 的调用。
+// 功能：为启动保留物理地址 0 处 0x40 字节 DRAM：先打印默认保留参数（全 0xffffffff），调用 memblock_reserve，失败则 panic，成功打印保留结果。
 // 名称：default_memory_reservation
 // 地址：0xc07e1be4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、nmea_parser_push 的调用。
+// 功能：实现 nmea_parse：中止执行流程或报告断言失败；调用 __assert_fail、nmea_parser_push、nmea_parser_pop、nmea_GPGGA2info、free，使用字符串 "parser && parser->buffer"，按多分支选择处理路径，包含循环遍历。
 // 名称：nmea_parse
 // 地址：0x147a8
 // 组件：libnmea.so.0.5.3

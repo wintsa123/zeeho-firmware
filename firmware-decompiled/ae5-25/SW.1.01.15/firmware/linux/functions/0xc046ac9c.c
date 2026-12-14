@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 radix_tree_lookup、__alloc_pages_nodemask 的调用。
+// 功能：执行页缓存预读：计算缺失页范围，批量分配页并加入 page cache，随后提交页读取。
 // 名称：__do_page_cache_readahead
 // 地址：0xc046ac9c
 // 组件：Linux

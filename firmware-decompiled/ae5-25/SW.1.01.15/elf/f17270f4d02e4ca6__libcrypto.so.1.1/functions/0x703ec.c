@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_new、ERR_put_error 的调用。
+// 功能：实现 d2i_PublicKey：处理相关业务逻辑；调用 EVP_PKEY_new、ERR_put_error、EVP_PKEY_set_type、EVP_PKEY_id、d2i_DSAPublicKey，使用字符串 "crypto/asn1/d2i_pu.c"，并访问全局量 LAB_0007048c，根据条件分支处理。
 // 名称：d2i_PublicKey
 // 地址：0x703ec
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：实现 sdio_free_common_cis：清理、释放相关资源或注销对象；调用 kfree，包含循环遍历，读写参数对象字段。
 // 名称：sdio_free_common_cis
 // 地址：0x18c70
 // 组件：mmc_core.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffffffff 写入 iVar3 偏移 0x10 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000142b8、FUN_00014800、FUN_000321ce、FUN_00033c5c、FUN_00034170，使用字符串 "SendDelayedUnicastResponse: ERROR!! Cannot Ad…"，并访问全局量 LAB_00014ab0，根据条件分支处理。
 // 名称：FUN_00014a14
 // 地址：0x14a14
 // 组件：mdnsd

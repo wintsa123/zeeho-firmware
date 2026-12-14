@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、sched_show_task 的调用。
+// 功能：打印指定 CPU 的当前任务：先 printk 输出 CPU 行，再取该 CPU 的 current 调用 sched_show_task。
 // 名称：dump_cpu_task
 // 地址：0xc0460d96
 // 组件：Linux

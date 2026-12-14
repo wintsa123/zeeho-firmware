@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台主题 AnimationPGEAR_Init 中可见建立信号连接。
+// 功能：platformtheme::AnimationPGEAR_Init：为 P 档位/挡位切换页面批量配置属性动画；连接 this+0x524 的 finished 到 slot_endAnimation_finish，对 this+0x420/0x428/0x430/0x438 的控件设置 opacity 淡入淡出与 pos 位移动画（含 0.6829/0.8049/0.9268 关键帧的圆弧轨迹），对 this+0x438 叠加 opacity 与 rotation 0→-360° 旋转并设置 Quadratic 缓动曲线，另对 0x7c/0xd4/0x400/0x3b8 等做淡入淡出。
 // 名称：AnimationPGEAR_Init
 // 地址：0xce990
 // 组件：libdashclustoractivity.so

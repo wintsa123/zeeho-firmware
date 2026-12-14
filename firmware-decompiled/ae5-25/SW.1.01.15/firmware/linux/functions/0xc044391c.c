@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cap_settime、update_vsyscall_tz 的调用。
+// 功能：处理 settimeofday 系统调用：检查 CAP_SYS_TIME，校验并处理 tv/tz 参数，注入时间偏移并刷新 vsyscall 时区
 // 名称：do_sys_settimeofday64
 // 地址：0xc044391c
 // 组件：Linux

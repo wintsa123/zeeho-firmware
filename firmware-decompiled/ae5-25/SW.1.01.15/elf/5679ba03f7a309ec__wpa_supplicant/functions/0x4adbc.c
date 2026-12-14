@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar1 偏移 0xc4c 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00020a34、FUN_0001faa0，使用字符串 "P2P: No group interface was waiting for prese…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0004adbc
 // 地址：0x4adbc
 // 组件：wpa_supplicant

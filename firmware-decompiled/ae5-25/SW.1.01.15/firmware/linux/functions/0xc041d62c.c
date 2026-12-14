@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：递减 mm_users，归零时通过 task_work 队列异步执行 mmput_async_fn 完成 mm 销毁。
 // 名称：mmput_async
 // 地址：0xc041d62c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_EXTENSION_get_object、OBJ_obj2nid 的调用。
+// 功能：实现 X509_supported_extension：处理相关业务逻辑；调用 X509_EXTENSION_get_object、OBJ_obj2nid、OBJ_bsearch_，操作全局量 DAT_002e0f48、LAB_001ee1d8_1，根据条件分支处理，返回处理结果。
 // 名称：X509_supported_extension
 // 地址：0x1ee848
 // 组件：libECSDK.so

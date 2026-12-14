@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RAND_get_rand_method、RAND_OpenSSL 的调用。
+// 功能：实现 RAND_priv_bytes：处理相关业务逻辑；调用 RAND_get_rand_method、RAND_OpenSSL、RAND_bytes、RAND_DRBG_get0_private、RAND_DRBG_bytes，根据条件分支处理。
 // 名称：RAND_priv_bytes
 // 地址：0x133850
 // 组件：libcrypto.so.1.1

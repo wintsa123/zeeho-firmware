@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_bad_cast、xsgetn 的调用。
+// 功能：实现 underflow：处理相关业务逻辑；调用 std::wfilebuf::underflow、__throw_bad_cast、xsgetn、__throw_ios_failure、memmove，使用字符串 "basic_filebuf::underflow error reading the fi…"，并访问全局量 LAB_0026add6，根据条件分支处理。
 // 名称：underflow
 // 地址：0x26adb8
 // 组件：libECSDK.so

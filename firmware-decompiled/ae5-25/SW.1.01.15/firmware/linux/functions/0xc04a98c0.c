@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、xattr_list_one 的调用。
+// 功能：生成 xattr 名称列表：在 capable(CAP_SYS_ADMIN) 判断下，若 inode 带有 POSIX ACL 则补列 system.posix_acl_access/system.posix_acl_default；遍历链表经 xattr_list_one 输出名称，无管理员权限时用 strncmp 过滤 trusted. 前缀；返回已写入字节数。
 // 名称：simple_xattr_list
 // 地址：0xc04a98c0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FS_Write 的调用。
+// 功能：实现 IPC_FS_WriteHandler：设置、写入或发送数据；调用 FS_Write，读写参数对象字段，返回处理结果。
 // 名称：IPC_FS_WriteHandler
 // 地址：0x1f590
 // 组件：libpregine.so

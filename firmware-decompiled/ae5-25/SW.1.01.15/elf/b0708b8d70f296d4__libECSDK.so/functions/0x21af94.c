@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_init、ERR_put_error 的调用。
+// 功能：实现 cms_RecipientInfo_pwri_crypt：处理相关业务逻辑；调用 EVP_CIPHER_CTX_init、ERR_put_error、OBJ_obj2nid、d2i_X509_ALGOR、OBJ_nid2sn，使用字符串 "cms_pwri.c"，并访问全局量 LAB_0021aff4，根据条件分支处理。
 // 名称：cms_RecipientInfo_pwri_crypt
 // 地址：0x21af94
 // 组件：libECSDK.so

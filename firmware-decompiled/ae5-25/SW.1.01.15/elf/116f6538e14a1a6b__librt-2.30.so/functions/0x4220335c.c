@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __recv、pthread_create 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 __recv、free、pthread_create、__pthread_barrier_wait，操作全局量 DAT_422151ac、LAB_422033dc_1，根据条件分支处理，包含循环遍历。
 // 名称：FUN_4220335c
 // 地址：0x4220335c
 // 组件：librt-2.30.so

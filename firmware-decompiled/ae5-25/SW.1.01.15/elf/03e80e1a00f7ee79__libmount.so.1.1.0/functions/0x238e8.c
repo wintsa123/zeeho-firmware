@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_table_get_intro_comment、fputs 的调用。
+// 功能：实现 mnt_table_write_file：设置、写入或发送数据；调用 mnt_table_get_intro_comment、fputs、mnt_reset_iter、mnt_table_next_fs、FUN_00022be4，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_00058808，根据条件分支处理。
 // 名称：mnt_table_write_file
 // 地址：0x238e8
 // 组件：libmount.so.1.1.0

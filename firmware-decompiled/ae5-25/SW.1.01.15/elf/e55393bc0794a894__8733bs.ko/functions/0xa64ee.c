@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 hal_btcoex_wifionly_AntInfoSetting：处理相关业务逻辑；操作全局量 DAT_001cad7a、DAT_001cad7b，读写参数对象字段，使用常量 0x44f0、0x4a7、0x3e6a。
 // 名称：hal_btcoex_wifionly_AntInfoSetting
 // 地址：0xa64ee
 // 组件：8733bs.ko

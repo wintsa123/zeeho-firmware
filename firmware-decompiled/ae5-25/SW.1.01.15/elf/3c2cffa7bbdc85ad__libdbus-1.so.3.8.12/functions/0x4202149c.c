@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 DAT_42049464 的操作。
+// 功能：实现 dbus_message_unref：输出日志或调试信息；调用 FUN_4202c04c、FUN_4202e978、FUN_4202b91c、FUN_4202c7b8、FUN_4202c68c，使用字符串 "dbus_message_unref"，并访问全局量 DAT_42049414，根据条件分支处理。
 // 名称：dbus_message_unref
 // 地址：0x4202149c
 // 组件：libdbus-1.so.3.8.12

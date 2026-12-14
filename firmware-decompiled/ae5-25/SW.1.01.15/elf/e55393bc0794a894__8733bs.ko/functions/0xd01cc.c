@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_init_cck_setting、odm_get_bb_reg 的调用。
+// 功能：实现 phydm_common_info_self_init：初始化、分配或创建对象并建立所需关联；调用 phydm_init_cck_setting、odm_get_bb_reg、phydm_init_soft_ml_setting、phydm_trx_antenna_setting_init、odm_memory_set，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_common_info_self_init
 // 地址：0xd01cc
 // 组件：8733bs.ko

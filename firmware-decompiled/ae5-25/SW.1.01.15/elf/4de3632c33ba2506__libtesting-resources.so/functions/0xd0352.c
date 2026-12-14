@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pointer_to、_M_node_allocator 的调用。
+// 功能：释放 unordered_set<string> 单个哈希结点占用的内存（deallocate 一个结点）。
 // 名称：_M_deallocate_node_ptr
 // 地址：0xd0352
 // 组件：libtesting-resources.so

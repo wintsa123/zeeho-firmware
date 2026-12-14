@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_nnmod、BN_ucmp 的调用。
+// 功能：实现 BN_nist_mod_256：处理相关业务逻辑；调用 BN_nnmod、BN_ucmp、BN_set_word、BN_copy、bn_expand2，操作全局量 LAB_002317f2、DAT_00321178，根据条件分支处理，返回处理结果。
 // 名称：BN_nist_mod_256
 // 地址：0x2317c4
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DeconstructServiceName、mDNSPlatformMemSame 的调用。
+// 功能：实现 mDNS_ConfigChanged：处理相关业务逻辑；调用 DeconstructServiceName、FUN_00159b44、mDNSPlatformMemSame、LogMsgWithLevel、mDNS_DeregisterService_drt，操作全局量 DAT_002c6bac，根据条件分支处理，读写参数对象字段。
 // 名称：mDNS_ConfigChanged
 // 地址：0x16b3cc
 // 组件：libECSDK.so

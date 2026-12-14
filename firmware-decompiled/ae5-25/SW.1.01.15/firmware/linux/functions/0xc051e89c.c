@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt 的调用。
+// 功能：计算请求所需物理段数：遍历 bio 与 bvec，按队列 cluster、段边界和最大段大小决定相邻页是否合并，每个 bio 保存最大段大小并累计物理段数量。
 // 名称：__blk_recalc_rq_segments
 // 地址：0xc051e89c
 // 组件：Linux

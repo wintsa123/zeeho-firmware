@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 allocator、std::__cxx11::string::string、AlibabaCloud::OSS::ObjectMetaData::hasUserHeader、std::__cxx11::string::~string、AlibabaCloud::OSS::ObjectMetaData::UserMetaData_abi_cxx11_，使用字符串 "client-side-encryption-key"，根据条件分支处理。
 // 名称：FUN_001a73d8
 // 地址：0x1a73d8
 // 组件：libalibabacloud-oss-cpp-sdk.so

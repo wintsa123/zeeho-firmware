@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_init、EVP_MD_CTX_set_flags 的调用。
+// 功能：实现 EVP_Digest：处理相关业务逻辑；调用 EVP_MD_CTX_init、EVP_MD_CTX_set_flags、EVP_DigestInit_ex、EVP_DigestUpdate、EVP_MD_CTX_cleanup，根据条件分支处理，返回处理结果。
 // 名称：EVP_Digest
 // 地址：0x1d23dc
 // 组件：libECSDK.so

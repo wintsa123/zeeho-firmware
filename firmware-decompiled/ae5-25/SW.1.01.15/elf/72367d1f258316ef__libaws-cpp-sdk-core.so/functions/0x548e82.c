@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_fatal_assert 的调用。
+// 功能：新建 DER 编码器：分配编码器对象、初始化输出缓冲区与 TLV 记录列表；入参 param_1、param_2，主要调用 aws_mem_calloc、aws_byte_buf_init、FUN_00547f7c、FUN_0054819a，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_der_encoder_new
 // 地址：0x548e82
 // 组件：libaws-cpp-sdk-core.so

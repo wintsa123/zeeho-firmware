@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SuperClassName_abi_cxx11_、google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 GenerateStructors：处理相关业务逻辑；调用 google::protobuf::compiler::cpp::MessageGenerator::GenerateStructors、SuperClassName_abi_cxx11_、google::protobuf::io::Printer::Print、$classname$::$classname$、$superclass$，使用字符串 "$classname$::$classname$() : $superclass$()…"，并…
 // 名称：GenerateStructors
 // 地址：0x4ac54
 // 组件：libprotoc.so.8.0.0

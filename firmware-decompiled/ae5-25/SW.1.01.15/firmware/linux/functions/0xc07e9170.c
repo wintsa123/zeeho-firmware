@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jent_entropy_init、crypto_register_rng 的调用。
+// 功能：初始化 Jitter Entropy RNG：调用 jent_entropy_init 检测熵源并将 rng 算法注册到加密框架，失败时打印错误。
 // 名称：jent_mod_init
 // 地址：0xc07e9170
 // 组件：Linux

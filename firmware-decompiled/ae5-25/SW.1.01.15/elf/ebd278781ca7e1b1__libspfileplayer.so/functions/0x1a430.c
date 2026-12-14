@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SPFilePlayerImpl::getCallbackObject、__dynamic_cast 的调用。
+// 功能：实现 UTFunctionNameCbk：处理相关业务逻辑；调用 spfileplayer::FilePlayerCallback::UTFunctionNameCbk、SPFilePlayerImpl::getCallbackObject、__dynamic_cast、__android_log_print，使用字符串 "FilePlayerClient"，并访问全局量 DAT_0001aef5，根据条件分支处理。
 // 名称：UTFunctionNameCbk
 // 地址：0x1a430
 // 组件：libspfileplayer.so

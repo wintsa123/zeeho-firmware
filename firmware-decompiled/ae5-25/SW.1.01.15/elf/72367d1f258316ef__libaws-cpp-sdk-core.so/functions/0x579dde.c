@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：校验反向索引数组结构：验证分配状态、容量为 4 字节、长度与容器一致及数据指针，或为空结构，合法返回 1
 // 名称：aws_priority_queue_backpointers_valid
 // 地址：0x579dde
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prandom_bytes 的调用。
+// 功能：生成小端格式的随机 UUID：用 prandom_bytes 取 16 字节伪随机数，再设置版本 4 和变体字段。
 // 名称：uuid_le_gen
 // 地址：0xc0538798
 // 组件：Linux

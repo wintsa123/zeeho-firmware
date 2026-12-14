@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__aeabi_uldivmod 的调用。
+// 功能：写入 OTA 数据块：累加 64 位已接收长度、按总长度计算百分比并在跨越 5% 阈值时发出进度信号，fwrite 到 this+0x40 的文件流，接收完整后置完成标志并 endOta。
 // 名称：wirteOtaData
 // 地址：0x4b69c
 // 组件：libapis.so.1.0.0

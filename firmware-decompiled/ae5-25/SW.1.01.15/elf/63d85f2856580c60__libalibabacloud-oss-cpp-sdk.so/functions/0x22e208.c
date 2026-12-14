@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 operator~：清理、释放相关资源或注销对象；调用 std::regex_constants::TEMPNAMEPLACEHOLDERVALUE。
 // 名称：operator~
 // 地址：0x22e208
 // 组件：libalibabacloud-oss-cpp-sdk.so

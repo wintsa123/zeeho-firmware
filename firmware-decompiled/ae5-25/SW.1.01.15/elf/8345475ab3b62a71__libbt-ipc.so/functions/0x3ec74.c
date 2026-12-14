@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、bd_addr_to_str 的调用。
+// 功能：LE 扫描结果指示：格式化 +SCAN=1 文本输出设备地址、名称与广播数据，分别经 mBleScanCbk(EVENT_BLE_SCAN_DATA) 与 mBTGattCbk(事件 8) 上报。
 // 名称：AT_INDICATE_LE_SCAN_RESULT
 // 地址：0x3ec74
 // 组件：libbt-ipc.so

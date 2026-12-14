@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；使用字符串 "Usage: nw_utils [options] [value] Options: -…"，并访问全局量 LAB_000107b8。
 // 名称：FUN_00010a7c
 // 地址：0x10a7c
 // 组件：nw_utils

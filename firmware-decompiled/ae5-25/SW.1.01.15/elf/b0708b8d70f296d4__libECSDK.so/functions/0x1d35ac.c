@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 EVP_PKEY_save_parameters：设置、写入或发送数据；根据条件分支处理，使用常量 0x198，返回处理结果。
 // 名称：EVP_PKEY_save_parameters
 // 地址：0x1d35ac
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、capable 的调用。
+// 功能：创建 POSIX alarm 定时器：检查 CAP_WAKE_ALARM 权限，初始化 hrtimer 并记录 alarm 类型，挂入定时器。
 // 名称：alarm_timer_create
 // 地址：0xc044dc7c
 // 组件：Linux

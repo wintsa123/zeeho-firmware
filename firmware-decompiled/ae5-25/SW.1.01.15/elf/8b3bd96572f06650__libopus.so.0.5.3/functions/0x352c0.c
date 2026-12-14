@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffffffff 写入 param_1 偏移 0x110 处的操作。
+// 功能：实现 opus_multistream_surround_encoder_init：初始化、分配或创建对象并建立所需关联；调用 FUN_00034448，操作全局量 LAB_000352fc、DAT_0003bf4c，根据条件分支处理，包含循环遍历。
 // 名称：opus_multistream_surround_encoder_init
 // 地址：0x352c0
 // 组件：libopus.so.0.5.3

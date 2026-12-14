@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 mbedtls_cipher_update：设置、写入或发送数据；调用 FUN_0002c230、FUN_00038594、memcpy，操作全局量 LAB_0002c602、LAB_0002c550，根据条件分支处理，读写参数对象字段。
 // 名称：mbedtls_cipher_update
 // 地址：0x2c494
 // 组件：libaiot.so

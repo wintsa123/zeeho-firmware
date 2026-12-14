@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write、ps_pdread 的调用。
+// 功能：实现 td_ta_event_getmsg：中止执行流程或报告断言失败；调用 write、FUN_00012d4c、FUN_00013178、FUN_000130e4、FUN_00013094，使用字符串 "td_thr_event_getmsg "，并访问全局量 DAT_00025190，根据条件分支处理。
 // 名称：td_ta_event_getmsg
 // 地址：0x129e4
 // 组件：libthread_db-1.0.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：packed tags 端序转换：dev 反向端序时对 16 字节标签的 4 个 32 位字逐个做字节序交换。
 // 名称：yaffs_do_endian_packed_tags2
 // 地址：0xc04f6ec8
 // 组件：Linux

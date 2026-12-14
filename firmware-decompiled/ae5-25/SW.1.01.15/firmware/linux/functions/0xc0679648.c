@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：初始化设备的 IPv4 配置：分配 in_dev 并复制默认配置、分配邻居参数、增加 net 与自身引用计数，注册 sysctl，初始化组播，若设备已启用组播则 ip_mc_up，最后挂到 dev->ip_ptr。
 // 名称：inetdev_init
 // 地址：0xc0679648
 // 组件：Linux

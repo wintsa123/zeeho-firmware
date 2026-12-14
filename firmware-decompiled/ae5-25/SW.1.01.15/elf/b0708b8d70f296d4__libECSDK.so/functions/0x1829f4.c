@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、DataMemoryBarrier 的调用。
+// 功能：实现 loopEvent：处理相关业务逻辑；调用 block、CarbitECSDK::ECHandler::loopEvent、ecLog、DataMemoryBarrier、pthread_mutex_lock，使用字符串 "DEBUG"，并访问全局量 LAB_00182a24，根据条件分支处理。
 // 名称：loopEvent
 // 地址：0x1829f4
 // 组件：libECSDK.so

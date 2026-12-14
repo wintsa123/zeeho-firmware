@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_killable、mutex_unlock 的调用。
+// 功能：禁用 OOM killer：持 oom_lock 设置禁用标志，并等待 OOM 受害者计数清零（可选带超时/可中断），超时或中断则恢复标志并返回错误码。
 // 名称：oom_killer_disable
 // 地址：0xc0464dd0
 // 组件：Linux

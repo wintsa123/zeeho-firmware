@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::GetInstance、QMessageLogger::debug 的调用。
+// 功能：CurrentDataInfo::GetRideInfoRecord：经 MCUCOMModule 请求骑行记录并解析返回状态（uVar5 类型字节、uVar4 状态字节）；状态 1 且类型非 0xcf 时直接 setShowType；否则按状态 0→类型 0、1→类型 1 并拷贝记录 SetRideInfo、2→4、3→保持、其他→2 后 setShowType 并打印 sta/current_ride_info_status 日志；MCU 单例为空时仅打印失败日志。
 // 名称：GetRideInfoRecord
 // 地址：0x128560
 // 组件：libdashclustoractivity.so

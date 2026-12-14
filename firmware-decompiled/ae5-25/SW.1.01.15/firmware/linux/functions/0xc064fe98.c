@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 call_rcu_sched 的调用。
+// 功能：清空 FIB nexthop 异常缓存（fnhe）关联的缓存路由：若 fnhe+0x1c 与 +0x20 的 dst 指针非空则置空并通过 call_rcu_sched 延迟释放，避免并发读者访问已释放路由。
 // 名称：fnhe_flush_routes
 // 地址：0xc064fe98
 // 组件：Linux

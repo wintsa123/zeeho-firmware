@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_message_destroy、aws_retry_token_record_success 的调用。
+// 功能：IMDS 流完成回调：销毁 HTTP 消息并归还连接，成功时记录重试成功，失败时调度重试或写入错误后收尾。
 // 名称：FUN_0040967c
 // 地址：0x40967c
 // 组件：libaws-cpp-sdk-core.so

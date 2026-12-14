@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ___d_drop、d_walk 的调用。
+// 功能：使 dentry 失效：若 dentry 在哈希中则尝试摘除并 detach 子挂载；对子树 d_walk 回收未使用项，遇到仍被引用的情况返回 -EBUSY，否则 shrink 并成功返回 0。
 // 名称：d_invalidate
 // 地址：0xc04a10bc
 // 组件：Linux

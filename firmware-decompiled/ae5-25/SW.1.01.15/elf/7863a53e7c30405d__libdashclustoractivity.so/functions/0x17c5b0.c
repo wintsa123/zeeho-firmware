@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qRegisterResourceData 的调用。
+// 功能：qInitResources_screeninterface：Qt 静态资源初始化函数（screeninterface 资源），调用 qRegisterResourceData(1,"","","") 并返回 1。
 // 名称：qInitResources_screeninterface
 // 地址：0x17c5b0
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 _gfortran_specific__atan_r8：处理相关业务逻辑；操作全局量 LAB_00021450。
 // 名称：_gfortran_specific__atan_r8
 // 地址：0xa5564
 // 组件：libgfortran.so.5.0.0

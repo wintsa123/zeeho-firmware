@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 move_iterator 的调用。
+// 功能：实现 __make_move_if_noexcept_iterator<std::__cxx11::regex_traits<char>::_RegexMask,std::move_iterator<…：复制、移动或整理数据；调用 std::move_iterator<std::__cxx11::regex_traits<char>::_RegexMask*> >、std::move_iterator<std::__cxx11::regex_traits<char>::_RegexMask*>>、move_i…
 // 名称：__make_move_if_noexcept_iterator<std::__cxx11::regex_traits<char>::_RegexMask,std::move_iterator<std::__cxx11::regex_traits<char>::_RegexMask*>>
 // 地址：0x245488
 // 组件：libalibabacloud-oss-cpp-sdk.so

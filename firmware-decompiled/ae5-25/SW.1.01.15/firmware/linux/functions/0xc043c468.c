@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 log_make_free_space、__memzero 的调用。
+// 功能：向 printk 环形缓冲写入日志：调用 log_make_free_space 找空间，写入 header/text/dict 并将数据复制进 ring，使用 sched_clock 记录时间戳。
 // 名称：log_store
 // 地址：0xc043c468
 // 组件：Linux

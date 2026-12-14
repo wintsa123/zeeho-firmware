@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_get_current_cipher 的调用。
+// 功能：实现 DTLS_get_data_mtu：查询、读取或获取所需数据；调用 SSL_get_current_cipher、FUN_00031628、FUN_00053edc，根据条件分支处理，返回处理结果。
 // 名称：DTLS_get_data_mtu
 // 地址：0x23678
 // 组件：libssl.so.1.1

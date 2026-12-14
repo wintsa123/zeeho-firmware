@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_may_suid、down_write 的调用。
+// 功能：准备执行参数：清零 bprm->buf，若文件带 suid/sgid 且挂载允许则调整 cred 的 uid/gid/euid/egid 并设置安全标志，再用 kernel_read 读取文件头用于格式识别
 // 名称：prepare_binprm
 // 地址：0xc0496a18
 // 组件：Linux

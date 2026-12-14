@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cancel_work_sync、device_destroy 的调用。
+// 功能：Android USB 解绑：cancel_work_sync 取消 android_work 工作，遍历函数链表用 device_destroy 销毁各函数字符设备、释放其缓冲并调用函数私有析构回调，返回 0。
 // 名称：android_usb_unbind
 // 地址：0xc05de6b4
 // 组件：Linux

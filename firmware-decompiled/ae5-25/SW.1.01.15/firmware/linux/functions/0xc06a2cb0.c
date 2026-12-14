@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec、rtnl_trylock 的调用。
+// 功能：处理 disable_ipv6 sysctl 写入：更新开关并调用 dev_disable_change 开关接口 IPv6，变化时发送 netconf 通知。
 // 名称：addrconf_sysctl_disable
 // 地址：0xc06a2cb0
 // 组件：Linux

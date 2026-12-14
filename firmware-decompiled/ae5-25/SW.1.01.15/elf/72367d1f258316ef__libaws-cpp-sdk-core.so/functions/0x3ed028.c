@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 std::_Sp_counted_base::_M_weak_add_ref。
+// 功能：shared_ptr 引用计数调整的无返回值分派：按能力探测结果选择非原子 FUN_003ecfc8 或原子 FUN_003ecf6e。
 // 名称：FUN_003ed028
 // 地址：0x3ed028
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、rotate_reclaimable_page 的调用。
+// 功能：结束页回写状态：清除 PG_writeback，轮转可回收页、调用 test_clear_page_writeback 更新统计，并唤醒等待 PG_writeback 的进程。
 // 名称：end_page_writeback
 // 地址：0xc04617dc
 // 组件：Linux

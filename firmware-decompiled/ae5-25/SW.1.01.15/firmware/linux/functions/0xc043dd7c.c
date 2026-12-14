@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down、console_unlock 的调用。
+// 功能：恢复控制台：down console_sem，清除 console_suspended 标志，再 console_unlock 输出暂停期间积压的日志。
 // 名称：resume_console
 // 地址：0xc043dd7c
 // 组件：Linux

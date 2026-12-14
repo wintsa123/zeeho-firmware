@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timer_create 的调用。
+// 功能：实现 CsrTimerCreate：初始化、分配或创建对象并建立所需关联；调用 timer_create、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrTimerCreate
 // 地址：0x2941bc
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 0。
+// 功能：比较两个 fsnotify group 的排序关系：相同返回 0，一方为空按 NULL 最小处理，否则先比较 priority 字段（+0x20），相同再比较指针地址，返回 -1 表示 group1 在前、1 表示 group2 在前
 // 名称：fsnotify_compare_groups
 // 地址：0xc04b91a4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、wq_sysfs_prep_attrs 的调用。
+// 功能：sysfs 写工作队列 cpumask：校验并解析位图文本，持锁复制属性、设置 cpumask，再调用 apply_workqueue_attrs_locked 提交。
 // 名称：wq_cpumask_store
 // 地址：0xc042d08c
 // 组件：Linux

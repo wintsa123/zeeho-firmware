@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmScDmSspLinkKeyRequestResSend 的调用。
+// 功能：实现 CsrBtCmScDmSspLinkKeyRequestNegRes：处理相关业务逻辑；调用 CsrBtCmScDmSspLinkKeyRequestResSend、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtCmScDmSspLinkKeyRequestNegRes
 // 地址：0x1a1f08
 // 组件：libGbtsTask.so

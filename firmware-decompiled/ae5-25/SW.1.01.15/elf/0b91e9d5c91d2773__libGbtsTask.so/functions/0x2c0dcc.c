@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 default_setting_set_pagescanInterval：设置、写入或发送数据；调用 block，操作全局量 DAT_0047850c，根据条件分支处理。
 // 名称：default_setting_set_pagescanInterval
 // 地址：0x2c0dcc
 // 组件：libGbtsTask.so

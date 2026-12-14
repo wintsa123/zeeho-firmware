@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_sta_media_status_rpt_cmd_hdl、rtw_dynamic_chk_wk_hdl 的调用。
+// 功能：实现 rtw_drvextra_cmd_hdl：处理相关业务逻辑；调用 rtw_sta_media_status_rpt_cmd_hdl、rtw_dynamic_chk_wk_hdl、rtw_ps_processor、lps_ctrl_wk_hdl、p2p_ps_wk_hdl，使用字符串 "bmc sleepq and HIQ empty"，按多分支选择处理路径，包含循环遍历。
 // 名称：rtw_drvextra_cmd_hdl
 // 地址：0x141fc
 // 组件：8733bs.ko

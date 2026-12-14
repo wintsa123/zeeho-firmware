@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pm_runtime_resume、pm_runtime_barrier 的调用。
+// 功能：核心 probe 流程：检查设备未绑定且资源未残留，设置驱动、建立 sysfs 链接，调用总线/类型/驱动 probe 回调并在成功时登记绑定；处理 defer、失败回滚和运行时电源。
 // 名称：driver_probe_device
 // 地址：0xc0585990
 // 组件：Linux

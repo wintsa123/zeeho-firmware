@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtUtilBllGetNofEntriesEx、CsrBtUtilBllGetDataPointerEx 的调用。
+// 功能：实现 CsrBtCmPropgateEvent：处理相关业务逻辑；调用 CsrBtUtilBllGetNofEntriesEx、__stack_chk_fail、CsrBtUtilBllGetDataPointerEx、CsrGeneralExceptionWithInfo，使用字符串 "pSubscribeParms"，并访问全局量 LAB_001a86d2，根据条件分支处理。
 // 名称：CsrBtCmPropgateEvent
 // 地址：0x1a8618
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的写入路径（tty_write_unlock），调用 mutex_unlock、__wake_up。
+// 功能：释放 tty 写互斥锁并唤醒等待写缓冲/空间的进程
 // 名称：tty_write_unlock
 // 地址：0xc055158c
 // 组件：Linux

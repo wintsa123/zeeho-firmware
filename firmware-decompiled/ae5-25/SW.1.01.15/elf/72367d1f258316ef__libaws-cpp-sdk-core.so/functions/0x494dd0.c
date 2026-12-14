@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：按给定长度分配解密输出 blob（+0x24），把调用方提供的明文复制进去
 // 名称：FUN_00494dd0
 // 地址：0x494dd0
 // 组件：libaws-cpp-sdk-core.so

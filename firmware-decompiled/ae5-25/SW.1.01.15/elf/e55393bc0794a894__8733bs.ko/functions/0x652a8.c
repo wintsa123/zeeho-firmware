@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcpy、wpa_hexdump_key 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 _rtw_memcpy、wpa_hexdump_key、aes_encrypt、_rtw_memset、FUN_00065172，使用字符串 "CCM B_0"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000652a8
 // 地址：0x652a8
 // 组件：8733bs.ko

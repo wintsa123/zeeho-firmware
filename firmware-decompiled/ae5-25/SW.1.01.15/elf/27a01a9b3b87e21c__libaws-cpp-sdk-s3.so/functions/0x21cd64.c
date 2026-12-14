@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、stringstream 的调用。
+// 功能：实现 AddToNode：设置、写入或发送数据；调用 Aws::S3::Model::SSES3::AddToNode、std::__cxx11::stringstream::stringstream、std::__cxx11::stringstream::~stringstream，返回处理结果。
 // 名称：AddToNode
 // 地址：0x21cd64
 // 组件：libaws-cpp-sdk-s3.so

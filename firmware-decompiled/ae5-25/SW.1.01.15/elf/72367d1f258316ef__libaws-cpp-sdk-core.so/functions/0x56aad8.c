@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、pthread_cond_destroy 的调用。
+// 功能：清理条件变量：断言指针非空，若初始化标志有效则调用 pthread_cond_destroy，最后 memset 0x38 字节清零对象。
 // 名称：aws_condition_variable_clean_up
 // 地址：0x56aad8
 // 组件：libaws-cpp-sdk-core.so

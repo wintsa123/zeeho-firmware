@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、synchronize_sched 的调用。
+// 功能：注销 kmsg_dump 回调：关中断把 dumper 从全局 dumpers 链表删除，并用 synchronize_sched 等待正在执行的读者退出。
 // 名称：kmsg_dump_unregister
 // 地址：0xc043c650
 // 组件：Linux

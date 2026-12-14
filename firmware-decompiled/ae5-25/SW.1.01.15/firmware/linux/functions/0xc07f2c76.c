@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet6_add_protocol、inet6_register_protosw 的调用。
+// 功能：注册 IPv6 TCP 协议：登记协议号 6 的处理函数、注册 TCPv6 protosw 表及对应 pernet 子系统，失败时回滚。
 // 名称：tcpv6_init
 // 地址：0xc07f2c76
 // 组件：Linux

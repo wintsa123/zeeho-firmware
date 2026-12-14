@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见移动可重叠的内存区间的操作。
+// 功能：实现 TXTRecordRemoveValue：清理、释放相关资源或注销对象；调用 FUN_0001106c、memmove，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：TXTRecordRemoveValue
 // 地址：0x11214
 // 组件：libdns_sd.so.1

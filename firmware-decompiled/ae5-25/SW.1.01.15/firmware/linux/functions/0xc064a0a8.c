@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__find_logger 的调用。
+// 功能：把日志记录器绑定到网络命名空间的协议族槽位：校验 pf<=12，持锁按名称查找 logger，找到则写入 net->nf_loggers[pf] 返回 0，未找到返回 -ENOENT。
 // 名称：nf_log_bind_pf
 // 地址：0xc064a0a8
 // 组件：Linux

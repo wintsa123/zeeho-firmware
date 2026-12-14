@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_client_associated_to_ap、is_IBSS_empty 的调用。
+// 功能：实现 mlmeext_sta_del_event_callback：处理相关业务逻辑；调用 is_client_associated_to_ap、is_IBSS_empty、FUN_0002c858，根据条件分支处理。
 // 名称：mlmeext_sta_del_event_callback
 // 地址：0x38248
 // 组件：8733bs.ko

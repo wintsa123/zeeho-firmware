@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：按前缀查找设备接口地址：在 RTNL 锁告警下遍历 ifa_list，匹配 ifa_prefixlen 及掩码后的地址，返回对应 in_ifaddr 指针或 NULL。
 // 名称：inet_ifa_byprefix
 // 地址：0xc0678f44
 // 组件：Linux

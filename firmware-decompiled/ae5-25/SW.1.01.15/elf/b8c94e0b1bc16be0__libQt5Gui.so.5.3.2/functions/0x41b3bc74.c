@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextTable::cellAt、QTextTableCell::rowSpan 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QTextTable::cellAt、QTextTableCell::rowSpan、QTextTableCell::columnSpan、QTextTableCell::row、QTextTableCell::column，使用字符串 "26QTextDocumentLayoutPrivate"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41b3bc74
 // 地址：0x41b3bc74
 // 组件：libQt5Gui.so.5.3.2

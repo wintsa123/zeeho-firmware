@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 acc_copyin 的调用。
+// 功能：实现 acc_present_or_copyin_array_h_：处理相关业务逻辑；调用 acc_copyin，包含循环遍历，读写参数对象字段。
 // 名称：acc_present_or_copyin_array_h_
 // 地址：0x2ef9c
 // 组件：libgomp.so.1.0.0

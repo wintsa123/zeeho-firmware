@@ -1,4 +1,4 @@
-// 功能：功能未能确认；帧缓冲的设置路径（fb_set_cmap），调用 fb_copy_cmap。
+// 功能：设置帧缓冲调色板：cmap 起始索引为负返回 -EINVAL；取得 fbops->fb_setcolreg(+0x1c) 与 fbops->fb_setcmap(+0x20)，若 fb_setcmap 存在则整批调用它，成功后再 fb_copy_cmap 复制到 fb_info->cmap(+0x1fc) 并返回 0；若仅有 fb_setcolreg 则按 start 索引逐项调用设置每个颜色，任一项失败即返回该错误，全部成功后同样 fb_copy_cmap 并返回 0；两个回调都缺失返回 -EINVAL。
 // 名称：fb_set_cmap
 // 地址：0xc054b54c
 // 组件：Linux

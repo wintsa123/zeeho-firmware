@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、HintPreloadData 的调用。
+// 功能：清理完成的 writeback_work：若 work 带自动释放标志（byte+0x10 bit5）则 kfree(work)；若 work->done 计数存在则原子递减，减到 0 时调用 __wake_up 唤醒完成等待队列（wb+0x104，nr=3, mode=0? 参数3）。
 // 名称：finish_writeback_work
 // 地址：0xc04aaf18
 // 组件：Linux

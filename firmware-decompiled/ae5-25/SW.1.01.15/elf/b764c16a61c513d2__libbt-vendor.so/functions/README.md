@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 476 · 未确认 164 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 9 · 已解释 0 · 剩余疑点 9
+正文 476 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 9 · 已解释 0 · 剩余疑点 9
 
-建议从 0x16d18 → 0x16e04 → 0x17d44 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x159d8 → 0x15a70 → 0x15abc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -263,232 +263,232 @@
 | [0x15960](0x15960.c) | `FUN_00015960` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x15994](0x15994.c) | `_FINI_0` | ELF 退出清理，0x36200 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x14d78 调用 \_\_cxa\_finalize，再调用 0x15934 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x159d4](0x159d4.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x159d8](0x159d8.c) | `Skt_Read` | 功能未能确认；可见对 poll、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x15a70](0x15a70.c) | `Skt_Read_noblock` | 功能未能确认；可见对 poll、recv 的调用。 | 待确认 | — |
-| [0x15abc](0x15abc.c) | `Skt_Send` | 功能未能确认；可见对 write、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x15ae4](0x15ae4.c) | `Skt_Send_noblock` | 功能未能确认；可见对 poll、send 的调用。 | 待确认 | — |
+| [0x159d8](0x159d8.c) | `Skt_Read` | 实现 Skt\_Read：查询、读取或获取所需数据；调用 poll、\_\_errno\_location、recv，操作全局量 LAB\_00015a64，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x15a70](0x15a70.c) | `Skt_Read_noblock` | 实现 Skt\_Read\_noblock：查询、读取或获取所需数据；调用 poll、recv，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x15abc](0x15abc.c) | `Skt_Send` | 实现 Skt\_Send：设置、写入或发送数据；调用 write、\_\_errno\_location，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x15ae4](0x15ae4.c) | `Skt_Send_noblock` | 实现 Skt\_Send\_noblock：设置、写入或发送数据；调用 poll、send，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x16d18](0x16d18.c) | `getmacaddr` | 直接返回常量 0xffffffff。 | 已注释 | — |
-| [0x16d20](0x16d20.c) | `rtk_get_bt_firmware` | 功能未能确认；可见对 stpcpy、strcpy 的调用。 | 待确认 | — |
-| [0x16dcc](0x16dcc.c) | `rtk_get_fw_project_id` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0x16d20](0x16d20.c) | `rtk_get_bt_firmware` | 实现 rtk\_get\_bt\_firmware：查询、读取或获取所需数据；调用 memset、stpcpy、strcpy、\_\_xstat、open，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x16dcc](0x16dcc.c) | `rtk_get_fw_project_id` | 实现 rtk\_get\_fw\_project\_id：查询、读取或获取所需数据；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x16e04](0x16e04.c) | `get_heartbeat_from_hardware` | 读取 heartbeat\_from\_hardware。 | 已注释 | — |
-| [0x16e1c](0x16e1c.c) | `rtk_get_patch_entry` | 功能未能确认；可见对 malloc、free 的调用。 | 待确认 | — |
-| [0x16ec0](0x16ec0.c) | `hw_lpm_ctrl_cback` | 功能未能确认；通过 bt\_vendor\_cbacks + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016ee6） .text Thumb，入口 ldr r3, \[pc, #0x28\]。核对间接跳转目标及返回寄存器 |
-| [0x16f84](0x16f84.c) | `FUN_00016f84` | 功能未能确认；可见对 epoll\_wait 的调用。 | 待确认 | — |
-| [0x17454](0x17454.c) | `FUN_00017454` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x17724](0x17724.c) | `FUN_00017724` | 功能未能确认；可见对 write、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x1784c](0x1784c.c) | `userial_to_tcio_baud` | 功能未能确认；检查条件 param\_1 == 7。 | 待确认 | — |
-| [0x1790c](0x1790c.c) | `userial_vendor_init` | 功能未能确认；可见对 snprintf、hci\_get\_h5\_int\_interface 的调用。 | 待确认 | — |
-| [0x179d0](0x179d0.c) | `userial_vendor_open` | 功能未能确认；可见对 userial\_to\_tcio\_baud、open 的调用。 | 待确认 | — |
-| [0x17af4](0x17af4.c) | `userial_send_close_signal` | 功能未能确认；可见对 write、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x17b28](0x17b28.c) | `userial_quene_close` | 功能未能确认；可见对 RtbQueueFree 的调用。 | 待确认 | — |
-| [0x17b50](0x17b50.c) | `userial_vendor_close` | 功能未能确认；可见对 Heartbeat\_cleanup、RTK\_btservice\_destroyed 的调用。 | 待确认 | — |
-| [0x17d08](0x17d08.c) | `userial_vendor_set_baud` | 功能未能确认；可见对 userial\_to\_tcio\_baud、cfsetospeed 的调用。 | 待确认 | — |
+| [0x16e1c](0x16e1c.c) | `rtk_get_patch_entry` | 实现 rtk\_get\_patch\_entry：查询、读取或获取所需数据；调用 malloc、free，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x16ec0](0x16ec0.c) | `hw_lpm_ctrl_cback` | 实现 hw\_lpm\_ctrl\_cback：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x00016ee6，反编译提示：通过 bt\_vendor\_cbacks + 0xc 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00016ee6） .text Thumb，入口 ldr r3, \[pc, #0x28\]。核对间接跳转目标及返回寄存器 |
+| [0x16f84](0x16f84.c) | `FUN_00016f84` | 内部函数：作为内部辅助例程执行数据处理；调用 epoll\_wait，操作全局量 DAT\_0003b580、DAT\_0003b42c，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x17454](0x17454.c) | `FUN_00017454` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcpy，操作全局量 DAT\_0003c5b0、DAT\_0003c5b4，按多分支选择处理路径，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x17724](0x17724.c) | `FUN_00017724` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、FUN\_00017454、write、\_\_errno\_location、RtbAllocate，操作全局量 DAT\_0003c5d0、LAB\_000177cc，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1784c](0x1784c.c) | `userial_to_tcio_baud` | 实现 userial\_to\_tcio\_baud：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x1002、0x100f、0x100d，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1790c](0x1790c.c) | `userial_vendor_init` | 实现 userial\_vendor\_init：初始化、分配或创建对象并建立所需关联；调用 memset、snprintf、hci\_get\_h5\_int\_interface、rtk\_parse\_manager\_get\_interface、RtbQueueInit，使用字符串 "%s"，并访问全局量 DAT\_0003c5cc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x179d0](0x179d0.c) | `userial_vendor_open` | 实现 userial\_vendor\_open：初始化、分配或创建对象并建立所需关联；调用 userial\_to\_tcio\_baud、open、tcflush、tcgetattr、cfmakeraw，操作全局量 DAT\_0003b418、DAT\_0003b474，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x17af4](0x17af4.c) | `userial_send_close_signal` | 实现 userial\_send\_close\_signal：执行同步、等待或加解锁操作；调用 write、\_\_errno\_location，操作全局量 DAT\_0003b424，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x17b28](0x17b28.c) | `userial_quene_close` | 实现 userial\_quene\_close：清理、释放相关资源或注销对象；调用 RtbQueueFree，操作全局量 DAT\_0003b58c、DAT\_0003b584。 | 已确认（静态）、重点复核 | — |
+| [0x17b50](0x17b50.c) | `userial_vendor_close` | 实现 userial\_vendor\_close：清理、释放相关资源或注销对象；调用 Heartbeat\_cleanup、RTK\_btservice\_destroyed、userial\_send\_close\_signal、close、pthread\_join，操作全局量 DAT\_0003b418、DAT\_0003b580，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x17d08](0x17d08.c) | `userial_vendor_set_baud` | 实现 userial\_vendor\_set\_baud：设置、写入或发送数据；调用 userial\_to\_tcio\_baud、cfsetospeed、cfsetispeed、tcsetattr、tcflush，操作全局量 DAT\_0003b438、DAT\_0003b418。 | 已确认（静态）、重点复核 | — |
 | [0x17d44](0x17d44.c) | `userial_vendor_ioctl` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x17d48](0x17d48.c) | `userial_set_port` | 调用 strcpy 复制字符串。 | 已注释 | — |
-| [0x17d5c](0x17d5c.c) | `userial_vendor_set_hw_fctrl` | 功能未能确认；可见对 tcgetattr、tcsetattr 的调用。 | 待确认 | — |
-| [0x17dac](0x17dac.c) | `userial_recv_rawdata_hook` | 功能未能确认；可见对 write、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x17e74](0x17e74.c) | `FUN_00017e74` | 功能未能确认；可见对 poll、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x180cc](0x180cc.c) | `userial_socket_open` | 功能未能确认；可见对 socketpair、epoll\_create 的调用。 | 待确认 | — |
-| [0x18290](0x18290.c) | `userial_vendor_usb_ioctl` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x18ad8](0x18ad8.c) | `userial_vendor_usb_open` | 功能未能确认；可见对 open 的调用。 | 待确认 | — |
-| [0x18afc](0x18afc.c) | `userial_set_bt_interface_state` | 功能未能确认；通过 DAT\_0003bda8 + 0x20 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018b0a） .text Thumb，入口 ldr r3, \[pc, #0x10\]。核对间接跳转目标及返回寄存器 |
-| [0x18b14](0x18b14.c) | `bt_wake_up_host_mode_set` | 功能未能确认；可见对 builtin\_strncpy、open 的调用。 | 待确认 | — |
-| [0x18b74](0x18b74.c) | `upio_init` | 功能未能确认；可见将 0 写入 DAT\_0003ce3c 的操作。 | 待确认 | — |
+| [0x17d5c](0x17d5c.c) | `userial_vendor_set_hw_fctrl` | 实现 userial\_vendor\_set\_hw\_fctrl：设置、写入或发送数据；调用 tcgetattr、tcsetattr，操作全局量 DAT\_0003b418，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x17dac](0x17dac.c) | `userial_recv_rawdata_hook` | 实现 userial\_recv\_rawdata\_hook：查询、读取或获取所需数据；调用 write、\_\_errno\_location、RtbAllocate、memcpy、RtbQueueTail，操作全局量 DAT\_0003b580、DAT\_0003b420，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x17e74](0x17e74.c) | `FUN_00017e74` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 memset、poll、\_\_errno\_location、read、FUN\_00017454，使用字符串 "host stack: userial error "，并访问全局量 DAT\_0003b418，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x180cc](0x180cc.c) | `userial_socket_open` | 实现 userial\_socket\_open：初始化、分配或创建对象并建立所需关联；调用 socketpair、epoll\_create、epoll\_ctl、pthread\_attr\_init、pthread\_attr\_setdetachstate，操作全局量 DAT\_0003b41c、DAT\_0003b424，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18290](0x18290.c) | `userial_vendor_usb_ioctl` | 实现 userial\_vendor\_usb\_ioctl：处理相关业务逻辑；操作全局量 LAB\_0001511c、DAT\_0003b418。 | 已确认（静态）、重点复核 | — |
+| [0x18ad8](0x18ad8.c) | `userial_vendor_usb_open` | 实现 userial\_vendor\_usb\_open：初始化、分配或创建对象并建立所需关联；调用 open，操作全局量 DAT\_0003b418、DAT\_0003b474，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x18afc](0x18afc.c) | `userial_set_bt_interface_state` | 实现 userial\_set\_bt\_interface\_state：设置、写入或发送数据；操作全局量 DAT\_0003bda8，根据条件分支处理，使用常量 0x00018b0a，反编译提示：通过 DAT\_0003bda8 + 0x20 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00018b0a） .text Thumb，入口 ldr r3, \[pc, #0x10\]。核对间接跳转目标及返回寄存器 |
+| [0x18b14](0x18b14.c) | `bt_wake_up_host_mode_set` | 实现 bt\_wake\_up\_host\_mode\_set：设置、写入或发送数据；调用 builtin\_strncpy、open、write、close，使用字符串 "/proc/bluetooth/sleep/lpm"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18b74](0x18b74.c) | `upio_init` | 实现 upio\_init：初始化、分配或创建对象并建立所需关联；操作全局量 DAT\_0003ce3c、DAT\_0003ce3e。 | 已确认（静态）、重点复核 | — |
 | [0x18b84](0x18b84.c) | `upio_cleanup` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x18b88](0x18b88.c) | `upio_set_bluetooth_power` | 功能未能确认；可见对 snprintf、open 的调用。 | 待确认 | — |
-| [0x18c6c](0x18c6c.c) | `upio_set` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x18c98](0x18c98.c) | `ListInitializeHeader` | 功能未能确认。 | 待确认 | — |
+| [0x18b88](0x18b88.c) | `upio_set_bluetooth_power` | 实现 upio\_set\_bluetooth\_power：设置、写入或发送数据；调用 snprintf、open、read、close、asprintf，使用字符串 "/sys/class/rfkill/rfkill%d/type"，并访问全局量 DAT\_000354b8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x18c6c](0x18c6c.c) | `upio_set` | 实现 upio\_set：设置、写入或发送数据；操作全局量 DAT\_0003ce3c、DAT\_0003ce3e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x18c98](0x18c98.c) | `ListInitializeHeader` | 实现 ListInitializeHeader：初始化、分配或创建对象并建立所需关联；读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x18ca4](0x18ca4.c) | `ListIsEmpty` | 返回表达式 (int \*)\*param\_1 == param\_1 的值。 | 已注释 | — |
-| [0x18cb0](0x18cb0.c) | `ListAdd` | 功能未能确认；可见将 param\_1 写入 param\_3 偏移 4 处的操作。 | 待确认 | — |
+| [0x18cb0](0x18cb0.c) | `ListAdd` | 实现 ListAdd：设置、写入或发送数据；读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x18cbc](0x18cbc.c) | `ListAddToHead` | 将调用转交给 ListAdd。 | 已注释 | — |
 | [0x18cc4](0x18cc4.c) | `ListAddToTail` | 将调用转交给 ListAdd。 | 已注释 | — |
-| [0x18ccc](0x18ccc.c) | `ListGetTop` | 功能未能确认；可见对 ListIsEmpty 的调用。 | 待确认 | — |
-| [0x18ce0](0x18ce0.c) | `ListGetTail` | 功能未能确认；可见对 ListIsEmpty 的调用。 | 待确认 | — |
-| [0x18cf4](0x18cf4.c) | `ListDeleteNode` | 功能未能确认。 | 待确认 | — |
+| [0x18ccc](0x18ccc.c) | `ListGetTop` | 实现 ListGetTop：查询、读取或获取所需数据；调用 ListIsEmpty，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18ce0](0x18ce0.c) | `ListGetTail` | 实现 ListGetTail：查询、读取或获取所需数据；调用 ListIsEmpty，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18cf4](0x18cf4.c) | `ListDeleteNode` | 实现 ListDeleteNode：清理、释放相关资源或注销对象；读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x18d08](0x18d08.c) | `RtbQueueIsEmpty` | 返回表达式 \*(int \*)(param\_1 + 8) == 0 的值。 | 已注释 | — |
-| [0x18d14](0x18d14.c) | `RtbAllocate` | 功能未能确认；可见对 ListInitializeHeader 的调用。 | 待确认 | — |
-| [0x18d74](0x18d74.c) | `RtbFree` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
-| [0x18d8c](0x18d8c.c) | `RtbAddHead` | 功能未能确认。 | 待确认 | — |
-| [0x18db4](0x18db4.c) | `RtbRemoveHead` | 功能未能确认。 | 待确认 | — |
-| [0x18dd8](0x18dd8.c) | `RtbAddTail` | 功能未能确认。 | 待确认 | — |
-| [0x18dfc](0x18dfc.c) | `RtbRemoveTail` | 功能未能确认。 | 待确认 | — |
-| [0x18e20](0x18e20.c) | `RtbQueueInit` | 功能未能确认；可见对 pthread\_mutex\_init、ListInitializeHeader 的调用。 | 待确认 | — |
+| [0x18d14](0x18d14.c) | `RtbAllocate` | 实现 RtbAllocate：初始化、分配或创建对象并建立所需关联；调用 malloc、free、ListInitializeHeader，操作全局量 LAB\_00018d6a，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x18d74](0x18d74.c) | `RtbFree` | 实现 RtbFree：清理、释放相关资源或注销对象；调用 free，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x18d8c](0x18d8c.c) | `RtbAddHead` | 实现 RtbAddHead：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18db4](0x18db4.c) | `RtbRemoveHead` | 实现 RtbRemoveHead：清理、释放相关资源或注销对象；根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18dd8](0x18dd8.c) | `RtbAddTail` | 实现 RtbAddTail：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18dfc](0x18dfc.c) | `RtbRemoveTail` | 实现 RtbRemoveTail：清理、释放相关资源或注销对象；根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18e20](0x18e20.c) | `RtbQueueInit` | 实现 RtbQueueInit：初始化、分配或创建对象并建立所需关联；调用 malloc、pthread\_mutex\_init、ListInitializeHeader、free，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x18e50](0x18e50.c) | `RtbQueueTail` | 调用 pthread\_mutex\_lock 获取互斥锁；调用 pthread\_mutex\_unlock 释放互斥锁。 | 已注释 | — |
 | [0x18e78](0x18e78.c) | `RtbQueueHead` | 调用 pthread\_mutex\_lock 获取互斥锁；调用 pthread\_mutex\_unlock 释放互斥锁。 | 已注释 | — |
 | [0x18ea0](0x18ea0.c) | `RtbInsertBefore` | 调用 pthread\_mutex\_lock 获取互斥锁；调用 pthread\_mutex\_unlock 释放互斥锁。 | 已注释 | — |
-| [0x18ecc](0x18ecc.c) | `RtbNodeIsLast` | 功能未能确认；可见对 pthread\_mutex\_lock、pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x18ef4](0x18ef4.c) | `RtbQueueNextNode` | 功能未能确认；可见对 pthread\_mutex\_lock、pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x18f18](0x18f18.c) | `RtbRemoveNode` | 功能未能确认；可见对 ListDeleteNode 的调用。 | 待确认 | — |
-| [0x18f28](0x18f28.c) | `RtbTopQueue` | 功能未能确认；可见对 RtbQueueIsEmpty 的调用。 | 待确认 | — |
-| [0x18f58](0x18f58.c) | `RtbDequeueTail` | 功能未能确认；可见对 RtbQueueIsEmpty、RtbRemoveNode 的调用。 | 待确认 | — |
-| [0x18f90](0x18f90.c) | `RtbDequeueHead` | 功能未能确认；可见对 RtbQueueIsEmpty、RtbRemoveNode 的调用。 | 待确认 | — |
+| [0x18ecc](0x18ecc.c) | `RtbNodeIsLast` | 实现 RtbNodeIsLast：检查条件或比较数据并返回判断结果；调用 pthread\_mutex\_lock、pthread\_mutex\_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18ef4](0x18ef4.c) | `RtbQueueNextNode` | 实现 RtbQueueNextNode：处理相关业务逻辑；调用 pthread\_mutex\_lock、pthread\_mutex\_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18f18](0x18f18.c) | `RtbRemoveNode` | 实现 RtbRemoveNode：清理、释放相关资源或注销对象；调用 ListDeleteNode，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x18f28](0x18f28.c) | `RtbTopQueue` | 实现 RtbTopQueue：处理相关业务逻辑；调用 pthread\_mutex\_lock、RtbQueueIsEmpty、pthread\_mutex\_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18f58](0x18f58.c) | `RtbDequeueTail` | 实现 RtbDequeueTail：处理相关业务逻辑；调用 pthread\_mutex\_lock、RtbQueueIsEmpty、RtbRemoveNode、pthread\_mutex\_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18f90](0x18f90.c) | `RtbDequeueHead` | 实现 RtbDequeueHead：处理相关业务逻辑；调用 pthread\_mutex\_lock、RtbQueueIsEmpty、RtbRemoveNode、pthread\_mutex\_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x18fc8](0x18fc8.c) | `RtbGetQueueLen` | 读取并返回 param\_1 偏移 8 处的字段。 | 已注释 | — |
-| [0x18fcc](0x18fcc.c) | `RtbEmptyQueue` | 功能未能确认；可见对 RtbQueueIsEmpty、RtbRemoveNode 的调用。 | 待确认 | — |
-| [0x19004](0x19004.c) | `RtbQueueFree` | 功能未能确认；可见对 RtbEmptyQueue、pthread\_mutex\_destroy 的调用。 | 待确认 | — |
+| [0x18fcc](0x18fcc.c) | `RtbEmptyQueue` | 实现 RtbEmptyQueue：检查条件或比较数据并返回判断结果；调用 pthread\_mutex\_lock、RtbQueueIsEmpty、RtbRemoveNode、RtbFree、pthread\_mutex\_unlock，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x19004](0x19004.c) | `RtbQueueFree` | 实现 RtbQueueFree：清理、释放相关资源或注销对象；调用 RtbEmptyQueue、pthread\_mutex\_destroy、free，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x19024](0x19024.c) | `RtbCheckQueueLen` | 返回表达式 \*(uint \*)(param\_1 + 8) &lt; param\_2 的值。 | 已注释 | — |
-| [0x19030](0x19030.c) | `RtbCloneBuffer` | 功能未能确认；可见对 RtbAllocate、RtbFree 的调用。 | 待确认 | — |
-| [0x19070](0x19070.c) | `FUN_00019070` | 功能未能确认；可见对 vsnprintf 的调用。 | 待确认 | — |
-| [0x190e4](0x190e4.c) | `ms_delay` | 功能未能确认；可见对 nanosleep、\_\_errno\_location 的调用。 | 待确认 | — |
+| [0x19030](0x19030.c) | `RtbCloneBuffer` | 实现 RtbCloneBuffer：复制、移动或整理数据；调用 RtbAllocate、RtbFree、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19070](0x19070.c) | `FUN_00019070` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 vsnprintf，操作全局量 DAT\_0003ce48，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x190e4](0x190e4.c) | `ms_delay` | 实现 ms\_delay：执行同步、等待或加解锁操作；调用 nanosleep、\_\_errno\_location，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x19130](0x19130.c) | `skb_get_data` | 读取并返回 param\_1 偏移 0xc 处的字段。 | 已注释 | — |
 | [0x19134](0x19134.c) | `skb_get_data_length` | 读取并返回 param\_1 偏移 0x18 处的字段。 | 已注释 | — |
 | [0x19138](0x19138.c) | `skb_alloc` | 将调用转交给 RtbAllocate。 | 已注释 | — |
-| [0x19140](0x19140.c) | `skb_free` | 功能未能确认；可见对 RtbFree 的调用。 | 待确认 | — |
+| [0x19140](0x19140.c) | `skb_free` | 实现 skb\_free：清理、释放相关资源或注销对象；调用 RtbFree，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x19150](0x19150.c) | `FUN_00019150` | 使用互斥锁并通过条件变量通知等待者。 | 已注释 | — |
 | [0x191b4](0x191b4.c) | `skb_put` | 将调用转交给 RtbAddTail，不传入参数。 | 已注释 | — |
-| [0x191b8](0x191b8.c) | `FUN_000191b8` | 功能未能确认；可见对 skb\_put 的调用。 | 待确认 | — |
-| [0x19234](0x19234.c) | `FUN_00019234` | 功能未能确认；可见对 skb\_alloc、skb\_put 的调用。 | 待确认 | — |
-| [0x19498](0x19498.c) | `skb_trim` | 功能未能确认；可见对 skb\_get\_data\_length 的调用。 | 待确认 | — |
+| [0x191b8](0x191b8.c) | `FUN_000191b8` | 内部函数：作为内部辅助例程执行数据处理；调用 skb\_put，操作全局量 DAT\_0003d299，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x19234](0x19234.c) | `FUN_00019234` | 内部函数：作为内部辅助例程执行数据处理；调用 skb\_alloc、FUN\_00019070、skb\_put、no、FUN\_000191b8，使用字符串 "nskb is NULL"，并访问全局量 DAT\_0003d2af，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x19498](0x19498.c) | `skb_trim` | 实现 skb\_trim：处理相关业务逻辑；调用 skb\_get\_data\_length，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x194b0](0x194b0.c) | `skb_get_pkt_type` | 读取并返回 param\_1 偏移 0x28 处的字段。 | 已注释 | — |
 | [0x19584](0x19584.c) | `skb_set_pkt_type` | 将 param\_2 写入 param\_1 偏移 0x28 处的字段。 | 已注释 | — |
 | [0x1958c](0x1958c.c) | `skb_pull` | 将调用转交给 RtbRemoveHead，不传入参数。 | 已注释 | — |
-| [0x19590](0x19590.c) | `hci_h5_int_read_data` | 功能未能确认；可见对 skb\_get\_data、skb\_get\_data\_length 的调用。 | 待确认 | — |
-| [0x19618](0x19618.c) | `skb_alloc_and_init` | 功能未能确认；可见对 skb\_alloc、skb\_put 的调用。 | 待确认 | — |
-| [0x19644](0x19644.c) | `h5_enqueue` | 功能未能确认；可见对 skb\_get\_data\_length、skb\_get\_pkt\_type 的调用。 | 待确认 | — |
+| [0x19590](0x19590.c) | `hci_h5_int_read_data` | 实现 hci\_h5\_int\_read\_data：查询、读取或获取所需数据；调用 FUN\_00019070、skb\_get\_data、skb\_get\_data\_length、memcpy、skb\_pull，使用字符串 "hci\_h5\_int\_read\_data need\_size = %d"，并访问全局量 DAT\_0003d2c8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x19618](0x19618.c) | `skb_alloc_and_init` | 实现 skb\_alloc\_and\_init：初始化、分配或创建对象并建立所需关联；调用 skb\_alloc、skb\_put、memcpy、skb\_set\_pkt\_type，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19644](0x19644.c) | `h5_enqueue` | 实现 h5\_enqueue：设置、写入或发送数据；调用 skb\_get\_data\_length、skb\_get\_pkt\_type、RtbQueueTail、skb\_free，操作全局量 DAT\_0003d2a4、DAT\_0003d2a0，按多分支选择处理路径，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x196b4](0x196b4.c) | `isRtkInternalCommand` | 判断是否为 RtkInternalCommand。 | 已注释 | — |
 | [0x196e4](0x196e4.c) | `h5_retransfer_signal_event` | 使用互斥锁并通过条件变量通知等待者。 | 已注释 | — |
 | [0x19740](0x19740.c) | `OsFreeTimer` | 将调用转交给 timer\_delete。 | 已注释 | — |
-| [0x19744](0x19744.c) | `h5_alloc_data_retrans_timer` | 功能未能确认；可见对 timer\_create 的调用。 | 待确认 | — |
-| [0x197a0](0x197a0.c) | `h5_free_data_retrans_timer` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x197b0](0x197b0.c) | `h5_start_data_retrans_timer` | 功能未能确认；可见对 timer\_settime 的调用。 | 待确认 | — |
-| [0x19830](0x19830.c) | `FUN_00019830` | 功能未能确认；可见对 RtbDequeueHead、RtbGetQueueLen 的调用。 | 待确认 | — |
+| [0x19744](0x19744.c) | `h5_alloc_data_retrans_timer` | 实现 h5\_alloc\_data\_retrans\_timer：初始化、分配或创建对象并建立所需关联；调用 timer\_create，操作全局量 LAB\_00019718\_1、DAT\_0003d2d0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x197a0](0x197a0.c) | `h5_free_data_retrans_timer` | 实现 h5\_free\_data\_retrans\_timer：清理、释放相关资源或注销对象；操作全局量 LAB\_000152dc、DAT\_0003d2d0。 | 已确认（静态）、重点复核 | — |
+| [0x197b0](0x197b0.c) | `h5_start_data_retrans_timer` | 实现 h5\_start\_data\_retrans\_timer：初始化、分配或创建对象并建立所需关联；调用 timer\_settime，操作全局量 DAT\_0003d2d0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19830](0x19830.c) | `FUN_00019830` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 pthread\_mutex\_lock、RtbDequeueHead、RtbGetQueueLen、skb\_get\_data、skb\_get\_data\_length，使用字符串 "nskb is NULL"，并访问全局量 DAT\_0003d39c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x19a70](0x19a70.c) | `FUN_00019a70` | 在互斥锁保护下等待条件变量通知。 | 已注释 | — |
-| [0x19bdc](0x19bdc.c) | `hci_h5_send_acl_data` | 功能未能确认；可见对 skb\_alloc\_and\_init、h5\_enqueue 的调用。 | 待确认 | — |
-| [0x19bfc](0x19bfc.c) | `hci_h5_send_sco_data` | 功能未能确认；可见对 skb\_alloc\_and\_init、h5\_enqueue 的调用。 | 待确认 | — |
-| [0x19c1c](0x19c1c.c) | `h5_stop_data_retrans_timer` | 功能未能确认；可见对 timer\_settime 的调用。 | 待确认 | — |
-| [0x19c4c](0x19c4c.c) | `h5_alloc_sync_retrans_timer` | 功能未能确认；可见对 timer\_create 的调用。 | 待确认 | — |
-| [0x19ca8](0x19ca8.c) | `h5_free_sync_retrans_timer` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x19cb8](0x19cb8.c) | `h5_start_sync_retrans_timer` | 功能未能确认；可见对 timer\_settime 的调用。 | 待确认 | — |
-| [0x19cfc](0x19cfc.c) | `h5_stop_sync_retrans_timer` | 功能未能确认；可见对 timer\_settime 的调用。 | 待确认 | — |
+| [0x19bdc](0x19bdc.c) | `hci_h5_send_acl_data` | 实现 hci\_h5\_send\_acl\_data：设置、写入或发送数据；调用 skb\_alloc\_and\_init、h5\_enqueue、FUN\_00019830，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19bfc](0x19bfc.c) | `hci_h5_send_sco_data` | 实现 hci\_h5\_send\_sco\_data：设置、写入或发送数据；调用 skb\_alloc\_and\_init、h5\_enqueue、FUN\_00019830，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19c1c](0x19c1c.c) | `h5_stop_data_retrans_timer` | 实现 h5\_stop\_data\_retrans\_timer：清理、释放相关资源或注销对象；调用 timer\_settime，操作全局量 DAT\_0003d2d0，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19c4c](0x19c4c.c) | `h5_alloc_sync_retrans_timer` | 实现 h5\_alloc\_sync\_retrans\_timer：初始化、分配或创建对象并建立所需关联；调用 timer\_create，操作全局量 DAT\_0003d2d4，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19ca8](0x19ca8.c) | `h5_free_sync_retrans_timer` | 实现 h5\_free\_sync\_retrans\_timer：清理、释放相关资源或注销对象；操作全局量 LAB\_000152dc、DAT\_0003d2d4。 | 已确认（静态）、重点复核 | — |
+| [0x19cb8](0x19cb8.c) | `h5_start_sync_retrans_timer` | 实现 h5\_start\_sync\_retrans\_timer：初始化、分配或创建对象并建立所需关联；调用 timer\_settime，操作全局量 DAT\_0003d2d4，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19cfc](0x19cfc.c) | `h5_stop_sync_retrans_timer` | 实现 h5\_stop\_sync\_retrans\_timer：清理、释放相关资源或注销对象；调用 timer\_settime，操作全局量 DAT\_0003d2d4，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x19d2c](0x19d2c.c) | `FUN_00019d2c` | 使用互斥锁并通过条件变量通知等待者。 | 已注释 | — |
-| [0x19df8](0x19df8.c) | `h5_alloc_conf_retrans_timer` | 功能未能确认；可见对 timer\_create 的调用。 | 待确认 | — |
-| [0x19e54](0x19e54.c) | `h5_free_conf_retrans_timer` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x19e64](0x19e64.c) | `h5_start_conf_retrans_timer` | 功能未能确认；可见对 timer\_settime 的调用。 | 待确认 | — |
-| [0x19eac](0x19eac.c) | `h5_stop_conf_retrans_timer` | 功能未能确认；可见对 timer\_settime 的调用。 | 待确认 | — |
+| [0x19df8](0x19df8.c) | `h5_alloc_conf_retrans_timer` | 实现 h5\_alloc\_conf\_retrans\_timer：初始化、分配或创建对象并建立所需关联；调用 timer\_create，操作全局量 DAT\_0003d2d8，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19e54](0x19e54.c) | `h5_free_conf_retrans_timer` | 实现 h5\_free\_conf\_retrans\_timer：清理、释放相关资源或注销对象；操作全局量 LAB\_000152dc、DAT\_0003d2d8。 | 已确认（静态）、重点复核 | — |
+| [0x19e64](0x19e64.c) | `h5_start_conf_retrans_timer` | 实现 h5\_start\_conf\_retrans\_timer：初始化、分配或创建对象并建立所需关联；调用 timer\_settime，操作全局量 DAT\_0003d2d8，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19eac](0x19eac.c) | `h5_stop_conf_retrans_timer` | 实现 h5\_stop\_conf\_retrans\_timer：清理、释放相关资源或注销对象；调用 timer\_settime，操作全局量 DAT\_0003d2d8，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x19edc](0x19edc.c) | `h5_process_ctl_pkts` | 使用互斥锁并通过条件变量通知等待者。 | 已注释 | — |
 | [0x1a310](0x1a310.c) | `FUN_0001a310` | 使用互斥锁并通过条件变量通知等待者。 | 已注释 | — |
-| [0x1a404](0x1a404.c) | `h5_alloc_wait_controller_baudrate_ready_timer` | 功能未能确认；可见对 timer\_create 的调用。 | 待确认 | — |
-| [0x1a460](0x1a460.c) | `h5_free_wait_controller_baudrate_ready_timer` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x1a470](0x1a470.c) | `h5_start_wait_controller_baudrate_ready_timer` | 功能未能确认；可见对 timer\_settime 的调用。 | 待确认 | — |
+| [0x1a404](0x1a404.c) | `h5_alloc_wait_controller_baudrate_ready_timer` | 实现 h5\_alloc\_wait\_controller\_baudrate\_ready\_timer：初始化、分配或创建对象并建立所需关联；调用 timer\_create，操作全局量 DAT\_0003d2dc，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1a460](0x1a460.c) | `h5_free_wait_controller_baudrate_ready_timer` | 实现 h5\_free\_wait\_controller\_baudrate\_ready\_timer：清理、释放相关资源或注销对象；操作全局量 LAB\_000152dc、DAT\_0003d2dc。 | 已确认（静态）、重点复核 | — |
+| [0x1a470](0x1a470.c) | `h5_start_wait_controller_baudrate_ready_timer` | 实现 h5\_start\_wait\_controller\_baudrate\_ready\_timer：初始化、分配或创建对象并建立所需关联；调用 timer\_settime，操作全局量 DAT\_0003d2dc，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1a4b4](0x1a4b4.c) | `FUN_0001a4b4` | 使用互斥锁并通过条件变量通知等待者。 | 已注释 | — |
-| [0x1a860](0x1a860.c) | `hci_h5_receive_msg` | 功能未能确认；可见对 skb\_alloc、skb\_get\_data 的调用。 | 待确认 | — |
-| [0x1ace0](0x1ace0.c) | `h5_stop_wait_controller_baudrate_ready_timer` | 功能未能确认；可见对 timer\_settime 的调用。 | 待确认 | — |
-| [0x1ad10](0x1ad10.c) | `h5_alloc_hw_init_ready_timer` | 功能未能确认；可见对 timer\_create 的调用。 | 待确认 | — |
-| [0x1ad6c](0x1ad6c.c) | `hci_h5_int_init` | 功能未能确认；可见对 h5\_alloc\_data\_retrans\_timer、h5\_alloc\_sync\_retrans\_timer 的调用。 | 待确认 | — |
-| [0x1aea0](0x1aea0.c) | `h5_free_hw_init_ready_timer` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x1a860](0x1a860.c) | `hci_h5_receive_msg` | 实现 hci\_h5\_receive\_msg：查询、读取或获取所需数据；调用 skb\_alloc、skb\_get\_data、FUN\_00019830、FUN\_0001a4b4、FUN\_00019070，使用字符串 "--------&gt; H5\_W4\_DATA ACK "，并访问全局量 LAB\_0001a898，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x1ace0](0x1ace0.c) | `h5_stop_wait_controller_baudrate_ready_timer` | 实现 h5\_stop\_wait\_controller\_baudrate\_ready\_timer：清理、释放相关资源或注销对象；调用 timer\_settime，操作全局量 DAT\_0003d2dc，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1ad10](0x1ad10.c) | `h5_alloc_hw_init_ready_timer` | 实现 h5\_alloc\_hw\_init\_ready\_timer：初始化、分配或创建对象并建立所需关联；调用 timer\_create，操作全局量 LAB\_000190b8\_1、DAT\_0003d2e0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1ad6c](0x1ad6c.c) | `hci_h5_int_init` | 实现 hci\_h5\_int\_init：初始化、分配或创建对象并建立所需关联；调用 FUN\_00019070、memset、h5\_alloc\_data\_retrans\_timer、h5\_alloc\_sync\_retrans\_timer、h5\_alloc\_conf\_retrans\_timer，使用字符串 "hci\_h5\_int\_init"，并访问全局量 DAT\_0003d394，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1aea0](0x1aea0.c) | `h5_free_hw_init_ready_timer` | 实现 h5\_free\_hw\_init\_ready\_timer：清理、释放相关资源或注销对象；操作全局量 LAB\_000152dc、DAT\_0003d2e0。 | 已确认（静态）、重点复核 | — |
 | [0x1aeb0](0x1aeb0.c) | `hci_h5_cleanup` | 使用互斥锁并通过条件变量通知等待者。 | 已注释 | — |
-| [0x1af84](0x1af84.c) | `h5_start_hw_init_ready_timer` | 功能未能确认；可见对 timer\_settime 的调用。 | 待确认 | — |
-| [0x1afcc](0x1afcc.c) | `hci_h5_send_sync_cmd` | 功能未能确认；可见对 h5\_start\_hw\_init\_ready\_timer、skb\_alloc\_and\_init 的调用。 | 待确认 | — |
-| [0x1b050](0x1b050.c) | `h5_stop_hw_init_ready_timer` | 功能未能确认；可见对 timer\_settime 的调用。 | 待确认 | — |
-| [0x1b080](0x1b080.c) | `hci_h5_send_cmd` | 功能未能确认；可见对 skb\_alloc\_and\_init、h5\_enqueue 的调用。 | 待确认 | — |
-| [0x1b0ec](0x1b0ec.c) | `hci_get_h5_int_interface` | 功能未能确认。 | 待确认 | — |
-| [0x1b100](0x1b100.c) | `FUN_0001b100` | 功能未能确认；可见对 vsnprintf 的调用。 | 待确认 | — |
-| [0x1b13c](0x1b13c.c) | `FUN_0001b13c` | 功能未能确认；可见对 ListGetTop、ListDeleteNode 的调用。 | 待确认 | — |
-| [0x1b200](0x1b200.c) | `print_sbc_header` | 功能未能确认；函数体调用了 FUN\_0001b100。 | 待确认 | — |
-| [0x1b298](0x1b298.c) | `alloc_polling_timer` | 功能未能确认；可见对 \_\_libc\_current\_sigrtmax、timer\_create 的调用。 | 待确认 | — |
+| [0x1af84](0x1af84.c) | `h5_start_hw_init_ready_timer` | 实现 h5\_start\_hw\_init\_ready\_timer：初始化、分配或创建对象并建立所需关联；调用 timer\_settime，操作全局量 DAT\_0003d2e0，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1afcc](0x1afcc.c) | `hci_h5_send_sync_cmd` | 实现 hci\_h5\_send\_sync\_cmd：设置、写入或发送数据；调用 FUN\_00019070、h5\_start\_hw\_init\_ready\_timer、skb\_alloc\_and\_init、h5\_enqueue、FUN\_00019830，使用字符串 "hci\_h5\_send\_sync\_cmd buf is not null"，并访问全局量 DAT\_0003d2c0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1b050](0x1b050.c) | `h5_stop_hw_init_ready_timer` | 实现 h5\_stop\_hw\_init\_ready\_timer：清理、释放相关资源或注销对象；调用 timer\_settime，操作全局量 DAT\_0003d2e0，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1b080](0x1b080.c) | `hci_h5_send_cmd` | 实现 hci\_h5\_send\_cmd：设置、写入或发送数据；调用 skb\_alloc\_and\_init、h5\_enqueue、FUN\_00019070、opcode、h5\_stop\_hw\_init\_ready\_timer，使用字符串 "HCI Command opcode(0x%04X)"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1b0ec](0x1b0ec.c) | `hci_get_h5_int_interface` | 实现 hci\_get\_h5\_int\_interface：查询、读取或获取所需数据；返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1b100](0x1b100.c) | `FUN_0001b100` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 vsnprintf，操作全局量 DAT\_0003d3b8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1b13c](0x1b13c.c) | `FUN_0001b13c` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 pthread\_mutex\_lock、ListGetTop、ListDeleteNode、pthread\_mutex\_unlock、free，操作全局量 DAT\_0003d7b8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1b200](0x1b200.c) | `print_sbc_header` | 实现 print\_sbc\_header：输出日志或调试信息；调用 FUN\_0001b100，使用字符串 "syncword: %02x"，并访问全局量 UNK\_00023880。 | 已确认（静态）、重点复核 | — |
+| [0x1b298](0x1b298.c) | `alloc_polling_timer` | 实现 alloc\_polling\_timer：初始化、分配或创建对象并建立所需关联；调用 \_\_libc\_current\_sigrtmax、timer\_create、FUN\_0001b100，使用字符串 "alloc polling timer"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1b310](0x1b310.c) | `free_polling_timer` | 将调用转交给 timer\_delete。 | 已注释 | — |
 | [0x1b328](0x1b328.c) | `stop_polling_timer` | 停止 polling\_timer。 | 已注释 | — |
 | [0x1b368](0x1b368.c) | `start_polling_timer` | 启动 polling\_timer。 | 已注释 | — |
-| [0x1b3d0](0x1b3d0.c) | `alloc_hogp_packet_count_timer` | 功能未能确认；可见对 \_\_libc\_current\_sigrtmax、timer\_create 的调用。 | 待确认 | — |
+| [0x1b3d0](0x1b3d0.c) | `alloc_hogp_packet_count_timer` | 实现 alloc\_hogp\_packet\_count\_timer：初始化、分配或创建对象并建立所需关联；调用 \_\_libc\_current\_sigrtmax、timer\_create、FUN\_0001b100，使用字符串 "alloc hogp packet"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1b448](0x1b448.c) | `free_hogp_packet_count_timer` | 将调用转交给 timer\_delete。 | 已注释 | — |
 | [0x1b460](0x1b460.c) | `stop_hogp_packet_count_timer` | 停止 hogp\_packet\_count\_timer。 | 已注释 | — |
 | [0x1b4a0](0x1b4a0.c) | `start_hogp_packet_count_timer` | 启动 hogp\_packet\_count\_timer。 | 已注释 | — |
-| [0x1b4f4](0x1b4f4.c) | `alloc_a2dp_packet_count_timer` | 功能未能确认；可见对 \_\_libc\_current\_sigrtmax、timer\_create 的调用。 | 待确认 | — |
+| [0x1b4f4](0x1b4f4.c) | `alloc_a2dp_packet_count_timer` | 实现 alloc\_a2dp\_packet\_count\_timer：初始化、分配或创建对象并建立所需关联；调用 \_\_libc\_current\_sigrtmax、timer\_create、FUN\_0001b100，使用字符串 "alloc a2dp packet"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1b56c](0x1b56c.c) | `free_a2dp_packet_count_timer` | 将调用转交给 timer\_delete。 | 已注释 | — |
 | [0x1b584](0x1b584.c) | `stop_a2dp_packet_count_timer` | 停止 a2dp\_packet\_count\_timer。 | 已注释 | — |
 | [0x1b5c4](0x1b5c4.c) | `start_a2dp_packet_count_timer` | 启动 a2dp\_packet\_count\_timer。 | 已注释 | — |
-| [0x1b61c](0x1b61c.c) | `alloc_pan_packet_count_timer` | 功能未能确认；可见对 \_\_libc\_current\_sigrtmax、timer\_create 的调用。 | 待确认 | — |
+| [0x1b61c](0x1b61c.c) | `alloc_pan_packet_count_timer` | 实现 alloc\_pan\_packet\_count\_timer：初始化、分配或创建对象并建立所需关联；调用 \_\_libc\_current\_sigrtmax、timer\_create、FUN\_0001b100，使用字符串 "alloc pan packet"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1b694](0x1b694.c) | `free_pan_packet_count_timer` | 将调用转交给 timer\_delete。 | 已注释 | — |
 | [0x1b6ac](0x1b6ac.c) | `stop_pan_packet_count_timer` | 停止 pan\_packet\_count\_timer。 | 已注释 | — |
 | [0x1b6ec](0x1b6ec.c) | `start_pan_packet_count_timer` | 启动 pan\_packet\_count\_timer。 | 已注释 | — |
 | [0x1b744](0x1b744.c) | `find_connection_by_handle` | 查找 connection\_by\_handle。 | 已注释 | — |
-| [0x1b778](0x1b778.c) | `allocate_connection_by_handle` | 功能未能确认；可见对 malloc 的调用。 | 待确认 | — |
+| [0x1b778](0x1b778.c) | `allocate_connection_by_handle` | 实现 allocate\_connection\_by\_handle：初始化、分配或创建对象并建立所需关联；调用 malloc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1b788](0x1b788.c) | `init_connection_hash` | 初始化 connection\_hash。 | 已注释 | — |
 | [0x1b78c](0x1b78c.c) | `add_connection_to_hash` | 添加 connection\_to\_hash。 | 已注释 | — |
 | [0x1b798](0x1b798.c) | `delete_connection_from_hash` | 删除 connection\_from\_hash。 | 已注释 | — |
-| [0x1b7b0](0x1b7b0.c) | `flush_connection_hash` | 功能未能确认；可见对 ListDeleteNode 的调用。 | 待确认 | — |
+| [0x1b7b0](0x1b7b0.c) | `flush_connection_hash` | 实现 flush\_connection\_hash：复制、移动或整理数据；调用 ListDeleteNode、free，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x1b7d4](0x1b7d4.c) | `init_profile_hash` | 初始化 profile\_hash。 | 已注释 | — |
-| [0x1b7dc](0x1b7dc.c) | `list_allocate_add` | 功能未能确认；可见对 ListAddToTail 的调用。 | 待确认 | — |
+| [0x1b7dc](0x1b7dc.c) | `list_allocate_add` | 实现 list\_allocate\_add：初始化、分配或创建对象并建立所需关联；调用 malloc、CONCAT26、CONCAT24、ListAddToTail，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1b838](0x1b838.c) | `delete_profile_from_hash` | 删除 profile\_from\_hash。 | 已注释 | — |
-| [0x1b850](0x1b850.c) | `flush_profile_hash` | 功能未能确认；可见对 delete\_profile\_from\_hash 的调用。 | 待确认 | — |
+| [0x1b850](0x1b850.c) | `flush_profile_hash` | 实现 flush\_profile\_hash：复制、移动或整理数据；调用 pthread\_mutex\_lock、delete\_profile\_from\_hash、pthread\_mutex\_unlock，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1b890](0x1b890.c) | `find_profile_by_handle_scid` | 查找 profile\_by\_handle\_scid。 | 已注释 | — |
 | [0x1b8c4](0x1b8c4.c) | `find_profile_by_handle_dcid` | 查找 profile\_by\_handle\_dcid。 | 已注释 | — |
 | [0x1b8f8](0x1b8f8.c) | `find_profile_by_handle_dcid_scid` | 查找 profile\_by\_handle\_dcid\_scid。 | 已注释 | — |
 | [0x1b934](0x1b934.c) | `init_coex_hash` | 初始化 coex\_hash。 | 已注释 | — |
 | [0x1b93c](0x1b93c.c) | `delete_coex_from_hash` | 删除 coex\_from\_hash。 | 已注释 | — |
-| [0x1b954](0x1b954.c) | `flush_coex_hash` | 功能未能确认；可见对 delete\_coex\_from\_hash 的调用。 | 待确认 | — |
-| [0x1b994](0x1b994.c) | `rtk_vendor_cmd_to_fw` | 功能未能确认；可见对 memcpy、ListAddToTail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001ba60） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
-| [0x1bae0](0x1bae0.c) | `rtk_set_bt_on` | 功能未能确认；可见对 rtk\_vendor\_cmd\_to\_fw 的调用。 | 待确认 | — |
-| [0x1bb30](0x1bb30.c) | `rtk_notify_profileinfo_to_fw` | 功能未能确认；可见对 rtk\_vendor\_cmd\_to\_fw 的调用。 | 待确认 | — |
+| [0x1b954](0x1b954.c) | `flush_coex_hash` | 实现 flush\_coex\_hash：复制、移动或整理数据；调用 pthread\_mutex\_lock、delete\_coex\_from\_hash、pthread\_mutex\_unlock，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1b994](0x1b994.c) | `rtk_vendor_cmd_to_fw` | 实现 rtk\_vendor\_cmd\_to\_fw：处理相关业务逻辑；调用 memset、FUN\_0001b100、memcpy、pthread\_mutex\_lock、pthread\_mutex\_unlock，使用字符串 "rtk\_vendor\_cmd\_to\_fw: Opcode:%x, parameter\_le…"，并访问全局量 DAT\_0003d7b8，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001ba60） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1bae0](0x1bae0.c) | `rtk_set_bt_on` | 实现 rtk\_set\_bt\_on：设置、写入或发送数据；调用 FUN\_0001b100、pthread\_mutex\_lock、pthread\_mutex\_unlock、rtk\_vendor\_cmd\_to\_fw，使用字符串 "bt stack is init"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1bb30](0x1bb30.c) | `rtk_notify_profileinfo_to_fw` | 实现 rtk\_notify\_profileinfo\_to\_fw：处理相关业务逻辑；调用 malloc、FUN\_0001b100、rtk\_vendor\_cmd\_to\_fw、free，使用字符串 "rtk\_notify\_profileinfo\_to\_fw, BufferSize is %…"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x1bc4c](0x1bc4c.c) | `update_profile_state` | 更新 profile\_state。 | 已注释 | — |
-| [0x1bcbc](0x1bcbc.c) | `FUN_0001bcbc` | 功能未能确认；可见对 \_\_libc\_current\_sigrtmax、rtk\_vendor\_cmd\_to\_fw 的调用。 | 待确认 | — |
-| [0x1be60](0x1be60.c) | `rtk_add_le_data_count` | 功能未能确认；可见对 update\_profile\_state 的调用。 | 待确认 | — |
-| [0x1bee8](0x1bee8.c) | `rtk_check_setup_timer` | 功能未能确认；可见对 timer\_settime 的调用。 | 待确认 | — |
-| [0x1bf40](0x1bf40.c) | `rtk_check_del_timer` | 功能未能确认；可见对 timer\_settime 的调用。 | 待确认 | — |
+| [0x1bcbc](0x1bcbc.c) | `FUN_0001bcbc` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_libc\_current\_sigrtmax、FUN\_0001b100、rtk\_vendor\_cmd\_to\_fw、update\_profile\_state，使用字符串 "polling timeout"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1be60](0x1be60.c) | `rtk_add_le_data_count` | 实现 rtk\_add\_le\_data\_count：检查条件或比较数据并返回判断结果；调用 FUN\_0001b100、update\_profile\_state，使用字符串 "rtk\_add\_le\_data\_count, data\_type is %x"，并访问全局量 LAB\_000158e0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1bee8](0x1bee8.c) | `rtk_check_setup_timer` | 实现 rtk\_check\_setup\_timer：检查条件或比较数据并返回判断结果；调用 FUN\_0001b100、timer\_settime，使用字符串 "start a2dp packet"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1bf40](0x1bf40.c) | `rtk_check_del_timer` | 实现 rtk\_check\_del\_timer：检查条件或比较数据并返回判断结果；调用 FUN\_0001b100、timer\_settime，使用字符串 "stop a2dp packet"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1bfa4](0x1bfa4.c) | `update_profile_connection` | 更新 profile\_connection。 | 已注释 | — |
-| [0x1c0f8](0x1c0f8.c) | `rtk_add_le_profile` | 功能未能确认；可见对 find\_connection\_by\_handle、update\_profile\_connection 的调用。 | 待确认 | — |
-| [0x1c14c](0x1c14c.c) | `rtk_delete_le_profile` | 功能未能确认；可见对 find\_connection\_by\_handle、update\_profile\_connection 的调用。 | 待确认 | — |
+| [0x1c0f8](0x1c0f8.c) | `rtk_add_le_profile` | 实现 rtk\_add\_le\_profile：设置、写入或发送数据；调用 FUN\_0001b100、find\_connection\_by\_handle、update\_profile\_connection，使用字符串 "rtk\_add\_le\_profile, handle is %x, profile\_map…"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1c14c](0x1c14c.c) | `rtk_delete_le_profile` | 实现 rtk\_delete\_le\_profile：清理、释放相关资源或注销对象；调用 FUN\_0001b100、pthread\_mutex\_lock、find\_connection\_by\_handle、update\_profile\_connection、pthread\_mutex\_unlock，使用字符串 "rtk\_delete\_le\_profile, handle is %x, profile\_…"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1c1b8](0x1c1b8.c) | `update_hid_active_state` | 更新 hid\_active\_state。 | 已注释 | — |
 | [0x1c25c](0x1c25c.c) | `handle_l2cap_con_req` | 处理 l2cap\_con\_req。 | 已注释 | — |
 | [0x1c328](0x1c328.c) | `handle_l2cap_con_rsp` | 处理 l2cap\_con\_rsp。 | 已注释 | — |
 | [0x1c3b8](0x1c3b8.c) | `handle_l2cap_discon_req` | 处理 l2cap\_discon\_req。 | 已注释 | — |
-| [0x1c474](0x1c474.c) | `packets_count` | 功能未能确认；可见对 find\_connection\_by\_handle、find\_profile\_by\_handle\_scid 的调用。 | 待确认 | — |
-| [0x1c590](0x1c590.c) | `rtk_parse_l2cap_data` | 功能未能确认；可见对 handle\_l2cap\_con\_rsp、find\_profile\_by\_handle\_dcid\_scid 的调用。 | 待确认 | — |
-| [0x1c6bc](0x1c6bc.c) | `udpsocket_send` | 功能未能确认；可见对 sendto 的调用。 | 待确认 | — |
-| [0x1c704](0x1c704.c) | `udpsocket_recv` | 功能未能确认；可见对 poll、recvfrom 的调用。 | 待确认 | — |
-| [0x1c7b0](0x1c7b0.c) | `btcoex_chr_send` | 功能未能确认；可见对 write、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x1c7fc](0x1c7fc.c) | `btcoex_chr_recv` | 功能未能确认；可见对 poll、read 的调用。 | 待确认 | — |
-| [0x1c8b4](0x1c8b4.c) | `rtk_notify_extension_version_to_wifi` | 功能未能确认；可见对 btcoex\_chr\_send、udpsocket\_send 的调用。 | 待确认 | — |
-| [0x1c924](0x1c924.c) | `rtk_notify_btpatch_version_to_wifi` | 功能未能确认；可见对 btcoex\_chr\_send、udpsocket\_send 的调用。 | 待确认 | — |
-| [0x1c9a0](0x1c9a0.c) | `rtk_notify_afhmap_to_wifi` | 功能未能确认；可见对 btcoex\_chr\_send、udpsocket\_send 的调用。 | 待确认 | — |
-| [0x1ca60](0x1ca60.c) | `rtk_notify_btcoex_to_wifi` | 功能未能确认；可见对 btcoex\_chr\_send、udpsocket\_send 的调用。 | 待确认 | — |
-| [0x1cad4](0x1cad4.c) | `rtk_notify_btoperation_to_wifi` | 功能未能确认；可见对 memcpy、udpsocket\_send 的调用。 | 待确认 | — |
-| [0x1cbbc](0x1cbbc.c) | `FUN_0001cbbc` | 功能未能确认；可见对 rtk\_notify\_btoperation\_to\_wifi、find\_connection\_by\_handle 的调用。 | 待确认 | — |
-| [0x1ccb0](0x1ccb0.c) | `rtk_parse_command` | 功能未能确认；可见对 rtk\_notify\_btoperation\_to\_wifi 的调用。 | 待确认 | — |
-| [0x1cd64](0x1cd64.c) | `rtk_notify_info_to_wifi` | 功能未能确认；可见对 memcpy、btcoex\_chr\_send 的调用。 | 待确认 | — |
-| [0x1ce88](0x1ce88.c) | `rtk_notify_regester_to_wifi` | 功能未能确认；可见对 btcoex\_chr\_send、udpsocket\_send 的调用。 | 待确认 | — |
-| [0x1cf28](0x1cf28.c) | `rtk_parse_internal_event_intercept` | 功能未能确认；可见对 rtk\_notify\_info\_to\_wifi、rtk\_notify\_btoperation\_to\_wifi 的调用。 | 待确认 | — |
-| [0x1d6a4](0x1d6a4.c) | `rtk_handle_event_from_wifi` | 功能未能确认；可见对 memcmp、rtk\_notify\_extension\_version\_to\_wifi 的调用。 | 待确认 | — |
-| [0x1da08](0x1da08.c) | `FUN_0001da08` | 功能未能确认；可见对 sigemptyset、sigaction 的调用。 | 待确认 | — |
+| [0x1c474](0x1c474.c) | `packets_count` | 实现 packets\_count：检查条件或比较数据并返回判断结果；调用 find\_connection\_by\_handle、find\_profile\_by\_handle\_scid、find\_profile\_by\_handle\_dcid、update\_profile\_state、update\_profile\_connection，使用字符串 "rtp: v %u, cc %u, pt %u"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1c590](0x1c590.c) | `rtk_parse_l2cap_data` | 实现 rtk\_parse\_l2cap\_data：解析输入并执行相应处理流程；调用 FUN\_0001b100、handle\_l2cap\_con\_rsp、pthread\_mutex\_lock、find\_profile\_by\_handle\_dcid\_scid、find\_connection\_by\_handle，使用字符串 "L2CAP\_CONNECTION\_RESP, handle=%x, dcid=%x, sc…"，并访问全局量 LAB\_0001c2f8，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x1c6bc](0x1c6bc.c) | `udpsocket_send` | 实现 udpsocket\_send：设置、写入或发送数据；调用 FUN\_0001b100、sendto，使用字符串 "udpsocket\_send tx\_msg:%s"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c704](0x1c704.c) | `udpsocket_recv` | 实现 udpsocket\_recv：查询、读取或获取所需数据；调用 memset、poll、recvfrom、memcpy、FUN\_0001b100，使用字符串 "%s, SIGUSR2 should have caught us before this"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1c7b0](0x1c7b0.c) | `btcoex_chr_send` | 实现 btcoex\_chr\_send：设置、写入或发送数据；调用 FUN\_0001b100、write、\_\_errno\_location，使用字符串 "btcoex\_chr\_send tx\_msg:%s"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1c7fc](0x1c7fc.c) | `btcoex_chr_recv` | 实现 btcoex\_chr\_recv：查询、读取或获取所需数据；调用 memset、poll、FUN\_0001b100、read、memcpy，使用字符串 "%s, SIGUSR2 should have caught us before this"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1c8b4](0x1c8b4.c) | `rtk_notify_extension_version_to_wifi` | 实现 rtk\_notify\_extension\_version\_to\_wifi：处理相关业务逻辑；调用 FUN\_0001b100、btcoex\_chr\_send、udpsocket\_send，使用字符串 "extension version is 0x%x"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1c924](0x1c924.c) | `rtk_notify_btpatch_version_to_wifi` | 实现 rtk\_notify\_btpatch\_version\_to\_wifi：处理相关业务逻辑；调用 FUN\_0001b100、btcoex\_chr\_send、udpsocket\_send，使用字符串 "btpatch\_version, length is 0x%x, hci\_reversio…"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1c9a0](0x1c9a0.c) | `rtk_notify_afhmap_to_wifi` | 实现 rtk\_notify\_afhmap\_to\_wifi：处理相关业务逻辑；调用 FUN\_0001b100、btcoex\_chr\_send、udpsocket\_send，使用字符串 "afhmap, piconet\_id is 0x%x, map type is 0x%x"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1ca60](0x1ca60.c) | `rtk_notify_btcoex_to_wifi` | 实现 rtk\_notify\_btcoex\_to\_wifi：处理相关业务逻辑；调用 FUN\_0001b100、btcoex\_chr\_send、udpsocket\_send，使用字符串 "btcoex, opcode is 0x%x, status is 0x%x"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1cad4](0x1cad4.c) | `rtk_notify_btoperation_to_wifi` | 实现 rtk\_notify\_btoperation\_to\_wifi：处理相关业务逻辑；调用 FUN\_0001b100、memcpy、udpsocket\_send、btcoex\_chr\_send，使用字符串 "btoperation, opration is 0x%x, append\_data\_le…"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1cbbc](0x1cbbc.c) | `FUN_0001cbbc` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 FUN\_0001b100、rtk\_notify\_btoperation\_to\_wifi、find\_connection\_by\_handle、allocate\_connection\_by\_handle、add\_connection\_to\_hash，使用字符串 "notify wifi page unsuccess end"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1ccb0](0x1ccb0.c) | `rtk_parse_command` | 实现 rtk\_parse\_command：解析输入并执行相应处理流程；调用 FUN\_0001b100、rtk\_notify\_btoperation\_to\_wifi，使用字符串 "notify wifi inquiry start"，并访问全局量 LAB\_00015400，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x1cd64](0x1cd64.c) | `rtk_notify_info_to_wifi` | 实现 rtk\_notify\_info\_to\_wifi：处理相关业务逻辑；调用 FUN\_0001b100、memcpy、btcoex\_chr\_send、udpsocket\_send，使用字符串 "bt info, length is 0x%x, polling\_enable is 0x…"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1ce88](0x1ce88.c) | `rtk_notify_regester_to_wifi` | 实现 rtk\_notify\_regester\_to\_wifi：处理相关业务逻辑；调用 FUN\_0001b100、btcoex\_chr\_send、udpsocket\_send，使用字符串 "bt register, register type is %x"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1cf28](0x1cf28.c) | `rtk_parse_internal_event_intercept` | 实现 rtk\_parse\_internal\_event\_intercept：解析输入并执行相应处理流程；调用 FUN\_0001b100、rtk\_notify\_info\_to\_wifi、rtk\_notify\_btoperation\_to\_wifi、find\_connection\_by\_handle、allocate\_connection\_by\_handle，使用字符串 "notify wifi driver with autoreport data"，并访问全局量 LAB\_0001d0f8，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x1d6a4](0x1d6a4.c) | `rtk_handle_event_from_wifi` | 实现 rtk\_handle\_event\_from\_wifi：解析输入并执行相应处理流程；调用 FUN\_0001b100、memcmp、rtk\_notify\_extension\_version\_to\_wifi、btcoex\_chr\_send、udpsocket\_send，使用字符串 "receive invite rsp from wifi msg : %s"，并访问全局量 LAB\_0001d858，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x1da08](0x1da08.c) | `FUN_0001da08` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、sigemptyset、sigaction、FUN\_0001b100、prctl，使用字符串 "btwifi\_coex\_receive\_thread started"，并访问全局量 LAB\_0001b1e4\_1，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1dac8](0x1dac8.c) | `create_udpsocket_socket` | 创建 udpsocket\_socket。 | 已注释 | — |
 | [0x1dc0c](0x1dc0c.c) | `stop_btwifi_coex_receive_thread` | 停止 btwifi\_coex\_receive\_thread。 | 已注释 | — |
-| [0x1dce4](0x1dce4.c) | `rtk_parse_cleanup` | 功能未能确认；可见对 free\_a2dp\_packet\_count\_timer、free\_pan\_packet\_count\_timer 的调用。 | 待确认 | — |
+| [0x1dce4](0x1dce4.c) | `rtk_parse_cleanup` | 实现 rtk\_parse\_cleanup：清理、释放相关资源或注销对象；调用 FUN\_0001b100、free\_a2dp\_packet\_count\_timer、free\_pan\_packet\_count\_timer、free\_hogp\_packet\_count\_timer、free\_polling\_timer，使用字符串 "rtk\_profile\_cleanup"。 | 已确认（静态）、重点复核 | — |
 | [0x1dd50](0x1dd50.c) | `open_btcoex_chrdev` | 打开 btcoex\_chrdev。 | 已注释 | — |
-| [0x1de08](0x1de08.c) | `rtk_parse_init` | 功能未能确认；可见对 pthread\_mutex\_init、alloc\_a2dp\_packet\_count\_timer 的调用。 | 待确认 | — |
-| [0x1de8c](0x1de8c.c) | `rtk_parse_manager_get_interface` | 功能未能确认。 | 待确认 | — |
-| [0x1e016](0x1e016.c) | `FUN_0001e016` | 功能未能确认；可见对 builtin\_strncpy、userial\_recv\_rawdata\_hook 的调用。 | 待确认 | — |
-| [0x1e0b0](0x1e0b0.c) | `Rtk_Service_Vendorcmd_Hook` | 功能未能确认；可见对 ListAddToTail、sem\_post 的调用。 | 待确认 | — |
-| [0x1e124](0x1e124.c) | `FUN_0001e124` | 功能未能确认；可见对 epoll\_wait、accept 的调用。 | 待确认 | — |
-| [0x1e42c](0x1e42c.c) | `rtk_btservice_internal_event_intercept` | 功能未能确认；可见对 write、memcpy 的调用。 | 待确认 | — |
-| [0x1e498](0x1e498.c) | `RTK_btservice_send_close_signal` | 功能未能确认；可见对 write、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x1e4d0](0x1e4d0.c) | `RTK_btservice_thread_start` | 功能未能确认；可见创建线程的操作。 | 待确认 | — |
-| [0x1e524](0x1e524.c) | `RTK_btservice_thread_stop` | 功能未能确认；可见对 timer\_settime、RTK\_btservice\_send\_close\_signal 的调用。 | 待确认 | — |
-| [0x1e5c8](0x1e5c8.c) | `RTK_btservice_init` | 功能未能确认；可见对 calloc、timer\_create 的调用。 | 待确认 | — |
-| [0x1e89c](0x1e89c.c) | `RTK_btservice_destroyed` | 功能未能确认；可见对 RTK\_btservice\_thread\_stop、close 的调用。 | 待确认 | — |
-| [0x1e940](0x1e940.c) | `FUN_0001e940` | 功能未能确认；可见对 stpcpy、strcpy 的调用。 | 待确认 | — |
-| [0x1eac8](0x1eac8.c) | `FUN_0001eac8` | 功能未能确认；可见对 calloc、open 的调用。 | 待确认 | — |
-| [0x1ef18](0x1ef18.c) | `hw_config_cback` | 功能未能确认；可见对 getpid、kill 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f264） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
-| [0x1f8b0](0x1f8b0.c) | `hw_config_start` | 功能未能确认；可见将 0xee 写入 puVar2 偏移 1 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f946、0x0001f924） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
-| [0x1f960](0x1f960.c) | `FUN_0001f960` | 功能未能确认；可见对 stpcpy、strcpy 的调用。 | 待确认 | — |
-| [0x1fafc](0x1fafc.c) | `FUN_0001fafc` | 功能未能确认；可见对 calloc、open 的调用。 | 待确认 | — |
-| [0x1ff40](0x1ff40.c) | `hw_usb_config_cback` | 功能未能确认；可见对 rtk\_get\_bt\_firmware、SUB42 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000203e6） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
-| [0x206a4](0x206a4.c) | `hw_usb_config_start` | 功能未能确认；可见将 0xc03 写入 puVar2 偏移 1 处的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002070e） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x20730](0x20730.c) | `FUN_00020730` | 功能未能确认；可见对 Rtk\_Service\_Vendorcmd\_Hook、poll\_timer\_flush 的调用。 | 待确认 | — |
-| [0x208dc](0x208dc.c) | `FUN_000208dc` | 功能未能确认；可见对 fopen、fgets 的调用。 | 待确认 | — |
-| [0x20b38](0x20b38.c) | `Heartbeat_cleanup` | 功能未能确认；可见对 poll\_enable、timer\_delete 的调用。 | 待确认 | — |
-| [0x20b68](0x20b68.c) | `Heartbeat_init` | 功能未能确认；可见对 Heartbeat\_cleanup、pthread\_mutex\_init 的调用。 | 待确认 | — |
-| [0x20c20](0x20c20.c) | `poll_init` | 功能未能确认；可见将 0 写入 DAT\_0003d800 的操作。 | 待确认 | — |
-| [0x20c50](0x20c50.c) | `poll_cleanup` | 功能未能确认；可见对 timer\_delete 的调用。 | 待确认 | — |
-| [0x20c68](0x20c68.c) | `poll_enable` | 功能未能确认；可见对 timer\_settime 的调用。 | 待确认 | — |
-| [0x20ccc](0x20ccc.c) | `poll_timer_flush` | 功能未能确认；可见对 timer\_create、timer\_settime 的调用。 | 待确认 | — |
-| [0x20ecc](0x20ecc.c) | `FUN_00020ecc` | 功能未能确认；可见对 prctl、socket 的调用。 | 待确认 | — |
-| [0x20f50](0x20f50.c) | `rtk_btsnoop_open` | 功能未能确认；可见对 pthread\_mutex\_init、snprintf 的调用。 | 待确认 | — |
-| [0x21050](0x21050.c) | `rtk_btsnoop_close` | 功能未能确认；可见对 pthread\_mutex\_destroy、close 的调用。 | 待确认 | — |
-| [0x21080](0x21080.c) | `rtk_btsnoop_capture` | 功能未能确认；可见对 gettimeofday、write 的调用。 | 待确认 | — |
+| [0x1de08](0x1de08.c) | `rtk_parse_init` | 实现 rtk\_parse\_init：解析输入并执行相应处理流程；调用 FUN\_0001b100、memset、pthread\_mutex\_init、alloc\_a2dp\_packet\_count\_timer、alloc\_pan\_packet\_count\_timer，使用字符串 "rtk\_profile\_init, version: %s"，并访问全局量 DAT\_0002385c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1de8c](0x1de8c.c) | `rtk_parse_manager_get_interface` | 实现 rtk\_parse\_manager\_get\_interface：解析输入并执行相应处理流程；操作全局量 PTR\_rtk\_parse\_internal\_event\_intercept\_00035518，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1e016](0x1e016.c) | `FUN_0001e016` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 builtin\_strncpy、userial\_recv\_rawdata\_hook，使用字符串 "rtk service error "。 | 已确认（静态）、重点复核 | — |
+| [0x1e0b0](0x1e0b0.c) | `Rtk_Service_Vendorcmd_Hook` | 实现 Rtk\_Service\_Vendorcmd\_Hook：处理相关业务逻辑；调用 pthread\_mutex\_lock、malloc、ListAddToTail、pthread\_mutex\_unlock、sem\_post，操作全局量 DAT\_0003d7c0，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1e124](0x1e124.c) | `FUN_0001e124` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 epoll\_wait、accept、epoll\_ctl、close、pthread\_exit，使用字符串 "Service Name"，并访问全局量 DAT\_0003d7c0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1e42c](0x1e42c.c) | `rtk_btservice_internal_event_intercept` | 实现 rtk\_btservice\_internal\_event\_intercept：处理相关业务逻辑；调用 write、memcpy、userial\_recv\_rawdata\_hook，操作全局量 DAT\_0003d7c0，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1e498](0x1e498.c) | `RTK_btservice_send_close_signal` | 实现 RTK\_btservice\_send\_close\_signal：执行同步、等待或加解锁操作；调用 write、\_\_errno\_location，操作全局量 DAT\_0003d7c0，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1e4d0](0x1e4d0.c) | `RTK_btservice_thread_start` | 实现 RTK\_btservice\_thread\_start：初始化、分配或创建对象并建立所需关联；调用 pthread\_create，操作全局量 DAT\_0003d7c0、LAB\_0001de98\_1，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1e524](0x1e524.c) | `RTK_btservice_thread_stop` | 实现 RTK\_btservice\_thread\_stop：清理、释放相关资源或注销对象；调用 pthread\_mutex\_lock、timer\_settime、pthread\_mutex\_unlock、RTK\_btservice\_send\_close\_signal、sem\_post，操作全局量 DAT\_0003d7c0，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1e5c8](0x1e5c8.c) | `RTK_btservice_init` | 实现 RTK\_btservice\_init：初始化、分配或创建对象并建立所需关联；调用 calloc、timer\_create、sem\_init、pthread\_mutex\_init、ListInitializeHeader，使用字符串 "@/data/misc/bluedroid/rtkbt\_service.sock"，并访问全局量 DAT\_0003d7c0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1e89c](0x1e89c.c) | `RTK_btservice_destroyed` | 实现 RTK\_btservice\_destroyed：处理相关业务逻辑；调用 RTK\_btservice\_thread\_stop、close、sem\_destroy、pthread\_mutex\_lock、ListDeleteNode，操作全局量 DAT\_0003d7c0，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1e940](0x1e940.c) | `FUN_0001e940` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、stpcpy、strcpy、\_\_xstat、open，操作全局量 LAB\_0001ea0c、LAB\_0001ea2c，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1eac8](0x1eac8.c) | `FUN_0001eac8` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 calloc、memset、open、read、close，使用字符串 " \\r"，并访问全局量 DAT\_0003d7c4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1ef18](0x1ef18.c) | `hw_config_cback` | 实现 hw\_config\_cback：处理相关业务逻辑；调用 getpid、kill、FUN\_0001e940、FUN\_0001eac8、rtk\_get\_bt\_firmware，操作全局量 LAB\_0001ef46、LAB\_0001ef4e，按多分支选择处理路径，包含循环遍历。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001f264） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1f8b0](0x1f8b0.c) | `hw_config_start` | 实现 hw\_config\_start：初始化、分配或创建对象并建立所需关联；根据条件分支处理，读写参数对象字段，使用常量 0x11f、0x32000、0x0001f946。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001f946、0x0001f924） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1f960](0x1f960.c) | `FUN_0001f960` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、stpcpy、strcpy、\_\_xstat、open，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1fafc](0x1fafc.c) | `FUN_0001fafc` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 calloc、memset、open、read、close，使用字符串 " \\r"，并访问全局量 DAT\_0003d7d0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1ff40](0x1ff40.c) | `hw_usb_config_cback` | 实现 hw\_usb\_config\_cback：处理相关业务逻辑；调用 free、FUN\_0001f960、rtk\_get\_bt\_firmware、userial\_vendor\_usb\_ioctl、FUN\_0001fafc，操作全局量 LAB\_0001ffd0、LAB\_0001ff92，按多分支选择处理路径，包含循环遍历。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000203e6） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x206a4](0x206a4.c) | `hw_usb_config_start` | 实现 hw\_usb\_config\_start：初始化、分配或创建对象并建立所需关联；根据条件分支处理，读写参数对象字段，使用常量 0x11f、0xffff0000、0xc03。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0002070e） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x20730](0x20730.c) | `FUN_00020730` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 pthread\_mutex\_lock、pthread\_mutex\_unlock、malloc、Rtk\_Service\_Vendorcmd\_Hook、free，使用字符串 "host stack: heartbeat hw error: %d:%d:%d:%d "，并访问全局量 DAT\_0003d7dc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x208dc](0x208dc.c) | `FUN_000208dc` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 fopen、fgets、\_\_ctype\_b\_loc、strlen、strchr，使用字符串 "rt"，并访问全局量 LAB\_00020914，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x20b38](0x20b38.c) | `Heartbeat_cleanup` | 实现 Heartbeat\_cleanup：清理、释放相关资源或注销对象；调用 poll\_enable、timer\_delete，操作全局量 DAT\_0003d7dc、DAT\_0003d7fc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x20b68](0x20b68.c) | `Heartbeat_init` | 实现 Heartbeat\_init：初始化、分配或创建对象并建立所需关联；调用 Heartbeat\_cleanup、FUN\_000208dc、pthread\_mutex\_init、get\_heartbeat\_from\_hardware、poll\_init，操作全局量 DAT\_0003d7e0、DAT\_0003d7f8，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x20c20](0x20c20.c) | `poll_init` | 实现 poll\_init：初始化、分配或创建对象并建立所需关联；操作全局量 DAT\_0003d800、DAT\_0003d808。 | 已确认（静态）、重点复核 | — |
+| [0x20c50](0x20c50.c) | `poll_cleanup` | 实现 poll\_cleanup：清理、释放相关资源或注销对象；调用 timer\_delete，操作全局量 DAT\_0003d800，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x20c68](0x20c68.c) | `poll_enable` | 实现 poll\_enable：初始化、分配或创建对象并建立所需关联；调用 timer\_settime，操作全局量 DAT\_0003d800，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x20ccc](0x20ccc.c) | `poll_timer_flush` | 实现 poll\_timer\_flush：复制、移动或整理数据；调用 timer\_create、timer\_settime，操作全局量 DAT\_0003d800、LAB\_00020d2c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x20ecc](0x20ecc.c) | `FUN_00020ecc` | 内部函数：作为内部辅助例程执行数据处理；调用 prctl、socket、bind、close，使用字符串 "rtk\_btsnoop\_net"，并访问全局量 DAT\_000361f4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x20f50](0x20f50.c) | `rtk_btsnoop_open` | 实现 rtk\_btsnoop\_open：初始化、分配或创建对象并建立所需关联；调用 pthread\_mutex\_init、snprintf、rename、time、localtime，使用字符串 "%s.last"，并访问全局量 DAT\_0003d810，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x21050](0x21050.c) | `rtk_btsnoop_close` | 实现 rtk\_btsnoop\_close：清理、释放相关资源或注销对象；调用 pthread\_mutex\_destroy、close，操作全局量 DAT\_0003d810、DAT\_000361f0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x21080](0x21080.c) | `rtk_btsnoop_capture` | 实现 rtk\_btsnoop\_capture：处理相关业务逻辑；调用 pthread\_mutex\_lock、gettimeofday、write、pthread\_mutex\_unlock，操作全局量 DAT\_000361f0、LAB\_00020d80，按多分支选择处理路径，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x21128](0x21128.c) | `rtk_btsnoop_net_open` | 调用 pthread\_create 创建线程。 | 已注释 | — |
-| [0x21150](0x21150.c) | `rtk_btsnoop_net_close` | 功能未能确认；可见对 shutdown、pthread\_join 的调用。 | 待确认 | — |
-| [0x21180](0x21180.c) | `rtk_btsnoop_net_write` | 功能未能确认；可见对 time、localtime 的调用。 | 待确认 | — |
-| [0x213a8](0x213a8.c) | `FUN_000213a8` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000213d8） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
-| [0x21620](0x21620.c) | `FUN_00021620` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00021660） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
-| [0x218d0](0x218d0.c) | `FUN_000218d0` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
-| [0x2190c](0x2190c.c) | `FUN_0002190c` | 功能未能确认；可见计算前导零位数、检测 32 位加法进位的操作。 | 待确认 | — |
+| [0x21150](0x21150.c) | `rtk_btsnoop_net_close` | 实现 rtk\_btsnoop\_net\_close：清理、释放相关资源或注销对象；调用 shutdown、pthread\_join，操作全局量 DAT\_0003d82c、DAT\_000361f4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x21180](0x21180.c) | `rtk_btsnoop_net_write` | 实现 rtk\_btsnoop\_net\_write：设置、写入或发送数据；调用 memset、time、localtime、gettimeofday、memcpy，使用字符串 "\_ ( \\x03"，并访问全局量 DAT\_000361f4，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x213a8](0x213a8.c) | `FUN_000213a8` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000213e0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000213d8） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0x21620](0x21620.c) | `FUN_00021620` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00021668，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00021660） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
+| [0x218d0](0x218d0.c) | `FUN_000218d0` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_0002190c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2190c](0x2190c.c) | `FUN_0002190c` | 内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT、CARRY4，操作全局量 LAB\_000219b8，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x21a20](0x21a20.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

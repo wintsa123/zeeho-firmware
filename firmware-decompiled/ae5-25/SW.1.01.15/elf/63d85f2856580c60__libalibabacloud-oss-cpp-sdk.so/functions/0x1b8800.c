@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001c463a、allocator、std::__cxx11::string::string、readValue、FUN_001bbfa6，使用字符串 "Exceeded stackLimit in readValue()."，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_001b8800
 // 地址：0x1b8800
 // 组件：libalibabacloud-oss-cpp-sdk.so

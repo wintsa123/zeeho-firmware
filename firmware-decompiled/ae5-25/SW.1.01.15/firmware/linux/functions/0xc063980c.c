@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、arm_copy_from_user 的调用。
+// 功能：网络设备 ioctl 总入口：处理 SIOCGIFCONF 枚举接口、SIOCGIFNAME 按索引查名、SIOCETHTOOL 转 ethtool、无线扩展转 wext，其余从用户态拷贝 ifreq、按权限加载模块并分派 dev_ifsioc，最后回写 ifreq。
 // 名称：dev_ioctl
 // 地址：0xc063980c
 // 组件：Linux

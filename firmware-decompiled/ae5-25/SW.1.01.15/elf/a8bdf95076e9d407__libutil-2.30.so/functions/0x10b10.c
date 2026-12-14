@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、getpid 的调用。
+// 功能：实现 login：处理相关业务逻辑；调用 memcpy、getpid、FUN_00010a8c、strncpy、strncmp，使用字符串 "???"，根据条件分支处理。
 // 名称：login
 // 地址：0x10b10
 // 组件：libutil-2.30.so

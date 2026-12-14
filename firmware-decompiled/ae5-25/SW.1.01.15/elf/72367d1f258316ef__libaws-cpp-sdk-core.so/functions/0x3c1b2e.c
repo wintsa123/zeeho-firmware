@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：为 Aws::Utils::Crypto::CRC32 创建 shared_ptr 控制块并就地构造默认 CRC32 校验器，返回共享指针。
 // 名称：allocate_shared<Aws::Utils::Crypto::CRC32,std::allocator<Aws::Utils::Crypto::CRC32>>
 // 地址：0x3c1b2e
 // 组件：libaws-cpp-sdk-core.so

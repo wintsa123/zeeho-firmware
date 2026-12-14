@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xf 写入 param_1 偏移 8 处的操作。
+// 功能：实现 valuePush：设置、写入或发送数据；调用 FUN_00067294，使用字符串 "XPath stack depth limit reached "，根据条件分支处理，读写参数对象字段。
 // 名称：valuePush
 // 地址：0x69914
 // 组件：libxml2.so.2.9.4

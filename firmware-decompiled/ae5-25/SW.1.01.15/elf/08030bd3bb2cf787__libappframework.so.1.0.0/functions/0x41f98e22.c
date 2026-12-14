@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::createData、copy 的调用。
+// 功能：QMap<QString,QVariant>::detach：引用计数 >1 时创建新 QMapData 并深拷贝节点树，递减旧数据引用并在归零时销毁旧数据。
 // 名称：detach
 // 地址：0x41f98e22
 // 组件：libappframework.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_validate、__memzero 的调用。
+// 功能：把rtnetlink路由消息解析为fib_config：调用nla_validate校验属性，再按RTA_DST/GW/OIF/PRIORITY/TABLE/TYPE等填充配置结构，失败返回错误。
 // 名称：rtm_to_fib_config.constprop.0
 // 地址：0xc067ce38
 // 组件：Linux

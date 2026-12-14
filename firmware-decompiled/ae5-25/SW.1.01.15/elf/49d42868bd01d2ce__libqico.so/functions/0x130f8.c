@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImageIOPlugin 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QImageIOPlugin::~QImageIOPlugin，操作全局量 PTR_LAB_00013006_1_00023e9c，返回处理结果。
 // 名称：FUN_000130f8
 // 地址：0x130f8
 // 组件：libqico.so

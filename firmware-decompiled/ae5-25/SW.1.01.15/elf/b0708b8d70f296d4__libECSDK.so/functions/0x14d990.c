@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMsgWithLevel、SameDomainName 的调用。
+// 功能：实现 mDNS_RemoveDynDNSHostName：清理、释放相关资源或注销对象；调用 LogMsgWithLevel、SameDomainName、mDNS_Deregister_internal，使用字符串 "mDNS_RemoveDynDNSHostName %##s"，并访问全局量 LAB_0014da28，根据条件分支处理。
 // 名称：mDNS_RemoveDynDNSHostName
 // 地址：0x14d990
 // 组件：libECSDK.so

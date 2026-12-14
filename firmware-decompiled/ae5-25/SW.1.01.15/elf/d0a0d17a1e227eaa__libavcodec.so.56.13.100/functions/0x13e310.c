@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_log，使用字符串 "MMCO opcode [%d, %d] at %d mismatches between…"，并访问全局量 LAB_0013e3b2，根据条件分支处理。
 // 名称：FUN_0013e310
 // 地址：0x13e310
 // 组件：libavcodec.so.56.13.100

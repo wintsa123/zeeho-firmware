@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetResult、Aws::Utils::Xml::XmlDocument::CreateFromXmlStream 的调用。
+// 功能：XML 响应解析并构建：从 HTTP 响应流构造 XmlDocument 并填入 AmazonWebServiceResult<XmlDocument>。
 // 名称：FUN_0039deee
 // 地址：0x39deee
 // 组件：libaws-cpp-sdk-core.so

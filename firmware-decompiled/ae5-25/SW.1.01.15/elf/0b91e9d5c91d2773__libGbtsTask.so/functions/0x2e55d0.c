@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 CsrBtGattUtilGetEirInfo：查询、读取或获取所需数据；调用 __stack_chk_fail，操作全局量 LAB_002e5602，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtGattUtilGetEirInfo
 // 地址：0x2e55d0
 // 组件：libGbtsTask.so

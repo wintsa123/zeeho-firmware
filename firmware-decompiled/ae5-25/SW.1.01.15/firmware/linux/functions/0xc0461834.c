@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bit_waitqueue、__wait_on_bit_lock 的调用。
+// 功能：获取页锁的不可中断路径：若 PG_locked 已置位则通过 bit_waitqueue 调用 __wait_on_bit_lock 睡眠等待锁。
 // 名称：__lock_page
 // 地址：0xc0461834
 // 组件：Linux

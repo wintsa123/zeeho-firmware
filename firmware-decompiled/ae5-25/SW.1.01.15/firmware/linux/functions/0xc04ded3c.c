@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up_locked、kill_fasync 的调用。
+// 功能：将中断请求挂入 fiq 的 interrupts 队列并唤醒等待者，随后发送 SIGIO 异步通知；仅在请求尚未入队时执行插入。
 // 名称：queue_interrupt.part.0
 // 地址：0xc04ded3c
 // 组件：Linux

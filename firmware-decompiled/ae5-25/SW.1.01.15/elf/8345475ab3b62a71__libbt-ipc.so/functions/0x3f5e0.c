@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AT_INDICATE、avrcp_ct_get_connected_device 的调用。
+// 功能：AVRCP 播放状态指示：输出 0x35 号 AT 文本并记录播放状态，按 profile 开关与当前 a2dp/播放状态过滤后通过 mBTAudioCbk 上报 EVENT_AUDIO_PLAY_STATUS_IND。
 // 名称：AT_INDICATE_AVRC_PLAYBACK_STAT
 // 地址：0x3f5e0
 // 组件：libbt-ipc.so

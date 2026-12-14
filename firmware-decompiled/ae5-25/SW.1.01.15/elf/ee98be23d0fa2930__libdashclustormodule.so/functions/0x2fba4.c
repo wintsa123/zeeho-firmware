@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_ldivmod、transFormTime 的调用。
+// 功能：更新播放时间文本：将两个毫秒时长分别格式化为时间串并用斜杠拼接后发出 m_signal_playingTime。
 // 名称：playingTimeUpdate
 // 地址：0x2fba4
 // 组件：libdashclustormodule.so

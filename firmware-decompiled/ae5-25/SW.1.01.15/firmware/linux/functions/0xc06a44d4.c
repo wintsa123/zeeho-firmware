@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、kfree 的调用。
+// 功能：解析 netlink RTA_METRICS 属性并填充 IPv6 路由的 metrics，包括 MTU、hoplimit、TCP 拥塞控制算法名等。
 // 名称：ip6_convert_metrics
 // 地址：0xc06a44d4
 // 组件：Linux

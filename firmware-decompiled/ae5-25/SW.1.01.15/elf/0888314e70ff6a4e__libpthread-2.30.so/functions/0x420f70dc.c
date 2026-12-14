@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sched_get_priority_min、__sched_get_priority_max 的调用。
+// 功能：实现 pthread_attr_setschedparam：处理相关业务逻辑；调用 __sched_get_priority_min、__sched_get_priority_max，根据条件分支处理，返回处理结果。
 // 名称：pthread_attr_setschedparam
 // 地址：0x420f70dc
 // 组件：libpthread-2.30.so

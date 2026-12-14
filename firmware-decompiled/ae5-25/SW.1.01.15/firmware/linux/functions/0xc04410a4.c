@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：把 vCPU 亲和性配置请求转发给父级 irq_chip 的对应回调
 // 名称：irq_chip_set_vcpu_affinity_parent
 // 地址：0xc04410a4
 // 组件：Linux

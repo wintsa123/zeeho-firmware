@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_linked_check 的调用。
+// 功能：实现 adapter_allow_bmc_data_rx：处理相关业务逻辑；调用 rtw_linked_check，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：adapter_allow_bmc_data_rx
 // 地址：0x4d60a
 // 组件：8821cs.ko

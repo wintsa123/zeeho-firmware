@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dump_stack 的调用。
+// 功能：打印当前任务 comm 与错误参数并调用 dump_stack 输出调用栈，用于 IPC 错误跟踪。
 // 名称：ipc_track_err.constprop.0
 // 地址：0xc041d016
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_1 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000ed6e4、atomic_load，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000e3aa8
 // 地址：0xe3aa8
 // 组件：libasan.so.5.0.0

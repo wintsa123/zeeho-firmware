@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_iter_begin、aws_hash_iter_done 的调用。
+// 功能：释放 HTTP 服务器：加锁并置关闭标志，首次调用时遍历连接表 shutdown 所有连接并销毁 socket listener，之后重复调用仅记录已关闭日志。
 // 名称：aws_http_server_release
 // 地址：0x423430
 // 组件：libaws-cpp-sdk-core.so

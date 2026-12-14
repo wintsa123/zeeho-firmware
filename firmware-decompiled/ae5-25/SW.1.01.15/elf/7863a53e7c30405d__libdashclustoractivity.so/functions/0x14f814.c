@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DisConnectSignal、Menu::GetInstance 的调用。
+// 功能：连接页返回：先 DisConnectSignal 断开信号，再切回 "MenuSet" 页面并记录日志。
 // 名称：LeftOperator
 // 地址：0x14f814
 // 组件：libdashclustoractivity.so

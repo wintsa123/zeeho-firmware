@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bust_spinlocks、printk 的调用。
+// 功能：内核态页错误处理：区分 NULL 解引用与非法地址，打印页表信息、die，最后 do_exit
 // 名称：__do_kernel_fault.part.0
 // 地址：0xc0412a04
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strerror_r、dcgettext 的调用。
+// 功能：实现 __assert_perror_fail：处理异常、断言或终止执行流程；调用 strerror_r、dcgettext、FUN_41d926e0，使用字符串 "%s%s%s:%u: %s%sUnexpected error: %s. %n"。
 // 名称：__assert_perror_fail
 // 地址：0x41d92844
 // 组件：libc-2.30.so

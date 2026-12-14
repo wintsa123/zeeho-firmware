@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write、lseek 的调用。
+// 功能：实现 entry：处理相关业务逻辑；调用 write、lseek、gettimeofday、close、fprintf，使用字符串 " \x1b[01;32mMemory usage summary:\x1b[0;0m he…"，并访问全局量 DAT_000230dc，根据条件分支处理。
 // 名称：entry
 // 地址：0x108e0
 // 组件：libmemusage.so

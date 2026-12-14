@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_fifo_instance、bw_debug 的调用。
+// 功能：处理 PBAP 下载的 vCard 条目：拆分 N/FN 字段、拼接姓名并按名称保存联系人，必要时保存照片。
 // 名称：FUN_0004ebd0
 // 地址：0x4ebd0
 // 组件：libbt-ipc.so

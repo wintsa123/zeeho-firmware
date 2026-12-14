@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckHARDWARE_QueryPowerManagementState、gckHARDWARE_SetPowerManagementState 的调用。
+// 功能：GPU 挂起回调：查询各硬件电源状态后置为挂起状态。
 // 名称：gpu_suspend
 // 地址：0xc057004c
 // 组件：Linux

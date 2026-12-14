@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_get_lladdr、ndisc_alloc_skb 的调用。
+// 功能：发送 NDP 邻居请求（NS）：构造 ICMPv6 NS 报文、填写源链路层地址选项并发送。
 // 名称：ndisc_send_ns
 // 地址：0xc06aaf98
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 rtw_halmac_dpk：处理相关业务逻辑；调用 FUN_000b7504、FUN_000b75ac、FUN_000b6fa4、printk、DPK，使用字符串 "%s%sRTW: ERROR %s: Fail to start DPK (0x%x)! "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_halmac_dpk
 // 地址：0xb9d28
 // 组件：8821cs.ko

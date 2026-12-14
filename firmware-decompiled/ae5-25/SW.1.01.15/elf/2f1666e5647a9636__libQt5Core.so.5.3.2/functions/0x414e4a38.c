@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 replace 的调用。
+// 功能：实现 replace：处理相关业务逻辑；调用 QByteArray::replace、FUN_414d5462、FUN_414e5194、FUN_414e5162、FUN_414d7bbc，根据条件分支处理，返回处理结果。
 // 名称：replace
 // 地址：0x414e4a38
 // 组件：libQt5Core.so.5.3.2

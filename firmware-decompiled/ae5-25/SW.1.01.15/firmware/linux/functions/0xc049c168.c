@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getname_kernel、filename_create 的调用。
+// 功能：内核版 filename_create：getname_kernel 包装提供的路径，filename_create 解析父目录并查找/分配最后组件。
 // 名称：kern_path_create
 // 地址：0xc049c168
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __deque_buf_size、allocate 的调用。
+// 功能：为 deque<std::function<void ()>*> 分配一个元素缓冲区节点：先用 __deque_buf_size(4) 计算每块元素数，再调用 allocator_traits<allocator<std::function<void ()>*>>::allocate(count) 分配并返回缓冲区首地址（不构造元素）。
 // 名称：_M_allocate_node
 // 地址：0x3cfc5a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetSlot、aws_channel_slot_send_message 的调用。
+// 功能：沿通道发送消息：按方向调用 aws_channel_slot_send_message(slot, message, direction)。
 // 名称：SendMessage
 // 地址：0x401914
 // 组件：libaws-cpp-sdk-core.so

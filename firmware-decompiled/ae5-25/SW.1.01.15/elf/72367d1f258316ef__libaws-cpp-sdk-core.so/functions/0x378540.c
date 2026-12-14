@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、std::__cxx11::stringstream::str 的调用。
+// 功能：AWSAuthV4Signer 的 GenerateStringToSign 实现：按 SigV4 格式组装待签字符串（算法、时间、CredentialScope 与规范化请求哈希），返回字符串。
 // 名称：GenerateStringToSign
 // 地址：0x378540
 // 组件：libaws-cpp-sdk-core.so

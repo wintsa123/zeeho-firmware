@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_ALGOR_dup、OBJ_obj2nid 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 X509_ALGOR_dup、OBJ_obj2nid、OBJ_nid2sn、EVP_get_digestbyname、ERR_put_error，使用字符串 "crypto/ts/ts_rsp_verify.c"，并访问全局量 LAB_00154100，根据条件分支处理。
 // 名称：FUN_0015407c
 // 地址：0x15407c
 // 组件：libcrypto.so.1.1

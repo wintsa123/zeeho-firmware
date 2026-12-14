@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_unregister_alg 的调用。
+// 功能：倒序注销 RNG 算法数组：从最后一项开始按步长 0x140 逐个调用 crypto_unregister_alg。
 // 名称：crypto_unregister_rngs
 // 地址：0xc0510f00
 // 组件：Linux

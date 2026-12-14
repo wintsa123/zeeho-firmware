@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 key_value_pair_t 的调用。
+// 功能：实现 do_splat：处理相关业务逻辑；调用 key_value_pair_t，包含循环遍历，读写参数对象字段。
 // 名称：do_splat
 // 地址：0x153a4
 // 组件：libdevice_manager.so.2.0.6

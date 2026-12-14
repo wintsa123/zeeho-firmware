@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_attr_init、sched_get_priority_min 的调用。
+// 功能：实现 start：初始化、分配或创建对象并建立所需关联；调用 OALThread::start、pthread_attr_init、sched_get_priority_min、sched_get_priority_max、pthread_attr_setschedparam，根据条件分支处理，返回处理结果。
 // 名称：start
 // 地址：0x59252
 // 组件：libECSink.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：调用通道处理程序虚表的 destroy 回调释放处理程序
 // 名称：aws_channel_handler_destroy
 // 地址：0x454388
 // 组件：libaws-cpp-sdk-core.so

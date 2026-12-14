@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wostream::put 的调用。
+// 功能：实现 ends<wchar_t,std::char_traits<wchar_t>>：处理相关业务逻辑；调用 std::ends<wchar_t, std::char_traits<wchar_t> >、std::ends<wchar_t,std::char_traits<wchar_t>>、wostream::put，返回处理结果。
 // 名称：ends<wchar_t,std::char_traits<wchar_t>>
 // 地址：0x41cffcd0
 // 组件：libstdc++.so.6.0.28

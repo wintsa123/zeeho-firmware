@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 acc_wait_all、acc_wait_all_async 的调用。
+// 功能：实现 GOACC_wait：执行同步、等待或加解锁操作；调用 FUN_0002b890、acc_wait_all、acc_wait_all_async，根据条件分支处理。
 // 名称：GOACC_wait
 // 地址：0x2c0d8
 // 组件：libgomp.so.1.0.0

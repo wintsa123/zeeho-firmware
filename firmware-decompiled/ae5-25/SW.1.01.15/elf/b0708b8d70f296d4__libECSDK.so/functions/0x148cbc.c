@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetRRDisplayString_rdb、LogMsgWithLevel 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 GetRRDisplayString_rdb、LogMsgWithLevel、mDNSRandom、__aeabi_idiv，使用字符串 "SetRecordRetry retry in %d ms for %s"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00148cbc
 // 地址：0x148cbc
 // 组件：libECSDK.so

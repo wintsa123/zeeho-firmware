@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、DataMemoryBarrier 的调用。
+// 功能：实现 64 位毫秒时长的原子加载：在独占访问/内存屏障保护下读取一致的 duration 快照。
 // 名称：load
 // 地址：0x3afd1a
 // 组件：libaws-cpp-sdk-core.so

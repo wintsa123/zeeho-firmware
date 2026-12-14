@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::stop、QMessageLogger::debug 的调用。
+// 功能：默认超时处理：若超时定时器存在则停止、销毁并置空；若当前活动名为空，经虚表 +0x4c 回调启动默认活动，否则记录日志。
 // 名称：runDefaultTimeout
 // 地址：0x41fa1b68
 // 组件：libappframework.so.1.0.0

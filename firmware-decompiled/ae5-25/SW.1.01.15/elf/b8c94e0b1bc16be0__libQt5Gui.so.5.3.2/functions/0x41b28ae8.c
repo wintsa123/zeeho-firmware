@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 docHandle 的调用。
+// 功能：实现 lastBlock：处理相关业务逻辑；调用 QTextDocument::lastBlock、docHandle，包含循环遍历，返回处理结果。
 // 名称：lastBlock
 // 地址：0x41b28ae8
 // 组件：libQt5Gui.so.5.3.2

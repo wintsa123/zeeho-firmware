@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：检查并处理磁盘事件：读取清除事件位，为 MEDIA_CHANGE/EJECT_REQUEST 发送带环境变量的 uevent，并重排下次轮询。
 // 名称：disk_check_events
 // 地址：0xc0524640
 // 组件：Linux

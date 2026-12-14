@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_shash_setkey 的调用。
+// 功能：DRBG 设置 HMAC 密钥：从安全强度配置读取密钥长度（无配置则为 0），调用内层 crypto_shash_setkey 更新 HMAC 密钥。
 // 名称：drbg_kcapi_hmacsetkey
 // 地址：0xc0510fbc
 // 组件：Linux

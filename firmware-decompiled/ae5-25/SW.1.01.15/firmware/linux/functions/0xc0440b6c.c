@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的设置路径（irq_set_msi_desc_off），调用 __irq_get_desc_lock、__irq_put_desc_unlock。
+// 功能：持锁为指定 IRQ 设置 MSI 描述符指针（可带 entry 偏移），供 MSI 中断使用
 // 名称：irq_set_msi_desc_off
 // 地址：0xc0440b6c
 // 组件：Linux

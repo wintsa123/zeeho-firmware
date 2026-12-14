@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_get_c_locale、__freelocale 的调用。
+// 功能：实现 _S_destroy_c_locale：清理、释放相关资源或注销对象；调用 std::locale::facet::_S_destroy_c_locale、_S_get_c_locale、__freelocale，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_S_destroy_c_locale
 // 地址：0x23859c
 // 组件：libECSDK.so

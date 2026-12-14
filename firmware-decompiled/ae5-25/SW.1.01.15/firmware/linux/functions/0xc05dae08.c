@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__wake_up 的调用。
+// 功能：配件 IN 请求完成回调：请求出错时置错误状态，关中断把请求挂回空闲请求链表并唤醒等待队列。
 // 名称：acc_complete_in
 // 地址：0xc05dae08
 // 组件：Linux

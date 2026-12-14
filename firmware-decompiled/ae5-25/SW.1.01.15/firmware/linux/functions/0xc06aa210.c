@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_setsockopt、do_ipv6_setsockopt_constprop_0 的调用。
+// 功能：IPv6 setsockopt 分发入口：先处理 IP 通用选项，再调用 do_ipv6_setsockopt 与 netfilter。
 // 名称：ipv6_setsockopt
 // 地址：0xc06aa210
 // 组件：Linux

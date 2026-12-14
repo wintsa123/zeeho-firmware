@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTransform::QTransform、QTransform::isIdentity 的调用。
+// 功能：实现 strokePolygon：处理相关业务逻辑；调用 QStrokerOps::strokePolygon、QTransform::QTransform、FUN_41ba071c、QTransform::isIdentity、QTransform::map，操作全局量 LAB_41ba199e，根据条件分支处理，包含循环遍历。
 // 名称：strokePolygon
 // 地址：0x41ba191a
 // 组件：libQt5Gui.so.5.3.2

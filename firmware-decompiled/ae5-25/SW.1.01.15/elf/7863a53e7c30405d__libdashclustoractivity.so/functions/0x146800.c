@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromStdString、QString::QString 的调用。
+// 功能：仪表版本更新槽：把收到的字节向量转 QString，非空时以 persist.sys.versionbms1 为键调用 PROwrite_VERSION。
 // 名称：slot_VERSION_GAUGE
 // 地址：0x146800
 // 组件：libdashclustoractivity.so

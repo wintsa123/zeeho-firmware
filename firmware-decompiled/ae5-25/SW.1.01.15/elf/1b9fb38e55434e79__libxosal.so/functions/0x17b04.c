@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpagesize、mmap64 的调用。
+// 功能：实现 hwmem_phys2virt：处理相关业务逻辑；调用 getpagesize、mmap64，操作全局量 DAT_0002a20c，根据条件分支处理，读写参数对象字段。
 // 名称：hwmem_phys2virt
 // 地址：0x17b04
 // 组件：libxosal.so

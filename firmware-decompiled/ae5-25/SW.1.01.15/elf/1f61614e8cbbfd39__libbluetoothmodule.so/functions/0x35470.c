@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_release 的调用。
+// 功能：BtCallStatusConText 自定义删除器：释放其内嵌的引用计数对象（偏移 4 的 shared_ptr 控制块，调用 _M_release）并 operator_delete 上下文。
 // 名称：deleter
 // 地址：0x35470
 // 组件：libbluetoothmodule.so

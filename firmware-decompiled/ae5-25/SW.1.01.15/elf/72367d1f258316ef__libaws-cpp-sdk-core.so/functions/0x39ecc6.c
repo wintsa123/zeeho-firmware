@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 Aws::Endpoint::BuiltInParameters::GetParameter。
+// 功能：EndpointParameter 查找外壳之一：构造临时 string，经 39fbfc/39fc5a 在列表中以谓词 3a2a3e 查找，再析构临时对象返回结果。
 // 名称：FUN_0039ecc6
 // 地址：0x39ecc6
 // 组件：libaws-cpp-sdk-core.so

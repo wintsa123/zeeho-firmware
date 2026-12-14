@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardTopBar::NewLowBeamLight：输出 "NewLowBeamLight" 调试日志后返回（近光灯控件占位实现）。
 // 名称：NewLowBeamLight
 // 地址：0x4de8c
 // 组件：libcfeasyconnect.so

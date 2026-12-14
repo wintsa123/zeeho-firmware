@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::SortedVectorImpl::remove、sp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::SortedVectorImpl::remove、sp，返回处理结果。
 // 名称：FUN_0001e35a
 // 地址：0x1e35a
 // 组件：libdevice_common.so.2.0.6

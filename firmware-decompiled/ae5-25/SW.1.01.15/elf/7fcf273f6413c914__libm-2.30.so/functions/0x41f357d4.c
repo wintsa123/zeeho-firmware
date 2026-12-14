@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、rintf 的调用。
+// 功能：实现 __gammaf_r_finite：处理相关业务逻辑；调用 ABS、rintf、NAN、FUN_41f355f4、FUN_41f3832c，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：__gammaf_r_finite
 // 地址：0x41f357d4
 // 组件：libm-2.30.so

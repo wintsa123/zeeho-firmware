@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、arm_copy_to_user 的调用。
+// 功能：读取队列通道数：调用驱动 get_channels 填充 ethtool_channels（cmd=0x3c）并拷贝 0x24 字节给用户。
 // 名称：ethtool_get_channels
 // 地址：0xc062a8f4
 // 组件：Linux

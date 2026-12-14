@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 path_parent_directory、d_hash_and_lookup 的调用。
+// 功能：在 path 所在目录的同级位置查找“pts”目录：先 path_parent_directory 取父目录，d_hash_and_lookup 按 3 字符名字 “pts” 找 dentry，找到则替换并 dput 旧 dentry、follow_mount 进入 devpts 挂载，未找到返回 -ENOENT。
 // 名称：path_pts
 // 地址：0xc049c4e4
 // 组件：Linux

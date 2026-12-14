@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_register_algs、crypto_register_shash 的调用。
+// 功能：注册 null 加密测试算法：调用 crypto_register_algs 注册一组分组/哈希算法并单独注册一个 shash，失败时注销已注册算法。
 // 名称：crypto_null_mod_init
 // 地址：0xc07e8f48
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str 的调用。
+// 功能：调用内部资源访问接口请求指定 EC2 元数据路径，返回响应字符串
 // 名称：GetResource[abi:cxx11]
 // 地址：0x32e35a
 // 组件：libaws-cpp-sdk-core.so

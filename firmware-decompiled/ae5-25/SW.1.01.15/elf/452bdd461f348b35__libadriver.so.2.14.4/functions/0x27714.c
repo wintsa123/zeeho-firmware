@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open、_FS_OpenFileHandle 的调用。
+// 功能：实现 FS_Open：初始化、分配或创建对象并建立所需关联；调用 block、open、printf、_FS_OpenFileHandle，使用字符串 "[FS ERR]FS_Open ERR"，按多分支选择处理路径，包含循环遍历。
 // 名称：FS_Open
 // 地址：0x27714
 // 组件：libadriver.so.2.14.4

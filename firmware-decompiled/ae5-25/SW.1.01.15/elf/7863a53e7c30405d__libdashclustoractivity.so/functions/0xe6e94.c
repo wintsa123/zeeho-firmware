@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、QString::append 的调用。
+// 功能：FUN_000e6e94(QString*, RefCount*)：QString 追加辅助（QString+QString 形态）；把 param_2 写入返回串并增加引用，再 QString::append 当前串内容（即 operator+=）；返回 param_1。
 // 名称：FUN_000e6e94
 // 地址：0xe6e94
 // 组件：libdashclustoractivity.so

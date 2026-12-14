@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_key_create 的调用。
+// 功能：创建线程局部存储键：调用 pthread_key_create 为 DAT_006928d0 创建键，析构回调指向 FUN_004f9368+1 的地址，并把返回结果写入 DAT_006928d8。
 // 名称：FUN_004f9384
 // 地址：0x4f9384
 // 组件：libaws-cpp-sdk-core.so

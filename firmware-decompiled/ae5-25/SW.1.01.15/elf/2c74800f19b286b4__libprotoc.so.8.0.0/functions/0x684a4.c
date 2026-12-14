@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::FieldDescriptor::DebugString_abi_cxx11_、EscapeJavadoc 的调用。
+// 功能：实现 WriteFieldDocComment：设置、写入或发送数据；调用 google::protobuf::compiler::java::WriteFieldDocComment、google::protobuf::FieldDescriptor::DebugString_abi_cxx11_、FUN_00068180、EscapeJavadoc、google::protobuf::io::Printer::Print，使用字符串 "/** * <code>$def$</code> "，根据条件分支处理…
 // 名称：WriteFieldDocComment
 // 地址：0x684a4
 // 组件：libprotoc.so.8.0.0

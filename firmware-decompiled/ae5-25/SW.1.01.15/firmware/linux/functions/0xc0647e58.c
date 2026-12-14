@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：根据 file 取得对应 netlink socket：校验 file 为 socket 类型且族为 AF_NETLINK，随后原子递增引用计数并返回 sock。
 // 名称：netlink_getsockbyfilp
 // 地址：0xc0647e58
 // 组件：Linux

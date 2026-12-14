@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_3 与掩码 0x400 按位与的结果是否为零。
+// 功能：查找IP隧道：按net、类型、本地/远端地址在ip_tunnels哈希桶中匹配i_key/remote，返回隧道结构指针。
 // 名称：ip_tunnel_lookup
 // 地址：0xc06835a0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf 的调用。
+// 功能：设备描述符 idProduct sysfs 写入：用 sscanf %04x 解析 16 位十六进制产品 ID，成功写入全局设备描述符 DAT_c082a738 偏移 0x416，解析失败返回 -EINVAL。
 // 名称：idProduct_store
 // 地址：0xc05df460
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_release 的调用。
+// 功能：IPv4 路由 negative_advice 回调：若 dst 为空返回 NULL；若 dst 仍可用（引用计数/过期时间/重定向状态满足条件）则原样返回，否则调用 dst_release 释放该路由并返回 NULL。
 // 名称：ipv4_negative_advice
 // 地址：0xc065057c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_autobind 的调用。
+// 功能：实现 inet sendmsg 包装：若未绑定端口且协议不禁止自动绑定则调用 inet_autobind，随后转调协议 sendmsg。
 // 名称：inet_sendmsg
 // 地址：0xc067a178
 // 组件：Linux

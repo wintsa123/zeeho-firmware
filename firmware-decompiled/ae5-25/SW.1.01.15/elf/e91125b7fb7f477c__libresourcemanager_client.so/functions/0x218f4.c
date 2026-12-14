@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、std::__cxx11::string::_M_create 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 strlen、std::__cxx11::string::_M_create、std::__cxx11::string::_S_copy_chars、std::__throw_logic_error、resourcemanager::AutoTrace::AutoTrace，使用字符串 "basic_string::_M_construct null not valid"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000218f4
 // 地址：0x218f4
 // 组件：libresourcemanager_client.so

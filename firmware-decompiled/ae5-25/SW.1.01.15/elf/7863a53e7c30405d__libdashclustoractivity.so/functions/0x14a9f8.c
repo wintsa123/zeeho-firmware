@@ -1,4 +1,4 @@
-// 功能：功能未能确认；ProblemFeedback RightOperator 中可见请求重绘。
+// 功能：问题反馈页右操作：切换选中项状态并提交，按模式分支处理分页/上传/反馈请求，调用 logctrl 对话框与 SystemSet 页面切换。
 // 名称：RightOperator
 // 地址：0x14a9f8
 // 组件：libdashclustoractivity.so

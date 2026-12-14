@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：Blueware 主事件循环线程：select 等待 socket/定时器，处理到期的队列消息与事件处理器并回收失效项。
 // 名称：Blueware_Main_Thread
 // 地址：0x53c6c
 // 组件：libbt-ipc.so

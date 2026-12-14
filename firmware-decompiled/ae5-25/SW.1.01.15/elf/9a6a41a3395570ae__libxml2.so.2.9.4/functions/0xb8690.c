@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNewDocPI、xmlAddChild 的调用。
+// 功能：实现 xmlSAX2ProcessingInstruction：处理相关业务逻辑；调用 xmlNewDocPI、xmlAddChild、xmlAddSibling，根据条件分支处理，读写参数对象字段。
 // 名称：xmlSAX2ProcessingInstruction
 // 地址：0xb8690
 // 组件：libxml2.so.2.9.4

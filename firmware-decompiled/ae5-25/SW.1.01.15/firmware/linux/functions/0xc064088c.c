@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、tcf_fill_node_constprop_0 的调用。
+// 功能：发送过滤器通知消息：分配 skb 并调用 tcf_fill_node 构造 TCA 过滤消息，按单播标志（param_6）选择 netlink_unicast 回送请求者或 rtnetlink_send 广播，构造失败返回 -EMSGSIZE。
 // 名称：tfilter_notify.constprop.0
 // 地址：0xc064088c
 // 组件：Linux

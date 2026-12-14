@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strnlen、full_name_hash 的调用。
+// 功能：在 RCU 读侧按名称查找网络设备：哈希桶定位后用名称比较，返回未取引用的 net_device 指针，未找到返回 NULL。
 // 名称：dev_get_by_name_rcu
 // 地址：0xc0624100
 // 组件：Linux

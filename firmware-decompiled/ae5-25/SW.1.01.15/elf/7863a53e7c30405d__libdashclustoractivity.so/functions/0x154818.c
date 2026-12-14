@@ -1,4 +1,4 @@
-// 功能：功能未能确认；无线设备 CloseWidget 中可见停止定时器。
+// 功能：Wi-Fi 设备页关闭：断开信号并在定时器有效时停止定时器。
 // 名称：CloseWidget
 // 地址：0x154818
 // 组件：libdashclustoractivity.so

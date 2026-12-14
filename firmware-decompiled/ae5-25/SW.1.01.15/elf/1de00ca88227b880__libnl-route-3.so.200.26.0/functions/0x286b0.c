@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_addr_cmp、nl_object_get 的调用。
+// 功能：实现 rtnl_addr_get：查询、读取或获取所需数据；调用 nl_addr_cmp、nl_object_get，操作全局量 PTR_s_route_addr_00070a9c，根据条件分支处理，包含循环遍历。
 // 名称：rtnl_addr_get
 // 地址：0x286b0
 // 组件：libnl-route-3.so.200.26.0

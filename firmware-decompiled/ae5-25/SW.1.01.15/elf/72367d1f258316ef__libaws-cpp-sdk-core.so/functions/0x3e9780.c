@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 c_str、GetBool 的调用。
+// 功能：按键（CrtString）从 JsonView 子对象读取 bool 值；键不存在或类型不符时返回 false，否则经 AsBool 转换。
 // 名称：GetBool
 // 地址：0x3e9780
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gether_setup_name_part_0 的调用。
+// 功能：USB Ethernet 命名网卡初始化入口：全局 g_ether 设备为空时调用 gether_setup_name_part_0 完成网卡分配与注册并返回结果，已存在则返回 -EBUSY。
 // 名称：gether_setup_name
 // 地址：0xc05e0508
 // 组件：Linux

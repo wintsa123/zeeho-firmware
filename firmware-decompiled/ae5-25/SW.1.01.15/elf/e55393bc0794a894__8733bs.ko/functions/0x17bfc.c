@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、hal_chk_proto_cap 的调用。
+// 功能：实现 dump_tx_rate_bmp：输出日志或调试信息；调用 printk、hal_chk_proto_cap、seq_printf、hal_is_bw_support，使用字符串 "%s%sRTW: %-6s"，并访问全局量 LAB_00017c54，根据条件分支处理。
 // 名称：dump_tx_rate_bmp
 // 地址：0x17bfc
 // 组件：8733bs.ko

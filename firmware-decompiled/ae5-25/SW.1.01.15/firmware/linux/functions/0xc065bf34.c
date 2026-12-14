@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__tcp_push_pending_frames 的调用。
+// 功能：把 TCP 发送队列中待发数据推出：按 flags 设置 cork 推送标记，开启中断后调用 __tcp_push_pending_frames。
 // 名称：tcp_push
 // 地址：0xc065bf34
 // 组件：Linux

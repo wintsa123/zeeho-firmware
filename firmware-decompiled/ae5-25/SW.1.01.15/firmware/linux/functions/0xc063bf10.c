@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ptype_get_idx 的调用。
+// 功能：/proc/net/ptype 序列的 next 回调：递增位置，表头后返回首个 packet_type；普通条目沿当前桶链表或跳到下一个非空协议桶返回下一项，末尾返回 NULL。
 // 名称：ptype_seq_next
 // 地址：0xc063bf10
 // 组件：Linux

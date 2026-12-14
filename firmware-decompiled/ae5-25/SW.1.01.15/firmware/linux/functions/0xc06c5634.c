@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、warn_slowpath_null 的调用。
+// 功能：关闭 PF_KEY 套接字：在全局互斥锁下从套接字链表摘除并递减节点引用，标记 sk_shutdown 与 dead 状态，清空接收队列并 synchronize_sched 等待并发读者退出，最后递减套接字引用计数，归零时 sk_free。
 // 名称：pfkey_release
 // 地址：0xc06c5634
 // 组件：Linux

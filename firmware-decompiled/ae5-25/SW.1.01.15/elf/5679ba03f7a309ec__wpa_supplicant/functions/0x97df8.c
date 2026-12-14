@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 memcmp、FUN_000252ba、FUN_000204c8、FUN_00097d70、FUN_0001fcca，使用字符串 "Failed to allocate AP information entry"，并访问全局量 LAB_00097e34，根据条件分支处理。
 // 名称：FUN_00097df8
 // 地址：0x97df8
 // 组件：wpa_supplicant

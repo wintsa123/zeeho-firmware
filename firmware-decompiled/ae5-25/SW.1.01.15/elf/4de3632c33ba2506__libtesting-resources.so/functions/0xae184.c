@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::size 的调用。
+// 功能：过滤字符串中 XML 1.0 不允许的字符，仅保留合法字符并返回新字符串。
 // 名称：RemoveInvalidXmlCharacters
 // 地址：0xae184
 // 组件：libtesting-resources.so

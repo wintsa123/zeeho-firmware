@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 current_kernel_time64 的调用。
+// 功能：校验密钥状态与有效期：检查 revoked、expired、invalidated 等标志位，并用 current_kernel_time64 对比 key->expiry，返回 0 或 -EKEYREVOKED/-EKEYEXPIRED 等错误。
 // 名称：key_validate
 // 地址：0xc0502014
 // 组件：Linux

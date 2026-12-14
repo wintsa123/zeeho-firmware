@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、snmp_get_cpu_field64 的调用。
+// 功能：输出64位SNMP6计数项：snmp_get_cpu_field64累加后打印名称与64位值。
 // 名称：snmp6_seq_show_item64.constprop.0
 // 地址：0xc06bc5e4
 // 组件：Linux

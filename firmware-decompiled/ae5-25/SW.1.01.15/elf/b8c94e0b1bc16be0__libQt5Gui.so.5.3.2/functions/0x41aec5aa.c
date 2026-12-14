@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPixmap::cacheKey、QIcon::cacheKey 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QPixmap::cacheKey、QIcon::cacheKey、FUN_41b9cf2a、QRegion::isEmpty、QCursor::shape，操作全局量 LAB_41aec6ba、LAB_41aec944，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_41aec5aa
 // 地址：0x41aec5aa
 // 组件：libQt5Gui.so.5.3.2

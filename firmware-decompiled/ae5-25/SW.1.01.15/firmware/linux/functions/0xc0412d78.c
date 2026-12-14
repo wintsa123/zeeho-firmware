@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、coprocessor_moveto 的调用。
+// 功能：刷新 I-cache 别名：修改页表项获得别名地址后写 TTBR/ASID、执行 DSB/ISB，并刷新用户区间 I-cache
 // 名称：flush_icache_alias
 // 地址：0xc0412d78
 // 组件：Linux

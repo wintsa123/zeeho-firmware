@@ -9,7 +9,7 @@
     "external": 29,
     "entries": 76,
     "functions": 47,
-    "unconfirmed": 9,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -280,9 +280,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x111a4.c",
-      "sha256": "871bb6a8266b90c4cb53f4444232fb9ad24e2e8ef0c2dd67a76b8bd5c0ab2854",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "41e0d568db945f22345c4bbaaa0c7863039b74cc461710f1fa2915b284aa5d82",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 signal、android::defaultServiceManager、fflush、__android_log_print、FUN_0001164c；使用字符串 \"dumpsys\"；并访问全局量 LAB_00011406"
     },
     {
       "address": "0x114b4",
@@ -347,9 +348,10 @@
       "mode": "Thumb",
       "qualified_name": "android::Vector<android::String16>::do_destroy",
       "relative_path": "functions/0x11574.c",
-      "sha256": "abe9773bcf33c4e13930921cc3082223dbe87e756ffe9c01156836a17ba85497",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c32fedd6079b9dc1254bf6a20b0212465f80fa07e1c34813d9db38c003826aa3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String16::~String16；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1158a",
@@ -358,9 +360,10 @@
       "mode": "Thumb",
       "qualified_name": "android::Vector<android::String16>::do_move_forward",
       "relative_path": "functions/0x1158a.c",
-      "sha256": "738f733e43bdf3145ee58a3b46d51f1bcad89b4feffe196b216095046d6adb2a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e3a7bb6b258a6afa90c453d2533487429813595e310d78be0674ed22ab400a6d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00011180；返回处理结果"
     },
     {
       "address": "0x11594",
@@ -369,9 +372,10 @@
       "mode": "Thumb",
       "qualified_name": "android::Vector<android::String16>::do_move_backward",
       "relative_path": "functions/0x11594.c",
-      "sha256": "830fe24a8ef048d0d0709b8816e8626ca8fbe045b54671b119648d4c8105b1c5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e5c97d469c0268dbbe1954f920c4606d874a4efcf192720fd674f4443e593427",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00011180；返回处理结果"
     },
     {
       "address": "0x1159e",
@@ -380,9 +384,10 @@
       "mode": "Thumb",
       "qualified_name": "android::Vector<android::String16>::do_copy",
       "relative_path": "functions/0x1159e.c",
-      "sha256": "050ec1485aa572dbf91523bb33fe942f51ecdb0135d3bd10749920689270afd9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e8c2593132d9399c979aff95085b97b1b25cbdeb8c8fb98c34a1eb03cd1f6cb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String16::String16；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x115ba",
@@ -391,9 +396,10 @@
       "mode": "Thumb",
       "qualified_name": "android::Vector<android::String16>::do_splat",
       "relative_path": "functions/0x115ba.c",
-      "sha256": "bd5a0bd38cce7124ba69ddeabc1c2fe9f1e902cf641b22c4fc14aaef5733156b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7fe4bb003c0454c91a0bef58b07f42e9c48141aba9ac76c91e336622f657343d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String16::String16；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x115d4",
@@ -402,9 +408,10 @@
       "mode": "Thumb",
       "qualified_name": "android::Vector<android::String16>::do_construct",
       "relative_path": "functions/0x115d4.c",
-      "sha256": "71a6dc3802e1056987a04af9aab5dfa85c48ff22db756020398915be3f5d3cff",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e9ec2e8c294107d42dda5c90a5ecaeed225cd250eb1db322a54bc7ac21c5071f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String16::String16；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x115ec",
@@ -432,9 +439,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1164c.c",
-      "sha256": "35d1f487d72754a4bd74d952ef59510ee90b334ed8f770a981517103286dbc4e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "95f418dc3a9d3f17b3a1f0797fb32c2b2828dd146720ffb7993fb8e1c325a2d1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00011704；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x11664",
@@ -472,9 +480,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x116b4.c",
-      "sha256": "41b5a1a28ef56ed8366e8d2713a83ba1592f6a473bbc43292dfdbe5ace09d97f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6d7436116e2e868b5b4dc5dfebf6af30f6048f4ae1b4cfc76340c962dbe4cabf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x116f8",

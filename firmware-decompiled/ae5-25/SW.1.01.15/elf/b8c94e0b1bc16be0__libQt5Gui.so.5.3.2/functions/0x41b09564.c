@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QChar::toLower、QChar::toUpper 的调用。
+// 功能：实现 alterCharForCapitalization：处理相关业务逻辑；调用 QFontPrivate::alterCharForCapitalization、QChar::toLower、QChar::toUpper，根据条件分支处理，返回处理结果。
 // 名称：alterCharForCapitalization
 // 地址：0x41b09564
 // 组件：libQt5Gui.so.5.3.2

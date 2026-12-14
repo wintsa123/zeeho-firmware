@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 bVar2 与掩码 0x1f 按位与的结果是否为零。
+// 功能：实现 avpriv_dv_frame_profile2：处理相关业务逻辑；操作全局量 LAB_000cc40c、DAT_005b1c14，根据条件分支处理，读写参数对象字段，使用常量 0x1e0、0x1c3、0x35324c53。
 // 名称：avpriv_dv_frame_profile2
 // 地址：0xcc558
 // 组件：libavcodec.so.56.13.100

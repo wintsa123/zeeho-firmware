@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 anycast 地址对象：递减引用，释放关联设备/dst 并 kfree。
 // 名称：aca_put
 // 地址：0xc0698634
 // 组件：Linux

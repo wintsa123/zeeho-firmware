@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 0x2c 处的操作。
+// 功能：实现 __aeabi_unwind_cpp_pr1：处理相关业务逻辑；调用 block、FUN_420d8bf8、FUN_420d89ac、__cxa_type_match、FUN_420d8800，操作全局量 LAB_420d8e84、LAB_420d8e3e，根据条件分支处理，包含循环遍历。
 // 名称：__aeabi_unwind_cpp_pr1
 // 地址：0x420d8fc8
 // 组件：libgcc_s.so.1

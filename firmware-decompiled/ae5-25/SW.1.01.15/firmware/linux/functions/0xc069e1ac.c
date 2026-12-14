@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put、jiffies_to_msecs 的调用。
+// 功能：填充接口的 IFLA_INET6_* 属性集合：包括 IPv6 标志、devconf、MTU、hop_limit、SNMP 统计、组播转发与地址生成模式等子属性。
 // 名称：inet6_fill_ifla6_attrs
 // 地址：0xc069e1ac
 // 组件：Linux

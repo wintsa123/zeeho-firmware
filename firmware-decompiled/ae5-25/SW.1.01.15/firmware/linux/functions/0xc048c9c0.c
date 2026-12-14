@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：迁移 huge 页的 radix tree 映射：校验 mapcount/refcount 与页锁，在 address_space 树中替换槽位为新页并同步 index/mapping 字段
 // 名称：migrate_huge_page_move_mapping
 // 地址：0xc048c9c0
 // 组件：Linux

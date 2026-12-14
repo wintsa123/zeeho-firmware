@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 ClearLastCheckpoint：清理、释放相关资源或注销对象；调用 google::protobuf::DescriptorPool::Tables::ClearLastCheckpoint，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：ClearLastCheckpoint
 // 地址：0x5f898
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined4 *)(_th_chlevel_tbl + uVar9 * 4) 分派处理分支。
+// 功能：实现 th_prev_cell：处理相关业务逻辑；操作全局量 LAB_00011e06、LAB_00011d8a，按多分支选择处理路径，读写参数对象字段，使用常量 0xffffffff。
 // 名称：th_prev_cell
 // 地址：0x11d60
 // 组件：libthai.so.0.1.4

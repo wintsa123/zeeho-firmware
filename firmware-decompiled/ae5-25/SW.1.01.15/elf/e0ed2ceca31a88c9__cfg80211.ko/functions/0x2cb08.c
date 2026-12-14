@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、mutex_lock 的调用。
+// 功能：实现 cfg80211_mgd_wext_giwfreq：处理相关业务逻辑；调用 block、warn_slowpath_null、mutex_lock、mutex_unlock，使用字符串 "net/wireless/wext-sme.c"，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_mgd_wext_giwfreq
 // 地址：0x2cb08
 // 组件：cfg80211.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、逐字节比较两段内存的操作。
+// 功能：实现 compare：检查条件或比较数据并返回判断结果；调用 std::string::compare、strlen、memcmp，根据条件分支处理，返回处理结果。
 // 名称：compare
 // 地址：0x287fb8
 // 组件：libECSDK.so

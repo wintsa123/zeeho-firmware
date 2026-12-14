@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、BIO_clear_flags 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 strlen、BIO_clear_flags、BIO_write、ASN1_object_size、OpenSSLDie，使用字符串 "bio_asn1.c"，并访问全局量 LAB_002348d4，按多分支选择处理路径。
 // 名称：FUN_00234854
 // 地址：0x234854
 // 组件：libECSDK.so

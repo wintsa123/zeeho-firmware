@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、QVariant 的调用。
+// 功能：实现 data：处理相关业务逻辑；调用 QGraphicsItem::data、FUN_41954604、FUN_41960360、FUN_41960e28、FUN_41960526，操作全局量 LAB_4195b3ac，根据条件分支处理，读写参数对象字段。
 // 名称：data
 // 地址：0x4195b35e
 // 组件：libQt5Widgets.so.5.3.2

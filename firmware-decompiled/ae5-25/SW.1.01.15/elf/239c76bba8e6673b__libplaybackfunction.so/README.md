@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 200 · 未确认 34 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 200 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
 原件路径 `filesystems/spsdk/lib/libplaybackfunction.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · type、isSeekable、programNum。以下功能依据静态注释推断。
+共享库 · bitrate、duration、audioTrackNum。以下功能依据静态注释推断。
 
-- [0x13f04](functions/0x13f04.c) 读取并返回 this 偏移 0x20 处的字段。
-- [0x13f44](functions/0x13f44.c) FFmpegMetaData：判断是否为 Seekable。
-- [0x13f58](functions/0x13f58.c) 读取并返回 this 偏移 0x18 处的字段。
+- [0x13f08](functions/0x13f08.c) 实现 bitrate：处理相关业务逻辑；调用 playback::FFmpegMetaData::bitrate，根据条件分支处理，读写参数对象字段，返回处理结果。
+- [0x13f18](functions/0x13f18.c) 实现 duration：处理相关业务逻辑；调用 playback::FFmpegMetaData::duration、\_\_aeabi\_ldivmod，根据条件分支处理，返回处理结果。
+- [0x13f5c](functions/0x13f5c.c) 实现 audioTrackNum：处理相关业务逻辑；调用 playback::FFmpegMetaData::audioTrackNum，根据条件分支处理，读写参数对象字段，返回处理结果。
 
 ## 调用线索
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对可平凡拷贝的 EditType 区间调用 std::copy 搬入未初始化目标并返回尾指针（源为 vector<EditType> 的 const_iterator）。
 // 名称：__uninit_copy<__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType_const*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>,testing::internal::edit_distance::EditType*>
 // 地址：0xd4b82
 // 组件：libtesting-resources.so

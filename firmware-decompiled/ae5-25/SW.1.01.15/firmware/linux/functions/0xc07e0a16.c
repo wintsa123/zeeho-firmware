@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、memcmp 的调用。
+// 功能：解析 cachepolicy= 启动参数(early_cachepolicy)：在 5 个候选策略名(每项32字节，首项 "uncached")中按 strlen/memcmp 匹配，未找到则 printk 错误并令索引为 -1；查当前 CPU 架构，若架构<8 或目标策略与当前索引 DAT_c07f90a4 不同，则用 __clear_cr 清除旧策略对应的控制寄存器位、更新当前策略、v7_flush_kern_cache_all 刷新全部缓存、coprocessor_moveto 写回 SCTLR 并通过 InstructionSynchronizationBarrier 同步指令流；若架构>=8 且策略不支持则 printk 提示；返回0。
 // 名称：early_cachepolicy
 // 地址：0xc07e0a16
 // 组件：Linux

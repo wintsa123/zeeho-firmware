@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfifo_copy_from_user 的调用。
+// 功能：按记录模式从用户空间向 kfifo 写入数据：在 max 限制内处理记录长度并调用 kfifo_copy_from_user，返回 0 或 -EFAULT。
 // 名称：__kfifo_from_user_r
 // 地址：0xc053bc6c
 // 组件：Linux

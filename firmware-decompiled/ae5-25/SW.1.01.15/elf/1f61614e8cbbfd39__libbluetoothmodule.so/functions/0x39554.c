@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：把蓝牙可发现模式布尔值按 SetupStrIdConst::setupBtScanMode 键持久化。
 // 名称：savediscoverMode
 // 地址：0x39554
 // 组件：libbluetoothmodule.so

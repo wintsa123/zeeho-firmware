@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mtd_block_markbad 的调用。
+// 功能：拼接设备标记坏块：把块号换算到对应子设备并调用 mtd_block_markbad。
 // 名称：concat_block_markbad
 // 地址：0xc05a927c
 // 组件：Linux

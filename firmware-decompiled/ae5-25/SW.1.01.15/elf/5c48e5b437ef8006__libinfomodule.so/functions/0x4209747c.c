@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、QtPrivate::RefCount::ref 的调用。
+// 功能：QList<QString> 扩容分离辅助：拷贝旧数据、搬运字符串引用并释放旧数据块。
 // 名称：detach_helper_grow
 // 地址：0x4209747c
 // 组件：libinfomodule.so

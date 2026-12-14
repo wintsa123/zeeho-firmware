@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_test_init、g_test_add_vtable 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 g_test_init、g_test_add_vtable、g_test_run，使用字符串 "/gtester/fixture-test"，返回处理结果。
 // 名称：FUN_0000be7c
 // 地址：0xbe7c
 // 组件：gtester

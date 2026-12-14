@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPointF::toPoint、QWidget::mapToGlobal 的调用。
+// 功能：GridWidget 鼠标拖动处理：根据图标网格命中结果更新被拖控件的全局位置与几何。
 // 名称：mouseMoveEvent
 // 地址：0x41e9cdd0
 // 组件：libcomviews.so.1.0.0

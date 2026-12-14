@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：对非工作守恒（non-work-conserving）qdisc 打印一次性告警：若尚未设置 TCQ_F_WARN_NONWC 标志，则输出 qdisc 名称/句柄告警并置位该标志。
 // 名称：qdisc_warn_nonwc
 // 地址：0xc063f03c
 // 组件：Linux

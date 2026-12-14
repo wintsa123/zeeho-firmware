@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_split_on_char 的调用。
+// 功能：解析 XML 起始标签内部文本：以空格分割，首段作为节点名存入节点，其余段按 = 拆成属性、trim 后追加到属性列表；无有效段或分配失败报 Invalid XML
 // 名称：FUN_00572976
 // 地址：0x572976
 // 组件：libaws-cpp-sdk-core.so

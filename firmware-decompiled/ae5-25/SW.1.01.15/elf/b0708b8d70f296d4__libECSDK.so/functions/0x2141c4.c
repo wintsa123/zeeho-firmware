@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 X509_get_default_cert_area：查询、读取或获取所需数据；使用字符串 "/home/like/workspace/cross/toolchain_armv7/bu…"，返回处理结果。
 // 名称：X509_get_default_cert_area
 // 地址：0x2141c4
 // 组件：libECSDK.so

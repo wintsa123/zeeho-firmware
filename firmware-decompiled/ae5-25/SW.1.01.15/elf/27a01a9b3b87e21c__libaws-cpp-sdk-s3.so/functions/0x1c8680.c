@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：实现 SetAccelerate：设置、写入或发送数据；调用 Aws::S3::Endpoint::S3ClientContextParameters::SetAccelerate、allocator、std::__cxx11::string::string、Aws::Endpoint::ClientContextParameters::SetBooleanParameter、std::__cxx11::string::~string，使用字符串 "Accelerate"，返回处理结果。
 // 名称：SetAccelerate
 // 地址：0x1c8680
 // 组件：libaws-cpp-sdk-s3.so

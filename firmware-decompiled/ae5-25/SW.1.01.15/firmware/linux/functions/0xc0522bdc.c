@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：标记 hctx 进入 tag 忙碌状态：关中断增加 active_queues 计数并处理等待者/空闲状态转换。
 // 名称：__blk_mq_tag_busy
 // 地址：0xc0522bdc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset 的调用。
+// 功能：向支持硬件卸载的网卡驱动删除 u32 knode：构造 tc_cls_u32_offload（command=2 删除），驱动注册了 setup_tc 且选择器未卸载时经 ndo_setup_tc 通知交换机删除对应流表。
 // 名称：u32_remove_hw_knode
 // 地址：0xc06443a4
 // 组件：Linux

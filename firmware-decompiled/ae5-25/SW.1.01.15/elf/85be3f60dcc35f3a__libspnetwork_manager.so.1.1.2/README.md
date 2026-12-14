@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 108 · 未确认 22 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 108 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libspnetwork_manager.so.1.1.2`、`filesystems/spsdk/lib/libspnetwork_manager.so.1.1.3`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · do\_construct、do\_destroy、\~sp。以下功能依据静态注释推断。
+共享库 · do\_splat、do\_move\_forward、do\_move\_backward。以下功能依据静态注释推断。
 
-- [0x13148](functions/0x13148.c) 原样返回传入的 param\_1。
-- [0x1314a](functions/0x1314a.c) 原样返回传入的 param\_1。
-- [0x13168](functions/0x13168.c) 析构 sp 对象。
+- [0x1314c](functions/0x1314c.c) 实现 do\_splat：处理相关业务逻辑；包含循环遍历，读写参数对象字段。
+- [0x13182](functions/0x13182.c) 实现 do\_move\_forward：复制、移动或整理数据；操作全局量 LAB\_00012fa8。
+- [0x1318c](functions/0x1318c.c) 实现 do\_move\_backward：复制、移动或整理数据；操作全局量 LAB\_00012fa8。
 
 ## 调用线索
 

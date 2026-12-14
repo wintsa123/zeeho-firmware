@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_fifo_instance 的调用。
+// 功能：重置 A2DP 解码帧计数并清空/重开 FIFO 通道7。
 // 名称：a2dp_decoder_frames_reset
 // 地址：0x466e4
 // 组件：libbt-ipc.so

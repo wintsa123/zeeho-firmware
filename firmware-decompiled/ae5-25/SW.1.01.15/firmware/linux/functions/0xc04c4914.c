@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、CARRY4 的调用。
+// 功能：oom_score_adj_write：写 /proc/pid/oom_score_adj；arm_copy_from_user 读取至多 12 字节，strim/kstrtoint 解析，值限定在 -1000..1000 内，否则返回 -EINVAL，随后 __set_oom_adj(file,task,val,0) 应用并返回写入字节数。
 // 名称：oom_score_adj_write
 // 地址：0xc04c4914
 // 组件：Linux

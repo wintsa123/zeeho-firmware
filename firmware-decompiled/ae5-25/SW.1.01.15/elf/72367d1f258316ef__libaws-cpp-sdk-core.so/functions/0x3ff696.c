@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::istream::read、std::istream::gcount 的调用。
+// 功能：从 std::istream 读取数据：按请求长度调用 istream::read，用 gcount 得到实际字节数并写回 buffer，遇 eof/fail 设置流状态并返回错误。
 // 名称：ReadImpl
 // 地址：0x3ff696
 // 组件：libaws-cpp-sdk-core.so

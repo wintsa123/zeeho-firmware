@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NAN、SUB41 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 NAN、VectorSignedToFloat、sqrtf、FUN_41b68e74、FUN_41badfb2，操作全局量 LAB_41b6bbce，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41b6b8d4
 // 地址：0x41b6b8d4
 // 组件：libQt5Gui.so.5.3.2

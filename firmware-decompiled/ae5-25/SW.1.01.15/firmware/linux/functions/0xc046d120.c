@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、pagecache_isize_extended 的调用。
+// 功能：更新 inode 大小并截断 pagecache：若旧大小大于新大小则调用 pagecache_isize_extended/truncate_pagecache。
 // 名称：truncate_setsize
 // 地址：0xc046d120
 // 组件：Linux

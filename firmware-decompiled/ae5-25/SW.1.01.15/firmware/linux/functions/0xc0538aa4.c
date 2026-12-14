@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fa_get_part_part_0 的调用。
+// 功能：为 flex_array 的一段元素区间预分配所需的分页 part：校验起止下标是否越界，逐 part 调用分配函数，任一失败返回 -ENOMEM。
 // 名称：flex_array_prealloc
 // 地址：0xc0538aa4
 // 组件：Linux

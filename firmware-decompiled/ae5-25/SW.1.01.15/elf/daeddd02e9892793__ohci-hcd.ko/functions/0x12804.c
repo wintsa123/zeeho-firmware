@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：实现 ohci_bus_suspend：处理相关业务逻辑；调用 disableIRQinterrupts、enableIRQinterrupts、FUN_000126a8、del_timer，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：ohci_bus_suspend
 // 地址：0x12804
 // 组件：ohci-hcd.ko

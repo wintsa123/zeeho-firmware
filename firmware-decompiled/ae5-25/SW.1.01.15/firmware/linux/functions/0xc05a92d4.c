@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mtd_block_isbad 的调用。
+// 功能：拼接设备坏块查询：把块号换算到对应子设备并调用 mtd_block_isbad。
 // 名称：concat_block_isbad
 // 地址：0xc05a92d4
 // 组件：Linux

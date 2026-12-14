@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString::arg 的调用。
+// 功能：节日彩蛋栈添加：按给定索引在栈中查到对应项并将时间值为参数2，随后调用 property_Stack_sync 写回属性。
 // 名称：property_Stack_add
 // 地址：0x146f4c
 // 组件：libdashclustoractivity.so

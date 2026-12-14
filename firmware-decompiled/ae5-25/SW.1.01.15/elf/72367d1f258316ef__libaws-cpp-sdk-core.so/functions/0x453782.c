@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_004536dc、FUN_00453614。
+// 功能：将通道任务序列化后投递到通道所属事件循环执行
 // 名称：aws_channel_schedule_task_now_serialized
 // 地址：0x453782
 // 组件：libaws-cpp-sdk-core.so

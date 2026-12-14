@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::wstring::wstring 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::wstring::wstring、std::__facet_shims::__money_put<wchar_t>，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00260d38
 // 地址：0x260d38
 // 组件：libECSDK.so

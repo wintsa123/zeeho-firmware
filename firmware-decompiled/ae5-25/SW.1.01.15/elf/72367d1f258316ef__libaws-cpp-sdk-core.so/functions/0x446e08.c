@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00446d20。
+// 功能：把 HTTP 方法名字符串映射为枚举值：查全局方法表，未识别方法返回 0
 // 名称：aws_http_str_to_method
 // 地址：0x446e08
 // 组件：libaws-cpp-sdk-core.so

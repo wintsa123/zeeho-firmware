@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 4。
+// 功能：Api_VeData::api_logic_time：当时间类型<4 时按12/24小时制修正小时值并写入车辆信息结构。
 // 名称：api_logic_time
 // 地址：0x1f294
 // 组件：libnipcmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined4 *)(param_1 + 100) 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f4e5f0、FUN_00f1a278、FUN_00f19ce4、FUN_00f4c1e0、FUN_00f4c6f8，使用字符串 "yaffs: Remove object %d from dirty directorie…"，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_00f4e774
 // 地址：0xf4e774
 // 组件：U-Boot

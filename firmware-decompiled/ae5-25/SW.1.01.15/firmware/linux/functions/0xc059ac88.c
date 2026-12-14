@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_end_request、software_udf 的调用。
+// 功能：SCSI IO 完成主体：解析结果与 sense，计算剩余字节，区分完全成功/部分完成/错误，安排重试、结束请求并打印错误。
 // 名称：scsi_io_completion
 // 地址：0xc059ac88
 // 组件：Linux

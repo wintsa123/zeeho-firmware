@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d2i_PKCS8_bio、PEM_def_callback 的调用。
+// 功能：实现 d2i_PKCS8PrivateKey_bio：处理相关业务逻辑；调用 d2i_PKCS8_bio、PEM_def_callback、ERR_put_error、X509_SIG_free、PKCS8_decrypt，使用字符串 "crypto/pem/pem_pk8.c"，根据条件分支处理，返回处理结果。
 // 名称：d2i_PKCS8PrivateKey_bio
 // 地址：0x1279dc
 // 组件：libcrypto.so.1.1

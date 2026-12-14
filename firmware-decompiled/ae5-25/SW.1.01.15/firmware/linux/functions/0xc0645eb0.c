@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、HintPreloadData 的调用。
+// 功能：把 skb 归属到接收 socket：设置 skb->sk 与析构回调 netlink_skb_destructor，原子增加 sk_rmem_alloc，并在启用 memcg 记账时同步扣减 forward_alloc。
 // 名称：netlink_skb_set_owner_r
 // 地址：0xc0645eb0
 // 组件：Linux

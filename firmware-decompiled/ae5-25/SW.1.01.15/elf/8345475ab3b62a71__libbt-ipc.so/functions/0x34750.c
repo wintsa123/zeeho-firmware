@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_get_pwr_schedule、app_is_powered_on 的调用。
+// 功能：综合电源调度、上电状态、忙状态和消息队列判断蓝牙服务是否处于使能状态并输出布尔结果。
 // 名称：BTSrv_isEnabled
 // 地址：0x34750
 // 组件：libbt-ipc.so

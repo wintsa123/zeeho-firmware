@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _test_and_set_bit、HintPreloadData 的调用。
+// 功能：让当前任务借用指定 mm：设置 active_mm、mm_users 引用并切换上下文。
 // 名称：use_mm
 // 地址：0xc0475784
 // 组件：Linux

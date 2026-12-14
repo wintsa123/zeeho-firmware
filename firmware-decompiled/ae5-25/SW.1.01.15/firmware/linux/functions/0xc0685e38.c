@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_state_lookup、ipv4_update_pmtu 的调用。
+// 功能：处理ESP相关ICMP错误：按出错包查xfrm_state，更新PMTU/redirect并释放状态引用。
 // 名称：esp4_err
 // 地址：0xc0685e38
 // 组件：Linux

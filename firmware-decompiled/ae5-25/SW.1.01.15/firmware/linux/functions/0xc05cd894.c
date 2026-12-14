@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的复位路径（usb_stor_pre_reset），调用 mutex_lock。
+// 功能：SCSI EH 复位前回调：获取 usb-storage 的设备互斥锁并返回 0。
 // 名称：usb_stor_pre_reset
 // 地址：0xc05cd894
 // 组件：Linux

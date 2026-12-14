@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 功能：实现 diagnostics_relay_shutdown：清理、释放相关资源或注销对象；调用 plist_new_dict、plist_new_string、plist_dict_set_item、plist_new_bool、FUN_0001a8d8，使用字符串 "Shutdown"，根据条件分支处理，返回处理结果。
 // 名称：diagnostics_relay_shutdown
 // 地址：0x1abf8
 // 组件：libimobiledevice.so

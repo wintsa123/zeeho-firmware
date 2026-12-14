@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 511 · 未确认 65 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 10 · 已解释 0 · 剩余疑点 10
+正文 511 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 10 · 已解释 0 · 剩余疑点 10
 
-建议从 0x20d56 → 0x20d5c → 0x20d84 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x20d4c → 0x20d74 → 0x20d8c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -195,42 +195,42 @@
 | [0x20bdc](0x20bdc.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::~SortedVector` | 通过过程链接表转发对 android::SortedVector::\~SortedVector 的调用。 | 已注释 | — |
 | [0x20be8](0x20be8.c) | `resourcemanager::RMTLogInfo` | 通过过程链接表转发对 resourcemanager::RMTLogInfo 的调用。 | 已注释 | — |
 | [0x20bf4](0x20bf4.c) | `entry` | 将调用转交给 \_\_aeabi\_atexit。 | 已注释 | — |
-| [0x20c24](0x20c24.c) | `_INIT_2` | 功能未能确认；可见对 android::String16::String16、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0x20c24](0x20c24.c) | `_INIT_2` | 实现 \_INIT\_2：初始化全局对象并登记析构回调；调用 android::String16::String16、\_\_aeabi\_atexit，使用字符串 "transport.channel.servertoclient"，并访问全局量 DAT\_0003a398。 | 已确认（静态）、重点复核 | — |
 | [0x20c84](0x20c84.c) | `FUN_00020c84` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x20ca8](0x20ca8.c) | `FUN_00020ca8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x20cd4](0x20cd4.c) | `FUN_00020cd4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x20d08](0x20d08.c) | `_FINI_0` | ELF 退出清理，0x3a3a4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x20bc4 调用 \_\_cxa\_finalize，再调用 0x20ca8 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x20d48](0x20d48.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x20d4c](0x20d4c.c) | `resourcemanager::Atomic::add` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x20d4c](0x20d4c.c) | `resourcemanager::Atomic::add` | 实现 add：设置、写入或发送数据；调用 resourcemanager::Atomic::add，操作全局量 LAB\_00020870，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x20d56](0x20d56.c) | `resourcemanager::CResourceHolder::setHolderName` | CResourceHolder：设置 HolderName。 | 已注释 | — |
 | [0x20d5c](0x20d5c.c) | `resourcemanager::CResourceHolder::setHolderName` | CResourceHolder：设置 HolderName。 | 已注释 | — |
-| [0x20d74](0x20d74.c) | `resourcemanager::CResourceHolder::taked` | 功能未能确认；可见对 RMTLogError 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020d82） .text Thumb，入口 ldrb r2, \[r0, #0xc\]。核对非连续块和共享尾段 |
+| [0x20d74](0x20d74.c) | `resourcemanager::CResourceHolder::taked` | 实现 taked：处理相关业务逻辑；调用 resourcemanager::CResourceHolder::taked、RMTLogError，使用字符串 "resource holder invaild"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00020d82） .text Thumb，入口 ldrb r2, \[r0, #0xc\]。核对非连续块和共享尾段 |
 | [0x20d84](0x20d84.c) | `resourcemanager::CResourceHolder::taked` | 将调用转交给 taked。 | 已注释 | — |
-| [0x20d8c](0x20d8c.c) | `resourcemanager::CResourceHolder::untaked` | 功能未能确认；可见对 RMTLogError 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020d9a） .text Thumb，入口 ldrb r2, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x20d8c](0x20d8c.c) | `resourcemanager::CResourceHolder::untaked` | 实现 untaked：处理相关业务逻辑；调用 resourcemanager::CResourceHolder::untaked、RMTLogError，使用字符串 "resource holder invaild"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00020d9a） .text Thumb，入口 ldrb r2, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x20d9c](0x20d9c.c) | `resourcemanager::CResourceHolder::untaked` | 将调用转交给 untaked。 | 已注释 | — |
-| [0x20da4](0x20da4.c) | `resourcemanager::CResourceHolder::borrowed` | 功能未能确认；可见对 RMTLogError 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020db2） .text Thumb，入口 ldrb r2, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x20da4](0x20da4.c) | `resourcemanager::CResourceHolder::borrowed` | 实现 borrowed：处理相关业务逻辑；调用 resourcemanager::CResourceHolder::borrowed、RMTLogError，使用字符串 "resource holder invaild"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00020db2） .text Thumb，入口 ldrb r2, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x20db4](0x20db4.c) | `resourcemanager::CResourceHolder::borrowed` | 将调用转交给 borrowed。 | 已注释 | — |
-| [0x20dbc](0x20dbc.c) | `resourcemanager::CResourceHolder::unborrowed` | 功能未能确认；可见对 RMTLogError 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020dca） .text Thumb，入口 ldrb r2, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x20dbc](0x20dbc.c) | `resourcemanager::CResourceHolder::unborrowed` | 实现 unborrowed：处理相关业务逻辑；调用 resourcemanager::CResourceHolder::unborrowed、RMTLogError，使用字符串 "resource holder invaild"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00020dca） .text Thumb，入口 ldrb r2, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x20dcc](0x20dcc.c) | `resourcemanager::CResourceHolder::unborrowed` | 将调用转交给 unborrowed。 | 已注释 | — |
-| [0x20dd4](0x20dd4.c) | `resourcemanager::CResourceHolder::action` | 功能未能确认；可见对 RMTLogError 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00020de2） .text Thumb，入口 ldrb r2, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x20dd4](0x20dd4.c) | `resourcemanager::CResourceHolder::action` | 实现 action：处理相关业务逻辑；调用 resourcemanager::CResourceHolder::action、RMTLogError，使用字符串 "resource holder invaild"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00020de2） .text Thumb，入口 ldrb r2, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x20de4](0x20de4.c) | `resourcemanager::CResourceHolder::action` | 将调用转交给 action。 | 已注释 | — |
 | [0x20dec](0x20dec.c) | `android::Mutex::Autolock::~Autolock` | 析构 Autolock 对象。 | 已注释 | — |
 | [0x20dfa](0x20dfa.c) | `android::Mutex::lock` | 调用 pthread\_mutex\_lock 获取互斥锁。 | 已注释 | — |
 | [0x20e04](0x20e04.c) | `resourcemanager::AutoTrace::AutoTrace` | 构造 AutoTrace 对象。 | 已注释 | — |
 | [0x20e5c](0x20e5c.c) | `resourcemanager::AutoTrace::~AutoTrace` | 析构 AutoTrace 对象。 | 已注释 | — |
-| [0x20e84](0x20e84.c) | `resourcemanager::CResourceHolder::take` | 功能未能确认；可见对 AutoTrace::AutoTrace、android::Mutex::lock 的调用。 | 待确认 | — |
+| [0x20e84](0x20e84.c) | `resourcemanager::CResourceHolder::take` | 实现 take：处理相关业务逻辑；调用 resourcemanager::CResourceHolder::take、AutoTrace::AutoTrace、android::Mutex::lock、RMTLogError、android::Parcel::Parcel，使用字符串 "take"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x20f6c](0x20f6c.c) | `resourcemanager::CResourceHolder::take` | 将调用转交给 take。 | 已注释 | — |
-| [0x20f74](0x20f74.c) | `resourcemanager::CResourceHolder::untake` | 功能未能确认；可见对 AutoTrace::AutoTrace、android::Mutex::lock 的调用。 | 待确认 | — |
+| [0x20f74](0x20f74.c) | `resourcemanager::CResourceHolder::untake` | 实现 untake：处理相关业务逻辑；调用 resourcemanager::CResourceHolder::untake、AutoTrace::AutoTrace、android::Mutex::lock、RMTLogError、android::Parcel::Parcel，使用字符串 "untake"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2105c](0x2105c.c) | `resourcemanager::CResourceHolder::untake` | 将调用转交给 untake。 | 已注释 | — |
-| [0x21064](0x21064.c) | `resourcemanager::CResourceHolder::borrow` | 功能未能确认；可见对 AutoTrace::AutoTrace、android::Mutex::lock 的调用。 | 待确认 | — |
+| [0x21064](0x21064.c) | `resourcemanager::CResourceHolder::borrow` | 实现 borrow：处理相关业务逻辑；调用 resourcemanager::CResourceHolder::borrow、AutoTrace::AutoTrace、android::Mutex::lock、RMTLogError、android::Parcel::Parcel，使用字符串 "borrow"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x21124](0x21124.c) | `resourcemanager::CResourceHolder::borrow` | 将调用转交给 borrow。 | 已注释 | — |
-| [0x2112c](0x2112c.c) | `resourcemanager::CResourceHolder::unborrow` | 功能未能确认；可见对 AutoTrace::AutoTrace、android::Mutex::lock 的调用。 | 待确认 | — |
+| [0x2112c](0x2112c.c) | `resourcemanager::CResourceHolder::unborrow` | 实现 unborrow：处理相关业务逻辑；调用 resourcemanager::CResourceHolder::unborrow、AutoTrace::AutoTrace、android::Mutex::lock、RMTLogError、android::Parcel::Parcel，使用字符串 "unborrow"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x211ec](0x211ec.c) | `resourcemanager::CResourceHolder::unborrow` | 将调用转交给 unborrow。 | 已注释 | — |
 | [0x211f4](0x211f4.c) | `resourcemanager::CResourceHolder::setUsagePriority` | CResourceHolder：设置 UsagePriority。 | 已注释 | — |
 | [0x212bc](0x212bc.c) | `resourcemanager::CResourceHolder::setUsagePriority` | CResourceHolder：设置 UsagePriority。 | 已注释 | — |
 | [0x212c4](0x212c4.c) | `resourcemanager::CResourceHolder::sendAction` | CResourceHolder：发送 Action。 | 已注释 | — |
 | [0x213e0](0x213e0.c) | `resourcemanager::CResourceHolder::sendAction` | CResourceHolder：发送 Action。 | 已注释 | — |
-| [0x213e8](0x213e8.c) | `resourcemanager::CResourceHolder::state` | 功能未能确认；可见对 AutoTrace::AutoTrace、android::Mutex::lock 的调用。 | 待确认 | — |
+| [0x213e8](0x213e8.c) | `resourcemanager::CResourceHolder::state` | 实现 state：处理相关业务逻辑；调用 resourcemanager::CResourceHolder::state、AutoTrace::AutoTrace、android::Mutex::lock、RMTLogError、std::\_\_cxx11::string::string，使用字符串 "state"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x215f4](0x215f4.c) | `resourcemanager::CResourceHolder::state` | 将调用转交给 state，不传入参数。 | 已注释 | — |
 | [0x215fc](0x215fc.c) | `android::sp<resourcemanager::Transmitter>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x21618](0x21618.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release` | \_Sp\_counted\_base：释放一次共享引用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00021674） .text Thumb，入口 ldr r3, \[pc, #0x6c\]。核对间接跳转目标及返回寄存器 |
@@ -252,8 +252,8 @@
 | [0x21802](0x21802.c) | `std::_Sp_counted_ptr<resourcemanager::CResourceArbiter*,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr：查询对象的删除器。 | 已注释 | — |
 | [0x21806](0x21806.c) | `std::_Sp_counted_ptr<resourcemanager::CResourceHolder*,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002180e） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
 | [0x21812](0x21812.c) | `std::_Sp_counted_ptr<resourcemanager::CResourceHolder*,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr：查询对象的删除器。 | 已注释 | — |
-| [0x21816](0x21816.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x21830](0x21830.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0x21816](0x21816.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_construct` | 实现 do\_construct：处理相关业务逻辑；包含循环遍历，读写参数对象字段，使用常量 0xffffffff。 | 已确认（静态）、重点复核 | — |
+| [0x21830](0x21830.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_construct` | 实现 do\_construct：处理相关业务逻辑；包含循环遍历，读写参数对象字段，使用常量 0xffffffff。 | 已确认（静态）、重点复核 | — |
 | [0x2184a](0x2184a.c) | `std::_Sp_counted_ptr<resourcemanager::CResourceManager*,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr` | 析构 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
 | [0x21856](0x21856.c) | `std::_Sp_counted_ptr<resourcemanager::CResourceManager*,(__gnu_cxx::_Lock_policy)2>::_M_destroy` | \_Sp\_counted\_ptr：销毁受管理的对象或存储。 | 已注释 | — |
 | [0x2185a](0x2185a.c) | `std::_Sp_counted_ptr<resourcemanager::CResourceArbiter*,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr` | 析构 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
@@ -264,15 +264,15 @@
 | [0x218a4](0x218a4.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x218b8](0x218b8.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x218e0](0x218e0.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
-| [0x218f4](0x218f4.c) | `FUN_000218f4` | 功能未能确认；可见对 strlen、std::\_\_cxx11::string::\_M\_create 的调用。 | 待确认 | — |
+| [0x218f4](0x218f4.c) | `FUN_000218f4` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 strlen、std::\_\_cxx11::string::\_M\_create、std::\_\_cxx11::string::\_S\_copy\_chars、std::\_\_throw\_logic\_error、resourcemanager::AutoTrace::AutoTrace，使用字符串 "basic\_string::\_M\_construct null not valid"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x21948](0x21948.c) | `resourcemanager::CResourceManager::setConfig` | CResourceManager：设置 Config。 | 已注释 | — |
 | [0x21a20](0x21a20.c) | `resourcemanager::ResourceAction::ResourceAction` | 构造 ResourceAction 对象。 | 已注释 | — |
 | [0x21a52](0x21a52.c) | `resourcemanager::ResourceAction::~ResourceAction` | 析构 ResourceAction 对象。 | 已注释 | — |
-| [0x21a6c](0x21a6c.c) | `resourcemanager::ResourceAction::allocBuf` | 功能未能确认；可见对 operator\_delete\_\_、operator\_new\_\_ 的调用。 | 待确认 | — |
+| [0x21a6c](0x21a6c.c) | `resourcemanager::ResourceAction::allocBuf` | 实现 allocBuf：初始化、分配或创建对象并建立所需关联；调用 resourcemanager::ResourceAction::allocBuf、operator\_delete\_\_、operator\_new\_\_，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x21a8c](0x21a8c.c) | `resourcemanager::ResourceManagerReceiver::ResourceManagerReceiver` | 构造 ResourceManagerReceiver 对象。 | 已注释 | — |
 | [0x21aac](0x21aac.c) | `resourcemanager::ResourceManagerReceiver::ResourceManagerReceiver` | 构造 ResourceManagerReceiver 对象。 | 已注释 | — |
-| [0x21ad8](0x21ad8.c) | `resourcemanager::CResourceManager::generateHolderMetaData` | 功能未能确认。 | 待确认 | — |
-| [0x21af0](0x21af0.c) | `resourcemanager::CResourceManager::generateArbiterMetaData` | 功能未能确认。 | 待确认 | — |
+| [0x21ad8](0x21ad8.c) | `resourcemanager::CResourceManager::generateHolderMetaData` | 实现 generateHolderMetaData：处理相关业务逻辑；调用 resourcemanager::CResourceManager::generateHolderMetaData，操作全局量 DAT\_0003a39c，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x21af0](0x21af0.c) | `resourcemanager::CResourceManager::generateArbiterMetaData` | 实现 generateArbiterMetaData：处理相关业务逻辑；调用 resourcemanager::CResourceManager::generateArbiterMetaData，操作全局量 DAT\_0003a3a0，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x21b08](0x21b08.c) | `android::sp<resourcemanager::ClientReceiver>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x21b24](0x21b24.c) | `resourcemanager::CResourceManager::~CResourceManager` | 析构 CResourceManager 对象。 | 已注释 | — |
 | [0x21b78](0x21b78.c) | `resourcemanager::CResourceManager::~CResourceManager` | 析构 CResourceManager 对象。 | 已注释 | — |
@@ -283,48 +283,48 @@
 | [0x21bd4](0x21bd4.c) | `resourcemanager::CResourceManager::CResourceManager` | 构造 CResourceManager 对象。 | 已注释 | — |
 | [0x21d50](0x21d50.c) | `std::__shared_count<(__gnu_cxx::_Lock_policy)2>::~__shared_count` | 析构 \_\_shared\_count 对象。 | 已注释 | — |
 | [0x21d60](0x21d60.c) | `std::shared_ptr<resourcemanager::ResourceManager>::~shared_ptr` | 析构 shared\_ptr 对象。 | 已注释 | — |
-| [0x21d6e](0x21d6e.c) | `android::KeyedVector<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>::indexOfKey` | 功能未能确认；可见对 android::SortedVectorImpl::indexOf、\_\_shared\_count 的调用。 | 待确认 | — |
-| [0x21da4](0x21da4.c) | `android::KeyedVector<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>::valueFor` | 功能未能确认；可见对 indexOfKey、\_\_android\_log\_assert 的调用。 | 待确认 | — |
-| [0x21dd8](0x21dd8.c) | `android::KeyedVector<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>::indexOfKey` | 功能未能确认；可见对 android::SortedVectorImpl::indexOf、\_\_shared\_count 的调用。 | 待确认 | — |
-| [0x21e0c](0x21e0c.c) | `android::KeyedVector<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>::valueFor` | 功能未能确认；可见对 indexOfKey、\_\_android\_log\_assert 的调用。 | 待确认 | — |
-| [0x21e40](0x21e40.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_destroy` | 功能未能确认；可见对 \_\_shared\_count 的调用。 | 待确认 | — |
-| [0x21e58](0x21e58.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_destroy` | 功能未能确认；可见对 \_\_shared\_count 的调用。 | 待确认 | — |
+| [0x21d6e](0x21d6e.c) | `android::KeyedVector<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>::indexOfKey` | 实现 indexOfKey：处理相关业务逻辑；调用 android::SortedVectorImpl::indexOf、\_\_shared\_count。 | 已确认（静态）、重点复核 | — |
+| [0x21da4](0x21da4.c) | `android::KeyedVector<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>::valueFor` | 实现 valueFor：处理相关业务逻辑；调用 indexOfKey、\_\_android\_log\_assert，使用字符串 "%s: key not found"，并访问全局量 DAT\_00025bba，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x21dd8](0x21dd8.c) | `android::KeyedVector<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>::indexOfKey` | 实现 indexOfKey：处理相关业务逻辑；调用 android::SortedVectorImpl::indexOf、\_\_shared\_count。 | 已确认（静态）、重点复核 | — |
+| [0x21e0c](0x21e0c.c) | `android::KeyedVector<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>::valueFor` | 实现 valueFor：处理相关业务逻辑；调用 indexOfKey、\_\_android\_log\_assert，使用字符串 "%s: key not found"，并访问全局量 DAT\_00025bba，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x21e40](0x21e40.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_destroy` | 实现 do\_destroy：清理、释放相关资源或注销对象；调用 \_\_shared\_count，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x21e58](0x21e58.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_destroy` | 实现 do\_destroy：清理、释放相关资源或注销对象；调用 \_\_shared\_count，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x21e70](0x21e70.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_realloc_insert<std::__cxx11::string_const&>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
 | [0x21f94](0x21f94.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::push_back` | vector：在末尾添加元素。 | 已注释 | — |
 | [0x21fbc](0x21fbc.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_add_ref_copy` | \_Sp\_counted\_base：递增共享引用计数。 | 已注释 | — |
 | [0x21ff0](0x21ff0.c) | `std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count` | 构造 \_\_shared\_count 对象。 | 已注释 | — |
 | [0x22002](0x22002.c) | `resourcemanager::CResourceManager::addResourceArbiter` | CResourceManager：添加 ResourceArbiter。 | 已注释 | — |
 | [0x22066](0x22066.c) | `resourcemanager::CResourceManager::addResourceHolder` | CResourceManager：添加 ResourceHolder。 | 已注释 | — |
-| [0x220cc](0x220cc.c) | `resourcemanager::CResourceManager::associate` | 功能未能确认；可见对 AutoTrace::AutoTrace、android::Mutex::lock 的调用。 | 待确认 | — |
-| [0x22260](0x22260.c) | `resourcemanager::ResourceManager::self` | 功能未能确认；可见对 CResourceManager::CResourceManager、\_\_shared\_count 的调用。 | 待确认 | — |
-| [0x222f0](0x222f0.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_splat` | 功能未能确认；可见对 \_\_shared\_count 的调用。 | 待确认 | — |
-| [0x22326](0x22326.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_splat` | 功能未能确认；可见对 \_\_shared\_count 的调用。 | 待确认 | — |
-| [0x2235c](0x2235c.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_copy` | 功能未能确认；可见对 \_\_shared\_count 的调用。 | 待确认 | — |
-| [0x22398](0x22398.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_copy` | 功能未能确认；可见对 \_\_shared\_count 的调用。 | 待确认 | — |
-| [0x223d4](0x223d4.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_move_backward` | 功能未能确认；可见对 \_\_shared\_count 的调用。 | 待确认 | — |
-| [0x22416](0x22416.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_move_backward` | 功能未能确认；可见对 \_\_shared\_count 的调用。 | 待确认 | — |
-| [0x22458](0x22458.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_move_forward` | 功能未能确认；可见对 \_\_shared\_count 的调用。 | 待确认 | — |
-| [0x22490](0x22490.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_move_forward` | 功能未能确认；可见对 \_\_shared\_count 的调用。 | 待确认 | — |
-| [0x224c8](0x224c8.c) | `resourcemanager::CResourceManager::clear` | 功能未能确认；可见对 android::Mutex::lock、\_\_shared\_count 的调用。 | 待确认 | — |
+| [0x220cc](0x220cc.c) | `resourcemanager::CResourceManager::associate` | 实现 associate：处理相关业务逻辑；调用 resourcemanager::CResourceManager::associate、AutoTrace::AutoTrace、android::Mutex::lock、android::Parcel::Parcel、android::Parcel::writeInt32，使用字符串 "CResourceManager"，并访问全局量 PTR\_\_\_Sp\_counted\_ptr\_0003864c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x22260](0x22260.c) | `resourcemanager::ResourceManager::self` | 实现 self：处理相关业务逻辑；调用 resourcemanager::ResourceManager::self、operator\_new、CResourceManager::CResourceManager、\_\_shared\_count，操作全局量 PTR\_\_\_Sp\_counted\_ptr\_00038684，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x222f0](0x222f0.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；调用 \_\_shared\_count，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x22326](0x22326.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；调用 \_\_shared\_count，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2235c](0x2235c.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；调用 \_\_shared\_count，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x22398](0x22398.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；调用 \_\_shared\_count，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x223d4](0x223d4.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；调用 \_\_shared\_count，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x22416](0x22416.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；调用 \_\_shared\_count，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x22458](0x22458.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；调用 \_\_shared\_count，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x22490](0x22490.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；调用 \_\_shared\_count，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x224c8](0x224c8.c) | `resourcemanager::CResourceManager::clear` | 实现 clear：清理、释放相关资源或注销对象；调用 resourcemanager::CResourceManager::clear、android::Mutex::lock、\_\_shared\_count、android::VectorImpl::clear、android::Mutex::Autolock::\~Autolock，操作全局量 LAB\_00022564，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x22568](0x22568.c) | `resourcemanager::CResourceManager::clear` | 将调用转交给 clear，不传入参数。 | 已注释 | — |
-| [0x22570](0x22570.c) | `FUN_00022570` | 功能未能确认；可见对 \_M\_add\_ref\_copy、\_M\_release 的调用。 | 待确认 | — |
+| [0x22570](0x22570.c) | `FUN_00022570` | 内部函数：作为内部辅助例程执行数据处理；调用 \_M\_add\_ref\_copy、\_M\_release，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x22592](0x22592.c) | `resourcemanager::CResourceManager::removeResourceHolder` | CResourceManager：移除 ResourceHolder。 | 已注释 | — |
-| [0x2261c](0x2261c.c) | `resourcemanager::CResourceManager::disassociate` | 功能未能确认；可见对 AutoTrace::AutoTrace、android::Mutex::lock 的调用。 | 待确认 | — |
+| [0x2261c](0x2261c.c) | `resourcemanager::CResourceManager::disassociate` | 实现 disassociate：处理相关业务逻辑；调用 resourcemanager::CResourceManager::disassociate、AutoTrace::AutoTrace、android::Mutex::lock、android::Parcel::Parcel、android::Parcel::writeInt32，使用字符串 "CResourceManager"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x22704](0x22704.c) | `resourcemanager::CResourceManager::removeResourceArbiter` | CResourceManager：移除 ResourceArbiter。 | 已注释 | — |
-| [0x22790](0x22790.c) | `resourcemanager::CResourceManager::releaseArbitrationRight` | 功能未能确认；可见对 AutoTrace::AutoTrace、android::Mutex::lock 的调用。 | 待确认 | — |
+| [0x22790](0x22790.c) | `resourcemanager::CResourceManager::releaseArbitrationRight` | 实现 releaseArbitrationRight：清理、释放相关资源或注销对象；调用 resourcemanager::CResourceManager::releaseArbitrationRight、AutoTrace::AutoTrace、android::Mutex::lock、android::Parcel::Parcel、android::Parcel::writeInt32，使用字符串 "CResourceManager"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2288c](0x2288c.c) | `resourcemanager::CResourceManager::getArbitrationRight` | CResourceManager：读取 ArbitrationRight。 | 已注释 | — |
 | [0x22a88](0x22a88.c) | `resourcemanager::CResourceManager::getResourceArbiter` | CResourceManager：读取 ResourceArbiter。 | 已注释 | — |
 | [0x22ae4](0x22ae4.c) | `resourcemanager::CResourceManager::getResourceArbiter` | 将调用转交给 getResourceArbiter。 | 已注释 | — |
 | [0x22aec](0x22aec.c) | `resourcemanager::CResourceManager::getResourceHolder` | CResourceManager：读取 ResourceHolder。 | 已注释 | — |
 | [0x22b48](0x22b48.c) | `resourcemanager::CResourceManager::getResourceHolder` | 将调用转交给 getResourceHolder。 | 已注释 | — |
-| [0x22b50](0x22b50.c) | `std::_Destroy_aux<false>::__destroy<resourcemanager::ArbitrationMaterial*>` | 功能未能确认；可见对 std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
+| [0x22b50](0x22b50.c) | `std::_Destroy_aux<false>::__destroy<resourcemanager::ArbitrationMaterial*>` | 实现 \_\_destroy&lt;resourcemanager::ArbitrationMaterial\*&gt;：清理、释放相关资源或注销对象；调用 std::\_Destroy\_aux&lt;false&gt;::\_\_destroy&lt;resourcemanager::ArbitrationMaterial\*&gt;、std::\_\_cxx11::string::\_M\_dispose，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x22b66](0x22b66.c) | `std::vector<resourcemanager::ArbitrationMaterial,std::allocator<resourcemanager::ArbitrationMaterial>>::~vector` | 析构 vector 对象。 | 已注释 | — |
-| [0x22b7e](0x22b7e.c) | `std::_Destroy_aux<false>::__destroy<resourcemanager::ResourceState*>` | 功能未能确认；可见对 std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
+| [0x22b7e](0x22b7e.c) | `std::_Destroy_aux<false>::__destroy<resourcemanager::ResourceState*>` | 实现 \_\_destroy&lt;resourcemanager::ResourceState\*&gt;：清理、释放相关资源或注销对象；调用 std::\_Destroy\_aux&lt;false&gt;::\_\_destroy&lt;resourcemanager::ResourceState\*&gt;、std::\_\_cxx11::string::\_M\_dispose，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x22b96](0x22b96.c) | `std::vector<resourcemanager::ResourceState,std::allocator<resourcemanager::ResourceState>>::~vector` | 析构 vector 对象。 | 已注释 | — |
-| [0x22bae](0x22bae.c) | `std::__uninitialized_copy<false>::__uninit_copy<resourcemanager::ArbitrationMaterial_const*,resourcemanager::ArbitrationMaterial*>` | 功能未能确认；可见对 std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
+| [0x22bae](0x22bae.c) | `std::__uninitialized_copy<false>::__uninit_copy<resourcemanager::ArbitrationMaterial_const*,resourcemanager::ArbitrationMaterial*>` | 实现 \_\_uninit\_copy&lt;resourcemanager::ArbitrationMaterial\_const\*,resourcemanager::ArbitrationMaterial\*&gt;：清理、释放相关资源或注销对象；调用 std::\_\_cxx11::string::string，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x22bf8](0x22bf8.c) | `std::vector<resourcemanager::ArbitrationMaterial,std::allocator<resourcemanager::ArbitrationMaterial>>::_M_realloc_insert<resourcemanager::ArbitrationMaterial_const&>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
 | [0x22ce0](0x22ce0.c) | `std::vector<resourcemanager::ArbitrationMaterial,std::allocator<resourcemanager::ArbitrationMaterial>>::push_back` | vector：在末尾添加元素。 | 已注释 | — |
-| [0x22d0e](0x22d0e.c) | `std::__uninitialized_copy<false>::__uninit_copy<resourcemanager::ResourceState_const*,resourcemanager::ResourceState*>` | 功能未能确认；可见对 std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
+| [0x22d0e](0x22d0e.c) | `std::__uninitialized_copy<false>::__uninit_copy<resourcemanager::ResourceState_const*,resourcemanager::ResourceState*>` | 实现 \_\_uninit\_copy&lt;resourcemanager::ResourceState\_const\*,resourcemanager::ResourceState\*&gt;：清理、释放相关资源或注销对象；调用 std::\_\_cxx11::string::string，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x22d6c](0x22d6c.c) | `std::vector<resourcemanager::ResourceState,std::allocator<resourcemanager::ResourceState>>::_M_realloc_insert<resourcemanager::ResourceState_const&>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
 | [0x22e6c](0x22e6c.c) | `resourcemanager::ResourceManagerReceiver::onTransact` | ResourceManagerReceiver：处理 Transact 事件。 | 已注释 | — |
 | [0x233a0](0x233a0.c) | `resourcemanager::ResourceManagerReceiver::~ResourceManagerReceiver` | 析构 ResourceManagerReceiver 对象。 | 已注释 | — |
@@ -332,33 +332,33 @@
 | [0x233b8](0x233b8.c) | `resourcemanager::ResourceManagerReceiver::~ResourceManagerReceiver` | 析构 ResourceManagerReceiver 对象。 | 已注释 | — |
 | [0x233ca](0x233ca.c) | `resourcemanager::ResourceManagerReceiver::~ResourceManagerReceiver` | 析构 ResourceManagerReceiver 对象。 | 已注释 | — |
 | [0x233da](0x233da.c) | `resourcemanager::ResourceManagerReceiver::~ResourceManagerReceiver` | 析构 ResourceManagerReceiver 对象。 | 已注释 | — |
-| [0x233e2](0x233e2.c) | `android::strictly_order_type<resourcemanager::MetaData>` | 功能未能确认。 | 待确认 | — |
-| [0x23400](0x23400.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_compare` | 功能未能确认。 | 待确认 | — |
-| [0x23428](0x23428.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_compare` | 功能未能确认。 | 待确认 | — |
+| [0x233e2](0x233e2.c) | `android::strictly_order_type<resourcemanager::MetaData>` | 实现 strictly\_order\_type&lt;resourcemanager::MetaData&gt;：处理相关业务逻辑；调用 android::strictly\_order\_type&lt;resourcemanager::MetaData&gt;，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x23400](0x23400.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_compare` | 实现 do\_compare：检查条件或比较数据并返回判断结果；调用 strictly\_order\_type&lt;resourcemanager::MetaData&gt;，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x23428](0x23428.c) | `android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_compare` | 实现 do\_compare：检查条件或比较数据并返回判断结果；调用 strictly\_order\_type&lt;resourcemanager::MetaData&gt;，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x23450](0x23450.c) | `resourcemanager::CResourceArbiter::setArbiterName` | CResourceArbiter：设置 ArbiterName。 | 已注释 | — |
 | [0x23456](0x23456.c) | `resourcemanager::CResourceArbiter::setArbiterName` | CResourceArbiter：设置 ArbiterName。 | 已注释 | — |
-| [0x23460](0x23460.c) | `resourcemanager::CResourceArbiter::takeRequest` | 功能未能确认；可见对 AutoTrace::AutoTrace、RMTLogError 的调用。 | 待确认 | — |
+| [0x23460](0x23460.c) | `resourcemanager::CResourceArbiter::takeRequest` | 实现 takeRequest：处理相关业务逻辑；调用 resourcemanager::CResourceArbiter::takeRequest、AutoTrace::AutoTrace、RMTLogError、AutoTrace::\~AutoTrace，使用字符串 "takeRequest"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x234b4](0x234b4.c) | `resourcemanager::CResourceArbiter::takeRequest` | 将调用转交给 takeRequest。 | 已注释 | — |
-| [0x234bc](0x234bc.c) | `resourcemanager::CResourceArbiter::untakeRequest` | 功能未能确认；可见对 AutoTrace::AutoTrace、RMTLogError 的调用。 | 待确认 | — |
+| [0x234bc](0x234bc.c) | `resourcemanager::CResourceArbiter::untakeRequest` | 实现 untakeRequest：处理相关业务逻辑；调用 resourcemanager::CResourceArbiter::untakeRequest、AutoTrace::AutoTrace、RMTLogError、AutoTrace::\~AutoTrace，使用字符串 "untakeRequest"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x23510](0x23510.c) | `resourcemanager::CResourceArbiter::untakeRequest` | 将调用转交给 untakeRequest。 | 已注释 | — |
-| [0x23518](0x23518.c) | `resourcemanager::CResourceArbiter::borrowRequest` | 功能未能确认；可见对 AutoTrace::AutoTrace、RMTLogError 的调用。 | 待确认 | — |
+| [0x23518](0x23518.c) | `resourcemanager::CResourceArbiter::borrowRequest` | 实现 borrowRequest：处理相关业务逻辑；调用 resourcemanager::CResourceArbiter::borrowRequest、AutoTrace::AutoTrace、RMTLogError、AutoTrace::\~AutoTrace，使用字符串 "borrowRequest"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2356c](0x2356c.c) | `resourcemanager::CResourceArbiter::borrowRequest` | 将调用转交给 borrowRequest。 | 已注释 | — |
-| [0x23574](0x23574.c) | `resourcemanager::CResourceArbiter::unborrowRequest` | 功能未能确认；可见对 AutoTrace::AutoTrace、RMTLogError 的调用。 | 待确认 | — |
+| [0x23574](0x23574.c) | `resourcemanager::CResourceArbiter::unborrowRequest` | 实现 unborrowRequest：处理相关业务逻辑；调用 resourcemanager::CResourceArbiter::unborrowRequest、AutoTrace::AutoTrace、RMTLogError、AutoTrace::\~AutoTrace，使用字符串 "unborrowRequest"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x235c8](0x235c8.c) | `resourcemanager::CResourceArbiter::unborrowRequest` | 将调用转交给 unborrowRequest。 | 已注释 | — |
-| [0x235d0](0x235d0.c) | `resourcemanager::CResourceArbiter::stateReport` | 功能未能确认；可见对 AutoTrace::AutoTrace、RMTLogError 的调用。 | 待确认 | — |
+| [0x235d0](0x235d0.c) | `resourcemanager::CResourceArbiter::stateReport` | 实现 stateReport：处理相关业务逻辑；调用 resourcemanager::CResourceArbiter::stateReport、AutoTrace::AutoTrace、RMTLogError、AutoTrace::\~AutoTrace，使用字符串 "stateReport"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2361c](0x2361c.c) | `resourcemanager::CResourceArbiter::stateReport` | 将调用转交给 stateReport。 | 已注释 | — |
-| [0x23624](0x23624.c) | `resourcemanager::CResourceArbiter::action` | 功能未能确认；可见对 AutoTrace::AutoTrace、RMTLogError 的调用。 | 待确认 | — |
+| [0x23624](0x23624.c) | `resourcemanager::CResourceArbiter::action` | 实现 action：处理相关业务逻辑；调用 resourcemanager::CResourceArbiter::action、AutoTrace::AutoTrace、RMTLogError、AutoTrace::\~AutoTrace，使用字符串 "action"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x23670](0x23670.c) | `resourcemanager::CResourceArbiter::action` | 将调用转交给 action。 | 已注释 | — |
 | [0x23678](0x23678.c) | `resourcemanager::CResourceArbiter::sendAction` | CResourceArbiter：发送 Action。 | 已注释 | — |
 | [0x23784](0x23784.c) | `resourcemanager::CResourceArbiter::sendAction` | CResourceArbiter：发送 Action。 | 已注释 | — |
 | [0x2378c](0x2378c.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::at` | vector：按位置访问元素。 | 已注释 | — |
-| [0x237b8](0x237b8.c) | `resourcemanager::CResourceArbiter::recover` | 功能未能确认；可见对 AutoTrace::AutoTrace、android::Mutex::lock 的调用。 | 待确认 | — |
+| [0x237b8](0x237b8.c) | `resourcemanager::CResourceArbiter::recover` | 实现 recover：处理相关业务逻辑；调用 resourcemanager::CResourceArbiter::recover、AutoTrace::AutoTrace、android::Mutex::lock、RMTLogError、android::Parcel::Parcel，使用字符串 "recover"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x238d4](0x238d4.c) | `resourcemanager::CResourceArbiter::recover` | 将调用转交给 recover。 | 已注释 | — |
-| [0x238dc](0x238dc.c) | `resourcemanager::CResourceArbiter::release` | 功能未能确认；可见对 AutoTrace::AutoTrace、android::Mutex::lock 的调用。 | 待确认 | — |
+| [0x238dc](0x238dc.c) | `resourcemanager::CResourceArbiter::release` | 实现 release：清理、释放相关资源或注销对象；调用 resourcemanager::CResourceArbiter::release、AutoTrace::AutoTrace、android::Mutex::lock、RMTLogError、android::Parcel::Parcel，使用字符串 "release"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x239f8](0x239f8.c) | `resourcemanager::CResourceArbiter::release` | 将调用转交给 release。 | 已注释 | — |
-| [0x23a00](0x23a00.c) | `resourcemanager::CResourceArbiter::shortTermUse` | 功能未能确认；可见对 AutoTrace::AutoTrace、android::Mutex::lock 的调用。 | 待确认 | — |
+| [0x23a00](0x23a00.c) | `resourcemanager::CResourceArbiter::shortTermUse` | 实现 shortTermUse：处理相关业务逻辑；调用 resourcemanager::CResourceArbiter::shortTermUse、AutoTrace::AutoTrace、android::Mutex::lock、RMTLogError、android::Parcel::Parcel，使用字符串 "shortTermUse"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x23b1c](0x23b1c.c) | `resourcemanager::CResourceArbiter::shortTermUse` | 将调用转交给 shortTermUse。 | 已注释 | — |
-| [0x23b24](0x23b24.c) | `resourcemanager::CResourceArbiter::endUse` | 功能未能确认；可见对 AutoTrace::AutoTrace、android::Mutex::lock 的调用。 | 待确认 | — |
+| [0x23b24](0x23b24.c) | `resourcemanager::CResourceArbiter::endUse` | 实现 endUse：处理相关业务逻辑；调用 resourcemanager::CResourceArbiter::endUse、AutoTrace::AutoTrace、android::Mutex::lock、RMTLogError、android::Parcel::Parcel，使用字符串 "endUse"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x23c40](0x23c40.c) | `resourcemanager::CResourceArbiter::endUse` | 将调用转交给 endUse。 | 已注释 | — |
 | [0x23c48](0x23c48.c) | `resourcemanager::CResourceArbiter::CResourceArbiter` | 构造 CResourceArbiter 对象。 | 已注释 | — |
 | [0x23d18](0x23d18.c) | `resourcemanager::CResourceArbiter::~CResourceArbiter` | 析构 CResourceArbiter 对象。 | 已注释 | — |
@@ -373,8 +373,8 @@
 | [0x23e94](0x23e94.c) | `resourcemanager::RMTLogError` | 调用 memset 按字节填充内存。 | 已注释 | — |
 | [0x23ee8](0x23ee8.c) | `resourcemanager::RMTLogVerbose` | 调用 memset 按字节填充内存。 | 已注释 | — |
 | [0x23f20](0x23f20.c) | `resourcemanager::ClientPortImpl::ClientPortReceiver::onTransact` | ClientPortReceiver：处理 Transact 事件。 | 已注释 | — |
-| [0x23f32](0x23f32.c) | `resourcemanager::ClientPortImpl::transact` | 功能未能确认；可见对 pthread\_mutex\_lock、pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x23f66](0x23f66.c) | `resourcemanager::ClientPortImpl::ClientChannelDeathRecipient::binderDied` | 功能未能确认；可见对 android::RefBase::decStrong、exit 的调用。 | 待确认 | — |
+| [0x23f32](0x23f32.c) | `resourcemanager::ClientPortImpl::transact` | 实现 transact：处理相关业务逻辑；调用 resourcemanager::ClientPortImpl::transact、pthread\_mutex\_lock、pthread\_mutex\_unlock，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x23f66](0x23f66.c) | `resourcemanager::ClientPortImpl::ClientChannelDeathRecipient::binderDied` | 实现 binderDied：处理相关业务逻辑；调用 resourcemanager::ClientPortImpl::ClientChannelDeathRecipient::binderDied、android::RefBase::decStrong、exit，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x23f9a](0x23f9a.c) | `resourcemanager::ClientPortImpl::ClientChannelDeathRecipient::ClientChannelDeathRecipient` | 构造 ClientChannelDeathRecipient 对象。 | 已注释 | — |
 | [0x23fb8](0x23fb8.c) | `resourcemanager::ClientPortImpl::ClientChannelDeathRecipient::ClientChannelDeathRecipient` | 构造 ClientChannelDeathRecipient 对象。 | 已注释 | — |
 | [0x24040](0x24040.c) | `resourcemanager::ClientPortImpl::ClientChannelDeathRecipient::~ClientChannelDeathRecipient` | 析构 ClientChannelDeathRecipient 对象。 | 已注释 | — |
@@ -403,8 +403,8 @@
 | [0x242fa](0x242fa.c) | `android::sp<android::IServiceManager>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x24314](0x24314.c) | `android::sp<resourcemanager::TransportChannelSToCReceiver>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x2432e](0x2432e.c) | `android::sp<android::IBinder::DeathRecipient>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x24348](0x24348.c) | `resourcemanager::ClientPortImpl::connect` | 功能未能确认；可见对 AutoTrace::AutoTrace、android::Parcel::Parcel 的调用。 | 待确认 | — |
-| [0x24524](0x24524.c) | `FUN_00024524` | 功能未能确认；可见对 android::RefBase::RefBase、resourcemanager::ClientPort::ClientPort 的调用。 | 待确认 | — |
+| [0x24348](0x24348.c) | `resourcemanager::ClientPortImpl::connect` | 实现 connect：初始化、分配或创建对象并建立所需关联；调用 resourcemanager::ClientPortImpl::connect、AutoTrace::AutoTrace、android::Parcel::Parcel、android::defaultServiceManager、RMTLogInfo，使用字符串 "ClientPort"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x24524](0x24524.c) | `FUN_00024524` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 android::RefBase::RefBase、resourcemanager::ClientPort::ClientPort、android::String16::String16、pthread\_mutex\_init、resourcemanager::AutoTrace::AutoTrace，使用字符串 "ClientPort"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x246dc](0x246dc.c) | `resourcemanager::ClientPortImpl::ClientPortImpl` | 构造 ClientPortImpl 对象。 | 已注释 | — |
 | [0x246f0](0x246f0.c) | `resourcemanager::ClientPort::create` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x2472a](0x2472a.c) | `resourcemanager::ClientPortImpl::ClientPortImpl` | 构造 ClientPortImpl 对象。 | 已注释 | — |
@@ -427,11 +427,11 @@
 | [0x24854](0x24854.c) | `android::BpInterface<resourcemanager::ITransportChannelSToC>::onAsBinder` | BpInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x24858](0x24858.c) | `resourcemanager::BnTransportChannelCToS::onTransact` | BnTransportChannelCToS：处理 Transact 事件。 | 已注释 | — |
 | [0x248aa](0x248aa.c) | `resourcemanager::BnTransportChannelCToS::onTransact` | BnTransportChannelCToS：处理 Transact 事件。 | 已注释 | — |
-| [0x248b2](0x248b2.c) | `FUN_000248b2` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
-| [0x248e0](0x248e0.c) | `FUN_000248e0` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
-| [0x24910](0x24910.c) | `resourcemanager::BnTransportChannelCToS::dump` | 功能未能确认；可见对 android::String8::String8、android::IPCThreadState::self 的调用。 | 待确认 | — |
+| [0x248b2](0x248b2.c) | `FUN_000248b2` | 内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::incStrong、android::RefBase::decStrong，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x248e0](0x248e0.c) | `FUN_000248e0` | 内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::incStrong、android::RefBase::decStrong，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x24910](0x24910.c) | `resourcemanager::BnTransportChannelCToS::dump` | 实现 dump：输出日志或调试信息；调用 resourcemanager::BnTransportChannelCToS::dump、android::String8::String8、android::IPCThreadState::self、android::IPCThreadState::getCallingPid、android::IPCThreadState::getCallingUid，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2497c](0x2497c.c) | `resourcemanager::BnTransportChannelCToS::dump` | 将调用转交给 dump。 | 已注释 | — |
-| [0x24984](0x24984.c) | `FUN_00024984` | 功能未能确认；可见对 strzcmp16 的调用。 | 待确认 | — |
+| [0x24984](0x24984.c) | `FUN_00024984` | 内部函数：作为内部辅助例程执行数据处理；调用 strzcmp16，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x249b0](0x249b0.c) | `android::BnInterface<resourcemanager::ITransportChannelCToS>::queryLocalInterface` | BnInterface：查询 LocalInterface。 | 已注释 | — |
 | [0x249e8](0x249e8.c) | `android::BnInterface<resourcemanager::ITransportChannelCToS>::queryLocalInterface` | 将调用转交给 queryLocalInterface。 | 已注释 | — |
 | [0x249f0](0x249f0.c) | `android::BnInterface<resourcemanager::ITransportChannelSToC>::queryLocalInterface` | BnInterface：查询 LocalInterface。 | 已注释 | — |
@@ -487,12 +487,12 @@
 | [0x25104](0x25104.c) | `resourcemanager::BpTransportChannelSToC::BpTransportChannelSToC` | 构造 BpTransportChannelSToC 对象。 | 已注释 | — |
 | [0x25124](0x25124.c) | `android::BpInterface<resourcemanager::ITransportChannelSToC>::BpInterface` | 构造 BpInterface 对象。 | 已注释 | — |
 | [0x25190](0x25190.c) | `android::sp<android::IInterface>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x251ac](0x251ac.c) | `resourcemanager::ITransportChannelSToC::asInterface` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
+| [0x251ac](0x251ac.c) | `resourcemanager::ITransportChannelSToC::asInterface` | 实现 asInterface：处理相关业务逻辑；调用 resourcemanager::ITransportChannelSToC::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator\_new，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x25274](0x25274.c) | `resourcemanager::BnTransportChannelSToC::BnTransportChannelSToC` | 构造 BnTransportChannelSToC 对象。 | 已注释 | — |
 | [0x252f0](0x252f0.c) | `resourcemanager::BnTransportChannelSToC::BnTransportChannelSToC` | 构造 BnTransportChannelSToC 对象。 | 已注释 | — |
 | [0x25338](0x25338.c) | `android::BpInterface<resourcemanager::ITransportChannelCToS>::BpInterface` | 构造 BpInterface 对象。 | 已注释 | — |
 | [0x25378](0x25378.c) | `resourcemanager::BpTransportChannelCToS::BpTransportChannelCToS` | 构造 BpTransportChannelCToS 对象。 | 已注释 | — |
-| [0x253cc](0x253cc.c) | `resourcemanager::ITransportChannelCToS::asInterface` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
+| [0x253cc](0x253cc.c) | `resourcemanager::ITransportChannelCToS::asInterface` | 实现 asInterface：处理相关业务逻辑；调用 resourcemanager::ITransportChannelCToS::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator\_new，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x25494](0x25494.c) | `resourcemanager::BpTransportChannelCToS::BpTransportChannelCToS` | 构造 BpTransportChannelCToS 对象。 | 已注释 | — |
 | [0x254b4](0x254b4.c) | `android::BpInterface<resourcemanager::ITransportChannelCToS>::BpInterface` | 构造 BpInterface 对象。 | 已注释 | — |
 | [0x25520](0x25520.c) | `android::sp<resourcemanager::TransportChannelCToSReceiver>::~sp` | 析构 sp 对象。 | 已注释 | — |

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tjDecompressToYUV2、builtin_strncpy 的调用。
+// 功能：实现 tjDecompress：处理相关业务逻辑；调用 tjDecompressToYUV2、builtin_strncpy、memcpy、tjDecompress2、putenv，使用字符串 "Invalid h"，并访问全局量 DAT_000621d4，根据条件分支处理。
 // 名称：tjDecompress
 // 地址：0x437b8
 // 组件：libturbojpeg.so.0.1.0

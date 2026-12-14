@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_new、EC_POINT_get_affine_coordinates_GFp 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BN_new、EC_POINT_get_affine_coordinates_GFp、BN_bn2hex、FUN_000337a0、s，使用字符串 "%s (%s,%s)"，根据条件分支处理。
 // 名称：FUN_00075a82
 // 地址：0x75a82
 // 组件：hostapd

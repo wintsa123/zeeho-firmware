@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在给定 target 的设备链表按 LUN 查找 sdev，不做引用计数。
 // 名称：__scsi_device_lookup_by_target
 // 地址：0xc059514c
 // 组件：Linux

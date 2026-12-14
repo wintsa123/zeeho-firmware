@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PathPos::ParsePath、x_FindElem 的调用。
+// 功能：实现 FindElem：查询、读取或获取所需数据；调用 ECSDK_MARKUP::CMarkup::FindElem、PathPos::ParsePath、x_FindElem、x_SetPos，根据条件分支处理，返回处理结果。
 // 名称：FindElem
 // 地址：0x18b920
 // 组件：libECSDK.so

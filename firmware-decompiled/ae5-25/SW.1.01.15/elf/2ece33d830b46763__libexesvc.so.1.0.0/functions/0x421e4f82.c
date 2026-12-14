@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：Qt 元类型 spappframework::ModuleManager::ModuleState 的创建回调：operator_new(4) 分配枚举对象，有源复制、无源置 0。
 // 名称：Create
 // 地址：0x421e4f82
 // 组件：libexesvc.so.1.0.0

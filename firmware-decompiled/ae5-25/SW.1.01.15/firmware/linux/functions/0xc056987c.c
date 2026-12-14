@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、mutex_lock 的调用。
+// 功能：注销 misc 设备：检查已注册后从链表移除、销毁设备节点并释放次设备号。
 // 名称：misc_deregister
 // 地址：0xc056987c
 // 组件：Linux

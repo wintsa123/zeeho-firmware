@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pfnblock_flags_mask、disableIRQinterrupts 的调用。
+// 功能：检查一段页帧是否完全隔离：逐页块确认 migratetype 为 MIGRATE_ISOLATE 且页不在 buddy 空闲链，发现未隔离页返回 -EBUSY
 // 名称：test_pages_isolated
 // 地址：0xc048d6bc
 // 组件：Linux

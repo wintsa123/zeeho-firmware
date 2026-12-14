@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_at_eof 的调用。
+// 功能：比较两个 istreambuf_iterator 是否指向同一流缓冲位置/均到 EOF
 // 名称：equal
 // 地址：0x3344fe
 // 组件：libaws-cpp-sdk-core.so

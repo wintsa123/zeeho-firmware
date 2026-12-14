@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：css 延迟释放工作回调：调用子系统的 css_free 回调，释放 percpu_ref、从 cgroup idr 移除并释放关联 kernfs 节点，若为 root css 还处理 rebind/销毁根，最后 kfree css。
 // 名称：css_free_work_fn
 // 地址：0xc0459994
 // 组件：Linux

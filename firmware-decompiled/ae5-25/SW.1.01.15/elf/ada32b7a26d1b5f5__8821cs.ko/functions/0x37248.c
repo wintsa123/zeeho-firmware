@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_my_bssid、_rtw_memcmp 的调用。
+// 功能：实现 OnDeAuth：处理相关业务逻辑；调用 get_my_bssid、_rtw_memcmp、printk、s、del_timer，使用字符串 "%s%sRTW: %s(%s) - Start to Disconnect "，并访问全局量 LAB_000372c4，根据条件分支处理。
 // 名称：OnDeAuth
 // 地址：0x37248
 // 组件：8821cs.ko

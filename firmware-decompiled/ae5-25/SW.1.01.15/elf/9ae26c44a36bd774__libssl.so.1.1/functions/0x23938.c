@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_new_null、ERR_put_error 的调用。
+// 功能：实现 SSL_set_tlsext_use_srtp：设置、写入或发送数据；调用 OPENSSL_sk_new_null、ERR_put_error、strchr、strlen、strncmp，使用字符串 "ssl/d1_srtp.c"，并访问全局量 DAT_000727d4，根据条件分支处理。
 // 名称：SSL_set_tlsext_use_srtp
 // 地址：0x23938
 // 组件：libssl.so.1.1

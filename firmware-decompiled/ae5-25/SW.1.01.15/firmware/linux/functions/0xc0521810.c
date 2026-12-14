@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __blk_mq_complete_request、printk 的调用。
+// 功能：处理 mq 请求超时：仅对已启动请求调用 mq_ops->timeout 回调并处理返回值（1 完成、2 重设定时器并清状态、0 保持、其它打印错误），无回调时重设定时器。
 // 名称：blk_mq_rq_timed_out
 // 地址：0xc0521810
 // 组件：Linux

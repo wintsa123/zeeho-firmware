@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02e44926。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02e44926、FUN_ram_02d1aff2，使用字符串 "==pV656IN_BlackScreen_Remove:%d "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02d29dc0
 // 地址：0x2d29dc0
 // 组件：eCos

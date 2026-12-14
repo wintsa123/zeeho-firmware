@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __do_once_start、get_random_bytes 的调用。
+// 功能：计算 UDP 接收哈希：通过 do_once 懒初始化随机种子，将网络命名空间、源/目的地址与端口混合后异或地址前缀，输出用于 ehash 桶选择的 32 位散列。
 // 名称：udp_ehashfn
 // 地址：0xc0672230
 // 组件：Linux

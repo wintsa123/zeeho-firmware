@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：判断 dentry p 是否为 ancestor 的祖先：沿 p->d_parent 逐级向上比较，命中 ancestor 返回 1，否则 0。
 // 名称：d_ancestor
 // 地址：0xc04a1e94
 // 组件：Linux

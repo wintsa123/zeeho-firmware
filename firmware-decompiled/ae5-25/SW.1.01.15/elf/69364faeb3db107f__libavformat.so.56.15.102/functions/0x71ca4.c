@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、SUB84 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 VectorSignedToFloat、FUN_000ad8a4、FUN_000adc20、av_tree_find、av_log，使用字符串 "%llu-%llu %lld-%lld "，并访问全局量 LAB_00071690_1，根据条件分支处理。
 // 名称：FUN_00071ca4
 // 地址：0x71ca4
 // 组件：libavformat.so.56.15.102

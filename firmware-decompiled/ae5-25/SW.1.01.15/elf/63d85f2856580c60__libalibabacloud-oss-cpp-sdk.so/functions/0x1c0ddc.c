@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、std::__cxx11::string::string 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001c4480、vector、std::__cxx11::string::string，操作全局量 PTR_FUN_001c3f18_1_00271ef8，读写参数对象字段，返回处理结果。
 // 名称：FUN_001c0ddc
 // 地址：0x1c0ddc
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_end_of_queue_search、rtw_hal_mgmt_xmitframe_enqueue 的调用。
+// 功能：实现 wakeup_sta_to_xmit：处理相关业务逻辑；调用 rtw_end_of_queue_search、rtw_hal_mgmt_xmitframe_enqueue、rtw_hal_xmitframe_enqueue、rtw_tim_map_is_set、rtw_tim_map_clear，使用字符串 "%s%sRTW: %s alive check "，并访问全局量 LAB_000598b4，根据条件分支处理。
 // 名称：wakeup_sta_to_xmit
 // 地址：0x59818
 // 组件：8821cs.ko

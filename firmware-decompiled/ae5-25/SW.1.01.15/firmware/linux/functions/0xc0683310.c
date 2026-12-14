@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、software_udf 的调用。
+// 功能：GRE GSO分段：验证GRE头并剥离，设置内层协议/校验和，调用skb_mac_gso_segment分段后恢复GRE头。
 // 名称：gre_gso_segment
 // 地址：0xc0683310
 // 组件：Linux

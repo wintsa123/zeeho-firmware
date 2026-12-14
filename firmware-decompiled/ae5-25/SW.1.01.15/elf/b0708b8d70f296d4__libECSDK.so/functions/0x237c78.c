@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、locale::id::_M_id 的调用。
+// 功能：实现 _M_install_cache：构造异常对象并抛出异常；调用 block、std::locale::_Impl::_M_install_cache、DataMemoryBarrier、__cxa_guard_acquire、__cxa_guard_release，操作全局量 DAT_00374034、DAT_00374050，根据条件分支处理，包含循环遍历。
 // 名称：_M_install_cache
 // 地址：0x237c78
 // 组件：libECSDK.so

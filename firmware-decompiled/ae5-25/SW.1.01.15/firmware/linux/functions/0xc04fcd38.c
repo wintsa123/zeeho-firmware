@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、__memzero 的调用。
+// 功能：semctl 加锁路径：写锁下获取集合并核对权限；IPC_RMID 时遍历 pending 队列唤醒等待者并 call_rcu 释放，IPC_SET 时更新权限并切换普通/复杂模式，IPC_STAT 时复制 semid64_ds。
 // 名称：semctl_down
 // 地址：0xc04fcd38
 // 组件：Linux

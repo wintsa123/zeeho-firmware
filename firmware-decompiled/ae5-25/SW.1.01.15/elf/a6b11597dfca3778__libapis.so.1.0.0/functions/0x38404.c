@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 access、builtin_memcpy 的调用。
+// 功能：OTAControl::upgradeSystem()：若 GEMINI_PACK.BIN 存在，构造 CFCP 升级帧（0xFE 0x5A 0xAA 0xA5 + 升级命令 + 长度/序列字段 + 校验和），属性设置 persist.sys.upgrade 并通过 DataSaveControl 保存 persist.sys.TBOX_newVersion=0，调用 start_upgrade 后最多 3 次打开 /dev/cfmoto_cfcp 并 ioctl(0x4544) 下发；失败打印 errno。
 // 名称：upgradeSystem
 // 地址：0x38404
 // 组件：libapis.so.1.0.0

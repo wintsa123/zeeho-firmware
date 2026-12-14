@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的分配路径（blk_mq_alloc_tag_set），调用 kmem_cache_alloc、blk_mq_map_queues、__mutex_init。
+// 功能：分配并初始化 tag set：kmem_cache_alloc 分配结构、初始化 tag_list_lock 互斥锁、调用 blk_mq_map_queues 设置 cpu mask、为每个 hw 队列建立请求映射，失败回滚。
 // 名称：blk_mq_alloc_tag_set
 // 地址：0xc0520fec
 // 组件：Linux

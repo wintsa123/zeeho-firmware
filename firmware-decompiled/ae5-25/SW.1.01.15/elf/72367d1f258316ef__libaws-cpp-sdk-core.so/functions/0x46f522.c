@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_current_clock_time 的调用。
+// 功能：记录 TLS 协商结束时间，按结果把协商状态置为完成或失败
 // 名称：aws_on_tls_negotiation_completed
 // 地址：0x46f522
 // 组件：libaws-cpp-sdk-core.so

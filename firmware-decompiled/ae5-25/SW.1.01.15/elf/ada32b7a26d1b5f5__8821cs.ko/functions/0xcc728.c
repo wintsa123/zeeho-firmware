@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_basic_dbg_msg_linked 的调用。
+// 功能：实现 phydm_basic_dbg_message：输出日志或调试信息；调用 printk、phydm_basic_dbg_msg_linked、duration、NHM_Rpt，使用字符串 "%s%sRTW: [PHYDM] [%s] System up time: ((%d se…"，并访问全局量 LAB_000cc762，根据条件分支处理。
 // 名称：phydm_basic_dbg_message
 // 地址：0xcc728
 // 组件：8821cs.ko

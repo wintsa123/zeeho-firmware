@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MD5_Init、__tls_get_addr 的调用。
+// 功能：哈希抽象层：初始化底层 MD5/SHA 摘要上下文；主要调用 MD5_Init、SHA1_Init、SHA224_Init、SHA256_Init；失败返回 -1，成功返回 0。
 // 名称：FUN_0050ea90
 // 地址：0x50ea90
 // 组件：libaws-cpp-sdk-core.so

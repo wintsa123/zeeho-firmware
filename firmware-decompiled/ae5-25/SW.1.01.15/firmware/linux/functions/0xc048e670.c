@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_zspage_mapping_part_0、mmiocpy 的调用。
+// 功能：zsmalloc 页迁移回调：为新页建立 pages 链并复制 zspage/对象数据，更新 handle 的页指针与 class 字段，把 zspage putback 并唤醒等待者
 // 名称：zs_page_migrate
 // 地址：0xc048e670
 // 组件：Linux

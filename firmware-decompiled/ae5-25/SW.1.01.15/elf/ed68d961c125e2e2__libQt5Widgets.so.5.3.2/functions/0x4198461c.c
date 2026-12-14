@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::freeNode、QHashData::hasShrunk 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_4198853c、operator_new、FUN_419865f0、FUN_41986962、FUN_4198206e，操作全局量 PTR_FUN_41986734_1_41a281f0、LAB_41984744，根据条件分支处理，包含循环遍历。
 // 名称：FUN_4198461c
 // 地址：0x4198461c
 // 组件：libQt5Widgets.so.5.3.2

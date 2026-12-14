@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 close 的调用。
+// 功能：实现 direct_log_deinit：清理、释放相关资源或注销对象；调用 close，读写参数对象字段，返回处理结果。
 // 名称：direct_log_deinit
 // 地址：0x1ff28
 // 组件：libdirect-1.6.so.0.3.0

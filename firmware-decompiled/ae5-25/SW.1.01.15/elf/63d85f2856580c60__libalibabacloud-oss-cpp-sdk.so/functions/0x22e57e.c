@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 iVar1 != 0。
+// 功能：实现 _M_is_awk：检查条件或比较数据并返回判断结果；调用 std::__detail::_ScannerBase::_M_is_awk，返回处理结果。
 // 名称：_M_is_awk
 // 地址：0x22e57e
 // 组件：libalibabacloud-oss-cpp-sdk.so

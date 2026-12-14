@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBitArray::resize、QRect::contains 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418b4b20、FUN_419339a4、QBitArray::resize、FUN_419359b0、FUN_419353d4，操作全局量 LAB_41934170、LAB_41934132，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41933ff2
 // 地址：0x41933ff2
 // 组件：libQt5Widgets.so.5.3.2

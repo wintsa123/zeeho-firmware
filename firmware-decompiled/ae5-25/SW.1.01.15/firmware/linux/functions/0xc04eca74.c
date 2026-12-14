@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、start_creating 的调用。
+// 功能：debugfs 创建普通文件核心实现：必要时补全 S_IFREG 标志，start_creating 建立 dentry，分配 inode 并填入模式、i_private 与 fops，d_instantiate 后解锁并发出 fsnotify 事件。
 // 名称：__debugfs_create_file
 // 地址：0xc04eca74
 // 组件：Linux

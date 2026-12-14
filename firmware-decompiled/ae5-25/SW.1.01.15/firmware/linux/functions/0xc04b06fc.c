@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、SBORROW4 的调用。
+// 功能：提交页内与写入区间重叠的块缓冲区为脏：先校验页已锁定，遍历 buffer_head 链，对重叠块置 BH_Dirty 并调用 mark_buffer_dirty，所有缓冲区均被覆盖时在页标志置 PG_uptodate
 // 名称：__block_commit_write.constprop.0
 // 地址：0xc04b06fc
 // 组件：Linux

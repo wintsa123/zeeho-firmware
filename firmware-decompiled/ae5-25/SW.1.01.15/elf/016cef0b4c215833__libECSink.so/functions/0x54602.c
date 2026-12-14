@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VideoFocusECEvent::classname_abi_cxx11_、string 的调用。
+// 功能：实现 externalEvent：处理相关业务逻辑；调用 OALVideoSink::externalEvent、VideoFocusECEvent::classname_abi_cxx11_、std::__cxx11::string::~string、ConnectedBtAddressECEvent::classname_abi_cxx11_、printf，使用字符串 "[js] setBtMac car mac = %s, phone mac = %s "，根据条件分支处理，包含循环遍历。
 // 名称：externalEvent
 // 地址：0x54602
 // 组件：libECSink.so

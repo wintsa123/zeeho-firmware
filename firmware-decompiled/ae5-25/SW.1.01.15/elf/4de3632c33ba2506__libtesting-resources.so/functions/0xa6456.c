@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、string 的调用。
+// 功能：分配并构造一个测试套件记录对象（复制名称和 CodeLocation，设置标志为 1）。
 // 名称：FUN_000a6456
 // 地址：0xa6456
 // 组件：libtesting-resources.so

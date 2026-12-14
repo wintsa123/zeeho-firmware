@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：实现 dm_sm_remote_ssp_controller_support：处理相关业务逻辑；调用 FUN_00264fa4、FUN_00264e04、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：dm_sm_remote_ssp_controller_support
 // 地址：0x26554c
 // 组件：libGbtsTask.so

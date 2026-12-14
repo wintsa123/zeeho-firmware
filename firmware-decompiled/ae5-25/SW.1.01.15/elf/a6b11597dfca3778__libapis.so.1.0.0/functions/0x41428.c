@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 findNode、QList 的调用。
+// 功能：QHash<QString,QStringList>::value(QString const&) const：哈希为空或未找到键时返回空 QStringList（shared_null），找到时返回对应 QStringList 的副本。
 // 名称：value
 // 地址：0x41428
 // 组件：libapis.so.1.0.0

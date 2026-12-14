@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::QByteArray、QHashData::nextNode 的调用。
+// 功能：实现 supportedImageFormats：处理相关业务逻辑；调用 QImageReader::supportedImageFormats、QByteArray::QByteArray、FUN_41af9778、FUN_41adc2cc、FUN_41af7d1c，操作全局量 DAT_41bebb10，根据条件分支处理，包含循环遍历。
 // 名称：supportedImageFormats
 // 地址：0x41af816c
 // 组件：libQt5Gui.so.5.3.2

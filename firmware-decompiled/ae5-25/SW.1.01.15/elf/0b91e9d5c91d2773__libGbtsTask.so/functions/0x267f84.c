@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tbdaddr_copy_from_public_bd_addr、dm_acl_find_by_tbdaddr_acl_type 的调用。
+// 功能：实现 dm_sm_hci_user_confirmation_request：处理相关业务逻辑；调用 tbdaddr_copy_from_public_bd_addr、dm_acl_find_by_tbdaddr_acl_type、FUN_00264fec、ap_is_log_enable、get_log_level，使用字符串 "%s dm_sm_user_conf_decide:%d"，并访问全局量 LAB_002680d8，根据条件分支处理。
 // 名称：dm_sm_hci_user_confirmation_request
 // 地址：0x267f84
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlPatterncompile、__xmlGenericError 的调用。
+// 功能：实现 xmlTextReaderPreservePattern：处理相关业务逻辑；调用 xmlPatterncompile、__xmlGenericError、__xmlGenericErrorContext，使用字符串 "xmlMalloc failed ! "，并访问全局量 LAB_00091184，根据条件分支处理。
 // 名称：xmlTextReaderPreservePattern
 // 地址：0x91176
 // 组件：libxml2.so.2.7.8

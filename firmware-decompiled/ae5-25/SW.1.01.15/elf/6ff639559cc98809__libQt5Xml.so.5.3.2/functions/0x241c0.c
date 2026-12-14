@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::clear、QString::left 的调用。
+// 功能：实现 processName：解析输入并执行相应处理流程；调用 QXmlNamespaceSupport::processName、QString::clear、QString::left、uri、FUN_00021dbe，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：processName
 // 地址：0x241c0
 // 组件：libQt5Xml.so.5.3.2

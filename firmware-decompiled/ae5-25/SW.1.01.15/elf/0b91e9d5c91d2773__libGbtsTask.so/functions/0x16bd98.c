@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtAvrcpUtilGetConnFromL2caCid、CsrSchedTimerCancel 的调用。
+// 功能：实现 CsrBtAvrcpCmL2caDisconnectIndHandler：清理、释放相关资源或注销对象；调用 CsrBtAvrcpUtilGetConnFromL2caCid、CsrSchedTimerCancel、CsrBtCmLogicalChannelTypeReq_struct、CsrBtCmMsgTransport、CsrBtAvrcpImagingFlushPendingMsgs，操作全局量 LAB_0016be3c、LAB_0016bdf8，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvrcpCmL2caDisconnectIndHandler
 // 地址：0x16bd98
 // 组件：libGbtsTask.so

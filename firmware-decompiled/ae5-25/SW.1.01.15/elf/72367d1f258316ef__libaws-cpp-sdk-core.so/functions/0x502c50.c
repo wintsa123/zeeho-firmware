@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：Diffie-Hellman 密钥交换：检查 DH 公钥非零且参数长度合法；主要调用 BN_is_zero；返回计算结果或状态码。
 // 名称：FUN_00502c50
 // 地址：0x502c50
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_css_set、dec_ucount 的调用。
+// 功能：释放 cgroup 命名空间：释放其 css_set 引用、扣减用户计数、归还 proc inode 号，最后 kfree 整个 cgroup_namespace 结构。
 // 名称：free_cgroup_ns
 // 地址：0xc0457e48
 // 组件：Linux

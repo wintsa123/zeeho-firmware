@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_sample_fmt_is_planar、av_get_bytes_per_sample 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 av_sample_fmt_is_planar、av_get_bytes_per_sample、av_realloc、av_adler32_update、av_get_channel_layout_string，使用字符串 "NOPT"，并访问全局量 LAB_0002ba78，按多分支选择处理路径。
 // 名称：FUN_0002b9b8
 // 地址：0x2b9b8
 // 组件：libavfilter.so.5.2.103

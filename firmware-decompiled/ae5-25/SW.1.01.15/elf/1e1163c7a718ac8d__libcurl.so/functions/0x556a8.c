@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001cf0c、FUN_0001debc、FUN_00020dc4、FUN_00053c14、FUN_000554a8，使用字符串 "SSL connection timeout"，并访问全局量 LAB_000556ec，根据条件分支处理。
 // 名称：FUN_000556a8
 // 地址：0x556a8
 // 组件：libcurl.so

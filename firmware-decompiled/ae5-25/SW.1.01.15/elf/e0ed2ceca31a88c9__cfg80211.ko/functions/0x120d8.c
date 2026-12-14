@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_pull、software_udf 的调用。
+// 功能：实现 ieee80211_data_from_8023：处理相关业务逻辑；调用 skb_pull、software_udf、pskb_expand_head、skb_push、memcpy，操作全局量 LAB_000121f6，按多分支选择处理路径，读写参数对象字段。
 // 名称：ieee80211_data_from_8023
 // 地址：0x120d8
 // 组件：cfg80211.ko

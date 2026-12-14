@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::ensurePolished、QWidget::style 的调用。
+// 功能：实现 minimumSizeHint：检查条件或比较数据并返回判断结果；调用 QCalendarWidget::minimumSizeHint、QWidget::ensurePolished、QWidget::style、horizontalHeaderFormat、FUN_418c5804，操作全局量 DAT_419a2a17，根据条件分支处理，包含循环遍历。
 // 名称：minimumSizeHint
 // 地址：0x418c5b3c
 // 组件：libQt5Widgets.so.5.3.2

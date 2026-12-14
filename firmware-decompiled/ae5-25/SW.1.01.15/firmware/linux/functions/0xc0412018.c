@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DMA的分配路径（__dma_alloc），调用 dev_warn、dma_set_coherent_mask、kmem_cache_alloc。
+// 功能：一致性 DMA 分配核心：校验 DMA mask 与偏移，分配管理结构、选择池/cma/remap 分配器、生成设备 DMA 地址并登记到全局链表
 // 名称：__dma_alloc
 // 地址：0xc0412018
 // 组件：Linux

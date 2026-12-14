@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：转发统计处理器回调：把处理器对象及三个传入参数直接交给其 vtable 首个函数处理。
 // 名称：aws_crt_statistics_handler_process_statistics
 // 地址：0x56dd0c
 // 组件：libaws-cpp-sdk-core.so

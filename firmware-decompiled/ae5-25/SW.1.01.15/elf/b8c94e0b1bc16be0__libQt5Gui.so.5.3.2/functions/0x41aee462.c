@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 availableGeometry：处理相关业务逻辑；调用 QScreen::availableGeometry，返回处理结果。
 // 名称：availableGeometry
 // 地址：0x41aee462
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_handle_as_unknown 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 png_handle_as_unknown。
 // 名称：FUN_000153c4
 // 地址：0x153c4
 // 组件：libpng16.so.16.2.0

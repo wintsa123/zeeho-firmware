@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、smpboot_destroy_threads 的调用。
+// 功能：注销每 CPU 线程组：加锁销毁全部线程并置为 STOPPED 状态，解锁返回。
 // 名称：smpboot_unregister_percpu_thread
 // 地址：0xc0431d5c
 // 组件：Linux

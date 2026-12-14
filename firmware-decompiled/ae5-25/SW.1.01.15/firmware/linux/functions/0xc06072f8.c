@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：查找 HID 设备中的 LED 输出字段：遍历 report 链表与字段 usage，命中 LED 类型字段返回该字段指针，未找到返回 0。
 // 名称：hidinput_get_led_field
 // 地址：0xc06072f8
 // 组件：Linux

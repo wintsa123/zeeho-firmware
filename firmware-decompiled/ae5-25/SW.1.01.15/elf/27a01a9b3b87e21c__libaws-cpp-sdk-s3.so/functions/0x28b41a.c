@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 string、std::__cxx11::string::string 的调用。
+// 功能：内部函数：作为内部辅助例程处理AWS SDK 请求处理相关逻辑；调用 FUN_001fc4d8、std::__cxx11::string::~string、std::__cxx11::string::string，包含循环遍历，返回处理结果。
 // 名称：FUN_0028b41a
 // 地址：0x28b41a
 // 组件：libaws-cpp-sdk-s3.so

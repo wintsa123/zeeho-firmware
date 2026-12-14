@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isActive 的调用。
+// 功能：实现 device：处理相关业务逻辑；调用 QPainter::device、isActive，根据条件分支处理，返回处理结果。
 // 名称：device
 // 地址：0x41b86534
 // 组件：libQt5Gui.so.5.3.2

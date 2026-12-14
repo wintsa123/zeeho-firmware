@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRspec_lengthIndicator、QRinput_estimateBitsModeNum 的调用。
+// 功能：自动分段主循环：逐段判定字符类型并按数字/字母数字/8 位/汉字分别切分后入队 QRinput。
 // 名称：FUN_41eaa414
 // 地址：0x41eaa414
 // 组件：libcomviews.so.1.0.0

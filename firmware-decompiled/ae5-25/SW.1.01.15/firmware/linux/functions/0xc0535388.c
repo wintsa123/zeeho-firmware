@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skip_spaces、skip_atoi 的调用。
+// 功能：内核 sscanf 实现：解析格式串并按 %d/%x/%s/%n 等转换填充参数
 // 名称：vsscanf
 // 地址：0xc0535388
 // 组件：Linux

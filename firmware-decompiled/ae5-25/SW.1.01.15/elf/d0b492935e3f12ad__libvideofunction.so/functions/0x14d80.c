@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IPC_FunctionCall、memcpy 的调用。
+// 功能：实现 EIPC_FunctionCall：处理相关业务逻辑；调用 IPC_FunctionCall、pthread_mutex_lock、memcpy、pthread_mutex_unlock、printf，使用字符串 "plz call EIPC_Init first. "，并访问全局量 DAT_0002719c，根据条件分支处理。
 // 名称：EIPC_FunctionCall
 // 地址：0x14d80
 // 组件：libvideofunction.so

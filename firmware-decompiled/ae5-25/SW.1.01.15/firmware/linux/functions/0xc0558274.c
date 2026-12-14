@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的插入路径（tty_insert_flip_string_fixed_flag），调用 __tty_buffer_request_room。
+// 功能：以固定 flag 向 flip buffer 写入字符串：循环分段最多 0x700 字节，复制数据并批量填充同一标志字节
 // 名称：tty_insert_flip_string_fixed_flag
 // 地址：0xc0558274
 // 组件：Linux

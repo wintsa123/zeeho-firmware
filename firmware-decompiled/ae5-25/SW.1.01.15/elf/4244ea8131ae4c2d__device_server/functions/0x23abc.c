@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::RefBase、android::String8::String8 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 block、android::RefBase::RefBase、android::String8::String8、string、regcomp，使用字符串 "mPatten.string()"，并访问全局量 DAT_00042828，根据条件分支处理。
 // 名称：FUN_00023abc
 // 地址：0x23abc
 // 组件：device_server

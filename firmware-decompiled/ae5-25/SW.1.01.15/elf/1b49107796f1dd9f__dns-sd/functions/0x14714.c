@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getaddrinfo、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 getaddrinfo、memcpy、fprintf、freeaddrinfo，使用字符串 "getaddrinfo error %d for %s"，根据条件分支处理。
 // 名称：FUN_00014714
 // 地址：0x14714
 // 组件：dns-sd

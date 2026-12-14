@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alpha_map_clone、alpha_map_free 的调用。
+// 功能：实现 trie_new：初始化、分配或创建对象并建立所需关联；调用 malloc、alpha_map_clone、FUN_00010cc8、FUN_0001143c、FUN_00010dac，根据条件分支处理，返回处理结果。
 // 名称：trie_new
 // 地址：0x118b0
 // 组件：libdatrie.so.1.0.2

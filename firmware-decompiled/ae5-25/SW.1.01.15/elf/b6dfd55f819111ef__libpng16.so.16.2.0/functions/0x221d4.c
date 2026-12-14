@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_free_data、png_malloc_warn 的调用。
+// 功能：实现 png_set_hIST：设置、写入或发送数据；调用 png_free_data、png_malloc_warn、png_warning，使用字符串 "Insufficient memory for hIST chunk data"，根据条件分支处理，包含循环遍历。
 // 名称：png_set_hIST
 // 地址：0x221d4
 // 组件：libpng16.so.16.2.0

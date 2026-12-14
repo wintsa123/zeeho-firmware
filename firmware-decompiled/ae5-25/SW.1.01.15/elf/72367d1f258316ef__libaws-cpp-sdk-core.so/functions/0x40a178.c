@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_c_str、aws_json_value_get_from_object 的调用。
+// 功能：解析 IAM 实例配置文件 JSON：读取 LastUpdated、InstanceProfileArn、InstanceProfileId 字符串及 ISO8601 时间并写入结果，缺字段时记录日志。
 // 名称：FUN_0040a178
 // 地址：0x40a178
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、__isoc99_sscanf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_0003cbfc、FUN_0003cbcc、FUN_0003cc00、getenv、__isoc99_sscanf，使用字符串 "JPEGMEM"，并访问全局量 LAB_0003c0dc_1，根据条件分支处理。
 // 名称：FUN_0003ca8c
 // 地址：0x3ca8c
 // 组件：libturbojpeg.so.0.1.0

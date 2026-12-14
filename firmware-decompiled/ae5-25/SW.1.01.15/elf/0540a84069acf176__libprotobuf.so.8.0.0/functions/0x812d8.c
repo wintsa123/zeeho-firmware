@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::LogMessage::LogMessage、FindLastLessOrEqual 的调用。
+// 功能：实现 AddSymbol：设置、写入或发送数据；调用 internal::LogMessage::LogMessage、FindLastLessOrEqual、std::__cxx11::string::_M_construct<char*>、std::pair<std::__cxx11::string_const,std::pair<void_const*,int>>>、FUN_0007ef38，使用字符串 "google/protobuf/descriptor_database.cc"，并访问全局量 LA…
 // 名称：AddSymbol
 // 地址：0x812d8
 // 组件：libprotobuf.so.8.0.0

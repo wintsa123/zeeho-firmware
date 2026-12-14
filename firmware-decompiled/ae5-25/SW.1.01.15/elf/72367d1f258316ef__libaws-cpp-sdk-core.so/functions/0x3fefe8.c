@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire 的调用。
+// 功能：StlAllocator<aws_host_address>::allocate：断言 allocator 后按 n 个 host 地址结构大小调用 aws_mem_acquire。
 // 名称：allocate
 // 地址：0x3fefe8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btGetRemoteDeviceState、QMessageLogger::debug 的调用。
+// 功能：连接 A2DP 音频接收 profile：设备未绑定时打日志并返回 1，否则调用 BTIMPL_Connect_Profile_A2dpsnk。
 // 名称：btConnectProfileA2dp
 // 地址：0x2ebbc
 // 组件：libbluetoothmodule.so

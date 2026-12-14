@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_bb_reg、odm_get_bb_reg 的调用。
+// 功能：实现 phydm_dfs_histogram_radar_distinguish：处理相关业务逻辑；调用 odm_set_bb_reg、odm_get_bb_reg、__aeabi_idiv、__aeabi_idivmod、printk，使用字符串 "%s%sRTW: [PHYDM] hist_idx= %d "，并访问全局量 LAB_000ddfbc，根据条件分支处理。
 // 名称：phydm_dfs_histogram_radar_distinguish
 // 地址：0xdda8e
 // 组件：8821cs.ko

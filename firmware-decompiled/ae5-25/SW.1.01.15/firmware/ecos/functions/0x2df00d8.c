@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_2 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、Fill_By_Query、FUN_ram_02deeee0，使用字符串 "Fill_By_Query(Q:%d,S:%d,V:%d) "，并访问全局量 LAB_ram_02df01e4，按多分支选择处理路径。
 // 名称：FUN_ram_02df00d8
 // 地址：0x2df00d8
 // 组件：eCos

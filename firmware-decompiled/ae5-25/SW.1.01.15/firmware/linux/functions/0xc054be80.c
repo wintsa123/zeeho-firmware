@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_remove_file 的调用。
+// 功能：清理帧缓冲 sysfs 属性：若 fb_info->flags（+0x22c）bit0 未置位说明未初始化则直接返回；否则循环对 12 组属性调用 device_remove_file 删除 sysfs 文件，并把 flags bit0 清零。
 // 名称：fb_cleanup_device
 // 地址：0xc054be80
 // 组件：Linux

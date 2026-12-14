@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wcsstr 的调用。
+// 功能：宽字符版本子串判断：needle 是否出现在 haystack 中，空指针按相等处理。
 // 名称：FUN_000a9c16
 // 地址：0xa9c16
 // 组件：libtesting-resources.so

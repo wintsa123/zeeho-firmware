@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __rb_insert_augmented 的调用。
+// 功能：把 anon_vma_chain 节点插入 anon_vma 区间树：以所属 VMA 的 vm_pgoff 与 vma_pages 设置区间，插入红黑树并更新子树最大上界。
 // 名称：anon_vma_interval_tree_insert
 // 地址：0xc04789c0
 // 组件：Linux

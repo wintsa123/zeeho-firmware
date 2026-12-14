@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mem_is_zero、memcmp 的调用。
+// 功能：启动连接器：若已有其他地址的连接器忙则拒绝，否则记录目标地址与要连接 profile 掩码并延迟发送 0x18 号消息。
 // 名称：app_start_connector
 // 地址：0x40a08
 // 组件：libbt-ipc.so

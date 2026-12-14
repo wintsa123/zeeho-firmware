@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unblank_screen、console_unblank 的调用。
+// 功能：内核崩溃/OOM 时解锁自旋锁并唤醒控制台输出
 // 名称：bust_spinlocks
 // 地址：0xc0536f18
 // 组件：Linux

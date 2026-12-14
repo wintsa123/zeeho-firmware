@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 refreshBleTirePressure、refreshBleTireTemperature 的调用。
+// 功能：BaseWidget::RW_getBleTireRear：后轮 BLE 胎压/胎温数据更新；刷新胎压、胎温与失联标志，配置字模式 1 下在参数变化时更新缓存并发射 sig_sendRearWheelInfo。
 // 名称：RW_getBleTireRear
 // 地址：0xffb58
 // 组件：libdashclustoractivity.so

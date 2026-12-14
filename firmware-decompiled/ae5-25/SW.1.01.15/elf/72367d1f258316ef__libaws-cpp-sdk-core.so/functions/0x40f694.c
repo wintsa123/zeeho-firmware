@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_append_byte_dynamic 的调用。
+// 功能：构建待签字符串：签名算法 + 换行 + 请求日期 + 换行 + 凭证作用域 + 换行 + 负载哈希。
 // 名称：aws_signing_build_string_to_sign
 // 地址：0x40f694
 // 组件：libaws-cpp-sdk-core.so

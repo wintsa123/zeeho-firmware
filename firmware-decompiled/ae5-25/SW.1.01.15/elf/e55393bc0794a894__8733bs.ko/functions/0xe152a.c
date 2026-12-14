@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、sscanf 的调用。
+// 功能：实现 phydm_la_cmd_fast_jgr3：处理相关业务逻辑；调用 memset、snprintf、sscanf、phydm_la_bb_adv_reset_jgr3、phydm_rate_order_compute，使用字符串 "Only Support for JGR-3 ICs "，并访问全局量 LAB_000e1b3c，根据条件分支处理。
 // 名称：phydm_la_cmd_fast_jgr3
 // 地址：0xe152a
 // 组件：8733bs.ko

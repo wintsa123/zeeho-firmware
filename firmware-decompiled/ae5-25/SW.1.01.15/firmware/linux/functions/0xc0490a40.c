@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、locks_remove_posix 的调用。
+// 功能：关闭 file 的通用实现：调用 f_op->flush、对非 O_PATH 文件移除 POSIX 锁，最后 fput 回收 file
 // 名称：filp_close
 // 地址：0xc0490a40
 // 组件：Linux

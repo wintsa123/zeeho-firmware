@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、strlen 的调用。
+// 功能：实现 xmlNanoFTPCwd：处理相关业务逻辑；调用 snprintf、strlen、send、__xmlIOErr、FUN_0007987c，使用字符串 "CWD %s\r "，根据条件分支处理，读写参数对象字段。
 // 名称：xmlNanoFTPCwd
 // 地址：0x7a578
 // 组件：libxml2.so.2.9.4

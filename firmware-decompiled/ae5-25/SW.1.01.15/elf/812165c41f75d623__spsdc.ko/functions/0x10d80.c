@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gpio_in_val 的调用。
+// 功能：实现 spsdc_get_cd：查询、读取或获取所需数据；调用 gpio_in_val，读写参数对象字段，返回处理结果。
 // 名称：spsdc_get_cd
 // 地址：0x10d80
 // 组件：spsdc.ko

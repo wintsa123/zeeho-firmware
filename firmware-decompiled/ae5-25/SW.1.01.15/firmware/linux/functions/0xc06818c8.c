@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_first、rb_erase 的调用。
+// 功能：取出/移除分片队列的首片段：从rbtree取rb_first节点，必要时替换/摘除并更新队列，返回对应skb。
 // 名称：inet_frag_pull_head
 // 地址：0xc06818c8
 // 组件：Linux

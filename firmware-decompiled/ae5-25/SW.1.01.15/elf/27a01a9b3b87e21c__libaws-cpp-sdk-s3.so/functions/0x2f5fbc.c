@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_allocate_buckets 的调用。
+// 功能：实现 _M_allocate_buckets：初始化、分配或创建对象并建立所需关联；根据条件分支处理，读写参数对象字段。
 // 名称：_M_allocate_buckets
 // 地址：0x2f5fbc
 // 组件：libaws-cpp-sdk-s3.so

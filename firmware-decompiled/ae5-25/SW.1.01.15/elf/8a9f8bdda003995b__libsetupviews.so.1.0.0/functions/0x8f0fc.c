@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::deleteLater、QMessageLogger::debug 的调用。
+// 功能：SetupSpekTest::reutrnBtnClicked：先删除后打印退出扬声器测试日志。
 // 名称：reutrnBtnClicked
 // 地址：0x8f0fc
 // 组件：libsetupviews.so.1.0.0

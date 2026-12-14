@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 DI_SetCurSupportDiscType：设置、写入或发送数据；调用 spdiscplayer::DiscPlayer::DI_SetCurSupportDiscType，操作全局量 LAB_000290c0，返回处理结果。
 // 名称：DI_SetCurSupportDiscType
 // 地址：0x372b6
 // 组件：libdiscplayer_service.so

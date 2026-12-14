@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 HwRateToMPTRate：处理相关业务逻辑；调用 printk、hw_rate_to_m_rate，使用字符串 "%s%sRTW: hw_rate_to_m_rate(): Non supported R…"，按多分支选择处理路径。
 // 名称：HwRateToMPTRate
 // 地址：0x11a0d8
 // 组件：8733bs.ko

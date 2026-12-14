@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 responseAT 的调用。
+// 功能：BT936Control::run()：当对象运行标志 this[0x10] 非 0 时持续调用 responseAT 接收串口响应。
 // 名称：run
 // 地址：0x330dc
 // 组件：libapis.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、WriteRaw 的调用。
+// 功能：实现 PrintRaw：输出日志或调试信息；调用 google::protobuf::io::Printer::PrintRaw、strlen、WriteRaw，根据条件分支处理，返回处理结果。
 // 名称：PrintRaw
 // 地址：0x9497c
 // 组件：libprotobuf.so.8.0.0

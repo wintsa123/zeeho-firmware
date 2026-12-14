@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_event_loop_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：断言连接回调只触发一次且参数互斥，记录结果后释放连接参数
 // 名称：FUN_004551ba
 // 地址：0x4551ba
 // 组件：libaws-cpp-sdk-core.so

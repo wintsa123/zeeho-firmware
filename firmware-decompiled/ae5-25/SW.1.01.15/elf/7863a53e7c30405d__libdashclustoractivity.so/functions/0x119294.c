@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SecondInitWidget 的调用。
+// 功能：Menu::Upgrade：空包装槽函数，直接转调 Menu::SecondInitWidget 重新建立蓝牙信号连接。
 // 名称：Upgrade
 // 地址：0x119294
 // 组件：libdashclustoractivity.so

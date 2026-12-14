@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、disableIRQinterrupts 的调用。
+// 功能：进入丢包恢复：标记重传队列中需要重传的 skb 为丢失，调整 ssthresh/cwnd 并修订重排序与恢复点。
 // 名称：tcp_enter_loss
 // 地址：0xc066426c
 // 组件：Linux

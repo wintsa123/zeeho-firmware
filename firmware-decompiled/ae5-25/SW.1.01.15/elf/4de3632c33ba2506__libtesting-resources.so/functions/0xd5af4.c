@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsTrue、GTestLog::GTestLog 的调用。
+// 功能：MatcherBase<string> 的肯定描述分发：检查 vtable_ 非空（否则记 GTest 日志），再调用虚表描述函数输出到 ostream。
 // 名称：DescribeTo
 // 地址：0xd5af4
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 0。
+// 功能：实现 BN_num_bits_word：处理相关业务逻辑；调用 block，根据条件分支处理，返回处理结果。
 // 名称：BN_num_bits_word
 // 地址：0x902e0
 // 组件：libcrypto.so.1.1

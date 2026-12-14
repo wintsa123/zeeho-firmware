@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_CacheFlush、gcoOS_DebugStatus2Name 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0002a968、FUN_0002e84c、FUN_00023fc4、FUN_00029818、FUN_00033b4c，操作全局量 DAT_00055548、LAB_0002ab0a，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0002a9d4
 // 地址：0x2a9d4
 // 组件：libGAL.so

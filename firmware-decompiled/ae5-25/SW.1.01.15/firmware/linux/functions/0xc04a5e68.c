@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mntput_no_expire 的调用。
+// 功能：vfsmount 引用释放入口：空指针直接返回，先清空所属命名空间缓存（mnt_ns），再把 real_mount 交给 mntput_no_expire 做引用递减与延迟清理
 // 名称：mntput
 // 地址：0xc04a5e68
 // 组件：Linux

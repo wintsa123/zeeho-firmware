@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSchemaSetParserErrors、xmlSchemaSetParserStructuredErrors 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00077258、xmlSchemaSetParserErrors、xmlSchemaSetParserStructuredErrors、FUN_00086ec8、xmlSchemaFreeParserCtxt，使用字符串 "parsing a schema doc, but there\'s no doc"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00086906
 // 地址：0x86906
 // 组件：libxml2.so.2.7.8

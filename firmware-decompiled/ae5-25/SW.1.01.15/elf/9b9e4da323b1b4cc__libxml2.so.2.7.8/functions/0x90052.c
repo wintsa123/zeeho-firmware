@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSplitQName2、xmlStrEqual 的调用。
+// 功能：实现 xmlTextReaderMoveToAttribute：复制、移动或整理数据；调用 xmlSplitQName2、xmlStrEqual，使用字符串 "xmlns"，并访问全局量 LAB_000900fc，根据条件分支处理。
 // 名称：xmlTextReaderMoveToAttribute
 // 地址：0x90052
 // 组件：libxml2.so.2.7.8

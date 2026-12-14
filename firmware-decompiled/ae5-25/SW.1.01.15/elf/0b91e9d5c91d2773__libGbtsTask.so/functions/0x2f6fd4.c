@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 功能：实现 sbc_encoder_derive_bit_allocation：处理相关业务逻辑；调用 block、SBORROW4、__stack_chk_fail，操作全局量 LAB_002f68d0、LAB_002f695c，根据条件分支处理，包含循环遍历。
 // 名称：sbc_encoder_derive_bit_allocation
 // 地址：0x2f6fd4
 // 组件：libGbtsTask.so

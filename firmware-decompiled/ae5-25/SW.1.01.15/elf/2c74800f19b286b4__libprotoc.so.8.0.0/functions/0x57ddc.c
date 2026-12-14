@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、std::__cxx11::string::_M_assign 的调用。
+// 功能：实现 Validate：检查条件或比较数据并返回判断结果；调用 google::protobuf::compiler::java::FileGenerator::Validate、memcmp、std::__cxx11::string::_M_assign、std::__cxx11::string::_M_append、std::__throw_length_error，使用字符串 "basic_string::append"，并访问全局量 LAB_00057eaa，根据条件分支处理。
 // 名称：Validate
 // 地址：0x57ddc
 // 组件：libprotoc.so.8.0.0

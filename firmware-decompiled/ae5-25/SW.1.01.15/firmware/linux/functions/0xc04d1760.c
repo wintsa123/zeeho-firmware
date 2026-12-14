@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 configfs_new_inode、inc_nlink 的调用。
+// 功能：填充 configfs 超级块：创建根 inode 与 dentry，初始化根 config_group，设置 super_operations 与 s_root。
 // 名称：configfs_fill_super
 // 地址：0xc04d1760
 // 组件：Linux

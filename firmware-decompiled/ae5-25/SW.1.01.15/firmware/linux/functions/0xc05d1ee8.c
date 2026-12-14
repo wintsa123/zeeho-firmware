@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、kfree 的调用。
+// 功能：释放 gadget 配置对象：检查函数链表已空（否则告警），摘除配置组链表节点，释放配置名和结构体内存。
 // 名称：gadget_config_attr_release
 // 地址：0xc05d1ee8
 // 组件：Linux

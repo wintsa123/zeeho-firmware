@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：读取下游槽位当前的读窗口大小
 // 名称：aws_channel_slot_downstream_read_window
 // 地址：0x454324
 // 组件：libaws-cpp-sdk-core.so

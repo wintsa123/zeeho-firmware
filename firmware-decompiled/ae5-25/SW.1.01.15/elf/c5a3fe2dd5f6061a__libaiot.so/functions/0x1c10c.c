@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、core_str2uint 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001c09a、strlen、core_str2uint，使用字符串 "sign"，并访问全局量 LAB_0001c1f4，根据条件分支处理。
 // 名称：FUN_0001c10c
 // 地址：0x1c10c
 // 组件：libaiot.so

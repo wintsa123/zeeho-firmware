@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_valptr 的调用。
+// 功能：_Rb_tree _S_key：取节点保存的 pair<string,CodeLocation> 并用 _Select1st 提取 string 键。
 // 名称：_S_key
 // 地址：0xc8946
 // 组件：libtesting-resources.so

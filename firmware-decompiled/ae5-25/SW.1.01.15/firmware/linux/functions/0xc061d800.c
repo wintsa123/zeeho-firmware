@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __skb_splice_bits、splice_to_pipe 的调用。
+// 功能：把 skb 指定范围的数据 splice 到 pipe：遍历分段并在锁保护下调用 splice_to_pipe 提交 pipe buffer。
 // 名称：skb_splice_bits
 // 地址：0xc061d800
 // 组件：Linux

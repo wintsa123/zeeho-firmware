@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、__assert_fail 的调用。
+// 功能：实现 strtold_l：中止执行流程或报告断言失败；调用 block、strlen、__assert_fail、strncasecmp_l、__strtod_nan，使用字符串 "decimal_len > 0"，并访问全局量 LAB_41d9d96a，根据条件分支处理。
 // 名称：strtold_l
 // 地址：0x41d9f500
 // 组件：libc-2.30.so

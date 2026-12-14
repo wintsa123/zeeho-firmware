@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：发送 "event=TestStart&name=..." 行。
 // 名称：OnTestStart
 // 地址：0xbc718
 // 组件：libtesting-resources.so

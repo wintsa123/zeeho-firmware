@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_read_4byte、odm_get_bb_reg 的调用。
+// 功能：实现 _iqk_check_cal_8821c：检查条件或比较数据并返回判断结果；调用 odm_read_4byte、odm_get_bb_reg、ODM_delay_us、printk，使用字符串 "%s%sRTW: [RF] [IQK]IQK timeout!!! "，根据条件分支处理，包含循环遍历。
 // 名称：_iqk_check_cal_8821c
 // 地址：0xfce4c
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的新建路径（i2c_sysfs_new_device），调用 __memzero、dev_err、i2c_new_device。
+// 功能：sysfs 的 new_device 写接口：解析“地址 名称 [flags]”输入，校验 7 位地址范围并调用 i2c_new_device，返回写入长度或错误码。
 // 名称：i2c_sysfs_new_device
 // 地址：0xc05ecce0
 // 组件：Linux

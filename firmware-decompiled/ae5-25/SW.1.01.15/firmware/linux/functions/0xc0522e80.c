@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的生成输出路径（blk_mq_tag_sysfs_show），调用 sbitmap_weight。
+// 功能：格式化 mq tag 统计到 sysfs 缓冲区：输出 nr_tags、reserved_tags、bits_per_word、nr_free、nr_reserved、active_queues 等字段。
 // 名称：blk_mq_tag_sysfs_show
 // 地址：0xc0522e80
 // 组件：Linux

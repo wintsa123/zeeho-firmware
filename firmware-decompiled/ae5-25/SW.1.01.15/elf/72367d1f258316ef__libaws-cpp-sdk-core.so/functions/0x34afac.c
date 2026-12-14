@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：list<Array<uchar>>::_M_inc_size：把链表保存的元素计数增加给定 n。
 // 名称：_M_inc_size
 // 地址：0x34afac
 // 组件：libaws-cpp-sdk-core.so

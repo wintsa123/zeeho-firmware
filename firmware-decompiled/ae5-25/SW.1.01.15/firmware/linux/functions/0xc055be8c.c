@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__init_waitqueue_head 的调用。
+// 功能：为 vcs 文件分配 poll 私有数据：kmem_cache_alloc 分配、记录设备号、初始化等待队列并注册 vcs_notifier，再挂到 file->private_data，失败或已存在时清理。
 // 名称：vcs_poll_data_get.part.0
 // 地址：0xc055be8c
 // 组件：Linux

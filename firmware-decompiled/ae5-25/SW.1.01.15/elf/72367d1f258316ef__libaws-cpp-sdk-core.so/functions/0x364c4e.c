@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见移动可重叠的内存区间的操作。
+// 功能：在非平凡重定位分支中循环构造 unsigned char 新元素并析构旧元素，返回目的缓冲区末尾指针。
 // 名称：__relocate_a_1<unsigned_char,unsigned_char>
 // 地址：0x364c4e
 // 组件：libaws-cpp-sdk-core.so

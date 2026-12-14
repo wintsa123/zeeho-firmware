@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_settings_schema_get_path 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 g_settings_schema_get_path，返回处理结果。
 // 名称：FUN_00009868
 // 地址：0x9868
 // 组件：gsettings

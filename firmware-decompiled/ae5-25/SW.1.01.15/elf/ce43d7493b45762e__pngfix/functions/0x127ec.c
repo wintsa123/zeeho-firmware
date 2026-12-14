@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、FUN_000124c4、FUN_00012468、FUN_000123ec，使用字符串 "zlib->rewrite_offset < chunk->chunk_length"，并访问全局量 LAB_00012806，根据条件分支处理。
 // 名称：FUN_000127ec
 // 地址：0x127ec
 // 组件：pngfix

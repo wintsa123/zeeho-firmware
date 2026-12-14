@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nand_get_device、nand_check_wp_part_0 的调用。
+// 功能：擦除 NAND 块区间：检查写保护后按块遍历，跳过坏块，调用芯片擦除回调并调用 MTD erase 回调报告进度。
 // 名称：nand_erase_nand
 // 地址：0xc05b1430
 // 组件：Linux

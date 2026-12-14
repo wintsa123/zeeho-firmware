@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：shash 异步适配 init：复制 shash tfm 状态并调用底层 init 回调。
 // 名称：shash_async_init
 // 地址：0xc0508e58
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMessageQueuePush、CsrPmemFree 的调用。
+// 功能：实现 CsrBtSppIdleStateSppExtendedUuidConnectReqHandler：初始化、分配或创建对象并建立所需关联；调用 CsrMessageQueuePush、__stack_chk_fail、CsrPmemFree、ap_is_log_enable、get_log_level，使用字符串 "%s secOutgoing:0x%x"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrBtSppIdleStateSppExtendedUuidConnectReqHandler
 // 地址：0x181030
 // 组件：libGbtsTask.so

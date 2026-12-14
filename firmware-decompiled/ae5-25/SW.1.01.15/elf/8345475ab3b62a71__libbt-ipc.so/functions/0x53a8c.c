@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：禁用 Blueware 处理项的事件源：清除对应事件掩码位。
 // 名称：Blueware_DisableProc
 // 地址：0x53a8c
 // 组件：libbt-ipc.so

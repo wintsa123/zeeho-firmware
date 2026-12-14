@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 RegisterMessageExtension：初始化、分配或创建对象并建立所需关联；调用 google::protobuf::internal::ExtensionSet::RegisterMessageExtension、LogMessage::LogMessage、LogMessage::~LogMessage、FUN_00020540，使用字符串 "google/protobuf/extension_set.cc"，根据条件分支处理，返回处理结果。
 // 名称：RegisterMessageExtension
 // 地址：0x20748
 // 组件：libprotobuf-lite.so.8.0.0

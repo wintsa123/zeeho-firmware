@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0x2f。
+// 功能：实现 mtdev_get_abs_resolution：查询、读取或获取所需数据；操作全局量 DAT_0001275c，根据条件分支处理，读写参数对象字段，使用常量 0x154。
 // 名称：mtdev_get_abs_resolution
 // 地址：0x10e7c
 // 组件：libmtdev.so

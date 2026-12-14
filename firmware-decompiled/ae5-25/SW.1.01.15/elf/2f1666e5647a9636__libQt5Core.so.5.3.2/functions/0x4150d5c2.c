@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_415bd30e。
+// 功能：实现 toUtf8_helper：处理相关业务逻辑；调用 QString::toUtf8_helper、FUN_415bd30e，根据条件分支处理，返回处理结果。
 // 名称：toUtf8_helper
 // 地址：0x4150d5c2
 // 组件：libQt5Core.so.5.3.2

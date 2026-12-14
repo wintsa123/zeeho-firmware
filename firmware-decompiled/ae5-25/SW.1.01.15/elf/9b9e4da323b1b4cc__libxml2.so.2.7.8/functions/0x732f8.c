@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fputs、fputc 的调用。
+// 功能：实现 xmlRegexpPrint：输出日志或调试信息；调用 fputs、fprintf、fputc、FUN_00070408，使用字符串 "regexp:"，并访问全局量 LAB_00073580，按多分支选择处理路径。
 // 名称：xmlRegexpPrint
 // 地址：0x732f8
 // 组件：libxml2.so.2.7.8

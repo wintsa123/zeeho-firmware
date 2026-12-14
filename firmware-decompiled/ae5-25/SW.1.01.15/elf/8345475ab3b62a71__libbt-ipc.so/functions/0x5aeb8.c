@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle 的调用。
+// 功能：按连接句柄查询对端地址：在连接链表中找到对应记录后把 6 字节 BD_ADDR 和地址类型写入输出参数。
 // 名称：lib_gap_get_addr_by_handle
 // 地址：0x5aeb8
 // 组件：libbt-ipc.so

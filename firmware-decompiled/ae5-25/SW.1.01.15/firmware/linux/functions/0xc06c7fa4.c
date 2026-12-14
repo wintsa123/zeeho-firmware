@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 present_and_same_family_part_0、pfkey_xfrm_state_lookup_constprop_0 的调用。
+// 功能：处理 SADB_GET：校验扩展同族并查状态，未找到返回-ENOENT；用 __pfkey_xfrm_state2msg 把状态编码成消息，设置响应类型 SADB_GET(5)、按状态模式设置协议字节(3→2、l→9、2→3)、填序号后经 pfkey_broadcast 单播回请求者；随后释放状态引用并返回0或错误。
 // 名称：pfkey_get
 // 地址：0xc06c7fa4
 // 组件：Linux

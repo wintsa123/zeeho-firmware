@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、HintPreloadData 的调用。
+// 功能：分配 pids css：通过 kmem_cache_alloc 取对象并原子清零 current/max/events 等计数字段，失败返回 -ENOMEM。
 // 名称：pids_css_alloc
 // 地址：0xc045ba74
 // 组件：Linux

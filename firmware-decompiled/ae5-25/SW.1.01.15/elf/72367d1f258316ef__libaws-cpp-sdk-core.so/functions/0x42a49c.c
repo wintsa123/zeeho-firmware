@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_h1_connection_lock_synced_data、aws_h1_connection_unlock_synced_data 的调用。
+// 功能：取消 H1 流：加锁判断流仍处激活态且连接未进入远端关闭，若是则记录日志并用错误码关闭整条连接；否则记录流未激活无需取消
 // 名称：aws_h1_stream_cancel
 // 地址：0x42a49c
 // 组件：libaws-cpp-sdk-core.so

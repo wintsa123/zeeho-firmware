@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__cfg80211_stop_ap 的调用。
+// 功能：实现 cfg80211_stop_ap：清理、释放相关资源或注销对象；调用 mutex_lock、__cfg80211_stop_ap、mutex_unlock，读写参数对象字段，返回处理结果。
 // 名称：cfg80211_stop_ap
 // 地址：0x2b300
 // 组件：cfg80211.ko

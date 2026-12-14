@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_SqrtLocal 的调用。
+// 功能：计算 32 位整数的定点平方根：按前导零缩放输入，调用局部平方根近似后还原规格。
 // 名称：WebRtcSpl_Sqrt
 // 地址：0x8fdd0
 // 组件：libbt-ipc.so

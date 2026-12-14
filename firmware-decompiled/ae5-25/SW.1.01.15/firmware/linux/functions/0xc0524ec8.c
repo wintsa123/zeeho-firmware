@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、blk_alloc_devt 的调用。
+// 功能：注册磁盘到设备模型：分配 devt、初始化事件定时器/工作与 bdi 注册、命名并 device_add、kobj_map、创建 holders/slaves 链接、添加分区并发送 uevent。
 // 名称：device_add_disk
 // 地址：0xc0524ec8
 // 组件：Linux

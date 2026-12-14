@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sw_hweight32、__sw_hweight8 的调用。
+// 功能：YAFFS 扩展 ECC 纠错：比较两份扩展 ECC 的列/行校验，定位单比特错误并翻转数据位（偏移须小于数据长度），仅 ECC 差异时复制正确 ECC，超出单比特范围返回 -1。
 // 名称：yaffs_ecc_correct_other
 // 地址：0xc04ee20c
 // 组件：Linux

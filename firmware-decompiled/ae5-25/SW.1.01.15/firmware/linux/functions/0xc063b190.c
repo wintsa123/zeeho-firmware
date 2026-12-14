@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_get_iflink、sprintf 的调用。
+// 功能：sysfs 读取设备下层接口索引 iflink：调用 dev_get_iflink 获取并 sprintf %d 输出（不做注册状态限制）。
 // 名称：iflink_show
 // 地址：0xc063b190
 // 组件：Linux

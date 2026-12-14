@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_vmfree 的调用。
+// 功能：实现 phy_free_filebuf_mask：清理、释放相关资源或注销对象；调用 _rtw_vmfree，根据条件分支处理，读写参数对象字段。
 // 名称：phy_free_filebuf_mask
 // 地址：0xa2b04
 // 组件：8733bs.ko

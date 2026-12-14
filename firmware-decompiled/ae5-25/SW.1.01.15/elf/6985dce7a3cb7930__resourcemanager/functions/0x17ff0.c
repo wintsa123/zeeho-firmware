@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::RefBase、pthread_mutex_init 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 android::RefBase::RefBase、FUN_00017e82、pthread_mutex_init、FUN_000145a8、android::String8::String8，使用字符串 "SResourceManager"，并访问全局量 DAT_0003d550，根据条件分支处理。
 // 名称：FUN_00017ff0
 // 地址：0x17ff0
 // 组件：resourcemanager

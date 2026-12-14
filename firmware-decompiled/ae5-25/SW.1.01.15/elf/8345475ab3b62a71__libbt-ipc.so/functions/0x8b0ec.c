@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtc_available_write、memcpy 的调用。
+// 功能：向环形缓冲写入样本：按可写空间截断并分两段拷贝处理环绕。
 // 名称：WebRtc_WriteBuffer
 // 地址：0x8b0ec
 // 组件：libbt-ipc.so

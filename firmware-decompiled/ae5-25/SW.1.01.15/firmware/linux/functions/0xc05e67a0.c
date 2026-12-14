@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的生成输出路径（input_dev_show_properties），调用 input_print_bitmap。
+// 功能：sysfs 显示输入设备属性位图（INPUT_PROP_*），调用 input_print_bitmap 输出。
 // 名称：input_dev_show_properties
 // 地址：0xc05e67a0
 // 组件：Linux

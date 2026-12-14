@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halrf_tssi_set_powerbyrate_pout_8733b 的调用。
+// 功能：实现 halrf_tssi_turn_target_power：处理相关业务逻辑；调用 halrf_tssi_set_powerbyrate_pout_8733b，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：halrf_tssi_turn_target_power
 // 地址：0xf0e98
 // 组件：8733bs.ko

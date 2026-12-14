@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_sha256_init、mbedtls_sha256_starts_ret 的调用。
+// 功能：实现 mbedtls_sha256_ret：处理相关业务逻辑；调用 mbedtls_sha256_init、mbedtls_sha256_starts_ret、mbedtls_sha256_update_ret、mbedtls_sha256_finish_ret、mbedtls_sha256_free，根据条件分支处理，返回处理结果。
 // 名称：mbedtls_sha256_ret
 // 地址：0x1fba0
 // 组件：libaiot.so

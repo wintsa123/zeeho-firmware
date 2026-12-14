@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 free、FUN_00019d80、FUN_0002e41c、FUN_0002e4a4、DataMemoryBarrier，操作全局量 LAB_0001fa80、LAB_0001fb38，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001f764
 // 地址：0x1f764
 // 组件：libgomp.so.1.0.0

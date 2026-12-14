@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sched_create_group 的调用。
+// 功能：cpu cgroup 的 css_alloc 回调：调用 sched_create_group 创建 task_group 并返回其 css 指针，失败时向上返回错误。
 // 名称：cpu_cgroup_css_alloc
 // 地址：0xc04353a4
 // 组件：Linux

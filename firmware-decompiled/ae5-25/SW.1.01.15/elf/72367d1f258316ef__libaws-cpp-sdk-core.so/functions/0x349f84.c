@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Crypto::Sha256::Sha256、std::__cxx11::string::size 的调用。
+// 功能：HashingUtils::CalculateSHA256TreeHash(const string&)：按 1MB 分块对字符串切片计算 SHA-256 并放入 list，最后调用树哈希合并辅助返回根摘要。
 // 名称：CalculateSHA256TreeHash
 // 地址：0x349f84
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pthread_mutex_lock、__pthread_mutex_unlock 的调用。
+// 功能：实现 _nss_db_endetherent：处理相关业务逻辑；调用 __pthread_mutex_lock、FUN_000139ac、__pthread_mutex_unlock，操作全局量 DAT_00026178、DAT_00026190，返回处理结果。
 // 名称：_nss_db_endetherent
 // 地址：0x12768
 // 组件：libnss_db-2.30.so

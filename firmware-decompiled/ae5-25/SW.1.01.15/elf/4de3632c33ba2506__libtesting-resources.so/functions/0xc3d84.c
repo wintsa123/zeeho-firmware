@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：销毁 [first,last) 区间内 TestPartResult 对象的 std::_Destroy 包装。
 // 名称：_Destroy<testing::TestPartResult*,testing::TestPartResult>
 // 地址：0xc3d84
 // 组件：libtesting-resources.so

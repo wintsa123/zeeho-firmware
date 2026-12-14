@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrPmemAlloc 的调用。
+// 功能：实现 att_handle_value_ind：解析输入并执行相应处理流程；调用 block、ap_is_log_enable、get_log_level、__android_log_print、CsrPmemAlloc，操作全局量 DAT_002fd634，根据条件分支处理，读写参数对象字段。
 // 名称：att_handle_value_ind
 // 地址：0x27c3bc
 // 组件：libGbtsTask.so

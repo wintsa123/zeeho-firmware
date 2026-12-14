@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xstat、__errno_location 的调用。
+// 功能：实现 equivalent：处理相关业务逻辑；调用 std::filesystem::equivalent、__xstat、__errno_location、_V2::generic_category、_V2::system_category，操作全局量 LAB_41d1c764、LAB_41d1c74a，根据条件分支处理，读写参数对象字段。
 // 名称：equivalent
 // 地址：0x41d1c648
 // 组件：libstdc++.so.6.0.28

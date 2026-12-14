@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、socket 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 memcmp、FUN_000204c8、FUN_00020f40、FUN_000379c8、FUN_00037a90，使用字符串 "DPP: Continue already established Relay/Contr…"，并访问全局量 LAB_000389e0，根据条件分支处理。
 // 名称：FUN_000389ac
 // 地址：0x389ac
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get、_M_ptr 的调用。
+// 功能：释放 unique_ptr<ClientBootstrapCallbackData> 的所有权：取指针后把内部指针置空。
 // 名称：release
 // 地址：0x3fc274
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nlmsg_hdr、nlmsg_data 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 nlmsg_hdr、nlmsg_data、genlmsg_attrdata、genlmsg_attrlen、nla_parse，使用字符串 "nl80211: No channel number found for frequenc…"，并访问全局量 LAB_00052d08，按多分支选择处理路径。
 // 名称：FUN_00052c8a
 // 地址：0x52c8a
 // 组件：hostapd

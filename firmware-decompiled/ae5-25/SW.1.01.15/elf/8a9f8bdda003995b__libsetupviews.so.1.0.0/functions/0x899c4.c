@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SetupPassWord::exitPassword：打印退出日志，销毁密码输入视图并关闭界面。
 // 名称：exitPassword
 // 地址：0x899c4
 // 组件：libsetupviews.so.1.0.0

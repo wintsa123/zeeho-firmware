@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_remainder_len、skb_copy_bits 的调用。
+// 功能：实现 _rtw_pktfile_read：查询、读取或获取所需数据；调用 rtw_remainder_len、skb_copy_bits，根据条件分支处理，返回处理结果。
 // 名称：_rtw_pktfile_read
 // 地址：0x79e7c
 // 组件：8821cs.ko

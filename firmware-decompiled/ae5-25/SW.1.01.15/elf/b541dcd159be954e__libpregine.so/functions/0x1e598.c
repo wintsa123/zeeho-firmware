@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _SOBJ_FILE_Finalization、open64 的调用。
+// 功能：实现 _SOBJ_FILE_Initialization：处理相关业务逻辑；调用 memset、_SOBJ_FILE_Finalization、open64、ioctl、__android_log_print，使用字符串 "/dev/chunkmem"，根据条件分支处理，读写参数对象字段。
 // 名称：_SOBJ_FILE_Initialization
 // 地址：0x1e598
 // 组件：libpregine.so

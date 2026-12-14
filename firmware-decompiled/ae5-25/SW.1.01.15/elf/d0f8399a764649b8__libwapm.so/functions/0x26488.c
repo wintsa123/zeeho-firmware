@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Resampler、WebRtcSpl_ResetResample16khzTo48khz 的调用。
+// 功能：实现 Reset：清理、释放相关资源或注销对象；调用 webrtc::Resampler::Reset、free、Resampler、operator_delete、FUN_00043c3c，操作全局量 LAB_000265da、LAB_000265e4，按多分支选择处理路径，包含循环遍历。
 // 名称：Reset
 // 地址：0x26488
 // 组件：libwapm.so

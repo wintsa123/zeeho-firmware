@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 str_to_BTAddr_t 的调用。
+// 功能：实现 gatt_command_callback_disconnected_ancs：处理相关业务逻辑；调用 str_to_BTAddr_t、__stack_chk_fail，根据条件分支处理，返回处理结果。
 // 名称：gatt_command_callback_disconnected_ancs
 // 地址：0x288a4
 // 组件：libbt-ipc.so

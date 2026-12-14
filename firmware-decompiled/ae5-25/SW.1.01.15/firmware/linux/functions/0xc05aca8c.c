@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、unregister_blkdev 的调用。
+// 功能：注销 MTD 块转换驱动：持锁从全局链表移除驱动，注销块设备主设备号并处理引用。
 // 名称：deregister_mtd_blktrans
 // 地址：0xc05aca8c
 // 组件：Linux

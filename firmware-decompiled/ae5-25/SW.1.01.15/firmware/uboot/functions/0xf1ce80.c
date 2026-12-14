@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 DAT_00f97a2c 的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00f1ee50、FUN_00f2cc74、FUN_00f2d128、FUN_00f19ce4、FUN_00f1cb60，使用字符串 "[%s:%d] panel init failed, ret = %d "，并访问全局量 DAT_00f97a2c，根据条件分支处理。
 // 名称：FUN_00f1ce80
 // 地址：0xf1ce80
 // 组件：U-Boot

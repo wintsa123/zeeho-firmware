@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_new、EVP_MD_size 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_MD_CTX_new、EVP_MD_size、ERR_put_error、CRYPTO_zalloc、FUN_00149358，使用字符串 "crypto/sm2/sm2_sign.c"，根据条件分支处理，返回处理结果。
 // 名称：FUN_0014967c
 // 地址：0x14967c
 // 组件：libcrypto.so.1.1

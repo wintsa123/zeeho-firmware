@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::createNode、QtPrivate::RefCount::ref 的调用。
+// 功能：QMapNode<QString,QString>::copy：在目标 QMapData 中创建新节点，引用计数加一复制键值 QString，并递归拷贝左右子树、重建父指针。
 // 名称：copy
 // 地址：0x49032
 // 组件：libcfeasyconnect.so

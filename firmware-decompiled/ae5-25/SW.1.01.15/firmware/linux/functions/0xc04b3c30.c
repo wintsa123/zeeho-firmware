@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kern_path、may_open_dev 的调用。
+// 功能：按路径解析并取得块设备：kern_path 查找路径节点，校验 inode 为块设备（S_IFBLK）并通过 may_open_dev 权限检查后调用 bd_acquire 返回 bdev 指针；非块设备返回 -ENOTBLK，权限不通过返回 -EACCES，bdget 失败返回 -ENOMEM，最后 path_put 释放路径
 // 名称：lookup_bdev.part.0
 // 地址：0xc04b3c30
 // 组件：Linux

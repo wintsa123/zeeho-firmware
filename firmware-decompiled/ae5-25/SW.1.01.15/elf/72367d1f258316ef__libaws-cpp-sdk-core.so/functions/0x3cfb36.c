@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 ThreadTask* 源区间按“移动或拷贝”策略迁移到未初始化目标区（__uninitialized_move_if_noexcept_a），返回目标末迭代器。
 // 名称：__uninitialized_move_if_noexcept_a<Aws::Utils::Threading::ThreadTask**,Aws::Utils::Threading::ThreadTask**,std::allocator<Aws::Utils::Threading::ThreadTask*>>
 // 地址：0x3cfb36
 // 组件：libaws-cpp-sdk-core.so

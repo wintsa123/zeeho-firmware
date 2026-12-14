@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_txgapk_backup_8821c 的调用。
+// 功能：实现 _phy_txgapk_calibrate_8821c：处理相关业务逻辑；调用 printk、_txgapk_backup_8821c、phydm_clear_kfree_to_rf、_txgapk_get_rf_tx_index_8821c、_txgapk_setting_8821c，使用字符串 "%s%sRTW: [RF] [TXGAPK] (1) *dm->band_width = …"，并访问全局量 DAT_001c92f0，根据条件分支处理。
 // 名称：_phy_txgapk_calibrate_8821c
 // 地址：0xfe8c4
 // 组件：8821cs.ko

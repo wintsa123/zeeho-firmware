@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTableView::verticalHeader 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002192e、FUN_000240e8、QTableView::verticalHeader，根据条件分支处理。
 // 名称：FUN_00021e88
 // 地址：0x21e88
 // 组件：libqtaccessiblewidgets.so

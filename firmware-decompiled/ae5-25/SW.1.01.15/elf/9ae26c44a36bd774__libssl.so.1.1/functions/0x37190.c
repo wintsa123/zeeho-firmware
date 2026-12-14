@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB168、VectorCompareEqual 的调用。
+// 功能：实现 SSL_client_hello_get1_extensions_present：查询、读取或获取所需数据；调用 SUB168、VectorCompareEqual、VectorBitwiseSelect、undefined1、VectorSub，使用字符串 "ssl/ssl_lib.c"，并访问全局量 LAB_000372b2，根据条件分支处理。
 // 名称：SSL_client_hello_get1_extensions_present
 // 地址：0x37190
 // 组件：libssl.so.1.1

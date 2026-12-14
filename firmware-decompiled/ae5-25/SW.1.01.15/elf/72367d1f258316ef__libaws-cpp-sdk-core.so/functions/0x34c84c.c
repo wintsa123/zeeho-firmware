@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 atol 的调用。
+// 功能：StringUtils::ConvertToInt32(const char*)：空指针返回 0，否则调用 atol 解析并返回长整型结果。
 // 名称：ConvertToInt32
 // 地址：0x34c84c
 // 组件：libaws-cpp-sdk-core.so

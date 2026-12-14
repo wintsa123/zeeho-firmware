@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 libusb_lock_event_waiters：执行同步、等待或加解锁操作；调用 pthread_mutex_lock，操作全局量 DAT_000301f8，根据条件分支处理，读写参数对象字段。
 // 名称：libusb_lock_event_waiters
 // 地址：0x16ab0
 // 组件：libusb-1.0.so.0.1.0

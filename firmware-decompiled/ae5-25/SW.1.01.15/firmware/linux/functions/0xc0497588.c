@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、HintPreloadData 的调用。
+// 功能：通用 pipe 缓冲区获取引用：增加 buf->page 的引用计数并配合调试检查，使 splice 等路径在 pipe 缓冲区释放后仍能安全持有该页。
 // 名称：generic_pipe_buf_get
 // 地址：0xc0497588
 // 组件：Linux

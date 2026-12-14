@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、locks_dispose_list 的调用。
+// 功能：设置文件租约的主逻辑：校验权限（当前进程为 inode 属主或具备 capable(CAP_LEASE=0x1c)，否则 -EACCES(0xfffffff3)）与 inode 类型（须为普通文件 S_IFREG 0x8000，否则 -EINVAL）；cmd==F_UNLCK(2) 时统计租约并遍历 inode 租约链表按 file/owner 匹配后调用 lmops->lm_change/break 回调摘除并释放；加锁分支用 lease_alloc 构造租约，调用 check_conflicting_open 检查冲突打开、time_out_leases 清理过期、检查已有租约冲突并通过 lmops 回调/阻塞等待处理，成功后返回冲突锁或 0，失败用 locks_dispose_list/locks_free_lock 回滚；全程用 DAT_c0819ce8 计数与 down_write/up_write 串行化
 // 名称：generic_setlease
 // 地址：0xc04bf22c
 // 组件：Linux

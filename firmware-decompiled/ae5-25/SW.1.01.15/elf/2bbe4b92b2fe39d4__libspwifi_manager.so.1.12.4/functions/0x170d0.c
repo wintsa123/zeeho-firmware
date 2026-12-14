@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dynamic_cast、__assert_fail 的调用。
+// 功能：实现 ReleaseInstance：中止执行流程或报告断言失败；调用 spnetwork::SPWifiManager::ReleaseInstance、__dynamic_cast、__assert_fail，使用字符串 "instance != NULL"，根据条件分支处理，读写参数对象字段。
 // 名称：ReleaseInstance
 // 地址：0x170d0
 // 组件：libspwifi_manager.so.1.12.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cdev_del、device_destroy 的调用。
+// 功能：注销 IAP-EAN 字符设备：cdev_del 删除 cdev，销毁对应 device 和 class，并释放字符设备号。
 // 名称：iap_ean_exit
 // 地址：0xc05e2f5c
 // 组件：Linux

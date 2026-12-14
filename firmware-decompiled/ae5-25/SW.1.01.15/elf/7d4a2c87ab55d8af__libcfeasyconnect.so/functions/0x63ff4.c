@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：BaseWidget::app_helmet_1_status：头盔 1 状态联动——参数为 1 时调用仪表对象虚表 +0x138 槽，否则调用 +0x13c 槽。
 // 名称：app_helmet_1_status
 // 地址：0x63ff4
 // 组件：libcfeasyconnect.so

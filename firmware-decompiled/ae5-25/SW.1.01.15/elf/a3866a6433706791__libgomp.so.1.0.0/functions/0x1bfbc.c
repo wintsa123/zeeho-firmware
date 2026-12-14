@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 GOMP_parallel_loop_runtime_start：初始化、分配或创建对象并建立所需关联；调用 coprocessor_movefromRt、FUN_0001ac88。
 // 名称：GOMP_parallel_loop_runtime_start
 // 地址：0x1bfbc
 // 组件：libgomp.so.1.0.0

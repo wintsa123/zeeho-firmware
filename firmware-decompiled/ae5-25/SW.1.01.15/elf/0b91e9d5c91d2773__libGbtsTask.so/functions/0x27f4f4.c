@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 rfc_find_chan_by_id：查询、读取或获取所需数据；调用 __stack_chk_fail，操作全局量 LAB_0027f51e，根据条件分支处理，包含循环遍历。
 // 名称：rfc_find_chan_by_id
 // 地址：0x27f4f4
 // 组件：libGbtsTask.so

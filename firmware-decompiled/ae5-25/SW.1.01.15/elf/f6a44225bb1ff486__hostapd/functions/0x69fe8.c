@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x91c 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00033fae、FUN_00069e80、FUN_00032538、FUN_00084ebc、FUN_0003247e，使用字符串 "DPP: Initiate on %u MHz and move to neg_freq …"，并访问全局量 DAT_000b0e4b，根据条件分支处理。
 // 名称：FUN_00069fe8
 // 地址：0x69fe8
 // 组件：hostapd

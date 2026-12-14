@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0002521c。
+// 功能：实现 omp_pause_resource_all：处理相关业务逻辑；调用 FUN_0002521c，返回处理结果。
 // 名称：omp_pause_resource_all
 // 地址：0x2b638
 // 组件：libgomp.so.1.0.0

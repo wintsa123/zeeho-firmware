@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_init、sem_init 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_0003add0、pthread_mutex_init、sem_init、FUN_0003a7c0、FUN_00038808，使用字符串 "<3>[%s %s %s %d] ERR:"，并访问全局量 PTR_FUN_000198c0_1_00056e64，根据条件分支处理。
 // 名称：FUN_00019364
 // 地址：0x19364
 // 组件：as_server

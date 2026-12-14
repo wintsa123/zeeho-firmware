@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按下标从套件 test_info_list 读取只读 TestInfo 指针，越界时返回空。
 // 名称：GetTestInfo
 // 地址：0xabe6a
 // 组件：libtesting-resources.so

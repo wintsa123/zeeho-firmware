@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrdup 的调用。
+// 功能：misc 设备 devnode 回调：若驱动设置 nodename 则返回其模式，否则用 device 名称；优先使用驱动提供的 devnode。
 // 名称：misc_devnode
 // 地址：0xc05698f4
 // 组件：Linux

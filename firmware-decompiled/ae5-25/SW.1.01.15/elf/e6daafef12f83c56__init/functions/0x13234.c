@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、mkstemp64 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 snprintf、mkstemp64、__errno_location、strlen、write，使用字符串 "%s/.temp.XXXXXX"，根据条件分支处理。
 // 名称：FUN_00013234
 // 地址：0x13234
 // 组件：init

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xattr_permission、down_write 的调用。
+// 功能：删除文件 xattr：权限检查后对 inode->i_rwsem 加写锁，调用 cap_inode_removexattr 与 __vfs_removexattr，成功后触发 __fsnotify_parent/fsnotify 事件，再解锁返回
 // 名称：vfs_removexattr
 // 地址：0xc04a8e38
 // 组件：Linux

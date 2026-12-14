@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::SetSelectRow 的调用。
+// 功能：问题反馈页下键：反馈列表模式下下移选中行（末行回绕）；特定模式下切回 SystemSet 页面并设置页码。
 // 名称：DownOperator
 // 地址：0x149590
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mem_is_zero、memcmp 的调用。
+// 功能：更新 NVM 中的蓝牙 MAC 地址并触发数据库保存，跳过全零及与预置值或当前值相同的地址。
 // 名称：nvm_update_bd_addr
 // 地址：0x32abc
 // 组件：libbt-ipc.so

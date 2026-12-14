@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_md_info_from_type、mbedtls_md_get_size 的调用。
+// 功能：实现 mbedtls_ssl_get_key_exchange_md_tls1_2：查询、读取或获取所需数据；调用 mbedtls_md_info_from_type、mbedtls_md_get_size、mbedtls_md_init、mbedtls_md_setup、mbedtls_md_starts，使用字符串 "mbedtls_md_finish"，并访问全局量 LAB_0002b46e，根据条件分支处理。
 // 名称：mbedtls_ssl_get_key_exchange_md_tls1_2
 // 地址：0x2b424
 // 组件：libaiot.so

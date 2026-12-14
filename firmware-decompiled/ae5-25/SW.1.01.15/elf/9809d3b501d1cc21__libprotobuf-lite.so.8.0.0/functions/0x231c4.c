@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：实现 ByteCount：检查条件或比较数据并返回判断结果；调用 google::protobuf::io::CopyingOutputStreamAdaptor::ByteCount、CARRY4，返回处理结果。
 // 名称：ByteCount
 // 地址：0x231c4
 // 组件：libprotobuf-lite.so.8.0.0

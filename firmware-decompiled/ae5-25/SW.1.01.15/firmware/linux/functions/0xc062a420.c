@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：获取网卡模块信息：优先调用 PHY 设备的 get_module_info 回调，否则回退到网口 ethtool_ops 的对应回调，未实现返回 -EOPNOTSUPP。
 // 名称：__ethtool_get_module_info
 // 地址：0xc062a420
 // 组件：Linux

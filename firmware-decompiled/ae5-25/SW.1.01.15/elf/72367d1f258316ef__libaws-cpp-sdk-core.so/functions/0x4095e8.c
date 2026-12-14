@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_error_str 的调用。
+// 功能：IMDS 重试调度回调：成功后重新发送请求，失败则保存错误并完成请求处理。
 // 名称：FUN_004095e8
 // 地址：0x4095e8
 // 组件：libaws-cpp-sdk-core.so

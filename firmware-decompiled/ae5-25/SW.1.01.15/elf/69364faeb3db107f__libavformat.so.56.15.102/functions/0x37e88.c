@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_dv_frame_profile、av_log 的调用。
+// 功能：实现 avpriv_dv_produce_packet：中止执行流程或报告断言失败；调用 av_dv_frame_profile、av_log、avformat_new_stream、avpriv_set_pts_info、av_init_packet，使用字符串 "stype %d is invalid "，并访问全局量 LAB_000380ec，根据条件分支处理。
 // 名称：avpriv_dv_produce_packet
 // 地址：0x37e88
 // 组件：libavformat.so.56.15.102

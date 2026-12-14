@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、ep_remove 的调用。
+// 功能：被监视文件关闭时清理 epoll 关联：在 epmutex 下遍历 file->f_ep_links 链表，对每个关联的 epoll 实例加锁调用 ep_remove 从实例中移除对应 epitem，然后解锁并继续
 // 名称：eventpoll_release_file
 // 地址：0xc04ba894
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 releaseKeyboard、QWindow::setKeyboardGrabEnabled 的调用。
+// 功能：实现 grabKeyboard：处理相关业务逻辑；调用 QWidget::grabKeyboard、releaseKeyboard、FUN_41892d18、QWindow::setKeyboardGrabEnabled，操作全局量 DAT_41a3a5a8，根据条件分支处理，返回处理结果。
 // 名称：grabKeyboard
 // 地址：0x41892df8
 // 组件：libQt5Widgets.so.5.3.2

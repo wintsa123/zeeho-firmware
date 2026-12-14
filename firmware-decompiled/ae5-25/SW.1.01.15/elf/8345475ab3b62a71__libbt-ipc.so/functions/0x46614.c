@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 a2dp_sink_get_state、bw_debug 的调用。
+// 功能：启动 A2DP 音频播放：检查状态并发起音频/解码流程，失败或繁忙时记录日志并投递重试消息。
 // 名称：a2dp_sink_audio_start
 // 地址：0x46614
 // 组件：libbt-ipc.so

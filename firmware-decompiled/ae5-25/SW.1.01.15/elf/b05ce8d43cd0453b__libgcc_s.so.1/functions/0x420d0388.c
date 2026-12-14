@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、SBORROW4 的调用。
+// 功能：实现 __aeabi_i2d：处理相关业务逻辑；调用 LZCOUNT、SBORROW4、SCARRY4，操作全局量 LAB_420d0274，根据条件分支处理，返回处理结果。
 // 名称：__aeabi_i2d
 // 地址：0x420d0388
 // 组件：libgcc_s.so.1

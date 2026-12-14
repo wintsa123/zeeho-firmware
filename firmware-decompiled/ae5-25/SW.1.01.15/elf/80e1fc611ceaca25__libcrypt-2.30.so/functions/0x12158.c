@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pthread_mutex_lock、DataMemoryBarrier 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 block、__pthread_mutex_lock、memset、DataMemoryBarrier、__pthread_mutex_unlock，操作全局量 DAT_000270d8、DAT_000270dc，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00012158
 // 地址：0x12158
 // 组件：libcrypt-2.30.so

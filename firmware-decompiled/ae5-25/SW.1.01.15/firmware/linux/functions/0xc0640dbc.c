@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dev_get_by_index、qdisc_lookup 的调用。
+// 功能：导出某 qdisc/类的过滤器链：按 ifindex 找设备、qdisc，取得类操作集的 tcf_proto 链表，跳过已输出位置后按 tcm_info 的 parent/prio 过滤，调用 tcf_fill_node 输出各 proto 头及其 ops->walk 遍历的过滤器，更新 netlink dump 上下文并调用 class put 释放类引用。
 // 名称：tc_dump_tfilter
 // 地址：0xc0640dbc
 // 组件：Linux

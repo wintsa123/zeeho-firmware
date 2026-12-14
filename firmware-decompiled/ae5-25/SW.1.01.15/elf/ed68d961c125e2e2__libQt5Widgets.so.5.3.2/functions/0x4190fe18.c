@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isUndoAvailable、clear 的调用。
+// 功能：实现 internalUndo：处理相关业务逻辑；调用 QWidgetLineControl::internalUndo、isUndoAvailable、FUN_41910da4、FUN_41910d7e、clear，操作全局量 LAB_4190fe4a、LAB_4190fed4，按多分支选择处理路径，包含循环遍历。
 // 名称：internalUndo
 // 地址：0x4190fe18
 // 组件：libQt5Widgets.so.5.3.2

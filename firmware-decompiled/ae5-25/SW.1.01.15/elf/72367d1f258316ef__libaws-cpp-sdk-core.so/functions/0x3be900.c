@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：逐个销毁 EndpointParameter 范围内的对象，供 vector<EndpointParameter> 析构或释放缓冲前清理元素。
 // 名称：_Destroy<Aws::Endpoint::EndpointParameter*,Aws::Endpoint::EndpointParameter>
 // 地址：0x3be900
 // 组件：libaws-cpp-sdk-core.so

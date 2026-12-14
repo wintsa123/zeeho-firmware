@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：platformtheme::property_Stack_getStackCntindex：扫描 this+0x5dc 起连续 5 个 int 槽位，返回第一个值为 0 的槽位下标减一（即当前已用栈数）；5 个均非 0 时返回 4。
 // 名称：property_Stack_getStackCntindex
 // 地址：0xcda2c
 // 组件：libdashclustoractivity.so

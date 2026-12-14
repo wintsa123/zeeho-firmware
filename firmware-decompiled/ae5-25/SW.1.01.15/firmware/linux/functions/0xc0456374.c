@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、free_cgrp_cset_links 的调用。
+// 功能：为 cgroup 预分配指定数量的 css_set 链接节点并挂入链表；分配失败调用 free_cgrp_cset_links 回滚并返回 -ENOMEM。
 // 名称：allocate_cgrp_cset_links
 // 地址：0xc0456374
 // 组件：Linux

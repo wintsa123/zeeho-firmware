@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shared_count、RetryUpload 的调用。
+// 功能：TransferManager::RetryUpload（文件路径重载）：按指定路径打开输入流并共享给流重载 RetryUpload。
 // 名称：RetryUpload
 // 地址：0x39ba4
 // 组件：libvehiclesignalmodule.so

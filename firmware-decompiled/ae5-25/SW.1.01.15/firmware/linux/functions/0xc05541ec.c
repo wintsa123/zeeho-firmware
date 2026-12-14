@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset 的调用。
+// 功能：初始化 tty 默认 file_operations 结构：清零后填入 owner、read、write、poll、ioctl、open、release、fasync 等函数指针
 // 名称：tty_default_fops
 // 地址：0xc05541ec
 // 组件：Linux

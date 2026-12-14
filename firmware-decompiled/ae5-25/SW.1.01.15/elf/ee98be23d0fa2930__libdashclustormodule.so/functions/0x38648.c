@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：btGetMusicPlayingtime，从模块播放时间结构更新总时长 this+0x4e0 与当前秒数 this+0x4e4（当前值钳制到总时长），调用 playingTimeUpdate 并打印进度日志。
 // 名称：btGetMusicPlayingtime
 // 地址：0x38648
 // 组件：libdashclustormodule.so

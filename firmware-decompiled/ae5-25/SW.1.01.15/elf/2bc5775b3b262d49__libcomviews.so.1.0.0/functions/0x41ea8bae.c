@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location 的调用。
+// 功能：创建 QRinput 对象：校验 version<41 与 level<4，初始化版本/纠错与链表/FNC1 字段。
 // 名称：QRinput_new2
 // 地址：0x41ea8bae
 // 组件：libcomviews.so.1.0.0

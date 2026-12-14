@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__lru_cache_add 的调用。
+// 功能：将匿名页加入 LRU：处理 PG_swapbacked 与 PG_unevictable 状态后调用 __lru_cache_add。
 // 名称：lru_cache_add_anon
 // 地址：0xc046c27c
 // 组件：Linux

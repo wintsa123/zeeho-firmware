@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 DES_encrypt2：转换、编码或序列化数据；操作全局量 DAT_00181034，根据条件分支处理，使用常量 0x180、0xffff、0xffffff。
 // 名称：DES_encrypt2
 // 地址：0xa7158
 // 组件：libcrypto.so.1.1

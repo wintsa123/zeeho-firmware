@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_seconds、hrtimer_start_range_ns 的调用。
+// 功能：检查 SA 是否过期：基于当前时间与软/硬过期时间更新标记，启动 hrtimer 或通知 KM。
 // 名称：xfrm_state_check_expire
 // 地址：0xc068db2c
 // 组件：Linux

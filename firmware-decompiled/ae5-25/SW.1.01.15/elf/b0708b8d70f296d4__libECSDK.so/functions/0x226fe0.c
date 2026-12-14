@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 DES_set_odd_parity：设置、写入或发送数据；操作全局量 DAT_002e9dc4。
 // 名称：DES_set_odd_parity
 // 地址：0x226fe0
 // 组件：libECSDK.so

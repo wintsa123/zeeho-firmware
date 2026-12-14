@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_GetTLS、gcoHAL_QuerySeparated2D 的调用。
+// 功能：实现 gcoHAL_GetProductName：查询、读取或获取所需数据；调用 gcoOS_GetTLS、gcoHAL_QuerySeparated2D、FUN_0001f6e0、FUN_0002700c、FUN_00029c94，操作全局量 DAT_00055504、DAT_0005549c，根据条件分支处理，返回处理结果。
 // 名称：gcoHAL_GetProductName
 // 地址：0x1ae48
 // 组件：libGAL.so

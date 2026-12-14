@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pointer 的调用。
+// 功能：返回 gtest 跟踪栈 vector 的指针。
 // 名称：gtest_trace_stack
 // 地址：0xbbe56
 // 组件：libtesting-resources.so

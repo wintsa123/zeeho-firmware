@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_addr_type、HintPreloadData 的调用。
+// 功能：原始套接字绑定本地地址：校验状态与 sockaddr 长度，用 inet_addr_type 判断地址合法性并设置 saddr、sport；清空并释放缓存路由。
 // 名称：raw_bind
 // 地址：0xc0671268
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nlmsg_put、nla_put 的调用。
+// 功能：填充 RTM_NEWNEIGH 的 FDB 通知：写入 ndmsg（family/ifindex/state/flags/type）、NDA_LLADDR、NDA_VLAN、NDA_MASTER、NDA_VNI、NDA_IFINDEX 等属性。
 // 名称：nlmsg_populate_fdb_fill.constprop.0
 // 地址：0xc063515c
 // 组件：Linux

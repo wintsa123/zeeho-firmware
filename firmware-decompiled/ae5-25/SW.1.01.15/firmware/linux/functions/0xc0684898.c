@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_tunnel_find、ip_tunnel_update 的调用。
+// 功能：netlink修改隧道：检查参数冲突后调用ip_tunnel_update应用新配置。
 // 名称：ip_tunnel_changelink
 // 地址：0xc0684898
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 rtw_btc_ex_lps_notify：处理相关业务逻辑；调用 printk、FUN_00110130、FUN_0010e4a6、notify，使用字符串 "%s%sRTW: %s"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_btc_ex_lps_notify
 // 地址：0x113fe8
 // 组件：8733bs.ko

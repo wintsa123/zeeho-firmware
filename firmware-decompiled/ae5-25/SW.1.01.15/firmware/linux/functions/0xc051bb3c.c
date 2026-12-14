@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的申请路径（blk_end_bidi_request），调用 blk_update_bidi_request、blk_finish_request。
+// 功能：结束双向请求的指定字节数：关中断后更新数据请求和 bidi 请求，若全部完成则执行 blk_finish_request，返回尚未完成的字节数。
 // 名称：blk_end_bidi_request
 // 地址：0xc051bb3c
 // 组件：Linux

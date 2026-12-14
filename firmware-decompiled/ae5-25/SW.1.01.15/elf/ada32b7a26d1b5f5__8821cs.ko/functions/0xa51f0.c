@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 txpwr_mbm_get_dbm_str、printk 的调用。
+// 功能：实现 dump_txpwr_total_dbm_title：输出日志或调试信息；调用 txpwr_mbm_get_dbm_str、printk、seq_printf、rtw_get_scch_by_cch_opch、phy_is_txpwr_user_target_specified，使用字符串 "%s%sRTW: antenna_gain:%s "，并访问全局量 LAB_000a5324，根据条件分支处理。
 // 名称：dump_txpwr_total_dbm_title
 // 地址：0xa51f0
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_execute_req_flags、scsi_test_unit_ready 的调用。
+// 功能：检测光盘介质与托盘事件：先发送 TEST UNIT READY，失败时读取 GET EVENT STATUS NOTIFICATION；两者长期不一致时打印抑制提示，更新可移动介质/托盘状态并返回事件掩码。
 // 名称：sr_check_events
 // 地址：0xc05a36b4
 // 组件：Linux

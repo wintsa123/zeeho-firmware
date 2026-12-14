@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ip6_dst_alloc、ip6_rt_copy_init 的调用。
+// 功能：为 FIB 节点分配 IPv6 路由缓存克隆：复制模板路由并设置网关与源地址等字段。
 // 名称：ip6_rt_cache_alloc.constprop.0
 // 地址：0xc06a519c
 // 组件：Linux

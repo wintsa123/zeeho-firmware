@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logsystem_get_level、timer_settime 的调用。
+// 功能：实现 BT_GL_TimerDisable：清理、释放相关资源或注销对象；调用 logsystem_get_level、puts、pthread_mutex_lock、timer_settime、pthread_mutex_unlock，使用字符串 "[Bt_Stack][bt_gsl_timer]timer id is NULL!"，根据条件分支处理，读写参数对象字段。
 // 名称：BT_GL_TimerDisable
 // 地址：0x1358c
 // 组件：libbt_gsl.so

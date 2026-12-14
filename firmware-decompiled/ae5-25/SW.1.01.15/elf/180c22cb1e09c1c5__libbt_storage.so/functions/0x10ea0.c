@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BT_NVM_FS_Read、BT_NVM_crc32 的调用。
+// 功能：实现 partition_read：查询、读取或获取所需数据；调用 BT_NVM_FS_Read、BT_NVM_crc32、logsystem_get_level、printf，使用字符串 "[Bt_Stack][BT_STORAGE]%s type:%d crc check fa…"，并访问全局量 DAT_00022084，根据条件分支处理。
 // 名称：partition_read
 // 地址：0x10ea0
 // 组件：libbt_storage.so

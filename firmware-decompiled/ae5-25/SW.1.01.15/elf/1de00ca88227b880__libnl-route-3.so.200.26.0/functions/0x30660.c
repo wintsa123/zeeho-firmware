@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_is_nested、nla_len 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 nla_is_nested、nla_len、nla_get_u8、nla_parse_nested、nla_get_u16，操作全局量 DAT_00071220，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00030660
 // 地址：0x30660
 // 组件：libnl-route-3.so.200.26.0

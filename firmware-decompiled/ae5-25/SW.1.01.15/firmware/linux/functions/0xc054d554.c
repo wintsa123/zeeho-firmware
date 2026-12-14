@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：递归释放时钟 prepare 引用：prepare_count（+0x40）大于 1 时直接减一；等于 1 时清零并确认 enable_count（+0x3c）已为 0（否则告警）、禁止前置检查（flags 0x800）告警，再调用 clk_hw_ops->unprepare（ops+4）关闭硬件，之后沿 core->parent 逐级递减父时钟 prepare_count，父计数为 0 时告警。
 // 名称：clk_core_unprepare
 // 地址：0xc054d554
 // 组件：Linux

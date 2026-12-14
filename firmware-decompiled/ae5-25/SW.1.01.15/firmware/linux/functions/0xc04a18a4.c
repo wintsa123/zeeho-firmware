@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1[0x16] + 0xc 处的函数指针间接调用。
+// 功能：RCU 模式的核心 dcache 查找：按子目录名 hash 在父目录 d_hash 链中读锁遍历，比较名字 hash/长度/内容，成功返回 dentry 并输出 seqcount 序号，失败返回 NULL。
 // 名称：__d_lookup_rcu
 // 地址：0xc04a18a4
 // 组件：Linux

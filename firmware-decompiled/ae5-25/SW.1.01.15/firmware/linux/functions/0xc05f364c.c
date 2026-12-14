@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_cpu_idle_time、CARRY4 的调用。
+// 功能：计算 CPU 负载利用率：比较两次采样的空闲时间与总时间（考虑 io_is_busy 与 ignore_nice_load），返回 0-100 的负载值。
 // 名称：dbs_update
 // 地址：0xc05f364c
 // 组件：Linux

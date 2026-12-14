@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_warn、fusion_vector_destroy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 direct_messages_warn、fusion_vector_destroy、fusion_reactor_detach、fusion_ref_down、fusion_skirmish_destroy，使用字符串 "wm_close_stack"，并访问全局量 LAB_00011d80，根据条件分支处理。
 // 名称：FUN_00011d10
 // 地址：0x11d10
 // 组件：libdirectfbwm_default.so

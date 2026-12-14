@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Http::URI::GetURIString_abi_cxx11_、SUB41 的调用。
+// 功能：AWSEndpoint 的 GetURL 实现：从 AWSEndpoint 中返回当前 URL 字符串副本。
 // 名称：GetURL[abi:cxx11]
 // 地址：0x383664
 // 组件：libaws-cpp-sdk-core.so

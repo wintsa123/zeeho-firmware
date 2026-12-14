@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFont::QFont 的调用。
+// 功能：实现 systemFont：处理相关业务逻辑；调用 QFontDatabase::systemFont、QFont::QFont，按多分支选择处理路径，返回处理结果。
 // 名称：systemFont
 // 地址：0x41b14b26
 // 组件：libQt5Gui.so.5.3.2

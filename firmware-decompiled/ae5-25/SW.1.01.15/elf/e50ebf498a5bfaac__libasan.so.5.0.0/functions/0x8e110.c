@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000d9ddc、FUN_0008cfb4。
+// 功能：实现 gethostbyname2：处理相关业务逻辑；调用 FUN_000d9ddc、FUN_0008cfb4，使用字符串 "gethostbyname2"，并访问全局量 DAT_0015ea00，根据条件分支处理。
 // 名称：gethostbyname2
 // 地址：0x8e110
 // 组件：libasan.so.5.0.0

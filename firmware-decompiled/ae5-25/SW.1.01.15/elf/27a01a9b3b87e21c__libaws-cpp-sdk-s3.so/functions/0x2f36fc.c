@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time_since_epoch、time_point 的调用。
+// 功能：实现 time_point_cast<std::chrono::duration<long_long,std::ratio<1ll,1ll>>,std::chrono::_V2::system_clo…：处理相关业务逻辑；调用 std::chrono::duration<long long, std::ratio<1ll, 1000000000ll> > >、std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>>、time_since_ep…
 // 名称：time_point_cast<std::chrono::duration<long_long,std::ratio<1ll,1ll>>,std::chrono::_V2::system_clock,std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>>
 // 地址：0x2f36fc
 // 组件：libaws-cpp-sdk-s3.so

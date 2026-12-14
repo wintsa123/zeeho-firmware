@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、HintPreloadData 的调用。
+// 功能：netlink sendmsg 发送路径：解析 msghdr 目标地址与控制消息，分配 skb 并用 copy_from_iter 拷贝负载（大消息走 vmalloc/__build_skb），设置 pid/groups 与 SCM 凭据，按 dst_group 选择 netlink_broadcast_filtered 或 netlink_unicast 发送并统计字节。
 // 名称：netlink_sendmsg
 // 地址：0xc0648208
 // 组件：Linux

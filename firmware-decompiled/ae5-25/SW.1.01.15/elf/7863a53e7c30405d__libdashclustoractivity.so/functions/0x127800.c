@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QMetaObject::className 的调用。
+// 功能：CurrentDataInfo::slot_MCU_SIGNAL_RIDE_INFO_RECORD：打印类名、datatype、transferstate 调试日志后，调用当前对象虚函数 +0x140(datatype,transferstate) 转发处理骑行记录数据。
 // 名称：slot_MCU_SIGNAL_RIDE_INFO_RECORD
 // 地址：0x127800
 // 组件：libdashclustoractivity.so

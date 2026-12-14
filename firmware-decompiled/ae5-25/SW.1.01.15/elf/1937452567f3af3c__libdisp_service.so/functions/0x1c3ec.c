@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。
+// 功能：实现 DisableOsdScaling：清理、释放相关资源或注销对象；调用 BpDispControl::DisableOsdScaling、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。
 // 名称：DisableOsdScaling
 // 地址：0x1c3ec
 // 组件：libdisp_service.so

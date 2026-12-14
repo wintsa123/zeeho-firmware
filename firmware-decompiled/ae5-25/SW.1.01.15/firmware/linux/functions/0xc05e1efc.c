@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、ioremap 的调用。
+// 功能：绑定 Apple USB NCM 复合接口：按 SoC 版本写 PHY 寄存器，构造 6 字节 USB 设备标识串，调用 gether_setup_name("apple_usb") 与 ncm_bind_config，并触发 iap_bind/iap_probe。
 // 名称：ncm_function_bind_config
 // 地址：0xc05e1efc
 // 组件：Linux

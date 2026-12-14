@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RefreshIfExpired、Utils::Threading::ReaderLockGuard::ReaderLockGuard 的调用。
+// 功能：在共享锁保护下从配置加载器读取目标 profile 的 Credentials 字段，必要时先刷新过期缓存，返回源自共享凭据文件的 AWSCredentials。
 // 名称：GetAWSCredentials
 // 地址：0x36bc70
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Looper::prepare、android::RefBase::incStrong 的调用。
+// 功能：实现 readyToRun：解析输入并执行相应处理流程；调用 service_utils::MessageQueue::readyToRun、android::Looper::prepare、android::RefBase::incStrong、android::RefBase::decStrong、sp，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：readyToRun
 // 地址：0x11b34
 // 组件：libmessage_queue.so.2.0.0

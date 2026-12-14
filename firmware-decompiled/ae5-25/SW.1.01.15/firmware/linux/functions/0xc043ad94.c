@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_insert_color 的调用。
+// 功能：把 rt_mutex_waiter 按优先级插入 rt_mutex 的 waiter 红黑树，保持树按任务优先级有序。
 // 名称：rt_mutex_enqueue
 // 地址：0xc043ad94
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：获取 ipc_rcu 引用：原子递增对象头部的 refcount，成功返回真，供 IPC 发送/接收等并行路径持有对象。
 // 名称：ipc_rcu_getref
 // 地址：0xc04fb318
 // 组件：Linux

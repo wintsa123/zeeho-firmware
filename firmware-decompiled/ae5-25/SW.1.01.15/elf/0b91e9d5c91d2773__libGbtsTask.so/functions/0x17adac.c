@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
+// 功能：实现 CsrBtHfXStateHfSubscriberReqHandler：处理相关业务逻辑；调用 CsrPmemAlloc、__stack_chk_fail、CsrSchedMessagePut、CsrStrDup、CsrBtHfHsSendCmDataReq，使用字符串 "AT+CNUM\r"，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHfXStateHfSubscriberReqHandler
 // 地址：0x17adac
 // 组件：libGbtsTask.so

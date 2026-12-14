@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：释放 fsnotify mark（若挂起销毁标志）：清除 mark->flags 的 0x10 位，调用 group ops 的 free_mark 回调，并把 mark 的销毁节点挂入全局延迟销毁链表 DAT_c0819b2c，返回 1 表示已入队；无该标志返回 0
 // 名称：__fsnotify_free_mark
 // 地址：0xc04b8fc4
 // 组件：Linux

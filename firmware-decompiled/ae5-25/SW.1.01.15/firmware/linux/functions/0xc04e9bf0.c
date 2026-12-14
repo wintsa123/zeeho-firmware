@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 override_creds、lookup_one_len_unlocked 的调用。
+// 功能：overlayfs lookup 实现：在 override_creds 下先查 upper 再逐层查 lower，处理 ENOENT 与路径安全标志、白板与不透明目录，收集各层 dentry/mount 构建 ovl_entry，最后创建或复用 overlay dentry 与 inode。
 // 名称：ovl_lookup
 // 地址：0xc04e9bf0
 // 组件：Linux

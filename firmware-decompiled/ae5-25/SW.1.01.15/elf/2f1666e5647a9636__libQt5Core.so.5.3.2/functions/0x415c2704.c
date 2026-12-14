@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QThread::currentThread、QObject::thread 的调用。
+// 功能：实现 cancelDelayedEvent：处理相关业务逻辑；调用 QStateMachine::cancelDelayedEvent、FUN_414de02c、FUN_415c23bc、FUN_415c78cc、QThread::currentThread，使用字符串 "int"，根据条件分支处理，读写参数对象字段。
 // 名称：cancelDelayedEvent
 // 地址：0x415c2704
 // 组件：libQt5Core.so.5.3.2

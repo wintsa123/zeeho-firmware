@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SpIconButton::buttonID、QString 的调用。
+// 功能：SetupTimeCorrection::pressControlBtn：把被按下的按钮 ID 与 6 个通道按钮逐一比较，按命中通道（frontL/frontR/rearL/rearR/sub/center）取出对应标签与控件指针并调用 changeDelay 调整该通道延迟。
 // 名称：pressControlBtn
 // 地址：0x92090
 // 组件：libsetupviews.so.1.0.0

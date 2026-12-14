@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prandom_u32、__aeabi_uidivmod 的调用。
+// 功能：触发一次 DAD 探测：用随机数计算首次探测延迟与发送次数，并据此调整 DAD 工作定时器。
 // 名称：addrconf_dad_kick
 // 地址：0xc069f810
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_free、cJSON_AS4CPP_ReplaceItemViaPointer 的调用。
+// 功能：替换对象中指定名称的成员：释放旧键名、复制新键名并查找目标后用 ReplaceItemViaPointer 替换
 // 名称：FUN_0031cbe6
 // 地址：0x31cbe6
 // 组件：libaws-cpp-sdk-core.so

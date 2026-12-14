@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 65 · 未确认 15 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 65 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x8f54 → 0x8d24 → 0x8f90 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x8f54 → 0x9088 → 0x95ac 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -65,19 +65,19 @@
 | [0x8fb4](0x8fb4.c) | `FUN_00008fb4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x902c](0x902c.c) | `_FINI_0` | ELF 退出清理，0x16ee0 标记非零时直接返回，否则调用 0x8fb4 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x9054](0x9054.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x9088](0x9088.c) | `FUN_00009088` | 功能未能确认；可见对 fputc、fwrite 的调用。 | 待确认 | — |
-| [0x95ac](0x95ac.c) | `FUN_000095ac` | 功能未能确认；可见对 g\_return\_if\_fail\_warning、strcmp 的调用。 | 待确认 | — |
-| [0x97ec](0x97ec.c) | `FUN_000097ec` | 功能未能确认；可见对 g\_return\_if\_fail\_warning、strcmp 的调用。 | 待确认 | — |
-| [0x9904](0x9904.c) | `FUN_00009904` | 功能未能确认；可见对 g\_return\_if\_fail\_warning、g\_malloc\_n 的调用。 | 待确认 | — |
-| [0x9aa0](0x9aa0.c) | `FUN_00009aa0` | 功能未能确认；可见对 g\_free、g\_malloc\_n 的调用。 | 待确认 | — |
-| [0x9b54](0x9b54.c) | `FUN_00009b54` | 功能未能确认；可见对 g\_strconcat、g\_hash\_table\_lookup 的调用。 | 待确认 | — |
-| [0xaff4](0xaff4.c) | `FUN_0000aff4` | 功能未能确认；可见对 g\_log、g\_strconcat 的调用。 | 待确认 | — |
-| [0xb398](0xb398.c) | `FUN_0000b398` | 功能未能确认；可见对 g\_malloc0\_n、g\_strdup 的调用。 | 待确认 | — |
-| [0xb3e4](0xb3e4.c) | `FUN_0000b3e4` | 功能未能确认；可见对 g\_malloc0\_n、g\_strdup 的调用。 | 待确认 | — |
-| [0xb430](0xb430.c) | `FUN_0000b430` | 功能未能确认；可见对 g\_scanner\_get\_next\_token、g\_strdup\_printf 的调用。 | 待确认 | — |
-| [0xb5c8](0xb5c8.c) | `FUN_0000b5c8` | 功能未能确认；可见对 g\_free 的调用。 | 待确认 | — |
-| [0xb5f8](0xb5f8.c) | `FUN_0000b5f8` | 功能未能确认；可见对 memcpy、g\_slist\_prepend 的调用。 | 待确认 | — |
-| [0xbbbc](0xbbbc.c) | `FUN_0000bbbc` | 功能未能确认；可见对 strcmp、strncmp 的调用。 | 待确认 | — |
-| [0xc278](0xc278.c) | `FUN_0000c278` | 功能未能确认；可见对 g\_fprintf 的调用。 | 待确认 | — |
-| [0xc438](0xc438.c) | `FUN_0000c438` | 功能未能确认；可见对 \_init 的调用。 | 待确认 | — |
+| [0x9088](0x9088.c) | `FUN_00009088` | 内部函数：作为内部辅助例程执行数据处理；调用 fputc、fwrite、g\_marshal\_value\_peek\_boolean、g\_value\_get\_boolean、g\_marshal\_value\_peek\_char，使用字符串 "#ifdef G\_ENABLE\_DEBUG "，并访问全局量 DAT\_00016ee8。 | 已确认（静态）、重点复核 | — |
+| [0x95ac](0x95ac.c) | `FUN_000095ac` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_return\_if\_fail\_warning、strcmp，使用字符串 "GLib-Genmarshal"，并访问全局量 DAT\_0000e53c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x97ec](0x97ec.c) | `FUN_000097ec` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_return\_if\_fail\_warning、strcmp，使用字符串 "GLib-Genmarshal"，并访问全局量 DAT\_0000ea10，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x9904](0x9904.c) | `FUN_00009904` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 g\_return\_if\_fail\_warning、g\_malloc\_n、strlen、g\_free、g\_strdup\_printf，使用字符串 "GLib-Genmarshal"，并访问全局量 DAT\_0000eb70，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x9aa0](0x9aa0.c) | `FUN_00009aa0` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_free、g\_malloc\_n、memset，操作全局量 DAT\_00016f08、DAT\_00016f0c，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x9b54](0x9b54.c) | `FUN_00009b54` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 g\_strconcat、g\_hash\_table\_lookup、g\_hash\_table\_insert、g\_free、g\_fprintf，使用字符串 "g\_cclosure\_marshal"，并访问全局量 DAT\_00016ed0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xaff4](0xaff4.c) | `FUN_0000aff4` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN\_000097ec、g\_log、FUN\_000095ac、g\_strconcat、g\_free，使用字符串 "GLib-Genmarshal"，并访问全局量 DAT\_00016f00，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xb398](0xb398.c) | `FUN_0000b398` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_malloc0\_n、g\_strdup，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xb3e4](0xb3e4.c) | `FUN_0000b3e4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_malloc0\_n、g\_strdup，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xb430](0xb430.c) | `FUN_0000b430` | 内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 g\_scanner\_get\_next\_token、FUN\_0000b3e4、g\_strdup\_printf、FUN\_0000b398、g\_list\_append，使用字符串 "%s:%u"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0xb5c8](0xb5c8.c) | `FUN_0000b5c8` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_free，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xb5f8](0xb5f8.c) | `FUN_0000b5f8` | 内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 memcpy、FUN\_0000bbbc、g\_slist\_prepend、g\_slist\_reverse、g\_scanner\_new，使用字符串 "/dev/stdin"，并访问全局量 PTR\_s\_g\_cclosure\_marshal\_VOID\_\_VOID\_0000dc8c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xbbbc](0xbbbc.c) | `FUN_0000bbbc` | 内部函数：作为内部辅助例程执行数据处理；调用 strcmp、strncmp、g\_strdup、FUN\_0000c278、exit，使用字符串 "--header"，并访问全局量 DAT\_00016eec，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xc278](0xc278.c) | `FUN_0000c278` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 g\_fprintf、fatal，使用字符串 "%s version"，并访问全局量 DAT\_0000d33c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xc438](0xc438.c) | `FUN_0000c438` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 block、\_init，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0xc4a0](0xc4a0.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

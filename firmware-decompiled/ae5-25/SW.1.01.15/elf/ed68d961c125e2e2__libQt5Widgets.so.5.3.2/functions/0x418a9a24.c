@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418a9454、QMetaObject::cast、QFrame::frameShape、QMetaObject::className、qstrcmp，使用字符串 "QTipLabel"，根据条件分支处理，反编译提示：可见间接跳转，跳转表未能完全还原。
 // 名称：FUN_418a9a24
 // 地址：0x418a9a24
 // 组件：libQt5Widgets.so.5.3.2

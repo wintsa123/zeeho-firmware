@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android_log_formatLogLine、logBufWrite 的调用。
+// 功能：实现 androidLogPrintLogLine：输出日志或调试信息；调用 splog::LogService::androidLogPrintLogLine、android_log_formatLogLine、logBufWrite、__android_log_print、write，使用字符串 "write log buf error "，并访问全局量 LAB_00019f02，根据条件分支处理。
 // 名称：androidLogPrintLogLine
 // 地址：0x19ea8
 // 组件：libsplog.so

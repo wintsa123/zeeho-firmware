@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DocumentView::DocumentView 的调用。
+// 功能：Document::View()：以当前 cJSON 根构造并返回 DocumentView 只读视图对象。
 // 名称：View
 // 地址：0x346c12
 // 组件：libaws-cpp-sdk-core.so

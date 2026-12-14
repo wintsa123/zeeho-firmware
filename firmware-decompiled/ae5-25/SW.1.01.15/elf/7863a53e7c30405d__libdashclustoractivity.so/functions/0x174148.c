@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PROread_FCWvaildSta、QString::number 的调用。
+// 功能：写入 FCW 有效性状态：仅当入参为 1 或 2 且与 property persist.sys.fcwsta 当前值不同时，转成字符串调 property_set 保存并打印调试日志。
 // 名称：PROwrite_FCWvaildSta
 // 地址：0x174148
 // 组件：libdashclustoractivity.so

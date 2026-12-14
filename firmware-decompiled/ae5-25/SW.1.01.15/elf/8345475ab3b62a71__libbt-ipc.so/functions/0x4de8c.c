@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_serial_port_disconnect 的调用。
+// 功能：SPP 断开接口：已连接时调用 lib_serial_port_disconnect 并返回0x50。
 // 名称：btAPI_SPP_Disconnect
 // 地址：0x4de8c
 // 组件：libbt-ipc.so

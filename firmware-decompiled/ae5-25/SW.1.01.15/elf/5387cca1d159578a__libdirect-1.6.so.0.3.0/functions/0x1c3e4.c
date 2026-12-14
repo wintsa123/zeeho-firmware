@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __isoc99_sscanf、direct_snprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_0001bae0、FUN_0001bf60、__isoc99_sscanf、direct_snprintf、FUN_0001c028，使用字符串 "%3d%[ ]"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001c3e4
 // 地址：0x1c3e4
 // 组件：libdirect-1.6.so.0.3.0

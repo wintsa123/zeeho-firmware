@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysconf、aws_fatal_assert 的调用。
+// 功能：查询在线处理器数量：调用 sysconf(_SC_NPROCESSORS_ONLN)，结果小于 0 时触发致命断言，否则返回该数量。
 // 名称：aws_system_info_processor_count
 // 地址：0x56bd10
 // 组件：libaws-cpp-sdk-core.so

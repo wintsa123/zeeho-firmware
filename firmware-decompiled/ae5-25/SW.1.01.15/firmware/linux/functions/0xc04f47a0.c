@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的创建路径（yaffs_create_obj），调用 yaffs_find_by_name、yaffs_clone_str、yaffs_new_obj。
+// 功能：创建对象：检查同名对象不存在后分配新对象（符号链接先复制别名），设置类型、mode、属性、名称并挂入父目录，硬链接建立到目标对象的链接链表，随后写对象头；失败则删除并返回 NULL，成功更新父目录。
 // 名称：yaffs_create_obj
 // 地址：0xc04f47a0
 // 组件：Linux

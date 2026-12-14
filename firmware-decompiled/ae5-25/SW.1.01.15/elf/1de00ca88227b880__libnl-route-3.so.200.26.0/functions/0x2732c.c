@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000272b4。
+// 功能：实现 rtnl_act_build_add_request：设置、写入或发送数据；调用 FUN_000272b4。
 // 名称：rtnl_act_build_add_request
 // 地址：0x2732c
 // 组件：libnl-route-3.so.200.26.0

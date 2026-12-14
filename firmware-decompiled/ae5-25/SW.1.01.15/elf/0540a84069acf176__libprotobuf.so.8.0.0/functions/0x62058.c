@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::internal::LogMessage::LogMessage、LogMessage 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00061a5c、FUN_0005f018、google::protobuf::internal::LogMessage::LogMessage、google::protobuf::internal::LogMessage::~LogMessage、__aeabi_uidivmod，使用字符串 "google/protobuf/descriptor.cc"，并访问全局量 DAT_000c1360，按多分支选择处理路径。
 // 名称：FUN_00062058
 // 地址：0x62058
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_rb32、avio_rl32 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002e3c4、avio_rb32、avio_rl32、avio_seek、av_get_codec_tag_string，使用字符串 "In-stream tag=%s (0x%08X) len=%u"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000259f4
 // 地址：0x259f4
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reverse_iterator 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 reverse_iterator、FUN_0022d64c、FUN_0022d670，返回处理结果。
 // 名称：FUN_0022d464
 // 地址：0x22d464
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPlatformDrag::QPlatformDrag、QPlatformIntegration::screenAdded 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 operator_new、FUN_00018ff2、QPlatformDrag::QPlatformDrag、FUN_00018ffc、FUN_00019006，操作全局量 PTR_FUN_00018ec6_1_0002fa34、PTR_FUN_0001ad1c_1_0002fd0c，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00018efe
 // 地址：0x18efe
 // 组件：libqoffscreen.so

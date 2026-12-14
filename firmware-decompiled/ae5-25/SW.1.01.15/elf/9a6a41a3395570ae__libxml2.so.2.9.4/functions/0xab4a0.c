@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNewTextReaderFilename、xmlTextReaderSetup 的调用。
+// 功能：实现 xmlReaderForFile：处理相关业务逻辑；调用 xmlNewTextReaderFilename、xmlTextReaderSetup，根据条件分支处理，返回处理结果。
 // 名称：xmlReaderForFile
 // 地址：0xab4a0
 // 组件：libxml2.so.2.9.4

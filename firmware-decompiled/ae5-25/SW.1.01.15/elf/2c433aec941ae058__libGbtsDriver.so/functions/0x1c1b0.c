@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、strcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memset、FUN_00019698、sprintf、strcpy、strlen，使用字符串 "%s:8080/app/CustomerManage/authCustomerAddid?…"，并访问全局量 DAT_000a0d31，根据条件分支处理。
 // 名称：FUN_0001c1b0
 // 地址：0x1c1b0
 // 组件：libGbtsDriver.so

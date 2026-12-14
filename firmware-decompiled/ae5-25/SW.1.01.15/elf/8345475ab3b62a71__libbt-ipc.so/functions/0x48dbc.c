@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、bw_debug 的调用。
+// 功能：设置 AVRCP 封面保存路径：复制传入路径并按需补 '/'，记录日志。
 // 名称：btAPI_AVRCP_CT_COVERART_SetPath
 // 地址：0x48dbc
 // 组件：libbt-ipc.so

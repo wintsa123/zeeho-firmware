@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：增加 eventfd 上下文引用：原子递增 ctx->kref（偏移 0），若递增后计数小于 2 则 warn_slowpath_null("include/linux/kref.h",0x2e) 报告引用计数异常，返回 ctx
 // 名称：eventfd_ctx_get
 // 地址：0xc04bc930
 // 组件：Linux

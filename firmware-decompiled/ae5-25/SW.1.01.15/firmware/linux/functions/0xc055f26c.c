@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod 的调用。
+// 功能：刷新屏幕区域：把 vc 屏幕缓冲中指定行/列的字符与属性提交给 console 驱动的输出回调。
 // 名称：do_update_region
 // 地址：0xc055f26c
 // 组件：Linux

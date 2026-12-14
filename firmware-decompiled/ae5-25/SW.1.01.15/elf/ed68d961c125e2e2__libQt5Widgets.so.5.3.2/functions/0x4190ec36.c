@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextLayout::lineAt、VectorSignedToFloat 的调用。
+// 功能：实现 xToPos：处理相关业务逻辑；调用 QWidgetLineControl::xToPos、QTextLayout::lineAt、VectorSignedToFloat、QTextLine::xToCursor，返回处理结果。
 // 名称：xToPos
 // 地址：0x4190ec36
 // 组件：libQt5Widgets.so.5.3.2

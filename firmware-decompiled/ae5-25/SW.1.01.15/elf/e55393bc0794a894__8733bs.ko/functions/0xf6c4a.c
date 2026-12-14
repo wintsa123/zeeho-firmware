@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_efuse_one_byte_read、printk 的调用。
+// 功能：实现 phydm_get_power_trim_offset_8710b：查询、读取或获取所需数据；调用 odm_efuse_one_byte_read、printk，使用字符串 "%s%sRTW: [RF] [kfree] 8710b power trim flag:0…"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_get_power_trim_offset_8710b
 // 地址：0xf6c4a
 // 组件：8733bs.ko

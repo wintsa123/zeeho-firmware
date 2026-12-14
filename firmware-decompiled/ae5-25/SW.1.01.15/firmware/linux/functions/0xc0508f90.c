@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy 的调用。
+// 功能：默认 shash export：按 descsize 把算法状态复制到输出缓冲。
 // 名称：shash_default_export
 // 地址：0xc0508f90
 // 组件：Linux

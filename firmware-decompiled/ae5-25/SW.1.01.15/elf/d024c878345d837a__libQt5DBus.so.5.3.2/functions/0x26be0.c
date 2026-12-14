@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::thread、QThread::currentThread 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QObject::thread、QThread::currentThread、QDBusConnectionPrivate::~QDBusConnectionPrivate、FUN_00022ea8、FUN_0002a94e，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，并访问全局量 PTR_LAB_00041438_1_00057e4c，根据条件分支处理。
 // 名称：FUN_00026be0
 // 地址：0x26be0
 // 组件：libQt5DBus.so.5.3.2

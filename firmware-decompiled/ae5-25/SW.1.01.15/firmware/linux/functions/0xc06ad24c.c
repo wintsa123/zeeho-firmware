@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 udp_sendmsg、__memzero 的调用。
+// 功能：UDPv6 发送主流程：解析地址与控制消息、查路由、执行分片/攒包（cork），经 UDP 或 UDP-Lite 发送并返回长度。
 // 名称：udpv6_sendmsg
 // 地址：0xc06ad24c
 // 组件：Linux

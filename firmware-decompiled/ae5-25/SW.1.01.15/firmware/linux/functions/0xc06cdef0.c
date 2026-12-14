@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：读信号量获取快路径(down_read)：原子给读计数加1，结果>=1(无写者持有或等待)成功直接返回；结果为负(写锁占用/等待)则调用 rwsem_down_read_failed 慢路径排队等待。
 // 名称：down_read
 // 地址：0xc06cdef0
 // 组件：Linux

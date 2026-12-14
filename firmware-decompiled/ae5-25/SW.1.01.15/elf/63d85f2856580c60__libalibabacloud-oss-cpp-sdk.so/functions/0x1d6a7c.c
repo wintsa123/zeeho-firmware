@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock、load 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 unique_lock、load、size、Acquire、_lambda，使用字符串 "!m_shutdown.load()"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_001d6a7c
 // 地址：0x1d6a7c
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 string::string、ios_base::failure::failure 的调用。
+// 功能：实现 __construct_ios_failure：处理相关业务逻辑；调用 block、std::__construct_ios_failure、string::string、ios_base::failure::failure、DataMemoryBarrier，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：__construct_ios_failure
 // 地址：0x41ca9810
 // 组件：libstdc++.so.6.0.28

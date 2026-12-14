@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::DateTime::Now、Utils::DateTime::Millis 的调用。
+// 功能：EC2InstanceProfileConfigLoader::LoadInternal 通过 EC2MetadataClient 从 IMDS 拉取实例凭据 JSON，解析 AccessKeyId、SecretAccessKey、Token、Expiration 与 Code/Region，校验客户端、调用结果、解析结果及过期时间；任一步失败或凭据已过期时记录日志并拒绝更新，成功则更新 InstanceProfile 的凭据与区域。
 // 名称：LoadInternal
 // 地址：0x382520
 // 组件：libaws-cpp-sdk-core.so

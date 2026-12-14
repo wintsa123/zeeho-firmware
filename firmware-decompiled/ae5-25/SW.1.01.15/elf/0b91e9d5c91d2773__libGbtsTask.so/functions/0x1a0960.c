@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cancelDmMsg、CsrBtCmReadRemoteNameCfmSend 的调用。
+// 功能：实现 CsrBtCmCancelReadRemoteNameReqHandler：查询、读取或获取所需数据；调用 block、cancelDmMsg、CsrBtCmReadRemoteNameCfmSend、CsrBtBdAddrEq、CsrPmemAlloc，操作全局量 LAB_001a0986、LAB_001a09e6，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmCancelReadRemoteNameReqHandler
 // 地址：0x1a0960
 // 组件：libGbtsTask.so

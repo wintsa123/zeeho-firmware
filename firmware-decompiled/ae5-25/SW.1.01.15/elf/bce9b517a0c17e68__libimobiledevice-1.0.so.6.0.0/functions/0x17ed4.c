@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usbmuxd_recv_timeout、SSL_pending 的调用。
+// 功能：实现 idevice_connection_receive_timeout：查询、读取或获取所需数据；调用 FUN_00022af8、usbmuxd_recv_timeout、SSL_pending、FUN_000228d0、SSL_read，操作全局量 LAB_00017f56、LAB_00017f18，根据条件分支处理，包含循环遍历。
 // 名称：idevice_connection_receive_timeout
 // 地址：0x17ed4
 // 组件：libimobiledevice-1.0.so.6.0.0

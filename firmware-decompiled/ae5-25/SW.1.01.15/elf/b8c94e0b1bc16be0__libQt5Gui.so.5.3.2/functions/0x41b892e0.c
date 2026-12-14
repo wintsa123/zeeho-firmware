@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainterPath::QPainterPath、QPainterPath 的调用。
+// 功能：实现 restore：处理相关业务逻辑；调用 QPainter::restore、FUN_41b8f030、FUN_41b8f19c、QPainterPath::QPainterPath、QPainterPath::~QPainterPath，使用字符串 "QPainter::restore: Unbalanced save/restore"，根据条件分支处理，包含循环遍历。
 // 名称：restore
 // 地址：0x41b892e0
 // 组件：libQt5Gui.so.5.3.2

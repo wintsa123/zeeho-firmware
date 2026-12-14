@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_free_pages、LZCOUNT 的调用。
+// 功能：后期页表内存分配(late_alloc)：按长度计算 order(32-LZCOUNT(页数))，调用 __get_free_pages(GFP 参数, order) 分配内存，失败时 software_udf 崩溃；成功后依据分配的 struct page 所属 zone 原子递增页计数，同时递增全局计数 _DAT_c0842440，完成后续页表映射所需内存记账。
 // 名称：late_alloc
 // 地址：0xc07e0df6
 // 组件：Linux

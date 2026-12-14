@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的禁用路径（clk_core_disable），调用 warn_slowpath_null。
+// 功能：递归关闭时钟：enable_count（+0x3c）大于 1 时减一；等于 1 时清零，检查 flags 0x800 与 prepare 状态并告警，调用 clk_hw_ops->disable（ops+0x14）关断硬件，随后沿 parent 链递减父时钟 enable_count，父计数到 1 时同样调用 disable。
 // 名称：clk_core_disable
 // 地址：0xc054d67c
 // 组件：Linux

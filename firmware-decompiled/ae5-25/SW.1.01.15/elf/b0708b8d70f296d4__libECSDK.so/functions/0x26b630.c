@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_bad_cast、xsputn 的调用。
+// 功能：实现 _M_terminate_output：处理异常、断言或终止执行流程；调用 std::filebuf::_M_terminate_output、__throw_bad_cast、xsputn，操作全局量 LAB_0026b6aa，根据条件分支处理，包含循环遍历。
 // 名称：_M_terminate_output
 // 地址：0x26b630
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlGenericError、__xmlGenericErrorContext 的调用。
+// 功能：实现 xmlSchemaFree：清理、释放相关资源或注销对象；调用 __xmlGenericError、__xmlGenericErrorContext、xmlHashFree、FUN_00082224、FUN_00075b74，使用字符串 "Unimplemented block at %s:%d "，根据条件分支处理，包含循环遍历。
 // 名称：xmlSchemaFree
 // 地址：0x82150
 // 组件：libxml2.so.2.7.8

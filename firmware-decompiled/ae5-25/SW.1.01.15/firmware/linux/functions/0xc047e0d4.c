@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vma_compute_subtree_gap、__rb_erase_color 的调用。
+// 功能：从 mm->mm_rb 红黑树删除 VMA 节点：执行删除重平衡并重算受影响节点的 subtree gap，维持间隙聚合正确。
 // 名称：__vma_rb_erase
 // 地址：0xc047e0d4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::resize、inet_ntop 的调用。
+// 功能：实现 inet_ntoa[abi:cxx11]：处理相关业务逻辑；调用 CarbitECSDK::SockUtil::inet_ntoa_abi_cxx11_、std::__cxx11::string::resize、inet_ntop、strlen，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：inet_ntoa[abi:cxx11]
 // 地址：0x192c80
 // 组件：libECSDK.so

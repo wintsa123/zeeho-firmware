@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 this 偏移 0x18 处的操作。
+// 功能：实现 create：初始化、分配或创建对象并建立所需关联；调用 QPainter::PixmapFragment::create，读写参数对象字段，返回处理结果。
 // 名称：create
 // 地址：0x41b87bfe
 // 组件：libQt5Gui.so.5.3.2

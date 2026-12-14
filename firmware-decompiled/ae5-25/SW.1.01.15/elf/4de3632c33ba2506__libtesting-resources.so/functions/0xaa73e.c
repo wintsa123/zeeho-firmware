@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ValidateTestProperty、internal::GTestMutexLock::GTestMutexLock 的调用。
+// 功能：TestResult::RecordProperty：校验属性键后加锁，在属性数组中按 key 查找并更新或追加。
 // 名称：RecordProperty
 // 地址：0xaa73e
 // 组件：libtesting-resources.so

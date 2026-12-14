@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sincos 的调用。
+// 功能：实现 avfilter_get_matrix：查询、读取或获取所需数据；调用 sincos，读写参数对象字段。
 // 名称：avfilter_get_matrix
 // 地址：0x43568
 // 组件：libavfilter.so.5.2.103

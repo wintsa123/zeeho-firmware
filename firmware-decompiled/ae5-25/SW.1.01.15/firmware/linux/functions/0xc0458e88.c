@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：执行 cgroup_taskset 迁移：对每个允许的子系统执行 can_attach 检查，然后调用 css_set_move_task 将任务搬到目标 css_set，失败时回滚并调用 cancel_attach 回调。
 // 名称：cgroup_taskset_migrate
 // 地址：0xc0458e88
 // 组件：Linux

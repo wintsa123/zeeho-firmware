@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、gpiod_direction_input 的调用。
+// 功能：把 GPIO 配置为原始输出：若 desc 标志位 9 置位则 printk 并返回 -EIO；开漏(bit7)/开源(bit8) 模式先调用芯片配置回调(+0x34) 设置模式并用返回值决定是否回退 gpiod_direction_input；普通模式调用 +0x34 后继续；随后检查芯片有 +0x28 与 +0x20 回调否则打印并返回 -EIO；调用 chip 输出回调（+0x20）写初始电平，成功置位 desc 的 IS_OUT 标志并返回 0。
 // 名称：_gpiod_direction_output_raw
 // 地址：0xc05461cc
 // 组件：Linux

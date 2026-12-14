@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、aws_mem_acquire 的调用。
+// 功能：把 header 描述加入 headers 列表：拷贝 name 到描述槽，value 若需复制则 aws_mem_acquire 申请并拷贝，随后调用 FUN_0040272c 入列表，失败时释放副本返回 -1。
 // 名称：FUN_00403f94
 // 地址：0x403f94
 // 组件：libaws-cpp-sdk-core.so

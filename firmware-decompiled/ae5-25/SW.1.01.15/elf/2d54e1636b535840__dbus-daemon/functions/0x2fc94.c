@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 1。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002f488、FUN_00030974、FUN_00030a4c、FUN_00030bc8、thunk_FUN_0003090c，使用字符串 "insert_at = %d string len = %d data_len = %d "，并访问全局量 LAB_0002fd2c，根据条件分支处理。
 // 名称：FUN_0002fc94
 // 地址：0x2fc94
 // 组件：dbus-daemon

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2n kTLScryptoinfo 初始化；入参 param_1、param_2，主要调用 FUN_00543004、FUN_004fbab4、FUN_00543b50、FUN_00543cf8，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_005443ac
 // 地址：0x5443ac
 // 组件：libaws-cpp-sdk-core.so

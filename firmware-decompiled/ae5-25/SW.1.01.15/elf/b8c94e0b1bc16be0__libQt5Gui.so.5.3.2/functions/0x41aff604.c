@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGuiApplication::primaryScreen、QScreen::depth 的调用。
+// 功能：实现 resize：处理相关业务逻辑；调用 QBlittablePlatformPixmap::resize、FUN_41aff91e、FUN_41aff914、QGuiApplication::primaryScreen、QScreen::depth，操作全局量 DAT_41bfab1c，根据条件分支处理，读写参数对象字段。
 // 名称：resize
 // 地址：0x41aff604
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar4 偏移 0x38 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00033476、FUN_0003cd9c、s、nta、zoneInfo，使用字符串 "PrivateQueryGotZoneData %##s (%s) err %d Zone…"，并访问全局量 DAT_0007ad18，根据条件分支处理。
 // 名称：FUN_0002b968
 // 地址：0x2b968
 // 组件：mdnsd

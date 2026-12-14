@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_check_alg、down_write 的调用。
+// 功能：清除算法 DEAD 标志位，校验算法参数后在写锁下注册，成功后调用 crypto_wait_for_test 等待算法探测完成并返回 0。
 // 名称：crypto_register_alg
 // 地址：0xc050650c
 // 组件：Linux

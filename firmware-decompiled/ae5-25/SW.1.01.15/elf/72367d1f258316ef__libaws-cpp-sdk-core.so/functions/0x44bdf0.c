@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_init、aws_byte_cursor_from_string 的调用。
+// 功能：添加 Kerberos 代理认证头：用全局认证方案前缀 DAT_00673840 拼接传入令牌，以 DAT_00673810 为头名加入 HTTP 消息，失败清理缓冲
 // 名称：FUN_0044bdf0
 // 地址：0x44bdf0
 // 组件：libaws-cpp-sdk-core.so

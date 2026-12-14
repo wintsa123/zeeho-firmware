@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getnstimeofday64、rtc_set_ntp_time 的调用。
+// 功能：CMOS 同步延迟工作：检查 NTP 同步状态，取当前墙上时间并按 RTC 精度取整/重试，调用 rtc_set_ntp_time 写入实时时钟并重新排程。
 // 名称：sync_cmos_clock
 // 地址：0xc044b308
 // 组件：Linux

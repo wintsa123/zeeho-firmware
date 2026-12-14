@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 mbedtls_internal_sha1_process：解析输入并执行相应处理流程；读写参数对象字段，使用常量 0x5a827999、0x40000000、0x6ed9eba1，返回处理结果。
 // 名称：mbedtls_internal_sha1_process
 // 地址：0x1fc40
 // 组件：libaiot.so

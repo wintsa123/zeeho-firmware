@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、log10 的调用。
+// 功能：std::log10<int> 模板实例：把 int 参数转为 double 后调用 libm log10 计算常用对数。
 // 名称：log10<int>
 // 地址：0x8fabc
 // 组件：libsetupviews.so.1.0.0

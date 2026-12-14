@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、send_at_cmd 的调用。
+// 功能：用户复位：发送 AT+REBOOT 命令重启蓝牙芯片并返回失败标志。
 // 名称：BTSrv_userReset
 // 地址：0x3566c
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DMA的分配路径（dma_noop_alloc），调用 __get_free_pages。
+// 功能：no-op 直接映射 DMA 分配：按 size 用 __get_free_pages(GFP 参数, get_order(size)) 分配连续页，成功时把总线地址写为 virt-PAGE_OFFSET(0x7f000000)；失败不填地址。
 // 名称：dma_noop_alloc
 // 地址：0xc06c8d70
 // 组件：Linux

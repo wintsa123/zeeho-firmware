@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc 的调用。
+// 功能：xt quota match 的 checkentry：校验 flags 除首位外为 0，分配 quota 状态（kmem_cache_alloc）并把配置的 quota 初始值/单位拷贝到运行时状态，返回 0 或 -EINVAL/-ENOMEM。
 // 名称：quota_mt_check
 // 地址：0xc064f5e4
 // 组件：Linux

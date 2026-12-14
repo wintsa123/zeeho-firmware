@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：实现 rtw_odm_parse_rx_phy_status_chinfo：解析输入并执行相应处理流程；调用 warn_slowpath_null，使用字符串 "../sdk/wifi/drivers/rtl8821cs/core/rtw_odm.c"，并访问全局量 LAB_0006160a，根据条件分支处理。
 // 名称：rtw_odm_parse_rx_phy_status_chinfo
 // 地址：0x615a6
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、disableIRQinterrupts 的调用。
+// 功能：DMEM 页存储/填充：按槽位下标在分配表中找到或新建区间，用位图查找空闲页范围、分配页面并用 mmiocpy 把数据拷入，同时维护红黑树区间记录与 GCMA 页回收；槽位为空时打印 dmem_store_page 告警。
 // 名称：dmem_store_page
 // 地址：0xc048f688
 // 组件：Linux

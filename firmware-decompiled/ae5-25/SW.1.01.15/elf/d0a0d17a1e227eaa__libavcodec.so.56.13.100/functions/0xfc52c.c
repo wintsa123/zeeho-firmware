@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_log、SBORROW4、av_crc_get_table、av_crc、i，使用字符串 "sample rate change detected in adjacent frame…"，并访问全局量 LAB_000fc5d0，根据条件分支处理。
 // 名称：FUN_000fc52c
 // 地址：0xfc52c
 // 组件：libavcodec.so.56.13.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bus_register、printk 的调用。
+// 功能：注册 serio 输入总线，失败时打印错误。
 // 名称：serio_init
 // 地址：0xc07ecc50
 // 组件：Linux

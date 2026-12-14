@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapNodeBase::nextNode、QByteArray::data 的调用。
+// 功能：实现 multiArg：处理相关业务逻辑；调用 QString::multiArg、FUN_4150c126、FUN_4150afbc、FUN_4150af72、QMapNodeBase::nextNode，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，并访问全局量 LAB_41512186，根据条件分支处理。
 // 名称：multiArg
 // 地址：0x41512084
 // 组件：libQt5Core.so.5.3.2

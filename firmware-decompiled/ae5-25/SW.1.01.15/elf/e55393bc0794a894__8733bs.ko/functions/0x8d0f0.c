@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：实现 rtw_mp_ant_div：处理相关业务逻辑；调用 CARRY4、arm_copy_from_user、builtin_strncpy、printk、strlen，使用字符串 "set Ant Div Path FAIL "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_mp_ant_div
 // 地址：0x8d0f0
 // 组件：8733bs.ko

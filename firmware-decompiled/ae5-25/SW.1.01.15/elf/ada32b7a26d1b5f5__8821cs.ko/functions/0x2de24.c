@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ATOMIC_READ、ATOMIC_SET 的调用。
+// 功能：实现 RTW_CLR_SCAN_BAND_SKIP：解析输入并执行相应处理流程；调用 ATOMIC_READ、ATOMIC_SET，读写参数对象字段。
 // 名称：RTW_CLR_SCAN_BAND_SKIP
 // 地址：0x2de24
 // 组件：8821cs.ko

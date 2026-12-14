@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：查询 IAP 是否已连接（状态>2）。
 // 名称：iap_get_connected_dev
 // 地址：0x4e364
 // 组件：libbt-ipc.so

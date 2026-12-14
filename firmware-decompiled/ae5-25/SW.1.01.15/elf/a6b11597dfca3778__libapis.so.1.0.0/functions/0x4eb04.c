@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理壁纸开始请求：解析 fileName/wallpaperNum/md5/fileSize/displayWallpaperSet JSON，校验并保存参数，检查壁纸设置条件后启动按索引接收壁纸并回包 code（类型 0x80000043）。
 // 名称：wallpaperStartMessage
 // 地址：0x4eb04
 // 组件：libapis.so.1.0.0

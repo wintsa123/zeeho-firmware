@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStringRef::endsWith、QStringRef::indexOf 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_414dabe4、QStringRef::endsWith、QStringRef::indexOf、QStringRef::startsWith、QStringRef::toString，使用字符串 ".warning"，并访问全局量 DAT_416848ad，根据条件分支处理。
 // 名称：FUN_41574d80
 // 地址：0x41574d80
 // 组件：libQt5Core.so.5.3.2

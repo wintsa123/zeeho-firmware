@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：校验 aws_array_list 结构：检查乘法未溢出、data 与 current_size 配对、length<=capacity 且 item_size 非零。
 // 名称：FUN_004025fc
 // 地址：0x4025fc
 // 组件：libaws-cpp-sdk-core.so

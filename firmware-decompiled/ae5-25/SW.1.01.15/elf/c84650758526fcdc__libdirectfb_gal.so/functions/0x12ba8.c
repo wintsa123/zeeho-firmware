@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Blit、_Line 的调用。
+// 功能：实现 _FlushPendingPrimitives：复制、移动或整理数据；调用 _Blit、_Line、_FillRectangles、direct_messages_warn，使用字符串 "_FlushPendingPrimitives"，根据条件分支处理，读写参数对象字段。
 // 名称：_FlushPendingPrimitives
 // 地址：0x12ba8
 // 组件：libdirectfb_gal.so

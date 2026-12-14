@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGuiApplication::keyboardModifiers、QTouchEvent::QTouchEvent 的调用。
+// 功能：实现 translateTouchCancel：转换、编码或序列化数据；调用 QApplicationPrivate::translateTouchCancel、QGuiApplication::keyboardModifiers、QTouchEvent::QTouchEvent、FUN_41873d76、QHashData::firstNode，操作全局量 LAB_4187384c_1、DAT_4187384b，根据条件分支处理，包含循环遍历。
 // 名称：translateTouchCancel
 // 地址：0x41873570
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Menu::GetInstance、Menu::slot_keyRe 的调用。
+// 功能：返回键点击：取 Menu 单例并调用 slot_keyRe。
 // 名称：clickBack
 // 地址：0x16afd8
 // 组件：libdashclustoractivity.so

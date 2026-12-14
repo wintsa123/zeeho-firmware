@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 iVar1 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0003056c、FUN_0002444c、FUN_00024334、FUN_0002f4dc、FUN_000243b0，使用字符串 "You can\'t recurse into an empty array or off…"，并访问全局量 DAT_00058cc8，按多分支选择处理路径。
 // 名称：FUN_000247b0
 // 地址：0x247b0
 // 组件：dbus-daemon

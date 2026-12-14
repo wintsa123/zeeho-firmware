@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsSceneMouseEvent::buttons、flags 的调用。
+// 功能：实现 mouseMoveEvent：复制、移动或整理数据；调用 QGraphicsItem::mouseMoveEvent、QGraphicsSceneMouseEvent::buttons、flags、QGraphicsScene::selectedItems、FUN_4195fe68，操作全局量 LAB_4195c5b0、LAB_4195c6d6，根据条件分支处理，包含循环遍历。
 // 名称：mouseMoveEvent
 // 地址：0x4195c7c8
 // 组件：libQt5Widgets.so.5.3.2

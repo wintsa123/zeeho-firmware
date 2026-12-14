@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：回复版本信息：由环境变量 SP_CONFIG_MODEL_CUSTOMER_VERSION 与 SP_CONFIG_MODEL_GEMINI_PROJECT_CODE 拼接 versionCode，读取 persist.sys.vin 属性，构造 versionCode/vin/code JSON 发送（消息类型 0x80000011）。
 // 名称：versionMessage
 // 地址：0x4e69c
 // 组件：libapis.so.1.0.0

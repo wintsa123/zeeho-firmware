@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QRspec_newFrame。
+// 功能：向 QR 矩阵写入 5x5 功能图形：从常量表 UNK_001a91c0 每次复制 5 字节，按行循环 5 次写入指定坐标偏移区域。
 // 名称：FUN_0017b838
 // 地址：0x17b838
 // 组件：libdashclustoractivity.so

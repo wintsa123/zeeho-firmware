@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rmap_walk_file、rmap_walk_anon 的调用。
+// 功能：按页类型选择 rmap 遍历：PageAnon 时调用 rmap_walk_anon，否则调用 rmap_walk_file，传入 rmap_walk_control 与 locked 参数并返回控制结果。
 // 名称：rmap_walk
 // 地址：0xc0482550
 // 组件：Linux

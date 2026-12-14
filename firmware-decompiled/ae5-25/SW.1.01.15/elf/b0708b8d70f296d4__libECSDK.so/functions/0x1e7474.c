@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_free、X509_CRL_free 的调用。
+// 功能：实现 X509_OBJECT_free_contents：清理、释放相关资源或注销对象；调用 X509_free、X509_CRL_free，根据条件分支处理。
 // 名称：X509_OBJECT_free_contents
 // 地址：0x1e7474
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 impl_createApp、abort 的调用。
+// 功能：实现 impl_setQualityOfAEC：中止执行流程或报告断言失败；调用 ISettingAppAdaptee::impl_setQualityOfAEC、impl_createApp、printf、abort、impl_destroy，使用字符串 "[%s][%s][line is %d] CHECK_API is not success…"，根据条件分支处理，返回处理结果。
 // 名称：impl_setQualityOfAEC
 // 地址：0x19450
 // 组件：libbt_extra.so

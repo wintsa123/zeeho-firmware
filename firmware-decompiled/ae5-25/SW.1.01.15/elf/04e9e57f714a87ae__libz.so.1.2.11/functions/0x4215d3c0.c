@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、deflateParams 的调用。
+// 功能：实现 gzsetparams：处理相关业务逻辑；调用 FUN_4215cda0、memset、CARRY4、FUN_4215cc7c、deflateParams，操作全局量 LAB_4215d4a2，根据条件分支处理，包含循环遍历。
 // 名称：gzsetparams
 // 地址：0x4215d3c0
 // 组件：libz.so.1.2.11

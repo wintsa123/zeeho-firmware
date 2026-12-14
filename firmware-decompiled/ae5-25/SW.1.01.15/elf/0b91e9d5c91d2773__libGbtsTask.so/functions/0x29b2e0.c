@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrGetThreadIndex 的调用。
+// 功能：实现 CsrSchedTaskQueueGet：查询、读取或获取所需数据；调用 CsrGetThreadIndex、__stack_chk_fail，操作全局量 DAT_00485c24，根据条件分支处理。
 // 名称：CsrSchedTaskQueueGet
 // 地址：0x29b2e0
 // 组件：libGbtsTask.so

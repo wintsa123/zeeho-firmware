@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：将音量设置结果回调给上层。
 // 名称：responseSetVolume
 // 地址：0x18f94
 // 组件：libbt936module.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_err、dev_warn 的调用。
+// 功能：执行传感器自检并输出结果：回调不存在返回 -EINVAL，回调返回 0 输出 pass，否则告警并输出 fail。
 // 名称：sensors_test_show
 // 地址：0xc0613730
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::String8::String8、strcmp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000145a8、FUN_00019698、FUN_00020bbc、FUN_00014750、FUN_000194b8，使用字符串 "checkResourceRole"，并访问全局量 LAB_0001a672，根据条件分支处理。
 // 名称：FUN_0001a630
 // 地址：0x1a630
 // 组件：resourcemanager

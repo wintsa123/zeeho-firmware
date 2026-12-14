@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter 的调用。
+// 功能：实现 CreateBucket：初始化、分配或创建对象并建立所需关联；调用 Aws::S3::S3Client::CreateBucket、Aws::Utils::Outcome<Aws::S3::Model::CreateBucketResult,Aws::S3::S3Error>、std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter、Aws::Utils::RAIICounter::~RAIICounter，使用字符…
 // 名称：CreateBucket
 // 地址：0x22d500
 // 组件：libaws-cpp-sdk-s3.so

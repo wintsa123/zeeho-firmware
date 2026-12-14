@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 1。
+// 功能：把 TLS 密钥操作类型编号映射为 SIGN、DECRYPT 或未知操作类型字符串
 // 名称：aws_tls_key_operation_type_str
 // 地址：0x46f09c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr、get_deleter 的调用。
+// 功能：std::unique_ptr<string>::reset：换入新指针并释放旧 string 对象。
 // 名称：reset
 // 地址：0x9e65a
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、timekeeping_forward_now_constprop_0 的调用。
+// 功能：尝试把指定 clocksource 切换为当前时间源：先前推计时并持有模块引用，安装成功后释放旧时钟源、刷新 timekeeper 并通知 tick。
 // 名称：timekeeping_notify
 // 地址：0xc0449ec4
 // 组件：Linux

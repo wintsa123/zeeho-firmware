@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent 的调用。
+// 功能：实现 PrintNestedBuilderCondition：输出日志或调试信息；调用 google::protobuf::compiler::java::MessageFieldGenerator::PrintNestedBuilderCondition、google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent、google::protobuf::io::Printer::Outdent，根据条件分支处理，读写参数对…
 // 名称：PrintNestedBuilderCondition
 // 地址：0x5eeb0
 // 组件：libprotoc.so.8.0.0

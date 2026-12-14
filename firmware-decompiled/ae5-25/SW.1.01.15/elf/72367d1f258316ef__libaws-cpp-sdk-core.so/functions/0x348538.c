@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_destroy_node、_M_put_node 的调用。
+// 功能：_Rb_tree<string, DocumentView>::_M_drop_node：先析构节点内 pair<const string, DocumentView> 值，再释放节点内存。
 // 名称：_M_drop_node
 // 地址：0x348538
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、memcmp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 SBORROW4、memcmp、avpriv_request_sample、FUN_003e7d00、FUN_0007c790，使用字符串 "(c)CRI"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0007c830
 // 地址：0x7c830
 // 组件：libavcodec.so.56.13.100

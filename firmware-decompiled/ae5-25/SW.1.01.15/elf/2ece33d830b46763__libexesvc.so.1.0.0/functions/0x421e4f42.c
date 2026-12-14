@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Qt 元类型 SvcControl::ExeStage 的拷贝构造回调：源指针非空时把 4 字节枚举值复制到目标地址。
 // 名称：Construct
 // 地址：0x421e4f42
 // 组件：libexesvc.so.1.0.0

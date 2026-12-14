@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 uVar2 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00090ce4，使用字符串 "Internal error: xmlSchemaAddAnnotation, The i…"，按多分支选择处理路径，返回处理结果。
 // 名称：FUN_00090d90
 // 地址：0x90d90
 // 组件：libxml2.so.2.9.4

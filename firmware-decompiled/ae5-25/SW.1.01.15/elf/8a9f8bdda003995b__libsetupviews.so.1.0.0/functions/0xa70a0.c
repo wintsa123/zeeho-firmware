@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SetupTimeCorrection::reutrnBtnClicked、SetupTimeCorrection::clickResetBtn 的调用。
+// 功能：SetupTimeCorrection 信号分发器：case0 reutrnBtnClicked、case1 clickResetBtn、case2 pressControlBtn(QString)、case3 releaseControlBtn(QString)。
 // 名称：FUN_000a70a0
 // 地址：0xa70a0
 // 组件：libsetupviews.so.1.0.0

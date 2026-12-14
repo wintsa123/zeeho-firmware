@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、devm_kmalloc 的调用。
+// 功能：设备托管的可变参数字符串格式化：先计算所需长度，分配空间后再次 vsnprintf 写出结果。
 // 名称：devm_kvasprintf
 // 地址：0xc0587590
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Autolock、android::RefBase::incStrong 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_000145a8、pthread_mutex_lock、FUN_00020f8e、android::Mutex::Autolock::~Autolock、android::RefBase::incStrong，使用字符串 "ServerPort"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00021044
 // 地址：0x21044
 // 组件：resourcemanager

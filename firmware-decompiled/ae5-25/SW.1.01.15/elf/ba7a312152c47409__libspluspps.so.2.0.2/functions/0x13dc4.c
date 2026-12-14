@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_increment、inotify_rm_watch 的调用。
+// 功能：实现 inotifyClear：清理、释放相关资源或注销对象；调用 splus_pps::SubscriberImpl::inotifyClear、pthread_mutex_lock、std::_Rb_tree_increment、inotify_rm_watch、_M_erase，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：inotifyClear
 // 地址：0x13dc4
 // 组件：libspluspps.so.2.0.2

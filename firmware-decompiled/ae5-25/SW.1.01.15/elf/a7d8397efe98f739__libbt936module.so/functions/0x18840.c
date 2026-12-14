@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：将连接状态（状态码与设备地址）回调给上层。
 // 名称：responseConnectionStatus
 // 地址：0x18840
 // 组件：libbt936module.so

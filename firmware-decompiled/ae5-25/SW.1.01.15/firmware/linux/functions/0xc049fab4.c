@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：为给定 inode 查找同名的 alias dentry：遍历 inode->i_dentry 链表，跳过 disconnected 项，比较父目录与名字，命中则返回该 dentry（用于拒绝重复 alias）。
 // 名称：d_exact_alias
 // 地址：0xc049fab4
 // 组件：Linux

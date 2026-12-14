@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_malloc、memset、memcpy、CRYPTO_clear_free、OPENSSL_cleanse，使用字符串 "ssl/s3_lib.c"，并访问全局量 LAB_0002c49c，根据条件分支处理。
 // 名称：FUN_0002c3cc
 // 地址：0x2c3cc
 // 组件：libssl.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_self、pthread_equal 的调用。
+// 功能：库初始化：执行 s2n 库全局清理并释放随机数资源；主要调用 pthread_self、pthread_equal；失败返回 -1，成功返回 0。
 // 名称：s2n_cleanup
 // 地址：0x4f4bc8
 // 组件：libaws-cpp-sdk-core.so

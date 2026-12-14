@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locale::locale、ios_base::imbue 的调用。
+// 功能：实现 imbue：处理相关业务逻辑；调用 std::wios::imbue、locale::locale、ios_base::imbue、locale::~locale、_M_cache_locale，根据条件分支处理，返回处理结果。
 // 名称：imbue
 // 地址：0x23a890
 // 组件：libECSDK.so

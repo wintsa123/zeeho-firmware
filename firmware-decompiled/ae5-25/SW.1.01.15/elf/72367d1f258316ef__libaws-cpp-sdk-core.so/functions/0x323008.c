@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::StringUtils::Trim_abi_cxx11_、std::__cxx11::string::c_str 的调用。
+// 功能：将 scheme 字符串 Trim 并转小写：http 映射为 0，https 或其他为 1
 // 名称：FromString
 // 地址：0x323008
 // 组件：libaws-cpp-sdk-core.so

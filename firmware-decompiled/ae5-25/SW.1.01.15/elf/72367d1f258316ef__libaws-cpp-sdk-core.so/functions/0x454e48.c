@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_calloc 的调用。
+// 功能：创建客户端引导对象，保存事件循环组、主机解析器与 TLS 选项并初始化引用计数
 // 名称：aws_client_bootstrap_new
 // 地址：0x454e48
 // 组件：libaws-cpp-sdk-core.so

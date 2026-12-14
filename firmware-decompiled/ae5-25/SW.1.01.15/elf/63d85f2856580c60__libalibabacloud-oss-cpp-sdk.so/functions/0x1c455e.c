@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::begin、std::__cxx11::string::end 的调用。
+// 功能：实现 assign<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,void>：设置、写入或发送数据；调用 __gnu_cxx::__normal_iterator<char const*, std::__cxx11::string >, void>、__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,void>、std::__cxx11::string::b…
 // 名称：assign<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,void>
 // 地址：0x1c455e
 // 组件：libalibabacloud-oss-cpp-sdk.so

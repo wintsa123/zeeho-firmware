@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __radix_tree_lookup、node_tag_clear 的调用。
+// 功能：从 radix 树删除指定索引条目并返回该项，清理 tag 与空节点
 // 名称：radix_tree_delete_item
 // 地址：0xc0531eb8
 // 组件：Linux

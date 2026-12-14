@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 csum_partial_copy_nocheck、warn_slowpath_null 的调用。
+// 功能：把 skb 指定范围的线性区与分片数据拷贝到连续缓冲区，同时计算校验和并返回累加结果。
 // 名称：skb_copy_and_csum_bits
 // 地址：0xc061c884
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netlink_trim、netlink_lookup_constprop_0 的调用。
+// 功能：向指定 pid 的 netlink socket 单播 skb：netlink_trim 裁剪，循环 netlink_lookup 查找目标；内核目标直接调用其 input 回调，用户目标做 sk_filter 过滤并 netlink_attachskb/netlink_sendskb 入队，未找到返回 -ECONNREFUSED。
 // 名称：netlink_unicast
 // 地址：0xc0648018
 // 组件：Linux

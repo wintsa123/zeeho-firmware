@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、seq_puts 的调用。
+// 功能：binder transactions 的 seq_file 展示：在全局锁下输出所有 proc 的事务与线程状态。
 // 名称：binder_transactions_show
 // 地址：0xc0611050
 // 组件：Linux

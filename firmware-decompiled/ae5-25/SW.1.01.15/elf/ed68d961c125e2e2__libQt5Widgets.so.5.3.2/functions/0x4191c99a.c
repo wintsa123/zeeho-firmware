@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDir::separator、QtPrivate::QStringList_join 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418cd85a、FUN_4191c288、FUN_41920044、FUN_418cd89c、QDir::separator，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_4191c99a
 // 地址：0x4191c99a
 // 组件：libQt5Widgets.so.5.3.2

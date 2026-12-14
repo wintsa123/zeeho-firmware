@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBufferCreate、xmlDumpNotationTable 的调用。
+// 功能：实现 xmlBufDumpNotationTable：输出日志或调试信息；调用 xmlBufferCreate、xmlDumpNotationTable、xmlBufferFree、xmlBufAdd，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：xmlBufDumpNotationTable
 // 地址：0xbfc94
 // 组件：libxml2.so.2.9.4

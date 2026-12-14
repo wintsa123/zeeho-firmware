@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、av_log、SBORROW4、FUN_0009f8a8，使用字符串 "invalid data in read_huffman_tables "，并访问全局量 LAB_00052f74，根据条件分支处理。
 // 名称：FUN_00052eec
 // 地址：0x52eec
 // 组件：libavcodec.so.56.13.100

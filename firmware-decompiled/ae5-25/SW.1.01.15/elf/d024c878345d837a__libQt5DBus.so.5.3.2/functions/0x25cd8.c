@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_watch_get_flags、dbus_watch_get_unix_fd 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 dbus_watch_get_flags、dbus_watch_get_unix_fd、QThread::currentThread、QObject::thread、FUN_00025b98，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_00025cd8
 // 地址：0x25cd8
 // 组件：libQt5DBus.so.5.3.2

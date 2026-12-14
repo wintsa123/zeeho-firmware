@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dma_common_free_remap、__free_pages 的调用。
+// 功能：remap 型 DMA 内存释放：解除 dma_common 映射并逐页释放页引用
 // 名称：remap_allocator_free
 // 地址：0xc0411f30
 // 组件：Linux

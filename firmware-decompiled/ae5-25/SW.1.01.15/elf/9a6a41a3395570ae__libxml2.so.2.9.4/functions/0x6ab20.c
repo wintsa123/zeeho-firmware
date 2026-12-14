@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathFreeObject、xmlXPathFreeNodeSet 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlXPathFreeObject、FUN_0006803c、FUN_00069c08、xmlXPathFreeNodeSet、xmlXPtrFreeLocationSet，操作全局量 LAB_0006ac12、LAB_0006ac4a，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_0006ab20
 // 地址：0x6ab20
 // 组件：libxml2.so.2.9.4

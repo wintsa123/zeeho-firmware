@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr 的调用。
+// 功能：拷贝返回全局 EC2MetadataClient 共享指针
 // 名称：GetEC2MetadataClient
 // 地址：0x32fb64
 // 组件：libaws-cpp-sdk-core.so

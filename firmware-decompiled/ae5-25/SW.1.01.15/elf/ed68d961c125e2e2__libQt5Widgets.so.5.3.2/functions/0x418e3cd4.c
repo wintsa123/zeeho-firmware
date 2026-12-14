@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 corner：处理相关业务逻辑；调用 QMainWindow::corner，返回处理结果。
 // 名称：corner
 // 地址：0x418e3cd4
 // 组件：libQt5Widgets.so.5.3.2

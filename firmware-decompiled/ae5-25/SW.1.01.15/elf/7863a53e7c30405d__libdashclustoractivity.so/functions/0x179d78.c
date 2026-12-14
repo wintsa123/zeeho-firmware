@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MQRspec_getWidth、__errno_location 的调用。
+// 功能：MMask_makeMask：掩码号<4 时按 Micro QR 宽度分配矩阵，从表 DAT_02126d20 调用对应掩码函数并写格式信息，否则 errno=22 返回 NULL。
 // 名称：MMask_makeMask
 // 地址：0x179d78
 // 组件：libdashclustoractivity.so

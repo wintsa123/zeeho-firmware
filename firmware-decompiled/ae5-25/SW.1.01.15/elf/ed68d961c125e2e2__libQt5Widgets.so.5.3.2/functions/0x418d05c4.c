@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_418d04b4、FUN_418d0370。
+// 功能：实现 calendarWidget：处理相关业务逻辑；调用 QDateTimeEdit::calendarWidget、FUN_418d04b4、FUN_418d0370，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：calendarWidget
 // 地址：0x418d05c4
 // 组件：libQt5Widgets.so.5.3.2

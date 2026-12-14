@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xlate_dir、get_links 的调用。
+// 功能：注册 sysctl 表头到 ctl_dir 树：检查 parent/header 的注销标志（0xc0844bd0 永久根），计算所需空间并 __kmalloc 新 header，复制 ctl_table 名称数组并建立表项-inode 关联；通过 get_links 查找/建立父目录链接，按名称在父 ctl_dir 红黑树中查重并插入，递归注册子目录 header；重复时 printk 报警并用 erase_header/put_links/drop_sysctl_table/kfree 回滚，返回 0 或 -ENOMEM/-EEXIST/-EBUSY。
 // 名称：insert_header
 // 地址：0xc04caad8
 // 组件：Linux

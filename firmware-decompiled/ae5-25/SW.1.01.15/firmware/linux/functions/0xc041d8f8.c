@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：递减 sighand_struct 引用计数，归零时清理 signalfd 并释放 sighand 缓存。
 // 名称：__cleanup_sighand
 // 地址：0xc041d8f8
 // 组件：Linux

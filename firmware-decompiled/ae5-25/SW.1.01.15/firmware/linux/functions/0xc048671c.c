@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 try_to_free_swap、__swap_writepage 的调用。
+// 功能：swap aops 的 writepage 回调：先调用 try_to_free_swap 尝试直接释放页的 swap cache，成功则解锁页并返回 0；否则调用 __swap_writepage（end_io 回调 0xc0486175）提交写回并返回其错误码。
 // 名称：swap_writepage
 // 地址：0xc048671c
 // 组件：Linux

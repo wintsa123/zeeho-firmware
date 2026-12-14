@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0006397e。
+// 功能：QSequentialIterableImpl::atImpl<std::vector<unsigned char>>：取容器首地址与索引，调用 FUN_0006397e 计算该元素的指针并返回。
 // 名称：atImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>
 // 地址：0x6398c
 // 组件：libcfeasyconnect.so

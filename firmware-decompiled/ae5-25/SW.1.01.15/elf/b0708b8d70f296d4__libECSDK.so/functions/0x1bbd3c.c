@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 PKCS7_SIGNER_INFO_get0_algs：查询、读取或获取所需数据；根据条件分支处理。
 // 名称：PKCS7_SIGNER_INFO_get0_algs
 // 地址：0x1bbd3c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、do_softirq_part_0 的调用。
+// 功能：按参数启用本地 bottom-half 并恢复 preempt_count，若存在挂起软中断则调用 do_softirq.part.0。
 // 名称：__local_bh_enable_ip
 // 地址：0xc0421488
 // 组件：Linux

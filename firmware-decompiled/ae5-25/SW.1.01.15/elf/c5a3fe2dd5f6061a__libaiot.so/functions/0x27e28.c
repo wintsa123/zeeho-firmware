@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_x509_crt_check_key_usage、mbedtls_x509_crt_check_extended_key_usage 的调用。
+// 功能：实现 mbedtls_ssl_check_cert_usage：检查条件或比较数据并返回判断结果；调用 mbedtls_x509_crt_check_key_usage、mbedtls_x509_crt_check_extended_key_usage，操作全局量 DAT_0003de97、DAT_0003dea0，按多分支选择处理路径，读写参数对象字段。
 // 名称：mbedtls_ssl_check_cert_usage
 // 地址：0x27e28
 // 组件：libaiot.so

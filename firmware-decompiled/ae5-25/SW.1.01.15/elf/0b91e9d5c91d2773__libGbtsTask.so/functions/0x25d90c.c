@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、builtin_strncpy 的调用。
+// 功能：实现 Send_Set_AFH_Host_Channel_Classification：设置、写入或发送数据；调用 CsrPmemAlloc、builtin_strncpy、sprintf、ap_is_log_enable、get_log_level，使用字符串 "AFH:"，并访问全局量 DAT_00476990，根据条件分支处理。
 // 名称：Send_Set_AFH_Host_Channel_Classification
 // 地址：0x25d90c
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 itemForRole：处理相关业务逻辑；调用 QDockWidgetLayout::itemForRole，返回处理结果。
 // 名称：itemForRole
 // 地址：0x418d4ec6
 // 组件：libQt5Widgets.so.5.3.2

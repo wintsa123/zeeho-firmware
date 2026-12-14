@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoHAL_GetHardwareType、gcoHAL_SetHardwareType 的调用。
+// 功能：实现 gcoHAL_QueryChipFeature：查询、读取或获取所需数据；调用 gcoHAL_GetHardwareType、gcoHAL_SetHardwareType、FUN_0002ef10，操作全局量 DAT_0005549c、LAB_0001f7e6，根据条件分支处理，返回处理结果。
 // 名称：gcoHAL_QueryChipFeature
 // 地址：0x1f79c
 // 组件：libGAL.so

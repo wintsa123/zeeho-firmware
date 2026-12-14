@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IPC_FunctionCall 的调用。
+// 功能：实现 PE_Stop：清理、释放相关资源或注销对象；调用 IPC_FunctionCall，根据条件分支处理，返回处理结果。
 // 名称：PE_Stop
 // 地址：0x17f10
 // 组件：libpregine.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sha256_transform 的调用。
+// 功能：SHA-256 通用块处理：对每个 64 字节输入块调用 sha256_transform 更新摘要状态。
 // 名称：sha256_generic_block_fn
 // 地址：0xc050b924
 // 组件：Linux

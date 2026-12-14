@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。
+// 功能：实现 afc_rename_path：处理相关业务逻辑；调用 strlen、malloc、FUN_0001aee0、memcpy、FUN_0001af10，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：afc_rename_path
 // 地址：0x1b75e
 // 组件：libimobiledevice.so

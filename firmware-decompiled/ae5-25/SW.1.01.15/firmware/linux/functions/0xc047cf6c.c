@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：内联的 LRU 隔离逻辑：当页位于 LRU 时，在 irq 保护下检查/清除其 PG_lru 等标志、从对应 lruvec 链表摘除并更新 unevictable 计数，成功返回 1；供 __munlock_pagevec 批量隔离。
 // 名称：__munlock_isolate_lru_page.part.0
 // 地址：0xc047cf6c
 // 组件：Linux

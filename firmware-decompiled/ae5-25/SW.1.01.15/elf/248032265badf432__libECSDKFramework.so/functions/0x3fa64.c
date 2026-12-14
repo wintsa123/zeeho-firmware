@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、std::chrono::_V2::system_clock::now 的调用。
+// 功能：加锁将事件放入有界阻塞队列，队列满时等待并超时，随后唤醒消费线程。
 // 名称：postECSDKEvent
 // 地址：0x3fa64
 // 组件：libECSDKFramework.so

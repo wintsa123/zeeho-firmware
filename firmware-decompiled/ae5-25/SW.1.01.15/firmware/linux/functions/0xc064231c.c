@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、kfree 的调用。
+// 功能：设置 fifo 队列上限：仅当 qdisc ops 名称为 fifo 类（id 字符串含 fifo）时，分配 8 字节 TCA_FIFO_LIMIT 属性（类型 2、长度 8）填入新 limit，调用 ops->change 回调（+0x34）更新队列参数并释放临时属性，返回回调结果；非 fifo 返回 0，分配失败返回 -ENOMEM。
 // 名称：fifo_set_limit
 // 地址：0xc064231c
 // 组件：Linux

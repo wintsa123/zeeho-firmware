@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_bn2binpad、BN_num_bits 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 BN_bn2binpad、BN_num_bits、BN_bn2bin，根据条件分支处理，返回处理结果。
 // 名称：FUN_000b13c6
 // 地址：0xb13c6
 // 组件：wpa_supplicant

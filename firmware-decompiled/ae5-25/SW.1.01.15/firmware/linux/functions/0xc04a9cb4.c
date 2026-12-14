@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、down_read 的调用。
+// 功能：目录 lseek 实现：SEEK_SET/SEEK_CUR 合成为新偏移，负偏移返回 -EINVAL；偏移未变化直接返回；在 inode->i_dir_seq 读锁保护下，偏移小于 3 时清空目录游标链表，否则调用 scan_positives 定位到第 pos-2 个有效子项并重建游标；释放旧游标后返回合成偏移。
 // 名称：dcache_dir_lseek
 // 地址：0xc04a9cb4
 // 组件：Linux

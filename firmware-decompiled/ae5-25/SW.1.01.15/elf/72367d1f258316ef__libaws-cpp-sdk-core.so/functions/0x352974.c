@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：KeyWrapAlgorithmMapper::GetNameForKeyWrapAlgorithm：按枚举 0..3 分别返回 'kms'、'kms+context'、'AESWrap'、'AES/GCM'，越界值触发断言。
 // 名称：GetNameForKeyWrapAlgorithm[abi:cxx11]
 // 地址：0x352974
 // 组件：libaws-cpp-sdk-core.so

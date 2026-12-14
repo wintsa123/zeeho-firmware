@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的加锁路径（nand_lock），调用 nand_get_device、nand_reset、nand_check_wp_part_0。
+// 功能：锁定 NAND 指定区域：校验参数与写保护状态，获取设备后发送锁命令并等待完成，最后复位并释放设备。
 // 名称：nand_lock
 // 地址：0xc05b051c
 // 组件：Linux

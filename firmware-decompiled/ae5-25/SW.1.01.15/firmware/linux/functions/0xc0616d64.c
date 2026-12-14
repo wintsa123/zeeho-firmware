@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernel_sendpage 的调用。
+// 功能：socket 文件 sendpage 回调：根据 file 标志补充 MSG_DONTWAIT/MSG_NOSIGNAL 等标志后调用 kernel_sendpage。
 // 名称：sock_sendpage
 // 地址：0xc0616d64
 // 组件：Linux

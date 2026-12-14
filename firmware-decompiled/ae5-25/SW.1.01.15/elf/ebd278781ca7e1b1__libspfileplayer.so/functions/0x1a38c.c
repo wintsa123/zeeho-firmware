@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SPFilePlayerImpl::getCallbackObject、__dynamic_cast 的调用。
+// 功能：实现 FPSubtitleCbk：处理相关业务逻辑；调用 spfileplayer::FilePlayerCallback::FPSubtitleCbk、SPFilePlayerImpl::getCallbackObject、__dynamic_cast、__android_log_print，使用字符串 "FilePlayerClient"，根据条件分支处理，返回处理结果。
 // 名称：FPSubtitleCbk
 // 地址：0x1a38c
 // 组件：libspfileplayer.so

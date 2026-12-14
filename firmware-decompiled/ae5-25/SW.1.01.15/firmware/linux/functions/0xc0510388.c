@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_authenc_decrypt_tail_constprop_0 的调用。
+// 功能：authenc 认证摘要完成回调：摘要计算成功后调用 crypto_authenc_decrypt_tail 校验标签并解密数据，返回 -EINPROGRESS 时保持等待，否则调用用户完成回调。
 // 名称：authenc_verify_ahash_done
 // 地址：0xc0510388
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_cbc128_decrypt、memcpy 的调用。
+// 功能：实现 CRYPTO_nistcts128_decrypt_block：处理相关业务逻辑；调用 CRYPTO_cbc128_decrypt、memcpy、SUB81、CONCAT17、CONCAT16，操作全局量 LAB_0011af4a，根据条件分支处理，读写参数对象字段。
 // 名称：CRYPTO_nistcts128_decrypt_block
 // 地址：0x11ad94
 // 组件：libcrypto.so.1.1

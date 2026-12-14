@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_rtw_memcmp 的调用。
+// 功能：实现 OnAction_back：处理相关业务逻辑；调用 printk、_rtw_memcmp、rtw_get_stainfo、s、x，使用字符串 "%s%sRTW: %s "，根据条件分支处理，读写参数对象字段。
 // 名称：OnAction_back
 // 地址：0x2b7e4
 // 组件：8821cs.ko

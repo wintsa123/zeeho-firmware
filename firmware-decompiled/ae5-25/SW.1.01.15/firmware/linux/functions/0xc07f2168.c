@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_addr_label_init、printk 的调用。
+// 功能：初始化 IPv6 地址配置子系统：初始化地址标签、注册 pernet 子系统、创建 ipv6_addrconf 工作队列、为回环设备添加地址，并注册 rtnetlink 与网络设备通知器。
 // 名称：addrconf_init
 // 地址：0xc07f2168
 // 组件：Linux

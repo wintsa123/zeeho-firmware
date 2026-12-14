@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_unlock 的调用。
+// 功能：实现 libat_unlock_n：执行同步、等待或加解锁操作；调用 pthread_mutex_unlock，操作全局量 DAT_00025084，根据条件分支处理，包含循环遍历。
 // 名称：libat_unlock_n
 // 地址：0x11ef8
 // 组件：libatomic.so.1.2.0

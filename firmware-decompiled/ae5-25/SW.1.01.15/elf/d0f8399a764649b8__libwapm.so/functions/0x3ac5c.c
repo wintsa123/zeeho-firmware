@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memmove、std::__throw_length_error 的调用。
+// 功能：实现 _M_fill_insert：设置、写入或发送数据；调用 memmove、std::__throw_length_error、CARRY4、operator_new、memcpy，使用字符串 "vector::_M_fill_insert"，并访问全局量 LAB_0003ad34，根据条件分支处理。
 // 名称：_M_fill_insert
 // 地址：0x3ac5c
 // 组件：libwapm.so

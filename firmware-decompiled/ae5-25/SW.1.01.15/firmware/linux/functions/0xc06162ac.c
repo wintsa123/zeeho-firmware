@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：跳过安全检查的接收消息入口：按 msghdr 的数据长度(msg+0x10)和 flags 直接调用 socket 的 recvmsg 操作。
 // 名称：sock_recvmsg_nosec
 // 地址：0xc06162ac
 // 组件：Linux

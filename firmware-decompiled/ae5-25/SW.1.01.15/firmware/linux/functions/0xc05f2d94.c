@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpufreq_table_index_unsorted、printk 的调用。
+// 功能：按 powersave_bias 折算目标频率：将目标频率按比例下调后夹在 policy 限制内，在频率表中查找可用项并返回索引。
 // 名称：generic_powersave_bias_target
 // 地址：0xc05f2d94
 // 组件：Linux

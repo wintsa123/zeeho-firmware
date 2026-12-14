@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、BN_num_bits 的调用。
+// 功能：实现 DHparams_print：输出日志或调试信息；调用 ERR_put_error、BN_num_bits、CRYPTO_malloc、BIO_indent、BIO_printf，使用字符串 "dh_ameth.c"，并访问全局量 LAB_0020b43c，根据条件分支处理。
 // 名称：DHparams_print
 // 地址：0x20b354
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。
+// 功能：亮度设置上操作：上移当前选中亮度等级，刷新列表项状态，计算并应用新的背光亮度。
 // 名称：UpOperator
 // 地址：0x1405ac
 // 组件：libdashclustoractivity.so

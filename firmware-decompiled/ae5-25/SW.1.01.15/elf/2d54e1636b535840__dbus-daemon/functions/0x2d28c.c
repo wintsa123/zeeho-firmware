@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0003802c、FUN_0002f548。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0003802c、FUN_0002f548、FUN_000240bc、FUN_00037f44、type，使用字符串 "Unknown address type (examples of valid types…"，并访问全局量 DAT_0004243c，根据条件分支处理。
 // 名称：FUN_0002d28c
 // 地址：0x2d28c
 // 组件：dbus-daemon

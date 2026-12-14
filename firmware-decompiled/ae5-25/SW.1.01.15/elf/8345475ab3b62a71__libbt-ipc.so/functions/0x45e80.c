@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 a2dp_sink_audio_stop、bw_debug 的调用。
+// 功能：挂起 A2DP 音频：调用 a2dp_sink_audio_stop 停止音频，并在状态为5时输出调试日志。
 // 名称：a2dp_sink_audio_suspend
 // 地址：0x45e80
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_connection_client_cert_used。
+// 功能：检查连接握手类型标志是否包含指定掩码
 // 名称：FUN_004b1998
 // 地址：0x4b1998
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_get_active、kernfs_put_active 的调用。
+// 功能：kernfs vma fault 回调：从 vma 关联的 open_file 取 vm_ops；无 vm_ops 或 kernfs_get_active 失败返回 VM_FAULT_SIGBUS(2)；若 vm_ops->fault 存在则调用它并返回 fault 结果，否则同样返回 2；处理完释放节点 active 引用。
 // 名称：kernfs_vma_fault
 // 地址：0xc04cdc50
 // 组件：Linux

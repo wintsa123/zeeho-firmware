@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_credentials_get_ecc_key_pair、aws_ecc_key_pair_signature_length 的调用。
+// 功能：计算 SigV4A/ECC 签名：取 ECC 密钥对，对 string_to_sign 做 SHA256 后签名并十六进制追加。
 // 名称：FUN_0040fb6e
 // 地址：0x40fb6e
 // 组件：libaws-cpp-sdk-core.so

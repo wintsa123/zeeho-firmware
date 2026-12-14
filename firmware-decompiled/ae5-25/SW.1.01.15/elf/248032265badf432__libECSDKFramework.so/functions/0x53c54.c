@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__detail::_Prime_rehash_policy::_M_need_rehash、_M_rehash 的调用。
+// 功能：将新节点插入字符串键值哈希表，必要时扩容并重哈希。
 // 名称：_M_insert_unique_node
 // 地址：0x53c54
 // 组件：libECSDKFramework.so

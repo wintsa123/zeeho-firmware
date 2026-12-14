@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_skip、avio_rl16 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avio_skip、avio_rl16、avio_rl32、av_get_packet，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_0006709c
 // 地址：0x6709c
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 wcstoull：处理相关业务逻辑；调用 coprocessor_movefromRt、FUN_41dd1cbc，返回处理结果。
 // 名称：wcstoull
 // 地址：0x41dd1210
 // 组件：libc-2.30.so

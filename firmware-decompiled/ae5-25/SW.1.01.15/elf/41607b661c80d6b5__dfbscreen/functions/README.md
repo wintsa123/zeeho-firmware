@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 36 · 未确认 9 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 36 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x10e6c → 0x10e5c → 0x10f18 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x10e6c → 0x10920 → 0x10eb4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -36,19 +36,19 @@
 | [0x108fc](0x108fc.c) | `<EXTERNAL>::strcmp` | 通过过程链接表转发对 strcmp 的调用。 | 已注释 | — |
 | [0x10908](0x10908.c) | `<EXTERNAL>::__gnu_mcount_nc` | 通过过程链接表转发对 \_\_gnu\_mcount\_nc 的调用。 | 已注释 | — |
 | [0x10914](0x10914.c) | `<EXTERNAL>::fputs` | 通过过程链接表转发对 fputs 的调用。 | 已注释 | — |
-| [0x10920](0x10920.c) | `FUN_00010920` | 功能未能确认；可见对 \_\_gnu\_mcount\_nc、DirectFBInit 的调用。 | 待确认 | — |
+| [0x10920](0x10920.c) | `FUN_00010920` | 内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 \_\_gnu\_mcount\_nc、DirectFBInit、direct\_messages\_derror、strcmp、FUN\_000110b0，使用字符串 "Tools/Screen: DirectFBInit() failed! "，并访问全局量 LAB\_0001094c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x10e5c](0x10e5c.c) | `_INIT_1` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10e6c](0x10e6c.c) | `entry` | 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。 | 已注释 | — |
-| [0x10eb4](0x10eb4.c) | `__gmon_start__` | 功能未能确认；可见对 \_\_monstartup 的调用。 | 待确认 | — |
-| [0x10ef4](0x10ef4.c) | `FUN_00010ef4` | 功能未能确认；可见对 \_\_monstartup 的调用。 | 待确认 | — |
+| [0x10eb4](0x10eb4.c) | `__gmon_start__` | 实现 \_\_gmon\_start\_\_：初始化全局对象并登记析构回调；调用 \_\_monstartup、argument、\_\_cxa\_atexit，使用字符串 " Invalid argument (%s) to \\'%s\\' or \\'%s\\' sp…"，并访问全局量 DAT\_0002308c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x10ef4](0x10ef4.c) | `FUN_00010ef4` | 内部函数：初始化全局对象并登记析构回调；调用 block、\_\_monstartup、argument、\_\_cxa\_atexit，使用字符串 " Invalid argument (%s) to \\'%s\\' or \\'%s\\' sp…"，并访问全局量 DAT\_0002308c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x10f18](0x10f18.c) | `FUN_00010f18` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10f3c](0x10f3c.c) | `FUN_00010f3c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10f68](0x10f68.c) | `_FINI_0` | ELF 退出清理，0x23090 标记非零时直接返回，否则调用 0x10f18 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x10f80](0x10f80.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x10f84](0x10f84.c) | `FUN_00010f84` | 功能未能确认；可见对 \_\_gnu\_mcount\_nc、strtoul 的调用。 | 待确认 | — |
-| [0x10fd4](0x10fd4.c) | `FUN_00010fd4` | 功能未能确认；可见对 \_\_gnu\_mcount\_nc、strlen 的调用。 | 待确认 | — |
-| [0x110b0](0x110b0.c) | `FUN_000110b0` | 功能未能确认；可见对 \_\_gnu\_mcount\_nc、fputs 的调用。 | 待确认 | — |
-| [0x1113c](0x1113c.c) | `FUN_0001113c` | 功能未能确认；可见对 \_\_gnu\_mcount\_nc、strtoul 的调用。 | 待确认 | — |
-| [0x11184](0x11184.c) | `FUN_00011184` | 功能未能确认；可见对 \_\_gnu\_mcount\_nc、strcasecmp 的调用。 | 待确认 | — |
-| [0x11278](0x11278.c) | `FUN_00011278` | 功能未能确认；可见对 \_DT\_INIT 的调用。 | 待确认 | — |
+| [0x10f84](0x10f84.c) | `FUN_00010f84` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 \_\_gnu\_mcount\_nc、strtoul、fprintf、argument，使用字符串 " Invalid argument (%s) to \\'%s\\' or \\'%s\\' sp…"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x10fd4](0x10fd4.c) | `FUN_00010fd4` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 \_\_gnu\_mcount\_nc、strlen、memcpy、strcasecmp、fputs，使用字符串 "help"，并访问全局量 LAB\_00011038，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x110b0](0x110b0.c) | `FUN_000110b0` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 \_\_gnu\_mcount\_nc、fprintf、Configuration、fputs、fputc，使用字符串 " DirectFB Screen Configuration (version %s) "，并访问全局量 DAT\_00011d58，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1113c](0x1113c.c) | `FUN_0001113c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 \_\_gnu\_mcount\_nc、strtoul、fprintf，使用字符串 " Invalid argument to \\'%s\\' or \\'%s\\' specifi…"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11184](0x11184.c) | `FUN_00011184` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 \_\_gnu\_mcount\_nc、strcasecmp、fprintf、fputc、strchr，使用字符串 "help"，并访问全局量 LAB\_00011250，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11278](0x11278.c) | `FUN_00011278` | 内部函数：作为内部辅助例程执行数据处理；调用 \_DT\_INIT，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x112d8](0x112d8.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

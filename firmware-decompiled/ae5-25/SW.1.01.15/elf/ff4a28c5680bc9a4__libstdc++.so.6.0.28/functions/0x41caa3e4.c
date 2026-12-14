@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __cxx11::string::_M_replace_aux、strcmp 的调用。
+// 功能：实现 name[abi:cxx11]：处理相关业务逻辑；调用 std::locale::name_abi_cxx11_、__cxx11::string::_M_replace_aux、strcmp、__cxx11::string::reserve、strlen，使用字符串 "LC_CTYPE"，并访问全局量 DAT_41d62de0，根据条件分支处理。
 // 名称：name[abi:cxx11]
 // 地址：0x41caa3e4
 // 组件：libstdc++.so.6.0.28

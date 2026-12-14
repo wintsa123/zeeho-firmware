@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pm_runtime_resume、elv_drain_elevator 的调用。
+// 功能：向请求队列插入请求的共同路径：处理 runtime PM 挂起通知，设置 req->q，按插入类型分支把请求挂到派发链表、插入 flush 请求、尝试与队列尾部请求合并，或交给调度器回调入队并更新哈希/last_merge，随后按需运行队列。
 // 名称：__elv_add_request
 // 地址：0xc05195d4
 // 组件：Linux

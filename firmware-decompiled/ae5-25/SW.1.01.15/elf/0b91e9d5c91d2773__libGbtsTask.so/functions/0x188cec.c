@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、ap_is_ssp_enable 的调用。
+// 功能：实现 CsrBtScInit：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、memset、ap_is_ssp_enable、ap_get_module、ap_is_log_enable，使用字符串 "SEC_MODE2_SERVICE"，并访问全局量 DAT_002fd634，按多分支选择处理路径。
 // 名称：CsrBtScInit
 // 地址：0x188cec
 // 组件：libGbtsTask.so

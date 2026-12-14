@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::AEvent、builtin_strncpy 的调用。
+// 功能：上报车灯状态事件（type 12），携带大灯/转向灯枚举与布尔值。
 // 名称：uploadLightStatus
 // 地址：0x57f68
 // 组件：libECSDKFramework.so

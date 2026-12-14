@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、AEvent::AEvent 的调用。
+// 功能：实现 switchAoaFail：处理相关业务逻辑；调用 block、CarbitECSDK::DeviceManager::switchAoaFail、ecLog、operator_new、AEvent::AEvent，使用字符串 "DEBUG"，并访问全局量 PTR___Sp_counted_ptr_00322108，根据条件分支处理。
 // 名称：switchAoaFail
 // 地址：0x1184e4
 // 组件：libECSDK.so

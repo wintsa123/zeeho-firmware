@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Vector_Length、FT_Atan2 的调用。
+// 功能：实现 FT_Stroker_LineTo：处理相关业务逻辑；调用 FT_Vector_Length、FT_Atan2、FT_Vector_From_Polar、FUN_0001f6f8、FUN_0001f85c，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FT_Stroker_LineTo
 // 地址：0x1fa14
 // 组件：libfreetype.so.6.11.1

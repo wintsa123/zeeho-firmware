@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 times、__aeabi_idiv 的调用。
+// 功能：实现 timeChanged：处理相关业务逻辑；调用 QTimerInfoList::timeChanged、times、FUN_415ba058、__aeabi_idiv、__aeabi_idivmod，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：timeChanged
 // 地址：0x415b97f4
 // 组件：libQt5Core.so.5.3.2

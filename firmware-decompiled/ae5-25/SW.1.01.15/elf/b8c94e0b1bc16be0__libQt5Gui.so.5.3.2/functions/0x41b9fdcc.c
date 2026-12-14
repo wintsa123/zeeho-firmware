@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPixmap::toImage、QImage::format 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 QPixmap::toImage、operator_new、FUN_41b9ff94、QImage::format、QImage::height，操作全局量 LAB_41b9fe28，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41b9fdcc
 // 地址：0x41b9fdcc
 // 组件：libQt5Gui.so.5.3.2

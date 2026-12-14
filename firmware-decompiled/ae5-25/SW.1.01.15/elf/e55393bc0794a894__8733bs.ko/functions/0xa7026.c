@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_btcoex_LPS_Leave 的调用。
+// 功能：实现 halbtcoutsrc_NormalLps：处理相关业务逻辑；调用 rtw_btcoex_LPS_Leave，根据条件分支处理，读写参数对象字段。
 // 名称：halbtcoutsrc_NormalLps
 // 地址：0xa7026
 // 组件：8733bs.ko

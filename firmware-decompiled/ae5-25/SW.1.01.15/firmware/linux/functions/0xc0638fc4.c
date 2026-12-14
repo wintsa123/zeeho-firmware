@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bpf_event_output 的调用。
+// 功能：处理 bpf_xdp_event_output：校验 flags 高位与 XDP 帧数据长度，再携带 BPF_FUNC 标识 0xc0636be1 调用 bpf_event_output 输出 XDP 数据。
 // 名称：bpf_xdp_event_output
 // 地址：0xc0638fc4
 // 组件：Linux

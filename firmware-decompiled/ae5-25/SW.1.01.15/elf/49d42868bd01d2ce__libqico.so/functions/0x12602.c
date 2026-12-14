@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImage::QImage、QByteArray::fromRawData 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QImage::QImage、FUN_000121dc、FUN_000121ee、QByteArray::fromRawData、QIODevice::read，使用字符串 "_q_icoOrigDepth"，并访问全局量 LAB_00012710，根据条件分支处理。
 // 名称：FUN_00012602
 // 地址：0x12602
 // 组件：libqico.so

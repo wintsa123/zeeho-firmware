@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_418cd85a、FUN_4191fb78。
+// 功能：实现 viewIndex：处理相关业务逻辑；调用 QTreeViewPrivate::viewIndex、FUN_418cd85a、FUN_4191fb78，操作全局量 LAB_4193cf58、LAB_4193d03e，根据条件分支处理，包含循环遍历。
 // 名称：viewIndex
 // 地址：0x4193cf46
 // 组件：libQt5Widgets.so.5.3.2

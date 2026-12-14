@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：返回延迟估计器最近一次估计的延迟值。
 // 名称：WebRtc_last_delay
 // 地址：0x8b01c
 // 组件：libbt-ipc.so

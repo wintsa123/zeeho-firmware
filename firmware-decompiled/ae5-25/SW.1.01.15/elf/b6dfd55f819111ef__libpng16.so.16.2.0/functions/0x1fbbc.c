@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_chunk_error、png_set_PLTE 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 png_chunk_error、FUN_0001f9ce、FUN_0001f890、png_set_PLTE、png_chunk_benign_error，使用字符串 "missing IHDR"，并访问全局量 LAB_0001fbd6，根据条件分支处理。
 // 名称：FUN_0001fbbc
 // 地址：0x1fbbc
 // 组件：libpng16.so.16.2.0

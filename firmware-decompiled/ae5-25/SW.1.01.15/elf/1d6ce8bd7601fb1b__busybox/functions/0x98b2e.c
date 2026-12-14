@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_interrupt 的调用。
+// 功能：实现 thunk_FUN_0008a740：处理相关业务逻辑；调用 FUN_0008b864、FUN_000986b4、FUN_0009f442、software_interrupt、FUN_000850cc，操作全局量 DAT_000c6b17，根据条件分支处理，返回处理结果。
 // 名称：thunk_FUN_0008a740
 // 地址：0x98b2e
 // 组件：busybox

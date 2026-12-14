@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的释放路径（yaffs_free_raw_obj），调用 software_udf。
+// 功能：归还 raw 对象：把对象挂回 dev+0x15c 描述结构的空闲链头（位于 obj+0x20 处），并使空闲计数加 1。
 // 名称：yaffs_free_raw_obj
 // 地址：0xc04f7acc
 // 组件：Linux

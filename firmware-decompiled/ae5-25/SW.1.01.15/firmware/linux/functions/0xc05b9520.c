@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _set_bit、kick_khubd 的调用。
+// 功能：向 USB hub 发送远程唤醒通知：置位对应端口的变化位并唤醒 hub 线程。
 // 名称：usb_wakeup_notification
 // 地址：0xc05b9520
 // 组件：Linux

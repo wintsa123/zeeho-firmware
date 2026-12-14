@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_xml_node_get_name、aws_byte_cursor_eq_c_str_ignore_case 的调用。
+// 功能：解析 STS Web Identity XML 的 Credentials 子节点：匹配 AccessKeyId/SecretAccessKey/SessionToken 保存为 aws_string（上下文 +0x28/+0x2c/+0x30），匹配 Expiration 则解析日期时间为 epoch 秒存入 +0x38。
 // 名称：FUN_0041ab18
 // 地址：0x41ab18
 // 组件：libaws-cpp-sdk-core.so

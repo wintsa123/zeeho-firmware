@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：iprange 匹配器（IPv4）：从 IPv4 头读取 saddr/daddr，与配置的源/目的 IP 区间比较并处理取反，返回匹配结果。
 // 名称：iprange_mt4
 // 地址：0xc064ef58
 // 组件：Linux

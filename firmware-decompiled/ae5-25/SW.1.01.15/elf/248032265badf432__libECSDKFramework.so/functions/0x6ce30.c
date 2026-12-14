@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value::getOffsetStart、Value::getOffsetLimit 的调用。
+// 功能：Json::Reader::pushError，校验偏移后向错误队列追加带附加 Value 的错误条目。
 // 名称：pushError
 // 地址：0x6ce30
 // 组件：libECSDKFramework.so

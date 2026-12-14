@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_thread_join_all_managed、aws_unregister_error_info 的调用。
+// 功能：全局清理 aws-c-http 库（仅当已初始化）：等待托管线程退出，注销错误与日志主题，释放方法/头/版本表并清理 HPACK 静态表、压缩与 IO 库
 // 名称：aws_http_library_clean_up
 // 地址：0x447f78
 // 组件：libaws-cpp-sdk-core.so

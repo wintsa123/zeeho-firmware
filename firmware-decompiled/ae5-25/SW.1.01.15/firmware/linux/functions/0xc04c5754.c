@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、get_task_mm 的调用。
+// 功能：map_files_get_link：获取 /proc/pid/map_files/<start>-<end> 符号链接目标；取任务 mm，解析目录名地址范围并 find_vma，校验 VMA 起止一致且有关联文件后，复制该 vma->vm_file 的 f_path 并 path_get，失败返回 -ENOENT。
 // 名称：map_files_get_link
 // 地址：0xc04c5754
 // 组件：Linux

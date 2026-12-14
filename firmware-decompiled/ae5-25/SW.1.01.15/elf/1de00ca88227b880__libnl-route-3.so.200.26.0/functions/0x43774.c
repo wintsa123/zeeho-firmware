@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、asprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 getenv、asprintf、__xstat、__errno_location、fprintf，使用字符串 "NLSYSCONFDIR"，并访问全局量 DAT_00073c94，根据条件分支处理。
 // 名称：FUN_00043774
 // 地址：0x43774
 // 组件：libnl-route-3.so.200.26.0

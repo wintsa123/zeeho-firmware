@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_io_fatal_assert_library_initialized 的调用。
+// 功能：创建 s2n 服务器 TLS 上下文
 // 名称：aws_tls_server_ctx_new
 // 地址：0x46b70c
 // 组件：libaws-cpp-sdk-core.so

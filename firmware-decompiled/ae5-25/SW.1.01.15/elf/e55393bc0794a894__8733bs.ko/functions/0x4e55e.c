@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_bcmc_stainfo、rtw_end_of_queue_search 的调用。
+// 功能：实现 rtw_free_all_stainfo：清理、释放相关资源或注销对象；调用 rtw_get_bcmc_stainfo、rtw_end_of_queue_search、printk、offset、__local_bh_enable_ip，使用字符串 "rtw_stainfo_offset"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_free_all_stainfo
 // 地址：0x4e55e
 // 组件：8733bs.ko

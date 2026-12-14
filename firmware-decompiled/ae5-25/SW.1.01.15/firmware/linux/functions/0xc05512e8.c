@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0x5410。
+// 功能：已挂断 tty 的 ioctl 处理：TIOCSPGRP 返回 -ENOTTY，其余命令统一返回 -EIO
 // 名称：hung_up_tty_ioctl
 // 地址：0xc05512e8
 // 组件：Linux

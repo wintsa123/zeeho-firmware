@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00024f7e。
+// 功能：实现 cleanup：清理、释放相关资源或注销对象；调用 QSqlCachedResult::cleanup、FUN_00024f7e，返回处理结果。
 // 名称：cleanup
 // 地址：0x24fd0
 // 组件：libQt5Sql.so.5.3.2

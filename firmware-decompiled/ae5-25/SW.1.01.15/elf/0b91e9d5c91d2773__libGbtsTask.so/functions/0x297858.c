@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrCmnListElementRemove 的调用。
+// 功能：实现 CsrHqRemoveSubscriberSpecific：清理、释放相关资源或注销对象；调用 CsrCmnListSearch、CsrCmnListElementRemove，操作全局量 LAB_00297814_1，根据条件分支处理，返回处理结果。
 // 名称：CsrHqRemoveSubscriberSpecific
 // 地址：0x297858
 // 组件：libGbtsTask.so

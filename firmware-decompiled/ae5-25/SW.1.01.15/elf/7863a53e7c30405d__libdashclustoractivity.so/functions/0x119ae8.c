@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MenuPicInfo 的调用。
+// 功能：MenuPicInfo::GetInstance(QWidget*)：单例入口，实例为空或已销毁标记时 new 0x28 字节对象构造并重置标志。
 // 名称：GetInstance
 // 地址：0x119ae8
 // 组件：libdashclustoractivity.so

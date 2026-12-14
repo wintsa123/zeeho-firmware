@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose 的调用。
+// 功能：实现 __destroy<resourcemanager::ResourceState*>：清理、释放相关资源或注销对象；调用 std::_Destroy_aux<false>::__destroy<resourcemanager::ResourceState*>、std::__cxx11::string::_M_dispose，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：__destroy<resourcemanager::ResourceState*>
 // 地址：0x22b7e
 // 组件：libresourcemanager_client.so

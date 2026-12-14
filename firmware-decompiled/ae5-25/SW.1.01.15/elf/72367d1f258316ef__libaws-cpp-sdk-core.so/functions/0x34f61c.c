@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Outcome、Array 的调用。
+// 功能：CRC32CImpl::GetHash：将对象偏移 4 的 CRC32C 累积值经 FUN_0034ec30 转为 4 字节大端数组，并以 Outcome<Array<uchar>,bool> 返回。
 // 名称：GetHash
 // 地址：0x34f61c
 // 组件：libaws-cpp-sdk-core.so

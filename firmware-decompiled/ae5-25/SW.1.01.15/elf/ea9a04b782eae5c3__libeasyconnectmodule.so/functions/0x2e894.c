@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、std::__cxx11::string::string 的调用。
+// 功能：ECCallBack::GetQRCodeUrl：输出二维码 URL 日志，拷贝字符串并转发给 EasyConnectModuleImpl::GetQRCodeUrlHandler。
 // 名称：GetQRCodeUrl
 // 地址：0x2e894
 // 组件：libeasyconnectmodule.so

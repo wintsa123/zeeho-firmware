@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_num、sk_value 的调用。
+// 功能：实现 X509V3_NAME_from_section：处理相关业务逻辑；调用 sk_num、sk_value、X509_NAME_add_entry_by_txt，操作全局量 LAB_001eb0ce，根据条件分支处理，包含循环遍历。
 // 名称：X509V3_NAME_from_section
 // 地址：0x1eb078
 // 组件：libECSDK.so

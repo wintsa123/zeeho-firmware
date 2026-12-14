@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SquashFS的归还路径（squashfs_put_super），调用 squashfs_cache_delete、squashfs_decompressor_destroy。
+// 功能：卸载 SquashFS：释放块缓存（metadata/data/fragment）、解压器与私有数据后 kfree。
 // 名称：squashfs_put_super
 // 地址：0xc04d42cc
 // 组件：Linux

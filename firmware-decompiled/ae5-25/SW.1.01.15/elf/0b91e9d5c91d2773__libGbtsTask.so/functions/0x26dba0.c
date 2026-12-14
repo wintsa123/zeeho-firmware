@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CH_AbortCfm、CH_AbortElement 的调用。
+// 功能：实现 CH_AbortTX：处理异常、断言或终止执行流程；调用 CH_AbortCfm、__stack_chk_fail、CH_AbortElement、CH_FlushTxqe，操作全局量 LAB_0026dbc8、LAB_0026dbee，根据条件分支处理，包含循环遍历。
 // 名称：CH_AbortTX
 // 地址：0x26dba0
 // 组件：libGbtsTask.so

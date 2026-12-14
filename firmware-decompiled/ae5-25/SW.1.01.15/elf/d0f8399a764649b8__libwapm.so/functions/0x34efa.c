@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、exp 的调用。
+// 功能：实现 WebRtcNs_ComputeSpectralFlatness：处理相关业务逻辑；调用 VectorSignedToFloat、exp、NAN、log，操作全局量 LAB_00034f88，根据条件分支处理，包含循环遍历。
 // 名称：WebRtcNs_ComputeSpectralFlatness
 // 地址：0x34efa
 // 组件：libwapm.so

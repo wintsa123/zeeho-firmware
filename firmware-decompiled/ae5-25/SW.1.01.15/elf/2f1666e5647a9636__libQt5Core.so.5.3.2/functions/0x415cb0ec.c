@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QUrl::isLocalFile、QUrl::scheme 的调用。
+// 功能：实现 mimeTypeForUrl：处理相关业务逻辑；调用 QMimeDatabase::mimeTypeForUrl、QUrl::isLocalFile、QUrl::scheme、FUN_414dabe4、QString::startsWith，操作全局量 DAT_416f90e4，根据条件分支处理，返回处理结果。
 // 名称：mimeTypeForUrl
 // 地址：0x415cb0ec
 // 组件：libQt5Core.so.5.3.2

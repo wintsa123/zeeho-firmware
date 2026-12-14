@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、get_pwq 的调用。
+// 功能：把工作插入 pwq 队列：校验 pwq 与 work 状态，按是否插到链表头调整顺序，写入 work 的池标记并在需要时唤醒 worker。
 // 名称：insert_work
 // 地址：0xc042a758
 // 组件：Linux

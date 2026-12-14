@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的附加路径（usb_gstrings_attach），调用 __kmalloc。
+// 功能：为函数字符串表附加 ID：统计字符串数量，分配并复制字符串表与描述符数组，添加到函数对象并初始化 ID，失败释放分配。
 // 名称：usb_gstrings_attach
 // 地址：0xc05cf0a0
 // 组件：Linux

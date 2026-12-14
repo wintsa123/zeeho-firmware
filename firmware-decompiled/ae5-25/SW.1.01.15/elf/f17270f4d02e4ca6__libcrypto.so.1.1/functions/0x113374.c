@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_THREAD_get_local、CRYPTO_THREAD_set_local 的调用。
+// 功能：实现 OPENSSL_cleanup：清理、释放相关资源或注销对象；调用 CRYPTO_THREAD_get_local、CRYPTO_THREAD_set_local、FUN_000774a8、FUN_000ffd5c、FUN_00132e0c，操作全局量 DAT_001de0dc、DAT_001de0e4，根据条件分支处理，包含循环遍历。
 // 名称：OPENSSL_cleanup
 // 地址：0x113374
 // 组件：libcrypto.so.1.1

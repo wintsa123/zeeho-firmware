@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 == 0。
+// 功能：带最小与最大限制的 int 转换：处理符号、检查范围并在越界时返回 -EINVAL。
 // 名称：do_proc_dointvec_minmax_conv
 // 地址：0xc0422684
 // 组件：Linux

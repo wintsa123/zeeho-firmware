@@ -9,7 +9,7 @@
     "external": 178,
     "entries": 929,
     "functions": 751,
-    "unconfirmed": 84,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -3160,9 +3160,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x24830.c",
-      "sha256": "79715bc7fcea4332441d5fea3aa407d8e89c954fd8c8742f8690f1a719bbd376",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b63e9ff6132ae5920d829006501b4ea853a2fca41f745b5f01d4a39bcf7a98ae",
+      "status": "written",
+      "analysis_evidence": "processEntry entry；调用 std::ios_base::Init::Init(&DAT_000596c5)，并以 __aeabi_atexit 注册 std::ios_base::Init::~Init 与对象地址及 DSO 句柄。"
     },
     {
       "address": "0x24868",
@@ -3227,9 +3227,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x24934.c",
-      "sha256": "73a767a8511095410679ae49a0ad83f80decfda4233fdf9ab5abb2ff1540116e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5ca3c565b0624a765b1454c44fcb03c13818badf4ef30ca35c7dabf926023638",
+      "status": "written",
+      "analysis_evidence": "通过函数指针调用 LAB_00023d84(3, \"[EasyConnectModule]\", &DAT_00030854, param_2)，把消息 param_2 按格式串 DAT_00030854 输出。"
     },
     {
       "address": "0x2494c",
@@ -3242,8 +3242,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00024954）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2494c ldr r0,[r0,#0xc]；0x2494e cbz r0,0x24956；0x24950 ldr r3,[r0]；0x24952 ldr r3,[r3,#0x10]；0x24954 bx r3；0x24956 bx lr。是经对象虚表槽 +0x10 的删除器间接尾跳，目标由 EasyConnectModuleImpl 实际动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2494c ldr r0,[r0,#0xc]；0x2494e cbz r0,0x24956；0x24950 ldr r3,[r0]；0x24952 ldr r3,[r3,#0x10]；0x24954 bx r3；0x24956 bx lr。是经对象虚表槽 +0x10 的删除器间接尾跳，目标由 EasyConnectModuleImpl 实际动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2494c ldr r0,[r0,#0xc]；0x2494e cbz r0,0x24956；0x24950 ldr r3,[r0]；0x24952 ldr r3,[r3,#0x10]；0x24954 bx r3；0x24956 bx lr。是经对象虚表槽 +0x10 的删除器间接尾跳，目标由 EasyConnectModuleImpl 实际动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00024954. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x24958",
@@ -3256,8 +3264,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00024960）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x24958 ldr r0,[r0,#0xc]；0x2495a cbz r0,0x24962；0x2495c ldr r3,[r0]；0x2495e ldr r3,[r3,#4]；0x24960 bx r3；0x24962 bx lr。是经对象虚表槽 +4 的删除器间接尾跳，目标由 SysEvent 实际动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x24958 ldr r0,[r0,#0xc]；0x2495a cbz r0,0x24962；0x2495c ldr r3,[r0]；0x2495e ldr r3,[r3,#4]；0x24960 bx r3；0x24962 bx lr。是经对象虚表槽 +4 的删除器间接尾跳，目标由 SysEvent 实际动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x24958 ldr r0,[r0,#0xc]；0x2495a cbz r0,0x24962；0x2495c ldr r3,[r0]；0x2495e ldr r3,[r3,#4]；0x24960 bx r3；0x24962 bx lr。是经对象虚表槽 +4 的删除器间接尾跳，目标由 SysEvent 实际动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00024960. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x24964",
@@ -3270,8 +3286,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002496c）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x24964 ldr r0,[r0,#0xc]；0x24966 cbz r0,0x2496e；0x24968 ldr r3,[r0]；0x2496a ldr r3,[r3,#0x10]；0x2496c bx r3；0x2496e bx lr。是经对象虚表槽 +0x10 的删除器间接尾跳，目标由 EasyConnectModule 实际动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x24964 ldr r0,[r0,#0xc]；0x24966 cbz r0,0x2496e；0x24968 ldr r3,[r0]；0x2496a ldr r3,[r3,#0x10]；0x2496c bx r3；0x2496e bx lr。是经对象虚表槽 +0x10 的删除器间接尾跳，目标由 EasyConnectModule 实际动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x24964 ldr r0,[r0,#0xc]；0x24966 cbz r0,0x2496e；0x24968 ldr r3,[r0]；0x2496a ldr r3,[r3,#0x10]；0x2496c bx r3；0x2496e bx lr。是经对象虚表槽 +0x10 的删除器间接尾跳，目标由 EasyConnectModule 实际动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0002496c. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x24970",
@@ -3279,9 +3303,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x24970.c",
-      "sha256": "c25ae35b7f8dda752f9b673d04d00e24264fb78eebc4da4bc22526c2d0afd037",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "90943a4dd70581d589596ead922e30fdd4ddde5257ecd9dbe561385ccb643a1e",
+      "status": "written",
+      "analysis_evidence": "把 *param_1 指向 SSO 内联缓冲 param_1+2；local_14=strlen(param_2)，长度大于 0xf 时调用 std::__cxx11::string::_M_create 并把容量存入 param_1[2]；随后 _S_copy_chars 复制、param_1[1] 存长度、末尾写 '\\0'；被 getWifiState 用于构造 \"wlan0\"/\"wlan1\"。"
     },
     {
       "address": "0x249b6",
@@ -3290,9 +3314,9 @@
       "mode": "Thumb",
       "qualified_name": "QString::toLocal8Bit",
       "relative_path": "functions/0x249b6.c",
-      "sha256": "e2fb15d84d249d5b9bf7597d3ffd395bb8d34ab2764b24e19571bfba9f552d25",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fc10c947e21245e0749e95b465e5fc84aca73eea98a58951dbb432fd302afe2a",
+      "status": "written",
+      "analysis_evidence": "反编译注释为 QString::toLocal8Bit() &&；调用 ::QString::toLocal8Bit_helper(in_r0, *(int*)(*in_r1+0xc) + *in_r1)，即以数据指针与长度作参数完成转换。"
     },
     {
       "address": "0x249ca",
@@ -3321,9 +3345,9 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x24a00.c",
-      "sha256": "4fd2f2d942e9302140e639487f10f0a5dfa05cc07c98935071137ecff2b39c47",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d783f23ec1cd4def7ef820c377d24de2bc6840a436cc6c2e8d2042e6ee977c64",
+      "status": "written",
+      "analysis_evidence": "QDebug::operator<<(QDebug*, int)：先调用 QTextStream::operator<<(*(QTextStream**)this, param_1) 写出整数，再调用 maybeSpace(this)。"
     },
     {
       "address": "0x24a14",
@@ -3453,9 +3477,9 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x24b9c.c",
-      "sha256": "f201650dfc46084850b8f6246d081874e3231244591de21a29577284cdac058b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7493613640296f84c4377b36eb5a02559c56ffe105a881a25a3b05901595a43b",
+      "status": "written",
+      "analysis_evidence": "param_1 非空时先 strlen；调用 QString::fromUtf8_helper 生成临时 QString，QTextStream::operator<< 输出后 QString::~QString 析构，最后 maybeSpace(this)。"
     },
     {
       "address": "0x24be2",
@@ -3473,9 +3497,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x24c16.c",
-      "sha256": "1661f079a87064c94b12d5bca8a4024bccb97ed48b20066d7bcf35b4ca13f011",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bc05c9de4ae8efca40fb027f8ccba0db2f15133aeb6ee9c71b77b4ecac76665b",
+      "status": "written",
+      "analysis_evidence": "以 *(param_1+8) 为起始索引、*(param_1+0xc) 为结束索引，从后向前循环调用 QString::~QString 析构 +0x10 处元素，最后 QListData::dispose(param_1)；被 0x24c5c 的 QStringList 删除器与 0x24d6e 的 detach_helper_grow 调用。"
     },
     {
       "address": "0x24c42",
@@ -3494,9 +3518,9 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x24c5c.c",
-      "sha256": "06bd5525f9cabf423d2e0d091db687033c174a640ee5039c67a357975af10420",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cd6a445a251da3cca5a881715cbe555e46ea0421aad09728d358bfebd1a283e9",
+      "status": "written",
+      "analysis_evidence": "从控制块 param_1+0xc 取出 QStringList 对象，对 *puVar2 指向的 QListData::Data 调 QtPrivate::RefCount::deref；返回 0 时调用 FUN_00024c16(*puVar2) 析构列表，随后 operator_delete(puVar2)。"
     },
     {
       "address": "0x24c7c",
@@ -3514,9 +3538,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x24cb2.c",
-      "sha256": "131e9fb70ab02e0b0ec4530b7f0521eb4d4712add605657ee9f59d862fa007be",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "de75df2bc58108b51f36d6f4f856f2a88825cc3abbc29fe05f322ad53a61a1a2",
+      "status": "written",
+      "analysis_evidence": "对 param_1+4 调 QBasicAtomicOps<4>::deref<int>，结果为假时调用函数指针 param_1[2](param_1)；再对 param_1[0] 递减，归零则 operator_delete(param_1)；被 QSharedPointer::~QSharedPointer 与 initial/reset 等路径调用。"
     },
     {
       "address": "0x24cd8",
@@ -3525,9 +3549,9 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ImplicitSource,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x24cd8.c",
-      "sha256": "f101db59d72084d674b4a1291558085e7b718960076b4c14a9101edbdb1ea191",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7acebd58a4af3b6faa24894dc10050eebb4e6f957d198c0193c5a0740d926230",
+      "status": "written",
+      "analysis_evidence": "取 *(param_1+0xc) 为 ImplicitSource 对象；*(int*)(this+0x10) 非零时调用 FUN_00024cb2，随后 QString::~QString(this) 与 operator_delete(this)。"
     },
     {
       "address": "0x24cf8",
@@ -3576,9 +3600,9 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleProperty,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x24d38.c",
-      "sha256": "a9c04f3e9e14f247fdaed2c0c7e356ce7ee81d68c55719a27b1b98ca7d4ba348",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2b5099c986345c98bdceb3b8a5cd69bb4eeb6220d4b7db3f1c5beb1ceaf892bd",
+      "status": "written",
+      "analysis_evidence": "依次调用 QSharedPointer<QStringList>::~QSharedPointer(this+0xc)、QSharedPointer<QStringList>::~QSharedPointer(this+4) 与 QString::~QString(this)，最后 operator_delete(this)。"
     },
     {
       "address": "0x24d5e",
@@ -3597,9 +3621,9 @@
       "mode": "Thumb",
       "qualified_name": "QList<QString>::detach_helper_grow",
       "relative_path": "functions/0x24d6e.c",
-      "sha256": "b6ea3041e5c47c5a1f40112b1ec14abeb86548a86d63c9c8ef7a39f0522d603b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "db461065a99986b5bc54ddf190668b74054dd094db99dc01c89be9f3ebe92751",
+      "status": "written",
+      "analysis_evidence": "调用 QListData::detach_grow(this,&local_24) 分离数据；两段循环对搬移的 QString 调 QtPrivate::RefCount::ref；旧 RefCount 经 deref 归零时调用 FUN_00024c16 析构；返回 *(this)+0x10+(local_24+begin)*4 的新元素指针。"
     },
     {
       "address": "0x24e0c",
@@ -3699,9 +3723,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModule::initial",
       "relative_path": "functions/0x256a4.c",
-      "sha256": "a0eee685233b1722598cb1518bdbf3e1aef455612c5116da64315205a7716717",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "62fe26c06467fd5936292cf884c9168f0642b74daf7dec1317a3fd06f8534f89",
+      "status": "written",
+      "analysis_evidence": "检查 *(this+8)==0；operator_new(0x118)+EasyConnectModuleImpl::EasyConnectModuleImpl 构造；写 ExternalRefCountWithCustomDeleter<EasyConnectModuleImpl,QtSharedPointer::NormalDeleter>::deleter 控制块并调用 setQObjectShared；旧控制块经 FUN_00024cb2 释放；调用 connectSlots(this) 与 EasyConnectModuleImpl::startup。"
     },
     {
       "address": "0x25740",
@@ -3710,9 +3734,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectPlugin::startup",
       "relative_path": "functions/0x25740.c",
-      "sha256": "1ecafcfe997f37e9dd0c1b4d129b5b0371cbda3092ee26e39aeabe342eac980f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5601a28a556be71ee35b14097ed9b2fe2b4ed28da1bf45312d77d61789728a53",
+      "status": "written",
+      "analysis_evidence": "this_00=*(this+0x10)，为空 return 0xffffffff；构造 EasyConnectModuleImpl(0x118) 及 QSharedPointer 控制块写到 this_00+8/+0xc，调 EasyConnectModule::connectSlots 与 EasyConnectModuleImpl::startup 并返回其结果。"
     },
     {
       "address": "0x25750",
@@ -3732,9 +3756,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModule::final",
       "relative_path": "functions/0x2595c.c",
-      "sha256": "d245b4777756b19353b93294f6b05365025d1f83b5858f021cf44828fb1f78f2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "06727f8f698e09fa0f15c57581dbbecc06b035a69c28286fe996c25762efdb8a",
+      "status": "written",
+      "analysis_evidence": "*(this+8)!=0 时执行 disconnectSlots(this)、调用 EasyConnectModuleImpl::Activate_EasyConnctctrl、把 +8/+0xc 置 0 并对旧控制块调 FUN_00024cb2；AutoPrint 记录 easyconnectmodule.cpp final。"
     },
     {
       "address": "0x259b4",
@@ -3743,9 +3767,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectPlugin::final",
       "relative_path": "functions/0x259b4.c",
-      "sha256": "12ea23137c81d9fcbcbe7dcfef31da67660b591efcdd8f3b4ecf3d2f6c541d5d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fcd0dcd70c682a134d023d680b1f18f984254109e95497df13305338314683a6",
+      "status": "written",
+      "analysis_evidence": "this=*(this+0x10)，为空 return 0；否则 EasyConnectModule::disconnectSlots(this)、EasyConnectModuleImpl::Activate_EasyConnctctrl(*(this+8))、清零 +8/+0xc 并 FUN_00024cb2 释放旧控制块。"
     },
     {
       "address": "0x259c0",
@@ -3754,9 +3778,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModule::Activate_EasyConnct",
       "relative_path": "functions/0x259c0.c",
-      "sha256": "fddc2403de36a3aa4d3c97bfa2ba628069d1967d311e788901cbabc986524aca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "91c0e81979ff1d8799e8410d2d08a47a2522895e52fb3117d715250e509138de",
+      "status": "written",
+      "analysis_evidence": "QMessageLogger::debug \"[QT][EasyConnectModule]%s %d.\\n\" \"Activate_EasyConnct\"；分支 *(this+8)==0 输出 line:0x8e \"mImpl is NULL\"，else 调用 EasyConnectModuleImpl::Activate_EasyConnctctrl(*(this+8))。"
     },
     {
       "address": "0x25aa4",
@@ -3806,9 +3830,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModule::multiPointsDispatch",
       "relative_path": "functions/0x25f14.c",
-      "sha256": "46be3992bfa21992f1a6a257a768fb857fd5cee42b6ef72f2845eca33ef1d1d3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ab4cf0db502e2c235b67a2ed4a747c492ce1614c8bf633cf875f4574da6e521e",
+      "status": "written",
+      "analysis_evidence": "取 *(this+8) 为 EasyConnectModuleImpl；为空走 QDebug 输出 line:0xc3 \" EasyConnectModule instance is NULL\"，否则 QList<QTouchEvent::TouchPoint>::QList 拷贝参数后调用 EasyConnectModuleImpl::multiPointsDispatch 并析构临时列表。"
     },
     {
       "address": "0x25fb8",
@@ -3817,9 +3841,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModule::pointDispatch",
       "relative_path": "functions/0x25fb8.c",
-      "sha256": "563fe3b12e83b96f4e855e25c9b0dfe325960dedd86463873ddf26a0ff8a1d08",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6d82763e87e3dcdb2e113742e441b4504bcafe4eb25136f649d2af74df288750",
+      "status": "written",
+      "analysis_evidence": "*(this+8)==0 时 QDebug 输出 line:0xcc \"mImpl is NULL\"，否则调用 EasyConnectModuleImpl::pointDispatch(*(this+8),param_1,param_2,param_3)。"
     },
     {
       "address": "0x26064",
@@ -3828,9 +3852,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModule::keyDispatch",
       "relative_path": "functions/0x26064.c",
-      "sha256": "b68abb7ac936d2f465e64830ad139625232e0eeef1bb9b4e2b4836a0209b02bd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fef76b0db62334e28872ef7202c57d056370d9a097758c29238ba6e4701e7373",
+      "status": "written",
+      "analysis_evidence": "QMessageLogger::debug \"keyDispatch\"；*(this+8)==0 输出 line:0xd6 \"mImpl is NULL\"，else 调用 EasyConnectModuleImpl::keyDispatch(*(this+8),param_1,param_2)。"
     },
     {
       "address": "0x26150",
@@ -3839,9 +3863,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModule::getGetQRCodeUrlSig",
       "relative_path": "functions/0x26150.c",
-      "sha256": "12c2af95327d16ab5a76118e6ebff6e5fee2d01da7727cd39f59906155db2960",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "74be250417c89a455a515f871677309fb91ca2889a9caaf18ccd95ad8c4c967d",
+      "status": "written",
+      "analysis_evidence": "QMessageLogger::debug \"getGetQRCodeUrlSig\"；*(this+8)==0 输出 line:0xe0 \"mImpl is NULL\"，否则调用 EasyConnectModuleImpl::SendQRCodeUrl(*(this+8))。"
     },
     {
       "address": "0x2622c",
@@ -3850,9 +3874,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModule::getWifiState",
       "relative_path": "functions/0x2622c.c",
-      "sha256": "2bd2e1c5bd78f12c42935bd429230f7e7f5aaaa4dee04c34afdb9c252a96a133",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "339bce60e71a983b01eefcac0aa39e32c5ef3008965477d2addf9130c1af043f",
+      "status": "written",
+      "analysis_evidence": "QDebug 输出 getWifiState；spnetwork::SPWifiManager::create(&string(DAT_00030eb1))，对 \"wlan0\"、\"wlan1\" 两次调用虚表 +0x3c 查询接口（FUN_00024970 构造 std::string），最后 ecSendWifiStateSigal(this, iVar3, iVar4)。"
     },
     {
       "address": "0x26330",
@@ -3861,9 +3885,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModule::customEvent",
       "relative_path": "functions/0x26330.c",
-      "sha256": "9241ac812958f6a29cb8719d6a1b82d98f1df2b20552f405a9c3a833437ae9a9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8fa5c38da4ee8115f754a0a55dfb84c3daeedb006a8ba94dd091f467bc4db38e",
+      "status": "written",
+      "analysis_evidence": "比较 *(ushort*)(param_1+8) 与 UserType，SysEvent::getEventIdx()==0xd 时 QVariant::toBool 后调用 EasyConnectModuleImpl::Activate_EasyConnctctrl，==0xe 时 QVariant::toInt 并依 0/非0 调用 closeWifiEcService/openWifiEcService；含字符串 \"set easy connect mode to :\"、\"set easy connect action to :\"、\"EasyConnect service is not active,please active EasyConnect service\"。"
     },
     {
       "address": "0x266ec",
@@ -3892,9 +3916,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectPlugin::initial",
       "relative_path": "functions/0x267f0.c",
-      "sha256": "ab8026dbcde6a000a2f1879696b58e18b923abd8ce4a9141746f36787eadab6c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c9e866ce594746628a7fb43b62040f20ae437925dde5694b9451bb859b11723a",
+      "status": "written",
+      "analysis_evidence": "ServiceManager::self() 后虚拟调用 +0x38(\"ecserver\")，返回 0 时日志 \"ec_service is starting\" 并调用 +0x30(\"ecserver\")，否则日志 \"ec_ service is running\"；*(this+0x10)==0 时 operator_new(0x10)+EasyConnectModule 构造并写入 QSharedPointer 控制块；最后 return -(*(this+0x10)==0)。"
     },
     {
       "address": "0x26998",
@@ -4037,9 +4061,9 @@
       "mode": "Thumb",
       "qualified_name": "std::mutex::lock",
       "relative_path": "functions/0x26c3c.c",
-      "sha256": "ae6581b0a141c8d712d225cae2f881d35ba0bcc74b53fdd2a48b20ab314c2937",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "119583cc405961db043d1f795311b4de9147c1c1217824650611cf6d030cab19",
+      "status": "written",
+      "analysis_evidence": "iVar1=pthread_mutex_lock((pthread_mutex_t*)this)，iVar1!=0 时 std::__throw_system_error(iVar1)。"
     },
     {
       "address": "0x26c5c",
@@ -4068,9 +4092,9 @@
       "mode": "Thumb",
       "qualified_name": "ECVideoPlayer::play",
       "relative_path": "functions/0x26cb0.c",
-      "sha256": "a84152866fdd7b44a550e223ebc18425e7189a9cb83fe59d5da2a4415f828422",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ad55a263d7ccde07240c8e82eb86faf8ebba851125bf4e9ddccbb8fc4c29bd21",
+      "status": "written",
+      "analysis_evidence": "std::mutex::lock(this+0xc)；条件 this[0x24]!=0 且 *(this+4)!=0 时调用虚表 +4 的 vfunc(render,0,param_1,param_2,0xff,0xff)，返回值 <0 时 QMessageLogger::debug \"sp ui render write frame error:%d\"；末尾 lock_guard 析构解锁。"
     },
     {
       "address": "0x26d40",
@@ -4079,9 +4103,9 @@
       "mode": "Thumb",
       "qualified_name": "ECVideoPlayer::start",
       "relative_path": "functions/0x26d40.c",
-      "sha256": "0a8dfefa8246c090e74bd1c3987ae5028a0f5cbbbf121f5efdb2862036da5c58",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7ec2affa8e162cf3245c3b8687adec6a321e9068864a12b6ee792a2df184f7af",
+      "status": "written",
+      "analysis_evidence": "this[0x24]==0 时 memset 0x11c 字节头部，写 *(p)=5、*(short*)(p+6)=param_1、*(short*)(p+8)=param_2、+0xc=30000、+0x12=100；video::SPVideoUiRender::create(\"AndroidAuto\",header) 存 this+4，虚表首项取帧缓冲失败打印 \"get frame share buffer failed\"，成功写 this[0x24]=1。"
     },
     {
       "address": "0x26e04",
@@ -4090,9 +4114,9 @@
       "mode": "Thumb",
       "qualified_name": "ECVideoPlayer::stop",
       "relative_path": "functions/0x26e04.c",
-      "sha256": "2ac34abdf6f74ede7d47b432606b331844479ec1c0714c8ba44e2fa3019db89b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6c8c89df64ba439a639f4138920e6456cc7a378a50247ecd762e858c3457bc0e",
+      "status": "written",
+      "analysis_evidence": "this[0x24]!=0 且 *(this+4)!=0 时 QDebug \"stop ECVideoPlayer\"，再 video::SPVideoUiRender::destroy(*(this+4))、*(this+4)=0，this[0x24]=0；lock_guard 析构解锁。"
     },
     {
       "address": "0x26ea8",
@@ -4131,9 +4155,9 @@
       "mode": "Thumb",
       "qualified_name": "ECAudioPlayer::start",
       "relative_path": "functions/0x26f3c.c",
-      "sha256": "a7f6c7eda9eacbd6e8263f91b1c0b1e08b9dc1fcb9d200349a766e7f8b358b09",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb3291759f841946d7914c6ccea033386012d213ff76bce792678addb9a70ba1",
+      "status": "written",
+      "analysis_evidence": "iVar4=param_3[1]，*(this+0x14)=iVar4 * *param_3 * 0x10 / 1000；easyconnect_service::ECIntegration::setAudioMode(*(this+4),1)；param_2==8 时 AudioControl::setOutputSource(\"S+EasyConnect_APP\")、SPAudioSetting::createVolume 存 this+0x10、audio::SPAudioTrack::create(\"S+EasyConnect\",\"main\",...)，否则 SPAudioTrack::create(\"S+EasyConnect\",\"alternative\",...) 存 this+0xc 并依 param_2==1/2 输出 TTS/VR/TALKIE 日志；错误串 \"client track is null!!!\"、\"start client track failed!!!\"。"
     },
     {
       "address": "0x271d4",
@@ -4142,9 +4166,9 @@
       "mode": "Thumb",
       "qualified_name": "ECAudioPlayer::stop",
       "relative_path": "functions/0x271d4.c",
-      "sha256": "045f1bca312a407df1658d45ef4539f365250e9e2ff17fe3d6824b6bdc0c0bcd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f5cd0cf372e6d2cf573781fc193725ba6a45fa18724099f71f3a6fa2ddc98291",
+      "status": "written",
+      "analysis_evidence": "*(this+8) 为空时打印 \"client track is null!!!\"；否则调虚表 +8 停止并 audio::SPAudioTrack::destroy(*(this+8)) 置 0，再对 *(this+0xc) 同样停止销毁；虚表 +8 返回非 0 时打印 \"stop client track failed!!!\"。"
     },
     {
       "address": "0x272dc",
@@ -4153,9 +4177,9 @@
       "mode": "Thumb",
       "qualified_name": "ECAudioPlayer::play",
       "relative_path": "functions/0x272dc.c",
-      "sha256": "f05604b814ddba46fd384164f95543f83532fa9addf80a2d52e557f3f0e29feb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "908c2fc4271dfc5175c19af38b96b21cdeca13cc7145cf5453f6db73a9720fd1",
+      "status": "written",
+      "analysis_evidence": "this[0x18]==0 时 usleep(25000)、置 1；memcpy 传入数据，按 *(uint*)(this+0x14) 分块，param_2==8 时循环调 *(*(this+8)+0x30)(track,buf,chunk,1)，否则调 *(*(this+0xc)+0x30)，返回值 <0 输出 \"client track write failed!!!\" 并退出循环。"
     },
     {
       "address": "0x273fc",
@@ -4529,9 +4553,9 @@
       "mode": "Thumb",
       "qualified_name": "std::_Destroy_aux<false>::__destroy<ECSDKFrameWork::ECIconInfo*>",
       "relative_path": "functions/0x27b18.c",
-      "sha256": "a26f12e2284c79a5156ece48c024af2d32d2752eed33cbf1d39a26234c66a808",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cb920c26edeafd5a4d6e3e994096985f01bd32b2fb4be73cef23d8ff014bdc9c",
+      "status": "written",
+      "analysis_evidence": "for (; param_1 != param_2; param_1 += 0x14) 中若 *(void**)(param_1+8) != 0 则 operator_delete(*(void**)(param_1+8))，最后 return。"
     },
     {
       "address": "0x27b30",
@@ -4550,9 +4574,9 @@
       "mode": "Thumb",
       "qualified_name": "std::__uninitialized_copy<false>::__uninit_copy<__gnu_cxx::__normal_iterator<ECSDKFrameWork::ECIconInfo_const*,std::vector<ECSDKFrameWork::ECIconInfo,std::allocator<ECSDKFrameWork::ECIconInfo>>>,ECSDKFrameWork::ECIconInfo*>",
       "relative_path": "functions/0x27b48.c",
-      "sha256": "1048b47c6d16190670fbff22d52f3ac3a486dbbbccc038e5aa4982de535d1f59",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "36888b622172885555d269c267f63aacb3fb0807f687bd6bf91ab85a49e06db5",
+      "status": "written",
+      "analysis_evidence": "循环步长 5 个 int（0x14 字节）；uVar4=param_1[3]-param_1[2]，<0 时 std::__throw_bad_alloc 并走 __cxa_begin_catch、_Destroy_aux<false>::__destroy、__cxa_rethrow；否则 operator_new(uVar4) 存 +8/+0xc、+0x10=end，memmove 拷贝并更新 +0xc。"
     },
     {
       "address": "0x27bcc",
@@ -5287,8 +5311,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000284e8）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x284e2 ldr r3,[r0,#0xc]；0x284e4 adds r0,#0xc；0x284e6 ldr r3,[r3]；0x284e8 bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x284e2 ldr r3,[r0,#0xc]；0x284e4 adds r0,#0xc；0x284e6 ldr r3,[r3]；0x284e8 bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x284e2 ldr r3,[r0,#0xc]；0x284e4 adds r0,#0xc；0x284e6 ldr r3,[r3]；0x284e8 bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x000284e8. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x284ea",
@@ -5301,8 +5333,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000284f0）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x284ea ldr r3,[r0,#0xc]；0x284ec adds r0,#0xc；0x284ee ldr r3,[r3]；0x284f0 bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x284ea ldr r3,[r0,#0xc]；0x284ec adds r0,#0xc；0x284ee ldr r3,[r3]；0x284f0 bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x284ea ldr r3,[r0,#0xc]；0x284ec adds r0,#0xc；0x284ee ldr r3,[r3]；0x284f0 bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x000284f0. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x284f2",
@@ -5315,8 +5355,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000284f8）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x284f2 ldr r3,[r0,#0xc]；0x284f4 adds r0,#0xc；0x284f6 ldr r3,[r3]；0x284f8 bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x284f2 ldr r3,[r0,#0xc]；0x284f4 adds r0,#0xc；0x284f6 ldr r3,[r3]；0x284f8 bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x284f2 ldr r3,[r0,#0xc]；0x284f4 adds r0,#0xc；0x284f6 ldr r3,[r3]；0x284f8 bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x000284f8. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x284fa",
@@ -5329,8 +5377,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028500）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x284fa ldr r3,[r0,#0xc]；0x284fc adds r0,#0xc；0x284fe ldr r3,[r3]；0x28500 bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x284fa ldr r3,[r0,#0xc]；0x284fc adds r0,#0xc；0x284fe ldr r3,[r3]；0x28500 bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x284fa ldr r3,[r0,#0xc]；0x284fc adds r0,#0xc；0x284fe ldr r3,[r3]；0x28500 bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00028500. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x28502",
@@ -5343,8 +5399,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028508）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x28502 ldr r3,[r0,#0xc]；0x28504 adds r0,#0xc；0x28506 ldr r3,[r3]；0x28508 bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x28502 ldr r3,[r0,#0xc]；0x28504 adds r0,#0xc；0x28506 ldr r3,[r3]；0x28508 bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x28502 ldr r3,[r0,#0xc]；0x28504 adds r0,#0xc；0x28506 ldr r3,[r3]；0x28508 bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00028508. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x2850a",
@@ -5357,8 +5421,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028510）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2850a ldr r3,[r0,#0xc]；0x2850c adds r0,#0xc；0x2850e ldr r3,[r3]；0x28510 bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2850a ldr r3,[r0,#0xc]；0x2850c adds r0,#0xc；0x2850e ldr r3,[r3]；0x28510 bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2850a ldr r3,[r0,#0xc]；0x2850c adds r0,#0xc；0x2850e ldr r3,[r3]；0x28510 bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00028510. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x28512",
@@ -5371,8 +5443,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028518）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x28512 ldr r3,[r0,#0xc]；0x28514 adds r0,#0xc；0x28516 ldr r3,[r3]；0x28518 bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x28512 ldr r3,[r0,#0xc]；0x28514 adds r0,#0xc；0x28516 ldr r3,[r3]；0x28518 bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x28512 ldr r3,[r0,#0xc]；0x28514 adds r0,#0xc；0x28516 ldr r3,[r3]；0x28518 bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00028518. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x2851a",
@@ -5385,8 +5465,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028520）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2851a ldr r3,[r0,#0xc]；0x2851c adds r0,#0xc；0x2851e ldr r3,[r3]；0x28520 bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2851a ldr r3,[r0,#0xc]；0x2851c adds r0,#0xc；0x2851e ldr r3,[r3]；0x28520 bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2851a ldr r3,[r0,#0xc]；0x2851c adds r0,#0xc；0x2851e ldr r3,[r3]；0x28520 bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00028520. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x28522",
@@ -5510,8 +5598,15 @@
       "control_flow_warning": true,
       "flow_review": "0x285c2 尾跳到框架实例的虚表 +4。管理器类型见 0x2a0e4，外部 SDK 槽位实现未确认",
       "reviewed": true,
-      "flow_status": "partial",
-      "flow_evidence": "已核对原件跳转指令。框架实例待核"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2858c–0x285ae 依次对 [r4+4]/[r4+8]/[r4+0xc]/[r4+0x10]/[r4+0x18] 取对象虚表槽 +4 并 blx r3 调用；0x285b8 ldr r0,[r4]；0x285ba pop.w {r4,lr}；0x285be ldr r3,[r0]；0x285c0 ldr r3,[r3,#4]；0x285c2 bx r3。0x285c2 是经 [r4] 对象虚表槽 +4 的间接尾跳；所有目标取决于各框架实例的动态类型，外部 SDK 槽位实现未确认。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2858c–0x285ae 依次对 [r4+4]/[r4+8]/[r4+0xc]/[r4+0x10]/[r4+0x18] 取对象虚表槽 +4 并 blx r3 调用；0x285b8 ldr r0,[r4]；0x285ba pop.w {r4,lr}；0x285be ldr r3,[r0]；0x285c0 ldr r3,[r3,#4]；0x285c2 bx r3。0x285c2 是经 [r4] 对象虚表槽 +4 的间接尾跳；所有目标取决于各框架实例的动态类型，外部 SDK 槽位实现未确认。",
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2858c–0x285ae 依次对 [r4+4]/[r4+8]/[r4+0xc]/[r4+0x10]/[r4+0x18] 取对象虚表槽 +4 并 blx r3 调用；0x285b8 ldr r0,[r4]；0x285ba pop.w {r4,lr}；0x285be ldr r3,[r0]；0x285c0 ldr r3,[r3,#4]；0x285c2 bx r3。0x285c2 是经 [r4] 对象虚表槽 +4 的间接尾跳；所有目标取决于各框架实例的动态类型，外部 SDK 槽位实现未确认。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x000285c2. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x285c4",
@@ -5604,8 +5699,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028976）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x28970 ldr r0,[r0,#0xc]；0x28972 ldr r3,[r0]；0x28974 ldr r3,[r3,#0x1c]；0x28976 bx r3。是经对象虚表槽 +0x1c 的间接尾跳，目标由运行时对象类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x28970 ldr r0,[r0,#0xc]；0x28972 ldr r3,[r0]；0x28974 ldr r3,[r3,#0x1c]；0x28976 bx r3。是经对象虚表槽 +0x1c 的间接尾跳，目标由运行时对象类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x28970 ldr r0,[r0,#0xc]；0x28972 ldr r3,[r0]；0x28974 ldr r3,[r3,#0x1c]；0x28976 bx r3。是经对象虚表槽 +0x1c 的间接尾跳，目标由运行时对象类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00028976. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x28978",
@@ -5644,9 +5747,9 @@
       "mode": "Thumb",
       "qualified_name": "easyconnect_service::ECIntegration::queryPageList",
       "relative_path": "functions/0x28b08.c",
-      "sha256": "2a379ee9b1d338504163cf21962b3a8d030af428d8e559e80e617c268956f443",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cfdb4adacd80809e26e7355792428c186b9380a8af6a036b7d730e575be34102",
+      "status": "written",
+      "analysis_evidence": "iVar1 = (**(code**)(**(int**)(in_r0+0xc)+0x44))()；iVar1==0 打印 \"ECIntegration::queryPageList is success\"，否则打印 \"EC queryPageList is fail\"。"
     },
     {
       "address": "0x28b8c",
@@ -5655,9 +5758,9 @@
       "mode": "Thumb",
       "qualified_name": "easyconnect_service::ECIntegration::queryPageIcon",
       "relative_path": "functions/0x28b8c.c",
-      "sha256": "9c83a1af7a162dff32d442a118a4e4263bf20f696f213cbaa3daca17c869ebfa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a6b4bff28b93ada302fecb075f059eead97259ff41863e2525283f2cded1c11d",
+      "status": "written",
+      "analysis_evidence": "参数 param_2/param_3/param_4 组成 vector 按值传入，调用 **(int**)(param_1+0xc)+0x48；返回 0 打印 \"ECIntegration::queryPageIcon is success\"，否则 \"EC queryPageIcon is fail\"。"
     },
     {
       "address": "0x28c10",
@@ -5666,9 +5769,9 @@
       "mode": "Thumb",
       "qualified_name": "easyconnect_service::ECIntegration::queryWeather",
       "relative_path": "functions/0x28c10.c",
-      "sha256": "55e8e4fd4f21059f3b94a58f75f1953bc1b47e48effac49adb18f6321eb3063e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d15064e713ec25ebb808178746e6415a561d7a69536e1996d2b1d996f032454c",
+      "status": "written",
+      "analysis_evidence": "虚表 +0x4c 调用；返回 0 打印 \"ECIntegration::queryWeather is success\"，否则 \"EC queryWeather is fail\"。"
     },
     {
       "address": "0x28c94",
@@ -5677,9 +5780,9 @@
       "mode": "Thumb",
       "qualified_name": "easyconnect_service::ECIntegration::queryVRTips",
       "relative_path": "functions/0x28c94.c",
-      "sha256": "36c94df8bc93f4f6f2dfad4e0a8c3af4e50f228282d334ff5f01e92f82783674",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9b8459346cbc4f75cad1f09553029574583122ed3a50a9719c054604281d6b9f",
+      "status": "written",
+      "analysis_evidence": "虚表 +0x50 调用；返回 0 打印 \"ECIntegration::queryVRTips is success\"，否则 \"EC queryVRTips is fail\"。"
     },
     {
       "address": "0x28d18",
@@ -5688,9 +5791,9 @@
       "mode": "Thumb",
       "qualified_name": "easyconnect_service::ECIntegration::uploadNightModeStatus",
       "relative_path": "functions/0x28d18.c",
-      "sha256": "10ae010af526b0afe7a02ae092a6e19519973241d5ec88fed0e6998c06583abf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "113ec35bac3f1b2d46cbfadda4cf91e3d7c1867093b91a5985381bd30e4e3923",
+      "status": "written",
+      "analysis_evidence": "调用 **(int**)(this+0xc)+0x58（反编译以 param_1 表示 this）；返回 0 打印 \"ECIntegration::uploadNightModeStatus is success\"，否则 \"EC uploadNightModeStatus is fail\"。"
     },
     {
       "address": "0x28d9c",
@@ -5733,8 +5836,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028f2e）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #8]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x28f28 ldr r0,[r0,#8]；0x28f2a ldr r3,[r0]；0x28f2c ldr r3,[r3,#0x14]；0x28f2e bx r3。是经对象虚表槽 +0x14 的间接尾跳，目标由运行时对象类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x28f28 ldr r0,[r0,#8]；0x28f2a ldr r3,[r0]；0x28f2c ldr r3,[r3,#0x14]；0x28f2e bx r3。是经对象虚表槽 +0x14 的间接尾跳，目标由运行时对象类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x28f28 ldr r0,[r0,#8]；0x28f2a ldr r3,[r0]；0x28f2c ldr r3,[r3,#0x14]；0x28f2e bx r3。是经对象虚表槽 +0x14 的间接尾跳，目标由运行时对象类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00028f2e. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x28f30",
@@ -5747,8 +5858,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028f36）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #8]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x28f30 ldr r0,[r0,#8]；0x28f32 ldr r3,[r0]；0x28f34 ldr r3,[r3,#0x18]；0x28f36 bx r3。是经对象虚表槽 +0x18 的间接尾跳，目标由运行时对象类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x28f30 ldr r0,[r0,#8]；0x28f32 ldr r3,[r0]；0x28f34 ldr r3,[r3,#0x18]；0x28f36 bx r3。是经对象虚表槽 +0x18 的间接尾跳，目标由运行时对象类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x28f30 ldr r0,[r0,#8]；0x28f32 ldr r3,[r0]；0x28f34 ldr r3,[r3,#0x18]；0x28f36 bx r3。是经对象虚表槽 +0x18 的间接尾跳，目标由运行时对象类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00028f36. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x28f38",
@@ -5761,8 +5880,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028f40）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #8]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x28f38 ldr r0,[r0,#8]；0x28f3a movs r2,#0；0x28f3c ldr r3,[r0]；0x28f3e ldr r3,[r3,#0x1c]；0x28f40 bx r3。是经对象虚表槽 +0x1c 的间接尾跳，目标由运行时对象类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x28f38 ldr r0,[r0,#8]；0x28f3a movs r2,#0；0x28f3c ldr r3,[r0]；0x28f3e ldr r3,[r3,#0x1c]；0x28f40 bx r3。是经对象虚表槽 +0x1c 的间接尾跳，目标由运行时对象类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x28f38 ldr r0,[r0,#8]；0x28f3a movs r2,#0；0x28f3c ldr r3,[r0]；0x28f3e ldr r3,[r3,#0x1c]；0x28f40 bx r3。是经对象虚表槽 +0x1c 的间接尾跳，目标由运行时对象类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00028f40. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x28f44",
@@ -5795,8 +5922,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00029056）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0x10]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x29050 ldr r0,[r0,#0x10]；0x29052 ldr r3,[r0]；0x29054 ldr r3,[r3,#0x10]；0x29056 bx r3。是经对象虚表槽 +0x10 的间接尾跳，目标由运行时对象类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x29050 ldr r0,[r0,#0x10]；0x29052 ldr r3,[r0]；0x29054 ldr r3,[r3,#0x10]；0x29056 bx r3。是经对象虚表槽 +0x10 的间接尾跳，目标由运行时对象类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x29050 ldr r0,[r0,#0x10]；0x29052 ldr r3,[r0]；0x29054 ldr r3,[r3,#0x10]；0x29056 bx r3。是经对象虚表槽 +0x10 的间接尾跳，目标由运行时对象类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00029056. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x29058",
@@ -5815,9 +5950,9 @@
       "mode": "Thumb",
       "qualified_name": "easyconnect_service::ECIntegration::queryTime",
       "relative_path": "functions/0x29094.c",
-      "sha256": "a8a14fc10e7ed245bcaa5014be6d7b8961192496f85445947e2387a3c2e8f409",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ebd70445b9dfaf2e09606d5fb894d177eb5c04fadf7dd0d87e9e893d17fb1610",
+      "status": "written",
+      "analysis_evidence": "iVar1=(**(code**)(**(int**)(in_r0+0x18)+0xc))()；返回 0 打印 \"ECIntegration::queryTime is success\"，否则 \"EC queryTime is fail\"。"
     },
     {
       "address": "0x29118",
@@ -5826,9 +5961,9 @@
       "mode": "Thumb",
       "qualified_name": "easyconnect_service::ECIntegration::queryGPS",
       "relative_path": "functions/0x29118.c",
-      "sha256": "2cae7dd0ce1f88d9460aeb2fc2cfb8c388031076004480e76e6f50a226c01f32",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cc805ffddfc12152d87caee8d80408a67bffd80476e1c1f838af063063520a96",
+      "status": "written",
+      "analysis_evidence": "虚表 +0x10 调用；返回 0 打印 \"ECIntegration::queryGPS is success\"，否则 \"EC queryGPS is fail\"。"
     },
     {
       "address": "0x2919c",
@@ -5847,9 +5982,9 @@
       "mode": "Thumb",
       "qualified_name": "easyconnect_service::ECIntegration::forwardToPhone",
       "relative_path": "functions/0x29220.c",
-      "sha256": "cbcd88ee566d013376372a6494d726184d99664e582f274f17cfb9ff55f08f31",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "702414559e21a075c8ffb53819220576abe29893bf637ac0fb0e9d472e229669",
+      "status": "written",
+      "analysis_evidence": "参数 param_2/param_3/param_4 原样传给 **(int**)(param_1+0x18)+0x18；返回 0 打印 \"ECIntegration::forwardToPhone is success\"，否则 \"EC forwardToPhone is fail\"。"
     },
     {
       "address": "0x292a4",
@@ -5967,9 +6102,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x29808.c",
-      "sha256": "59a7f33bb63e6e0a639cc39e876d40219581421efa289dc8447ccffee497a714",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ff17c5f109bbce3f99b1ead51424742df13dc7d07533e07586c72dc398e10b39",
+      "status": "written",
+      "analysis_evidence": "写入 *param_1=param_1+2（SSO 缓冲）；param_2==0 时 pcVar2=(char*)0xffffffff，否则 strlen(param_2) 求末指针；调用 std::__cxx11::string::_M_construct<char const*>(param_1,param_2,pcVar2,0,param_4)；被 uploadStatistics/playCarTTS/uploadGPSInfo/configSEParam/generateQRCodeUrl 用于把 char* 转 std::string。"
     },
     {
       "address": "0x29834",
@@ -5978,9 +6113,9 @@
       "mode": "Thumb",
       "qualified_name": "easyconnect_service::ECIntegration::uploadStatistics",
       "relative_path": "functions/0x29834.c",
-      "sha256": "55ed3f19d69fc93299824e9b7576ac68c775f4695d5a3d967070dd88bb90dc98",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b0d4a34765e62be5375a39c5cd3b522afecd394faaeb668808e6b1f589258a7f",
+      "status": "written",
+      "analysis_evidence": "两次 FUN_00029808 构造 std::string 后调用 **(int**)(this+0xc)+0x14；随后 _M_dispose 释放两串；返回 0 打印 \"ECIntegration::uploadStatistics is success\"，否则 \"EC uploadStatistics is fail\"。"
     },
     {
       "address": "0x298f8",
@@ -6009,9 +6144,9 @@
       "mode": "Thumb",
       "qualified_name": "easyconnect_service::ECIntegration::playCarTTS",
       "relative_path": "functions/0x29aec.c",
-      "sha256": "5ba909ccf61d76ad15a928164f0893a2cd7d02aae526569a76abf92855ecffef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3b94c260e55d19c39c509b8ec38d8917e629e713080a5d0d8e422985f736f983",
+      "status": "written",
+      "analysis_evidence": "FUN_00029808 构造文本 string 后调用 **(int**)(this+0xc)+0x2c(string,param_2)；返回 0 打印 \"ECIntegration::playCarTTS is success\"，否则 \"EC playCarTTS is fail\"。"
     },
     {
       "address": "0x29b94",
@@ -6040,9 +6175,9 @@
       "mode": "Thumb",
       "qualified_name": "easyconnect_service::ECIntegration::uploadGPSInfo",
       "relative_path": "functions/0x29cdc.c",
-      "sha256": "40efef89fc42248e09c2c4d735a3baabc50e77245af99f36721db7bf19882fae",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eef9de9c69f12063e23d71d47c8860c0f2a6bf588eb7435985d9d4ad57314151",
+      "status": "written",
+      "analysis_evidence": "FUN_00029808 构造 string 后调用 **(int**)(this+0xc)+0x54(string)；返回 0 打印 \"ECIntegration::uploadGPSInfo is success\"，否则 \"EC uploadGPSInfo is fail\"。"
     },
     {
       "address": "0x29d80",
@@ -6051,9 +6186,9 @@
       "mode": "Thumb",
       "qualified_name": "easyconnect_service::ECIntegration::configSEParam",
       "relative_path": "functions/0x29d80.c",
-      "sha256": "d35816f086dd0353b0517321fe590037c9f773127537c9333bbbd5fdb02ae7ed",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2cda4577b07c36596e95a1e2369dce475e225e2a26f80cafafe649f79aefe6cb",
+      "status": "written",
+      "analysis_evidence": "两次 FUN_00029808 后调用 **(int**)(this+8)+0x20(str1,str2)；返回 0 打印 \"ECIntegration::configSEParam is success\"，否则 \"EC configSEParam is fail\"。"
     },
     {
       "address": "0x29e44",
@@ -6062,9 +6197,9 @@
       "mode": "Thumb",
       "qualified_name": "easyconnect_service::ECIntegration::generateQRCodeUrl",
       "relative_path": "functions/0x29e44.c",
-      "sha256": "0ea253fedd7fa4d7fc3838df227962b21b837bdba2a11292b5f0da5f79bcb7f1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3e796b2fa865a9e449bd620818b72eae6b5e1c7383738f51607e13b913eee601",
+      "status": "written",
+      "analysis_evidence": "对 param_1..param_5 各构造 std::string 并 _M_assign 到本地 ECQRInfo；以 param_6 填充尾部 int 字段后调用 **(int**)(this+0x18)+0x20(&ECQRInfo,0,0,0,0)；返回 0 打印 \"ECIntegration::generateQRCodeUrl is success\"，否则 \"EC generateQRCodeUrl is fail\"；结束 ECQRInfo::~ECQRInfo 与 5 次 _M_dispose。"
     },
     {
       "address": "0x29fe4",
@@ -6388,8 +6523,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002ab8e）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2ab86 ldr r0,[r0,#0xc]；0x2ab88 cbz r0,0x2ab90；0x2ab8a ldr r3,[r0]；0x2ab8c ldr r3,[r3,#4]；0x2ab8e bx r3；0x2ab90 bx lr。是经控制块 +0xc 对象虚表槽 +4 的间接尾跳，目标由控制块动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2ab86 ldr r0,[r0,#0xc]；0x2ab88 cbz r0,0x2ab90；0x2ab8a ldr r3,[r0]；0x2ab8c ldr r3,[r3,#4]；0x2ab8e bx r3；0x2ab90 bx lr。是经控制块 +0xc 对象虚表槽 +4 的间接尾跳，目标由控制块动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2ab86 ldr r0,[r0,#0xc]；0x2ab88 cbz r0,0x2ab90；0x2ab8a ldr r3,[r0]；0x2ab8c ldr r3,[r3,#4]；0x2ab8e bx r3；0x2ab90 bx lr。是经控制块 +0xc 对象虚表槽 +4 的间接尾跳，目标由控制块动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0002ab8e. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x2ab92",
@@ -6412,8 +6555,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002ab9e）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2ab96 ldr r0,[r0,#0xc]；0x2ab98 cbz r0,0x2aba0；0x2ab9a ldr r3,[r0]；0x2ab9c ldr r3,[r3,#4]；0x2ab9e bx r3；0x2aba0 bx lr。是经控制块 +0xc 对象虚表槽 +4 的间接尾跳，目标由控制块动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2ab96 ldr r0,[r0,#0xc]；0x2ab98 cbz r0,0x2aba0；0x2ab9a ldr r3,[r0]；0x2ab9c ldr r3,[r3,#4]；0x2ab9e bx r3；0x2aba0 bx lr。是经控制块 +0xc 对象虚表槽 +4 的间接尾跳，目标由控制块动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2ab96 ldr r0,[r0,#0xc]；0x2ab98 cbz r0,0x2aba0；0x2ab9a ldr r3,[r0]；0x2ab9c ldr r3,[r3,#4]；0x2ab9e bx r3；0x2aba0 bx lr。是经控制块 +0xc 对象虚表槽 +4 的间接尾跳，目标由控制块动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0002ab9e. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x2aba2",
@@ -6566,8 +6717,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002ac4e）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2ac48 ldr r3,[r0,#0xc]；0x2ac4a adds r0,#0xc；0x2ac4c ldr r3,[r3]；0x2ac4e bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "reason": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2ac48 ldr r3,[r0,#0xc]；0x2ac4a adds r0,#0xc；0x2ac4c ldr r3,[r3]；0x2ac4e bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "reviewed": true,
+      "analysis_evidence": "Capstone 反汇编原始 ELF（文件 vaddr=索引地址-0x10000，Thumb）；0x2ac48 ldr r3,[r0,#0xc]；0x2ac4a adds r0,#0xc；0x2ac4c ldr r3,[r3]；0x2ac4e bx r3。是控制块 +0xc 所指对象的虚表首槽间接尾跳（_M_dispose），目标由控制块动态类型决定。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0002ac4e. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x2ac50",
@@ -6586,9 +6745,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::unsetAudioRes",
       "relative_path": "functions/0x2acbc.c",
-      "sha256": "95ab2d3a6d2a741735adebe951471a06710a98938a59b9691d8d3bc5e57cab77",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0ff72f9b3fdfdf13838f9d875ce3a4dcd26dbce1189c2e885452c5798b243ed5",
+      "status": "written",
+      "analysis_evidence": "AudioControl::getInstance() 后调用 AudioControl::setOutputSource(uVar1,0,\"S+none_APP\")；QMessageLogger::debug \"EasyConnectModuleImpl unset front seat audio successful!\"。"
     },
     {
       "address": "0x2ad0c",
@@ -6597,9 +6756,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::sendbtadress",
       "relative_path": "functions/0x2ad0c.c",
-      "sha256": "1bc1f3837dea099ef09cd396f49562c47ec7ceb63d6c0709a23584908fa6264c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a07161f0b5fe198dd68fd5b1b202db346f8c5d2086e3984894f9e0005b24bf19",
+      "status": "written",
+      "analysis_evidence": "函数体只有 QMessageLogger::debug(\"[QT][EasyConnectModule][ECS]---------------- EasyConnectModuleImpl::sendbtadress\\n\") 与 return，无其它调用或成员访问。"
     },
     {
       "address": "0x2ad4c",
@@ -6618,9 +6777,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::pointDispatch",
       "relative_path": "functions/0x2ad94.c",
-      "sha256": "aba53ddb00f71d5c554af720394efe40727010073dd44dd0b8be617e4e7ec58d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "de4c7ceecb99b2e48ce589a0bb8322adc7d5220a5e8b29c4cfc64cd321e048b0",
+      "status": "written",
+      "analysis_evidence": "operator_new(0xc) 存 *piVar1=param_1、[1]=param_2、[2]=param_3；gettimeofday(&tStack_20,0) 返回 0 且 param_3 为 0/1/2 时 uVar3 取 1/2/0；调用 easyconnect_service::ECIntegration::sendTouchEvent(*(this+0xb0), 短整型坐标, uVar3, 0, ...)；最后 operator_delete(piVar1)。"
     },
     {
       "address": "0x2ade8",
@@ -6629,9 +6788,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::curResoureStateGetting",
       "relative_path": "functions/0x2ade8.c",
-      "sha256": "2a57650da6d5e3e12991e1bf701a0f00bbb6ab7b8a0958b939be0b0eee5121d2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a410a1e197710196f798f0dd48a61e51ee16ea65a8c0be85c48a1b02ba103fec",
+      "status": "written",
+      "analysis_evidence": "*(this+0x94)!=0 时两次 std::__cxx11::string::compare(param_2) 比较资源名，相等时分别读取 *(*(this+0x94)+0xc) 与 *(*(this+0x94)+8)，否则为 0；日志 \"EC curResoureStateGetting: mSrcState:%d\"；调用方 0x2d6d0 用 \"MainScreen\"/\"MainAudio\" 作参数。"
     },
     {
       "address": "0x2ae64",
@@ -6660,9 +6819,9 @@
       "mode": "Thumb",
       "qualified_name": "ECCallBack::OnOTAUpdateProgress",
       "relative_path": "functions/0x2ae6c.c",
-      "sha256": "c17b7afb1dfcd6a13321c9373ff8993634615c431c312f36aa9c85cd995a95d3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "80f9fedda1c1a45c02391d30e6f8b91dc607f4e62addfff82b79b569afff17d9",
+      "status": "written",
+      "analysis_evidence": "QMessageLogger::debug 格式串含 \"sid:%s,progress=%f,LeftTime=%u,otaLeftTime=%u\"；取 *(this+4) 模块指针，std::__cxx11::string 拷贝 param_3 后调用 EasyConnectModuleImpl::OnOTAUpdateProgressHandler(param_1,uVar1,&str,param_4,param_5)。"
     },
     {
       "address": "0x2af00",
@@ -6681,9 +6840,9 @@
       "mode": "Thumb",
       "qualified_name": "ECCallBack::OnOTAUpdateCompleted",
       "relative_path": "functions/0x2af04.c",
-      "sha256": "69d359bee1dcd78fdeec364f9f85011373faf6c4f07c15d90bda1ffe96d7d107",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "37b30b133a3531def89e609d07fa66446fe8ff679065f879f334f4e07ef0b24a",
+      "status": "written",
+      "analysis_evidence": "日志格式 \"ECCallBack::OnOTAUpdateCompleted sid:%s,leftSoftwareNum=%u\"；取 *(this+4)，四次 std::__cxx11::string 拷贝 param_2..param_5 后调用 EasyConnectModuleImpl::OnOTAUpdateCompletedHandler(uVar1,str1,str2,str3,str4,param_6)。"
     },
     {
       "address": "0x2afcc",
@@ -6702,9 +6861,9 @@
       "mode": "Thumb",
       "qualified_name": "ECCallBack::OnOTAUpdateError",
       "relative_path": "functions/0x2afd0.c",
-      "sha256": "48606122a9d0b9356e4ac5f96400d330e5ececbe34371428d58342eb833f077a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8b6f0d58516cad6190bd9a18939ce34486d60e4abf1d1b84eae3881b4cbea9fc",
+      "status": "written",
+      "analysis_evidence": "日志格式 \"ECCallBack::OnOTAUpdateError errCode:%d,sid=%s\"；取 *(this+4)，std::__cxx11::string 拷贝 param_3 后调用 EasyConnectModuleImpl::OnOTAUpdateErrorHandler(uVar1,param_1,&str)。"
     },
     {
       "address": "0x2b040",
@@ -6752,9 +6911,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2b084.c",
-      "sha256": "04e49b7db1508788993522e66d21e762709ab03add89486a398b4388c922c594",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8adbb921e453992d5dc459f4c9cdb4d1593da44f7708cf78030cca41891a3996",
+      "status": "written",
+      "analysis_evidence": "与 0x24cb2 相同的实现：deref(param_1+1) 为假时调用 param_1[2](param_1)，deref(param_1[0]) 归零时 operator_delete(param_1)；被 QSharedPointer<ImplicitSource>::reset(0x2b0ac) 与 BluetoothCallRequestHandler 等调用。"
     },
     {
       "address": "0x2b0ac",
@@ -6763,9 +6922,9 @@
       "mode": "Thumb",
       "qualified_name": "QSharedPointer<spappframework::ImplicitSource>::reset",
       "relative_path": "functions/0x2b0ac.c",
-      "sha256": "892504aa8e565363ce0ee7ba053e26c984854d22f13965fcc37f839f2789cfc4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8fc3597df6ab1298a16b5e37eccbea07725bcf1337dc5f9350f47d3e93f29607",
+      "status": "written",
+      "analysis_evidence": "param_1!=0 时 operator_new(0x10)，puVar1[3]=param_1、puVar1[2]=...::deleter、*puVar1=1、puVar1[1]=1；把 this+0/this+4 替换为 param_1/控制块，旧 *(this+4) 非空则调用 FUN_0002b084。"
     },
     {
       "address": "0x2b0e8",
@@ -6804,9 +6963,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::ruleTriggerActivity",
       "relative_path": "functions/0x2b118.c",
-      "sha256": "91d2ece9fd63230e5871058170ba34cbf79efe931f3b740b3e3d87510f315b8e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "872547fbed0e0c36b42254e0f7f00d02ab54f02017b96a5666a7906f70f16bd4",
+      "status": "written",
+      "analysis_evidence": "param_2==0 时日志 \"Stop easyconnect Activity\"，spappframework::ImplicitSource 构造参数为 (QString(\"easyconnect\"),2,param_3)；否则日志 \"Start easyconnect Activity\" 且 action=1；operator_new(0x14) 对象经 QSharedPointer<ImplicitSource>::reset 托管，最后 ImplicitRuleTrigger::self() 后虚表调用。"
     },
     {
       "address": "0x2b254",
@@ -6815,9 +6974,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::ruleTriggerAvailable",
       "relative_path": "functions/0x2b254.c",
-      "sha256": "37954271f64f5de1cb89f155f8522480e6fea13198f6154d6685066a03799c77",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6b8950a4d17dc3dfb1fa863740270a134645aaef6edc5e2bc94f6b565a681b23",
+      "status": "written",
+      "analysis_evidence": "param_1 为真时日志 \"EnableEntry easyconnect\"，ImplicitSource(...,3,1)；为假时日志 \"DisableEntry easyconnect\"，ImplicitSource(...,3,2)；校验 local_34!=0 && local_34[1]!=0 && local_30!=0 后调用其虚表函数。"
     },
     {
       "address": "0x2b3ac",
@@ -6826,9 +6985,9 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::_M_erase",
       "relative_path": "functions/0x2b3ac.c",
-      "sha256": "2634a74be2606aee423b2e4b668285ede52c0d88b9508dbb6fe684d0ed29ea2b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "25ff1bcf40531a800cdd5f7698a1f1b11f4fe92c9739e32eb410f162fe14a9a8",
+      "status": "written",
+      "analysis_evidence": "while(param_1) { _M_erase(this, *(node+0xc)); p_Var1=*(node+8); operator_delete(param_1); param_1=p_Var1; }，先右子树（+0xc）后保存左子树（+8）再释放节点。"
     },
     {
       "address": "0x2b3cc",
@@ -6897,9 +7056,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::OnOTAUpdateCheckResultHandler",
       "relative_path": "functions/0x2b626.c",
-      "sha256": "8a433c68984fff25c3d6fb9fdd83986c1c558289559297c5307d6e6c6029f946",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7870bc71341515db3608e4b9972139c42a30fa36f646cccab878daa766dc68d8",
+      "status": "written",
+      "analysis_evidence": "循环步长 0x108 字节，ECOTAUpdateSoftware 拷贝构造后 push_back 其首字段 string，析构临时对象；最后 (**(code**)(*piVar1+0xc))(piVar1,&vector) 调用，结束后析构 vector；与 0x2b728 的反编译函数体相同。"
     },
     {
       "address": "0x2b684",
@@ -6908,9 +7067,9 @@
       "mode": "Thumb",
       "qualified_name": "ECCallBack::OnOTAUpdateCheckResult",
       "relative_path": "functions/0x2b684.c",
-      "sha256": "8e31b69fbb9f15187ac9920ec716ca5bd6b7d27c0b9082856945ee9cd70be9ef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fac4ab6a221e1a8b0a038f8229e30168b6978f7b8dcbb16b30de58434d8d0091",
+      "status": "written",
+      "analysis_evidence": "日志格式 \"downloadableLen:%d,downloadedLen:%d\"，元素数按 (end-begin)>>3 乘魔数 0x3e0f83e1 做除法估算；取 *(this+4)，vector 拷贝构造 param_2、param_3 后调用 EasyConnectModuleImpl::OnOTAUpdateCheckResultHandler(uVar1,vec1,vec2)。"
     },
     {
       "address": "0x2b728",
@@ -6919,9 +7078,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::OnOTAUpdateRequestDownloadHandler",
       "relative_path": "functions/0x2b728.c",
-      "sha256": "0ec9dd99f6323aaf3dd97dea32ba2f213113a7bfce9a92eaffb6e355ca47fee8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1a68191b3328b4a0d560d7cf598fc5f301c524ce11dd7dab1d4a7b9cd79e8fd6",
+      "status": "written",
+      "analysis_evidence": "循环步长 0x108 拷贝 ECOTAUpdateSoftware 并 push_back 首字段 string；随后依据 getInstance() 返回对象虚表 +0xc 调用 (piVar1,&vector)，最后析构 vector；反编译函数体与 0x2b626 相同。"
     },
     {
       "address": "0x2b784",
@@ -6930,9 +7089,9 @@
       "mode": "Thumb",
       "qualified_name": "ECCallBack::OnOTAUpdateRequestDownload",
       "relative_path": "functions/0x2b784.c",
-      "sha256": "7a024c6cf71f14dc5cd827fde137a235c853c3ac92da02714d82c968685748aa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0db454b1a155f792a3c83f04a85c6ce08b10b7e2cd3d7f7d7a99e0546c683164",
+      "status": "written",
+      "analysis_evidence": "日志格式 \"downloadableLen:%d\"；取 *(this+4)，vector 拷贝构造 param_2 后调用 EasyConnectModuleImpl::OnOTAUpdateRequestDownloadHandler(pEVar1,&local_vec)，再析构临时向量。"
     },
     {
       "address": "0x2b7fc",
@@ -6950,9 +7109,9 @@
       "mode": "Thumb",
       "qualified_name": "QList<QTouchEvent::TouchPoint>::detach_helper",
       "relative_path": "functions/0x2b820.c",
-      "sha256": "796abe421b931f1466467dc6d123bb84b2420c7e0725380bcdaba688646f0a9c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "30ab49e5171c7f965416e00229b08faf1bd69a656dae4524ff199dbdc4805e29",
+      "status": "written",
+      "analysis_evidence": "QListData::detach(param_1) 后循环 QTouchEvent::TouchPoint::TouchPoint(new, old)；QtPrivate::RefCount::deref(this)==0 时逆序调用 QTouchEvent::TouchPoint::~TouchPoint 并 QListData::dispose。"
     },
     {
       "address": "0x2b8ca",
@@ -6971,9 +7130,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::multiPointsDispatch",
       "relative_path": "functions/0x2b8ee.c",
-      "sha256": "c10220004c9e6e6f8b64922cf53caf1c4a04bc851523b76766dac8a39295b98e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "df9db9bbba3bc9b84b3827158ddcf13208aef53e4d78fc66704cc086fe8f190f",
+      "status": "written",
+      "analysis_evidence": "循环读 TouchPoint 调 state()：==1/2→iVar3=1、==8→iVar3=0、否则 iVar4++ 继续；耗尽后取 operator[](param_2,0) 与 operator[](param_2,1) 的 pos()，roundf 后两次调用 easyconnect_service::ECIntegration::sendTouchEvent(*(this+0xb0),x,y,iVar3,0)，返回 0。"
     },
     {
       "address": "0x2ba10",
@@ -6982,9 +7141,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::MainAudioTransferProgramCbk::action",
       "relative_path": "functions/0x2ba10.c",
-      "sha256": "7abe135d677ab7c011c8014c5c81f2adeb582e94f5725f940744647c168c36b8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bb9dd0b1d88c04534730dd0aa88221d3508a4ba34638b486c64ed5e989fa7a3a",
+      "status": "written",
+      "analysis_evidence": "QDebug 输出 \"[QT][EasyConnectModule]action line:0xce run\" 后，QMessageLogger::debug 格式 \"EasyConnect MainAudioTransferProgramCbk action is:%d\" 输出 *(undefined4*)param_1。"
     },
     {
       "address": "0x2bad8",
@@ -7043,9 +7202,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::unsetVideoSrc",
       "relative_path": "functions/0x2c324.c",
-      "sha256": "8b94eacb9d4127eb975fb82854ab334b68dc980281941775c8fc82048f754cbf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1606a728cdcab9f64d1bf783eee40f7c8c60438336c57d5b066d28a2f759a922",
+      "status": "written",
+      "analysis_evidence": "QDebug \"unsetVideoSrc line:0x1f8 run\"；*(this+0xc)==0 时打印 \"EasyConnectModuleImpl dispCtrl is Null.\"；否则打印 unset CarDisplay video source to display，调用 DisplayControl::startMainDisplay(*(this+0xc),6) 与 DisplayControl::setMainDisplayVideoBlack()。"
     },
     {
       "address": "0x2c434",
@@ -7054,9 +7213,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::duckAudio",
       "relative_path": "functions/0x2c434.c",
-      "sha256": "627286da6adde6ce2d6705b9ccade9dbc2edde29e4886ebee4468e9806541a48",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f4b3035d3f40dfe17ba099d048c83e9a60b05a1398f133d1d0778b7a215c67d4",
+      "status": "written",
+      "analysis_evidence": "*(this+0x94)==0 时 QDebug 输出 \"!mCurState\" \"Qshare ptr is Null!\"；否则 audio::SPAudioSetting::createVolume()，*(char*)(state+0x10)==0 时调用 (*vtable[0])(vol,1) 与 (*vtable[4])(vol,0x2d)，置 *(state+0x10)=1；最后 SPAudioSetting::destroy 与 \"%s result:%d\" 日志。"
     },
     {
       "address": "0x2c624",
@@ -7065,9 +7224,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::unduckAudio",
       "relative_path": "functions/0x2c624.c",
-      "sha256": "838bdc67abee2d30b375215bd600109a40e83641b8b6f9b8a76cf9df13d9df8f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f9e3338908846b0163c15d68d2cd7853e6521c36c15e0fd699b556bb51e3500a",
+      "status": "written",
+      "analysis_evidence": "*(this+0x94)==0 时同样输出 \"!mCurState\" \"Qshare ptr is Null!\"；否则 createVolume，*(char*)(state+0x10)!=0 时调用 (*vtable[0])(vol,0) 并置 *(state+0x10)=0；SPAudioSetting::destroy 后日志 \"%s result:%d\" \"unduckAudio\"。"
     },
     {
       "address": "0x2c7c0",
@@ -7107,9 +7266,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::curResoureStateSetting",
       "relative_path": "functions/0x2cd7c.c",
-      "sha256": "036947d5f3efb6a80af8b475730e1f0a253d8af5a28b46e5c91dd4900f4ca3bf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "74dafbc4bfd68e31de6877d0bd13a7e99a4b15b07420a508e2ebebd814650c63",
+      "status": "written",
+      "analysis_evidence": "*(this+0x94)==0 时 QDebug \"!mCurState\" \"Qshare ptr is Null!\"；否则两次 std::__cxx11::string::compare 相等时分别写 *(*(this+0x94)+0xc)=param_3、*(*(this+0x94)+8)=param_3；日志 \"ec curResoureStateSetting: Src Type %s\" 与 \"src state %d\"。"
     },
     {
       "address": "0x2cec8",
@@ -7230,9 +7389,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::requestDialog",
       "relative_path": "functions/0x2e268.c",
-      "sha256": "344a6173cf451af7b1f77f0133d6536523466f3b5a2732ae4ca291cbf9bbe75e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a315214267cfe2d32e075f1842012d5292f392c4e80652a3d851b9b23ea82d6b",
+      "status": "written",
+      "analysis_evidence": "QDebug \"[QT][EasyConnectModule]requestDialog line:0x421 run\"；local_2c=*param_2 且若数据非静态（*local_2c+1>1）调用 QBasicAtomicOps<4>::ref 增引用，再 showDialog(this,&local_2c) 后 QString::~QString 释放。"
     },
     {
       "address": "0x2e324",
@@ -7241,9 +7400,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::BluetoothCallRequestHandler",
       "relative_path": "functions/0x2e324.c",
-      "sha256": "7569d9b5ab3061e59df1652a691b70f49efe183a5a0ce61418d3ae8c884a80b1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e3b4ddc0f123886901c630c0d22d2b37c5eaa351647093be985516ae90d9d050",
+      "status": "written",
+      "analysis_evidence": "日志 \"bt phone is come name:%s number:%s type:%d\"；ModuleManager::self() 虚表 +0x30(\"bluetooth\") 后 __dynamic_cast 到 BlueToothModulePlugin::typeinfo，调用 BlueToothModulePlugin::getBtModule、BlueToothModule::getEcPhoneAddress，写 *(this+0x5c)/*(short*)(this+0x60)，strcpy 复制号码；param_4==0 时置 *(this+0x94 所指状态+0x3d)=1 并按 BlueToothModule::btGetHfpConnectionState(address)==2 调 btPhoneDial 否则 QMetaObject::tr+requestDialog；param_4==1 置 0；非 0/1/2 打印 \"Unknown bt phone request type. Ignoring.\"；末尾释放 QSharedPointer 控制块。"
     },
     {
       "address": "0x2e5c0",
@@ -7252,9 +7411,9 @@
       "mode": "Thumb",
       "qualified_name": "ECCallBack::BluetoothCallRequest",
       "relative_path": "functions/0x2e5c0.c",
-      "sha256": "8263f88941da2a85b14de7426dfc6fdf12d971613133d717850a93871779ae63",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "57b8988818fad39dae14c99358aa5ed3437414febf12b1aa066e66d0c08fd15a",
+      "status": "written",
+      "analysis_evidence": "QDebug \"BluetoothCallRequest line:0x101 run\"；取 *(this+4)，两次 std::__cxx11::string 拷贝 param_3、param_4 后调用 EasyConnectModuleImpl::BluetoothCallRequestHandler(pEVar2,str1,str2,param_1)。"
     },
     {
       "address": "0x2e69c",
@@ -7263,9 +7422,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::OnLicenseAuthSuccessHandler",
       "relative_path": "functions/0x2e69c.c",
-      "sha256": "5d48285e419e50f3f4705670462da390322f8209fa712f04e4676d77590f498f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "65fe408a438d1f0cb183752030bce17b78759b3f66c0da513020c40fb86733a5",
+      "status": "written",
+      "analysis_evidence": "QDebug \"OnLicenseAuthSuccessHandler line:0x4b0 run\"；local_28=&QArrayData::shared_null 后调用 QMetaObject::tr(&local_24,&staticMetaObject,0x3487b)、QString::append(&local_28)，随后 QString 析构，无其它调用。"
     },
     {
       "address": "0x2e788",
@@ -7274,9 +7433,9 @@
       "mode": "Thumb",
       "qualified_name": "ECCallBack::OnLicenseAuthSuccess",
       "relative_path": "functions/0x2e788.c",
-      "sha256": "558d9b662fd127f3734b2300a60187416a6c20a654b05a0bc27121077f2f0d23",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d063c80ee9514edeccc5563f9cc5ef1db632cb0728996c79b08bfc1297d6491d",
+      "status": "written",
+      "analysis_evidence": "日志格式 \"ECCallBack::OnLicenseAuthSuccess Code:%d Msg:%s\"；取 *(this+4)，std::__cxx11::string 拷贝 param_3 后调用 EasyConnectModuleImpl::OnLicenseAuthSuccessHandler(uVar1,param_1,&str)。"
     },
     {
       "address": "0x2e7f4",
@@ -7285,9 +7444,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::GetQRCodeUrlHandler",
       "relative_path": "functions/0x2e7f4.c",
-      "sha256": "e445861e65f602286edf55c17165bb99998f04a0b6931aa533d17c0f7bbd15a4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "364c7fce688a7c3caf1be81b63339e42aac8dbd8f197c7a80231b12fea0828f1",
+      "status": "written",
+      "analysis_evidence": "QDebug \"GetQRCodeUrlHandler line:0x577 run\"；随后 std::__cxx11::string::_M_assign((string*)(this+0x44)) 把 r1 传入的字符串写入成员 this+0x44（0x2e8fc SendQRCodeUrl 读取该字段）。"
     },
     {
       "address": "0x2e894",
@@ -7296,9 +7455,9 @@
       "mode": "Thumb",
       "qualified_name": "ECCallBack::GetQRCodeUrl",
       "relative_path": "functions/0x2e894.c",
-      "sha256": "7fae5507919ff411d85e3bc8e39dc3f9343e1355bff2feef8d9af5752d44544f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ab921f6145a60a7f2b36a6d5771d00daab9c2611a8b3acdb66dc43d248d582a7",
+      "status": "written",
+      "analysis_evidence": "日志格式 \"ECCallBack::GetQRCodeUrl url:%s\"；取 *(this+4)，std::__cxx11::string 拷贝 param_2 后调用 EasyConnectModuleImpl::GetQRCodeUrlHandler(uVar1,&str)。"
     },
     {
       "address": "0x2e8fc",
@@ -7307,9 +7466,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::SendQRCodeUrl",
       "relative_path": "functions/0x2e8fc.c",
-      "sha256": "c67cf3ce0c1a1e895aad4ff84790fc77c4724bae9dddc8e05eb333bdc1089f45",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "76c03b046fd1fbfc2707234802b3c0c743e7f689df70d2b56c3028ee13b70bc5",
+      "status": "written",
+      "analysis_evidence": "QDebug \"SendQRCodeUrl line:0x599 run\"；std::__cxx11::string 拷贝 (this+0x44) 后调用 GetQRCodeUrlSigal(this,&str) 并 dispose，再拷贝 (this+0xb4) 后调用 sendP2pNameSigal(this,&str)。"
     },
     {
       "address": "0x2e9cc",
@@ -7403,9 +7562,9 @@
       "mode": "Thumb",
       "qualified_name": "ECCallBack::OnLicenseAuthFail",
       "relative_path": "functions/0x2f1e0.c",
-      "sha256": "e2d563b568b2e44f05c98c9f7a97141b263e6d1186b5ab72a5266dbc98259947",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1e231ad6d3b1f766f7ce444fae3bf517d1fb18543370b51821d03d12877ffaa4",
+      "status": "written",
+      "analysis_evidence": "日志格式 \"ECCallBack::OnLicenseAuthFail errCode:%d errMsg:%s\"；取 *(this+4)，std::__cxx11::string 拷贝 param_3 后调用 EasyConnectModuleImpl::OnLicenseAuthFailHandler(uVar1,param_1,&str)。"
     },
     {
       "address": "0x2f24c",
@@ -7456,9 +7615,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::startup",
       "relative_path": "functions/0x2fcb4.c",
-      "sha256": "237b05ac02bd3b9f3bc4bd3a851ed066a3238ec0e8fdf07d1b7bac113d85d702",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7b469122f4d44960bbc347ab2ea9cb1887291850d711b82a2d2e8dac4552e30a",
+      "status": "written",
+      "analysis_evidence": "getBTAddr(this)；*(this+0x94)!=0 时以 ecKeyHashTable 为基址、步长 8 循环 0x2013 次，用 operator_new(0x18)+std::_Rb_tree_insert_and_rebalance 插入（节点 +0x10 键、+0x14 值，map 头在 state+0x20）；随后 initECUserSetting(this)、QObject::connect(*(this+0x10),\"2sigWifiStateChanged(int,int)\",this,\"1receiveWifiStatusChanged(int,int)\",0)，return 0。"
     },
     {
       "address": "0x2fd9c",
@@ -7467,9 +7626,9 @@
       "mode": "Thumb",
       "qualified_name": "EasyConnectModuleImpl::OnPhoneAppInfoHandler",
       "relative_path": "functions/0x2fd9c.c",
-      "sha256": "e1b88441878088ffcfb655b8ba507b21e96f341241520fda6bc9ebc78af34d2b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c853f0db77a4a55420a28410b50cc6218b9e6e4a83786ab878ed8d910163221b",
+      "status": "written",
+      "analysis_evidence": "neb::CJsonObject::CJsonObject(json)，FUN_0002b7fc(&str,&DAT_00032fab) 构造键后 neb::CJsonObject::Get；条件 (iVar2==0 || (local_40&0x40000000)==0) 成立走不支持分支（日志 \"phone not support startMirror,startMirror by dash\"、Entereasyconnect(this)、ECIntegration::startMirror(*(this+0xb0))，否则 \"current in OTASTate,should not Entereasyconnect and startMirror\"）；否则打印 \"phone support startMirror,need to the OnECStatusMessageHandler startMirror!\"。"
     },
     {
       "address": "0x30014",
@@ -7478,9 +7637,9 @@
       "mode": "Thumb",
       "qualified_name": "ECCallBack::OnPhoneAppInfo",
       "relative_path": "functions/0x30014.c",
-      "sha256": "4e563714f4f7d4d467be39596ef5495e3fd1e65aac4d079729094da82ca6a353",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "52f8c297316b0d7cb32a8b814f2747e476e7fe8927a0067d8a05409aaf51ea0e",
+      "status": "written",
+      "analysis_evidence": "日志格式 \"ECCallBack::OnPhoneAppInfo info:%s\"；取 *(this+4)，std::__cxx11::string 拷贝 param_2 后调用 EasyConnectModuleImpl::OnPhoneAppInfoHandler(pEVar1,&str)。"
     },
     {
       "address": "0x30080",
@@ -7598,9 +7757,9 @@
       "mode": "Thumb",
       "qualified_name": "QWeakPointer<QObject>::assign<QObject>",
       "relative_path": "functions/0x303a2.c",
-      "sha256": "9535463df8a5b6619770117943f291ef9cec25d3b16f4c71590036478c6cca03",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "87dc90428508448f53471d3948253954f8d21f566e177c6a3840c25402bb93cd",
+      "status": "written",
+      "analysis_evidence": "param_1!=0 时调用 QtSharedPointer::ExternalRefCountData::getAndRef(param_1)；piVar2 与 *(this) 不同则 QBasicAtomicOps<4>::ref(piVar2)，旧控制块 deref 归零时 operator_delete，写 *(this)=piVar2、*(this+4)=param_1，最后析构临时 QWeakPointer。"
     },
     {
       "address": "0x303ec",
@@ -7608,9 +7767,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x303ec.c",
-      "sha256": "bf9fb2bcdc1227fc8aface90668b4597921de43de035294c24b3bcdbe413aea0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eb901fb289034ee8c9dea70c772745d921c3663ded254343f4fe81d57602f989",
+      "status": "written",
+      "analysis_evidence": "检查 DAT_000596c8 守卫字节，DataMemoryBarrier(0x1b) 后 __cxa_guard_acquire/__cxa_guard_release，以 __aeabi_atexit 注册 QPointer<QObject>::~QPointer；条件 (DAT_000596cc==0 || *(DAT_000596cc+4)==0 || DAT_000596d0==0) 成立时 operator_new(0x18)+EasyConnectPlugin::EasyConnectPlugin，再 QWeakPointer<QObject>::assign<QObject>(&DAT_000596cc,this)；返回 DAT_000596cc 对应实例的 DAT_000596d0。"
     },
     {
       "address": "0x3048c",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt 的调用。
+// 功能：强制线程化中断的次处理占位函数，被直接调用时打印告警并返回 IRQ_NONE
 // 名称：irq_forced_secondary_handler
 // 地址：0xc043f1cc
 // 组件：Linux

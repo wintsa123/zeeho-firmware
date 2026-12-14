@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：实现 GetNameForExpirationStatus[abi:cxx11]：查询、读取或获取所需数据；调用 Aws::S3::Model::ExpirationStatusMapper::GetNameForExpirationStatus_abi_cxx11_、allocator、std::__cxx11::string::string、Aws::GetEnumOverflowContainer、Aws::Utils::EnumParseOverflowContainer::RetrieveOverf…
 // 名称：GetNameForExpirationStatus[abi:cxx11]
 // 地址：0x1e1254
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl、close 的调用。
+// 功能：实现 chunkmem_close：清理、释放相关资源或注销对象；调用 printf、ioctl、mem、close，使用字符串 "invalid fd:%d. "，根据条件分支处理，返回处理结果。
 // 名称：chunkmem_close
 // 地址：0x17ccc
 // 组件：libxosal.so

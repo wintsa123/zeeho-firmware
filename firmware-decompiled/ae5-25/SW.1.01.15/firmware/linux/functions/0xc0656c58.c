@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__local_bh_enable_ip 的调用。
+// 功能：IPv4 输出入口：设置报文 owner 与输出标记后经 NF_HOOK 交由 ip_finish_output 实际发送。
 // 名称：ip_output
 // 地址：0xc0656c58
 // 组件：Linux

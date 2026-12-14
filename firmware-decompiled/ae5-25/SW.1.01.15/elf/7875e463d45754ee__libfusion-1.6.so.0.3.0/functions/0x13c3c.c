@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_thread_self、_fusion_event_dispatcher_process 的调用。
+// 功能：实现 fusion_call_execute3：解析输入并执行相应处理流程；调用 direct_thread_self、_fusion_event_dispatcher_process，根据条件分支处理，读写参数对象字段。
 // 名称：fusion_call_execute3
 // 地址：0x13c3c
 // 组件：libfusion-1.6.so.0.3.0

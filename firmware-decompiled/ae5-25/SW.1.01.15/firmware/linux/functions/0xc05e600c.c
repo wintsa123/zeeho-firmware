@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、input_handle_event 的调用。
+// 功能：向输入设备注入事件：通过抓取 handle 校验权限，关中断后调用 input_handle_event 注入事件。
 // 名称：input_inject_event
 // 地址：0xc05e600c
 // 组件：Linux

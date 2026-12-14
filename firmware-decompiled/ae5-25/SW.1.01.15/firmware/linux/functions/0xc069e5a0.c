@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet6_fill_ifinfo 的调用。
+// 功能：RTM_GETLINK 的 IPv6 接口导出回调：遍历网络设备并分批调用 inet6_fill_ifinfo 填充响应报文。
 // 名称：inet6_dump_ifinfo
 // 地址：0xc069e5a0
 // 组件：Linux

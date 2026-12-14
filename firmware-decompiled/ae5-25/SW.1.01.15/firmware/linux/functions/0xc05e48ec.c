@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up、ps2_handle_response 的调用。
+// 功能：处理 PS/2 应答字节：区分 ACK/NAK 等状态，更新命令状态标志，必要时调用 ps2_handle_response 并唤醒等待者。
 // 名称：ps2_handle_ack
 // 地址：0xc05e48ec
 // 组件：Linux

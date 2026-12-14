@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 this 偏移 4 处的操作。
+// 功能：实现 _M_reset：清理、释放相关资源或注销对象；调用 std::_Rb_tree_header::_M_reset，读写参数对象字段，返回处理结果。
 // 名称：_M_reset
 // 地址：0x2af19a
 // 组件：libaws-cpp-sdk-s3.so

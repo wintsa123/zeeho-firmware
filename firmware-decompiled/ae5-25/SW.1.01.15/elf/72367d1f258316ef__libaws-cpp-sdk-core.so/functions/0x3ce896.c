@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_const_cast、_M_end 的调用。
+// 功能：结合提示迭代器为 int→std::pair<int const, std::pair<std::string, std::string > > 唯一插入确定最终插入位置；提示无效时回退到普通查找。
 // 名称：_M_get_insert_hint_unique_pos
 // 地址：0x3ce896
 // 组件：libaws-cpp-sdk-core.so

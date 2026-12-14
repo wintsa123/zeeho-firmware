@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_checksum、CARRY4 的调用。
+// 功能：计算整个 skb 的校验和：若未缓存（CHECKSUM_COMPLETE）则调用 skb_checksum 覆盖线性区与分片，校验错误时 netdev_rx_csum_fault；返回 __sum16 校验和。
 // 名称：__skb_checksum_complete
 // 地址：0xc06207b8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、coprocessor_movefromRt 的调用。
+// 功能：实现 f32addf32x：处理相关业务逻辑；调用 block、ABS、coprocessor_movefromRt、NAN，根据条件分支处理。
 // 名称：f32addf32x
 // 地址：0x41f402a0
 // 组件：libm-2.30.so

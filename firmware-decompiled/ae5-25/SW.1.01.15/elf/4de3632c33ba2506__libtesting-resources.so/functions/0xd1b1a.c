@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：循环对 [first,last) 内每个 TestPartResult 调用 __relocate_object_a<TestPartResult> 搬到目标位置，返回尾指针。
 // 名称：__relocate_a_1<testing::TestPartResult*,testing::TestPartResult*,std::allocator<testing::TestPartResult>>
 // 地址：0xd1b1a
 // 组件：libtesting-resources.so

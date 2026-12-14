@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：实现 libusb_error_name：输出日志或调试信息；使用字符串 "LIBUSB_SUCCESS / LIBUSB_TRANSFER_COMPLETED"，按多分支选择处理路径，返回处理结果。
 // 名称：libusb_error_name
 // 地址：0x14460
 // 组件：libusb-1.0.so.0.1.0

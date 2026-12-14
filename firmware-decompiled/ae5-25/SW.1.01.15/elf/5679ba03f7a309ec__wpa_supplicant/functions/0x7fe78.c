@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000204c8、FUN_0007f1c4。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_0007f1c4、FUN_0007ef92、FUN_0001faa0、FUN_00020888，使用字符串 "MKA Basic Parameter Set"，并访问全局量 DAT_0017251a，读写参数对象字段。
 // 名称：FUN_0007fe78
 // 地址：0x7fe78
 // 组件：wpa_supplicant

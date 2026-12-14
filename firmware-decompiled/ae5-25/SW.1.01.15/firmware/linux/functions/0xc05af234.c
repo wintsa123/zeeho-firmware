@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的写入路径（nand_do_write_ops），调用 nand_check_wp_part_0、pfn_valid、nand_fill_oob。
+// 功能：NAND 写操作主循环：按页拆分请求，处理首尾非对齐部分与写保护检查，调用 nand_write_page 并处理失败/坏块，累计写入长度。
 // 名称：nand_do_write_ops
 // 地址：0xc05af234
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x2d422 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d10b6c、FUN_ram_02e6869e、FUN_ram_02ddc17c，使用字符串 "pstVidVar->cc_caption is null ! "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02d8c906
 // 地址：0x2d8c906
 // 组件：eCos

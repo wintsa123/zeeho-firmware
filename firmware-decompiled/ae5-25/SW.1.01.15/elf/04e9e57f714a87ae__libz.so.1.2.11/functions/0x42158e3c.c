@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inflateReset 的调用。
+// 功能：实现 inflateSync：执行同步、等待或加解锁操作；调用 inflateReset，操作全局量 LAB_42158fb4、LAB_42158e9c，根据条件分支处理，包含循环遍历。
 // 名称：inflateSync
 // 地址：0x42158e3c
 // 组件：libz.so.1.2.11

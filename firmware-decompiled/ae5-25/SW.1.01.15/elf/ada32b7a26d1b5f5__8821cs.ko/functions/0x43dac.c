@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_current_time、_rtw_time_after 的调用。
+// 功能：实现 PS_RDY_CHECK：检查条件或比较数据并返回判断结果；调用 _rtw_get_current_time、_rtw_time_after、rtw_cfg80211_get_is_roch、rtw_is_scan_deny、printk，使用字符串 "%s%sRTW: Group handshake still in progress !!…"，根据条件分支处理，读写参数对象字段。
 // 名称：PS_RDY_CHECK
 // 地址：0x43dac
 // 组件：8821cs.ko

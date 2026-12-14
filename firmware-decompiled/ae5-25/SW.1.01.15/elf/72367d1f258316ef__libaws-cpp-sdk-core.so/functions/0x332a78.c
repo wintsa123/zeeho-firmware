@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：以端点字符串构造 EC2MetadataClient 并返回共享指针
 // 名称：MakeShared<Aws::Internal::EC2MetadataClient,char_const*>
 // 地址：0x332a78
 // 组件：libaws-cpp-sdk-core.so

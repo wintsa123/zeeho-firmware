@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 PFC_Audio_Select_Source：查询、读取或获取所需数据；调用 spplfctrl::SPPlatformControlImpl::PFC_Audio_Select_Source、__android_log_print，使用字符串 "SPPlatformControl"，返回处理结果。
 // 名称：PFC_Audio_Select_Source
 // 地址：0x159ac
 // 组件：libsppfc.so

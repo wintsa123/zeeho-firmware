@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timer_create、timer_settime 的调用。
+// 功能：实现 poll_timer_flush：复制、移动或整理数据；调用 timer_create、timer_settime，操作全局量 DAT_0003d800、LAB_00020d2c，根据条件分支处理。
 // 名称：poll_timer_flush
 // 地址：0x20ccc
 // 组件：libbt-vendor.so

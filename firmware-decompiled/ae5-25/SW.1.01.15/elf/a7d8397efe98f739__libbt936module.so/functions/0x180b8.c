@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：将 PIN 码字符串回调给上层。
 // 名称：responsePIN
 // 地址：0x180b8
 // 组件：libbt936module.so

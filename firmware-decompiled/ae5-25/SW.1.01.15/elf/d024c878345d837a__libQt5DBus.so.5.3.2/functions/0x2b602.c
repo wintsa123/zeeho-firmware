@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::erase 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_0002b5e4、operator_delete、QListData::erase，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_0002b602
 // 地址：0x2b602
 // 组件：libQt5DBus.so.5.3.2

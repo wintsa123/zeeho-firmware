@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_checksum、__csum_ipv6_magic 的调用。
+// 功能：为netfilter处理后的IPv6报文重算L4校验和：按协议定位L4头并用IPv6伪首部__csum_ipv6_magic更新校验和。
 // 名称：nf_ip6_checksum
 // 地址：0xc06bc1a0
 // 组件：Linux

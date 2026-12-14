@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：普通 tasklet 软中断处理：清除 pending、遍历 tasklet 链表并执行 func(data)，对已清除 SCHED 位的节点重新排队。
 // 名称：tasklet_action
 // 地址：0xc0421230
 // 组件：Linux

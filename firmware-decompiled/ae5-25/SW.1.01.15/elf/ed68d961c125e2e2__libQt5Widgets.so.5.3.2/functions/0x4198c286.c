@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QEasingCurve::QEasingCurve、QEasingCurve::setType 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QEasingCurve::QEasingCurve、QEasingCurve::setType、operator_new、FUN_4198ca2c、QEasingCurve::~QEasingCurve，操作全局量 DAT_41a3a73c、DAT_41a3a740，根据条件分支处理，返回处理结果。
 // 名称：FUN_4198c286
 // 地址：0x4198c286
 // 组件：libQt5Widgets.so.5.3.2

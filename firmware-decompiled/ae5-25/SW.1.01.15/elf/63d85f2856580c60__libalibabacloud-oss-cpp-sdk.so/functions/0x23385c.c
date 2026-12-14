@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_assertion、_M_atom 的调用。
+// 功能：实现 _M_term：处理相关业务逻辑；调用 _M_assertion、_M_atom、_M_quantifier，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：_M_term
 // 地址：0x23385c
 // 组件：libalibabacloud-oss-cpp-sdk.so

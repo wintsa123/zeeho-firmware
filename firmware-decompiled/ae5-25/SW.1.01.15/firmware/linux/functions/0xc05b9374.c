@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、recursively_mark_NOTATTACHED 的调用。
+// 功能：设置 USB 设备状态：在关中断下更新状态，断开时递归标记子设备。
 // 名称：usb_set_device_state
 // 地址：0xc05b9374
 // 组件：Linux

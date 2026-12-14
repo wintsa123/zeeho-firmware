@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2[2] != 0。
+// 功能：实现 mnt_tabdiff_next_change：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xffffffea。
 // 名称：mnt_tabdiff_next_change
 // 地址：0x20130
 // 组件：libmount.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_is_target_device、starget_for_each_device 的调用。
+// 功能：阻塞指定 target 下所有设备。
 // 名称：target_block
 // 地址：0xc0599eb0
 // 组件：Linux

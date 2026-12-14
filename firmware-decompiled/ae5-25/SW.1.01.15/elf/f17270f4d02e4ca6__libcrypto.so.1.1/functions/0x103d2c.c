@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 EVP_MD_CTX_copy_ex：复制、移动或整理数据；调用 ERR_put_error、ENGINE_init、EVP_MD_CTX_set_flags、EVP_MD_CTX_reset、EVP_MD_CTX_clear_flags，使用字符串 "crypto/evp/digest.c"，根据条件分支处理，返回处理结果。
 // 名称：EVP_MD_CTX_copy_ex
 // 地址：0x103d2c
 // 组件：libcrypto.so.1.1

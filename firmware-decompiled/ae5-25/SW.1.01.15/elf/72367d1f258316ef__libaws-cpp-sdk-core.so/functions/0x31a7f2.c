@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：按当前缓冲区中字符串的 strlen 向前推进 printbuffer 的写入偏移
 // 名称：FUN_0031a7f2
 // 地址：0x31a7f2
 // 组件：libaws-cpp-sdk-core.so

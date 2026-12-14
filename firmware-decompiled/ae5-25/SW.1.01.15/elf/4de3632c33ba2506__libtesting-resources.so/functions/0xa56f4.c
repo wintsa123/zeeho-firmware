@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::u16string::data、std::__cxx11::u16string::size 的调用。
+// 功能：PrintU16StringTo(u16string const&,ostream*)：按 UTF-16 内容转义打印字符串。
 // 名称：PrintU16StringTo
 // 地址：0xa56f4
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：找到与 dev_id 匹配的 IRQ action，校验其线程化处理已启用后记录唤醒原因并唤醒中断线程
 // 名称：__irq_wake_thread
 // 地址：0xc043ed30
 // 组件：Linux

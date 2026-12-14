@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_power_cfg、printk 的调用。
+// 功能：打印加密引擎硬件调试信息：上电后输出寄存器基址、IRQ、版本、AES/HASH 各寄存器值以及 ring 状态与相邻 TRB 内容。
 // 名称：print_hw
 // 地址：0xc05f3e74
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar1 与掩码 0x10 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00023920、FUN_00023e1c、FUN_00028b0c、FUN_00028508、FUN_00033fae，使用字符串 "%s: %s: reschedule ap_handle_timer timeout fo…"，并访问全局量 LAB_000290ac_1，根据条件分支处理。
 // 名称：FUN_0001f284
 // 地址：0x1f284
 // 组件：hostapd

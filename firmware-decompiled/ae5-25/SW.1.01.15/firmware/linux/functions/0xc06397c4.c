@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_get_by_name_rcu、capable 的调用。
+// 功能：按设备名按需加载驱动模块：先用 dev_get_by_name_rcu 查找设备，未找到且有相应能力时依次尝试 request_module("netdev-%s") 与 "%s"。
 // 名称：dev_load
 // 地址：0xc06397c4
 // 组件：Linux

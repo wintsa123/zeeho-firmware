@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_net_fill_constprop_0 的调用。
+// 功能：netns ID 转储回调：对 IDR 中的单个 netns 调用 rtnl_net_fill 将其 ID 与属性写入 dump skb，返回 0 或错误码以继续/终止遍历。
 // 名称：rtnl_net_dumpid_one
 // 地址：0xc0622348
 // 组件：Linux

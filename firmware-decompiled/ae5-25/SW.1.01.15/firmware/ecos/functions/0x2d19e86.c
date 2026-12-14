@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02d19522。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_ram_02e6869e、FUN_ram_02d19522、FUN_ram_02e6d1b0、FUN_ram_02e6dd8a、FUN_ram_02e6d0c6，使用字符串 "Enter "mon" to use %s "，包含循环遍历。
 // 名称：FUN_ram_02d19e86
 // 地址：0x2d19e86
 // 组件：eCos

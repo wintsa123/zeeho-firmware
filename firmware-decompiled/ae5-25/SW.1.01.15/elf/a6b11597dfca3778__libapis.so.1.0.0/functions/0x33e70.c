@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_insert_unique_pos、std::_Rb_tree_decrement 的调用。
+// 功能：std::_Rb_tree<int,char>::_M_get_insert_hint_unique_pos：带提示位置的唯一插入位置查找，依据键与提示节点比较走 UniquePos 或 increment/decrement 路径。
 // 名称：_M_get_insert_hint_unique_pos
 // 地址：0x33e70
 // 组件：libapis.so.1.0.0

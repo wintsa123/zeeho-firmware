@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 a2dp_sink_get_state、MessageSendLater 的调用。
+// 功能：A2DP 扬声器静音接口：在已连接状态下切换静音标志并投递消息/上报事件。
 // 名称：btAPI_A2DP_Mute_Speaker
 // 地址：0x47098
 // 组件：libbt-ipc.so

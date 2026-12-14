@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、prandom_seed_full_state 的调用。
+// 功能：重新播种所有 prandom 状态并发布到随机种子池
 // 名称：__prandom_reseed
 // 地址：0xc0536e8c
 // 组件：Linux

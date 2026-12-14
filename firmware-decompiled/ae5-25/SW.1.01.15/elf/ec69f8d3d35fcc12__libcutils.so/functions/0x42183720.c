@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 android_atomic_inc：处理相关业务逻辑；操作全局量 LAB_42182ed8。
 // 名称：android_atomic_inc
 // 地址：0x42183720
 // 组件：libcutils.so

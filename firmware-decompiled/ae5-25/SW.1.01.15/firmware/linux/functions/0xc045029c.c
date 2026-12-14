@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wake_q_add、__unqueue_futex 的调用。
+// 功能：标记唤醒 futex 等待项：只接受非 PI 等待者，调用 wake_q_add 加入批量唤醒队列，从等待队列摘除并清空锁指针。
 // 名称：mark_wake_futex
 // 地址：0xc045029c
 // 组件：Linux

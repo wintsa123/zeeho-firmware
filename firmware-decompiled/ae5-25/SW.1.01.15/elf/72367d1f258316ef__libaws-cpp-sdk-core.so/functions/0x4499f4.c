@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_buf、aws_http_client_connect 的调用。
+// 功能：发起隧道代理 TCP 连接：按代理配置组装客户端连接选项（代理主机/端口、bootstrap、TLS 模式及连接回调），调用 aws_http_client_connect，失败记录日志并销毁代理用户数据
 // 名称：FUN_004499f4
 // 地址：0x4499f4
 // 组件：libaws-cpp-sdk-core.so

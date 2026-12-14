@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 misc_deregister、kfree 的调用。
+// 功能：配件功能清理：misc_deregister 注销配件 misc 设备，kfree 全局配件设备结构 _DAT_c084a940 并置空。
 // 名称：accessory_function_cleanup
 // 地址：0xc05dec2c
 // 组件：Linux

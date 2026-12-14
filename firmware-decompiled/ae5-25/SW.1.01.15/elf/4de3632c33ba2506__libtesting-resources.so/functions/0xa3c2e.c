@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str 的调用。
+// 功能：判断路径是否为绝对路径（第一个字符是否为 '/'）。
 // 名称：IsAbsolutePath
 // 地址：0xa3c2e
 // 组件：libtesting-resources.so

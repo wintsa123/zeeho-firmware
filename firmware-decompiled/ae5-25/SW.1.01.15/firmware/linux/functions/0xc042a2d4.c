@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、proc_doulongvec_minmax 的调用。
+// 功能：capability proc 参数的实际处理体：处理 CAP_* 能力位图读写，调用 proc_doulongvec_minmax 解析或输出无符号长整数向量，非法路径走 software_udf。
 // 名称：proc_cap_handler.part.0
 // 地址：0xc042a2d4
 // 组件：Linux

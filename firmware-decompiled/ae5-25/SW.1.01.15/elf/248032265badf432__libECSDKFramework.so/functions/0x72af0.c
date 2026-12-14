@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：std::deque<Json::Reader::ErrorInfo>::_M_destroy_data_aux：遍历并析构指定区间内的 ErrorInfo（释放其 message 字符串），正确处理 deque 的分块边界。
 // 名称：_M_destroy_data_aux
 // 地址：0x72af0
 // 组件：libECSDKFramework.so

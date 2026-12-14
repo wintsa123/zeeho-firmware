@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lookup_user_key、down_write 的调用。
+// 功能：KEYCTL_CHOWN 实现：查找 key 并按 uid/gid/owner/capable 校验修改权限，写锁下更新 uid/gid，调整新旧 key_user 的 qnkeys 计数与 keyring 配额。
 // 名称：keyctl_chown_key.part.0
 // 地址：0xc0500f60
 // 组件：Linux

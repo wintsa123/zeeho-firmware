@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：std::string 的区间构造辅助：通过 istreambuf_iterator 输入流迭代器范围逐字符拷贝构造字符串
 // 名称：_M_construct_aux<std::istreambuf_iterator<char,std::char_traits<char>>>
 // 地址：0x33371e
 // 组件：libaws-cpp-sdk-core.so

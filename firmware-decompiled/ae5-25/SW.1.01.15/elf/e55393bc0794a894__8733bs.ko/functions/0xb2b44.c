@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ex_hal_sdio_multi_if_bus_available、rtw_usleep_os 的调用。
+// 功能：实现 rtl8733bs_dequeue_writeport：处理相关业务逻辑；调用 ex_hal_sdio_multi_if_bus_available、rtw_usleep_os、select_and_dequeue_pending_xmitbuf、rtw_halmac_sdio_tx_allowed、traffic_check_for_leave_lps，使用字符串 "%s%sRTW: %s: bSurpriseRemoved(write port) "，并访问全局量 LAB_000b2bd6，根据条件…
 // 名称：rtl8733bs_dequeue_writeport
 // 地址：0xb2b44
 // 组件：8733bs.ko

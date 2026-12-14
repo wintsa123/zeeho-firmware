@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_magic、inet_ifa_byprefix 的调用。
+// 功能：接口删除地址时清理路由：删除local/main表对应主机/网络/广播路由，并fib_sync_down_addr与flush失效路由。
 // 名称：fib_del_ifaddr
 // 地址：0xc067db14
 // 组件：Linux

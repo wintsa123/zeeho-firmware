@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netlink_broadcast、HintPreloadData 的调用。
+// 功能：发送 rtnetlink 消息：按 group 参数选择 netlink_broadcast（组播）或按 portid 选择 netlink_unicast，返回发送结果；内部对引用计数做原子处理。
 // 名称：rtnetlink_send
 // 地址：0xc06360b4
 // 组件：Linux

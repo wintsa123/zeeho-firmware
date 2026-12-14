@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、input_inject_event 的调用。
+// 功能：在输入设备上重新注入 Alt+SysRq 按键序列（按下/释放 Alt 与 SysRq 键码 99）以转发到其他键盘控制端
 // 名称：sysrq_reinject_alt_sysrq
 // 地址：0xc0559b20
 // 组件：Linux

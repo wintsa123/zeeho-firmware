@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Crypto::CreateSecureRandomBytesImplementation、std::__shared_ptr::operator_cast_to_bool 的调用。
+// 功能：UUID::RandomUUID：通过 CreateSecureRandomBytesImplementation 取安全随机源并断言非空，读取 16 字节后设置版本 4 与 RFC 4122 变体位，构造返回随机 UUID。
 // 名称：RandomUUID
 // 地址：0x34e1d2
 // 组件：libaws-cpp-sdk-core.so

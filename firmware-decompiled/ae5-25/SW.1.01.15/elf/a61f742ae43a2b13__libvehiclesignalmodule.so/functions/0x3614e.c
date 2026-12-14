@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_erase、__shared_count 的调用。
+// 功能：std::_Rb_tree<int, shared_ptr<PartState>, ...>::_M_erase：递归删除整棵分片映射树并释放节点。
 // 名称：_M_erase
 // 地址：0x3614e
 // 组件：libvehiclesignalmodule.so

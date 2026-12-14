@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 _iq_calibrate_8821c_init：初始化、分配或创建对象并建立所需关联；调用 printk，使用字符串 "%s%sRTW: [RF] [IQK]=====>PHY_IQCalibrate_8821…"，并访问全局量 DAT_001b6279，根据条件分支处理。
 // 名称：_iq_calibrate_8821c_init
 // 地址：0xfe1b8
 // 组件：8821cs.ko

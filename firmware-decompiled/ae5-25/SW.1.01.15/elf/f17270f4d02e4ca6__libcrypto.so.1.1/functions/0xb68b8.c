@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FloatVectorNeg 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 undefined1、FUN_000b39c4、FloatVectorNeg，操作全局量 UNK_00183580、UNK_001835f8，读写参数对象字段。
 // 名称：FUN_000b68b8
 // 地址：0xb68b8
 // 组件：libcrypto.so.1.1

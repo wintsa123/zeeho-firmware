@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_read_u8、aws_byte_cursor_read_be32 的调用。
+// 功能：DER TLV 解析辅助：读取 tag、长度及内容，按 tag 类型生成游标并校验边界；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_005489e6
 // 地址：0x5489e6
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：为发送/接收分片补充页：复用当前 frag 页剩余空间，不足时释放旧页并按 gfp 掩码分配 order-3 页，失败回退 order-0 页。
 // 名称：skb_page_frag_refill
 // 地址：0xc06190a0
 // 组件：Linux

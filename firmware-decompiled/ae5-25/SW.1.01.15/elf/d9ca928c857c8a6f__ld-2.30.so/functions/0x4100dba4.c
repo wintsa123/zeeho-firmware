@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _dl_signal_error、_dl_catch_exception 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 _dl_signal_error、dlopen、dlmopen、FUN_4100bb1c、_dl_catch_exception，使用字符串 "invalid mode for dlopen()"，并访问全局量 LAB_4100dc46，根据条件分支处理。
 // 名称：FUN_4100dba4
 // 地址：0x4100dba4
 // 组件：ld-2.30.so

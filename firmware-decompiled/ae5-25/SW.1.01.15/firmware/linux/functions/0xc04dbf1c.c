@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fat_nfs_get_inode、d_obtain_alias 的调用。
+// 功能：NFS 导出：由文件句柄取父 inode，调用 __fat_nfs_get_inode 并用 d_obtain_alias 返回父 dentry。
 // 名称：fat_fh_to_parent_nostale
 // 地址：0xc04dbf1c
 // 组件：Linux

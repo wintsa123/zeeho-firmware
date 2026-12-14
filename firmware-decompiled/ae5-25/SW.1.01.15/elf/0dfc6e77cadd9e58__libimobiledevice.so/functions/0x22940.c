@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strdup、debug_info_real 的调用。
+// 功能：实现 debugserver_client_receive_response：查询、读取或获取所需数据；调用 strdup、debug_info_real、FUN_0002274c、string_concat、free，使用字符串 "debugserver_client_receive_response"，并访问全局量 LAB_000229dc，根据条件分支处理。
 // 名称：debugserver_client_receive_response
 // 地址：0x22940
 // 组件：libimobiledevice.so

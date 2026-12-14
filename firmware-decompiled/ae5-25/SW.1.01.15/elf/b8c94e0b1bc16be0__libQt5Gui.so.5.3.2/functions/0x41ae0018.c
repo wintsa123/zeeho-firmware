@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWindow::handle、QWindow::type 的调用。
+// 功能：实现 restoreOverrideCursor：处理相关业务逻辑；调用 QGuiApplication::restoreOverrideCursor、FUN_41ae4012、FUN_41ae3670、FUN_41ae3660、QWindow::handle，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：restoreOverrideCursor
 // 地址：0x41ae0018
 // 组件：libQt5Gui.so.5.3.2

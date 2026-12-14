@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_xmit_probe_skb、tcp_current_mss 的调用。
+// 功能：TCP 写超时唤醒：CLOSE 返回错误；无待发数据时发窗口探测；有未确认数据时按当前 MSS 分片后调用 __tcp_transmit_skb 重传，成功则更新新数据发送状态。
 // 名称：tcp_write_wakeup
 // 地址：0xc066a374
 // 组件：Linux

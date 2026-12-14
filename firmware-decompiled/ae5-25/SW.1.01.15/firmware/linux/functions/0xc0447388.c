@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 task_cputime、task_sched_runtime 的调用。
+// 功能：采样指定 task 的 CPU 时钟：按 clockid 选择调度运行时间或用户/系统累计时间
 // 名称：cpu_clock_sample
 // 地址：0xc0447388
 // 组件：Linux

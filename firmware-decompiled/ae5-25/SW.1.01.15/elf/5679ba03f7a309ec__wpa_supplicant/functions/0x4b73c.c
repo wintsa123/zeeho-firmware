@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar3 偏移 0xc7c 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0004b6ec、FUN_0004ada4、FUN_000488a0、FUN_000204c8、FUN_0004b260，使用字符串 "P2P: Failed to request the driver to report r…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004b73c
 // 地址：0x4b73c
 // 组件：wpa_supplicant

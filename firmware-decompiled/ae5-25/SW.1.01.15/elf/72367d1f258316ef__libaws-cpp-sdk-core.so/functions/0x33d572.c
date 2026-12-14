@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetUnderlyingSocket、recvfrom 的调用。
+// 功能：SimpleUDP::ReceiveDataFrom：调用 recvfrom 接收报文并回填来源 sockaddr 与地址长度。
 // 名称：ReceiveDataFrom
 // 地址：0x33d572
 // 组件：libaws-cpp-sdk-core.so

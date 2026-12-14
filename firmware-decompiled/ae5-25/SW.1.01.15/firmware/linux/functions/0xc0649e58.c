@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、_nf_register_hook 的调用。
+// 功能：逐项持 rtnl_lock 注册旧式钩子数组，任一项失败则调用 nf_unregister_hooks 回滚前项并返回错误码。
 // 名称：nf_register_hooks
 // 地址：0xc0649e58
 // 组件：Linux

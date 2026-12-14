@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDirIterator::QDirIterator、QDirIterator::hasNext 的调用。
+// 功能：实现 entryList：处理相关业务逻辑；调用 QAbstractFileEngine::entryList、QDirIterator::QDirIterator、FUN_414d7bdc、QDirIterator::hasNext、QDirIterator::next，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：entryList
 // 地址：0x4154e800
 // 组件：libQt5Core.so.5.3.2

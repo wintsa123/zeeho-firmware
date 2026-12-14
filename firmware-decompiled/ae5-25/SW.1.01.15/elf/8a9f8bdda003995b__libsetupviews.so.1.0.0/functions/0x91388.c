@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、DataSaveControl::saveSettingData 的调用。
+// 功能：SetupBongiovi::exeStereoSetting：立体声开关变化时更新状态字节 bit2、保存 setupStereoState 并调用 AudioControl::setStereoEnable。
 // 名称：exeStereoSetting
 // 地址：0x91388
 // 组件：libsetupviews.so.1.0.0

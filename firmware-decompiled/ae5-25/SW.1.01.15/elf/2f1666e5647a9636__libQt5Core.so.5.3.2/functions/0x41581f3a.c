@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::blockSignals 的调用。
+// 功能：实现 reset：清理、释放相关资源或注销对象；调用 QItemSelectionModel::reset、QObject::blockSignals、FUN_41585516，返回处理结果。
 // 名称：reset
 // 地址：0x41581f3a
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 recalc_sigpending_tsk、freezing_slow_path 的调用。
+// 功能：重新计算当前任务的挂起信号状态，如无信号且不在冻结状态则清除 TIF_SIGPENDING。
 // 名称：recalc_sigpending
 // 地址：0xc0424bdc
 // 组件：Linux

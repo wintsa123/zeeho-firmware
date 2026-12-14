@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：处理 EVIOCG* 位图查询：在关中断下拷贝位图到临时缓冲，按需插入 SYN_DROPPED 后传给用户。
 // 名称：evdev_handle_get_val.constprop.0
 // 地址：0xc05e83e8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MQRspec_getDataLength、MQRspec_getECCLength 的调用。
+// 功能：QRcode_encodeInput：完整 QR/Micro QR 编码主流程：生成 RS 纠错码、构造基础帧、之字形写入数据与终止符、调用掩码选择、封装并返回 QRcode 结构。
 // 名称：QRcode_encodeInput
 // 地址：0x17a1b2
 // 组件：libdashclustoractivity.so

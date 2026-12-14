@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_append_null_terminator、aws_byte_cursor_from_buf 的调用。
+// 功能：解析 X.509/IoT Core 凭据响应 JSON：给响应缓冲补 NUL 后解析，取 credentials 对象内 accessKeyId/secretAccessKey/sessionToken/expiration 构造凭据，解析失败记录日志返回错误。
 // 名称：FUN_0041c946
 // 地址：0x41c946
 // 组件：libaws-cpp-sdk-core.so

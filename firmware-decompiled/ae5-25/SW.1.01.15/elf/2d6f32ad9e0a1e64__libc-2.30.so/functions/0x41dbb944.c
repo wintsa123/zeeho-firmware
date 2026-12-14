@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wmemcpy、wmemset 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 malloc、wmemcpy、free、wmemset、_IO_wsetb，操作全局量 LAB_41dbba30，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41dbb944
 // 地址：0x41dbb944
 // 组件：libc-2.30.so

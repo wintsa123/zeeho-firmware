@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logsystem_get_level 的调用。
+// 功能：实现 GL_Queue_Lock：执行同步、等待或加解锁操作；调用 pthread_mutex_lock、logsystem_get_level、puts，使用字符串 "[Bt_Stack][gsl_queue]The queueId is incorrect…"，根据条件分支处理，读写参数对象字段。
 // 名称：GL_Queue_Lock
 // 地址：0x1306c
 // 组件：libbt_gsl.so

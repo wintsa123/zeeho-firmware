@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、pskb_expand_head 的调用。
+// 功能：确保 skb 起始 len 字节位于可写的线性区：已克隆或非线性时先复制/拉入头部数据。
 // 名称：skb_ensure_writable
 // 地址：0xc061df50
 // 组件：Linux

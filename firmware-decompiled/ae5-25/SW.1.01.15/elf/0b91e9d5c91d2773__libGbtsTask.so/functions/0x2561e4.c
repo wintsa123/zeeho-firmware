@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00255248、FUN_002557fc。
+// 功能：实现 sdc_fn_attrib_req_open：初始化、分配或创建对象并建立所需关联；调用 FUN_00255248、FUN_002557fc、__stack_chk_fail，操作全局量 DAT_0047f33a、DAT_0047f336，根据条件分支处理，读写参数对象字段。
 // 名称：sdc_fn_attrib_req_open
 // 地址：0x2561e4
 // 组件：libGbtsTask.so

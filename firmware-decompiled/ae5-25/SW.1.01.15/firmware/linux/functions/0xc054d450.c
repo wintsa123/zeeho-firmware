@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_calc_subtree 的调用。
+// 功能：速率变更时从上到下预演整棵子树：记录当前 core 的 new_rate、new_parent 和 new_parent_index 并清空子树判断指针，若新父与当前父不同则标记新父的待重算指针；随后遍历 children，逐个调用 clk_hw_ops->recalc_rate（若存在）推算子时钟新速率并递归计算更低层级，把结果暂存到 new_rate（core+0x28）。
 // 名称：clk_calc_subtree
 // 地址：0xc054d450
 // 组件：Linux

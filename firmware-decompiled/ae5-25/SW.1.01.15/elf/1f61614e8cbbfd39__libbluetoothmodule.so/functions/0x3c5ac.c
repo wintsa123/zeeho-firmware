@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：枚举已配对设备列表：查询数量并逐个读取地址、名称与连接状态，填充实例内的 BtBondedDevice 数组。
 // 名称：BTIMPL_GetBondedDeviceList
 // 地址：0x3c5ac
 // 组件：libbluetoothmodule.so

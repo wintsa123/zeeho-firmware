@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 Skip：处理相关业务逻辑；调用 google::protobuf::io::GzipInputStream::Skip，操作全局量 LAB_00094352，根据条件分支处理，包含循环遍历。
 // 名称：Skip
 // 地址：0x9431c
 // 组件：libprotobuf.so.8.0.0

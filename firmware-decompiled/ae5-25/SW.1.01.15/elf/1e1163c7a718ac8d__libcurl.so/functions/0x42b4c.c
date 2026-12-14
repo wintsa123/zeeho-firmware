@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_DigestFinal_ex、EVP_MD_CTX_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_DigestFinal_ex、EVP_MD_CTX_free。
 // 名称：FUN_00042b4c
 // 地址：0x42b4c
 // 组件：libcurl.so

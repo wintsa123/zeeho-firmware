@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、prepare_exec_creds 的调用。
+// 功能：准备 exec 凭据：mutex_lock_interruptible 获取 cred_guard_mutex，调用 prepare_exec_creds 分配新 creds，失败解锁并返回错误
 // 名称：prepare_bprm_creds
 // 地址：0xc0496d74
 // 组件：Linux

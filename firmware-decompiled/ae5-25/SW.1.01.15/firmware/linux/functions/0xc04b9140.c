@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：销毁指定对象（inode/vfsmount）上的所有 fsnotify mark：循环从对象 mark 链表头逐个取出、原子增加引用，调用 fsnotify_destroy_mark 摘除并释放，再 fsnotify_put_mark 扣除临时引用
 // 名称：fsnotify_destroy_marks
 // 地址：0xc04b9140
 // 组件：Linux

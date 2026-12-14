@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QUrl 的调用。
+// 功能：实现 fromEncoded：处理相关业务逻辑；调用 QUrl::fromEncoded、FUN_414f54e2、QUrl、FUN_414d7bdc，返回处理结果。
 // 名称：fromEncoded
 // 地址：0x41565940
 // 组件：libQt5Core.so.5.3.2

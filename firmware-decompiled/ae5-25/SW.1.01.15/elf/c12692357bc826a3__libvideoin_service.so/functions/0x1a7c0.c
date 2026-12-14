@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpagesize、munmap 的调用。
+// 功能：实现 free_va：清理、释放相关资源或注销对象；调用 videoin::BpVideoIn::free_va、getpagesize、munmap、__android_log_print、x，使用字符串 "[%s:%d] munmap failed! VA=0x%x(0x%x), size=%d…"，并访问全局量 DAT_0001dbfe，根据条件分支处理。
 // 名称：free_va
 // 地址：0x1a7c0
 // 组件：libvideoin_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strdup、string_concat 的调用。
+// 功能：实现 userpref_get_config_dir：查询、读取或获取所需数据；调用 strdup、string_concat、strlen、free、debug_info_real，使用字符串 "/var/run"，并访问全局量 DAT_0003ab0c，根据条件分支处理。
 // 名称：userpref_get_config_dir
 // 地址：0x18234
 // 组件：libimobiledevice.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 color：处理相关业务逻辑；调用 QPixmapColorizeFilter::color，读写参数对象字段，返回处理结果。
 // 名称：color
 // 地址：0x41990ae8
 // 组件：libQt5Widgets.so.5.3.2

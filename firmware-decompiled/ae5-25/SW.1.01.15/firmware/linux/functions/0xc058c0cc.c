@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioremap、memremap 的调用。
+// 功能：声明一块 DMA 一致内存：按标志 ioremap 或 memremap 映射，分配描述符与占用位图并挂到设备；已有时失败。
 // 名称：dma_declare_coherent_memory
 // 地址：0xc058c0cc
 // 组件：Linux

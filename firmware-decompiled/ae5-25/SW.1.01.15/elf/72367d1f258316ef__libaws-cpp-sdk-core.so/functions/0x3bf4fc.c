@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Push 的调用。
+// 功能：从 MemPoolT<56> 池中取空闲 56 字节槽；没有空闲项时创建 0xfc0 字节的新 Block 并挂到池的块数组，供继续分配。
 // 名称：Alloc
 // 地址：0x3bf4fc
 // 组件：libaws-cpp-sdk-core.so

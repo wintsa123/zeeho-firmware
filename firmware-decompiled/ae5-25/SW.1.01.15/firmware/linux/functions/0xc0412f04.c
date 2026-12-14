@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_mapping、__flush_dcache_page 的调用。
+// 功能：刷新页面 D-cache：当前页面直接返回；否则处理后端映射页面并设置 page->flags 的 PG_dcache_clean 标志
 // 名称：flush_dcache_page
 // 地址：0xc0412f04
 // 组件：Linux

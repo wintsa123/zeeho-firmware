@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmem_cache_release、kfree_const 的调用。
+// 功能：释放 slab 缓存对象：调用 __kmem_cache_release、释放名称并归还 kmem_cache 自身内存。
 // 名称：slab_kmem_cache_release
 // 地址：0xc0476c74
 // 组件：Linux

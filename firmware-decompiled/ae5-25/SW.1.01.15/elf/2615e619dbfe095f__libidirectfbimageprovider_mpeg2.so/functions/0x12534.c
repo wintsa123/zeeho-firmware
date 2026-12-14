@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MPEG2_Show_Bits、MPEG2_Flush_Buffer 的调用。
+// 功能：实现 MPEG2_Decode_MPEG2_Non_Intra_Block：解析输入并执行相应处理流程；调用 MPEG2_Show_Bits、puts、MPEG2_Flush_Buffer、MPEG2_Get_Bits、MPEG2_Decode_MPEG2_Intra_Block，使用字符串 "invalid Huffman code in MPEG2_Decode_MPEG2_No…"，并访问全局量 LAB_0001263e，根据条件分支处理。
 // 名称：MPEG2_Decode_MPEG2_Non_Intra_Block
 // 地址：0x12534
 // 组件：libidirectfbimageprovider_mpeg2.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、input_get_keycode 的调用。
+// 功能：处理 EVIOCGKEYCODE_V2：拷贝 input_keymap_entry，调用 input_get_keycode 并回传完整映射。
 // 名称：evdev_handle_get_keycode_v2
 // 地址：0xc05e7e4c
 // 组件：Linux

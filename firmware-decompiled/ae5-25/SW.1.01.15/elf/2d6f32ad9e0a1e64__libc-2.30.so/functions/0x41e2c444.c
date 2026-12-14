@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _dl_find_dso_for_object、coprocessor_movefromRt 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 _dl_find_dso_for_object、coprocessor_movefromRt、_dl_signal_error、DataMemoryBarrier、_dl_catch_exception，使用字符串 "RTLD_NEXT used in code not dynamically loaded"，并访问全局量 LAB_41e2c46a，根据条件分支处理。
 // 名称：FUN_41e2c444
 // 地址：0x41e2c444
 // 组件：libc-2.30.so

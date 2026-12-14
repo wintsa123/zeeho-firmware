@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_alloc_shash 的调用。
+// 功能：初始化内核 CRC32C 实现：通过 crypto_alloc_shash 分配名为 crc32c 的哈希算法句柄并返回其状态。
 // 名称：libcrc32c_mod_init
 // 地址：0xc07e9a76
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：匹配单个 HID 设备 ID：比较总线的 bus、group、vendor、product 与通配符，返回是否全部匹配。
 // 名称：hid_match_one_id
 // 地址：0xc0604cb4
 // 组件：Linux

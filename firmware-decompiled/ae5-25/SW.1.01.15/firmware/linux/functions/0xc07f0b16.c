@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ic_proto_name、strcmp 的调用。
+// 功能：解析 nfsroot 的 nfsaddrs= 启动参数：与 ip= 相同方式按冒号分隔填写客户端、服务器、网关、掩码、设备、协议和 DNS 等全局 NFS/自动配置参数。
 // 名称：nfsaddrs_config_setup
 // 地址：0xc07f0b16
 // 组件：Linux

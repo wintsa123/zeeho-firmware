@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::weakref_type::attemptIncStrong 的调用。
+// 功能：实现 promote：处理相关业务逻辑；调用 android::RefBase::weakref_type::attemptIncStrong，根据条件分支处理，返回处理结果。
 // 名称：promote
 // 地址：0x1ee18
 // 组件：libvolume_common.so.2.4.1

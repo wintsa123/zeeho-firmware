@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRC_FLOW_CheckFcs、CsrMblkReadHead 的调用。
+// 功能：实现 FLOW_DataRead：查询、读取或获取所需数据；调用 CRC_FLOW_CheckFcs、CsrMblkReadHead、FUN_00276e34、CsrMblkDestroy、FUN_00276838，操作全局量 LAB_00277308、LAB_00277344，根据条件分支处理，包含循环遍历。
 // 名称：FLOW_DataRead
 // 地址：0x2772d4
 // 组件：libGbtsTask.so

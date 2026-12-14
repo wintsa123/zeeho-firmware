@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取日期是星期几：按参数选择 UTC 或本地 tm，返回 tm_wday 字段。
 // 名称：aws_date_time_day_of_week
 // 地址：0x561998
 // 组件：libaws-cpp-sdk-core.so

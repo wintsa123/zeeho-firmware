@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dialogTimeSlot 的调用。
+// 功能：顶层对话框点击处理：点击结果为 false 时清理对话框。
 // 名称：topdialogClicked
 // 地址：0x41e9702e
 // 组件：libcomviews.so.1.0.0

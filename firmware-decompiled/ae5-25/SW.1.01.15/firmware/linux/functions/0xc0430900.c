@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注册 SRCU 通知链回调：mutex 保护下按优先级插入 notifier_block，解锁并返回注册结果。
 // 名称：srcu_notifier_chain_register
 // 地址：0xc0430900
 // 组件：Linux

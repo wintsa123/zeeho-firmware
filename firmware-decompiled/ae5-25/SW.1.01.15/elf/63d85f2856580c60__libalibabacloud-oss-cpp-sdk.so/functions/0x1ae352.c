@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UploadPartCopyRequest::UploadPartCopyRequest、shared_ptr 的调用。
+// 功能：实现 UploadPartCopyAsync：复制、移动或整理数据；调用 AlibabaCloud::OSS::OssEncryptionClient::UploadPartCopyAsync、UploadPartCopyRequest::UploadPartCopyRequest、FUN_0017daaa、MultipartUploadCryptoContext::MultipartUploadCryptoContext、shared_ptr，返回处理结果。
 // 名称：UploadPartCopyAsync
 // 地址：0x1ae352
 // 组件：libalibabacloud-oss-cpp-sdk.so

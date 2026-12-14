@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_mallocz、av_get_media_type_string 的调用。
+// 功能：实现 avfilter_link：处理相关业务逻辑；调用 av_mallocz、av_get_media_type_string、av_log、d，使用字符串 "Media type mismatch between the \'%s\' filter…"，并访问全局量 DAT_00083264，根据条件分支处理。
 // 名称：avfilter_link
 // 地址：0x388bc
 // 组件：libavfilter.so.5.2.103

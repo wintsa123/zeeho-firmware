@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ablkcipher_walk_done、__kmalloc 的调用。
+// 功能：计算 ablkcipher walk 下一段所需的输入/输出散列片段长度，处理块对齐与跨页情况，必要时分配临时缓冲并返回本段字节数。
 // 名称：ablkcipher_walk_next
 // 地址：0xc0506fc4
 // 组件：Linux

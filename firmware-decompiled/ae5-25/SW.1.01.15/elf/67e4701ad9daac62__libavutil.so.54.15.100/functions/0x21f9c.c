@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、av_image_check_size 的调用。
+// 功能：实现 av_image_alloc：初始化、分配或创建对象并建立所需关联；调用 av_pix_fmt_desc_get、av_image_check_size、av_image_fill_linesizes、av_image_fill_pointers、av_malloc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：av_image_alloc
 // 地址：0x21f9c
 // 组件：libavutil.so.54.15.100

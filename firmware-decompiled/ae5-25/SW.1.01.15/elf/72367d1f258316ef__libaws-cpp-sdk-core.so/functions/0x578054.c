@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_mutex_init 的调用。
+// 功能：初始化后台日志通道：分配 0x80 字节状态，依次初始化互斥量、队列、条件变量和线程，设置 vtable 并以 AwsLogger 线程名启动 worker，失败逐项清理
 // 名称：aws_log_channel_init_background
 // 地址：0x578054
 // 组件：libaws-cpp-sdk-core.so

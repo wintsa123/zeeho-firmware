@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ProcessingComponent::is_component_enabled 的调用。
+// 功能：实现 stream_data_changed：处理相关业务逻辑；调用 webrtc::AudioProcessingImpl::stream_data_changed、ProcessingComponent::is_component_enabled，操作全局量 LAB_00038686，根据条件分支处理，包含循环遍历。
 // 名称：stream_data_changed
 // 地址：0x38666
 // 组件：libwapm.so

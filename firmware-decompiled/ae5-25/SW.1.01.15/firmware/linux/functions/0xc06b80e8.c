@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_kmalloc、mmiocpy 的调用。
+// 功能：复制IPv6套接字扩展选项到新sock：sock_kmalloc分配总长度并逐项memcpy逐跳、目的、路由与分片选项。
 // 名称：ipv6_dup_options
 // 地址：0xc06b80e8
 // 组件：Linux

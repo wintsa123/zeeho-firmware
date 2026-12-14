@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_CTX_get_ex_data、SSL_CTX_flush_sessions 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 SSL_CTX_get_ex_data、free、SSL_CTX_flush_sessions、SSL_CTX_free，操作全局量 DAT_00172718、DAT_0017271c，根据条件分支处理。
 // 名称：FUN_000ae300
 // 地址：0xae300
 // 组件：wpa_supplicant

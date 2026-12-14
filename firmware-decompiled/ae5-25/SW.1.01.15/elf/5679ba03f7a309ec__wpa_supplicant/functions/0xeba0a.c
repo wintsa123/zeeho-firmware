@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socket、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 socket、__errno_location、strerror、FUN_000204c8、FUN_000252c2，使用字符串 "%s: socket: %s"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000eba0a
 // 地址：0xeba0a
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0039ffd8、FUN_0039ffee。
+// 功能：SubmitToThread 参数组装：取函数对象封装，构造 tuple<std::function<void()>> 并写入输出对象（转调 39ffd8/39ffee）。
 // 名称：FUN_0039f0f6
 // 地址：0x39f0f6
 // 组件：libaws-cpp-sdk-core.so

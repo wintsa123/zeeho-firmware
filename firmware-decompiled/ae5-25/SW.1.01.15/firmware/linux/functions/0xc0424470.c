@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ptrace_access_vm、__put_user_4 的调用。
+// 功能：PTRACE_PEEKDATA/PEEKTEXT：用 ptrace_access_vm 读取 4 字节并通过 __put_user_4 返回给调用者，读取不足返回 -EIO。
 // 名称：generic_ptrace_peekdata
 // 地址：0xc0424470
 // 组件：Linux

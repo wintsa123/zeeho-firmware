@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_release、HintPreloadData 的调用。
+// 功能：把旧 skb 的元数据（目的项、skb_iif、优先级、mark、vlan 信息等）复制到新分片 skb，并释放旧 dst 引用。
 // 名称：ip_copy_metadata
 // 地址：0xc06554e0
 // 组件：Linux

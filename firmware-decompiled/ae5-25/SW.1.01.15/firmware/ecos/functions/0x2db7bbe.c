@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1 + 0x24 处的函数指针间接调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e，使用字符串 " [PE FILE ERR] Big Error : Not Set FMW Queu…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02db7bbe
 // 地址：0x2db7bbe
 // 组件：eCos

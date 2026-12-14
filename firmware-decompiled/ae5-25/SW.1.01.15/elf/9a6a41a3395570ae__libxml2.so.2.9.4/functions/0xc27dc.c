@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlSimpleError、xmlDictCreate 的调用。
+// 功能：实现 xmlSchematronNewMemParserCtxt：初始化、分配或创建对象并建立所需关联；调用 __xmlSimpleError、memset、xmlDictCreate、xmlXPathNewContext、xmlSchematronFreeParserCtxt，使用字符串 "allocating schema parser context"，根据条件分支处理，返回处理结果。
 // 名称：xmlSchematronNewMemParserCtxt
 // 地址：0xc27dc
 // 组件：libxml2.so.2.9.4

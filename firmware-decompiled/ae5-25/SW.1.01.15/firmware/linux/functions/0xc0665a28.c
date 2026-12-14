@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、consume_skb 的调用。
+// 功能：处理除 ESTABLISHED 外各 TCP 状态（LISTEN/SYN_SENT/SYN_RECV 等）的报文：解析选项、校验 ACK/序号、执行状态转换并发送相应控制报文。
 // 名称：tcp_rcv_state_process
 // 地址：0xc0665a28
 // 组件：Linux

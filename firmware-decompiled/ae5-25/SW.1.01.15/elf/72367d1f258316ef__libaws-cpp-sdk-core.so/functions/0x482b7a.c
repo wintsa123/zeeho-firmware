@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：用 0x77 覆盖 stuffer 全部已分配容量，清零读写/高水位游标并清除增长标志
 // 名称：FUN_00482b7a
 // 地址：0x482b7a
 // 组件：libaws-cpp-sdk-core.so

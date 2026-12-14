@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Message::Message、ParseInt32 的调用。
+// 功能：解析 "--name=value" 形式整数标志，调用 ParseInt32 校验并写回目标 int，失败返回 false。
 // 名称：ParseFlag
 // 地址：0xb63ea
 // 组件：libtesting-resources.so

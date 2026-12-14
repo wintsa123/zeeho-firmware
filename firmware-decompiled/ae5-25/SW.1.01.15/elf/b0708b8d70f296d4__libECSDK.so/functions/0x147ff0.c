@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RemoveFromList 的调用。
+// 功能：实现 mDNSPosixRemoveFDFromEventLoop：清理、释放相关资源或注销对象；调用 RemoveFromList、free，操作全局量 DAT_0036d41c、DAT_0036d428，根据条件分支处理，包含循环遍历。
 // 名称：mDNSPosixRemoveFDFromEventLoop
 // 地址：0x147ff0
 // 组件：libECSDK.so

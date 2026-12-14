@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 10。
+// 功能：实现 operator>>：处理相关业务逻辑；调用 std::TEMPNAMEPLACEHOLDERVALUE，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：operator>>
 // 地址：0x2664fc
 // 组件：libECSDK.so

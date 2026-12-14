@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_remove、btFree 的调用。
+// 功能：注销指定 RFCOMM 服务节点并清理对应 L2CAP 注册。
 // 名称：rfcomm_unregister_service
 // 地址：0x6cf14
 // 组件：libbt-ipc.so

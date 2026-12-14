@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TransferHandle::ShouldContinue 的调用。
+// 功能：根据 TransferHandle::ShouldContinue() 判定传输状态：不再继续返回 3（CANCELED），仍继续返回 4（FAILED）。
 // 名称：DetermineIfFailedOrCanceled
 // 地址：0x34580
 // 组件：libvehiclesignalmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_get_bb_reg、odm_get_rf_reg 的调用。
+// 功能：实现 _dpk_information_8733b：处理相关业务逻辑；调用 odm_get_bb_reg、odm_get_rf_reg、printk，使用字符串 "%s%sRTW: [RF] [DPK] Drv cut vision = 0x14, up…"，根据条件分支处理，读写参数对象字段。
 // 名称：_dpk_information_8733b
 // 地址：0x108174
 // 组件：8733bs.ko

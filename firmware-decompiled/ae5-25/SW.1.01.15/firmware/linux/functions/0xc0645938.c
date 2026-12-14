@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x1d8 处的操作。
+// 功能：调整 netlink socket 的组播订阅状态：groups 计数从 0 变为非零时把 socket 挂入协议表订阅链表，计数降为 0 时摘链，最后保存新计数。
 // 名称：netlink_update_subscriptions
 // 地址：0xc0645938
 // 组件：Linux

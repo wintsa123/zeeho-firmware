@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 179 · 未确认 40 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 179 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/lib/libnetlink_detector.so.2.0.9`、`filesystems/spsdk/lib/libnetlink_detector.so.2.1.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · setNonBlocking、initSocketGeneric、do\_construct。以下功能依据静态注释推断。
+共享库 · NetlinkDetectorStop、NetlinkDetectorStart、NetlinkDetectorRelease。以下功能依据静态注释推断。
 
-- [0x155b4](functions/0x155b4.c) 设置 NonBlocking。
-- [0x155dc](functions/0x155dc.c) 初始化 SocketGeneric。
-- [0x16448](functions/0x16448.c) 原样返回传入的 param\_1。
+- [0x16154](functions/0x16154.c) 实现 NetlinkDetectorStop：清理、释放相关资源或注销对象；调用 \_\_android\_log\_print、pthread\_join，使用字符串 "NetlinkDetector"，根据条件分支处理，读写参数对象字段。
+- [0x1620c](functions/0x1620c.c) 实现 NetlinkDetectorStart：初始化、分配或创建对象并建立所需关联；调用 \_\_android\_log\_print、pthread\_create、NetlinkDetectorStop，使用字符串 "NetlinkDetector"，根据条件分支处理，读写参数对象字段。
+- [0x162e4](functions/0x162e4.c) 实现 NetlinkDetectorRelease：清理、释放相关资源或注销对象；调用 \_\_android\_log\_print、NetlinkDetectorStop、free，使用字符串 "NetlinkDetector"，根据条件分支处理，包含循环遍历。
 
 ## 调用线索
 

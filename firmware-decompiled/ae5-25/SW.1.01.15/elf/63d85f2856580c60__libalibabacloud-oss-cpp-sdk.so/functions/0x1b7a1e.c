@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::reserve、allocator 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__cxx11::string::reserve、allocator、std::__cxx11::string::string、FUN_001b7f08、std::__cxx11::string::~string，使用字符串 "Empty escape sequence in string"，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_001b7a1e
 // 地址：0x1b7a1e
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、cfg80211_put_bss 的调用。
+// 功能：实现 __cfg80211_connect_result：初始化、分配或创建对象并建立所需关联；调用 warn_slowpath_null、cfg80211_put_bss、software_udf、nl80211_send_connect_result、__memzero，使用字符串 "net/wireless/sme.c"，并访问全局量 LAB_00029ba8，根据条件分支处理。
 // 名称：__cfg80211_connect_result
 // 地址：0x29954
 // 组件：cfg80211.ko

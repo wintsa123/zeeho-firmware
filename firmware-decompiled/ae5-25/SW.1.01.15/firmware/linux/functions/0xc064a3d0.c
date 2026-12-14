@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、strlcpy 的调用。
+// 功能：处理 /proc/sys/net/netfilter/nf_log 的写接口：把用户输入（NONE 或 logger 名）复制到栈缓冲，持锁按名称查找 logger 并切换对应协议族的默认绑定，非法输入返回错误码。
 // 名称：nf_log_proc_dostring
 // 地址：0xc064a3d0
 // 组件：Linux

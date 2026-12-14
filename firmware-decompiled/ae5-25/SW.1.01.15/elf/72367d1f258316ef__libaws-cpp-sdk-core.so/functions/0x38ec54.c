@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetLength、Logging::GetLogSystem 的调用。
+// 功能：AES-KeyWrap FinalizeEncryption：调用 EVP_EncryptFinal_ex 完成 RFC3394 包装并返回输出字节数组。
 // 名称：FinalizeEncryption
 // 地址：0x38ec54
 // 组件：libaws-cpp-sdk-core.so

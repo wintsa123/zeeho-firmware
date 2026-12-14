@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00013398、FUN_00011e2c。
+// 功能：实现 plist_to_xml：处理相关业务逻辑；调用 FUN_00013398、FUN_00011e2c、FUN_00011eb0、FUN_00013db8、FUN_00011e60，使用字符串 "<?xml version="1.0" encoding="UTF-8"?> <!DOCT…"，读写参数对象字段。
 // 名称：plist_to_xml
 // 地址：0x1463c
 // 组件：libplist-2.0.so.3.3.0

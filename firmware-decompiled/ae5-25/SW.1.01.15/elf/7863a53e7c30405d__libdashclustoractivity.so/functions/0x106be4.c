@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::slots_weather_report：天气上报槽；param_1 为 0 时调用 vtable+0x44c，否则先调用 vtable+0x450(host,param_1) 设置天气再调用 vtable+0x448 刷新显示。
 // 名称：slots_weather_report
 // 地址：0x106be4
 // 组件：libdashclustoractivity.so

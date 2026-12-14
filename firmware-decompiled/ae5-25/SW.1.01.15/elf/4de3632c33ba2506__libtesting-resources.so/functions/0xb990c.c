@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ios_base::setf 的调用。
+// 功能：为 ios_base 设置十六进制（hex）输出格式标志。
 // 名称：hex
 // 地址：0xb990c
 // 组件：libtesting-resources.so

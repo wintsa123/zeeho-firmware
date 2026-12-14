@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::RefBase、_Rb_tree 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::RefBase、FUN_00019740、FUN_00019868、_Rb_tree、FUN_0001631c，使用字符串 "[ServiceFramework]"，并访问全局量 PTR_DAT_0002e0b0，读写参数对象字段。
 // 名称：FUN_00019d80
 // 地址：0x19d80
 // 组件：libservice_framework_2_0.so.1.0.4

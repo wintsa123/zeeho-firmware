@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：遍历测试套件内 TestInfo，统计应运行且测试结果通过的测试数量。
 // 名称：successful_test_count
 // 地址：0xabb84
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmemdup 的调用。
+// 功能：为网络命名空间准备 ICMPv6 sysctl 表：拷贝表模板并把参数项绑定到 netns 字段，返回表指针。
 // 名称：ipv6_icmp_sysctl_init
 // 地址：0xc07f2a08
 // 组件：Linux

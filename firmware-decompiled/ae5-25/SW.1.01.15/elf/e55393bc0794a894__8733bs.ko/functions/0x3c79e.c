@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 rtw_mi_status_merge：复制、移动或整理数据；读写参数对象字段。
 // 名称：rtw_mi_status_merge
 // 地址：0x3c79e
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_get_oper_ch 的调用。
+// 功能：实现 rtw_acs_current_info_dump：输出日志或调试信息；调用 printk、rtw_get_oper_ch、rtw_get_oper_bw、rtw_get_oper_choffset、rtw_get_center_ch，使用字符串 "CHANNEL_WIDTH_MAX"，并访问全局量 LAB_000a8cd8，根据条件分支处理。
 // 名称：rtw_acs_current_info_dump
 // 地址：0xa8bec
 // 组件：8821cs.ko

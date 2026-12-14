@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_002a9a9e、operator_new、FUN_002a7b1c、FUN_002a7aae。
 // 名称：FUN_002a7b3c
 // 地址：0x2a7b3c
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor 的调用。
+// 功能：实现 btPhoneMgr_allowHfpAudio：处理相关业务逻辑；调用 spbt::BpBlueToothImpl::btPhoneMgr_allowHfpAudio、android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，返回处理结果。
 // 名称：btPhoneMgr_allowHfpAudio
 // 地址：0x3a2a4
 // 组件：libspbluetooth.so

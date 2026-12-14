@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：判定版本字符串类别：空串及不含位置 4 连字符的返回 -1，CFMT- 前缀返回 1，其他前缀返回 0。
 // 名称：version_parse
 // 地址：0x19018
 // 组件：libbt936module.so

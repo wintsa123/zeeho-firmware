@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41bbef2c、FUN_41bbf0fe。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41bbef2c、FUN_41bbf0fe，包含循环遍历。
 // 名称：FUN_41bbf15e
 // 地址：0x41bbf15e
 // 组件：libQt5Gui.so.5.3.2

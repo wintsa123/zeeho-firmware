@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *param_1 + 0x2c 处的函数指针间接调用。
+// 功能：实现 mbedtls_md_process：解析输入并执行相应处理流程；根据条件分支处理，读写参数对象字段，使用常量 0xffffaf00、0x0002b906，返回处理结果。
 // 名称：mbedtls_md_process
 // 地址：0x2b8fc
 // 组件：libaiot.so

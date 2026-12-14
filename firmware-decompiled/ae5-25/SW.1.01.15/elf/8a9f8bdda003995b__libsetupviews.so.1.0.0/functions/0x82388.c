@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：TouchCalibration::returnBtnPressed：打印 returnBtnPressed 日志，并把 this[0x84] 置 1 作为返回/中止校准标志。
 // 名称：returnBtnPressed
 // 地址：0x82388
 // 组件：libsetupviews.so.1.0.0

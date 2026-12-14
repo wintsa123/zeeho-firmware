@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_is_valid 的调用。
+// 功能：把字节游标内容以十六进制追加到动态字节缓冲区：校验输入数据指针和输出，计算编码长度并预留相对容量，再逐字节编码追加到已用长度之后。
 // 名称：aws_hex_encode_append_dynamic
 // 地址：0x561dc4
 // 组件：libaws-cpp-sdk-core.so

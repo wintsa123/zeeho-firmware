@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、QByteArray::reallocData 的调用。
+// 功能：蓝牙服务事件槽：修正传入 QByteArray 的内部数据分配长度/标志，事件码为 5 或 6 时调用 getPairedDevice 重新读取配对设备。
 // 名称：btServiceEventComingSlot
 // 地址：0x34e14
 // 组件：libbluetoothmodule.so

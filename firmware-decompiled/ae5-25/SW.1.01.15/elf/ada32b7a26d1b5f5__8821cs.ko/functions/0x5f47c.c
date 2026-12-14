@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：实现 nat25_db_expire：处理相关业务逻辑；调用 HintPreloadData、ExclusiveAccess、hasExclusiveAccess、__memzero、dbg_rtw_mfree，使用字符串 "nat25_db_expire"，根据条件分支处理，包含循环遍历。
 // 名称：nat25_db_expire
 // 地址：0x5f47c
 // 组件：8821cs.ko

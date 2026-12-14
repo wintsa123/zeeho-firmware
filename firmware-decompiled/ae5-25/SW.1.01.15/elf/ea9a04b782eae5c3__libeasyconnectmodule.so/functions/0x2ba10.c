@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectModuleImpl::MainAudioTransferProgramCbk::action：仅记录回调启动日志并打印 ResourceAction 的动作码，未执行其它业务处理。
 // 名称：action
 // 地址：0x2ba10
 // 组件：libeasyconnectmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_to_user、printk 的调用。
+// 功能：HID gadget 字符设备 ioctl：仅支持 HIDIOCGRAWINFO(0x4801)，检查 file 私有 hidg 设备对应 hid 结构偏移 0x4c 的指针是否非空，把结果作为 4 字节值 arm_copy_to_user 返回；设备未打开返回 -ENODEV，拷贝失败返回 -EFAULT，其他命令返回 -EINVAL。
 // 名称：f_hidg_ioctl
 // 地址：0xc05dccf0
 // 组件：Linux

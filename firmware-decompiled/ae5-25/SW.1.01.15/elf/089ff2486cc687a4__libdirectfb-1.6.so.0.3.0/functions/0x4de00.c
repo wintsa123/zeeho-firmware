@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_font_decode_text、dfb_font_manager_lock 的调用。
+// 功能：实现 dfb_gfxcard_drawstring：处理相关业务逻辑；调用 dfb_font_decode_text、FUN_00048484、dfb_font_manager_lock、dfb_font_get_glyph_data、CoreGraphicsStateClient_Blit，操作全局量 LAB_0004e070、LAB_0004dfc2，根据条件分支处理，包含循环遍历。
 // 名称：dfb_gfxcard_drawstring
 // 地址：0x4de00
 // 组件：libdirectfb-1.6.so.0.3.0

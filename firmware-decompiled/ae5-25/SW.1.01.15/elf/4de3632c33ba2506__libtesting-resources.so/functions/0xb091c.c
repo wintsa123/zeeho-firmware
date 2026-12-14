@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：输出测试属性节点的 XML（<properties><property name=... value=.../></properties>）。
 // 名称：OutputXmlTestProperties
 // 地址：0xb091c
 // 组件：libtesting-resources.so

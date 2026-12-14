@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_console_locked、warn_slowpath_null 的调用。
+// 功能：计算 /dev/vcs 可读写大小：取目标 VC 后用行数乘列数，若设备带 vcsa 属性标记则再乘 2 计字符与属性字节。
 // 名称：vcs_size
 // 地址：0xc055b6cc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_init、__aeabi_atexit 的调用。
+// 功能：实现 _INIT_6：初始化全局对象并登记析构回调；调用 pthread_mutex_init、__aeabi_atexit，操作全局量 DAT_000435f8、DAT_00043370。
 // 名称：_INIT_6
 // 地址：0x188cc
 // 组件：libadriver.so.2.14.4

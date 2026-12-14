@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StringReplace 的调用。
+// 功能：实现 StringReplace：处理相关业务逻辑；调用 google::protobuf::StringReplace，读写参数对象字段，返回处理结果。
 // 名称：StringReplace
 // 地址：0x5cf04
 // 组件：libprotobuf.so.8.0.0

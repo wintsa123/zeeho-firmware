@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、strcpy 的调用。
+// 功能：为缺名对象生成占位名称：把 objectId 转成十进制并与 "obj" 拼接，按目标缓冲长度截断后写入。
 // 名称：yaffs_fix_null_name.part.0
 // 地址：0xc04f0f20
 // 组件：Linux

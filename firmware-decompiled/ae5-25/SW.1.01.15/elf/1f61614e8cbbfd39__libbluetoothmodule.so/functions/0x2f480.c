@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：获取远端 HID 设备地址：遍历绑定设备列表，找 BTIMPL_GetHidConnectionState 返回 2 的已连接 HID 设备并取其 6 字节地址，找不到则清零。
 // 名称：btGetRemoteHidAddress
 // 地址：0x2f480
 // 组件：libbluetoothmodule.so

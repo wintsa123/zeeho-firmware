@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_eq 的调用。
+// 功能：根据 DER OID 游标查找对应 ECC 曲线名称，未匹配时返回错误；入参 param_1、param_2，主要调用 aws_byte_cursor_eq、FUN_00545158，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_ecc_curve_name_from_oid
 // 地址：0x545274
 // 组件：libaws-cpp-sdk-core.so

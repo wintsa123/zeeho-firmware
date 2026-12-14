@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_log_level、epoll_create 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver_get_log_level、fprintf、epoll_create、__errno_location、strerror，使用字符串 "[GOC-D] auth 3007 rx_thread running %s"，并访问全局量 DAT_00131318，根据条件分支处理。
 // 名称：FUN_00024f10
 // 地址：0x24f10
 // 组件：libGbtsDriver.so

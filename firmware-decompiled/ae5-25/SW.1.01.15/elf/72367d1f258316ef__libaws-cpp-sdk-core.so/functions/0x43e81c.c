@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_hpack_encoder_clean_up 的调用。
+// 功能：清理 HTTP/2 帧编码器：调用内嵌 HPACK 编码器的清理函数释放其状态
 // 名称：aws_h2_frame_encoder_clean_up
 // 地址：0x43e81c
 // 组件：libaws-cpp-sdk-core.so

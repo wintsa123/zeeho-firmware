@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 267 · 未确认 139 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 267 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/rootfs/lib/libnsl-2.30.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · xdr\_ypstat、xdr\_ypxfrstat、xdr\_domainname。以下功能依据静态注释推断。
+共享库 · xdr\_ypmaplist、xdr\_ypmap\_parms、xdr\_ypreq\_key。以下功能依据静态注释推断。
 
-- [0x12f6c](functions/0x12f6c.c) 调用 xdr\_enum 并返回其结果。
-- [0x12f70](functions/0x12f70.c) 将调用转交给 xdr\_enum。
-- [0x12f74](functions/0x12f74.c) 调用 xdr\_string 并返回其结果。
+- [0x12f44](functions/0x12f44.c) 实现 xdr\_ypmaplist：处理相关业务逻辑；调用 xdr\_string、xdr\_pointer，根据条件分支处理，读写参数对象字段。
+- [0x12f9c](functions/0x12f9c.c) 实现 xdr\_ypmap\_parms：处理相关业务逻辑；调用 xdr\_string、xdr\_u\_int，根据条件分支处理，返回处理结果。
+- [0x12fe0](functions/0x12fe0.c) 实现 xdr\_ypreq\_key：处理相关业务逻辑；调用 xdr\_string、xdr\_bytes，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 

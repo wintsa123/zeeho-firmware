@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 length、_M_data 的调用。
+// 功能：删除 StlAllocator basic_string 的指定字符区间：把尾部向左 memmove 覆盖，更新 length 并写入终止零，返回 this。
 // 名称：_M_erase
 // 地址：0x3ecc90
 // 组件：libaws-cpp-sdk-core.so

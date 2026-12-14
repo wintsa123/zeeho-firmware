@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：CUBIC undo_cwnd：返回记录的历史最大cwnd(last_max_cwnd)用于撤销最近一次降窗。
 // 名称：bictcp_undo_cwnd
 // 地址：0xc06884f8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_windowstack_cursor_set_shape 的调用。
+// 功能：实现 CursorSetShape：设置、写入或发送数据；调用 DirectFB::IWindowStack_Real::CursorSetShape、dfb_windowstack_cursor_set_shape，读写参数对象字段，返回处理结果。
 // 名称：CursorSetShape
 // 地址：0x44e64
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QWidget::setStyleSheet 的调用。
+// 功能：SpSetupSlider::changeColor：记录 isChangeColor 标志，并据其把偏移 0x34、0x38 的两个 QLabel 样式设为白色或 rgb(235,179,79) 金黄色。
 // 名称：changeColor
 // 地址：0x41fea930
 // 组件：libcomwidgets.so.1.0.0

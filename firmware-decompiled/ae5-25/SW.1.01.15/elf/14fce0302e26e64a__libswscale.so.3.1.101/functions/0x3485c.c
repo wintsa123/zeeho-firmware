@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、sws_scale 的调用。
+// 功能：实现 sws_scale：中止执行流程或报告断言失败；调用 av_log、av_pix_fmt_desc_get、abort、av_malloc、memcpy，使用字符串 "One of the input parameters to sws_scale() is…"，并访问全局量 LAB_00035424，按多分支选择处理路径。
 // 名称：sws_scale
 // 地址：0x3485c
 // 组件：libswscale.so.3.1.101

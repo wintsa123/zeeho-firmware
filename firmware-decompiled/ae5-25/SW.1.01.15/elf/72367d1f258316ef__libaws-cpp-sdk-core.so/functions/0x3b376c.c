@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：无序字符串映射的 emplace 模板：转发 key 与 value 两个 string，在哈希表中构造节点并返回迭代器与插入标志。
 // 名称：emplace<std::__cxx11::string,std::__cxx11::string>
 // 地址：0x3b376c
 // 组件：libaws-cpp-sdk-core.so

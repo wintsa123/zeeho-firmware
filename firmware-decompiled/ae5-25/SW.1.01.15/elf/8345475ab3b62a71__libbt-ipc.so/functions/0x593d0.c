@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mem_is_zero、memcmp 的调用。
+// 功能：停止为查询结果获取远端名称：清除 +0x34c 的 bit8，若已记录待查地址则置位 bit9 由状态机发送取消/停止请求。
 // 名称：lib_gap_inquiry_name_stop
 // 地址：0x593d0
 // 组件：libbt-ipc.so

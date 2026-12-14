@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 igrab、software_udf 的调用。
+// 功能：设置 inode mark 掩码并锁定其 inode：mask 非 0 且 mark 已挂到 inode 时，若尚未置位则给 mark 标志加位 4（FS_MARK_INODE_LOCKED）并 igrab 持有 inode；igrab 失败触发断言
 // 名称：fsnotify_set_inode_mark_mask_locked
 // 地址：0xc04b8ef0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_next、_M_deallocate_node 的调用。
+// 功能：遍历 thread::id→std::thread 哈希表节点链并逐个 _M_deallocate_node，释放所有线程记录节点。
 // 名称：_M_deallocate_nodes
 // 地址：0x3c5086
 // 组件：libaws-cpp-sdk-core.so

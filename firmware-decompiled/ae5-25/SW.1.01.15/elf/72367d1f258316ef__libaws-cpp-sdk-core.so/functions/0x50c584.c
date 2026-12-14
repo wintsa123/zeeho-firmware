@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：EVP 摘要辅助：在 FIPS 模式下为摘要上下文允许 MD5；先检查 param_1 是否为空；主要调用 EVP_MD_CTX_set_flags；返回计算结果或状态码。
 // 名称：FUN_0050c584
 // 地址：0x50c584
 // 组件：libaws-cpp-sdk-core.so

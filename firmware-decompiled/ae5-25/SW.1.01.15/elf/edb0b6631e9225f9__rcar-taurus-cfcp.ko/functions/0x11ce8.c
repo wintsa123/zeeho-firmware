@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 __memzero、memcpy、cfcp_netlink_write，操作全局量 LAB_00011dcc、LAB_00011d44，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00011ce8
 // 地址：0x11ce8
 // 组件：rcar-taurus-cfcp.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString 的调用。
+// 功能：音量设置页初始化：构造 phone/media 两个音量设置列表项并初始化列表视图。
 // 名称：Init
 // 地址：0x140d7c
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 dump_drv_version：输出日志或调试信息；调用 printk、seq_printf，使用字符串 "%s%sRTW: %s %s "，根据条件分支处理。
 // 名称：dump_drv_version
 // 地址：0x16140
 // 组件：8733bs.ko

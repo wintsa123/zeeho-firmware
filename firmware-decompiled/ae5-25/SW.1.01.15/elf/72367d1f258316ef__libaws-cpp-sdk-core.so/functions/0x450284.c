@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_http_connection_is_server 的调用。
+// 功能：在服务端连接上创建请求处理流：校验选项、连接和服务端角色，调用连接虚表创建处理流；选项非法记录日志并报 0x22
 // 名称：aws_http_stream_new_server_request_handler
 // 地址：0x450284
 // 组件：libaws-cpp-sdk-core.so

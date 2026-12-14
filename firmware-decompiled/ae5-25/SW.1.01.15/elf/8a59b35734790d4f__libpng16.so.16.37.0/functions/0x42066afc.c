@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_write_info_before_PLTE、png_error 的调用。
+// 功能：实现 png_write_info：设置、写入或发送数据；调用 png_write_info_before_PLTE、FUN_42068cdc、png_error、FUN_420692b0、FUN_4206939c，使用字符串 "Valid palette required for paletted images"，并访问全局量 LAB_42066b48，根据条件分支处理。
 // 名称：png_write_info
 // 地址：0x42066afc
 // 组件：libpng16.so.16.37.0

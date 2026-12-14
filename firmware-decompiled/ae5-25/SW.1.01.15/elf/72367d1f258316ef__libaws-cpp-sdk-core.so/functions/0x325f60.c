@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_begin、_M_end 的调用。
+// 功能：为允许重复的键插入查找位置，返回可插入的叶子节点及方向
 // 名称：_M_get_insert_equal_pos
 // 地址：0x325f60
 // 组件：libaws-cpp-sdk-core.so

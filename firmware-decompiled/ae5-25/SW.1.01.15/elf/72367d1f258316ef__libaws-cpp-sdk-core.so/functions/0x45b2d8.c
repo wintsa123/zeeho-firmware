@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidiv 的调用。
+// 功能：检查并计算两个 size_t 的乘积，溢出时设置错误
 // 名称：FUN_0045b2d8
 // 地址：0x45b2d8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SquashFS的获取路径（squashfs_get_parent），调用 squashfs_export_iget。
+// 功能：取父目录 inode：从目录 inode 读取父 inode 编号，经 squashfs_export_iget 获取并返回父 dentry。
 // 名称：squashfs_get_parent
 // 地址：0xc04d2f20
 // 组件：Linux

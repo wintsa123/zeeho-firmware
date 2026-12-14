@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpu_architecture、hook_fault_code 的调用。
+// 功能：初始化异常处理钩子(exceptions_init)：读取 CPU 架构版本，若架构>7(ARMv7+)注册 I-cache maintenance fault 钩子(hook_fault_code(4, 0xc0412ca5, 0xb, 0x30001, "I-cache maintenance fault"))；若架构>8(ARMv8)再注册 section access flag 的 3 号与 6 号异常钩子(0xc04129b9, "section access flag fault")；返回0。
 // 名称：exceptions_init
 // 地址：0xc07e03ae
 // 组件：Linux

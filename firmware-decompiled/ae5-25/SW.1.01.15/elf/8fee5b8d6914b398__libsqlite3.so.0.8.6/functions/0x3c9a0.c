@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_context_db_handle、sqlite3_value_text 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 sqlite3_context_db_handle、sqlite3_value_text、FUN_00021418、FUN_0001daa4、FUN_00016e20，使用字符串 "%s%.*s"%w""，并访问全局量 DAT_00082190，根据条件分支处理。
 // 名称：FUN_0003c9a0
 // 地址：0x3c9a0
 // 组件：libsqlite3.so.0.8.6

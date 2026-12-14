@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl、__errno_location 的调用。
+// 功能：实现 libusb_attach_kernel_driver：处理相关业务逻辑；调用 block、FUN_00013230、ioctl、__errno_location，使用字符串 "libusb_attach_kernel_driver"，根据条件分支处理，读写参数对象字段。
 // 名称：libusb_attach_kernel_driver
 // 地址：0x13f8c
 // 组件：libusb-1.0.so.0.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_stainfo、printk 的调用。
+// 功能：实现 xmitframe_enqueue_for_sleeping_sta：设置、写入或发送数据；调用 rtw_get_stainfo、printk、psta、state、warn_slowpath_null，使用字符串 "%s%sRTW: %s, pattrib->psta(%p) != psta(%p) "，并访问全局量 LAB_00058f80，根据条件分支处理。
 // 名称：xmitframe_enqueue_for_sleeping_sta
 // 地址：0x58ee0
 // 组件：8821cs.ko

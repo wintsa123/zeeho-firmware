@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：实现 gzungetc：处理相关业务逻辑；调用 FUN_4215c068、CARRY4、FUN_4215c410，使用字符串 "out of room to push characters"，并访问全局量 LAB_4215c8a2，根据条件分支处理。
 // 名称：gzungetc
 // 地址：0x4215c874
 // 组件：libz.so.1.2.11

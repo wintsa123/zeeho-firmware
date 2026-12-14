@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fprop_new_period、mod_timer 的调用。
+// 功能：写回比例定时器处理：经 fprop_new_period 计算下一周期，超期时用 mod_timer 重新定时。
 // 名称：writeout_period
 // 地址：0xc0468a90
 // 组件：Linux

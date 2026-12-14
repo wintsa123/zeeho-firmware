@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtof、strtod 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00024108、FUN_00024138、strtof、FUN_00023b80、strtod，使用字符串 "Unsupported real kind during IO"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00092a3c
 // 地址：0x92a3c
 // 组件：libgfortran.so.5.0.0

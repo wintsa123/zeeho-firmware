@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：查询 GPIO 线是否被用作中断：offset<chip->ngpio 时返回 desc->flags 的位 9 值（(flags&0x3ff)>>9），越界返回 0。
 // 名称：gpiochip_line_is_irq
 // 地址：0xc0546f3c
 // 组件：Linux

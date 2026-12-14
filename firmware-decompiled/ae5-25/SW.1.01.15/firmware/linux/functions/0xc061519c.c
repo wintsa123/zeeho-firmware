@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、kfree 的调用。
+// 功能：NCM function 实例清理：打印日志并释放实例 +4 指向的 NCM 私有结构，指针清零。
 // 名称：ncm_function_cleanup
 // 地址：0xc061519c
 // 组件：Linux

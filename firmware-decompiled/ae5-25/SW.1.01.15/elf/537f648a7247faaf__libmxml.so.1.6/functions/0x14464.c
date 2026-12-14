@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _mxml_global 的调用。
+// 功能：实现 mxmlSetErrorCallback：输出日志或调试信息；调用 _mxml_global。
 // 名称：mxmlSetErrorCallback
 // 地址：0x14464
 // 组件：libmxml.so.1.6

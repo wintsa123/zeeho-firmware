@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QLayoutPrivate::getMargin 的调用。
+// 功能：实现 getContentsMargins：查询、读取或获取所需数据；调用 QLayout::getContentsMargins、QLayoutPrivate::getMargin，返回处理结果。
 // 名称：getContentsMargins
 // 地址：0x4187cfa6
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location 的调用。
+// 功能：实现 nl_object_get：查询、读取或获取所需数据；调用 __errno_location、fprintf，使用字符串 "DBG<4>%20s:%-4u %s: New reference to object %…"，根据条件分支处理，读写参数对象字段。
 // 名称：nl_object_get
 // 地址：0x1d9fc
 // 组件：libnl-3.so.200.26.0

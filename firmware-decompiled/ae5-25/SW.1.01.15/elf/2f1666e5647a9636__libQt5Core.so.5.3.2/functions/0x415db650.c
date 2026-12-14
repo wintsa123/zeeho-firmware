@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractEventDispatcher::aboutToBlock、QAbstractEventDispatcher::awake 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QAbstractEventDispatcher::aboutToBlock、QAbstractEventDispatcher::awake，根据条件分支处理。
 // 名称：FUN_415db650
 // 地址：0x415db650
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 uninitialized_copy<AlibabaCloud::OSS::Part*,AlibabaCloud::OSS::Part*>：复制、移动或整理数据；调用 std::uninitialized_copy<AlibabaCloud::OSS::Part*, AlibabaCloud::OSS::Part*>、std::uninitialized_copy<AlibabaCloud::OSS::Part*,AlibabaCloud::OSS::Part*>、__uninit_copy<Aliba…
 // 名称：uninitialized_copy<AlibabaCloud::OSS::Part*,AlibabaCloud::OSS::Part*>
 // 地址：0x1dd2e0
 // 组件：libalibabacloud-oss-cpp-sdk.so

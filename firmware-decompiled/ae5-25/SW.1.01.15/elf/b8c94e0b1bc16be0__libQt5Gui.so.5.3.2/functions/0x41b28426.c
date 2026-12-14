@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b2dd60、FUN_41b172fc。
+// 功能：实现 toPlainText：处理相关业务逻辑；调用 QTextDocument::toPlainText、FUN_41b2dd60、FUN_41b172fc，操作全局量 LAB_41b2846e，根据条件分支处理，包含循环遍历。
 // 名称：toPlainText
 // 地址：0x41b28426
 // 组件：libQt5Gui.so.5.3.2

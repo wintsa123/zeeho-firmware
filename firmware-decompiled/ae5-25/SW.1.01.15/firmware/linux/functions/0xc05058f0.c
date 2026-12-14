@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 8 处的操作。
+// 功能：crypto_enqueue_request 入队：若队列已满（qlen >= max_qlen），仅在请求标志允许排队时把首请求摘出并转为 backlog 计数，否则返回 -EBUSY；随后把请求挂入队列尾部、qlen 递增并返回 -EINPROGRESS。
 // 名称：crypto_enqueue_request
 // 地址：0xc05058f0
 // 组件：Linux

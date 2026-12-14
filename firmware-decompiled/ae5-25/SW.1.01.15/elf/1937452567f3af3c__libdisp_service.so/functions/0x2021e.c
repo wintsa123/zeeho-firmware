@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_DisableOsdScaling 的调用。
+// 功能：实现 DisableOsdScaling：清理、释放相关资源或注销对象；调用 dispctrl::DispControl::DisableOsdScaling、MID_DISP_DisableOsdScaling，返回处理结果。
 // 名称：DisableOsdScaling
 // 地址：0x2021e
 // 组件：libdisp_service.so

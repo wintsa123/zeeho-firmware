@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：实现 cfg80211_stop_p2p_device：清理、释放相关资源或注销对象；调用 rtnl_is_locked、printk、dump_stack、warn_slowpath_null、___cfg80211_scan_done，使用字符串 "net/wireless/core.c"，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_stop_p2p_device
 // 地址：0x110d0
 // 组件：cfg80211.ko

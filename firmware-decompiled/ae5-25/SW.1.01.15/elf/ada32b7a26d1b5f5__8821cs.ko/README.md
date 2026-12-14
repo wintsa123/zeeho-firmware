@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 4,571 · 未确认 3,568 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 4,571 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/drivers/8821cs.ko`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-内核模块 · rtw\_mesh\_set\_plink\_state\_cmd\_hdl、rtw\_init\_cmd\_priv、rtw\_init\_evt\_priv。以下功能依据静态注释推断。
+内核模块 · rtw\_cmd\_filter、rtw\_cmd\_clr\_isr、rtw\_free\_cmd\_obj。以下功能依据静态注释推断。
 
-- [0x10028](functions/0x10028.c) 直接返回常量 10。
-- [0x102c0](functions/0x102c0.c) 将调用转交给 \_rtw\_init\_cmd\_priv，不传入参数。
-- [0x102c8](functions/0x102c8.c) 将调用转交给 \_rtw\_init\_evt\_priv，不传入参数。
+- [0x102da](functions/0x102da.c) 实现 rtw\_cmd\_filter：处理相关业务逻辑；调用 ATOMIC\_READ，根据条件分支处理，读写参数对象字段，返回处理结果。
+- [0x10312](functions/0x10312.c) 实现 rtw\_cmd\_clr\_isr：处理相关业务逻辑；读写参数对象字段。
+- [0x1031a](functions/0x1031a.c) 实现 rtw\_free\_cmd\_obj：清理、释放相关资源或注销对象；调用 dbg\_rtw\_mfree，使用字符串 "rtw\_free\_cmd\_obj"，根据条件分支处理，读写参数对象字段。
 
 ## 调用线索
 
-[0x102c0](functions/0x102c0.c) → [0x1017c](functions/0x1017c.c) · [0x102c8](functions/0x102c8.c) → [0x101f8](functions/0x101f8.c) · [0x1002c](functions/0x1002c.c) → [0x1154f8](functions/0x1154f8.c) · [0x1002c](functions/0x1002c.c) → [0x6b9d6](functions/0x6b9d6.c) · [0x1002c](functions/0x1002c.c) → [0x92d66](functions/0x92d66.c)
+[0x102da](functions/0x102da.c) → [0x68fa0](functions/0x68fa0.c) · [0x1031a](functions/0x1031a.c) → [0x682b0](functions/0x682b0.c) · [0x1002c](functions/0x1002c.c) → [0x1154f8](functions/0x1154f8.c) · [0x1002c](functions/0x1002c.c) → [0x6b9d6](functions/0x6b9d6.c) · [0x1002c](functions/0x1002c.c) → [0x92d66](functions/0x92d66.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phy_get_txpwr_total_mbm、__aeabi_idiv 的调用。
+// 功能：实现 dump_txpwr_total_dbm_by_rs：输出日志或调试信息；调用 phy_get_txpwr_total_mbm、__aeabi_idiv、mb_of_ntx、dump_txpwr_total_dbm_value、dump_txpwr_total_dbm_value_utgt，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：dump_txpwr_total_dbm_by_rs
 // 地址：0xa3cec
 // 组件：8733bs.ko

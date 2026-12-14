@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MD5Encode、MD5Update 的调用。
+// 功能：实现 MD5Final：处理相关业务逻辑；调用 MD5Encode、MD5Update，根据条件分支处理，读写参数对象字段。
 // 名称：MD5Final
 // 地址：0x2fcb4
 // 组件：libGbtsDriver.so

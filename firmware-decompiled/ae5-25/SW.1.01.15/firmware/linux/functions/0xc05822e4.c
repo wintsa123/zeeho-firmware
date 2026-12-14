@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、__local_bh_enable_ip 的调用。
+// 功能：在 /proc/connector 中列出已注册的 connector 回调名称及 ID。
 // 名称：cn_proc_show
 // 地址：0xc05822e4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::SortedVectorImpl::SortedVectorImpl、__aeabi_atexit 的调用。
+// 功能：实现 _INIT_1：初始化全局对象并登记析构回调；调用 android::SortedVectorImpl::SortedVectorImpl、__aeabi_atexit，操作全局量 DAT_00025110、PTR_FUN_000120c0_1_00024dcc。
 // 名称：_INIT_1
 // 地址：0x11a54
 // 组件：nw_demo

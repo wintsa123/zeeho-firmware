@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：用 NewArray 分配 JsonView 数组并以 ArrayDeleter 包装为 std::unique_ptr<JsonView[]> 返回。
 // 名称：MakeUniqueArray<Aws::Utils::Json::JsonView>
 // 地址：0x36a56c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_002be5f0、FUN_00340694、LZCOUNT、memcpy、FUN_003e7d00，操作全局量 LAB_002bed9c、LAB_002bef2a，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_002bead8
 // 地址：0x2bead8
 // 组件：libavcodec.so.56.13.100

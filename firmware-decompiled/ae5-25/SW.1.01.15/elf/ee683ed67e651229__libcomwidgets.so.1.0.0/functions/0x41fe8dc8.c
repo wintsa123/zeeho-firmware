@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::toInt、QVariant 的调用。
+// 功能：styleDelegate::paint：按 role 0x102 的位掩码在四角绘制图标或文本，中央绘制带省略号的文本，并在选中时绘制高亮边框与灰色分隔线。
 // 名称：paint
 // 地址：0x41fe8dc8
 // 组件：libcomwidgets.so.1.0.0

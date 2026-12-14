@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000185bc、FUN_00018470。
+// 功能：实现 FT_Vector_Polarize：处理相关业务逻辑；调用 FUN_000185bc、FUN_00018470、FUN_00018370，根据条件分支处理，读写参数对象字段。
 // 名称：FT_Vector_Polarize
 // 地址：0x1a950
 // 组件：libfreetype.so.6.11.1

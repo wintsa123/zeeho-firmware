@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、dev_set_name 的调用。
+// 功能：注册子系统根设备：分配 device 结构、设置名称与所属总线、设置 release 回调后调用 device_register，失败则注销总线。
 // 名称：subsys_register.part.0
 // 地址：0xc0584fc0
 // 组件：Linux

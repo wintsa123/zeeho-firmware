@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4190e8a8、FUN_4190e38c。
+// 功能：实现 clear：清理、释放相关资源或注销对象；调用 QWidgetTextControl::clear、FUN_4190e8a8、FUN_4190e38c、FUN_41909820、FUN_4186e0ca，读写参数对象字段，返回处理结果。
 // 名称：clear
 // 地址：0x4190d5f0
 // 组件：libQt5Widgets.so.5.3.2

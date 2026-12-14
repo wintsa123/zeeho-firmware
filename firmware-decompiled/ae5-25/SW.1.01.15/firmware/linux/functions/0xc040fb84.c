@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unwind_frame 的调用。
+// 功能：遍历调用栈帧：对当前帧调用回调函数，再用 unwind_frame 展开下一帧直到失败
 // 名称：walk_stackframe
 // 地址：0xc040fb84
 // 组件：Linux

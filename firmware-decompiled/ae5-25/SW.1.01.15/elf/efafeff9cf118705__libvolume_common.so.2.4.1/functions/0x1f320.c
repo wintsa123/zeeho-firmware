@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::readString8、Volume::Volume 的调用。
+// 功能：实现 deserializeVolume：解析输入并执行相应处理流程；调用 volume::deserializeVolume、android::Parcel::readString8、operator_new、Volume::Volume、android::RefBase::incStrong，根据条件分支处理，返回处理结果。
 // 名称：deserializeVolume
 // 地址：0x1f320
 // 组件：libvolume_common.so.2.4.1

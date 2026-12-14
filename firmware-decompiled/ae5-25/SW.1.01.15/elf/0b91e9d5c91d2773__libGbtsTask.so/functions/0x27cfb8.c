@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 att_conn_find、att_pkt_create 的调用。
+// 功能：实现 att_handle_value_rsp：解析输入并执行相应处理流程；调用 att_conn_find、att_pkt_create、att_pkt_send、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：att_handle_value_rsp
 // 地址：0x27cfb8
 // 组件：libGbtsTask.so

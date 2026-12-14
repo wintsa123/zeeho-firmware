@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pair 的调用。
+// 功能：把请求哈希 (algorithm name, shared_ptr<Hash>) 组成 pair 写入 +0xe4 槽位。
 // 名称：SetRequestHash
 // 地址：0x3a466c
 // 组件：libaws-cpp-sdk-core.so

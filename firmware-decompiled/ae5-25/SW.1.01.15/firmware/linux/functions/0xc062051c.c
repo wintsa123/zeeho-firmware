@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 copy_to_iter、warn_slowpath_null 的调用。
+// 功能：将 skb 中指定偏移的数据拷贝到 iov_iter：线性区用 copy_to_iter、分片用 copy_page_to_iter，部分失败时回退迭代器偏移并返回 -EFAULT。
 // 名称：skb_copy_datagram_iter
 // 地址：0xc062051c
 // 组件：Linux

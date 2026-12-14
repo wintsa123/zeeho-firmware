@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fsnotify_parent、fsnotify 的调用。
+// 功能：file 引用归零后的延迟释放 __fput：对打开文件发 fsnotify CLOSE、清理 epoll 关联与 POSIX 锁、释放 cdev 与模块引用、dput/mntput 路径，必要时 call_rcu 延迟归还
 // 名称：__fput
 // 地址：0xc04938a8
 // 组件：Linux

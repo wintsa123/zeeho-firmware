@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_die 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 OPENSSL_die、WITHIN_ARENA、FUN_00171260、FUN_00116bd0、sh_testbit，使用字符串 "assertion failed: WITHIN_ARENA(ptr)"，并访问全局量 DAT_001de168，根据条件分支处理。
 // 名称：FUN_00116d28
 // 地址：0x116d28
 // 组件：libcrypto.so.1.1

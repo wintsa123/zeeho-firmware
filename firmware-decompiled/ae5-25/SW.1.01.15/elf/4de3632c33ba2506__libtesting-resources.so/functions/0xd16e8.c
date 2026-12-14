@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：对 unique_ptr<string> 元组第 1 项删除器槽执行移动赋值（空删除器，仅调用 forward 后返回）。
 // 名称：_M_assign<std::default_delete<std::__cxx11::string>>
 // 地址：0xd16e8
 // 组件：libtesting-resources.so

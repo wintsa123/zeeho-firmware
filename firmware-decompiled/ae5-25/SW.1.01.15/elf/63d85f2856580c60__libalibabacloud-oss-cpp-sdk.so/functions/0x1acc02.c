@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：实现 GetObjectInternal：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::OssEncryptionClient::GetObjectInternal、allocator、std::__cxx11::string::string、ObjectMetaData::hasUserHeader、std::__cxx11::string::~string，使用字符串 "client-side-encryption-key"，根据条件分支处理，读写参数对象字段。
 // 名称：GetObjectInternal
 // 地址：0x1acc02
 // 组件：libalibabacloud-oss-cpp-sdk.so

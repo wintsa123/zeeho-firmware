@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::refrash_lamp_wificontrol：刷新转向灯 WiFi 图标；param_1 为真时先经 vtable+0x414 处理，把 param_2 上限夹到 4 后经 vtable+0x41c 设置信号级，否则经 vtable+0x418 隐藏。
 // 名称：refrash_lamp_wificontrol
 // 地址：0x10728c
 // 组件：libdashclustoractivity.so

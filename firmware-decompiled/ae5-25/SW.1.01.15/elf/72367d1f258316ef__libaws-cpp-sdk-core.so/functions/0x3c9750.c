@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、max_size 的调用。
+// 功能：在 deque<function<void()>*> 尾部插入元素的基本路径：若尾部节点无空间则检查 max_size、申请新节点并推进 finish 后构造元素。
 // 名称：_M_push_back_aux<std::function<void()>*const&>
 // 地址：0x3c9750
 // 组件：libaws-cpp-sdk-core.so

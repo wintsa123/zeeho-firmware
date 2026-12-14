@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、testing::internal::AssertHelper::AssertHelper 的调用。
+// 功能：输出测试对象名称：根据标志把名称写入 std::cout，或以 AssertHelper 发出致命失败消息。
 // 名称：FUN_000a6334
 // 地址：0xa6334
 // 组件：libtesting-resources.so

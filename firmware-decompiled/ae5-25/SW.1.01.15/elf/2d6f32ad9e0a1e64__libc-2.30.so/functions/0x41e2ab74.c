@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、access 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strcmp、access、__open_nocancel、lseek64，使用字符串 "/var/run/utmp"，并访问全局量 DAT_41e620cc，根据条件分支处理。
 // 名称：FUN_41e2ab74
 // 地址：0x41e2ab74
 // 组件：libc-2.30.so

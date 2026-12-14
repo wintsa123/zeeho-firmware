@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlResult::isActive、QSqlResult::at 的调用。
+// 功能：实现 fetch：查询、读取或获取所需数据；调用 QSqlCachedResult::fetch、QSqlResult::isActive、QSqlResult::at、FUN_00024e84、__aeabi_idiv，操作全局量 LAB_00025118，根据条件分支处理，包含循环遍历。
 // 名称：fetch
 // 地址：0x25050
 // 组件：libQt5Sql.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的注销路径（scsi_sysfs_unregister），调用 class_unregister、bus_unregister。
+// 功能：反向注销 SCSI 类与 SCSI 总线，清理 sysfs 层次。
 // 名称：scsi_sysfs_unregister
 // 地址：0xc059dd94
 // 组件：Linux

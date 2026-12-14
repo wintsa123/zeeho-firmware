@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 crbegin：处理相关业务逻辑；调用 std::__cxx11::string::crbegin，返回处理结果。
 // 名称：crbegin
 // 地址：0x41d0971c
 // 组件：libstdc++.so.6.0.28

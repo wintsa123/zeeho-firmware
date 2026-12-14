@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_queue_max_hw_sectors、blk_queue_bounce_limit 的调用。
+// 功能：配置 SCSI 从设备：按 usb-storage 标志与设备能力设置最大硬件扇区数、DMA bounce 限制与设备类型。
 // 名称：slave_configure
 // 地址：0xc05cc554
 // 组件：Linux

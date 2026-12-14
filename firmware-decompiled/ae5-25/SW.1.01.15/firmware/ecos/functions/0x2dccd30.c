@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *param_1 分派处理分支。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_ram_02e6869e、FUN_ram_02dca4ec、FUN_ram_02d10b6c、FUN_ram_02dca52a、FUN_ram_02e6c0e8，使用字符串 "[ES][Err][%s:%d]%s"，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_ram_02dccd30
 // 地址：0x2dccd30
 // 组件：eCos

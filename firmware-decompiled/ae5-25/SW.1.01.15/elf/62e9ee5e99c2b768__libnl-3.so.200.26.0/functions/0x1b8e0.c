@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、nlmsg_total_size 的调用。
+// 功能：实现 nlmsg_alloc_size：初始化、分配或创建对象并建立所需关联；调用 calloc、nlmsg_total_size、__errno_location、fprintf、free，使用字符串 "DBG<2>%20s:%-4u %s: msg %p: Allocated new mes…"，根据条件分支处理，返回处理结果。
 // 名称：nlmsg_alloc_size
 // 地址：0x1b8e0
 // 组件：libnl-3.so.200.26.0

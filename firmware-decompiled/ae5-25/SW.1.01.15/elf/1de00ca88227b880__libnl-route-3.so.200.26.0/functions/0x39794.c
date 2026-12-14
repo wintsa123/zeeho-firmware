@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_link_macvlan_mode2str、nl_dump 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rtnl_link_macvlan_mode2str、nl_dump、rtnl_link_macvlan_flags2str、nl_addr2str，使用字符串 "%s-mode %s"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00039794
 // 地址：0x39794
 // 组件：libnl-route-3.so.200.26.0

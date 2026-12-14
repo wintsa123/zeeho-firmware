@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_begin、_M_end 的调用。
+// 功能：沿红黑树查找 string 键的插入位置，返回是否可插入及对应父节点位置。
 // 名称：_M_get_insert_unique_pos
 // 地址：0x36a9d0
 // 组件：libaws-cpp-sdk-core.so

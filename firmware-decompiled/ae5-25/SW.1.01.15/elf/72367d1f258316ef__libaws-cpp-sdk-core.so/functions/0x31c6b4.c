@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_CreateTrue、cJSON_AS4CPP_Delete 的调用。
+// 功能：在对象中创建并插入名为 name 的 true 布尔节点
 // 名称：cJSON_AS4CPP_AddTrueToObject
 // 地址：0x31c6b4
 // 组件：libaws-cpp-sdk-core.so

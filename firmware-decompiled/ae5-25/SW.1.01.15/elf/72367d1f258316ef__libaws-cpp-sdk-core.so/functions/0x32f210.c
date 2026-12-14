@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::empty、Utils::Logging::GetLogSystem 的调用。
+// 功能：访问 EC2 元数据服务获取 placement/availability-zone 等路径内容并提取当前区域名返回
 // 名称：GetCurrentRegion[abi:cxx11]
 // 地址：0x32f210
 // 组件：libaws-cpp-sdk-core.so

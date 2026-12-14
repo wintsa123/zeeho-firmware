@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAction::isEnabled、QAction::menu 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QAction::isEnabled、QAction::menu、QAction::isSeparator、FUN_418ec818、FUN_4186e0fe，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_418e8900
 // 地址：0x418e8900
 // 组件：libQt5Widgets.so.5.3.2

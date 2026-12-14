@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、png_write_chunk_data 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00025516、strlen、FUN_000255d8、FUN_000256e0、png_write_chunk_data，使用字符串 "iTXt: invalid keyword"，并访问全局量 LAB_0002623c，按多分支选择处理路径。
 // 名称：FUN_00026218
 // 地址：0x26218
 // 组件：libpng16.so.16.2.0

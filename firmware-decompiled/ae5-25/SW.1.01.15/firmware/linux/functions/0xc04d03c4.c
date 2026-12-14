@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：fragment 引用计数原子递减，计数变为 0 时 kfree 释放 fragment。
 // 名称：put_fragment
 // 地址：0xc04d03c4
 // 组件：Linux

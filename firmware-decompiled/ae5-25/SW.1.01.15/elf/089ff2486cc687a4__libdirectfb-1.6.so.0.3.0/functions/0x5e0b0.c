@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_windowstack_lock、dfb_windowstack_unlock 的调用。
+// 功能：实现 dfb_window_ungrab_key：处理相关业务逻辑；调用 dfb_windowstack_lock、dfb_windowstack_unlock、dfb_wm_ungrab，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：dfb_window_ungrab_key
 // 地址：0x5e0b0
 // 组件：libdirectfb-1.6.so.0.3.0

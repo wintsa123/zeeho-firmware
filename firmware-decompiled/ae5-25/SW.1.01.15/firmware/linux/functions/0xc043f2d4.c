@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_to_desc、warn_slowpath_fmt 的调用。
+// 功能：释放 per-CPU IRQ：检查调用上下文与是否已释放，校验各 CPU 已禁用，停止线程并注销 handler/模块引用
 // 名称：__free_percpu_irq
 // 地址：0xc043f2d4
 // 组件：Linux

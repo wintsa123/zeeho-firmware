@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00020a34、memcmp、FUN_000c0aee、FUN_000204c8、frame，使用字符串 "SME: Received SA Query frame from %02x:%02x:%…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000c2ee4
 // 地址：0xc2ee4
 // 组件：wpa_supplicant

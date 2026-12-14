@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainterPath::QPainterPath、QPolygonF::QPolygonF 的调用。
+// 功能：实现 united：处理相关业务逻辑；调用 QPolygon::united、QPainterPath::QPainterPath、QPolygonF::QPolygonF、QPainterPath::addPolygon、FUN_41ad9e1c，返回处理结果。
 // 名称：united
 // 地址：0x41b9a190
 // 组件：libQt5Gui.so.5.3.2

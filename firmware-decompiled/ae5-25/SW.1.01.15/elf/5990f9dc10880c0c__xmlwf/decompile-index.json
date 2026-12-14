@@ -9,7 +9,7 @@
     "external": 64,
     "entries": 160,
     "functions": 96,
-    "unconfirmed": 23,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -630,9 +630,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x114b8.c",
-      "sha256": "84028d0173d7afb58da6f94c6cfbcdeb19f2492bd2bb318880f42920b90d305b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4e1280bfdbee19f26bdcc2ffbac01a46f8ba936dfdd08aad3fdb13132eca82e0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XML_GetFeatureList、XML_ExpatVersion、fprintf、fputs、fputc；使用字符串 \"%s using %s \"；并访问全局量 LAB_000114ea"
     },
     {
       "address": "0x11a94",
@@ -696,9 +697,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11b64.c",
-      "sha256": "3320de44dfeea4c3daf0001c8211de4cb513950c6af62ffe1f631c81e6778168",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "12db98bc1e113f8e6f70647b21b460df8f7d3e0fa3990fa004ee318872c4a2ea",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strchr、FUN_00012924、malloc；使用字符串 \"WINDOWS-\"；并访问全局量 LAB_00011c14_1"
     },
     {
       "address": "0x11c38",
@@ -706,9 +708,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11c38.c",
-      "sha256": "262ab520722a191fe7b9df53421fdcd22d49b5e8cd2c6c137e30774d93f1bdc7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7eddf68107251432f96b71e5f833282f44da625cdd099a0cb8dce1ec6bc10461",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 putc、fputs"
     },
     {
       "address": "0x11ca8",
@@ -716,9 +719,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11ca8.c",
-      "sha256": "0ade25f14a83d43c775f9f54900efd09abbf827b8f994e5e1663e115842c6959",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a38abcd4a74c2720f63f43323eda882826a1c26d1dc1d48c4186c4bafca82dd0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 putc、strrchr、fputs、fwrite；操作全局量 DAT_00012aac；根据条件分支处理"
     },
     {
       "address": "0x11d04",
@@ -726,9 +730,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11d04.c",
-      "sha256": "a52ae2da7f48661f3973ac29c7b1db96e1770d087d6ed70510473ab635052de1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f8c0b4a60a47e66baae80d2c2e1147afb538227f44e74f57e51c5bcabd1cca81",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 fprintf、putc、fwrite；使用字符串 \"&#%d;\"；并访问全局量 DAT_00012ab8"
     },
     {
       "address": "0x11dd4",
@@ -736,9 +741,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11dd4.c",
-      "sha256": "f7ecf4c81a3c78d95d3a4bbc1530daaf3b1a75380650125feb2bdc78ef7532b9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc9256bb9c35ea9a4ff989dc41258a1cca19c9499d16bc5bbb2d640d0bed5db6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 putc、fprintf、fwrite；使用字符串 \"&#%d;\"；并访问全局量 DAT_00012ab8"
     },
     {
       "address": "0x11f58",
@@ -755,9 +761,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11f7c.c",
-      "sha256": "911cfb7969667bd712d0f7cc0110d90cd61fbdc5ff8bd32aa47cc1c20837cad5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb1b70967483cc5526d75ec7b156497d1be59755b12a5c5318617898cf49c9eb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 putc、fputs、qsort、FUN_00011dd4；操作全局量 LAB_00011fae、LAB_00012120_1；根据条件分支处理"
     },
     {
       "address": "0x11ff8",
@@ -765,9 +772,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11ff8.c",
-      "sha256": "aceb8e190a26b6a37d5de4747ba8e6ef40fe8a986570d5ec8f5b330b0aa00bc2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1cb0bb945bf975effd9b14495344a87fb8c227e98b9e87b7c22ffa5b6a5a191d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 putc、strrchr、fputs、fwrite、FUN_00011dd4；使用字符串 \"xmlns:n1\"；并访问全局量 DAT_00012aac"
     },
     {
       "address": "0x12138",
@@ -775,9 +783,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12138.c",
-      "sha256": "7f8c7cc157c82544df834a8b1e2a5168d28ee9db55b3c52d318b8f4d84555d78",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9ece5fb080d70f28807584c543baa08264fc89cc102019c5f3577e0941883821",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XML_GetBase、fprintf、XML_GetCurrentByteIndex、XML_GetCurrentByteCount、XML_GetCurrentLineNumber；使用字符串 \"uri=\"%s\"\"；根据条件分支处理"
     },
     {
       "address": "0x12190",
@@ -785,9 +794,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12190.c",
-      "sha256": "12a6709302ff6af05faf99aab2ab8f96d37443855427203cb9ba03aed7c5a0d4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "56410b7616c82ac1f63c6ad8eff4478179fcf53e4910058e49cb4c7727ebaeeb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 fprintf、fwrite、strlen、FUN_00011d04、putc；使用字符串 \"<notation name=\"%s\"\"；根据条件分支处理"
     },
     {
       "address": "0x12208",
@@ -795,9 +805,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12208.c",
-      "sha256": "539bc9311850fb0f6477a7e8cdc67edf17c11a3fe2bcce1aa8192e258546895b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "453726939d06665389e7d4a3f6c06ba9930b36c0532a3699a570f5d8b2a8e176",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 fprintf、fwrite、strlen、FUN_00011d04、putc；使用字符串 \"<entity name=\"%s\"\"；根据条件分支处理"
     },
     {
       "address": "0x12324",
@@ -814,9 +825,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1238c.c",
-      "sha256": "8066043ba43b47c5a9e3f1a6bbccc25db5dcb78bd0131616e4479c3c8c6690cb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf11d1a59643c1b5658c5f6439f4aef58d3618b83b70a801f111bfb536bbf080",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 fwrite、FUN_00011d04、putc、FUN_00012138；使用字符串 \"<chars str=\"\""
     },
     {
       "address": "0x123d8",
@@ -833,9 +845,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12490.c",
-      "sha256": "3294dca944d57fdbc1b634a8ec221ba086b8f72d7dad4b9d7f6ddd727c7d34c0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "45e7ff9f46f90548545399f83baa5696ded020034ed387967fc5b09c32a857f5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 fprintf、strlen、FUN_00011d04、putc、FUN_00012138；使用字符串 \"<pi target=\"%s\" data=\"\""
     },
     {
       "address": "0x124dc",
@@ -852,9 +865,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12510.c",
-      "sha256": "6ec512b08b39d4dad7fe6b4e2ef01d45a3d53ca22b5dd95ec7b255d53f782670",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7a650000341c92409d161b2e31359c38242d404aa35eaab9df2c0273bc1b0423",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XML_GetSpecifiedAttributeCount、XML_GetIdAttributeIndex、fprintf、FUN_00012138、fwrite；使用字符串 \"<starttag name=\"%s\"\"；并访问全局量 DAT_00012ccc"
     },
     {
       "address": "0x12614",
@@ -862,9 +876,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12614.c",
-      "sha256": "ff53a5af099e729edebffd7dc1485c6ebdf2f8caf26f72af61113919d4933ba9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2dd2e6b9232a08170e76fa84451f31bc8dfb15ac451acec015fe6a06eea125e0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XML_GetErrorCode、XML_ErrorString、fprintf、XML_GetCurrentLineNumber、XML_GetCurrentColumnNumber；使用字符串 \"%s: (unknown message %d) \"；根据条件分支处理"
     },
     {
       "address": "0x12680",
@@ -872,9 +887,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12680.c",
-      "sha256": "eaecf47793b322043440e4e1da13f8f6434c06f086160c75580a0d58a3fa00c9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "25f5f4532fc5c059b7142e162027b23a6f454f5b108278a988bddc036d0c5636",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XML_Parse、FUN_00012614；根据条件分支处理"
     },
     {
       "address": "0x126b0",
@@ -882,9 +898,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x126b0.c",
-      "sha256": "d34cccc813f4ff4f1dae28e002a3ef8ea11b2ebd1f50018d46c2798cbcdb950d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d92685d301f5f384dc8e02a7dad4a83ab77f9dece479066ed9365b6416a67470",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 open、perror、XML_GetBuffer、close、fprintf；使用字符串 \"xmlwf\"；根据条件分支处理"
     },
     {
       "address": "0x127ac",
@@ -892,9 +909,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x127ac.c",
-      "sha256": "954e7901caf7555204393eb8bdf310f3318bc5a66d0988b9fffd8489b327022f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "82ba5bacf89d3c1cbc2662f7e61de99773e9106bce2a35b8ebb66731927ff7d2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、malloc、strcpy、strrchr；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x127f4",
@@ -902,9 +920,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x127f4.c",
-      "sha256": "6286ac80414d3ebaf970f5808a386d40c31a3c4ae68f3529b641d53c7ea67b70",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ae02e5fbb422677601679bee89d5e4a3cdd06b8ea0ed78b5151f26734135b045",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XML_ExternalEntityParserCreate、FUN_000127ac、XML_SetBase、FUN_00012930、free；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12850",
@@ -912,9 +931,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12850.c",
-      "sha256": "c18a551cb89cf575efa4086cc586db9f2ce5590ac3a1a8bd70acfe68ca1cc218",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "36f3f4d476df844701a3bb4eacb2a7652e13774e2b4041442b9fca5b67cec4c7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XML_ExternalEntityParserCreate、FUN_000127ac、XML_SetBase、FUN_000126b0、free；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1289c",
@@ -922,9 +942,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1289c.c",
-      "sha256": "254ae597371688624c93c20e43f0959975d118c57fc884d29991248efdf70998",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "733fc3336115d6e6a8489e6e5bab956da825c6543b8e76a19ea43503c9e0a054",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XML_SetBase、fprintf、exit、XML_SetExternalEntityRefHandler、FUN_000126b0；使用字符串 \"%s: out of memory\"；根据条件分支处理"
     },
     {
       "address": "0x12924",
@@ -941,9 +962,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12930.c",
-      "sha256": "d2bd59d02bfdbb7015eb5e7a9f62bb18ad66032151d80cf023b42d26f59adcd7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a28495bbc63408f0136c01f858bbf2b025db627ca72953d6cdd1dc9431726b8f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 open、perror、__fxstat、close、fprintf；使用字符串 \"%s: not a regular file \"；并访问全局量 DAT_00012e2d"
     },
     {
       "address": "0x12a5c",
@@ -951,9 +973,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12a5c.c",
-      "sha256": "78d342cc9f0f50170aed0e9e774f970436f9957482d5c6adec6e090ecc225d3a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c611527c70f38dcecd558fe83d8b91a96045e12828a34d34baa66d701608b63f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x12aa0",

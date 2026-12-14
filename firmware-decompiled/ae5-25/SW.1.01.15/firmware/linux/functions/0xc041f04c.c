@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：NMI panic 状态机：原子地将 nmi_panic_state 由 -1 切换为 0，仅首个进入者调用 panic；后续进入者状态为 0 时退出，否则自停。
 // 名称：nmi_panic
 // 地址：0xc041f04c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：销毁 QList<ComDeviceInfo> 数据区：调用 FUN_41e9fa28 释放元素后 QListData::dispose。
 // 名称：FUN_41e9fa4c
 // 地址：0x41e9fa4c
 // 组件：libcomviews.so.1.0.0

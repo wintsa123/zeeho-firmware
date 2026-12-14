@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTransform::QTransform、QBrush::gradient 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QTransform::QTransform、QBrush::gradient、FUN_41b5fb14、QGradient::setCoordinateMode、QBrush::QBrush，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_41b882dc
 // 地址：0x41b882dc
 // 组件：libQt5Gui.so.5.3.2

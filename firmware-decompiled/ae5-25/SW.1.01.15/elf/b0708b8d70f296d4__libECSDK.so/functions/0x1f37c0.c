@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OCSP_REQ_CTX_nbio、BIO_ctrl 的调用。
+// 功能：实现 OCSP_REQ_CTX_nbio_d2i：处理相关业务逻辑；调用 OCSP_REQ_CTX_nbio、BIO_ctrl、ASN1_item_d2i，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：OCSP_REQ_CTX_nbio_d2i
 // 地址：0x1f37c0
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::prepend、detach_helper_grow 的调用。
+// 功能：QList<_BtBondedDeviceInfo>::prepend，在列表头部插入一个 _BtBondedDeviceInfo 元素。
 // 名称：prepend
 // 地址：0x30a12
 // 组件：libdashclustormodule.so

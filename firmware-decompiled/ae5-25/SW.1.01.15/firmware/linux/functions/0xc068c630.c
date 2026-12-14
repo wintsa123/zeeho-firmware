@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_lookup、dst_release 的调用。
+// 功能：带路由的 xfrm_lookup 封装：调用 xfrm_lookup 并在失败时释放 dst。
 // 名称：xfrm_lookup_route
 // 地址：0xc068c630
 // 组件：Linux

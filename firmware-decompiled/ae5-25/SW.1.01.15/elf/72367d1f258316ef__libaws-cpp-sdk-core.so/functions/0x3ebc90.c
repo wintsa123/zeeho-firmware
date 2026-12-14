@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 功能：构造 JSON map 节点：先申请节点内存，再用传入的 string 与 JsonView 参数 placement 构造 pair，失败时归还该节点。
 // 名称：_M_construct_node<std::__cxx11::basic_string<char,std::char_traits<char>,Aws::Crt::StlAllocator<char>>,Aws::Crt::JsonView>
 // 地址：0x3ebc90
 // 组件：libaws-cpp-sdk-core.so

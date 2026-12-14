@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max、time_point 的调用。
+// 功能：返回 system_clock 时间点可表示的最大值
 // 名称：max
 // 地址：0x3324c2
 // 组件：libaws-cpp-sdk-core.so

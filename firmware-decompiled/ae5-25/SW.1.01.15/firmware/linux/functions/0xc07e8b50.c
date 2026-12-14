@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_create_mount_point、register_filesystem 的调用。
+// 功能：初始化 debugfs：在 sysfs 下创建 /sys/kernel/debug 挂载点并注册 debugfs 文件系统，失败时移除挂载点。
 // 名称：debugfs_init
 // 地址：0xc07e8b50
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_filesystem、try_module_get 的调用。
+// 功能：__get_fs_type：按名字查找已注册文件系统类型（find_filesystem），找到后 try_module_get 防止模块卸载，返回 file_system_type 或 NULL。
 // 名称：__get_fs_type
 // 地址：0xc04a4d34
 // 组件：Linux

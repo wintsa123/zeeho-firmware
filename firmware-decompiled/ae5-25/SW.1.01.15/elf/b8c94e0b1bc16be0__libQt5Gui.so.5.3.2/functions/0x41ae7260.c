@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImage::convertToFormat_inplace、QImage::convertToFormat_helper 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QImage::convertToFormat_inplace、QImage::convertToFormat_helper、QPaintDevice::QPaintDevice，操作全局量 PTR__QImage_41bf1754，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41ae7260
 // 地址：0x41ae7260
 // 组件：libQt5Gui.so.5.3.2

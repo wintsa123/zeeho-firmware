@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的关闭路径（tty_port_close_start.part.0），调用 tty_driver_name、tty_name、tty_driver_flush_buffer。
+// 功能：tty_port 关闭起始逻辑：根据 tty 打开计数与 port open 计数判断是否最后一个关闭者，处理计数异常告警，置 CLOSING 并唤醒 open_wait
 // 名称：tty_port_close_start.part.0
 // 地址：0xc0558b60
 // 组件：Linux

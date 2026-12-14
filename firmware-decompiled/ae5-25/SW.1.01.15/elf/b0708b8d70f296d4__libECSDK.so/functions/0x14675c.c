@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 3。
+// 功能：实现 mDNSInterface_setLoglevel：设置、写入或发送数据；根据条件分支处理。
 // 名称：mDNSInterface_setLoglevel
 // 地址：0x14675c
 // 组件：libECSDK.so

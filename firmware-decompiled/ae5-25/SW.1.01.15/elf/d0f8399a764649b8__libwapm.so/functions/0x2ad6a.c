@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcVad_Allpass 的调用。
+// 功能：实现 WebRtcVad_SplitFilter：复制、移动或整理数据；调用 WebRtcVad_Allpass，包含循环遍历，读写参数对象字段。
 // 名称：WebRtcVad_SplitFilter
 // 地址：0x2ad6a
 // 组件：libwapm.so

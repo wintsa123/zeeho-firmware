@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__memzero 的调用。
+// 功能：IPv6 报文接收入口：校验版本/长度、解析 hop-by-hop、统计并交给 ip6_rcv_finish。
 // 名称：ipv6_rcv
 // 地址：0xc069c534
 // 组件：Linux

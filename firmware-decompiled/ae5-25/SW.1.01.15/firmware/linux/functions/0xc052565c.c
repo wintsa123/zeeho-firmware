@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_get_request、blk_rq_set_block_pc 的调用。
+// 功能：实现 SG_IO ioctl：复制 sg_io_hdr 并校验命令、分配块请求并设置 SCSI pc，映射用户缓冲或 iovec，同步执行后回拷状态并释放。
 // 名称：sg_io
 // 地址：0xc052565c
 // 组件：Linux

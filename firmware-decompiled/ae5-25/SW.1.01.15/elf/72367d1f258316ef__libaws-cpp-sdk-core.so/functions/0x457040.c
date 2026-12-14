@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_socket_stop_accept、aws_socket_clean_up 的调用。
+// 功能：接受循环结束回调：停止接受、关闭监听 socket 并释放连接参数
 // 名称：FUN_00457040
 // 地址：0x457040
 // 组件：libaws-cpp-sdk-core.so

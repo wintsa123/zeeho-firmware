@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::cast、qt_qFindChildren_helper 的调用。
+// 功能：实现 event：处理相关业务逻辑；调用 QDialogButtonBox::event、FUN_418c0192、QMetaObject::cast、qt_qFindChildren_helper、FUN_418d4980，操作全局量 LAB_418d450a，根据条件分支处理，包含循环遍历。
 // 名称：event
 // 地址：0x418d4406
 // 组件：libQt5Widgets.so.5.3.2

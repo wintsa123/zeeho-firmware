@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vt_kbd_con_start 的调用。
+// 功能：启动控制台输出：调用 vt_kbd_con_start 并设置当前 VC 的显示驱动。
 // 名称：con_start
 // 地址：0xc055fae4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_locked_pte、__sync_icache_dcache 的调用。
+// 功能：把 PFN 映射到用户 VMA（无 struct page）：检查地址范围/对齐与 VMA 标志，构造 pte 保护并加锁写入 PTE，确认 pte_none 后 set_pte_at，更新 mm 计数与 TLB。
 // 名称：insert_pfn
 // 地址：0xc047bbfc
 // 组件：Linux

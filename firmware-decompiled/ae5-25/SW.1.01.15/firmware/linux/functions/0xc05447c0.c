@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：统计网络队列已完成的传输字节数并刷新 dynamic_queue_limits：累加 completed 计数、重算最旧完成时间与限流阈值，数值异常时 software_udf 触发 BUG。
 // 名称：dql_completed
 // 地址：0xc05447c0
 // 组件：Linux

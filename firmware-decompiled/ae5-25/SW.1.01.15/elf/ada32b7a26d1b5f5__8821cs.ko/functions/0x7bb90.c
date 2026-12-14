@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_current_time、ieee80211_frequency_to_channel 的调用。
+// 功能：实现 cfg80211_rtw_mgmt_tx：处理相关业务逻辑；调用 _rtw_get_current_time、ieee80211_frequency_to_channel、_rtw_time_after、_rtw_rfctl_overlap_radar_detect_ch、cfg80211_mgmt_tx_status，使用字符串 "%s%sRTW: RTW_Tx:tx_ch=%d, no_cck=%u, da=%02x:…"，并访问全局量 LAB_0007bf58，根据条件分支处理。
 // 名称：cfg80211_rtw_mgmt_tx
 // 地址：0x7bb90
 // 组件：8821cs.ko

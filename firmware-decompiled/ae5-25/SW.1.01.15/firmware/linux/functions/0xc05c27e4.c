@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的释放路径（usb_release_interface），调用 usb_release_interface_cache、usb_put_dev。
+// 功能：递减 usb_interface 的引用计数，归零时释放接口缓存，并释放设备引用与接口内存。
 // 名称：usb_release_interface
 // 地址：0xc05c27e4
 // 组件：Linux

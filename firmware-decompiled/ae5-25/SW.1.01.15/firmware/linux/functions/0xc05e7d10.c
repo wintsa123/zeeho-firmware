@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get_with_offset、ktime_get 的调用。
+// 功能：队列溢出时补发 SYN_DROPPED：获取时间戳并构造 EV_SYN/SYN_DROPPED 事件入队通知客户端丢帧。
 // 名称：__evdev_queue_syn_dropped
 // 地址：0xc05e7d10
 // 组件：Linux

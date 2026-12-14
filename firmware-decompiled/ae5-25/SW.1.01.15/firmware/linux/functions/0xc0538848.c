@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 uuid_is_valid、__uuid_to_bin_part_0 的调用。
+// 功能：把大端 UUID 字符串解析为二进制结构：先用 uuid_is_valid 校验格式，非法返回 -EINVAL，合法则按大端布局转换。
 // 名称：uuid_be_to_bin
 // 地址：0xc0538848
 // 组件：Linux

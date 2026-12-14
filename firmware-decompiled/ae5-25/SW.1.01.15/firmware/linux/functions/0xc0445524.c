@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __hrtimer_init、SBORROW4 的调用。
+// 功能：高精度睡眠实现：计算绝对到期时间、初始化 hrtimer_sleeper 并启动定时器，调用 do_nanosleep 等待
 // 名称：hrtimer_nanosleep
 // 地址：0xc0445524
 // 组件：Linux

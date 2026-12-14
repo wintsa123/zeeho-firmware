@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：处理 WiFi 状态通知：将状态码 param_1 映射为 0/1/2（2 或 8→1，7→2，其它→0）并发出 m_signal_sendWifiStatus。
 // 名称：dashclutorModule_getWifiStatus
 // 地址：0x2d8d4
 // 组件：libdashclustormodule.so

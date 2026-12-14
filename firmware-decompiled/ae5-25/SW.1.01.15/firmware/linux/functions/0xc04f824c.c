@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、yaffs2_do_endian_validity_marker_part_0 的调用。
+// 功能：写入 checkpoint 起始有效性标记：构造 16 字节结构 {0x10, 0x5941ff53, 8, 序号}，按需端序转换后调用 yaffs2_checkpt_wr 写出，返回是否写满 16 字节。
 // 名称：yaffs2_wr_checkpt_validity_marker
 // 地址：0xc04f824c
 // 组件：Linux

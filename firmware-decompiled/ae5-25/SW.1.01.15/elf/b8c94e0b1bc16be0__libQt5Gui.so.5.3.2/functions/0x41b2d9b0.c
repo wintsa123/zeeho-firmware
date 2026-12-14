@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextBlock::position、QTextBlock::length 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41b30170、FUN_41b2742e、QTextBlock::position、QTextBlock::length、QTextBlock::layout，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_41b2d9b0
 // 地址：0x41b2d9b0
 // 组件：libQt5Gui.so.5.3.2

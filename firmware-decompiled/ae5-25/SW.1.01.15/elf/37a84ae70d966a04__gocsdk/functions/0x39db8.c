@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 access、__android_log_print 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、access、FUN_0001e62c、get_log_level、__android_log_print，使用字符串 "/dev/ptmx"，并访问全局量 DAT_00088cf8，根据条件分支处理。
 // 名称：FUN_00039db8
 // 地址：0x39db8
 // 组件：gocsdk

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFunnyPlayerSession::availablePlaybackRanges 的调用。
+// 功能：实现 availablePlaybackRanges：处理相关业务逻辑；调用 QFunnyPlayerControl::availablePlaybackRanges、QFunnyPlayerSession::availablePlaybackRanges，返回处理结果。
 // 名称：availablePlaybackRanges
 // 地址：0x172cc
 // 组件：libprettymediaplayer.so.1.0.0

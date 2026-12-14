@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 call_rcu_sched、__local_bh_enable_ip 的调用。
+// 功能：使整个 inet_peer AVL 树失效：原子替换根指针并挂起 RCU 回收旧树，等待宽限期后释放所有 peer。
 // 名称：inetpeer_invalidate_tree
 // 地址：0xc06528b8
 // 组件：Linux

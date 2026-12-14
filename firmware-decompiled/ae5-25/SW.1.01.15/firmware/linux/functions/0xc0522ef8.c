@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xe8 处的操作。
+// 功能：重置 hw 队列的轮询统计：将 poll_considered、poll_invoked、poll_success 三个计数字段清零并返回写入长度。
 // 名称：blk_mq_hw_sysfs_poll_store
 // 地址：0xc0522ef8
 // 组件：Linux

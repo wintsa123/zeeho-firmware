@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrUtf82Ucs2ByteString、CsrBtObexUtilAddApplicationParametersHeaderField 的调用。
+// 功能：实现 CsrBtMapcSetMessageStatusReqHandler：输出日志或调试信息；调用 CsrUtf82Ucs2ByteString、CsrBtObexUtilAddApplicationParametersHeaderField、strlen、CsrPmemFree、ObexUtilPutRequestEx，使用字符串 "x-bt/messageStatus"，并访问全局量 DAT_00153429，根据条件分支处理。
 // 名称：CsrBtMapcSetMessageStatusReqHandler
 // 地址：0x1558ec
 // 组件：libGbtsTask.so

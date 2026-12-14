@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::empty、shared_ptr 的调用。
+// 功能：取请求序列化内容，若字符串非空则新建 stringstream 写入并返回其 iostream 共享指针，空串返回空指针
 // 名称：GetBody
 // 地址：0x3129bc
 // 组件：libaws-cpp-sdk-core.so

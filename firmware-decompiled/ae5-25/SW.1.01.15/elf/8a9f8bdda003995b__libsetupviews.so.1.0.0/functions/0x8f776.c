@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：QList 数据块清理辅助：逐项 operator_delete(元素,4) 后调用 QListData::dispose，供 QList<AudioControl::AudioOutChannel>::detach_helper_grow 释放旧块。
 // 名称：FUN_0008f776
 // 地址：0x8f776
 // 组件：libsetupviews.so.1.0.0

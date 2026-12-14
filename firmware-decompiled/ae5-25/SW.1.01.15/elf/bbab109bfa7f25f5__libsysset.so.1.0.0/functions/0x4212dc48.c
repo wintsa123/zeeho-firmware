@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *instance + 0x10 处的函数指针间接调用。
+// 功能：FirstFrameMonitor::releaseInstance：实例计数减 1，减到小于 1 时通过实例虚表 +0x10 释放/析构实例并把 instance 置空、计数归零，返回 0。
 // 名称：releaseInstance
 // 地址：0x4212dc48
 // 组件：libsysset.so.1.0.0

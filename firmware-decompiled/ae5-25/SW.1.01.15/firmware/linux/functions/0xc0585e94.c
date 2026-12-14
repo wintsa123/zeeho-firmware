@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_remove_file_ns 的调用。
+// 功能：从驱动 sysfs 目录删除属性文件。
 // 名称：driver_remove_file
 // 地址：0xc0585e94
 // 组件：Linux

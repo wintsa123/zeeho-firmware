@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_copy_bits、mmiocpy 的调用。
+// 功能：BPF 辅助函数 bpf_skb_copy：从 skb 的 offset 处拷贝 len 字节到目标缓冲；线性区内直接 memcpy，否则用 skb_copy_bits 跨片段复制，失败返回错误长度/0。
 // 名称：bpf_skb_copy
 // 地址：0xc0637730
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_ldisc_close、tty_ldisc_put 的调用。
+// 功能：销毁当前线路规程：若存在则调用 tty_ldisc_close，tty_ldisc_put 释放，并把 tty->ldisc 置 NULL
 // 名称：tty_ldisc_kill
 // 地址：0xc0557b60
 // 组件：Linux

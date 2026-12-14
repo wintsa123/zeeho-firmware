@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、seq_list_start 的调用。
+// 功能：获取 module_mutex 后调用 seq_list_start 在全局模块链表中定位 *pos 对应的起始条目，供 /proc/modules 迭代使用。
 // 名称：m_start
 // 地址：0xc0452b08
 // 组件：Linux

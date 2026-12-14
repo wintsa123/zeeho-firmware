@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdp_decreate_service、l2cap_unregister_service 的调用。
+// 功能：注销 A2DP/AVDTP 服务：删除 SDP 服务记录并注销 PSM 0x1b 的 L2CAP 服务。
 // 名称：lib_avdtp_unregister_service
 // 地址：0x67ba4
 // 组件：libbt-ipc.so

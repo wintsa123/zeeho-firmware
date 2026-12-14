@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_layer_at、dfb_layer_context_lock 的调用。
+// 功能：实现 dfb_layer_context_activate：处理相关业务逻辑；调用 dfb_layer_at、dfb_layer_context_lock、dfb_layer_context_reallocate_surface、direct_messages_derror、dfb_layer_region_activate，使用字符串 "Core/Layers: Reallocation of layer surface fa…"，并访问全局量 LAB_00052254，根据条件分支处理。
 // 名称：dfb_layer_context_activate
 // 地址：0x52188
 // 组件：libdirectfb-1.6.so.0.3.0

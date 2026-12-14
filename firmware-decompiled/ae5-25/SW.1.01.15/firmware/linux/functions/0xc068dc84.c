@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、synchronize_sched 的调用。
+// 功能：注销 KM 模块：从全局链表摘除并用 synchronize_sched 等待读者。
 // 名称：xfrm_unregister_km
 // 地址：0xc068dc84
 // 组件：Linux

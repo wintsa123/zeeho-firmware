@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 cJSON_ParseWithLengthOpts。
+// 功能：分配并清零 cJSON 节点：通过钩子申请 0x28 字节，成功后 memset 清零并返回节点指针
 // 名称：FUN_00573a50
 // 地址：0x573a50
 // 组件：libaws-cpp-sdk-core.so

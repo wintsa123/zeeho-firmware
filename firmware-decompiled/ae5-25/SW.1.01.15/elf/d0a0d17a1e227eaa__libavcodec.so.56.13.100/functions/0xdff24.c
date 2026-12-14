@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_malloc、snprintf 的调用。
+// 功能：实现 avpriv_exif_decode_ifd：解析输入并执行相应处理流程；调用 FUN_00332af8、FUN_00333728、FUN_00332ad0、av_malloc、snprintf，使用字符串 "0x%04X"，并访问全局量 LAB_000dff66，按多分支选择处理路径。
 // 名称：avpriv_exif_decode_ifd
 // 地址：0xdff24
 // 组件：libavcodec.so.56.13.100

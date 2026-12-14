@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、down_write 的调用。
+// 功能：__key_link_begin：为向 keyring 链接 key 做准备：写锁下调用 assoc_array_insert 预演插入，必要时检查/扩展 keyring 配额，返回编辑结构供后续提交。
 // 名称：__key_link_begin
 // 地址：0xc0500cc4
 // 组件：Linux

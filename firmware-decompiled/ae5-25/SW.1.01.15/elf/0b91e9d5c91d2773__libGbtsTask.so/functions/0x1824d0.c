@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmSdsUnRegisterExtReqSend、CsrBtPortParDefault 的调用。
+// 功能：实现 CsrBtSppActivateStateCmCancelAcceptConnectCfmHandler：初始化、分配或创建对象并建立所需关联；调用 CsrBtCmSdsUnRegisterExtReqSend、FUN_00180338、CsrBtPortParDefault、FUN_00180260、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtSppActivateStateCmCancelAcceptConnectCfmHandler
 // 地址：0x1824d0
 // 组件：libGbtsTask.so

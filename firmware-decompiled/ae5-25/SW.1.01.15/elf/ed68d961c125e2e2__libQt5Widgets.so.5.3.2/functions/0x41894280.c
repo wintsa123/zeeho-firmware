@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 metric：处理相关业务逻辑；调用 QWidget::metric、window、windowHandle、QGuiApplication::primaryScreen、QPlatformScreen::platformScreenForWindow，操作全局量 LAB_418942a0、LAB_41894420，根据条件分支处理，返回处理结果。
 // 名称：metric
 // 地址：0x41894280
 // 组件：libQt5Widgets.so.5.3.2

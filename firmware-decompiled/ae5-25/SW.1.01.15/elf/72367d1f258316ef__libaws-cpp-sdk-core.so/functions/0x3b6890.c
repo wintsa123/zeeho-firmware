@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把传入字符串赋值保存为错误中的远端主机 IP 地址字段（偏移 0x34）。
 // 名称：SetRemoteHostIpAddress
 // 地址：0x3b6890
 // 组件：libaws-cpp-sdk-core.so

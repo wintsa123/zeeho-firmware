@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、ip6_dgram_sock_seq_show 的调用。
+// 功能：输出/proc/net/ping6：打印ICMPv6套接字表头并调用ip6_dgram_sock_seq_show逐项输出。
 // 名称：ping_v6_seq_show
 // 地址：0xc06b7420
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__local_bh_enable_ip 的调用。
+// 功能：管理 IP_ROUTER_ALERT 套接字链：新增时分配节点并插入 ra_chain，撤销时摘链并调用 call_rcu_sched 异步释放。
 // 名称：ip_ra_control
 // 地址：0xc0658010
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCml2caDataReq_struct、CsrBtCmPutMessageDownstream 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 CsrBtCml2caDataReq_struct、CsrBtCmPutMessageDownstream、CsrPmemAlloc、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00148e78
 // 地址：0x148e78
 // 组件：libGbtsTask.so

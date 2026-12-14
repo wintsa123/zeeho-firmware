@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_s_mem、BIO_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BIO_s_mem、BIO_new、FUN_00042048、FUN_0002b304、BIO_ctrl，使用字符串 "ssl/s3_enc.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002b32c
 // 地址：0x2b32c
 // 组件：libssl.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_iattrs 的调用。
+// 功能：kernfs security 命名空间 xattr 设置入口：先确保节点 iattrs 已分配，失败返回 -ENOMEM；否则固定返回 -EOPNOTSUPP(-95)，表示 kernfs 不支持 security.* xattr 写入。
 // 名称：kernfs_security_xattr_set
 // 地址：0xc04cc214
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spdiscplayer::IDiscPlayer::getInterfaceDescriptor 的调用。
+// 功能：实现 CDDA_IsTrackIsInChkBxList：检查条件或比较数据并返回判断结果；调用 BpDiscPlayer::CDDA_IsTrackIsInChkBxList、android::Parcel::Parcel、spdiscplayer::IDiscPlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "DiscPlayerServer"，根据条件…
 // 名称：CDDA_IsTrackIsInChkBxList
 // 地址：0x30ca8
 // 组件：libdiscplayer_service.so

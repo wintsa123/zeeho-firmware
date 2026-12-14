@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 atomic::add、__android_log_print 的调用。
+// 功能：实现 putRef：设置、写入或发送数据；调用 atomic::add、operator_delete、__android_log_print、Mutex::~Mutex、Semaphore::~Semaphore，使用字符串 "Workqueue went out of scope without calling s…"，并访问全局量 DAT_0001d71c，根据条件分支处理。
 // 名称：putRef
 // 地址：0x1cdb4
 // 组件：libHStateMachine.so.2.0.3

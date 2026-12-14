@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strchr 的调用。
+// 功能：实现 core_http_connect：初始化、分配或创建对象并建立所需关联；调用 FUN_00033d3c、strlen、memset、strchr、memcpy，操作全局量 LAB_0003407e，根据条件分支处理，读写参数对象字段。
 // 名称：core_http_connect
 // 地址：0x33f94
 // 组件：libaiot.so

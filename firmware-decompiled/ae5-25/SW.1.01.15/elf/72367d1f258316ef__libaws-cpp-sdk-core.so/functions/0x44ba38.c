@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_init、aws_byte_cursor_from_string 的调用。
+// 功能：添加带固定前缀的代理认证头：用全局凭证前缀拼接传入令牌，以 DAT_00673810 作为头名加入 HTTP 消息，失败清理临时缓冲并返回 -1
 // 名称：FUN_0044ba38
 // 地址：0x44ba38
 // 组件：libaws-cpp-sdk-core.so

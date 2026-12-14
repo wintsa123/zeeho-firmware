@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unix_autobind、unix_mkname 的调用。
+// 功能：unix 绑定：自动绑定或解析名称，为路径地址创建 socket 文件节点，最后插入哈希表。
 // 名称：unix_bind
 // 地址：0xc0696f0c
 // 组件：Linux

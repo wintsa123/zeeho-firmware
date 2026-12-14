@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avpriv_aac_parse_header 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avpriv_aac_parse_header，使用字符串 "BAVCODEC_56"，并访问全局量 LAB_00096200，按多分支选择处理路径。
 // 名称：FUN_000961a0
 // 地址：0x961a0
 // 组件：libavformat.so.56.15.102

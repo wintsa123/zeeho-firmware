@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dma_release_from_coherent、LZCOUNT 的调用。
+// 功能：释放 dmam_alloc_noncoherent 的内存：按非一致性路径归还并删除 devres 记录。
 // 名称：dmam_free_noncoherent
 // 地址：0xc058bd50
 // 组件：Linux

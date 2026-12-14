@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_edcca_modes_str、printk 的调用。
+// 功能：实现 rtw_edcca_mode_update：设置、写入或发送数据；调用 rtw_get_edcca_modes_str、printk，使用字符串 "%s%sRTW: update edcca_mode:%s "，并访问全局量 LAB_00048ab2，根据条件分支处理。
 // 名称：rtw_edcca_mode_update
 // 地址：0x48a2c
 // 组件：8733bs.ko

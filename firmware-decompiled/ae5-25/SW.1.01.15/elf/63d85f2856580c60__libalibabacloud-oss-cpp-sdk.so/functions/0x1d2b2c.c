@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 4 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001ceaa6，读写参数对象字段。
 // 名称：FUN_001d2b2c
 // 地址：0x1d2b2c
 // 组件：libalibabacloud-oss-cpp-sdk.so

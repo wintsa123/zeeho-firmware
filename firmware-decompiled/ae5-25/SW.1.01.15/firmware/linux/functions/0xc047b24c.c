@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、flush_cache_range 的调用。
+// 功能：对 [addr,end) 执行页表级解映射：逐级遍历并调用 zap_pte_range 清除 PTE、更新 rss/统计，释放变空页表并经 mmu_gather 批量刷新 TLB，处理 hugetlb 页表。
 // 名称：unmap_page_range
 // 地址：0xc047b24c
 // 组件：Linux

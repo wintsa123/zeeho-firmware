@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414fd518、FUN_414fdb48。
+// 功能：实现 toDouble：处理相关业务逻辑；调用 QString::toDouble、FUN_414fd518、FUN_414fdb48，返回处理结果。
 // 名称：toDouble
 // 地址：0x4150d910
 // 组件：libQt5Core.so.5.3.2

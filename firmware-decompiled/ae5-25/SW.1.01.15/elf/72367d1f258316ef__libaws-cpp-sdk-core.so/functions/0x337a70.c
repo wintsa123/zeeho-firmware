@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_right、_S_left 的调用。
+// 功能：递归复制红黑树子树中每个 pair<std::string_const,std::string> 节点，构造新树
 // 名称：_M_copy<std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_Alloc_node>
 // 地址：0x337a70
 // 组件：libaws-cpp-sdk-core.so

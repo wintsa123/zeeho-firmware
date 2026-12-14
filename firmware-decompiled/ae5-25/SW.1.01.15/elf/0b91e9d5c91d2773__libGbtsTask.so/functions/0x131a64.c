@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrUtf8StrNCpyZero 的调用。
+// 功能：实现 CsrBtGapReturnDeviceAddrFromKeyList：处理相关业务逻辑；调用 __stack_chk_fail、CsrUtf8StrNCpyZero，操作全局量 LAB_00131a94，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtGapReturnDeviceAddrFromKeyList
 // 地址：0x131a64
 // 组件：libGbtsTask.so

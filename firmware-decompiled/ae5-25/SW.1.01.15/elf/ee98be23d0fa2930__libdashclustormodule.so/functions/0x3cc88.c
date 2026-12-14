@@ -1,4 +1,4 @@
-// 功能：功能未能确认；低功耗蓝牙 analysisData 中可见启动定时器。
+// 功能：解析 BLE 胎压传感器上报数据：从 0x16 字节压力×3.14、0x17 有符号温度、0x18 电压换算值，并将 0xd 字节展开为 8 位告警；匹配前轮/后轮设备后分别更新 this+0x18/0x1c/0x20/0x24 或 +0x2c/0x30/0x34/0x38，发 signalFrontWheelInfo/signalRearWheelInfo、写 persist.sys.front_data/rear_data 等系统属性，超阈值启动丢失定时器。
 // 名称：analysisData
 // 地址：0x3cc88
 // 组件：libdashclustormodule.so

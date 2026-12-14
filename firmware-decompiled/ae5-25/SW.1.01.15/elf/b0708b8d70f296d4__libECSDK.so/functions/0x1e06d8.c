@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 X509_EXTENSION_dup：处理相关业务逻辑；操作全局量 LAB_000e0af0，返回处理结果。
 // 名称：X509_EXTENSION_dup
 // 地址：0x1e06d8
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；虚拟文件系统的读取路径（__vfs_read），调用 iov_iter_init、software_udf。
+// 功能：底层读 vfs_read 的 __vfs_read 分支：优先用 f_op->read，否则用 read_iter，构造迭代器处理 O_DIRECT/O_APPEND 等标志后调用
 // 名称：__vfs_read
 // 地址：0xc0491bbc
 // 组件：Linux

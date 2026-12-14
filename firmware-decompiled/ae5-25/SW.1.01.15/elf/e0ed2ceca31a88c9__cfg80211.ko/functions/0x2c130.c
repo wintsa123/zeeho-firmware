@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__memzero 的调用。
+// 功能：实现 cfg80211_wext_siwencodeext：处理相关业务逻辑；调用 software_udf、__memzero、mutex_lock、FUN_0002bd58、mutex_unlock，操作全局量 LAB_0002c272、LAB_0002c252，按多分支选择处理路径，读写参数对象字段。
 // 名称：cfg80211_wext_siwencodeext
 // 地址：0x2c130
 // 组件：cfg80211.ko

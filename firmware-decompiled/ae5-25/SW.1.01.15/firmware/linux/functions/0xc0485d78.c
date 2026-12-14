@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、CARRY4 的调用。
+// 功能：从 memblock.memory 移除物理内存范围 [base,size)：调用 memblock_remove_range，将对应 memory 区域删除，使其不再被分配。
 // 名称：memblock_remove
 // 地址：0xc0485d78
 // 组件：Linux

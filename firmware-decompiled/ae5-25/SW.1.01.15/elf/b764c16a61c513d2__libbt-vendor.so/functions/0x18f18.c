@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ListDeleteNode 的调用。
+// 功能：实现 RtbRemoveNode：清理、释放相关资源或注销对象；调用 ListDeleteNode，读写参数对象字段。
 // 名称：RtbRemoveNode
 // 地址：0x18f18
 // 组件：libbt-vendor.so

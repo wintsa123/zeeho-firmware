@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmc_release_host、__pm_runtime_suspend 的调用。
+// 功能：实现 mmc_put_card：设置、写入或发送数据；调用 mmc_release_host、__pm_runtime_suspend，读写参数对象字段。
 // 名称：mmc_put_card
 // 地址：0x10a70
 // 组件：mmc_core.ko

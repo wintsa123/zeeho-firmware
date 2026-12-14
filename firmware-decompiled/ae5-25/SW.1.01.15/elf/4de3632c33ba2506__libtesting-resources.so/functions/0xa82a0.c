@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::wstring::c_str、std::__cxx11::wstring::length 的调用。
+// 功能：testing::Message::operator<<(wstring const&)：把宽字符串按长度逐段转 UTF-8 后写入消息。
 // 名称：operator<<
 // 地址：0xa82a0
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time_since_epoch、count 的调用。
+// 功能：实现 to_time_t：处理相关业务逻辑；调用 std::chrono::_V2::system_clock::to_time_t、time_since_epoch、std::ratio<1ll,1ll>>,long_long,std::ratio<1ll,1000000000ll>>、count，返回处理结果。
 // 名称：to_time_t
 // 地址：0x225fa6
 // 组件：libalibabacloud-oss-cpp-sdk.so

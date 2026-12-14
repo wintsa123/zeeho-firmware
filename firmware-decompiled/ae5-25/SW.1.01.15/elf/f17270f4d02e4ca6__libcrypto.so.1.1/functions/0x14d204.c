@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_num_bits、BN_ucmp 的调用。
+// 功能：实现 SRP_Calc_u：处理相关业务逻辑；调用 BN_num_bits、BN_ucmp、CRYPTO_malloc、BN_bn2binpad、EVP_sha1，使用字符串 "crypto/srp/srp_lib.c"，并访问全局量 LAB_0014d2a0，根据条件分支处理。
 // 名称：SRP_Calc_u
 // 地址：0x14d204
 // 组件：libcrypto.so.1.1

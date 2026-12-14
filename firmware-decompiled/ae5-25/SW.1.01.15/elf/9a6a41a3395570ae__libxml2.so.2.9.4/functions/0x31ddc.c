@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlInitCharEncodingHandlers、xmlFindCharEncodingHandler 的调用。
+// 功能：实现 xmlGetCharEncodingHandler：查询、读取或获取所需数据；调用 block、xmlInitCharEncodingHandlers、xmlFindCharEncodingHandler，使用字符串 "ISO-10646-UCS-4"，并访问全局量 DAT_000f6eb0，按多分支选择处理路径。
 // 名称：xmlGetCharEncodingHandler
 // 地址：0x31ddc
 // 组件：libxml2.so.2.9.4

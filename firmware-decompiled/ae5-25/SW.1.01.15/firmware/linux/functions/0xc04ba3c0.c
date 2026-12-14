@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、disableIRQinterrupts 的调用。
+// 功能：扫描 epoll 就绪链表的核心包装：持 ep->mtx（或已持锁 param_4 非 0）关中断把 rdllist 摘到临时链表，清零 ep->ovflist 后调用回调 param_2(ep,&temp,param_3) 处理；返回后把回调新产生的就绪 epitem 接回链表并重置 ovflist，唤醒 ep->wq 与 ep->poll_wait 等待队列，解锁，并在 poll_wait 非空时通过 ep_call_nested 触发嵌套唤醒；返回回调结果
 // 名称：ep_scan_ready_list.constprop.0
 // 地址：0xc04ba3c0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNS_SetupResourceRecord、MakeDomainNameFromDNSNameString 的调用。
+// 功能：实现 mDNS_AdvertiseDomains：处理相关业务逻辑；调用 mDNS_SetupResourceRecord、MakeDomainNameFromDNSNameString、mDNS_Register，根据条件分支处理，读写参数对象字段。
 // 名称：mDNS_AdvertiseDomains
 // 地址：0x16125c
 // 组件：libECSDK.so

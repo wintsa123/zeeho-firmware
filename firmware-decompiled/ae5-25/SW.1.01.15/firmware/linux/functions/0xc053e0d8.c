@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：从用户空间复制布尔字符串（不足一页时补零）并调用 kstrtobool 解析，复制失败返回 -EFAULT。
 // 名称：kstrtobool_from_user
 // 地址：0xc053e0d8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 broadcast：处理相关业务逻辑；调用 XOSAL::Condition::broadcast，操作全局量 LAB_0001349c，返回处理结果。
 // 名称：broadcast
 // 地址：0x13bc4
 // 组件：libxosal.so

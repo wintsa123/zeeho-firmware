@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 readInt32、IPCThreadState::self 的调用。
+// 功能：实现 enforceInterface：处理相关业务逻辑；调用 android::Parcel::enforceInterface、readInt32、IPCThreadState::self、IPCThreadState::getLastTransactionBinderFlags、IPCThreadState::setStrictModePolicy，使用字符串 "Parcel"，根据条件分支处理，返回处理结果。
 // 名称：enforceInterface
 // 地址：0x2bdd8
 // 组件：libbinder.so

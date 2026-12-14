@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_erase 的调用。
+// 功能：递归释放 ECAudioType 到 ECAudioPlayBuffer* 红黑树的节点内存。
 // 名称：_M_erase
 // 地址：0x42ca0
 // 组件：libECSDKFramework.so

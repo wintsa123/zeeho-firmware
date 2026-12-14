@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffffffff 写入 param_1 偏移 100 处的操作。
+// 功能：实现 blkid_reset_probe：清理、释放相关资源或注销对象；调用 FUN_00019580、FUN_0001ae28，读写参数对象字段。
 // 名称：blkid_reset_probe
 // 地址：0x1af2c
 // 组件：libblkid.so.1.1.0

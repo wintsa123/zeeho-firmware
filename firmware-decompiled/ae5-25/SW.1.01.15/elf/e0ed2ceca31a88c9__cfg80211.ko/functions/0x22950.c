@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：实现 nl80211_del_key：处理相关业务逻辑；调用 FUN_00022824、mutex_lock、mutex_unlock，操作全局量 LAB_00022978、LAB_00022a36，按多分支选择处理路径，读写参数对象字段。
 // 名称：nl80211_del_key
 // 地址：0x22950
 // 组件：cfg80211.ko

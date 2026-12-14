@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _regmap_raw_read 的调用。
+// 功能：总线读选择：无 raw_read 时逐寄存器读并用 parse_val 转换，否则走 raw read。
 // 名称：_regmap_bus_read
 // 地址：0xc058d8a4
 // 组件：Linux

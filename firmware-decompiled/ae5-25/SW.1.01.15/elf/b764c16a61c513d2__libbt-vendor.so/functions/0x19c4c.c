@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timer_create 的调用。
+// 功能：实现 h5_alloc_sync_retrans_timer：初始化、分配或创建对象并建立所需关联；调用 timer_create，操作全局量 DAT_0003d2d4，根据条件分支处理，返回处理结果。
 // 名称：h5_alloc_sync_retrans_timer
 // 地址：0x19c4c
 // 组件：libbt-vendor.so

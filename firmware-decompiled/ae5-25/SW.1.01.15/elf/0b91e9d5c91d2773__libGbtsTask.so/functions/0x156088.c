@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearchOffsetAddr、CsrCmnListSearchOffsetUint8 的调用。
+// 功能：实现 CsrBtMapcRemoveNotiReqHandler：清理、释放相关资源或注销对象；调用 CsrCmnListSearchOffsetAddr、CsrCmnListSearchOffsetUint8、ObexUtilServDeactivateStart、CsrCmnListElementRemove、CsrPmemAlloc，使用字符串 "no mapc notification found"，并访问全局量 DAT_00153471，根据条件分支处理。
 // 名称：CsrBtMapcRemoveNotiReqHandler
 // 地址：0x156088
 // 组件：libGbtsTask.so

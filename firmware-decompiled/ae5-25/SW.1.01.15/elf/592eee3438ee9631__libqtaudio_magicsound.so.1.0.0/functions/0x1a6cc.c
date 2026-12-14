@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 category：处理相关业务逻辑；调用 QAbstractAudioOutput::category，返回处理结果。
 // 名称：category
 // 地址：0x1a6cc
 // 组件：libqtaudio_magicsound.so.1.0.0

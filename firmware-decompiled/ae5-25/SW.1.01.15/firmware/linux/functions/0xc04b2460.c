@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __getblk_gfp、disableIRQinterrupts 的调用。
+// 功能：按 gfp 方式读取块设备块：__getblk_gfp 查找/创建缓冲区，若未 uptodate 则加锁、置回调 0xc04af2fd 并提交同步读，等待后检查 uptodate，失败释放并返回 NULL
 // 名称：__bread_gfp
 // 地址：0xc04b2460
 // 组件：Linux

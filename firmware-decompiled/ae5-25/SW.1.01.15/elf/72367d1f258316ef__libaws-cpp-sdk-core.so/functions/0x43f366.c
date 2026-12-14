@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire_many 的调用。
+// 功能：通用 HTTP/2 帧分配：按负载长度加 9 字节帧头一次性分配帧结构与缓冲，清零并初始化公共字段，写入帧头和载荷缓冲游标
 // 名称：FUN_0043f366
 // 地址：0x43f366
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_channel_thread_is_callers_thread 的调用。
+// 功能：因写错误关闭 H2 连接：断言通道线程，若连接尚未进入关闭流程（offset 0x205 为 0）则以远程+错误标志调用内部关闭函数，否则调用 FUN_004393b0 完成收尾
 // 名称：aws_h2_connection_shutdown_due_to_write_err
 // 地址：0x434440
 // 组件：libaws-cpp-sdk-core.so

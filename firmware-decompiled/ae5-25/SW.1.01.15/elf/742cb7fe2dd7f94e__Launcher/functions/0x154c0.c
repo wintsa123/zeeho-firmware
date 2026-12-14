@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：以双引号包裹的形式向 QDebug 输出流写入 QString 并补分隔空格。
 // 名称：operator<<
 // 地址：0x154c0
 // 组件：Launcher

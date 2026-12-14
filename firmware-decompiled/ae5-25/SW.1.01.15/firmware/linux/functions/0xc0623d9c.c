@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_5 与掩码 8 按位与的结果是否为零。
+// 功能：计算设备特性递增值：按 mask 选择 all 与 one 的特性位组合，强制带上 HW_CSUM 相关掩码并屏蔽高位保留位，返回合并后的 features。
 // 名称：netdev_increment_features
 // 地址：0xc0623d9c
 // 组件：Linux

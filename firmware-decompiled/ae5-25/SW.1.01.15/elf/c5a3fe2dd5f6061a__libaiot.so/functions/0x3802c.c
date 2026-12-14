@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_log2、core_log 的调用。
+// 功能：实现 adapter_network_establish：处理相关业务逻辑；调用 core_log2、server、core_log、mbedtls_ssl_conf_max_frag_len、mbedtls_ssl_config_defaults，使用字符串 "establish mbedtls connection with server(host…"，并访问全局量 DAT_000559d4，根据条件分支处理。
 // 名称：adapter_network_establish
 // 地址：0x3802c
 // 组件：libaiot.so

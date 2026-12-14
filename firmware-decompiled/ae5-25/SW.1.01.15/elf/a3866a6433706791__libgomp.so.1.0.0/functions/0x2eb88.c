@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_self、coprocessor_movefromRt 的调用。
+// 功能：实现 omp_capture_affinity：处理相关业务逻辑；调用 pthread_self、coprocessor_movefromRt、FUN_0002e7c8，操作全局量 DAT_00042234，根据条件分支处理，读写参数对象字段。
 // 名称：omp_capture_affinity
 // 地址：0x2eb88
 // 组件：libgomp.so.1.0.0

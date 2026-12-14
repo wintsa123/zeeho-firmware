@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avrcp_request_can_send_now 的调用。
+// 功能：发送 AVRCP VolumeDown 音量减小命令。
 // 名称：lib_avctp_controller_volume_down
 // 地址：0x65384
 // 组件：libbt-ipc.so

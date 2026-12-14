@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::createNode、QSharedPointer 的调用。
+// 功能：QMapNode<SPhoneType,QSharedPointer<SPhoneInfo>>::copy：在目标 QMap 创建节点，复制键、共享指针值并增加其引用计数，复制子节点指针与颜色位。
 // 名称：copy
 // 地址：0xa1142
 // 组件：libsetupviews.so.1.0.0

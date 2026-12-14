@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：保存配置上下文指针
 // 名称：s2n_config_set_ctx
 // 地址：0x49b0f8
 // 组件：libaws-cpp-sdk-core.so

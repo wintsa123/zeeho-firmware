@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 mbedtls_calloc：处理相关业务逻辑；操作全局量 DAT_000536a4，返回处理结果。
 // 名称：mbedtls_calloc
 // 地址：0x236a8
 // 组件：libaiot.so

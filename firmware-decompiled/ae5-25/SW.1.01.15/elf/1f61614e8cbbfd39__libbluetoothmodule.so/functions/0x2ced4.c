@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SCO 开启时的 CP 通话检查：打印日志后调用 btPhoneToggleHandsfree(this)，把蓝牙电话音频切到手机端。
 // 名称：scoOnCheckCPCallState
 // 地址：0x2ced4
 // 组件：libbluetoothmodule.so

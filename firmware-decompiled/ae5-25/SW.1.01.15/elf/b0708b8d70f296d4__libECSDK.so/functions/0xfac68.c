@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_system_error 的调用。
+// 功能：实现 unlock：执行同步、等待或加解锁操作；调用 __throw_system_error、pthread_mutex_unlock，根据条件分支处理，返回处理结果。
 // 名称：unlock
 // 地址：0xfac68
 // 组件：libECSDK.so

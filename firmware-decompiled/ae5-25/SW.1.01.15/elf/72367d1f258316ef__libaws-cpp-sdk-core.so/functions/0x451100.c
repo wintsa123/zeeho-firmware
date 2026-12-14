@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_clean_up 的调用。
+// 功能：清理 HPACK 上下文：销毁动态表哈希索引并释放相关内存
 // 名称：aws_hpack_context_clean_up
 // 地址：0x451100
 // 组件：libaws-cpp-sdk-core.so

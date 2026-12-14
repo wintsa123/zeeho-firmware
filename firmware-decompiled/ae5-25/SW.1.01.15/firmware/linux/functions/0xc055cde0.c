@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 puts_queue 的调用。
+// 功能：功能键序列生成：按键值查 F 键码表，写入 ESC [ 或 ESC O 前缀与后续字符并 puts_queue 输出。
 // 名称：k_fn.part.0
 // 地址：0xc055cde0
 // 组件：Linux

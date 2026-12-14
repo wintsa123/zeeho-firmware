@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_by_handle 的调用。
+// 功能：实现 CHME_GetConHandle：解析输入并执行相应处理流程；调用 dm_acl_find_by_handle、__stack_chk_fail，根据条件分支处理。
 // 名称：CHME_GetConHandle
 // 地址：0x26ce90
 // 组件：libGbtsTask.so

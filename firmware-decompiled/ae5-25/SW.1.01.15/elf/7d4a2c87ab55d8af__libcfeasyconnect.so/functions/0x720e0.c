@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：倒车辅助指示灯：把参数透传到 UI 槽 +0x458。
 // 名称：slots_lamp_reverse_assist
 // 地址：0x720e0
 // 组件：libcfeasyconnect.so

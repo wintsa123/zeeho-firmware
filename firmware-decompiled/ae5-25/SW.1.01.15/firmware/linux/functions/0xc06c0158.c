@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、ipv6_skip_exthdr 的调用。
+// 功能：校验入站MLD报文：用ipv6_skip_exthdr定位ICMPv6头，skb_checksum_trimmed验证校验和，并检查MLD类型与长度。
 // 名称：ipv6_mc_check_mld
 // 地址：0xc06c0158
 // 组件：Linux

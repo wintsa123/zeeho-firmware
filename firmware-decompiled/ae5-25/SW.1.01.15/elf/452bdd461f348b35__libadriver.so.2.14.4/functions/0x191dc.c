@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 control：处理相关业务逻辑；调用 SpAdcWithAec::control，操作全局量 LAB_00018264，返回处理结果。
 // 名称：control
 // 地址：0x191dc
 // 组件：libadriver.so.2.14.4

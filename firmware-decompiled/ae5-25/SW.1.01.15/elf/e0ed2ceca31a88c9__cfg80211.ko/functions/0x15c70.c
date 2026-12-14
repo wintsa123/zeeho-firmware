@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cancel_work_sync、cancel_delayed_work_sync 的调用。
+// 功能：实现 regulatory_exit：处理相关业务逻辑；调用 cancel_work_sync、cancel_delayed_work_sync、rtnl_lock、FUN_00013958、rtnl_unlock，操作全局量 DAT_0003531c、DAT_00035370，根据条件分支处理，包含循环遍历。
 // 名称：regulatory_exit
 // 地址：0x15c70
 // 组件：cfg80211.ko

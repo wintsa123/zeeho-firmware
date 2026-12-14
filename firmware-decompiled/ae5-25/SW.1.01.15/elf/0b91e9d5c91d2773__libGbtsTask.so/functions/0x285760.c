@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrPmemAlloc 的调用。
+// 功能：实现 L2CA_MergeConfigPtrs：复制、移动或整理数据；调用 ap_is_log_enable、get_log_level、__android_log_print、CsrPmemAlloc、__stack_chk_fail，使用字符串 "%s"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：L2CA_MergeConfigPtrs
 // 地址：0x285760
 // 组件：libGbtsTask.so

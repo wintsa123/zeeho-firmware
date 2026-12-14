@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、EVP_PKEY_missing_parameters 的调用。
+// 功能：实现 EVP_PKEY_derive_set_peer：设置、写入或发送数据；调用 ERR_put_error、EVP_PKEY_missing_parameters、EVP_PKEY_cmp_parameters、EVP_PKEY_free、EVP_PKEY_up_ref，使用字符串 "crypto/evp/pmeth_fn.c"，根据条件分支处理，读写参数对象字段。
 // 名称：EVP_PKEY_derive_set_peer
 // 地址：0x110354
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、QByteArray::append 的调用。
+// 功能：QByteArray 追加字符的辅助函数：引用入参数据块后追加一个字符，把结果数据指针写入输出并增加引用计数，最后析构临时对象。
 // 名称：FUN_00084e88
 // 地址：0x84e88
 // 组件：libsetupviews.so.1.0.0

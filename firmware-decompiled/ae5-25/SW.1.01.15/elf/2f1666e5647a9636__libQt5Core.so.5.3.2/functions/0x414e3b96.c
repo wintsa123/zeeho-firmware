@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 append 的调用。
+// 功能：实现 prepend：处理相关业务逻辑；调用 QByteArray::prepend、FUN_414d5462、append、FUN_414d7bbc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：prepend
 // 地址：0x414e3b96
 // 组件：libQt5Core.so.5.3.2

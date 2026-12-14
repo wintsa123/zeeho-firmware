@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、__nlmsg_put 的调用。
+// 功能：构造并多播 xfrm 地址映射通知：填消息头与映射属性，发送失败时释放 skb。
 // 名称：xfrm_send_mapping
 // 地址：0xc0692f5c
 // 组件：Linux

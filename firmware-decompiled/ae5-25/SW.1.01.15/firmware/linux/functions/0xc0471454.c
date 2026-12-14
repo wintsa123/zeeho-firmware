@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_empty、d_alloc 的调用。
+// 功能：shmem 重命名：校验 rename 标志，处理目标存在与目录替换、nlink 更新及 dentry 重排。
 // 名称：shmem_rename2
 // 地址：0xc0471454
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EqMatcher 的调用。
+// 功能：构造并返回 std::string 的相等匹配器 EqMatcher<std::string>。
 // 名称：Eq<std::__cxx11::string>
 // 地址：0xbf800
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_set_crystal_cap 的调用。
+// 功能：实现 phydm_cfo_tracking_reset：清理、释放相关资源或注销对象；调用 printk、phydm_set_crystal_cap、val、odm_set_bb_reg，使用字符串 "%s%sRTW: [PHYDM] %s ======> "，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_cfo_tracking_reset
 // 地址：0xd9414
 // 组件：8733bs.ko

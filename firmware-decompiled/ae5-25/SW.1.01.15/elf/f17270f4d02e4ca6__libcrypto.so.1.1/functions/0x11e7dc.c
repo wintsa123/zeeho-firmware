@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、CRYPTO_malloc 的调用。
+// 功能：实现 CRYPTO_ocb128_copy_ctx：复制、移动或整理数据；调用 memcpy、CRYPTO_malloc、ERR_put_error，使用字符串 "crypto/modes/ocb128.c"，根据条件分支处理，读写参数对象字段。
 // 名称：CRYPTO_ocb128_copy_ctx
 // 地址：0x11e7dc
 // 组件：libcrypto.so.1.1

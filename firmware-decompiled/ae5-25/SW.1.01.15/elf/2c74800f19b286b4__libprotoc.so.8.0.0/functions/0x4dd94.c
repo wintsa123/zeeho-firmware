@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、std::__detail::_Prime_rehash_policy::_M_need_rehash 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __aeabi_uidivmod、operator_new、std::__detail::_Prime_rehash_policy::_M_need_rehash、_M_rehash，操作全局量 LAB_0004de9c、LAB_0004de4e，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0004dd94
 // 地址：0x4dd94
 // 组件：libprotoc.so.8.0.0

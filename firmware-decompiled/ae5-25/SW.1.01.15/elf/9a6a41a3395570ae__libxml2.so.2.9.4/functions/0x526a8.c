@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fwrite、fopen64 的调用。
+// 功能：实现 xmlMemDisplayLast：处理相关业务逻辑；调用 fwrite、compiled、fopen64、fclose，使用字符串 "Memory list not compiled (MEM_LIST not define…"，根据条件分支处理。
 // 名称：xmlMemDisplayLast
 // 地址：0x526a8
 // 组件：libxml2.so.2.9.4

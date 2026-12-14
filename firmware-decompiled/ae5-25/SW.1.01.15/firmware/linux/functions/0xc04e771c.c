@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_sb_destroy、kill_block_super 的调用。
+// 功能：块设备式 FUSE 挂载销毁回调：执行 fuse_sb_destroy 清理连接，再调用 kill_block_super 释放超级块。
 // 名称：fuse_kill_sb_blk
 // 地址：0xc04e771c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_4154a3d4、__assert_fail、HB_KhmerAttributes，使用字符串 "i == boundary"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_4154aa40
 // 地址：0x4154aa40
 // 组件：libQt5Core.so.5.3.2

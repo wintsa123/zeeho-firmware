@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断 Aws::Crt::basic_string_view<char >→std::vector<Aws::Crt::basic_string_view<char >, Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char > > > 是否使用内嵌的单桶缓冲：比较传入桶指针（或 _M_buckets）与 &_M_single_bucket 是否相等。
 // 名称：_M_uses_single_bucket
 // 地址：0x3ce112
 // 组件：libaws-cpp-sdk-core.so

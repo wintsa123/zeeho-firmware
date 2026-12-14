@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：查询 PHY 设备的统计/自检字符串数：加锁调用 phydev->drv 的 get_sset_count 回调并解锁返回。
 // 名称：phy_get_sset_count
 // 地址：0xc062b300
 // 组件：Linux

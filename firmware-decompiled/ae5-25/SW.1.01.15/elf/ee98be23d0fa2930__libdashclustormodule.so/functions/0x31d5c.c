@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothModule::btGetBondedDevicelist、prepend 的调用。
+// 功能：api_btPhone_getpairedlist，把 BlueToothModule::btGetBondedDevicelist 返回的已绑定设备组装成 QList<_BtBondedDeviceInfo> 返回，并逐条打印名称/MAC 日志；列表为空时重置连接状态并发出 m_signal_btConnectStatus。
 // 名称：api_btPhone_getpairedlist
 // 地址：0x31d5c
 // 组件：libdashclustormodule.so

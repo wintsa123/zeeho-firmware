@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Malloc 的调用。
+// 功能：Aws::New<SymmetricCryptoBufSrc>：用 Aws::Malloc 申请 0x44 字节，在原址 placement new 构造输入解密缓冲流，转发 istream/cipher/mode/blockSize 参数并返回指针。
 // 名称：New<Aws::Utils::Crypto::SymmetricCryptoBufSrc,std::istream&,Aws::Utils::Crypto::SymmetricCipher&,Aws::Utils::Crypto::CipherMode&,unsigned_int&>
 // 地址：0x352690
 // 组件：libaws-cpp-sdk-core.so

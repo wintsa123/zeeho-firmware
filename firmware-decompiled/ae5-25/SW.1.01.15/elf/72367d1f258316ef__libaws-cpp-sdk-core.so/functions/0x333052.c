@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、recursive_mutex::lock 的调用。
+// 功能：锁定或解锁 unique_lock 持有的递归互斥量并维护 owns 标志
 // 名称：lock
 // 地址：0x333052
 // 组件：libaws-cpp-sdk-core.so

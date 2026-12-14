@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、Send_HCI_Reject_Synchronous_Connection 的调用。
+// 功能：实现 dm_sync_hci_conn_request：执行同步、等待或加解锁操作；调用 ap_is_log_enable、get_log_level、__android_log_print、FUN_0025a46c、FUN_00259ea8，使用字符串 "dm_sync_hci_conn_request"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：dm_sync_hci_conn_request
 // 地址：0x25aa48
 // 组件：libGbtsTask.so

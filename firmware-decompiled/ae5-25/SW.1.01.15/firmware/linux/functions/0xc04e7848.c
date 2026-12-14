@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的销毁路径（fuse_destroy_inode），调用 software_udf、call_rcu_sched。
+// 功能：释放 fuse_inode：检查写文件与写回请求链表应为空，释放预分配 forget 请求，并通过 call_rcu_sched 延迟释放 inode 内存。
 // 名称：fuse_destroy_inode
 // 地址：0xc04e7848
 // 组件：Linux

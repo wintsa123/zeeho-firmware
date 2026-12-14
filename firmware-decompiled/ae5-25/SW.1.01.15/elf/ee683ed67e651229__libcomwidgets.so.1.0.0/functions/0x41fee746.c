@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：QtPrivate::QMetaTypeFunctionHelper<QSequentialIterableImpl,true>::Create：operator_new(0x38) 分配对象，源为空时清零，否则按 dword 复制 0x38 字节。
 // 名称：Create
 // 地址：0x41fee746
 // 组件：libcomwidgets.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：pfifo_fast 出队：根据最高优先级活动 band 取出链表首 skb，更新该 band 计数并在空队列时清除活动位，同时更新 qdisc 的 qlen、backlog 字节数与包数统计，返回 skb。
 // 名称：pfifo_fast_dequeue
 // 地址：0xc063d488
 // 组件：Linux

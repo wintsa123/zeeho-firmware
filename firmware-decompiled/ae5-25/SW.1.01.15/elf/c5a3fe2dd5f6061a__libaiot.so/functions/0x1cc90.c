@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_sprintf、core_global_alink_id_next 的调用。
+// 功能：实现 _ota_publish_base：设置、写入或发送数据；调用 core_sprintf、core_global_alink_id_next、core_int2str、strlen、aiot_mqtt_pub，使用字符串 "%s/%s/%s"，并访问全局量 DAT_00039116，根据条件分支处理。
 // 名称：_ota_publish_base
 // 地址：0x1cc90
 // 组件：libaiot.so

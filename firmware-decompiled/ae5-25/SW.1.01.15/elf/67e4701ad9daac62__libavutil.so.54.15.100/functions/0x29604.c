@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_opt_find2、av_opt_is_set_to_default 的调用。
+// 功能：实现 av_opt_is_set_to_default_by_name：设置、写入或发送数据；调用 av_opt_find2、av_opt_is_set_to_default，根据条件分支处理，返回处理结果。
 // 名称：av_opt_is_set_to_default_by_name
 // 地址：0x29604
 // 组件：libavutil.so.54.15.100

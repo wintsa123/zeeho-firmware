@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Autolock::Autolock、std::__throw_length_error 的调用。
+// 功能：向工作队列投递任务：加锁后将 WorkItem 的 QSharedPointer 压入 deque 尾部，按需扩展节点块或数据数组，最后释放信号量唤醒工作线程。
 // 名称：queueWork
 // 地址：0x41f97f5c
 // 组件：libappframework.so.1.0.0

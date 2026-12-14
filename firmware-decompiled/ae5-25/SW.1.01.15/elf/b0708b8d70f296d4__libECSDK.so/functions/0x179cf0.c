@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、Value 的调用。
+// 功能：实现 nullSingleton：初始化全局对象并登记析构回调；调用 Json::Value::nullSingleton、DataMemoryBarrier、__cxa_guard_acquire、Value、__cxa_guard_release，操作全局量 DAT_0036ef90、DAT_0036ef98，根据条件分支处理，返回处理结果。
 // 名称：nullSingleton
 // 地址：0x179cf0
 // 组件：libECSDK.so

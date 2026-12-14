@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qCleanupResources_ae4i 的调用。
+// 功能：资源清理包装：调用 qCleanupResources_ae4i 注销资源后原样返回入参 param_1（静态析构辅助）。
 // 名称：FUN_0017c3ac
 // 地址：0x17c3ac
 // 组件：libdashclustoractivity.so

@@ -9,7 +9,7 @@
     "external": 10,
     "entries": 26,
     "functions": 16,
-    "unconfirmed": 2,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -147,9 +147,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10598.c",
-      "sha256": "616f0b1989f1b614e014ce91be35e743611ac8a85166dcfc8d369eb1b8f90583",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5e11ac65a3f45ecead27f47a756331927d5bd803554c5462cb39144dd3262821",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_000105d6、LAB_0001064c；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x106f0",
@@ -157,9 +158,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x106f0.c",
-      "sha256": "9f0bdfd35af068149ca089b19348e722937686642e95aac6be960510b7fe6c8d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a664a0e18f545cc3425134c40f791dadb40c611e4bb8285feb2d5765267e77c1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 calloc、tslib_parse_vars、free；操作全局量 PTR_FUN_00010598_1_00020ee0、DAT_00020eec；根据条件分支处理"
     },
     {
       "address": "0x10a30",

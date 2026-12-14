@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：从IPv4头提取xfrm解码信息：设置flowi4的proto/tos及地址到skb secpath，供xfrm策略查找。
 // 名称：xfrm4_extract_header
 // 地址：0xc0689240
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 toHsl、lightness 的调用。
+// 功能：实现 lightness：处理相关业务逻辑；调用 QColor::lightness、toHsl，根据条件分支处理，返回处理结果。
 // 名称：lightness
 // 地址：0x41b61358
 // 组件：libQt5Gui.so.5.3.2

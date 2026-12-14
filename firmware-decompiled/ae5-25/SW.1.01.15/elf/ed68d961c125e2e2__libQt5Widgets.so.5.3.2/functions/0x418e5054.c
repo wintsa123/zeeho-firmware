@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::sender、QMetaObject::cast 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QObject::sender、QMetaObject::cast、FUN_418d7216、FUN_418db38e、FUN_418e4c0c，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_418e5054
 // 地址：0x418e5054
 // 组件：libQt5Widgets.so.5.3.2

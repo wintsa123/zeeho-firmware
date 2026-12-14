@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、OBJ_obj2nid 的调用。
+// 功能：实现 CMS_RecipientInfo_decrypt：处理相关业务逻辑；调用 ERR_put_error、OBJ_obj2nid、AES_set_decrypt_key、CRYPTO_malloc、AES_unwrap_key，使用字符串 "crypto/cms/cms_env.c"，并访问全局量 LAB_0009c052，根据条件分支处理。
 // 名称：CMS_RecipientInfo_decrypt
 // 地址：0x9bf90
 // 组件：libcrypto.so.1.1

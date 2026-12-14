@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a217c、FUN_0039b90c。
+// 功能：调用器：取捕获上下文（3a217c/3a2d08+3a2d20）并调用 39b90c，把 Outcome<HttpResponse> 搬入 AmazonWebServiceResult<JsonValue>。
 // 名称：FUN_003a081c
 // 地址：0x3a081c
 // 组件：libaws-cpp-sdk-core.so

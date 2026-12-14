@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__pskb_pull_tail 的调用。
+// 功能：初始化 TSO 分段状态：解析 skb 网络头/传输头偏移，循环跳过 VLAN 标签，判定 IPv4/IPv6 并设置 tso->ipv6，取 TCP 序号与头部长度，计算首段数据指针和长度，必要时从 frag_list 取分片。
 // 名称：tso_start
 // 地址：0xc0639e98
 // 组件：Linux

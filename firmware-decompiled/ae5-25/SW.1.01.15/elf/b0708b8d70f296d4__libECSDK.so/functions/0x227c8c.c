@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 DES_encrypt1：转换、编码或序列化数据；根据条件分支处理，使用常量 0xf0f0f0f、0xffff、0x33333333。
 // 名称：DES_encrypt1
 // 地址：0x227c8c
 // 组件：libECSDK.so

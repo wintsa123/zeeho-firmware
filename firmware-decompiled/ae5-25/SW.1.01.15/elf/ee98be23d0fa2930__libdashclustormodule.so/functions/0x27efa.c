@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dashclutorModule_dialog、DashClustorModule::dashclustor_get_dataFromMCU 的调用。
+// 功能：数据刷新入口：刷新对话框并执行 MCU 数据收发。
 // 名称：dashclustor_data
 // 地址：0x27efa
 // 组件：libdashclustormodule.so

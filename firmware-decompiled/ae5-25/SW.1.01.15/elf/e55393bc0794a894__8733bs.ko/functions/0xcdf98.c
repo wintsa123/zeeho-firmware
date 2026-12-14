@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 phydm_get_signal_quality：执行同步、等待或加解锁操作；根据条件分支处理，读写参数对象字段，使用常量 0x1900、0x2e8ba2e9，返回处理结果。
 // 名称：phydm_get_signal_quality
 // 地址：0xcdf98
 // 组件：8733bs.ko

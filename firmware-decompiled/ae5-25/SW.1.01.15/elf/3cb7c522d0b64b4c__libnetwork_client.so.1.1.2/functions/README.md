@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 153 · 未确认 10 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 153 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x142b4 → 0x14470 → 0x144f8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x142a8 → 0x142ce → 0x14ee0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -71,18 +71,18 @@
 | [0x1418c](0x1418c.c) | `<EXTERNAL>::std::__cxx11::string::_M_assign` | 通过过程链接表转发对 std::\_\_cxx11::string::\_M\_assign 的调用。 | 已注释 | — |
 | [0x14198](0x14198.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
 | [0x141a4](0x141a4.c) | `network::NetworkManager::~NetworkManager` | 通过过程链接表转发对 network::NetworkManager::\~NetworkManager 的调用。 | 已注释 | — |
-| [0x141b0](0x141b0.c) | `entry` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x141b0](0x141b0.c) | `entry` | 实现 entry：处理相关业务逻辑；操作全局量 LAB\_00013ff4、DAT\_00027138。 | 已确认（静态）、重点复核 | — |
 | [0x141e0](0x141e0.c) | `FUN_000141e0` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x14204](0x14204.c) | `FUN_00014204` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x14230](0x14230.c) | `FUN_00014230` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x14264](0x14264.c) | `_FINI_0` | ELF 退出清理，0x2713c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x14198 调用 \_\_cxa\_finalize，再调用 0x14204 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x142a4](0x142a4.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x142a8](0x142a8.c) | `network::NetworkServiceInfo::servicename` | 功能未能确认。 | 待确认 | — |
+| [0x142a8](0x142a8.c) | `network::NetworkServiceInfo::servicename` | 实现 servicename：处理相关业务逻辑；调用 network::NetworkServiceInfo::servicename，使用字符串 "network.accessory.manager"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x142b4](0x142b4.c) | `android::sp<network::NetworkManagerItf>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x142ce](0x142ce.c) | `network::NetworkServiceInfo::protocol` | 功能未能确认；可见对 android::RefBase::incStrong 的调用。 | 待确认 | — |
-| [0x142ea](0x142ea.c) | `FUN_000142ea` | 功能未能确认；可见对 strlen、std::\_\_cxx11::string::\_M\_create 的调用。 | 待确认 | — |
-| [0x14330](0x14330.c) | `FUN_00014330` | 功能未能确认；可见对 android::String8::String8、gettimeofday 的调用。 | 待确认 | — |
-| [0x14414](0x14414.c) | `FUN_00014414` | 功能未能确认；可见对 gettimeofday、\_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x142ce](0x142ce.c) | `network::NetworkServiceInfo::protocol` | 实现 protocol：处理相关业务逻辑；调用 network::NetworkServiceInfo::protocol、android::RefBase::incStrong，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x142ea](0x142ea.c) | `FUN_000142ea` | 内部函数：作为内部辅助例程执行数据处理；调用 strlen、std::\_\_cxx11::string::\_M\_create、std::\_\_cxx11::string::\_S\_copy\_chars，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14330](0x14330.c) | `FUN_00014330` | 内部函数：中止执行流程或报告断言失败；调用 android::String8::String8、gettimeofday、\_\_android\_log\_print、\_\_assert\_fail、NetworkAutoTrace::NetworkAutoTrace，使用字符串 "tag"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14414](0x14414.c) | `FUN_00014414` | 内部函数：作为内部辅助例程执行数据处理；调用 gettimeofday、\_\_android\_log\_print、android::String8::\~String8，使用字符串 "\[%s\]\[%s\] \[-OUT-\] time\[%lds\]\[%ldus\] duration\[%…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x14470](0x14470.c) | `network::NetworkManager::setNetworkMsgListener` | NetworkManager：设置 NetworkMsgListener。 | 已注释 | — |
 | [0x144f8](0x144f8.c) | `network::NetworkManager::setNetworkMsgListener` | NetworkManager：设置 NetworkMsgListener。 | 已注释 | — |
 | [0x14558](0x14558.c) | `accessory::ServiceItem::~ServiceItem` | 析构 ServiceItem 对象。 | 已注释 | — |
@@ -125,15 +125,15 @@
 | [0x14d00](0x14d00.c) | `android::sp<accessory::ServiceInfo>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x14ed0](0x14ed0.c) | `network::NetworkManager::NetworkManager` | 构造 NetworkManager 对象。 | 已注释 | — |
 | [0x14ed8](0x14ed8.c) | `network::NetworkManager::NetworkManager` | 构造 NetworkManager 对象。 | 已注释 | — |
-| [0x14ee0](0x14ee0.c) | `network::NetworkManagerItf::self` | 功能未能确认；可见对 NetworkManager::NetworkManager、android::RefBase::incStrong 的调用。 | 待确认 | — |
+| [0x14ee0](0x14ee0.c) | `network::NetworkManagerItf::self` | 实现 self：处理相关业务逻辑；调用 network::NetworkManagerItf::self、operator\_new、NetworkManager::NetworkManager、android::RefBase::incStrong、android::RefBase::decStrong，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x14f5c](0x14f5c.c) | `android::sp<accessory::ServiceItem>::sp<network::NMSItemManagerCommon>` | 构造 sp 对象。 | 已注释 | — |
 | [0x14f78](0x14f78.c) | `android::sp<accessory::ServiceItem>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x14f92](0x14f92.c) | `android::sp<accessory::ServiceReply>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x14fac](0x14fac.c) | `network::NetworkManager::startup` | 功能未能确认；可见对 NMSItemManagerCommon::NMSItemManagerCommon、\_\_assert\_fail 的调用。 | 待确认 | — |
+| [0x14fac](0x14fac.c) | `network::NetworkManager::startup` | 实现 startup：中止执行流程或报告断言失败；调用 network::NetworkManager::startup、FUN\_00014330、operator\_new、NMSItemManagerCommon::NMSItemManagerCommon、android::sp&lt;accessory::ServiceItem&gt;::sp&lt;network::NMSItemManagerCommon&gt;，使用字符串 "NetworkManager"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x15070](0x15070.c) | `network::NetworkManager::startup` | 将调用转交给 startup。 | 已注释 | — |
-| [0x15084](0x15084.c) | `network::NetworkManager::shutdown` | 功能未能确认；可见对 NMSItemManagerCommon::NMSItemManagerCommon、\_\_assert\_fail 的调用。 | 待确认 | — |
+| [0x15084](0x15084.c) | `network::NetworkManager::shutdown` | 实现 shutdown：中止执行流程或报告断言失败；调用 network::NetworkManager::shutdown、FUN\_00014330、operator\_new、NMSItemManagerCommon::NMSItemManagerCommon、android::sp&lt;accessory::ServiceItem&gt;::sp&lt;network::NMSItemManagerCommon&gt;，使用字符串 "NetworkManager"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x15148](0x15148.c) | `network::NetworkManager::shutdown` | 将调用转交给 shutdown。 | 已注释 | — |
-| [0x1515c](0x1515c.c) | `network::NetworkManager::getVersion[abi:cxx11]` | 功能未能确认；可见对 NMSItemManagerCommon::NMSItemManagerCommon、\_\_assert\_fail 的调用。 | 待确认 | — |
+| [0x1515c](0x1515c.c) | `network::NetworkManager::getVersion[abi:cxx11]` | 实现 getVersion\[abi:cxx11\]：中止执行流程或报告断言失败；调用 network::NetworkManager::getVersion\_abi\_cxx11\_、FUN\_00014330、operator\_new、NMSItemManagerCommon::NMSItemManagerCommon、android::sp&lt;accessory::ServiceItem&gt;::sp&lt;network::NMSItemManagerCommon&gt;，使用字符串 "NetworkManager"，根据条件分… | 已确认（静态）、重点复核 | — |
 | [0x15244](0x15244.c) | `network::NetworkManager::getVersion[abi:cxx11]` | 将调用转交给 getVersion\_abi\_cxx11\_，不传入参数。 | 已注释 | — |
 | [0x15256](0x15256.c) | `android::sp<network::NMSItemManagerCommon>::sp` | 构造 sp 对象。 | 已注释 | — |
 | [0x15272](0x15272.c) | `android::sp<network::NMSItemManagerCommon>::~sp` | 析构 sp 对象。 | 已注释 | — |

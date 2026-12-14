@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_set_padding、EVP_aes_256_cbc 的调用。
+// 功能：s2nCBC 密码 aes256 设置解密密钥；入参 param_1、param_2，主要调用 EVP_CIPHER_CTX_set_padding、EVP_aes_256_cbc、EVP_DecryptInit_ex，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00540f28
 // 地址：0x540f28
 // 组件：libaws-cpp-sdk-core.so

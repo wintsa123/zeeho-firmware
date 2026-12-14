@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplicationPrivate::initLocale、QObject::moveToThread 的调用。
+// 功能：实现 init：初始化、分配或创建对象并建立所需关联；调用 QCoreApplication::init、QCoreApplicationPrivate::initLocale、FUN_41574fa4、FUN_4157565c、QObject::moveToThread，操作全局量 DAT_4178d83c、DAT_4178d87c，根据条件分支处理，包含循环遍历。
 // 名称：init
 // 地址：0x4159ace0
 // 组件：libQt5Core.so.5.3.2

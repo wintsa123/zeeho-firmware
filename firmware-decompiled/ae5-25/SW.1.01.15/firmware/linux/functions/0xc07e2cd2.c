@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、sort_extable 的调用。
+// 功能：对内核主异常表按地址排序并打印条目数，便于异常处理时二分查找 fixup。
 // 名称：sort_main_extable
 // 地址：0xc07e2cd2
 // 组件：Linux

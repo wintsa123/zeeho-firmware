@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_00362a54 的操作。
+// 功能：实现 X509_TRUST_set_default：设置、写入或发送数据；操作全局量 DAT_00362a54，返回处理结果。
 // 名称：X509_TRUST_set_default
 // 地址：0x1e8860
 // 组件：libECSDK.so

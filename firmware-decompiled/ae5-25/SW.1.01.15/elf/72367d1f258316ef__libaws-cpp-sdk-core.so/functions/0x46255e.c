@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、getaddrinfo 的调用。
+// 功能：调用 getaddrinfo 解析主机名，转换地址结果并回调通知调用方
 // 名称：aws_default_dns_resolve
 // 地址：0x46255e
 // 组件：libaws-cpp-sdk-core.so

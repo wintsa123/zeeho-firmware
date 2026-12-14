@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::QTimer、InitListModel 的调用。
+// 功能：Wi-Fi 设备页部件初始化：创建定时器、初始化列表模型与视图、选中第 0 行并调用虚表 0x34/0x100 方法。
 // 名称：InitWidget
 // 地址：0x158b54
 // 组件：libdashclustoractivity.so

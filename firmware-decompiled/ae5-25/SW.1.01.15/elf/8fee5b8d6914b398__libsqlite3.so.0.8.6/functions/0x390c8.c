@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_strlike 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002cfcc、sqlite3_strlike、FUN_00020c88、FUN_000356fc、FUN_0002ce20，使用字符串 "sqlite_%"，并访问全局量 DAT_0009a104，根据条件分支处理。
 // 名称：FUN_000390c8
 // 地址：0x390c8
 // 组件：libsqlite3.so.0.8.6

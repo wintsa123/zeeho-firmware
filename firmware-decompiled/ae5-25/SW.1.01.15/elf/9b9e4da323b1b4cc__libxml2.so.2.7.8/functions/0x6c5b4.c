@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual、xmlHashCreate 的调用。
+// 功能：实现 xmlACatalogAdd：设置、写入或发送数据；调用 xmlStrEqual、FUN_0006aca4、xmlHashCreate、xmlHashAddEntry、FUN_0006b7b8，使用字符串 "SYSTEM"，并访问全局量 DAT_000b2998，根据条件分支处理。
 // 名称：xmlACatalogAdd
 // 地址：0x6c5b4
 // 组件：libxml2.so.2.7.8

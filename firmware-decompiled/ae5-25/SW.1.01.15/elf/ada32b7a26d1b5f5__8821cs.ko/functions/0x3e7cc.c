@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__local_bh_enable_ip 的调用。
+// 功能：实现 rtw_camid_free：清理、释放相关资源或注销对象；调用 warn_slowpath_null、__local_bh_enable_ip，使用字符串 "../sdk/wifi/drivers/rtl8821cs/core/rtw_wlan_u…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_camid_free
 // 地址：0x3e7cc
 // 组件：8821cs.ko

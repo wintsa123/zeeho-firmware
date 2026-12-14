@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shash_digest_unaligned 的调用。
+// 功能：shash digest：检查异步标志与地址对齐，直接调用底层 digest 回调或走 shash_digest_unaligned 初始化后 finup。
 // 名称：crypto_shash_digest
 // 地址：0xc05091d8
 // 组件：Linux

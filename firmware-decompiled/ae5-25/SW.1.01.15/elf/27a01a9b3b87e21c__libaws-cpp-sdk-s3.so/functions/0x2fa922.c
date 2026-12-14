@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Rule 的调用。
+// 功能：实现 _Destroy<Aws::S3::Model::Rule>：清理、释放相关资源或注销对象；调用 std::_Destroy<Aws::S3::Model::Rule>、Aws::S3::Model::Rule::~Rule，返回处理结果。
 // 名称：_Destroy<Aws::S3::Model::Rule>
 // 地址：0x2fa922
 // 组件：libaws-cpp-sdk-s3.so

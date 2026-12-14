@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_set_background_fixed 的调用。
+// 功能：实现 png_set_background：设置、写入或发送数据；调用 FUN_00015f8c、png_set_background_fixed，使用字符串 "png_set_background"。
 // 名称：png_set_background
 // 地址：0x1bef0
 // 组件：libpng16.so.16.2.0

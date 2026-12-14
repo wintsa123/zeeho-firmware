@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：按频谱分辨率设置噪声抑制特征提取阈值和最小统计参数。
 // 名称：WebRtcNs_set_feature_extraction_parameters
 // 地址：0x87718
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：刷新无线扩展的 netlink 事件队列：先 rtnl_is_locked 检查，若未持 rtnl 锁则打印告警并 dump_stack；持锁时遍历 per-net 事件队列链表，逐个 skb_dequeue 取出无线事件并用 rtnl_notify 发送到 RTNL 组。
 // 名称：wireless_nlevent_flush
 // 地址：0xc06c8080
 // 组件：Linux

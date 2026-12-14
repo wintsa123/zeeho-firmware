@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_endpoints_parameter_new 的调用。
+// 功能：解析端点参数定义：读取 type、required、default、documentation 等字段并插入参数表；入参 param_1、param_2、param_3、param_4，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0055041c
 // 地址：0x55041c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 gcoHAL_GetOption：查询、读取或获取所需数据；操作全局量 DAT_00055504、DAT_000757dc，返回处理结果。
 // 名称：gcoHAL_GetOption
 // 地址：0x1a080
 // 组件：libGAL.so

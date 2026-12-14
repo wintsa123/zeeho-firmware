@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::TestInfo::type_param、testing::TestInfo::value_param 的调用。
+// 功能：若当前测试定义了类型参数或值参数，则追加输出 ", where TypeParam = ..." 与 "GetParam() = ..." 说明。
 // 名称：FUN_000ac7d4
 // 地址：0xac7d4
 // 组件：libtesting-resources.so

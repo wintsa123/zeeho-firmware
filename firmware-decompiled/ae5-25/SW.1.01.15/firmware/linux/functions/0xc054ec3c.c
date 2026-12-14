@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_reparent、__clk_recalc_accuracies 的调用。
+// 功能：修改 clk_hw 的父时钟：用 clk_reparent 更新 core 的父指针，随后重算精度与速率缓存
 // 名称：clk_hw_reparent
 // 地址：0xc054ec3c
 // 组件：Linux

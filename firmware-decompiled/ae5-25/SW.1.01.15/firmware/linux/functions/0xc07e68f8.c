@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、CARRY4 的调用。
+// 功能：早期释放 memblock 分配的内存：检查地址与大小页对齐并输出警告，随后调用 memblock_remove_range 将区间归还 memblock。
 // 名称：__memblock_free_early
 // 地址：0xc07e68f8
 // 组件：Linux

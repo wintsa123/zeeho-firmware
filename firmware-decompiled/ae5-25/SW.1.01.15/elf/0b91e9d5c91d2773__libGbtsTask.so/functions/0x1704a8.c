@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtAvrcpCtResetPendingMsg、CsrBitCountSparse 的调用。
+// 功能：实现 CsrBtAvrcpCtGetElementAttributesCmdSend：设置、写入或发送数据；调用 CsrBtAvrcpCtResetPendingMsg、CsrBitCountSparse、CsrPmemAlloc、CsrBtAvrcpDataInsertAvctpHeader、CsrBtAvrcpDataInsertAvcCommonHeader，操作全局量 DAT_000f4240、DAT_002fd634，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtAvrcpCtGetElementAttributesCmdSend
 // 地址：0x1704a8
 // 组件：libGbtsTask.so

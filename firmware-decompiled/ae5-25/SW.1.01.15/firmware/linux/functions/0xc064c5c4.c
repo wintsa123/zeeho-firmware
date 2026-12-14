@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nfulnl_flush、instance_put 的调用。
+// 功能：销毁 nfulnl 实例：从哈希链表摘除并置 dying(0xff) 标记，若有待发 skb 则 __nfulnl_flush 刷新，随后 instance_put 递减引用。
 // 名称：__instance_destroy
 // 地址：0xc064c5c4
 // 组件：Linux

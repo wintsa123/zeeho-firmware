@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpu_clock_sample、thread_group_cputime 的调用。
+// 功能：读取目标 task 的 CPU clock：进程时钟汇总线程组时间，线程时钟取单任务采样并转换为 timespec
 // 名称：posix_cpu_clock_get_task
 // 地址：0xc04473f0
 // 组件：Linux

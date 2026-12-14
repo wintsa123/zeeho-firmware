@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lookup_rules_ops_constprop_0、nla_parse 的调用。
+// 功能：处理 RTM_DELRULE：校验消息长度、按 family 查找规则操作集并解析 nlattr，匹配规则属性（动作、表、优先级、iif/oif、src/dst、mark 等）后调用删除回调摘除规则、更新 GOTO 计数、发送 RTM_DELRULE 通知并 RCU 释放规则；未找到返回 -ENOENT。
 // 名称：fib_nl_delrule
 // 地址：0xc063c774
 // 组件：Linux

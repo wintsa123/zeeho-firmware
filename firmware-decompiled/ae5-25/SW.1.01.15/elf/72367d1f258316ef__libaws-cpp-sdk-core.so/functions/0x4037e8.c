@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_event_stream_message_from_buffer、aws_byte_buf_init_copy 的调用。
+// 功能：从输入缓冲区复制并解析 event stream 消息：先用 aws_byte_buf_init_copy 复制整个消息字节，再调用 aws_event_stream_message_from_buffer 解析。
 // 名称：aws_event_stream_message_from_buffer_copy
 // 地址：0x4037e8
 // 组件：libaws-cpp-sdk-core.so

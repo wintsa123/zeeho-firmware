@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_equals、_M_next 的调用。
+// 功能：在 unordered_set<string> 指定桶中按哈希码和键比较查找目标结点的前驱结点，桶为空时返回空指针。
 // 名称：_M_find_before_node
 // 地址：0xd4e02
 // 组件：libtesting-resources.so

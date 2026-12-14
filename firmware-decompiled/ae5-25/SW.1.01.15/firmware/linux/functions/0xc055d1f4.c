@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 handle_diacr、to_utf8 的调用。
+// 功能：Unicode 字符输出核心：若有待组合死键先 handle_diacr，再按 UTF-8 或 8 位控制台模式输出字符；处于死键状态时记录待组合码点。
 // 名称：k_unicode.part.0
 // 地址：0xc055d1f4
 // 组件：Linux

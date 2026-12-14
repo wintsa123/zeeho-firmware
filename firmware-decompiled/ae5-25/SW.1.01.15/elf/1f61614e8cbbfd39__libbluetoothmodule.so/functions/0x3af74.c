@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：查询蓝牙服务是否已使能，返回布尔值。
 // 名称：BTIMPL_IsBtServiceEable
 // 地址：0x3af74
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_node_type、Boolean::Boolean 的调用。
+// 功能：实现 FromPlist：处理相关业务逻辑；调用 PList::Node::FromPlist、plist_get_node_type、operator_new、Boolean::Boolean、Integer::Integer，按多分支选择处理路径，返回处理结果。
 // 名称：FromPlist
 // 地址：0x15f30
 // 组件：libplist++-2.0.so.3.3.0

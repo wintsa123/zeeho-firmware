@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：原子增加引用计数：使用独占访问循环读取旧值、加 1 写回，返回旧值。
 // 名称：FUN_004108d0
 // 地址：0x4108d0
 // 组件：libaws-cpp-sdk-core.so

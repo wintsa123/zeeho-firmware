@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、Utils::DateTime::ToGmtString_abi_cxx11_ 的调用。
+// 功能：AWSAuthEventStreamV4Signer 的 SignEventMessage 实现：对事件流消息执行签名，编码消息头、负载摘要和签名并写回消息缓冲。
 // 名称：SignEventMessage
 // 地址：0x373a4a
 // 组件：libaws-cpp-sdk-core.so

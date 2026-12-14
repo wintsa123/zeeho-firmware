@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 50 · 未确认 10 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 50 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libproperty.so.2.1.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · PropertyLog、PropertyLogWarn。以下功能依据静态注释推断。
+共享库 · whitespace\_cb、PropertyOpen、PropertyClose。以下功能依据静态注释推断。
 
-- [0x11814](functions/0x11814.c) 直接返回，伪代码中未见其他操作。
-- [0x1181a](functions/0x1181a.c) 直接返回，伪代码中未见其他操作。
-- [0x10b44](functions/0x10b44.c) 直接返回，伪代码中未见其他操作。
+- [0x10be8](functions/0x10be8.c) 实现 whitespace\_cb：处理相关业务逻辑；调用 strcmp、strncmp，使用字符串 "html"，并访问全局量 DAT\_0001188f，根据条件分支处理。
+- [0x11018](functions/0x11018.c) 实现 PropertyOpen：中止执行流程或报告断言失败；调用 \_\_assert\_fail、strlen、PropertyLogError、access、PropertyLogWarn，使用字符串 "filename"，并访问全局量 LAB\_00011070，根据条件分支处理。
+- [0x11354](functions/0x11354.c) 实现 PropertyClose：中止执行流程或报告断言失败；调用 \_\_assert\_fail、mxmlDelete、free、PropertyLogWarn、pthread\_mutex\_destroy，使用字符串 "property"，并访问全局量 LAB\_00011462，根据条件分支处理。
 
 ## 调用线索
 

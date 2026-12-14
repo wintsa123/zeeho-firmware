@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：安全尝试解除 tty 流控：持 throttle_mutex，若未 throttle 返回 0，flow_change 不符合则返回 1，否则清标志并调用 driver->unthrottle 返回 0
 // 名称：tty_unthrottle_safe
 // 地址：0xc055785c
 // 组件：Linux

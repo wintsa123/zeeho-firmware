@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __mempcpy 的调用。
+// 功能：实现 pthread_attr_getaffinity_np：处理相关业务逻辑；调用 memset、__mempcpy，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：pthread_attr_getaffinity_np
 // 地址：0x420fed44
 // 组件：libpthread-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。
+// 功能：实现 shutdown：清理、释放相关资源或注销对象；调用 usb::BpUsbManager::shutdown、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readExceptionCode，返回处理结果。
 // 名称：shutdown
 // 地址：0x28c9a
 // 组件：libusb_common.so.2.9.0

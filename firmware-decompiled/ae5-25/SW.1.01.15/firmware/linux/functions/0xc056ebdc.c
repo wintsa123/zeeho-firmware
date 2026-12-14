@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_interruptible、__kmalloc 的调用。
+// 功能：debugfs 写回调：按当前进程匹配调试节点，加锁分配临时缓冲并从用户态拷贝数据，调用 _WriteToNode 写入并唤醒读者。
 // 名称：_DebugFSWrite
 // 地址：0xc056ebdc
 // 组件：Linux

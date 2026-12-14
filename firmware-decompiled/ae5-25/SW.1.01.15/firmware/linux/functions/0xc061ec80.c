@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、skb_put 的调用。
+// 功能：复制 skb 并预留额外头部空间：分配新 skb 后复制线性数据与元信息，为原分片增加页引用计数，支持 fclone 标记。
 // 名称：__pskb_copy_fclone
 // 地址：0xc061ec80
 // 组件：Linux

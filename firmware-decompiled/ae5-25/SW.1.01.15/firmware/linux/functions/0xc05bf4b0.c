@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_err、disableIRQinterrupts 的调用。
+// 功能：处理 USB 主机控制器失效：标记设备状态为 NOTATTACHED、唤醒 hub 清理并打印 "HC died; cleaning up"。
 // 名称：usb_hc_died
 // 地址：0xc05bf4b0
 // 组件：Linux

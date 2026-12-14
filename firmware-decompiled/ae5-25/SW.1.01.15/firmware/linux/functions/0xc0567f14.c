@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x30 处的操作。
+// 功能：/dev/null 的 llseek 实现，调用 no_llseek 返回错误码。
 // 名称：null_lseek
 // 地址：0xc0567f14
 // 组件：Linux

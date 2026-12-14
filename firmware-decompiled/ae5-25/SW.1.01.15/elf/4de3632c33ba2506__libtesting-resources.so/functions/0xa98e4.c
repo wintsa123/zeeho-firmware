@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：DoubleLE：判断 double 值是否小于等于给定上界。
 // 名称：DoubleLE
 // 地址：0xa98e4
 // 组件：libtesting-resources.so

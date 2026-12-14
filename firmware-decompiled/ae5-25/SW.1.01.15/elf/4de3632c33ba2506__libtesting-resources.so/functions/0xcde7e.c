@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、deallocate 的调用。
+// 功能：释放类型参数化测试套件注册表红黑树结点的存储。
 // 名称：_M_put_node
 // 地址：0xcde7e
 // 组件：libtesting-resources.so

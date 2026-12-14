@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_copy_bits 的调用。
+// 功能：xt NFQUEUE target v1：根据配置的队列号、copy_range 与报文协议（IPv4/IPv6 及分片）计算校验和/载荷信息，构造队列裁决码（queue<<16 | NF_QUEUE）返回，进入 nf_queue 排队到用户态。
 // 名称：nfqueue_tg_v1
 // 地址：0xc064e650
 // 组件：Linux

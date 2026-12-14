@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SCT_get_validation_status 的调用。
+// 功能：实现 SCT_validation_status_string：处理相关业务逻辑；调用 SCT_get_validation_status，使用字符串 "not set"，按多分支选择处理路径，返回处理结果。
 // 名称：SCT_validation_status_string
 // 地址：0xa41a0
 // 组件：libcrypto.so.1.1

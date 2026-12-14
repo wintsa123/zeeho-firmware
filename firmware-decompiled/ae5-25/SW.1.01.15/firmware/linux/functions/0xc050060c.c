@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 assoc_array_clear、assoc_array_apply_edit 的调用。
+// 功能：吊销 keyring：调用 assoc_array_clear 清空索引，提交 assoc_array_apply_edit 并把 payload 配额通过 key_payload_reserve 调整为 0。
 // 名称：keyring_revoke
 // 地址：0xc050060c
 // 组件：Linux

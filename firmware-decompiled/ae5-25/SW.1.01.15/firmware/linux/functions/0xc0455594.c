@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_ksym_addr、module_address_lookup 的调用。
+// 功能：按地址解析符号名及所属模块：内核地址通过 kallsyms 索引和压缩表取得，模块地址调用 module_address_lookup。
 // 名称：kallsyms_lookup
 // 地址：0xc0455594
 // 组件：Linux

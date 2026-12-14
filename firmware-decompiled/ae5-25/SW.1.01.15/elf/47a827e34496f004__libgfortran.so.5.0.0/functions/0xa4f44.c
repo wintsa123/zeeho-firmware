@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00024164。
+// 功能：实现 __ieee_arithmetic_MOD_ieee_support_underflow_control_noarg：处理相关业务逻辑；调用 FUN_00024164，根据条件分支处理，返回处理结果。
 // 名称：__ieee_arithmetic_MOD_ieee_support_underflow_control_noarg
 // 地址：0xa4f44
 // 组件：libgfortran.so.5.0.0

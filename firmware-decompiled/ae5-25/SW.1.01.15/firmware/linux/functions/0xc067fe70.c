@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_free、kvfree 的调用。
+// 功能：RCU回调释放trie节点：按节点大小选择kmem_cache_free或kvfree。
 // 名称：__node_free_rcu
 // 地址：0xc067fe70
 // 组件：Linux

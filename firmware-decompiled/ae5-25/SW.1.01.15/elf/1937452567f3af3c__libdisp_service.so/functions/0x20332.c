@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_SetForceDispMode 的调用。
+// 功能：实现 SetForceDispMode：设置、写入或发送数据；调用 dispctrl::DispControl::SetForceDispMode、MID_DISP_SetForceDispMode，返回处理结果。
 // 名称：SetForceDispMode
 // 地址：0x20332
 // 组件：libdisp_service.so

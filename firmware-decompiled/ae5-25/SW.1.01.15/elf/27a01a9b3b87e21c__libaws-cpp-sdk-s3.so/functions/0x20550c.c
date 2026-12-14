@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、Aws::Utils::HashingUtils::HashString 的调用。
+// 功能：实现 GetObjectLockEnabledForName：执行同步、等待或加解锁操作；调用 Aws::S3::Model::ObjectLockEnabledMapper::GetObjectLockEnabledForName、std::__cxx11::string::c_str、Aws::Utils::HashingUtils::HashString、Aws::GetEnumOverflowContainer、Aws::Utils::EnumParseOverflowContainer::Store…
 // 名称：GetObjectLockEnabledForName
 // 地址：0x20550c
 // 组件：libaws-cpp-sdk-s3.so

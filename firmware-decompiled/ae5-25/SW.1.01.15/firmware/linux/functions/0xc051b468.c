@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、bdevname 的调用。
+// 功能：提交单个 bio：更新任务 I/O 统计与块层 trace 事件，开启提交计数后调用 generic_make_request 完成入队。
 // 名称：submit_bio
 // 地址：0xc051b468
 // 组件：Linux

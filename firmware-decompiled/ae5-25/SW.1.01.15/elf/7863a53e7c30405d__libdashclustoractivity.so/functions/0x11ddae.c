@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：QDebug::operator<<(QByteArray const&)：先输出双引号，再输出 QByteArray 内容，再输出双引号并调用 maybeSpace。
 // 名称：operator<<
 // 地址：0x11ddae
 // 组件：libdashclustoractivity.so

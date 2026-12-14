@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 remove_wait_queue、fput 的调用。
+// 功能：释放 poll 等待结构：遍历 poll_wqueues 的页链表，对每项 remove_wait_queue、fput 对应文件，free_pages 归还页；并释放 use-after-free 保护下的引用。
 // 名称：poll_freewait
 // 地址：0xc049e6cc
 // 组件：Linux

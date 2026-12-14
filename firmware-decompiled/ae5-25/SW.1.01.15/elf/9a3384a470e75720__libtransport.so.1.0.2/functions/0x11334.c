@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、__android_log_print 的调用。
+// 功能：实现 tc_destroy：中止执行流程或报告断言失败；调用 __assert_fail、__android_log_print、pthread_join、strerror、close，使用字符串 "NULL != tc_handle"，根据条件分支处理，读写参数对象字段。
 // 名称：tc_destroy
 // 地址：0x11334
 // 组件：libtransport.so.1.0.2

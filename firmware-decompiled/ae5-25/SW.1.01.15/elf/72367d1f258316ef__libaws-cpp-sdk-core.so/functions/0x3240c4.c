@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::size、std::__cxx11::string::append 的调用。
+// 功能：把给定键与值分别 URL 编码后追加到查询串字段，自动补 ? 或 & 分隔符
 // 名称：AddQueryStringParameter
 // 地址：0x3240c4
 // 组件：libaws-cpp-sdk-core.so

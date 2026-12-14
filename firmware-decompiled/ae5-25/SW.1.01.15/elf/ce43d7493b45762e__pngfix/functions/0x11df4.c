@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fputs、fputc 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、fputs、fputc、exit，使用字符串 "Usage: %s {[options] png-file} "，并访问全局量 PTR_s_Tests__optimizes_and_optionally_f_00016ebc，根据条件分支处理。
 // 名称：FUN_00011df4
 // 地址：0x11df4
 // 组件：pngfix

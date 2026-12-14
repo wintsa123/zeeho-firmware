@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_log、FUN_00035420、FUN_0003537c、FUN_00037758、FUN_00035ce8，使用字符串 "Delayed frames seen. Reenabling low delay req…"，并访问全局量 LAB_001130b0，根据条件分支处理。
 // 名称：FUN_00113090
 // 地址：0x113090
 // 组件：libavcodec.so.56.13.100

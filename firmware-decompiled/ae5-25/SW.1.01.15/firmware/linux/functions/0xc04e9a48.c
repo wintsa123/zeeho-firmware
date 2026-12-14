@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：填充 lower 路径：无 lower 层时把路径清零，否则输出 ovl_entry+0x1c 的 lower 挂载与第一层 dentry。
 // 名称：ovl_path_lower
 // 地址：0xc04e9a48
 // 组件：Linux

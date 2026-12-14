@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。
+// 功能：实现 Panel_Tool_READ：查询、读取或获取所需数据；调用 BpDispControl::Panel_Tool_READ、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，返回处理结果。
 // 名称：Panel_Tool_READ
 // 地址：0x1d0c2
 // 组件：libdisp_service.so

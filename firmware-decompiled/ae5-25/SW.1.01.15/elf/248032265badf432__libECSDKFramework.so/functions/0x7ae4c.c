@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 writeCommentBeforeValue、writeIndent 的调用。
+// 功能：Json::BuiltStyledStreamWriter::write：设置输出流并写注释、缩进与值：依次调用 writeCommentBeforeValue、writeIndent、writeValue、writeCommentAfterValueOnSameLine，最后输出换行缓冲。
 // 名称：write
 // 地址：0x7ae4c
 // 组件：libECSDKFramework.so

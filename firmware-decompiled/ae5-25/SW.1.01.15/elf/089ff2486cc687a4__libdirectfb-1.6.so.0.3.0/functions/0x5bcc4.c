@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_derror 的调用。
+// 功能：实现 dfb_surface_pool_prelock：处理相关业务逻辑；调用 direct_messages_derror，使用字符串 "Core/SurfacePool: Could not prelock allocatio…"，并访问全局量 DAT_000c0cf8，根据条件分支处理。
 // 名称：dfb_surface_pool_prelock
 // 地址：0x5bcc4
 // 组件：libdirectfb-1.6.so.0.3.0

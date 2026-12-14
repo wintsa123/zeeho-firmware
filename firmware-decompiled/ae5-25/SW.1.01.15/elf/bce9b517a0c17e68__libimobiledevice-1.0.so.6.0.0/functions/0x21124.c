@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_dict_get_item、plist_copy 的调用。
+// 功能：实现 mobileactivation_get_activation_state：查询、读取或获取所需数据；调用 FUN_00021058、plist_dict_get_item、plist_copy、plist_free，使用字符串 "GetActivationStateRequest"，根据条件分支处理，读写参数对象字段。
 // 名称：mobileactivation_get_activation_state
 // 地址：0x21124
 // 组件：libimobiledevice-1.0.so.6.0.0

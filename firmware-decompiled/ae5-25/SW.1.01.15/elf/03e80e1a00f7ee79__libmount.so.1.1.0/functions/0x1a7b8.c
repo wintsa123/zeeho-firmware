@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_fs_get_target 的调用。
+// 功能：实现 mnt_fs_streq_target：处理相关业务逻辑；调用 mnt_fs_get_target、FUN_00036914，根据条件分支处理，返回处理结果。
 // 名称：mnt_fs_streq_target
 // 地址：0x1a7b8
 // 组件：libmount.so.1.1.0

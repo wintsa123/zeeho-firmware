@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 55 · 未确认 6 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 55 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libmessage_queue.so.2.0.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · threadLoop、sendMessage、sendMessageDelayed。以下功能依据静态注释推断。
+共享库 · threadLoop、stop、waitReady。以下功能依据静态注释推断。
 
-- [0x1175c](functions/0x1175c.c) 将调用转交给 threadLoop。
-- [0x117c0](functions/0x117c0.c) MessageQueue：发送 Message。
-- [0x117f8](functions/0x117f8.c) MessageQueue：发送 MessageDelayed。
+- [0x11744](functions/0x11744.c) 实现 threadLoop：处理相关业务逻辑；调用 service\_utils::MessageQueue::threadLoop、android::Looper::pollOnce，返回处理结果。
+- [0x1179c](functions/0x1179c.c) 实现 stop：清理、释放相关资源或注销对象；调用 service\_utils::MessageQueue::stop、android::Thread::requestExitAndWait、android::RefBase::decStrong，根据条件分支处理，读写参数对象字段，返回处理结果。
+- [0x11900](functions/0x11900.c) 实现 waitReady：执行同步、等待或加解锁操作；调用 service\_utils::MessageQueue::waitReady、usleep、\_\_android\_log\_print，使用字符串 "MessageQueue"，根据条件分支处理，包含循环遍历。
 
 ## 调用线索
 

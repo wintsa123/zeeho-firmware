@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、disableIRQinterrupts 的调用。
+// 功能：debugfs 读回调：按进程匹配节点，等待环形缓冲达到读取量，分批拷入缓冲并复制到用户态，推进读指针、唤醒写者；无记录时打印 debugfs_read: record not found。
 // 名称：_DebugFSRead
 // 地址：0xc056ed38
 // 组件：Linux

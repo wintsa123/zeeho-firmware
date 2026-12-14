@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_error、png_warning 的调用。
+// 功能：实现 png_set_PLTE：设置、写入或发送数据；调用 png_error、png_warning、png_free_data、png_calloc、memcpy，使用字符串 "Invalid palette length"，并访问全局量 LAB_420652f0，根据条件分支处理。
 // 名称：png_set_PLTE
 // 地址：0x42065230
 // 组件：libpng16.so.16.37.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_create_read_struct、_setjmp 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 png_create_read_struct、FUN_00011920、_setjmp、png_set_user_limits、png_set_chunk_cache_max，使用字符串 "1.6.37"，并访问全局量 LAB_00011de4_1，根据条件分支处理。
 // 名称：FUN_00011a94
 // 地址：0x11a94
 // 组件：pngfix

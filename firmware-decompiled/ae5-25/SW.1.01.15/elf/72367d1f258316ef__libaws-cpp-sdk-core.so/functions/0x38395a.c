@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 data 的调用。
+// 功能：AWSPartitions 的 GetPartitionsBlob 实现：返回内置 AWS 分区 JSON 描述的静态字符串数据。
 // 名称：GetPartitionsBlob
 // 地址：0x38395a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、d2i_PKCS12_fp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 fopen、d2i_PKCS12_fp、fclose、FUN_000ae5d0、FUN_000acb4c，使用字符串 "rb"，根据条件分支处理，返回处理结果。
 // 名称：FUN_000ae798
 // 地址：0xae798
 // 组件：wpa_supplicant

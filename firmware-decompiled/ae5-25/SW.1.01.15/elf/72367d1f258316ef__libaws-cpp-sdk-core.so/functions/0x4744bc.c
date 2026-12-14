@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_advance、aws_byte_buf_write_u8 的调用。
+// 功能：将无符号大整数按 ASN.1 DER INTEGER 编码写入字节缓冲
 // 名称：aws_pkcs11_asn1_enc_ubigint
 // 地址：0x4744bc
 // 组件：libaws-cpp-sdk-core.so

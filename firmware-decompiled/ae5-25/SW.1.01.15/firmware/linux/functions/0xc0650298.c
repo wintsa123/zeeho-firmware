@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：销毁 IPv4 路由 dst：若 dst 关联 metrics（+0x14）不是静态 noop_metrics 则递减其引用计数并在归零时 kfree；再把 dst 从当前 CPU 的 uncached_list 中摘除（若在链上）。
 // 名称：ipv4_dst_destroy
 // 地址：0xc0650298
 // 组件：Linux

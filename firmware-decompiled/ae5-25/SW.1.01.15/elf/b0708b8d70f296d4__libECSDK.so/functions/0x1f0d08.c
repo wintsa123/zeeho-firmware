@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_free、sk_pop_free 的调用。
+// 功能：实现 X509_policy_tree_free：清理、释放相关资源或注销对象；调用 sk_free、sk_pop_free、HintPreloadData、X509_free、policy_node_free，操作全局量 DAT_001f0cf9、LAB_001f0d66，根据条件分支处理，包含循环遍历。
 // 名称：X509_policy_tree_free
 // 地址：0x1f0d08
 // 组件：libECSDK.so

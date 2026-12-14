@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、tty_set_termios 的调用。
+// 功能：实现 cfcp_device_uart_config：处理相关业务逻辑；调用 printk、tty_set_termios，使用字符串 "cfcp_device_uart_config"，读写参数对象字段。
 // 名称：cfcp_device_uart_config
 // 地址：0x134ac
 // 组件：rcar-taurus-cfcp.ko

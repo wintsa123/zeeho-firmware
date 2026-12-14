@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_bb_reg、phydm_nbi_enable 的调用。
+// 功能：实现 phydm_dynamic_spur_det_eliminate_8821c：处理相关业务逻辑；调用 odm_set_bb_reg、phydm_nbi_enable、printk、phydm_stop_ic_trx、ODM_delay_us，使用字符串 "%s%sRTW: [PHYDM] Not support dym spur det "，根据条件分支处理，包含循环遍历。
 // 名称：phydm_dynamic_spur_det_eliminate_8821c
 // 地址：0xf8624
 // 组件：8821cs.ko

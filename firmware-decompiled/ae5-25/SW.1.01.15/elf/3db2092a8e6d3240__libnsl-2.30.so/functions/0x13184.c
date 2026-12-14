@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xdr_u_int、xdr_enum 的调用。
+// 功能：实现 xdr_yppushresp_xfr：处理相关业务逻辑；调用 xdr_u_int、xdr_enum，根据条件分支处理，返回处理结果。
 // 名称：xdr_yppushresp_xfr
 // 地址：0x13184
 // 组件：libnsl-2.30.so

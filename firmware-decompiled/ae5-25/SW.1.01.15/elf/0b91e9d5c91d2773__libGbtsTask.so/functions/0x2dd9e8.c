@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListElementAddLast、CsrCmnListSearch 的调用。
+// 功能：实现 CsrBtGattBredrAcceptReqHandler：处理相关业务逻辑；调用 CsrCmnListElementAddLast、CsrCmnListSearch、fsm_32bit_run、CsrStateEventExceptionWithInfo、__stack_chk_fail，使用字符串 "GATT FSM invalid state"，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtGattBredrAcceptReqHandler
 // 地址：0x2dd9e8
 // 组件：libGbtsTask.so

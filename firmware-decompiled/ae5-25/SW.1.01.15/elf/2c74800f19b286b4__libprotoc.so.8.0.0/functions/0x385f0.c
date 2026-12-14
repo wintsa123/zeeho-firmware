@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_widen_init、std::ostream::put 的调用。
+// 功能：实现 InterpretArgument：处理相关业务逻辑；调用 google::protobuf::compiler::CommandLineInterface::InterpretArgument、_M_realloc_insert<std::__cxx11::string_const&>、std::__cxx11::string::_M_construct<char*>、std::__ostream_insert<char,std::char_traits<char>>、_M_widen_init，使用…
 // 名称：InterpretArgument
 // 地址：0x385f0
 // 组件：libprotoc.so.8.0.0

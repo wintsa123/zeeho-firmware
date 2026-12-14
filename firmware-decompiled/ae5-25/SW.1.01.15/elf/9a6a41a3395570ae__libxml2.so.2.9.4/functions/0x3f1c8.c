@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlParserHandlePEReference、xmlParserInputGrow 的调用。
+// 功能：实现 xmlParseElementMixedContentDecl：解析输入并执行相应处理流程；调用 FUN_00037af0、FUN_00035ac8、xmlParserHandlePEReference、xmlParserInputGrow、xmlPopInput，使用字符串 "Element content declaration doesn\'t start an…"，并访问全局量 LAB_0003f298，根据条件分支处理。
 // 名称：xmlParseElementMixedContentDecl
 // 地址：0x3f1c8
 // 组件：libxml2.so.2.9.4

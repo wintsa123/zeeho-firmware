@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrEqZero、CsrBtScDbReadFirst 的调用。
+// 功能：实现 CsrBtScDmHciDeleteStoredLinkKeyCompletePendingS：清理、释放相关资源或注销对象；调用 CsrBtBdAddrEqZero、CsrBtScDbReadFirst、CsrBtCmScDmRemoveDeviceReq、CsrBtScDbRemove、CsrBtScScDbClose，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScDmHciDeleteStoredLinkKeyCompletePendingS
 // 地址：0x186708
 // 组件：libGbtsTask.so

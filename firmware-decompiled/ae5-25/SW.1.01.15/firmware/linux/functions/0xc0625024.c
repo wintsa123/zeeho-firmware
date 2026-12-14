@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __skb_tx_hash 的调用。
+// 功能：为 skb 选择发送队列：读取 skb 已有 queue_mapping 与设备队列配置，结合 XPS 映射和 __skb_tx_hash 计算哈希，校验队列索引不越界并写回 skb。
 // 名称：__netdev_pick_tx
 // 地址：0xc0625024
 // 组件：Linux

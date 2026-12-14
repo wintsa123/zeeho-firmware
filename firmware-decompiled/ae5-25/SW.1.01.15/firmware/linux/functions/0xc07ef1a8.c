@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rhashtable_init、register_net_sysctl 的调用。
+// 功能：初始化网络命名空间的 IPv4 分片状态：设置分片阈值与超时默认值，初始化分片 rhashtable 并注册 sysctl 表，失败时释放。
 // 名称：ipv4_frags_init_net
 // 地址：0xc07ef1a8
 // 组件：Linux

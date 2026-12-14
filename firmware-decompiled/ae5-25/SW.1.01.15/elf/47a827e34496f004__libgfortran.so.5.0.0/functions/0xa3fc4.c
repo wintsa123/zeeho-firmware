@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sigemptyset、sigaction 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00022ab8、FUN_000993ec、sigemptyset、sigaction、posix_spawn，使用字符串 "/bin/sh"，并访问全局量 DAT_000c4954，根据条件分支处理。
 // 名称：FUN_000a3fc4
 // 地址：0xa3fc4
 // 组件：libgfortran.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_release 的调用。
+// 功能：清理数组列表：先确认列表有效，存在分配器与数据指针时释放底层存储，再将列表头清零
 // 名称：FUN_0044ad1a
 // 地址：0x44ad1a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、ATOMIC_READ 的调用。
+// 功能：实现 rtw_get_ap_info：查询、读取或获取所需数据；调用 printk、ATOMIC_READ、rtw_msleep_os、arm_copy_from_user、rtw_end_of_queue_search，使用字符串 "%s%sRTW: +rtw_get_aplist_info "，并访问全局量 LAB_00077470，根据条件分支处理。
 // 名称：rtw_get_ap_info
 // 地址：0x77324
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：调用处理程序虚表执行指定方向的关闭
 // 名称：aws_channel_handler_shutdown
 // 地址：0x4544cc
 // 组件：libaws-cpp-sdk-core.so

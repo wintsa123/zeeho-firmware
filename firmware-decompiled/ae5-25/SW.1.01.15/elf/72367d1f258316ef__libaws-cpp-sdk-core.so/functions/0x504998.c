@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DH_generate_key、__tls_get_addr 的调用。
+// 功能：Diffie-Hellman 密钥交换：生成 DH 临时密钥对；主要调用 DH_generate_key；返回计算结果或状态码。
 // 名称：FUN_00504998
 // 地址：0x504998
 // 组件：libaws-cpp-sdk-core.so

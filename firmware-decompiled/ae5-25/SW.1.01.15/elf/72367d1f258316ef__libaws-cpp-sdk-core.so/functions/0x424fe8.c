@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：获取链表尾哨兵地址（list+8）并断言链表有效。
 // 名称：FUN_00424fe8
 // 地址：0x424fe8
 // 组件：libaws-cpp-sdk-core.so

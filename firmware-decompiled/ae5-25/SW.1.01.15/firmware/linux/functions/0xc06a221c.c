@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、arm_copy_from_user 的调用。
+// 功能：处理接口目的地址设置 ioctl：仅对 SIT 隧道设备有效，从用户态复制请求后构造 IPv6 隧道参数调用隧道 ioctl 设置目的地址，再按名称打开新建隧道设备。
 // 名称：addrconf_set_dstaddr
 // 地址：0xc06a221c
 // 组件：Linux

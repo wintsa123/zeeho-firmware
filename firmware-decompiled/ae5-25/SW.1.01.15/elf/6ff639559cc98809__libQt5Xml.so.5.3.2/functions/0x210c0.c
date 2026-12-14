@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextStream::codec、QString::replace 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QTextStream::codec、FUN_00021d28、FUN_00021b1a、FUN_00021b64、QString::replace，使用字符串 "&amp;"，并访问全局量 LAB_00021100，根据条件分支处理。
 // 名称：FUN_000210c0
 // 地址：0x210c0
 // 组件：libQt5Xml.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tick_check_oneshot_change、ktime_get_update_offsets_now 的调用。
+// 功能：低精度节拍中的 hrtimer 检查：判断是否切换到高精度模式，运行到期队列并处理重触发
 // 名称：hrtimer_run_queues
 // 地址：0xc044549c
 // 组件：Linux

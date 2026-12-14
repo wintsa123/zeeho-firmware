@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strerror 的调用。
+// 功能：实现 core_sysdep_mutex_lock：执行同步、等待或加解锁操作；调用 pthread_mutex_lock、strerror、FUN_0001a44a，使用字符串 "lock mutex failed: - \'%s\' (%d) "，根据条件分支处理。
 // 名称：core_sysdep_mutex_lock
 // 地址：0x1a7a8
 // 组件：libaiot.so

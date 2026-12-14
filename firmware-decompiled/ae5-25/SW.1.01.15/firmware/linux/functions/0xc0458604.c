@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cgroup_add_cftypes 的调用。
+// 功能：以默认层级方式注册 cftype 数组：逐个将 cftype 的 flags 置上 CFTYPE_ONLY_ON_ROOT/DFL 标记位 0x10000，再调用 cgroup_add_cftypes 完成挂载。
 // 名称：cgroup_add_dfl_cftypes
 // 地址：0xc0458604
 // 组件：Linux

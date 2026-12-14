@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_sample_fmt_is_planar、av_samples_copy 的调用。
+// 功能：实现 av_frame_copy：复制、移动或整理数据；调用 av_sample_fmt_is_planar、av_samples_copy、av_pix_fmt_count_planes、av_image_copy，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：av_frame_copy
 // 地址：0x20fd0
 // 组件：libavutil.so.54.15.100

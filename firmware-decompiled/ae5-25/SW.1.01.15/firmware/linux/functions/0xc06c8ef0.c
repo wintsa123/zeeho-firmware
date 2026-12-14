@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 klist_put 的调用。
+// 功能：结束 klist 迭代：若迭代器当前持有节点则调用 klist_put(node, 0) 释放引用，并把当前节点清空为NULL。
 // 名称：klist_iter_exit
 // 地址：0xc06c8ef0
 // 组件：Linux

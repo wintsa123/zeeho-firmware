@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar4 偏移 0xc 处的操作。
+// 功能：回退 iov_iter 已消费的字节数：按迭代器类型反向恢复 count 并回退数组索引/偏移，容错处理 bvec/pipe/kvec 等分支。
 // 名称：iov_iter_revert
 // 地址：0xc053b0f0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：ECSDKHelper::transferOTACheckMode，把 OTA 检查模式枚举映射为对外值。
 // 名称：transferOTACheckMode
 // 地址：0x6316c
 // 组件：libECSDKFramework.so

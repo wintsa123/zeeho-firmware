@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btMalloc、blueware_create_event 的调用。
+// 功能：构造并上报 L2CAP 通道关闭指示事件，把断开原因传给注册回调。
 // 名称：FUN_0005dee0
 // 地址：0x5dee0
 // 组件：libbt-ipc.so

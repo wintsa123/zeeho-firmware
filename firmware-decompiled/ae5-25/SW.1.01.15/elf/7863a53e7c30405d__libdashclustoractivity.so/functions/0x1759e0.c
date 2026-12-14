@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 findNode、QCoreApplication::removeTranslator 的调用。
+// 功能：Translator::ChangeLanguage：在语言映射表 DAT_02137028 中按语言名查找，存在时移除并释放旧 QTranslator，新建 QTranslator 并从 "/tmp/sp/usr/local/share/%1.qm" 加载对应翻译文件后安装到 QCoreApplication。
 // 名称：ChangeLanguage
 // 地址：0x1759e0
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：切换免提与手机听筒音频通道。
 // 名称：BTPhoneIMPL_toggleHandsfree
 // 地址：0x3e53c
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextTable::cellAt、QTextTableCell::row 的调用。
+// 功能：实现 aboutToRemoveCell：清理、释放相关资源或注销对象；调用 QTextCursorPrivate::aboutToRemoveCell、FUN_41b2e422、FUN_41b3c594、QTextTable::cellAt、QTextTableCell::row，操作全局量 LAB_41b3d5ae、LAB_41b3d614，根据条件分支处理，读写参数对象字段。
 // 名称：aboutToRemoveCell
 // 地址：0x41b3d484
 // 组件：libQt5Gui.so.5.3.2

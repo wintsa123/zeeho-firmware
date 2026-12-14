@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_mem_calloc 的调用。
+// 功能：创建 ECC 凭证对象：校验 access key 与 ECC 密钥非空，分配结构、获取密钥对引用、复制 access key 与可选 token 串，失败清理。
 // 名称：aws_credentials_new_ecc
 // 地址：0x410ddc
 // 组件：libaws-cpp-sdk-core.so

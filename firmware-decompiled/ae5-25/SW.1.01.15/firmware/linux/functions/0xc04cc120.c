@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kmem_cache_alloc 的调用。
+// 功能：懒分配 kernfs 节点的 inode 属性结构：持 kernfs mutex 检查 node->iattr，未分配则从 _DAT_c08424b0 slab 分配，复制 node 的 uid/gid 模式信息，把当前时间写入 atime/mtime/ctime，并初始化 xattr 链表头；返回 iattr 指针或 NULL。
 // 名称：kernfs_iattrs
 // 地址：0xc04cc120
 // 组件：Linux

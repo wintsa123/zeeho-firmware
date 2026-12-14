@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XOSAL::Mutex::lock、XOSAL::RemoteCall::allocParameter 的调用。
+// 功能：实现 control：处理相关业务逻辑；调用 video::ClientUiRender::control、XOSAL::Mutex::lock、XOSAL::RemoteCall::allocParameter、LogPrint、exit，使用字符串 "<4>[video][%s %s %s %d] BUG:"，根据条件分支处理，返回处理结果。
 // 名称：control
 // 地址：0x14160
 // 组件：libvideo.so

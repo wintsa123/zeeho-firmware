@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的设置路径（clk_set_rate_range），调用 clk_prepare_lock、clk_core_set_rate_nolock、clk_prepare_unlock。
+// 功能：设置时钟频率范围：句柄为空返回 0；若下限 min 大于上限 max 则打印参数告警并返回 -EINVAL；否则持 prepare 锁，范围未变化直接返回 0，变化则把 clk+0xc/+0x10 的 min/max 更新为新值并以 core 当前 rate（core+0x24）调用 clk_core_set_rate_nolock 按新范围重新约束频率，返回其结果并解锁。
 // 名称：clk_set_rate_range
 // 地址：0xc054e604
 // 组件：Linux

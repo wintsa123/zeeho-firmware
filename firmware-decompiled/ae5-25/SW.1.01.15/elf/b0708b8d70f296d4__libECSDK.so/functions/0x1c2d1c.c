@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_set_word、BN_CTX_start 的调用。
+// 功能：实现 bn_mul_fixed_top：处理相关业务逻辑；调用 BN_set_word、BN_CTX_start、BN_CTX_get、bn_expand2、bn_mul_comba8，操作全局量 LAB_001c2d48、LAB_001c2d92，根据条件分支处理，返回处理结果。
 // 名称：bn_mul_fixed_top
 // 地址：0x1c2d1c
 // 组件：libECSDK.so

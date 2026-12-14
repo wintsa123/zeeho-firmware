@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocate、qBadAlloc 的调用。
+// 功能：QVector<QPoint>::reallocData：按新长度重分配/复用 QPoint 定长元素数组，复制旧元素并补零新增项，最后释放旧共享块。
 // 名称：reallocData
 // 地址：0xbe4a0
 // 组件：libdashclustoractivity.so

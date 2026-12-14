@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_new、BN_set_word 的调用。
+// 功能：实现 BN_hex2bn：处理相关业务逻辑；调用 FUN_000a5114、BN_new、BN_set_word、FUN_00090b70、OPENSSL_hexchar2int，操作全局量 LAB_00094a0a，根据条件分支处理，包含循环遍历。
 // 名称：BN_hex2bn
 // 地址：0x94920
 // 组件：libcrypto.so.1.1

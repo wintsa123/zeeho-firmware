@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 config_phydm_read_rf_reg_8821c、odm_get_bb_reg 的调用。
+// 功能：实现 config_phydm_switch_bandwidth_8821c：处理相关业务逻辑；调用 config_phydm_read_rf_reg_8821c、odm_get_bb_reg、odm_set_bb_reg、printk、bandwidth，使用字符串 "%s%sRTW: [PHYDM] [%s]: Fail to switch bandwid…"，并访问全局量 LAB_000f9360，按多分支选择处理路径。
 // 名称：config_phydm_switch_bandwidth_8821c
 // 地址：0xf932c
 // 组件：8821cs.ko

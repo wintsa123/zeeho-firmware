@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 indexOfMethod、normalizedSignature 的调用。
+// 功能：实现 invokeMethod：解析输入并执行相应处理流程；调用 QMetaObject::invokeMethod、FUN_4159f198、FUN_414e5162、FUN_4159f2c8、FUN_4159f2fa，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，并访问全局量 LAB_4159e9b4，根据条件分支处理。
 // 名称：invokeMethod
 // 地址：0x4159e906
 // 组件：libQt5Core.so.5.3.2

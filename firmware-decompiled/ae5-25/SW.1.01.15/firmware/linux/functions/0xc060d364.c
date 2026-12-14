@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_trylock、vfs_fallocate 的调用。
+// 功能：ashmem shrinker 扫描：遍历全局未固定区间，用 vfs_fallocate 打洞释放页，更新内存统计并返回回收页数。
 // 名称：ashmem_shrink_scan
 // 地址：0xc060d364
 // 组件：Linux

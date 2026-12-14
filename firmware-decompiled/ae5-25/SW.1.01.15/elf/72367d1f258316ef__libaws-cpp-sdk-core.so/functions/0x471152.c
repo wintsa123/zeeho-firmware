@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：用 switch 把 PKCS#11 CK_RV 返回码转换为可读字符串
 // 名称：aws_pkcs11_ckr_str
 // 地址：0x471152
 // 组件：libaws-cpp-sdk-core.so

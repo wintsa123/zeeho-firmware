@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_data、snprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 plist_get_data、malloc、snprintf、modf、FUN_00017644，使用字符串 "false"，并访问全局量 LAB_00015a04，按多分支选择处理路径。
 // 名称：FUN_00015918
 // 地址：0x15918
 // 组件：libplist.so

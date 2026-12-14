@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 iVar3 + 0x10 处的函数指针间接调用。
+// 功能：调用已注册控制台驱动输出一段文本：遍历 console_drivers，按控制台标志和级别筛选后调用驱动 write 回调。
 // 名称：call_console_drivers.constprop.0
 // 地址：0xc043cf6c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把SIT隧道插入对应哈希桶：按local与remote地址计算桶号并挂链，更新隧道链路。
 // 名称：ipip6_tunnel_link
 // 地址：0xc06bcc90
 // 组件：Linux

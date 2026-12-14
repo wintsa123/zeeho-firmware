@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 forward_as_tuple<std::__cxx11::string>：处理相关业务逻辑；调用 std::forward_as_tuple<std::__cxx11::string >、std::forward_as_tuple<std::__cxx11::string>、tuple<std::__cxx11::string&&>::tuple<std::__cxx11::string,true>，返回处理结果。
 // 名称：forward_as_tuple<std::__cxx11::string>
 // 地址：0x17e170
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：worker 线程主循环：清理退出信号，关中断从池中取待执行 work 并 process_one_work，空闲时进入 idle 并定时回收，支持动态创建和销毁 worker。
 // 名称：worker_thread
 // 地址：0xc042c1f0
 // 组件：Linux

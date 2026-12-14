@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wakeup_sta_to_xmit、stop_sta_xmit 的调用。
+// 功能：实现 process_pwrbit_data：解析输入并执行相应处理流程；调用 wakeup_sta_to_xmit、stop_sta_xmit，根据条件分支处理，读写参数对象字段。
 // 名称：process_pwrbit_data
 // 地址：0x4a520
 // 组件：8733bs.ko

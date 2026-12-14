@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_is_valid 的调用。
+// 功能：从 JSON 字符串解析并新建端点规则集对象；入参 param_1、param_2、param_3，主要调用 aws_byte_cursor_is_valid、aws_mem_calloc、FUN_005518f8、aws_ref_count_init，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_endpoints_ruleset_new_from_string
 // 地址：0x551ce8
 // 组件：libaws-cpp-sdk-core.so

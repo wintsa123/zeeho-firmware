@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00220368、AlibabaCloud::OSS::MultipartUploadCryptoContext::MultipartUploadCryptoContext、vector，操作全局量 PTR_FUN_00213d88_1_002734b0，读写参数对象字段。
 // 名称：FUN_001b5268
 // 地址：0x1b5268
 // 组件：libalibabacloud-oss-cpp-sdk.so

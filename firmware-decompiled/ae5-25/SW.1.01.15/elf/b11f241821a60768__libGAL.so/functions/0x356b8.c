@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_Print 的调用。
+// 功能：实现 gcoOS_StackPush：设置、写入或发送数据；调用 FUN_00034d78、gcoOS_Print、ERROR，使用字符串 "ERROR(%s): Trace stack overflow."，根据条件分支处理，包含循环遍历。
 // 名称：gcoOS_StackPush
 // 地址：0x356b8
 // 组件：libGAL.so

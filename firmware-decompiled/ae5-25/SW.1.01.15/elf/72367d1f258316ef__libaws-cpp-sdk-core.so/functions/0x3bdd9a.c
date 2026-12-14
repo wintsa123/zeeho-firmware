@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lower_bound 的调用。
+// 功能：在 map<string,Profile> 中按给定字符串键执行 lower_bound，返回第一个键不小于该键的红黑树节点迭代器。
 // 名称：lower_bound
 // 地址：0x3bdd9a
 // 组件：libaws-cpp-sdk-core.so

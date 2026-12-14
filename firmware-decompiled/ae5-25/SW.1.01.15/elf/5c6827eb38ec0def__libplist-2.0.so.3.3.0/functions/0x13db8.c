@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、NAN 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_00016e4c、malloc、snprintf、NAN、builtin_strncpy，使用字符串 "false"，并访问全局量 LAB_00013e4a，按多分支选择处理路径。
 // 名称：FUN_00013db8
 // 地址：0x13db8
 // 组件：libplist-2.0.so.3.3.0

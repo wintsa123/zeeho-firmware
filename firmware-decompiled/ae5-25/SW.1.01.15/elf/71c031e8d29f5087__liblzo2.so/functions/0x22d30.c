@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __lzo_ptr_linear 的调用。
+// 功能：实现 __lzo_align_gap：处理相关业务逻辑；调用 __lzo_ptr_linear，根据条件分支处理，返回处理结果。
 // 名称：__lzo_align_gap
 // 地址：0x22d30
 // 组件：liblzo2.so

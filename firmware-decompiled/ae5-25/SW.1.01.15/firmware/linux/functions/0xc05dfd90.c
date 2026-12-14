@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、kmem_cache_alloc 的调用。
+// 功能：EAN 字符设备写：设备未打开返回 -ENODEV；关中断从发送空闲请求链表 +0x120 取出 usb_request，用 kmem_cache_alloc 分配缓冲并拷贝用户数据，清零请求状态后 usb_ep_queue 投递到 IN 端点，无空闲请求返回 -ENOMEM，返回写入字节数或错误码。
 // 名称：ean_write
 // 地址：0xc05dfd90
 // 组件：Linux

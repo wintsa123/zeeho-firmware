@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：析构 QList<QSharedPointer<SetupItem>> 区间：逐节点释放控制块引用并删除 8 字节共享指针。
 // 名称：FUN_00072c2a
 // 地址：0x72c2a
 // 组件：libsetupviews.so.1.0.0

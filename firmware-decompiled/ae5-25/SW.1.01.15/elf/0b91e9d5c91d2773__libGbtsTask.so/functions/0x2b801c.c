@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 CsrTmBlueCoreBcspInit：初始化、分配或创建对象并建立所需关联；调用 ap_is_log_enable、get_log_level、__android_log_print、sleep、__stack_chk_fail，使用字符串 "CsrTmBlueCoreBcspInit"，并访问全局量 DAT_00485d34，根据条件分支处理。
 // 名称：CsrTmBlueCoreBcspInit
 // 地址：0x2b801c
 // 组件：libGbtsTask.so

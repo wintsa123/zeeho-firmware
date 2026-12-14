@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_CsrTmBluecoreResetIndSend 的调用。
+// 功能：实现 CsrAbcspEvent：处理相关业务逻辑；调用 driver_CsrTmBluecoreResetIndSend，根据条件分支处理。
 // 名称：CsrAbcspEvent
 // 地址：0x30798
 // 组件：libGbtsDriver.so

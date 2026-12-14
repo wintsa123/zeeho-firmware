@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtSdSearchCompleteHandler 的调用。
+// 功能：实现 CsrBtSdCmInquiryCfmHandler：处理相关业务逻辑；调用 block、CsrBtSdSearchCompleteHandler、__stack_chk_fail，操作全局量 LAB_00191c18，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtSdCmInquiryCfmHandler
 // 地址：0x18ddec
 // 组件：libGbtsTask.so

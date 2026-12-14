@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：计算 vector<TestSuite*> 两个 reverse_iterator 之间的距离（先取各自 base 再相减）。
 // 名称：operator-
 // 地址：0xcf8a0
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iov_iter_kvec、sock_sendmsg 的调用。
+// 功能：内核 sendmsg 封装：用 iov_iter_kvec 把内核 iovec 数组装入 msghdr 后调用 sock_sendmsg。
 // 名称：kernel_sendmsg
 // 地址：0xc0616e10
 // 组件：Linux

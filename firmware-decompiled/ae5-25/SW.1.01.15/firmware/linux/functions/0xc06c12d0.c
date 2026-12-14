@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfree、free_pages 的调用。
+// 功能：释放packet socket块环形缓冲区：逐块vfree/free_pages并kfree块数组。
 // 名称：free_pg_vec
 // 地址：0xc06c12d0
 // 组件：Linux

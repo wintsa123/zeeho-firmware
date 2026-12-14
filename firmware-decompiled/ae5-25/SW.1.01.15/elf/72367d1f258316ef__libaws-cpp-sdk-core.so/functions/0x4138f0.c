@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：获取 aws_string 对象的字节缓冲起始指针（对象 +8）。
 // 名称：FUN_004138f0
 // 地址：0x4138f0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_key、_S_right 的调用。
+// 功能：在 int→std::pair<int const, std::pair<std::string, std::string > > 中查找第一个不小于给定键的节点（lower_bound），沿左子/右子树下行比较。
 // 名称：_M_lower_bound
 // 地址：0x3c861c
 // 组件：libaws-cpp-sdk-core.so

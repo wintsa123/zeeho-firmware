@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 iVar8 偏移 0xd1 处的操作。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 block、FUN_ram_02e6869e、FUN_ram_02d1a134、FUN_ram_02d665cc、FUN_ram_02db4150，使用字符串 "[VCD Polling] Polling Routine Shutdown "，并访问全局量 LAB_ram_02d68678，根据条件分支处理。
 // 名称：FUN_ram_02d68554
 // 地址：0x2d68554
 // 组件：eCos

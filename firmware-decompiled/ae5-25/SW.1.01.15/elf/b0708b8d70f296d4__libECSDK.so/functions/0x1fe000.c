@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error 的调用。
+// 功能：实现 EC_GROUP_check_discriminant：检查条件或比较数据并返回判断结果；调用 ERR_put_error，使用字符串 "ec_lib.c"，根据条件分支处理，返回处理结果。
 // 名称：EC_GROUP_check_discriminant
 // 地址：0x1fe000
 // 组件：libECSDK.so

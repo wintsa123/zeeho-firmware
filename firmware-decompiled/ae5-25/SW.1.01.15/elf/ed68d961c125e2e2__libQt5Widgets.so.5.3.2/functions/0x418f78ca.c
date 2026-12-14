@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::right、QString::QString 的调用。
+// 功能：实现 minimumTabSizeHint：检查条件或比较数据并返回判断结果；调用 QTabBar::minimumTabSizeHint、FUN_4186dff2、QString::right、QString::QString、QAbstractConcatenable::appendLatin1To，使用字符串 "..."，并访问全局量 LAB_418f790c，按多分支选择处理路径。
 // 名称：minimumTabSizeHint
 // 地址：0x418f78ca
 // 组件：libQt5Widgets.so.5.3.2

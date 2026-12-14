@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get 的调用。
+// 功能：记录阻塞 IO 延迟起点：读取当前任务 delays 并写入 ktime_get 时间戳到 blkio_start。
 // 名称：__delayacct_blkio_start
 // 地址：0xc045d838
 // 组件：Linux

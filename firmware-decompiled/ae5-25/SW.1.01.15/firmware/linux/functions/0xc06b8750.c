@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fl6_sock_lookup、__memzero 的调用。
+// 功能：按flowlabel与扩展选项更新数据报路由缓存：取fl6、合并目的选项与源路由，ip6_dst_lookup_flow查新dst并sk_setup_caps绑定，失败返回错误。
 // 名称：ip6_datagram_dst_update
 // 地址：0xc06b8750
 // 组件：Linux

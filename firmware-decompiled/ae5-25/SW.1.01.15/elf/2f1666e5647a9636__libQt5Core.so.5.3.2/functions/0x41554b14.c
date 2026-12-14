@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFile、remove 的调用。
+// 功能：实现 remove：清理、释放相关资源或注销对象；调用 QFile::remove、QFile，返回处理结果。
 // 名称：remove
 // 地址：0x41554b14
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getauxval 的调用。
+// 功能：实现 OPENSSL_issetugid：处理相关业务逻辑；调用 getauxval，返回处理结果。
 // 名称：OPENSSL_issetugid
 // 地址：0x1570fc
 // 组件：libcrypto.so.1.1

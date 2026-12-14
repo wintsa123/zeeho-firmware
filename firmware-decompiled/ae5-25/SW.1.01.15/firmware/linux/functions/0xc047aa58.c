@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vm_normal_page、flush_cache_page 的调用。
+// 功能：写保护缺页处理：若匿名页可独占则复用（reuse_swap_page 等优化），否则 wp_page_copy 复制；处理 VM_LOCKED、页锁与 mmap_sem 重试标志，返回 VM_FAULT 结果。
 // 名称：do_wp_page
 // 地址：0xc047aa58
 // 组件：Linux

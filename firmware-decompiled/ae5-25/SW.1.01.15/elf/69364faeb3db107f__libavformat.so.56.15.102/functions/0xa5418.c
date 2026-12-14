@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_r8、avio_rl24 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avio_r8、avio_rl24、avio_size、avio_seek、avio_skip，使用字符串 "unknown codec tag "，并访问全局量 LAB_000a5454，按多分支选择处理路径。
 // 名称：FUN_000a5418
 // 地址：0xa5418
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothModule::btPhoneGetIncomingCallPhone、BlueToothModule::btPhoneGetIncomingCallNum 的调用。
+// 功能：api_btPhoneGetIncomingCallNum，查询当前来电号码并在返回码非零时打印失败日志。
 // 名称：api_btPhoneGetIncomingCallNum
 // 地址：0x32434
 // 组件：libdashclustormodule.so

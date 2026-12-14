@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、node_copy 的调用。
+// 功能：QList<WifiStaInfo> 写时复制扩容辅助：调用 detach_grow 重新分配并在插入点前后复制原节点，释放旧引用计数为零的共享块，返回新元素槽地址。
 // 名称：detach_helper_grow
 // 地址：0x50efe
 // 组件：libapis.so.1.0.0

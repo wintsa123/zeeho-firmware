@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：显示 ABS 灯：若父对象 +0x3c 的图形项存在则 addItem 加入场景。
 // 名称：NewAbsLight
 // 地址：0x16d528
 // 组件：libdashclustoractivity.so

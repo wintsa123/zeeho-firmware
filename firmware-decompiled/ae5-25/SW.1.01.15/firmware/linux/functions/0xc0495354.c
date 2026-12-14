@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobj_lookup、cdev_get 的调用。
+// 功能：字符设备 open 回调：从 inode 取 i_cdev，未缓存则 kobj_lookup 查映射并绑定，置 file->f_op 为 cdev ops 后调用具体驱动 open，失败回滚引用
 // 名称：chrdev_open
 // 地址：0xc0495354
 // 组件：Linux

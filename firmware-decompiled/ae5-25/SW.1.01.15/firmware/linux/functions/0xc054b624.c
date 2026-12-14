@@ -1,4 +1,4 @@
-// 功能：功能未能确认；帧缓冲的分配路径（fb_alloc_cmap_gfp），调用 fb_dealloc_cmap、__kmalloc、fb_copy_cmap。
+// 功能：按指定 GFP 标志为 fb_cmap 分配色表：若新长度等于当前 len 则跳过分配；否则先 fb_dealloc_cmap 释放旧表，len 为 0 直接返回 0；以 len*2 字节分别为 red/green/blue 调用 __kmalloc（gfp 附加 0x200 标志），第三参数非 0 时再分配 transp；任一分配失败则释放已分配部分并返回 -ENOMEM；成功后设置 len 与 start=0，并按 len 选取对应默认调色板调用 fb_copy_cmap 初始化，初始化失败也释放并返回错误。
 // 名称：fb_alloc_cmap_gfp
 // 地址：0xc054b624
 // 组件：Linux

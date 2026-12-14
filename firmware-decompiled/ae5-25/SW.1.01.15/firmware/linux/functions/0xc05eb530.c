@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：I2C 设备关机回调：当 device 是 i2c_client 且其 driver 实现了 shutdown 回调时调用该回调。
 // 名称：i2c_device_shutdown
 // 地址：0xc05eb530
 // 组件：Linux

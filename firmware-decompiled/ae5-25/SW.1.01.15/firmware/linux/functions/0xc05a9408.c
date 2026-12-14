@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、mtd_read_oob 的调用。
+// 功能：拼接设备 OOB 读：按子设备边界拆分 OOB 读请求，调整偏移后调用 mtd_read_oob。
 // 名称：concat_read_oob
 // 地址：0xc05a9408
 // 组件：Linux

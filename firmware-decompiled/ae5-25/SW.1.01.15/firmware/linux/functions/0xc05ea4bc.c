@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的处理路径（rtc_handle_legacy_irq），调用 __wake_up、kill_fasync。
+// 功能：处理传统 RTC 中断：关中断更新 irq_data 的计数与 pending 标志，唤醒等待读取中断的进程，并向注册的 fasync 异步通知队列发送 SIGIO。
 // 名称：rtc_handle_legacy_irq
 // 地址：0xc05ea4bc
 // 组件：Linux

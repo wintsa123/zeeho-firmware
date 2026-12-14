@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OpenSSLCipher::Reset、InitCipher 的调用。
+// 功能：重置 AES-CBC 的 EVP 上下文与缓冲状态，重新初始化以支持下一轮加解密。
 // 名称：Reset
 // 地址：0x38e238
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CONF_parse_list、sk_new_null 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CONF_parse_list、sk_new_null、i2d_ASN1_SET_ANY、i2d_ASN1_SEQUENCE_ANY、ASN1_TYPE_new，使用字符串 "asn1_gen.c"，并访问全局量 LAB_00212e40_1，按多分支选择处理路径。
 // 名称：FUN_002124ec
 // 地址：0x2124ec
 // 组件：libECSDK.so

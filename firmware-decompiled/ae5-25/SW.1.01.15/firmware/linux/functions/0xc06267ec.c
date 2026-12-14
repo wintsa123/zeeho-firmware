@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __netdev_printk 的调用。
+// 功能：警报级别设备日志封装：以 KERN_ALERT 级别调用 __netdev_printk 输出设备警报信息。
 // 名称：netdev_alert
 // 地址：0xc06267ec
 // 组件：Linux

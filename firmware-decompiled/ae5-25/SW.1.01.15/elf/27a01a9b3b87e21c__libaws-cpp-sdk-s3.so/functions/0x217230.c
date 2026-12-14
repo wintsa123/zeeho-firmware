@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：实现 GetNameForQuoteFields[abi:cxx11]：查询、读取或获取所需数据；调用 Aws::S3::Model::QuoteFieldsMapper::GetNameForQuoteFields_abi_cxx11_、allocator、std::__cxx11::string::string、Aws::GetEnumOverflowContainer、Aws::Utils::EnumParseOverflowContainer::RetrieveOverflow_abi_cxx11_，…
 // 名称：GetNameForQuoteFields[abi:cxx11]
 // 地址：0x217230
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 addWidget：设置、写入或发送数据；调用 QLayout::addWidget、addChildWidget、QLayoutPrivate::createWidgetItem，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。
 // 名称：addWidget
 // 地址：0x4187d750
 // 组件：libQt5Widgets.so.5.3.2

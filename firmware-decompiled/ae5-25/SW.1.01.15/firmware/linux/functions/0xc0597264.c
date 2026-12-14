@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的检查路径（scsi_check_sense），调用 scsi_normalize_sense、sdev_prefix_printk、_set_bit。
+// 功能：解析 sense 并分类处置：处理 UNIT ATTENTION/介质变更/容量/模式参数变化等，返回 NEEDS_RETRY、SUCCESS 或 FAILED。
 // 名称：scsi_check_sense
 // 地址：0xc0597264
 // 组件：Linux

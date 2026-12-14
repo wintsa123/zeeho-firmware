@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hidd_register、CsrPmemFree 的调用。
+// 功能：实现 hidd_register_delay_handle：初始化、分配或创建对象并建立所需关联；调用 hidd_register、__stack_chk_fail、CsrPmemFree，根据条件分支处理。
 // 名称：hidd_register_delay_handle
 // 地址：0x1041b0
 // 组件：libGbtsTask.so

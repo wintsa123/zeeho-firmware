@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、allocate 的调用。
+// 功能：_Rb_tree<string, DocumentView>::_M_get_node：调用节点分配器 allocate 申请一个红黑树节点。
 // 名称：_M_get_node
 // 地址：0x348932
 // 组件：libaws-cpp-sdk-core.so

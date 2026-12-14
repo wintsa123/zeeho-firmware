@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 call_rcu_sched、put_child 的调用。
+// 功能：清理FIB表中的外部路由(flush_external)：遍历trie叶子，删除带外部标志/非内核生成的alias，回收空节点并发送处理通知。
 // 名称：fib_table_flush_external
 // 地址：0xc0680a80
 // 组件：Linux

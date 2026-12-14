@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、lookup_mnt 的调用。
+// 功能：下穿挂载并处理自动挂载：循环 lookup_mnt 逐层进入子挂载；若 dentry 带自动挂载标志则调用 d_op->d_automount 触发挂载，-EISDIR 视为无需挂载，挂载失败返回错误码。
 // 名称：follow_down
 // 地址：0xc0498970
 // 组件：Linux

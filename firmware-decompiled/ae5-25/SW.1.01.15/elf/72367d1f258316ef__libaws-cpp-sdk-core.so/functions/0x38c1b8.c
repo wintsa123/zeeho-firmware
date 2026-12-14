@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::length 的调用。
+// 功能：按 3 字节一组计算 Base64 解码后最多需要的字节数（长度/4*3 加余数处理）。
 // 名称：CalculateBase64DecodedLength
 // 地址：0x38c1b8
 // 组件：libaws-cpp-sdk-core.so

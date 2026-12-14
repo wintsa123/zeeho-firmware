@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CarbitECSDK::ECSDK::getInstance、ecLog 的调用。
+// 功能：ECSDKFrameworkImpl::ECSDKRelease，调用底层 SDK 释放接口。
 // 名称：ECSDKRelease
 // 地址：0x5e8e4
 // 组件：libECSDKFramework.so

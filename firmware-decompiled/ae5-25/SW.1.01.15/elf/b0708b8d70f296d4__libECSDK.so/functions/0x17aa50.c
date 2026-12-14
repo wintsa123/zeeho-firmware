@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StyledWriter::StyledWriter、StyledWriter::write_abi_cxx11_ 的调用。
+// 功能：实现 toStyledString[abi:cxx11]：处理相关业务逻辑；调用 Json::Value::toStyledString_abi_cxx11_、StyledWriter::StyledWriter、StyledWriter::write_abi_cxx11_、operator_delete、Writer::~Writer，操作全局量 PTR__StyledWriter_00322950，根据条件分支处理，包含循环遍历。
 // 名称：toStyledString[abi:cxx11]
 // 地址：0x17aa50
 // 组件：libECSDK.so

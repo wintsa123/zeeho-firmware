@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_parse_options、HintPreloadData 的调用。
+// 功能：proc_fill_super：proc 文件系统超级块填充；proc_parse_options 解析挂载选项失败返回 -EINVAL，设置 blocksize、s_flags、s_op、s_magic，递增 proc 在用计数，proc_get_inode 创建根 inode，d_make_root 生成根 dentry，再 proc_setup_self 与 proc_setup_thread_self 建立 self/thread-self 链接。
 // 名称：proc_fill_super
 // 地址：0xc04c3d4c
 // 组件：Linux

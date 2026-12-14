@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_00372714 是否为空。
+// 功能：实现 CRYPTO_THREADID_current：处理相关业务逻辑；调用 __errno_location，操作全局量 DAT_00372714、DAT_00372718，根据条件分支处理。
 // 名称：CRYPTO_THREADID_current
 // 地址：0x1bdd1c
 // 组件：libECSDK.so

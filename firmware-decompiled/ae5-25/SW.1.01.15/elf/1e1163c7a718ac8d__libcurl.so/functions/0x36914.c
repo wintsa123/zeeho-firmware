@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_slist_free_all、curl_strequal 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 curl_slist_free_all、FUN_000368b0、FUN_00035a44、FUN_00035a14、FUN_00036850，使用字符串 "application/octet-stream"，并访问全局量 LAB_00036abc，根据条件分支处理。
 // 名称：FUN_00036914
 // 地址：0x36914
 // 组件：libcurl.so

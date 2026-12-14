@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：以移动语义把请求继续判断回调设置到成员 +0x4c
 // 名称：SetContinueRequestHandler
 // 地址：0x312efc
 // 组件：libaws-cpp-sdk-core.so

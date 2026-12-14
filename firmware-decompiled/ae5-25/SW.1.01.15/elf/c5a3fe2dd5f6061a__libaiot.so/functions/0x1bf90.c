@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_mqtt_get_product_key、core_mqtt_get_device_name 的调用。
+// 功能：实现 aiot_ntp_send_request：设置、写入或发送数据；调用 FUN_0001bbc0、core_mqtt_get_product_key、core_mqtt_get_device_name、core_sprintf、core_uint642str，使用字符串 "/ext/ntp/%s/%s/request"，并访问全局量 DAT_0003903d，根据条件分支处理。
 // 名称：aiot_ntp_send_request
 // 地址：0x1bf90
 // 组件：libaiot.so

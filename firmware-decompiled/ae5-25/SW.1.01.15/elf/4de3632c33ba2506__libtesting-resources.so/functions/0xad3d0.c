@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TestPartResult::type、fflush 的调用。
+// 功能：Brief 打印器处理测试部分结果：按结果类型着色输出格式化后的结果文本并刷新 stdout。
 // 名称：OnTestPartResult
 // 地址：0xad3d0
 // 组件：libtesting-resources.so

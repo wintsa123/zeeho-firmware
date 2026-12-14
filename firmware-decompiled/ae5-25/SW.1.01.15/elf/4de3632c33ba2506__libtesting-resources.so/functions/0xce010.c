@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：转发到 __uninitialized_copy<false>::__uninit_copy，把 move_iterator<string*> 区间逐个构造到未初始化 string 存储。
 // 名称：uninitialized_copy<std::move_iterator<std::__cxx11::string*>,std::__cxx11::string*>
 // 地址：0xce010
 // 组件：libtesting-resources.so

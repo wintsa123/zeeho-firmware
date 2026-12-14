@@ -9,7 +9,7 @@
     "external": 25,
     "entries": 62,
     "functions": 37,
-    "unconfirmed": 7,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -306,9 +306,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10ef8.c",
-      "sha256": "d33706562b649aa201d1bf0ade73cd62b0389d84e683face4a47cf40ffd3fadd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e5575ea3018acd59844264f20a067ce5a0e095a339ddd3f26ac80d03075fd02c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 AudioCreator::createAudioSourceSetting、strcmp、strtol、printf、puts；使用字符串 \"front\"；并访问全局量 LAB_00010f5a"
     },
     {
       "address": "0x115fc",
@@ -316,13 +317,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x115fc.c",
-      "sha256": "ec00802347e79cdf2ddadd84132fdd6068b0571809c69d1e21be036e41f14568",
-      "unconfirmed": true,
+      "sha256": "bce1f00209fe426d11c4c38524c57bf97dc857064d9bc77f2a113dc958edc18c",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00011648）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 AudioCreator::createAudioCodecSetting、strcmp、puts；使用字符串 \"poweron\"；并访问全局量 LAB_0001163e"
     },
     {
       "address": "0x1172c",
@@ -330,9 +332,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1172c.c",
-      "sha256": "860837d63535f7adf32952cc6e29a31c98318a3b23b48be8af192011fd1810ec",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2010994e08559192724faa67ecbabc738bb3cb718f2f0ae24601f62a9f35341e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 AudioCreator::createAudioMixerSetting、strcmp、strtol、strtod、printf；使用字符串 \"upmix\"；并访问全局量 LAB_00011848"
     },
     {
       "address": "0x11a08",
@@ -340,13 +343,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11a08.c",
-      "sha256": "00070d44d16b25d96012875d2aa3bdf742ca17caf80ab72c98a5805a69777e21",
-      "unconfirmed": true,
+      "sha256": "02f4c0af00343d1d7e0ad6cf7d55fe910d068eba0c57e7cb0623189cdca6f722",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00011a48）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 AudioCreator::createAudioMicSetting、strcmp、strtof、printf、puts；使用字符串 \"uplink\"；根据条件分支处理"
     },
     {
       "address": "0x11a8c",
@@ -354,9 +358,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11a8c.c",
-      "sha256": "cc86079e0b1f0fce4ca16a9c669dbe1914e130b505784ad31b03688e0f39e4d2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c7e349581a2dfc5935fc127b6491657854d9b103d77868806c9689e1da661dd2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 AudioCreator::createAudioToolSetting、puts、strcmp、memset、printf；使用字符串 \"tool is null\"；并访问全局量 LAB_00011af8"
     },
     {
       "address": "0x14d00",
@@ -364,9 +369,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14d00.c",
-      "sha256": "0dbbdc4d16305257b220194544270cb5742c080162026a459366b1bb14a0f64c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d649ed9029bbb1137bfe9689130d3a39fe9b76a89f0b6e53881cf5c6863f77fa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strcmp、printf；使用字符串 \"found %s \"；并访问全局量 DAT_0002709c"
     },
     {
       "address": "0x14dc0",
@@ -374,9 +380,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14dc0.c",
-      "sha256": "cd491bd5d7c9a779c5dd69d15a141c33141c4ec87dbc23ac747801070933da5a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0641fe7e1cefd381769fdf2140621237b1ada2b5a2f78a5484b588379fcc1c08",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x14e04",

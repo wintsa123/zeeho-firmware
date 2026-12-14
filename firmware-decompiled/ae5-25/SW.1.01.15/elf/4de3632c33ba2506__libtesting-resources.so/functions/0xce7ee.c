@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 功能：在已分配的 map<string,unsigned int> 红黑树结点上以 piecewise_construct 方式构造 pair<const string,unsigned int>。
 // 名称：_M_construct_node<std::piecewise_construct_t_const&,std::tuple<std::__cxx11::string_const&>,std::tuple<>>
 // 地址：0xce7ee
 // 组件：libtesting-resources.so

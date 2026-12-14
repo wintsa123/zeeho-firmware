@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_on_tls_negotiation_completed 的调用。
+// 功能：TLS 协商完成通知：更新共享状态并调用调用方回调
 // 名称：FUN_00468c6e
 // 地址：0x468c6e
 // 组件：libaws-cpp-sdk-core.so

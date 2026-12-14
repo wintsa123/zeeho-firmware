@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_retry_strategy_release、aws_mutex_clean_up 的调用。
+// 功能：销毁指数退避重试策略及其锁和内存
 // 名称：FUN_00459f1a
 // 地址：0x459f1a
 // 组件：libaws-cpp-sdk-core.so

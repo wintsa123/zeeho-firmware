@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_reserve_relative、aws_byte_cursor_read_u8 的调用。
+// 功能：URI 百分号解码：预留输出空间后逐字节读取输入，遇到 % 用 read_hex_u8 解析两位十六进制，非法转义返回错误码 0x24
 // 名称：aws_byte_buf_append_decoding_uri
 // 地址：0x571acc
 // 组件：libaws-cpp-sdk-core.so

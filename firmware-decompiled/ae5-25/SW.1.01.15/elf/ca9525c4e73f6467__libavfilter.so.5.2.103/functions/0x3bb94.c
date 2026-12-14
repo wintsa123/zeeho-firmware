@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avfilter_unref_buffer 的调用。
+// 功能：实现 avfilter_unref_bufferp：处理相关业务逻辑；调用 avfilter_unref_buffer，读写参数对象字段。
 // 名称：avfilter_unref_bufferp
 // 地址：0x3bb94
 // 组件：libavfilter.so.5.2.103

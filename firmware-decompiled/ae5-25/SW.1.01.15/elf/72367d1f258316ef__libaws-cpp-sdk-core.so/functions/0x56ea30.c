@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_ref_count_init 的调用。
+// 功能：加载系统环境对象：分配0x40字节并初始化引用计数与销毁回调，调用平台实现加载；成功后记录OS构建号、处理器数量和CPU组数并按日志级别输出虚拟化厂商/产品信息，失败则记录错误日志、销毁对象并返回空。
 // 名称：aws_system_environment_load
 // 地址：0x56ea30
 // 组件：libaws-cpp-sdk-core.so

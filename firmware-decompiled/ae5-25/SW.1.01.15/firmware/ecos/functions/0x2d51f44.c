@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 uVar6 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d10b6c、FUN_ram_02e6869e、FUN_ram_02d57134、FUN_ram_02d514e4、s，使用字符串 "[PGC] Commencing Pre_Commands Processing "，并访问全局量 LAB_ram_02d5201e，按多分支选择处理路径。
 // 名称：FUN_ram_02d51f44
 // 地址：0x2d51f44
 // 组件：eCos

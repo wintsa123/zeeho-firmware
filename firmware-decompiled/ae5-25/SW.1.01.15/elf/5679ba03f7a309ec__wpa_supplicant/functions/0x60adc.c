@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *param_1 + 0x8c0 处的函数指针间接调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00054846，使用字符串 "Device Discoverability Response TX callback: …"，读写参数对象字段，反编译提示：通过 *param_1 + 0x8c0 处的函数指针间接调用。
 // 名称：FUN_00060adc
 // 地址：0x60adc
 // 组件：wpa_supplicant

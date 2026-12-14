@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把下层 inode 的尺寸信息复制到上层 inode：拷贝 i_size(0x30/0x34)与 i_blocks(0x58/0x5c)四字到目标 inode，用于堆叠文件系统(ecryptfs/overlay 类)属性同步。
 // 名称：fsstack_copy_inode_size
 // 地址：0xc04ae6ec
 // 组件：Linux

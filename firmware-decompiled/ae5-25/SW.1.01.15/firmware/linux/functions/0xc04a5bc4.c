@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfs_kern_mount_part_0 的调用。
+// 功能：创建内核子挂载：要求挂载点所属超级块的用户命名空间为 init_user_ns（否则返回 -EPERM），文件系统类型为空时返回 -ENODEV，随后带内部挂载标志 0x4000000 调用 vfs_kern_mount 并返回新挂载的 vfsmount 指针
 // 名称：vfs_submount
 // 地址：0xc04a5bc4
 // 组件：Linux

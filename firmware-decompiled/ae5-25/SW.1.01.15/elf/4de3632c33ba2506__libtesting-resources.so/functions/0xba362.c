@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、allocator 的调用。
+// 功能：提取字符串中第一个逗号之前的子串，没有逗号时返回整个字符串。
 // 名称：GetPrefixUntilComma[abi:cxx11]
 // 地址：0xba362
 // 组件：libtesting-resources.so

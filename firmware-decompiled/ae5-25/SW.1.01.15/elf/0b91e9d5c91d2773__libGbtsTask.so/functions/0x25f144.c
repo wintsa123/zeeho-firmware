@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_hci_role_change、dm_acl_policy_reset 的调用。
+// 功能：实现 dm_policy_acl_closed：处理相关业务逻辑；调用 dm_acl_hci_role_change、__stack_chk_fail、dm_acl_policy_reset，根据条件分支处理，读写参数对象字段。
 // 名称：dm_policy_acl_closed
 // 地址：0x25f144
 // 组件：libGbtsTask.so

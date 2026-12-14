@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、strtoul 的调用。
+// 功能：实现 _nss_files_parse_spent：解析输入并执行相应处理流程；调用 strchr、strtoul、coprocessor_movefromRt，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：_nss_files_parse_spent
 // 地址：0x41e0c188
 // 组件：libc-2.30.so

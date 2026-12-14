@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRect::contains、SUB41 的调用。
+// 功能：实现 event：处理相关业务逻辑；调用 QTabBar::event、FUN_4187399e、QRect::contains、FUN_418fa8f6、tabRect，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：event
 // 地址：0x418f9f5c
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListElementAddLast、__android_log_print 的调用。
+// 功能：实现 CsrBtHoghAppPrimHandler：处理相关业务逻辑；调用 CsrCmnListElementAddLast、ap_is_log_enable、get_log_level、__android_log_print、CsrCmnListSearchOffsetUint8，使用字符串 "[HOGH] %s"，并访问全局量 UNK_00340000，按多分支选择处理路径。
 // 名称：CsrBtHoghAppPrimHandler
 // 地址：0x2e5ee4
 // 组件：libGbtsTask.so

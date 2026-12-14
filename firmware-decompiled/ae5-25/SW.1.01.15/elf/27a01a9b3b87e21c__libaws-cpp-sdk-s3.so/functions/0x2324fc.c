@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter 的调用。
+// 功能：实现 DeleteBucketCors：清理、释放相关资源或注销对象；调用 Aws::S3::S3Client::DeleteBucketCors、function<Aws::Utils::Outcome<Aws::NoResult,Aws::S3::S3Error>、std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter、Aws::Utils::RAIICounter::~RAIICounter，使用字符串 "Unexp…
 // 名称：DeleteBucketCors
 // 地址：0x2324fc
 // 组件：libaws-cpp-sdk-s3.so

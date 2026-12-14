@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 3 写入 param_4 偏移 0x10 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f19ce4、FUN_00f4a5e4、FUN_00f377a0、FUN_00f378ec、FUN_00f083a8，使用字符串 "yaffs: nandmtd2_read_chunk_tags chunk %d data…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00f54bbc
 // 地址：0xf54bbc
 // 组件：U-Boot

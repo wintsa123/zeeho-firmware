@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 1。
+// 功能：内部函数：作为内部辅助例程执行数据处理；使用字符串 ".#abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQ…"，并访问全局量 DAT_41bfab91，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41b0621c
 // 地址：0x41b0621c
 // 组件：libQt5Gui.so.5.3.2

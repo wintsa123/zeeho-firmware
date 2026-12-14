@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_hfp_connection_context_for_rfcomm_cid、rfcomm_create_channel 的调用。
+// 功能：处理 HFP 的 RFCOMM 连接信息事件：根据状态查找连接上下文，在指定服务器通道上创建 RFCOMM 信道，失败时清理上下文并上报连接中指示。
 // 名称：FUN_00067e28
 // 地址：0x67e28
 // 组件：libbt-ipc.so

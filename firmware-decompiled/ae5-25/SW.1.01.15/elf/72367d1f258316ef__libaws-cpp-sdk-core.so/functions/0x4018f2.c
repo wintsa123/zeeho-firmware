@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetSlot、aws_channel_thread_is_callers_thread 的调用。
+// 功能：判断当前线程是否通道所属线程：调用 GetSlot 后转调 aws_channel_thread_is_callers_thread。
 // 名称：ChannelsThreadIsCallersThread
 // 地址：0x4018f2
 // 组件：libaws-cpp-sdk-core.so

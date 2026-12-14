@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、HintPreloadData 的调用。
+// 功能：处理到达的 TCP ACK：校验确认号、更新时间戳/RTT、处理 SACK 与拥塞窗口调整、检测丢包并触发恢复/重传，最后决定 ACK 发送时机。
 // 名称：tcp_ack
 // 地址：0xc066332c
 // 组件：Linux

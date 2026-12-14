@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrMblkSplit 的调用。
+// 功能：实现 rfc_new_data_packet：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、__stack_chk_fail、CsrMblkSplit、CsrPmemFree、CsrMblkGetLength，操作全局量 LAB_00281f58、LAB_00281f90，根据条件分支处理，包含循环遍历。
 // 名称：rfc_new_data_packet
 // 地址：0x281fcc
 // 组件：libGbtsTask.so

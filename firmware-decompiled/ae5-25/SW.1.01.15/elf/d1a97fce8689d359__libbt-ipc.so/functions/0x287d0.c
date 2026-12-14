@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtol 的调用。
+// 功能：实现 gatt_command_callback_unregister_ancs：清理、释放相关资源或注销对象；调用 strtol、__stack_chk_fail，根据条件分支处理，返回处理结果。
 // 名称：gatt_command_callback_unregister_ancs
 // 地址：0x287d0
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：调用 uninitialized_copy，把 move_iterator/const_iterator 源区间搬到未初始化 testing::internal::edit_distance::EditType 存储并返回尾指针。
 // 名称：__uninitialized_copy_a<std::move_iterator<testing::internal::edit_distance::EditType*>,testing::internal::edit_distance::EditType*,testing::internal::edit_distance::EditType>
 // 地址：0xce70a
 // 组件：libtesting-resources.so

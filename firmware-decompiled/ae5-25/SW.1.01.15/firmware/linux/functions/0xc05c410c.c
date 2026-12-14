@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_match_one_id 的调用。
+// 功能：遍历驱动的 dynids 链表，用 usb_match_one_id 匹配动态添加的 ID，返回命中的节点。
 // 名称：usb_match_dynamic_id
 // 地址：0xc05c410c
 // 组件：Linux

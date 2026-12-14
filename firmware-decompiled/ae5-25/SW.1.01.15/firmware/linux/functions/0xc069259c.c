@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nlmsg_put、copy_to_user_state_extra 的调用。
+// 功能：把单个 SA 信息写入 netlink skb：填 nlmsghdr、属性并复制状态扩展字段。
 // 名称：dump_one_state
 // 地址：0xc069259c
 // 组件：Linux

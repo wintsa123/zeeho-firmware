@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_hash_table_create 的调用。
+// 功能：向链式哈希表写入键值：分配 0x14 节点并调用 aws_hash_table_create 创建槽；槽中已有旧节点时先销毁旧节点并按键销毁回调释放被替换键，再填写新节点键、值、所属表指针并挂入链表；内存或建槽失败时释放临时节点返回 -1。
 // 名称：aws_linked_hash_table_put
 // 地址：0x5691c4
 // 组件：libaws-cpp-sdk-core.so

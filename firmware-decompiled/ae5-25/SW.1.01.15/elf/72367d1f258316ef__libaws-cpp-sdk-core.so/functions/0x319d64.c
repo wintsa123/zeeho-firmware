@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：计算签名区域：aws-global/fips-aws-global/s3-external-1 映射为 us-east-1，去除 fips- 前缀或 -fips 后缀，其他原样返回
 // 名称：ComputeSignerRegion
 // 地址：0x319d64
 // 组件：libaws-cpp-sdk-core.so

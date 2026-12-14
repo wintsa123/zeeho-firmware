@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 single_open 的调用。
+// 功能：打开与网络命名空间关联的 single_open 文件：取 inode 关联的 net 及其 proc 目录项，空则返回 -ENXIO；调用 single_open 并把返回值规范为 0 或负错误码。
 // 名称：single_open_net
 // 地址：0xc04cb8f4
 // 组件：Linux

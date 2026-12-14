@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_func_error_string、ERR_load_strings_const 的调用。
+// 功能：实现 ERR_load_SSL_strings：查询、读取或获取所需数据；调用 ERR_func_error_string、ERR_load_strings_const，操作全局量 DAT_0006f19c、DAT_0006fef4，根据条件分支处理。
 // 名称：ERR_load_SSL_strings
 // 地址：0x32a38
 // 组件：libssl.so.1.1

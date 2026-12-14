@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_module_unref、direct_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 direct_module_unref、direct_free，操作全局量 DAT_000c0f20、DAT_000c0f24，根据条件分支处理，返回处理结果。
 // 名称：FUN_0005f564
 // 地址：0x5f564
 // 组件：libdirectfb-1.6.so.0.3.0

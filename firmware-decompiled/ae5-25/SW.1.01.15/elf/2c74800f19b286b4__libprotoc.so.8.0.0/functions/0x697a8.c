@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OptionsValue、std::__cxx11::string::compare 的调用。
+// 功能：实现 FixAllDescriptorOptions：处理相关业务逻辑；调用 google::protobuf::compiler::python::Generator::FixAllDescriptorOptions、std::__cxx11::string::_M_construct<char_const*>、google::protobuf::MessageLite::SerializeAsString_abi_cxx11_、OptionsValue、operator_delete，使用字符串 "Fil…
 // 名称：FixAllDescriptorOptions
 // 地址：0x697a8
 // 组件：libprotoc.so.8.0.0

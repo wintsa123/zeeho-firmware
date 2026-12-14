@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 throttle_cfs_rq 的调用。
+// 功能：检查 cfs_rq 带宽余额：仅当存在带宽配置、throttle_count<=0 且 runtime_remaining<=0 时调用 throttle_cfs_rq 限流并返回 1，其余情况返回 0。
 // 名称：FUN_c043793c
 // 地址：0xc043793c
 // 组件：Linux

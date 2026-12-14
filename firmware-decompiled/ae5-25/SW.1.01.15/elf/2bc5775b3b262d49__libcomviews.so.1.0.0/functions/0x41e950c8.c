@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：Ui_ComBar 界面搭建：创建横向布局、遮罩背景、互联图标按钮、若干状态标签与占位控件，并绑定槽。
 // 名称：setupUi
 // 地址：0x41e950c8
 // 组件：libcomviews.so.1.0.0

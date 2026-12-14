@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorUnsignedToFloat、SUB84 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 operator_new、VectorUnsignedToFloat、FUN_0007c244，操作全局量 PTR_FUN_000afa68，读写参数对象字段，返回处理结果。
 // 名称：FUN_00079f58
 // 地址：0x79f58
 // 组件：gocsdk

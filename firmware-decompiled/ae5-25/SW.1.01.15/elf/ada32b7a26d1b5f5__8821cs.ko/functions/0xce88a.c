@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_dump_bb_reg_ac 的调用。
+// 功能：实现 phydm_dump_bb_reg：输出日志或调试信息；调用 printk、phydm_dump_bb_reg_ac，使用字符串 "%s%sRTW: BB========== "，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_dump_bb_reg
 // 地址：0xce88a
 // 组件：8821cs.ko

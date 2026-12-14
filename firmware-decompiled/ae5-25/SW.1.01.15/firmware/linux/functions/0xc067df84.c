@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、__get_free_pages 的调用。
+// 功能：分配fib_info哈希表：小规模用kmalloc，大规模用get_free_pages并清零，返回表指针。
 // 名称：fib_info_hash_alloc
 // 地址：0xc067df84
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettimeofday、getpid 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 gettimeofday、getpid、getuid、srandom、__tls_get_addr，操作全局量 PTR_000250c8，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00011e18
 // 地址：0x11e18
 // 组件：libuuid.so.1.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Environment::GetEnv_abi_cxx11_、std::__cxx11::string::empty 的调用。
+// 功能：Auth 的 GetConfigProfileFilename 实现：读取 AWS_CONFIG_FILE 环境变量作为配置文件路径，未设置时返回默认的 ~/.aws/config。
 // 名称：GetConfigProfileFilename[abi:cxx11]
 // 地址：0x36b690
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_debug_print_msg、memmove 的调用。
+// 功能：实现 mbedtls_ssl_fetch_input：查询、读取或获取所需数据；调用 mbedtls_debug_print_msg、mbedtls_ssl_set_bio、mbedtls_ssl_set_timer_cb、memmove、FUN_000265fc，使用字符串 "external/mbedtls/library/ssl_tls.c"，并访问全局量 LAB_0002865a，根据条件分支处理。
 // 名称：mbedtls_ssl_fetch_input
 // 地址：0x28628
 // 组件：libaiot.so

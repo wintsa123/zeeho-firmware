@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractListModel::index 的调用。
+// 功能：设备列表模型 index：调用 QAbstractListModel::index 生成索引并返回行号。
 // 名称：index
 // 地址：0x16391c
 // 组件：libdashclustoractivity.so

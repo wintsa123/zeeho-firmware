@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：将 USB 端口号映射为硬件原始端口号：驱动提供 find_raw_port_number 回调时调用，否则原样返回传入的端口号。
 // 名称：usb_hcd_find_raw_port_number
 // 地址：0xc05c1150
 // 组件：Linux

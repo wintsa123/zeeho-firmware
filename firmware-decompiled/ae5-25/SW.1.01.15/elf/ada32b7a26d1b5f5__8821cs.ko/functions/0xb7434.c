@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_get_rsvd_page_num、printk 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rtw_hal_get_rsvd_page_num、FUN_000b66c4、printk，使用字符串 "fail"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000b7434
 // 地址：0xb7434
 // 组件：8821cs.ko

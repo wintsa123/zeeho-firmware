@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::state、QAbstractItemView::setState 的调用。
+// 功能：实现 doItemsLayout：处理相关业务逻辑；调用 QListView::doItemsLayout、QAbstractItemView::state、QAbstractItemView::setState、QPersistentModelIndex::operator_cast_to_QModelIndex_、layoutMode，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：doItemsLayout
 // 地址：0x4193453c
 // 组件：libQt5Widgets.so.5.3.2

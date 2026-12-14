@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::atomic::operator_cast_to_bool、curl_version_info 的调用。
+// 功能：若全局标志未置位则查询 libcurl 版本、输出日志并调用 curl_global_init 初始化库
 // 名称：InitGlobalState
 // 地址：0x32986c
 // 组件：libaws-cpp-sdk-core.so

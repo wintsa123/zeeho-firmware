@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、ida_simple_get 的调用。
+// 功能：注册 gpio_chip：分配芯片私有结构并申请 GPIO 编号（ida_simple_get，设备名 gpiochip%d），初始化 device 与 gpio_desc 数组（ngpio*16 字节），对 ngpio 为 0 的芯片直接报错返回；按编号有序插入全局链表并检测编号区间重叠（重叠返回 -EBUSY），逐线填充 desc->chip 并调用芯片回调设置初始方向；检查 GPIO 名称冲突并 dev_warn 告警，把名称表复制到各描述符；启用 sysfs 时调用 gpiochip_setup_dev 注册字符设备，失败时释放 hog、摘链并释放内存，成功返回 0。
 // 名称：gpiochip_add_data
 // 地址：0xc0546408
 // 组件：Linux

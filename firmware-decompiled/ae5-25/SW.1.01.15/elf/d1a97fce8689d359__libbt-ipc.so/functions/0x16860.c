@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 addr_equal 的调用。
+// 功能：实现 get_uuid_in_pairlist_by_addr：查询、读取或获取所需数据；调用 addr_equal、__stack_chk_fail，操作全局量 LAB_000168ba，根据条件分支处理，包含循环遍历。
 // 名称：get_uuid_in_pairlist_by_addr
 // 地址：0x16860
 // 组件：libbt-ipc.so

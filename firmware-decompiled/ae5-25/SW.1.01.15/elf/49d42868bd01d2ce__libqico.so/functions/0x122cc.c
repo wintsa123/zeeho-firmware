@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImage::QImage、QImage 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QImage::QImage、QImage::~QImage、QImage::setColorCount、QIODevice::read、QImage::setColor，操作全局量 LAB_000122fe，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000122cc
 // 地址：0x122cc
 // 组件：libqico.so

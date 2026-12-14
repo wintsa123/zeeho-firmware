@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、mutex_lock_interruptible 的调用。
+// 功能：实现 netdev_open：初始化、分配或创建对象并建立所需关联；调用 printk、mutex_lock_interruptible、_netdev_open、mutex_unlock，使用字符串 "%s%sRTW: [WARN] %s %s failed, bInSuspend=%d…"，根据条件分支处理，读写参数对象字段。
 // 名称：netdev_open
 // 地址：0x6a720
 // 组件：8733bs.ko

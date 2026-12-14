@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logsystem_get_level 的调用。
+// 功能：实现 utf8_chars_filter：处理相关业务逻辑；调用 logsystem_get_level、puts、memset、printf，使用字符串 "[Bt_Stack][BT_UTIL_BTADDR]Got a invalid UTF8 …"，并访问全局量 LAB_00010b90，根据条件分支处理。
 // 名称：utf8_chars_filter
 // 地址：0x10b58
 // 组件：libbt_util.so

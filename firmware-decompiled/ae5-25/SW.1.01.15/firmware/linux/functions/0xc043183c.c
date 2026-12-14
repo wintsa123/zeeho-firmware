@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get、lowest_in_progress 的调用。
+// 功能：等待异步域中目标 cookie 完成：循环比较 lowest_in_progress 与目标值，未完成时登记等待项并 schedule，完成后返回。
 // 名称：async_synchronize_cookie_domain
 // 地址：0xc043183c
 // 组件：Linux

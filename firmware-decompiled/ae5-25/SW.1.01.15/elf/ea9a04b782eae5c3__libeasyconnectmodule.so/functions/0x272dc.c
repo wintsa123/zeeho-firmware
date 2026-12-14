@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、usleep 的调用。
+// 功能：ECAudioPlayer::play：加锁后（首次先 usleep 25000）把数据按缓冲区大小上限分片调用主或备音频轨道的写入接口播放，失败打印 client track write failed。
 // 名称：play
 // 地址：0x272dc
 // 组件：libeasyconnectmodule.so

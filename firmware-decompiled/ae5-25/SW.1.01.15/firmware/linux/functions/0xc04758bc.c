@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pcpu_chunk_slot 的调用。
+// 功能：把 percpu chunk 在相应 slot 链表间迁移（isEmpty 时移到空闲链表尾）。
 // 名称：pcpu_chunk_relocate
 // 地址：0xc04758bc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、mnt_optstr_next_option 的调用。
+// 功能：实现 mnt_match_options：检查条件或比较数据并返回判断结果；调用 strlen、malloc、mnt_optstr_next_option、strncpy、mnt_optstr_get_option，操作全局量 LAB_0001d834、LAB_0001d828，根据条件分支处理，包含循环遍历。
 // 名称：mnt_match_options
 // 地址：0x1d788
 // 组件：libmount.so.1.1.0

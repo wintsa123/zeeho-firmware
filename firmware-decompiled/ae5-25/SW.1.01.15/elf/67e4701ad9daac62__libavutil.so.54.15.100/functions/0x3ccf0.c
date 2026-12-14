@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：实现 av_timecode_make_smpte_tc_string：处理相关业务逻辑；调用 snprintf，使用字符串 "%02u:%02u:%02u%c%02u"，根据条件分支处理，返回处理结果。
 // 名称：av_timecode_make_smpte_tc_string
 // 地址：0x3ccf0
 // 组件：libavutil.so.54.15.100

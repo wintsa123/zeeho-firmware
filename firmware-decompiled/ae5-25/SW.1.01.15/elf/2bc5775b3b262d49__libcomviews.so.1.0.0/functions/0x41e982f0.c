@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：不支持设备提示：构造 ComMessage 弹窗并封装为 Notification 事件投递给通知管理器。
 // 名称：unsupportedDevicePlugin
 // 地址：0x41e982f0
 // 组件：libcomviews.so.1.0.0

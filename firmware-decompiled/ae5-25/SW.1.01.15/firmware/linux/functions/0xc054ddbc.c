@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：判断时钟是否以指定时钟为父：若双方非空，先比较 core->parent（+0x10）是否等于对方；否则遍历 core+0x14 的 parent_names 数组（共 core+0x1c 项），用 strcmp 逐个与对方时钟名比较，匹配返回真。
 // 名称：clk_has_parent
 // 地址：0xc054ddbc
 // 组件：Linux

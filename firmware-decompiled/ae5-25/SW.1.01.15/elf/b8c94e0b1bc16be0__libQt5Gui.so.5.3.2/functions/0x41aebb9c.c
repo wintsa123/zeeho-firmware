@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QColor::getHsv、QBrush::QBrush 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QColor::getHsv、QBrush::QBrush、QColor::dark、QColor::light、QPalette::setColorGroup，根据条件分支处理。
 // 名称：FUN_41aebb9c
 // 地址：0x41aebb9c
 // 组件：libQt5Gui.so.5.3.2

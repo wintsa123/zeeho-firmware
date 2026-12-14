@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTransform::type 的调用。
+// 功能：实现 operator<<：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、FUN_41ad6b32、QTransform、QTransform::type、FUN_41ad6b0a，使用字符串 "QTransform(type="，并访问全局量 PTR_s_TxNone_41bf0630，读写参数对象字段。
 // 名称：operator<<
 // 地址：0x41ba4e94
 // 组件：libQt5Gui.so.5.3.2

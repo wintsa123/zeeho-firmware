@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrdup、kmem_cache_alloc 的调用。
+// 功能：获取文件路径并转义复制：失败时返回 '<unknown>'、'<no_memory>'、'<too_long>' 等占位字符串。
 // 名称：kstrdup_quotable_file
 // 地址：0xc053dacc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRegExp::QRegExp、QRegExp::indexIn 的调用。
+// 功能：实现 count：检查条件或比较数据并返回判断结果；调用 QString::count、QRegExp::QRegExp、QRegExp::indexIn、QRegExp::~QRegExp，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：count
 // 地址：0x4150d39c
 // 组件：libQt5Core.so.5.3.2

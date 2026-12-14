@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrndup、xmlErrMemory 的调用。
+// 功能：实现 xmlStrncat：处理相关业务逻辑；调用 xmlStrndup、FUN_00081544、xmlErrMemory、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：xmlStrncat
 // 地址：0x818f4
 // 组件：libxml2.so.2.9.4

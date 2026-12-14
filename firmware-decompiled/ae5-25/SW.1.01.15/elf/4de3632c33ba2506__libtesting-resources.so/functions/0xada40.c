@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size 的调用。
+// 功能：将测试部分结果事件转发给所有已注册监听器。
 // 名称：OnTestPartResult
 // 地址：0xada40
 // 组件：libtesting-resources.so

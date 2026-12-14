@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_set_hwreg 的调用。
+// 功能：实现 correct_TSF：处理相关业务逻辑；调用 rtw_hal_set_hwreg。
 // 名称：correct_TSF
 // 地址：0x4106e
 // 组件：8821cs.ko

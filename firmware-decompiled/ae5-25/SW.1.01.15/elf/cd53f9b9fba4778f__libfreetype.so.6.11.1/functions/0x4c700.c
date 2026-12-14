@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ft_mem_qalloc、ft_mem_free 的调用。
+// 功能：实现 FT_Stream_OpenGzip：初始化、分配或创建对象并建立所需关联；调用 FUN_0004c444、ft_mem_qalloc、ft_mem_free、FT_Stream_Pos、inflateInit2_，使用字符串 "1.2.11"，并访问全局量 LAB_0004c778，根据条件分支处理。
 // 名称：FT_Stream_OpenGzip
 // 地址：0x4c700
 // 组件：libfreetype.so.6.11.1

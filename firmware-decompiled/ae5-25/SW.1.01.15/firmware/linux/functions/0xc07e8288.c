@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：注册 /proc/locks 表项，输出当前文件锁状态。
 // 名称：proc_locks_init
 // 地址：0xc07e8288
 // 组件：Linux

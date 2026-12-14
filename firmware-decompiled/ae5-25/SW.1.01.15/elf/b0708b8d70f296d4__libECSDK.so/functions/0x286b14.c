@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wostream::flush 的调用。
+// 功能：实现 flush<wchar_t,std::char_traits<wchar_t>>：复制、移动或整理数据；调用 std::flush<wchar_t, std::char_traits<wchar_t> >、std::flush<wchar_t,std::char_traits<wchar_t>>、wostream::flush，返回处理结果。
 // 名称：flush<wchar_t,std::char_traits<wchar_t>>
 // 地址：0x286b14
 // 组件：libECSDK.so

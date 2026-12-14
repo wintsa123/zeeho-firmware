@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::StringOutputStream::StringOutputStream、PrintUnknownFields 的调用。
+// 功能：实现 PrintUnknownFieldsToString：输出日志或调试信息；调用 google::protobuf::TextFormat::Printer::PrintUnknownFieldsToString、io::StringOutputStream::StringOutputStream、PrintUnknownFields、io::StringOutputStream::~StringOutputStream，读写参数对象字段，返回处理结果。
 // 名称：PrintUnknownFieldsToString
 // 地址：0x8de50
 // 组件：libprotobuf.so.8.0.0

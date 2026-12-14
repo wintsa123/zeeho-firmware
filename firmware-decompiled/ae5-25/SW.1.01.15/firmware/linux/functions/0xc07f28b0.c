@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet6_add_protocol、inet6_register_protosw 的调用。
+// 功能：注册 IPv6 UDP-Lite 协议：登记 IP 协议号 0x88 及 protosw 表，失败时撤销已注册协议。
 // 名称：udplitev6_init
 // 地址：0xc07f28b0
 // 组件：Linux

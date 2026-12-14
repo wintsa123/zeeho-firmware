@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41fee6fc。
+// 功能：QSequentialIterableImpl::atImpl<QList<int>>：由 QList 数据区起始地址加索引偏移得到并返回第 param_2 个元素的 const_iterator 地址。
 // 名称：atImpl<QList<int>>
 // 地址：0x41fee70c
 // 组件：libcomwidgets.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CONF_set_nconf、X509V3_EXT_REQ_add_nconf 的调用。
+// 功能：实现 X509V3_EXT_REQ_add_conf：设置、写入或发送数据；调用 CONF_set_nconf、X509V3_EXT_REQ_add_nconf，返回处理结果。
 // 名称：X509V3_EXT_REQ_add_conf
 // 地址：0x2150e8
 // 组件：libECSDK.so

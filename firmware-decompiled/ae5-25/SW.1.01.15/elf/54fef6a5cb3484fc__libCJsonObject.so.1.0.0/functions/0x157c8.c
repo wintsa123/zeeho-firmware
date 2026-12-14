@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、std::__cxx11::string::_M_replace 的调用。
+// 功能：实现 ToFormattedString[abi:cxx11]：处理相关业务逻辑；调用 neb::CJsonObject::ToFormattedString_abi_cxx11_、FUN_00014970、strlen、std::__cxx11::string::_M_replace、free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：ToFormattedString[abi:cxx11]
 // 地址：0x157c8
 // 组件：libCJsonObject.so.1.0.0

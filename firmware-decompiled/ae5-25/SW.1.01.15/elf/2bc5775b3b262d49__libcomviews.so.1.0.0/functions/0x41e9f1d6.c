@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：TopDialog 背景点击槽：上报标志 0。
 // 名称：backgroundClickedSlot
 // 地址：0x41e9f1d6
 // 组件：libcomviews.so.1.0.0

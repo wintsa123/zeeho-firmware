@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_log、sqlite3_mutex_enter 的调用。
+// 功能：实现 sqlite3_finalize：清理、释放相关资源或注销对象；调用 sqlite3_log、FUN_00031f9c、sqlite3_mutex_enter、FUN_0001c390、FUN_00056884，使用字符串 "API called with finalized prepared statement"，根据条件分支处理，读写参数对象字段。
 // 名称：sqlite3_finalize
 // 地址：0x568c4
 // 组件：libsqlite3.so.0.8.6

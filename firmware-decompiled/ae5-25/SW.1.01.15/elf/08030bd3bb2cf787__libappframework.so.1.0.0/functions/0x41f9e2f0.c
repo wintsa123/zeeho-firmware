@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QArrayData::allocate、qBadAlloc 的调用。
+// 功能：重分配 QVector<QSharedPointer<ActivityDispInfo>> 存储：按新尺寸/容量原地扩缩或新建 QArrayData 并复制共享指针元素，销毁越界元素并释放旧数据块。
 // 名称：reallocData
 // 地址：0x41f9e2f0
 // 组件：libappframework.so.1.0.0

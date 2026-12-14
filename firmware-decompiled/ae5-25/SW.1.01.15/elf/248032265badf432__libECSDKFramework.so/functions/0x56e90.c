@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::AEvent、std::__cxx11::string::_M_create 的调用。
+// 功能：上报电子罗盘方位事件（type 1），携带三个浮点分量。
 // 名称：uploadCompassBearing
 // 地址：0x56e90
 // 组件：libECSDKFramework.so

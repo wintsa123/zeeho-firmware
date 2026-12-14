@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 del_timer、mod_timer 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 del_timer、mod_timer、rtw_rfctl_is_tx_blocked_by_ch_waiting、_alloc_mgtxmitframe、update_mgntframe_attrib，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00031640
 // 地址：0x31640
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bb_reg_dump_ex 的调用。
+// 功能：实现 proc_get_bb_reg_dump_ex：输出日志或调试信息；调用 bb_reg_dump_ex，读写参数对象字段。
 // 名称：proc_get_bb_reg_dump_ex
 // 地址：0x884f4
 // 组件：8733bs.ko

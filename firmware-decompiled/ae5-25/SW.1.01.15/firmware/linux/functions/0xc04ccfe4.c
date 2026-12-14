@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kernfs_find_ns 的调用。
+// 功能：kernfs inode 的 lookup 实现：取父 inode 的 kernfs_node，按父目录命名空间决定 ns，持锁调用 kernfs_find_ns 查找子节点；找到活动节点则 kernfs_get、挂到 dentry->d_fsdata，kernfs_get_inode 生成 inode 并 d_splice_alias 关联；返回 0、-ENOMEM(-12) 或 alias 错误。
 // 名称：kernfs_iop_lookup
 // 地址：0xc04ccfe4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtobool 的调用。
+// 功能：设置取反布尔参数：调用 kstrtobool 解析输入后对结果取反再写入目标变量，用于 negative 语义参数。
 // 名称：param_set_invbool
 // 地址：0xc042ed24
 // 组件：Linux

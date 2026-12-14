@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 GetUInt64：查询、读取或获取所需数据；调用 google::protobuf::internal::ExtensionSet::GetUInt64，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：GetUInt64
 // 地址：0x56110
 // 组件：libprotobuf.so.8.0.0

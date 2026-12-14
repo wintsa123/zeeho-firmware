@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNewDtd、xmlCopyEntitiesTable 的调用。
+// 功能：实现 xmlCopyDtd：复制、移动或整理数据；调用 xmlNewDtd、xmlCopyEntitiesTable、xmlCopyNotationTable、xmlCopyElementTable、xmlCopyAttributeTable，操作全局量 LAB_0004c78a、LAB_0004c7aa，根据条件分支处理，包含循环遍历。
 // 名称：xmlCopyDtd
 // 地址：0x4c724
 // 组件：libxml2.so.2.9.4

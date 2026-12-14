@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：循环调用 _Construct<vector<EditType>,const vector<EditType>&> 在未初始化区间构造 n 个 vector<EditType> 并返回尾指针。
 // 名称：__uninit_fill_n<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>*,unsigned_int,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>
 // 地址：0xd0868
 // 组件：libtesting-resources.so

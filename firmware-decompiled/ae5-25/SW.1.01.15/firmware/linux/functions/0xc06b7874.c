@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 icmpv6_param_prob、kfree_skb 的调用。
+// 功能：解析IPv6逐跳/目的选项TLV链：按类型检查长度对齐并分发PadN、RouterAlert、CALIPSO等处理器，出错向源发送ICMPv6参数问题并返回错误。
 // 名称：ip6_parse_tlv
 // 地址：0xc06b7874
 // 组件：Linux

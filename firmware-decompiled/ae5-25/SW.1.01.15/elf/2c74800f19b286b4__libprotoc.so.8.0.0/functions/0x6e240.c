@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PrintNestedDescriptors、google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 PrintDescriptor：输出日志或调试信息；调用 google::protobuf::compiler::python::Generator::PrintDescriptor、PrintNestedDescriptors、google::protobuf::io::Printer::Print、ModuleLevelDescriptorName<google::protobuf::Descriptor>、Descriptor，使用字符串 "$descriptor_name$ = _descrip…
 // 名称：PrintDescriptor
 // 地址：0x6e240
 // 组件：libprotoc.so.8.0.0

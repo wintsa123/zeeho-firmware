@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs_count_chunk_bits 的调用。
+// 功能：调试校验块结构：检查块状态合法性并把块内 chunk 位图计数与块结构记录的使用数/总数比较，发现不一致时按调试开关通过 printk 输出。
 // 名称：yaffs_verify_blk
 // 地址：0xc04fa2d4
 // 组件：Linux

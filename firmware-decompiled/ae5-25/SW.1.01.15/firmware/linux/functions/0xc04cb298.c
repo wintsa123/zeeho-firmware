@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、sysctl_err 的调用。
+// 功能：注册 sysctl 表的核心实现：分配 sysctl_header 并挂接叶 ctl_table，逐项校验 proc_handler、data/maxlen、mode 等字段，按路径逐段查找或新建中间目录头，最后插入目标目录；任一步失败则回滚释放并 dump_stack。
 // 名称：__register_sysctl_table
 // 地址：0xc04cb298
 // 组件：Linux

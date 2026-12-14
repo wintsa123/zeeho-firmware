@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImage::isNull、QImage::QImage 的调用。
+// 功能：实现 textureImage：处理相关业务逻辑；调用 QBrush::textureImage、QImage::isNull、FUN_41b5eef6、QImage::QImage，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：textureImage
 // 地址：0x41b5f3a0
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDialogPrivate::setMainDefault、QWidget::updateGeometry 的调用。
+// 功能：实现 event：处理相关业务逻辑；调用 QPushButton::event、FUN_418f0610、QDialogPrivate::setMainDefault、FUN_418f084a、QWidget::updateGeometry，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：event
 // 地址：0x418f0fa0
 // 组件：libQt5Widgets.so.5.3.2

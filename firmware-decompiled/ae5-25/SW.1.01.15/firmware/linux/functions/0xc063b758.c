@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable、_kstrtoul 的调用。
+// 功能：netdev sysfs 属性写入通用辅助：检查 CAP_NET_ADMIN 能力、用 kstrtoul 解析无符号长整型、获取 rtnl 锁并确认设备已注册，然后调用传入的 setter 回调把值应用到 net_device，成功返回写入长度。
 // 名称：netdev_store.constprop.0
 // 地址：0xc063b758
 // 组件：Linux

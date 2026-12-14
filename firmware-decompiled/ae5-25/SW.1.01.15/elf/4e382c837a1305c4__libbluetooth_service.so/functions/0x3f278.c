@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BTPhone_updateCievCallStatusChange 的调用。
+// 功能：实现 BTPhoneDataCbk：处理相关业务逻辑；调用 spbt::BtPhoneCallStatus::BTPhoneDataCbk、__android_log_print、BTPhone_updateCievCallStatusChange、BTPhone_updateCievCallSetupStatusChange、BTPhone_updateCievCallHeldStatusChange，使用字符串 "error %s event:%d addr is null "，并访问全局量 LAB_00…
 // 名称：BTPhoneDataCbk
 // 地址：0x3f278
 // 组件：libbluetooth_service.so

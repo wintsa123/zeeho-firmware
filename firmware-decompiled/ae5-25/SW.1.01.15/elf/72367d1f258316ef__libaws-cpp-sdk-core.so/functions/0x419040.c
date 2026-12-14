@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_xml_node_get_name、aws_byte_cursor_eq_c_str_ignore_case 的调用。
+// 功能：解析 STS Credentials 子节点：分别匹配 AccessKeyId、SecretAccessKey、SessionToken，将节点 body 转为 aws_string 存入上下文（+0xc/+0x10/+0x14），并记录 AccessKeyId 读取日志。
 // 名称：FUN_00419040
 // 地址：0x419040
 // 组件：libaws-cpp-sdk-core.so

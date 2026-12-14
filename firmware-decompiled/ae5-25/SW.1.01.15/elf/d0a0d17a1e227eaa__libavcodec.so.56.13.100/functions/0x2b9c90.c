@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_log、SBORROW4、FUN_003e7a88、FUN_0033fa10、FUN_00340694，使用字符串 "this is not PCX encoded data "，并访问全局量 LAB_002b9d5e，根据条件分支处理。
 // 名称：FUN_002b9c90
 // 地址：0x2b9c90
 // 组件：libavcodec.so.56.13.100

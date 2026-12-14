@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_vfsmnt、mnt_alloc_group_id 的调用。
+// 功能：克隆 mount：分配新 vfsmount、复制 mnt_flags/ops/devname，处理共享组 id 或保留原有组号，引用超级块与根 dentry，并按 flags（CL_EXPIRE/CL_SLAVE/CL_PRIVATE 等）调整传播关系。
 // 名称：clone_mnt
 // 地址：0xc04a53c4
 // 组件：Linux

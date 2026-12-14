@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_end、_S_key 的调用。
+// 功能：map<string,TypeParameterizedTestSuiteInfo>::_M_insert_node：用已有节点判断插入方向，调用 _Rb_tree_insert_and_rebalance 并增加 size 后返回迭代器。
 // 名称：_M_insert_node
 // 地址：0xc9e12
 // 组件：libtesting-resources.so

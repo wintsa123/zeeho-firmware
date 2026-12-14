@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：清空 0x1e0 字节的扩展收集表，读取总长度后在其上建立子 stuffer，循环解析各扩展直至耗尽
 // 名称：FUN_00487d10
 // 地址：0x487d10
 // 组件：libaws-cpp-sdk-core.so

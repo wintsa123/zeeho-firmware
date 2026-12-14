@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nf_unregister_net_hook 的调用。
+// 功能：从全局钩子链表摘除节点（置 0x100/0x200 毒值），再遍历所有网络命名空间调用 nf_unregister_net_hook 注销该钩子。
 // 名称：_nf_unregister_hook
 // 地址：0xc0649d70
 // 组件：Linux

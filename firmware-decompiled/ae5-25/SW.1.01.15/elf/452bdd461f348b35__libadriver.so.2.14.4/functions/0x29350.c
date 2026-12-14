@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PerformanceChecker::PerformanceChecker、audioPrint 的调用。
+// 功能：实现 AUDIF_MixerCmd：处理相关业务逻辑；调用 PerformanceChecker::PerformanceChecker、memset、audioPrint、exit、IPC_FunctionCall，使用字符串 "spaudif_8388/auddrv_linux.cpp"，并访问全局量 LAB_00029490，根据条件分支处理。
 // 名称：AUDIF_MixerCmd
 // 地址：0x29350
 // 组件：libadriver.so.2.14.4

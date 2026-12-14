@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x28 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000337a0、FUN_0006dcc8，使用字符串 "EAP: EAP entering state SEND_REQUEST"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0006e1d4
 // 地址：0x6e1d4
 // 组件：hostapd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__kmem_cache_shutdown 的调用。
+// 功能：销毁 kmem_cache：引用计数减一，归零时关闭缓存、等 RCU、打印残留并释放。
 // 名称：kmem_cache_destroy
 // 地址：0xc0476c98
 // 组件：Linux

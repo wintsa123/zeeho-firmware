@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_http2_error_code_to_str 的调用。
+// 功能：发送 GOAWAY：按参数构造带错误码与调试数据的 GOAWAY 帧，锁内把帧加入发送队列，首次有待发帧时调度跨线程任务；连接已关闭则释放帧并记录日志
 // 名称：FUN_00438a68
 // 地址：0x438a68
 // 组件：libaws-cpp-sdk-core.so

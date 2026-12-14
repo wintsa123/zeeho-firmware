@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AudioControlPrivate::muteAudio 的调用。
+// 功能：对副音轨（second）执行静音开关切换的封装接口。
 // 名称：muteBackEarphone
 // 地址：0x42560
 // 组件：libapis.so.1.0.0

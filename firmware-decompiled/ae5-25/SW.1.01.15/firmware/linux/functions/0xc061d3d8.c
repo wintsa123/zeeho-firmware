@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_release_all、kfree_skbmem 的调用。
+// 功能：按 skb 头是否被偷取（head_frag/stolen）选择部分释放路径：释放头状态、数据区，再单独释放或归还 skb 结构体。
 // 名称：kfree_skb_partial
 // 地址：0xc061d3d8
 // 组件：Linux

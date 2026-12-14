@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的释放路径（devm_regmap_field_free），调用 devres_remove、warn_slowpath_null、devres_free。
+// 功能：释放 devm_regmap_field_alloc 分配的字段：devres_remove 找到资源后 devres_free。
 // 名称：devm_regmap_field_free
 // 地址：0xc058c854
 // 组件：Linux

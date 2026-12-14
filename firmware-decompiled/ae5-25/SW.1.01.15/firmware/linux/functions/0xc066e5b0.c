@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 synchronize_sched 的调用。
+// 功能：注销 TCP 拥塞控制算法：从 tcp_cong_list 摘除指定算法，synchronize_sched 等待并发读者，并释放其占用。
 // 名称：tcp_unregister_congestion_control
 // 地址：0xc066e5b0
 // 组件：Linux

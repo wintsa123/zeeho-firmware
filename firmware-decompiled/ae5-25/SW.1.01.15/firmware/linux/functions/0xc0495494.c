@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：用 inode 数据填充 stat 结构 generic_fillattr：复制 ino/mode/nlink/uid/gid/size/blocks/atime/mtime/ctime 等到 kstat
 // 名称：generic_fillattr
 // 地址：0xc0495494
 // 组件：Linux

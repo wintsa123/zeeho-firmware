@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QVariant::QVariant 的调用。
+// 功能：处理蓝牙通话状态事件：按 BtCallEvent 枚举更新 btPhoneCallState 系统状态。
 // 名称：btPhoneCallStatesChangedSlot
 // 地址：0x4209a0a8
 // 组件：libinfomodule.so

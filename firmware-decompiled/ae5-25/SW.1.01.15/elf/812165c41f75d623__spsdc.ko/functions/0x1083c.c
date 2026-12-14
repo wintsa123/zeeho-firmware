@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：实现 config_bus_width_show：处理相关业务逻辑；调用 sprintf，使用字符串 "*bus_width: %d "，根据条件分支处理，读写参数对象字段。
 // 名称：config_bus_width_show
 // 地址：0x1083c
 // 组件：spsdc.ko

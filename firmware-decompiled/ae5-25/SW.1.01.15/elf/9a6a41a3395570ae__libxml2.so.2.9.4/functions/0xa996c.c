@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlIsBlankNode、xmlNodeGetSpacePreserve 的调用。
+// 功能：实现 xmlTextReaderNodeType：处理相关业务逻辑；调用 xmlIsBlankNode、xmlNodeGetSpacePreserve，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：xmlTextReaderNodeType
 // 地址：0xa996c
 // 组件：libxml2.so.2.9.4

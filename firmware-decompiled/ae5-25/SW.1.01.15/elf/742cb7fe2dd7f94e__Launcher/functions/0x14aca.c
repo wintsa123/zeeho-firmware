@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::QByteArray、QTextCodec::codecForName 的调用。
+// 功能：按编码名称查找对应的 QTextCodec 编解码器。
 // 名称：codecForName
 // 地址：0x14aca
 // 组件：Launcher

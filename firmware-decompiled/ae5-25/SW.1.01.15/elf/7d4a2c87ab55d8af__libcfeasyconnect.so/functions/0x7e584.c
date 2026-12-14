@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocate、qBadAlloc 的调用。
+// 功能：QVector<LineElement> 重分配及初始化：按新长度分配/复用空间并搬移 0x10 字节元素，新增元素填充默认值。
 // 名称：reallocData
 // 地址：0x7e584
 // 组件：libcfeasyconnect.so

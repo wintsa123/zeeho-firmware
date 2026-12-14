@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、QRinput_new2 的调用。
+// 功能：结构化编码字节数据接口：创建 QRinput、追加 8 位数据、拆分并编码为 QRcode 链表。
 // 名称：QRcode_encodeDataStructured
 // 地址：0x41ea8a5e
 // 组件：libcomviews.so.1.0.0

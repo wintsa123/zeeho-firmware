@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_get_empty_slot、warn_slowpath_null 的调用。
+// 功能：在 IDR 的 [start, end) 范围内分配空闲 ID，失败返回负错误码
 // 名称：idr_alloc
 // 地址：0xc052f328
 // 组件：Linux

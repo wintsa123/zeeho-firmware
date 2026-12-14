@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_bd_addr_and_type 的调用。
+// 功能：按蓝牙地址和类型断开连接：定位连接记录后连接中直接关闭或置状态 8 驱动状态机断开。
 // 名称：lib_gap_disconnect_by_address
 // 地址：0x5af34
 // 组件：libbt-ipc.so

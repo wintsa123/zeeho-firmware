@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将传入的完整 key/value map 移动赋值到 Profile 的配置项容器（+0x160）。
 // 名称：SetAllKeyValPairs
 // 地址：0x3a4c3a
 // 组件：libaws-cpp-sdk-core.so

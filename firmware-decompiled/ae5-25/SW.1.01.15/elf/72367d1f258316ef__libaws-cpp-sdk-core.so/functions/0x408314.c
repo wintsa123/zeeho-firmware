@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：原子加法：使用 LDREX/STREX 排他访问对目标整数加 param_2，返回加前的旧值。
 // 名称：FUN_00408314
 // 地址：0x408314
 // 组件：libaws-cpp-sdk-core.so

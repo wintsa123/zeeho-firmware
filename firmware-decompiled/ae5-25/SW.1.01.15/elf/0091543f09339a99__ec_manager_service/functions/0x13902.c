@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：清理第二个动作处理器全局循环链表（AccWake 通知处理器表）：逐节点 operator_delete 并返回哨兵；由 __aeabi_atexit 注册。
 // 名称：FUN_00013902
 // 地址：0x13902
 // 组件：ec_manager_service

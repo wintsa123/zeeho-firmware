@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 xmlXPathNewParserContext。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00067294、memset，使用字符串 "allocating component "，根据条件分支处理，返回处理结果。
 // 名称：FUN_000673d8
 // 地址：0x673d8
 // 组件：libxml2.so.2.9.4

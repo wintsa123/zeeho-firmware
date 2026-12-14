@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：completion 等待通用实现(wait_for_common)：禁用中断下检查 done 计数(*param_1)，为0则把栈上 waiter 节点挂入 completion 等待链表，循环 enableIRQinterrupts → schedule_timeout(timeout) → disableIRQinterrupts 睡眠等待；若 done 非0或超时则退出，按待处理信号标志(param_3&0x81 与 TIF_SIGPENDING)返回 -EINTR，否则对 done 计数递减返回剩余时间(0则1)；最后 enableIRQinterrupts 返回。
 // 名称：wait_for_common
 // 地址：0xc06cd644
 // 组件：Linux

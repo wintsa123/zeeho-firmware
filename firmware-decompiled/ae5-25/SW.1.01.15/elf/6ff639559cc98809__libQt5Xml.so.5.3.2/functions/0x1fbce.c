@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QDomDocument::createElementNS。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001f842、operator_new、FUN_0001e87c、thunk_FUN_00021d8c、FUN_00021dbe，根据条件分支处理，返回处理结果。
 // 名称：FUN_0001fbce
 // 地址：0x1fbce
 // 组件：libQt5Xml.so.5.3.2

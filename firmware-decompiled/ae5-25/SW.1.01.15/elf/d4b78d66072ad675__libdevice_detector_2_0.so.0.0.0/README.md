@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 95 · 未确认 19 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 95 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
 原件路径 `filesystems/spsdk/lib/libdevice_detector_2_0.so.0.0.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · \~SubscriberNotifier、\~UsbInterface。以下功能依据静态注释推断。
+共享库 · stop、start、dec。以下功能依据静态注释推断。
 
-- [0x12700](functions/0x12700.c) 析构 SubscriberNotifier 对象。
-- [0x12722](functions/0x12722.c) 析构 SubscriberNotifier 对象。
-- [0x1276e](functions/0x1276e.c) 析构 UsbInterface 对象。
+- [0x12702](functions/0x12702.c) 实现 stop：清理、释放相关资源或注销对象；调用 splus\_detector::DeviceDetectorImpl::stop、splus\_pps::Subscriber::self，返回处理结果。
+- [0x12712](functions/0x12712.c) 实现 start：初始化、分配或创建对象并建立所需关联；调用 splus\_detector::DeviceDetectorImpl::start、splus\_pps::Subscriber::self，返回处理结果。
+- [0x12744](functions/0x12744.c) 实现 dec：处理相关业务逻辑；调用 splus\_shared\_ptr::reference\_count::dec、ExclusiveAccess、hasExclusiveAccess，包含循环遍历，返回处理结果。
 
 ## 调用线索
 

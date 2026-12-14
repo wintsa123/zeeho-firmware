@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_destroy 的调用。
+// 功能：解析 AWS config 文件路径：优先环境变量，否则回退用户目录默认路径；入参 param_1、param_2，主要调用 FUN_0054bfc4、FUN_0054bd3a、aws_string_destroy，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_get_config_file_path
 // 地址：0x54c06c
 // 组件：libaws-cpp-sdk-core.so

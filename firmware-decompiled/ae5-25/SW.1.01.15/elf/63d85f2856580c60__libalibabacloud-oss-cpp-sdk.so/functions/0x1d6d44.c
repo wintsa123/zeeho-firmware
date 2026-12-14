@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _Destroy<void**,void*>：清理、释放相关资源或注销对象；调用 std::_Destroy<void**, void*>、std::_Destroy<void**,void*>、_Destroy<void**>，返回处理结果。
 // 名称：_Destroy<void**,void*>
 // 地址：0x1d6d44
 // 组件：libalibabacloud-oss-cpp-sdk.so

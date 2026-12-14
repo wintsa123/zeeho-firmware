@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、_ConvertLogical2Physical 的调用。
+// 功能：获取进程逻辑地址的物理地址：加锁后依次尝试内部转换、特殊连续区间或遍历 MMU 段回调，成功输出物理地址并解锁。
 // 名称：_GetPhysicalAddressProcess
 // 地址：0xc056c4e0
 // 组件：Linux

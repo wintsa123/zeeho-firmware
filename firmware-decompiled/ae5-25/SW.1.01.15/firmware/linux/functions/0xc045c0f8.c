@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：cpuset 掩码文件 show 回调：取 css 后关中断，按 cgroup 文件类型选择 cpus_allowed/mems_allowed 等 cpuset 掩码，并用 %*pbl 输出。
 // 名称：cpuset_common_seq_show
 // 地址：0xc045c0f8
 // 组件：Linux

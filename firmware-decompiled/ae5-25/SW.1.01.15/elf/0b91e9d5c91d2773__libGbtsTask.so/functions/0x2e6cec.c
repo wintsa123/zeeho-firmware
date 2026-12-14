@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtHoghFindConnById、CsrBtGattUnregisterReq_struct 的调用。
+// 功能：实现 CsrBtHoghGattPrimHandler：处理相关业务逻辑；调用 CsrBtHoghFindConnById、CsrBtGattUnregisterReq_struct、CsrPmemAlloc、CsrBtGattWhitelistAddReq_struct、CsrSchedMessagePut，操作全局量 LAB_002e70e4、DAT_002e0000，按多分支选择处理路径，读写参数对象字段。
 // 名称：CsrBtHoghGattPrimHandler
 // 地址：0x2e6cec
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、igrab 的调用。
+// 功能：输出 inotify 文件描述符信息：持 group 锁遍历 mark 链表，对带 inotify 标记（flags & 0x11 == 0x11）且能 igrab inode 的条目，用 seq_printf 打印 "inotify wd:%x ino:%lx sdev:%x mask:%x ignored_mask:%x " 并换行，最后 iput 与解锁
 // 名称：inotify_show_fdinfo
 // 地址：0xc04b9658
 // 组件：Linux

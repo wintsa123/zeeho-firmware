@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 InitDeathTestSubprocessControlInfo、SuppressTestEventsIfInSubprocess 的调用。
+// 功能：标志解析后的幂等初始化：死亡测试子进程信息、事件抑制、参数化测试注册、XML/流式输出与 brief 打印器配置。
 // 名称：PostFlagParsingInit
 // 地址：0xb4c90
 // 组件：libtesting-resources.so

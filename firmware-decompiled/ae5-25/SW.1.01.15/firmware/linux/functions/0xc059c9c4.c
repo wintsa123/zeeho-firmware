@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__init_waitqueue_head 的调用。
+// 功能：等待异步 SCSI 扫描全部完成，确认没有待处理扫描后返回。
 // 名称：scsi_complete_async_scans
 // 地址：0xc059c9c4
 // 组件：Linux

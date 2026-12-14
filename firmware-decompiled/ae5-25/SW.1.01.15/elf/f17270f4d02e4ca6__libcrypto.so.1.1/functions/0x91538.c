@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB168、VectorAdd 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 undefined1、FUN_00090cb4、SUB168、VectorAdd、VectorSub，操作全局量 LAB_00091602，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00091538
 // 地址：0x91538
 // 组件：libcrypto.so.1.1

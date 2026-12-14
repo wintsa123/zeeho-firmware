@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 puVar1 偏移 2 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000252ba、FUN_00024f7a、FUN_0007f1c4、FUN_000204c8，使用字符串 "ieee802_1x_kay_init_receive_sc"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0007fbac
 // 地址：0x7fbac
 // 组件：wpa_supplicant

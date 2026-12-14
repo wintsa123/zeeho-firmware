@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 param_1 偏移 0x950 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f57fa0、FUN_00f19ce4、FUN_00f15fc0、FUN_00f15e58，使用字符串 "USB Storage Transport unknown / not yet imple…"，并访问全局量 LAB_00f170c0，根据条件分支处理。
 // 名称：FUN_00f17ecc
 // 地址：0xf17ecc
 // 组件：U-Boot

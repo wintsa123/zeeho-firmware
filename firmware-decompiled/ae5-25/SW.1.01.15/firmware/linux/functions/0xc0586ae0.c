@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台设备的注销路径（platform_device_unregister），调用 platform_device_del_part_0、put_device。
+// 功能：注销平台设备：先执行 platform_device_del 的清理流程，再递减 device 引用计数。
 // 名称：platform_device_unregister
 // 地址：0xc0586ae0
 // 组件：Linux

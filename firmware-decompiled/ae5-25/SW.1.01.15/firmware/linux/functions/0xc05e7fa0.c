@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、input_event_from_user 的调用。
+// 功能：evdev 写接口：从用户逐个读取 input_event，加锁后通过 input_inject_event 注入到输入设备。
 // 名称：evdev_write
 // 地址：0xc05e7fa0
 // 组件：Linux

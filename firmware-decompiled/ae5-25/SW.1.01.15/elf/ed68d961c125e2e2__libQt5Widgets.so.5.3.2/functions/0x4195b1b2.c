@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPixmapCache::remove、QPixmapCache::Key::Key 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QPixmapCache::remove、QPixmapCache::Key::Key、QPixmapCache::Key::~Key、FUN_41960a08、QHashData::nextNode，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_4195b1b2
 // 地址：0x4195b1b2
 // 组件：libQt5Widgets.so.5.3.2

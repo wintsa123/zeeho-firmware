@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00030a4c、FUN_00030248。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00030a4c、FUN_00030248、FUN_0002f4dc，使用字符串 "Array or variant type requires that type %s b…"，并访问全局量 LAB_000244d2，根据条件分支处理。
 // 名称：FUN_0002448c
 // 地址：0x2448c
 // 组件：dbus-daemon

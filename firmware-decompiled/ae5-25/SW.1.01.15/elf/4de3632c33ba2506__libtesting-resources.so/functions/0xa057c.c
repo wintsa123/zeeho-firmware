@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：构造成功的 AssertionResult（无失败消息）。
 // 名称：AssertionSuccess
 // 地址：0xa057c
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtoll、kstrtoull 的调用。
+// 功能：cgroup 控制文件写回调：按 cftype 选择 unsigned/signed 解析并调用 write_u64/write_s64，或调用自定义 write 回调，解析失败返回错误。
 // 名称：cgroup_file_write
 // 地址：0xc04567c0
 // 组件：Linux

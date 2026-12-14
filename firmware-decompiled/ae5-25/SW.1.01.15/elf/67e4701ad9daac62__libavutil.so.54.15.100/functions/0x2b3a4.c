@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、strlen 的调用。
+// 功能：实现 av_pix_fmt_swap_endianness：复制、移动或整理数据；调用 av_pix_fmt_desc_get、strlen、av_strlcpy、strcmp、av_match_name，使用字符串 "yuv420p"，根据条件分支处理，包含循环遍历。
 // 名称：av_pix_fmt_swap_endianness
 // 地址：0x2b3a4
 // 组件：libavutil.so.54.15.100

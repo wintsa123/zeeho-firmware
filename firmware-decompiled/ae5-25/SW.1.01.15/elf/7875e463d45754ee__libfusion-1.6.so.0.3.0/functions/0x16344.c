@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、fusion_shcalloc 的调用。
+// 功能：实现 fusion_hash_replace：处理相关业务逻辑；调用 FUN_00016f9c、strcmp、fusion_shcalloc、direct_calloc、fusion_shfree，操作全局量 LAB_0001637c、LAB_0001640a，根据条件分支处理，包含循环遍历。
 // 名称：fusion_hash_replace
 // 地址：0x16344
 // 组件：libfusion-1.6.so.0.3.0

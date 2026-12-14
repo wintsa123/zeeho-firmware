@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 opus_repacketizer_init 的调用。
+// 功能：实现 opus_multistream_packet_unpad：处理相关业务逻辑；调用 opus_repacketizer_init、FUN_0003044c、FUN_00035f08、FUN_00035fd0，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：opus_multistream_packet_unpad
 // 地址：0x36404
 // 组件：libopus.so.0.5.3

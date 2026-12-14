@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台设备的注册路径（platform_device_register_full），调用 platform_device_alloc、kmem_cache_alloc、platform_device_add_resources。
+// 功能：按 platform_device_info 注册完整平台设备：设置父设备与 DMA 掩码，复制资源/平台数据、添加设备属性，最后 platform_device_add。
 // 名称：platform_device_register_full
 // 地址：0xc0586be4
 // 组件：Linux

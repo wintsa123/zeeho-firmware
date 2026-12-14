@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：原子独占访问辅助：使用 DataMemoryBarrier/ExclusiveAccess 循环读取并更新目标字；入参 param_1、param_2、param_3，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00545200
 // 地址：0x545200
 // 组件：libaws-cpp-sdk-core.so

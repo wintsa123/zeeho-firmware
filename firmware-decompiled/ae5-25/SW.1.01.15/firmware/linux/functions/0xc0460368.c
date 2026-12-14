@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、__static_key_slow_dec 的调用。
+// 功能：static key 递减入口：先检查 jump_label_init 是否执行（未执行则告警），再调用 __static_key_slow_dec 完成计数递减。
 // 名称：static_key_slow_dec
 // 地址：0xc0460368
 // 组件：Linux

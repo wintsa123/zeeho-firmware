@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 grab_header、sysctl_head_finish 的调用。
+// 功能：打开 sysctl 文件：grab_header 取得 header 引用，成功后取表项 poll 指针（table+0x18），若存在则把 poll->event 保存到 file->private_data（+0x78），随后 sysctl_head_finish 释放 header 引用并返回 0；grab_header 失败返回其错误码。
 // 名称：proc_sys_open
 // 地址：0xc04cadec
 // 组件：Linux

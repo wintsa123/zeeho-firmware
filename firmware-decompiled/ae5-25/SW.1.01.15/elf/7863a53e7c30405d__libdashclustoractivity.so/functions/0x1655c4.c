@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 CommonMessageBox::ConnectCancle。
+// 功能：引用计数释放辅助：先递减 +4 弱引用计数，归零时调用 +8 处回调；再递减 +0 强引用计数，归零后 operator_delete 释放控制块。
 // 名称：FUN_001655c4
 // 地址：0x1655c4
 // 组件：libdashclustoractivity.so

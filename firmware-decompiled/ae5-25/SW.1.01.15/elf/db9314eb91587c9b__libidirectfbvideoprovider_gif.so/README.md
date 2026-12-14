@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 49 · 未确认 13 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 49 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBVideoProvider/libidirectfbvideoprovider_gif.so`
 
@@ -16,9 +16,9 @@
 
 DirectFB 图像与媒体。以下功能依据静态注释推断。
 
-- [0x10d00](functions/0x10d00.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x10d24](functions/0x10d24.c) 直接返回，伪代码中未见其他操作。
-- [0x10d50](functions/0x10d50.c) 直接返回，伪代码中未见其他操作。
+- [0x10ce8](functions/0x10ce8.c) 实现 IDirectFBVideoProvider\_Gif\_dtor：处理相关业务逻辑；操作全局量 LAB\_00010c10、PTR\_s\_HxDpG\_000230a0。
+- [0x10cf4](functions/0x10cf4.c) 实现 IDirectFBVideoProvider\_Gif\_ctor：处理相关业务逻辑；操作全局量 LAB\_00010c98、PTR\_s\_HxDpG\_000230a0。
+- [0x10de0](functions/0x10de0.c) 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。
 
 ## 调用线索
 

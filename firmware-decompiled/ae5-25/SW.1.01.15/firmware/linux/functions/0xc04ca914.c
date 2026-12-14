@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 call_rcu_sched、put_links 的调用。
+// 功能：释放 / 注销 sysctl 表头引用：递减 header->count（+0xc），归零时进入注销流程：put_links 清理目录链接；若未标记免等待则初始化 completion 并 wait_for_completion 等待正在进行的 handler；遍历 header 的 inode 链表，对关联 inode 摘链、置空引用并 d_prune_aliases/iput，deactivate_super 释放 superblock 引用；erase_header 摘除目录树节点，递减 header 注册计数（+8），归零则 call_rcu_sched 延迟释放；随后沿 parent 链递减父 header 引用并重复。
 // 名称：drop_sysctl_table
 // 地址：0xc04ca914
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_EncryptInit_ex、EVP_EncryptUpdate 的调用。
+// 功能：s2n 复合密码 AESSHA 加密；入参 param_1、param_2、param_3、param_4，主要调用 EVP_EncryptInit_ex、EVP_EncryptUpdate，返回处理结果。
 // 名称：FUN_00541614
 // 地址：0x541614
 // 组件：libaws-cpp-sdk-core.so

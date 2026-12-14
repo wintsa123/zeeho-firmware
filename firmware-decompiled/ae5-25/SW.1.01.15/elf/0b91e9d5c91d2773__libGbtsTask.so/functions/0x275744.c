@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CIDME_RegistrationContext 的调用。
+// 功能：实现 L2CA_DisconnectInd：清理、释放相关资源或注销对象；调用 CsrPmemAlloc、memset、CIDME_RegistrationContext、L2CAUTO_HandleL2ca、L2CA_PutMessage，根据条件分支处理，读写参数对象字段。
 // 名称：L2CA_DisconnectInd
 // 地址：0x275744
 // 组件：libGbtsTask.so

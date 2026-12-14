@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::String8::String8、dump_l 的调用。
+// 功能：实现 dump_l：输出日志或调试信息；调用 android::SimpleBestFitAllocator::dump_l、android::String8::String8、__android_log_print、android::String8::~String8，使用字符串 "MemoryDealer"，返回处理结果。
 // 名称：dump_l
 // 地址：0x2f47c
 // 组件：libbinder.so

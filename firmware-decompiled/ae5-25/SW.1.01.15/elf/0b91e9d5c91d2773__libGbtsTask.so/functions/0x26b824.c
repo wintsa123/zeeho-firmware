@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 random_number、tbdaddr_is_private_nonresolvable 的调用。
+// 功能：实现 sm_privacy_generate_nonresolvable_private_address：处理相关业务逻辑；调用 random_number、tbdaddr_is_private_nonresolvable、__stack_chk_fail，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：sm_privacy_generate_nonresolvable_private_address
 // 地址：0x26b824
 // 组件：libGbtsTask.so

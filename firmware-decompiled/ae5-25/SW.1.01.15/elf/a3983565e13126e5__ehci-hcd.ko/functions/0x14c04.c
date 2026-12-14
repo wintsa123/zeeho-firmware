@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00014bb8、FUN_00010bd4。
+// 功能：实现 unlink_empty_async：检查条件或比较数据并返回判断结果；调用 FUN_00014bb8、FUN_00010bd4，操作全局量 LAB_00014c42，根据条件分支处理，包含循环遍历。
 // 名称：unlink_empty_async
 // 地址：0x14c04
 // 组件：ehci-hcd.ko

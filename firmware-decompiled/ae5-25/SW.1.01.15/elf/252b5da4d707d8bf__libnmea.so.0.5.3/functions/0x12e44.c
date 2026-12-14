@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、__nmea_create_generator 的调用。
+// 功能：实现 __nmea_create_generator：初始化、分配或创建对象并建立所需关联；调用 calloc、nmea_gen_add、nmea_error，使用字符串 "Insufficient memory!"，并访问全局量 LAB_00012e6c，按多分支选择处理路径。
 // 名称：__nmea_create_generator
 // 地址：0x12e44
 // 组件：libnmea.so.0.5.3

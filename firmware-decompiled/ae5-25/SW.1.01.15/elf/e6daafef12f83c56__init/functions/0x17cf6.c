@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 recvmsg、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 recvmsg、memset、__errno_location，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_00017cf6
 // 地址：0x17cf6
 // 组件：init

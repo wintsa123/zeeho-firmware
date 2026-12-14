@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_get_dentry 的调用。
+// 功能：从文件句柄取出父目录：当句柄类型为 0x82 且长度大于 5 时，解析其中的父 nodeid/generation/attr_version 并调用 fuse_get_dentry。
 // 名称：fuse_fh_to_parent
 // 地址：0xc04e715c
 // 组件：Linux

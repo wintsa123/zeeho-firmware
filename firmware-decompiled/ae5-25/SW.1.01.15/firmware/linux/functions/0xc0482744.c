@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rmap_walk、rmap_walk_locked 的调用。
+// 功能：尝试解除页的所有映射：根据 TTU 标志（MIGRATE/UNMAP/MUNLOCK 等）配置 rmap_walk_control，以 try_to_unmap_one 为回调遍历，page_not_mapped 为 done 条件，返回 SWAP_* 结果。
 // 名称：try_to_unmap
 // 地址：0xc0482744
 // 组件：Linux

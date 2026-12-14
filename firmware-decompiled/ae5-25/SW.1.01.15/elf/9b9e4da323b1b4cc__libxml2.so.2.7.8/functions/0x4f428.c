@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBuildQName、xmlGetDtdAttrDesc 的调用。
+// 功能：实现 xmlValidateOneNamespace：检查条件或比较数据并返回判断结果；调用 xmlBuildQName、FUN_0004bda8、xmlGetDtdAttrDesc、xmlGetDtdQAttrDesc、FUN_0004bf50，使用字符串 "Validating namespace"，并访问全局量 LAB_0004f7f2，根据条件分支处理。
 // 名称：xmlValidateOneNamespace
 // 地址：0x4f428
 // 组件：libxml2.so.2.7.8

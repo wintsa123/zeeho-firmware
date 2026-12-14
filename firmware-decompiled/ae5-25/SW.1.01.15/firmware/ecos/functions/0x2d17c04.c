@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d16bb0、FUN_ram_02e6e13e。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d16bb0、FUN_ram_02e6e13e、FUN_ram_02e6869e、FUN_ram_02d1c376、FUN_ram_02e6e20e，使用字符串 "Current idle=%u "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_ram_02d17c04
 // 地址：0x2d17c04
 // 组件：eCos

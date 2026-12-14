@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_percpu、kmem_cache_alloc 的调用。
+// 功能：初始化网络命名空间的 IPv6 核心：设置默认参数，分配 4 组 per-CPU 统计与一个缓存对象，并创建 udp6/tcp6/anycast6 proc 文件，失败时清理。
 // 名称：inet6_net_init
 // 地址：0xc07f1cf8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckHARDWARE_SetPowerManagementState 的调用。
+// 功能：GPU 恢复回调：逐个对已注册硬件先置低功耗状态再恢复到目标电源状态。
 // 名称：gpu_resume
 // 地址：0xc0570000
 // 组件：Linux

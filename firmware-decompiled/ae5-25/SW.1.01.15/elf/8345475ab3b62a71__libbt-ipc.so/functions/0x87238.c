@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、WebRtcAgc_ProcessDigital 的调用。
+// 功能：执行 AGC 顶层处理：校验采样率/帧长与缓冲，复制输出缓冲并在模拟或数字模式下处理压缩信号。
 // 名称：WebRtcAgc_Process
 // 地址：0x87238
 // 组件：libbt-ipc.so

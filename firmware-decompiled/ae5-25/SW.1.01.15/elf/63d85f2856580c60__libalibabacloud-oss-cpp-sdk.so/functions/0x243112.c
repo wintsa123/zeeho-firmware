@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：实现 __niter_base<char_const*,std::__cxx11::string>：处理相关业务逻辑；调用 std::__niter_base<char const*, std::__cxx11::string >、std::__niter_base<char_const*,std::__cxx11::string>、base，返回处理结果。
 // 名称：__niter_base<char_const*,std::__cxx11::string>
 // 地址：0x243112
 // 组件：libalibabacloud-oss-cpp-sdk.so

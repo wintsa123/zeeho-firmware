@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、xfrm_policy_delete 的调用。
+// 功能：关闭ping socket：删除关联xfrm策略、从哈希解除并sk_free释放socket。
 // 名称：ping_close
 // 地址：0xc0681f10
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：实现 cfg80211_destroy_ifaces：清理、释放相关资源或注销对象；调用 rtnl_is_locked、printk、dump_stack、disableIRQinterrupts、kfree，使用字符串 "net/wireless/core.c"，根据条件分支处理，包含循环遍历。
 // 名称：cfg80211_destroy_ifaces
 // 地址：0x11314
 // 组件：cfg80211.ko

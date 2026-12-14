@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：启用 Blueware 处理项的事件源：置位其事件掩码。
 // 名称：Blueware_EnableProc
 // 地址：0x53a5c
 // 组件：libbt-ipc.so

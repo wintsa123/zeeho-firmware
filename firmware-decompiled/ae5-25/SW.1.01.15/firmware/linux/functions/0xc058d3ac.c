@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0。
+// 功能：确定 regmap 寄存器值的字节序：优先取 config 的 val_endian，其次 bus 的 val_endian，均未设置时默认小端（返回值 1）。
 // 名称：regmap_get_val_endian
 // 地址：0xc058d3ac
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DeviceListModel::DeviceListModel、TitleInfoArrowStyle::TitleInfoArrowStyle 的调用。
+// 功能：初始化连接页列表模型：创建 DeviceListModel 与标题箭头样式，设置标题文字，重置模型并追加初始设备项。
 // 名称：InitListModel
 // 地址：0x14ed8c
 // 组件：libdashclustoractivity.so

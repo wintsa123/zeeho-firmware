@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_new、ERR_put_error 的调用。
+// 功能：实现 ASN1_sign：转换、编码或序列化数据；调用 EVP_MD_CTX_new、ERR_put_error、ASN1_TYPE_free、ASN1_TYPE_new、ASN1_OBJECT_free，使用字符串 "crypto/asn1/a_sign.c"，并访问全局量 LAB_00068f54，根据条件分支处理。
 // 名称：ASN1_sign
 // 地址：0x68e3c
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_retry_strategy_acquire_retry_token、aws_logger_get 的调用。
+// 功能：Cognito 提供者获取入口：分配请求上下文，向重试策略申请 retry token，成功后异步继续，失败清理上下文并返回 -1。
 // 名称：FUN_00414734
 // 地址：0x414734
 // 组件：libaws-cpp-sdk-core.so

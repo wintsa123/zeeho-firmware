@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、aws_fatal_assert 的调用。
+// 功能：校验输入流 seek 偏移与基准是否合法
 // 名称：FUN_0046dc30
 // 地址：0x46dc30
 // 组件：libaws-cpp-sdk-core.so

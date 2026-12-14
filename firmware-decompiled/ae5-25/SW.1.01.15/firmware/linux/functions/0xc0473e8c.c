@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strnlen、__kmalloc_track_caller 的调用。
+// 功能：复制最多 n 字节字符串：strnlen 取长度后分配并复制，补 NUL。
 // 名称：kstrndup
 // 地址：0xc0473e8c
 // 组件：Linux

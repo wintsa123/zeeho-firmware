@@ -9,7 +9,7 @@
     "external": 89,
     "entries": 289,
     "functions": 200,
-    "unconfirmed": 21,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1029,9 +1029,9 @@
       "mode": "Thumb",
       "qualified_name": "QString::fromUtf8",
       "relative_path": "functions/0x14a60.c",
-      "sha256": "121d02aac09ad62a1c0d6bf50f645f0d0ef9727ab977924d2bf565a1da3f2846",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "35f29fe2b0f18ee935f0b21a6da11c998efe6fb112661f2dfc82cb7c07adb084",
+      "status": "written",
+      "analysis_evidence": "符号注释为 QString::fromUtf8(char const*, int)；param_2 == -1 时调用 strlen，随后调用 QString::fromUtf8_helper 并把 this 返回。"
     },
     {
       "address": "0x14a98",
@@ -1050,9 +1050,9 @@
       "mode": "Thumb",
       "qualified_name": "QTextCodec::codecForName",
       "relative_path": "functions/0x14aca.c",
-      "sha256": "f3ce260e979b2af78a4263e5680fa4f63415adb71de2f3677247932d26b7702b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b981c9c843565dfbdb9580578866a1273192ed3ac8923792b9308f5019eabcd4",
+      "status": "written",
+      "analysis_evidence": "先构造临时 QByteArray 保存名称，再调用 QTextCodec::codecForName(QByteArray const&)，返回查找结果后析构临时对象。"
     },
     {
       "address": "0x14b14",
@@ -1091,9 +1091,9 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x14c38.c",
-      "sha256": "6220569a11f7306ed1469c743e81a3bb9c960b5030668d5476a06251e48d850c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c904774e07981f1f86ae8d0b1de606f4b0f843367b4504f7f9795b38620be21c",
+      "status": "written",
+      "analysis_evidence": "QString::fromUtf8 构造临时字符串，调用 QTextStream::operator<< 写出，最后返回 maybeSpace(this)。"
     },
     {
       "address": "0x14c90",
@@ -1342,9 +1342,9 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x1547c.c",
-      "sha256": "b5ea13adbc24c1af04bffcf2f31751d99e101e5bb3281b1f8baf4938b46866d0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d6f6276beb4b872b060d62d576a9b9550c6f8ced7a0da84b08205bd9e662f530",
+      "status": "written",
+      "analysis_evidence": "根据 param_1 选择常量字符串 \"true\"/\"false\" 交给 QTextStream::operator<<，最后调用 maybeSpace。"
     },
     {
       "address": "0x154c0",
@@ -1353,9 +1353,9 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x154c0.c",
-      "sha256": "03b627da3c1177e86ad58e78213f1826bce19f1164d90801486d31f8674b5874",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b570720f30dea0433c71ea2975d0c99257948fe8305ff19c739229d1d341ac92",
+      "status": "written",
+      "analysis_evidence": "依次写出 '\"'、QString、'\"' 到 QTextStream，最后调用 maybeSpace(this)。"
     },
     {
       "address": "0x154fa",
@@ -1487,9 +1487,9 @@
       "mode": "Thumb",
       "qualified_name": "SystemStartupPrivate::_stageReady",
       "relative_path": "functions/0x15924.c",
-      "sha256": "721a6788c46a02e5e8d7bfb22ff80290d1c87c9b84fd027ac06cdc07a5d6f977",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "699370f04b85c5ea4caac0cc4e1a629f0a41eb3f8ca039fd35a7d0a4ecd06911",
+      "status": "written",
+      "analysis_evidence": "判断 param_2：等于 1 调用 directStageReady(this)，等于 2 调用 normalStageReady()。"
     },
     {
       "address": "0x15954",
@@ -1590,9 +1590,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16154.c",
-      "sha256": "23f8faabe5bec9b1a4f8c79f92a1a0dcaea1565bc733a562708d4e4e70ff1e57",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d0a462d8228bd686ad0e40e76cafc9a1baec632c2313ec7d016885776f9b73f3",
+      "status": "written",
+      "analysis_evidence": "仅处理 param_2==0；param_3 为 0 时调用 _startupSvcThread，为 1 时调用 _exeSvcFinished，为 2 时读取 *(param_4+4) 作为阶段参数调用 _stageReady。"
     },
     {
       "address": "0x161c8",
@@ -1640,9 +1640,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x162fc.c",
-      "sha256": "3e06ac03c0236bc31f5bb10fbb662dd3e8bbca03d28543fc56fa30b74a584be3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c826a2966d10ce727ca8af0368cf90001372eb3c9a521d4839b81e9cc33d299e",
+      "status": "written",
+      "analysis_evidence": "函数体直接转发 QScopedPointer<SystemStartupPrivate, QScopedPointerDeleter<SystemStartupPrivate>>::data 的返回值。"
     },
     {
       "address": "0x16314",
@@ -1711,9 +1711,9 @@
       "mode": "Thumb",
       "qualified_name": "QSharedPointer::operator.cast.to.*",
       "relative_path": "functions/0x163d4.c",
-      "sha256": "f1cec6316ff659243e6bfdae2955e11e9808738ecac6c536cf1a3ac27074012a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f243126e4599d5dbc4decc6db4887632090ad688c24dd167770ea0c1818c61d7",
+      "status": "written",
+      "analysis_evidence": "调用 QSharedPointer<spappframework::Module>::isNull；返回 0xffffffff 表示非空，0 表示空成员指针。"
     },
     {
       "address": "0x163f8",
@@ -1742,9 +1742,9 @@
       "mode": "Thumb",
       "qualified_name": "QScopedPointerDeleter<SystemStartupPrivate>::cleanup",
       "relative_path": "functions/0x16428.c",
-      "sha256": "7f1afb03a51cb1771481410a7552e658da1e5465424dd65a5475106d9843c5fb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ae700e25f36e92948634d3a98aeaae4126553dc2699b190823318cd0be32fc95",
+      "status": "written",
+      "analysis_evidence": "param_1 非空时调用 SystemStartupPrivate::~SystemStartupPrivate，再调用 operator_delete(param_1, 0x10)。"
     },
     {
       "address": "0x1644c",
@@ -1833,9 +1833,9 @@
       "mode": "Thumb",
       "qualified_name": "QArrayData::data",
       "relative_path": "functions/0x1657c.c",
-      "sha256": "3097138449f347f3397eef1dad5ebcbaa2eaffad802b91205b7affdc57ceb704",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0b23ea3c1eb58920d1d650bf78b7fdf8fa30231c25dd04b797f04ae44b7708dd",
+      "status": "written",
+      "analysis_evidence": "当 size!=0 且 0<=offset<0x10 时调用 qt_assert(\"size == 0 || offset < 0 || size_t(offset) >= sizeof(QArrayData)\")；随后 qt_noop 并返回 this + *(this+0xc)。"
     },
     {
       "address": "0x165cc",
@@ -1844,9 +1844,9 @@
       "mode": "Thumb",
       "qualified_name": "QArrayData::detachFlags",
       "relative_path": "functions/0x165cc.c",
-      "sha256": "398e8a50c517111f4ce5a2a9b509d80bff18befe14fcd81d58c250f5b35cc859",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6e6c6d09aeb3030cc4c2b8727abdbd76ab4e1e984634a046fa8d96784b38cb74",
+      "status": "written",
+      "analysis_evidence": "isSharable 为假则标志或上 2；对象标志字节 0xb 的 0x80 位（只读）置位则或上 1；返回 local_c。"
     },
     {
       "address": "0x1661c",
@@ -1865,9 +1865,9 @@
       "mode": "Thumb",
       "qualified_name": "QByteArray::detach",
       "relative_path": "functions/0x1663e.c",
-      "sha256": "c891fdb4962507785dd9fd76ab7888934600d0d8b652c69930af022aecaf15f9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "059ed665f0ba4fe6931cc78ada73e33073fe4fa44e4bd4f0eedf5c28f967182a",
+      "status": "written",
+      "analysis_evidence": "isShared 为假且 offset==0x10 时不处理；否则取原长度、调用 detachFlags 得到标志，再调用 QByteArray::reallocData(length+1, flags)。"
     },
     {
       "address": "0x16690",
@@ -1886,9 +1886,9 @@
       "mode": "Thumb",
       "qualified_name": "QString::toLocal8Bit",
       "relative_path": "functions/0x166aa.c",
-      "sha256": "51f534439cada26a63b473be820082ed3e8a4356ee7a1db2212fd47831850b86",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "281706749b077c070278bd73b925cff0a864aee5b14267507eaa8165211993a7",
+      "status": "written",
+      "analysis_evidence": "调用 QString::constData 与 size 取得内容，再调用 QString::toLocal8Bit_helper 将结果写入返回缓冲区。"
     },
     {
       "address": "0x166d6",
@@ -1897,9 +1897,9 @@
       "mode": "Thumb",
       "qualified_name": "QString::constData",
       "relative_path": "functions/0x166d6.c",
-      "sha256": "ab5c592ca8ab23be8c29703ecb1d4ec652cfaee05cc27a1e12f90779f8844111",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4dd2193afac4aa5242e5e650bf7fa55f6c389f4d189eb4e314f0faa05c9be036",
+      "status": "written",
+      "analysis_evidence": "函数体转发 QTypedArrayData<unsigned short>::data(*(QString*)this) 的返回值。"
     },
     {
       "address": "0x166f4",
@@ -1907,9 +1907,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x166f4.c",
-      "sha256": "cb987867879fb0bbe426847319d86c8ef3bc94f8da81ac5a81d0da6bb68a5a3a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c7b5a2441a529d37e4eb7c730f48a92a55d399499c89247313b1b763b8332f7e",
+      "status": "written",
+      "analysis_evidence": "local_14 初值 2，switch param_1 设为 3/5/6/7；QString::toLocal8Bit 后取 QByteArray::data，调用 __android_log_write(local_14, DAT_00029194, data)。"
     },
     {
       "address": "0x16788",
@@ -1958,9 +1958,9 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x1681c.c",
-      "sha256": "8004a7d8bdf2eaf0da415c83f0b530e2a9eb94b85fdfea9a666097b2f7bad471",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ee0e58024cbcc18831e1d6c6d6efafecb61435dd4c01725604b5297d1f8bd61f",
+      "status": "written",
+      "analysis_evidence": "调用 QTextStream::operator<<(int) 后调用 maybeSpace(this)。"
     },
     {
       "address": "0x16842",
@@ -1969,9 +1969,9 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x16842.c",
-      "sha256": "5cbc0582afd776e478a7625392a0012841bf50ab754170472ecad3ba2c5a5d2f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "02dcec203ab7b975dff253fa972087eac7c977fd336e625e63f67f92b95898eb",
+      "status": "written",
+      "analysis_evidence": "调用 QTextStream::operator<<(void const*) 后调用 maybeSpace(this)。"
     },
     {
       "address": "0x16868",
@@ -1979,9 +1979,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16868.c",
-      "sha256": "f7c19b657191fcbf8ebc6b45e049b0d6811562468abc4a2e8fc105918e11e50a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6be078f131c1734b419a8448ce4fc39751edee0547fa41d3192aebb8990a7f45",
+      "status": "written",
+      "analysis_evidence": "循环 0..10 比较 param_1 与 DAT_00017b60 每 0xc 字节一项的首字段；命中返回项内 +4 的字符串，否则用 QMessageLogger::debug 输出 \"Signal name not found! Please check your code!\\n\" 并返回 \"unknow\"。"
     },
     {
       "address": "0x16940",
@@ -1989,9 +1989,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16940.c",
-      "sha256": "675f91b7c63c2b867fe6fe3cec8743db3ad3914def02b5467b667b746517d707",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "efd9b4c8c1883aa923d849f3a55fdae3ef505014b9d4da28de4060eb5fe3bd83",
+      "status": "written",
+      "analysis_evidence": "先 fwrite \"[Launcher]: enter signal_segv\\n\"；QMessageLogger 依次输出 signum/信号名、si_errno、si_code、si_addr；prctl(PR_GET_NAME) 取线程名（失败填 <name unknown>）；backtrace/backtrace_symbols 打印深度与各帧；最后 signal(signum, SIG_DFL) 并 exit(-1)。"
     },
     {
       "address": "0x16ff4",
@@ -2008,9 +2008,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1710c.c",
-      "sha256": "ab965823c4412db687381cd15fbec389e7df7c9a743b2dbdab37d66c811e3795",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0f9a7833bd7f57b31133cfa2b3e60f73ced9c4e22b4ab50b98fb6a068a23a0d2",
+      "status": "written",
+      "analysis_evidence": "调用 _DT_INIT 后，从 0x28de4 起遍历 1 个函数指针（循环 iVar1!=1）并逐一调用。"
     },
     {
       "address": "0x1714c",

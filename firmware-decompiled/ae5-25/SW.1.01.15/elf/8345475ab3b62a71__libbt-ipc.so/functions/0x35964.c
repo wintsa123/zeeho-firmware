@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、get_global_config 的调用。
+// 功能：生成蓝牙版本字符串（"<config2>,V6.2.8"）并复制到调用方缓冲。
 // 名称：BTSrv_getVersion
 // 地址：0x35964
 // 组件：libbt-ipc.so

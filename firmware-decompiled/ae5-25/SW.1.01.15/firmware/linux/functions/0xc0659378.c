@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_dequeue_err_skb、skb_copy_datagram_iter 的调用。
+// 功能：从 socket 读取错误队列：取出 err skb，拷贝数据并解析时间戳、wifi 状态、pktinfo 与 ICMP 错误信息，最后释放 skb。
 // 名称：ip_recv_error
 // 地址：0xc0659378
 // 组件：Linux

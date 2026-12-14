@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AlibabaCloud::OSS::MultiCopyObjectRequest::MetaData、AlibabaCloud::OSS::ObjectMetaData::ObjectMetaData 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 AlibabaCloud::OSS::MultiCopyObjectRequest::MetaData、AlibabaCloud::OSS::ObjectMetaData::ObjectMetaData、AlibabaCloud::OSS::ObjectMetaData::HttpMetaData_abi_cxx11_、allocator、std::__cxx11::string::string，使用字符串 "x-oss-metadata-directive"，并…
 // 名称：FUN_00214be8
 // 地址：0x214be8
 // 组件：libalibabacloud-oss-cpp-sdk.so

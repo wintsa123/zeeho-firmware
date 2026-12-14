@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_reactor_dispatch_channel 的调用。
+// 功能：实现 fusion_reactor_dispatch：解析输入并执行相应处理流程；调用 fusion_reactor_dispatch_channel，读写参数对象字段。
 // 名称：fusion_reactor_dispatch
 // 地址：0x15864
 // 组件：libfusion-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree_skb、net_ratelimit 的调用。
+// 功能：IP隧道接收处理：解析隧道头、设置metadata与内层协议，更新统计；GSO时交gro_cells_receive，否则校验后netif_rx上送，错误则丢弃。
 // 名称：ip_tunnel_rcv
 // 地址：0xc0683970
 // 组件：Linux

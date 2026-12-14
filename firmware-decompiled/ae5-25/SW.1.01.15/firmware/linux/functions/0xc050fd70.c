@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_ahash_digest、scatterwalk_map_and_copy 的调用。
+// 功能：authenc 生成认证标签：构造覆盖关联数据与密文的 ahash 请求并调用 crypto_ahash_digest，同步完成时把摘要标签写回输出尾部，否则返回 -EINPROGRESS 等待完成回调。
 // 名称：crypto_authenc_genicv
 // 地址：0xc050fd70
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、HintPreloadData 的调用。
+// 功能：关闭 Android accessory 设备：清除占用标志和端口状态位，若本来未打开则发出 WARN，返回 0。
 // 名称：acc_release
 // 地址：0xc06154da
 // 组件：Linux

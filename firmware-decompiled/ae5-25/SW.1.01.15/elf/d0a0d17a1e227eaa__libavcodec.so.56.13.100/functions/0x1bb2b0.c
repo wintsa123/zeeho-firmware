@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_fast_malloc、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_fast_malloc、memcpy、av_reallocp_array，操作全局量 LAB_001bb304、LAB_001bb308，根据条件分支处理，包含循环遍历。
 // 名称：FUN_001bb2b0
 // 地址：0x1bb2b0
 // 组件：libavcodec.so.56.13.100

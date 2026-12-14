@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::reallocData 的调用。
+// 功能：QByteArray::detach()：当数据块被共享或容量标记不满足时调用 reallocData 重新分配并复制，依据共享计数为 0 / 静态/只读标志选择 realloc 模式。
 // 名称：detach
 // 地址：0x3f194
 // 组件：libapis.so.1.0.0

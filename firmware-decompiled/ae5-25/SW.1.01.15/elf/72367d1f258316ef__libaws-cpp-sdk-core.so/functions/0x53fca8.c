@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_des_ede3_cbc 的调用。
+// 功能：检查 OpenSSL 3DES-CBC 实现是否可用：EVP_des_ede3_cbc 返回非空即真；入参 无显式参数，返回布尔判断结果。
 // 名称：FUN_0053fca8
 // 地址：0x53fca8
 // 组件：libaws-cpp-sdk-core.so

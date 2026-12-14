@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_state_find、HintPreloadData 的调用。
+// 功能：解析策略模板并构造 xfrm bundle：逐个 xfrm_state_find 获取或创建 SA，填充多层 dst/状态链并处理失败回滚。
 // 名称：xfrm_resolve_and_create_bundle
 // 地址：0xc068a320
 // 组件：Linux

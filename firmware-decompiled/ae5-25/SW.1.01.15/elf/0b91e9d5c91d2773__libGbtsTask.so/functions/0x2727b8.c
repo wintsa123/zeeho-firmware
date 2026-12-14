@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CID_FsmRun 的调用。
+// 功能：实现 CID_ConnectRsp：初始化、分配或创建对象并建立所需关联；调用 __stack_chk_fail、CID_FsmRun，根据条件分支处理，读写参数对象字段。
 // 名称：CID_ConnectRsp
 // 地址：0x2727b8
 // 组件：libGbtsTask.so

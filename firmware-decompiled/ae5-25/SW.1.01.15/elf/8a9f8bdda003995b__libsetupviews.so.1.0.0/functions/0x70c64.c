@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toUtf8_helper、std::__throw_logic_error 的调用。
+// 功能：QString::toStdString[abi:cxx11]：把 QString 经 toUtf8 转为 QByteArray 并构造成 std::string（超短串优化阈值 0xf 时堆分配），空指针长度异常抛 logic_error。
 // 名称：toStdString[abi:cxx11]
 // 地址：0x70c64
 // 组件：libsetupviews.so.1.0.0

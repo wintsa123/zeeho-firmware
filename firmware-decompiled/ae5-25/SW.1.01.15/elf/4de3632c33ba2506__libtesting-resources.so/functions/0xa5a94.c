@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、testing::internal::SkipComma 的调用。
+// 功能：把逗号分隔字符串拆成 std::string 向量：跳过空白与逗号，去除尾部空格后逐项追加。
 // 名称：FUN_000a5a94
 // 地址：0xa5a94
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、std::__cxx11::string::string 的调用。
+// 功能：ECCallBack::OnLicenseAuthFail：输出授权失败日志（errCode、errMsg），拷贝错误信息并转发给 EasyConnectModuleImpl::OnLicenseAuthFailHandler。
 // 名称：OnLicenseAuthFail
 // 地址：0x2f1e0
 // 组件：libeasyconnectmodule.so

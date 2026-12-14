@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_opt_find2、llrint 的调用。
+// 功能：实现 av_opt_set_double：设置、写入或发送数据；调用 av_opt_find2、llrint、av_log、VectorSignedToFloat、av_d2q，使用字符串 "Value %f for parameter \'%s\' is not a valid …"，并访问全局量 LAB_00027f98，按多分支选择处理路径。
 // 名称：av_opt_set_double
 // 地址：0x27f08
 // 组件：libavutil.so.54.15.100

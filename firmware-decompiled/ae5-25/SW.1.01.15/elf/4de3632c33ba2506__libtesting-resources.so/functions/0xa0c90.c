@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_fd、posix::Read 的调用。
+// 功能：读取并解释死亡测试子进程回传的状态字节。
 // 名称：ReadAndInterpretStatusByte
 // 地址：0xa0c90
 // 组件：libtesting-resources.so

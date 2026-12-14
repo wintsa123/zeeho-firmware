@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FixForeignFieldsInDescriptor、FixForeignFieldsInField 的调用。
+// 功能：实现 FixForeignFieldsInDescriptor：处理相关业务逻辑；调用 google::protobuf::compiler::python::Generator::FixForeignFieldsInDescriptor、std::__cxx11::string::_M_construct<char_const*>、FixForeignFieldsInField、operator_delete、FixContainingTypeInDescriptor<google::protobuf::D…
 // 名称：FixForeignFieldsInDescriptor
 // 地址：0x6af40
 // 组件：libprotoc.so.8.0.0

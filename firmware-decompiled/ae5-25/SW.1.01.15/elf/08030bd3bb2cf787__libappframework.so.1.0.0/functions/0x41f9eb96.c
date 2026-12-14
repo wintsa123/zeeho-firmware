@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 activityRunNameQueClear、QForeachContainer 的调用。
+// 功能：活动入口状态变更通知：状态为 0 时先清除运行名队列中的同名记录，再遍历所有活动，经活动属性取得回调接口并以活动名和新状态调用其虚函数。
 // 名称：entryChanged
 // 地址：0x41f9eb96
 // 组件：libappframework.so.1.0.0

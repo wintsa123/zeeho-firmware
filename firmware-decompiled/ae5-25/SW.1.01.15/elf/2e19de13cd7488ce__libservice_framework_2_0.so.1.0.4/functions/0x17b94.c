@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001631c、FUN_00017a08、operator_new、FUN_000177f8、FUN_000170d6，使用字符串 "[ServiceFramework]"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00017b94
 // 地址：0x17b94
 // 组件：libservice_framework_2_0.so.1.0.4

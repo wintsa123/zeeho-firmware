@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 功能：实现 diagnostics_relay_sleep：执行同步、等待或加解锁操作；调用 plist_new_dict、plist_new_string、plist_dict_set_item、FUN_0001a8d8、plist_free，使用字符串 "Sleep"，根据条件分支处理，返回处理结果。
 // 名称：diagnostics_relay_sleep
 // 地址：0x1ab74
 // 组件：libimobiledevice.so

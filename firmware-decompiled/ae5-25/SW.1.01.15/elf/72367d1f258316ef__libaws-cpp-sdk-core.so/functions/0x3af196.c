@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：分配并构造通用 HTTP 凭据提供器，把四个字符串参数（客户端名、端点、区域等）完美转发给构造函数。
 // 名称：MakeShared<Aws::Auth::GeneralHTTPCredentialsProvider,std::__cxx11::string_const&,std::__cxx11::string_const&,std::__cxx11::string_const&,std::__cxx11::string_const&>
 // 地址：0x3af196
 // 组件：libaws-cpp-sdk-core.so

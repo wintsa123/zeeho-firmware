@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：系统升级页返回：仅打印调试日志，不做页面切换。
 // 名称：LeftOperator
 // 地址：0x15f6e0
 // 组件：libdashclustoractivity.so

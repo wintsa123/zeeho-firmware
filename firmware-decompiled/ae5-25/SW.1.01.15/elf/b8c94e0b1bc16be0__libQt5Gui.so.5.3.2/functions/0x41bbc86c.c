@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStandardItem::takeColumn 的调用。
+// 功能：实现 takeColumn：处理相关业务逻辑；调用 QStandardItemModel::takeColumn、QStandardItem::takeColumn，返回处理结果。
 // 名称：takeColumn
 // 地址：0x41bbc86c
 // 组件：libQt5Gui.so.5.3.2

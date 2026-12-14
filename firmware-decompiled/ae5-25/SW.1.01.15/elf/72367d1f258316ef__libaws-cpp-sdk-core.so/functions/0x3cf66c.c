@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_equals、_M_next 的调用。
+// 功能：在 std::thread::id→std::thread 的指定桶链中查找给定键的节点，返回其前驱节点指针（用于插入/删除；未找到返回 null）。
 // 名称：_M_find_before_node
 // 地址：0x3cf66c
 // 组件：libaws-cpp-sdk-core.so

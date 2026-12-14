@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlParserInputGrow、xmlPopInput 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlParserInputGrow、xmlPopInput，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00034440
 // 地址：0x34440
 // 组件：libxml2.so.2.7.8

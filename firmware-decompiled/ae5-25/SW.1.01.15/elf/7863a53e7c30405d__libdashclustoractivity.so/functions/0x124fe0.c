@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：ReflectFactory::newInstance：确保静态 constructors 哈希表初始化后，按类名 QByteArray 计算 qHash 并遍历桶链比较键，找到对应节点则调用其保存的构造函数指针（传入 QWidget*）返回新对象，否则返回 0。
 // 名称：newInstance
 // 地址：0x124fe0
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_date_time_diff 的调用。
+// 功能：比较两个 DateTime：调用 aws_date_time_diff(this, other)，差值小于 1（即 ≤0）时返回 true。
 // 名称：operator<=
 // 地址：0x3e8694
 // 组件：libaws-cpp-sdk-core.so

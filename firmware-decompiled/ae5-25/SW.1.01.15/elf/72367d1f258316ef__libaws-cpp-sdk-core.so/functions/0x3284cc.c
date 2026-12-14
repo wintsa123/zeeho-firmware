@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_easy_getinfo 的调用。
+// 功能：调用 curl_easy_getinfo 读取响应码，成功且值非 -1 时通过输出参数标记有效并返回码，否则返回 0xFF
 // 名称：FUN_003284cc
 // 地址：0x3284cc
 // 组件：libaws-cpp-sdk-core.so

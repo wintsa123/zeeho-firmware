@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __legitimize_mnt、lockref_get_not_dead 的调用。
+// 功能：把 RCU-walk 得到的 path 合法化为稳定引用：先用 __legitimize_mnt 校验/加固 mount，再用 lockref_get_not_dead 获取 dentry 引用；失败时释放已取得的部分并返回假。
 // 名称：legitimize_path
 // 地址：0xc0498e24
 // 组件：Linux

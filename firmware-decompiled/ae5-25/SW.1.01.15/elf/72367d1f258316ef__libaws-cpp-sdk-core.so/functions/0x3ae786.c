@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _lambda 的调用。
+// 功能：构造无操作遥测提供器：转发两个 Noop Provider 的 unique_ptr 及创建 lambda，返回带 Deleter 的 unique_ptr。
 // 名称：MakeUnique<smithy::components::tracing::TelemetryProvider,std::unique_ptr<smithy::components::tracing::NoopTracerProvider,Aws::Deleter<smithy::components::tracing::NoopTracerProvider>>,std::unique_ptr<smithy::components::tracing::NoopMeterProvider,Aws::Deleter<smithy::components::tracing::NoopMeterProvider>>,smithy::components::tracing::NoopTelemetryProvider::CreateProvider()::{lambda()#1},smithy::components::tracing::NoopTelemetryProvider::CreateProvider()::{lambda()#2}>
 // 地址：0x3ae786
 // 组件：libaws-cpp-sdk-core.so

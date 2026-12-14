@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__blk_mq_run_hw_queue 的调用。
+// 功能：延迟工作回调：在关中断保护下对 hctx 调用 __blk_mq_run_hw_queue 执行派发。
 // 名称：blk_mq_delay_work_fn
 // 地址：0xc0521b04
 // 组件：Linux

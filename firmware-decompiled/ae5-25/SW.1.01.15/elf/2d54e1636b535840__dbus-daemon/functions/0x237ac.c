@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002f4dc、FUN_0002cfcc、FUN_0002d964、FUN_0001f900，使用字符串 "dbus_connection_set_max_received_size"，并访问全局量 DAT_00059358，根据条件分支处理。
 // 名称：FUN_000237ac
 // 地址：0x237ac
 // 组件：dbus-daemon

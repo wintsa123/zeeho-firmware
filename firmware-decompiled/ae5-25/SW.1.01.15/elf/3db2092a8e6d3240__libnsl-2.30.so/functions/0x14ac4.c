@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 geteuid、nis_local_host 的调用。
+// 功能：实现 nis_local_principal：处理相关业务逻辑；调用 geteuid、nis_local_host、strcpy、nis_local_directory、snprintf，使用字符串 "[auth_name=%d,auth_type=LOCAL],cred.org_dir.%…"，并访问全局量 DAT_0002da38，根据条件分支处理。
 // 名称：nis_local_principal
 // 地址：0x14ac4
 // 组件：libnsl-2.30.so

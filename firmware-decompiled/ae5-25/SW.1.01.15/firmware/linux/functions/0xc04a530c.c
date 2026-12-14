@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ida_pre_get、ida_get_new_above 的调用。
+// 功能：为 mount 分配传播组 id：ida_pre_get 预分配后 ida_get_new_above(&mnt_group_ida, 1, &mnt_group_id)，失败返回错误码。
 // 名称：mnt_alloc_group_id
 // 地址：0xc04a530c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_init_termios、HintPreloadData 的调用。
+// 功能：标准 tty 安装：初始化 termios，递增 tty 引用计数与打开计数，把 tty 登记到 driver->ttys[index] 表中
 // 名称：tty_standard_install
 // 地址：0xc0551668
 // 组件：Linux

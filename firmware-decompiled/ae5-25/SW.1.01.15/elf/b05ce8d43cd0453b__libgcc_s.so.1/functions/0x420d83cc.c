@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 param_1 << 7。
+// 功能：实现 __gnu_satfractunshiha：处理相关业务逻辑；根据条件分支处理，使用常量 0x7fff，返回处理结果。
 // 名称：__gnu_satfractunshiha
 // 地址：0x420d83cc
 // 组件：libgcc_s.so.1

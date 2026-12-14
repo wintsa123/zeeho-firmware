@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_in_init、SSL_is_init_finished 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_00027408、FUN_00042048、FUN_000428e4、SSL_in_init、SSL_is_init_finished，使用字符串 "ssl/record/rec_layer_d1.c"，并访问全局量 LAB_00024d32，根据条件分支处理。
 // 名称：FUN_0002483c
 // 地址：0x2483c
 // 组件：libssl.so.1.1

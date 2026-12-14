@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、FUN_000335a4、FUN_000e2a6c，使用字符串 "erceptor___getdelim"，并访问全局量 DAT_0015ee48，根据条件分支处理。
 // 名称：FUN_000dc1b4
 // 地址：0xdc1b4
 // 组件：libasan.so.5.0.0

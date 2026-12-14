@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size、size 的调用。
+// 功能：计算 vector<Aws::Endpoint::EndpointParameter> 扩容长度：取 size 与追加数最大值并检查 max_size，超限抛 length_error。
 // 名称：_M_check_len
 // 地址：0x3c76ba
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_calloc、mbedtls_x509_crt_init 的调用。
+// 功能：实现 mbedtls_x509_crt_parse_der：解析输入并执行相应处理流程；调用 mbedtls_calloc、mbedtls_x509_crt_init、mbedtls_asn1_get_tag、memcpy、mbedtls_asn1_get_int，操作全局量 LAB_0002ded4、LAB_0002dedc，根据条件分支处理，包含循环遍历。
 // 名称：mbedtls_x509_crt_parse_der
 // 地址：0x2d85c
 // 组件：libaiot.so

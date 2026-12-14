@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtAvrcpDeactivateCfmSend、CsrBtAvrcpUtilGo2Idle 的调用。
+// 功能：实现 CsrBtAvrcpCmL2caCancelConnectAcceptCfmHandler：初始化、分配或创建对象并建立所需关联；调用 CsrBtAvrcpDeactivateCfmSend、__stack_chk_fail、CsrBtAvrcpUtilGo2Idle，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvrcpCmL2caCancelConnectAcceptCfmHandler
 // 地址：0x16b9d4
 // 组件：libGbtsTask.so

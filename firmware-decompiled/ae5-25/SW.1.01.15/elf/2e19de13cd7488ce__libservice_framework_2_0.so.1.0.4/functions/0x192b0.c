@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001631c、FUN_000170d6、operator_new、FUN_00018fc4、FUN_000170e6，使用字符串 "[ServiceFramework]"，并访问全局量 DAT_0001d004，根据条件分支处理。
 // 名称：FUN_000192b0
 // 地址：0x192b0
 // 组件：libservice_framework_2_0.so.1.0.4

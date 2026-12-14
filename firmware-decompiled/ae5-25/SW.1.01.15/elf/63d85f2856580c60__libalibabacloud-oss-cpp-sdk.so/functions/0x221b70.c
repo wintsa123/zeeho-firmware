@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set、AlibabaCloud::OSS::ListPartsRequest::ListPartsRequest 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 set、AlibabaCloud::OSS::OssResumableBaseRequest::Bucket_abi_cxx11_、AlibabaCloud::OSS::OssResumableBaseRequest::Key_abi_cxx11_、AlibabaCloud::OSS::ListPartsRequest::ListPartsRequest、AlibabaCloud::OSS::UploadObjectRequest::EncodingType_ab…
 // 名称：FUN_00221b70
 // 地址：0x221b70
 // 组件：libalibabacloud-oss-cpp-sdk.so

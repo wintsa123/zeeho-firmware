@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 135 · 未确认 47 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 135 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libnl-genl-3.so.200.26.0`
 
@@ -16,9 +16,9 @@
 
 Netlink 通信。以下功能依据静态注释推断。
 
-- [0x1249c](functions/0x1249c.c) 将调用转交给 nl\_object\_put，不传入参数。
-- [0x12688](functions/0x12688.c) 将调用转交给 nlmsg\_data，不传入参数。
-- [0x1268c](functions/0x1268c.c) 返回表达式 \*(int \*)(param\_1 + -0x10) + -0x14 的值。
+- [0x11fd8](functions/0x11fd8.c) 实现 genl\_ctrl\_alloc\_cache：初始化、分配或创建对象并建立所需关联；操作全局量 LAB\_00011b2c，使用常量 0x241c8。
+- [0x11fe8](functions/0x11fe8.c) 实现 genl\_ctrl\_search：中止执行流程或报告断言失败；调用 fprintf、\_\_assert\_fail、nl\_object\_get，使用字符串 "BUG at file position %s:%d:%s "，根据条件分支处理，包含循环遍历。
+- [0x1207c](functions/0x1207c.c) 实现 genl\_ctrl\_search\_by\_name：中止执行流程或报告断言失败；调用 fprintf、\_\_assert\_fail、strcmp、nl\_object\_get，使用字符串 "BUG at file position %s:%d:%s "，根据条件分支处理，包含循环遍历。
 
 ## 调用线索
 

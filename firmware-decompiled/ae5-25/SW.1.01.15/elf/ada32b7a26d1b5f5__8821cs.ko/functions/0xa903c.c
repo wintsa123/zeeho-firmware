@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 halbtcoutsrc_Read_scbd_32bit：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，使用常量 0x2f0、0x7fffffff、0x1d4，返回处理结果。
 // 名称：halbtcoutsrc_Read_scbd_32bit
 // 地址：0xa903c
 // 组件：8821cs.ko

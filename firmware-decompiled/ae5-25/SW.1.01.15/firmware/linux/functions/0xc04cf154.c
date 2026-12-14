@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_find_and_get_ns、sysfs_create_link_sd 的调用。
+// 功能：在 sysfs 属性组目录中创建指向目标 kobject 的符号链接，查找组目录后调用 sysfs_create_link_sd。
 // 名称：sysfs_add_link_to_group
 // 地址：0xc04cf154
 // 组件：Linux

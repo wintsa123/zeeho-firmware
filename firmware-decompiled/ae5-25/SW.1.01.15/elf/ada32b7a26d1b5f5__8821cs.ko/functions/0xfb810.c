@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_bb_reg、odm_read_1byte 的调用。
+// 功能：实现 _iqk_check_coex_status：检查条件或比较数据并返回判断结果；调用 odm_set_bb_reg、odm_read_1byte、printk、ODM_delay_us、odm_fill_h2c_cmd，使用字符串 "%s%sRTW: [RF] [IQK]check 0x49c[0] = 0x%x befo…"，根据条件分支处理，包含循环遍历。
 // 名称：_iqk_check_coex_status
 // 地址：0xfb810
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509V3_parse_list、sk_num 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 X509V3_parse_list、sk_num、sk_pop_free、sk_value、ASN1_BIT_STRING_new，操作全局量 LAB_001ed46a、LAB_001ed440，根据条件分支处理，包含循环遍历。
 // 名称：FUN_001ed3ec
 // 地址：0x1ed3ec
 // 组件：libECSDK.so

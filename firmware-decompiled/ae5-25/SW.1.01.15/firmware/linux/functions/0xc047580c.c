@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：统计 percpu chunk 中被占用页数：按 area 位图扫描标记页，返回占用页并区分边界。
 // 名称：pcpu_count_occupied_pages
 // 地址：0xc047580c
 // 组件：Linux

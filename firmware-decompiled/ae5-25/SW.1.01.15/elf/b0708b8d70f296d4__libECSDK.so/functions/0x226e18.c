@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 CMS_signed_get0_data_by_OBJ：查询、读取或获取所需数据；操作全局量 LAB_000e72b0，返回处理结果。
 // 名称：CMS_signed_get0_data_by_OBJ
 // 地址：0x226e18
 // 组件：libECSDK.so

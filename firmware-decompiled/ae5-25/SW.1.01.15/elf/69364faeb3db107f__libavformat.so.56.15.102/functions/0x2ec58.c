@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_rb16、LZCOUNT 的调用。
+// 功能：实现 avio_get_str16be：查询、读取或获取所需数据；调用 avio_rb16、LZCOUNT，操作全局量 LAB_0002ecc4、LAB_0002ecf2，根据条件分支处理，包含循环遍历。
 // 名称：avio_get_str16be
 // 地址：0x2ec58
 // 组件：libavformat.so.56.15.102

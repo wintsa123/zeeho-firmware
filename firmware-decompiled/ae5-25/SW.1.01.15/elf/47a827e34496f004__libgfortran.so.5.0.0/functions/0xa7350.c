@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、strnlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 DataMemoryBarrier、FUN_000a6084、FUN_000a60b4、FUN_000a6100、FUN_000a5d08，使用字符串 ".debug_line"，并访问全局量 LAB_000a754c，按多分支选择处理路径。
 // 名称：FUN_000a7350
 // 地址：0xa7350
 // 组件：libgfortran.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、ERR_put_error 的调用。
+// 功能：实现 PKCS12_unpack_authsafes：处理相关业务逻辑；调用 OBJ_obj2nid、ERR_put_error、ASN1_item_d2i，使用字符串 "p12_add.c"，根据条件分支处理，返回处理结果。
 // 名称：PKCS12_unpack_authsafes
 // 地址：0x216fd8
 // 组件：libECSDK.so

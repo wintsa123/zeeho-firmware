@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_region_is_poisoned、__asan_report_error 的调用。
+// 功能：实现 __sanitizer_unaligned_store32：设置、写入或发送数据；调用 FUN_000e833c、__asan_region_is_poisoned、__asan_report_error，根据条件分支处理，读写参数对象字段。
 // 名称：__sanitizer_unaligned_store32
 // 地址：0xd55ec
 // 组件：libasan.so.5.0.0

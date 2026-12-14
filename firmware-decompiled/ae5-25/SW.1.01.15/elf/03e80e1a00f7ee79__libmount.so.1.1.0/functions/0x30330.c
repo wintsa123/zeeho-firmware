@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、getpid 的调用。
+// 功能：实现 mnt_context_umount：中止执行流程或报告断言失败；调用 __assert_fail、getpid、fprintf、mnt_context_get_target、FUN_0002e300，使用字符串 "cxt"，并访问全局量 DAT_00058808，根据条件分支处理。
 // 名称：mnt_context_umount
 // 地址：0x30330
 // 组件：libmount.so.1.1.0

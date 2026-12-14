@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 8 处的操作。
+// 功能：设置 TLS 连接选项的协商回调
 // 名称：aws_tls_connection_options_set_callbacks
 // 地址：0x46edf4
 // 组件：libaws-cpp-sdk-core.so

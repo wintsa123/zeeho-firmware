@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 string 的调用。
+// 功能：Aws::Client::operator<<：把 CoreErrors 枚举整数值通过 StringUtils::to_string 转为十进制文本并写入 ostream，返回原流以便链式输出。
 // 名称：operator<<
 // 地址：0x37ef56
 // 组件：libaws-cpp-sdk-core.so

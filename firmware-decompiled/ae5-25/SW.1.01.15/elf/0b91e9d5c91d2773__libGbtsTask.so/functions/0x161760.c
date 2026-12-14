@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemFree、ObexUtilPfreeDigestChallengePointer 的调用。
+// 功能：实现 ObexUtilServConnectResponseEx：初始化、分配或创建对象并建立所需关联；调用 CsrPmemFree、FUN_00161610、FUN_00160aec、FUN_0015b954、ObexUtilPfreeDigestChallengePointer，根据条件分支处理，读写参数对象字段。
 // 名称：ObexUtilServConnectResponseEx
 // 地址：0x161760
 // 组件：libGbtsTask.so

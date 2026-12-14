@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、QString::append 的调用。
+// 功能：以给定共享数据构造 QString：写入数据指针并增加 RefCount 引用，然后调用 QString::append 拼接内容。
 // 名称：FUN_00052ec0
 // 地址：0x52ec0
 // 组件：libcfeasyconnect.so

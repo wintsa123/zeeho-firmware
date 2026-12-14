@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _find_next_zero_bit_le、_find_next_bit_le 的调用。
+// 功能：从指定起始位查找 nbits 个连续零位，考虑对齐偏移
 // 名称：bitmap_find_next_zero_area_off
 // 地址：0xc05376dc
 // 组件：Linux

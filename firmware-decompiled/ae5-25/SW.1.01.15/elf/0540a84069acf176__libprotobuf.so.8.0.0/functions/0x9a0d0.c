@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TryConsume、std::__cxx11::string::_M_create 的调用。
+// 功能：实现 ParseLabel：解析输入并执行相应处理流程；调用 google::protobuf::compiler::Parser::ParseLabel、TryConsume、std::__cxx11::string::_M_create、AddError、operator_delete，使用字符串 "Expected "required", "optional", or "repeated…"，根据条件分支处理，包含循环遍历。
 // 名称：ParseLabel
 // 地址：0x9a0d0
 // 组件：libprotobuf.so.8.0.0

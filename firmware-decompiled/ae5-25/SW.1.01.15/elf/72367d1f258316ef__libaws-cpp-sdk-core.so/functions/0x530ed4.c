@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2nClientHello 获取压缩方法长度；入参 param_1、param_2、param_3、param_4，主要调用 FUN_004f4544，并写入 p1+0x228、p1+0x224 字段，返回处理结果。
 // 名称：s2n_client_hello_get_compression_methods
 // 地址：0x530ed4
 // 组件：libaws-cpp-sdk-core.so

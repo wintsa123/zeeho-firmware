@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight 的调用。
+// 功能：实现 _gfortran_srand：处理相关业务逻辑；调用 block、pthread_mutex_lock、VectorShiftRight、pthread_mutex_unlock，操作全局量 DAT_000c4868、DAT_000c46d8，根据条件分支处理。
 // 名称：_gfortran_srand
 // 地址：0xa0c00
 // 组件：libgfortran.so.5.0.0

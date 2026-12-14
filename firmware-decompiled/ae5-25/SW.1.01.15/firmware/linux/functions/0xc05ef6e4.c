@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注销看门狗设备：加锁后取消重启与关机通知、注销 watchdog_dev 设备并按 id 释放 IDA。
 // 名称：watchdog_unregister_device
 // 地址：0xc05ef6e4
 // 组件：Linux

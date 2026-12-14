@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_rwlock_wrlock、pthread_rwlock_unlock 的调用。
+// 功能：实现 nl_cache_ops_associate_safe：处理相关业务逻辑；调用 pthread_rwlock_wrlock、pthread_rwlock_unlock、nl_cache_ops_get，操作全局量 DAT_000353e4、DAT_000353e0，根据条件分支处理，包含循环遍历。
 // 名称：nl_cache_ops_associate_safe
 // 地址：0x1a080
 // 组件：libnl-3.so.200.26.0

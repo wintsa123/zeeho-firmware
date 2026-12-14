@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_gettime、CARRY4 的调用。
+// 功能：读取系统实时时钟：调用 clock_gettime(CLOCK_REALTIME) 取时间并换算成 64 位纳秒写入输出，失败时上报错误 0x18 返回 -1。
 // 名称：aws_sys_clock_get_ticks
 // 地址：0x56a6e8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、strncmp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_pix_fmt_desc_get、strncmp、FUN_0003e3d0，使用字符串 "yuvj"，并访问全局量 LAB_0002a9c2，按多分支选择处理路径。
 // 名称：FUN_0002a8d4
 // 地址：0x2a8d4
 // 组件：libavutil.so.54.15.100

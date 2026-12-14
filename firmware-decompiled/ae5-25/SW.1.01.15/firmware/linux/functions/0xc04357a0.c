@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、proc_dointvec 的调用。
+// 功能：写 sched_rr_timeslice sysctl：proc_dointvec 更新毫秒值，若值 <=0 则回退默认 10，否则用 __msecs_to_jiffies 换算为 jiffies 存回，全程持有互斥锁。
 // 名称：sched_rr_handler
 // 地址：0xc04357a0
 // 组件：Linux

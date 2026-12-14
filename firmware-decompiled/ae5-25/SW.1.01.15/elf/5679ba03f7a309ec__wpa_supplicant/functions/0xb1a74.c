@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_num_bits、EVP_PKEY_get1_EC_KEY 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BN_num_bits、EVP_PKEY_get1_EC_KEY、EC_KEY_get0_public_key、BN_new、FUN_00020e90，使用字符串 "OpenSSL: EC_POINT_get_affine_coordinates_GFp …"，并访问全局量 LAB_000b1b14，根据条件分支处理。
 // 名称：FUN_000b1a74
 // 地址：0xb1a74
 // 组件：wpa_supplicant

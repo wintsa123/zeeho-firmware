@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：sg 字符设备 mmap：持锁检查并记录 VMA 的起始偏移与长度，关联到文件私有数据。
 // 名称：sg_mmap
 // 地址：0xc05a50e8
 // 组件：Linux

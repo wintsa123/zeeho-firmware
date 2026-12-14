@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 module_put 的调用。
+// 功能：退出当前调速器：若 policy 已设置 governor，则调用其 exit 回调并释放模块引用。
 // 名称：cpufreq_exit_governor
 // 地址：0xc05f1508
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 uVar1 != 0。
+// 功能：判断当前任务是否可以被写回节流：检查 PF_MEMALLOC/PF_KTHREAD 等标志与 irqs 状态。
 // 名称：current_may_throttle
 // 地址：0xc046d324
 // 组件：Linux

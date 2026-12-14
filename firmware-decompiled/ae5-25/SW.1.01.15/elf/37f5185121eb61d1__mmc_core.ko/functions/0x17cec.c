@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __mmc_claim_host、mmc_go_idle 的调用。
+// 功能：实现 sdio_reset_comm：清理、释放相关资源或注销对象；调用 __mmc_claim_host、mmc_go_idle、mmc_set_clock、mmc_send_io_op_cond、mmc_select_voltage，操作全局量 LAB_00017d34，根据条件分支处理，返回处理结果。
 // 名称：sdio_reset_comm
 // 地址：0x17cec
 // 组件：mmc_core.ko

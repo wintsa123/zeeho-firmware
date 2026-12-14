@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001721b4、allocator，返回处理结果。
 // 名称：FUN_00177370
 // 地址：0x177370
 // 组件：libalibabacloud-oss-cpp-sdk.so

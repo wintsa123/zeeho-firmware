@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_CTX_get0_pkey、EVP_PKEY_CTX_get0_peerkey 的调用。
+// 功能：实现 pkey_gost2001_derive：处理相关业务逻辑；调用 EVP_PKEY_CTX_get0_pkey、EVP_PKEY_CTX_get0_peerkey、EVP_PKEY_CTX_get_data、ERR_GOST_error、EVP_PKEY_get0，使用字符串 "gost2001_keyx.c"，根据条件分支处理，读写参数对象字段。
 // 名称：pkey_gost2001_derive
 // 地址：0x14f78
 // 组件：libgost.so

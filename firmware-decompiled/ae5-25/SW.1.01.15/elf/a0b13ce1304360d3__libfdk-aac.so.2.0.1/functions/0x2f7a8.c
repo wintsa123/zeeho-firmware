@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aacEncGetLibInfo、LZCOUNT 的调用。
+// 功能：实现 aacEncOpen：初始化、分配或创建对象并建立所需关联；调用 FUN_0002f090、FUN_000a8b30、aacEncGetLibInfo、FUN_000a8ab8、FUN_00091e9c，操作全局量 LAB_0002f9bc、LAB_0002f82a，根据条件分支处理，包含循环遍历。
 // 名称：aacEncOpen
 // 地址：0x2f7a8
 // 组件：libfdk-aac.so.2.0.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、fwrite 的调用。
+// 功能：默认分配器的重分配包装：新大小大于旧大小时 malloc 新块、拷贝旧数据并释放，否则原样返回；失败 abort。
 // 名称：FUN_00559978
 // 地址：0x559978
 // 组件：libaws-cpp-sdk-core.so

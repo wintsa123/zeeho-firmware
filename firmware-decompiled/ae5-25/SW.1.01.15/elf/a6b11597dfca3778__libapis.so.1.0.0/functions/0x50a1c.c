@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::compare、std::__cxx11::string::string 的调用。
+// 功能：把带分隔转义符的字符串还原为 UTF-8 的 QString：按分隔字符查找分段，首段十六进制解析为单字节、中间字面段原样追加、分隔后段十六进制解析为字节，最终由字节缓冲区构造 QString。
 // 名称：transStrToUtf8String
 // 地址：0x50a1c
 // 组件：libapis.so.1.0.0

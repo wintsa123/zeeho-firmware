@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、fflush 的调用。
+// 功能：将格式化后的测试部分结果字符串打印到 stdout 并刷新输出缓冲区。
 // 名称：FUN_000ac448
 // 地址：0xac448
 // 组件：libtesting-resources.so

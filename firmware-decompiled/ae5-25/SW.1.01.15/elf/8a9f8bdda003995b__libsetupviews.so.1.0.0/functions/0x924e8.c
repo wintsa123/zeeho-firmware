@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList、setData 的调用。
+// 功能：SetupTimeCorrection::clickResetBtn：构造 QList<float> 以读取默认延迟数据，遍历各通道调用 AudioControl::setSpeakerDealy 重置扬声器延迟。
 // 名称：clickResetBtn
 // 地址：0x924e8
 // 组件：libsetupviews.so.1.0.0

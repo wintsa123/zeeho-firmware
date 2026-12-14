@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_get_session、SSL_SESSION_get_ex_data 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 SSL_get_session、SSL_SESSION_get_ex_data、FUN_000204c8、FUN_00020f40、SSL_SESSION_set_ex_data，操作全局量 DAT_0017195c、LAB_0013ecd4_1，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000b0374
 // 地址：0xb0374
 // 组件：wpa_supplicant

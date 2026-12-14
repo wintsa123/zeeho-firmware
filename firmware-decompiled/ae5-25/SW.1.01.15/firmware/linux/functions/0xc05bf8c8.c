@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：读取接口默认授权标志：从设备 flags 的第 7 位取值并输出 "0/1" 文本。
 // 名称：interface_authorized_default_show
 // 地址：0xc05bf8c8
 // 组件：Linux

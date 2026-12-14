@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_formfree 的调用。
+// 功能：实现 curl_formfree：处理相关业务逻辑；操作全局量 DAT_00075874，根据条件分支处理，包含循环遍历。
 // 名称：curl_formfree
 // 地址：0x260d0
 // 组件：libcurl.so

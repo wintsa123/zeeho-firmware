@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlCurrentChar、xmlStrndup 的调用。
+// 功能：实现 xmlParseNmtoken：解析输入并执行相应处理流程；调用 FUN_00037af0、xmlCurrentChar、FUN_00036f54、xmlStrndup、xmlCopyCharMultiByte，使用字符串 "NmToken"，根据条件分支处理，包含循环遍历。
 // 名称：xmlParseNmtoken
 // 地址：0x3ac48
 // 组件：libxml2.so.2.9.4

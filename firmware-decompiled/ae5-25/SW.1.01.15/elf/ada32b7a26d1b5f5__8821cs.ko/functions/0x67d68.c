@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_dequeue、__dev_kfree_skb_any 的调用。
+// 功能：实现 _rtw_skb_queue_purge：清理、释放相关资源或注销对象；调用 skb_dequeue、__dev_kfree_skb_any，包含循环遍历。
 // 名称：_rtw_skb_queue_purge
 // 地址：0x67d68
 // 组件：8821cs.ko

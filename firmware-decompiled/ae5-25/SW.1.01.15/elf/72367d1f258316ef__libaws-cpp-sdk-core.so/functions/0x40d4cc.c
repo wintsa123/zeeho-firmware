@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_split_on_char、aws_byte_buf_append_byte_dynamic 的调用。
+// 功能：规范化 URI 路径：按 "/" 分割、处理 "." 与 ".." 段并重建路径，保留尾部斜杠信息后追加到目标缓冲。
 // 名称：FUN_0040d4cc
 // 地址：0x40d4cc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_00019acc、FUN_0001ec54、strlen、FUN_00018790、link，使用字符串 "warning: symbolic link (%s) failed: mem allo…"，并访问全局量 DAT_000d18ec，根据条件分支处理。
 // 名称：FUN_00023dc4
 // 地址：0x23dc4
 // 组件：unzip

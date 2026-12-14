@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 __asan_register_globals。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000e3aa8、FUN_000ed6e4，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 DAT_0015aeb0，根据条件分支处理。
 // 名称：FUN_0003f990
 // 地址：0x3f990
 // 组件：libasan.so.5.0.0

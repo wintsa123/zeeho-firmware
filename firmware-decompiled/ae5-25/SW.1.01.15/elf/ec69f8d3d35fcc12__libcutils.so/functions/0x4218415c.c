@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hashmapSize、strdup 的调用。
+// 功能：实现 str_parms_to_str：处理相关业务逻辑；调用 hashmapSize、strdup、hashmapForEach，根据条件分支处理，返回处理结果。
 // 名称：str_parms_to_str
 // 地址：0x4218415c
 // 组件：libcutils.so

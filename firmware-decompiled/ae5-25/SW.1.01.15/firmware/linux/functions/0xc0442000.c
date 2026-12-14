@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的分配路径（irq_domain_alloc_irqs_parent），调用 irq_domain_alloc_irqs_recursive。
+// 功能：将一组 IRQ 的分配请求交给父 domain 的递归分配函数
 // 名称：irq_domain_alloc_irqs_parent
 // 地址：0xc0442000
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、std::__cxx11::string::_M_assign 的调用。
+// 功能：对传输句柄加锁并把下载配置中的目标路径字符串赋给句柄 +0x110 字段。
 // 名称：ApplyDownloadConfiguration
 // 地址：0x3e00c
 // 组件：libvehiclesignalmodule.so

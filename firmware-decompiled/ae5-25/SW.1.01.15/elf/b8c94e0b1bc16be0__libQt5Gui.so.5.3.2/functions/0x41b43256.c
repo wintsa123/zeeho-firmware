@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QArrayData::deallocate、QListData::dispose 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 free、FUN_41ad6ab4、QArrayData::deallocate、FUN_41adc368、QListData::dispose，操作全局量 PTR_FUN_41b43256_1_41bedb74、PTR_FUN_41b27370_1_41bed038，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41b43256
 // 地址：0x41b43256
 // 组件：libQt5Gui.so.5.3.2

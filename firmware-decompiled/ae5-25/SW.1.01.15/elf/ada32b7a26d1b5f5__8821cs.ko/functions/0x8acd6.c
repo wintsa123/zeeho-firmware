@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dump_macid_map 的调用。
+// 功能：实现 proc_get_macid_info：查询、读取或获取所需数据；调用 printk、dump_macid_map、rtw_macid_is_used、rtw_macid_is_bmc、rtw_macid_get_iface_bmp，使用字符串 "%s%sRTW: max_num:%u "，并访问全局量 LAB_0008b2b0，根据条件分支处理。
 // 名称：proc_get_macid_info
 // 地址：0x8acd6
 // 组件：8821cs.ko

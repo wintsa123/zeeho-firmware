@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bitmap_find_next_zero_area_off 的调用。
+// 功能：通用池首次适配算法：从 chunk 位图起点用 bitmap_find_next_zero_area_off 查找满足 nbits 与对齐要求的连续空闲位，返回起位或末尾。
 // 名称：gen_pool_first_fit
 // 地址：0xc0540544
 // 组件：Linux

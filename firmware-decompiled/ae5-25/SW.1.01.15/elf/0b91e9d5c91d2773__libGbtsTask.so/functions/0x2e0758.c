@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtGattValidateBtConnIdByMtu、CsrBtGattGetAttPrepareWriteSend 的调用。
+// 功能：实现 CsrBtGattPrepareWriteSecurityHandler：设置、写入或发送数据；调用 CsrBtGattValidateBtConnIdByMtu、CsrBtGattGetAttPrepareWriteSend、CsrBtGattWriteCfmSend、attlib_execute_write_req、__stack_chk_fail，操作全局量 LAB_002e0790，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtGattPrepareWriteSecurityHandler
 // 地址：0x2e0758
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_send_blocked_acl_fragment、bw_debug 的调用。
+// 功能：HCI 栈主状态机：按状态位推进控制器初始化命令序列、ACL/SCO/LE 连接建立与参数更新、扫描/广播/发现/名称查询、安全配对应答与断开清理，并生成 Blueware 状态与协议事件。
 // 名称：FUN_00058010
 // 地址：0x58010
 // 组件：libbt-ipc.so

@@ -9,7 +9,7 @@
     "external": 26,
     "entries": 61,
     "functions": 35,
-    "unconfirmed": 3,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -260,9 +260,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x109f4.c",
-      "sha256": "b27167ab741f11f50209b1851441140aaadc2dc5789cc776b81a178ab2c05f70",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "58683074d60e6539658cb21f4df4da67337298cb66e9001764494317f6712e3c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 AudioLogInit、strcmp、audioPrint、strncmp、strtol；使用字符串 \"/media/sda1/TrackTest.log\"；并访问全局量 LAB_00010ace"
     },
     {
       "address": "0x116fc",
@@ -341,9 +342,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioTrack::write",
       "relative_path": "functions/0x117c4.c",
-      "sha256": "9d19da51e80a98960b873034fe4e69d2d410d6a5cf4c284b2bd8eaf6f7b59081",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4771686531f84b15e996b684dacba16ba407e84eadbed58b9864cfbf8e48a1dc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 AudioTrack::write；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x117d8",
@@ -351,9 +353,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x117d8.c",
-      "sha256": "3bcf39e9033ae378acbf487a749c14431549a7bbc60c1d80a67b6a729cc2d923",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8faff75b49d5d1f1ce18c36625ebea3c97db6211e819e57bd0f181973e0566ee",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x1181c",

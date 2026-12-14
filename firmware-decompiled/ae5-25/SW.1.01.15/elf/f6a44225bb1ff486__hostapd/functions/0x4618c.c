@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000342de、ioctl、__errno_location、strerror、FUN_000337a0，使用字符串 "ioctl[PRISM2_IOCTL_HOSTAPD]: %s"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004618c
 // 地址：0x4618c
 // 组件：hostapd

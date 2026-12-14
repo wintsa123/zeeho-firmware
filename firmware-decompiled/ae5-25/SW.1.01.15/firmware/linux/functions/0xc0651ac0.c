@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ip_route_output_key_hash、__ip_rt_update_pmtu 的调用。
+// 功能：面向已缓存路由目的项的 PMTU 更新接口：由目的地址和执行者构造 flowi4 重新输出路由，更新 PMTU 后释放临时路由。
 // 名称：ipv4_update_pmtu
 // 地址：0xc0651ac0
 // 组件：Linux

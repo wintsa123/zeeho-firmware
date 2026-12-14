@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：实现 nl80211_iftype_to_rtw_network_type：处理相关业务逻辑；按多分支选择处理路径，返回处理结果。
 // 名称：nl80211_iftype_to_rtw_network_type
 // 地址：0x7e1ac
 // 组件：8733bs.ko

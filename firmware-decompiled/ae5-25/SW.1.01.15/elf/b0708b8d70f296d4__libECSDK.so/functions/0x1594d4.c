@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetRRDisplayString_rdb、LogMsgWithLevel 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 GetRRDisplayString_rdb、LogMsgWithLevel、FUN_001584fc、mDNSPlatformSendRawPacket，使用字符串 "SendNDP: No interface with InterfaceID %p fou…"，并访问全局量 LAB_001597d6，根据条件分支处理。
 // 名称：FUN_001594d4
 // 地址：0x1594d4
 // 组件：libECSDK.so

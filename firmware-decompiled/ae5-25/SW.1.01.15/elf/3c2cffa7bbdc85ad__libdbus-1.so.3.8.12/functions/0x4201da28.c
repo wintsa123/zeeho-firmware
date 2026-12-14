@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_error_free、dbus_error_is_set 的调用。
+// 功能：实现 dbus_move_error：输出日志或调试信息；调用 dbus_error_free、dbus_error_is_set、dbus_error_init、FUN_4202c04c，使用字符串 "dbus_move_error"，根据条件分支处理，读写参数对象字段。
 // 名称：dbus_move_error
 // 地址：0x4201da28
 // 组件：libdbus-1.so.3.8.12

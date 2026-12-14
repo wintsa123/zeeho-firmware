@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SetMessageBox slot_FCWupdata 中可见启动定时器。
+// 功能：FCW 更新槽：入参字节为 1/2 且与当前持久化状态不同时，启动 this+0x10 的 QTimer 并输出日志。
 // 名称：slot_FCWupdata
 // 地址：0x1745c4
 // 组件：libdashclustoractivity.so

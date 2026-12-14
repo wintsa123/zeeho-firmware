@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 mbedtls_pk_check_pair：检查条件或比较数据并返回判断结果；根据条件分支处理，使用常量 0xffffc180、0x0001f17a、0xffffc100，返回处理结果。
 // 名称：mbedtls_pk_check_pair
 // 地址：0x1f154
 // 组件：libaiot.so

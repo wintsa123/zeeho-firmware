@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedInputStream::ReadVarint64Fallback、io::CodedInputStream::ReadLittleEndian64Fallback 的调用。
+// 功能：实现 SkipField：处理相关业务逻辑；调用 google::protobuf::internal::WireFormatLite::SkipField、io::CodedInputStream::ReadVarint64Fallback、io::CodedInputStream::ReadLittleEndian64Fallback、io::CodedInputStream::ReadVarint32Fallback、io::CodedInputStream::Skip，按多分支选择处理路径，读写参数对…
 // 名称：SkipField
 // 地址：0x5aee4
 // 组件：libprotobuf.so.8.0.0

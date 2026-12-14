@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined4 *)(*(int *)(param_1 + 0x1cc) + 4) 分派处理分支。
+// 功能：实现 cfg80211_wext_giwmode：处理相关业务逻辑；按多分支选择处理路径，读写参数对象字段，使用常量 0x1cc、0xffffffa1，返回处理结果。
 // 名称：cfg80211_wext_giwmode
 // 地址：0x2b400
 // 组件：cfg80211.ko

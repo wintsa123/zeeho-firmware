@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、unlock_buffer 的调用。
+// 功能：nobh 模式的缓冲读结束回调：逻辑与 __end_buffer_read_notouch 相同，依据参数设置 BH_Uptodate 位(0 清除、非 0 置位)，然后 unlock_buffer 解锁并唤醒等待者，供非 buffer_head 路径使用。
 // 名称：end_buffer_read_nobh
 // 地址：0xc04af2e0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getopt_long、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 memset、interval、getopt_long、FUN_00010c24、FUN_00010c80，使用字符串 "Usage: sys_watchdog [options] [value] system…"，并访问全局量 DAT_00021e68，按多分支选择处理路径。
 // 名称：FUN_0001067c
 // 地址：0x1067c
 // 组件：sys_watchdog

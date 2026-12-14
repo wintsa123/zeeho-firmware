@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fixunsdfdi、SUB84 的调用。
+// 功能：实现 __gnu_fractdfudq：处理相关业务逻辑；调用 __fixunsdfdi。
 // 名称：__gnu_fractdfudq
 // 地址：0x420d5500
 // 组件：libgcc_s.so.1

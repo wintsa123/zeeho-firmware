@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 config_item_get、configfs_drop_dentry 的调用。
+// 功能：删除 configfs 文件或符号链接：查找 dirent、取 item 引用，configfs_drop_dentry、dput 并释放 dirent，最后 config_item_put。
 // 名称：configfs_unlink
 // 地址：0xc04d1670
 // 组件：Linux

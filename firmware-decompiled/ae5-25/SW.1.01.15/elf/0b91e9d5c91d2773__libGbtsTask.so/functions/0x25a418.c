@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 dm_sync_num_connections：执行同步、等待或加解锁操作；调用 block，包含循环遍历。
 // 名称：dm_sync_num_connections
 // 地址：0x25a418
 // 组件：libGbtsTask.so

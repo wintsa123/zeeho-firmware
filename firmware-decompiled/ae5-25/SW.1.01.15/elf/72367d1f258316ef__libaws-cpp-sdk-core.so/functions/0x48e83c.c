@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：解析客户端 PSK 扩展中的身份、绑定和 early data 信息，保存候选 PSK 数据
 // 名称：FUN_0048e83c
 // 地址：0x48e83c
 // 组件：libaws-cpp-sdk-core.so

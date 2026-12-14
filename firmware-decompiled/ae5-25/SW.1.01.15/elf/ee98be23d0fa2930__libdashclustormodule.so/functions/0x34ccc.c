@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：get_btphone_stateConnect，按蓝牙协议类型（HFP/A2DP/PBAP）和连接状态更新 this 状态标志，联动来电/音乐/电话簿信号并触发 PBAP 电话簿下载。
 // 名称：get_btphone_stateConnect
 // 地址：0x34ccc
 // 组件：libdashclustormodule.so

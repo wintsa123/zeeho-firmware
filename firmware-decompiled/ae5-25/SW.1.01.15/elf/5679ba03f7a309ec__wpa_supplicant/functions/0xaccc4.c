@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 bVar1 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_000208a8、FUN_000ac968、d，使用字符串 "OpenSSL: session ver=0x%x content_type=%d"，并访问全局量 LAB_000acd22，按多分支选择处理路径。
 // 名称：FUN_000accc4
 // 地址：0xaccc4
 // 组件：wpa_supplicant

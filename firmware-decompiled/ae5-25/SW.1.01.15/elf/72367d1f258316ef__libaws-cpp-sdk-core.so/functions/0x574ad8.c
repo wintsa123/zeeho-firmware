@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_Delete 的调用。
+// 功能：按长度解析 JSON：创建根节点，跳 BOM 和空白，调用 parse_value，按 require_null_terminated 检查结尾 NUL，设置 parse_end，失败清理节点并回写错误位置
 // 名称：cJSON_ParseWithLengthOpts
 // 地址：0x574ad8
 // 组件：libaws-cpp-sdk-core.so

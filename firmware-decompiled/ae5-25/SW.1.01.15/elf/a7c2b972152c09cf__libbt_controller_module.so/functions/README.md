@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 15 · 未确认 1 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 15 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x10520 → 0x1052c → 0x10530 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x10538 → 0x10520 → 0x1052c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -29,5 +29,5 @@
 | [0x1052c](0x1052c.c) | `controller_module_enable` | 直接返回常量 0。 | 已注释 | — |
 | [0x10530](0x10530.c) | `controller_module_disable` | 直接返回常量 0。 | 已注释 | — |
 | [0x10534](0x10534.c) | `controller_module_deinit` | 直接返回常量 0。 | 已注释 | — |
-| [0x10538](0x10538.c) | `controller_module_ioctl` | 功能未能确认；可见对 logsystem\_get\_level 的调用。 | 待确认 | — |
+| [0x10538](0x10538.c) | `controller_module_ioctl` | 实现 controller\_module\_ioctl：处理相关业务逻辑；调用 logsystem\_get\_level、printf，使用字符串 "\[Bt\_Stack\]\[BT\_CONTROLLER\_MODULE\_ThirdParty\]no…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x10578](0x10578.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

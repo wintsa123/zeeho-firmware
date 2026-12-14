@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、WithString 的调用。
+// 功能：Document::WithString(const string&, const string&)：把键取 c_str 后转调 char* 键的 WithString 重载。
 // 名称：WithString
 // 地址：0x34659a
 // 组件：libaws-cpp-sdk-core.so

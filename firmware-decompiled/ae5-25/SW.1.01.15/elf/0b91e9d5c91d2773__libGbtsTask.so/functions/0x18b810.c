@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtScDbReadNext 的调用。
+// 功能：实现 CsrBtScScDbClose：清理、释放相关资源或注销对象；调用 memset、CsrBtScDbReadNext、__stack_chk_fail，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtScScDbClose
 // 地址：0x18b810
 // 组件：libGbtsTask.so

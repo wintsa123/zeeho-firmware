@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、tty_insert_flip_string_fixed_flag 的调用。
+// 功能：pty 写数据：若 pty 未停止且长度为正，把用户数据插入对端 flip buffer（固定 flag 0），插入成功则 push 唤醒对端
 // 名称：pty_write
 // 地址：0xc0559234
 // 组件：Linux

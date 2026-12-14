@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的设置路径（usb_set_configuration），调用 dev_warn、__kmalloc、usb_autoresume_device。
+// 功能：切换设备配置：查找目标配置并校验，禁用旧设备配置释放接口，分配接口数组、发送 SET_CONFIGURATION，创建设备节点并启用接口。
 // 名称：usb_set_configuration
 // 地址：0xc05c3050
 // 组件：Linux

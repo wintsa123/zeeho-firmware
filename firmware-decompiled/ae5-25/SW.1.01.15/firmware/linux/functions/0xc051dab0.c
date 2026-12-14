@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x280 处的操作。
+// 功能：设置 DMA 填充长度：把参数与当前最大填充值比较，只有更大时更新队列 dma_pad_mask，保证设备对齐传输。
 // 名称：blk_queue_update_dma_pad
 // 地址：0xc051dab0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、__aeabi_uidivmod 的调用。
+// 功能：校验 HPACK 动态表索引小于缓冲容量并按环形缓冲区返回条目指针
 // 名称：FUN_0045118c
 // 地址：0x45118c
 // 组件：libaws-cpp-sdk-core.so

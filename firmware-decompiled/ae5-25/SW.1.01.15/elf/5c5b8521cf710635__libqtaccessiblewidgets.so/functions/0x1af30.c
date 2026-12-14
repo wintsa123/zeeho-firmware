@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::cast、QToolButton::menu 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_0001b8e2、operator_new、FUN_0001ddb4、FUN_0001d23c、FUN_0001d3b2，使用字符串 "QComboBox"，并访问全局量 LAB_0001b0e4，根据条件分支处理。
 // 名称：FUN_0001af30
 // 地址：0x1af30
 // 组件：libqtaccessiblewidgets.so

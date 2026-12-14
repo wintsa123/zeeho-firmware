@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的打开路径（tty_ldisc_open），调用 warn_slowpath_null。
+// 功能：打开线路规程：设置 TTY_LDISC_OPEN 标志，调用 ldisc->ops->open 回调，失败时清标志并返回错误码
 // 名称：tty_ldisc_open
 // 地址：0xc0557ad0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainter::setRenderHint、QColor::setRgb 的调用。
+// 功能：DrawSOCBackground::paint(QPainter*, QStyleOptionGraphicsItem const*, QWidget*)：绘制 SOC 背景的 drawBackground/paint 实现；开启抗锯齿，设画笔颜色 RGB(10,45,23)，无边框 QBrush，用 drawRoundedRect 绘制圆角矩形。
 // 名称：paint
 // 地址：0xed7e4
 // 组件：libdashclustoractivity.so

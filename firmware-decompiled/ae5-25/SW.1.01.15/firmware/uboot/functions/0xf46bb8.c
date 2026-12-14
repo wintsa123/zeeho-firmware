@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00f48d8c、FUN_00f4668c。
+// 功能：实现 thunk_FUN_00f46a30：处理相关业务逻辑；调用 FUN_00f48d8c、FUN_00f4668c、FUN_00f19ce4、FUN_00f57fa0、FUN_00f491e0，使用字符串 "Error opening file: %d. %s "，根据条件分支处理，包含循环遍历。
 // 名称：thunk_FUN_00f46a30
 // 地址：0xf46bb8
 // 组件：U-Boot

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CMS_get1_ReceiptRequest、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 CMS_get1_ReceiptRequest、ERR_put_error、CMS_ReceiptRequest_free、OBJ_nid2obj、CMS_signed_get0_data_by_OBJ，使用字符串 "crypto/cms/cms_ess.c"，并访问全局量 DAT_001c7114，根据条件分支处理。
 // 名称：FUN_0009cd0c
 // 地址：0x9cd0c
 // 组件：libcrypto.so.1.1

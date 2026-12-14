@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListWidgetItem::QListWidgetItem 的调用。
+// 功能：实现 insertItem：设置、写入或发送数据；调用 QListWidget::insertItem、FUN_4194af5c、operator_new、QListWidgetItem::QListWidgetItem、FUN_419498fe，读写参数对象字段，返回处理结果。
 // 名称：insertItem
 // 地址：0x41949fd2
 // 组件：libQt5Widgets.so.5.3.2

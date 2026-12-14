@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、deflateEnd 的调用。
+// 功能：实现 deflateCopy：复制、移动或整理数据；调用 memcpy、deflateEnd，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：deflateCopy
 // 地址：0x42155634
 // 组件：libz.so.1.2.11

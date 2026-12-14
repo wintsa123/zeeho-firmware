@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemFree、rfc_flush_prim_queue 的调用。
+// 功能：实现 rfc_deinit：清理、释放相关资源或注销对象；调用 CsrPmemFree、rfc_flush_prim_queue、CsrSchedMessageGet、rfc_channel_destroy、__stack_chk_fail，使用字符串 "BLUESTACK_PANIC"，并访问全局量 LAB_00280e70，按多分支选择处理路径。
 // 名称：rfc_deinit
 // 地址：0x280e34
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：注销 BLE 扫描回调：参数非空时清空全局回调（伪代码中写入 mBTSppCbk）。
 // 名称：BleMgr_unregScanCallback
 // 地址：0x37c80
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__kmalloc 的调用。
+// 功能：分配并初始化trie节点：按bits计算slots/child数量，kmalloc或vzalloc分配child数组，设置bits与pos并返回节点。
 // 名称：tnode_new
 // 地址：0xc067fe88
 // 组件：Linux

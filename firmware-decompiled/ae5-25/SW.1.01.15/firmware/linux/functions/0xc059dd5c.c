@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的注册路径（scsi_sysfs_register），调用 bus_register、__class_register、bus_unregister。
+// 功能：注册 SCSI 总线与 SCSI 类以建立 sysfs 层次，总线注册成功后若类注册失败则回滚总线注册。
 // 名称：scsi_sysfs_register
 // 地址：0xc059dd5c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error 的调用。
+// 功能：调用 pthread_mutex_lock 锁定互斥量，失败抛出系统异常
 // 名称：lock
 // 地址：0x316e50
 // 组件：libaws-cpp-sdk-core.so

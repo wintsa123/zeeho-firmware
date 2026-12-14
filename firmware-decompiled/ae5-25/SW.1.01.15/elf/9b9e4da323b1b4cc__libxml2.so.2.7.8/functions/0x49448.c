@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 xmlMallocBreakpoint：初始化、分配或创建对象并建立所需关联；调用 __xmlGenericError、__xmlGenericErrorContext，使用字符串 "xmlMallocBreakpoint reached on block %d "，并访问全局量 DAT_000d700c，反编译提示：可见间接跳转，跳转表未能完全还原。
 // 名称：xmlMallocBreakpoint
 // 地址：0x49448
 // 组件：libxml2.so.2.7.8

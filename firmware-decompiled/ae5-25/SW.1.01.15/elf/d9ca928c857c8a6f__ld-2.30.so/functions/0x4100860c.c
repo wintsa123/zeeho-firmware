@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _dl_signal_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41008574、_dl_signal_error，使用字符串 "cannot allocate memory in static TLS block"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_4100860c
 // 地址：0x4100860c
 // 组件：ld-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 leave_sdio_suspend_87xx、set_hw_value_87xx 的调用。
+// 功能：实现 pre_init_system_cfg_8733b：初始化、分配或创建对象并建立所需关联；调用 leave_sdio_suspend_87xx、set_hw_value_87xx，使用字符串 "[TRACE]%s ===> "，根据条件分支处理，读写参数对象字段。
 // 名称：pre_init_system_cfg_8733b
 // 地址：0xc5358
 // 组件：8733bs.ko

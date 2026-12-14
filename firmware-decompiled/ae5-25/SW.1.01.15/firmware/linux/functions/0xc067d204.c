@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_trie_unmerge、fib_free_table 的调用。
+// 功能：解除FIB表共享：若表被多个命名空间共用则调用fib_trie_unmerge复制一份，再fib_table_flush_external清理外部路由并释放旧表。
 // 名称：fib_unmerge
 // 地址：0xc067d204
 // 组件：Linux

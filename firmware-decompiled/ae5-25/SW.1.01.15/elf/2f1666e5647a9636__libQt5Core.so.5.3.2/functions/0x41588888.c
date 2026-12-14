@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Temporary_buffer 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4158b71e、FUN_4158b72e、_Temporary_buffer、FUN_4158cb9e、FUN_4158d9fa，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41588888
 // 地址：0x41588888
 // 组件：libQt5Core.so.5.3.2

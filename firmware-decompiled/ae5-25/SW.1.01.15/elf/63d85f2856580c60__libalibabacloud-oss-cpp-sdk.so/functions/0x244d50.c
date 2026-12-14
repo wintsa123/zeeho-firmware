@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_map_allocator、allocate 的调用。
+// 功能：实现 _M_allocate_map：初始化、分配或创建对象并建立所需关联；调用 _M_get_map_allocator、allocate、allocator，返回处理结果。
 // 名称：_M_allocate_map
 // 地址：0x244d50
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB41、updateVolume 的调用。
+// 功能：音量或静音状态变化处理：更新音量值/静音图标，变化时重绘并重置超时定时器。
 // 名称：volumeChanged
 // 地址：0x41e9baf8
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_getspecific、pthread_setspecific 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread_getspecific、FUN_000229f8、pthread_setspecific，操作全局量 DAT_000c4910，根据条件分支处理，返回处理结果。
 // 名称：FUN_000a0d34
 // 地址：0xa0d34
 // 组件：libgfortran.so.5.0.0

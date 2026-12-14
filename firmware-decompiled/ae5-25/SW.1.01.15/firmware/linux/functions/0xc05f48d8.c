@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、dma_alloc_from_coherent 的调用。
+// 功能：创建 TRB ring：分配 ring 结构与 DMA 一致性内存（按 num_trbs*0x20），初始化互斥锁，并把最后一项设置为 LINK 回绕到首项。
 // 名称：trb_ring_new
 // 地址：0xc05f48d8
 // 组件：Linux

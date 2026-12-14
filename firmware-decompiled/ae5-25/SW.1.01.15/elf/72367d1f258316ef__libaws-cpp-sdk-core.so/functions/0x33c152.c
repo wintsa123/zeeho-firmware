@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：std::uninitialized_copy 用 move_iterator 将 unique_ptr<MonitoringInterface> 逐一移动到未初始化区间。
 // 名称：uninitialized_copy<std::move_iterator<std::unique_ptr<Aws::Monitoring::MonitoringInterface,Aws::Deleter<Aws::Monitoring::MonitoringInterface>>*>,std::unique_ptr<Aws::Monitoring::MonitoringInterface,Aws::Deleter<Aws::Monitoring::MonitoringInterface>>*>
 // 地址：0x33c152
 // 组件：libaws-cpp-sdk-core.so

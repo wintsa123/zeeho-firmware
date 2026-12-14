@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemFree、CsrMblkDestroy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 CsrPmemFree、CsrMblkDestroy、timer_cancel、__stack_chk_fail，操作全局量 DAT_0047f2ee、DAT_0047f2f0，根据条件分支处理。
 // 名称：FUN_00255318
 // 地址：0x255318
 // 组件：libGbtsTask.so

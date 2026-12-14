@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pool_resource::_M_alloc_pools 的调用。
+// 功能：实现 _M_alloc_shared_tpools：初始化、分配或创建对象并建立所需关联；调用 std::pmr::synchronized_pool_resource::_M_alloc_shared_tpools、__pool_resource::_M_alloc_pools，读写参数对象字段，返回处理结果。
 // 名称：_M_alloc_shared_tpools
 // 地址：0x41d2972c
 // 组件：libstdc++.so.6.0.28

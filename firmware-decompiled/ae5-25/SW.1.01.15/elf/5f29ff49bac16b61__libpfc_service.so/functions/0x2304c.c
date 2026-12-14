@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 munmap、__android_log_print 的调用。
+// 功能：实现 sp_config_release：清理、释放相关资源或注销对象；调用 munmap、__android_log_print、close，使用字符串 "RTCFG"，根据条件分支处理，返回处理结果。
 // 名称：sp_config_release
 // 地址：0x2304c
 // 组件：libpfc_service.so

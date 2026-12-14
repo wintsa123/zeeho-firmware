@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x4014 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000de524、FUN_000de1d4、FUN_000e2b5c、FUN_000e6f10、FUN_000ec75c，使用字符串 "WARNING: Symbolizer was blocked from starting…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000ec7b0
 // 地址：0xec7b0
 // 组件：libasan.so.5.0.0

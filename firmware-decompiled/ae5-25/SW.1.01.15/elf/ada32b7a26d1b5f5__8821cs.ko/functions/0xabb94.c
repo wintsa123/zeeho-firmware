@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 hal_btcoex_SetBTCoexist：设置、写入或发送数据；读写参数对象字段，使用常量 0x4558、0x83b0。
 // 名称：hal_btcoex_SetBTCoexist
 // 地址：0xabb94
 // 组件：8821cs.ko

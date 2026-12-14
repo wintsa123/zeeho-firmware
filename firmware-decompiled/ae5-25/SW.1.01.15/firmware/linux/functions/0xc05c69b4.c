@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、mutex_lock_interruptible 的调用。
+// 功能：设置设备的 persist 标志以便断开后保留绑定；对 persist 设备本身的操作返回 -EINVAL。
 // 名称：persist_store
 // 地址：0xc05c69b4
 // 组件：Linux

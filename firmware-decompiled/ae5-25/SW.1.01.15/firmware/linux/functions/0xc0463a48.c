@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、pagecache_get_page 的调用。
+// 功能：文件缺页主处理：根据 i_size 判断访问是否越界，查页缓存并触发同步/异步 readahead，缺页时分配页并加入 pagecache，锁页检查 uptodate，返回 VM_FAULT_* 码。
 // 名称：filemap_fault
 // 地址：0xc0463a48
 // 组件：Linux

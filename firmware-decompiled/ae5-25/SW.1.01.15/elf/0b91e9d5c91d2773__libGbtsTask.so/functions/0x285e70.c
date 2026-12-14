@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、__android_log_print 的调用。
+// 功能：实现 attlib_access_rsp：处理相关业务逻辑；调用 CsrPmemAlloc、memset、ap_is_log_enable、get_log_level、__android_log_print，使用字符串 "%s result:0x%x,size_value:%d"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：attlib_access_rsp
 // 地址：0x285e70
 // 组件：libGbtsTask.so

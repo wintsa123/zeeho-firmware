@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：把无符号整数转换为大写十六进制字符串，数值 0 返回字符串 0
 // 名称：ToHexString<unsigned_int,void>
 // 地址：0x32c210
 // 组件：libaws-cpp-sdk-core.so

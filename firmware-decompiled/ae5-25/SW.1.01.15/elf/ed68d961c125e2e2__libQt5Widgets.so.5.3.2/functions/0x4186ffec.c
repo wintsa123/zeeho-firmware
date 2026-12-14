@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allWidgets 的调用。
+// 功能：实现 topLevelWidgets：处理相关业务逻辑；调用 QApplication::topLevelWidgets、allWidgets、FUN_41874142、FUN_41873d92，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：topLevelWidgets
 // 地址：0x4186ffec
 // 组件：libQt5Widgets.so.5.3.2

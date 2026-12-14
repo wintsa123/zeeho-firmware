@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cmdGetSubParameter、str2dec 的调用。
+// 功能：解析两个十进制参数（起始索引与数量/结束索引），范围校验后调用 btAPI_AVRCP_CT_BROWSING_NowPlayingList 请求当前播放列表。
 // 名称：FUN_0003a108
 // 地址：0x3a108
 // 组件：libbt-ipc.so

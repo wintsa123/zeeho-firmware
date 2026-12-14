@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 OBJ_obj2nid、ERR_put_error、ASN1_INTEGER_get、X509_SIG_get0、X509_ALGOR_get0，使用字符串 "crypto/pkcs12/p12_mutl.c"，并访问全局量 LAB_0012b124，根据条件分支处理。
 // 名称：FUN_0012b048
 // 地址：0x12b048
 // 组件：libcrypto.so.1.1

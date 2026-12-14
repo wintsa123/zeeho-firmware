@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 length 的调用。
+// 功能：输出 char32_t 指针地址及指向的 UTF-32 字符串内容。
 // 名称：FUN_000b7454
 // 地址：0xb7454
 // 组件：libtesting-resources.so

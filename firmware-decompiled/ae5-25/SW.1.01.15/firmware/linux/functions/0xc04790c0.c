@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __page_mapcount、printk 的调用。
+// 功能：dump_page 公开入口：调用 __dump_page(page, reason) 输出页状态，供内存管理错误/调试路径转储页信息。
 // 名称：dump_page
 // 地址：0xc04790c0
 // 组件：Linux

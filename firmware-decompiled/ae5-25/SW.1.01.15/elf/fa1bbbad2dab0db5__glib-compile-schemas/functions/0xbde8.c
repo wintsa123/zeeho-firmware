@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_string_append_len 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0000b820、g_string_append_len。
 // 名称：FUN_0000bde8
 // 地址：0xbde8
 // 组件：glib-compile-schemas

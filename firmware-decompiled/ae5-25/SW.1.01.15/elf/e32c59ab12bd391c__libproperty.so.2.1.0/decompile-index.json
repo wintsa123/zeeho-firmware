@@ -9,7 +9,7 @@
     "external": 30,
     "entries": 80,
     "functions": 50,
-    "unconfirmed": 10,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -383,9 +383,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10be8.c",
-      "sha256": "18213124cc1bbd507a0a429a87640e8381a5a9f69269aa46c6b9285d39b4a480",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2105a391eb11b685e63ba05094593a3dc60a2d53a654beb83902b186e1b24237",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strcmp、strncmp；使用字符串 \"html\"；并访问全局量 DAT_0001188f"
     },
     {
       "address": "0x10de4",
@@ -393,9 +394,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10de4.c",
-      "sha256": "3f1eadbd703e01ed98c4e4098492eaa4d4d7808a3ecb87613f8f4d6fb43a15cc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5c810c3284b257e9da3f97004aad25c636ee8d742fa2ef0418344da78235bc06",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、malloc、PropertyLogError、sprintf、fopen64；使用字符串 \"Property\"；并访问全局量 LAB_00010e8c"
     },
     {
       "address": "0x10f14",
@@ -403,9 +405,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10f14.c",
-      "sha256": "f618d4bae9ef170b74323726de22b88a663ec38c8d0bd3e725c921cf549a1a95",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ff9f9d6769c9d5b1f3866051b9b3f703d504abe7fb48983f653f54232a464734",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PropertyLogError、strlen、mxmlFindElement、PropertyLog、mxmlNewElement；使用字符串 \"Property\"；并访问全局量 LAB_00010f58"
     },
     {
       "address": "0x11018",
@@ -413,9 +416,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11018.c",
-      "sha256": "83844ce6faf72826cfd962efb7c4e8bccfd87d8f3a15f58e041e22ce160ab70c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "468f056f9969b40cfa068cab88367f2047b1e1c8773d89352ea2df113487fab7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __assert_fail、strlen、PropertyLogError、access、PropertyLogWarn；使用字符串 \"filename\"；并访问全局量 LAB_00011070"
     },
     {
       "address": "0x11354",
@@ -423,9 +427,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11354.c",
-      "sha256": "a899120287c77510636db0e68ef0fa22dde6dd75df7eab50435561796eeec2b1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "453e8fd416a2c2e3d50a64fa8ce60e0f0dfc7e386ae34dc5a4e73916742debd9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __assert_fail、mxmlDelete、free、PropertyLogWarn、pthread_mutex_destroy；使用字符串 \"property\"；并访问全局量 LAB_00011462"
     },
     {
       "address": "0x114f0",
@@ -433,9 +438,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x114f0.c",
-      "sha256": "c1c695a3491ed139308d61fc493cf7c197d39a8c0f040c93964ac8b7127b9270",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "43260e48ad7e08345ad9a503a27aeab7b8f2e308b54917a816e7eb8bcc9d3896",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __assert_fail、PropertyLogError、PropertyLog、pthread_mutex_lock、FUN_00010f14；使用字符串 \"property\"；并访问全局量 LAB_0001150e"
     },
     {
       "address": "0x11604",
@@ -443,9 +449,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11604.c",
-      "sha256": "2a149f9db6dfb33b4a6a17cc84262a14025bd1cf36f6d628949f2149e6f6d9c6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7eae09e952c6579ea56b37799212467f2dd7d5eab6eecbe85fdd3cc71b007397",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __assert_fail、FUN_00010de4、PropertyLogError；使用字符串 \"property\"；根据条件分支处理"
     },
     {
       "address": "0x11668",
@@ -453,9 +460,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11668.c",
-      "sha256": "2bcc6d4759020094004419aa948c5e1a926d28dcd1c92c7a0640498d14c6499e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0432a7779e36d225f07ed2d309012e0e870e5ef5598d5a4a7596a180b84a8ae2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __assert_fail、PropertyLogError、PropertyLog、pthread_mutex_lock、FUN_00010f14；使用字符串 \"property\"；并访问全局量 LAB_00011686"
     },
     {
       "address": "0x11790",
@@ -463,9 +471,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11790.c",
-      "sha256": "6d8804517cfee5cecea347a9849195e1ccd4b089faadb19fd2700ae4df913608",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ae4a63dbde64333ab79544c72996dffc0beb430c88c1223b89ebd74d1c9a9a43",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、vsnprintf、__android_log_print、free；使用字符串 \"%s\"；并访问全局量 DAT_00011d40"
     },
     {
       "address": "0x11814",
@@ -491,9 +500,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11820.c",
-      "sha256": "8c88484a95dc69d9a41d2057c54f3113919cff9cdbf85df85f497ec4822b29bc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a97800b3cc0f53ff95cabfd3926f6865c48a46001345286606c74e2d3debb173",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PropertyLogTypeVNL"
     },
     {
       "address": "0x1183c",

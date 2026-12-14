@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 socket 锁前的延迟工作回调：处理挂起的 TSQ/发送定时器/延迟 ACK 标志，执行完清除对应到期标志。
 // 名称：tcp_release_cb
 // 地址：0xc0669cc0
 // 组件：Linux

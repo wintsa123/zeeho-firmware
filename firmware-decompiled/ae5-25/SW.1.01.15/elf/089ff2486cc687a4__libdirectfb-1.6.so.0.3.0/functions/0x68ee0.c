@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_windowstack_lock、dfb_wm_set_window_property 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dfb_windowstack_lock、dfb_wm_set_window_property、dfb_windowstack_unlock，根据条件分支处理，返回处理结果。
 // 名称：FUN_00068ee0
 // 地址：0x68ee0
 // 组件：libdirectfb-1.6.so.0.3.0

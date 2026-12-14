@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__shared_ptr::operator_cast_to_bool、Internal::CleanupEC2MetadataClient 的调用。
+// 功能：关闭 EC2 元数据客户端，调用 HTTP 工厂 CleanupStaticState 并重置全局工厂共享指针
 // 名称：CleanupHttp
 // 地址：0x31eabc
 // 组件：libaws-cpp-sdk-core.so

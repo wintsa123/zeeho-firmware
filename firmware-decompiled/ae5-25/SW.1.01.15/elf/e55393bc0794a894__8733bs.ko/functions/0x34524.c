@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 issue_deauth：处理相关业务逻辑；调用 printk、reason、FUN_00031814，使用字符串 "%s%sRTW: %s reason(%u) to %02x:%02x:%02x:%02x…"，根据条件分支处理。
 // 名称：issue_deauth
 // 地址：0x34524
 // 组件：8733bs.ko

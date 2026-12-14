@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_node_type、__assert_fail 的调用。
+// 功能：实现 plist_get_real_val：中止执行流程或报告断言失败；调用 plist_get_node_type、FUN_00016bf0、__assert_fail，使用字符串 "length == sizeof(double)"，根据条件分支处理。
 // 名称：plist_get_real_val
 // 地址：0x17ab0
 // 组件：libplist-2.0.so.3.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 search_binary_handler_part_0 的调用。
+// 功能：binary handler 搜索入口：要求 bprm->recursion_depth 小于 6 后调用 search_binary_handler_part_0，递归过深返回 -ELOOP
 // 名称：search_binary_handler
 // 地址：0xc0496bf0
 // 组件：Linux

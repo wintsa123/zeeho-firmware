@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::DescriptorBuilder::IsInPackage、std::_Rb_tree_increment 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0006b270、google::protobuf::DescriptorBuilder::IsInPackage、std::_Rb_tree_increment、std::__cxx11::string::_M_assign，操作全局量 LAB_0006b3bc、DAT_000c1364，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_0006b398
 // 地址：0x6b398
 // 组件：libprotobuf.so.8.0.0

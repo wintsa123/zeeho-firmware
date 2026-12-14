@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual、__xmlSimpleError 的调用。
+// 功能：实现 xmlSearchNs：查询、读取或获取所需数据；调用 xmlStrEqual、__xmlSimpleError、xmlStrdup、FUN_000472a4，使用字符串 "searching namespace"，并访问全局量 DAT_000c5314，根据条件分支处理。
 // 名称：xmlSearchNs
 // 地址：0x4ad7c
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlSimpleError、recv 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 __xmlSimpleError、recv、__errno_location、__xmlIOErr、poll，使用字符串 "allocating input buffer"，并访问全局量 LAB_00078416，根据条件分支处理。
 // 名称：FUN_00078350
 // 地址：0x78350
 // 组件：libxml2.so.2.9.4

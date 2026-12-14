@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 sendpage 包装：未绑定且允许时自动绑定端口，若协议提供 sendpage 回调则调用，否则回退 sock_no_sendpage。
 // 名称：inet_sendpage
 // 地址：0xc067a76c
 // 组件：Linux

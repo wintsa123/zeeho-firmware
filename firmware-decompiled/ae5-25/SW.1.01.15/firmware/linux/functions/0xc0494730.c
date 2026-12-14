@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable、sget_userns 的调用。
+// 功能：sget 封装：非内核挂载且缺少 SYS_ADMIN 能力时返回 -EPERM，否则调用 sget_userns 创建/复用超级块
 // 名称：sget
 // 地址：0xc0494730
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Connection、QObject::connectImpl 的调用。
+// 功能：Wi-Fi 连接页信号连接：连接 WifiControl 与 MCUCOMModule 的扫描/连接/回调信号到本页槽。
 // 名称：ConnectSignal
 // 地址：0x159028
 // 组件：libdashclustoractivity.so

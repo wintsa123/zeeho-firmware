@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：触发“电话新通话”隐式规则：构造名称 bluetooth、类型 1、值 3 的 ImplicitSource，并通过 ImplicitRuleTrigger::self() 的虚方法触发规则。
 // 名称：ruleTriggerPhoneNewCall
 // 地址：0x32e54
 // 组件：libbluetoothmodule.so

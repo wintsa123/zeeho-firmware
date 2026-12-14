@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 input_inject_event 的调用。
+// 功能：键盘发声辅助回调：检查设备 EV_SND/声音能力后通过 input_inject_event 注入音调或停声事件。
 // 名称：kd_sound_helper
 // 地址：0xc055cd10
 // 组件：Linux

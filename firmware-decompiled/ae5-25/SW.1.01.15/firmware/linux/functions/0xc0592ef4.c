@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、up_write 的调用。
+// 功能：复位 zram 设备：写锁下等待在途 IO，清空压缩配置与统计、磁盘容量，释放元数据与压缩器。
 // 名称：zram_reset_device
 // 地址：0xc0592ef4
 // 组件：Linux

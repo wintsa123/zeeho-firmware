@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000e6f10、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、FUN_000e833c，使用字符串 "AddressSanitizer CHECK failed: %s:%d "%s" (0x…"，并访问全局量 DAT_0015e9e8，根据条件分支处理。
 // 名称：FUN_000d8348
 // 地址：0xd8348
 // 组件：libasan.so.5.0.0

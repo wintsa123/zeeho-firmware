@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_hid_device_request_can_send_now_event 的调用。
+// 功能：HID 发送命令接口：仅接受2字节命令，填充0xa1头/命令字段并请求中断发送。
 // 名称：btAPI_HID_SendCommand
 // 地址：0x52800
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setttyent、coprocessor_movefromRt 的调用。
+// 功能：实现 getttyent：处理相关业务逻辑；调用 setttyent、coprocessor_movefromRt、fgets_unlocked、strchr、FUN_41e052a8，使用字符串 "secure"，并访问全局量 DAT_41e63364，根据条件分支处理。
 // 名称：getttyent
 // 地址：0x41e053b0
 // 组件：libc-2.30.so

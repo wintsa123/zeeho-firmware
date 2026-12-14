@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在哈希节点值区以移动方式构造 pair<const string_view,vector<string_view>>，用于 _M_allocate_node 传入非 const pair。
 // 名称：_S_construct<std::pair<Aws::Crt::basic_string_view<char,std::char_traits<char>>const,std::vector<Aws::Crt::basic_string_view<char,std::char_traits<char>>,Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char,std::char_traits<char>>>>>,std::pair<Aws::Crt::basic_string_view<char,std::char_traits<char>>const,std::vector<Aws::Crt::basic_string_view<char,std::char_traits<char>>,Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char,std::char_traits<char>>>>>const&>
 // 地址：0x3f54b8
 // 组件：libaws-cpp-sdk-core.so

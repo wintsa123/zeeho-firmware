@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：切换到下一分组的接口占位实现，仅打印 [IF] 日志并返回 1。
 // 名称：BTAudioMgr_SendCmd_doNextGroup
 // 地址：0x37900
 // 组件：libbt-ipc.so

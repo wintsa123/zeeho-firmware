@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：来电状态槽：置通话中标志 this+0x23c=1，并用来电名称/号码字符串调用 UI 槽 +0x43c（模式0）。
 // 名称：slots_phone_callcomming
 // 地址：0x72bf4
 // 组件：libcfeasyconnect.so

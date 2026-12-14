@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、snprintf 的调用。
+// 功能：把二进制数据格式化为十六进制字符串并通过 bw_debug 输出（含长度）。
 // 名称：hexdump
 // 地址：0x547ac
 // 组件：libbt-ipc.so

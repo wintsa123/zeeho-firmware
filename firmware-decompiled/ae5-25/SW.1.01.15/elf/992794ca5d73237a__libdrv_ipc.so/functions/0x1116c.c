@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_trace_cmd、write 的调用。
+// 功能：实现 IPC_Init：初始化、分配或创建对象并建立所需关联；调用 ipc_trace_cmd、FUN_00010d0c、write、fprintf、memset，使用字符串 "Start %s #%d ... "，并访问全局量 DAT_000228cc，根据条件分支处理。
 // 名称：IPC_Init
 // 地址：0x1116c
 // 组件：libdrv_ipc.so

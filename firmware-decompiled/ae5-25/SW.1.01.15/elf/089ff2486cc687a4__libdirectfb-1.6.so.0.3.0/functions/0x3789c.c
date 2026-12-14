@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectFB::ICore_Real::Initialize、DirectFB::ICore_Real::Register 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 DirectFB::ICore_Real::Initialize、DirectFB::ICore_Real::Register、DirectFB::ICore_Real::CreateSurface、fusion_reactor_add_permissions、fusion_ref_add_permissions，使用字符串 "%s: Looking up palette by ID %u failed! "，并访问全局量 PTR_Initiali…
 // 名称：FUN_0003789c
 // 地址：0x3789c
 // 组件：libdirectfb-1.6.so.0.3.0

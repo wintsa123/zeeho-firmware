@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018d3fc。
+// 功能：实现 HeadObject：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssClient::HeadObject、FUN_0017cf3a、FUN_0018d3fc，返回处理结果。
 // 名称：HeadObject
 // 地址：0x170bbc
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、std::__cxx11::string::size 的调用。
+// 功能：把字符串按转义换行符 \n 拆分成行向量，支持两端引号剥离与反斜杠转义处理。
 // 名称：FUN_000a90e6
 // 地址：0xa90e6
 // 组件：libtesting-resources.so

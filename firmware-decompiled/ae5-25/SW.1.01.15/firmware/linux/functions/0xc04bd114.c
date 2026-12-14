@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sb_end_write、software_udf 的调用。
+// 功能：完成一次异步 IO 并写入完成环：若 kiocb 处于块设备写路径（标志位 0x40 且 inode 为 S_IFBLK 0x8000）则 __sb_end_write 结束写事务；校验内部字段（+0x10 为 0 会触发 software_udf BUG 陷阱）；把 kiocb 从活动请求链表（+0x38/+0x3c）摘除并毒化；关中断推进 ring->tail（ctx+0x9c，按 ctx+0x4c 回绕），在环页数组对应页（ctx+0x58）写入事件 {data, obj, res, res2}，并更新 ring 头部/尾部；调用 refill_reqs_available 回填配额、eventfd_signal 通知事件 fd、kiocb_free 释放 kiocb、__wake_up 唤醒 ctx+0x94 的读事件等待者，最后递减 ctx 引用计数（归零调用释放回调）
 // 名称：aio_complete
 // 地址：0xc04bd114
 // 组件：Linux

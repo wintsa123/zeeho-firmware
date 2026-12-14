@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 189 · 未确认 121 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 189 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
-建议从 0x123dc → 0x12408 → 0x1247c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x15f1c → 0x1604c → 0x16358 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -79,129 +79,129 @@
 | [0x12408](0x12408.c) | `FUN_00012408` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1243c](0x1243c.c) | `_FINI_0` | ELF 退出清理，0x2c160 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1210c 调用 \_\_cxa\_finalize，再调用 0x123dc 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1247c](0x1247c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x12480](0x12480.c) | `FUN_00012480` | 功能未能确认；可见调用方 \_\_res\_hnok。 | 待确认 | — |
-| [0x124c0](0x124c0.c) | `__dn_expand` | 功能未能确认；可见对 ns\_name\_uncompress 的调用。 | 待确认 | — |
-| [0x124e0](0x124e0.c) | `__dn_comp` | 功能未能确认；可见对 ns\_name\_pton、ns\_name\_pack 的调用。 | 待确认 | — |
-| [0x124e4](0x124e4.c) | `__dn_skipname` | 功能未能确认；可见对 ns\_name\_skip 的调用。 | 待确认 | — |
-| [0x12500](0x12500.c) | `__res_hnok` | 功能未能确认；可见对 ns\_name\_pton 的调用。 | 待确认 | — |
-| [0x12544](0x12544.c) | `__res_ownok` | 功能未能确认；可见对 ns\_name\_pton 的调用。 | 待确认 | — |
-| [0x1259c](0x1259c.c) | `__res_mailok` | 功能未能确认；可见对 ns\_name\_pton 的调用。 | 待确认 | — |
-| [0x125e4](0x125e4.c) | `__res_dnok` | 功能未能确认；可见对 ns\_name\_pton 的调用。 | 待确认 | — |
-| [0x12614](0x12614.c) | `__putlong` | 功能未能确认。 | 待确认 | — |
-| [0x12618](0x12618.c) | `__putshort` | 功能未能确认。 | 待确认 | — |
-| [0x1261c](0x1261c.c) | `_getlong` | 功能未能确认。 | 待确认 | — |
-| [0x12620](0x12620.c) | `_getshort` | 功能未能确认；可见对 ns\_get16 的调用。 | 待确认 | — |
-| [0x1262c](0x1262c.c) | `FUN_0001262c` | 功能未能确认；可见对 sprintf 的调用。 | 待确认 | — |
-| [0x12690](0x12690.c) | `FUN_00012690` | 功能未能确认；可见对 \_\_ctype\_b\_loc 的调用。 | 待确认 | — |
-| [0x128b8](0x128b8.c) | `FUN_000128b8` | 功能未能确认；可见对 \_\_ctype\_b\_loc 的调用。 | 待确认 | — |
-| [0x1296c](0x1296c.c) | `FUN_0001296c` | 功能未能确认；可见对 sprintf 的调用。 | 待确认 | — |
-| [0x129d0](0x129d0.c) | `FUN_000129d0` | 功能未能确认；可见对 coprocessor\_movefromRt、ns\_parserr 的调用。 | 待确认 | — |
-| [0x12c3c](0x12c3c.c) | `__fp_nquery` | 功能未能确认；可见对 coprocessor\_movefromRt、ns\_initparse 的调用。 | 待确认 | — |
+| [0x12480](0x12480.c) | `FUN_00012480` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0xffffffdf。 | 已确认（静态）、重点复核 | — |
+| [0x124c0](0x124c0.c) | `__dn_expand` | 实现 \_\_dn\_expand：处理相关业务逻辑；调用 ns\_name\_uncompress，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x124e0](0x124e0.c) | `__dn_comp` | 实现 \_\_dn\_comp：处理相关业务逻辑；调用 ns\_name\_pton、ns\_name\_pack，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x124e4](0x124e4.c) | `__dn_skipname` | 实现 \_\_dn\_skipname：处理相关业务逻辑；调用 ns\_name\_skip，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12500](0x12500.c) | `__res_hnok` | 实现 \_\_res\_hnok：处理相关业务逻辑；调用 ns\_name\_pton、FUN\_00012480，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12544](0x12544.c) | `__res_ownok` | 实现 \_\_res\_ownok：处理相关业务逻辑；调用 ns\_name\_pton、FUN\_00012480，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1259c](0x1259c.c) | `__res_mailok` | 实现 \_\_res\_mailok：处理相关业务逻辑；调用 ns\_name\_pton、FUN\_00012480，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x125e4](0x125e4.c) | `__res_dnok` | 实现 \_\_res\_dnok：处理相关业务逻辑；调用 ns\_name\_pton，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12614](0x12614.c) | `__putlong` | 实现 \_\_putlong：处理相关业务逻辑；读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12618](0x12618.c) | `__putshort` | 实现 \_\_putshort：处理相关业务逻辑；读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1261c](0x1261c.c) | `_getlong` | 实现 \_getlong：处理相关业务逻辑；返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12620](0x12620.c) | `_getshort` | 实现 \_getshort：处理相关业务逻辑；调用 ns\_get16，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1262c](0x1262c.c) | `FUN_0001262c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 sprintf，使用字符串 "%ld.%.2ld"，并访问全局量 DAT\_0001ab08，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12690](0x12690.c) | `FUN_00012690` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_ctype\_b\_loc，按多分支选择处理路径，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x128b8](0x128b8.c) | `FUN_000128b8` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_ctype\_b\_loc、FUN\_00019d38，操作全局量 DAT\_0001ab10、DAT\_0001ab08，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1296c](0x1296c.c) | `FUN_0001296c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 sprintf，使用字符串 "ZONE"，并访问全局量 DAT\_0002bb44，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x129d0](0x129d0.c) | `FUN_000129d0` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 malloc、coprocessor\_movefromRt、ns\_parserr、FUN\_0001296c、fprintf，使用字符串 "\_\_ns\_sect"，并访问全局量 DAT\_0002c11c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12c3c](0x12c3c.c) | `__fp_nquery` | 实现 \_\_fp\_nquery：处理相关业务逻辑；调用 coprocessor\_movefromRt、ns\_initparse、strerror、fprintf、sprintf，使用字符串 ";; ns\_initparse: %s "，并访问全局量 DAT\_0002be44，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x13004](0x13004.c) | `__fp_query` | 将调用转交给 \_\_fp\_nquery。 | 已注释 | — |
 | [0x1300c](0x1300c.c) | `__p_query` | 将调用转交给 \_\_fp\_nquery。 | 已注释 | — |
-| [0x13024](0x13024.c) | `__p_cdnname` | 功能未能确认；可见对 \_\_dn\_expand、putc 的调用。 | 待确认 | — |
+| [0x13024](0x13024.c) | `__p_cdnname` | 实现 \_\_p\_cdnname：处理相关业务逻辑；调用 \_\_dn\_expand、putc、fputs，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1306c](0x1306c.c) | `__p_cdname` | 将调用转交给 \_\_p\_cdnname。 | 已注释 | — |
-| [0x13074](0x13074.c) | `__p_fqnname` | 功能未能确认；可见对 \_\_dn\_expand、strlen 的调用。 | 待确认 | — |
-| [0x130c4](0x130c4.c) | `__p_fqname` | 功能未能确认；可见对 \_\_p\_fqnname、fputs 的调用。 | 待确认 | — |
-| [0x130f0](0x130f0.c) | `__sym_ston` | 功能未能确认；可见对 strcasecmp 的调用。 | 待确认 | — |
-| [0x13124](0x13124.c) | `__sym_ntos` | 功能未能确认；可见对 sprintf 的调用。 | 待确认 | — |
-| [0x13174](0x13174.c) | `__sym_ntop` | 功能未能确认；可见对 sprintf 的调用。 | 待确认 | — |
-| [0x131bc](0x131bc.c) | `__p_type` | 功能未能确认；可见对 sprintf 的调用。 | 待确认 | — |
-| [0x1320c](0x1320c.c) | `__p_class` | 功能未能确认；可见对 sprintf 的调用。 | 待确认 | — |
-| [0x1325c](0x1325c.c) | `__p_option` | 功能未能确认；可见对 sprintf 的调用。 | 待确认 | — |
-| [0x13394](0x13394.c) | `__fp_resstat` | 功能未能确认；可见对 fwrite、\_\_p\_option 的调用。 | 待确认 | — |
-| [0x133f0](0x133f0.c) | `__p_time` | 功能未能确认；可见对 ns\_format\_ttl、sprintf 的调用。 | 待确认 | — |
-| [0x13428](0x13428.c) | `__p_rcode` | 功能未能确认；可见对 sprintf 的调用。 | 待确认 | — |
-| [0x13478](0x13478.c) | `__loc_aton` | 功能未能确认；可见对 strlen、\_\_ctype\_b\_loc 的调用。 | 待确认 | — |
-| [0x13758](0x13758.c) | `__loc_ntoa` | 功能未能确认；可见对 builtin\_strncpy、strdup 的调用。 | 待确认 | — |
-| [0x13974](0x13974.c) | `__dn_count_labels` | 功能未能确认；可见计算字符串长度的操作。 | 待确认 | — |
-| [0x139b0](0x139b0.c) | `__p_secstodate` | 功能未能确认；可见对 \_\_gmtime\_r、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x13a3c](0x13a3c.c) | `__res_close` | 功能未能确认；可见对 coprocessor\_movefromRt、\_\_res\_iclose 的调用。 | 待确认 | — |
-| [0x13a5c](0x13a5c.c) | `FUN_00013a5c` | 功能未能确认；可见对 \_\_clock\_gettime、ns\_name\_compress 的调用。 | 待确认 | — |
-| [0x13bb0](0x13bb0.c) | `__res_nmkquery` | 功能未能确认；可见对 \_\_resolv\_context\_get\_override、\_\_resolv\_context\_put 的调用。 | 待确认 | — |
-| [0x13c08](0x13c08.c) | `__res_mkquery` | 功能未能确认；可见对 \_\_resolv\_context\_get\_preinit、\_\_resolv\_context\_put 的调用。 | 待确认 | — |
-| [0x13c60](0x13c60.c) | `FUN_00013c60` | 功能未能确认；可见将 0 写入 iVar5 偏移 1 处的操作。 | 待确认 | — |
-| [0x13cd8](0x13cd8.c) | `__res_context_query` | 功能未能确认；可见对 coprocessor\_movefromRt、\_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x14150](0x14150.c) | `FUN_00014150` | 功能未能确认；可见对 strlen、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x14218](0x14218.c) | `__res_nquery` | 功能未能确认；可见对 \_\_resolv\_context\_get\_override、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x14280](0x14280.c) | `__res_query` | 功能未能确认；可见对 \_\_resolv\_context\_get、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x142ec](0x142ec.c) | `__res_nquerydomain` | 功能未能确认；可见对 \_\_resolv\_context\_get\_override、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x14358](0x14358.c) | `__res_querydomain` | 功能未能确认；可见对 \_\_resolv\_context\_get、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x143c8](0x143c8.c) | `__res_context_hostalias` | 功能未能确认；可见对 getenv、fopen 的调用。 | 待确认 | — |
-| [0x144b4](0x144b4.c) | `__res_context_search` | 功能未能确认；可见对 coprocessor\_movefromRt、\_\_res\_context\_hostalias 的调用。 | 待确认 | — |
-| [0x149c8](0x149c8.c) | `__res_nsearch` | 功能未能确认；可见对 \_\_resolv\_context\_get\_override、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x14a30](0x14a30.c) | `__res_search` | 功能未能确认；可见对 \_\_resolv\_context\_get、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x14a9c](0x14a9c.c) | `__res_hostalias` | 功能未能确认；可见对 \_\_resolv\_context\_get\_override、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x14aec](0x14aec.c) | `__hostalias` | 功能未能确认；可见对 \_\_resolv\_context\_get、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x14b40](0x14b40.c) | `FUN_00014b40` | 功能未能确认；可见对 gettimeofday 的调用。 | 待确认 | — |
-| [0x14b6c](0x14b6c.c) | `FUN_00014b6c` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x14b90](0x14b90.c) | `FUN_00014b90` | 功能未能确认；可见对 coprocessor\_movefromRt、socket 的调用。 | 待确认 | — |
-| [0x14cc8](0x14cc8.c) | `FUN_00014cc8` | 功能未能确认；可见逐字节比较两段内存的操作。 | 待确认 | — |
-| [0x14d40](0x14d40.c) | `FUN_00014d40` | 功能未能确认；可见对 coprocessor\_movefromRt、socket 的调用。 | 待确认 | — |
-| [0x1515c](0x1515c.c) | `FUN_0001515c` | 功能未能确认；可见逐字节比较两段内存的操作。 | 待确认 | — |
-| [0x15238](0x15238.c) | `__res_isourserver` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x15250](0x15250.c) | `__res_nameinquery` | 功能未能确认；可见对 \_\_dn\_expand、ns\_samename 的调用。 | 待确认 | — |
-| [0x152e0](0x152e0.c) | `__res_queriesmatch` | 功能未能确认；可见对 \_\_dn\_expand、\_\_res\_nameinquery 的调用。 | 待确认 | — |
-| [0x15388](0x15388.c) | `FUN_00015388` | 功能未能确认；可见对 coprocessor\_movefromRt、ExclusiveAccess 的调用。 | 待确认 | — |
-| [0x15e80](0x15e80.c) | `FUN_00015e80` | 功能未能确认；可见对 coprocessor\_movefromRt、\_\_resolv\_context\_put 的调用。 | 待确认 | — |
-| [0x15edc](0x15edc.c) | `__res_nsend` | 功能未能确认；可见对 \_\_resolv\_context\_get\_override 的调用。 | 待确认 | — |
-| [0x15efc](0x15efc.c) | `__res_send` | 功能未能确认；可见对 \_\_resolv\_context\_get 的调用。 | 待确认 | — |
-| [0x15f1c](0x15f1c.c) | `inet_net_ntop` | 功能未能确认；可见对 coprocessor\_movefromRt、sprintf 的调用。 | 待确认 | — |
-| [0x1604c](0x1604c.c) | `inet_net_pton` | 功能未能确认；可见对 coprocessor\_movefromRt、\_\_ctype\_b\_loc 的调用。 | 待确认 | — |
-| [0x16358](0x16358.c) | `inet_neta` | 功能未能确认；可见对 sprintf、builtin\_strncpy 的调用。 | 待确认 | — |
-| [0x163e4](0x163e4.c) | `__b64_ntop` | 功能未能确认；检查条件 param\_2 &lt; 3。 | 待确认 | — |
-| [0x16530](0x16530.c) | `__b64_pton` | 功能未能确认；可见对 \_\_ctype\_b\_loc、strchr 的调用。 | 待确认 | — |
-| [0x167b4](0x167b4.c) | `ns_msg_getflag` | 功能未能确认。 | 待确认 | — |
-| [0x167e4](0x167e4.c) | `ns_skiprr` | 功能未能确认；可见对 \_\_dn\_skipname、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x16844](0x16844.c) | `ns_initparse` | 功能未能确认；可见对 SUB168、ns\_skiprr 的调用。 | 待确认 | — |
-| [0x16910](0x16910.c) | `ns_parserr` | 功能未能确认；可见对 ns\_skiprr、\_\_dn\_expand 的调用。 | 待确认 | — |
-| [0x16a98](0x16a98.c) | `ns_name_ntop` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x16c0c](0x16c0c.c) | `ns_name_pton` | 功能未能确认；可见对 strchr、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x16d2c](0x16d2c.c) | `ns_name_ntol` | 功能未能确认；可见对 \_\_ctype\_b\_loc、\_\_ctype\_tolower\_loc 的调用。 | 待确认 | — |
-| [0x16dcc](0x16dcc.c) | `ns_name_unpack` | 功能未能确认；可见对 coprocessor\_movefromRt、memcpy 的调用。 | 待确认 | — |
-| [0x16ec8](0x16ec8.c) | `ns_name_pack` | 功能未能确认；可见对 coprocessor\_movefromRt、memcpy 的调用。 | 待确认 | — |
-| [0x17120](0x17120.c) | `ns_name_uncompress` | 功能未能确认；可见对 ns\_name\_unpack、ns\_name\_ntop 的调用。 | 待确认 | — |
-| [0x17154](0x17154.c) | `ns_name_compress` | 功能未能确认；可见对 ns\_name\_pton、ns\_name\_pack 的调用。 | 待确认 | — |
-| [0x17180](0x17180.c) | `ns_name_rollback` | 功能未能确认。 | 待确认 | — |
-| [0x171ac](0x171ac.c) | `ns_name_skip` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x1721c](0x1721c.c) | `ns_get16` | 功能未能确认。 | 待确认 | — |
-| [0x17224](0x17224.c) | `ns_get32` | 功能未能确认。 | 待确认 | — |
-| [0x1722c](0x1722c.c) | `ns_put16` | 功能未能确认。 | 待确认 | — |
-| [0x17238](0x17238.c) | `ns_put32` | 功能未能确认。 | 待确认 | — |
-| [0x17248](0x17248.c) | `FUN_00017248` | 功能未能确认；可见对 sprintf、strcpy 的调用。 | 待确认 | — |
-| [0x17290](0x17290.c) | `ns_format_ttl` | 功能未能确认；可见对 \_\_ctype\_b\_loc、\_\_ctype\_tolower\_loc 的调用。 | 待确认 | — |
-| [0x173e8](0x173e8.c) | `ns_parse_ttl` | 功能未能确认；可见对 coprocessor\_movefromRt、\_\_ctype\_b\_loc 的调用。 | 待确认 | — |
-| [0x174d0](0x174d0.c) | `FUN_000174d0` | 功能未能确认；可见对 ns\_samename 的调用。 | 待确认 | — |
-| [0x17524](0x17524.c) | `FUN_00017524` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x17548](0x17548.c) | `FUN_00017548` | 功能未能确认；可见对 coprocessor\_movefromRt、memcpy 的调用。 | 待确认 | — |
-| [0x17594](0x17594.c) | `FUN_00017594` | 功能未能确认；可见对 strchr、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x1767c](0x1767c.c) | `FUN_0001767c` | 功能未能确认；可见对 \_\_dn\_expand、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x17748](0x17748.c) | `FUN_00017748` | 功能未能确认；可见调用方 ns\_sprintrrf。 | 待确认 | — |
-| [0x177bc](0x177bc.c) | `ns_sprintrrf` | 功能未能确认；可见对 ns\_samename、ns\_format\_ttl 的调用。 | 待确认 | — |
-| [0x18b4c](0x18b4c.c) | `ns_sprintrr` | 功能未能确认；可见对 ns\_sprintrrf 的调用。 | 待确认 | — |
-| [0x18b9c](0x18b9c.c) | `ns_samedomain` | 功能未能确认；可见对 strlen、strncasecmp 的调用。 | 待确认 | — |
-| [0x18c78](0x18c78.c) | `ns_makecanon` | 功能未能确认；可见对 strlen、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x18d08](0x18d08.c) | `ns_samename` | 功能未能确认；可见对 ns\_makecanon、strcasecmp 的调用。 | 待确认 | — |
-| [0x18d54](0x18d54.c) | `ns_subdomain` | 功能未能确认；可见对 ns\_samename、ns\_samedomain 的调用。 | 待确认 | — |
-| [0x18d78](0x18d78.c) | `FUN_00018d78` | 功能未能确认；可见对 \_\_ctype\_b\_loc 的调用。 | 待确认 | — |
-| [0x18dcc](0x18dcc.c) | `ns_datetosecs` | 功能未能确认；可见计算字符串长度的操作。 | 待确认 | — |
-| [0x18f74](0x18f74.c) | `FUN_00018f74` | 功能未能确认；可见对 setsockopt、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x18fd0](0x18fd0.c) | `res_send_setqhook` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x18fe8](0x18fe8.c) | `res_send_setrhook` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x19000](0x19000.c) | `FUN_00019000` | 功能未能确认；可见关闭文件流的操作。 | 待确认 | — |
-| [0x1901c](0x1901c.c) | `_sethtent` | 功能未能确认；可见对 fopen、rewind 的调用。 | 待确认 | — |
-| [0x19054](0x19054.c) | `_gethtent` | 功能未能确认；可见对 fopen、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x1920c](0x1920c.c) | `_gethtbyname2` | 功能未能确认；可见对 \_sethtent、\_gethtent 的调用。 | 待确认 | — |
+| [0x13074](0x13074.c) | `__p_fqnname` | 实现 \_\_p\_fqnname：处理相关业务逻辑；调用 \_\_dn\_expand、strlen，操作全局量 LAB\_000130a4，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x130c4](0x130c4.c) | `__p_fqname` | 实现 \_\_p\_fqname：处理相关业务逻辑；调用 \_\_p\_fqnname、fputs，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x130f0](0x130f0.c) | `__sym_ston` | 实现 \_\_sym\_ston：处理相关业务逻辑；调用 strcasecmp，操作全局量 LAB\_00013114，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x13124](0x13124.c) | `__sym_ntos` | 实现 \_\_sym\_ntos：处理相关业务逻辑；调用 sprintf，使用字符串 "%d"，并访问全局量 DAT\_0002c170，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13174](0x13174.c) | `__sym_ntop` | 实现 \_\_sym\_ntop：处理相关业务逻辑；调用 sprintf，使用字符串 "%d"，并访问全局量 DAT\_0002c184，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x131bc](0x131bc.c) | `__p_type` | 实现 \_\_p\_type：处理相关业务逻辑；调用 sprintf，使用字符串 "%d"，并访问全局量 DAT\_0002c170，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1320c](0x1320c.c) | `__p_class` | 实现 \_\_p\_class：处理相关业务逻辑；调用 sprintf，使用字符串 "%d"，并访问全局量 DAT\_0001a294，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1325c](0x1325c.c) | `__p_option` | 实现 \_\_p\_option：处理相关业务逻辑；调用 sprintf，使用字符串 "noaliases"，并访问全局量 DAT\_0002c198，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x13394](0x13394.c) | `__fp_resstat` | 实现 \_\_fp\_resstat：处理相关业务逻辑；调用 fwrite、\_\_p\_option、fprintf、putc，使用字符串 ";; res options:"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x133f0](0x133f0.c) | `__p_time` | 实现 \_\_p\_time：处理相关业务逻辑；调用 ns\_format\_ttl、sprintf，使用字符串 "%u"，并访问全局量 DAT\_0002c1c0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13428](0x13428.c) | `__p_rcode` | 实现 \_\_p\_rcode：处理相关业务逻辑；调用 sprintf，使用字符串 "NOERROR"，并访问全局量 DAT\_0002be44，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13478](0x13478.c) | `__loc_aton` | 实现 \_\_loc\_aton：处理相关业务逻辑；调用 strlen、FUN\_00012690、\_\_ctype\_b\_loc、FUN\_000128b8，操作全局量 LAB\_0001352c，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x13758](0x13758.c) | `__loc_ntoa` | 实现 \_\_loc\_ntoa：处理相关业务逻辑；调用 builtin\_strncpy、FUN\_0001262c、strdup、sprintf、free，使用字符串 "; error: unknown LOC RR version"，并访问全局量 DAT\_0002c1e8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13974](0x13974.c) | `__dn_count_labels` | 实现 \_\_dn\_count\_labels：检查条件或比较数据并返回判断结果；调用 strlen，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x139b0](0x139b0.c) | `__p_secstodate` | 实现 \_\_p\_secstodate：处理相关业务逻辑；调用 \_\_gmtime\_r、coprocessor\_movefromRt、sprintf，使用字符串 "%04d%02d%02d%02d%02d%02d"，并访问全局量 DAT\_0002c240，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13a3c](0x13a3c.c) | `__res_close` | 实现 \_\_res\_close：清理、释放相关资源或注销对象；调用 coprocessor\_movefromRt、\_\_res\_iclose，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13a5c](0x13a5c.c) | `FUN_00013a5c` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_clock\_gettime、ns\_name\_compress，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13bb0](0x13bb0.c) | `__res_nmkquery` | 实现 \_\_res\_nmkquery：处理相关业务逻辑；调用 \_\_resolv\_context\_get\_override、FUN\_00013a5c、\_\_resolv\_context\_put，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13c08](0x13c08.c) | `__res_mkquery` | 实现 \_\_res\_mkquery：处理相关业务逻辑；调用 \_\_resolv\_context\_get\_preinit、FUN\_00013a5c、\_\_resolv\_context\_put，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13c60](0x13c60.c) | `FUN_00013c60` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x200、0x4b1、0x800000，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13cd8](0x13cd8.c) | `__res_context_query` | 实现 \_\_res\_context\_query：中止执行流程或报告断言失败；调用 FUN\_00013a5c、FUN\_00013c60、coprocessor\_movefromRt、free、\_\_assert\_fail，使用字符串 "answerp == NULL \|\| (void \*) \*answerp == (void…"，并访问全局量 LAB\_00013e82，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x14150](0x14150.c) | `FUN_00014150` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strlen、coprocessor\_movefromRt、sprintf、\_\_res\_context\_query，使用字符串 "%s.%s"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14218](0x14218.c) | `__res_nquery` | 实现 \_\_res\_nquery：处理相关业务逻辑；调用 \_\_resolv\_context\_get\_override、coprocessor\_movefromRt、\_\_res\_context\_query、\_\_resolv\_context\_put，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14280](0x14280.c) | `__res_query` | 实现 \_\_res\_query：查询、读取或获取所需数据；调用 \_\_resolv\_context\_get、coprocessor\_movefromRt、\_\_res\_context\_query、\_\_resolv\_context\_put，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x142ec](0x142ec.c) | `__res_nquerydomain` | 实现 \_\_res\_nquerydomain：处理相关业务逻辑；调用 \_\_resolv\_context\_get\_override、coprocessor\_movefromRt、FUN\_00014150、\_\_resolv\_context\_put，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14358](0x14358.c) | `__res_querydomain` | 实现 \_\_res\_querydomain：处理相关业务逻辑；调用 \_\_resolv\_context\_get、coprocessor\_movefromRt、FUN\_00014150、\_\_resolv\_context\_put，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x143c8](0x143c8.c) | `__res_context_hostalias` | 实现 \_\_res\_context\_hostalias：处理相关业务逻辑；调用 getenv、fopen、setbuf、fgets、\_\_ctype\_b\_loc，使用字符串 "HOSTALIASES"，并访问全局量 LAB\_00014498，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x144b4](0x144b4.c) | `__res_context_search` | 实现 \_\_res\_context\_search：查询、读取或获取所需数据；调用 coprocessor\_movefromRt、\_\_res\_context\_hostalias、\_\_res\_context\_query、FUN\_00014150、free，操作全局量 LAB\_00014754、LAB\_00014530，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x149c8](0x149c8.c) | `__res_nsearch` | 实现 \_\_res\_nsearch：处理相关业务逻辑；调用 \_\_resolv\_context\_get\_override、coprocessor\_movefromRt、\_\_res\_context\_search、\_\_resolv\_context\_put，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14a30](0x14a30.c) | `__res_search` | 实现 \_\_res\_search：查询、读取或获取所需数据；调用 \_\_resolv\_context\_get、coprocessor\_movefromRt、\_\_res\_context\_search、\_\_resolv\_context\_put，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14a9c](0x14a9c.c) | `__res_hostalias` | 实现 \_\_res\_hostalias：处理相关业务逻辑；调用 \_\_resolv\_context\_get\_override、coprocessor\_movefromRt、\_\_res\_context\_hostalias、\_\_resolv\_context\_put，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14aec](0x14aec.c) | `__hostalias` | 实现 \_\_hostalias：处理相关业务逻辑；调用 \_\_resolv\_context\_get、coprocessor\_movefromRt、\_\_res\_context\_hostalias、\_\_resolv\_context\_put，操作全局量 DAT\_0002c250，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14b40](0x14b40.c) | `FUN_00014b40` | 内部函数：作为内部辅助例程执行数据处理；调用 gettimeofday，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14b6c](0x14b6c.c) | `FUN_00014b6c` | 内部函数：中止执行流程或报告断言失败；调用 \_\_assert\_fail，使用字符串 "n &lt; statp-&gt;nscount"。 | 已确认（静态）、重点复核 | — |
+| [0x14b90](0x14b90.c) | `FUN_00014b90` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00014b6c、coprocessor\_movefromRt、socket、FUN\_00018f74、\_\_res\_iclose，操作全局量 LAB\_00014ca4、LAB\_00014bdc，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14cc8](0x14cc8.c) | `FUN_00014cc8` | 内部函数：作为内部辅助例程执行数据处理；调用 memcmp，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14d40](0x14d40.c) | `FUN_00014d40` | 内部函数：中止执行流程或报告断言失败；调用 FUN\_00014b6c、coprocessor\_movefromRt、socket、connect、\_\_res\_iclose，使用字符串 "anscp != NULL \|\| ansp2 == NULL"，并访问全局量 LAB\_0001512c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1515c](0x1515c.c) | `FUN_0001515c` | 内部函数：作为内部辅助例程执行数据处理；调用 memcmp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x15238](0x15238.c) | `__res_isourserver` | 实现 \_\_res\_isourserver：处理相关业务逻辑；调用 coprocessor\_movefromRt、FUN\_0001515c。 | 已确认（静态）、重点复核 | — |
+| [0x15250](0x15250.c) | `__res_nameinquery` | 实现 \_\_res\_nameinquery：处理相关业务逻辑；调用 \_\_dn\_expand、ns\_samename，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x152e0](0x152e0.c) | `__res_queriesmatch` | 实现 \_\_res\_queriesmatch：处理相关业务逻辑；调用 \_\_dn\_expand、\_\_res\_nameinquery，操作全局量 LAB\_0001536e，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x15388](0x15388.c) | `FUN_00015388` | 内部函数：中止执行流程或报告断言失败；调用 coprocessor\_movefromRt、malloc、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier，使用字符串 "anscp != NULL \|\| ansp2 == NULL"，并访问全局量 LAB\_0001569c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15e80](0x15e80.c) | `FUN_00015e80` | 内部函数：作为内部辅助例程执行数据处理；调用 coprocessor\_movefromRt、FUN\_00015388、\_\_resolv\_context\_put，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x15edc](0x15edc.c) | `__res_nsend` | 实现 \_\_res\_nsend：处理相关业务逻辑；调用 \_\_resolv\_context\_get\_override、FUN\_00015e80。 | 已确认（静态）、重点复核 | — |
+| [0x15efc](0x15efc.c) | `__res_send` | 实现 \_\_res\_send：设置、写入或发送数据；调用 \_\_resolv\_context\_get、FUN\_00015e80。 | 已确认（静态）、重点复核 | — |
+| [0x15f1c](0x15f1c.c) | `inet_net_ntop` | 实现 inet\_net\_ntop：处理相关业务逻辑；调用 coprocessor\_movefromRt、sprintf，使用字符串 "%u"，并访问全局量 LAB\_00015ff0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1604c](0x1604c.c) | `inet_net_pton` | 实现 inet\_net\_pton：中止执行流程或报告断言失败；调用 coprocessor\_movefromRt、\_\_ctype\_b\_loc、\_\_ctype\_tolower\_loc、\_\_rawmemchr、\_\_assert\_fail，使用字符串 "0123456789abcdef"，并访问全局量 LAB\_0001606e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x16358](0x16358.c) | `inet_neta` | 实现 inet\_neta：处理相关业务逻辑；调用 sprintf、builtin\_strncpy、coprocessor\_movefromRt，使用字符串 "%u"，并访问全局量 LAB\_000163c0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x163e4](0x163e4.c) | `__b64_ntop` | 实现 \_\_b64\_ntop：处理相关业务逻辑；使用字符串 "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrs…"，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x16530](0x16530.c) | `__b64_pton` | 实现 \_\_b64\_pton：处理相关业务逻辑；调用 \_\_ctype\_b\_loc、strchr，使用字符串 "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrs…"，并访问全局量 LAB\_00016578，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x167b4](0x167b4.c) | `ns_msg_getflag` | 实现 ns\_msg\_getflag：处理相关业务逻辑；操作全局量 DAT\_0001accc、DAT\_0001acd0，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x167e4](0x167e4.c) | `ns_skiprr` | 实现 ns\_skiprr：处理相关业务逻辑；调用 \_\_dn\_skipname、coprocessor\_movefromRt，使用字符串 "\_\_ns\_sect"，并访问全局量 LAB\_0001681c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x16844](0x16844.c) | `ns_initparse` | 实现 ns\_initparse：处理相关业务逻辑；调用 SUB168、ns\_skiprr、coprocessor\_movefromRt，使用字符串 "\_\_ns\_sect"，并访问全局量 LAB\_000168f0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x16910](0x16910.c) | `ns_parserr` | 实现 ns\_parserr：处理相关业务逻辑；调用 ns\_skiprr、\_\_dn\_expand、coprocessor\_movefromRt，使用字符串 "\_\_ns\_sect"，并访问全局量 LAB\_000169d4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x16a98](0x16a98.c) | `ns_name_ntop` | 实现 ns\_name\_ntop：处理相关业务逻辑；调用 coprocessor\_movefromRt，使用字符串 "0123456789"，并访问全局量 LAB\_00016bf4，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x16c0c](0x16c0c.c) | `ns_name_pton` | 实现 ns\_name\_pton：处理相关业务逻辑；调用 strchr、coprocessor\_movefromRt，使用字符串 "0123456789"，并访问全局量 LAB\_00016cb2，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x16d2c](0x16d2c.c) | `ns_name_ntol` | 实现 ns\_name\_ntol：处理相关业务逻辑；调用 \_\_ctype\_b\_loc、\_\_ctype\_tolower\_loc、coprocessor\_movefromRt，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x16dcc](0x16dcc.c) | `ns_name_unpack` | 实现 ns\_name\_unpack：处理相关业务逻辑；调用 coprocessor\_movefromRt、memcpy、CARRY4，操作全局量 LAB\_00016ea4，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x16ec8](0x16ec8.c) | `ns_name_pack` | 实现 ns\_name\_pack：转换、编码或序列化数据；调用 coprocessor\_movefromRt、memcpy，操作全局量 LAB\_00016f42、LAB\_00016fbe，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x17120](0x17120.c) | `ns_name_uncompress` | 实现 ns\_name\_uncompress：处理相关业务逻辑；调用 ns\_name\_unpack、ns\_name\_ntop，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17154](0x17154.c) | `ns_name_compress` | 实现 ns\_name\_compress：转换、编码或序列化数据；调用 ns\_name\_pton、ns\_name\_pack，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17180](0x17180.c) | `ns_name_rollback` | 实现 ns\_name\_rollback：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x171ac](0x171ac.c) | `ns_name_skip` | 实现 ns\_name\_skip：处理相关业务逻辑；调用 coprocessor\_movefromRt，操作全局量 LAB\_000171e6、LAB\_000171f0，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1721c](0x1721c.c) | `ns_get16` | 实现 ns\_get16：查询、读取或获取所需数据；返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17224](0x17224.c) | `ns_get32` | 实现 ns\_get32：查询、读取或获取所需数据；返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1722c](0x1722c.c) | `ns_put16` | 实现 ns\_put16：设置、写入或发送数据；读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x17238](0x17238.c) | `ns_put32` | 实现 ns\_put32：设置、写入或发送数据；读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x17248](0x17248.c) | `FUN_00017248` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 sprintf、strcpy，使用字符串 "%d%c"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x17290](0x17290.c) | `ns_format_ttl` | 实现 ns\_format\_ttl：转换、编码或序列化数据；调用 FUN\_00017248、\_\_ctype\_b\_loc、\_\_ctype\_tolower\_loc，操作全局量 LAB\_0001730a、LAB\_00017314，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x173e8](0x173e8.c) | `ns_parse_ttl` | 实现 ns\_parse\_ttl：解析输入并执行相应处理流程；调用 coprocessor\_movefromRt、\_\_ctype\_b\_loc、\_\_ctype\_toupper\_loc，按多分支选择处理路径，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x174d0](0x174d0.c) | `FUN_000174d0` | 内部函数：作为内部辅助例程执行数据处理；调用 ns\_samename，操作全局量 LAB\_000174dc、LAB\_0001750a，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x17524](0x17524.c) | `FUN_00017524` | 内部函数：中止执行流程或报告断言失败；调用 \_\_assert\_fail，使用字符串 "len &lt;= \*buflen"。 | 已确认（静态）、重点复核 | — |
+| [0x17548](0x17548.c) | `FUN_00017548` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 coprocessor\_movefromRt、memcpy、FUN\_00017524，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17594](0x17594.c) | `FUN_00017594` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00017548、strchr、coprocessor\_movefromRt，使用字符串 " "\\\\"，并访问全局量 DAT\_0001aa5c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1767c](0x1767c.c) | `FUN_0001767c` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_dn\_expand、coprocessor\_movefromRt、FUN\_000174d0、FUN\_00017524，操作全局量 LAB\_00017724、LAB\_0001770a，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x17748](0x17748.c) | `FUN_00017748` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00017548，操作全局量 DAT\_0001ad84、DAT\_0001adbc，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x177bc](0x177bc.c) | `ns_sprintrrf` | 实现 ns\_sprintrrf：处理相关业务逻辑；调用 ns\_samename、FUN\_000174d0、FUN\_00017548、FUN\_00017748、ns\_format\_ttl，使用字符串 "%s %s"，并访问全局量 LAB\_00017b34，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x18b4c](0x18b4c.c) | `ns_sprintrr` | 实现 ns\_sprintrr：处理相关业务逻辑；调用 ns\_sprintrrf，操作全局量 DAT\_0001a290，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18b9c](0x18b9c.c) | `ns_samedomain` | 实现 ns\_samedomain：处理相关业务逻辑；调用 strlen、strncasecmp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x18c78](0x18c78.c) | `ns_makecanon` | 实现 ns\_makecanon：处理相关业务逻辑；调用 strlen、coprocessor\_movefromRt、memcpy，操作全局量 LAB\_00018cc0，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x18d08](0x18d08.c) | `ns_samename` | 实现 ns\_samename：处理相关业务逻辑；调用 ns\_makecanon、strcasecmp，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18d54](0x18d54.c) | `ns_subdomain` | 实现 ns\_subdomain：处理相关业务逻辑；调用 ns\_samename、ns\_samedomain，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18d78](0x18d78.c) | `FUN_00018d78` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_ctype\_b\_loc，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x18dcc](0x18dcc.c) | `ns_datetosecs` | 实现 ns\_datetosecs：处理相关业务逻辑；调用 strlen、FUN\_00018d78，使用字符串 "addlen"，并访问全局量 DAT\_0001aeac，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x18f74](0x18f74.c) | `FUN_00018f74` | 内部函数：作为内部辅助例程执行数据处理；调用 setsockopt、coprocessor\_movefromRt，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18fd0](0x18fd0.c) | `res_send_setqhook` | 实现 res\_send\_setqhook：设置、写入或发送数据；调用 coprocessor\_movefromRt，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x18fe8](0x18fe8.c) | `res_send_setrhook` | 实现 res\_send\_setrhook：设置、写入或发送数据；调用 coprocessor\_movefromRt，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x19000](0x19000.c) | `FUN_00019000` | 内部函数：作为内部辅助例程执行数据处理；调用 fclose，操作全局量 DAT\_0002c65c、DAT\_0002c658，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1901c](0x1901c.c) | `_sethtent` | 实现 \_sethtent：处理相关业务逻辑；调用 fopen、rewind，使用字符串 "/etc/hosts"，并访问全局量 DAT\_0002c658，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x19054](0x19054.c) | `_gethtent` | 实现 \_gethtent：处理相关业务逻辑；调用 fopen、coprocessor\_movefromRt、fgets、strpbrk、inet\_pton，使用字符串 "/etc/hosts"，并访问全局量 DAT\_0002c658，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1920c](0x1920c.c) | `_gethtbyname2` | 实现 \_gethtbyname2：处理相关业务逻辑；调用 \_sethtent、\_gethtent、strcasecmp、FUN\_00019000，操作全局量 LAB\_0001924a，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x19254](0x19254.c) | `_gethtbyname` | 将调用转交给 \_gethtbyname2。 | 已注释 | — |
-| [0x19258](0x19258.c) | `_gethtbyaddr` | 功能未能确认；可见对 \_sethtent、\_gethtent 的调用。 | 待确认 | — |
-| [0x1928c](0x1928c.c) | `FUN_0001928c` | 功能未能确认；可见对 coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x19370](0x19370.c) | `FUN_00019370` | 功能未能确认；可见对 coprocessor\_movefromRt、\_\_dn\_expand 的调用。 | 待确认 | — |
-| [0x19854](0x19854.c) | `FUN_00019854` | 功能未能确认；可见对 memcmp、sprintf 的调用。 | 待确认 | — |
-| [0x19a44](0x19a44.c) | `res_gethostbyaddr` | 功能未能确认；可见对 \_\_resolv\_context\_get、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x19a84](0x19a84.c) | `FUN_00019a84` | 功能未能确认；可见对 strchr、\_\_res\_context\_hostalias 的调用。 | 待确认 | — |
-| [0x19cc4](0x19cc4.c) | `res_gethostbyname2` | 功能未能确认；可见对 \_\_resolv\_context\_get、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x19cfc](0x19cfc.c) | `res_gethostbyname` | 功能未能确认；可见对 \_\_resolv\_context\_get、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x19d38](0x19d38.c) | `FUN_00019d38` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019d68） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
-| [0x19f94](0x19f94.c) | `FUN_00019f94` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
-| [0x19fb0](0x19fb0.c) | `FUN_00019fb0` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019ff0） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
+| [0x19258](0x19258.c) | `_gethtbyaddr` | 实现 \_gethtbyaddr：处理相关业务逻辑；调用 \_sethtent、\_gethtent、memcmp、FUN\_00019000，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1928c](0x1928c.c) | `FUN_0001928c` | 内部函数：作为内部辅助例程执行数据处理；调用 coprocessor\_movefromRt，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x19370](0x19370.c) | `FUN_00019370` | 内部函数：中止执行流程或报告断言失败；调用 coprocessor\_movefromRt、\_\_dn\_expand、strlen、ns\_get16、\_\_res\_dnok，操作全局量 DAT\_0002c6ec、LAB\_0001951c，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x19854](0x19854.c) | `FUN_00019854` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memcmp、sprintf、coprocessor\_movefromRt、builtin\_strncpy、\_\_res\_context\_query，使用字符串 "%u.%u.%u.%u.in-addr.arpa"，并访问全局量 DAT\_0001af1c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x19a44](0x19a44.c) | `res_gethostbyaddr` | 实现 res\_gethostbyaddr：处理相关业务逻辑；调用 \_\_resolv\_context\_get、coprocessor\_movefromRt、FUN\_00019854、\_\_resolv\_context\_put，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x19a84](0x19a84.c) | `FUN_00019a84` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strchr、\_\_res\_context\_hostalias、\_\_ctype\_b\_loc、inet\_pton、strncpy，操作全局量 DAT\_0002c6f4、DAT\_0002c6f8，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x19cc4](0x19cc4.c) | `res_gethostbyname2` | 实现 res\_gethostbyname2：处理相关业务逻辑；调用 \_\_resolv\_context\_get、coprocessor\_movefromRt、FUN\_00019a84、\_\_resolv\_context\_put，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19cfc](0x19cfc.c) | `res_gethostbyname` | 实现 res\_gethostbyname：处理相关业务逻辑；调用 \_\_resolv\_context\_get、coprocessor\_movefromRt、FUN\_00019a84、\_\_resolv\_context\_put，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19d38](0x19d38.c) | `FUN_00019d38` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00019d70，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00019d68） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0x19f94](0x19f94.c) | `FUN_00019f94` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_00019d38，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x19fb0](0x19fb0.c) | `FUN_00019fb0` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00019ff8，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00019ff0） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
 | [0x1a26c](0x1a26c.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

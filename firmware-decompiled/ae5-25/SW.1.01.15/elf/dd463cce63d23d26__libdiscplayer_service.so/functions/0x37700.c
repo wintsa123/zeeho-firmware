@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、DI_IF_TrayIn 的调用。
+// 功能：实现 DI_TrayIn：处理相关业务逻辑；调用 spdiscplayer::DiscPlayer::DI_TrayIn、__android_log_print、DI_IF_TrayIn，使用字符串 "DiscPlayerServer"，根据条件分支处理，读写参数对象字段。
 // 名称：DI_TrayIn
 // 地址：0x37700
 // 组件：libdiscplayer_service.so

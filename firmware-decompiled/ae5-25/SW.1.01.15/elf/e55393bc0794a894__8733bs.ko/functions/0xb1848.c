@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_get_port、rtl8733b_get_tx_desc_size 的调用。
+// 功能：实现 fill_default_txdesc：处理相关业务逻辑；调用 rtw_hal_get_port、rtl8733b_get_tx_desc_size、_rtw_memset、MRateToHwRate、printk，使用字符串 "%s%sRTW: %s: TXAGG_FRAMETAG "，并访问全局量 LAB_000b191c，根据条件分支处理。
 // 名称：fill_default_txdesc
 // 地址：0xb1848
 // 组件：8733bs.ko

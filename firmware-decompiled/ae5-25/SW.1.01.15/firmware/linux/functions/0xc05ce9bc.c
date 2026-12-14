@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：初始化 OTG 描述符：按 OTG 能力结构设置 bmAttributes（HNP/SRP 位）并写入 bLength/bDescriptorType。
 // 名称：usb_otg_descriptor_init
 // 地址：0xc05ce9bc
 // 组件：Linux

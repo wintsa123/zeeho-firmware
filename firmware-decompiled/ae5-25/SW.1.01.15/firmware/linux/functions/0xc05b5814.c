@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xfffffffb 写入 param_2 偏移 0x14 处的操作。
+// 功能：CD-ROM 默认 packet 命令占位回调：不执行实际命令，直接返回 0。
 // 名称：cdrom_dummy_generic_packet
 // 地址：0xc05b5814
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogPrint 的调用。
+// 功能：实现 analyseStream：处理相关业务逻辑；调用 playback::FFmpegMetaData::analyseStream、LogPrint、type，使用字符串 "<2>[ playback ][%s %s %s %d] WRN:"，根据条件分支处理，读写参数对象字段。
 // 名称：analyseStream
 // 地址：0x145bc
 // 组件：libplaybackfunction.so

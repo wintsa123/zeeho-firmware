@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugserver_encode_string、strlen 的调用。
+// 功能：实现 debugserver_client_send_command：设置、写入或发送数据；调用 FUN_00023fe0、debugserver_encode_string、FUN_00023f78、strlen、free，使用字符串 "0123456789ABCDEF"，并访问全局量 DAT_000262f4，根据条件分支处理。
 // 名称：debugserver_client_send_command
 // 地址：0x20a7c
 // 组件：libimobiledevice-1.0.so.6.0.1

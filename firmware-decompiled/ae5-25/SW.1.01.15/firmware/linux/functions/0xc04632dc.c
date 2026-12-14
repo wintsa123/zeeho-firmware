@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __filemap_fdatawait_range 的调用。
+// 功能：等待整个 address_space 的回写完成，但保留错误标志（不调用 filemap_check_errors 清除）。
 // 名称：filemap_fdatawait_keep_errors
 // 地址：0xc04632dc
 // 组件：Linux

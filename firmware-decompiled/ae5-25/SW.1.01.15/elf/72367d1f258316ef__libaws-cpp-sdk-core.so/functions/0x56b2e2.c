@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_default_allocator、aws_string_new_from_cursor 的调用。
+// 功能：目录遍历删除回调：把当前完整路径转为 aws_string，根据条目类型标志位（bit0 文件、bit4 目录）分别调用 aws_file_delete 或 aws_directory_delete，销毁临时字符串并把删除成功转换为布尔结果。
 // 名称：FUN_0056b2e2
 // 地址：0x56b2e2
 // 组件：libaws-cpp-sdk-core.so

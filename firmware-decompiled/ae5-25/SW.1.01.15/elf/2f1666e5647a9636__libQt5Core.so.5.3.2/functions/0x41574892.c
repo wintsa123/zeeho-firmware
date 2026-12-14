@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QUrl::scheme、QUrl::isLocalFile 的调用。
+// 功能：实现 select：查询、读取或获取所需数据；调用 QFileSelector::select、QUrl::scheme、QUrl::isLocalFile、FUN_414d7bdc、QUrl::QUrl，操作全局量 DAT_41684810，根据条件分支处理，返回处理结果。
 // 名称：select
 // 地址：0x41574892
 // 组件：libQt5Core.so.5.3.2

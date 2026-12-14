@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_lps_ctrl_wk_cmd、p2p_ps_wk_cmd 的调用。
+// 功能：实现 rtw_sitesurvey_cmd：处理相关业务逻辑；调用 rtw_lps_ctrl_wk_cmd、p2p_ps_wk_cmd、_rtw_zmalloc、_rtw_mfree、_rtw_memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtw_sitesurvey_cmd
 // 地址：0x1217e
 // 组件：8733bs.ko

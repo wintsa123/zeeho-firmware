@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的恢复路径（usb_stor_resume），调用 mutex_lock、mutex_unlock。
+// 功能：usb-storage 的 resume 回调：加锁并调用 host 的 resume 回调（若存在）。
 // 名称：usb_stor_resume
 // 地址：0xc05cd8c0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、get_net_ns_by_pid 的调用。
+// 功能：处理 RTM_GETNSID 请求：解析属性并按 pid 解析目标 netns，调用 __peernet2id_alloc 取 ID，分配 skb 用 rtnl_net_fill 填充后 rtnl_unicast 回复请求方；失败释放 skb 并返回错误码。
 // 名称：rtnl_net_getid
 // 地址：0xc0622284
 // 组件：Linux

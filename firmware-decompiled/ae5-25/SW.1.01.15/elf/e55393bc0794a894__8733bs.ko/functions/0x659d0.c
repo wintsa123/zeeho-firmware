@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_malloc、_rtw_memcpy 的调用。
+// 功能：实现 ccmp_encrypt：转换、编码或序列化数据；调用 _rtw_malloc、_rtw_memcpy、_rtw_memset、FUN_0006576e、wpa_hexdump，使用字符串 "CCMP AAD"，根据条件分支处理，读写参数对象字段。
 // 名称：ccmp_encrypt
 // 地址：0x659d0
 // 组件：8733bs.ko

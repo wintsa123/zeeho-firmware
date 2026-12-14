@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QCss::Parser::parseSimpleSelector。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41b4caf4、FUN_41b4df98、FUN_41b4cc16，操作全局量 LAB_41b4e0da，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41b4e0b8
 // 地址：0x41b4e0b8
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 FixContainingTypeInDescriptor<google::protobuf::EnumDescriptor>：处理相关业务逻辑；调用 google::protobuf::compiler::python::Generator::FixContainingTypeInDescriptor<google::protobuf::EnumDescriptor>、ModuleLevelDescriptorName<google::protobuf::EnumDescriptor>、ModuleL…
 // 名称：FixContainingTypeInDescriptor<google::protobuf::EnumDescriptor>
 // 地址：0x6f738
 // 组件：libprotoc.so.8.0.0

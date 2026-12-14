@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：校验 finished 长度非零并写入握手消息头字段
 // 名称：FUN_004ac220
 // 地址：0x4ac220
 // 组件：libaws-cpp-sdk-core.so

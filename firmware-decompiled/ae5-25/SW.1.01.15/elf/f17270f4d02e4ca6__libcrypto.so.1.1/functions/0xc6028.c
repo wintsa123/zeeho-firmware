@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_PUBKEY_get0_param、X509_ALGOR_get0 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 X509_PUBKEY_get0_param、X509_ALGOR_get0、FUN_000c564c、ERR_put_error、o2i_ECPublicKey，使用字符串 "crypto/ec/ec_ameth.c"，根据条件分支处理，返回处理结果。
 // 名称：FUN_000c6028
 // 地址：0xc6028
 // 组件：libcrypto.so.1.1

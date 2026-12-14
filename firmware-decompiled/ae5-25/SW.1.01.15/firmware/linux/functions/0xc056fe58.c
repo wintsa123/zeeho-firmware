@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _CreateKernelVirtualMapping 的调用。
+// 功能：为内核侧映射 GPU 分配内存：调用虚拟映射构造并以输出参数返回虚拟地址。
 // 名称：_DefaultMapKernel
 // 地址：0xc056fe58
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、QEvent::QEvent 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41970638、QGraphicsScenePrivate::ungrabMouse、QMessageLogger::warning、FUN_41972108、FUN_4195ff1a，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，并访问全局量 LAB_4196a904，根据条件分支处理。
 // 名称：FUN_4196a808
 // 地址：0x4196a808
 // 组件：libQt5Widgets.so.5.3.2

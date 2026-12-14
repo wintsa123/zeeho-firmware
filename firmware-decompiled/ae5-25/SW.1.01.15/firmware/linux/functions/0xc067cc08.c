@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、fib_table_flush 的调用。
+// 功能：网络命名空间退出时清理IPv4 FIB：rtnl锁下遍历fib_table_hash，调用fib_table_flush清空并释放所有fib表，最后释放fib4规则。
 // 名称：ip_fib_net_exit
 // 地址：0xc067cc08
 // 组件：Linux

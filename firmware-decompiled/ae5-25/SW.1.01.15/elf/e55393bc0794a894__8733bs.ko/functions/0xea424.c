@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_set_cck_pd_lv_type4、phydm_set_cck_pd_lv_type5 的调用。
+// 功能：实现 phydm_set_cckpd_val：设置、写入或发送数据；调用 phydm_set_cck_pd_lv_type4、phydm_set_cck_pd_lv_type5、printk，使用字符串 "[%s]warning "，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_set_cckpd_val
 // 地址：0xea424
 // 组件：8733bs.ko

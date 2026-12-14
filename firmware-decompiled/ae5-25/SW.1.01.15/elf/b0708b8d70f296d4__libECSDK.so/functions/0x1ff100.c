@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_GFp_nist_method、EC_GROUP_new 的调用。
+// 功能：实现 EC_GROUP_new_curve_GFp：初始化、分配或创建对象并建立所需关联；调用 EC_GFp_nist_method、EC_GROUP_new、EC_GROUP_set_curve_GFp、ERR_peek_last_error、EC_GROUP_clear_free，根据条件分支处理，返回处理结果。
 // 名称：EC_GROUP_new_curve_GFp
 // 地址：0x1ff100
 // 组件：libECSDK.so

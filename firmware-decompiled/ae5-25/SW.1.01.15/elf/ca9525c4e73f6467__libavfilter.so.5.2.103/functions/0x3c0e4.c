@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_audio_fifo_alloc、av_audio_fifo_size 的调用。
+// 功能：实现 av_buffersink_get_samples：查询、读取或获取所需数据；调用 av_audio_fifo_alloc、av_audio_fifo_size、FUN_0003bfc8、av_frame_alloc、av_buffersink_get_frame_flags，操作全局量 LAB_0003c1a6、LAB_0003c196，根据条件分支处理，包含循环遍历。
 // 名称：av_buffersink_get_samples
 // 地址：0x3c0e4
 // 组件：libavfilter.so.5.2.103

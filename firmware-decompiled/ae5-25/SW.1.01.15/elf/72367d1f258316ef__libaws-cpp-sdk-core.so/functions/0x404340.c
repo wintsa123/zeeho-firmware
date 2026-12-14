@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_array、aws_event_stream_add_byte_header_by_cursor 的调用。
+// 功能：添加 byte header：用 aws_byte_cursor_from_array 包装 name 后转调 add_byte_header_by_cursor。
 // 名称：aws_event_stream_add_byte_header
 // 地址：0x404340
 // 组件：libaws-cpp-sdk-core.so

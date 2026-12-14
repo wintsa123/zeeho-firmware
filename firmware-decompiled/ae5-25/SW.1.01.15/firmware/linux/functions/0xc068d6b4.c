@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：向 KM 广播策略事件：遍历已注册 KM 链表调用 policy_notify 回调。
 // 名称：km_policy_notify
 // 地址：0xc068d6b4
 // 组件：Linux

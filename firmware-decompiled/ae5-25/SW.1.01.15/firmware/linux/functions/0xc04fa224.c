@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、software_udf 的调用。
+// 功能：回收 summary 占用的 chunk：对带 summary 标志且每块条目数小于 chunk 数的块，遍历其 summary 区 chunk 位，逐位清除并递减块内已用计数、递增空闲 chunk 数。
 // 名称：yaffs_summary_gc
 // 地址：0xc04fa224
 // 组件：Linux

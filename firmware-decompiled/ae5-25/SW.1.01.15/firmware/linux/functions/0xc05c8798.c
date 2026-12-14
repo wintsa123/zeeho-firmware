@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usbdev_remove 的调用。
+// 功能：USB 通知回调：收到设备移除事件时调用 usbdev_remove 清理对应 usbfs 句柄。
 // 名称：usbdev_notify
 // 地址：0xc05c8798
 // 组件：Linux

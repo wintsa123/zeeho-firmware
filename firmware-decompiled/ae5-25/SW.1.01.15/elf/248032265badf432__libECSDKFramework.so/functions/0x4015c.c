@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error 的调用。
+// 功能：解锁 unique_lock 管理的互斥量并清除持有标记。
 // 名称：unlock
 // 地址：0x4015c
 // 组件：libECSDKFramework.so

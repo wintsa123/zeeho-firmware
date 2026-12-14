@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nss_passwd_lookup2、DataMemoryBarrier 的调用。
+// 功能：实现 getpwuid_r：处理相关业务逻辑；调用 FUN_41e27e74、__nss_passwd_lookup2、DataMemoryBarrier、coprocessor_movefromRt、_dl_mcount_wrapper_check，使用字符串 "getpwuid_r"，并访问全局量 DAT_41e64738，根据条件分支处理。
 // 名称：getpwuid_r
 // 地址：0x41de43ac
 // 组件：libc-2.30.so

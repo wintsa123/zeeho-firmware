@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 copy_msghdr_from_user、sock_sendmsg 的调用。
+// 功能：系统调用 sendmsg 的核心：从用户复制 msghdr 和 iovec 到内核、校验 msg_iovlen、分配/处理控制缓冲，按 O_NONBLOCK 加 MSG_DONTWAIT，调用 sock_sendmsg 并释放临时内存。
 // 名称：___sys_sendmsg
 // 地址：0xc0617274
 // 组件：Linux

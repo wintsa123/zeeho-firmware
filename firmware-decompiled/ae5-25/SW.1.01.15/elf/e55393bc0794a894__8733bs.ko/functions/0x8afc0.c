@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、CARRY4 的调用。
+// 功能：实现 rtw_mp_ant_tx：处理相关业务逻辑；调用 _rtw_memset、CARRY4、arm_copy_from_user、sprintf、strlen，使用字符串 "switch Tx antenna to %s"，按多分支选择处理路径，包含循环遍历。
 // 名称：rtw_mp_ant_tx
 // 地址：0x8afc0
 // 组件：8733bs.ko

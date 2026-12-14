@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dl_iterate_phdr 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dl_iterate_phdr，操作全局量 LAB_000f19c0_1。
 // 名称：FUN_000f1be4
 // 地址：0xf1be4
 // 组件：libasan.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::find 的调用。
+// 功能：实现 notify：处理相关业务逻辑；调用 network_pps::NetEventSubscriberImpl::SubscriberNotifier::notify、FUN_000157c4、std::__cxx11::string::string、std::__cxx11::string::find、std::__cxx11::string::assign，使用字符串 "NetEventSubscriber"，并访问全局量 LAB_000162ec，根据条件分支处理。
 // 名称：notify
 // 地址：0x161c4
 // 组件：libnetwork_pps.so.1.1.2

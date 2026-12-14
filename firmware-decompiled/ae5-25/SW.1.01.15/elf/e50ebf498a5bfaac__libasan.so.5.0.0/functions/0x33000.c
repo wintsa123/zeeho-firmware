@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_0015b378 是否为空。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000346a4、FUN_000dde4c、__sanitizer_free_hook、FUN_000de5f0、DataMemoryBarrier，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 DAT_00132240，根据条件分支处理。
 // 名称：FUN_00033000
 // 地址：0x33000
 // 组件：libasan.so.5.0.0

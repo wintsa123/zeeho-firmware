@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemFree、CsrMemDup 的调用。
+// 功能：实现 dm_ble_set_connection_parameters_req：设置、写入或发送数据；调用 CsrPmemFree、CsrMemDup、CsrPmemAlloc、__stack_chk_fail、DM_SendMessage，根据条件分支处理，读写参数对象字段。
 // 名称：dm_ble_set_connection_parameters_req
 // 地址：0x263c2c
 // 组件：libGbtsTask.so

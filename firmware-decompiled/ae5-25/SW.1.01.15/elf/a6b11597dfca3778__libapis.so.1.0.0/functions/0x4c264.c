@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 checkWallpaperSetRequirements、sendCustomWallpaperTransferResp 的调用。
+// 功能：检查壁纸设置前置条件并把结果映射为应答码回发：checkWallpaperSetRequirements 返回 1 时发 2，否则发 1。
 // 名称：slots_checkWallpaperSetRequirements
 // 地址：0x4c264
 // 组件：libapis.so.1.0.0

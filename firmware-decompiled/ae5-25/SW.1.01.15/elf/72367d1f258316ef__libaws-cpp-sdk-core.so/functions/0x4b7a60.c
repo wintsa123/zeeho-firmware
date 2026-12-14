@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：NPN 协议协商：把协商得到的 NPN 协议名写入连接输出缓冲；先检查 param_1 是否为空；主要调用 strlen、FUN_00484bca、FUN_00483862、FUN_004b797c；失败返回 -1。
 // 名称：FUN_004b7a60
 // 地址：0x4b7a60
 // 组件：libaws-cpp-sdk-core.so

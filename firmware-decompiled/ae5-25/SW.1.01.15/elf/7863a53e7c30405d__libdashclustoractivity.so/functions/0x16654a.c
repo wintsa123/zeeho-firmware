@@ -1,4 +1,4 @@
-// 功能：功能未能确认；LoadAnima slot_timeout 中可见请求重绘。
+// 功能：加载动画定时器槽：状态字段第 15 位置位时把当前帧偏移加 0xc 后对 0x168 取模写回，并 update 重绘。
 // 名称：slot_timeout
 // 地址：0x16654a
 // 组件：libdashclustoractivity.so

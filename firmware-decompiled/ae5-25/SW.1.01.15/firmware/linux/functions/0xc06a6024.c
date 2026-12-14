@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、ip6_route_output_flags 的调用。
+// 功能：处理 ICMPv6 包过大或路径 MTU 通知：构造 flowi6 查输出路由并调用 __ip6_rt_update_pmtu 更新。
 // 名称：ip6_update_pmtu
 // 地址：0xc06a6024
 // 组件：Linux

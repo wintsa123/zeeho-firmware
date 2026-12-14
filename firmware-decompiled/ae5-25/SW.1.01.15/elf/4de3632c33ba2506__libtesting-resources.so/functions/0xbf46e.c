@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：把 vector<string> 中每个字符串经 posix::StrDup 复制后逐一插入 Arguments 的 char* 向量。
 // 名称：AddArguments<std::__cxx11::string>
 // 地址：0xbf46e
 // 组件：libtesting-resources.so

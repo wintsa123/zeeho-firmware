@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、CARRY4 的调用。
+// 功能：实现 proc_set_btcoex_dbg：设置、写入或发送数据；调用 memset、printk、s、CARRY4、__memzero，使用字符串 "%s%sRTW: %s(%s): input buffer is NULL! "，并访问全局量 LAB_00020548，根据条件分支处理。
 // 名称：proc_set_btcoex_dbg
 // 地址：0x2043a
 // 组件：8821cs.ko

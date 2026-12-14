@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、AutoCheckApiTime 的调用。
+// 功能：实现 BTRfcommMgr_getCallbackObjectByUUid：查询、读取或获取所需数据；调用 spbt::SPBlueToothImpl::BTRfcommMgr_getCallbackObjectByUUid、AutoCheckApiTime::AutoCheckApiTime、AutoCheckApiTime::~AutoCheckApiTime、vector、std::__equal<true>::equal<unsigned_char>，使用字符串 "BTRfcommMgr_getCa…
 // 名称：BTRfcommMgr_getCallbackObjectByUUid
 // 地址：0x38494
 // 组件：libspbluetooth.so

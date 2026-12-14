@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ComVolumeView::setSystemVolume、ComVolumeView::setMuteState 的调用。
+// 功能：Qt 信号槽分发器（ComVolumeView）：把音量/静音/同步等信号转发到视图槽函数并做范围校验。
 // 名称：FUN_41eac4c4
 // 地址：0x41eac4c4
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_415c6730。
+// 功能：实现 targetStates：处理相关业务逻辑；调用 QAbstractTransition::targetStates、FUN_415c6730，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：targetStates
 // 地址：0x415c9940
 // 组件：libQt5Core.so.5.3.2

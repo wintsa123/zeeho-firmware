@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SIG_SignalCreate 的调用。
+// 功能：实现 SIG_SignalConnParamUpdateRsp：设置、写入或发送数据；调用 SIG_SignalCreate、__stack_chk_fail，根据条件分支处理。
 // 名称：SIG_SignalConnParamUpdateRsp
 // 地址：0x26e2f4
 // 组件：libGbtsTask.so

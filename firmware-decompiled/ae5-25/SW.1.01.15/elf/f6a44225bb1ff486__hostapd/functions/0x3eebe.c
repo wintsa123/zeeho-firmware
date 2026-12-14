@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strstr、atoi 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00032b4c、strstr、atoi、FUN_00026be4、FUN_00019e20，使用字符串 "VLAN_ID="，并访问全局量 DAT_0001956d，根据条件分支处理。
 // 名称：FUN_0003eebe
 // 地址：0x3eebe
 // 组件：hostapd

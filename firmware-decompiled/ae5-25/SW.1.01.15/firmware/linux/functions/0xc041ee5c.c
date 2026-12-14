@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec_minmax 的调用。
+// 功能：threads-max 的 sysctl 处理：限定范围 1..0x3fffffff 调 proc_dointvec_minmax，写模式时把新值写回全局 _DAT_c0837b8c。
 // 名称：sysctl_max_threads
 // 地址：0xc041ee5c
 // 组件：Linux

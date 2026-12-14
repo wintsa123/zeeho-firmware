@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：按网络设备查找对应的 inet6_dev，若不存在则调用 ipv6_add_dev 惰性创建并返回该结构。
 // 名称：ipv6_find_idev
 // 地址：0xc069f1b8
 // 组件：Linux

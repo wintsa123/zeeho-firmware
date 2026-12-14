@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFontPrivate::engineForScript、VectorSignedFixedToFloat 的调用。
+// 功能：实现 averageCharWidth：处理相关业务逻辑；调用 QFontMetricsF::averageCharWidth、QFontPrivate::engineForScript、VectorSignedFixedToFloat，返回处理结果。
 // 名称：averageCharWidth
 // 地址：0x41b12d78
 // 组件：libQt5Gui.so.5.3.2

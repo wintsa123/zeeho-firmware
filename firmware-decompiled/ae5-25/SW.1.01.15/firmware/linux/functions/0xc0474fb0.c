@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 global_dirty_limits、wb_calc_thresh 的调用。
+// 功能：输出 bdi 调试统计：脏页、可回收页、阈值、带宽及链表长度等。
 // 名称：bdi_debug_stats_show
 // 地址：0xc0474fb0
 // 组件：Linux

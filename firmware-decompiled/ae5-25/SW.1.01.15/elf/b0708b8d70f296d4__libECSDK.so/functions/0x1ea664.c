@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、strlen 的调用。
+// 功能：实现 string_to_hex：处理相关业务逻辑；调用 ERR_put_error、strlen、CRYPTO_malloc、CRYPTO_free、__ctype_b_loc，使用字符串 "v3_utl.c"，并访问全局量 LAB_001ea748，根据条件分支处理。
 // 名称：string_to_hex
 // 地址：0x1ea664
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtAvrcpCtPasValTxtCfmBuild、CsrCmnListSearchOffsetUint8 的调用。
+// 功能：实现 CsrBtAvrcpCtPasValTxtReqHandler：处理相关业务逻辑；调用 CsrBtAvrcpCtPasValTxtCfmBuild、CsrCmnListSearchOffsetUint8、CsrBtAvrcpCtUtilCheckRemoteRdy、CsrBtAvrcpCtUtilMsgQueueAdd、CsrBtAvrcpCtPasGetValTextCmdSend，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvrcpCtPasValTxtReqHandler
 // 地址：0x16e660
 // 组件：libGbtsTask.so

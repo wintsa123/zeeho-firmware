@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 type、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：Json::Value::find(begin,end)：在对象或 null 值中按 C 字符串区间键查找，返回匹配节点对应 Value 指针，未找到返回空；其他类型抛 LogicError。
 // 名称：find
 // 地址：0x74424
 // 组件：libECSDKFramework.so

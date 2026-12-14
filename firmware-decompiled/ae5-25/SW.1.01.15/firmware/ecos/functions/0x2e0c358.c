@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d1b476、FUN_ram_02d10b6c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1b476、FUN_ram_02d10b6c、FUN_ram_02e6c028、FUN_ram_02d10ba6、FUN_ram_02d10b50，使用字符串 "METADATA_BLOCK_PICTURE"，并访问全局量 LAB_ram_02e0c476，根据条件分支处理。
 // 名称：FUN_ram_02e0c358
 // 地址：0x2e0c358
 // 组件：eCos

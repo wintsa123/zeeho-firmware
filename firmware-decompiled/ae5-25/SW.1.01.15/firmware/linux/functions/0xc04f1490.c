@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_get_group_base、printk 的调用。
+// 功能：递归软删除文件数据：遍历 tnode 树，逐槽从 YAFFS1 位数组取出 chunk 地址、更新块位图与空闲计数并写回 0，深层递归后释放 tnode。
 // 名称：yaffs_soft_del_worker
 // 地址：0xc04f1490
 // 组件：Linux

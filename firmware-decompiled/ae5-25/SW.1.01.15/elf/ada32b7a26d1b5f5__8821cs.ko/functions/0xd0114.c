@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、strncpy 的调用。
+// 功能：实现 phydm_fw_trace_handler：输出日志或调试信息；调用 printk、strncpy，使用字符串 "%s%sRTW: [PHYDM] [FW Dbg Queue error: wrong C…"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_fw_trace_handler
 // 地址：0xd0114
 // 组件：8821cs.ko

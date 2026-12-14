@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_get_environment_value、aws_logger_get 的调用。
+// 功能：读取指定名称的环境变量字符串：调用 aws_get_environment_value，若存在且非空则记录 found 日志并返回该字符串，否则销毁并返回空
 // 名称：FUN_00449bf6
 // 地址：0x449bf6
 // 组件：libaws-cpp-sdk-core.so

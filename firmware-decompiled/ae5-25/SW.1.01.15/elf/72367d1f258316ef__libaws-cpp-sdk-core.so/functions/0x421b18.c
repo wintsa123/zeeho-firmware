@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：获取 aws_string 的字符内容地址：先断言 aws_string_is_valid 再返回对象 +8。
 // 名称：FUN_00421b18
 // 地址：0x421b18
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 libusb_init、libusb_error_name 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 libusb_init、libusb_error_name、__android_log_print、libusb_set_debug、libusb_has_capability，使用字符串 "detector"，并访问全局量 LAB_0002077c，根据条件分支处理。
 // 名称：FUN_00020764
 // 地址：0x20764
 // 组件：device_server

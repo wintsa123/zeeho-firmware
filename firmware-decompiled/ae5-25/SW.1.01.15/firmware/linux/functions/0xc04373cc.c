@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 walk_tg_tree_from、dequeue_entity 的调用。
+// 功能：对 cfs_rq 执行限流：先用 walk_tg_tree_from 标记任务组限流状态，再沿任务组链用 dequeue_entity 把可运行实体移出队列，记录 throttled_clock_task 并启动带宽定时器。
 // 名称：throttle_cfs_rq
 // 地址：0xc04373cc
 // 组件：Linux

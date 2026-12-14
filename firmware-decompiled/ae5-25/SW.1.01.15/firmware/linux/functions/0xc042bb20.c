@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 queue_work_on、warn_slowpath_null 的调用。
+// 功能：减少 pwq 引用计数：关中断检查引用归零后排队释放 work，并进行状态告警，防止 pwq 泄漏。
 // 名称：put_pwq
 // 地址：0xc042bb20
 // 组件：Linux

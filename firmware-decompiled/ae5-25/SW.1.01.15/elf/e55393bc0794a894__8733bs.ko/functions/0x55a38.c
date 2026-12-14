@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 qos_acm：处理相关业务逻辑；调用 printk，使用字符串 "%s%sRTW: qos_acm(): invalid pattrib->priority…"，按多分支选择处理路径，返回处理结果。
 // 名称：qos_acm
 // 地址：0x55a38
 // 组件：8733bs.ko

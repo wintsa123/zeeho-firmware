@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、kfree_skb 的调用。
+// 功能：实现 nl80211_get_wiphy：查询、读取或获取所需数据；调用 memset、__alloc_skb、FUN_0001a2bc、kfree_skb、netlink_unicast，根据条件分支处理，返回处理结果。
 // 名称：nl80211_get_wiphy
 // 地址：0x1bb84
 // 组件：cfg80211.ko

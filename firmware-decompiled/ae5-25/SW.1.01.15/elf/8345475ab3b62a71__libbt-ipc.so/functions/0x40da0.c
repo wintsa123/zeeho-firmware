@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_bt_tdl_instance、app_disconnect_all_profiles 的调用。
+// 功能：按序号删除配对设备：调用 BT TDL 删除对应槽位，必要时触发断开全部连接，并在 HFP 条件满足时延迟发送 0x14 号消息。
 // 名称：app_delete_paired_device_of_index
 // 地址：0x40da0
 // 组件：libbt-ipc.so

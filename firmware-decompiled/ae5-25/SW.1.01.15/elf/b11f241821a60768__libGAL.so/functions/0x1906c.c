@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gco2D_LoadSolidBrush、memcpy 的调用。
+// 功能：实现 gcoBRUSH_FlushBrush：复制、移动或整理数据；调用 gco2D_LoadSolidBrush、FUN_0001bdec、memcpy、FUN_00021ac0、FUN_0001be84，操作全局量 DAT_000554f4，根据条件分支处理，读写参数对象字段。
 // 名称：gcoBRUSH_FlushBrush
 // 地址：0x1906c
 // 组件：libGAL.so

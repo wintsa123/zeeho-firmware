@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf 的调用。
+// 功能：以 va_list 向 seq_file 缓冲区格式化输出：vsnprintf 写入剩余空间，按返回值推进 count（超出容量时截断为缓冲区大小）
 // 名称：seq_vprintf
 // 地址：0xc04a862c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 createExtra、QWidget::autoFillBackground 的调用。
+// 功能：实现 repaint_sys：处理相关业务逻辑；调用 QWidgetPrivate::repaint_sys、FUN_41874a98、FUN_418739be、createExtra、FUN_41876a52，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，读写参数对象字段。
 // 名称：repaint_sys
 // 地址：0x4187510c
 // 组件：libQt5Widgets.so.5.3.2

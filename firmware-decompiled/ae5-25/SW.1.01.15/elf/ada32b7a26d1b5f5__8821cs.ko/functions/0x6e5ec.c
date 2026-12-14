@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、macstr2num 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memset、printk、macstr2num、rtw_end_of_queue_search、__local_bh_enable_ip，使用字符串 "%s%sRTW: [%s] data = %s "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0006e5ec
 // 地址：0x6e5ec
 // 组件：8821cs.ko

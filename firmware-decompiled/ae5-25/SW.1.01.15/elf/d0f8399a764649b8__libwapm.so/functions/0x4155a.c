@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭文件流的操作。
+// 功能：实现 CloseFile：清理、释放相关资源或注销对象；调用 webrtc::FileWrapperImpl::CloseFile、fclose、memset，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：CloseFile
 // 地址：0x4155a
 // 组件：libwapm.so

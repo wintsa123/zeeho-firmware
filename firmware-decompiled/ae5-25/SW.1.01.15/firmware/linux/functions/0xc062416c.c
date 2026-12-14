@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：RCU 下按硬件类型与硬件地址查找设备：遍历 net 设备链表，比较 dev->type 后用 memcmp 比较 dev->dev_addr，返回匹配设备但未取引用。
 // 名称：dev_getbyhwaddr_rcu
 // 地址：0xc062416c
 // 组件：Linux

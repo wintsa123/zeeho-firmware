@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：内存管理：分配内存并按配置使用 mlock 锁定页面；先检查 param_1 是否为空；把结果写入输出参数 *param_1、*param_3；主要调用 posix_memalign、madvise、mlock、FUN_004fc24c；返回计算结果或状态码。
 // 名称：FUN_004f6c9c
 // 地址：0x4f6c9c
 // 组件：libaws-cpp-sdk-core.so

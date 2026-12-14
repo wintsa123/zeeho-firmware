@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、mmiocpy 的调用。
+// 功能：HID 函数 ep0 控制请求处理：处理 GET_DESCRIPTOR（HID 报告描述符）以及 SET_REPORT/GET_REPORT/SET_IDLE/GET_IDLE 等类请求，拷贝报告描述符或读写报告数据，未知请求返回 -ENOTSUPP。
 // 名称：hidg_setup
 // 地址：0xc05db980
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 __res_isourserver：处理相关业务逻辑；调用 coprocessor_movefromRt、FUN_0001515c。
 // 名称：__res_isourserver
 // 地址：0x15238
 // 组件：libresolv-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_mpi_copy、mbedtls_mpi_size 的调用。
+// 功能：实现 mbedtls_rsa_import：处理相关业务逻辑；调用 mbedtls_mpi_copy、mbedtls_mpi_size，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mbedtls_rsa_import
 // 地址：0x2145c
 // 组件：libaiot.so

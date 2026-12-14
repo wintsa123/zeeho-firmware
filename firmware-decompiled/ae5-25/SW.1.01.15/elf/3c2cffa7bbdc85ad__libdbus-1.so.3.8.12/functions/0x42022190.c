@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_message_iter_get_arg_type、dbus_set_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dbus_message_iter_get_arg_type、FUN_4202cdb8、dbus_set_error、FUN_4202f2a0、dbus_type_is_basic，使用字符串 "org.freedesktop.DBus.Error.InvalidArgs"，并访问全局量 LAB_4202229c，根据条件分支处理。
 // 名称：FUN_42022190
 // 地址：0x42022190
 // 组件：libdbus-1.so.3.8.12

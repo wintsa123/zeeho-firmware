@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_memcmp、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000253e8、FUN_0004a47c、FUN_00042048、CRYPTO_memcmp、memcpy，使用字符串 "ssl/statem/statem_lib.c"，并访问全局量 LAB_0004a4f6，根据条件分支处理。
 // 名称：FUN_0004a4e8
 // 地址：0x4a4e8
 // 组件：libssl.so.1.1

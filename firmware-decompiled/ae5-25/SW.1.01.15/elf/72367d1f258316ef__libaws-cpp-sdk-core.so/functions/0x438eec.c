@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：查询已接收 GOAWAY 记录：锁内检查哨兵值，读取最后流 ID 与错误码；若尚未收到 GOAWAY 则记录日志并返回错误码 0x26
 // 名称：FUN_00438eec
 // 地址：0x438eec
 // 组件：libaws-cpp-sdk-core.so

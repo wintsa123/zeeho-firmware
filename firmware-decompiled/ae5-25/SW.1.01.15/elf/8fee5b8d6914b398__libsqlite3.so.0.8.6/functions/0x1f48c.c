@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_mutex_try、sqlite3_mutex_enter 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 sqlite3_mutex_try、FUN_0001f404、sqlite3_mutex_enter，操作全局量 LAB_0001f444，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001f48c
 // 地址：0x1f48c
 // 组件：libsqlite3.so.0.8.6

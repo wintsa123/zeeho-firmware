@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：批量 munlock 页向量处理：逐个检查页的 mlocked/mapcount 与 LRU 状态，把可处理页隔离，无法立即清除标记的页重新放回原 LRU；最后更新 NR_MLOCK 统计并释放引用。
 // 名称：__munlock_pagevec
 // 地址：0xc047d0c4
 // 组件：Linux

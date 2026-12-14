@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 le_central_get_remote_addr、le_central_get_state 的调用。
+// 功能：查询 LE central 连接状态：连接状态为 3 时附加输出远端蓝牙地址字符串，否则仅输出状态值，返回 0x50。
 // 名称：FUN_0003b770
 // 地址：0x3b770
 // 组件：libbt-ipc.so

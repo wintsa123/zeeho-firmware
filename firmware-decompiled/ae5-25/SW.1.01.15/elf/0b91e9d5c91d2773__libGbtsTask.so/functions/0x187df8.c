@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtScStopBondTimer、CsrBtScBondReqCancelHandlerAllowReset 的调用。
+// 功能：实现 CsrBtScLeSspComplete：处理相关业务逻辑；调用 CsrBtScStopBondTimer、CsrBtScBondReqCancelHandlerAllowReset、FUN_00187818、CsrBtScPairingSuccessUpdateDeviceReset、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScLeSspComplete
 // 地址：0x187df8
 // 组件：libGbtsTask.so

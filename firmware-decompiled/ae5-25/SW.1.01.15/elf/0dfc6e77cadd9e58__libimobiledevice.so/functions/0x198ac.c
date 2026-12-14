@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_dict_get_item、plist_get_uint_val 的调用。
+// 功能：实现 instproxy_status_get_percent_complete：查询、读取或获取所需数据；调用 plist_dict_get_item、plist_get_uint_val，使用字符串 "PercentComplete"，根据条件分支处理，读写参数对象字段。
 // 名称：instproxy_status_get_percent_complete
 // 地址：0x198ac
 // 组件：libimobiledevice.so

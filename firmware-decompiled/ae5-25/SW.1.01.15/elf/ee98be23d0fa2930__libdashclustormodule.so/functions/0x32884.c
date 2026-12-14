@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothModule::btPhoneAcceptCall、QMessageLogger::debug 的调用。
+// 功能：api_btphone_AcceptCall，调用 BlueToothModule::btPhoneAcceptCall 接听当前来电并打印结果日志。
 // 名称：api_btphone_AcceptCall
 // 地址：0x32884
 // 组件：libdashclustormodule.so

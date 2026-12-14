@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __put_user_4、v7_coherent_user_range 的调用。
+// 功能：设置信号处理返回现场：按 sigaction 标志选择 trampoline 或用户栈返回地址，处理 Thumb 与 ARM 模式并写回 pt_regs 的 SP/LR/PC/CPSR
 // 名称：setup_return
 // 地址：0xc040f5d4
 // 组件：Linux

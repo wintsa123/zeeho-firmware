@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle、libMessageSendLater 的调用。
+// 功能：按值句柄和偏移读取长特征值：绑定连接并设置超时，保存句柄与偏移，置状态 0x11 并驱动 Read Blob 请求。
 // 名称：gatt_client_read_long_value_of_characteristic_using_value_handle_with_offset
 // 地址：0x7461c
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、BIO_puts 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 OBJ_obj2nid、BIO_puts、ASN1_TYPE_unpack_sequence、RSA_PSS_PARAMS_free、FUN_00136868，使用字符串 " "，并访问全局量 LAB_001370f6，根据条件分支处理。
 // 名称：FUN_001370d8
 // 地址：0x1370d8
 // 组件：libcrypto.so.1.1

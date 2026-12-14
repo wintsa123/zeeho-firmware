@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 si_meminfo、si_swapinfo 的调用。
+// 功能：格式化 /proc/meminfo：si_meminfo/si_swapinfo 取内存与交换区统计，total_swapcache_pages 与 si_mem_available 计算缓存与可用内存，用 show_val_kb 逐行输出 MemTotal/MemFree/MemAvailable/Buffers/Cached、Active/Inactive 及 anon/file、Unevictable/Mlocked、SwapTotal/SwapFree、Dirty/Writeback、AnonPages/Mapped/Shmem、Slab 与 SReclaimable/SUnreclaim、KernelStack/PageTables、NFS_Unstable/Bounce/WritebackTmp、vm_commit_limit、Committed_AS、VmallocTotal、CmaTotal/CmaFree，最后 arch_report_meminfo 追加平台信息。
 // 名称：meminfo_proc_show
 // 地址：0xc04c9338
 // 组件：Linux

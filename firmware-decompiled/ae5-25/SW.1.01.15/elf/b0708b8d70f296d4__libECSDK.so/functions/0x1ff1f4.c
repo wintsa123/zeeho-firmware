@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_malloc、ERR_put_error、BN_num_bits、BN_is_bit_set、CRYPTO_free，使用字符串 "ec_mult.c"，并访问全局量 LAB_001ff300，根据条件分支处理。
 // 名称：FUN_001ff1f4
 // 地址：0x1ff1f4
 // 组件：libECSDK.so

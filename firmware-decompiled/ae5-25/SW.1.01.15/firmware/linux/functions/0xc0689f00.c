@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：检查策略flow状态并获取策略引用：字段0xbc为0时原子递增策略引用计数后返回该指针。
 // 名称：xfrm_policy_flo_get
 // 地址：0xc0689f00
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reallocData、memcpy 的调用。
+// 功能：实现 repeated：处理相关业务逻辑；调用 block、QByteArray::repeated、FUN_414e5148、reallocData、address，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：repeated
 // 地址：0x414e3ee8
 // 组件：libQt5Core.so.5.3.2

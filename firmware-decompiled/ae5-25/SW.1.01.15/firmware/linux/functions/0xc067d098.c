@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、fib_get_table 的调用。
+// 功能：在指定FIB表中查询IPv4地址类型：调用fib_table_lookup并依据结果类型返回RTN_LOCAL/RTN_BROADCAST/RTN_UNICAST等。
 // 名称：inet_addr_type_table
 // 地址：0xc067d098
 // 组件：Linux

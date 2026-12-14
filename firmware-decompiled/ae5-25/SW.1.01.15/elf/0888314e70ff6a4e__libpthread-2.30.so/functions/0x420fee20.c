@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 pthread_mutex_consistent：执行同步、等待或加解锁操作；调用 coprocessor_movefromRt，根据条件分支处理，返回处理结果。
 // 名称：pthread_mutex_consistent
 // 地址：0x420fee20
 // 组件：libpthread-2.30.so

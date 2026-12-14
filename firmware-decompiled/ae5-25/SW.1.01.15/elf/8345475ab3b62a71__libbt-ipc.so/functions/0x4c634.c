@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_fifo_instance、bw_debug 的调用。
+// 功能：向 bw_gatt socket 发送 BLE 数据：检查 FIFO 槽0x18容量，超容丢弃并写入数据后启用写事件。
 // 名称：FUN_0004c634
 // 地址：0x4c634
 // 组件：libbt-ipc.so

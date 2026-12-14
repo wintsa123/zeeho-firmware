@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 bVar2 与掩码 0xf 按位与的结果是否为零。
+// 功能：实现 sbc_decoder_get_scale_factor_indexs：查询、读取或获取所需数据；调用 __stack_chk_fail，操作全局量 LAB_002f58dc、LAB_002f58d4，根据条件分支处理，包含循环遍历。
 // 名称：sbc_decoder_get_scale_factor_indexs
 // 地址：0x2f5380
 // 组件：libGbtsTask.so

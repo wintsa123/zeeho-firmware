@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGroupBox::toggled、SUB41 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QGroupBox::toggled、QGroupBox::setChecked、FUN_418de180、QGroupBox::clicked，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_418de2c8
 // 地址：0x418de2c8
 // 组件：libQt5Widgets.so.5.3.2

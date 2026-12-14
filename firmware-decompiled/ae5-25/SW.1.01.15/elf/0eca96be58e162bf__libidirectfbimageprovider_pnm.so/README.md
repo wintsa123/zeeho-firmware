@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 30 · 未确认 8 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 30 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBImageProvider/libidirectfbimageprovider_pnm.so`
 
@@ -16,9 +16,9 @@
 
 DirectFB 图像与媒体。以下功能依据静态注释推断。
 
-- [0x10960](functions/0x10960.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x10984](functions/0x10984.c) 直接返回，伪代码中未见其他操作。
-- [0x109b0](functions/0x109b0.c) 直接返回，伪代码中未见其他操作。
+- [0x10948](functions/0x10948.c) 实现 IDirectFBImageProvider\_PNM\_dtor：处理相关业务逻辑；操作全局量 LAB\_000108a4、PTR\_s\_HxDpG\_00022070。
+- [0x10954](functions/0x10954.c) 实现 IDirectFBImageProvider\_PNM\_ctor：处理相关业务逻辑；操作全局量 LAB\_00010908、PTR\_s\_HxDpG\_00022070。
+- [0x10b18](functions/0x10b18.c) 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 direct\_free，根据条件分支处理，读写参数对象字段，返回处理结果。
 
 ## 调用线索
 

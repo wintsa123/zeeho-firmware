@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_die、ERR_put_error 的调用。
+// 功能：实现 EVP_EncryptFinal：转换、编码或序列化数据；调用 OPENSSL_die、ERR_put_error、memset，使用字符串 "assertion failed: b <= sizeof(ctx->buf)"，并访问全局量 LAB_0010b460，根据条件分支处理。
 // 名称：EVP_EncryptFinal
 // 地址：0x10b4a4
 // 组件：libcrypto.so.1.1

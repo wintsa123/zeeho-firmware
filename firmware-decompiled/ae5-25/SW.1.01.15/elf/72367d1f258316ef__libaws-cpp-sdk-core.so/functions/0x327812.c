@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard、size 的调用。
+// 功能：在锁内检查资源池是否非空且未处于关闭状态，返回是否可获取资源
 // 名称：HasResourcesAvailable
 // 地址：0x327812
 // 组件：libaws-cpp-sdk-core.so

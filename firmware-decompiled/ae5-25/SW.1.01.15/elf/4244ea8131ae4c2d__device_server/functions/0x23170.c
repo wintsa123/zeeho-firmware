@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::decStrong、pthread_mutex_destroy 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 android::RefBase::decStrong、FUN_00022f94、FUN_00019438、FUN_00022f26、FUN_000193ca，操作全局量 PTR_LAB_000228a8_1_000426b4、PTR_LAB_00023270_1_000426f8，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00023170
 // 地址：0x23170
 // 组件：device_server

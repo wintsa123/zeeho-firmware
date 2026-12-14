@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DSO_load、ERR_get_next_error_library 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 DSO_load、ERR_get_next_error_library、ERR_put_error、DSO_bind_func、DSO_free，使用字符串 "ubsec"，并访问全局量 DAT_0001b768，根据条件分支处理。
 // 名称：FUN_00011e8c
 // 地址：0x11e8c
 // 组件：libubsec.so

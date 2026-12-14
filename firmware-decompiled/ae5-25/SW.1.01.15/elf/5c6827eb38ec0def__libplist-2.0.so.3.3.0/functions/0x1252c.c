@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、CARRY4 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 SBORROW4、FUN_00018834、CARRY4、__assert_fail，使用字符串 "_safe_year <= MAX_SAFE_YEAR && _safe_year >= …"，并访问全局量 DAT_00018e54，根据条件分支处理。
 // 名称：FUN_0001252c
 // 地址：0x1252c
 // 组件：libplist-2.0.so.3.3.0

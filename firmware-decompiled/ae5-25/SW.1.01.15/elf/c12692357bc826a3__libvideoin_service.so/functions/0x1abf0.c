@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、__android_log_print 的调用。
+// 功能：实现 unlockSnapshot：执行同步、等待或加解锁操作；调用 videoin::BpVideoIn::unlockSnapshot、android::Parcel::Parcel、__android_log_print、flush_and_invalidate、free_va，使用字符串 "[%s %d] No Mapping yet. "，并访问全局量 DAT_0001dbfe，根据条件分支处理。
 // 名称：unlockSnapshot
 // 地址：0x1abf0
 // 组件：libvideoin_service.so

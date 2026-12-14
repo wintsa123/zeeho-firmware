@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 valuePush、xmlXPathErr 的调用。
+// 功能：实现 xmlXPathFalseFunction：处理相关业务逻辑；调用 FUN_0005ccd0、valuePush、xmlXPathErr，根据条件分支处理，读写参数对象字段。
 // 名称：xmlXPathFalseFunction
 // 地址：0x5cd2e
 // 组件：libxml2.so.2.7.8

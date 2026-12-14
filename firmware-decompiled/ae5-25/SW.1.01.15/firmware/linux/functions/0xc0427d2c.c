@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、__fdget 的调用。
+// 功能：实现 PR_SET_MM 系列内存布局修改：校验 capable 与可执行文件权限，按命令字更新 brk、参数区、exe 文件链接或 auxv，必要时加 mm 读写锁并检查 VMA。
 // 名称：prctl_set_mm
 // 地址：0xc0427d2c
 // 组件：Linux

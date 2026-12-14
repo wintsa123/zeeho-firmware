@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrBtCmDmSmRebondNeeded 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 ap_is_log_enable、get_log_level、__android_log_print、CsrBtCmDmSmRebondNeeded、CsrBtCmScRejectedForSecurityReasonMsgSend，使用字符串 "GocBtCmReconnect result:%x,hciErrorType:%d,ca…"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：FUN_001b13c0
 // 地址：0x1b13c0
 // 组件：libGbtsTask.so

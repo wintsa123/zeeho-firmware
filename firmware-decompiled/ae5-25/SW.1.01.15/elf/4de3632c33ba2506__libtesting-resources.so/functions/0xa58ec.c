@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 push_back 的调用。
+// 功能：TestPartResultArray::Append：把测试结果副本追加到内部 vector。
 // 名称：Append
 // 地址：0xa58ec
 // 组件：libtesting-resources.so

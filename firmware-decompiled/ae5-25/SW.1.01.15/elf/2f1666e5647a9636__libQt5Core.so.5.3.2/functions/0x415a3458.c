@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：实现 construct：处理相关业务逻辑；调用 QMetaType::construct、FUN_415a5224、FUN_415a4d18、FUN_415a43c4、FUN_415a4560，操作全局量 LAB_415a35a2、LAB_415a35ee，按多分支选择处理路径，读写参数对象字段。
 // 名称：construct
 // 地址：0x415a3458
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、printk 的调用。
+// 功能：实现 sd_f0_reg_dump：输出日志或调试信息；调用 seq_printf、printk、_rtw_sd_f0_read8，使用字符串 "0x%02x"，并访问全局量 LAB_00016c68，根据条件分支处理。
 // 名称：sd_f0_reg_dump
 // 地址：0x16c34
 // 组件：8733bs.ko

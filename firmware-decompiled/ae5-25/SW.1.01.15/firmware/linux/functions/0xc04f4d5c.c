@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的初始化路径（yaffs_guts_ll_init），调用 yaffs_tags_compat_install、yaffs_tags_marshall_install、yaffs_init_nand。
+// 功能：YAFFS 底层初始化：检查/设置 MTD 分区范围与 chunk 几何，安装 tags compat/marshall 驱动，校验读写擦除等函数指针并调用 yaffs_init_nand 初始化 NAND，返回是否成功。
 // 名称：yaffs_guts_ll_init
 // 地址：0xc04f4d5c
 // 组件：Linux

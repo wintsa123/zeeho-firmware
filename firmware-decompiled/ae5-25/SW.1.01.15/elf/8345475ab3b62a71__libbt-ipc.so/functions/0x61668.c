@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 de_get_len、big_endian_read_16 的调用。
+// 功能：闭合 SDP 序列：计算序列内容长度并回填序列头长度字段。
 // 名称：de_pop_sequence
 // 地址：0x61668
 // 组件：libbt-ipc.so

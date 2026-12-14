@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 has_capability_noaudit 的调用。
+// 功能：计算 OOM 得分的主体：遍历任务 mm 与线程组，统计 RSS/交换/页表页数，结合 oom_score_adj 与 CAP_SYS_ADMIN 调整，最低钳制为 1。
 // 名称：oom_badness.part.0
 // 地址：0xc046489c
 // 组件：Linux

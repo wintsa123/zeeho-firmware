@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectWidget::exitEcActivity：记录日志后调用 ActivityManager 虚表 +0xc 的函数并传入 "cfeasyconnect"，结束 EasyConnect 活动，随后释放 ActivityManager 共享指针。
 // 名称：exitEcActivity
 // 地址：0x51078
 // 组件：libcfeasyconnect.so

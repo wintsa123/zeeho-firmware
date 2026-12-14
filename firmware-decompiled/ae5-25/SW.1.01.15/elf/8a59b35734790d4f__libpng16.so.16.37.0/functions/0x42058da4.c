@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_malloc 的调用。
+// 功能：实现 png_calloc：处理相关业务逻辑；调用 png_malloc、memset，根据条件分支处理，返回处理结果。
 // 名称：png_calloc
 // 地址：0x42058da4
 // 组件：libpng16.so.16.37.0

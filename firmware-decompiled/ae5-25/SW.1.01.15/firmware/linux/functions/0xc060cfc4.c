@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc 的调用。
+// 功能：分配并登记一个 ashmem 区间：保存范围、偏移与固定标志，插入 area 区间链表，未固定时加入全局 unpinned 链表并更新总量。
 // 名称：range_alloc
 // 地址：0xc060cfc4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_register_alg 的调用。
+// 功能：注册 akcipher 算法：设置类型指针与 flags（低4位 0xd）后调用 crypto_register_alg。
 // 名称：crypto_register_akcipher
 // 地址：0xc05096b8
 // 组件：Linux

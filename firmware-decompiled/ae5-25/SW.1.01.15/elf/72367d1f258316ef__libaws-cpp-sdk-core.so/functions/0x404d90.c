@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_from_array 的调用。
+// 功能：读取 header 名称：断言 header 非空后用 aws_byte_buf_from_array 返回 name 字节视图（header 首字节为长度）。
 // 名称：aws_event_stream_header_name
 // 地址：0x404d90
 // 组件：libaws-cpp-sdk-core.so

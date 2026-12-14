@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4159f1dc、FUN_4159cfe0。
+// 功能：实现 indexOfConstructor：初始化、分配或创建对象并建立所需关联；调用 QMetaObject::indexOfConstructor、FUN_4159f1dc、FUN_4159cfe0、FUN_4159d1d8、FUN_414d7bbc，返回处理结果。
 // 名称：indexOfConstructor
 // 地址：0x4159e16c
 // 组件：libQt5Core.so.5.3.2

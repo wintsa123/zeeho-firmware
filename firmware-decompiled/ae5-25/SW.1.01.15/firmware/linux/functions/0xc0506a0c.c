@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：调用底层 AEAD 算法的 exit 回调（tfm 相对偏移 -0x2c）清理 AEAD 转换私有上下文。
 // 名称：crypto_aead_exit_tfm
 // 地址：0xc0506a0c
 // 组件：Linux

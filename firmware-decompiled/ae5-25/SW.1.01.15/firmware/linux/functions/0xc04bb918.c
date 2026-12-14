@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up 的调用。
+// 功能：进程信号处理清理时的 signalfd 唤醒：若 sighand->signalfd_wqh 等待队列非空则 __wake_up 唤醒所有等待者，使阻塞的 signalfd_read 重新检查信号
 // 名称：signalfd_cleanup
 // 地址：0xc04bb918
 // 组件：Linux

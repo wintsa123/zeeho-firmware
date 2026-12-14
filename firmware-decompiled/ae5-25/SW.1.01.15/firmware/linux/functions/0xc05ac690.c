@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、HintPreloadData 的调用。
+// 功能：释放块转换设备引用：持锁减少 kref，计数归零时调用 blktrans_dev_release 释放资源。
 // 名称：blktrans_dev_put
 // 地址：0xc05ac690
 // 组件：Linux

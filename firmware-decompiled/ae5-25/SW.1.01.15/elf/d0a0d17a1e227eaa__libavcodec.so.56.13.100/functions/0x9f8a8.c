@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_malloc、av_log 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 av_malloc、av_log、abort、SBORROW4、qsort，使用字符串 "Assertion %s failed at %s:%d "，并访问全局量 LAB_0009f348_1，根据条件分支处理。
 // 名称：FUN_0009f8a8
 // 地址：0x9f8a8
 // 组件：libavcodec.so.56.13.100

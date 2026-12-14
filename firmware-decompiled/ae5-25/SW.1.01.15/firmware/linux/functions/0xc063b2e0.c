@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、kfree 的调用。
+// 功能：释放 net_device 的 sysfs 设备对象：要求 reg_state 为 NETREG_RELEASED(4)，释放 ifalias 字符串并调用 netdev_freemem 回收 net_device。
 // 名称：netdev_release
 // 地址：0xc063b2e0
 // 组件：Linux

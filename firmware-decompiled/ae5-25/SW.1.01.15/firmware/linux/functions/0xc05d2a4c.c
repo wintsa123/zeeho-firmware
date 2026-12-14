@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：按名称查找 Gadget 的端点：遍历 gadget->ep_list 用 strcmp 匹配端点名，找到返回端点结构指针，未找到返回 NULL。
 // 名称：gadget_find_ep_by_name
 // 地址：0xc05d2a4c
 // 组件：Linux

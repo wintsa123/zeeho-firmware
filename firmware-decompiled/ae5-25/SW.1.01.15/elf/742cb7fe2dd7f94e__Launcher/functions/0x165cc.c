@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::isSharable 的调用。
+// 功能：计算 QArrayData 隐式共享数据的重新分配标志：引用不可共享或只读时需复制。
 // 名称：detachFlags
 // 地址：0x165cc
 // 组件：Launcher

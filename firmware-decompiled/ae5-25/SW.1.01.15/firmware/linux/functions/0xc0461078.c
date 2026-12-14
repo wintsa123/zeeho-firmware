@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、try_to_freeze_tasks 的调用。
+// 功能：冻结内核线程：置 freezing 标志并调用 try_to_freeze_tasks(0)，成功则打印完成信息，失败调用 thaw_kernel_threads 回滚。
 // 名称：freeze_kernel_threads
 // 地址：0xc0461078
 // 组件：Linux

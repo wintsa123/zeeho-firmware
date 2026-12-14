@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的注销路径（input_unregister_handle），调用 mutex_lock、mutex_unlock、synchronize_sched。
+// 功能：注销 input handle：锁保护下从设备与 handler 链表摘除，并 synchronize_sched 等待读者退出。
 // 名称：input_unregister_handle
 // 地址：0xc05e4e40
 // 组件：Linux

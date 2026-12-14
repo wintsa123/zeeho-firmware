@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、__aeabi_idivmod 的调用。
+// 功能：Wi-Fi 设备页上操作：按列表行数取模循环上移选中行并调用 QTableView::selectRow。
 // 名称：UpOperator
 // 地址：0x15454e
 // 组件：libdashclustoractivity.so

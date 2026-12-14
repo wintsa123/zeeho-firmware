@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_access 的调用。
+// 功能：实现 _M_access<std::type_info_const*>：处理相关业务逻辑；调用 std::_Any_data::_M_access<std::type_info const*>、std::_Any_data::_M_access<std::type_info_const*>、_M_access，返回处理结果。
 // 名称：_M_access<std::type_info_const*>
 // 地址：0x2e07de
 // 组件：libaws-cpp-sdk-s3.so

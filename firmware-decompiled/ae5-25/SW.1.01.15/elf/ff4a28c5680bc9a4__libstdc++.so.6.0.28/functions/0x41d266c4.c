@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _List::_List、root_name 的调用。
+// 功能：实现 lexically_relative：处理相关业务逻辑；调用 std::filesystem::__cxx11::path::lexically_relative、_List::_List、root_name、compare、_List::_Impl_deleter::operator，操作全局量 LAB_41d268ac、LAB_41d268b4，根据条件分支处理，包含循环遍历。
 // 名称：lexically_relative
 // 地址：0x41d266c4
 // 组件：libstdc++.so.6.0.28

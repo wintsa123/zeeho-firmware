@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_mm_exe_file 的调用。
+// 功能：获取任务的可执行文件：当任务 mm 存在且未退出时调用 get_mm_exe_file 并返回引用。
 // 名称：get_task_exe_file
 // 地址：0xc041d1e4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：同步取消并等待 urb 完成：递增 urb 计数、调用 usb_hcd_unlink_urb 取消，最多等待 100 jiffies 至计数归零；超时打印告警并按标志调用 Reset_usb_host_ctrler，最后递减计数。
 // 名称：usb_kill_urb
 // 地址：0xc05c15e8
 // 组件：Linux

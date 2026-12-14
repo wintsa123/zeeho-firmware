@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPixmap::QPixmap 的调用。
+// 功能：实现 grabWindow：处理相关业务逻辑；调用 QPlatformScreen::grabWindow、QPixmap::QPixmap，返回处理结果。
 // 名称：grabWindow
 // 地址：0x41adb22e
 // 组件：libQt5Gui.so.5.3.2

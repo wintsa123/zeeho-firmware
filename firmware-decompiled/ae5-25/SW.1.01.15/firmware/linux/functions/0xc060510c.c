@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hid_concatenate_last_usage_page、__memzero 的调用。
+// 功能：HID 描述符主项扫描：拼接 usage page 后处理 Collection/Usage 主项，识别特定 usage（如 0x20/0x45e）组合并设置扫描标志。
 // 名称：hid_scan_main
 // 地址：0xc060510c
 // 组件：Linux

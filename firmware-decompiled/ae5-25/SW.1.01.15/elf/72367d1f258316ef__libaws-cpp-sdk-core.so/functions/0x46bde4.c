@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_socket_is_open 的调用。
+// 功能：socket 处理程序写消息：对打开 socket 发起异步写或报告关闭错误
 // 名称：FUN_0046bde4
 // 地址：0x46bde4
 // 组件：libaws-cpp-sdk-core.so

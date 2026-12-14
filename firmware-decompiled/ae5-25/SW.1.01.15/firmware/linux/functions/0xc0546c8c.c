@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：按设备查找 GPIO lookup 表项：取设备 con_id（+0x2c，为空则用设备名 +8），加锁 DAT_c081d2a4 遍历 lookup 链表 DAT_c081d2b0，用 strcmp 匹配表项 con_id（允许双方为 NULL），命中返回该表项，否则返回 NULL，最后解锁。
 // 名称：gpiod_find_lookup_table
 // 地址：0xc0546c8c
 // 组件：Linux

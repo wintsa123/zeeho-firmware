@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _mxml_global 的调用。
+// 功能：实现 mxmlSaveString：设置、写入或发送数据；调用 _mxml_global、FUN_00013e54、FUN_000127e8，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mxmlSaveString
 // 地址：0x14330
 // 组件：libmxml.so.1.6

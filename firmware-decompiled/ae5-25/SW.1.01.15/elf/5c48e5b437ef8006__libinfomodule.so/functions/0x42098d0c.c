@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach、QString 的调用。
+// 功能：从 QMap<QString,QStringList> 中按键删除节点并返回删除数量。
 // 名称：remove
 // 地址：0x42098d0c
 // 组件：libinfomodule.so

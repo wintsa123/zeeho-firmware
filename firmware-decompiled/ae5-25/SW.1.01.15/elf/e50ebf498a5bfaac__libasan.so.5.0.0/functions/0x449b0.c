@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB84、__asan_region_is_poisoned 的调用。
+// 功能：实现 lgamma：处理相关业务逻辑；调用 block、FUN_000d9ddc、__asan_region_is_poisoned、FUN_000da72c、FUN_000da774，使用字符串 "lgamma"，并访问全局量 DAT_0015ea00，根据条件分支处理。
 // 名称：lgamma
 // 地址：0x449b0
 // 组件：libasan.so.5.0.0

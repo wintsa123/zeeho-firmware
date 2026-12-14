@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 task_cputime、CARRY4 的调用。
+// 功能：把任务的 delay 统累计数据合并进 taskstats：汇总 task_cputime 与 cputime_scaled，并加上 delays 中的阻塞、 freeing、记账等累计，限幅后写入统计结构。
 // 名称：__delayacct_add_tsk
 // 地址：0xc045d890
 // 组件：Linux

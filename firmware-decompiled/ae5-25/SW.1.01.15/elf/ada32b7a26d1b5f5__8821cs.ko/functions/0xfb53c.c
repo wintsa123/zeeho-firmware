@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halrf_segment_iqk_trigger 的调用。
+// 功能：实现 do_iqk_8821c：处理相关业务逻辑；调用 halrf_segment_iqk_trigger，读写参数对象字段。
 // 名称：do_iqk_8821c
 // 地址：0xfb53c
 // 组件：8821cs.ko

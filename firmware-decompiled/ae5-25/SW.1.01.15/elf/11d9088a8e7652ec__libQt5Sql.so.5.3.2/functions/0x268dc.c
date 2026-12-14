@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlRecord::QSqlRecord、beforeInsert 的调用。
+// 功能：实现 insertRowIntoTable：设置、写入或发送数据；调用 QSqlTableModel::insertRowIntoTable、QSqlRecord::QSqlRecord、beforeInsert、QSqlDatabase::driver、FUN_00022d2e，使用字符串 "No Fields to update"，根据条件分支处理，读写参数对象字段。
 // 名称：insertRowIntoTable
 // 地址：0x268dc
 // 组件：libQt5Sql.so.5.3.2

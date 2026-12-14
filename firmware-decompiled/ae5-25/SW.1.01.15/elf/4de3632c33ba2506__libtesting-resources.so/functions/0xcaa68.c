@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：转调 uninitialized_fill_n 在未初始化内存中填充 param_2 个 vector<EditType> 副本并返回尾指针。
 // 名称：__uninitialized_fill_n_a<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>*,unsigned_int,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>
 // 地址：0xcaa68
 // 组件：libtesting-resources.so

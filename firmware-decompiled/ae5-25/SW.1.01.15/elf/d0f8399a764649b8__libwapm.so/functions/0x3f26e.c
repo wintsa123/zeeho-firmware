@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、_Vector_base 的调用。
+// 功能：实现 Sort：复制、移动或整理数据；调用 webrtc::Sort、FUN_0003ecaa、boost::detail::spread_sort_rec<char*,int,char>、FUN_0003edba、boost::detail::spread_sort_rec<unsigned_char*,int,unsigned_char>，操作全局量 LAB_0003f2aa，按多分支选择处理路径，包含循环遍历。
 // 名称：Sort
 // 地址：0x3f26e
 // 组件：libwapm.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPlatformWindow::window、QWindow::windowState 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QPlatformWindow::window、QWindow::windowState、qt_window_private、FUN_000190fe、FUN_0001921e，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000192ec
 // 地址：0x192ec
 // 组件：libqoffscreen.so

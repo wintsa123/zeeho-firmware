@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_mallocz、av_malloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_mallocz、av_malloc、av_get_channel_layout_nb_channels、av_realloc_array、av_freep，操作全局量 LAB_0003fc10、LAB_0003fae4，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0003f9a4
 // 地址：0x3f9a4
 // 组件：libavfilter.so.5.2.103

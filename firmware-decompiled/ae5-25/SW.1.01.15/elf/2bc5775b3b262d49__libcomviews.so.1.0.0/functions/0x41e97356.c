@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：QWeakPointer<QObject>::data：控制块存在且强引用非零时返回所持有的 QObject 指针，否则返回空。
 // 名称：data
 // 地址：0x41e97356
 // 组件：libcomviews.so.1.0.0

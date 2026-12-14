@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：QHash<QString,QString>::duplicateNode()：复制哈希节点：写入 next=0、hash，复制 QString 键与值并分别递增两个字符串的引用计数。
 // 名称：duplicateNode
 // 地址：0x40a6c
 // 组件：libapis.so.1.0.0

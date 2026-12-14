@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_rtw_get_current_time 的调用。
+// 功能：实现 rtw_cfg80211_monitor_if_xmit_entry：处理相关业务逻辑；调用 printk、s、_rtw_get_current_time、_rtw_time_after、rtw_rfctl_overlap_radar_detect_ch，使用字符串 "%s%sRTW: %s(%s) "，并访问全局量 LAB_0007d2b4，根据条件分支处理。
 // 名称：rtw_cfg80211_monitor_if_xmit_entry
 // 地址：0x7d268
 // 组件：8733bs.ko

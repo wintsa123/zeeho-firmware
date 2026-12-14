@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、RTW_BUF_DUMP_SEL 的调用。
+// 功能：实现 rtw_halmac_c2h_handle：解析输入并执行相应处理流程；调用 printk、RTW_BUF_DUMP_SEL，使用字符串 "%s%sRTW: %s: unhandled C2H, id=0xFF subid=0x%…"，按多分支选择处理路径，读写参数对象字段。
 // 名称：rtw_halmac_c2h_handle
 // 地址：0xb8c80
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AppendToUserAgent、string 的调用。
+// 功能：设置服务客户端名称（this+0x50），并把该名称经 AppendToUserAgent 追加到 User-Agent。
 // 名称：SetServiceClientName
 // 地址：0x394428
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_node_type、plist_dict_get_item 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 plist_get_node_type、plist_dict_get_item、plist_get_uint_val，使用字符串 "Status"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001f370
 // 地址：0x1f370
 // 组件：libimobiledevice-1.0.so.6.0.1

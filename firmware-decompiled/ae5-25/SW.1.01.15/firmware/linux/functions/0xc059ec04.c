@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_free_pages、CARRY4 的调用。
+// 功能：/proc/scsi/scsi 写处理：从用户态读取命令，识别“scsi add-single-device”或“scsi remove-single-device”，解析 host/channel/id/lun 后查找主机并调用 scsi_scan_host_selected 添加或 scsi_device_lookup 后 scsi_remove_device 移除。
 // 名称：proc_scsi_write
 // 地址：0xc059ec04
 // 组件：Linux

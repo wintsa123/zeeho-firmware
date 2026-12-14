@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_3 与掩码 0xffff0000 按位与的结果是否为零。
+// 功能：实现 WebRtcSpl_GetScalingSquare：查询、读取或获取所需数据；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0xffff0000、0xff00、0xffff8000。
 // 名称：WebRtcSpl_GetScalingSquare
 // 地址：0x27f00
 // 组件：libwapm.so

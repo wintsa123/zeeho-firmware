@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_read、memcmp 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avio_read、memcmp、memmove、avio_r8、avio_feof，使用字符串 "time"，并访问全局量 DAT_000b7b60，根据条件分支处理。
 // 名称：FUN_0004c5b0
 // 地址：0x4c5b0
 // 组件：libavformat.so.56.15.102

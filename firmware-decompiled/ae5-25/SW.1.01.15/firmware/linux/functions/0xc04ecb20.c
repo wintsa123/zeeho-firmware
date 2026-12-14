@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __debugfs_create_file 的调用。
+// 功能：调用 __debugfs_create_file 创建 debugfs 文件，成功后把调用方栈上传入的 size 写入 inode->i_size 字段。
 // 名称：debugfs_create_file_size
 // 地址：0xc04ecb20
 // 组件：Linux

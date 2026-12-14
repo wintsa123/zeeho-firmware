@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：用标准分配器构造指定可重试错误策略，转发错误名 vector 与最大重试次数给构造函数。
 // 名称：allocate_shared<Aws::Client::SpecifiedRetryableErrorsRetryStrategy,std::allocator<Aws::Client::SpecifiedRetryableErrorsRetryStrategy>,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>&,int>
 // 地址：0x3b9b5a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 print_step_time、access 的调用。
+// 功能：实现 wifi_genrate_addr_by_serial：处理相关业务逻辑；调用 print_step_time、access、driver_get_log_level、fprintf、get_addr_from_random，使用字符串 "genrate 1"，根据条件分支处理。
 // 名称：wifi_genrate_addr_by_serial
 // 地址：0x23478
 // 组件：libGbtsDriver.so

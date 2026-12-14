@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ShareMemory、av_frame_free 的调用。
+// 功能：实现 freeCurrentResources：清理、释放相关资源或注销对象；调用 playback::FFmpegMetaData::freeCurrentResources、free、XOSAL::ShareMemory::~ShareMemory、operator_delete、av_frame_free，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：freeCurrentResources
 // 地址：0x144cc
 // 组件：libplaybackfunction.so

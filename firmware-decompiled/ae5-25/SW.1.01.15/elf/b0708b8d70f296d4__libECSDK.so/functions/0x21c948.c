@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、BN_is_bit_set 的调用。
+// 功能：实现 BN_mod_sqrt：处理相关业务逻辑；调用 ERR_put_error、BN_is_bit_set、BN_set_word、BN_new、BN_free，使用字符串 "bn_sqrt.c"，并访问全局量 LAB_0021cad2，根据条件分支处理。
 // 名称：BN_mod_sqrt
 // 地址：0x21c948
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的申请路径（devm_request_threaded_irq），调用 devres_alloc_node、request_threaded_irq、devres_free。
+// 功能：设备管理版 IRQ 请求：分配 devres 节点登记释放回调，调用 request_threaded_irq，失败时释放资源
 // 名称：devm_request_threaded_irq
 // 地址：0xc0441358
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_get_local_port_range、proc_dointvec_minmax 的调用。
+// 功能：处理ip_local_port_range sysctl：读写本地端口范围，读取时校验low≤high并set_local_port_range，失败打印警告。
 // 名称：ipv4_local_port_range
 // 地址：0xc0684e80
 // 组件：Linux

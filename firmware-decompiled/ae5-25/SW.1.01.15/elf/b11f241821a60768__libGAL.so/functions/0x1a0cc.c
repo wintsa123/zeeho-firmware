@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_GetEnv、gcoOS_StrStr 的调用。
+// 功能：实现 gcoHAL_ConstructEx：处理相关业务逻辑；调用 gcoOS_GetEnv、gcoOS_StrStr、gcoOS_StrNCmp、memset、gcoOS_StrCmp，使用字符串 "VIV_DEBUG"，并访问全局量 DAT_00055504，根据条件分支处理。
 // 名称：gcoHAL_ConstructEx
 // 地址：0x1a0cc
 // 组件：libGAL.so

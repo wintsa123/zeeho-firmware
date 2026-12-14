@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPixmap::width、QPixmap::height 的调用。
+// 功能：实现 insert：设置、写入或发送数据；调用 QPixmapCache::insert、FUN_41afc648、QPixmap::width、QPixmap::height、QPixmap::depth，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：insert
 // 地址：0x41afcb6e
 // 组件：libQt5Gui.so.5.3.2

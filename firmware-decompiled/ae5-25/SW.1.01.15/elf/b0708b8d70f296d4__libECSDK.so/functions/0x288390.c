@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、memmove 的调用。
+// 功能：实现 _M_mutate：处理相关业务逻辑；调用 block、std::string::_M_mutate、DataMemoryBarrier、memmove、_Rep::_S_create，操作全局量 LAB_00288400、LAB_002883ea，根据条件分支处理，包含循环遍历。
 // 名称：_M_mutate
 // 地址：0x288390
 // 组件：libECSDK.so

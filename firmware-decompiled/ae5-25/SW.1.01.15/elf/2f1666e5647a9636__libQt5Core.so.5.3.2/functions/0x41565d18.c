@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::trimmed、QDir::isRelativePath 的调用。
+// 功能：实现 fromUserInput：处理相关业务逻辑；调用 QUrl::fromUserInput、QString::trimmed、QDir::isRelativePath、fromLocalFile、QUrl，操作全局量 LAB_41565df8、DAT_4167fbe0，根据条件分支处理，读写参数对象字段。
 // 名称：fromUserInput
 // 地址：0x41565d18
 // 组件：libQt5Core.so.5.3.2

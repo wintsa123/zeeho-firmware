@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __bread_gfp、mark_buffer_dirty 的调用。
+// 功能：将空闲簇数写回 FAT FSINFO 扇区：读取/校验 FSINFO 签名与值，更新 free_count 后标记 buffer 脏，失败打印告警。
 // 名称：fat_clusters_flush
 // 地址：0xc04dbab8
 // 组件：Linux

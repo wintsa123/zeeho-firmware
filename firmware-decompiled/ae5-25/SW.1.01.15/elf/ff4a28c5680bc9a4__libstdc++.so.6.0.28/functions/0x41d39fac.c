@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、std::wstring::resize 的调用。
+// 功能：实现 _S_convert_loc：构造异常对象并抛出异常；调用 block、std::filesystem::path::_S_convert_loc、use_facet<std::codecvt<wchar_t,char,__mbstate_t>>、DataMemoryBarrier、std::wstring::resize，使用字符串 "Cannot convert character sequence"，并访问全局量 LAB_41d3a0a6，根据条件分支处理。
 // 名称：_S_convert_loc
 // 地址：0x41d39fac
 // 组件：libstdc++.so.6.0.28

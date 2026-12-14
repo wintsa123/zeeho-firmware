@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write 的调用。
+// 功能：按地址顺序为两个非目录 inode 加 i_rwsem 写锁：若 inode 相同只锁一次，否则比较指针后依次 down_write（目录 inode 不加锁）。
 // 名称：lock_two_nondirectories
 // 地址：0xc04a2744
 // 组件：Linux

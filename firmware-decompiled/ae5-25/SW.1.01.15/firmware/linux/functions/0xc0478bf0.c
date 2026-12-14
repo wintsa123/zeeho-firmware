@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __anon_vma_interval_tree_subtree_search 的调用。
+// 功能：在 anon_vma 区间树中查找首个与给定文件偏移区间重叠的节点，返回 anon_vma_chain 指针供 rmap_walk_anon 取 VMA。
 // 名称：anon_vma_interval_tree_iter_first
 // 地址：0xc0478bf0
 // 组件：Linux

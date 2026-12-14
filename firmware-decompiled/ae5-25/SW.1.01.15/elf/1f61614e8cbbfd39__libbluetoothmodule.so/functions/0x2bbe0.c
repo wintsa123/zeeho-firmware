@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString、QListData::dispose 的调用。
+// 功能：QList<QString> 清理：逐个调用 QString::~QString 释放元素，再 QListData::dispose 释放列表数据。
 // 名称：FUN_0002bbe0
 // 地址：0x2bbe0
 // 组件：libbluetoothmodule.so

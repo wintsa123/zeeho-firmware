@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 会话恢复：校验并导入调用方提供的会话恢复状态到连接；先检查 param_1、param_2、param_3 是否为空；主要调用 FUN_004f789c、FUN_004f4544、FUN_00481d3c、FUN_004837d6；返回计算结果或状态码。
 // 名称：s2n_connection_set_session
 // 地址：0x4d06c8
 // 组件：libaws-cpp-sdk-core.so

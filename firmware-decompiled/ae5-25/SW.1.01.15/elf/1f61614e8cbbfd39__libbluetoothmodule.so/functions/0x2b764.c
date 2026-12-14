@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：蓝牙开关接口：true 调 BTIMPL_SetServiceEnable，false 调 BTIMPL_SetServiceDisable，返回非零表示失败。
 // 名称：btSetState
 // 地址：0x2b764
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02ddc4a2。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 FUN_ram_02e6869e、FUN_ram_02ddc4a2、FUN_ram_02ddc66c、FUN_ram_02d73eea、GL_TimerCreate，使用字符串 "[revctrl][%d] Driver init "，并访问全局量 LAB_ram_02d280ce，根据条件分支处理。
 // 名称：FUN_ram_02d27fc4
 // 地址：0x2d27fc4
 // 组件：eCos

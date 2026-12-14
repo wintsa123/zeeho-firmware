@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memchr、__isoc99_sscanf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 memchr、FUN_001a5600、FUN_001a5940、FUN_00197ec8、FUN_001a9238，使用字符串 "Received HTTP/0.9 when not allowed "，并访问全局量 LAB_001a8c76，根据条件分支处理。
 // 名称：FUN_001a80f0
 // 地址：0x1a80f0
 // 组件：libECSDK.so

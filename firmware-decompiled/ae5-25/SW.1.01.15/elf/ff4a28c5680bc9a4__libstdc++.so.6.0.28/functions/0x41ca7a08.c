@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、_S_get_pool 的调用。
+// 功能：实现 _M_get_options：查询、读取或获取所需数据；调用 DataMemoryBarrier、_S_get_pool、__cxa_guard_acquire、getenv、__cxa_guard_release，使用字符串 "GLIBCXX_FORCE_NEW"，根据条件分支处理，读写参数对象字段。
 // 名称：_M_get_options
 // 地址：0x41ca7a08
 // 组件：libstdc++.so.6.0.28

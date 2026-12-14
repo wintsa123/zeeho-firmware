@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 exit、std::__cxx11::string::_M_create 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000386cc、FUN_0001a2cc、FUN_0003a7c0、exit、std::__cxx11::string::_M_create，使用字符串 "src/AudioService.cpp"，并访问全局量 DAT_0003e11c，根据条件分支处理。
 // 名称：FUN_00014c80
 // 地址：0x14c80
 // 组件：as_server

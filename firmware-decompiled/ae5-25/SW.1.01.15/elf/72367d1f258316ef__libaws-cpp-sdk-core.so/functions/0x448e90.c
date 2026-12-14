@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_http_connection_get_channel 的调用。
+// 功能：在已建立的代理通道上创建最终 HTTP 客户端连接：断言代理连接和原始 on_setup 回调存在，调用 aws_http_connection_new_channel_handler 创建连接并保存到上下文字段 +0x14，失败记录错误
 // 名称：FUN_00448e90
 // 地址：0x448e90
 // 组件：libaws-cpp-sdk-core.so

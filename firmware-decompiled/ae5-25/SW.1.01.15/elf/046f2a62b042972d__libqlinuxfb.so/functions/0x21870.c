@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、qgetenv 的调用。
+// 功能：内部函数：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、__cxa_guard_acquire、qgetenv、qEnvironmentVariableIsEmpty、qstrcmp，使用字符串 "KDE_FULL_SESSION"，并访问全局量 DAT_000345bc，根据条件分支处理。
 // 名称：FUN_00021870
 // 地址：0x21870
 // 组件：libqlinuxfb.so

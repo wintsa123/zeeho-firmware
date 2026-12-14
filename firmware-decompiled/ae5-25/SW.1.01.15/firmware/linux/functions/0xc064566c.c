@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、nla_parse 的调用。
+// 功能：从 netlink 校验并构造 ematch 树：解析 TCA_EMATCH_TREE_HDR/LIST，核对每个 match 的序号/长度/对齐，按 kind 查找或 __request_module('ematch-kind-%u') 加载模块，拷贝并 kmemdup 数据，非法树走销毁回滚并返回 -EINVAL。
 // 名称：tcf_em_tree_validate
 // 地址：0xc064566c
 // 组件：Linux

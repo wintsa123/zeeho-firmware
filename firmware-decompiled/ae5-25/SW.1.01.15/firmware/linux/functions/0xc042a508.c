@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断工作队列是否拥塞：按 CPU 或 unbound 选择 pwq，返回该 pwq 池的活跃链表是否非空，供 flush/内存回收路径参考。
 // 名称：workqueue_congested
 // 地址：0xc042a508
 // 组件：Linux

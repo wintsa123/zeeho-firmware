@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、fileno 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __errno_location、FUN_0004ea3c、fileno、isatty，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004ea80
 // 地址：0x4ea80
 // 组件：libnl-route-3.so.200.26.0

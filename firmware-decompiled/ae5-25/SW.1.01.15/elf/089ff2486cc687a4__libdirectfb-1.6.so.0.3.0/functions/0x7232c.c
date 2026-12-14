@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、direct_strcasecmp 的调用。
+// 功能：实现 dfb_config_parse_pixelformat：解析输入并执行相应处理流程；调用 strlen、direct_strcasecmp、direct_strncasecmp，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：dfb_config_parse_pixelformat
 // 地址：0x7232c
 // 组件：libdirectfb-1.6.so.0.3.0

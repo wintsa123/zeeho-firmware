@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halbtcoutsrc_GetBtReg_with_status 的调用。
+// 功能：实现 halbtcoutsrc_GetBtReg：查询、读取或获取所需数据；调用 halbtcoutsrc_GetBtReg_with_status，根据条件分支处理，返回处理结果。
 // 名称：halbtcoutsrc_GetBtReg
 // 地址：0xaafc8
 // 组件：8821cs.ko

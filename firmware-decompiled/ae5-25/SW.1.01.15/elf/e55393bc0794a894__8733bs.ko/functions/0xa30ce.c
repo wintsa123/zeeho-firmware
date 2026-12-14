@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dump_tx_power_idx_title、dump_tx_power_idx_by_path_rs 的调用。
+// 功能：实现 dump_tx_power_idx：输出日志或调试信息；调用 dump_tx_power_idx_title、dump_tx_power_idx_by_path_rs，包含循环遍历。
 // 名称：dump_tx_power_idx
 // 地址：0xa30ce
 // 组件：8733bs.ko

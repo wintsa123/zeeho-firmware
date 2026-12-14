@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：Qt 原子计数加一：在独占访问下读取 int 并加 1，返回新值是否非零。
 // 名称：ref<int>
 // 地址：0x41f97dbc
 // 组件：libappframework.so.1.0.0

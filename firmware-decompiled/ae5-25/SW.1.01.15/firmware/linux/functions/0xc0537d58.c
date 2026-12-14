@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：初始化 scatterlist 页迭代器：设置起始 sg 与偏移并标记完成状态
 // 名称：__sg_page_iter_start
 // 地址：0xc0537d58
 // 组件：Linux

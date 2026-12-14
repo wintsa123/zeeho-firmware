@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：fork 完成后的 cgroup 处理：关中断将新 task 挂入父任务所在 css_set（css_set_move_task），再按掩码逐子系统调用 post_fork 回调。
 // 名称：cgroup_post_fork
 // 地址：0xc045b07c
 // 组件：Linux

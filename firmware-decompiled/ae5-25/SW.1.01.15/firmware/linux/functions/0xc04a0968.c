@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、prepend_name 的调用。
+// 功能：__dentry_path 的内部实现：从 dentry 沿 d_parent 向上，用 prepend_name 把名字拼入给定缓冲，遇到根或缓冲不足时停止；返回路径起始指针。
 // 名称：__dentry_path.part.0
 // 地址：0xc04a0968
 // 组件：Linux

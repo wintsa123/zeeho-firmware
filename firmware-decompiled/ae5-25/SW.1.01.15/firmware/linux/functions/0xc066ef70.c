@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __parse_nl_addr、__alloc_skb 的调用。
+// 功能：处理 tcp_metrics GET 命令：解析请求键并查找条目，分配应答 skb 填充地址与度量属性后通过 netlink_unicast 返回。
 // 名称：tcp_metrics_nl_cmd_get
 // 地址：0xc066ef70
 // 组件：Linux

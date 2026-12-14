@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、QMessageLogger::debug 的调用。
+// 功能：按名卸载活动实例：活动存在、模块信息存在且 ActivityOnOff 为 false 时，从活动哈希移除该活动、从加载器映射取出并 unload 插件；ActivityOnOff 为 true 时返回 -1，其余失败记录错误并返回 0。
 // 名称：unloadActivityInstanceByName
 // 地址：0x41f9f6e4
 // 组件：libappframework.so.1.0.0

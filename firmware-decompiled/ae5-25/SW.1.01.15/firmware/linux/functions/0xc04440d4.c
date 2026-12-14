@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __next_timer_interrupt 的调用。
+// 功能：收集所有已到期定时器并推进 base->clk/next_expiry，返回需处理的软中断标志
 // 名称：collect_expired_timers
 // 地址：0xc04440d4
 // 组件：Linux

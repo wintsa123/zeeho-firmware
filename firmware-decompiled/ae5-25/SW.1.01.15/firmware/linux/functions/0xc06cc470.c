@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nf_unregister_queue_handler、remove_proc_entry 的调用。
+// 功能：退出 nfnetlink_queue net 命名空间：调用 nf_unregister_queue_handler 注销队列处理程序，并删除 /proc/net/nfnetlink_queue 条目。
 // 名称：nfnl_queue_net_exit
 // 地址：0xc06cc470
 // 组件：Linux

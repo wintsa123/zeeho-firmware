@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、ptrace_may_access 的调用。
+// 功能：proc_fd_access_allowed：/proc/pid/fd 访问权限检查；get_pid_task 获取目标任务后调用 ptrace_may_access(task, PTRACE_MODE_READ_FSCREDS|PTRACE_MODE_ATTACH_REALCREDS) 判断是否允许访问，返回检查结果并释放 task 引用。
 // 名称：proc_fd_access_allowed
 // 地址：0xc04c4124
 // 组件：Linux

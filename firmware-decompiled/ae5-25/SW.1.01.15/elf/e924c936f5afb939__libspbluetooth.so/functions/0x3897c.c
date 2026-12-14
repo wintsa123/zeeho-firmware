@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SPBlueToothImpl::getCallbackObject、__dynamic_cast 的调用。
+// 功能：实现 BTPhoneCbk：处理相关业务逻辑；调用 spbt::BlueToothCallback::BTPhoneCbk、SPBlueToothImpl::getCallbackObject、__dynamic_cast、__android_log_print，使用字符串 "BlueToothCallbackImpl"，根据条件分支处理，包含循环遍历。
 // 名称：BTPhoneCbk
 // 地址：0x3897c
 // 组件：libspbluetooth.so

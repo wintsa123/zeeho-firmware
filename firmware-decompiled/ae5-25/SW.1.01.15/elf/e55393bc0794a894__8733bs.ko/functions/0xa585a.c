@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_get_current_tx_sgi 的调用。
+// 功能：实现 dump_sta_info：输出日志或调试信息；调用 printk、d、rtw_get_current_tx_sgi、rtw_get_current_tx_rate、s，使用字符串 "%s%sRTW: ============ STA [%02x:%02x:%02x:%02…"，根据条件分支处理，读写参数对象字段。
 // 名称：dump_sta_info
 // 地址：0xa585a
 // 组件：8733bs.ko

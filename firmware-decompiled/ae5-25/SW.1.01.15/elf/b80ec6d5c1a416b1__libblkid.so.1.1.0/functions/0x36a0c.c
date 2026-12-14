@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strrchr、__isoc99_sscanf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00034514、FUN_00035004、strrchr、__isoc99_sscanf，使用字符串 "device"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00036a0c
 // 地址：0x36a0c
 // 组件：libblkid.so.1.1.0

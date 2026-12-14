@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、__aeabi_uidiv 的调用。
+// 功能：创建 SETTINGS 帧：检查设置数量不超过帧大小上限，分配设置条目数乘 6 字节的负载并逐项写入 16 位设置 ID 与 32 位值，支持 ACK 标志
 // 名称：aws_h2_frame_new_settings
 // 地址：0x43f77c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：创建并初始化 inet6_dev：分配结构、初始化组播/定时器/SNMP/随机 IID，生成链路本地地址并注册 sysctl，最后挂入网络命名空间设备链表。
 // 名称：ipv6_add_dev
 // 地址：0xc069ee9c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41aee1ba、FUN_41aee186。
+// 功能：实现 operator>>：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、FUN_41aee1ba、FUN_41aee186、FUN_41b9a5da、FUN_41b9a60a，包含循环遍历，返回处理结果。
 // 名称：operator>>
 // 地址：0x41b99fd0
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 SSL_free：清理、释放相关资源或注销对象；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、X509_VERIFY_PARAM_free、OPENSSL_sk_pop_free，操作全局量 DAT_00032fb9，根据条件分支处理，包含循环遍历。
 // 名称：SSL_free
 // 地址：0x362b8
 // 组件：libssl.so.1.1

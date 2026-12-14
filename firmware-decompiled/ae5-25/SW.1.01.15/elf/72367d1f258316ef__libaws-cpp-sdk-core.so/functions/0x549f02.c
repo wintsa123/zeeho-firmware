@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_left_trim_pred 的调用。
+// 功能：去除 profile 行首空白并判断剩余内容是否为空；入参 param_1，返回布尔判断结果。
 // 名称：FUN_00549f02
 // 地址：0x549f02
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timer_start、FLOW_Choke 的调用。
+// 功能：实现 CID_ConfigTimerStart：初始化、分配或创建对象并建立所需关联；调用 timer_start、FLOW_Choke、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CID_ConfigTimerStart
 // 地址：0x2729c0
 // 组件：libGbtsTask.so

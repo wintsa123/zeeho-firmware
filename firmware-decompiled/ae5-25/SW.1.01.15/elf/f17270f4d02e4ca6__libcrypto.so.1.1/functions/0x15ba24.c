@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_THREAD_write_lock、X509_OBJECT_retrieve_by_subject 的调用。
+// 功能：实现 X509_STORE_CTX_get_by_subject：设置、写入或发送数据；调用 CRYPTO_THREAD_write_lock、X509_OBJECT_retrieve_by_subject、CRYPTO_THREAD_unlock、OPENSSL_sk_num、OPENSSL_sk_value，操作全局量 LAB_0015ba5e，根据条件分支处理，包含循环遍历。
 // 名称：X509_STORE_CTX_get_by_subject
 // 地址：0x15ba24
 // 组件：libcrypto.so.1.1

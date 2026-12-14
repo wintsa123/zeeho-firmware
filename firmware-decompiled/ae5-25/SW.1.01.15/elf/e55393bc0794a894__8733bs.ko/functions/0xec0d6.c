@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_set_bb_dbg_port、phydm_get_bb_dbg_port_val 的调用。
+// 功能：实现 phydm_stop_ic_trx：清理、释放相关资源或注销对象；调用 phydm_set_bb_dbg_port、phydm_get_bb_dbg_port_val、printk、phydm_release_bb_dbg_port、ODM_delay_ms，使用字符串 "%s%sRTW: [PHYDM] Stop trx wait for (%d) times…"，并访问全局量 LAB_000ec1e6，根据条件分支处理。
 // 名称：phydm_stop_ic_trx
 // 地址：0xec0d6
 // 组件：8733bs.ko

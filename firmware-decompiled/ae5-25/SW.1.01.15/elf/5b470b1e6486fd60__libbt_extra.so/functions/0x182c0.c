@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 zeros、BT_GL_MutexDelete 的调用。
+// 功能：实现 PlcDeinit：清理、释放相关资源或注销对象；调用 FUN_00018124、zeros、FUN_00018164、BT_GL_MutexDelete、logsystem_get_level，使用字符串 "[Bt_Stack][btaud_cplc]hfuPlc Mutex deleted fa…"，根据条件分支处理。
 // 名称：PlcDeinit
 // 地址：0x182c0
 // 组件：libbt_extra.so

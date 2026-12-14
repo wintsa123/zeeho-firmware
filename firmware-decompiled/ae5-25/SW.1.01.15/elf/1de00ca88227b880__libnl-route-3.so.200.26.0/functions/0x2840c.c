@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_object_get、nl_addr_clone 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 nl_object_get、nl_addr_clone，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_0002840c
 // 地址：0x2840c
 // 组件：libnl-route-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、writev 的调用。
+// 功能：实现 _gfortran_runtime_error：输出日志或调试信息；调用 FUN_00023844、vsnprintf、writev、FUN_000238a0，使用字符串 "Fortran runtime error:"，根据条件分支处理。
 // 名称：_gfortran_runtime_error
 // 地址：0x23a54
 // 组件：libgfortran.so.5.0.0

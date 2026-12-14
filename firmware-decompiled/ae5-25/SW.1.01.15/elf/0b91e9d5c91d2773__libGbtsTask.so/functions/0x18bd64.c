@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
+// 功能：实现 CsrBtScNotifyUpperBondIndSimple：处理相关业务逻辑；调用 block、CsrPmemAlloc、CsrSchedMessagePut、tbdaddr_copy_from_bd_addr、__stack_chk_fail，操作全局量 LAB_000dfd6c、LAB_0018bd58，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScNotifyUpperBondIndSimple
 // 地址：0x18bd64
 // 组件：libGbtsTask.so

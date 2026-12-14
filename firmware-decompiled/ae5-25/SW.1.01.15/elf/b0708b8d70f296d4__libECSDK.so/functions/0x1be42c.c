@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 CRYPTO_get_locked_mem_functions：查询、读取或获取所需数据；操作全局量 DAT_00362828、DAT_00362814，根据条件分支处理，使用常量 0x1be1e1。
 // 名称：CRYPTO_get_locked_mem_functions
 // 地址：0x1be42c
 // 组件：libECSDK.so

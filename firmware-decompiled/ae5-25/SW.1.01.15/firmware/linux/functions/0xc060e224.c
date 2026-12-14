@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、seq_puts 的调用。
+// 功能：打印一条 binder transaction 的调试信息：源/目标 pid、code、flags、priority、buffer 大小及 buffer 状态。
 // 名称：print_binder_transaction
 // 地址：0xc060e224
 // 组件：Linux

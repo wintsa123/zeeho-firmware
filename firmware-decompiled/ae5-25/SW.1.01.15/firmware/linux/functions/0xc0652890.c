@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 inet_peer 引用：原子递减引用计数，减到 0 时把 peer 加入待回收队列，由 GC 异步释放。
 // 名称：inet_putpeer
 // 地址：0xc0652890
 // 组件：Linux

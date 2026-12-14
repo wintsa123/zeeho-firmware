@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_sock_nested、inet_csk_listen_start 的调用。
+// 功能：实现 listen 系统调用：加锁检查套接字类型为 SOCK_STREAM 且处于未连接状态，调用 inet_csk_listen_start 启动监听并保存 backlog，失败返回 -EINVAL。
 // 名称：inet_listen
 // 地址：0xc0679f80
 // 组件：Linux

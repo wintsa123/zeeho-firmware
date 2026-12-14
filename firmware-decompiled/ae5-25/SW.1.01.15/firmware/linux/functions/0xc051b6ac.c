@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：更新完成请求的块 I/O 统计：对开启统计且非 flush 的请求，按数据方向把完成字节数累计到磁盘和分区的 sectors 计数。
 // 名称：blk_account_io_completion
 // 地址：0xc051b6ac
 // 组件：Linux

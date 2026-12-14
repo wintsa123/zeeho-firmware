@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：获取本机号码接口的占位实现，仅打印 [IF] 日志并返回 0。
 // 名称：BTPhoneMgr_getPhoneLocalNumber
 // 地址：0x36c18
 // 组件：libbt-ipc.so

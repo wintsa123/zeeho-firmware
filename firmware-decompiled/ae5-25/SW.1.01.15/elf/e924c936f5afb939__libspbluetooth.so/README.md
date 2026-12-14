@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 914 · 未确认 609 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 19 · 已解释 0 · 剩余疑点 19
+正文 914 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 19 · 已解释 0 · 剩余疑点 19
 
 原件路径 `filesystems/spsdk/lib/libspbluetooth.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · readyToRun、onAsBinder。以下功能依据静态注释推断。
+共享库 · bleStopAdv、bleStartAdvScanResponse、bleStartAdvEx。以下功能依据静态注释推断。
 
-- [0x2cc9c](functions/0x2cc9c.c) 直接返回常量 0。
-- [0x2cca0](functions/0x2cca0.c) BpInterface：处理 AsBinder 事件。
-- [0x2cca4](functions/0x2cca4.c) BnInterface：处理 AsBinder 事件。
+- [0x2cce8](functions/0x2cce8.c) 实现 bleStopAdv：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::bleStopAdv、\_\_android\_log\_print，使用字符串 "SPBlueTooth"，返回处理结果。
+- [0x2cd20](functions/0x2cd20.c) 实现 bleStartAdvScanResponse：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::bleStartAdvScanResponse、\_\_android\_log\_print，使用字符串 "SPBlueTooth"，返回处理结果。
+- [0x2cd58](functions/0x2cd58.c) 实现 bleStartAdvEx：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::bleStartAdvEx、\_\_android\_log\_print，使用字符串 "SPBlueTooth"，返回处理结果。
 
 ## 调用线索
 

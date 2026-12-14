@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 4 写入 piVar25 偏移 0x13 处的操作。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_00030f4a、FUN_00015dd8、FUN_0002ae24、FUN_0003319e、FUN_00033132，使用字符串 "mDNSCoreReceiveResponse: Setting aware for %#…"，并访问全局量 LAB_0001f9fa，根据条件分支处理。
 // 名称：FUN_0001f75c
 // 地址：0x1f75c
 // 组件：mdnsd

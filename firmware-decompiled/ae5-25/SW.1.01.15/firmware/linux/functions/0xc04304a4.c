@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable、create_new_namespaces 的调用。
+// 功能：取消命名空间共享：检查目标 namespace 的创建权限，调用 create_new_namespaces 生成包含副本的 new_nsproxy，成功后交给调用者切换。
 // 名称：unshare_nsproxy_namespaces
 // 地址：0xc04304a4
 // 组件：Linux

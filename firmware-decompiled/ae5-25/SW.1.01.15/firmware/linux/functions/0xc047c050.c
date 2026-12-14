@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pte_alloc、HintPreloadData 的调用。
+// 功能：缺页路径安装 PTE：取得 pte 锁并确认 pte_none，按 vma->vm_page_prot 与写权限设置 PTE、更新 rss/页表统计并通知 mmu notifier，返回 0 或错误。
 // 名称：alloc_set_pte
 // 地址：0xc047c050
 // 组件：Linux

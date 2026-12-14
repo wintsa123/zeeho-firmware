@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2nClientHello 获取支持的组列表；入参 param_1、param_2、param_3、param_4，主要调用 FUN_0053026c、FUN_00481ea4、FUN_0052042c、FUN_004fbab4，返回处理结果。
 // 名称：s2n_client_hello_get_supported_groups
 // 地址：0x531b44
 // 组件：libaws-cpp-sdk-core.so

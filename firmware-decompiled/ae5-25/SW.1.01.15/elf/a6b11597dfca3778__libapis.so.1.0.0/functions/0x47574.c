@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、audio::SPAudioSetting::createVolume 的调用。
+// 功能：读取指定输入音源的左右声道增益（float）：校验输出指针与 AudioTag 范围（5..7）后调用 Volume 虚表 +0x58。
 // 名称：getInputgain
 // 地址：0x47574
 // 组件：libapis.so.1.0.0

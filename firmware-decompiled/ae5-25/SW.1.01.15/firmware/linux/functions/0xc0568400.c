@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：随机设备 poll 实现：向 poll_table 注册读写等待队列，按熵计数返回 POLLIN/POLLRDNORM 或 POLLOUT 掩码。
 // 名称：random_poll
 // 地址：0xc0568400
 // 组件：Linux

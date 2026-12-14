@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_new、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 BN_CTX_new、ERR_put_error、BN_CTX_start、BN_CTX_get、BN_GF2m_mod_arr，使用字符串 "crypto/ec/ec2_smpl.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000c473c
 // 地址：0xc473c
 // 组件：libcrypto.so.1.1

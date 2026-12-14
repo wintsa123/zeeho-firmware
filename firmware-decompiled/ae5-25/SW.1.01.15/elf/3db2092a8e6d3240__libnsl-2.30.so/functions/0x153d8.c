@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dcgettext、fputs 的调用。
+// 功能：实现 nis_print_link：输出日志或调试信息；调用 __dcgettext、fputs、FUN_00014cec、printf，使用字符串 "zotypes"。
 // 名称：nis_print_link
 // 地址：0x153d8
 // 组件：libnsl-2.30.so

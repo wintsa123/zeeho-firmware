@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、close 的调用。
+// 功能：实现 socket_on_spp_disconnected：处理相关业务逻辑；调用 ap_is_log_enable、get_log_level、__android_log_print、close、__stack_chk_fail，使用字符串 "spp disconnected %d,close socket "，并访问全局量 DAT_00486248，根据条件分支处理。
 // 名称：socket_on_spp_disconnected
 // 地址：0x2bbbd8
 // 组件：libGbtsTask.so

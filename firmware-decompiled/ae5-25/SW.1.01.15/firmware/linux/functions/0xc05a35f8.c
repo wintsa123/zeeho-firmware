@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _clear_bit、unregister_cdrom 的调用。
+// 功能：释放 scsi_cd 引用：清除注册位，调用 unregister_cdrom 注销光盘设备，释放磁盘并 kfree 结构。
 // 名称：sr_kref_release
 // 地址：0xc05a35f8
 // 组件：Linux

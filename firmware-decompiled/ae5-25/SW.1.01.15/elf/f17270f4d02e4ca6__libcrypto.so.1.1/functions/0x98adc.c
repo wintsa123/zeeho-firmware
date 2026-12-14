@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 CAST_decrypt：处理相关业务逻辑；操作全局量 DAT_0017e1b8、DAT_0017ddb8，根据条件分支处理，使用常量 0xffff、0xffffff。
 // 名称：CAST_decrypt
 // 地址：0x98adc
 // 组件：libcrypto.so.1.1

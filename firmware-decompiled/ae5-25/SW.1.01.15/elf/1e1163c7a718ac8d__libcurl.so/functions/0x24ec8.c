@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 curl_unescape：处理相关业务逻辑；操作全局量 LAB_000177f0。
 // 名称：curl_unescape
 // 地址：0x24ec8
 // 组件：libcurl.so

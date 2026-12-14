@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、popen 的调用。
+// 功能：执行系统命令（popen/fgets 风格）并收集标准输出为字符串，用于获取 OS 版本信息。
 // 名称：GetSysCommandOutput[abi:cxx11]
 // 地址：0x38bbf8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：校验并复制 RSS 重定向表：从用户态拷入数组，逐项检查索引小于 dev->real_num_rx_queues（或允许的特殊值），越界返回错误。
 // 名称：ethtool_copy_validate_indir
 // 地址：0xc062b664
 // 组件：Linux

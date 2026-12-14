@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：RTC 字符设备 poll：把等待队列注册到 poll_table，若 rtc->irq_data 存在则返回 POLLIN|POLLRDNORM，否则返回 0。
 // 名称：rtc_dev_poll
 // 地址：0xc05ea7f0
 // 组件：Linux

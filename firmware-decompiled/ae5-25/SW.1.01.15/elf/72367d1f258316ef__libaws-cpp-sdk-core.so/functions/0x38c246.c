@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetLength 的调用。
+// 功能：按 3 字节一组计算 Base64 编码后的字符数（含填充），给出输出缓冲区长度。
 // 名称：CalculateBase64EncodedLength
 // 地址：0x38c246
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create 的调用。
+// 功能：创建 idr_layer_cache slab 缓存，为 IDR 树节点分配提供内存池，并配置 RCU 释放回调。
 // 名称：idr_init_cache
 // 地址：0xc07e98ec
 // 组件：Linux

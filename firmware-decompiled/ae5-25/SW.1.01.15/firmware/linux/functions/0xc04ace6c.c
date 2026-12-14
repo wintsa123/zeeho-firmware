@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iov_iter_pipe、iov_iter_get_pages_alloc 的调用。
+// 功能：默认文件 splice_read 实现：在 pipe 上准备 iov_iter，取得用户/页缓存页并组织成 bvec 描述后调用 vfs_readv 把文件数据读入这些页，读到的字节数累加到 sd->pos；跳过页首 offset，释放临时页引用并 kvfree 页指针数组，返回读取字节数。
 // 名称：default_file_splice_read
 // 地址：0xc04ace6c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 iVar4 偏移 4 处的操作。
+// 功能：实现 curl_multi_add_handle：解析输入并执行相应处理流程；调用 FUN_000350f0、FUN_00039c60、FUN_000391a8、FUN_00042e04、FUN_00042e2c，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：curl_multi_add_handle
 // 地址：0x39dbc
 // 组件：libcurl.so

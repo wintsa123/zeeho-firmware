@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *local_24[0] 分派处理分支。
+// 功能：实现 HfGetAtToken：查询、读取或获取所需数据；调用 FUN_001219fc、__stack_chk_fail，使用字符串 "ERROR"，并访问全局量 DAT_003095e4，按多分支选择处理路径。
 // 名称：HfGetAtToken
 // 地址：0x121a88
 // 组件：libGbtsTask.so

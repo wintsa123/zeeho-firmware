@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _lambda、unique_ptr 的调用。
+// 功能：构造 NoopTelemetryProvider：创建共享 NoopTracer/NoopMeter，并把两个空 lambda 装入 init/shutdown 回调槽。
 // 名称：CreateProvider
 // 地址：0x3a3f34
 // 组件：libaws-cpp-sdk-core.so

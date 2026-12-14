@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_aws_allocator、__assert_fail 的调用。
+// 功能：初始化监控系统：安装默认工厂并遍历工厂列表创建全局 MonitoringInterface 实例集合
 // 名称：InitMonitoring
 // 地址：0x33aa94
 // 组件：libaws-cpp-sdk-core.so

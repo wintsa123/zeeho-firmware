@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_secmicappendbyte 的调用。
+// 功能：实现 rtw_secgetmic：处理相关业务逻辑；调用 rtw_secmicappendbyte，包含循环遍历，读写参数对象字段。
 // 名称：rtw_secgetmic
 // 地址：0x155e8
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：读取IPV6_RECVPATHMTU控制信息：从套接字错误队列取路径MTU消息，拷贝mtu与地址并通过put_cmsg返回用户。
 // 名称：ipv6_recv_rxpmtu
 // 地址：0xc06b8e1c
 // 组件：Linux

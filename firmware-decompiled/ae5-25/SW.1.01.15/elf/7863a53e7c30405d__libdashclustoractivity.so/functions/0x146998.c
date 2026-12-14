@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromStdString、QString::QString 的调用。
+// 功能：BCM 版本更新槽：把字节向量转 QString，非空时写 persist.sys.versionbcm 版本属性。
 // 名称：slot_VERSION_BCM
 // 地址：0x146998
 // 组件：libdashclustoractivity.so

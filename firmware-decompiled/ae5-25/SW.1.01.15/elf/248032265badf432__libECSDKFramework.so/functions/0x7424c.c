@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 type、__aeabi_l2f 的调用。
+// 功能：Json::Value::asFloat：将 null、整数、无符号整数、double、布尔转换为 float；其他类型抛出 "Value is not convertible to float."。
 // 名称：asFloat
 // 地址：0x7424c
 // 组件：libECSDKFramework.so

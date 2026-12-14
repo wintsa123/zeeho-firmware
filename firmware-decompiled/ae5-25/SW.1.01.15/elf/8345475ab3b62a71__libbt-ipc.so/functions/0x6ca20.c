@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_can_send_prepared_packet_now、l2cap_get_outgoing_buffer 的调用。
+// 功能：发送预置的 RFCOMM UIH 数据帧：按 CID 查信道、校验信用与长度、写地址/控制/长度与 FCS 后调用 l2cap_send_prepared 并扣减信用。
 // 名称：rfcomm_send_prepared
 // 地址：0x6ca20
 // 组件：libbt-ipc.so

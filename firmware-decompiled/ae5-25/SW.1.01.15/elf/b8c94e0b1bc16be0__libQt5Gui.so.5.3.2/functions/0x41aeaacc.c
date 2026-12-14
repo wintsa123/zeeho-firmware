@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0x58 处的函数指针间接调用。
+// 功能：实现 isVisible：检查条件或比较数据并返回判断结果；调用 QInputMethod::isVisible、FUN_41aea964，根据条件分支处理，返回处理结果，反编译提示：通过 *piVar1 + 0x58 处的函数指针间接调用。
 // 名称：isVisible
 // 地址：0x41aeaacc
 // 组件：libQt5Gui.so.5.3.2

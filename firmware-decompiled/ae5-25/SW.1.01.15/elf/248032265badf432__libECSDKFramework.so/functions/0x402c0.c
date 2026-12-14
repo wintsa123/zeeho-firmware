@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：初始化 shared_ptr 事件 deque 的页指针数组和起始缓冲区。
 // 名称：_M_initialize_map
 // 地址：0x402c0
 // 组件：libECSDKFramework.so

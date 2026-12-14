@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_free 的调用。
+// 功能：删除一条 ashmem 区间记录：从所属 area 的区间链表摘除，未固定时同步移出全局 unpinned 链表并更新内存统计，然后释放对象。
 // 名称：range_del
 // 地址：0xc060cf18
 // 组件：Linux

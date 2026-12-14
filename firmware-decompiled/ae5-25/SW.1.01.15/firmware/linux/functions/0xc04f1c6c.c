@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs2_clear_oldest_dirty_seq 的调用。
+// 功能：块变为脏/被回收处理：清最老脏块记录并把块状态置为 collecting/erasing，按需擦除并校验擦除结果，成功后置为空闲块(0x30)、更新空闲计数与 chunk 位图；擦除失败则标记坏块并写入失败标记。
 // 名称：yaffs_block_became_dirty
 // 地址：0xc04f1c6c
 // 组件：Linux

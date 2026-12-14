@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_create_and_add 的调用。
+// 功能：在 sysfs 下创建 mm kobject 并注册内存管理属性组，供用户查看内存管理相关统计参数。
 // 名称：mm_sysfs_init
 // 地址：0xc07e56c8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_get_bb_reg 的调用。
+// 功能：实现 phydm_fa_cnt_statistics_ac：处理相关业务逻辑；调用 odm_get_bb_reg，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_fa_cnt_statistics_ac
 // 地址：0xd6ce4
 // 组件：8821cs.ko

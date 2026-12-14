@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strdup、getcwd 的调用。
+// 功能：实现 os_rel2abs_path：处理相关业务逻辑；调用 strdup、malloc、getcwd、strlen、memcpy，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：os_rel2abs_path
 // 地址：0x1ab4c
 // 组件：libwpa_cli.so

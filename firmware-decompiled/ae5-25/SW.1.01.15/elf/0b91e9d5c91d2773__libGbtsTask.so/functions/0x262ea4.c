@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_by_handle、dm_acl_callback_closed 的调用。
+// 功能：实现 dm_acl_hci_disconnect_failure：清理、释放相关资源或注销对象；调用 dm_acl_find_by_handle、dm_acl_callback_closed、FUN_00262668、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：dm_acl_hci_disconnect_failure
 // 地址：0x262ea4
 // 组件：libGbtsTask.so

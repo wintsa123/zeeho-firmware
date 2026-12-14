@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：symbol_put_addr 的错误分支：通过 software_udf 触发非法指令异常终止执行，不返回调用者。
 // 名称：symbol_put_addr.part.0
 // 地址：0xc0452c3c
 // 组件：Linux

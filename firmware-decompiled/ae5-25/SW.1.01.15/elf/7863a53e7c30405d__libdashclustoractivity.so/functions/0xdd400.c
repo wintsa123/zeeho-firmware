@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：PasswordUL::slot_longClick(KeyDelegate::KeyOpt)：按键长按槽；按参数打印 Up/Down/Left/Right 调试日志（Left 额外调用 shutDown(this)），随后若当前状态对象 this+0x1e0 的 vtable+0xc（状态号）不等于 5 则 resetTimerShutDown 重启动超时计时。
 // 名称：slot_longClick
 // 地址：0xdd400
 // 组件：libdashclustoractivity.so

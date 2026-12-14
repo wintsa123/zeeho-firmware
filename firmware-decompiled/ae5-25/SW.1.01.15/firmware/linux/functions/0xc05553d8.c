@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isig、start_tty 的调用。
+// 功能：处理信号字符（VINTR/VQUIT/VSUSP）：调用 isig 发送信号，按 flags 走 echo_char+commit_echoes 或 process_echoes 回显路径
 // 名称：n_tty_receive_signal_char
 // 地址：0xc05553d8
 // 组件：Linux

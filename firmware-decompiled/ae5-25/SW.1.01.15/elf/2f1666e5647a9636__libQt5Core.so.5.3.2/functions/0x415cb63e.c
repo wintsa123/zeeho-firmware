@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_415ca3f8、FUN_415ca9f4。
+// 功能：实现 inherits：处理相关业务逻辑；调用 QMimeType::inherits、FUN_415ca3f8、FUN_415ca9f4，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：inherits
 // 地址：0x415cb63e
 // 组件：libQt5Core.so.5.3.2

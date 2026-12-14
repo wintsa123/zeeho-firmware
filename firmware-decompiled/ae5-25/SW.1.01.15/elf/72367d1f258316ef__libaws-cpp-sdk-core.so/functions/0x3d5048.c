@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：带分配器的未初始化拷贝：把源区间（元素 Aws::Utils::Threading::ThreadTask*，可能是 move_iterator）逐元素用 Aws::Utils::Threading::ThreadTask* 构造到目标 Aws::Utils::Threading::ThreadTask** 指向的存储，返回尾指针。
 // 名称：__uninitialized_copy_a<std::move_iterator<Aws::Utils::Threading::ThreadTask**>,Aws::Utils::Threading::ThreadTask**,Aws::Utils::Threading::ThreadTask*>
 // 地址：0x3d5048
 // 组件：libaws-cpp-sdk-core.so

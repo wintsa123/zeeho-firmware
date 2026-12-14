@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_filter_uncharge、sock_disable_timestamp 的调用。
+// 功能：socket 第二段析构：调用 sk_destruct 回调、释放封包过滤器和时间戳、释放 dst/skb/文件/cred/pid 等资源，最后清理协议模块引用。
 // 名称：__sk_destruct
 // 地址：0xc06187c8
 // 组件：Linux

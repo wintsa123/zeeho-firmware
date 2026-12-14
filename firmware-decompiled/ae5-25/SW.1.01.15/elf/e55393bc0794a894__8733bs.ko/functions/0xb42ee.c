@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 rtw_sdio_multi_state == 0。
+// 功能：实现 ex_hal_sdio_multi_if_bus_available：处理相关业务逻辑；返回处理结果。
 // 名称：ex_hal_sdio_multi_if_bus_available
 // 地址：0xb42ee
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_copy_datagram_from_iter、iov_iter_get_pages 的调用。
+// 功能：把用户态迭代器数据以零拷贝页方式挂到 skb 分片：线性部分用 skb_copy_datagram_from_iter 复制，其余用 iov_iter_get_pages 取页并填写分片，必要时推进迭代器；失败返回 -EFAULT。
 // 名称：zerocopy_sg_from_iter
 // 地址：0xc0620a80
 // 组件：Linux

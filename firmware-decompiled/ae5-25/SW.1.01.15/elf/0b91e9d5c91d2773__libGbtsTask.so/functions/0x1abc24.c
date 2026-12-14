@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrBtCmPropgateEvent 的调用。
+// 功能：实现 CsrBtCmL2caDataWriteCfmHandler：设置、写入或发送数据；调用 CsrCmnListSearch、FUN_001ab770、CsrBtCmPropgateEvent、CsrBtCmDataBufferEmptyCfmSend、__stack_chk_fail，操作全局量 LAB_001abcaa，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmL2caDataWriteCfmHandler
 // 地址：0x1abc24
 // 组件：libGbtsTask.so

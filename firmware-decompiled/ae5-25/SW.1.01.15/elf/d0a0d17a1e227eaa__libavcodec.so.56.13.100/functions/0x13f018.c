@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、LZCOUNT 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcpy、FUN_0013e310、LZCOUNT、av_log，使用字符串 "illegal long ref in memory management control…"，并访问全局量 LAB_0013f23c，根据条件分支处理。
 // 名称：FUN_0013f018
 // 地址：0x13f018
 // 组件：libavcodec.so.56.13.100

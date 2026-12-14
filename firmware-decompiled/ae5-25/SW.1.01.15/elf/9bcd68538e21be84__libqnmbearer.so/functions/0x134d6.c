@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、QDBusAbstractInterface::asyncCall 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_00015fca、FUN_00015fe0、QVariant::QVariant、FUN_00016114、QDBusAbstractInterface::asyncCall，使用字符串 "ActivateConnection"，读写参数对象字段。
 // 名称：FUN_000134d6
 // 地址：0x134d6
 // 组件：libqnmbearer.so

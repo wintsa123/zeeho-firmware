@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 IDEA_options：处理相关业务逻辑；调用 idea，使用字符串 "idea(int)"，返回处理结果。
 // 名称：IDEA_options
 // 地址：0x112c94
 // 组件：libcrypto.so.1.1

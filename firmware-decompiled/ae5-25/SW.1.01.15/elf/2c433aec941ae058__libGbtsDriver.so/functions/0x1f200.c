@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_goc_dir、strcmp 的调用。
+// 功能：实现 file_access_check：检查条件或比较数据并返回判断结果；调用 driver_get_goc_dir、strcmp、driver_get_log_level、fprintf、fopen，使用字符串 "[GOC-D] start check file%s"，并访问全局量 LAB_0001f20c，根据条件分支处理。
 // 名称：file_access_check
 // 地址：0x1f200
 // 组件：libGbtsDriver.so

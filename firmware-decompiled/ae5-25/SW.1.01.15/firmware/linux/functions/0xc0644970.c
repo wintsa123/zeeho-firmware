@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、kfree 的调用。
+// 功能：初始化 u32 过滤器：分配 tc_u_proto，创建或复用根 hnode 并生成新 hnode ID，把 proto 挂到 hnode 链表，设置当前 hnode 指针并返回 0。
 // 名称：u32_init
 // 地址：0xc0644970
 // 组件：Linux

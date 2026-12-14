@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：执行一次 netlink dump：持 cb_mutex 检查会话状态，分配 skb 并回调 cb->dump 生成下一批消息，写入 NLMSG_DONE 或继续标记后通过 __netlink_sendskb 发送，结束时释放回调与模块。
 // 名称：netlink_dump
 // 地址：0xc0646d64
 // 组件：Linux

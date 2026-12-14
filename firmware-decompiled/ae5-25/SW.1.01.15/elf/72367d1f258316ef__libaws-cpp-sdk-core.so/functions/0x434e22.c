@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、memcpy 的调用。
+// 功能：分配 0x20 字节的 H2 选项/设置描述结构：清零后从父描述符复制 8 字节，并依次保存 param_3..param_6 四个字段
 // 名称：FUN_00434e22
 // 地址：0x434e22
 // 组件：libaws-cpp-sdk-core.so

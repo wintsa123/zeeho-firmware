@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、map_single 的调用。
+// 功能：把单个页面映射为 DMA 地址：页地址在设备可寻址范围时直接返回物理地址并设置设备地址，否则调用 map_single 走 SWIOTLB 反弹；失败时打印 'DMA: Random memory could be DMA accessed/written/read' 等错误并返回错误地址。
 // 名称：swiotlb_map_page
 // 地址：0xc0543700
 // 组件：Linux

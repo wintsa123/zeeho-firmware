@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ClassName_abi_cxx11_、google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 GenerateBuilder：处理相关业务逻辑；调用 google::protobuf::compiler::java::MessageGenerator::GenerateBuilder、ClassName_abi_cxx11_、google::protobuf::io::Printer::Print、newBuilder、create，使用字符串 "public static Builder newBuilder() { return B…"，根据条件分支处理，包含循环遍历。
 // 名称：GenerateBuilder
 // 地址：0x5df38
 // 组件：libprotoc.so.8.0.0

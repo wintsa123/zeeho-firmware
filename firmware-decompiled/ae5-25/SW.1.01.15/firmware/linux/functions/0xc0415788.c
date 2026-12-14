@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 total_used_in_cur_bank、printk 的调用。
+// 功能：查询分配器状态：输出/填充当前 bank 的总量、已用量与剩余量
 // 名称：dlMalloc_Status
 // 地址：0xc0415788
 // 组件：Linux

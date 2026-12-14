@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3 的调用。
+// 功能：由 fb_var_screeninfo 生成 fb_videomode：复制 xres、yres、pixclock、左右边距、上下边距、hsync/vsync 长度、sync 与 vmode 标志，refresh 置 0，mode 标志置 0x20（FB_MODE_IS_FROM_VAR）；若 pixclock 非 0，则按水平总像素数与垂直总行数（依标志对隔行/双扫描做折半/加倍修正）用 __udivsi3 计算刷新率并写入 refresh，分母为 0 时 refresh 保持 0。
 // 名称：fb_var_to_videomode
 // 地址：0xc054bf24
 // 组件：Linux

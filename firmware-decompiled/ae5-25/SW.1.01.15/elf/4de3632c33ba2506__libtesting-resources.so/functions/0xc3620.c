@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::c_str 的调用。
+// 功能：初始化测试框架的 char 版 main 参数解析：逐项识别并消费 gtest 标志、处理 --help 与 flagfile，处理 flagfile 参数，help 时输出 GoogleTest 用法说明。
 // 名称：ParseGoogleTestFlagsOnlyImpl<char>
 // 地址：0xc3620
 // 组件：libtesting-resources.so

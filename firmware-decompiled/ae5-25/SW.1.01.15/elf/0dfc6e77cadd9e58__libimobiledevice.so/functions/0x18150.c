@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_to_xml、debug_info_real 的调用。
+// 功能：实现 debug_plist_real：输出日志或调试信息；调用 plist_to_xml、debug_info_real、free，使用字符串 "printing %i bytes plist: %s"，根据条件分支处理。
 // 名称：debug_plist_real
 // 地址：0x18150
 // 组件：libimobiledevice.so

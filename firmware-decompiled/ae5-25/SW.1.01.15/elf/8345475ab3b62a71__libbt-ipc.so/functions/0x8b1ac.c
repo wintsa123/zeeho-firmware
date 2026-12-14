@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtc_available_read、memcpy 的调用。
+// 功能：从环形缓冲读取样本：按可读量截断并支持跨尾部分段拷贝或返回内部指针。
 // 名称：WebRtc_ReadBuffer
 // 地址：0x8b1ac
 // 组件：libbt-ipc.so

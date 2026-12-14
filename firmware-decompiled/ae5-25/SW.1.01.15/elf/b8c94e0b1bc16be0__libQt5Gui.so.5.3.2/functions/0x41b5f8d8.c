@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41ad6b32、FUN_41ade9a8。
+// 功能：实现 operator<<：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、FUN_41ad6b32、QBrush、FUN_41ade9a8、FUN_41ad6ecc，使用字符串 "QBrush("，并访问全局量 PTR_s_NoBrush_41beeab8，读写参数对象字段。
 // 名称：operator<<
 // 地址：0x41b5f8d8
 // 组件：libQt5Gui.so.5.3.2

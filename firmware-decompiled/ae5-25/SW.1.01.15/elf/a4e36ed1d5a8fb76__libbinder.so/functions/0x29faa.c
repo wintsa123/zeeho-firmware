@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::weakref_type::attemptIncStrong、android::RefBase::weakref_type::decWeak 的调用。
+// 功能：实现 reportOneDeath：处理相关业务逻辑；调用 android::BpBinder::reportOneDeath、android::RefBase::weakref_type::attemptIncStrong、wp<android::IBinder>::wp<android::BpBinder>、android::RefBase::weakref_type::decWeak、sp，根据条件分支处理，返回处理结果。
 // 名称：reportOneDeath
 // 地址：0x29faa
 // 组件：libbinder.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：检查 RSA 对象是否包含有效 EVP_PKEY
 // 名称：FUN_0047cee0
 // 地址：0x47cee0
 // 组件：libaws-cpp-sdk-core.so

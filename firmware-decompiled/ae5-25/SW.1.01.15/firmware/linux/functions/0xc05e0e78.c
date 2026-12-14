@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_printk、usb_interface_id 的调用。
+// 功能：ADB 功能绑定：保存 gadget 配置指针到附加数据，usb_interface_id 申请接口号写入 DAT_c082affa；记录日志并用 usb_ep_autoconfig_ss 为 IN/OUT 批量端点自动配置、写端点描述符，分配 ADB 设备结构和端点请求资源；失败时释放已分配请求/缓冲并打印失败信息，返回错误码。
 // 名称：adb_function_bind
 // 地址：0xc05e0e78
 // 组件：Linux

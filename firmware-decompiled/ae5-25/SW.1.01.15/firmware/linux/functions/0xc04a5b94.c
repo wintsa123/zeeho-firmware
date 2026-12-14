@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfs_kern_mount_part_0 的调用。
+// 功能：vfs_kern_mount：内核挂载文件系统封装，按类型 type、flags、name 与 data 调用主体完成挂载并返回 vfsmount 或错误指针。
 // 名称：vfs_kern_mount
 // 地址：0xc04a5b94
 // 组件：Linux

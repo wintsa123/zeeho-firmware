@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_THREAD_write_lock、OPENSSL_LH_retrieve 的调用。
+// 功能：实现 SSL_CTX_remove_session：清理、释放相关资源或注销对象；调用 CRYPTO_THREAD_write_lock、OPENSSL_LH_retrieve、OPENSSL_LH_delete、CRYPTO_THREAD_unlock、SSL_SESSION_free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：SSL_CTX_remove_session
 // 地址：0x39e78
 // 组件：libssl.so.1.1

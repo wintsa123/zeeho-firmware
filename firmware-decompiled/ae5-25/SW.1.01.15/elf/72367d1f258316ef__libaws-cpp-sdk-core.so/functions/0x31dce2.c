@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：清除 HttpClient 原子停止标志，恢复请求处理
 // 名称：EnableRequestProcessing
 // 地址：0x31dce2
 // 组件：libaws-cpp-sdk-core.so

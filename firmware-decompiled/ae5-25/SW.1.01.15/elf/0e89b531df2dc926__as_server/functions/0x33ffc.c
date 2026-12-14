@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 param_2 偏移 0x38 处的操作。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread_mutex_lock、FUN_0003a7c0、FUN_00038a1c、FUN_00033cf0、pthread_mutex_unlock，使用字符串 "<3>[%s %s %s %d] ERR:"，并访问全局量 DAT_0003e11c，根据条件分支处理。
 // 名称：FUN_00033ffc
 // 地址：0x33ffc
 // 组件：as_server

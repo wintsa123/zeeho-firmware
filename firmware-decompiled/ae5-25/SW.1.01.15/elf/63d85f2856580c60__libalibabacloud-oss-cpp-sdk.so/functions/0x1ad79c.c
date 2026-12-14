@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OssResumableBaseRequest::Bucket_abi_cxx11_、OssResumableBaseRequest::Key_abi_cxx11_ 的调用。
+// 功能：实现 ResumableDownloadObject：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssEncryptionClient::ResumableDownloadObject、OssResumableBaseRequest::Bucket_abi_cxx11_、OssResumableBaseRequest::Key_abi_cxx11_、HeadObjectRequest::HeadObjectRequest、OssResumableBaseRequest::RequestPa…
 // 名称：ResumableDownloadObject
 // 地址：0x1ad79c
 // 组件：libalibabacloud-oss-cpp-sdk.so

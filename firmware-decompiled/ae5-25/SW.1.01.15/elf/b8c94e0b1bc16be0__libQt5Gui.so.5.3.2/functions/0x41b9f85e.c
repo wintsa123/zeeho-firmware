@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDataStream::QDataStream、QDataStream::setByteOrder 的调用。
+// 功能：实现 exec：处理相关业务逻辑；调用 QRegion::exec、FUN_41ad6a76、QDataStream::QDataStream、QDataStream::setByteOrder、QRegion，按多分支选择处理路径，包含循环遍历，返回处理结果。
 // 名称：exec
 // 地址：0x41b9f85e
 // 组件：libQt5Gui.so.5.3.2

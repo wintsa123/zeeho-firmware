@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_lock、CRYPTO_THREADID_current 的调用。
+// 功能：实现 CRYPTO_mem_ctrl：处理相关业务逻辑；调用 CRYPTO_lock、CRYPTO_THREADID_current、CRYPTO_THREADID_cmp、CRYPTO_THREADID_cpy，使用字符串 "mem_dbg.c"，并访问全局量 DAT_0037273c，按多分支选择处理路径。
 // 名称：CRYPTO_mem_ctrl
 // 地址：0x1bea74
 // 组件：libECSDK.so

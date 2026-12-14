@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsEmpty、IsExpired 的调用。
+// 功能：判断 Bearer 令牌是否为空或已过期，任一条件成立返回真。
 // 名称：IsExpiredOrEmpty
 // 地址：0x3a521e
 // 组件：libaws-cpp-sdk-core.so

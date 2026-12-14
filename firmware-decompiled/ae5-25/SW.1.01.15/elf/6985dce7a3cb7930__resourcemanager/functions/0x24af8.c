@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__detail::_List_node_base::_M_hook 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 operator_new、FUN_0002304c、FUN_0001aa78、std::__detail::_List_node_base::_M_hook，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_00024af8
 // 地址：0x24af8
 // 组件：resourcemanager

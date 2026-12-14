@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、PrintJsonUnitTest 的调用。
+// 功能：将当前测试运行结果序列化为 JSON 并通过 PrintJsonUnitTest 写入配置输出目标或 stdout。
 // 名称：OnTestIterationEnd
 // 地址：0xb0c34
 // 组件：libtesting-resources.so

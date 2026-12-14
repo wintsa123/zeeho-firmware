@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_set_mark、CRYPTO_THREAD_write_lock 的调用。
+// 功能：实现 ENGINE_get_default_EC：查询、读取或获取所需数据；调用 ERR_set_mark、CRYPTO_THREAD_write_lock、OPENSSL_LH_retrieve、FUN_000fd648、OPENSSL_sk_value，操作全局量 DAT_001dca90、DAT_001df5b4，根据条件分支处理，包含循环遍历。
 // 名称：ENGINE_get_default_EC
 // 地址：0xff49c
 // 组件：libcrypto.so.1.1

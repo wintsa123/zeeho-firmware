@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorCopyLong、SUB168 的调用。
+// 功能：实现 CAST_set_key：设置、写入或发送数据；调用 VectorCopyLong、SUB168、undefined1、VectorAdd，操作全局量 LAB_000994ae、DAT_0017cdb8，根据条件分支处理，包含循环遍历。
 // 名称：CAST_set_key
 // 地址：0x99310
 // 组件：libcrypto.so.1.1

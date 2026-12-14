@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__elevator_change 的调用。
+// 功能：在队列的 sysfs/切换互斥锁保护下执行 __elevator_change 完成调度器切换，返回切换结果。
 // 名称：elevator_change
 // 地址：0xc05192c0
 // 组件：Linux

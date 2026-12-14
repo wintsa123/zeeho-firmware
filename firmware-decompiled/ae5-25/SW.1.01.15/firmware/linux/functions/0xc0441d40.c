@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的释放路径（irq_domain_free_irqs_recursive），调用 software_udf。
+// 功能：递归调用 irq_domain 的 free 操作释放一组 virq 对应的中断资源
 // 名称：irq_domain_free_irqs_recursive
 // 地址：0xc0441d40
 // 组件：Linux

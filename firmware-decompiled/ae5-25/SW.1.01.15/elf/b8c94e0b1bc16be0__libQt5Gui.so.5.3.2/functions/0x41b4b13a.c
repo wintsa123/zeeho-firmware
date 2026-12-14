@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QColor::invalidate、QVariant 的调用。
+// 功能：实现 colorValue：处理相关业务逻辑；调用 QCss::Declaration::colorValue、QColor::invalidate、FUN_41b4ca50、FUN_41b4a8d4、QVariant::~QVariant，操作全局量 LAB_41b4b1a4、LAB_41b4b19c，根据条件分支处理，返回处理结果。
 // 名称：colorValue
 // 地址：0x41b4b13a
 // 组件：libQt5Gui.so.5.3.2

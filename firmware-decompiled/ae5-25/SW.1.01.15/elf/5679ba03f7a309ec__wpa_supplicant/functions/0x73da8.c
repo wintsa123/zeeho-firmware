@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存、在给定长度内比较字符串的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 block、FUN_000204c8、message、FUN_00074bf4、memcmp，使用字符串 "WPS: Processing received message (len=%lu op_…"，并访问全局量 LAB_00079c08，按多分支选择处理路径。
 // 名称：FUN_00073da8
 // 地址：0x73da8
 // 组件：wpa_supplicant

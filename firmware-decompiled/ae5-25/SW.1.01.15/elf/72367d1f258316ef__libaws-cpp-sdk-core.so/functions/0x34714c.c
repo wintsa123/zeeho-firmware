@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsNumber、__assert_fail 的调用。
+// 功能：DocumentView::AsInt64() const：断言当前节点为数字，按节点保存的整数形式或整数值返回 int64_t。
 // 名称：AsInt64
 // 地址：0x34714c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlHashCreate、__xmlSimpleError 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlHashCreate、FUN_000a2258、FUN_000a1f78、__xmlSimpleError，使用字符串 "anyType"，并访问全局量 DAT_000f7bac，根据条件分支处理。
 // 名称：FUN_000a2390
 // 地址：0xa2390
 // 组件：libxml2.so.2.9.4

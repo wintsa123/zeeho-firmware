@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 iVar9 偏移 4 处的操作。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_ram_02d1b476、FUN_ram_02d10b6c、FUN_ram_02d80a26、FUN_ram_02d1acd0、FUN_ram_02d1a7ec，使用字符串 "AVD Config Semaphore"，并访问全局量 LAB_ram_02d829d2，根据条件分支处理。
 // 名称：FUN_ram_02d82964
 // 地址：0x2d82964
 // 组件：eCos

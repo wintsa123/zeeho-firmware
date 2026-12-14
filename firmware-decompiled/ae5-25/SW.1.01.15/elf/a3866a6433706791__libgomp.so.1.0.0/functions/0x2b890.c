@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 acc_wait_all、acc_wait_all_async 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 acc_wait_all、acc_wait_all_async、acc_async_test、acc_async_wait、acc_wait_async，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_0002b890
 // 地址：0x2b890
 // 组件：libgomp.so.1.0.0

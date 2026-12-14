@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 destroy、setVisible 的调用。
+// 功能：实现 destroy：清理、释放相关资源或注销对象；调用 QWindow::destroy、FUN_41ae40d8、FUN_41ae3ac0、setVisible、FUN_41ad784e，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：destroy
 // 地址：0x41ae5798
 // 组件：libQt5Gui.so.5.3.2

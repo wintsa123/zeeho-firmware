@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDomNode 的调用。
+// 功能：实现 parentNode：处理相关业务逻辑；调用 QDomNode::parentNode、QDomNode，根据条件分支处理，返回处理结果。
 // 名称：parentNode
 // 地址：0x1d4c8
 // 组件：libQt5Xml.so.5.3.2

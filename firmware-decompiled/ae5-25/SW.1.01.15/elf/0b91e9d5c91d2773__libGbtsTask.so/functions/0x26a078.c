@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPanic 的调用。
+// 功能：实现 sm_acl_from_pairing：处理相关业务逻辑；调用 block、CsrPanic，使用字符串 "BLUESTACK_PANIC"，根据条件分支处理，包含循环遍历。
 // 名称：sm_acl_from_pairing
 // 地址：0x26a078
 // 组件：libGbtsTask.so

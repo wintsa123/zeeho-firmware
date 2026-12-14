@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hfp_sink_get_connected_device、app_get_paired_device 的调用。
+// 功能：发起 PBAP 客户端 SDP 搜索：根据已连接设备地址调用 lib_pbap_client_sdp_search 并记录结果。
 // 名称：btAPI_PBAPC_SDP_Search
 // 地址：0x4f1a4
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0x26。
+// 功能：实现 rtw_odm_acquirespinlock：处理相关业务逻辑；根据条件分支处理，使用常量 0xffffe01f、0x200。
 // 名称：rtw_odm_acquirespinlock
 // 地址：0x60df2
 // 组件：8733bs.ko

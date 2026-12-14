@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、node_copy 的调用。
+// 功能：QList<BtDeviceState> 在索引 param_1 处腾出 param_2 个元素的分离扩容辅助函数（detach_helper_grow）。
 // 名称：detach_helper_grow
 // 地址：0x30c9c
 // 组件：libdashclustormodule.so

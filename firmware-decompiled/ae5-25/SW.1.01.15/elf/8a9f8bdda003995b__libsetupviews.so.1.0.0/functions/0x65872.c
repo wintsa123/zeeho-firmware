@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：释放 QList<QSharedPointer<SetupPage>> 共享数据：析构全部元素后 QListData::dispose。
 // 名称：FUN_00065872
 // 地址：0x65872
 // 组件：libsetupviews.so.1.0.0

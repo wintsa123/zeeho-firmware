@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SpDisLabel::setIcon、SpBackgroundImage::setPixmap 的调用。
+// 功能：加载动画/定时槽：轮播下一帧加载图标（1-10 循环），停止时停两个定时器并隐藏控件。
 // 名称：FUN_41eacdf0
 // 地址：0x41eacdf0
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getifaddrs、inet_ntop 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 getifaddrs、FUN_001af000、inet_ntop、FUN_00195738、freeifaddrs，使用字符串 "%s%s"，并访问全局量 LAB_001ac9c0，根据条件分支处理。
 // 名称：FUN_001ac99c
 // 地址：0x1ac99c
 // 组件：libECSDK.so

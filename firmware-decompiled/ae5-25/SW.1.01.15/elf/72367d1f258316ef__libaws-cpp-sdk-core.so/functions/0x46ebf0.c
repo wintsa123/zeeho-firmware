@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_tls_options_buf_is_set、aws_byte_buf_init_copy_from_cursor 的调用。
+// 功能：从内存缓冲区覆盖默认 CA 信任库
 // 名称：aws_tls_ctx_options_override_default_trust_store
 // 地址：0x46ebf0
 // 组件：libaws-cpp-sdk-core.so

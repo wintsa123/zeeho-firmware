@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_priority_queue_is_valid、aws_fatal_assert 的调用。
+// 功能：从优先队列弹出最小元素：队列为空返回 0x1e，否则调用内部移除函数删除下标 0 的元素并输出
 // 名称：aws_priority_queue_pop
 // 地址：0x57a46c
 // 组件：libaws-cpp-sdk-core.so

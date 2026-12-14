@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 returnAclConnectionElement 的调用。
+// 功能：实现 CsrBtCmDmHciSniffSubRatingIndHandler：处理相关业务逻辑；调用 __stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmDmHciSniffSubRatingIndHandler
 // 地址：0x1a4260
 // 组件：libGbtsTask.so

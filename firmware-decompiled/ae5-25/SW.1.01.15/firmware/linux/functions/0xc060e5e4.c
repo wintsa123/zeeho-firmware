@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_remove、binder_defer_work 的调用。
+// 功能：关闭 binder 文件时删除该 proc 的 debugfs 节点，并延迟排队 proc 释放工作。
 // 名称：binder_release
 // 地址：0xc060e5e4
 // 组件：Linux

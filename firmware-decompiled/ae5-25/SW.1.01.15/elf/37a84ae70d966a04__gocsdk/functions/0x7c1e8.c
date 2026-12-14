@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorUnsignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 VectorUnsignedToFloat，读写参数对象字段，返回处理结果。
 // 名称：FUN_0007c1e8
 // 地址：0x7c1e8
 // 组件：gocsdk

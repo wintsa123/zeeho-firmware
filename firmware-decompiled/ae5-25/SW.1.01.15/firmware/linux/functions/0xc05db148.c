@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、gs_start_tx 的调用。
+// 功能：gserial 写完成回调：把请求挂回空闲链表并递减待发送计数，打印错误状态后调用 gs_start_tx 继续发送。
 // 名称：gs_write_complete
 // 地址：0xc05db148
 // 组件：Linux

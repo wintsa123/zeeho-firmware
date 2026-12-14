@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、locks_release_private 的调用。
+// 功能：释放 file_lock 对象：先校验 fl_wait(+0x34)、两组链表（+4、+0x14）均已空且 +0x10 为 0（否则走 software_udf BUG 陷阱）；调用 locks_release_private 释放 fl_ops/fl_lmops 私有资源；最后 kmem_cache_free(DAT_c0800a24) 归还缓存
 // 名称：locks_free_lock
 // 地址：0xc04befa0
 // 组件：Linux

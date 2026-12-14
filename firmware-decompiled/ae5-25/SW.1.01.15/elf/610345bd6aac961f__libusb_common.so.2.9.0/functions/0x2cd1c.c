@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::RefBase、android::RefBase::incStrong 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::RefBase、android::RefBase::incStrong、android::SortedVectorImpl::SortedVectorImpl、android::SortedVectorImpl::add、__android_log_print，使用字符串 "UsbDevice"，并访问全局量 PTR__SortedVector_000456ac，根据条件分支处理。
 // 名称：FUN_0002cd1c
 // 地址：0x2cd1c
 // 组件：libusb_common.so.2.9.0

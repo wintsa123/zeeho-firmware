@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_validate_aws_signing_config_aws 的调用。
+// 功能：验证 SigV4A 签名完整流程：校验签名配置与 V4_ASYMMETRIC 算法、创建签名状态、从十六进制坐标建 ECC 公钥、比对规范请求、构造待签串并验签。
 // 名称：aws_verify_sigv4a_signing
 // 地址：0x41030c
 // 组件：libaws-cpp-sdk-core.so

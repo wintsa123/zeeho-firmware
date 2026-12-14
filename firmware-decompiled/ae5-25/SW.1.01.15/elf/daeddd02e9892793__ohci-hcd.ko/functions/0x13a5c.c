@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：实现 ohci_resume：处理相关业务逻辑；调用 disableIRQinterrupts、DataSynchronizationBarrier、FUN_00013538、FUN_000126a8、enableIRQinterrupts，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：ohci_resume
 // 地址：0x13a5c
 // 组件：ohci-hcd.ko

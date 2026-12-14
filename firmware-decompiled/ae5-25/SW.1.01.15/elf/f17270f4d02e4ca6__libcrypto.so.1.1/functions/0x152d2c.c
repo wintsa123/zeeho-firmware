@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x3c 处的操作。
+// 功能：实现 TS_RESP_CTX_set_time_cb：设置、写入或发送数据；读写参数对象字段。
 // 名称：TS_RESP_CTX_set_time_cb
 // 地址：0x152d2c
 // 组件：libcrypto.so.1.1

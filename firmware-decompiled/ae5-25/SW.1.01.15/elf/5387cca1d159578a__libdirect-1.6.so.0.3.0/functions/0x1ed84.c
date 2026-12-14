@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 0。
+// 功能：实现 direct_strerror：处理相关业务逻辑；使用字符串 "negative errno"，并访问全局量 DAT_00036480，根据条件分支处理，返回处理结果。
 // 名称：direct_strerror
 // 地址：0x1ed84
 // 组件：libdirect-1.6.so.0.3.0

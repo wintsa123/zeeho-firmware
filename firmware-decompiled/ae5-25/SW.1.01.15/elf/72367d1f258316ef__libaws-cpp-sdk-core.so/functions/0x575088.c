@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、strlen 的调用。
+// 功能：打印 JSON 值分派：按节点类型分别输出 false/true/null、数字、字符串、数组、对象或 raw，使用 printbuffer 扩容，失败返回 0
 // 名称：FUN_00575088
 // 地址：0x575088
 // 组件：libaws-cpp-sdk-core.so

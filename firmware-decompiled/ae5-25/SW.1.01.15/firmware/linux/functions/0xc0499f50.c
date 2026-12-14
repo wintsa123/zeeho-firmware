@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_root、nd_jump_root 的调用。
+// 功能：路径遍历初始化 nameidata：根据 LOOKUP_ROOT/绝对路径/相对路径（pwd 或 dirfd）设置 nd->root 与初始 path，校验 nd->flags，处理 LOOKUP_JUMPED 与 fd 引用，失败返回错误。
 // 名称：path_init
 // 地址：0xc0499f50
 // 组件：Linux

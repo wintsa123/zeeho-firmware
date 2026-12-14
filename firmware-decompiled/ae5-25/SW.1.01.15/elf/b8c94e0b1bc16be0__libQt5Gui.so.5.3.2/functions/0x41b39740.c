@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextTable::rows、QTextTable::columns 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41b367b0、QTextTable::rows、QTextTable::columns、FUN_41b3c3dc、FUN_41b3c5dc，操作全局量 LAB_41b3c2d2_1、DAT_41b3c2d1，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41b39740
 // 地址：0x41b39740
 // 组件：libQt5Gui.so.5.3.2

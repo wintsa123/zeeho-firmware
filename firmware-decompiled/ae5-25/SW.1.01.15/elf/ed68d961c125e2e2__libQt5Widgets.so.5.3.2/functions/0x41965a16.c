@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetPrivate::resolvePalette、QWidget::focusWidget 的调用。
+// 功能：实现 event：处理相关业务逻辑；调用 QGraphicsProxyWidget::event、FUN_4186e0fe、QWidgetPrivate::resolvePalette、QWidget::focusWidget、QCoreApplication::sendEvent，操作全局量 LAB_4197ef80、LAB_4197ef0e，按多分支选择处理路径，包含循环遍历。
 // 名称：event
 // 地址：0x41965a16
 // 组件：libQt5Widgets.so.5.3.2

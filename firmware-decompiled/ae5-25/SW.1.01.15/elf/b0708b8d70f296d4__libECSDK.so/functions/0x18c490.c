@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 x_ReleaseSubDoc 的调用。
+// 功能：实现 x_UnlinkElem：处理相关业务逻辑；调用 ECSDK_MARKUP::CMarkup::x_UnlinkElem、x_ReleaseSubDoc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：x_UnlinkElem
 // 地址：0x18c490
 // 组件：libECSDK.so

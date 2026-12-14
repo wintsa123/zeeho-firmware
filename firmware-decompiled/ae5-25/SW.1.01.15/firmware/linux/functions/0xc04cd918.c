@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：kernfs seq_file 的 show 回调：从 seq_file->private 取 kernfs_open_file，再取 of->kn 及其 kernfs_ops，把 of->seq_file 指针更新后调用 ops->seq_show(of, seq_file) 输出内容。
 // 名称：kernfs_seq_show
 // 地址：0xc04cd918
 // 组件：Linux

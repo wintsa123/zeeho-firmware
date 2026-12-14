@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock、console_unlock 的调用。
+// 功能：初始化虚拟控制台及 console 驱动：持 console_lock 检查并分配首个 vc_cons 控制台结构、tty_port 与屏幕缓冲，调用 visual_init/vc_init/set_origin/csi_J 等设置显示并启动光标定时器，最终注册 console 驱动。
 // 名称：con_init
 // 地址：0xc07eaaf4
 // 组件：Linux

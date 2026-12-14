@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、disableIRQinterrupts 的调用。
+// 功能：把 nobh buffer_head 链挂到页上：断言页已锁定，遍历给定 bh 链，若页处于脏状态(PageDirty)则给每个 buffer 置 BH_Dirty(位 1)，把链尾接到头形成环；随后递增页引用计数，置页 PG_private(0x800) 并把 page->private 指向该 buffer 链。
 // 名称：attach_nobh_buffers
 // 地址：0xc04afaac
 // 组件：Linux

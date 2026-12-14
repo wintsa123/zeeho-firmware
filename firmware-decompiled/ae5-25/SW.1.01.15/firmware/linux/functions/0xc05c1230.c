@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：暂停锚点唤醒通知：对非空 anchor 的 suspend_wakeups 计数执行递增，使后续完成暂不唤醒等待者。
 // 名称：usb_anchor_suspend_wakeups
 // 地址：0xc05c1230
 // 组件：Linux

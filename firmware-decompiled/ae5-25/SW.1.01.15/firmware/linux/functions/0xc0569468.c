@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ___ratelimit、printk 的调用。
+// 功能：/dev/urandom 读入口：CRNG 未就绪时打印警告并回退 extract_buf，生成随机字节拷贝用户后清零缓冲并做回溯保护。
 // 名称：urandom_read
 // 地址：0xc0569468
 // 组件：Linux

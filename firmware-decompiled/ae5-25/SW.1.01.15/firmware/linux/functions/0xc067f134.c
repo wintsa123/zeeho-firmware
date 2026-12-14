@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 update_suffix 的调用。
+// 功能：缩短Trie节点前缀：把节点的prefixlen调整为与父节点的公共前缀长度，并更新suffix计数，供节点收缩/删除时使用。
 // 名称：node_pull_suffix
 // 地址：0xc067f134
 // 组件：Linux

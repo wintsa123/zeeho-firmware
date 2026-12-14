@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 nothrow_t_const&)：处理相关业务逻辑；调用 delete、operator_delete、std::nothrow_t_const__、coprocessor_movefromRt、FUN_00016fac，操作全局量 DAT_00030100、DAT_000300fc，根据条件分支处理，读写参数对象字段。
 // 名称：nothrow_t_const&)
 // 地址：0x144f0
 // 组件：libitm.so.1.0.0

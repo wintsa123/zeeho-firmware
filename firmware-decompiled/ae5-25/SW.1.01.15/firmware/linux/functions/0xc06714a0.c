@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_sock_nested、ip_flush_pending_frames 的调用。
+// 功能：原始套接字 destroy 回调：lock_sock 后调用 ip_flush_pending_frames 冲刷未发送分片，再 release_sock。
 // 名称：raw_destroy
 // 地址：0xc06714a0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_Print 的调用。
+// 功能：实现 gcoOS_ProfileEnd：处理相关业务逻辑；调用 gcoOS_Print，使用字符串 "10) System memory - current: %u "，并访问全局量 DAT_00055498，返回处理结果。
 // 名称：gcoOS_ProfileEnd
 // 地址：0x364b4
 // 组件：libGAL.so

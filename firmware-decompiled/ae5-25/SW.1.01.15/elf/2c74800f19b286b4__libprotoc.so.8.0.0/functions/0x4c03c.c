@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、google::protobuf::SimpleItoa_abi_cxx11_ 的调用。
+// 功能：实现 GenerateSerializeOneExtensionRange：转换、编码或序列化数据；调用 google::protobuf::compiler::cpp::MessageGenerator::GenerateSerializeOneExtensionRange、std::__cxx11::string::_M_construct<char_const*>、std::tuple<std::__cxx11::string&&>,std::tuple<>>、memcmp、google::protob…
 // 名称：GenerateSerializeOneExtensionRange
 // 地址：0x4c03c
 // 组件：libprotoc.so.8.0.0

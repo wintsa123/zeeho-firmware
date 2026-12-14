@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrBtCmDmLocalQueueHandler 的调用。
+// 功能：实现 CsrBtCmMapScoPcmResHandler：处理相关业务逻辑；调用 CsrCmnListSearch、CsrBtCmDmLocalQueueHandler、dm_sync_connect_rsp、CsrPmemFree、CsrBtCmDmFindFreePcmSlot，使用字符串 "%s set pcmSlot[%d] SCOBUSY_ACCEPT"，并访问全局量 LAB_001a287a，根据条件分支处理。
 // 名称：CsrBtCmMapScoPcmResHandler
 // 地址：0x1a2818
 // 组件：libGbtsTask.so

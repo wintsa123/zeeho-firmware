@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
+// 功能：实现 sdc_service_attribute_req：处理相关业务逻辑；调用 CsrPmemAlloc、memset、__stack_chk_fail、CsrSchedMessagePut，根据条件分支处理，读写参数对象字段。
 // 名称：sdc_service_attribute_req
 // 地址：0x283cb0
 // 组件：libGbtsTask.so

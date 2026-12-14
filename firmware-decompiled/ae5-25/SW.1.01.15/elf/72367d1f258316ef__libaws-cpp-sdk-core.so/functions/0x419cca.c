@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_retry_strategy_release 的调用。
+// 功能：STS 凭证提供者销毁：记录清理日志，关闭连接管理器、释放 retry strategy 与上游凭证提供者。
 // 名称：s_destroy
 // 地址：0x419cca
 // 组件：libaws-cpp-sdk-core.so

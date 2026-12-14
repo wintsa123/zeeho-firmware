@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TestPartResult::file_name、UrlEncode_abi_cxx11_ 的调用。
+// 功能：发送测试部分结果事件行，对文件路径与消息做 URL 编码并附带行号。
 // 名称：OnTestPartResult
 // 地址：0xbc880
 // 组件：libtesting-resources.so

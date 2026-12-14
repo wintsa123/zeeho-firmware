@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_get_stainfo 的调用。
+// 功能：实现 rtw_cfg80211_external_auth_status：处理相关业务逻辑；调用 printk、s、rtw_get_stainfo、FUN_0007b220、__local_bh_enable_ip，使用字符串 "%s%sRTW: %s(%s) "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_cfg80211_external_auth_status
 // 地址：0x83d92
 // 组件：8821cs.ko

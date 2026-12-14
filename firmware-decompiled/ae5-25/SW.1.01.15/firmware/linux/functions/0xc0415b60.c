@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__memzero 的调用。
+// 功能：CMA 内存分配并跟踪：分配管理节点，调用 coherent/CMA 分配器获取内存，验证虚拟地址偏移后插入全局链表
 // 名称：dlMalloc_cma
 // 地址：0xc0415b60
 // 组件：Linux

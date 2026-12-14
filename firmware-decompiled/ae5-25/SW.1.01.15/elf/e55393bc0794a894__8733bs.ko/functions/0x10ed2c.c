@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mdelay_os、snprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 rtw_mdelay_os、snprintf、printk、s、FUN_0010d7b4，使用字符串 "[BTCoex], Ant Setup Delay by IQK , wlk=%d, bt…"，并访问全局量 LAB_0010ed8a，按多分支选择处理路径。
 // 名称：FUN_0010ed2c
 // 地址：0x10ed2c
 // 组件：8733bs.ko

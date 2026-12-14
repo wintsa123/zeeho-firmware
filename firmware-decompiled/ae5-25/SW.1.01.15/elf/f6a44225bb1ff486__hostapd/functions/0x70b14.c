@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 bVar1 与掩码 0x40 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0006f8f0、FUN_000337a0、packet、FUN_000337d8、Length，使用字符串 "SSL: Received packet(len=%lu) - Flags 0x%02x"，并访问全局量 LAB_00070bdc，根据条件分支处理。
 // 名称：FUN_00070b14
 // 地址：0x70b14
 // 组件：hostapd

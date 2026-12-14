@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DES_set_key_unchecked 的调用。
+// 功能：实现 DES_fcrypt：处理相关业务逻辑；调用 memset、DES_set_key_unchecked、FUN_000a8c74，操作全局量 DAT_00181840、LAB_000a89d8，根据条件分支处理，包含循环遍历。
 // 名称：DES_fcrypt
 // 地址：0xa8938
 // 组件：libcrypto.so.1.1

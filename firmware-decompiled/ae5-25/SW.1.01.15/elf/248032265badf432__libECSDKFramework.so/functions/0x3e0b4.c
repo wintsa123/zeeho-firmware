@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：抛出 ECBadVarCast 异常，用于报告 ECVariant 类型转换失败。
 // 名称：FUN_0003e0b4
 // 地址：0x3e0b4
 // 组件：libECSDKFramework.so

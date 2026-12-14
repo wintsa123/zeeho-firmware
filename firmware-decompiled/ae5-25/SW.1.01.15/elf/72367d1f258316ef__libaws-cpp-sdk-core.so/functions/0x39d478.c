@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Endpoint::AWSEndpoint::GetURI、Endpoint::AWSEndpoint::GetAttributes 的调用。
+// 功能：AWSXMLClient::MakeRequest 入口重载：解析端点属性与认证方案，选择 XML 序列化/解析路径。
 // 名称：MakeRequest
 // 地址：0x39d478
 // 组件：libaws-cpp-sdk-core.so

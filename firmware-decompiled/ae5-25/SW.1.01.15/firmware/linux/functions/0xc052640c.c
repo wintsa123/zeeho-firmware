@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 invalidate_partition、disk_part_iter_init 的调用。
+// 功能：丢弃全部分区：先 invalidate_partition 失效各分区，再遍历分区调用 delete_partition 删除。
 // 名称：drop_partitions
 // 地址：0xc052640c
 // 组件：Linux

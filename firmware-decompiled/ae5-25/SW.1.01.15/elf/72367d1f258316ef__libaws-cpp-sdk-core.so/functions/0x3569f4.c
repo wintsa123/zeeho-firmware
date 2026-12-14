@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：Aws::MakeShared 为 Aws::Utils::Crypto::CRC32CImpl 分配对象存储并默认构造实例，返回 shared_ptr<Aws::Utils::Crypto::CRC32CImpl>。
 // 名称：MakeShared<Aws::Utils::Crypto::CRC32CImpl>
 // 地址：0x3569f4
 // 组件：libaws-cpp-sdk-core.so

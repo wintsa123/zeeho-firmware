@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTreeView::isFirstColumnSpanned 的调用。
+// 功能：实现 draggablePaintPairs：处理相关业务逻辑；调用 QTreeViewPrivate::draggablePaintPairs、FUN_419283b6、FUN_41929d0e、FUN_41942e70、FUN_418cd89c，操作全局量 LAB_41942260，根据条件分支处理，包含循环遍历。
 // 名称：draggablePaintPairs
 // 地址：0x419421ca
 // 组件：libQt5Widgets.so.5.3.2

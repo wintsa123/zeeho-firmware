@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、pthread_mutex_destroy 的调用。
+// 功能：清理互斥量：断言指针非空，若已初始化则调用 pthread_mutex_destroy，最后 memset 0x1c 字节清零对象。
 // 名称：aws_mutex_clean_up
 // 地址：0x56b9ce
 // 组件：libaws-cpp-sdk-core.so

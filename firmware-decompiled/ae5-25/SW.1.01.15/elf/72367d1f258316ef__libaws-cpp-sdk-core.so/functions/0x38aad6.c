@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、Utils::StringUtils::ToLower_abi_cxx11_ 的调用。
+// 功能：向响应头 map 添加头（右值值版本）：键转小写后 emplace 移动头值。
 // 名称：AddHeader
 // 地址：0x38aad6
 // 组件：libaws-cpp-sdk-core.so

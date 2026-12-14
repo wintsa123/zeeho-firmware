@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_malloc、pthread_mutex_init 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dbus_malloc、pthread_mutex_init、dbus_free，根据条件分支处理，返回处理结果。
 // 名称：FUN_420304f4
 // 地址：0x420304f4
 // 组件：libdbus-1.so.3.8.12

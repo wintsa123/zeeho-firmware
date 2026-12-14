@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_malloc、sqlite3_create_function_v2 的调用。
+// 功能：实现 sqlite3_rtree_geometry_callback：处理相关业务逻辑；调用 sqlite3_malloc、sqlite3_create_function_v2，根据条件分支处理。
 // 名称：sqlite3_rtree_geometry_callback
 // 地址：0x7d274
 // 组件：libsqlite3.so.0.8.6

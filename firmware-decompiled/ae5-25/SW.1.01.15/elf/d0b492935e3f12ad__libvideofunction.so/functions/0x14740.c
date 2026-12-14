@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PE_ES_Stop 的调用。
+// 功能：实现 stop：清理、释放相关资源或注销对象；调用 ZepRender::stop、puts、PE_ES_Stop，使用字符串 "es_handle is null"，根据条件分支处理，读写参数对象字段。
 // 名称：stop
 // 地址：0x14740
 // 组件：libvideofunction.so

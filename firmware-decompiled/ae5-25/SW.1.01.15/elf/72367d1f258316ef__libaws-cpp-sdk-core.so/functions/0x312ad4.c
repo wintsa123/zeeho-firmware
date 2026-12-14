@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：对目标整型执行带内存屏障的原子加法并返回加法前的旧值，用于引用计数或状态计数的线程安全递增
 // 名称：FUN_00312ad4
 // 地址：0x312ad4
 // 组件：libaws-cpp-sdk-core.so

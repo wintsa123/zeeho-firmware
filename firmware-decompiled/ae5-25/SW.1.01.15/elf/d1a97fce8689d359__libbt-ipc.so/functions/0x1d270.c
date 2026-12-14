@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cmd_write 的调用。
+// 功能：实现 BTPhoneMgr_muteMic：处理相关业务逻辑；调用 cmd_write、pthread_mutex_lock、pthread_mutex_unlock、__stack_chk_fail，使用字符串 "CM"，并访问全局量 DAT_00048fc4，根据条件分支处理。
 // 名称：BTPhoneMgr_muteMic
 // 地址：0x1d270
 // 组件：libbt-ipc.so

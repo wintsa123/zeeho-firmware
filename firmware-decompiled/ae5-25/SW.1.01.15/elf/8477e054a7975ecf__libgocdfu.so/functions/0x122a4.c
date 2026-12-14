@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_00023580 的操作。
+// 功能：实现 UpgradeHostSetDeviceHandle：解析输入并执行相应处理流程；操作全局量 DAT_00023580、DAT_0002357c，根据条件分支处理。
 // 名称：UpgradeHostSetDeviceHandle
 // 地址：0x122a4
 // 组件：libgocdfu.so

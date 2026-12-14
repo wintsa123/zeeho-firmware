@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、warn_slowpath_null 的调用。
+// 功能：解除磁盘事件阻塞：递减阻塞计数，归零时按轮询间隔重新排队事件检查工作并恢复轮询状态。
 // 名称：__disk_unblock_events
 // 地址：0xc05245bc
 // 组件：Linux

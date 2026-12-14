@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidiv 的调用。
+// 功能：由帧长反推 SBC bitpool：从给定帧长度减去头部和 scale factor 字节数，按子带/块数除以声道相关因子。
 // 名称：OI_CODEC_SBC_CalculateBitpool
 // 地址：0x7d358
 // 组件：libbt-ipc.so

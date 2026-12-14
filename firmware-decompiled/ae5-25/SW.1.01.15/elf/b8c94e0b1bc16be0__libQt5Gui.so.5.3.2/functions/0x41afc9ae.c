@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41afc648、FUN_41afc8bc。
+// 功能：实现 flushDetachedPixmaps：复制、移动或整理数据；调用 QPixmapCache::flushDetachedPixmaps、FUN_41afc648、FUN_41afc8bc，返回处理结果。
 // 名称：flushDetachedPixmaps
 // 地址：0x41afc9ae
 // 组件：libQt5Gui.so.5.3.2

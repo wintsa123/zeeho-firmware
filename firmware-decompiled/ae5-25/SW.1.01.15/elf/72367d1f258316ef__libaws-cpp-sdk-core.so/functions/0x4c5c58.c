@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：QUIC 握手支持：从 QUIC 数据接收并处理握手后消息；先检查 param_1 是否为空；把结果写入输出参数 *param_2；主要调用 FUN_004c5e28、FUN_004fbab4、FUN_004b8700；返回计算结果或状态码。
 // 名称：s2n_recv_quic_post_handshake_message
 // 地址：0x4c5c58
 // 组件：libaws-cpp-sdk-core.so

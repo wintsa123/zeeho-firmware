@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_get_next_irq、irq_to_desc 的调用。
+// 功能：CPU 下线时遍历其 IRQ 描述符并关闭该 CPU 上的 per-CPU 中断
 // 名称：irq_cpu_offline
 // 地址：0xc0441004
 // 组件：Linux

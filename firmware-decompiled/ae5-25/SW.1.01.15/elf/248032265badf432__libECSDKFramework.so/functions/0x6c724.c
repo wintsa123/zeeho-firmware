@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value::Value、Value 的调用。
+// 功能：Json::CharReaderBuilder::strictMode，设置严格 JSON 解析配置项。
 // 名称：strictMode
 // 地址：0x6c724
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、_set_bit 的调用。
+// 功能：从 percpu_ida 池分配一个 ID：优先在每 CPU 的本地位图中无锁查零位并用 hweight 补位，本地无空闲时扫描全局位图/等待并回收远端标签，返回分配到的 ID。
 // 名称：percpu_ida_alloc
 // 地址：0xc053c4d4
 // 组件：Linux

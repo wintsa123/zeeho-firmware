@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_select_addr 的调用。
+// 功能：更新fib_nh的首选源地址：调用inet_select_addr依据目的地址、设备与scope选出saddr写入下一跳。
 // 名称：fib_info_update_nh_saddr
 // 地址：0xc067e1a4
 // 组件：Linux

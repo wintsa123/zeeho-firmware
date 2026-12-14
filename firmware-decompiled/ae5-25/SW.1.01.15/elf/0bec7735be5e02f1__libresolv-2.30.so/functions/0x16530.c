@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ctype_b_loc、strchr 的调用。
+// 功能：实现 __b64_pton：处理相关业务逻辑；调用 __ctype_b_loc、strchr，使用字符串 "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrs…"，并访问全局量 LAB_00016578，根据条件分支处理。
 // 名称：__b64_pton
 // 地址：0x16530
 // 组件：libresolv-2.30.so

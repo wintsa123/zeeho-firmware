@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regmap_volatile、regmap_read 的调用。
+// 功能：批量读取寄存器：按寄存器宽度从 raw 读或逐个读展开到调用者缓冲区。
 // 名称：regmap_bulk_read
 // 地址：0xc058d9ac
 // 组件：Linux

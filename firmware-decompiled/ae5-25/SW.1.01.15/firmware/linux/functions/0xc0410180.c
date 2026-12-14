@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 v7_early_abort、disableIRQinterrupts 的调用。
+// 功能：SVC 模式数据中止入口：保存 r0-r12 与 lr 到内核栈，切换至 SVC 栈，调用 v7_early_abort 处理后恢复现场返回
 // 名称：__dabt_svc
 // 地址：0xc0410180
 // 组件：Linux

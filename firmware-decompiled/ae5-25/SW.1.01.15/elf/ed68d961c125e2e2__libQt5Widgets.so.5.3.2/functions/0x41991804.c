@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 powf、QImage::height 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 powf、FUN_4187385a、QImage::height、FUN_4199178c、QImage::width，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41991804
 // 地址：0x41991804
 // 组件：libQt5Widgets.so.5.3.2

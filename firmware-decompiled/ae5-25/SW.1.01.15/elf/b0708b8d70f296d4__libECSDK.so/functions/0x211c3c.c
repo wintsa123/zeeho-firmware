@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_indent、BIO_printf 的调用。
+// 功能：实现 ASN1_bn_print：输出日志或调试信息；调用 BIO_indent、BIO_printf、BN_num_bits、lu、BN_bn2bin，使用字符串 "%s 0 "，并访问全局量 LAB_00211d7c，根据条件分支处理。
 // 名称：ASN1_bn_print
 // 地址：0x211c3c
 // 组件：libECSDK.so

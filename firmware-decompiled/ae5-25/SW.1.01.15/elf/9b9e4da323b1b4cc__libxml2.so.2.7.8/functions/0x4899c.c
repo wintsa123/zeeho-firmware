@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBufferAdd、xmlBufferCreate 的调用。
+// 功能：实现 xmlParserInputBufferPush：设置、写入或发送数据；调用 xmlBufferAdd、xmlBufferCreate、xmlCharEncInFunc、FUN_00047c90，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：xmlParserInputBufferPush
 // 地址：0x4899c
 // 组件：libxml2.so.2.7.8

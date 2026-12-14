@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的注册路径（clk_notifier_register），调用 clk_prepare_lock、kmem_cache_alloc、srcu_init_notifier_head。
+// 功能：注册时钟 notifier：clk/notifier 为空返回 -EINVAL(-22)；持 prepare 锁在全局 clk_notifier_list 按 clk 指针查找已有节点，没有则从 clk_notifier_cache 分配节点（失败返回 -ENOMEM/-12）、srcu_init_notifier_head 初始化并插入链表；随后 srcu_notifier_chain_register 注册 notifier，递增 core+0x64 的 notifier 计数并返回结果。
 // 名称：clk_notifier_register
 // 地址：0xc054e0d4
 // 组件：Linux

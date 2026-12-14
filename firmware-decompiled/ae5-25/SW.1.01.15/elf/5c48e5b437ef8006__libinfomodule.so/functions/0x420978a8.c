@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：通知信息模块所有服务已就绪。
 // 名称：allServiceReady
 // 地址：0x420978a8
 // 组件：libinfomodule.so

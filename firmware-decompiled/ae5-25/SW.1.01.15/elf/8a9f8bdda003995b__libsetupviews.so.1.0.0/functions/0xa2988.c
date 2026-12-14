@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SmartPhoneManager::SPhoneInfo::getSPhoneType、contains 的调用。
+// 功能：SmartPhoneListView::insertModel：接收 SmartPhoneInfo 共享指针，读取手机类型/状态/父类型/设备类型/连接类型/启用状态，查显示配置表；无映射时打印 No display info for type 错误；有映射时创建 QStandardItem 设置图标/文本并设置启用状态后 appendRow，同时对子信息和特殊 onoff 行做附加处理。
 // 名称：insertModel
 // 地址：0xa2988
 // 组件：libsetupviews.so.1.0.0

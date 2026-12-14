@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。
+// 功能：实现 PQ_Disable：清理、释放相关资源或注销对象；调用 BpDispControl::PQ_Disable、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，返回处理结果。
 // 名称：PQ_Disable
 // 地址：0x1b6a0
 // 组件：libdisp_service.so

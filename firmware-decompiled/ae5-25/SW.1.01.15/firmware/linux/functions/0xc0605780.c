@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hid_concatenate_last_usage_page、hid_add_field 的调用。
+// 功能：HID 描述符主项解析入口：处理 Input/Output/Feature/Collection/End Collection 等标签，调用 hid_add_field 建立字段与报告结构。
 // 名称：hid_parser_main
 // 地址：0xc0605780
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock、__shared_ptr 的调用。
+// 功能：TransferManager::AddTask：在锁内把 TransferHandle 包装节点插入任务哈希表，必要时触发 rehash，重复任务则释放新节点。
 // 名称：AddTask
 // 地址：0x3874c
 // 组件：libvehiclesignalmodule.so

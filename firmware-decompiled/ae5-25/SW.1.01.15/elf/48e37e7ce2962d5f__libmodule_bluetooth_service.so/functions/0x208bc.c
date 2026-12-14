@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BTAudioMgr_getAvrcpVersion 的调用。
+// 功能：实现 btAudioMgr_getAvrcpVersion：查询、读取或获取所需数据；调用 spbt::RG440_BlueTooth::btAudioMgr_getAvrcpVersion、__android_log_print、pstBtAddr、BTAudioMgr_getAvrcpVersion，使用字符串 "RG440_BlueTooth"，返回处理结果。
 // 名称：btAudioMgr_getAvrcpVersion
 // 地址：0x208bc
 // 组件：libmodule_bluetooth_service.so

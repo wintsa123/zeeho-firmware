@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Get 的调用。
+// 功能：MatcherBase<const string&>::GetDescriberImpl：构造 (this, value) 二元组并取出第 0 项作为 MatcherDescriberInterface* 返回。
 // 名称：GetDescriberImpl<testing::internal::MatcherBase<std::__cxx11::string_const&>::ValuePolicy<testing::internal::EqMatcher<std::__cxx11::string>,false>>
 // 地址：0xcfeda
 // 组件：libtesting-resources.so

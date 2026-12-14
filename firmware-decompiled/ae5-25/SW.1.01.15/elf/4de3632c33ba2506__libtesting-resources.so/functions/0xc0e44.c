@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：std::reverse 对 vector<EditType> 迭代器区间的包装，转调 __reverse 原地反转。
 // 名称：reverse<__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>
 // 地址：0xc0e44
 // 组件：libtesting-resources.so

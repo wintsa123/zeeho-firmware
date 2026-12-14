@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_strtoul、console_lock 的调用。
+// 功能：vtconsole sysfs 的 bind store：解析输入参数与次设备号，console_lock 下解绑旧驱动并绑定新 console 驱动。
 // 名称：store_bind
 // 地址：0xc05610f4
 // 组件：Linux

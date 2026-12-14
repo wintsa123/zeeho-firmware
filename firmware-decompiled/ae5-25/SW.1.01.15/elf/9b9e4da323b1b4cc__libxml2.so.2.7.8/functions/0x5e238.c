@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 valuePop、xmlXPathCastToBoolean 的调用。
+// 功能：实现 xmlXPathBooleanFunction：处理相关业务逻辑；调用 valuePop、xmlXPathCastToBoolean、FUN_0005ccd0、FUN_0005c024、valuePush，根据条件分支处理，读写参数对象字段。
 // 名称：xmlXPathBooleanFunction
 // 地址：0x5e238
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：设置配置使用的墙钟回调
 // 名称：s2n_config_set_wall_clock
 // 地址：0x498b84
 // 组件：libaws-cpp-sdk-core.so

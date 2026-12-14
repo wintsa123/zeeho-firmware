@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImageData::create 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QImageData::create、FUN_41af60e8、FUN_41af6678、FUN_41af7966，读写参数对象字段。
 // 名称：FUN_41af6d10
 // 地址：0x41af6d10
 // 组件：libQt5Gui.so.5.3.2

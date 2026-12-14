@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、BN_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ERR_put_error、BN_new、BN_CTX_new、BN_num_bits、BN_set_bit，使用字符串 "crypto/dsa/dsa_ossl.c"，并访问全局量 LAB_000b03b2，根据条件分支处理。
 // 名称：FUN_000b0264
 // 地址：0xb0264
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kvasprintf_const、strchr 的调用。
+// 功能：设置 kobject 名称，支持名称中的格式说明符并替换斜杠
 // 名称：kobject_set_name_vargs
 // 地址：0xc052ff64
 // 组件：Linux

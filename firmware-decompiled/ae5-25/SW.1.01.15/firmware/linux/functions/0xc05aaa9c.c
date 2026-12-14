@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__kmalloc 的调用。
+// 功能：MTD 字符设备 OOB 读：分配内核缓冲并调用 mtd_read_oob，将读到的数据拷贝到用户态并返回实际长度。
 // 名称：mtdchar_readoob
 // 地址：0xc05aaa9c
 // 组件：Linux

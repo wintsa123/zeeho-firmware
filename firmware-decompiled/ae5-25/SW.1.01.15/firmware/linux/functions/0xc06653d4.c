@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_copy_datagram_iter、skb_copy_and_csum_datagram_msg 的调用。
+// 功能：ESTABLISHED 状态收发处理：快速路径直接拷贝数据并处理 ACK，慢速路径解析选项、做序号校验、处理数据队列与发送端状态。
 // 名称：tcp_rcv_established
 // 地址：0xc06653d4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCB_GetPhandleFromFixedCid、L2CA_BadMessage 的调用。
+// 功能：实现 MCB_MapFixedCidReq：处理相关业务逻辑；调用 MCB_GetPhandleFromFixedCid、L2CA_BadMessage、dm_acl_find_physical_transport_by_flags、CHME_GetConHandleBdAddr、CH_Connect，操作全局量 LAB_0026f79a、LAB_0026f78c，根据条件分支处理，读写参数对象字段。
 // 名称：MCB_MapFixedCidReq
 // 地址：0x26f6a0
 // 组件：libGbtsTask.so

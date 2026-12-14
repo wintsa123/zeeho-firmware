@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrdup、snprintf 的调用。
+// 功能：实现 xmlSchemaGetCanonValue：查询、读取或获取所需数据；调用 xmlStrdup、FUN_000a2088、snprintf、memmove、memset，使用字符串 "%lu"，并访问全局量 LAB_000a438a，按多分支选择处理路径。
 // 名称：xmlSchemaGetCanonValue
 // 地址：0xa6e2c
 // 组件：libxml2.so.2.9.4

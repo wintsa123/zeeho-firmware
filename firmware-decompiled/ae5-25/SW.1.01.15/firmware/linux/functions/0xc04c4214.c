@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、generic_fillattr 的调用。
+// 功能：proc_task_getattr：/proc/pid/task 相关 inode 的 getattr；get_pid_task 取任务，generic_fillattr 填充属性，再把 nlink 加上 task->signal 下的线程数（task+0x338->+8），最后释放 task 引用。
 // 名称：proc_task_getattr
 // 地址：0xc04c4214
 // 组件：Linux

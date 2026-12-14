@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将一块字节数据编码为 Base64 文本的操作。
+// 功能：实现 EVP_EncodeFinal：转换、编码或序列化数据；调用 EVP_EncodeBlock，根据条件分支处理。
 // 名称：EVP_EncodeFinal
 // 地址：0x1d1ce0
 // 组件：libECSDK.so

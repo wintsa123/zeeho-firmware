@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spfileplayer::IFilePlayerCallback::getInterfaceDescriptor 的调用。
+// 功能：实现 FPSubtitleCbk：处理相关业务逻辑；调用 BpFilePlayerCallback::FPSubtitleCbk、android::Parcel::Parcel、spfileplayer::IFilePlayerCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "[%s:%d] Invalid input str to be NULL |…
 // 名称：FPSubtitleCbk
 // 地址：0x23acc
 // 组件：libfileplayer_service.so

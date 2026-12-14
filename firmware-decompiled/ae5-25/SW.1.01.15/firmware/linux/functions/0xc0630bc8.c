@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、disableIRQinterrupts 的调用。
+// 功能：释放邻居参数：把 parms 从表的链表摘除、标记 dead、递减其 net 命名空间引用，并通过 call_rcu_sched 延迟释放结构。
 // 名称：neigh_parms_release
 // 地址：0xc0630bc8
 // 组件：Linux

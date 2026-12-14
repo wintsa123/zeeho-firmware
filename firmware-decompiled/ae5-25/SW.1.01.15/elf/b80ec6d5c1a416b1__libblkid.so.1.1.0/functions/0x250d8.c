@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkid_probe_is_wholedisk、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 blkid_probe_is_wholedisk、FUN_00019e60、__errno_location、memcmp、FUN_000260a4，使用字符串 "NVIDIA"，并访问全局量 DAT_0003c1ac，根据条件分支处理。
 // 名称：FUN_000250d8
 // 地址：0x250d8
 // 组件：libblkid.so.1.1.0

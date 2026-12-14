@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、_gfortran_generate_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 free、FUN_00094850、FUN_0008cf34、snprintf、_gfortran_generate_error，使用字符串 "Zero repeat count in item %d of list input"，并访问全局量 LAB_0008dc0e，按多分支选择处理路径。
 // 名称：FUN_0008db38
 // 地址：0x8db38
 // 组件：libgfortran.so.5.0.0

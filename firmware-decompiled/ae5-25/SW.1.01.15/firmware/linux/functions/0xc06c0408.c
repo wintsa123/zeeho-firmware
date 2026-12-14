@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、sock_i_uid 的调用。
+// 功能：输出/proc/net/packet：打印AF_PACKET套接字地址、引用计数、类型、协议、接口、内存与uid/inode。
 // 名称：packet_seq_show
 // 地址：0xc06c0408
 // 组件：Linux

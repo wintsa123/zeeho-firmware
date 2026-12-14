@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hal_mpt_SetTxPower 的调用。
+// 功能：实现 SetTxPower：设置、写入或发送数据；调用 hal_mpt_SetTxPower，返回处理结果。
 // 名称：SetTxPower
 // 地址：0x119000
 // 组件：8733bs.ko

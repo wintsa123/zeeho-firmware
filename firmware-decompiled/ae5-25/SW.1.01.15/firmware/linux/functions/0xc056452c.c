@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的挂起路径（uart_suspend_port），调用 mutex_lock、device_find_child、irq_set_irq_wake。
+// 功能：挂起串口：加锁查找端口设备、设置 IRQ 唤醒、判断是否为控制台端口，调用 shutdown 并等待发送清空，必要时停止控制台。
 // 名称：uart_suspend_port
 // 地址：0xc056452c
 // 组件：Linux

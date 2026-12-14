@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 565 · 未确认 245 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 13 · 已解释 0 · 剩余疑点 13
+正文 565 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 13 · 已解释 0 · 剩余疑点 13
 
 原件路径 `filesystems/spsdk/qt/plugins/accessible/libqtaccessiblewidgets.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · qt\_plugin\_query\_metadata、isEnabled、isVisible。以下功能依据静态注释推断。
+共享库 · qt\_plugin\_instance。以下功能依据静态注释推断。
 
-- [0x1af24](functions/0x1af24.c) 返回表达式 &amp;DAT\_00025438 的值。
-- [0x1cff8](functions/0x1cff8.c) QWidget：判断是否为 启用状态。
-- [0x1e520](functions/0x1e520.c) QWidget：判断是否为 可见性。
+- [0x1b7f8](functions/0x1b7f8.c) 实现 qt\_plugin\_instance：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、\_\_cxa\_guard\_acquire、\_\_cxa\_guard\_release、\_\_aeabi\_atexit、operator\_new，操作全局量 DAT\_0003858c、DAT\_00038590，根据条件分支处理，读写参数对象字段。
+- [0x1af08](functions/0x1af08.c) 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QAccessiblePlugin::QAccessiblePlugin，操作全局量 PTR\_LAB\_0001aef2\_1\_00036098，返回处理结果。
+- [0x1af30](functions/0x1af30.c) 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_0001b8e2、operator\_new、FUN\_0001ddb4、FUN\_0001d23c、FUN\_0001d3b2，使用字符串 "QComboBox"，并访问全局量 LAB\_0001b0e4，根据条件分支处理。
 
 ## 调用线索
 
-[0x19ee4](functions/0x19ee4.c) → [0x1ae28](functions/0x1ae28.c) · [0x1aeac](functions/0x1aeac.c) → [0x1ae4c](functions/0x1ae4c.c) · [0x1af30](functions/0x1af30.c) → [0x1b8e2](functions/0x1b8e2.c) · [0x1af30](functions/0x1af30.c) → [0x1ddb4](functions/0x1ddb4.c) · [0x1af30](functions/0x1af30.c) → [0x1d23c](functions/0x1d23c.c)
+[0x1af30](functions/0x1af30.c) → [0x1b8e2](functions/0x1b8e2.c) · [0x1af30](functions/0x1af30.c) → [0x1ddb4](functions/0x1ddb4.c) · [0x1af30](functions/0x1af30.c) → [0x1d23c](functions/0x1d23c.c) · [0x1af30](functions/0x1af30.c) → [0x1d3b2](functions/0x1d3b2.c) · [0x1af30](functions/0x1af30.c) → [0x1d448](functions/0x1d448.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

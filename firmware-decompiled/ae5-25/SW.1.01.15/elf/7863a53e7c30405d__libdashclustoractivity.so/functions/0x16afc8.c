@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Menu::GetInstance、Menu::slot_keyEn 的调用。
+// 功能：确认键点击：取 Menu 单例并调用 slot_keyEn，返回 1。
 // 名称：clickEnter
 // 地址：0x16afc8
 // 组件：libdashclustoractivity.so

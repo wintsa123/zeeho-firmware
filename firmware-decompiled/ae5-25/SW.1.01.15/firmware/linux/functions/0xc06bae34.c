@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__pskb_pull_tail 的调用。
+// 功能：XFRM IPv6会话解码：解析IPv6扩展头与L4端口，填充xfrm解码会话的地址、协议与端口字段。
 // 名称：_decode_session6
 // 地址：0xc06bae34
 // 组件：Linux

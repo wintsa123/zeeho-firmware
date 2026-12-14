@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b275b4。
+// 功能：实现 blockNumber：处理相关业务逻辑；调用 QTextBlock::blockNumber、FUN_41b275b4，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：blockNumber
 // 地址：0x41b26892
 // 组件：libQt5Gui.so.5.3.2

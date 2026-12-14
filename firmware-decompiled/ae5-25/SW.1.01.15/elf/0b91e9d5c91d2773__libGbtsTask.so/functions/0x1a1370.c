@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 returnAclConnectionElement、CsrBtBdAddrEq 的调用。
+// 功能：实现 CsrBtCmSmCancelConnectReqHandler：初始化、分配或创建对象并建立所需关联；调用 CsrBtBdAddrEq、dm_hci_create_connection_cancel、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmSmCancelConnectReqHandler
 // 地址：0x1a1370
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_net_sysctl_table、software_udf 的调用。
+// 功能：注销路由 sysctl 表：取 net+0x12c(sysctl 头)的表参数，unregister_net_sysctl_table 注销；若参数为静态表 DAT_c082fc28 则 software_udf 崩溃保护，否则 kfree。
 // 名称：sysctl_route_net_exit
 // 地址：0xc06cc4cc
 // 组件：Linux

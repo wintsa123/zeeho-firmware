@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothModule::btCancelDiscovery、BleControl::getInstance 的调用。
+// 功能：app_btPhone_stopscan，取消蓝牙设备发现并重新启动 BLE 扫描。
 // 名称：app_btPhone_stopscan
 // 地址：0x31cdc
 // 组件：libdashclustormodule.so

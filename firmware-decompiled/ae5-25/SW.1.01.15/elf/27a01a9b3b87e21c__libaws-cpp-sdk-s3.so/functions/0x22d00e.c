@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Model::CopyObjectRequest::CopyObjectRequest、function 的调用。
+// 功能：实现 CopyObjectAsync：复制、移动或整理数据；调用 Aws::S3::S3Client::CopyObjectAsync、Model::CopyObjectRequest::CopyObjectRequest、function、shared_ptr、FUN_0028ba0e，返回处理结果。
 // 名称：CopyObjectAsync
 // 地址：0x22d00e
 // 组件：libaws-cpp-sdk-s3.so

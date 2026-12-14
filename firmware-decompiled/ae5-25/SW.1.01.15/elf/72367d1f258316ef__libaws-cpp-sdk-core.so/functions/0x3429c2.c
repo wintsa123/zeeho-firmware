@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_3 分派处理分支。
+// 功能：取出 std::function 保存的 DeepDeleteDirectory 删除回调目标，转调 FUN_00341d86 执行删除。
 // 名称：FUN_003429c2
 // 地址：0x3429c2
 // 组件：libaws-cpp-sdk-core.so

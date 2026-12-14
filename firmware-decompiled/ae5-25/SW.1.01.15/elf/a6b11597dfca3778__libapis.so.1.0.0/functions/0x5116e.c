@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 createNode、copy 的调用。
+// 功能：深拷贝 QMap 节点树（键 string、值 QList<WifiStaInfo>）：createNode 复制键值，沿用颜色位并递归复制左右子树、修正父指针。
 // 名称：copy
 // 地址：0x5116e
 // 组件：libapis.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d2778e、FUN_ram_02d277ae。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d2778e、FUN_ram_02d277ae、FUN_ram_02e6869e、s，使用字符串 "ERR K_PSU: %s(%d) sppsu_fops full "，根据条件分支处理，返回处理结果。
 // 名称：FUN_ram_02d277d6
 // 地址：0x2d277d6
 // 组件：eCos

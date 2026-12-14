@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_byte_buf_append_dynamic 的调用。
+// 功能：ECS HTTP 响应体回调：累计长度保持在 10000 字节以内时追加到缓冲，超限或追加失败则关闭连接并返回错误。
 // 名称：FUN_00416238
 // 地址：0x416238
 // 组件：libaws-cpp-sdk-core.so

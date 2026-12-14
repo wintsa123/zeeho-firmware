@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::cast、QListData::append 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_415c6526、QMetaObject::cast、QListData::append、FUN_415c74f6、FUN_415c9454，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_415c921c
 // 地址：0x415c921c
 // 组件：libQt5Core.so.5.3.2

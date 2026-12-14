@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QThread::wait、sigaction 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_415783ce、FUN_415783fe、QThread::wait、FUN_4157a8b0、operator_delete，操作全局量 PTR_LAB_415784c6_1_41787618、DAT_4178d704，根据条件分支处理，包含循环遍历。
 // 名称：FUN_4157a4b4
 // 地址：0x4157a4b4
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_vsnprintf 的调用。
+// 功能：实现 direct_snprintf：处理相关业务逻辑；调用 direct_vsnprintf。
 // 名称：direct_snprintf
 // 地址：0x1a1d8
 // 组件：libdirect-1.6.so.0.3.0

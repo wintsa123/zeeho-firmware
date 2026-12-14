@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的生成输出路径（tty_ldiscs_seq_show），调用 get_ldops、seq_printf、put_ldops。
+// 功能：输出 line discipline 注册信息：get_ldops 取 ops，seq_printf 以 "%-10s %2d\n" 打印名称与编号，put_ldops 释放引用
 // 名称：tty_ldiscs_seq_show
 // 地址：0xc05579d4
 // 组件：Linux

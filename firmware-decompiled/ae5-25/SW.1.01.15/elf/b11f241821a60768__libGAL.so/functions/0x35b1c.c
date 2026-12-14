@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 DAT_000554c4 的操作。
+// 功能：实现 gcoOS_SetPLSValue：设置、写入或发送数据；操作全局量 DAT_000554c4、DAT_000554c8，按多分支选择处理路径。
 // 名称：gcoOS_SetPLSValue
 // 地址：0x35b1c
 // 组件：libGAL.so

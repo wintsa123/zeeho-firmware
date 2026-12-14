@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 configfs_is_root、configfs_do_depend_item 的调用。
+// 功能：在调用者持锁前提下登记依赖：沿父链定位顶层项，写锁保护下调用 configfs_do_depend_item，失败返回 -ENOENT，根项返回 -EINVAL。
 // 名称：configfs_depend_item_unlocked
 // 地址：0xc04d0014
 // 组件：Linux

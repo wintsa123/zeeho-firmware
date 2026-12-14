@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoBRUSH_Delete、gcoOS_Free 的调用。
+// 功能：实现 gcoBRUSH_CACHE_DeleteBrush：清理、释放相关资源或注销对象；调用 gcoBRUSH_Delete、gcoOS_Free，操作全局量 DAT_000554f8、LAB_00019684，根据条件分支处理，包含循环遍历。
 // 名称：gcoBRUSH_CACHE_DeleteBrush
 // 地址：0x1965c
 // 组件：libGAL.so

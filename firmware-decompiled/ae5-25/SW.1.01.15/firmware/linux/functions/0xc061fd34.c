@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、skb_prepare_for_shift 的调用。
+// 功能：在分片间搬移数据：把 skb 前部 shiftlen 字节迁移到目标 skb tgt 的尾部，必要时复制线性区、转移页分片引用并释放多余页，返回实际移动字节数。
 // 名称：skb_shift
 // 地址：0xc061fd34
 // 组件：Linux

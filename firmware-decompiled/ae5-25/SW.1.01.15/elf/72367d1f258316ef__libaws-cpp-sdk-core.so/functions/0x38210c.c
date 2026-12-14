@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、ConfigAndCredentialsCacheManager::ReloadConfigFile 的调用。
+// 功能：Config 的 ReloadCachedConfigFile 实现：重新加载全局配置缓存中的共享配置文件。
 // 名称：ReloadCachedConfigFile
 // 地址：0x38210c
 // 组件：libaws-cpp-sdk-core.so

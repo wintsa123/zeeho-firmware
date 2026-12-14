@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：把 CPU 状态设置为在线：原子更新每 CPU 状态字段为 ONLINE 并返回，供热插拔回调使用。
 // 名称：cpu_set_state_online
 // 地址：0xc0431fe4
 // 组件：Linux

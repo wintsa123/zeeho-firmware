@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList 的调用。
+// 功能：Qt 元类型构造辅助（QList<QPoint>）：在指定地址拷贝构造 QList<QPoint>。
 // 名称：Construct
 // 地址：0xa63b0
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、warn_slowpath_null 的调用。
+// 功能：修改 kthread 延迟工作：关中断先取消旧挂接，再按新延迟调用 __kthread_queue_delayed_work 重新排队。
 // 名称：kthread_mod_delayed_work
 // 地址：0xc043025c
 // 组件：Linux

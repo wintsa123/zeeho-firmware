@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、QMetaObject::Connection::Connection 的调用。
+// 功能：实现 connectImpl：初始化、分配或创建对象并建立所需关联；调用 QObjectPrivate::connectImpl、QMessageLogger::warning、FUN_415ae6ee、QMetaObject::Connection::Connection、__aeabi_uidivmod，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，并访问全局量 DAT_4178dafc，根据条件分支处理。
 // 名称：connectImpl
 // 地址：0x415ac35c
 // 组件：libQt5Core.so.5.3.2

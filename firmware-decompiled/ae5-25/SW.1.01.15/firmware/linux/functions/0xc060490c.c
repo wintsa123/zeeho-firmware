@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、coprocessor_moveto 的调用。
+// 功能：物理定时器中断处理：读取 CNTP_CTL，若 ISTATUS 置位则清除中断状态并调用 timer 回调，返回 1，否则返回 0。
 // 名称：arch_timer_handler_phys
 // 地址：0xc060490c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 datagram_poll、first_packet_length 的调用。
+// 功能：UDP poll 回调：先调用 datagram_poll 取得事件掩码，当存在可读事件但 first_packet_length 返回 -1 时清除 POLLIN，避免报告已损坏或已清空的接收队列。
 // 名称：udp_poll
 // 地址：0xc067315c
 // 组件：Linux

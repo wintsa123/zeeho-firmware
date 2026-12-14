@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettimeofday、coprocessor_movefromRt 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gettimeofday、coprocessor_movefromRt、__xstat64、__pthread_mutex_lock、strcmp，使用字符串 "/var/nis/NIS_COLD_START"，并访问全局量 DAT_0002e2ac，根据条件分支处理。
 // 名称：FUN_00016070
 // 地址：0x16070
 // 组件：libnsl-2.30.so

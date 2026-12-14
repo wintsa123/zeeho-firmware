@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMouseEvent::QMouseEvent、QMouseEvent 的调用。
+// 功能：实现 mouseDoubleClickEvent：处理相关业务逻辑；调用 QAbstractItemView::mouseDoubleClickEvent、FUN_4187399e、FUN_418cd85a、FUN_41923be6、QMouseEvent::QMouseEvent，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mouseDoubleClickEvent
 // 地址：0x41928ec4
 // 组件：libQt5Widgets.so.5.3.2

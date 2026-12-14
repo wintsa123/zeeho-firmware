@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAccessible::deleteAccessibleInterface、QAccessibleObject 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001e8fc、FUN_000244f2、FUN_0001e52a、QAccessible::deleteAccessibleInterface、FUN_000241d8，操作全局量 PTR_FUN_00022eb2_1_00037bd4、PTR_LAB_00022f2c_1_00037c60，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00022eb2
 // 地址：0x22eb2
 // 组件：libqtaccessiblewidgets.so

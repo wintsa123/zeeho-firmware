@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bit_waitqueue、__wait_on_bit_lock 的调用。
+// 功能：获取页锁的可中断路径：在 bit waitqueue 上调用 __wait_on_bit_lock 并以 TASK_KILLABLE 等待。
 // 名称：__lock_page_killable
 // 地址：0xc0461884
 // 组件：Linux

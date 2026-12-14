@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：取 unique_ptr<字符串> 的删除器：__get_helper<1u> 返回 tuple 第二项 std::default_delete<string> 的引用。
 // 名称：__get_helper<1u,std::default_delete<std::__cxx11::basic_string<char,std::char_traits<char>,Aws::Crt::StlAllocator<char>>>>
 // 地址：0x3ebe6c
 // 组件：libaws-cpp-sdk-core.so

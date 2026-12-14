@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WireFormatLite::WriteDouble、WireFormatLite::WriteFloat 的调用。
+// 功能：实现 SerializeFieldWithCachedSizes：转换、编码或序列化数据；调用 google::protobuf::internal::ExtensionSet::Extension::SerializeFieldWithCachedSizes、WireFormatLite::WriteDouble、WireFormatLite::WriteFloat、WireFormatLite::WriteInt64、WireFormatLite::WriteUInt64，使用字符串 "google/pr…
 // 名称：SerializeFieldWithCachedSizes
 // 地址：0x56f60
 // 组件：libprotobuf.so.8.0.0

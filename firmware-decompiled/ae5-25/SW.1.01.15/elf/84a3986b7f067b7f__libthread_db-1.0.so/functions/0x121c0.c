@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write 的调用。
+// 功能：实现 td_ta_enable_stats：初始化、分配或创建对象并建立所需关联；调用 write，使用字符串 "td_ta_enable_stats "，并访问全局量 DAT_00025190，根据条件分支处理。
 // 名称：td_ta_enable_stats
 // 地址：0x121c0
 // 组件：libthread_db-1.0.so

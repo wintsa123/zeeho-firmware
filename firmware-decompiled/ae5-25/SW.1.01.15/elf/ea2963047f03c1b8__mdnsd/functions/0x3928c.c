@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00030fde、FUN_0003cd9c、FUN_00039170、FUN_0001b80c、free，使用字符串 "udsserver_automatic_browse_domain_changed ERR…"，并访问全局量 DAT_0007ace0，根据条件分支处理。
 // 名称：FUN_0003928c
 // 地址：0x3928c
 // 组件：mdnsd

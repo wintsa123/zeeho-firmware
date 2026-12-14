@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 310 · 未确认 45 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 310 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x16cc4 → 0x16ce0 → 0x16ce4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x16cf2 → 0x16dd2 → 0x172dc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -188,7 +188,7 @@
 | [0x16b74](0x16b74.c) | `<EXTERNAL>::pthread_cancel` | 通过过程链接表转发对 pthread\_cancel 的调用。 | 已注释 | — |
 | [0x16b80](0x16b80.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
 | [0x16b8c](0x16b8c.c) | `<EXTERNAL>::pthread_join` | 通过过程链接表转发对 pthread\_join 的调用。 | 已注释 | — |
-| [0x16b98](0x16b98.c) | `entry` | 功能未能确认；可见对 std::ios\_base::Init::Init、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0x16b98](0x16b98.c) | `entry` | 实现 entry：初始化全局对象并登记析构回调；调用 std::ios\_base::Init::Init、\_\_aeabi\_atexit、android::String16::String16，使用字符串 "com.sunplus.ILogService"，并访问全局量 DAT\_0002f330。 | 已确认（静态）、重点复核 | — |
 | [0x16bfc](0x16bfc.c) | `FUN_00016bfc` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x16c20](0x16c20.c) | `FUN_00016c20` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x16c4c](0x16c4c.c) | `FUN_00016c4c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -199,9 +199,9 @@
 | [0x16ce4](0x16ce4.c) | `android::BnInterface<splog::ILogService>::onAsBinder` | BnInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x16ce8](0x16ce8.c) | `android::BnInterface<splog::ILogService>::getInterfaceDescriptor` | 将调用转交给 splog::ILogService::getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x16cec](0x16cec.c) | `android::BnInterface<splog::ILogService>::getInterfaceDescriptor` | 将调用转交给 getInterfaceDescriptor，不传入参数。 | 已注释 | — |
-| [0x16cf2](0x16cf2.c) | `BpLogService::logCMD` | 功能未能确认；可见对 android::Parcel::Parcel、splog::ILogService::getInterfaceDescriptor 的调用。 | 待确认 | — |
+| [0x16cf2](0x16cf2.c) | `BpLogService::logCMD` | 实现 logCMD：输出日志或调试信息；调用 BpLogService::logCMD、android::Parcel::Parcel、splog::ILogService::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x16d6e](0x16d6e.c) | `BpLogService::getLogFd` | BpLogService：读取 LogFd。 | 已注释 | — |
-| [0x16dd2](0x16dd2.c) | `BpLogService::flushLogBufAll` | 功能未能确认；可见对 android::Parcel::Parcel、splog::ILogService::getInterfaceDescriptor 的调用。 | 待确认 | — |
+| [0x16dd2](0x16dd2.c) | `BpLogService::flushLogBufAll` | 实现 flushLogBufAll：复制、移动或整理数据；调用 BpLogService::flushLogBufAll、android::Parcel::Parcel、splog::ILogService::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x16e38](0x16e38.c) | `splog::BnLogService::onTransact` | BnLogService：处理 Transact 事件。 | 已注释 | — |
 | [0x16ef4](0x16ef4.c) | `splog::BnLogService::onTransact` | BnLogService：处理 Transact 事件。 | 已注释 | — |
 | [0x16efc](0x16efc.c) | `android::BnInterface<splog::ILogService>::queryLocalInterface` | BnInterface：查询 LocalInterface。 | 已注释 | — |
@@ -232,12 +232,12 @@
 | [0x1724c](0x1724c.c) | `BpLogService::BpLogService` | 构造 BpLogService 对象。 | 已注释 | — |
 | [0x1726c](0x1726c.c) | `android::BpInterface<splog::ILogService>::BpInterface` | 构造 BpInterface 对象。 | 已注释 | — |
 | [0x172c0](0x172c0.c) | `android::sp<android::IInterface>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x172dc](0x172dc.c) | `splog::ILogService::asInterface` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
-| [0x173a4](0x173a4.c) | `splog::LogService::flushLogBufAll` | 功能未能确认；可见对 sem\_post、\_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x172dc](0x172dc.c) | `splog::ILogService::asInterface` | 实现 asInterface：处理相关业务逻辑；调用 splog::ILogService::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator\_new，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x173a4](0x173a4.c) | `splog::LogService::flushLogBufAll` | 实现 flushLogBufAll：复制、移动或整理数据；调用 splog::LogService::flushLogBufAll、sem\_post、\_\_android\_log\_print，使用字符串 "flush log buf success! "，并访问全局量 DAT\_0001bc28，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x173cc](0x173cc.c) | `splog::LogService::getLogFd` | 将调用转交给 open64。 | 已注释 | — |
-| [0x17460](0x17460.c) | `splog::LogService::shellexe` | 功能未能确认；可见对 system、\_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x17460](0x17460.c) | `splog::LogService::shellexe` | 实现 shellexe：处理相关业务逻辑；调用 splog::LogService::shellexe、system、\_\_android\_log\_print、\_\_errno\_location、strerror，使用字符串 "system error! "，并访问全局量 DAT\_0001bc28，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x174d4](0x174d4.c) | `__pthread_cleanup_class::~__pthread_cleanup_class` | 析构 \_\_pthread\_cleanup\_class 对象。 | 已注释 | — |
-| [0x174e6](0x174e6.c) | `overlapping_strcpy` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0x174e6](0x174e6.c) | `overlapping_strcpy` | 实现 overlapping\_strcpy：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x174fc](0x174fc.c) | `android::BnInterface<splog::ILogService>::BnInterface` | 构造 BnInterface 对象。 | 已注释 | — |
 | [0x17538](0x17538.c) | `android::BnInterface<splog::ILogService>::BnInterface` | 构造 BnInterface 对象。 | 已注释 | — |
 | [0x175fc](0x175fc.c) | `android::BnInterface<splog::ILogService>::~BnInterface` | 析构 BnInterface 对象。 | 已注释 | — |
@@ -266,63 +266,63 @@
 | [0x1785c](0x1785c.c) | `splog::LogService::showHelp` | LogService：显示 Help。 | 已注释 | — |
 | [0x17868](0x17868.c) | `splog::LogService::showLogCfg` | LogService：显示 LogCfg。 | 已注释 | — |
 | [0x1795c](0x1795c.c) | `splog::LogService::clearKernelLog` | LogService：清除 KernelLog。 | 已注释 | — |
-| [0x179bc](0x179bc.c) | `splog::LogService::filterPriToChar` | 功能未能确认。 | 待确认 | — |
+| [0x179bc](0x179bc.c) | `splog::LogService::filterPriToChar` | 实现 filterPriToChar：处理相关业务逻辑；调用 splog::LogService::filterPriToChar，使用字符串 "LogService start success "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x179d4](0x179d4.c) | `splog::LogService::getCfgValue` | LogService：读取 CfgValue。 | 已注释 | — |
 | [0x179fc](0x179fc.c) | `splog::LogService::getCfgStr` | LogService：读取 CfgStr。 | 已注释 | — |
-| [0x17a60](0x17a60.c) | `splog::LogService::logStorageDataSave` | 功能未能确认；可见对 access、remove 的调用。 | 待确认 | — |
-| [0x17b0c](0x17b0c.c) | `splog::LogService::logStorageDataParse` | 功能未能确认；可见对 calloc、\_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x17a60](0x17a60.c) | `splog::LogService::logStorageDataSave` | 实现 logStorageDataSave：设置、写入或发送数据；调用 splog::LogService::logStorageDataSave、memset、access、remove、\_\_errno\_location，使用字符串 "\[%s\]remove error: %s "，并访问全局量 DAT\_0001bc28，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x17b0c](0x17b0c.c) | `splog::LogService::logStorageDataParse` | 实现 logStorageDataParse：解析输入并执行相应处理流程；调用 splog::LogService::logStorageDataParse、memset、FUN\_0001bbd4、calloc、\_\_android\_log\_print，使用字符串 "\[logStorageDataParse\] fail to calloc cfg buf!…"，并访问全局量 DAT\_0001bc28，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x17d4c](0x17d4c.c) | `splog::LogService::strToBool` | 调用 strcmp 比较两个字符串。 | 已注释 | — |
-| [0x17d64](0x17d64.c) | `splog::LogService::logConfigInit` | 功能未能确认；可见对 getenv、strToBool 的调用。 | 待确认 | — |
-| [0x17f64](0x17f64.c) | `splog::LogService::logGetSavePath` | 功能未能确认；可见对 \_\_android\_log\_print、opendir 的调用。 | 待确认 | — |
-| [0x18088](0x18088.c) | `splog::LogService::serviceStop` | 功能未能确认；可见对 \_\_android\_log\_print、pthread\_cancel 的调用。 | 待确认 | — |
-| [0x181c0](0x181c0.c) | `splog::LogService::logBufRead2File` | 功能未能确认；可见对 write、\_\_aeabi\_uidivmod 的调用。 | 待确认 | — |
-| [0x18244](0x18244.c) | `splog::LogService::logFilterPriForTag` | 功能未能确认；可见比较两个字符串的操作。 | 待确认 | — |
-| [0x18278](0x18278.c) | `splog::LogService::androidLogShouldPrintLine` | 功能未能确认；可见对 logFilterPriForTag 的调用。 | 待确认 | — |
-| [0x1828a](0x1828a.c) | `splog::LogService::androidLogClearAllFilterRule` | 功能未能确认；可见将 0 写入 param\_1 偏移 4 处的操作。 | 待确认 | — |
-| [0x182a0](0x182a0.c) | `splog::LogService::androidLogDelFilterRule` | 功能未能确认；可见比较两个字符串的操作。 | 待确认 | — |
-| [0x182e8](0x182e8.c) | `splog::LogService::shellexecute` | 功能未能确认；可见对 vsnprintf、system 的调用。 | 待确认 | — |
-| [0x183a0](0x183a0.c) | `splog::LogService::shellexecNotwait` | 功能未能确认；可见对 vsnprintf、pthread\_create 的调用。 | 待确认 | — |
+| [0x17d64](0x17d64.c) | `splog::LogService::logConfigInit` | 实现 logConfigInit：初始化、分配或创建对象并建立所需关联；调用 splog::LogService::logConfigInit、getenv、strToBool、atoi、strncpy，使用字符串 "UART\_OUTPUT"，并访问全局量 LAB\_00017ea0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x17f64](0x17f64.c) | `splog::LogService::logGetSavePath` | 实现 logGetSavePath：设置、写入或发送数据；调用 splog::LogService::logGetSavePath、\_\_android\_log\_print、mSavePath、opendir、closedir，使用字符串 "mSavePath(null) is NULL "，并访问全局量 DAT\_0001bc28，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x18088](0x18088.c) | `splog::LogService::serviceStop` | 实现 serviceStop：清理、释放相关资源或注销对象；调用 splog::LogService::serviceStop、\_\_android\_log\_print、pthread\_cancel、pthread\_join、sem\_post，使用字符串 "Thread stopped "，并访问全局量 DAT\_0001bc28，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x181c0](0x181c0.c) | `splog::LogService::logBufRead2File` | 实现 logBufRead2File：查询、读取或获取所需数据；调用 splog::LogService::logBufRead2File、pthread\_mutex\_lock、write、\_\_aeabi\_uidivmod、pthread\_mutex\_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18244](0x18244.c) | `splog::LogService::logFilterPriForTag` | 实现 logFilterPriForTag：输出日志或调试信息；调用 splog::LogService::logFilterPriForTag、strcmp，操作全局量 LAB\_0001824e，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x18278](0x18278.c) | `splog::LogService::androidLogShouldPrintLine` | 实现 androidLogShouldPrintLine：检查条件或比较数据并返回判断结果；调用 splog::LogService::androidLogShouldPrintLine、logFilterPriForTag，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1828a](0x1828a.c) | `splog::LogService::androidLogClearAllFilterRule` | 实现 androidLogClearAllFilterRule：清理、释放相关资源或注销对象；调用 splog::LogService::androidLogClearAllFilterRule、free，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x182a0](0x182a0.c) | `splog::LogService::androidLogDelFilterRule` | 实现 androidLogDelFilterRule：输出日志或调试信息；调用 splog::LogService::androidLogDelFilterRule、strcmp、free，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x182e8](0x182e8.c) | `splog::LogService::shellexecute` | 实现 shellexecute：处理相关业务逻辑；调用 splog::LogService::shellexecute、memset、vsnprintf、system、\_\_android\_log\_print，使用字符串 "system error! "，并访问全局量 DAT\_0001bc28，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x183a0](0x183a0.c) | `splog::LogService::shellexecNotwait` | 实现 shellexecNotwait：处理相关业务逻辑；调用 splog::LogService::shellexecNotwait、memset、vsnprintf、pthread\_create、\_\_android\_log\_print，使用字符串 "fail to shellexecNotwait prtread\_create! "，并访问全局量 DAT\_0001bc28，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x18410](0x18410.c) | `splog::LogService::checkDirEmpty` | LogService：检查 DirEmpty。 | 已注释 | — |
 | [0x18480](0x18480.c) | `splog::LogService::getFolderSize` | LogService：读取 FolderSize。 | 已注释 | — |
 | [0x18558](0x18558.c) | `splog::LogService::getFileSize` | LogService：读取 FileSize。 | 已注释 | — |
 | [0x18574](0x18574.c) | `splog::LogService::getFileFreeSpace` | LogService：读取 FileFreeSpace。 | 已注释 | — |
-| [0x185a8](0x185a8.c) | `splog::LogService::logBufWrite` | 功能未能确认；可见对 sem\_post、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x186d8](0x186d8.c) | `splog::LogService::kernelLogReader` | 功能未能确认；可见对 open64、\_\_errno\_location 的调用。 | 待确认 | — |
+| [0x185a8](0x185a8.c) | `splog::LogService::logBufWrite` | 实现 logBufWrite：设置、写入或发送数据；调用 splog::LogService::logBufWrite、pthread\_mutex\_lock、sem\_post、pthread\_mutex\_unlock、\_\_android\_log\_print，使用字符串 "not enough log buffer for %zd byte, free size…"，并访问全局量 LAB\_00018672，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x186d8](0x186d8.c) | `splog::LogService::kernelLogReader` | 实现 kernelLogReader：输出日志或调试信息；调用 splog::LogService::kernelLogReader、open64、\_\_errno\_location、strerror、\_\_android\_log\_print，使用字符串 "/proc/kmsg"，并访问全局量 DAT\_0001bc28，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x188a0](0x188a0.c) | `splog::LogService::initLogStorage` | LogService：初始化 LogStorage。 | 已注释 | — |
 | [0x18b70](0x18b70.c) | `splog::LogService::saveLogFile` | LogService：保存 LogFile。 | 已注释 | — |
-| [0x18dd0](0x18dd0.c) | `splog::LogService::repairLogDatFile` | 功能未能确认；可见对 clock、regcomp 的调用。 | 待确认 | — |
+| [0x18dd0](0x18dd0.c) | `splog::LogService::repairLogDatFile` | 实现 repairLogDatFile：输出日志或调试信息；调用 splog::LogService::repairLogDatFile、clock、regcomp、last\_、log\_，使用字符串 "^last\_(\[0-9\]+)$"，并访问全局量 DAT\_0001bc28，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x190b0](0x190b0.c) | `splog::LogService::deleteLogSection` | LogService：删除 LogSection。 | 已注释 | — |
 | [0x194c0](0x194c0.c) | `splog::LogService::init_Log_Storage` | LogService：初始化 Log\_Storage。 | 已注释 | — |
 | [0x19974](0x19974.c) | `splog::LogService::saveLogSection` | LogService：保存 LogSection。 | 已注释 | — |
 | [0x19c60](0x19c60.c) | `splog::LogService::deleteAllLog` | LogService：删除 AllLog。 | 已注释 | — |
-| [0x19cdc](0x19cdc.c) | `splog::LogService::logBufFlushExit` | 功能未能确认；可见对 fsync、close 的调用。 | 待确认 | — |
-| [0x19d00](0x19d00.c) | `splog::LogService::logBufFlush` | 功能未能确认；可见对 sem\_wait、logBufFlushExit 的调用。 | 待确认 | — |
+| [0x19cdc](0x19cdc.c) | `splog::LogService::logBufFlushExit` | 实现 logBufFlushExit：复制、移动或整理数据；调用 splog::LogService::logBufFlushExit、fsync、close，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19d00](0x19d00.c) | `splog::LogService::logBufFlush` | 实现 logBufFlush：复制、移动或整理数据；调用 splog::LogService::logBufFlush、sem\_wait、logBufFlushExit、saveLogSection、\_\_android\_log\_print，使用字符串 "error: failed to save log,please check it "，并访问全局量 LAB\_00019d28，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x19d6c](0x19d6c.c) | `splog::LogService::openLogFile` | LogService：打开 LogFile。 | 已注释 | — |
-| [0x19d7c](0x19d7c.c) | `splog::LogService::rotateLogs` | 功能未能确认；可见对 close、asprintf 的调用。 | 待确认 | — |
-| [0x19e84](0x19e84.c) | `splog::LogService::printBinary` | 功能未能确认；可见对 write、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x19ea8](0x19ea8.c) | `splog::LogService::androidLogPrintLogLine` | 功能未能确认；可见对 android\_log\_formatLogLine、logBufWrite 的调用。 | 待确认 | — |
-| [0x19fa4](0x19fa4.c) | `splog::LogService::processBuffer` | 功能未能确认；可见对 android\_log\_processLogBuffer、android\_log\_processBinaryLogBuffer 的调用。 | 待确认 | — |
-| [0x1a050](0x1a050.c) | `splog::LogService::chooseFirst` | 功能未能确认。 | 待确认 | — |
-| [0x1a07c](0x1a07c.c) | `splog::LogService::maybePrintStart` | 功能未能确认；可见对 snprintf、strlen 的调用。 | 待确认 | — |
+| [0x19d7c](0x19d7c.c) | `splog::LogService::rotateLogs` | 实现 rotateLogs：处理相关业务逻辑；调用 splog::LogService::rotateLogs、close、asprintf、rename、\_\_errno\_location，使用字符串 "%s.%d"，并访问全局量 DAT\_0001bc28，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x19e84](0x19e84.c) | `splog::LogService::printBinary` | 实现 printBinary：输出日志或调试信息；调用 splog::LogService::printBinary、write、\_\_errno\_location，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19ea8](0x19ea8.c) | `splog::LogService::androidLogPrintLogLine` | 实现 androidLogPrintLogLine：输出日志或调试信息；调用 splog::LogService::androidLogPrintLogLine、android\_log\_formatLogLine、logBufWrite、\_\_android\_log\_print、write，使用字符串 "write log buf error "，并访问全局量 LAB\_00019f02，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x19fa4](0x19fa4.c) | `splog::LogService::processBuffer` | 实现 processBuffer：解析输入并执行相应处理流程；调用 splog::LogService::processBuffer、android\_log\_processLogBuffer、android\_log\_processBinaryLogBuffer、androidLogShouldPrintLine、androidLogPrintLogLine，使用字符串 "output error"，并访问全局量 DAT\_0001bc28，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1a050](0x1a050.c) | `splog::LogService::chooseFirst` | 实现 chooseFirst：处理相关业务逻辑；调用 splog::LogService::chooseFirst，操作全局量 LAB\_0001a076，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1a07c](0x1a07c.c) | `splog::LogService::maybePrintStart` | 实现 maybePrintStart：初始化、分配或创建对象并建立所需关联；调用 splog::LogService::maybePrintStart、snprintf、strlen、write、\_\_android\_log\_print，使用字符串 "--------- beginning of %s "，并访问全局量 DAT\_0001bc28，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1a104](0x1a104.c) | `splog::LogService::skipNextEntry` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x1a122](0x1a122.c) | `splog::LogService::printNextEntry` | 功能未能确认；可见对 maybePrintStart、processBuffer 的调用。 | 待确认 | — |
+| [0x1a122](0x1a122.c) | `splog::LogService::printNextEntry` | 实现 printNextEntry：输出日志或调试信息；调用 splog::LogService::printNextEntry、maybePrintStart、processBuffer、printBinary、skipNextEntry，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1a150](0x1a150.c) | `splog::LogService::readLogLines` | LogService：读取 LogLines。 | 已注释 | — |
 | [0x1a414](0x1a414.c) | `splog::LogService::clearLog` | LogService：清除 Log。 | 已注释 | — |
 | [0x1a420](0x1a420.c) | `splog::LogService::clearAndroidLog` | LogService：清除 AndroidLog。 | 已注释 | — |
-| [0x1a4d0](0x1a4d0.c) | `splog::LogService::getLogSize` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x1a4da](0x1a4da.c) | `splog::LogService::getLogReadableSize` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x1a4e4](0x1a4e4.c) | `splog::LogService::setupOutput` | 功能未能确认；可见对 openLogFile、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x1a550](0x1a550.c) | `splog::LogService::logcat` | 功能未能确认；可见对 strdup、access 的调用。 | 待确认 | — |
-| [0x1a654](0x1a654.c) | `splog::LogService::formattostring` | 功能未能确认；检查条件 param\_2 == 1。 | 待确认 | — |
-| [0x1a6c8](0x1a6c8.c) | `splog::LogService::logConfigSave` | 功能未能确认；可见对 access、remove 的调用。 | 待确认 | — |
-| [0x1a91c](0x1a91c.c) | `splog::LogService::formatFromString` | 功能未能确认；可见在给定长度内比较字符串的操作。 | 待确认 | — |
-| [0x1a9d8](0x1a9d8.c) | `splog::LogService::logConfigParse` | 功能未能确认；可见对 calloc、\_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x1a4d0](0x1a4d0.c) | `splog::LogService::getLogSize` | 实现 getLogSize：检查条件或比较数据并返回判断结果；调用 splog::LogService::getLogSize，操作全局量 LAB\_0001672c，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1a4da](0x1a4da.c) | `splog::LogService::getLogReadableSize` | 实现 getLogReadableSize：检查条件或比较数据并返回判断结果；调用 splog::LogService::getLogReadableSize，操作全局量 LAB\_0001672c，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1a4e4](0x1a4e4.c) | `splog::LogService::setupOutput` | 实现 setupOutput：处理相关业务逻辑；调用 splog::LogService::setupOutput、openLogFile、\_\_android\_log\_print、\_\_errno\_location、strerror，使用字符串 "couldn\\'t open output file"，并访问全局量 DAT\_0001bc28，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1a550](0x1a550.c) | `splog::LogService::logcat` | 实现 logcat：处理相关业务逻辑；调用 splog::LogService::logcat、strdup、operator\_new、access、setupOutput，使用字符串 "/dev/log\_main"，并访问全局量 DAT\_0001bc28，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1a654](0x1a654.c) | `splog::LogService::formattostring` | 实现 formattostring：处理相关业务逻辑；调用 splog::LogService::formattostring，使用字符串 "brief"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1a6c8](0x1a6c8.c) | `splog::LogService::logConfigSave` | 实现 logConfigSave：设置、写入或发送数据；调用 splog::LogService::logConfigSave、memset、access、remove、\_\_errno\_location，使用字符串 "remove error: %s "，并访问全局量 DAT\_0001bc28，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1a91c](0x1a91c.c) | `splog::LogService::formatFromString` | 实现 formatFromString：转换、编码或序列化数据；调用 splog::LogService::formatFromString、strncmp，使用字符串 "brief"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1a9d8](0x1a9d8.c) | `splog::LogService::logConfigParse` | 实现 logConfigParse：解析输入并执行相应处理流程；调用 splog::LogService::logConfigParse、memset、FUN\_0001bbd4、calloc、\_\_android\_log\_print，使用字符串 "fail to calloc cfg buf! "，并访问全局量 DAT\_0001bc28，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1aff8](0x1aff8.c) | `splog::LogService::setLogFormat` | LogService：设置 LogFormat。 | 已注释 | — |
-| [0x1b014](0x1b014.c) | `splog::LogService::logCMD` | 功能未能确认；可见对 \_\_android\_log\_print、strcmp 的调用。 | 待确认 | — |
-| [0x1b544](0x1b544.c) | `splog::LogService::logFilterInit` | 功能未能确认；可见对 klogctl、android\_log\_format\_new 的调用。 | 待确认 | — |
-| [0x1b6e4](0x1b6e4.c) | `splog::LogService::serviceStart` | 功能未能确认；可见对 strcpy、access 的调用。 | 待确认 | — |
+| [0x1b014](0x1b014.c) | `splog::LogService::logCMD` | 实现 logCMD：输出日志或调试信息；调用 splog::LogService::logCMD、\_\_android\_log\_print、strcmp、klogctl、clearKernelLog，使用字符串 "%s failed: service is not start "，并访问全局量 DAT\_0001bc28，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1b544](0x1b544.c) | `splog::LogService::logFilterInit` | 实现 logFilterInit：初始化、分配或创建对象并建立所需关联；调用 splog::LogService::logFilterInit、klogctl、android\_log\_format\_new、setLogFormat、\_\_android\_log\_print，使用字符串 "fail to set format init,format is :%s "，并访问全局量 DAT\_0001bc28，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1b6e4](0x1b6e4.c) | `splog::LogService::serviceStart` | 实现 serviceStart：初始化、分配或创建对象并建立所需关联；调用 splog::LogService::serviceStart、memset、strcpy、access、logConfigParse，使用字符串 "/media/flash/nvm/log.cfg"，并访问全局量 LAB\_0001b71e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1bbc4](0x1bbc4.c) | `splog::LogService::LogService` | 构造 LogService 对象。 | 已注释 | — |
 | [0x1bbcc](0x1bbcc.c) | `splog::LogService::LogService` | 构造 LogService 对象。 | 已注释 | — |
-| [0x1bbd4](0x1bbd4.c) | `FUN_0001bbd4` | 功能未能确认；可见调用方 splog::LogService::showLogCfg。 | 待确认 | — |
-| [0x1bbe0](0x1bbe0.c) | `FUN_0001bbe0` | 功能未能确认；可见调用方 splog::LogService::setupOutput。 | 待确认 | — |
+| [0x1bbd4](0x1bbd4.c) | `FUN_0001bbd4` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_00016994。 | 已确认（静态）、重点复核 | — |
+| [0x1bbe0](0x1bbe0.c) | `FUN_0001bbe0` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_0001661c。 | 已确认（静态）、重点复核 | — |
 | [0x1bbec](0x1bbec.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：实现 afc_get_device_info：查询、读取或获取所需数据；调用 FUN_0001aee0、FUN_0001af10、FUN_0001b044、FUN_0001b41c、free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：afc_get_device_info
 // 地址：0x1b624
 // 组件：libimobiledevice.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlFreeParserInputBuffer 的调用。
+// 功能：实现 xmlFreeInputStream：清理、释放相关资源或注销对象；调用 xmlFreeParserInputBuffer，根据条件分支处理。
 // 名称：xmlFreeInputStream
 // 地址：0x31c98
 // 组件：libxml2.so.2.7.8

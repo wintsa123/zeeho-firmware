@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_mutex_lock 的调用。
+// 功能：向默认主机解析器提交带回调的解析请求
 // 名称：FUN_0045e97c
 // 地址：0x45e97c
 // 组件：libaws-cpp-sdk-core.so

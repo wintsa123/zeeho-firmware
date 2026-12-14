@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GoogleOnceInitImpl、FunctionClosure0 的调用。
+// 功能：实现 InternalRegisterGeneratedFile：初始化、分配或创建对象并建立所需关联；调用 google::protobuf::MessageFactory::InternalRegisterGeneratedFile、GoogleOnceInitImpl、internal::FunctionClosure0::~FunctionClosure0、operator_new、__aeabi_uidivmod，使用字符串 "google/protobuf/message.cc"，并访问全局量 D…
 // 名称：InternalRegisterGeneratedFile
 // 地址：0x88f1c
 // 组件：libprotobuf.so.8.0.0

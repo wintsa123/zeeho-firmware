@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Now、ToGmtString_abi_cxx11_ 的调用。
+// 功能：DateTime::CalculateGmtTimestampAsString：取当前时间 Now 后调用其 ToGmtString 生成 GMT 时间戳字符串返回。
 // 名称：CalculateGmtTimestampAsString[abi:cxx11]
 // 地址：0x340cd6
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：确保 cJSON 打印缓冲容量：按所需长度增长到 2 倍或上限 0x7fffffff，用 realloc 或 malloc+memcpy+free，返回写入位置或空
 // 名称：FUN_00573e3c
 // 地址：0x573e3c
 // 组件：libaws-cpp-sdk-core.so

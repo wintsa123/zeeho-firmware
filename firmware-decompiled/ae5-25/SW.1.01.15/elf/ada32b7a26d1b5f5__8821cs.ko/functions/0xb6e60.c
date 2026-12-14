@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible 的调用。
+// 功能：实现 _halmac_mutex_lock：执行同步、等待或加解锁操作；调用 mutex_lock_interruptible，返回处理结果。
 // 名称：_halmac_mutex_lock
 // 地址：0xb6e60
 // 组件：8821cs.ko

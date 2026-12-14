@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的注册路径（clk_register_clkdev），调用 __clk_get_hw、clkdev_hw_create。
+// 功能：为 clk 句柄注册 clkdev 查找项：若 clk 不是错误指针，则通过 __clk_get_hw 取硬件时钟，再调用 clkdev_hw_create(hw, con_id, dev_name) 创建表项（dev_name 为空时传 NULL）；创建失败返回 -ENOMEM，成功返回 0。
 // 名称：clk_register_clkdev
 // 地址：0xc054d130
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strstr、atoi 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000338a0、FUN_00032b4c、strstr、atoi、FUN_0002394a，使用字符串 "CTRL_IFACE DISASSOCIATE %s"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00042e60
 // 地址：0x42e60
 // 组件：hostapd

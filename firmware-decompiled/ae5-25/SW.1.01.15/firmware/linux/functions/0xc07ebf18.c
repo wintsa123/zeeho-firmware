@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_strtol 的调用。
+// 功能：处理 max_loop 启动参数：用 simple_strtol 解析参数并写入 max_loop 全局变量，返回 1 表示已处理。
 // 名称：max_loop_setup
 // 地址：0xc07ebf18
 // 组件：Linux

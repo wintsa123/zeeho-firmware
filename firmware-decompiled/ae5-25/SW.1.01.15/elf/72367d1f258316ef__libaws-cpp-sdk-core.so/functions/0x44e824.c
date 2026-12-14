@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_headers_get 的调用。
+// 功能：判断头集合中是否存在指定名称的头：调用 aws_http_headers_get 成功即返回 true
 // 名称：aws_http_headers_has
 // 地址：0x44e824
 // 组件：libaws-cpp-sdk-core.so

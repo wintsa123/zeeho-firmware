@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00018a60、FUN_00018900、FUN_00015644、ExclusiveAccess、hasExclusiveAccess，使用字符串 "%0 address %1 which does not point to an obje…"，并访问全局量 PTR_s_load_of_00055344，根据条件分支处理。
 // 名称：FUN_00017f90
 // 地址：0x17f90
 // 组件：libubsan.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __usecs_to_jiffies 的调用。
+// 功能：按 RTT 估计值计算重传超时并写入套接字 RTO 字段。
 // 名称：tcp_set_rto
 // 地址：0xc065fb38
 // 组件：Linux

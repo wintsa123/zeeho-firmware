@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shmem_undo_range、current_time 的调用。
+// 功能：截断 shmem 文件指定范围：调用 shmem_undo_range 并更新时间戳。
 // 名称：shmem_truncate_range
 // 地址：0xc0472eac
 // 组件：Linux

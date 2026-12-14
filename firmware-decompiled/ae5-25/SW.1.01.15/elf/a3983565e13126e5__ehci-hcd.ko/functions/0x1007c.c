@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见使用数据同步屏障的操作。
+// 功能：实现 ehci_reset：清理、释放相关资源或注销对象；调用 DataSynchronizationBarrier，操作全局量 LAB_000100f6、LAB_000100fe，根据条件分支处理，包含循环遍历。
 // 名称：ehci_reset
 // 地址：0x1007c
 // 组件：ehci-hcd.ko

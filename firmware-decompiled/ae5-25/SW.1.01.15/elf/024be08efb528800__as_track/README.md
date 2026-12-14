@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 35 · 未确认 3 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 35 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/bin/as_track`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-用户态程序 · entry、setVolume。以下功能依据静态注释推断。
+用户态程序 · entry、write。以下功能依据静态注释推断。
 
 - [0x116fc](functions/0x116fc.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x117bc](functions/0x117bc.c) AudioTrack：设置 音量。
-- [0x1172c](functions/0x1172c.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+- [0x117c4](functions/0x117c4.c) 实现 write：设置、写入或发送数据；调用 AudioTrack::write，读写参数对象字段，返回处理结果。
+- [0x109f4](functions/0x109f4.c) 内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 AudioLogInit、strcmp、audioPrint、strncmp、strtol，使用字符串 "/media/sda1/TrackTest.log"，并访问全局量 LAB\_00010ace，按多分支选择处理路径。
 
 ## 调用线索
 

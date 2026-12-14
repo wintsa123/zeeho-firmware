@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getMainActivity、QString 的调用。
+// 功能：弹出运行名队列末尾条目并返回；队列为空时返回默认活动名 this+0x1c，弹出后擦除末尾元素。
 // 名称：activityRunNameQuePop
 // 地址：0x41f9edc8
 // 组件：libappframework.so.1.0.0

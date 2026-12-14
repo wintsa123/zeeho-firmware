@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、rtw_end_of_queue_search 的调用。
+// 功能：实现 rtw_select_roaming_candidate：查询、读取或获取所需数据；调用 warn_slowpath_null、rtw_end_of_queue_search、rtw_chset_search_ch、_rtw_memcmp、rtw_is_desired_network，使用字符串 "../sdk/wifi/drivers/rtl8733bs/core/rtw_mlme.c"，并访问全局量 LAB_00028acc，根据条件分支处理。
 // 名称：rtw_select_roaming_candidate
 // 地址：0x2885c
 // 组件：8733bs.ko

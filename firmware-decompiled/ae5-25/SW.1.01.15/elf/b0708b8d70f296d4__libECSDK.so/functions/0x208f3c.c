@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_KEY_get0_group、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 EC_KEY_get0_group、ERR_put_error、BN_CTX_new、BN_new、EC_POINT_new，使用字符串 "ecs_ossl.c"，并访问全局量 LAB_00208fa8，根据条件分支处理。
 // 名称：FUN_00208f3c
 // 地址：0x208f3c
 // 组件：libECSDK.so

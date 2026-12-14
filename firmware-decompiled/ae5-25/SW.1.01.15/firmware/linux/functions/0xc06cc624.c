@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、free_percpu 的调用。
+// 功能：退出 IPv4 MIB 统计 net 命名空间：kfree net+0xec 的 ipv4_mib 结构，并 free_percpu 释放 net+0xd4..+0xe8 间的六个 per-cpu MIB 统计块。
 // 名称：ipv4_mib_exit_net
 // 地址：0xc06cc624
 // 组件：Linux

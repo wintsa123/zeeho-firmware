@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 clk 核心结构的 enable_count 计数，clk 为空时返回 0
 // 名称：__clk_get_enable_count
 // 地址：0xc054ebe4
 // 组件：Linux

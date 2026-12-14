@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00029aa4、FUN_00029bf0。
+// 功能：实现 prefixes：处理相关业务逻辑；调用 QXmlNamespaceSupport::prefixes、FUN_00029aa4、FUN_00029bf0，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：prefixes
 // 地址：0x23a2c
 // 组件：libQt5Xml.so.5.3.2

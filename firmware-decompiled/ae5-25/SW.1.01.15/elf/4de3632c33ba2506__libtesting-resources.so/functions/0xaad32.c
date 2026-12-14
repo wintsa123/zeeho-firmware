@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clear 的调用。
+// 功能：TestResult::Clear：清空测试结果数组与测试属性数组。
 // 名称：Clear
 // 地址：0xaad32
 // 组件：libtesting-resources.so

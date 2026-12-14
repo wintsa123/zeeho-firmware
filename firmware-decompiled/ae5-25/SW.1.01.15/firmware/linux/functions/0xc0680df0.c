@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc 的调用。
+// 功能：创建fib_trie表结构：分配fib_table并初始化trie根节点、fa_head与tnode，供新表使用。
 // 名称：fib_trie_table
 // 地址：0xc0680df0
 // 组件：Linux

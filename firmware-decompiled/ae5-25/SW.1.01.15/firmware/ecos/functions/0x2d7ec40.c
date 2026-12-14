@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d1a41a、FUN_ram_02d1a55c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1a41a、FUN_ram_02d1a55c、FUN_ram_02d7e090、FUN_ram_02e6869e、FUN_ram_02d7ea78，使用字符串 "[AVD] reset abort @ line: %u "，并访问全局量 LAB_ram_02d7ed52，根据条件分支处理。
 // 名称：FUN_ram_02d7ec40
 // 地址：0x2d7ec40
 // 组件：eCos

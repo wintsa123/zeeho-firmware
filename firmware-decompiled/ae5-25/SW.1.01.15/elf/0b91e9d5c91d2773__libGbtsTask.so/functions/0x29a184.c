@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrAmGetBcValue、CsrAmIssueGetBuildId 的调用。
+// 功能：实现 CsrAmGetChipVersionCfm：查询、读取或获取所需数据；调用 CsrAmGetBcValue、CsrAmIssueGetBuildId，根据条件分支处理，读写参数对象字段。
 // 名称：CsrAmGetChipVersionCfm
 // 地址：0x29a184
 // 组件：libGbtsTask.so

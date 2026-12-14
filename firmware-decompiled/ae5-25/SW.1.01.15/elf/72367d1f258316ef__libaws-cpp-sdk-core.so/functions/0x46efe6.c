@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：返回 TLS 哈希算法枚举对应的名称字符串
 // 名称：aws_tls_hash_algorithm_str
 // 地址：0x46efe6
 // 组件：libaws-cpp-sdk-core.so

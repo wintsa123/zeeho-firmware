@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、s2n_shutdown 的调用。
+// 功能：TLS 写方向延迟关闭完成后通知槽位关闭完成
 // 名称：FUN_004694d0
 // 地址：0x4694d0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、synchronize_net 的调用。
+// 功能：注销 NAPI 实例：清除 NAPI 状态位，若已加入 hash 则从 napi_hash 链表摘除并 synchronize_net，随后从设备 NAPI 链表删除、释放 gro_list 与 napi->skb 及待处理 skb 列表。
 // 名称：netif_napi_del
 // 地址：0xc0625478
 // 组件：Linux

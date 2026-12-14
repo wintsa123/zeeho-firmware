@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec_minmax、neigh_proc_update 的调用。
+// 功能：未解析队列长度 sysctl 处理：带最小值/最大值边界（-1 到 INT_MAX）调用 proc_dointvec_minmax，写成功后执行 neigh_proc_update。
 // 名称：neigh_proc_dointvec_unres_qlen
 // 地址：0xc0631634
 // 组件：Linux

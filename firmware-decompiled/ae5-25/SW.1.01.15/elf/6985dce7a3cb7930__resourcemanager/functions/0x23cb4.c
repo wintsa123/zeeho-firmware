@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000226a0、FUN_00022854、FUN_0002354c、FUN_0001ab9c、FUN_0002260a，使用字符串 "SmHandler"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00023cb4
 // 地址：0x23cb4
 // 组件：resourcemanager

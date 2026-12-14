@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_feof、avio_read 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avio_feof、avio_read、FUN_0009d104、avformat_new_stream、avpriv_set_pts_info，使用字符串 "unknown RoQ chunk (%04X) "，并访问全局量 DAT_00056220，按多分支选择处理路径。
 // 名称：FUN_000496a4
 // 地址：0x496a4
 // 组件：libavformat.so.56.15.102

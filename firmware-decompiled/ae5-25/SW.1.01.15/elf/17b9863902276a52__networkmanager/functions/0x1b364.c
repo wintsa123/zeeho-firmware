@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose、std::__cxx11::string::find 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00017c9c、FUN_0001a542、FUN_00022664、std::__cxx11::string::_M_dispose、std::__cxx11::string::find，使用字符串 "WifiManagerImpl"，并访问全局量 DAT_000276a1，根据条件分支处理。
 // 名称：FUN_0001b364
 // 地址：0x1b364
 // 组件：networkmanager

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000a651c。
+// 功能：实现 EXhalbtcoutsrc_SetBtPatchVersion：设置、写入或发送数据；调用 FUN_000a651c，根据条件分支处理。
 // 名称：EXhalbtcoutsrc_SetBtPatchVersion
 // 地址：0xa9160
 // 组件：8733bs.ko

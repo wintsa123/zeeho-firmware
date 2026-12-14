@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 fcntl：处理相关业务逻辑；调用 coprocessor_movefromRt、FUN_41d88d10、FUN_41dc335c、FUN_41e02a08、FUN_41dc33cc，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：fcntl
 // 地址：0x41dfd8ac
 // 组件：libc-2.30.so

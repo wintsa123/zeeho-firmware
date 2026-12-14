@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_rebalance_for_erase、_M_drop_node 的调用。
+// 功能：按 std::string→std::pair<std::string const, std::string > 的迭代器删除一个节点：执行树重平衡、更新根/首节点和计数并回收节点。
 // 名称：_M_erase_aux
 // 地址：0x3ce702
 // 组件：libaws-cpp-sdk-core.so

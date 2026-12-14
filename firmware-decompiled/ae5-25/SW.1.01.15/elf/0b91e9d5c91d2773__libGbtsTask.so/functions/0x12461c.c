@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HfFindConIdxFromconId、__android_log_print 的调用。
+// 功能：实现 delay_audio_accept_res_handle：解析输入并执行相应处理流程；调用 HfFindConIdxFromconId、ap_is_log_enable、get_log_level、__android_log_print、CsrSchedTimerSet，使用字符串 "%s unknown connection,wait hf connected,conne…"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：delay_audio_accept_res_handle
 // 地址：0x12461c
 // 组件：libGbtsTask.so

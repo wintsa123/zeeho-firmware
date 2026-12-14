@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、HintPreloadData 的调用。
+// 功能：减少 inode 硬链接计数：对 i_nlink 原子减一，若减后为 0 则 WARN（普通文件被清零的异常），返回减后的值。
 // 名称：drop_nlink
 // 地址：0xc04a2c74
 // 组件：Linux

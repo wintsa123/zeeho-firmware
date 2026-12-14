@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_ctrl、SSL_write 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BIO_ctrl、SSL_write、FUN_00033cfc、BIO_read、FUN_00070f1c，使用字符串 "BIO_reset failed"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00072f84
 // 地址：0x72f84
 // 组件：hostapd

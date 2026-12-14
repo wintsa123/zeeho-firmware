@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：splice 读取入口的核心辅助：检查文件可读(打开标志 bit0)并用 rw_verify_area 做读权限/区间校验，随后取 f_op->splice_read，缺失时回退到 default_file_splice_read；把长度截断到 0x7ffff000 后调用该回调，不可读返回 -EBADF。
 // 名称：do_splice_to
 // 地址：0xc04acc3c
 // 组件：Linux

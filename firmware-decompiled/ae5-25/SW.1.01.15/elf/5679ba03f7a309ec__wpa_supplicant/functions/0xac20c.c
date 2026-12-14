@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_000af2e0、FUN_000af30a、FUN_000aef6c、snprintf，使用字符串 "eap_tls_version=%s EAP TLS cipher=%s tls_sess…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_000ac20c
 // 地址：0xac20c
 // 组件：wpa_supplicant

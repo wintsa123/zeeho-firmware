@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idiv 的调用。
+// 功能：Mask_mask：依次尝试 8 种掩码，计算格式信息、暗模块比例评分并调用 FUN_001799b2 叠加惩罚，选出总分最小的矩阵返回。
 // 名称：Mask_mask
 // 地址：0x179b34
 // 组件：libdashclustoractivity.so

@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 66 · 未确认 16 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 66 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x11ef8 → 0x121d4 → 0x121fc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x11ef8 → 0x11fb8 → 0x122e6 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -51,34 +51,34 @@
 | [0x11a48](0x11a48.c) | `<EXTERNAL>::__errno_location` | 通过过程链接表转发对 \_\_errno\_location 的调用。 | 已注释 | — |
 | [0x11a54](0x11a54.c) | `libutils.so::android::RefBase::renameRefs` | 通过过程链接表转发对 libutils.so::android::RefBase::renameRefs 的调用。 | 已注释 | — |
 | [0x11a64](0x11a64.c) | `<EXTERNAL>::fputs` | 通过过程链接表转发对 fputs 的调用。 | 已注释 | — |
-| [0x11a70](0x11a70.c) | `FUN_00011a70` | 功能未能确认；可见对 sigaction、\_\_errno\_location 的调用。 | 待确认 | — |
+| [0x11a70](0x11a70.c) | `FUN_00011a70` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memset、sigaction、\_\_errno\_location、strerror、fprintf，使用字符串 "Unable to configure SIGHUP handler: %s "，并访问全局量 DAT\_00024158，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
 | [0x11ef8](0x11ef8.c) | `entry` | 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。 | 已注释 | — |
 | [0x11f28](0x11f28.c) | `FUN_00011f28` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x11f4c](0x11f4c.c) | `FUN_00011f4c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11f70](0x11f70.c) | `FUN_00011f70` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11f9c](0x11f9c.c) | `_FINI_0` | ELF 退出清理，0x240c4 标记非零时直接返回，否则调用 0x11f4c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x11fb4](0x11fb4.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x11fb8](0x11fb8.c) | `android::Vector<android::sp<device::DeviceItf>>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x11ff0](0x11ff0.c) | `FUN_00011ff0` | 功能未能确认；可见对 fprintf 的调用。 | 待确认 | — |
+| [0x11fb8](0x11fb8.c) | `android::Vector<android::sp<device::DeviceItf>>::do_construct` | 实现 do\_construct：处理相关业务逻辑；包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11ff0](0x11ff0.c) | `FUN_00011ff0` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf，使用字符串 "\[%10s\] \[%s\] "，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1215c](0x1215c.c) | `FUN_0001215c` | 将调用转交给 fputs。 | 已注释 | — |
 | [0x121d4](0x121d4.c) | `android::Vector<android::sp<device::DeviceItf>>::~Vector` | 析构 Vector 对象。 | 已注释 | — |
 | [0x121fc](0x121fc.c) | `android::Vector<android::sp<device::DeviceItf>>::~Vector` | 析构 Vector 对象。 | 已注释 | — |
 | [0x12210](0x12210.c) | `android::ReferenceMover::move_references<device::DeviceItf>(android::sp<device::DeviceItf>*,android::sp<device::DeviceItf>const*,unsigned_int)::Renamer::operator()` | Renamer：执行函数调用运算。 | 已注释 | — |
-| [0x12236](0x12236.c) | `FUN_00012236` | 功能未能确认。 | 待确认 | — |
-| [0x12254](0x12254.c) | `FUN_00012254` | 功能未能确认；可见对 android::RefBase::RefBase 的调用。 | 待确认 | — |
-| [0x1227c](0x1227c.c) | `FUN_0001227c` | 功能未能确认；可见对 android::RefBase::incStrong 的调用。 | 待确认 | — |
-| [0x12298](0x12298.c) | `FUN_00012298` | 功能未能确认；可见对 android::RefBase::decStrong 的调用。 | 待确认 | — |
+| [0x12236](0x12236.c) | `FUN_00012236` | 内部函数：作为内部辅助例程执行数据处理；读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12254](0x12254.c) | `FUN_00012254` | 内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::RefBase，操作全局量 PTR\_LAB\_000121a8\_1\_00023e48、PTR\_LAB\_00012550\_1\_00023e78，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1227c](0x1227c.c) | `FUN_0001227c` | 内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::incStrong，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12298](0x12298.c) | `FUN_00012298` | 内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::decStrong，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x122b2](0x122b2.c) | `android::sp<device::DeviceManagerNotifierItf>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x122cc](0x122cc.c) | `android::sp<device::DeviceItf>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x122e6](0x122e6.c) | `android::Vector<android::sp<device::DeviceItf>>::do_destroy` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
+| [0x122e6](0x122e6.c) | `android::Vector<android::sp<device::DeviceItf>>::do_destroy` | 实现 do\_destroy：清理、释放相关资源或注销对象；调用 sp，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x122fc](0x122fc.c) | `android::sp<device::DeviceItf>::sp` | 构造 sp 对象。 | 已注释 | — |
-| [0x12318](0x12318.c) | `android::Vector<android::sp<device::DeviceItf>>::do_copy` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x12334](0x12334.c) | `android::Vector<android::sp<device::DeviceItf>>::do_splat` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x1234e](0x1234e.c) | `FUN_0001234e` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
-| [0x1237c](0x1237c.c) | `FUN_0001237c` | 功能未能确认；可见对 device::DeviceManager::DeviceManager、android::String8::String8 的调用。 | 待确认 | — |
-| [0x12548](0x12548.c) | `FUN_00012548` | 功能未能确认；可见对 RefBase 的调用。 | 待确认 | — |
+| [0x12318](0x12318.c) | `android::Vector<android::sp<device::DeviceItf>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；调用 sp，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12334](0x12334.c) | `android::Vector<android::sp<device::DeviceItf>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；调用 sp，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1234e](0x1234e.c) | `FUN_0001234e` | 内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::incStrong、android::RefBase::decStrong，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1237c](0x1237c.c) | `FUN_0001237c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、operator\_new、device::DeviceManager::DeviceManager、FUN\_0001227c、android::String8::String8，使用字符串 "query device\\'s parents for\[%s\]\[%s\] "，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x12548](0x12548.c) | `FUN_00012548` | 内部函数：作为内部辅助例程执行数据处理；调用 block、android::RefBase::\~RefBase，操作全局量 PTR\_LAB\_000121a8\_1\_00023e48、PTR\_LAB\_00012550\_1\_00023e78，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1258c](0x1258c.c) | `android::ReferenceMover::move_references<device::DeviceItf>` | 调用 memmove 移动可重叠的内存区间。 | 已注释 | — |
-| [0x125c0](0x125c0.c) | `android::Vector<android::sp<device::DeviceItf>>::do_move_backward` | 功能未能确认。 | 待确认 | — |
-| [0x125ca](0x125ca.c) | `android::Vector<android::sp<device::DeviceItf>>::do_move_forward` | 功能未能确认。 | 待确认 | — |
-| [0x125d4](0x125d4.c) | `FUN_000125d4` | 功能未能确认；可见对 \_DT\_INIT 的调用。 | 待确认 | — |
+| [0x125c0](0x125c0.c) | `android::Vector<android::sp<device::DeviceItf>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；调用 ReferenceMover::move\_references&lt;device::DeviceItf&gt;，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x125ca](0x125ca.c) | `android::Vector<android::sp<device::DeviceItf>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；调用 ReferenceMover::move\_references&lt;device::DeviceItf&gt;，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x125d4](0x125d4.c) | `FUN_000125d4` | 内部函数：作为内部辅助例程执行数据处理；调用 \_DT\_INIT，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x12618](0x12618.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

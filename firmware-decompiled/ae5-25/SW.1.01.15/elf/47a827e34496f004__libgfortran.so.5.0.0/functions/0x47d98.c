@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_sum_i1、_gfortran_runtime_error 的调用。
+// 功能：实现 _gfortran_msum_i1：处理相关业务逻辑；调用 _gfortran_sum_i1、_gfortran_runtime_error、FUN_000229a8、FUN_000223fc、FUN_00022498，使用字符串 "Dim argument incorrect in SUM intrinsic: is %…"，并访问全局量 DAT_000c49cc，根据条件分支处理。
 // 名称：_gfortran_msum_i1
 // 地址：0x47d98
 // 组件：libgfortran.so.5.0.0

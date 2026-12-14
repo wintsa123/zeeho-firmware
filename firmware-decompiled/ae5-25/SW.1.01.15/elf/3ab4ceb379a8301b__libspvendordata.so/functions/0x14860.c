@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl、__android_log_print 的调用。
+// 功能：实现 rwflow_tag_bad_block：处理相关业务逻辑；调用 ioctl、__android_log_print，使用字符串 "RWFLOW"，根据条件分支处理。
 // 名称：rwflow_tag_bad_block
 // 地址：0x14860
 // 组件：libspvendordata.so

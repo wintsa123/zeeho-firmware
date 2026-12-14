@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SIG_ReadGetInfoType、L2CA_GetInfoCfm 的调用。
+// 功能：实现 SIGH_SignalQueueEmpty：执行同步、等待或加解锁操作；调用 SIG_ReadGetInfoType、L2CA_GetInfoCfm、tbdaddr_copy_from_public_bd_addr、L2CA_ConnUpdateCfm、L2CA_PingCfm，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：SIGH_SignalQueueEmpty
 // 地址：0x274374
 // 组件：libGbtsTask.so

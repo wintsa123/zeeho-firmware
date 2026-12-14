@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 STRM_BUF_Write：设置、写入或发送数据；操作全局量 LAB_00016dac。
 // 名称：STRM_BUF_Write
 // 地址：0x17bf4
 // 组件：libpregine.so

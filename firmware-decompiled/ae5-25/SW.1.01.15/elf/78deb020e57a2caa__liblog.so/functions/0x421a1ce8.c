@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fputs 的调用。
+// 功能：实现 android_log_processLogBuffer：解析输入并执行相应处理流程；调用 fputs，使用字符串 "+++ LOG: entry too small "，并访问全局量 LAB_421a1d2a，根据条件分支处理。
 // 名称：android_log_processLogBuffer
 // 地址：0x421a1ce8
 // 组件：liblog.so

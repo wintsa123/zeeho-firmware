@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 service_client_factory_start_service 的调用。
+// 功能：实现 debugserver_client_start_service：初始化、分配或创建对象并建立所需关联；调用 service_client_factory_start_service，使用字符串 "com.apple.debugserver"。
 // 名称：debugserver_client_start_service
 // 地址：0x20404
 // 组件：libimobiledevice-1.0.so.6.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMsgWithLevel、mDNSPlatformMemAllocate 的调用。
+// 功能：实现 mDNS_AddMcastResolver：设置、写入或发送数据；调用 LogMsgWithLevel、mDNS_busy、mDNS_reentrancy、mDNSPlatformMemAllocate、DomainNameLengthLimit，使用字符串 "mDNS_AddMcastResolver: Adding %##s, Interface…"，并访问全局量 LAB_0015b7d2，根据条件分支处理。
 // 名称：mDNS_AddMcastResolver
 // 地址：0x15b78c
 // 组件：libECSDK.so

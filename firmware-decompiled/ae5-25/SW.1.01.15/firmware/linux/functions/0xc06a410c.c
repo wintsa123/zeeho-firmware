@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_cow_metrics_generic、software_udf 的调用。
+// 功能：IPv6 目的项的 metrics 写时复制：调用 dst_cow_metrics_generic 分配新指标块并返回副本。
 // 名称：ipv6_cow_metrics
 // 地址：0xc06a410c
 // 组件：Linux

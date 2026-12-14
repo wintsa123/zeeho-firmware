@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：显示接口是否已授权（布尔文本），返回写入长度 2。
 // 名称：interface_authorized_show
 // 地址：0xc05c64d0
 // 组件：Linux

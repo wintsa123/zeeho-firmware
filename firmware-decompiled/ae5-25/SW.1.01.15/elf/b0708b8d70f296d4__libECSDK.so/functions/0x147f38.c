@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 InitLinkedList、AddToTail 的调用。
+// 功能：实现 mDNSPosixAddFDToEventLoop：设置、写入或发送数据；调用 InitLinkedList、malloc、AddToTail，操作全局量 DAT_0036d424、DAT_0036d41c，根据条件分支处理，包含循环遍历。
 // 名称：mDNSPosixAddFDToEventLoop
 // 地址：0x147f38
 // 组件：libECSDK.so

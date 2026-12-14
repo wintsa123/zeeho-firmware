@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 up_read、mmput 的调用。
+// 功能：m_stop：maps 序列遍历停止清理；位置有效时释放 m_start 持有的 mmap_sem 读锁并 mmput，再递减已获取的 task_struct 引用计数，归零时 __put_task_struct 并清空指针。
 // 名称：m_stop
 // 地址：0xc04c28dc
 // 组件：Linux

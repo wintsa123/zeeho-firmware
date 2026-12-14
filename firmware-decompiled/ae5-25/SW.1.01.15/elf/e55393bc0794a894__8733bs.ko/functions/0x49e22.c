@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_enqueue_recvframe、__local_bh_enable_ip 的调用。
+// 功能：实现 rtw_enqueue_recvframe：设置、写入或发送数据；调用 _rtw_enqueue_recvframe、__local_bh_enable_ip，返回处理结果。
 // 名称：rtw_enqueue_recvframe
 // 地址：0x49e22
 // 组件：8733bs.ko

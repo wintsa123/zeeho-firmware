@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00f19ce4、FUN_00f58e68。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 thunk_FUN_00f058c8、FUN_00f19ce4、d、FUN_00f58e68、bit，使用字符串 "SPSDC [INFO] set clock to %d (clksrc=%u) "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00f36e20
 // 地址：0xf36e20
 // 组件：U-Boot

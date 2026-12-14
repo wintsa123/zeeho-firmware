@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见在给定长度内比较字符串的操作。
+// 功能：实现 CsrArgSearchValidate：检查条件或比较数据并返回判断结果；调用 strncmp、__stack_chk_fail，使用字符串 "--"，并访问全局量 DAT_00485c30，根据条件分支处理。
 // 名称：CsrArgSearchValidate
 // 地址：0x2b7c60
 // 组件：libGbtsTask.so

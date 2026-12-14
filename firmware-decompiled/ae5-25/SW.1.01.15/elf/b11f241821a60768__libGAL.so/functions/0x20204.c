@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_GetCurrentProcessID、gcoOS_DebugStatus2Name 的调用。
+// 功能：实现 gcoBUFFER_Reserve：处理相关业务逻辑；调用 FUN_0002ef10、gcoOS_GetCurrentProcessID、FUN_00027fcc、FUN_00027dd0、FUN_0001feec，操作全局量 DAT_00055530、LAB_0002024c，根据条件分支处理，包含循环遍历。
 // 名称：gcoBUFFER_Reserve
 // 地址：0x20204
 // 组件：libGAL.so

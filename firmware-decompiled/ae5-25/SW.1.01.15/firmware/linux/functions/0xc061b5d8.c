@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：释放 skb 头部关联状态：释放 dst 引用、递减 secpath 引用并在归零时销毁、清除 skb 标志，最后调用 skb 自带的 destructor 回调。
 // 名称：skb_release_head_state
 // 地址：0xc061b5d8
 // 组件：Linux

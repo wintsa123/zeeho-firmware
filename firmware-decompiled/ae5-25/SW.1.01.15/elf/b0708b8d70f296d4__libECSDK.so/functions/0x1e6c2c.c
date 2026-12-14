@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、sk_new_null 的调用。
+// 功能：实现 X509at_add1_attr：设置、写入或发送数据；调用 ERR_put_error、sk_new_null、X509_ATTRIBUTE_dup、sk_push、X509_ATTRIBUTE_free，使用字符串 "x509_att.c"，根据条件分支处理，返回处理结果。
 // 名称：X509at_add1_attr
 // 地址：0x1e6c2c
 // 组件：libECSDK.so

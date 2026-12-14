@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_size、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avio_size、FUN_00057da4、av_log、FUN_0005a9f8、avio_seek，使用字符串 "error reading header "，并访问全局量 LAB_0005c620，根据条件分支处理。
 // 名称：FUN_0005c5a0
 // 地址：0x5c5a0
 // 组件：libavformat.so.56.15.102

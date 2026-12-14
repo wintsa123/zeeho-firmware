@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：Qt 共享数据引用计数递减：计数为 0 返回 false，为 -1 返回 true；否则自旋等待独占访问后减 1，返回剩余计数是否非零（仍被引用）。
 // 名称：deref
 // 地址：0x4212afb0
 // 组件：libsysset.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __mutex_init、printk 的调用。
+// 功能：初始化 nfnetlink 框架：检查子系统编号，初始化 12 张表的互斥锁，打印就绪信息并注册 pernet 子系统。
 // 名称：nfnetlink_init
 // 地址：0xc07eeadc
 // 组件：Linux

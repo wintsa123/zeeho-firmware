@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 _gfortran_associated：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：_gfortran_associated
 // 地址：0x9d580
 // 组件：libgfortran.so.5.0.0

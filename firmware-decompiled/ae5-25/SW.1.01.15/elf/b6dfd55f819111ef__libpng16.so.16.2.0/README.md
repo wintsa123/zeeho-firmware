@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 604 · 未确认 443 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 14 · 已解释 1 · 剩余疑点 13
+正文 604 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 14 · 已解释 1 · 剩余疑点 13
 
 原件路径 `filesystems/spsdk/lib/libpng16.so.16.2.0`
 
@@ -16,13 +16,13 @@
 
 PNG 图像编解码。以下功能依据静态注释推断。
 
-- [0x15a2c](functions/0x15a2c.c) 扫描带符号、小数点和指数的数值文本，保存解析状态和停止位置，返回状态位 3。
-- [0x15b12](functions/0x15b12.c) 从头验证数值文本，成功且读到末尾或零字符时返回完整状态，否则返回零。
-- [0x1537c](functions/0x1537c.c) 将调用转交给 png\_get\_header\_ver，不传入参数。
+- [0x14bf8](functions/0x14bf8.c) 实现 png\_set\_sig\_bytes：设置、写入或发送数据；调用 png\_error，使用字符串 "Too many bytes for PNG signature"，根据条件分支处理，读写参数对象字段。
+- [0x14c18](functions/0x14c18.c) 实现 png\_sig\_cmp：处理相关业务逻辑；调用 memcmp，根据条件分支处理，读写参数对象字段，返回处理结果。
+- [0x14c9e](functions/0x14c9e.c) 实现 png\_create\_info\_struct：初始化、分配或创建对象并建立所需关联；调用 FUN\_0001828c、memset，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 
-[0x15b12](functions/0x15b12.c) → [0x15a2c](functions/0x15a2c.c) · [0x14034](functions/0x14034.c) → [0x14798](functions/0x14798.c) · [0x1481c](functions/0x1481c.c) → [0x147bc](functions/0x147bc.c) · [0x14930](functions/0x14930.c) → [0x27150](functions/0x27150.c) · [0x1496c](functions/0x1496c.c) → [0x14860](functions/0x14860.c)
+[0x14c9e](functions/0x14c9e.c) → [0x1828c](functions/0x1828c.c) · [0x14034](functions/0x14034.c) → [0x14798](functions/0x14798.c) · [0x1481c](functions/0x1481c.c) → [0x147bc](functions/0x147bc.c) · [0x14930](functions/0x14930.c) → [0x27150](functions/0x27150.c) · [0x1496c](functions/0x1496c.c) → [0x14860](functions/0x14860.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

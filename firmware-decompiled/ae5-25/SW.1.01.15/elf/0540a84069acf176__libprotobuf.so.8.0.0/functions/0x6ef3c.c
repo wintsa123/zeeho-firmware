@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_insert_unique_pos、std::_Rb_tree_decrement 的调用。
+// 功能：实现 _M_emplace_hint_unique<std::piecewise_construct_t_const&,std::tuple<int&&>,std::tuple<>>：处理相关业务逻辑；调用 std::tuple<int&&>, std::tuple<> >、std::tuple<int&&>,std::tuple<>>、operator_new、_M_get_insert_unique_pos、operator_delete，操作全局量 LAB_0006efdc、LAB_0006efc2，根…
 // 名称：_M_emplace_hint_unique<std::piecewise_construct_t_const&,std::tuple<int&&>,std::tuple<>>
 // 地址：0x6ef3c
 // 组件：libprotobuf.so.8.0.0

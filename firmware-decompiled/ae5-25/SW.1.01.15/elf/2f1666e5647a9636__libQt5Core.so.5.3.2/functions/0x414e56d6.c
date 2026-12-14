@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCollatorPrivate::cleanup、QLocale 的调用。
+// 功能：实现 detach：清理、释放相关资源或注销对象；调用 QCollator::detach、operator_new、FUN_414e57bc、FUN_414d552c、QCollatorPrivate::cleanup，根据条件分支处理，返回处理结果。
 // 名称：detach
 // 地址：0x414e56d6
 // 组件：libQt5Core.so.5.3.2

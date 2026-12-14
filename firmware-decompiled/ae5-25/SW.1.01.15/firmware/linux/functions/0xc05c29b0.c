@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的获取路径（usb_get_device_descriptor），调用 kmem_cache_alloc、usb_get_descriptor。
+// 功能：分配临时缓冲读取设备描述符（type=1），长度不超过 0x13 时把结果拷贝到 dev->descriptor 并返回读取结果。
 // 名称：usb_get_device_descriptor
 // 地址：0xc05c29b0
 // 组件：Linux

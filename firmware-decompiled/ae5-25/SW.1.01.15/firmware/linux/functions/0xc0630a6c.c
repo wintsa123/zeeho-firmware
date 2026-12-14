@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __neigh_create、__local_bh_enable_ip 的调用。
+// 功能：按邻居表发送 skb：通过 family 选择邻居表，查找或创建目标邻居，调用 neigh->output 发送，返回发送状态；失败时释放 skb。
 // 名称：neigh_xmit
 // 地址：0xc0630a6c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 SetIsSounDataExist：设置、写入或发送数据；调用 spfileplayer::FilePlayer::SetIsSounDataExist，操作全局量 LAB_00023734，返回处理结果。
 // 名称：SetIsSounDataExist
 // 地址：0x2d0f6
 // 组件：libfileplayer_service.so

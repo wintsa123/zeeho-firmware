@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsArray、__assert_fail 的调用。
+// 功能：DocumentView::AsArray() const：断言当前节点为 cJSON 数组，按 cJSON_GetArraySize 分配 Array<DocumentView>，遍历各元素构造 DocumentView 填入。
 // 名称：AsArray
 // 地址：0x347478
 // 组件：libaws-cpp-sdk-core.so

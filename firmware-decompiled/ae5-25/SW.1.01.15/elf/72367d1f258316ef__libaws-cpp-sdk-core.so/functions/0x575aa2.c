@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_GetObjectItem 的调用。
+// 功能：判断 cJSON 对象是否含指定成员：调用 cJSON_GetObjectItem 并返回结果是否非空
 // 名称：cJSON_HasObjectItem
 // 地址：0x575aa2
 // 组件：libaws-cpp-sdk-core.so

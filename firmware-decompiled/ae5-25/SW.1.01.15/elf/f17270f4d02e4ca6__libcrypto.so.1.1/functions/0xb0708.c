@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_GENCB_new、DSA_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BN_GENCB_new、FUN_0011073c、DSA_new、BN_GENCB_free、FUN_000ae714，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_000b0708
 // 地址：0xb0708
 // 组件：libcrypto.so.1.1

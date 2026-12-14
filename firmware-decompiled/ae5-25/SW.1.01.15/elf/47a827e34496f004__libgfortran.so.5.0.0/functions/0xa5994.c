@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 csinf 的调用。
+// 功能：实现 _gfortran_f2c_specific__sin_c4：处理相关业务逻辑；调用 csinf，读写参数对象字段。
 // 名称：_gfortran_f2c_specific__sin_c4
 // 地址：0xa5994
 // 组件：libgfortran.so.5.0.0

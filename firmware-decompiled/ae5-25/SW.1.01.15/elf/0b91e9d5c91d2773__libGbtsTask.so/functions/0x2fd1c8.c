@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存、移动可重叠的内存区间的操作。
+// 功能：实现 sbc_encoder_analysis_filter：处理相关业务逻辑；调用 block、memcpy、__stack_chk_fail、memmove，操作全局量 LAB_000e2484，根据条件分支处理，包含循环遍历。
 // 名称：sbc_encoder_analysis_filter
 // 地址：0x2fd1c8
 // 组件：libGbtsTask.so

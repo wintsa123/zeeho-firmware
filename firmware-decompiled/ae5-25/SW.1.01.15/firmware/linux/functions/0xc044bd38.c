@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tick_oneshot_mode_active、strcmp 的调用。
+// 功能：从已注册 clocksource 中按 rating 和约束选出最佳候选，比较 override/current，处理 one-shot 限制并通过 timekeeping_notify 试探性切换。
 // 名称：__clocksource_select
 // 地址：0xc044bd38
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、strcmp 的调用。
+// 功能：读取 MCU 软件版本属性：property_get("persist.mcu.software") 读取，失败时返回空串。
 // 名称：GetSYS_PROP_MCU_SW_VERSION_MENU
 // 地址：0x14c838
 // 组件：libdashclustoractivity.so

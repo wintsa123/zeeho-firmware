@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、crypto_remove_instance 的调用。
+// 功能：遍历实例的 spawn 列表，对仍挂在父算法/larval 上的条目递归解绑并通过 crypto_remove_instance 回收实例。
 // 名称：crypto_remove_spawns
 // 地址：0xc0505fb0
 // 组件：Linux

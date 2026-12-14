@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 8 处的函数指针间接调用。
+// 功能：根据密钥缓冲创建 AES KeyWrap 实现并返回对称加密接口。
 // 名称：CreateAES_KeyWrapImplementation
 // 地址：0x355310
 // 组件：libaws-cpp-sdk-core.so

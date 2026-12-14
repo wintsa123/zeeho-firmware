@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：QtPrivate::QMetaTypeFunctionHelper<QSequentialIterableImpl,true>::Delete：指针非空时按 0x38 字节调用 operator_delete 释放。
 // 名称：Delete
 // 地址：0x41fee65a
 // 组件：libcomwidgets.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AlibabaCloud::OSS::HttpClient::isEnable、Error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 AlibabaCloud::OSS::HttpClient::isEnable、FUN_001a0cc8、FUN_001a01ac、FUN_001a0c1e、AlibabaCloud::OSS::Error::~Error，使用字符串 "ClientError:100002"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0019ff08
 // 地址：0x19ff08
 // 组件：libalibabacloud-oss-cpp-sdk.so

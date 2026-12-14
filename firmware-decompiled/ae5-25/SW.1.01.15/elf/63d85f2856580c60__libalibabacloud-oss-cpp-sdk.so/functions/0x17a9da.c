@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_reset 的调用。
+// 功能：实现 _M_move_data：复制、移动或整理数据；调用 std::_Rb_tree_header::_M_move_data、_M_reset，读写参数对象字段，返回处理结果。
 // 名称：_M_move_data
 // 地址：0x17a9da
 // 组件：libalibabacloud-oss-cpp-sdk.so

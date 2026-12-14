@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、InstructionSynchronizationBarrier 的调用。
+// 功能：内核态 getsockopt：切换内核地址限制后，SOL_SOCKET 选项调用 sock_getsockopt，其他 level 走 ops->getsockopt，返回结果并恢复限制。
 // 名称：kernel_getsockopt
 // 地址：0xc0616c0c
 // 组件：Linux

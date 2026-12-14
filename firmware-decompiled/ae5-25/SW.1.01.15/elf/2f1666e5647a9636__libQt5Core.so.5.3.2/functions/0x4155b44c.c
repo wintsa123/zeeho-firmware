@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414de02c、FUN_4155b368。
+// 功能：实现 toStringList：处理相关业务逻辑；调用 QProcessEnvironment::toStringList、FUN_414de02c、FUN_4155b368、FUN_4155aa9c，根据条件分支处理，返回处理结果。
 // 名称：toStringList
 // 地址：0x4155b44c
 // 组件：libQt5Core.so.5.3.2

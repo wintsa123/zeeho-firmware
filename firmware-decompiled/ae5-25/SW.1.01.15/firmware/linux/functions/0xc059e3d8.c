@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、kfree 的调用。
+// 功能：devinfo 序列起始定位：按 seq_pos 在 devinfo 链表及其条目中前进到指定索引，返回指向当前条目的游标，失败返回 NULL。
 // 名称：devinfo_seq_start
 // 地址：0xc059e3d8
 // 组件：Linux

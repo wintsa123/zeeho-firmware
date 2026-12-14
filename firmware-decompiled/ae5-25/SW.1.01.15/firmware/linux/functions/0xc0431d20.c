@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kthread_stop、HintPreloadData 的调用。
+// 功能：销毁 smpboot 线程组：遍历各 CPU 的线程并 kthread_stop，释放 task_struct 引用并清理数据。
 // 名称：smpboot_destroy_threads
 // 地址：0xc0431d20
 // 组件：Linux

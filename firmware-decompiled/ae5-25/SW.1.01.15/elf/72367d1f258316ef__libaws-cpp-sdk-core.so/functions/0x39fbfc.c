@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a1524、FUN_0038401c。
+// 功能：克隆 std::string：从源取字符串内容，构造临时 string 副本并写入目标后销毁临时对象。
 // 名称：FUN_0039fbfc
 // 地址：0x39fbfc
 // 组件：libaws-cpp-sdk-core.so

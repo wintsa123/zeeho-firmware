@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、regcache_rbtree_write 的调用。
+// 功能：初始化 rbtree 缓存：分配根节点并遍历默认值表逐个调用 regcache_rbtree_write 写入初始项，失败时释放。
 // 名称：regcache_rbtree_init
 // 地址：0xc058f6a8
 // 组件：Linux

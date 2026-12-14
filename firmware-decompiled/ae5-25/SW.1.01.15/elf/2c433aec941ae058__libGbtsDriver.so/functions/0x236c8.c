@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、driver_get_log_level 的调用。
+// 功能：实现 GetWifiAddr：查询、读取或获取所需数据；调用 memset、fopen、driver_get_log_level、fprintf、fgets，使用字符串 "/sys/class/net/wlan0/address"，并访问全局量 LAB_0002376c，根据条件分支处理。
 // 名称：GetWifiAddr
 // 地址：0x236c8
 // 组件：libGbtsDriver.so

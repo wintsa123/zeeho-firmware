@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：ECC 椭圆曲线运算：序列化 ECC 曲线与公钥参数到输出；先检查 param_1、param_2、param_3 是否为空；把结果写入输出参数 *param_1、*param_3；主要调用 FUN_0048378e、FUN_00484bca、FUN_00484d10、FUN_00509b0c；返回计算结果或状态码。
 // 名称：FUN_0050a070
 // 地址：0x50a070
 // 组件：libaws-cpp-sdk-core.so

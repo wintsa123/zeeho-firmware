@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x2000000 写入 param_1 偏移 0x40 处的操作。
+// 功能：递增 swap cluster 计数：若 cluster 为 free 先初始化 count，已达到 SWAPFILE_CLUSTER 上限则返回 -ENOMEM，否则 count++ 并返回 0，用于连续槽位分配。
 // 名称：inc_cluster_info_page
 // 地址：0xc0487698
 // 组件：Linux

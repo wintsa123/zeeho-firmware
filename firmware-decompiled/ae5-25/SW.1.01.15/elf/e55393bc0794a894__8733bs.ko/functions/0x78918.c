@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_dequeue、_rtw_netif_receive_skb 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 skb_dequeue、_rtw_netif_receive_skb、_rtw_napi_gro_receive，操作全局量 LAB_00078944，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00078918
 // 地址：0x78918
 // 组件：8733bs.ko

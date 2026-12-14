@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 avpriv_toupper4：处理相关业务逻辑；根据条件分支处理，使用常量 0xffff、0xffffff、0x100，返回处理结果。
 // 名称：avpriv_toupper4
 // 地址：0x343968
 // 组件：libavcodec.so.56.13.100

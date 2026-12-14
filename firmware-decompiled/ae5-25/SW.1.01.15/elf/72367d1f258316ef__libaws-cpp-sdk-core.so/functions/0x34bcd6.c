@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tolower 的调用。
+// 功能：字符转小写辅助：按无符号字节取字符，调用 tolower 后截断到低 8 位返回，供 std::transform 使用。
 // 名称：FUN_0034bcd6
 // 地址：0x34bcd6
 // 组件：libaws-cpp-sdk-core.so

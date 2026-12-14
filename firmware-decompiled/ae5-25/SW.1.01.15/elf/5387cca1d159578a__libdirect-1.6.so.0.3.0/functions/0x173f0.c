@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 DirectResult__deinit：清理、释放相关资源或注销对象；操作全局量 LAB_00015d64，使用常量 0x353f4。
 // 名称：DirectResult__deinit
 // 地址：0x173f0
 // 组件：libdirect-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant、QVariant::isNull 的调用。
+// 功能：实现 dateFormat：转换、编码或序列化数据；调用 QLocale::dateFormat、FUN_414ff458、FUN_414fd468、QVariant::~QVariant、QVariant::isNull，操作全局量 DAT_415e562e，根据条件分支处理，返回处理结果。
 // 名称：dateFormat
 // 地址：0x414ff744
 // 组件：libQt5Core.so.5.3.2

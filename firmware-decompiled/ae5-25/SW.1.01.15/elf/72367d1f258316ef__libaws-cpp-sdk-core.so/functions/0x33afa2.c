@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Malloc、vector 的调用。
+// 功能：分配 12 字节并以 placement new 构造空的 std::vector<std::unique_ptr<MonitoringInterface, Aws::Deleter>>，返回该向量指针。
 // 名称：New<std::vector<std::unique_ptr<Aws::Monitoring::MonitoringInterface,Aws::Deleter<Aws::Monitoring::MonitoringInterface>>,std::allocator<std::unique_ptr<Aws::Monitoring::MonitoringInterface,Aws::Deleter<Aws::Monitoring::MonitoringInterface>>>>>
 // 地址：0x33afa2
 // 组件：libaws-cpp-sdk-core.so

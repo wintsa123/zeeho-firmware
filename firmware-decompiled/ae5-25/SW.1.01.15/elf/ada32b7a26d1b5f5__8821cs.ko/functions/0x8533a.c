@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、cancel_work_sync 的调用。
+// 功能：实现 rtw_regd_deinit：清理、释放相关资源或注销对象；调用 software_udf、cancel_work_sync、mutex_lock_interruptible、rtw_end_of_queue_search、dbg_rtw_vmfree，使用字符串 "rtw_regd_async_regd_change_list_free"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_regd_deinit
 // 地址：0x8533a
 // 组件：8821cs.ko

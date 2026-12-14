@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 fusion_world_set_root：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，使用常量 0x57c、0x192fa3af，返回处理结果。
 // 名称：fusion_world_set_root
 // 地址：0x1486c
 // 组件：libfusion-1.6.so.0.3.0

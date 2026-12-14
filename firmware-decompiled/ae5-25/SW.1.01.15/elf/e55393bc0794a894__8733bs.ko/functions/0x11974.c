@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncmp、rtw_get_chplan_worldwide 的调用。
+// 功能：实现 rtw_set_country_cmd：设置、写入或发送数据；调用 strncmp、rtw_get_chplan_worldwide、is_alpha、printk、rtw_get_chplan_from_country，使用字符串 "00"，根据条件分支处理。
 // 名称：rtw_set_country_cmd
 // 地址：0x11974
 // 组件：8733bs.ko

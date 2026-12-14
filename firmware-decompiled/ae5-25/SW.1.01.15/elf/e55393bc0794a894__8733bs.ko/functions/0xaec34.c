@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_api_trx_mode 的调用。
+// 功能：实现 rtl8733b_mp_config_rfpath：处理相关业务逻辑；调用 printk、phydm_api_trx_mode，使用字符串 "%s%sRTW: +Config RF Path, tx=0x%x rx=0x%x "，根据条件分支处理，读写参数对象字段。
 // 名称：rtl8733b_mp_config_rfpath
 // 地址：0xaec34
 // 组件：8733bs.ko

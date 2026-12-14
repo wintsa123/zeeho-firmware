@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isReadOnly、QFileInfo::isDir 的调用。
+// 功能：实现 remove：清理、释放相关资源或注销对象；调用 QDirModel::remove、FUN_41947fe2、isReadOnly、QFileInfo::isDir、QFileInfo::dir，根据条件分支处理，返回处理结果。
 // 名称：remove
 // 地址：0x419477ac
 // 组件：libQt5Widgets.so.5.3.2

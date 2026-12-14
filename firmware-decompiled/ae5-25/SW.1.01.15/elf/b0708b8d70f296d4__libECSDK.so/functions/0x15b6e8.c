@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetRRDisplayString_rdb、LogMsgWithLevel 的调用。
+// 功能：实现 MakeNegativeCacheRecord：处理相关业务逻辑；调用 GetRRDisplayString_rdb、LogMsgWithLevel，使用字符串 "MakeNegativeCacheRecord: m->rec appears to be…"，根据条件分支处理，读写参数对象字段。
 // 名称：MakeNegativeCacheRecord
 // 地址：0x15b6e8
 // 组件：libECSDK.so

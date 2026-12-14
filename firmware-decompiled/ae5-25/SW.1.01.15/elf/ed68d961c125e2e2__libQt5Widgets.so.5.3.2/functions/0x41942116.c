@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTreeViewPrivate::itemDecorationAt、QAbstractScrollArea::viewport 的调用。
+// 功能：实现 viewportEvent：处理相关业务逻辑；调用 QTreeView::viewportEvent、FUN_4187399e、QTreeViewPrivate::itemDecorationAt、QAbstractScrollArea::viewport、QWidget::update，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：viewportEvent
 // 地址：0x41942116
 // 组件：libQt5Widgets.so.5.3.2

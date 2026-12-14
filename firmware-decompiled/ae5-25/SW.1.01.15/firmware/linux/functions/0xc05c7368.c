@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：累加 usbfs 全局内存用量（64 位计数），超过 0x1000000 上限时回滚并返回 -ENOMEM。
 // 名称：usbfs_increase_memory_usage
 // 地址：0xc05c7368
 // 组件：Linux

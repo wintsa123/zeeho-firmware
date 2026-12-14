@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、kill 的调用。
+// 功能：实现 hw_config_cback：处理相关业务逻辑；调用 getpid、kill、FUN_0001e940、FUN_0001eac8、rtk_get_bt_firmware，操作全局量 LAB_0001ef46、LAB_0001ef4e，按多分支选择处理路径，包含循环遍历。
 // 名称：hw_config_cback
 // 地址：0x1ef18
 // 组件：libbt-vendor.so

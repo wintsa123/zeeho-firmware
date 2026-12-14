@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedTaskQueueGet 的调用。
+// 功能：实现 CsrBtGapInit：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、memset、CsrSchedTaskQueueGet、CsrBtCmMsgTransport、CsrBtCmReadLocalBdAddrReq_struct，使用字符串 "gocgap"，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtGapInit
 // 地址：0x132e94
 // 组件：libGbtsTask.so

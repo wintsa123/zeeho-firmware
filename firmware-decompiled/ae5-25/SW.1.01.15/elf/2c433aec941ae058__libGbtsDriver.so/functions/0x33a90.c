@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、driver_get_log_level 的调用。
+// 功能：实现 print_hex：输出日志或调试信息；调用 snprintf、driver_get_log_level、fprintf，使用字符串 "%s"，根据条件分支处理，包含循环遍历。
 // 名称：print_hex
 // 地址：0x33a90
 // 组件：libGbtsDriver.so

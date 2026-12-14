@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a12e6、FUN_0036dd80。
+// 功能：调用器：取捕获的 HostResolver 上下文，将传入的 HostResolver&、vector<aws_host_address>& 与 int 参数转发给 36dd80 执行异步查询。
 // 名称：FUN_0039f968
 // 地址：0x39f968
 // 组件：libaws-cpp-sdk-core.so

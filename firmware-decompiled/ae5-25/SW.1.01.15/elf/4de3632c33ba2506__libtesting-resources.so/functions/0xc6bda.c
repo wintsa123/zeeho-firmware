@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Iter_equals_val 的调用。
+// 功能：把 string const 引用包装成 _Iter_equals_val<string const> 比较谓词返回。
 // 名称：__iter_equals_val<std::__cxx11::string_const>
 // 地址：0xc6bda
 // 组件：libtesting-resources.so

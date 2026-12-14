@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、inet_fill_ifaddr 的调用。
+// 功能：广播接口地址变更通知：分配 skb 并调用 inet_fill_ifaddr 填充 RTM_NEWADDR/DELADDR，成功则 rtnl_notify 发往 RTNLGRP_IPV4_IFADDR，失败设置 netlink 套接字错误并释放 skb。
 // 名称：rtmsg_ifa
 // 地址：0xc0677dbc
 // 组件：Linux

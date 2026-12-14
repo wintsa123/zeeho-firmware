@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 synthesis_needed：处理相关业务逻辑；调用 webrtc::AudioProcessingImpl::synthesis_needed，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：synthesis_needed
 // 地址：0x386c0
 // 组件：libwapm.so

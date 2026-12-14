@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 user_path_at_empty、utimes_common 的调用。
+// 功能：utimensat/utimes 路径解析与参数校验：检查 times 中 tv_nsec 是否在 1e9 以内或为 UTIME_NOW/UTIME_OMIT(否则 -EINVAL)；校验 flags；无路径名或 AT_EMPTY_PATH 且给 fd 时用 fdget 取 file 调 utimes_common，否则 user_path_at_empty 解析路径(含 LOOKUP_REVAL 重试机制)再调 utimes_common 并 path_put；非法组合返回 -EINVAL。
 // 名称：do_utimes
 // 地址：0xc04ae50c
 // 组件：Linux

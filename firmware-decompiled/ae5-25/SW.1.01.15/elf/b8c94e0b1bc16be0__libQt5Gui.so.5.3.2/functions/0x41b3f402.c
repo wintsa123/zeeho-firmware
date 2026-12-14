@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clearSelection、movePosition 的调用。
+// 功能：实现 select：查询、读取或获取所需数据；调用 QTextCursor::select、FUN_41b3fa9a、clearSelection、FUN_41b3f9e2、movePosition，按多分支选择处理路径，返回处理结果。
 // 名称：select
 // 地址：0x41b3f402
 // 组件：libQt5Gui.so.5.3.2

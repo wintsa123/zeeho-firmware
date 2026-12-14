@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectoryTree::DirectoryTree、vector 的调用。
+// 功能：目录树写入 map 的回调：用 operator[] 以目录项路径为键在目标 map 中取得槽位，再把该 DirectoryEntry 赋值进去。
 // 名称：GetAllFilePathsInDirectory
 // 地址：0x3420a0
 // 组件：libaws-cpp-sdk-core.so

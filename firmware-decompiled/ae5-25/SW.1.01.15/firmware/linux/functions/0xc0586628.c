@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmemdup、kfree 的调用。
+// 功能：替换平台设备的 platform_data：按长度复制数据到新内存，释放旧数据指针。
 // 名称：platform_device_add_data
 // 地址：0xc0586628
 // 组件：Linux

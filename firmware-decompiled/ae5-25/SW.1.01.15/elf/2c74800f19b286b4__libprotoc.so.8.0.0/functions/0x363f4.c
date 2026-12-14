@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::internal::LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 OpenForInsert：设置、写入或发送数据；调用 google::protobuf::compiler::GeneratorContext::OpenForInsert、google::protobuf::internal::LogMessage::LogMessage、google::protobuf::internal::LogMessage::~LogMessage，使用字符串 "google/protobuf/compiler/code_generator.cc"，返回处理结果。
 // 名称：OpenForInsert
 // 地址：0x363f4
 // 组件：libprotoc.so.8.0.0

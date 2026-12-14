@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 std::_Sp_counted_base::_M_add_ref_copy。
+// 功能：按平台原子支持情况分派到带屏障的原子加法或普通加法，只更新目标整数不返回结果
 // 名称：FUN_00312bc4
 // 地址：0x312bc4
 // 组件：libaws-cpp-sdk-core.so

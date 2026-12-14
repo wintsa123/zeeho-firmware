@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_strstart 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_log、av_register_all、FUN_0002d17c、av_strstart、FUN_00070240，使用字符串 "No URL Protocols are registered. Missing call…"，并访问全局量 DAT_000ec274，根据条件分支处理。
 // 名称：FUN_0002d27c
 // 地址：0x2d27c
 // 组件：libavformat.so.56.15.102

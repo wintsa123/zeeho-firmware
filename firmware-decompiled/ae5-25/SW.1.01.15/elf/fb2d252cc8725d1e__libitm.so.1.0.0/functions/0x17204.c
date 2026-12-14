@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、thunk_FUN_00016cb4、FUN_00015a88、FUN_00016c34、__assert_fail，使用字符串 "ok"，并访问全局量 DAT_000301c0，根据条件分支处理。
 // 名称：FUN_00017204
 // 地址：0x17204
 // 组件：libitm.so.1.0.0

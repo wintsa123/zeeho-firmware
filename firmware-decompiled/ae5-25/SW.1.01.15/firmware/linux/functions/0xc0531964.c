@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 node_tag_clear 的调用。
+// 功能：清除 radix 树指定索引上的 tag，必要时沿祖先链回收 tag 位
 // 名称：radix_tree_tag_clear
 // 地址：0xc0531964
 // 组件：Linux

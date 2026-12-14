@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__lock_page 的调用。
+// 功能：通用管道缓冲区 steal 实现：对 buf->page 加锁并核对页引用计数，确认页可独占后返回 0 表示可直接移走，锁页或计数不满足时返回 1 失败。
 // 名称：generic_pipe_buf_steal
 // 地址：0xc0497538
 // 组件：Linux

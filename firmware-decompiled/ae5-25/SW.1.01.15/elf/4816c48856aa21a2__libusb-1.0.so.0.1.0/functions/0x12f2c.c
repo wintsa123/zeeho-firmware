@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 libusb_has_capability、calloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 pthread_mutex_lock、pthread_mutex_unlock、libusb_has_capability、calloc、FUN_00013230，使用字符串 "usbi_hotplug_notification"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00012f2c
 // 地址：0x12f2c
 // 组件：libusb-1.0.so.0.1.0

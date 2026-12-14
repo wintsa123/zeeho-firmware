@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Threading::ReaderLockGuard::ReaderLockGuard、AWSProfileConfigLoader::GetProfiles_abi_cxx11_ 的调用。
+// 功能：ConfigAndCredentialsCacheManager 的 GetCredentialsProfiles 实现：返回凭据缓存中全部 profile 映射表拷贝。
 // 名称：GetCredentialsProfiles[abi:cxx11]
 // 地址：0x381fea
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、notify_change 的调用。
+// 功能：设置 overlay 对象时间戳：把真实 inode 的 atime/mtime 填入 iattr，以 ATTR_ATIME|ATTR_MTIME 等标志调用 notify_change 写回上层对象。
 // 名称：ovl_set_timestamps
 // 地址：0xc04ec1e8
 // 组件：Linux

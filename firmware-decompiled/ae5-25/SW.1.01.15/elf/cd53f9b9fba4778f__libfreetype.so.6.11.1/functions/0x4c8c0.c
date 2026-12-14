@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inflateInit2_、inflate 的调用。
+// 功能：实现 FT_Gzip_Uncompress：处理相关业务逻辑；调用 inflateInit2_、inflate、inflateEnd，使用字符串 "1.2.11"，并访问全局量 DAT_0004c42d，根据条件分支处理。
 // 名称：FT_Gzip_Uncompress
 // 地址：0x4c8c0
 // 组件：libfreetype.so.6.11.1

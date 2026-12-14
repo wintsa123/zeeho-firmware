@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_recv_error、skb_recv_datagram 的调用。
+// 功能：ping socket接收消息：从接收队列取skb，拷贝数据到用户iov并处理时间戳/错误/控制消息，返回读取长度。
 // 名称：ping_recvmsg
 // 地址：0xc0682240
 // 组件：Linux

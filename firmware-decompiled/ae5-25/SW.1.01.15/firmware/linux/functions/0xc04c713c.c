@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 proc_dir_entry 引用：原子循环递减 pde+0x40 的引用计数，仅当计数归零时关中断从全局 proc inode ida 删除其 inode 号，若条目类型为符号链接（mode & 0xf000 == 0xa000）则先 kfree 其 +0x3c 处的链接字符串，最后 kfree pde 自身。
 // 名称：pde_put
 // 地址：0xc04c713c
 // 组件：Linux

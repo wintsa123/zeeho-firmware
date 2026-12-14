@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：填写光盘最后会话信息：从 scsi_cd 读取 ms_offset 写入 ms_info 的 LBA 字段，并根据多会话/XA 标志与偏移是否为零设置标志位后返回 0。
 // 名称：sr_get_last_session
 // 地址：0xc05a46d0
 // 组件：Linux

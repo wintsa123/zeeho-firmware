@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018c630。
+// 功能：实现 CompleteBucketWorm：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssClient::CompleteBucketWorm、FUN_0017cf3a、FUN_0018c630，返回处理结果。
 // 名称：CompleteBucketWorm
 // 地址：0x1702d8
 // 组件：libalibabacloud-oss-cpp-sdk.so

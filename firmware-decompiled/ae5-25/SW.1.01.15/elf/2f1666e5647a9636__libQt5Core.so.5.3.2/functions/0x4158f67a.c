@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4159257c、FUN_41592d9a。
+// 功能：实现 fromJson：处理相关业务逻辑；调用 QJsonDocument::fromJson、FUN_4159257c、FUN_41592d9a，返回处理结果。
 // 名称：fromJson
 // 地址：0x4158f67a
 // 组件：libQt5Core.so.5.3.2

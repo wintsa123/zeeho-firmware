@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mtd_block_isbad、sprintf 的调用。
+// 功能：SPI NAND 坏块信息 sysfs 读取：未就绪时返回提示，否则遍历全部块调用 mtd_block_isbad，输出坏块偏移列表和坏块总数。
 // 名称：badblk_get
 // 地址：0xc05b3430
 // 组件：Linux

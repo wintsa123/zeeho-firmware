@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 digest、bytesToHexString_abi_cxx11_ 的调用。
+// 功能：实现 toString[abi:cxx11]：处理相关业务逻辑；调用 MD5::toString_abi_cxx11_、digest、bytesToHexString_abi_cxx11_，返回处理结果。
 // 名称：toString[abi:cxx11]
 // 地址：0x194948
 // 组件：libECSDK.so

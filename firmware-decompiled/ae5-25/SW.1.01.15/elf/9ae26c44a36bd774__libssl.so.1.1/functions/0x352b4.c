@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 iVar1 偏移 0xe8 处的操作。
+// 功能：实现 SSL_CTX_set_cert_cb：设置、写入或发送数据；读写参数对象字段。
 // 名称：SSL_CTX_set_cert_cb
 // 地址：0x352b4
 // 组件：libssl.so.1.1

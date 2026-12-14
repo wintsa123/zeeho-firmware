@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hid_add_usage、printk 的调用。
+// 功能：解析 HID 局部项：处理 Usage/Usage Minimum/Usage Maximum/Designator/Delimiter 等标签，把 usage 范围记录到解析器局部状态，非法项打印错误。
 // 名称：hid_parser_local
 // 地址：0xc06066a0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_options_compile、kfree 的调用。
+// 功能：把刚分配的选项缓冲编译成 ip_options 结构：调用 ip_options_compile 校验，失败则释放缓冲并返回错误，成功则把指针挂到结果参数。
 // 名称：ip_options_get_finish
 // 地址：0xc0654e98
 // 组件：Linux

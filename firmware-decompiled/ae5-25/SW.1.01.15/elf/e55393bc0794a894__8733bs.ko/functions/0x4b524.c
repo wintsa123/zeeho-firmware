@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_end_of_queue_search、printk 的调用。
+// 功能：实现 recvframe_defrag：处理相关业务逻辑；调用 rtw_end_of_queue_search、printk、rtw_free_recvframe、rtw_free_recvframe_queue、_rtw_memcpy，使用字符串 "%s%sRTW: %s non-consective PN! old:%llu, new:…"，根据条件分支处理，包含循环遍历。
 // 名称：recvframe_defrag
 // 地址：0x4b524
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_00162ef8 是否为空。
+// 功能：SERIAL_AAP 服务事件处理器：处理 RFCOMM 连接请求、数据发送/信用与断开事件，接受或拒绝连接、更新 AAP 会话状态并上报 SERIAL_CONNECTING/CONNECTED/DISCONNECTED/MORE_SPACE 事件。
 // 名称：FUN_0006d2bc
 // 地址：0x6d2bc
 // 组件：libbt-ipc.so

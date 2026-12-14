@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BtScreenTransferProgram::unborrowed：打印 "unborrowed" 运行日志，并置位 this+4 指向对象偏移 0x3c 的 0x10 标志。
 // 名称：unborrowed
 // 地址：0x2c7c4
 // 组件：libbluetoothmodule.so

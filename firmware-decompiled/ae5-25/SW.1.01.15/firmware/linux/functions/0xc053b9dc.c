@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy 的调用。
+// 功能：向 kfifo 环形缓冲区拷贝内核数据：按写偏移与 size 计算回绕，必要时分成两段调用 mmiocpy 复制。
 // 名称：kfifo_copy_in
 // 地址：0xc053b9dc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up、up 的调用。
+// 功能：AES 完成 tasklet：处理 AES ring 上已完成的 TRB，置完成标志唤醒等待上下文，并回收 TRB、推进队列。
 // 名称：aes_tasklet_handler
 // 地址：0xc05f5606
 // 组件：Linux

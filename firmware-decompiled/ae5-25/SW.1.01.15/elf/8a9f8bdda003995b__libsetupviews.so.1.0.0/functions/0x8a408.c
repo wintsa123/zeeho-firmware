@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::number、QLabel::setText 的调用。
+// 功能：SetupUsbTest::refreshUphy：按模式与 UPHY 参数值刷新参数标签；模式 0 时把 0x40–0x5f 映射为 0–0x1f、0x60–0x7f 映射为 0–0x20（0x60 用翻译文案），模式 1 直接显示原值。
 // 名称：refreshUphy
 // 地址：0x8a408
 // 组件：libsetupviews.so.1.0.0

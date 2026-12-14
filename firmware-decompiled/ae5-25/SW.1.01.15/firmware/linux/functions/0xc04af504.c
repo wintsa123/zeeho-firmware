@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、disableIRQinterrupts 的调用。
+// 功能：尝试释放页上的缓冲头并清除 PG_private：确认页确有私有缓冲(断言)，遍历 buffer_head 链表，若任一缓冲处于脏/锁定状态或私有字段非空则返回 0；否则若有 assoc_map 则 __remove_assoc_queue 摘链，清页 PG_private 位(0x800)与 page->private 字段，递减缓冲头占用的页引用计数(归零则 __put_page)，把缓冲头链表头返回给调用者，返回 1。
 // 名称：drop_buffers
 // 地址：0xc04af504
 // 组件：Linux

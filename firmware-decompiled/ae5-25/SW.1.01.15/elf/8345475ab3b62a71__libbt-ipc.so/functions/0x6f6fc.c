@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_store_16、obex_message_builder_header_add_word 的调用。
+// 功能：初始化 OBEX GET 请求（opcode 0x83），并按 Connection ID 追加 0xCB Word 头；param_3=-1 返回 0x30。
 // 名称：obex_message_builder_request_create_get
 // 地址：0x6f6fc
 // 组件：libbt-ipc.so

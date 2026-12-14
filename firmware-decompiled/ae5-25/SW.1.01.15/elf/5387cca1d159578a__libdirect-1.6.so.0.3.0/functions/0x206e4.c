@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_self、pthread_join 的调用。
+// 功能：实现 direct_thread_join：处理相关业务逻辑；调用 pthread_self、pthread_join，根据条件分支处理，读写参数对象字段。
 // 名称：direct_thread_join
 // 地址：0x206e4
 // 组件：libdirect-1.6.so.0.3.0

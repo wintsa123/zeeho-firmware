@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mem_is_zero、lib_avbp_ct_change_path 的调用。
+// 功能：设置 AVRCP 浏览当前文件夹接口：校验 UID 后调用 lib_avbp_ct_change_path 切换目录。
 // 名称：btAPI_AVRCP_CT_BROWSING_SetFolder
 // 地址：0x48b80
 // 组件：libbt-ipc.so

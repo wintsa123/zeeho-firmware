@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_zmalloc、rtw_mi_update_iface_status 的调用。
+// 功能：实现 rtw_joinbss_cmd：处理相关业务逻辑；调用 dbg_rtw_zmalloc、rtw_mi_update_iface_status、warn_slowpath_null、check_assoc_AP、rtw_phydm_update_ap_vendor_ie，使用字符串 "rtw_joinbss_cmd"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_joinbss_cmd
 // 地址：0x10eb2
 // 组件：8821cs.ko

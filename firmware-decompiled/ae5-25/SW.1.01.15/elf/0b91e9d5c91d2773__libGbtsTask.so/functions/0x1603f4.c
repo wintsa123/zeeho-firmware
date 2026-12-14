@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见释放内存的操作。
+// 功能：实现 ObexUtilActionRequestEx：处理相关业务逻辑；调用 CsrPmemFree、FUN_0015a2bc、FUN_0015c830、FUN_0015c32c、FUN_0015ed1c，操作全局量 LAB_0016043e，根据条件分支处理，读写参数对象字段。
 // 名称：ObexUtilActionRequestEx
 // 地址：0x1603f4
 // 组件：libGbtsTask.so

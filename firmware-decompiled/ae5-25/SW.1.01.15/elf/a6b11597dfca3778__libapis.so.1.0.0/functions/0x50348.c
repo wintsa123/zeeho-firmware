@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：QDebug 对 QByteArray 的输出运算符：向文本流输出带双引号的字节数组内容后调用 maybeSpace。
 // 名称：operator<<
 // 地址：0x50348
 // 组件：libapis.so.1.0.0

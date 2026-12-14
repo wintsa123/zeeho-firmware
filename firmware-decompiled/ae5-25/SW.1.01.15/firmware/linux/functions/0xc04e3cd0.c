@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_bad_inode、fuse_get_req_for_background 的调用。
+// 功能：FUSE readpages 入口：检查坏 inode，批量收集最多 32 页到 readpages 请求，按异步选项选择请求来源，最后发送或释放空请求。
 // 名称：fuse_readpages
 // 地址：0xc04e3cd0
 // 组件：Linux

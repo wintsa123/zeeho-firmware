@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、QVariant 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QVariant::QVariant、FUN_00014b7a、QVariant::~QVariant、QString::fromLatin1_helper、QDBusAbstractInterface::asyncCallWithArgumentList，使用字符串 "Exit"。
 // 名称：FUN_000160ec
 // 地址：0x160ec
 // 组件：libibusplatforminputcontextplugin.so

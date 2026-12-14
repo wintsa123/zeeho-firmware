@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、aws_checksums_crc32 的调用。
+// 功能：读取 string/bytebuf 类型的 value 长度：累积 2 字节到状态缓冲，读满后大端解码为 value 长度并切换到 0x4050ad 状态。
 // 名称：FUN_0040525c
 // 地址：0x40525c
 // 组件：libaws-cpp-sdk-core.so

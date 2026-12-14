@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_to_user 的调用。
+// 功能：处理 usbfs 同步 URB 完成：汇总 iso 包结果、按实际长度拷贝数据到用户缓冲并写回 urb 状态结构。
 // 名称：processcompl
 // 地址：0xc05c79c4
 // 组件：Linux

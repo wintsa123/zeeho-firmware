@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GrowFreePool 的调用。
+// 功能：分配一个跟踪节点：空闲链为空时先 GrowFreePool，再从 this+0x44 链表头弹出并返回。
 // 名称：AllocateTracker
 // 地址：0x9e032
 // 组件：libtesting-resources.so

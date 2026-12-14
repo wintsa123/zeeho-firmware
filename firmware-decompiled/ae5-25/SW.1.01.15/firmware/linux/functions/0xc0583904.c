@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_action_type、kobject_uevent 的调用。
+// 功能：sysfs uevent 属性写入处理：解析动作字符串（add/remove/change 等）并触发 kobject_uevent。
 // 名称：uevent_store
 // 地址：0xc0583904
 // 组件：Linux

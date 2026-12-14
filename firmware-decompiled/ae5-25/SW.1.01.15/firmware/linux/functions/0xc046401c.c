@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、___cache_free 的调用。
+// 功能：mempool 元素的 kfree 释放函数：将元素按页/对象大小换算后调用 kmem_cache 的缓存释放（___cache_free）。
 // 名称：mempool_kfree
 // 地址：0xc046401c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 openThumbnailDecoderContext、LogPrint 的调用。
+// 功能：实现 thumbnail：处理相关业务逻辑；调用 playback::FFmpegMetaData::thumbnail、openThumbnailDecoderContext、LogPrint、decodeThumbnail、width，使用字符串 "<2>[ playback ][%s %s %s %d] WRN:"，并访问全局量 LAB_00013a00，根据条件分支处理。
 // 名称：thumbnail
 // 地址：0x15350
 // 组件：libplaybackfunction.so

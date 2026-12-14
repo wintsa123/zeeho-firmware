@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的释放路径（tty_ldisc_release），调用 ldsem_down_write、ldsem_up_write、tty_ldisc_kill。
+// 功能：释放 tty 与对端的线路规程：按地址顺序获取两者 ldisc 写锁避免死锁，调用 tty_ldisc_kill 销毁 ldisc，然后逐级释放锁
 // 名称：tty_ldisc_release
 // 地址：0xc0557ec4
 // 组件：Linux

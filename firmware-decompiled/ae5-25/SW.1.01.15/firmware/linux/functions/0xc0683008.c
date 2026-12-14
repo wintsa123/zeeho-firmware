@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gro_find_complete_by_type 的调用。
+// 功能：GRE GRO完成回调：根据GRE协议查找对应上层GRO完成函数并调用，设置gro完成类型。
 // 名称：gre_gro_complete
 // 地址：0xc0683008
 // 组件：Linux

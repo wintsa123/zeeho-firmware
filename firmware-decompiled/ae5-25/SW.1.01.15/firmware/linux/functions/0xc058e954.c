@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_warn、dev_err 的调用。
+// 功能：初始化 regcache：选择 flat/rbtree/lzo 类型，处理 defaults 与读写限制，必要时从硬件读回初始值。
 // 名称：regcache_init
 // 地址：0xc058e954
 // 组件：Linux

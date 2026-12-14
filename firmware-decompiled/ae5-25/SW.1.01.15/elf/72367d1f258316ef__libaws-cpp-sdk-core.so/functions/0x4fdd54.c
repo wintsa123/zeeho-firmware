@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：套接字封装：判断套接字发送侧是否处于 TCP_CORK 状态；先检查 param_1 是否为空；返回计算结果或状态码。
 // 名称：FUN_004fdd54
 // 地址：0x4fdd54
 // 组件：libaws-cpp-sdk-core.so

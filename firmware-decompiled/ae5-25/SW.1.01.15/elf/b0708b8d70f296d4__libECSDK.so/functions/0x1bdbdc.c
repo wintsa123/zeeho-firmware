@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_new_null、ERR_put_error 的调用。
+// 功能：实现 CRYPTO_get_new_lockid：初始化、分配或创建对象并建立所需关联；调用 sk_new_null、ERR_put_error、BUF_strdup、sk_push、CRYPTO_free，使用字符串 "cryptlib.c"，并访问全局量 DAT_003726fc，根据条件分支处理。
 // 名称：CRYPTO_get_new_lockid
 // 地址：0x1bdbdc
 // 组件：libECSDK.so

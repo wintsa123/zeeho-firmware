@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogPrint、PE_ES_Init 的调用。
+// 功能：实现 init：初始化、分配或创建对象并建立所需关联；调用 video::VideoRender::init、LogPrint、PE_ES_Init，使用字符串 "<1>[video][%s %s %s %d] INF:"，根据条件分支处理，返回处理结果。
 // 名称：init
 // 地址：0x137c8
 // 组件：libvideofunction.so

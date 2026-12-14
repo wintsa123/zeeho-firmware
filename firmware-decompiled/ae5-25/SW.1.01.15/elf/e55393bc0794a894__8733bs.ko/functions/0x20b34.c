@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 proc_get_wmmps_info：查询、读取或获取所需数据；调用 printk、seq_printf，使用字符串 "NO_LIMIT"，按多分支选择处理路径，读写参数对象字段。
 // 名称：proc_get_wmmps_info
 // 地址：0x20b34
 // 组件：8733bs.ko

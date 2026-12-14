@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、up_write 的调用。
+// 功能：初始化 crypto_spawn：把 spawn 关联到 instance 与 alg，设置 mask，并在算法写锁保护下把 spawn 加入 alg->cra_users 链表（若算法已 dying 返回 -EAGAIN）。
 // 名称：crypto_init_spawn
 // 地址：0xc05059d0
 // 组件：Linux

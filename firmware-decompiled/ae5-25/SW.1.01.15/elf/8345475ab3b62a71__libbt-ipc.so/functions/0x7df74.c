@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_sbc_decoder_finish、btMalloc 的调用。
+// 功能：初始化 SBC 解码器：释放旧实例，分配 0x760 工作缓冲和 0x58 上下文，按双声道/8 子带参数重置并标记已初始化。
 // 名称：lib_sbc_decoder_init
 // 地址：0x7df74
 // 组件：libbt-ipc.so

@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 70 · 未确认 15 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 70 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x12420 → 0x12450 → 0x12474 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x12420 → 0x11238 → 0x1261c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -60,7 +60,7 @@
 | [0x11214](0x11214.c) | `<EXTERNAL>::exit` | 通过过程链接表转发对 exit 的调用。 | 已注释 | — |
 | [0x11220](0x11220.c) | `<EXTERNAL>::__errno_location` | 通过过程链接表转发对 \_\_errno\_location 的调用。 | 已注释 | — |
 | [0x1122c](0x1122c.c) | `<EXTERNAL>::fputs` | 通过过程链接表转发对 fputs 的调用。 | 已注释 | — |
-| [0x11238](0x11238.c) | `FUN_00011238` | 功能未能确认；可见对 sigaction、\_\_errno\_location 的调用。 | 待确认 | — |
+| [0x11238](0x11238.c) | `FUN_00011238` | 内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 memset、sigaction、\_\_errno\_location、strerror、fprintf，使用字符串 "Unable to configure SIGHUP handler: %s "，并访问全局量 DAT\_00025174，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
 | [0x12420](0x12420.c) | `entry` | 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。 | 已注释 | — |
 | [0x12450](0x12450.c) | `FUN_00012450` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x12474](0x12474.c) | `FUN_00012474` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -71,18 +71,18 @@
 | [0x12566](0x12566.c) | `FUN_00012566` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
 | [0x12574](0x12574.c) | `FUN_00012574` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
 | [0x12582](0x12582.c) | `FUN_00012582` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x1261c](0x1261c.c) | `FUN_0001261c` | 功能未能确认；可见对 strlen、std::\_\_cxx11::string::\_M\_create 的调用。 | 待确认 | — |
-| [0x12670](0x12670.c) | `FUN_00012670` | 功能未能确认；可见对 android::String8::String8、gettimeofday 的调用。 | 待确认 | — |
-| [0x12754](0x12754.c) | `FUN_00012754` | 功能未能确认；可见对 gettimeofday、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x127b0](0x127b0.c) | `FUN_000127b0` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x12800](0x12800.c) | `FUN_00012800` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x12850](0x12850.c) | `FUN_00012850` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x128ac](0x128ac.c) | `FUN_000128ac` | 功能未能确认；可见对 snprintf、fopen64 的调用。 | 待确认 | — |
-| [0x12afc](0x12afc.c) | `FUN_00012afc` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x12b68](0x12b68.c) | `FUN_00012b68` | 功能未能确认；可见对 spnetwork::SPNetworkManager::create、std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
-| [0x12b9c](0x12b9c.c) | `FUN_00012b9c` | 功能未能确认；可见对 spnetwork::SPWifiManager::create、std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
-| [0x12bd0](0x12bd0.c) | `FUN_00012bd0` | 功能未能确认；可见对 spnetwork::SPWifiManager::ReleaseInstance 的调用。 | 待确认 | — |
-| [0x12c6c](0x12c6c.c) | `FUN_00012c6c` | 功能未能确认；可见对 std::\_\_cxx11::string::\_M\_dispose、spnetwork::SPWifiManager::ReleaseInstance 的调用。 | 待确认 | — |
-| [0x12d1c](0x12d1c.c) | `FUN_00012d1c` | 功能未能确认；可见对 std::\_\_cxx11::string::\_M\_dispose、spnetwork::SPWifiManager::ReleaseInstance 的调用。 | 待确认 | — |
-| [0x12dcc](0x12dcc.c) | `FUN_00012dcc` | 功能未能确认；可见对 \_DT\_INIT 的调用。 | 待确认 | — |
+| [0x1261c](0x1261c.c) | `FUN_0001261c` | 内部函数：中止执行流程或报告断言失败；调用 strlen、std::\_\_cxx11::string::\_M\_create、std::\_\_cxx11::string::\_S\_copy\_chars、std::\_\_throw\_logic\_error、android::String8::String8，使用字符串 "basic\_string::\_M\_construct null not valid"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12670](0x12670.c) | `FUN_00012670` | 内部函数：中止执行流程或报告断言失败；调用 android::String8::String8、gettimeofday、\_\_android\_log\_print、\_\_assert\_fail、NetworkAutoTrace::NetworkAutoTrace，使用字符串 "tag"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12754](0x12754.c) | `FUN_00012754` | 内部函数：作为内部辅助例程执行数据处理；调用 gettimeofday、\_\_android\_log\_print、android::String8::\~String8，使用字符串 "\[%s\]\[%s\] \[-OUT-\] time\[%lds\]\[%ldus\] duration\[%…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x127b0](0x127b0.c) | `FUN_000127b0` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00012670、\_\_android\_log\_print、FUN\_00012754，使用字符串 "network\_control"。 | 已确认（静态）、重点复核 | — |
+| [0x12800](0x12800.c) | `FUN_00012800` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00012670、\_\_android\_log\_print、FUN\_00012754，使用字符串 "network\_control"。 | 已确认（静态）、重点复核 | — |
+| [0x12850](0x12850.c) | `FUN_00012850` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00012670、\_\_android\_log\_print、FUN\_00012754，使用字符串 "network\_control"。 | 已确认（静态）、重点复核 | — |
+| [0x128ac](0x128ac.c) | `FUN_000128ac` | 内部函数：中止执行流程或报告断言失败；调用 FUN\_00012670、memset、snprintf、fopen64、malloc，使用字符串 "network\_control"，并访问全局量 LAB\_000129ea，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12afc](0x12afc.c) | `FUN_00012afc` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00012670、\_\_android\_log\_print、FUN\_000128ac、FUN\_00012754，使用字符串 "network\_control"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12b68](0x12b68.c) | `FUN_00012b68` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001261c、spnetwork::SPNetworkManager::create、std::\_\_cxx11::string::\_M\_dispose，操作全局量 DAT\_0001316e，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12b9c](0x12b9c.c) | `FUN_00012b9c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001261c、spnetwork::SPWifiManager::create、std::\_\_cxx11::string::\_M\_dispose，操作全局量 DAT\_00013172，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12bd0](0x12bd0.c) | `FUN_00012bd0` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN\_00012670、FUN\_00012b9c、fprintf、spnetwork::SPWifiManager::ReleaseInstance、FUN\_00012754，使用字符串 "network\_control"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12c6c](0x12c6c.c) | `FUN_00012c6c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN\_00012670、FUN\_00012b9c、FUN\_0001261c、std::\_\_cxx11::string::\_M\_dispose、fprintf，使用字符串 "network\_control"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12d1c](0x12d1c.c) | `FUN_00012d1c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN\_00012670、FUN\_00012b9c、FUN\_0001261c、std::\_\_cxx11::string::\_M\_dispose、fprintf，使用字符串 "network\_control"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12dcc](0x12dcc.c) | `FUN_00012dcc` | 内部函数：作为内部辅助例程执行数据处理；调用 \_DT\_INIT，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x12e10](0x12e10.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

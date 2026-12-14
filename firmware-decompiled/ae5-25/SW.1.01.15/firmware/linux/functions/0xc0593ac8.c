@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memparse、kmem_cache_alloc 的调用。
+// 功能：配置 zram 磁盘大小：解析容量、分配元数据表、创建 zsmalloc pool 和压缩器，成功则写容量/队列并 revalidate 磁盘。
 // 名称：disksize_store
 // 地址：0xc0593ac8
 // 组件：Linux

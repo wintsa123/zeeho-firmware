@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_rack_advance 的调用。
+// 功能：处理单个 skb 的 SACK 标记逻辑：依据 SACK 块范围更新 sacked 计数、重传与丢失标志。
 // 名称：tcp_sacktag_one
 // 地址：0xc065fe70
 // 组件：Linux

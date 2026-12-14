@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：更新任务的内存节点掩码：先清空 task->mems_allowed 相关位，启用中断后写入新节点掩码，并递增 mems_allowed_seq 序列号通知并发读者。
 // 名称：cpuset_change_task_nodemask
 // 地址：0xc045bd5c
 // 组件：Linux

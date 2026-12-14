@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sock_queue_rcv_skb、SCARRY4 的调用。
+// 功能：把已校验的 UDPv6 skb 排入 socket 接收队列，处理内存记账与队列满时的丢包统计。
 // 名称：__udpv6_queue_rcv_skb
 // 地址：0xc06acda8
 // 组件：Linux

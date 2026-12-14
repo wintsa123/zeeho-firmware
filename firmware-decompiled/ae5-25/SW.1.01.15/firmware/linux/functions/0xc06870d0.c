@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __skb_checksum_complete、CARRY4 的调用。
+// 功能：netfilter IPv4校验和验证：根据协议检查IP/TCP/UDP校验和，必要时__skb_checksum_complete并返回结果。
 // 名称：nf_ip_checksum
 // 地址：0xc06870d0
 // 组件：Linux

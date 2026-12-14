@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、kfree 的调用。
+// 功能：归还临时缓冲：在 6 个池槽中匹配则清除占用标志，未匹配的视为动态分配并 kfree，同时更新统计计数。
 // 名称：yaffs_release_temp_buffer
 // 地址：0xc04f10ec
 // 组件：Linux

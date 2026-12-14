@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDate::currentDate 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QDate::currentDate、operator_new、FUN_418c4208、FUN_418c41d0、FUN_418c4198，读写参数对象字段，返回处理结果。
 // 名称：FUN_418c4256
 // 地址：0x418c4256
 // 组件：libQt5Widgets.so.5.3.2

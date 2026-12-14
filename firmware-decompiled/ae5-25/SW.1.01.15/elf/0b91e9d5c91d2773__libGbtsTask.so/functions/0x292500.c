@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rmdir、__errno_location 的调用。
+// 功能：实现 CsrDirRemove：清理、释放相关资源或注销对象；调用 rmdir、__errno_location、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrDirRemove
 // 地址：0x292500
 // 组件：libGbtsTask.so

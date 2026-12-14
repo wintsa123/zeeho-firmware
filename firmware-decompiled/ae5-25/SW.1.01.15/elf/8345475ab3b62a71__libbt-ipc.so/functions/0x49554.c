@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AT_INDICATE_HFP_AUDIO 的调用。
+// 功能：检查 HFP 音频路由状态：已连接且无 SCO 句柄时上报 AT_INDICATE_HFP_AUDIO。
 // 名称：hfp_sink_check_audio_route
 // 地址：0x49554
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_1 与掩码 2 按位与的结果是否为零。
+// 功能：实现 Efuse_CalculateWordCnts：处理相关业务逻辑；根据条件分支处理，返回处理结果。
 // 名称：Efuse_CalculateWordCnts
 // 地址：0x62a4a
 // 组件：8821cs.ko

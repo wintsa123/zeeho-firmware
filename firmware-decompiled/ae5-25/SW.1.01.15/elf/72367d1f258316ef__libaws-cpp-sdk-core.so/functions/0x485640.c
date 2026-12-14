@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：读取 PEM 块正文直到 END 行，过滤换行并将 Base64 数据解码到 stuffer
 // 名称：FUN_00485640
 // 地址：0x485640
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、kfree 的调用。
+// 功能：configfs 复合设备解绑：把 composite_dev 标记为已解绑，释放全局字符串缓冲，清空配置函数并清理 ep0/OS 资源，重置端点自动配置并解除 gadget 关联。
 // 名称：configfs_composite_unbind
 // 地址：0xc05d1c10
 // 组件：Linux

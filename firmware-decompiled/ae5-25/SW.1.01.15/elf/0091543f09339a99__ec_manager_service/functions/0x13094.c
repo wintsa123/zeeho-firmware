@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HierarchicalStateMachine::StateMachine::obtainMessage、HierarchicalStateMachine::StateMachine::sendMessage 的调用。
+// 功能：构造并发送 what=9 的状态机消息，随后析构该消息（Accessory 唤醒成功通知）。
 // 名称：FUN_00013094
 // 地址：0x13094
 // 组件：ec_manager_service

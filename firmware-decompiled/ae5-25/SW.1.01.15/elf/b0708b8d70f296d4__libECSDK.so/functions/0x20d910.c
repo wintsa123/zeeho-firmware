@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_STRING_type_new、OPENSSL_gmtime 的调用。
+// 功能：实现 ASN1_GENERALIZEDTIME_adj：处理相关业务逻辑；调用 ASN1_STRING_type_new、OPENSSL_gmtime、OPENSSL_gmtime_adj、CRYPTO_malloc、ERR_put_error，使用字符串 "a_gentm.c"，根据条件分支处理。
 // 名称：ASN1_GENERALIZEDTIME_adj
 // 地址：0x20d910
 // 组件：libECSDK.so

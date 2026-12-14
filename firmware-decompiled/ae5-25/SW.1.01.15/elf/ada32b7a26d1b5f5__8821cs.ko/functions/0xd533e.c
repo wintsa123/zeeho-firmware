@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_bw_fixed_setting、phydm_bw_fixed_enable 的调用。
+// 功能：实现 phydm_dyn_bw_indication：处理相关业务逻辑；调用 phydm_bw_fixed_setting、phydm_bw_fixed_enable，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_dyn_bw_indication
 // 地址：0xd533e
 // 组件：8821cs.ko

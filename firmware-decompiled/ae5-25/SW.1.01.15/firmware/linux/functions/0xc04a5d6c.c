@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unhash_mnt、cleanup_mnt 的调用。
+// 功能：挂载引用递减并延迟清理：当 mount 引用计数降为 0 且不在命名空间中时，标记死亡并摘除挂载点链表，若未被 pin 住则通过 task_work 或 delayed_work 异步调用 cleanup_mnt 完成释放
 // 名称：mntput_no_expire
 // 地址：0xc04a5d6c
 // 组件：Linux

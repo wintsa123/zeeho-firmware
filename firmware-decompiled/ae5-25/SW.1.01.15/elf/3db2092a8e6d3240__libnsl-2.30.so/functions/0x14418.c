@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nis_local_directory、strlen 的调用。
+// 功能：实现 nis_name_of_r：处理相关业务逻辑；调用 nis_local_directory、strlen、strcmp、coprocessor_movefromRt、__mempcpy，根据条件分支处理，返回处理结果。
 // 名称：nis_name_of_r
 // 地址：0x14418
 // 组件：libnsl-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pfkey_terminate_dump、skb_queue_purge 的调用。
+// 功能：PF_KEY 套接字析构函数：先 pfkey_terminate_dump 结束未完成 dump，skb_queue_purge 清空接收队列；若套接字写/接收内存未归零或处于存活状态则打印告警并用 warn_slowpath_null("net/key/af_key.c") 记录，最后递减命名空间 pfkey 计数。
 // 名称：pfkey_sock_destruct
 // 地址：0xc06c4e4c
 // 组件：Linux

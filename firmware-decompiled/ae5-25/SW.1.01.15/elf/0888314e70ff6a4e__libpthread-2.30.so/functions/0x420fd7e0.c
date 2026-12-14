@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ExclusiveAccess 的调用。
+// 功能：实现 _pthread_cleanup_pop_restore：清理、释放相关资源或注销对象；调用 coprocessor_movefromRt、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、__pthread_unwind，操作全局量 LAB_420fd828、LAB_420fd7f2，根据条件分支处理，包含循环遍历。
 // 名称：_pthread_cleanup_pop_restore
 // 地址：0x420fd7e0
 // 组件：libpthread-2.30.so

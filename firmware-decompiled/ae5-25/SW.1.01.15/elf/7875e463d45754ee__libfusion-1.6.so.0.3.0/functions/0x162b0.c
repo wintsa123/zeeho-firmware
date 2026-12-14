@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x20 处的操作。
+// 功能：实现 fusion_hash_set_autofree：设置、写入或发送数据；读写参数对象字段。
 // 名称：fusion_hash_set_autofree
 // 地址：0x162b0
 // 组件：libfusion-1.6.so.0.3.0

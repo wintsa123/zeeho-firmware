@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_cached_acl_rcu、posix_acl_permission 的调用。
+// 功能：通用 DAC 权限检查：先按 inode mode 与 current_fsuid/组做 owner/group/other 判定；失败后查询 ACL（get_cached_acl_rcu/get_acl 并 posix_acl_permission）；仍失败再尝试 CAP_DAC_OVERRIDE 等能力。
 // 名称：generic_permission
 // 地址：0xc0499808
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_num、X509_STORE_CTX_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 OPENSSL_sk_num、X509_STORE_CTX_new、OPENSSL_sk_value、X509_STORE_CTX_init、ERR_put_error，使用字符串 "ssl/ssl_cert.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002e5c8
 // 地址：0x2e5c8
 // 组件：libssl.so.1.1

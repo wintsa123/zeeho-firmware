@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0006fe00、FUN_0006fc14。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0006fe00、FUN_0006fc14、std::__ostream_insert<char,std::char_traits<char>>、FUN_0006fe30、GetMicVolume，使用字符串 "/home/yangyonghai/code/0_gocsdk/wapm/jni/webr…"，并访问全局量 LAB_0005b01c，根据条件分支处理。
 // 名称：FUN_0005afc4
 // 地址：0x5afc4
 // 组件：gocsdk

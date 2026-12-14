@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、fat_ent_read 的调用。
+// 功能：释放簇链：遍历 FAT 项把簇标记为 FREE，处理 discard、同步/镜像 buffer，释放收集的 buffer 并更新空闲簇计数和 FSINFO。
 // 名称：fat_free_clusters
 // 地址：0xc04d87e0
 // 组件：Linux

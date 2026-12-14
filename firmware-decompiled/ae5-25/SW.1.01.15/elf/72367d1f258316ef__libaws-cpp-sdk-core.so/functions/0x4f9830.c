@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RAND_bytes、__tls_get_addr 的调用。
+// 功能：随机数生成：调用 RAND_bytes 从 libcrypto 获取随机字节；先检查 param_1 是否为空；主要调用 RAND_bytes；返回计算结果或状态码。
 // 名称：FUN_004f9830
 // 地址：0x4f9830
 // 组件：libaws-cpp-sdk-core.so

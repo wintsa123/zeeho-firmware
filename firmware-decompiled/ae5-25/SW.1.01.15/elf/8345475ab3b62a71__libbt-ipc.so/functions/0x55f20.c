@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btMalloc、blueware_create_event 的调用。
+// 功能：广播 HCI 连接数量变化事件：统计连接链表节点数，创建并派发 BLUEWARE_HCI_CONN_NR_CHANGED_IND。
 // 名称：FUN_00055f20
 // 地址：0x55f20
 // 组件：libbt-ipc.so

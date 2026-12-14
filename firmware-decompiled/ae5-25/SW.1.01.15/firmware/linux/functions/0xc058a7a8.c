@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：runtime idle 主流程：检查是否可挂起，必要时排队 work 或调用 suspend，并唤醒等待者。
 // 名称：rpm_idle
 // 地址：0xc058a7a8
 // 组件：Linux

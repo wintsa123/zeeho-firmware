@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 movePersistentIndexes 的调用。
+// 功能：实现 itemsMoved：处理相关业务逻辑；调用 QAbstractItemModelPrivate::itemsMoved、FUN_41580790、FUN_4157fc28、FUN_415800e8、movePersistentIndexes，操作全局量 LAB_4157f4b6，根据条件分支处理，返回处理结果。
 // 名称：itemsMoved
 // 地址：0x4157f460
 // 组件：libQt5Core.so.5.3.2

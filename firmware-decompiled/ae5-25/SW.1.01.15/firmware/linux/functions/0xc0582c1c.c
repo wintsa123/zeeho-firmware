@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_2 + 0xc 处的函数指针间接调用。
+// 功能：执行设备属性的 store 回调：取 attr->store 函数指针并以 device 指针为参数调用。
 // 名称：dev_attr_store
 // 地址：0xc0582c1c
 // 组件：Linux

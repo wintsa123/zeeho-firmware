@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QElapsedTimer::start、ExclusiveAccess 的调用。
+// 功能：实现 lockInternal：执行同步、等待或加解锁操作；调用 QBasicMutex::lockInternal、QElapsedTimer::start、ExclusiveAccess、hasExclusiveAccess、FUN_414de908，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：lockInternal
 // 地址：0x414de9de
 // 组件：libQt5Core.so.5.3.2

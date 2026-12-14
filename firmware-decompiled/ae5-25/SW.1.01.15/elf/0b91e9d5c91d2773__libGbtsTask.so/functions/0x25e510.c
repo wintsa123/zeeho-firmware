@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar1 与掩码 8 按位与的结果是否为零。
+// 功能：实现 dm_sm_ulp_key_status：处理相关业务逻辑；调用 FUN_0025dcec、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：dm_sm_ulp_key_status
 // 地址：0x25e510
 // 组件：libGbtsTask.so

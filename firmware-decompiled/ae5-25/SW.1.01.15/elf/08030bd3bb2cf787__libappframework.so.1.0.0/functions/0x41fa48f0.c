@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：返回 ImplicitRule 的来源名称 QString（+0 处的拷贝并增加引用计数）。
 // 名称：getSource
 // 地址：0x41fa48f0
 // 组件：libappframework.so.1.0.0

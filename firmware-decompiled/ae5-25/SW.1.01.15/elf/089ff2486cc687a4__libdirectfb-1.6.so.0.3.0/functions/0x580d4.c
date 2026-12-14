@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、CoreSurface_PreLockBuffer2 的调用。
+// 功能：实现 dfb_surface_dump_buffer2：输出日志或调试信息；调用 strlen、CoreSurface_PreLockBuffer2、dfb_surface_pool_lock、direct_messages_derror、fusion_ref_down，使用字符串 "Core/SurfBuffer: Locking allocation failed! […"，并访问全局量 LAB_0005829e，根据条件分支处理。
 // 名称：dfb_surface_dump_buffer2
 // 地址：0x580d4
 // 组件：libdirectfb-1.6.so.0.3.0

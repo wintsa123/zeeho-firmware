@@ -9,7 +9,7 @@
     "external": 53,
     "entries": 207,
     "functions": 154,
-    "unconfirmed": 23,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -718,13 +718,14 @@
       "mode": "Thumb",
       "qualified_name": "sp_device::SPDeviceManagerImpl::startup",
       "relative_path": "functions/0x145b0.c",
-      "sha256": "f97d0652ea88f73853bb7505368b232020962638c71db8f68c6dff624b8f69c5",
-      "unconfirmed": true,
+      "sha256": "d87a1e5991f3971fe7a9b98abff336e5949f5ac8b5d820d92218351d5e987c9f",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000145b6）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #4]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #4]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_device::SPDeviceManagerImpl::startup；返回处理结果"
     },
     {
       "address": "0x145b8",
@@ -767,9 +768,10 @@
       "mode": "Thumb",
       "qualified_name": "android::Vector<android::sp<device::DeviceItf>>::do_construct",
       "relative_path": "functions/0x145e4.c",
-      "sha256": "2c237a35babcc826b2da2fb2298b784891f2a4e4ef8f4f93a9d3c4fcb8689197",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1bb51ae392f7f476c0e6b0bcff72fa0bb99bc7e7c79b9855ef9978eeb107bf0f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x145f4",
@@ -778,9 +780,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_device::SPDeviceManagerImpl::getVersion",
       "relative_path": "functions/0x145f4.c",
-      "sha256": "2ab4a1cfafabc6ee5a1afde40e773a614e58d07419fc624a5c9a260b753581bd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ab9dfd84ea31565d01f475ab02b75d34534c73dc51e3b4d77d685060b11aa3f3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_device::SPDeviceManagerImpl::getVersion、android::String8::~String8；使用字符串 \"2.0\"；返回处理结果"
     },
     {
       "address": "0x14630",
@@ -849,9 +852,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_device::SPDeviceManagerImpl::freeDevice",
       "relative_path": "functions/0x146e0.c",
-      "sha256": "4fdcdaafbfb5ecbae481598268ebe33fe54fd7b567d3c33a5f01d6a2241050d7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1157ae44df42bc9da79a3ef843f8ed07adae2bace19391566c7413f0768576a7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_device::SPDeviceManagerImpl::freeDevice、__assert_fail、SPDeviceImpl::~SPDeviceImpl、operator_delete；使用字符串 \"device\"；根据条件分支处理"
     },
     {
       "address": "0x14718",
@@ -870,9 +874,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_device::SPDeviceManagerImpl::UnregisterCallback",
       "relative_path": "functions/0x1472c.c",
-      "sha256": "41d7bf3db210d9539591563e90518cd0aeca8bde98700941fd19760b601b5e34",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7cb1b05f32477221e8cdcd548f75ac2d75529eceb5226f2bc0edbb7d525323a9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_device::SPDeviceManagerImpl::UnregisterCallback、__assert_fail、SPDeviceManagerCallbackWapper::setCB、__android_log_print；使用字符串 \"cbObj\"；根据条件分支处理"
     },
     {
       "address": "0x1477c",
@@ -890,9 +895,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14790.c",
-      "sha256": "025b963f3fcbae59a151abac9d8b02f84ce5335b6d62838f3d407b24e3009a81",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e07b75f360cee4b516e8664a0c28df94f747c6739573b8c943c8afae67f57d2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::__throw_logic_error、strlen、std::__cxx11::string::_M_create、std::__cxx11::string::_S_copy_chars；使用字符串 \"basic_string::_M_construct null not valid\"；并访问全局量 DAT_00026d64"
     },
     {
       "address": "0x147e4",
@@ -931,13 +937,14 @@
       "mode": "Thumb",
       "qualified_name": "sp_device::SPDeviceManager::ReleaseInstance",
       "relative_path": "functions/0x14814.c",
-      "sha256": "826c94a2a0a3ba37d16b20402b5a6a3c8da97d1f45335fbfcbbfcf390819480c",
-      "unconfirmed": true,
+      "sha256": "f89f9077720e9ce24823d19adc52ca839758c41fa0587c9041e379acdb543e53",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014862）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x4c]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x4c]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_device::SPDeviceManager::ReleaseInstance、__dynamic_cast、__assert_fail；使用字符串 \"instance\"；根据条件分支处理"
     },
     {
       "address": "0x14888",
@@ -956,9 +963,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_device::SPDeviceManagerImpl::RegisterCallback",
       "relative_path": "functions/0x148a4.c",
-      "sha256": "d8c9e64d459a6b8e59ce4334ec37f9a4d3dc5be7eca757cd51b96975f6d10819",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "579a68d3f184b89e1079bc3001e5e306b10537c13b09caa743924ea4dbb0d157",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_device::SPDeviceManagerImpl::RegisterCallback、__assert_fail、operator_new、SPDeviceManagerCallbackWapper::SPDeviceManagerCallbackWapper、android::RefBase::incStrong；使用字符串 \"cbObj\"；根据条件分支处理"
     },
     {
       "address": "0x14974",
@@ -987,9 +995,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_device::SPDeviceManagerImpl::query",
       "relative_path": "functions/0x149a0.c",
-      "sha256": "7855a3e8acd34caef91772195670ac2260a2bb5c16acff1ed9480378e07d1201",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f1b78334ede1b4f9a25daef27460fd4bbd6d611586123facbcf4103572b3f99d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_device::SPDeviceManagerImpl::query、android::String8::String8、android::String8::~String8、operator_new、SPDeviceImpl::SPDeviceImpl；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14a1e",
@@ -1008,9 +1017,10 @@
       "mode": "Thumb",
       "qualified_name": "android::Vector<android::sp<device::DeviceItf>>::do_destroy",
       "relative_path": "functions/0x14a30.c",
-      "sha256": "bd3b150fa9d3c66c2b5f5b9eb0a552ade701a523891f8ad0ed4b81da12129a28",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e500fcd5092e1e10b419595fb032e3185a8a07cb0b6721f8626deecb1889d20",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x14a46",
@@ -1029,9 +1039,10 @@
       "mode": "Thumb",
       "qualified_name": "android::Vector<android::sp<device::DeviceItf>>::do_copy",
       "relative_path": "functions/0x14a62.c",
-      "sha256": "4315d24778dba6f1d0b082aab4076731034b3465822ad542fb93fecbb51661a7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "30b9417e220c4984811c36344b795a4909d37f9c03953ad8d7d137ef4f2b0f98",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x14a7e",
@@ -1040,9 +1051,10 @@
       "mode": "Thumb",
       "qualified_name": "android::Vector<android::sp<device::DeviceItf>>::do_splat",
       "relative_path": "functions/0x14a7e.c",
-      "sha256": "eaa9f49fdbde12357e2601e3b8535cb9fe1a87c419fdeb608259dc0c4824e5d0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "db1efd98183b26f6732e0201e2e0f5100bd7c61ba93d64e5ba6270859eb3c650",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x14a98",
@@ -1151,9 +1163,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_device::SPDeviceManager::create",
       "relative_path": "functions/0x14cd8.c",
-      "sha256": "98280415b6c2c61aaec238be6be3ed0bbb5d8f9d4a0f21f14b87f7d5fe2d517d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "450d9969dd90849606c7e41a9f1379a73377226fe4253c3fa0a047ffd20c31d1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_device::SPDeviceManager::create、operator_new、SPDeviceManagerImpl::SPDeviceManagerImpl、SPDeviceManagerImpl::checkVersion、__android_log_print；使用字符串 \"SPDeviceManagerImpl\"；根据条件分支处理"
     },
     {
       "address": "0x14d2c",
@@ -1172,9 +1185,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_device::SPDeviceManagerImpl::parents",
       "relative_path": "functions/0x14dc8.c",
-      "sha256": "154619b29f253fb794a33aba89695dfced781df25908bf6b580b8de3d090f052",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0fd0b7374ff5d4d9d11093871577cf77fa14ae1538e2b074aa21e9d46be74c1f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_device::SPDeviceManagerImpl::parents、android::String8::String8、android::String8::~String8、sp、operator_new；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x14e84",
@@ -1203,9 +1217,10 @@
       "mode": "Thumb",
       "qualified_name": "android::Vector<android::sp<device::DeviceItf>>::do_move_backward",
       "relative_path": "functions/0x14ecc.c",
-      "sha256": "60a4b4c407b476f2ec006c40a76c39d074e0b08083041763557a9f98ac3546e6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c433f04444c4fb0530362ee3bf66f0304ec3bb44cb2b7c2dae465b9213a9b5f5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_000142e4；返回处理结果"
     },
     {
       "address": "0x14ed6",
@@ -1214,9 +1229,10 @@
       "mode": "Thumb",
       "qualified_name": "android::Vector<android::sp<device::DeviceItf>>::do_move_forward",
       "relative_path": "functions/0x14ed6.c",
-      "sha256": "448a53c6cc9799809ed58318471c9e92db6b63afb36cbc6e5f2cfa86479b193f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8ff34de9109e413b7e4c195ea81ac73b168dba9a12e2ea9afed085030549eaa7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_000142e4；返回处理结果"
     },
     {
       "address": "0x14ee0",
@@ -1285,9 +1301,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_construct",
       "relative_path": "functions/0x14f02.c",
-      "sha256": "c01cf5b80c6d52e6d5187bc8d56bfc2ea15c073892a9ea334b1bcede3b032a48",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "baae4e96a61d6622fcdd37c9d5e99015ed3b6869b222b1fdf13ee66d987917bb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String8::String8；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x14f28",
@@ -1486,9 +1503,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_device::SPDeviceManagerCallbackWapper::attach",
       "relative_path": "functions/0x15234.c",
-      "sha256": "03b0bf19e98efeddd008bc45734f3027915c54d96785423bb89532790977d9ff",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dd88eec13f3d7ad2b59bb6d64cbd8e99e63b392b21312832a7ab44ddb669c81f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_device::SPDeviceManagerCallbackWapper::attach、SPDeviceImpl::SPDeviceImpl、pthread_mutex_lock、pthread_mutex_unlock、SPDeviceImpl::~SPDeviceImpl；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1527a",
@@ -1507,9 +1525,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_device::SPDeviceManagerCallbackWapper::detach",
       "relative_path": "functions/0x1528c.c",
-      "sha256": "688e46be472dd7e5bf5ec0b83ac60050f23b5e1a053feb1d0f1caa355c9e9430",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ee1c2e7b6c909db71791ee6dec850bc043140d56f80dab89e0ac677c558e8bea",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_device::SPDeviceManagerCallbackWapper::detach、SPDeviceImpl::SPDeviceImpl、pthread_mutex_lock、pthread_mutex_unlock、SPDeviceImpl::~SPDeviceImpl；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x152d2",
@@ -1528,9 +1547,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_device::SPDeviceImpl::param",
       "relative_path": "functions/0x152e4.c",
-      "sha256": "a8445831e6acacf817805c7bd62bd0ab93a31ed2c74919aa8c04e26dc9782fa1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fa790ba095ebe6bdc6650d11fb6b2842eddf921d2927651f971c49c59d5970cd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_device::SPDeviceImpl::param、android::String8::String8、android::SortedVectorImpl::indexOf、key_value_pair_t、android::String8::~String8；使用字符串 \"SPDeviceManagerCallbackWapper\"；并访问全局量 DAT_000158e9"
     },
     {
       "address": "0x1536c",
@@ -1539,9 +1559,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_destroy",
       "relative_path": "functions/0x1536c.c",
-      "sha256": "e4345dfaf4ea62bb49fe218c3fd0500fb875dd1d9697c4a3740d53ba19aa7fc5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3b07a1ac6abae6efb67fde93201f2a7a7da533a8aa68b43312c9746f5ec8da95",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 key_value_pair_t；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x15382",
@@ -1560,9 +1581,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_splat",
       "relative_path": "functions/0x153a4.c",
-      "sha256": "1462118ab0acd70ad852ff5645adb64a471e7e8a681e83cafe2e01020e42b799",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5c67b5a723b04ec8b90ba7ac39763558380b375c2861c2f4736e7f544a267daa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 key_value_pair_t；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x153be",
@@ -1571,9 +1593,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_copy",
       "relative_path": "functions/0x153be.c",
-      "sha256": "7d3b30cfbd6f5e39ae6d33477014d7be58c9be9ca35bcb646367b7769061436e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "40f6c264afdc0a3d9af9e2ba27980be069d4bec9edf7e2ab96122cb2c5f4d745",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 key_value_pair_t；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x153dc",

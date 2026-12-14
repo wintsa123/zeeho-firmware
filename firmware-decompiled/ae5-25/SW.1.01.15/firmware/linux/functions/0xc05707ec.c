@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckHARDWARE_DumpGPUState、gckCOMMAND_DumpExecutingBuffer 的调用。
+// 功能：转储 GPU 整体状态：硬件状态、当前执行命令缓冲、事件队列及进程数据库。
 // 名称：_DumpState
 // 地址：0xc05707ec
 // 组件：Linux

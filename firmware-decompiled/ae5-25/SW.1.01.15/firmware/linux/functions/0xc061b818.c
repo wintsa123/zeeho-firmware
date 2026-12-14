@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：把源 skb 的头部字段（时间戳、设备、优先级、cb、dst、扩展标记等）批量复制到目标 skb，并对相关引用计数做原子递增。
 // 名称：__copy_skb_header
 // 地址：0xc061b818
 // 组件：Linux

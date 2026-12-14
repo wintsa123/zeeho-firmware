@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __type___ 的调用。
+// 功能：调用 Aws::Config::Profile::SsoSession 的字符串属性设置成员函数，将 value 写入指定 SsoSession 对象。
 // 名称：__invoke<void(Aws::Config::Profile::SsoSession::*&)(std::__cxx11::string_const&),Aws::Config::Profile::SsoSession&,std::__cxx11::string_const&>
 // 地址：0x3c6248
 // 组件：libaws-cpp-sdk-core.so

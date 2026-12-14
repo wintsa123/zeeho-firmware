@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QEasingCurve::addTCBSegment。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_414d5546、FUN_414fb0be，根据条件分支处理，返回处理结果。
 // 名称：FUN_414fb0c6
 // 地址：0x414fb0c6
 // 组件：libQt5Core.so.5.3.2

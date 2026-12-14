@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、__android_log_print 的调用。
+// 功能：实现 CsrBtCmDmScoAcceptConnectReqHandler：初始化、分配或创建对象并建立所需关联；调用 CsrCmnListSearch、ap_is_log_enable、get_log_level、__android_log_print、CsrPmemAlloc，操作全局量 LAB_001b4736、DAT_002fd634，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmDmScoAcceptConnectReqHandler
 // 地址：0x1b46ec
 // 组件：libGbtsTask.so

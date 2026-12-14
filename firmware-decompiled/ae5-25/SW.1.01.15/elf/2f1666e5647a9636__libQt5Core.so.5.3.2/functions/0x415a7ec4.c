@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QMetaObjectBuilder::serialize。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_415a7dcc，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：FUN_415a7ec4
 // 地址：0x415a7ec4
 // 组件：libQt5Core.so.5.3.2

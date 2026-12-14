@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImage::isNull、qt_scrollRectInImage 的调用。
+// 功能：实现 scroll：处理相关业务逻辑；调用 QRasterPlatformPixmap::scroll、QImage::isNull、qt_scrollRectInImage，根据条件分支处理，返回处理结果。
 // 名称：scroll
 // 地址：0x41afedb6
 // 组件：libQt5Gui.so.5.3.2

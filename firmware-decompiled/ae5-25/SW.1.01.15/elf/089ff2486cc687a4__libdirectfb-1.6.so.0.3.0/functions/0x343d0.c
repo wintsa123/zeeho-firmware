@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IDirectFBImageProvider_CreateFromBuffer 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 IDirectFBImageProvider_CreateFromBuffer，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_000343d0
 // 地址：0x343d0
 // 组件：libdirectfb-1.6.so.0.3.0

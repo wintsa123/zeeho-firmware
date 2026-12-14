@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：更新目录 inode 下所有子 dentry 的 fsnotify 父监视标志：若目录 inode 的 fsnotify 掩码带 FS_EVENT_ON_CHILD 且含有效子事件位，则把子 dentry 标志置上 DCACHE_FSNOTIFY_PARENT_WATCHED，否则清除该位
 // 名称：__fsnotify_update_child_dentry_flags.part.0
 // 地址：0xc04b8b08
 // 组件：Linux

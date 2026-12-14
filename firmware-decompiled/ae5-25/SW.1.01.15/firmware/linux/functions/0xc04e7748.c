@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的初始化路径（fuse_inode_init_once），调用 __memzero、address_space_init_once。
+// 功能：初始化 fuse_inode slab 缓存对象：清零 inode 主体前 0x128 字节，初始化多个链表头、地址空间及锁，供 slab 构造函数调用。
 // 名称：fuse_inode_init_once
 // 地址：0xc04e7748
 // 组件：Linux

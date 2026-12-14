@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_error 的调用。
+// 功能：实现 png_set_alpha_mode_fixed：设置、写入或发送数据；调用 FUN_4205d740、png_error、FUN_42056784，使用字符串 "output gamma out of expected range"，按多分支选择处理路径，读写参数对象字段。
 // 名称：png_set_alpha_mode_fixed
 // 地址：0x4205d9c0
 // 组件：libpng16.so.16.37.0

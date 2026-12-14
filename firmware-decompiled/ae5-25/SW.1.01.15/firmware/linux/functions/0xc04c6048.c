@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_pid_make_inode、set_nlink 的调用。
+// 功能：按静态 pid_entry 描述实例化 /proc/pid 下普通条目：proc_pid_make_inode，复制 mode（目录设 nlink=2），覆盖 proc_iops/proc_fops，写入 pde 指针到 inode 扩展区，d_set_d_op 与 d_add 挂接，pid_revalidate 校验；失败返回 -ENOENT。
 // 名称：proc_pident_instantiate
 // 地址：0xc04c6048
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：取得 RSA 对象的可变 EVP_PKEY 指针
 // 名称：FUN_0047c030
 // 地址：0x47c030
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：实现 CRYPTO_ccm128_aad：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0xfffffffe、0xff00。
 // 名称：CRYPTO_ccm128_aad
 // 地址：0x1185d8
 // 组件：libcrypto.so.1.1

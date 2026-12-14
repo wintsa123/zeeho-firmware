@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_ensure_writable、mmiocpy 的调用。
+// 功能：BPF 辅助函数 bpf_skb_store_bytes：校验 offset/len 与 flags，确保 skb 对应区域可写并线性化，把 BPF 源数据拷贝进 skb，按 flags 重算 L3/L4 校验和，返回 0 或错误码。
 // 名称：bpf_skb_store_bytes
 // 地址：0xc0637610
 // 组件：Linux

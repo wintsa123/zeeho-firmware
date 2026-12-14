@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：把 jiffies 换算为秒和纳秒组成的 timespec64
 // 名称：jiffies_to_timespec64
 // 地址：0xc0443588
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、___cache_free 的调用。
+// 功能：释放 system_root_device 底层内存：按页描述符检查引用位并调用 ___cache_free 回收。
 // 名称：system_root_device_release
 // 地址：0xc0584b9c
 // 组件：Linux

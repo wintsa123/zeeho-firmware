@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable 的调用。
+// 功能：解析单个 SOL_SOCKET 控制消息：类型 0x24 需要 CAP_NET_ADMIN 且长度 16 时取出值，类型 0x25 校验长度 16 并合并位掩码，类型 1/2 接受，其余返回 -EINVAL。
 // 名称：__sock_cmsg_send
 // 地址：0xc0618fd0
 // 组件：Linux

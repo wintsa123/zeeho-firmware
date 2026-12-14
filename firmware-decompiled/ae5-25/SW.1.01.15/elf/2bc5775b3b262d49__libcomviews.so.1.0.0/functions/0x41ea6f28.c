@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 keyDispatch、baseKeyEvent 的调用。
+// 功能：列表按键释放：方向键/确认键交给 keyDispatch，其余按键转发 baseKeyEvent。
 // 名称：keyReleaseEvent
 // 地址：0x41ea6f28
 // 组件：libcomviews.so.1.0.0

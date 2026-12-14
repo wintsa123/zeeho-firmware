@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：注册蓝牙连接状态回调函数指针。
 // 名称：BTSrv_regBTConnectionCallback
 // 地址：0x344b8
 // 组件：libbt-ipc.so

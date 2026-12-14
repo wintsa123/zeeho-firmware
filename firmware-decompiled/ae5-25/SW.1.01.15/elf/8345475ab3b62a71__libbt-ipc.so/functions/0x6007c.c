@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_can_send_acl_packet_now、hci_reserve_packet_buffer 的调用。
+// 功能：发送连接无关 L2CAP 包：检查 ACL 可发送性、预留缓冲、复制负载并调用 l2cap_send_prepared_connectionless。
 // 名称：l2cap_send_connectionless
 // 地址：0x6007c
 // 组件：libbt-ipc.so

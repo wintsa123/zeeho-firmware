@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_ep_alloc_request、__kmalloc 的调用。
+// 功能：分配 gserial 请求及其数据缓冲：usb_ep_alloc_request 创建请求，按给定长度 __kmalloc 分配缓冲区挂到 req->buf，失败释放请求返回 NULL。
 // 名称：gs_alloc_req
 // 地址：0xc05da664
 // 组件：Linux

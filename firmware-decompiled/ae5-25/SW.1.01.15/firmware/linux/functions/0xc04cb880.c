@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：初始化 sysctl_set：清零 0x34 字节结构，设置 parent、root 指针和自引用链表头，引用计数与永久/繁忙标志初始化为 1。
 // 名称：setup_sysctl_set
 // 地址：0xc04cb880
 // 组件：Linux

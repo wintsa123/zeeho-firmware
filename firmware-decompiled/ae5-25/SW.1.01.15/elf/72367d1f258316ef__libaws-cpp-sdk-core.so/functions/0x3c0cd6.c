@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 std::function<void()> 任务封装为 std::thread::_Invoker 元组，供线程入口转发调用该可调用对象。
 // 名称：__make_invoker<std::function<void()>>
 // 地址：0x3c0cd6
 // 组件：libaws-cpp-sdk-core.so

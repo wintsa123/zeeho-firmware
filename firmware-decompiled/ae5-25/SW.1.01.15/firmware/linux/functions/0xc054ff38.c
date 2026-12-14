@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的注册路径（clk_register_gate），调用 clk_hw_register_gate。
+// 功能：传统 gate 时钟注册接口：调用 clk_hw_register_gate 并返回 clk 句柄
 // 名称：clk_register_gate
 // 地址：0xc054ff38
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_input_stream_release 的调用。
+// 功能：设置消息体输入流：释放旧流引用，保存新流并在非空时增加其引用
 // 名称：aws_http_message_set_body_stream
 // 地址：0x44f47c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 goep_client_disconnect 的调用。
+// 功能：BIP 客户端断开：在已连接状态调用 GOEP 客户端断开流程并重置本地状态。
 // 名称：lib_bip_client_disconnect
 // 地址：0x6e6dc
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::removeEventFilter、QObject::installEventFilter 的调用。
+// 功能：实现 commitData：处理相关业务逻辑；调用 QAbstractItemView::commitData、FUN_4186e0fe、FUN_41926ec0、FUN_418cd85a、FUN_419299d2，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：commitData
 // 地址：0x4192704c
 // 组件：libQt5Widgets.so.5.3.2

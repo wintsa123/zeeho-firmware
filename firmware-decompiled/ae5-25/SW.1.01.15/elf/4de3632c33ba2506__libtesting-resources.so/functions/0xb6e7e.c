@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000b6d74。
+// 功能：返回临时目录路径（优先 TMPDIR/TEMP 环境变量，默认 "/tmp/"）。
 // 名称：TempDir[abi:cxx11]
 // 地址：0xb6e7e
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl 的调用。
+// 功能：实现 hwmem_free：清理、释放相关资源或注销对象；调用 ioctl、printf、mem、free，使用字符串 "free mem(0x%x) failed "，并访问全局量 DAT_0002a210，根据条件分支处理。
 // 名称：hwmem_free
 // 地址：0x177f0
 // 组件：libxosal.so

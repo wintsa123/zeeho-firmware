@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：把 OOM 受害者挂入回收队列：置任务 mm 的 OOM 标记，递增引用并加入 oom_reaper_list，随后唤醒 oom_reaper 线程。
 // 名称：wake_oom_reaper
 // 地址：0xc0464830
 // 组件：Linux

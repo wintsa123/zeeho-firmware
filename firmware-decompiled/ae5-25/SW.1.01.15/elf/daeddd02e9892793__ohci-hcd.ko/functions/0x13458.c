@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：实现 ohci_restart：处理相关业务逻辑；调用 FUN_00012db8、disableIRQinterrupts、FUN_00010024、FUN_00012344、enableIRQinterrupts，使用字符串 "can\'t restart, %d "，根据条件分支处理，包含循环遍历。
 // 名称：ohci_restart
 // 地址：0x13458
 // 组件：ohci-hcd.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_recount_segments、bio_phys_segments 的调用。
+// 功能：检查并准备尾合并：验证 bio 与请求总长度不超过最大扇区、段数与边界限制，估算合并后段数；超限时可拆分请求，否则更新请求段数并返回可合并标记。
 // 名称：ll_back_merge_fn
 // 地址：0xc051f2a4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 local_54 == 0。
+// 功能：实现 __asan_cplus_demangle_print_callback：输出日志或调试信息；调用 FUN_0002e874、FUN_0002ed58，根据条件分支处理。
 // 名称：__asan_cplus_demangle_print_callback
 // 地址：0x35884
 // 组件：libubsan.so.1.0.0

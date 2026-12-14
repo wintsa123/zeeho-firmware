@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 memcmp、FUN_000204c8，使用字符串 "DPP: Found matching own bootstrapping informa…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0002fc18
 // 地址：0x2fc18
 // 组件：wpa_supplicant

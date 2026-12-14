@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：显示 WiFi 图标：若父对象 +0x64 的图形项存在则 addItem 并 setPos(392,0)。
 // 名称：NewWifiImg
 // 地址：0x16dcc4
 // 组件：libdashclustoractivity.so

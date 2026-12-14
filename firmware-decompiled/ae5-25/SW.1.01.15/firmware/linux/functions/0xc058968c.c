@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_is_bound、warn_slowpath_fmt 的调用。
+// 功能：设置设备 PM domain：仅允许未绑定设备的 domain 变更，已绑定则告警。
 // 名称：dev_pm_domain_set
 // 地址：0xc058968c
 // 组件：Linux

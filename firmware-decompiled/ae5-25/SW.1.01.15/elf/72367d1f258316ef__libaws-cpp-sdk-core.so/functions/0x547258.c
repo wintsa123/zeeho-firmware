@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_bin2bn、EC_KEY_get0_group 的调用。
+// 功能：从私钥派生 EC 公钥：BN_bin2bn 载入私钥大数，EC_POINT_mul 计算公钥点并设置到 EC_KEY；入参 param_1，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00547258
 // 地址：0x547258
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_add_ref_copy 的调用。
+// 功能：为分片映射红黑树节点分配 0x1c 字节，并复制 int 键与 shared_ptr<PartState>（递增控制块引用计数）供树拷贝使用。
 // 名称：FUN_0003e670
 // 地址：0x3e670
 // 组件：libvehiclesignalmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_disable、clk_unprepare 的调用。
+// 功能：移除并释放单个 PM clock 节点：clk_disable、clk_unprepare、clk_put 后 kfree。
 // 名称：__pm_clk_remove
 // 地址：0xc058b7c0
 // 组件：Linux

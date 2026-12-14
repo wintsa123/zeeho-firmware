@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shared_count、_Function_base 的调用。
+// 功能：销毁 UploadPart 异步任务状态对象：依次析构回调 shared_count、std::function 与 UploadPartRequest。
 // 名称：FUN_0003b6f2
 // 地址：0x3b6f2
 // 组件：libvehiclesignalmodule.so

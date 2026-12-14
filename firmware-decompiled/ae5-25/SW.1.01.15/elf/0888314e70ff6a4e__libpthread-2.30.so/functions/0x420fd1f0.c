@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __libc_fatal 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_420fd9d0、FUN_420ffc30、FUN_420fda40、__libc_fatal，使用字符串 "The futex facility returned an unexpected err…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_420fd1f0
 // 地址：0x420fd1f0
 // 组件：libpthread-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：读取 HOME 环境变量作为用户主目录，未设置时按平台回退策略返回空串。
 // 名称：GetHomeDirectory[abi:cxx11]
 // 地址：0x38ab74
 // 组件：libaws-cpp-sdk-core.so

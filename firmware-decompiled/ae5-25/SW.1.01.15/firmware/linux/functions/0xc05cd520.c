@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：usb-storage SCSI 命令执行主体：准备命令与缓冲，调用协议传输、检查 sense 数据，处理设备复位、自动请求与重试并填写 scsi_cmnd 结果。
 // 名称：usb_stor_invoke_transport
 // 地址：0xc05cd520
 // 组件：Linux

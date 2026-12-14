@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_json_value_get_number 的调用。
+// 功能：解析凭据 JSON 的 expiration 字段：按选项类型解析 ISO-8601 字符串、Unix 秒数值或毫秒数值（换算为秒），失败记录日志并返回 0。
 // 名称：FUN_0041dada
 // 地址：0x41dada
 // 组件：libaws-cpp-sdk-core.so

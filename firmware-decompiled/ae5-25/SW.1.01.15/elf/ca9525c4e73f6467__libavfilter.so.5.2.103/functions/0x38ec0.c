@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_frame_free、av_frame_is_writable 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_frame_free、av_frame_is_writable、VectorSignedToFloat、FUN_0007d5ac、av_log，使用字符串 "Processing command time:%f command:%s arg:%s "，并访问全局量 LAB_000390d0，根据条件分支处理。
 // 名称：FUN_00038ec0
 // 地址：0x38ec0
 // 组件：libavfilter.so.5.2.103

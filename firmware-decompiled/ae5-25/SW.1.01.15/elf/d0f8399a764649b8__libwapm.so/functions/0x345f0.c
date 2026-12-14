@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x1c 处的操作。
+// 功能：实现 WebRtcNs_set_policy_core：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，使用常量 0x1fdc、0x1fd8、0x1fe0，返回处理结果。
 // 名称：WebRtcNs_set_policy_core
 // 地址：0x345f0
 // 组件：libwapm.so

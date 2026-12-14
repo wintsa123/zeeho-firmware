@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fdget、rw_verify_area 的调用。
+// 功能：sendfile 系统调用：取 in/out file 并校验读权限，rw_verify_area 截断写区间，记录/计算偏移，用 do_splice_direct 从源页缓存写到目标文件，触发写通知并更新统计
 // 名称：do_sendfile
 // 地址：0xc0492d04
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：计算 vector<string> 两个 const_iterator 之间的元素距离（底层指针差 / 0x18）。
 // 名称：__distance<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>
 // 地址：0xcd99e
 // 组件：libtesting-resources.so

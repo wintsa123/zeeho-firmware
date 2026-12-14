@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_btc_ex_media_status_notify 的调用。
+// 功能：实现 EXhalbtcoutsrc_media_status_notify：处理相关业务逻辑；调用 FUN_000a651c、printk、rtw_btc_ex_media_status_notify，使用字符串 "%s%sRTW: ERROR %s unknow band type "，根据条件分支处理，读写参数对象字段。
 // 名称：EXhalbtcoutsrc_media_status_notify
 // 地址：0xa8a86
 // 组件：8733bs.ko

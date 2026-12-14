@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pm_runtime_disable、__rpm_get_callback 的调用。
+// 功能：强制挂起设备（系统休眠路径）：禁用 runtime PM、调用 runtime_suspend 回调并将状态置为 suspended。
 // 名称：pm_runtime_force_suspend
 // 地址：0xc058b044
 // 组件：Linux

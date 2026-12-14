@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_cache_per_cpu_get 的调用。
+// 功能：获取缓存的 IPv4 目的路由：缓存命中时同时把保存的 IPv4 源地址写到输出参数，返回 dst 指针或 NULL。
 // 名称：dst_cache_get_ip4
 // 地址：0xc063ce90
 // 组件：Linux

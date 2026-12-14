@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 typeName、qstrcmp 的调用。
+// 功能：实现 invoke：解析输入并执行相应处理流程；调用 QMetaMethod::invoke、typeName、qstrcmp、QMetaObject::normalizedType、QMetaType::type，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，根据条件分支处理，包含循环遍历。
 // 名称：invoke
 // 地址：0x4159e330
 // 组件：libQt5Core.so.5.3.2

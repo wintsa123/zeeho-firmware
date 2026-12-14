@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、napi_gro_complete 的调用。
+// 功能：GRO 接收处理：根据 skb 协议查找匹配的 GRO 回调或 offload ptype，比较流哈希并尝试合并分片、更新总长度与 gso 信息，必要时通过 gro_pull_from_frag0 搬运 frag 数据，返回处理结果码。
 // 名称：dev_gro_receive
 // 地址：0xc0627620
 // 组件：Linux

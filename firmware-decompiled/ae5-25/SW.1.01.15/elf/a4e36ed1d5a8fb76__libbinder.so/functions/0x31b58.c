@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 android::MemoryHeapBase::mapfd。
+// 功能：内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB_00027d58。
 // 名称：FUN_00031b58
 // 地址：0x31b58
 // 组件：libbinder.so

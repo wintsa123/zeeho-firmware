@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_chunk_del_part_0 的调用。
+// 功能：删除 chunk 的封装：chunkId 大于 0 时调用 yaffs_chunk_del_part_0 执行释放。
 // 名称：yaffs_chunk_del
 // 地址：0xc04f25c8
 // 组件：Linux

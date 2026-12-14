@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avfilter_graph_parse2、av_strdup 的调用。
+// 功能：实现 avfilter_graph_parse：解析输入并执行相应处理流程；调用 avfilter_graph_parse2、av_strdup、av_log、strcmp、avfilter_link，使用字符串 "out"，并访问全局量 LAB_00042012，根据条件分支处理。
 // 名称：avfilter_graph_parse
 // 地址：0x41f68
 // 组件：libavfilter.so.5.2.103

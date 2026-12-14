@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcgetattr、tcsetattr 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 tcgetattr、tcsetattr，操作全局量 DAT_000d2a38。
 // 名称：FUN_0001ee30
 // 地址：0x1ee30
 // 组件：unzip

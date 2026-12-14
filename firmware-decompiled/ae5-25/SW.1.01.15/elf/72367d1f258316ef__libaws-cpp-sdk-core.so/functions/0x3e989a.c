@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AsDouble 的调用。
+// 功能：把 JsonView 当前节点解释为整数：先取 AsDouble 的浮点结果，再向零截断转换为 int。
 // 名称：AsInteger
 // 地址：0x3e989a
 // 组件：libaws-cpp-sdk-core.so

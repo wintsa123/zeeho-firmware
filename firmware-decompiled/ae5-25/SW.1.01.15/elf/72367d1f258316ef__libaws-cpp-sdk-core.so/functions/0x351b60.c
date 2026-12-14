@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：std::_Destroy<Array<uchar>**,Array<uchar>*>：转调 _Destroy_aux<true> 的区域销毁模板，对指针元素实际不做析构。
 // 名称：_Destroy<Aws::Utils::Array<unsigned_char>**,Aws::Utils::Array<unsigned_char>*>
 // 地址：0x351b60
 // 组件：libaws-cpp-sdk-core.so

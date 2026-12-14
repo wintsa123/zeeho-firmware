@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_move_memory 的调用。
+// 功能：实现 phydm_avg_phystatus_init：初始化、分配或创建对象并建立所需关联；调用 odm_move_memory，使用字符串 "TION_STATE "，并访问全局量 DAT_001a0017，读写参数对象字段。
 // 名称：phydm_avg_phystatus_init
 // 地址：0xcdf34
 // 组件：8733bs.ko

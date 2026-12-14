@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：分配并初始化设备 PM QoS 约束：分配结构、初始化各链表头与 rwsem，挂到设备。
 // 名称：dev_pm_qos_constraints_allocate
 // 地址：0xc05898a0
 // 组件：Linux

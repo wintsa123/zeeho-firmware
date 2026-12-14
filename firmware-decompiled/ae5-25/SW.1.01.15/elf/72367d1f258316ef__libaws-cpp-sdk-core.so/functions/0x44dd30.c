@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_http_headers_clear 的调用。
+// 功能：释放 HTTP 头集合的引用：引用计数归零时清空并释放各头复制内存、清理数组容器并释放对象内存
 // 名称：aws_http_headers_release
 // 地址：0x44dd30
 // 组件：libaws-cpp-sdk-core.so

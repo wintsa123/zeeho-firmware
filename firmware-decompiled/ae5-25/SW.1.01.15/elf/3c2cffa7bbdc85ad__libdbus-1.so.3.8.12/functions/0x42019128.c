@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_message_is_signal 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_4202c714、dbus_message_is_signal，使用字符串 "org.freedesktop.DBus.Local"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_42019128
 // 地址：0x42019128
 // 组件：libdbus-1.so.3.8.12

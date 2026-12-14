@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorAdd、OPENSSL_cleanse 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000c21f8、FUN_000bc4f8、VectorAdd、FUN_000bccb0、FUN_000bcaa0，操作全局量 DAT_0018ad80，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000becb4
 // 地址：0xbecb4
 // 组件：libcrypto.so.1.1

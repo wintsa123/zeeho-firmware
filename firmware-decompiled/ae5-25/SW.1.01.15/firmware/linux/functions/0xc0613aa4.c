@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、device_unregister 的调用。
+// 功能：CPU cache sysfs 清理：释放 cache 信息数组全局指针并注销 cache 设备对象。
 // 名称：cpu_cache_sysfs_exit.constprop.0
 // 地址：0xc0613aa4
 // 组件：Linux

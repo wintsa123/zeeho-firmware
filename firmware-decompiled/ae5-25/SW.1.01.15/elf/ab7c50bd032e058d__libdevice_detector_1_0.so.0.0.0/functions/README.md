@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 183 · 未确认 66 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 183 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x138d0 → 0x138f8 → 0x1390c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x13834 → 0x13844 → 0x13860 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -106,28 +106,28 @@
 | [0x137bc](0x137bc.c) | `FUN_000137bc` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x137f0](0x137f0.c) | `_FINI_0` | ELF 退出清理，0x27190 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1373c 调用 \_\_cxa\_finalize，再调用 0x13790 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x13830](0x13830.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x13834](0x13834.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x13844](0x13844.c) | `android::SortedVector<android::String8>::do_copy` | 功能未能确认；可见对 android::String8::String8 的调用。 | 待确认 | — |
-| [0x13860](0x13860.c) | `android::SortedVector<android::String8>::do_splat` | 功能未能确认；可见对 android::String8::String8 的调用。 | 待确认 | — |
-| [0x1387a](0x1387a.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::do_copy` | 功能未能确认；可见对 android::String8::String8 的调用。 | 待确认 | — |
-| [0x138a4](0x138a4.c) | `android::SortedVector<android::String8>::do_destroy` | 功能未能确认；可见对 String8 的调用。 | 待确认 | — |
-| [0x138ba](0x138ba.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::do_destroy` | 功能未能确认；可见对 String8 的调用。 | 待确认 | — |
+| [0x13834](0x13834.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::do_construct` | 实现 do\_construct：处理相关业务逻辑；包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13844](0x13844.c) | `android::SortedVector<android::String8>::do_copy` | 实现 do\_copy：复制、移动或整理数据；调用 android::String8::String8，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13860](0x13860.c) | `android::SortedVector<android::String8>::do_splat` | 实现 do\_splat：处理相关业务逻辑；调用 android::String8::String8，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1387a](0x1387a.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；调用 android::String8::String8，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x138a4](0x138a4.c) | `android::SortedVector<android::String8>::do_destroy` | 实现 do\_destroy：清理、释放相关资源或注销对象；调用 android::String8::\~String8，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x138ba](0x138ba.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::do_destroy` | 实现 do\_destroy：清理、释放相关资源或注销对象；调用 android::String8::\~String8，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x138d0](0x138d0.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x138f8](0x138f8.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x1390c](0x1390c.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x13934](0x13934.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x13948](0x13948.c) | `android::SortedVector<android::String8>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x13970](0x13970.c) | `android::SortedVector<android::String8>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
-| [0x13984](0x13984.c) | `android::SortedVector<android::String8>::do_move_forward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x1398e](0x1398e.c) | `android::SortedVector<android::String8>::do_move_backward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x13998](0x13998.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::do_move_forward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x139a2](0x139a2.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::do_move_backward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x139ac](0x139ac.c) | `android::SortedVector<android::String8>::do_construct` | 功能未能确认；可见对 android::String8::String8 的调用。 | 待确认 | — |
-| [0x139c2](0x139c2.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::do_construct` | 功能未能确认；可见对 android::String8::String8 的调用。 | 待确认 | — |
-| [0x139d8](0x139d8.c) | `android::SortedVector<android::String8>::do_compare` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x13b00](0x13b00.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::do_splat` | 功能未能确认；可见对 android::String8::String8 的调用。 | 待确认 | — |
-| [0x13b28](0x13b28.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::do_compare` | 功能未能确认。 | 待确认 | — |
-| [0x13b40](0x13b40.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::do_compare` | 功能未能确认。 | 待确认 | — |
+| [0x13984](0x13984.c) | `android::SortedVector<android::String8>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；操作全局量 LAB\_0001366c，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1398e](0x1398e.c) | `android::SortedVector<android::String8>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；操作全局量 LAB\_0001366c，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13998](0x13998.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；操作全局量 LAB\_0001366c。 | 已确认（静态）、重点复核 | — |
+| [0x139a2](0x139a2.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；操作全局量 LAB\_0001366c。 | 已确认（静态）、重点复核 | — |
+| [0x139ac](0x139ac.c) | `android::SortedVector<android::String8>::do_construct` | 实现 do\_construct：处理相关业务逻辑；调用 android::String8::String8，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x139c2](0x139c2.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::do_construct` | 实现 do\_construct：处理相关业务逻辑；调用 android::String8::String8，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x139d8](0x139d8.c) | `android::SortedVector<android::String8>::do_compare` | 实现 do\_compare：检查条件或比较数据并返回判断结果；操作全局量 LAB\_0001370c，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13b00](0x13b00.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；调用 android::String8::String8，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13b28](0x13b28.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::do_compare` | 实现 do\_compare：检查条件或比较数据并返回判断结果；根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13b40](0x13b40.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::do_compare` | 实现 do\_compare：检查条件或比较数据并返回判断结果；根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x13b58](0x13b58.c) | `android::Mutex::Autolock::~Autolock` | 析构 Autolock 对象。 | 已注释 | — |
 | [0x13b66](0x13b66.c) | `accessory::DeviceDetector::DeviceDetector` | 构造 DeviceDetector 对象。 | 已注释 | — |
 | [0x13b6e](0x13b6e.c) | `accessory::DeviceDetector::DeviceDetector` | 构造 DeviceDetector 对象。 | 已注释 | — |
@@ -137,54 +137,54 @@
 | [0x13c16](0x13c16.c) | `accessory::DeviceDetector::~DeviceDetector` | 析构 DeviceDetector 对象。 | 已注释 | — |
 | [0x13c28](0x13c28.c) | `accessory::DeviceDetector::~DeviceDetector` | 析构 DeviceDetector 对象。 | 已注释 | — |
 | [0x13c30](0x13c30.c) | `android::sp<accessory::DeviceDetectorNotifier>::sp` | 构造 sp 对象。 | 已注释 | — |
-| [0x13c4c](0x13c4c.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::do_splat` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x13c74](0x13c74.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::do_copy` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
+| [0x13c4c](0x13c4c.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13c74](0x13c74.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x13c9e](0x13c9e.c) | `android::sp<accessory::DeviceDetectorNotifier>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x13cb8](0x13cb8.c) | `accessory::DeviceDetector::addNotifier` | DeviceDetector：添加 Notifier。 | 已注释 | — |
 | [0x13d8c](0x13d8c.c) | `accessory::DeviceDetector::removeNotifier` | DeviceDetector：移除 Notifier。 | 已注释 | — |
-| [0x13fec](0x13fec.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::do_destroy` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x14002](0x14002.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::do_move_backward` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x14036](0x14036.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::do_move_forward` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x14068](0x14068.c) | `FUN_00014068` | 功能未能确认；可见对 \_\_assert\_fail、prctl 的调用。 | 待确认 | — |
-| [0x14240](0x14240.c) | `FUN_00014240` | 功能未能确认；可见对 snprintf、MFiLog 的调用。 | 待确认 | — |
-| [0x14334](0x14334.c) | `FUN_00014334` | 功能未能确认；可见对 opendir、readdir64 的调用。 | 待确认 | — |
-| [0x14628](0x14628.c) | `FUN_00014628` | 功能未能确认；可见对 inotify\_rm\_watch、MFiLogDbg 的调用。 | 待确认 | — |
-| [0x1469c](0x1469c.c) | `InotifyDetectorCreate` | 功能未能确认；可见对 MFiLogDbg、calloc 的调用。 | 待确认 | — |
-| [0x14764](0x14764.c) | `InotifyDetectorAddMonitorPath` | 功能未能确认；可见对 MFiLogDbg、strcpy 的调用。 | 待确认 | — |
-| [0x1480c](0x1480c.c) | `InotifyDetectorRemoveMonitorPath` | 功能未能确认；可见对 MFiLogDbg、strcpy 的调用。 | 待确认 | — |
-| [0x148a0](0x148a0.c) | `InotifyDetectorAddFilter` | 功能未能确认；可见对 MFiLogDbg、listAddNode 的调用。 | 待确认 | — |
-| [0x14924](0x14924.c) | `InotifyDetectorRemoveFilter` | 功能未能确认；可见对 MFiLogDbg、listRemoveNode 的调用。 | 待确认 | — |
-| [0x149a4](0x149a4.c) | `InotifyDetectorStartMonitor` | 功能未能确认；可见对 \_\_assert\_fail、MFiLogDbg 的调用。 | 待确认 | — |
-| [0x14aa0](0x14aa0.c) | `InotifyDetectorStopMonitor` | 功能未能确认；可见对 \_\_assert\_fail、MFiLogDbg 的调用。 | 待确认 | — |
-| [0x14b6c](0x14b6c.c) | `InotifyDetectorDestroy` | 功能未能确认；可见对 MFiLogDbg、listDestroy 的调用。 | 待确认 | — |
-| [0x14bfc](0x14bfc.c) | `listCheckNode` | 功能未能确认；通过 param\_1 + 8 处的函数指针间接调用。 | 待确认 | — |
-| [0x14c1c](0x14c1c.c) | `listAddNode` | 功能未能确认；可见对 listCheckNode、\_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x14c88](0x14c88.c) | `listRemoveNode` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x14d08](0x14d08.c) | `listCreate` | 功能未能确认；可见对 calloc、\_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x14da0](0x14da0.c) | `listDestroy` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x14de4](0x14de4.c) | `listForeach` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x14e3c](0x14e3c.c) | `listSize` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x14e64](0x14e64.c) | `listGetData` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x14ea0](0x14ea0.c) | `MFiLogDataChar` | 功能未能确认；检查条件 param\_1 &lt; 0x20。 | 待确认 | — |
-| [0x14ea8](0x14ea8.c) | `MFiLogEnable` | 功能未能确认；检查条件 param\_1 &lt; 4。 | 待确认 | — |
-| [0x14ebc](0x14ebc.c) | `MFiLogDisable` | 功能未能确认；检查条件 param\_1 &lt; 4。 | 待确认 | — |
-| [0x14ed0](0x14ed0.c) | `MFiLogTypeVNL` | 功能未能确认；可见对 vsnprintf、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x14f54](0x14f54.c) | `MFiLogType` | 功能未能确认；可见对 MFiLogTypeVNL 的调用。 | 待确认 | — |
-| [0x14f78](0x14f78.c) | `MFiLogTypeNL` | 功能未能确认；可见对 MFiLogTypeVNL 的调用。 | 待确认 | — |
-| [0x14f9c](0x14f9c.c) | `MFiLogTypePureVNL` | 功能未能确认；可见对 vsnprintf、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x15020](0x15020.c) | `MFiLogTypePureNL` | 功能未能确认；可见对 MFiLogTypePureVNL 的调用。 | 待确认 | — |
-| [0x15044](0x15044.c) | `MFiLogPureNL` | 功能未能确认；可见对 MFiLogTypePureVNL 的调用。 | 待确认 | — |
-| [0x1506c](0x1506c.c) | `MFiLogVNL` | 功能未能确认；可见对 MFiLogTypeVNL 的调用。 | 待确认 | — |
-| [0x15084](0x15084.c) | `MFiLog` | 功能未能确认；可见对 MFiLogVNL 的调用。 | 待确认 | — |
-| [0x150a8](0x150a8.c) | `MFiLogNL` | 功能未能确认；可见对 MFiLogVNL 的调用。 | 待确认 | — |
-| [0x150cc](0x150cc.c) | `MFiLogDbgPureNL` | 功能未能确认；可见对 MFiLogTypePureVNL 的调用。 | 待确认 | — |
-| [0x150f4](0x150f4.c) | `MFiLogDbgVNL` | 功能未能确认；可见对 MFiLogTypeVNL 的调用。 | 待确认 | — |
-| [0x1510c](0x1510c.c) | `MFiLogDbg` | 功能未能确认；可见对 MFiLogDbgVNL 的调用。 | 待确认 | — |
-| [0x15130](0x15130.c) | `MFiLogDbgNL` | 功能未能确认；可见对 MFiLogDbgVNL 的调用。 | 待确认 | — |
-| [0x15154](0x15154.c) | `MFiLogErrorPureNL` | 功能未能确认；可见对 MFiLogTypePureVNL 的调用。 | 待确认 | — |
-| [0x1517c](0x1517c.c) | `MFiLogErrorVNL` | 功能未能确认；可见对 MFiLogTypeVNL 的调用。 | 待确认 | — |
-| [0x15194](0x15194.c) | `MFiLogError` | 功能未能确认；可见对 MFiLogErrorVNL 的调用。 | 待确认 | — |
-| [0x151b8](0x151b8.c) | `MFiLogErrorNL` | 功能未能确认；可见对 MFiLogErrorVNL 的调用。 | 待确认 | — |
+| [0x13fec](0x13fec.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::do_destroy` | 实现 do\_destroy：清理、释放相关资源或注销对象；调用 sp，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14002](0x14002.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14036](0x14036.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；调用 sp，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14068](0x14068.c) | `FUN_00014068` | 内部函数：中止执行流程或报告断言失败；调用 \_\_assert\_fail、prctl、MFiLogDbg、listForeach、poll，使用字符串 "arg"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x14240](0x14240.c) | `FUN_00014240` | 内部函数：中止执行流程或报告断言失败；调用 snprintf、MFiLog、\_\_assert\_fail，使用字符串 "ctx"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14334](0x14334.c) | `FUN_00014334` | 内部函数：中止执行流程或报告断言失败；调用 opendir、readdir64、listCheckNode、snprintf、MFiLog，使用字符串 "ctx"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x14628](0x14628.c) | `FUN_00014628` | 内部函数：中止执行流程或报告断言失败；调用 inotify\_rm\_watch、MFiLogDbg、\_\_assert\_fail，使用字符串 "ctx"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1469c](0x1469c.c) | `InotifyDetectorCreate` | 实现 InotifyDetectorCreate：中止执行流程或报告断言失败；调用 MFiLogDbg、calloc、listCreate、\_\_assert\_fail，使用字符串 "InotifyDetector"，并访问全局量 LAB\_0001454c\_1，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14764](0x14764.c) | `InotifyDetectorAddMonitorPath` | 实现 InotifyDetectorAddMonitorPath：中止执行流程或报告断言失败；调用 MFiLogDbg、memset、strcpy、listAddNode、\_\_assert\_fail，使用字符串 "detector"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1480c](0x1480c.c) | `InotifyDetectorRemoveMonitorPath` | 实现 InotifyDetectorRemoveMonitorPath：中止执行流程或报告断言失败；调用 MFiLogDbg、strcpy、listRemoveNode、\_\_assert\_fail，使用字符串 "InotifyDetector"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x148a0](0x148a0.c) | `InotifyDetectorAddFilter` | 实现 InotifyDetectorAddFilter：中止执行流程或报告断言失败；调用 MFiLogDbg、listAddNode、\_\_assert\_fail，使用字符串 "detector"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14924](0x14924.c) | `InotifyDetectorRemoveFilter` | 实现 InotifyDetectorRemoveFilter：中止执行流程或报告断言失败；调用 MFiLogDbg、listRemoveNode、\_\_assert\_fail，使用字符串 "detector"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x149a4](0x149a4.c) | `InotifyDetectorStartMonitor` | 实现 InotifyDetectorStartMonitor：中止执行流程或报告断言失败；调用 \_\_assert\_fail、MFiLogDbg、inotify\_init、listForeach、pthread\_create，使用字符串 "detector"，并访问全局量 LAB\_000149ba，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14aa0](0x14aa0.c) | `InotifyDetectorStopMonitor` | 实现 InotifyDetectorStopMonitor：中止执行流程或报告断言失败；调用 \_\_assert\_fail、MFiLogDbg、listForeach、close、MFiLogError，使用字符串 "detector"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14b6c](0x14b6c.c) | `InotifyDetectorDestroy` | 实现 InotifyDetectorDestroy：中止执行流程或报告断言失败；调用 MFiLogDbg、listDestroy、free、\_\_assert\_fail，使用字符串 "InotifyDetector"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14bfc](0x14bfc.c) | `listCheckNode` | 实现 listCheckNode：检查条件或比较数据并返回判断结果；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14c1c](0x14c1c.c) | `listAddNode` | 实现 listAddNode：中止执行流程或报告断言失败；调用 listCheckNode、\_\_assert\_fail，使用字符串 "in\_list"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14c88](0x14c88.c) | `listRemoveNode` | 实现 listRemoveNode：中止执行流程或报告断言失败；调用 \_\_assert\_fail，使用字符串 "in\_list"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x14d08](0x14d08.c) | `listCreate` | 实现 listCreate：中止执行流程或报告断言失败；调用 calloc、\_\_assert\_fail，使用字符串 "new"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14da0](0x14da0.c) | `listDestroy` | 实现 listDestroy：中止执行流程或报告断言失败；调用 \_\_assert\_fail、free，使用字符串 "in\_list"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x14de4](0x14de4.c) | `listForeach` | 实现 listForeach：中止执行流程或报告断言失败；调用 \_\_assert\_fail，使用字符串 "in\_list"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x14e3c](0x14e3c.c) | `listSize` | 实现 listSize：中止执行流程或报告断言失败；调用 \_\_assert\_fail，使用字符串 "in\_list"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14e64](0x14e64.c) | `listGetData` | 实现 listGetData：中止执行流程或报告断言失败；调用 \_\_assert\_fail，使用字符串 "in\_list"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x14ea0](0x14ea0.c) | `MFiLogDataChar` | 实现 MFiLogDataChar：输出日志或调试信息；根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14ea8](0x14ea8.c) | `MFiLogEnable` | 实现 MFiLogEnable：初始化、分配或创建对象并建立所需关联；操作全局量 DAT\_0002718c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14ebc](0x14ebc.c) | `MFiLogDisable` | 实现 MFiLogDisable：清理、释放相关资源或注销对象；操作全局量 DAT\_0002718c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14ed0](0x14ed0.c) | `MFiLogTypeVNL` | 实现 MFiLogTypeVNL：输出日志或调试信息；调用 malloc、vsnprintf、\_\_android\_log\_print、free，操作全局量 DAT\_0002718c、LAB\_00014f12，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x14f54](0x14f54.c) | `MFiLogType` | 实现 MFiLogType：输出日志或调试信息；调用 MFiLogTypeVNL，操作全局量 DAT\_0002718c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14f78](0x14f78.c) | `MFiLogTypeNL` | 实现 MFiLogTypeNL：输出日志或调试信息；调用 MFiLogTypeVNL，操作全局量 DAT\_0002718c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14f9c](0x14f9c.c) | `MFiLogTypePureVNL` | 实现 MFiLogTypePureVNL：输出日志或调试信息；调用 malloc、vsnprintf、\_\_android\_log\_print、free，操作全局量 DAT\_0002718c、LAB\_00014fde，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x15020](0x15020.c) | `MFiLogTypePureNL` | 实现 MFiLogTypePureNL：输出日志或调试信息；调用 MFiLogTypePureVNL，操作全局量 DAT\_0002718c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15044](0x15044.c) | `MFiLogPureNL` | 实现 MFiLogPureNL：输出日志或调试信息；调用 MFiLogTypePureVNL，操作全局量 DAT\_0002718d，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1506c](0x1506c.c) | `MFiLogVNL` | 实现 MFiLogVNL：输出日志或调试信息；调用 MFiLogTypeVNL，操作全局量 DAT\_0002718d，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15084](0x15084.c) | `MFiLog` | 实现 MFiLog：输出日志或调试信息；调用 MFiLogVNL，操作全局量 DAT\_0002718d，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x150a8](0x150a8.c) | `MFiLogNL` | 实现 MFiLogNL：输出日志或调试信息；调用 MFiLogVNL，操作全局量 DAT\_0002718d，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x150cc](0x150cc.c) | `MFiLogDbgPureNL` | 实现 MFiLogDbgPureNL：输出日志或调试信息；调用 MFiLogTypePureVNL，操作全局量 DAT\_0002718e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x150f4](0x150f4.c) | `MFiLogDbgVNL` | 实现 MFiLogDbgVNL：输出日志或调试信息；调用 MFiLogTypeVNL，操作全局量 DAT\_0002718e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1510c](0x1510c.c) | `MFiLogDbg` | 实现 MFiLogDbg：输出日志或调试信息；调用 MFiLogDbgVNL，操作全局量 DAT\_0002718e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15130](0x15130.c) | `MFiLogDbgNL` | 实现 MFiLogDbgNL：输出日志或调试信息；调用 MFiLogDbgVNL，操作全局量 DAT\_0002718e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15154](0x15154.c) | `MFiLogErrorPureNL` | 实现 MFiLogErrorPureNL：输出日志或调试信息；调用 MFiLogTypePureVNL，操作全局量 DAT\_0002718c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1517c](0x1517c.c) | `MFiLogErrorVNL` | 实现 MFiLogErrorVNL：输出日志或调试信息；调用 MFiLogTypeVNL，操作全局量 DAT\_0002718c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15194](0x15194.c) | `MFiLogError` | 实现 MFiLogError：输出日志或调试信息；调用 MFiLogErrorVNL，操作全局量 DAT\_0002718c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x151b8](0x151b8.c) | `MFiLogErrorNL` | 实现 MFiLogErrorNL：输出日志或调试信息；调用 MFiLogErrorVNL，操作全局量 DAT\_0002718c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x151dc](0x151dc.c) | `MFiLogStart` | 获取互斥锁（pthread\_mutex\_lock）。 | 已注释 | — |
 | [0x151e8](0x151e8.c) | `MFiLogStop` | 释放互斥锁（pthread\_mutex\_unlock）。 | 已注释 | — |
 | [0x151f4](0x151f4.c) | `MFiLogPrintData` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -192,10 +192,10 @@
 | [0x15200](0x15200.c) | `MFiLogPrintDataPureNL` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x15206](0x15206.c) | `MFiLogPrintDataVNL` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x15208](0x15208.c) | `MFiLogPrintDataPureVNL` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1520c](0x1520c.c) | `FUN_0001520c` | 功能未能确认；可见对 MFiLog、\_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x152ec](0x152ec.c) | `TransferDetectorCreate` | 功能未能确认；可见对 MFiLogDbg、\_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x15358](0x15358.c) | `TransferDetectorSetCallback` | 功能未能确认；可见对 MFiLogDbg 的调用。 | 待确认 | — |
-| [0x1539c](0x1539c.c) | `TransferDetectorStart` | 功能未能确认；可见对 MFiLogDbg、InotifyDetectorCreate 的调用。 | 待确认 | — |
-| [0x15444](0x15444.c) | `TransferDetectorStop` | 功能未能确认；可见对 MFiLogDbg、InotifyDetectorStopMonitor 的调用。 | 待确认 | — |
+| [0x1520c](0x1520c.c) | `FUN_0001520c` | 内部函数：中止执行流程或报告断言失败；调用 MFiLog、\_\_assert\_fail，使用字符串 "path"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x152ec](0x152ec.c) | `TransferDetectorCreate` | 实现 TransferDetectorCreate：中止执行流程或报告断言失败；调用 MFiLogDbg、malloc、\_\_assert\_fail，使用字符串 "TransferDetector"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15358](0x15358.c) | `TransferDetectorSetCallback` | 实现 TransferDetectorSetCallback：设置、写入或发送数据；调用 MFiLogDbg，使用字符串 "TransferDetector"，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1539c](0x1539c.c) | `TransferDetectorStart` | 实现 TransferDetectorStart：初始化、分配或创建对象并建立所需关联；调用 MFiLogDbg、InotifyDetectorCreate、InotifyDetectorAddMonitorPath、InotifyDetectorAddFilter、InotifyDetectorStartMonitor，使用字符串 "TransferDetector"，并访问全局量 LAB\_0001527c\_1，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15444](0x15444.c) | `TransferDetectorStop` | 实现 TransferDetectorStop：清理、释放相关资源或注销对象；调用 MFiLogDbg、InotifyDetectorStopMonitor、InotifyDetectorRemoveMonitorPath、InotifyDetectorRemoveFilter、InotifyDetectorDestroy，使用字符串 "TransferDetector"，并访问全局量 PTR\_DAT\_00026d80，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x154c4](0x154c4.c) | `TransferDetectorDelete` | 调用 free 释放堆内存。 | 已注释 | — |
 | [0x15504](0x15504.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、QTextFormat::setProperty 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QVariant::QVariant、QTextFormat::setProperty、QVariant::~QVariant。
 // 名称：FUN_41b34222
 // 地址：0x41b34222
 // 组件：libQt5Gui.so.5.3.2

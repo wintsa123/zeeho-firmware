@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 abort、access 的调用。
+// 功能：实现 create：中止执行流程或报告断言失败；调用 ImplAudioPlayerAncient::create、printf、abort、access、audio::SPAudioTrack::create，使用字符串 "[%s][%s][line is %d] CHECK_API is not success…"，并访问全局量 UNK_0001a7ac，根据条件分支处理。
 // 名称：create
 // 地址：0x18e4c
 // 组件：libbt_extra.so

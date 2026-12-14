@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmemdup、ipv6_route_sysctl_init 的调用。
+// 功能：为网络命名空间注册 IPv6 相关 sysctl：拷贝主表并绑定各字段、初始化路由与 ICMPv6 sysctl 子表，再分别注册，失败时逐级注销。
 // 名称：ipv6_sysctl_net_init
 // 地址：0xc07f2da2
 // 组件：Linux

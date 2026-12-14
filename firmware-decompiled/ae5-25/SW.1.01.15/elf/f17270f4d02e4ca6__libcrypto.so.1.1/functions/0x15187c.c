@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NCONF_get_string、TS_CONF_load_certs 的调用。
+// 功能：实现 TS_CONF_set_certs：设置、写入或发送数据；调用 NCONF_get_string、TS_CONF_load_certs、TS_RESP_CTX_set_certs、OPENSSL_sk_pop_free，使用字符串 "certs"，根据条件分支处理，返回处理结果。
 // 名称：TS_CONF_set_certs
 // 地址：0x15187c
 // 组件：libcrypto.so.1.1

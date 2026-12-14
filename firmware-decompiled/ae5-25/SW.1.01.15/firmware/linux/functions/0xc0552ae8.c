@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的分配路径（tty_alloc_file），调用 kmem_cache_alloc。
+// 功能：为 tty 文件分配私有数据：kmem_cache_alloc 分配 tty_file_private 并挂到 file->private_data，失败返回 -ENOMEM
 // 名称：tty_alloc_file
 // 地址：0xc0552ae8
 // 组件：Linux

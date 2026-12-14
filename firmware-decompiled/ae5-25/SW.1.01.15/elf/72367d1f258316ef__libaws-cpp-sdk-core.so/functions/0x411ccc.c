@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_credentials_release、aws_logger_get 的调用。
+// 功能：缓存凭证提供者刷新回调：释放旧凭证、保存新凭证并增加引用，记录刷新成功/失败日志。
 // 名称：FUN_00411ccc
 // 地址：0x411ccc
 // 组件：libaws-cpp-sdk-core.so

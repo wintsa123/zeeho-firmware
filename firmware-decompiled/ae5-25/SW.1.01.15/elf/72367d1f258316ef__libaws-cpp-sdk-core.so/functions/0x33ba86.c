@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Free 的调用。
+// 功能：针对 MonitoringFactory 的 Aws::Delete：非空时按虚表偏移定位对象起始，调用虚析构函数后 Aws::Free 整块内存。
 // 名称：Delete<Aws::Monitoring::MonitoringFactory>
 // 地址：0x33ba86
 // 组件：libaws-cpp-sdk-core.so

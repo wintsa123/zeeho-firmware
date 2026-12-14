@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_minval0_s1、_gfortran_runtime_error 的调用。
+// 功能：实现 _gfortran_mminval0_s1：中止执行流程或报告断言失败；调用 _gfortran_minval0_s1、_gfortran_runtime_error、__assert_fail、memset、memcpy，使用字符串 "Rank of array needs to be > 0"，并访问全局量 LAB_0007ce88，根据条件分支处理。
 // 名称：_gfortran_mminval0_s1
 // 地址：0x7cd10
 // 组件：libgfortran.so.5.0.0

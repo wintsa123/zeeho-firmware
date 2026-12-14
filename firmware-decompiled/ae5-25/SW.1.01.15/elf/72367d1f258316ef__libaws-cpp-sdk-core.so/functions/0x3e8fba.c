@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ApiAllocator、aws_json_value_new_number 的调用。
+// 功能：把当前 JsonObject 的根值替换为 double 类型：用 ApiAllocator 创建对应 JSON 值，经 AsNewValue 接管并返回本对象。
 // 名称：AsDouble
 // 地址：0x3e8fba
 // 组件：libaws-cpp-sdk-core.so

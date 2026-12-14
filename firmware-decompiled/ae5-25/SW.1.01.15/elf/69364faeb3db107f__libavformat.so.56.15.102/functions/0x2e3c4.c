@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、SBORROW4 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 CARRY4、SBORROW4、av_log、abort、av_malloc，使用字符串 "Assertion %s failed at %s:%d "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002e3c4
 // 地址：0x2e3c4
 // 组件：libavformat.so.56.15.102

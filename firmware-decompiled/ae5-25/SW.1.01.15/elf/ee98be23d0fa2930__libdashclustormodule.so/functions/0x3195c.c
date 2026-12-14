@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：api_btphone_getBatteryLevel，把电量 param_1 存入 this+0x4a8 并发出 m_signal_btBatteryLevel 信号。
 // 名称：api_btphone_getBatteryLevel
 // 地址：0x3195c
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_mutate、memcpy 的调用。
+// 功能：实现 _M_replace_safe：处理相关业务逻辑；调用 std::string::_M_replace_safe、_M_mutate、memcpy，根据条件分支处理，返回处理结果。
 // 名称：_M_replace_safe
 // 地址：0x28881c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avformat_new_stream、avio_rl32 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avformat_new_stream、avio_rl32、avio_seek、avio_feof、avio_r8，使用字符串 "%d metadata block CRC error. "，并访问全局量 LAB_000994ee，按多分支选择处理路径。
 // 名称：FUN_00099488
 // 地址：0x99488
 // 组件：libavformat.so.56.15.102

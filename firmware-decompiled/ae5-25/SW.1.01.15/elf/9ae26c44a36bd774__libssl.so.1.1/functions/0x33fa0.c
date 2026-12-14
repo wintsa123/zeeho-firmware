@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、ASYNC_get_current_job 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ERR_put_error、FUN_0004291c、ASYNC_get_current_job、FUN_00032d80，使用字符串 "ssl/ssl_lib.c"，并访问全局量 LAB_00032cf8_1，根据条件分支处理。
 // 名称：FUN_00033fa0
 // 地址：0x33fa0
 // 组件：libssl.so.1.1

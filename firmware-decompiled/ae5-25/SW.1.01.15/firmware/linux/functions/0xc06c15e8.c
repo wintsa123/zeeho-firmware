@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：packet socket快速直发：validate_xmit_skb_list校验与分段后经dev_direct_xmit发送，失败释放skb。
 // 名称：packet_direct_xmit
 // 地址：0xc06c15e8
 // 组件：Linux

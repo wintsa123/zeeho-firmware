@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 eventfd_file_create_part_0 的调用。
+// 功能：eventfd 文件创建入口：校验 flags 仅含合法位（param_2 & 0xfff7f7fe 为 0），合法则调用 eventfd_file_create.part.0 创建文件，否则返回 -EINVAL
 // 名称：eventfd_file_create
 // 地址：0xc04bca54
 // 组件：Linux

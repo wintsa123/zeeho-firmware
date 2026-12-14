@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：查询当前 AVRCP 控制器是否已与指定蓝牙地址建立连接（状态>3）。
 // 名称：avrcp_controller_connection_for_bd_addr
 // 地址：0x64c38
 // 组件：libbt-ipc.so

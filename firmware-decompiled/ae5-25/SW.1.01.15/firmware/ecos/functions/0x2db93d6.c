@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x558 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d7f480、FUN_ram_02de7b86、FUN_ram_02d7d11a、FUN_ram_02e6869e、s，使用字符串 "AVD return error at Line:%d of %s() "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02db93d6
 // 地址：0x2db93d6
 // 组件：eCos

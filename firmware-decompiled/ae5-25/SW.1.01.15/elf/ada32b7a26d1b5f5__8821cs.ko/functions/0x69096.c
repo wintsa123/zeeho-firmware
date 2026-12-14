@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kern_path 的调用。
+// 功能：实现 rtw_is_dir_readable：检查条件或比较数据并返回判断结果；调用 kern_path，返回处理结果。
 // 名称：rtw_is_dir_readable
 // 地址：0x69096
 // 组件：8821cs.ko

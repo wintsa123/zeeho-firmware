@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GoogleOnceInitImpl、FunctionClosure0 的调用。
+// 功能：实现 ShutdownProtobufLibrary：清理、释放相关资源或注销对象；调用 google::protobuf::ShutdownProtobufLibrary、GoogleOnceInitImpl、internal::FunctionClosure0::~FunctionClosure0、operator_delete、internal::Mutex::~Mutex，操作全局量 PTR__FunctionClosure0_000becbc，根据条件分支处理，包含循环遍历。
 // 名称：ShutdownProtobufLibrary
 // 地址：0x555b8
 // 组件：libprotobuf.so.8.0.0

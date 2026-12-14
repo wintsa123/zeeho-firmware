@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_url_split、strchr 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 av_url_split、strchr、av_find_info_tag、strtol、VectorShiftRight，使用字符串 "listen"，并访问全局量 LAB_00099a12，根据条件分支处理。
 // 名称：FUN_000998c0
 // 地址：0x998c0
 // 组件：libavformat.so.56.15.102

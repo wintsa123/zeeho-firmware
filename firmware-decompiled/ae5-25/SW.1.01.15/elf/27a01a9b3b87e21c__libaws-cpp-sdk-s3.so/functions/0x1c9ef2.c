@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::S3::S3ExpressIdentityProvider::GetMutexForBucketName、lock_guard 的调用。
+// 功能：内部函数：作为内部辅助例程处理AWS SDK 请求处理相关逻辑；调用 Aws::S3::S3ExpressIdentityProvider::GetMutexForBucketName、lock_guard、shared_ptr、std::ratio<1ll,1000ll>>,long_long,std::ratio<60ll,1ll>>、count，操作全局量 LAB_001c9fc2，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001c9ef2
 // 地址：0x1c9ef2
 // 组件：libaws-cpp-sdk-s3.so

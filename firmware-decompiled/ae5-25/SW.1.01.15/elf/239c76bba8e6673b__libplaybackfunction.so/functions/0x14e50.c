@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avformat_find_stream_info、av_strerror 的调用。
+// 功能：实现 analyse：处理相关业务逻辑；调用 playback::FFmpegMetaData::analyse、avformat_find_stream_info、av_strerror、LogPrint、d，使用字符串 "<3>[ playback ][%s %s %s %d] ERR:"，根据条件分支处理，包含循环遍历。
 // 名称：analyse
 // 地址：0x14e50
 // 组件：libplaybackfunction.so

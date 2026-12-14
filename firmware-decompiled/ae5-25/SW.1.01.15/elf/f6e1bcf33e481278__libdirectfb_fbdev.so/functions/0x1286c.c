@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、open 的调用。
+// 功能：实现 dfb_agp_initialize：初始化、分配或创建对象并建立所需关联；调用 snprintf、open、pread、close、direct_calloc，使用字符串 "/proc/bus/pci/%02x/%02x.%01x"，并访问全局量 DAT_0002a32c，根据条件分支处理。
 // 名称：dfb_agp_initialize
 // 地址：0x1286c
 // 组件：libdirectfb_fbdev.so

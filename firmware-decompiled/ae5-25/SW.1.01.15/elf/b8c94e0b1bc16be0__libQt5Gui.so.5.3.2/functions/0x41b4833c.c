@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 basicSelectorMatches 的调用。
+// 功能：实现 selectorMatches：处理相关业务逻辑；调用 QCss::StyleSelector::selectorMatches、basicSelectorMatches、FUN_41b4cb50、FUN_41b4ce60、FUN_41ada9fe，操作全局量 LAB_41b483b2、LAB_41b483b4，根据条件分支处理，包含循环遍历。
 // 名称：selectorMatches
 // 地址：0x41b4833c
 // 组件：libQt5Gui.so.5.3.2

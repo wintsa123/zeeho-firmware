@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phy_get_current_tx_num、phy_get_txpwr_target 的调用。
+// 功能：实现 phy_get_tssi_txpwr_by_rate_ref：查询、读取或获取所需数据；调用 phy_get_current_tx_num、phy_get_txpwr_target、phy_get_txpwr_amends。
 // 名称：phy_get_tssi_txpwr_by_rate_ref
 // 地址：0xa3ab2
 // 组件：8733bs.ko

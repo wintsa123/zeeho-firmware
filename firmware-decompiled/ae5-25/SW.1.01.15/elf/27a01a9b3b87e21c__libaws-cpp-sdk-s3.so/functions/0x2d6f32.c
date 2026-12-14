@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _State_impl 的调用。
+// 功能：实现 _S_make_state<std::thread::_Invoker<std::tuple<void(Aws::S3::DefaultAsyncS3ExpressIdentityProvide…：处理相关业务逻辑；调用 std::chrono::duration<long long, std::ratio<60ll, 1ll> > > > >、std::chrono::duration<long_long,std::ratio<60ll,1ll>>>>>、operator_new、_State_imp…
 // 名称：_S_make_state<std::thread::_Invoker<std::tuple<void(Aws::S3::DefaultAsyncS3ExpressIdentityProvider::*)(std::chrono::duration<long_long,std::ratio<60ll,1ll>>),Aws::S3::DefaultAsyncS3ExpressIdentityProvider*,std::chrono::duration<long_long,std::ratio<60ll,1ll>>>>>
 // 地址：0x2d6f32
 // 组件：libaws-cpp-sdk-s3.so

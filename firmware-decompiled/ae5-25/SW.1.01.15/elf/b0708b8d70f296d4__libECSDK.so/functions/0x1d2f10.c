@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_init、EVP_CipherInit_ex 的调用。
+// 功能：实现 EVP_CipherInit：初始化、分配或创建对象并建立所需关联；调用 EVP_CIPHER_CTX_init、EVP_CipherInit_ex，根据条件分支处理，返回处理结果。
 // 名称：EVP_CipherInit
 // 地址：0x1d2f10
 // 组件：libECSDK.so

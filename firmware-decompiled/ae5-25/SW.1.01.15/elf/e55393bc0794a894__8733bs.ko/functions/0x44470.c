@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_init_sema、_rtw_get_current_time 的调用。
+// 功能：实现 rtw_init_pwrctrl_priv：初始化、分配或创建对象并建立所需关联；调用 _rtw_init_sema、_rtw_get_current_time、printk、rtw_hal_set_hwreg、rtw_init_timer，使用字符串 "%s%sRTW: %s: IPS_mode=%d, LPS_mode=%d, LPS_le…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_init_pwrctrl_priv
 // 地址：0x44470
 // 组件：8733bs.ko

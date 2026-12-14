@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0029a61c。
+// 功能：实现 CsrSchedMessageBroadcast：输出日志或调试信息；调用 FUN_0029a61c、__stack_chk_fail，操作全局量 DAT_00485c24，根据条件分支处理，包含循环遍历。
 // 名称：CsrSchedMessageBroadcast
 // 地址：0x29adb4
 // 组件：libGbtsTask.so

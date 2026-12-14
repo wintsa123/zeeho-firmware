@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 9。
+// 功能：查询 CVSD PLC 余弦窗系数表，越界返回 0。
 // 名称：cvsd_plc_rcos
 // 地址：0x91e88
 // 组件：libbt-ipc.so

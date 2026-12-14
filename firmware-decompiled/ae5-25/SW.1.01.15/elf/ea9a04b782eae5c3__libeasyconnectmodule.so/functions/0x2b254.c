@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QString::QString 的调用。
+// 功能：EasyConnectModuleImpl::ruleTriggerAvailable：按 param_1 启用/禁用 easyconnect 入口（ImplicitSource action=3，true→子动作 1、false→子动作 2），并在 ImplicitRuleTrigger 弱引用有效时触发规则。
 // 名称：ruleTriggerAvailable
 // 地址：0x2b254
 // 组件：libeasyconnectmodule.so

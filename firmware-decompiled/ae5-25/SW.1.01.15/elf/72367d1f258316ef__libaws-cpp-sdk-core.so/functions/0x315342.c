@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、Utils::StringUtils::ToLower_abi_cxx11_ 的调用。
+// 功能：把附加自定义头名转小写，头值 Trim 后写入对象头 map 对应槽位
 // 名称：SetAdditionalCustomHeaderValue
 // 地址：0x315342
 // 组件：libaws-cpp-sdk-core.so

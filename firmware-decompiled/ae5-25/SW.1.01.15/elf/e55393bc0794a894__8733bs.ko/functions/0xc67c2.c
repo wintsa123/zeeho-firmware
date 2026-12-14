@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_get_bb_reg、phydm_bb_dbg_port_clock_en 的调用。
+// 功能：实现 phydm_get_bb_dbg_port_idx：查询、读取或获取所需数据；调用 odm_get_bb_reg、phydm_bb_dbg_port_clock_en，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_get_bb_dbg_port_idx
 // 地址：0xc67c2
 // 组件：8733bs.ko

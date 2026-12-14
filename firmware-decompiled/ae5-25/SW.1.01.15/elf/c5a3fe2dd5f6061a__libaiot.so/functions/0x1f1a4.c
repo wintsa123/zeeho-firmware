@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_pk_can_do、mbedtls_pk_get_bitlen 的调用。
+// 功能：实现 mbedtls_pk_verify_ext：检查条件或比较数据并返回判断结果；调用 mbedtls_pk_can_do、mbedtls_pk_get_bitlen、mbedtls_rsa_rsassa_pss_verify_ext、mbedtls_md_info_from_type、mbedtls_md_get_size，操作全局量 LAB_0001f05a，根据条件分支处理，读写参数对象字段。
 // 名称：mbedtls_pk_verify_ext
 // 地址：0x1f1a4
 // 组件：libaiot.so

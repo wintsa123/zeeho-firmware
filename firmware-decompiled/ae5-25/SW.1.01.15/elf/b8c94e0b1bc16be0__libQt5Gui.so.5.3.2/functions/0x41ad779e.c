@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *in_r1 + 0xc 处的函数指针间接调用。
+// 功能：实现 indexOfChild：处理相关业务逻辑；调用 QAccessibleApplication::indexOfChild、FUN_41ad76e4、FUN_41ad784e，操作全局量 LAB_41ad77ec，根据条件分支处理，包含循环遍历。
 // 名称：indexOfChild
 // 地址：0x41ad779e
 // 组件：libQt5Gui.so.5.3.2

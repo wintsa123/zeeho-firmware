@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::userType、QVariant::toFloat 的调用。
+// 功能：实现 lessThan：处理相关业务逻辑；调用 QSortFilterProxyModel::lessThan、QVariant::userType、QVariant::toFloat、QVariant::toString、QString::compare，操作全局量 LAB_41587200、LAB_4158715c，按多分支选择处理路径，读写参数对象字段。
 // 名称：lessThan
 // 地址：0x415870be
 // 组件：libQt5Core.so.5.3.2

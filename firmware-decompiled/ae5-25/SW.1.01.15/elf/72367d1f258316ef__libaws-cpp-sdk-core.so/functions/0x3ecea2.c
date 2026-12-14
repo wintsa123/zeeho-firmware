@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：allocator_traits<StlAllocator<unsigned char>>::construct：在未初始化字节位置 placement new 一个 unsigned char 拷贝值。
 // 名称：_S_construct<unsigned_char,unsigned_char_const&>
 // 地址：0x3ecea2
 // 组件：libaws-cpp-sdk-core.so

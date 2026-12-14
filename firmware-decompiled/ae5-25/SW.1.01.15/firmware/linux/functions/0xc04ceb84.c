@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、kernfs_create_dir_ns 的调用。
+// 功能：为 kobject 在父 kernfs 节点下创建同名 sysfs 目录（模式 0755），成功后把返回的 kernfs_node 存入 kobj->sd，重名时告警，父节点缺失返回 -ENOENT。
 // 名称：sysfs_create_dir_ns
 // 地址：0xc04ceb84
 // 组件：Linux

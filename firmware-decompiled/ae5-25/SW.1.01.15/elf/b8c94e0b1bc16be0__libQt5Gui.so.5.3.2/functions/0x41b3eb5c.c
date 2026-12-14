@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextBlock::isValid、QTextBlock::textDirection 的调用。
+// 功能：实现 movePosition：复制、移动或整理数据；调用 QTextCursorPrivate::movePosition、FUN_41b3f9e2、QTextBlock::isValid、QTextBlock::textDirection、blockLayout，操作全局量 LAB_41b3ee5e、LAB_41b3eed0，按多分支选择处理路径，包含循环遍历。
 // 名称：movePosition
 // 地址：0x41b3eb5c
 // 组件：libQt5Gui.so.5.3.2

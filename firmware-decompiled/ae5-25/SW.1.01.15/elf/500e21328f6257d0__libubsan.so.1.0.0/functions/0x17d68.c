@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00016e94。
+// 功能：实现 __ubsan_handle_nonnull_arg：解析输入并执行相应处理流程；调用 FUN_00016e94。
 // 名称：__ubsan_handle_nonnull_arg
 // 地址：0x17d68
 // 组件：libubsan.so.1.0.0

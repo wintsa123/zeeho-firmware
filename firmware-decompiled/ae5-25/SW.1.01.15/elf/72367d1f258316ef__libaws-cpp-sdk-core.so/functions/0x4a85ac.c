@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_004a7f18、FUN_004fbab4。
+// 功能：调用 0x4a7f18 校验 early data 状态并返回结果
 // 名称：FUN_004a85ac
 // 地址：0x4a85ac
 // 组件：libaws-cpp-sdk-core.so

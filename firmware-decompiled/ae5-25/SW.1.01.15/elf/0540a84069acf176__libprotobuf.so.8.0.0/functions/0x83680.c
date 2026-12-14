@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedOutputStream::WriteVarint32FallbackToArray、LogMessage::LogMessage 的调用。
+// 功能：实现 SerializeMessageSetItemWithCachedSizesToArray：转换、编码或序列化数据；调用 google::protobuf::internal::ExtensionSet::Extension::SerializeMessageSetItemWithCachedSizesToArray、io::CodedOutputStream::WriteVarint32FallbackToArray、LogMessage::LogMessage、LogMessage::~LogMes…
 // 名称：SerializeMessageSetItemWithCachedSizesToArray
 // 地址：0x83680
 // 组件：libprotobuf.so.8.0.0

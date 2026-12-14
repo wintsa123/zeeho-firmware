@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRspec_getMinimumVersion、QRinput_getVersion 的调用。
+// 功能：QRinput_getByteStream：把 QRinput 各段编码为位数据流，追加终止符 0x000 并按需补齐 0xEC/0x11 填充字节到数据区长度，最后 BitStream_toByte 转字节流返回；含 FNC1 头处理与自动提升版本。
 // 名称：QRinput_getByteStream
 // 地址：0x17b240
 // 组件：libdashclustoractivity.so

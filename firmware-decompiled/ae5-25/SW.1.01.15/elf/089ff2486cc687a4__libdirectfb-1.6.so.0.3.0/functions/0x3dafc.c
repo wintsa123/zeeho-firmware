@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_call_execute3、direct_messages_derror 的调用。
+// 功能：实现 SetScreenPosition：设置、写入或发送数据；调用 DirectFB::ILayerContext_Requestor::SetScreenPosition、fusion_call_execute3、direct_messages_derror、CoreLayerContext_Call，使用字符串 "%s: CoreLayerContext_Call( CoreLayerContext_S…"，根据条件分支处理，读写参数对象字段。
 // 名称：SetScreenPosition
 // 地址：0x3dafc
 // 组件：libdirectfb-1.6.so.0.3.0

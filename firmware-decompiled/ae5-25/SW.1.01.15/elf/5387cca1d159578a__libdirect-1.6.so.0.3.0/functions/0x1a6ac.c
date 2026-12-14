@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sigaction、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 sigaction、__errno_location、direct_messages_perror，使用字符串 "Direct/Signals: Unable to restore previous ha…"，并访问全局量 DAT_000356f4，根据条件分支处理。
 // 名称：FUN_0001a6ac
 // 地址：0x1a6ac
 // 组件：libdirect-1.6.so.0.3.0

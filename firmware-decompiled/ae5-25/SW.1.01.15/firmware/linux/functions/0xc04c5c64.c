@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 new_inode、get_next_ino 的调用。
+// 功能：构造 /proc 进程相关 inode：new_inode 分配 inode，get_next_ino 取 inode 号并填写访问/修改/变更时间，设置 proc_pid 的 inode_operations；get_task_pid 把 task 的 struct pid 挂到 inode 前部，pid 命名空间处于下级时从 task 的 cred 复制 uid/gid；失败时 iput 并返回 0。
 // 名称：proc_pid_make_inode
 // 地址：0xc04c5c64
 // 组件：Linux

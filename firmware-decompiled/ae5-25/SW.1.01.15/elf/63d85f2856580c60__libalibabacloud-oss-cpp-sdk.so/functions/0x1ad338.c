@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001a5f4c、FUN_001b5be2。
+// 功能：实现 InitiateMultipartUpload：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssEncryptionClient::InitiateMultipartUpload、FUN_001a5f4c、FUN_001b5be2、FUN_001a68f0、FUN_001b5a3e，读写参数对象字段，返回处理结果。
 // 名称：InitiateMultipartUpload
 // 地址：0x1ad338
 // 组件：libalibabacloud-oss-cpp-sdk.so

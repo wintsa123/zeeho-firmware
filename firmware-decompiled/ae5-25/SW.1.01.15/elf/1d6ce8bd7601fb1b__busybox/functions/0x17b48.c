@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、SUB84 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、CARRY4、VectorSignedToFloat，操作全局量 UNK_000308ff、DAT_000a1090，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00017b48
 // 地址：0x17b48
 // 组件：busybox

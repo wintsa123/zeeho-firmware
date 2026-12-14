@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlIndex::QSqlIndex 的调用。
+// 功能：实现 primaryIndex：处理相关业务逻辑；调用 QSqlDriver::primaryIndex、QSqlIndex::QSqlIndex、FUN_0001f4a6，返回处理结果。
 // 名称：primaryIndex
 // 地址：0x221f8
 // 组件：libQt5Sql.so.5.3.2

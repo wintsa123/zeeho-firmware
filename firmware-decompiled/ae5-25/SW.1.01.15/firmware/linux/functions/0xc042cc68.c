@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、init_worker_pool 的调用。
+// 功能：为 unbound 工作队列分配 pwq：从缓存取对象，按属性查找或初始化 worker_pool（含 idr_alloc），创建初始 worker 并设置引用计数。
 // 名称：alloc_unbound_pwq
 // 地址：0xc042cc68
 // 组件：Linux

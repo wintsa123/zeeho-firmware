@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_item_ex_new、ERR_put_error 的调用。
+// 功能：实现 ASN1_item_ex_d2i：处理相关业务逻辑；调用 block、ASN1_item_ex_new、FUN_000760a0、FUN_000762a0、FUN_000746dc，使用字符串 "crypto/asn1/tasn_dec.c"，并访问全局量 LAB_000732ae，按多分支选择处理路径。
 // 名称：ASN1_item_ex_d2i
 // 地址：0x73260
 // 组件：libcrypto.so.1.1

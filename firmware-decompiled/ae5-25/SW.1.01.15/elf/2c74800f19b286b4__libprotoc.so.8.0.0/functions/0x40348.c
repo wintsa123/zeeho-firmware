@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign、std::__throw_logic_error 的调用。
+// 功能：实现 Write：设置、写入或发送数据；调用 google::protobuf::compiler::ZipWriter::Write、std::__cxx11::string::_M_assign、_M_realloc_insert<google::protobuf::compiler::ZipWriter::FileInfo_const&>、std::__throw_logic_error、std::__cxx11::string::_M_create，使用字符串 "basic_string::_M_co…
 // 名称：Write
 // 地址：0x40348
 // 组件：libprotoc.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的注册路径（scsi_register_driver），调用 driver_register。
+// 功能：把驱动的总线类型设为 scsi_bus_type 后调用 driver_register 注册 SCSI 驱动。
 // 名称：scsi_register_driver
 // 地址：0xc059db58
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorUnsignedToFloat、VectorSignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 VectorUnsignedToFloat、VectorSignedToFloat、builtin_strncpy、snprintf、FUN_0007d5ac，使用字符串 "NOPT"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00044de0
 // 地址：0x44de0
 // 组件：libavfilter.so.5.2.103

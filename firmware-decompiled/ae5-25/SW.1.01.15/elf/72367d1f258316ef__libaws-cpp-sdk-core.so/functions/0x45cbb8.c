@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：通过主机解析器虚表清除指定主机的缓存条目
 // 名称：aws_host_resolver_purge_host_cache
 // 地址：0x45cbb8
 // 组件：libaws-cpp-sdk-core.so

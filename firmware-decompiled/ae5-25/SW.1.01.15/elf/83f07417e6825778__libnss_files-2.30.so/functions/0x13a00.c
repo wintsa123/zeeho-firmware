@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串、关闭文件流的操作。
+// 功能：实现 _nss_files_getgrnam_r：处理相关业务逻辑；调用 FUN_00013874、FUN_0001379c、strcmp、fclose，根据条件分支处理，包含循环遍历。
 // 名称：_nss_files_getgrnam_r
 // 地址：0x13a00
 // 组件：libnss_files-2.30.so

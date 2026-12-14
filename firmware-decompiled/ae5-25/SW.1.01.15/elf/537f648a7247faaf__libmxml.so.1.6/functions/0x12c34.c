@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getc、mxml_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 getc、mxml_error，使用字符串 "Bad control character 0x%02x not allowed by X…"，并访问全局量 LAB_00012df4，根据条件分支处理。
 // 名称：FUN_00012c34
 // 地址：0x12c34
 // 组件：libmxml.so.1.6

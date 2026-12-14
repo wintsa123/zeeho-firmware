@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __gnu_satfractsihq：处理相关业务逻辑；根据条件分支处理，使用常量 0x7fff、0x8000、0xffffffff，返回处理结果。
 // 名称：__gnu_satfractsihq
 // 地址：0x420d6d08
 // 组件：libgcc_s.so.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、bitmap_to_u32array 的调用。
+// 功能：把内核 link_ksettings 转换为用户态结构：拷贝公共字段，调用 bitmap_to_u32array 输出 link_modes，再 arm_copy_to_user 回写。
 // 名称：store_link_ksettings_for_user.constprop.0
 // 地址：0xc062be58
 // 组件：Linux

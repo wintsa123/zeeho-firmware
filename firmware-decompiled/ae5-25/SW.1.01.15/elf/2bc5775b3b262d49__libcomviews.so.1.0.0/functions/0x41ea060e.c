@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 createNode、copy 的调用。
+// 功能：QMapNode<QString,QImage> 深拷贝：新建节点复制 key 与图片，并递归复制左右红黑树子树。
 // 名称：copy
 // 地址：0x41ea060e
 // 组件：libcomviews.so.1.0.0

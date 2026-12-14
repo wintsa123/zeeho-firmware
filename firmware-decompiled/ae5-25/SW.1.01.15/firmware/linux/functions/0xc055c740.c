@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 input_inject_event 的调用。
+// 功能：向键盘输入设备注入 EV_LED 事件（code 0/1/2 分别对应 Num/Caps/Scroll 锁），随后发送 EV_SYN 同步。
 // 名称：kbd_update_leds_helper
 // 地址：0xc055c740
 // 组件：Linux

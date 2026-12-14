@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BleGetAdvPower 的调用。
+// 功能：实现 bleGetAdvPower：查询、读取或获取所需数据；调用 spbt::RG440_BlueTooth::bleGetAdvPower、__android_log_print、BleGetAdvPower，使用字符串 "RG440_BlueTooth"，返回处理结果。
 // 名称：bleGetAdvPower
 // 地址：0x21694
 // 组件：libmodule_bluetooth_service.so

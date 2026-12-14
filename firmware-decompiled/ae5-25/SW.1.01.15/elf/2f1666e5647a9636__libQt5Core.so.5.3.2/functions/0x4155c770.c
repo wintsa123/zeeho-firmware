@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning 的调用。
+// 功能：实现 open：初始化、分配或创建对象并建立所需关联；调用 QProcess::open、FUN_4155c45e、QMessageLogger::warning，使用字符串 "QProcess::start: program not set"，根据条件分支处理，读写参数对象字段。
 // 名称：open
 // 地址：0x4155c770
 // 组件：libQt5Core.so.5.3.2

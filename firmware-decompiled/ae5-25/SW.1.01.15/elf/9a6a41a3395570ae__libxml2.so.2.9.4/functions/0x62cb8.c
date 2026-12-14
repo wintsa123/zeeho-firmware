@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlValidateName、xmlDictOwns 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000628bc、xmlValidateName、FUN_00062664、xmlDictOwns，使用字符串 "Name is NULL"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00062cb8
 // 地址：0x62cb8
 // 组件：libxml2.so.2.9.4

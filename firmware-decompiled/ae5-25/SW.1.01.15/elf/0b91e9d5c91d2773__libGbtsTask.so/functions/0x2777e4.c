@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、L2CA_DataWriteCfm 的调用。
+// 功能：实现 FLOW_DataWrite：设置、写入或发送数据；调用 CsrPmemAlloc、L2CA_DataWriteCfm、CsrMblkDestroy、CsrMblkGetLength、FUN_00276888，操作全局量 LAB_0027788c，根据条件分支处理，读写参数对象字段。
 // 名称：FLOW_DataWrite
 // 地址：0x2777e4
 // 组件：libGbtsTask.so

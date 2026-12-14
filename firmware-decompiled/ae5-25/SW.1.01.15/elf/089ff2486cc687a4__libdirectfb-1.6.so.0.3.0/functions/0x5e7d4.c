@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_input_device_id、dfb_input_detach 的调用。
+// 功能：实现 stack_containers_detach_device：清理、释放相关资源或注销对象；调用 pthread_mutex_lock、pthread_mutex_unlock、dfb_input_device_id、dfb_input_detach、fusion_shfree，操作全局量 DAT_000c0f04、DAT_000c0f1c，根据条件分支处理，包含循环遍历。
 // 名称：stack_containers_detach_device
 // 地址：0x5e7d4
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、warn_slowpath_null 的调用。
+// 功能：实现 rtw_sta_ra_registed：处理相关业务逻辑；调用 printk、s、warn_slowpath_null、rtw_ap_update_sta_ra_info、rtw_get_tx_bw_mode，使用字符串 "%s%sRTW: ERROR %s(%s) sta is NULL "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_sta_ra_registed
 // 地址：0x90da8
 // 组件：8733bs.ko

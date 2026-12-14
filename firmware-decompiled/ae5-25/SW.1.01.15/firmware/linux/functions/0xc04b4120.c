@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iput 的调用。
+// 功能：解除 inode 与块设备的绑定：把 inode->i_mapping 恢复指向内嵌的 address_space 并清空 inode->i_bdev；若 inode 不属于 bdev 文件系统且原先持有 bdev，则 iput 释放该 bdev inode
 // 名称：bd_forget
 // 地址：0xc04b4120
 // 组件：Linux

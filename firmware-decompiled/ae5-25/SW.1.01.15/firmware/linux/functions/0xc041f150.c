@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_random_bytes、printk 的调用。
+// 功能：打印 oops 结束标记：初始化并递增随机生成的 trace ID，以 64 位十六进制通过 printk 输出结束行。
 // 名称：print_oops_end_marker
 // 地址：0xc041f150
 // 组件：Linux

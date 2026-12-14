@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、cdrom_mode_sense 的调用。
+// 功能：以写方式打开 MO 介质：读取驱动器模式页并切换写使能/写保护设置。
 // 名称：mo_open_write
 // 地址：0xc05b5f70
 // 组件：Linux

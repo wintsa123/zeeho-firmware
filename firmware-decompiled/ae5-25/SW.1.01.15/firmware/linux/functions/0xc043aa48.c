@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__down_interruptible 的调用。
+// 功能：可中断获取信号量：先尝试快路径，失败则调用 __down_interruptible，被信号打断时返回 -EINTR。
 // 名称：down_interruptible
 // 地址：0xc043aa48
 // 组件：Linux

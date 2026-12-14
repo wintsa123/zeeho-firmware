@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::reserve、std::__cxx11::string::_M_append 的调用。
+// 功能：实现 EscapeJavadoc：处理相关业务逻辑；调用 google::protobuf::compiler::java::EscapeJavadoc、std::__cxx11::string::reserve、std::__cxx11::string::_M_append、std::__cxx11::string::_M_mutate、std::__throw_length_error，使用字符串 "basic_string::append"，并访问全局量 LAB_00068132，按多分支选择处理路径。
 // 名称：EscapeJavadoc
 // 地址：0x67ed8
 // 组件：libprotoc.so.8.0.0

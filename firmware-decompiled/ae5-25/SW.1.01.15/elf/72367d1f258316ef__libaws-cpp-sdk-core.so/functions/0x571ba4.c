@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、__isoc99_sscanf 的调用。
+// 功能：从字符串解析 UUID：要求输入长度至少 36 字节，复制后按 8-4-4-4-12 格式 sscanf 到 16 字节输出，长度或格式错误分别报 7/0x24
 // 名称：aws_uuid_init_from_str
 // 地址：0x571ba4
 // 组件：libaws-cpp-sdk-core.so

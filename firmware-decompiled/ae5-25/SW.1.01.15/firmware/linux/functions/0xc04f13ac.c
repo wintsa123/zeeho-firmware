@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的设置路径（yaffs_set_obj_name），调用 __memzero、yaffs_fix_null_name_part_0、yaffs_calc_name_sum_part_0。
+// 功能：设置 yaffs_obj 名称：清空内嵌名称缓冲；空名时在缓冲为空的情况下生成占位名，长度小于 16 才复制；随后计算名称校验和写入 obj+4。
 // 名称：yaffs_set_obj_name
 // 地址：0xc04f13ac
 // 组件：Linux

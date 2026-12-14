@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：读取 scaling_setspeed 属性：若驱动提供 get 回调则调用返回当前设置频率，否则输出 unsupported 字符串。
 // 名称：show_scaling_setspeed
 // 地址：0xc05f12a4
 // 组件：Linux

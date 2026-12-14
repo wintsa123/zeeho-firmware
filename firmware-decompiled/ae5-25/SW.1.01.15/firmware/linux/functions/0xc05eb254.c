@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtc_read_time、sprintf 的调用。
+// 功能：sysfs time 显示回调：读取 RTC 当前时间并通过 sprintf 输出 HH:MM:SS 格式的 time 属性。
 // 名称：time_show
 // 地址：0xc05eb254
 // 组件：Linux

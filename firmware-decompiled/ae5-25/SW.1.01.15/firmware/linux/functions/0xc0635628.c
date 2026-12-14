@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nlmsg_populate_fdb、__local_bh_enable_ip 的调用。
+// 功能：默认的 FDB 转储回调：仅对 Ethernet 设备生效，关 BH 后依次把 dev->uc 与 dev->mc 地址列表交给 nlmsg_populate_fdb 生成 FDB 通知项，失败或结束返回错误码。
 // 名称：ndo_dflt_fdb_dump
 // 地址：0xc0635628
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_KEY_new_by_curve_name、EC_KEY_set_asn1_flag 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000337a0、EC_KEY_new_by_curve_name、EC_KEY_set_asn1_flag、EVP_PKEY_new、EVP_PKEY_set1_EC_KEY，使用字符串 "OpenSSL: Unsupported group %d"，并访问全局量 LAB_00076224，根据条件分支处理。
 // 名称：FUN_00076204
 // 地址：0x76204
 // 组件：hostapd

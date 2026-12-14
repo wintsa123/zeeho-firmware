@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、DNSServiceRefDeallocate 的调用。
+// 功能：实现 DNSServiceGetProperty：查询、读取或获取所需数据；调用 strlen、FUN_00011dd4、FUN_00011568、DNSServiceRefDeallocate、put_string，使用字符串 "DaemonVersion"，根据条件分支处理，读写参数对象字段。
 // 名称：DNSServiceGetProperty
 // 地址：0x12344
 // 组件：libdns_sd.so.1

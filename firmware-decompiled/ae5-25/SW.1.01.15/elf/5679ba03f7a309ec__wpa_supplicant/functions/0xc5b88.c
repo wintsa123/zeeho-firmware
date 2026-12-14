@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000204c8、changed、FUN_00024f92、FUN_000257a0、FUN_000256e6，使用字符串 "bgscan simple: signal level changed (above=%d…"，并访问全局量 LAB_000c5c10，根据条件分支处理。
 // 名称：FUN_000c5b88
 // 地址：0xc5b88
 // 组件：wpa_supplicant

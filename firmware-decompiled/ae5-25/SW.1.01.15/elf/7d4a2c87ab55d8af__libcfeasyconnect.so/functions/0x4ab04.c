@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord 的调用。
+// 功能：ConfigWord::GetInstance：惰性创建 ConfigWord 单例（new 0x20 字节并以 QObject 父指针 0 构造）并缓存。
 // 名称：GetInstance
 // 地址：0x4ab04
 // 组件：libcfeasyconnect.so

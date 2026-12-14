@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：radix 树节点构造回调：将新分配节点清零
 // 名称：radix_tree_node_ctor
 // 地址：0xc05318a8
 // 组件：Linux

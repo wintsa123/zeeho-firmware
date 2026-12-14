@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_net_sysctl_table、software_udf 的调用。
+// 功能：注销网络 core 的 sysctl 表：取 net->sysctl_header(net+0xc8 偏移)指向的表参数，unregister_net_sysctl_table 注销；若释放的参数等于静态默认表 DAT_c082ebc8 则触发 software_udf 崩溃保护，否则 kfree。
 // 名称：sysctl_core_net_exit
 // 地址：0xc06cc148
 // 组件：Linux

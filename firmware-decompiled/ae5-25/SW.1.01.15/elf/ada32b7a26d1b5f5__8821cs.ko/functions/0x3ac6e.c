@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_bcmc_stainfo、rtw_tim_map_is_set 的调用。
+// 功能：实现 chk_bmc_sleepq_hdl：处理相关业务逻辑；调用 rtw_get_bcmc_stainfo、rtw_tim_map_is_set、rtw_msleep_os、rtw_end_of_queue_search、xmitframe_hiq_filter，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：chk_bmc_sleepq_hdl
 // 地址：0x3ac6e
 // 组件：8821cs.ko

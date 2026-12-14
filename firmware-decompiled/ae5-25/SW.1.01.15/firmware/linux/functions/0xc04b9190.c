@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fsnotify_set_inode_mark_mask_locked 的调用。
+// 功能：在持锁状态下设置 mark 掩码：更新 mark->mask，若 mark 为 inode 类型（mark+0x24 位 1 判断）则同时处理 inode mark 的 inode 锁定
 // 名称：fsnotify_set_mark_mask_locked
 // 地址：0xc04b9190
 // 组件：Linux

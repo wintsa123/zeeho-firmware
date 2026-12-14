@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：计算 ESN 序号高位：按 replay_state 的 seq 与预达阈值估算高 32 位。
 // 名称：xfrm_replay_seqhi
 // 地址：0xc06916a4
 // 组件：Linux

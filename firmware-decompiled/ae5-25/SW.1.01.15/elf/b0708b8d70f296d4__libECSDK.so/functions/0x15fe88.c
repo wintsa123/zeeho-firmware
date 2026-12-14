@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNS_Lock_、mDNS_Unlock_ 的调用。
+// 功能：实现 mDNS_Reconfirm：处理相关业务逻辑；调用 mDNS_Lock_、FUN_0015aecc、FUN_0015afb0、mDNS_Unlock_，使用字符串 "mDNS_Reconfirm"，根据条件分支处理，读写参数对象字段。
 // 名称：mDNS_Reconfirm
 // 地址：0x15fe88
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、fusion_call_execute3 的调用。
+// 功能：实现 SetConfig：设置、写入或发送数据；调用 DirectFB::ISurface_Requestor::SetConfig、memcpy、fusion_call_execute3、direct_messages_derror、CoreSurface_Call，使用字符串 "%s: CoreSurface_Call( CoreSurface_SetConfig )…"，根据条件分支处理，返回处理结果。
 // 名称：SetConfig
 // 地址：0x40420
 // 组件：libdirectfb-1.6.so.0.3.0

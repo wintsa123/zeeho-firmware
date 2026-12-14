@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 neigh_get_first、neigh_get_next 的调用。
+// 功能：邻居 netlink 遍历的起始回调：重置哈希桶游标，按给定位置跳过已遍历项找到起始邻居，位置 0 时返回表头标记，并设置是否继续遍历 proxy 表的标志。
 // 名称：neigh_seq_start
 // 地址：0xc062f974
 // 组件：Linux

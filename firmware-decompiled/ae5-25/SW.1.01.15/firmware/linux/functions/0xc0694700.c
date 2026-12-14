@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 verify_newpolicy_info、xfrm_policy_construct_constprop_0 的调用。
+// 功能：处理新增策略请求：校验用户参数、构造策略、插入表并通知 KM。
 // 名称：xfrm_add_policy
 // 地址：0xc0694700
 // 组件：Linux

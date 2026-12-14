@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_free 的调用。
+// 功能：释放连接/密钥上下文偏移 +4 的 EVP_PKEY：非空时调用 EVP_PKEY_free 并把字段清零，返回 0。
 // 名称：FUN_0050af3c
 // 地址：0x50af3c
 // 组件：libaws-cpp-sdk-core.so

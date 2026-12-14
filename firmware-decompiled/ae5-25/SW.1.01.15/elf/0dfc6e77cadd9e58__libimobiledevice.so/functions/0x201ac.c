@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usbmuxd_connect、idevice_get_udid 的调用。
+// 功能：实现 idevice_connect：初始化、分配或创建对象并建立所需关联；调用 usbmuxd_connect、malloc、idevice_get_udid、strerror、debug_info_real，使用字符串 "idevice_connect"，根据条件分支处理，读写参数对象字段。
 // 名称：idevice_connect
 // 地址：0x201ac
 // 组件：libimobiledevice.so

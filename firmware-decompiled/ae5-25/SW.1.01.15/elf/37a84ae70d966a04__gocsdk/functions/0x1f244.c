@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 default_setting_get_bt_pcm_enable、hfp_msbc_is_init 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 default_setting_get_bt_pcm_enable、FUN_0001f20c、hfp_msbc_is_init、FUN_0001e62c、get_log_level，使用字符串 "rtl use msbc uart"，并访问全局量 LAB_0001f298，按多分支选择处理路径。
 // 名称：FUN_0001f244
 // 地址：0x1f244
 // 组件：gocsdk

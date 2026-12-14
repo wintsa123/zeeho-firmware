@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proto_register、sock_register 的调用。
+// 功能：初始化 AF_INET 协议族：注册 TCP/UDP/RAW/ICMP 协议与套接字、初始化 ARP/IP/TCP/UDP 子系统和 IPv4 proc 文件及 pernet，失败时按序回滚。
 // 名称：inet_init
 // 地址：0xc07efc9e
 // 组件：Linux

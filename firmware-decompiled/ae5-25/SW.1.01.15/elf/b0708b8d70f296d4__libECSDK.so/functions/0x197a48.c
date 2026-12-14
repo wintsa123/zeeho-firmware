@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001a1ea8、FUN_00196ee0、FUN_001979d0、FUN_0019adfc、FUN_001a9238，使用字符串 "Failed to connect to %s port %ld: %s"，并访问全局量 LAB_00197b86，按多分支选择处理路径。
 // 名称：FUN_00197a48
 // 地址：0x197a48
 // 组件：libECSDK.so

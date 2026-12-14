@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将字符串 param_3 赋值给 ECManagerService 的 +0xa0 std::string 成员（配置文件路径）。
 // 名称：FUN_00012f3e
 // 地址：0x12f3e
 // 组件：ec_manager_service

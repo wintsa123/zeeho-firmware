@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 poll_enable、poll_cleanup 的调用。
+// 功能：实现 Heartbeat_cleanup：清理、释放相关资源或注销对象；调用 pthread_mutex_lock、poll_enable、poll_cleanup、pthread_mutex_unlock，操作全局量 DAT_00049334、DAT_00049350，根据条件分支处理。
 // 名称：Heartbeat_cleanup
 // 地址：0x27714
 // 组件：librtkvnd.so

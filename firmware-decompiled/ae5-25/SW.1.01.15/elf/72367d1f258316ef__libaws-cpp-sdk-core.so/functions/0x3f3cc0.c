@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector 的调用。
+// 功能：把原生 aws_array_list 转为 vector<string_view>：构造带 StlAllocator 的 vector，循环用 aws_array_list_length/get_at 取出 aws_string*，经 CrtStringToStringView 转换后 emplace_back。
 // 名称：ArrayListToVector<aws_string*,Aws::Crt::basic_string_view<char,std::char_traits<char>>>
 // 地址：0x3f3cc0
 // 组件：libaws-cpp-sdk-core.so

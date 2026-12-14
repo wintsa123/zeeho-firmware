@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetUnitTestImpl、UnitTestImpl::internal_run_death_test_flag 的调用。
+// 功能：DefaultDeathTestFactory::Create：递增死亡测试计数，校验内部运行标志，按 death_test_style 选择 ExecDeathTest 或 NoExecDeathTest。
 // 名称：Create
 // 地址：0xa3284
 // 组件：libtesting-resources.so

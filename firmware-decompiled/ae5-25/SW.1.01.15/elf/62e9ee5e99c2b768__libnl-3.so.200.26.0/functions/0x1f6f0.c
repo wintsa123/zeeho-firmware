@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strncat 的调用。
+// 功能：实现 nl_new_line：初始化、分配或创建对象并建立所需关联；调用 strlen、strncat、fputc，操作全局量 LAB_0001f718，根据条件分支处理，包含循环遍历。
 // 名称：nl_new_line
 // 地址：0x1f6f0
 // 组件：libnl-3.so.200.26.0

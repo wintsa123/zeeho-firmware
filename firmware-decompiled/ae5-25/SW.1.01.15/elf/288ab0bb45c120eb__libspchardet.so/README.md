@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 63 · 未确认 34 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 63 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libspchardet.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · findPossibleEncodings、cs\_malloc、cs\_free。以下功能依据静态注释推断。
+共享库 · CS\_GuessCodePage、filter\_with\_english\_letters、filter\_without\_english\_letters。以下功能依据静态注释推断。
 
-- [0x11484](functions/0x11484.c) 查找 PossibleEncodings。
-- [0x11618](functions/0x11618.c) 分配堆内存 并返回调用结果。
-- [0x1161c](functions/0x1161c.c) 释放堆内存（free）。
+- [0x114f0](functions/0x114f0.c) 实现 CS\_GuessCodePage：处理相关业务逻辑；调用 strcmp、puts，使用字符串 "We can\\'t match any character set"，并访问全局量 DAT\_000391d4，根据条件分支处理。
+- [0x11620](functions/0x11620.c) 实现 filter\_with\_english\_letters：处理相关业务逻辑；调用 cs\_malloc，根据条件分支处理，包含循环遍历，读写参数对象字段。
+- [0x116d8](functions/0x116d8.c) 实现 filter\_without\_english\_letters：处理相关业务逻辑；调用 cs\_malloc，根据条件分支处理，包含循环遍历，读写参数对象字段。
 
 ## 调用线索
 
-[0x11484](functions/0x11484.c) → [0x11450](functions/0x11450.c) · [0x11290](functions/0x11290.c) → [0x11388](functions/0x11388.c) · [0x1140c](functions/0x1140c.c) → [0x113ac](functions/0x113ac.c) · [0x118a4](functions/0x118a4.c) → [0x1183c](functions/0x1183c.c) · [0x11b70](functions/0x11b70.c) → [0x11b08](functions/0x11b08.c)
+[0x11290](functions/0x11290.c) → [0x11388](functions/0x11388.c) · [0x1140c](functions/0x1140c.c) → [0x113ac](functions/0x113ac.c) · [0x11484](functions/0x11484.c) → [0x11450](functions/0x11450.c) · [0x118a4](functions/0x118a4.c) → [0x1183c](functions/0x1183c.c) · [0x11b70](functions/0x11b70.c) → [0x11b08](functions/0x11b08.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

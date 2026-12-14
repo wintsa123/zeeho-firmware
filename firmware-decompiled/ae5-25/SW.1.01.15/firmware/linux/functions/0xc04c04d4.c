@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、arm_copy_from_user 的调用。
+// 功能：处理 32 位 F_GETLK/F_OFD_GETLK：验证用户指针范围后 arm_copy_from_user 读取 16 字节 flock，校验 l_type<=1（否则 -EINVAL）；flock_to_posix_lock 转为 file_lock；若 cmd==F_OFD_GETLK(0x24) 要求 l_pid 为 0，置 FL_OFDLCK(0x400) 并填 fl_file；vfs_test_lock 查询冲突；无冲突（type=F_UNLCK(2)）直接拷贝回用户，有冲突则转换回 32 位 flock（fl_pid 经用户命名空间映射、64 位起止偏移拆分/计算长度，溢出返回 -EOVERFLOW(0xffffffb5)）；arm_copy_to_user 写回 16 字节；最后 locks_release_private 清理；返回 0 或错误码
 // 名称：fcntl_getlk
 // 地址：0xc04c04d4
 // 组件：Linux

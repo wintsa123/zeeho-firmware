@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Node::GetPlist、plist_dict_get_item_key 的调用。
+// 功能：实现 Remove：清理、释放相关资源或注销对象；调用 PList::Dictionary::Remove、Node::GetPlist、plist_dict_get_item_key、plist_dict_remove_item、std::__throw_logic_error，使用字符串 "basic_string::_M_construct null not valid"，并访问全局量 LAB_00016f70，根据条件分支处理。
 // 名称：Remove
 // 地址：0x16f18
 // 组件：libplist++-2.0.so.3.3.0

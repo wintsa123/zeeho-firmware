@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_event_loop_group_new_default、aws_host_resolver_new_default 的调用。
+// 功能：通过 IMDS 同步查询 EC2 实例类型：创建事件循环组、主机解析器、客户端引导和 IMDS 客户端，调用 get_instance_info 并等待结果，随后释放资源。
 // 名称：s_query_imds_for_instance_type
 // 地址：0x406a2c
 // 组件：libaws-cpp-sdk-core.so

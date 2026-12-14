@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：设置 AVRCP 当前播放器。
 // 名称：BTAudioIMPL_setCurrentPlayer
 // 地址：0x3f878
 // 组件：libbluetoothmodule.so

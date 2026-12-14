@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HierarchicalStateMachine::StateMachine::sendMessage、std::__cxx11::string::string 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00017c9c、FUN_0001c424、HierarchicalStateMachine::StateMachine::sendMessage、FUN_0001d746、operator_new，使用字符串 "WifiManagerImpl"，并访问全局量 LAB_0001db22，根据条件分支处理。
 // 名称：FUN_0001d974
 // 地址：0x1d974
 // 组件：networkmanager

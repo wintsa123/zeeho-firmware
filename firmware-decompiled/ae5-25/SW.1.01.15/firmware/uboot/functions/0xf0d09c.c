@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 iVar1 != 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f1b580、FUN_00f19c9c，使用字符串 "Ramdisk image is corrupt or invalid "，并访问全局量 DAT_00f831dc，根据条件分支处理。
 // 名称：FUN_00f0d09c
 // 地址：0xf0d09c
 // 组件：U-Boot

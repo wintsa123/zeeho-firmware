@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 service_framework::Discoverer::bindTo。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00017290，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_000172e0
 // 地址：0x172e0
 // 组件：libservice_framework_2_0.so.1.0.4

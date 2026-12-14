@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：实现 rtw_ethtool_get_stats：查询、读取或获取所需数据；调用 __memzero，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_ethtool_get_stats
 // 地址：0x6874c
 // 组件：8733bs.ko

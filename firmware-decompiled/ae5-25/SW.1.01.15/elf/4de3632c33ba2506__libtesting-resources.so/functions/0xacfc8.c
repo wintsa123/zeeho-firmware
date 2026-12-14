@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnitTest::total_test_suite_count、UnitTest::GetTestSuite 的调用。
+// 功能：Pretty 打印器输出失败测试套件列表及其失败测试数量。
 // 名称：PrintFailedTestSuites
 // 地址：0xacfc8
 // 组件：libtesting-resources.so

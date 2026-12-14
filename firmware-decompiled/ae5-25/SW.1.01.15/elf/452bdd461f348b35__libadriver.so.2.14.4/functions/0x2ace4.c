@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 audioPrint 的调用。
+// 功能：实现 AudioFileIPCFunction：处理相关业务逻辑；调用 audioPrint，使用字符串 "<3>[%s %s %s %d] ERR:"，并访问全局量 PTR_FUN_0002a9b0_1_0004297c，根据条件分支处理。
 // 名称：AudioFileIPCFunction
 // 地址：0x2ace4
 // 组件：libadriver.so.2.14.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 piVar2[0x12] + 4 处的函数指针间接调用。
+// 功能：实现 rfc_data_kick_all：处理相关业务逻辑；调用 __stack_chk_fail，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：rfc_data_kick_all
 // 地址：0x2819f4
 // 组件：libGbtsTask.so

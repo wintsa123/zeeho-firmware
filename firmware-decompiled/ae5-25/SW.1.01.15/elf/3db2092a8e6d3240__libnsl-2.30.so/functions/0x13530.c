@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pthread_mutex_lock、getdomainname 的调用。
+// 功能：实现 yp_get_default_domain：查询、读取或获取所需数据；调用 __pthread_mutex_lock、getdomainname、__pthread_mutex_unlock，操作全局量 DAT_0002c208、DAT_0002c220，根据条件分支处理，读写参数对象字段。
 // 名称：yp_get_default_domain
 // 地址：0x13530
 // 组件：libnsl-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcpy、mod_timer 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 _rtw_memcpy、mod_timer、rtw_hal_fill_h2c_cmd、del_timer、_rtw_down_sema，使用字符串 "%s%sRTW: %s: Didn\'t get H2C Rsp Event! "，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_000a9208
 // 地址：0xa9208
 // 组件：8821cs.ko

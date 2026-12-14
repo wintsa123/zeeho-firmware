@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：libcrypto 运行库兼容性检查：校验运行时 libcrypto 版本并初始化兼容能力；主要调用 FUN_005172b0、FUN_00517288、FUN_00516eb0、FUN_004fbab4；失败返回 -1。
 // 名称：FUN_005172d0
 // 地址：0x5172d0
 // 组件：libaws-cpp-sdk-core.so

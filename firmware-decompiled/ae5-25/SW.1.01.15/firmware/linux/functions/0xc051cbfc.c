@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 读取请求队列 CPU 亲和性设置：根据 queue_flags 的亲和性标志位生成对应掩码/文本并写回缓冲。
 // 名称：queue_rq_affinity_show
 // 地址：0xc051cbfc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：__relocate_a_1 逐元素 move 构造并销毁原对象，完成 unique_ptr 向新存储的搬迁。
 // 名称：__relocate_a_1<std::unique_ptr<Aws::Monitoring::MonitoringInterface,Aws::Deleter<Aws::Monitoring::MonitoringInterface>>*,std::unique_ptr<Aws::Monitoring::MonitoringInterface,Aws::Deleter<Aws::Monitoring::MonitoringInterface>>*,std::allocator<std::unique_ptr<Aws::Monitoring::MonitoringInterface,Aws::Deleter<Aws::Monitoring::MonitoringInterface>>>>
 // 地址：0x33c350
 // 组件：libaws-cpp-sdk-core.so

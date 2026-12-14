@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prepare_to_wait、io_schedule_timeout 的调用。
+// 功能：拥塞等待：在 IO 拥塞等待队列上以超时睡眠，返回剩余 jiffies。
 // 名称：congestion_wait
 // 地址：0xc047515c
 // 组件：Linux

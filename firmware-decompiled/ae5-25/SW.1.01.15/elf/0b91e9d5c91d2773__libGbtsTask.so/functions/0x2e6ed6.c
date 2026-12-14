@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtHoghFindConnByAddr、CsrBtGattScanReq_struct 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 CsrBtHoghFindConnByAddr、CsrBtGattScanReq_struct、CsrSchedMessagePut、tbdaddr_copy、CsrBtGattCentralReq_struct，根据条件分支处理。
 // 名称：FUN_002e6ed6
 // 地址：0x2e6ed6
 // 组件：libGbtsTask.so

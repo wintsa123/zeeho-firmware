@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000337a0、FUN_00077f5c、FUN_000337d8、strlen、FUN_00033848，使用字符串 "DPP: Build configuration request"，并访问全局量 DAT_000d02f4，根据条件分支处理。
 // 名称：FUN_0005c4dc
 // 地址：0x5c4dc
 // 组件：hostapd

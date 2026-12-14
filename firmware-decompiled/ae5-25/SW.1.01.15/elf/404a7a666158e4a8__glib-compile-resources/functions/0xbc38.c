@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_path_is_absolute、g_build_filename 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g_path_is_absolute、g_build_filename、g_file_test、g_free、g_strdup，操作全局量 DAT_00017b8c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0000bc38
 // 地址：0xbc38
 // 组件：glib-compile-resources

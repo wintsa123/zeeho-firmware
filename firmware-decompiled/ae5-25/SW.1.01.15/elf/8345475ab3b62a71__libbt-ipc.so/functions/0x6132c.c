@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_non_flushable_packet_boundary_flag_supported、little_endian_store_16 的调用。
+// 功能：按 PDU 类型模板构造 L2CAP/ERTM 帧头（长度、CID、控制字段、SAR/ReqSeq），并设置非可冲刷包边界标志位。
 // 名称：FUN_0006132c
 // 地址：0x6132c
 // 组件：libbt-ipc.so

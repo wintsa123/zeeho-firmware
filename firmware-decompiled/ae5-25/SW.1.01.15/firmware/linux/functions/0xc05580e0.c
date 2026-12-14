@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的申请路径（__tty_buffer_request_room），调用 llist_del_first、__kmalloc。
+// 功能：为 tty buffer 申请可用空间：检查当前 buffer 剩余空间，不足时按 256 字节阶梯分配新 buffer（受 limit 限制，可复用空闲链表），返回可用字符数
 // 名称：__tty_buffer_request_room
 // 地址：0xc05580e0
 // 组件：Linux

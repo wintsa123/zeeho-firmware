@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setResume 的调用。
+// 功能：实现 NavQueueCbk：处理相关业务逻辑；调用 playback::PePlayer::NavQueueCbk、setResume，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：NavQueueCbk
 // 地址：0x16c8c
 // 组件：libplaybackfunction.so

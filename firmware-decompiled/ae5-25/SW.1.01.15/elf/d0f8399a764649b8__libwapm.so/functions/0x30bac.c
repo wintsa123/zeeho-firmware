@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、WebRtcSpl_DownsampleBy2 的调用。
+// 功能：实现 WebRtcAgc_AddMic：中止执行流程或报告断言失败；调用 __assert_fail、FUN_000439a8、WebRtcSpl_DownsampleBy2、WebRtcSpl_DotProductWithScale、WebRtcAgc_ProcessVad，使用字符串 "stt->maxLevel > stt->maxAnalog"，并访问全局量 LAB_00030df4，根据条件分支处理。
 // 名称：WebRtcAgc_AddMic
 // 地址：0x30bac
 // 组件：libwapm.so

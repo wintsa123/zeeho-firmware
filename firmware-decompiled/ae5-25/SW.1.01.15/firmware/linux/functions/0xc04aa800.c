@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d_obtain_alias 的调用。
+// 功能：通用文件句柄转 dentry：fh_len 小于 2 返回 NULL；fh_type 为 1/2（FILEID_INO32_GEN 系列）时调用 get_inode 回调解码 inode 号(second word)，随后 d_obtain_alias 构造并返回 dentry。
 // 名称：generic_fh_to_dentry
 // 地址：0xc04aa800
 // 组件：Linux

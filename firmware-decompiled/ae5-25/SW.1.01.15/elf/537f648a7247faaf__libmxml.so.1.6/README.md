@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 165 · 未确认 97 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 165 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libmxml.so.1.6`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · mxmlLoadFd、mxmlLoadFile、mxmlSAXLoadFd。以下功能依据静态注释推断。
+共享库 · mxmlElementDeleteAttr、mxmlElementGetAttr、mxmlElementGetAttrByIndex。以下功能依据静态注释推断。
 
-- [0x14228](functions/0x14228.c) 将调用转交给 FUN\_00012f48，不传入参数。
-- [0x14258](functions/0x14258.c) 将调用转交给 FUN\_00012f48，不传入参数。
-- [0x143e8](functions/0x143e8.c) 将调用转交给 FUN\_00012f48，不传入参数。
+- [0x12548](functions/0x12548.c) 实现 mxmlElementDeleteAttr：清理、释放相关资源或注销对象；调用 strcmp、free、memmove，根据条件分支处理，包含循环遍历，读写参数对象字段。
+- [0x125a6](functions/0x125a6.c) 实现 mxmlElementGetAttr：查询、读取或获取所需数据；调用 strcmp，根据条件分支处理，包含循环遍历，读写参数对象字段。
+- [0x125d6](functions/0x125d6.c) 实现 mxmlElementGetAttrByIndex：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，返回处理结果。
 
 ## 调用线索
 
-[0x14228](functions/0x14228.c) → [0x12f48](functions/0x12f48.c) · [0x14258](functions/0x14258.c) → [0x12f48](functions/0x12f48.c) · [0x143e8](functions/0x143e8.c) → [0x12f48](functions/0x12f48.c) · [0x120d0](functions/0x120d0.c) → [0x123d4](functions/0x123d4.c) · [0x12458](functions/0x12458.c) → [0x123f8](functions/0x123f8.c)
+[0x120d0](functions/0x120d0.c) → [0x123d4](functions/0x123d4.c) · [0x12458](functions/0x12458.c) → [0x123f8](functions/0x123f8.c) · [0x12612](functions/0x12612.c) → [0x1249c](functions/0x1249c.c) · [0x12644](functions/0x12644.c) → [0x1249c](functions/0x1249c.c) · [0x12ef2](functions/0x12ef2.c) → [0x12ebc](functions/0x12ebc.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

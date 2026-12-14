@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、register_pernet_subsys 的调用。
+// 功能：注册 xfrm_user 接口：打印初始化信息、注册 pernet 子系统并登记 xfrm 内核管理接口，失败时注销 pernet。
 // 名称：xfrm_user_init
 // 地址：0xc07f1bde
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign、QMessageLogger::debug 的调用。
+// 功能：ECIntegration::generateQRCodeUrl：把 5 个字符串与 int 参数封装成 ECQRInfo 结构，调用 *(this+0x18) 虚表 +0x20 的接口生成二维码 URL，记录成功/失败日志并析构临时对象。
 // 名称：generateQRCodeUrl
 // 地址：0x29e44
 // 组件：libeasyconnectmodule.so

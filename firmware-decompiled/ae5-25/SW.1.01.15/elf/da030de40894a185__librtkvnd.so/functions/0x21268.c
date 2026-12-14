@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 poll、read 的调用。
+// 功能：实现 btcoex_chr_recv：查询、读取或获取所需数据；调用 memset、poll、FUN_0001f620、read、memcpy，使用字符串 "%s, SIGUSR2 should have caught us before this"，根据条件分支处理，包含循环遍历。
 // 名称：btcoex_chr_recv
 // 地址：0x21268
 // 组件：librtkvnd.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、disableIRQinterrupts 的调用。
+// 功能：释放 kernfs_open_node 打开计数：持 kernfs_open_file_mutex 并关中断；若给定 open_file 非空则把它从 open_node 的打开文件链表摘除并重置链表指针；对 open_node 的 open_count 原子减一，计数归零时把 kn->open_node 置 NULL 以释放节点缓存，解锁后 kfree(open_node)。
 // 名称：kernfs_put_open_node
 // 地址：0xc04cd92c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 png_build_grayscale_palette：处理相关业务逻辑；操作全局量 DAT_000297f0、DAT_000297ff，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：png_build_grayscale_palette
 // 地址：0x1dc32
 // 组件：libpng16.so.16.2.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_initialize、device_add 的调用。
+// 功能：注册设备的标准入口：先初始化设备结构，再调用 device_add 完成添加。
 // 名称：device_register
 // 地址：0xc05840ec
 // 组件：Linux

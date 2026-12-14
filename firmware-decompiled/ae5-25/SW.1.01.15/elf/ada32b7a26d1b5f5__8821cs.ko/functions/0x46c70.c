@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_end_of_queue_search 的调用。
+// 功能：实现 _rtw_regd_exc_search：查询、读取或获取所需数据；调用 rtw_end_of_queue_search，操作全局量 LAB_00046c98、LAB_00046c80，根据条件分支处理，包含循环遍历。
 // 名称：_rtw_regd_exc_search
 // 地址：0x46c70
 // 组件：8821cs.ko

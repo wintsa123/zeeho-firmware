@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、mbstowcs 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strlen、mbstowcs、calloc、FUN_0002ad24、wcstombs，操作全局量 LAB_0002b2d2，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002b294
 // 地址：0x2b294
 // 组件：libblkid.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：标记 Android Auto 激活状态：打印日志后调用 SetAutoConfirmState(this,!param_1) 反向设置自动确认。
 // 名称：AAisActivated
 // 地址：0x30e48
 // 组件：libbluetoothmodule.so

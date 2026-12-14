@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见释放内存的操作。
+// 功能：实现 CsrBtCmL2caConnectAcceptReqSerFree：初始化、分配或创建对象并建立所需关联；调用 CsrPmemFree、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmL2caConnectAcceptReqSerFree
 // 地址：0x1dcf40
 // 组件：libGbtsTask.so

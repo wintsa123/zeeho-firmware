@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrndup、xmlURIUnescapeString 的调用。
+// 功能：实现 xmlParseURIReference：解析输入并执行相应处理流程；调用 FUN_00049cb8、xmlStrndup、FUN_0004a9a0、FUN_0004abe4、FUN_0004ac54，操作全局量 LAB_0004af46、LAB_0004b04c，根据条件分支处理，包含循环遍历。
 // 名称：xmlParseURIReference
 // 地址：0x4b214
 // 组件：libxml2.so.2.7.8

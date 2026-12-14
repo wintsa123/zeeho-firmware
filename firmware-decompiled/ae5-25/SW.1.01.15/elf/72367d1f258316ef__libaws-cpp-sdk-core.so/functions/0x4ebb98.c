@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OCSP_BASICRESP_free 的调用。
+// 功能：释放 OCSP 基本响应对象：指针参数非空且内部 OCSP_BASICRESP 指针非空时调用 OCSP_BASICRESP_free。
 // 名称：FUN_004ebb98
 // 地址：0x4ebb98
 // 组件：libaws-cpp-sdk-core.so

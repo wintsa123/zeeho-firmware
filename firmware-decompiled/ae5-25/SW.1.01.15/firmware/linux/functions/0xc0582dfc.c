@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_remove_bin_file 的调用。
+// 功能：删除设备的 sysfs 二进制属性文件。
 // 名称：device_remove_bin_file
 // 地址：0xc0582dfc
 // 组件：Linux

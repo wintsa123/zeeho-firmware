@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_supportability_init_ce、printk 的调用。
+// 功能：实现 phydm_supportability_init：初始化、分配或创建对象并建立所需关联；调用 phydm_supportability_init_ce、printk，使用字符串 "%s%sRTW: [PHYDM] IC=0x%x, mp=%d, Supportabili…"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_supportability_init
 // 地址：0xd3124
 // 组件：8821cs.ko

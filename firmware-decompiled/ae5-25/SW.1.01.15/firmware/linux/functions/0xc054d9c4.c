@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的创建路径（clk_debug_create_one），调用 debugfs_create_dir、debugfs_create_u32、debugfs_create_x32。
+// 功能：为单个时钟创建 debugfs 条目：以时钟名建立目录并保存到 core+0x68，依次创建 clk_rate、clk_accuracy、clk_phase、clk_flags、clk_prepare_count、clk_enable_count、clk_notifier_count 属性文件，再调用 clk_hw_ops->debug_init 注册自定义调试项；参数无效返回 -0x16，内存/创建失败返回 -0xc，并递归删除已建目录。
 // 名称：clk_debug_create_one
 // 地址：0xc054d9c4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的变更路径（yaffs_change_obj_name），调用 software_udf、yaffs_find_by_name、yaffs_set_obj_name。
+// 功能：修改对象名称并写回对象头：处理目标目录、已删目录和重名覆盖策略，设置新名与待更新标志并移入目标目录，调用 yaffs_update_oh 提交对象头，返回是否成功。
 // 名称：yaffs_change_obj_name
 // 地址：0xc04f28cc
 // 组件：Linux

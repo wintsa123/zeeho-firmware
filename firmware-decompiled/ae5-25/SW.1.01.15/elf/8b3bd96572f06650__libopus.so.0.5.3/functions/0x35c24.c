@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 opus_multistream_decoder_ctl、opus_decoder_get_size 的调用。
+// 功能：实现 opus_multistream_decode：解析输入并执行相应处理流程；调用 opus_multistream_decoder_ctl、opus_decoder_get_size、FUN_0003044c、opus_packet_get_nb_samples、FUN_000314f4，操作全局量 LAB_00035e82，根据条件分支处理，包含循环遍历。
 // 名称：opus_multistream_decode
 // 地址：0x35c24
 // 组件：libopus.so.0.5.3

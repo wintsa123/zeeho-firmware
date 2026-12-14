@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、memcpy_from_page 的调用。
+// 功能：在原子上下文中把用户数据复制进 iov_iter 目标：对 pipe/页直接 memcpy_from_page 或 mmiocpy，对用户 iovec 用 arm_copy_from_user，返回实际复制的字节数。
 // 名称：iov_iter_copy_from_user_atomic
 // 地址：0xc0539ed0
 // 组件：Linux

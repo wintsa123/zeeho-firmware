@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 0x40。
+// 功能：调整 sbitmap_queue 容量：按新 depth 调整位图大小并重新计算每 CPU 批量深度（上限 0x40），同步等待队列统计。
 // 名称：sbitmap_queue_resize
 // 地址：0xc0544d08
 // 组件：Linux

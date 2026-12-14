@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：检查 skb 所属 socket 是否位于指定 cgroup 之下：取出 sk，校验 socket 类型与 cgroup 关联，再按索引比较 cgroup 数组中的目标项并返回比较结果。
 // 名称：bpf_skb_under_cgroup
 // 地址：0xc0638f6c
 // 组件：Linux

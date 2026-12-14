@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ecLog 的调用。
+// 功能：实现 licenseLoop：处理相关业务逻辑；调用 block、CarbitECSDK::LicenseManager::licenseLoop、DataMemoryBarrier、ecLog、Json::Value::Value，使用字符串 "DEBUG"，并访问全局量 DAT_00000010，根据条件分支处理。
 // 名称：licenseLoop
 // 地址：0x12fdc8
 // 组件：libECSDK.so

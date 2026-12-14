@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_logic_error、std::__throw_bad_alloc 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__throw_logic_error、std::__throw_bad_alloc、operator_new、strlen、std::__cxx11::string::_M_create，使用字符串 "basic_string::_M_construct null not valid"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001356c
 // 地址：0x1356c
 // 组件：libspluspps.so.2.0.2

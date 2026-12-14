@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：IteratorOwner<__normal_iterator<int const*>>::destroy：若迭代器指针非空则调用 operator_delete 释放。
 // 名称：destroy
 // 地址：0x63832
 // 组件：libcfeasyconnect.so

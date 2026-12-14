@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、abort 的调用。
+// 功能：注册日志主题信息列表：断言列表及其条目数组和数量非空，计算首条主题所属槽号并校验每个条目编号连续递增、槽号不超过 31，否则打印错误并终止；校验通过后写入全局 32 槽主题表。
 // 名称：aws_register_log_subject_info_list
 // 地址：0x569b28
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_proxy_user_data_destroy、aws_http_stream_release 的调用。
+// 功能：销毁代理连接上下文：状态置 5；无代理连接时以保存错误通知回调并销毁用户数据，否则释放 CONNECT 流与消息、关闭底层通道并释放代理连接引用
 // 名称：FUN_00448a34
 // 地址：0x448a34
 // 组件：libaws-cpp-sdk-core.so

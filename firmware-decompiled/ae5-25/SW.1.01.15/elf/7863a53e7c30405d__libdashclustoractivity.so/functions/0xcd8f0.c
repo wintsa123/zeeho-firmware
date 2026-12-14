@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台主题 AnimationINTERACTION_Init 中可见建立信号连接。
+// 功能：platformtheme::AnimationINTERACTION_Init：创建交互彩蛋用的 QVariantAnimation（父对象为本对象），线性缓动并连接 valueChanged 到 InteractionEggs_updata(QVariant)，动画值从 0 到 57(0x39)，加入 this+0x4fc 的动画组，连接 finished 到 hideInteractionEggs。
 // 名称：AnimationINTERACTION_Init
 // 地址：0xcd8f0
 // 组件：libdashclustoractivity.so

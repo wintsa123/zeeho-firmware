@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_release 的调用。
+// 功能：清理 XML 数组列表：验证结构后释放 data 指针并将 20 字节列表结构清零
 // 名称：FUN_00572282
 // 地址：0x572282
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 import_single_range、import_iovec 的调用。
+// 功能：提交异步读请求：检查文件可读（f_mode 位 0，否则 -EBADF）；f_op->aio_read 为空返回 -EINVAL；按是否向量 IO 导入用户缓冲；rw_verify_area(READ) 校验；调用 f_op->aio_read(kiocb, iter)，-0x204 及 -0x202..-0x1fe 归一为 -EINTR，-0x211 直接返回，其余调用 aio_complete 记录完成；kfree 导入缓冲，返回 0
 // 名称：aio_read
 // 地址：0xc04bd63c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：随机数生成：注销并释放随机数 ENGINE 及设备状态；主要调用 ENGINE_by_id、ENGINE_remove、ENGINE_finish、ENGINE_unregister_RAND；返回计算结果或状态码。
 // 名称：FUN_004fb608
 // 地址：0x4fb608
 // 组件：libaws-cpp-sdk-core.so

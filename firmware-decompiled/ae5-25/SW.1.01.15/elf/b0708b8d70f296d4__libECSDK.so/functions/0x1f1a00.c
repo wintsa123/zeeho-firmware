@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NCONF_get_string、ERR_clear_error 的调用。
+// 功能：实现 CONF_modules_load：查询、读取或获取所需数据；调用 NCONF_get_string、ERR_clear_error、NCONF_get_section、sk_num、sk_value，使用字符串 "openssl_conf"，并访问全局量 LAB_001f1a20，根据条件分支处理。
 // 名称：CONF_modules_load
 // 地址：0x1f1a00
 // 组件：libECSDK.so

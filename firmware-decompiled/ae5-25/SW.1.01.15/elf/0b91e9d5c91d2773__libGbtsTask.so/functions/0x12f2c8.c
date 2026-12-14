@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、strlen 的调用。
+// 功能：实现 at_send_cmd：设置、写入或发送数据；调用 pthread_mutex_lock、pthread_mutex_unlock、CsrPmemAlloc、strlen、strcpy，使用字符串 "%s,ignore same cmd:%s"，并访问全局量 DAT_0047dac0，根据条件分支处理。
 // 名称：at_send_cmd
 // 地址：0x12f2c8
 // 组件：libGbtsTask.so

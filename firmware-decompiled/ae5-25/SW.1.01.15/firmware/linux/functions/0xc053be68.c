@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfifo_out_copy_r 的调用。
+// 功能：按记录模式从 kfifo 读出数据到内核缓冲区：调用 kfifo_out_copy_r 并推进 out 索引。
 // 名称：__kfifo_out_r
 // 地址：0xc053be68
 // 组件：Linux

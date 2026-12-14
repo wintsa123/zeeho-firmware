@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 filemap_check_errors、__filemap_fdatawrite_range 的调用。
+// 功能：回写整个 address_space 并等待完成：先检查旧错误、发起全范围 writeback，再等待 fdatawait 并合并错误码。
 // 名称：filemap_write_and_wait
 // 地址：0xc0462e40
 // 组件：Linux

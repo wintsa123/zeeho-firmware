@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 update_curr_rt、LZCOUNT 的调用。
+// 功能：RT 类选择最高优先级任务：从 rt_rq 的优先级位图找到最高优先级队列并取队首 sched_rt_entity，必要时进行组调度 push/pull 平衡。
 // 名称：pick_next_task_rt
 // 地址：0xc04390a4
 // 组件：Linux

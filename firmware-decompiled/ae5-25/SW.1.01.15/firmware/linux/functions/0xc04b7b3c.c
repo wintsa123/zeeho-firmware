@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、add_to_page_cache_lru 的调用。
+// 功能：mpage 批量预读：遍历传入的页链表，逐页从链表摘下、初始化页标志并 add_to_page_cache_lru 加入页缓存，调用 do_mpage_readpage 组装读 IO，递减页引用并在需要时 __put_page，最后提交剩余 bio 并返回 0
 // 名称：mpage_readpages
 // 地址：0xc04b7b3c
 // 组件：Linux

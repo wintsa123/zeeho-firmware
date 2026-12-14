@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_cond_broadcast 的调用。
+// 功能：实现 cnd_broadcast：处理相关业务逻辑；调用 pthread_cond_broadcast，根据条件分支处理，返回处理结果。
 // 名称：cnd_broadcast
 // 地址：0x420ffad8
 // 组件：libpthread-2.30.so

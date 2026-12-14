@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_seek、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000215ac、avio_seek、av_log、FUN_00097d9c、FUN_00097aa8，使用字符串 "Syntax error near offset %lld. "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00021810
 // 地址：0x21810
 // 组件：libavformat.so.56.15.102

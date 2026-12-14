@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlTextWriterStartDTDEntity、xmlTextWriterWriteString 的调用。
+// 功能：实现 xmlTextWriterWriteDTDInternalEntity：设置、写入或发送数据；调用 xmlTextWriterStartDTDEntity、xmlTextWriterWriteString、xmlTextWriterEndDTDEntity，根据条件分支处理。
 // 名称：xmlTextWriterWriteDTDInternalEntity
 // 地址：0xbba80
 // 组件：libxml2.so.2.9.4

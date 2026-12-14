@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_channel_acquire_hold 的调用。
+// 功能：分配连接设置回调任务结构，持有连接参数和通道引用
 // 名称：FUN_0045530a
 // 地址：0x45530a
 // 组件：libaws-cpp-sdk-core.so

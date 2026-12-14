@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、CARRY4 的调用。
+// 功能：配件 misc 设备 ioctl：按命令字分发，读取状态寄存器 0x4d07/0x4d08，GET 命令 0x41004d02/0x41004d03 等按 string id 从私有偏移 0x179/0x279 等字符串缓冲拷贝内容给用户，SET 命令处理主机下发数据，未知返回 -EINVAL。
 // 名称：acc_ioctl
 // 地址：0xc05dcda8
 // 组件：Linux

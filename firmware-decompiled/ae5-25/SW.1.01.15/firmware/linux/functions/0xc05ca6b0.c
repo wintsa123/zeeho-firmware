@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dev_err 的调用。
+// 功能：USB 设备探测：检查设备是否有配置及授权状态，调用 usb_choose_configuration 选定配置并 usb_set_configuration，再通知设备添加。
 // 名称：generic_probe
 // 地址：0xc05ca6b0
 // 组件：Linux

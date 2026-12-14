@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 schedule_hrtimeout_range 的调用。
+// 功能：带超时的 poll 调度：把当前状态设为 TASK_INTERRUPTIBLE 并调用 schedule_hrtimeout_range 按 ktime 截止时间休眠，返回剩余时间或错误；被信号打断返回 -ERESTART。
 // 名称：poll_schedule_timeout
 // 地址：0xc049e72c
 // 组件：Linux

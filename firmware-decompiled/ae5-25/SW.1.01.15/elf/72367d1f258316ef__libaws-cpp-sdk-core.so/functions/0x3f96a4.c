@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 use_count 的调用。
+// 功能：给 weak_ptr<HttpClientConnection> 赋观察目标：内部强计数为 0 时写入裸指针与弱计数对象。
 // 名称：_M_assign
 // 地址：0x3f96a4
 // 组件：libaws-cpp-sdk-core.so

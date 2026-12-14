@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_signal_page、down_write_killable 的调用。
+// 功能：为进程安装向量页和 vdso：懒分配 signal page，随机选择地址并安装 special mapping，随后调用 arm_install_vdso
 // 名称：arch_setup_additional_pages
 // 地址：0xc040e820
 // 组件：Linux

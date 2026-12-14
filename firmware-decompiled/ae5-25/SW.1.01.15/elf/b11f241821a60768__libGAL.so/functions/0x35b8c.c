@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0001f228。
+// 功能：实现 gcoOS_GetMemorySize：检查条件或比较数据并返回判断结果；调用 FUN_0001f228，操作全局量 DAT_00055498，根据条件分支处理，读写参数对象字段。
 // 名称：gcoOS_GetMemorySize
 // 地址：0x35b8c
 // 组件：libGAL.so

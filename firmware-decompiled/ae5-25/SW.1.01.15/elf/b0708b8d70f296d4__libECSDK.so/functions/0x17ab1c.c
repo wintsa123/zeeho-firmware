@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ValueConstIterator::ValueConstIterator 的调用。
+// 功能：实现 begin：处理相关业务逻辑；调用 Json::Value::begin、ValueConstIterator::ValueConstIterator，根据条件分支处理，返回处理结果。
 // 名称：begin
 // 地址：0x17ab1c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、spappframework::ModuleManager::self 的调用。
+// 功能：EasyConnectModuleImpl::BluetoothCallRequestHandler：取 bluetooth 模块并 dynamic_cast 为 BlueToothModulePlugin，读取对端蓝牙地址写入 this+0x5c/0x60 并复制号码；按来电类型 param_4 处理：0 置标志且 HFP 已连接时 btPhoneDial 拨号、否则 requestDialog 提示，1 清标志，2 忽略，其他值报未知类型。
 // 名称：BluetoothCallRequestHandler
 // 地址：0x2e324
 // 组件：libeasyconnectmodule.so

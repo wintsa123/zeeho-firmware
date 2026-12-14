@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、memmove 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 av_log、memmove、FUN_0013d4f8、abort、pair，使用字符串 "mmco:%d %d %d "，并访问全局量 DAT_0002afcc，按多分支选择处理路径。
 // 名称：FUN_0013e4c4
 // 地址：0x13e4c4
 // 组件：libavcodec.so.56.13.100

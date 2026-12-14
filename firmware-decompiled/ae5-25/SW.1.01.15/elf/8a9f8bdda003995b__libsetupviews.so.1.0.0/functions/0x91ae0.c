@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 at、QSharedPointer 的调用。
+// 功能：SetupRearFilter::exeFilter：取当前滤波配置，按滤波器标识（前/后/超低音）把类型、斜率、相位、增益等参数打包，调用 AudioControl::setFilter 分别应用通道 0/2/5（并额外应用 1/3）。
 // 名称：exeFilter
 // 地址：0x91ae0
 // 组件：libsetupviews.so.1.0.0

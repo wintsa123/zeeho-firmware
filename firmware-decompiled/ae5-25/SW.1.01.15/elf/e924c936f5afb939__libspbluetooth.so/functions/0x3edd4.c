@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor 的调用。
+// 功能：实现 btSrv_getLocalPin：查询、读取或获取所需数据；调用 spbt::BpBlueToothImpl::btSrv_getLocalPin、android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "[%s:%d] Invalid input parameter to be NULL! "，并访…
 // 名称：btSrv_getLocalPin
 // 地址：0x3edd4
 // 组件：libspbluetooth.so

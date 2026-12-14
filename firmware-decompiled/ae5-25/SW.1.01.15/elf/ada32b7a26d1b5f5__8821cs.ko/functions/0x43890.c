@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_ie、rtw_vht_use_default_setting 的调用。
+// 功能：实现 rtw_vht_ies_attach：处理相关业务逻辑；调用 rtw_get_ie、rtw_vht_use_default_setting、rtw_add_ext_cap_info、rtw_update_ext_cap_ie、rtw_build_vht_cap_ie，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_vht_ies_attach
 // 地址：0x43890
 // 组件：8821cs.ko

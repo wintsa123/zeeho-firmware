@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetPath_abi_cxx11_、string 的调用。
+// 功能：逐项比较两个 URI 的 scheme、authority、path 与 query 是否完全一致
 // 名称：CompareURIParts
 // 地址：0x324a9c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find、std::_Rb_tree_increment 的调用。
+// 功能：实现 detach：清理、释放相关资源或注销对象；调用 splus_detector::DeviceDetectorImpl::detach、find、std::_Rb_tree_increment、DeviceDetector::UsbDevice::UsbDevice、DeviceDetector::UsbInterface::UsbInterface，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：detach
 // 地址：0x13212
 // 组件：libdevice_detector_2_0.so.0.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 utf8_to_utf32 的调用。
+// 功能：UTF-8 的 char2uni 回调：utf8_to_utf32 解码一个字符，若失败或码点超过 0xFFFF，则输出 '?' 并返回 -EILSEQ，否则写回 16 位码点。
 // 名称：char2uni
 // 地址：0xc04de7c0
 // 组件：Linux

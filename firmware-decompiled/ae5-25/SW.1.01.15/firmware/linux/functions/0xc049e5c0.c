@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：初始化 poll_wqueues 结构：设置 poll_table 的 _qproc 为 __pollwait、将当前 task 记入 pt->_key、清零 error 与等待者链表，供 do_select/do_sys_poll 使用。
 // 名称：poll_initwait
 // 地址：0xc049e5c0
 // 组件：Linux

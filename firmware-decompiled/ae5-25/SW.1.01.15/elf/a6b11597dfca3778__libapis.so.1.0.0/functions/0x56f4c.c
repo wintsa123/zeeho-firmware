@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::createData、copy 的调用。
+// 功能：QMap<string,QList<WifiStaInfo>> 写时复制分离：新建 QMapData，深拷贝根节点并更新父指针，扣减旧引用计数并在归零时内联销毁旧子树与数据，最后更新 mostLeftNode。
 // 名称：detach_helper
 // 地址：0x56f4c
 // 组件：libapis.so.1.0.0

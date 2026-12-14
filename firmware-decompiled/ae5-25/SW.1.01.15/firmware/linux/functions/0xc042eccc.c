@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtobool 的调用。
+// 功能：设置布尔型模块参数：调用 kstrtobool 解析输入，把结果写入目标 int 并返回解析错误码。
 // 名称：param_set_bool
 // 地址：0xc042eccc
 // 组件：Linux

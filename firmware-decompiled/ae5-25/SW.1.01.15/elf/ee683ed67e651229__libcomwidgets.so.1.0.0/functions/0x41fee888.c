@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList 的调用。
+// 功能：QtPrivate::QMetaTypeFunctionHelper<QList<int>,true>::Delete：指针非空时先析构 QList<int> 再 operator_delete(...,4)。
 // 名称：Delete
 // 地址：0x41fee888
 // 组件：libcomwidgets.so.1.0.0

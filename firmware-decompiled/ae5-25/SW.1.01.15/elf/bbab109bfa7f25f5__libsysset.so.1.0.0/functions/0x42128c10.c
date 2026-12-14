@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、__aeabi_atexit 的调用。
+// 功能：libsysset 的大型静态初始化函数：构造并注册析构 ComStrIdConst/SetupStrIdConst 等 QString 常量，涵盖音量组与 audio.systemVolume/audio.systemMute、setup init/on/off/system、语言 en/zh/ja/cs/nl/fr/it/ko/pt/be/es/th/de、音频/界面/蓝牙/外设/视频制式与 BCMode 等字符串，并把语言常量引用共享给其它别名常量。
 // 名称：_INIT_1
 // 地址：0x42128c10
 // 组件：libsysset.so.1.0.0

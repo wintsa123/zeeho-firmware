@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConnectToHost 的调用。
+// 功能：SimpleUDP::ConnectToLocalHost：按地址族选择 ::1 或 127.0.0.1，调用 ConnectToHost 连接本机指定端口。
 // 名称：ConnectToLocalHost
 // 地址：0x33d328
 // 组件：libaws-cpp-sdk-core.so

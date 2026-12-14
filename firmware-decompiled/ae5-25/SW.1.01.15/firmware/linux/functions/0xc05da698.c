@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、usb_ep_free_request 的调用。
+// 功能：释放单个 gserial 请求：先 kfree 请求的数据缓冲，再调用 usb_ep_free_request 归还请求对象。
 // 名称：gs_free_req
 // 地址：0xc05da698
 // 组件：Linux

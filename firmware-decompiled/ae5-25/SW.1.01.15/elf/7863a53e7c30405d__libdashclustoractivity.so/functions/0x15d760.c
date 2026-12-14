@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DownloadUpgrade slot_showDownloadProgress 中可见请求重绘。
+// 功能：显示下载进度槽：记录日志并调用 showDownLoadProcess 更新下载进度显示，随后 QWidget::update。
 // 名称：slot_showDownloadProgress
 // 地址：0x15d760
 // 组件：libdashclustoractivity.so

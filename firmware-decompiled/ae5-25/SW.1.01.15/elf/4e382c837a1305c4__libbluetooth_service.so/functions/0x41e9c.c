@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、abort 的调用。
+// 功能：实现 BTRfcommCbk：中止执行流程或报告断言失败；调用 spbt::PreTreatmentEvent::BTRfcommCbk、__android_log_print、abort、operator_new、operator_new__，使用字符串 "PreTreatmentEvent"，并访问全局量 LAB_00041ed4，根据条件分支处理。
 // 名称：BTRfcommCbk
 // 地址：0x41e9c
 // 组件：libbluetooth_service.so

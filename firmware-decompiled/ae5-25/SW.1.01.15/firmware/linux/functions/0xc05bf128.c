@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的轮询路径（usb_hcd_poll_rh_status），调用 usb_hcd_giveback_urb、mod_timer。
+// 功能：轮询根 hub 状态：读取 RH 状态变化位、完成 root hub 状态 urb 并重新调度定时器。
 // 名称：usb_hcd_poll_rh_status
 // 地址：0xc05bf128
 // 组件：Linux

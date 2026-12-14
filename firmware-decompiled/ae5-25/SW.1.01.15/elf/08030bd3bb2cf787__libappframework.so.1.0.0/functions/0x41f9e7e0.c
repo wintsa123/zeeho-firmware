@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、node_copy 的调用。
+// 功能：QList<ActivityInfo_> 写时复制并插入 param_2 个空位：detach_grow 迁移数据并用 node_copy 处理前后段元素，旧数据引用归零时析构元素并释放，返回插入位置。
 // 名称：detach_helper_grow
 // 地址：0x41f9e7e0
 // 组件：libappframework.so.1.0.0

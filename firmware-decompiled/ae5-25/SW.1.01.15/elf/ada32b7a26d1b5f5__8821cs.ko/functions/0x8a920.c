@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mac_reg_dump 的调用。
+// 功能：实现 proc_get_mac_reg_dump：输出日志或调试信息；调用 mac_reg_dump，读写参数对象字段。
 // 名称：proc_get_mac_reg_dump
 // 地址：0x8a920
 // 组件：8821cs.ko

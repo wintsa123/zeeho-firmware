@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、HintPreloadData 的调用。
+// 功能：UDP 断连主体：清零远端地址/端口与连接状态并置 TCP_CLOSE，按地址族清理本地地址与 v6 映射地址，调用协议 unhash 回调，重置 cork 标志并释放缓存路由。
 // 名称：__udp_disconnect
 // 地址：0xc0672688
 // 组件：Linux

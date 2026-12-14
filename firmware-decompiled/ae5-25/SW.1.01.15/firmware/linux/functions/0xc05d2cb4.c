@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的保存路径（usb_udc_srp_store），调用 sysfs_streq。
+// 功能：UDC 的 srp sysfs 写处理：写入 1 时调用 gadget->ops 的 wakeup 回调触发 SRP 远程唤醒。
 // 名称：usb_udc_srp_store
 // 地址：0xc05d2cb4
 // 组件：Linux

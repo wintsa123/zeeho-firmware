@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：实现 pthread_barrier_wait：执行同步、等待或加解锁操作；调用 DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、FUN_420ffefc、FUN_420ffc30，使用字符串 "The futex facility returned an unexpected err…"，并访问全局量 LAB_420fbf2a，根据条件分支处理。
 // 名称：pthread_barrier_wait
 // 地址：0x420fbf04
 // 组件：libpthread-2.30.so

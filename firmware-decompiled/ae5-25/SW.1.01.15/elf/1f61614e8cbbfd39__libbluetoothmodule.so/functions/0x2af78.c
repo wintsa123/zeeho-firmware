@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMutex::QMutex、__aeabi_atexit 的调用。
+// 功能：静态初始化器：构造全局 QMutex 静态对象，注册进程退出时由其析构。
 // 名称：entry
 // 地址：0x2af78
 // 组件：libbluetoothmodule.so

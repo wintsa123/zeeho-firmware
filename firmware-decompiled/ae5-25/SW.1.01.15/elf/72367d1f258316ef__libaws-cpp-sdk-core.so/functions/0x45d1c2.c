@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_mutex_unlock 的调用。
+// 功能：释放单个主机解析器实例并递减共享解析器引用计数
 // 名称：FUN_0045d1c2
 // 地址：0x45d1c2
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、vmalloc 的调用。
+// 功能：读取文件 xattr 名称列表：size 非 0 时分配内核缓冲（超 64KB 截断），调用 inode 的 listxattr 处理函数取列表，把结果 arm_copy_to_user 给用户，超出缓冲时返回 -ERANGE，处理函数缺失返回 0
 // 名称：listxattr
 // 地址：0xc04a8f58
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AudioRingBuffer::getUsedSize、audioPrint 的调用。
+// 功能：实现 bytesUsed：处理相关业务逻辑；调用 ClientRecord::bytesUsed、AudioRingBuffer::getUsedSize、audioPrint，使用字符串 "<3>[%s %s %s %d] ERR:"，根据条件分支处理，读写参数对象字段。
 // 名称：bytesUsed
 // 地址：0x21f40
 // 组件：libasclient.so.2.14.4

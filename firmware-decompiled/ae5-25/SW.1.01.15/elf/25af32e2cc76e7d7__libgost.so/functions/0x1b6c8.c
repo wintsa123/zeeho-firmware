@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cryptopro_key_meshing、gostcrypt 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 cryptopro_key_meshing、gostcrypt，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001b6c8
 // 地址：0x1b6c8
 // 组件：libgost.so

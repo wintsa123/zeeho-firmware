@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined1 *)(param_2 + param_1) 分派处理分支。
+// 功能：解析三字母月份缩写：不区分大小写匹配 JAN..DEC，返回 0..11；长度不足 3 或无法匹配返回 -1。
 // 名称：FUN_0033edfc
 // 地址：0x33edfc
 // 组件：libaws-cpp-sdk-core.so

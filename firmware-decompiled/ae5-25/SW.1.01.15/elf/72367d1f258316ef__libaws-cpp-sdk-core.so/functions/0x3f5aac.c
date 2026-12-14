@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size 的调用。
+// 功能：计算 basic_string_view 的最大元素数量：转调 new_allocator<basic_string_view<char>>::max_size 返回上限。
 // 名称：FUN_003f5aac
 // 地址：0x3f5aac
 // 组件：libaws-cpp-sdk-core.so

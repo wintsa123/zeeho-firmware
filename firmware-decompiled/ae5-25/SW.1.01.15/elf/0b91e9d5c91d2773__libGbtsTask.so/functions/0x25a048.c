@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、dm_sm_get_device_link_key 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 CsrPmemAlloc、dm_sm_get_device_link_key、FUN_00259c6c、ap_is_log_enable、get_log_level，使用字符串 "goc setup voice setting"，并访问全局量 DAT_002fd634，按多分支选择处理路径。
 // 名称：FUN_0025a048
 // 地址：0x25a048
 // 组件：libGbtsTask.so

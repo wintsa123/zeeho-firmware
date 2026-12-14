@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cgroup_print_ss_mask 的调用。
+// 功能：读取 cgroup 的 subtree_control 掩码，并格式化为控制器名称列表输出。
 // 名称：cgroup_subtree_control_show
 // 地址：0xc0457310
 // 组件：Linux

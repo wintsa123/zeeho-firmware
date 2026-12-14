@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sectionResizeMode、QWidget::unsetCursor 的调用。
+// 功能：实现 mouseMoveEvent：复制、移动或整理数据；调用 QHeaderView::mouseMoveEvent、FUN_4187385a、FUN_4192c814、FUN_418739be、sectionResizeMode，操作全局量 LAB_4192cfae，按多分支选择处理路径，读写参数对象字段。
 // 名称：mouseMoveEvent
 // 地址：0x4192cdf8
 // 组件：libQt5Widgets.so.5.3.2

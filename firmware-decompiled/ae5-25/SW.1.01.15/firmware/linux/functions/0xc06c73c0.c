@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_policy_alloc、parse_ipsecrequests 的调用。
+// 功能：编译套接字的 IPsec 策略(setsockopt IP_XFRM_POLICY/IPV6_XFRM_POLICY)：按 socket 家族校验选项号与策略长度、类型、方向，xfrm_policy_alloc 分配策略并初始化选择子与动作，policy_type 为2时 parse_ipsecrequests 解析模板，复制 sec_ctx 扩展；成功返回策略指针并写 *dir，失败销毁策略返回NULL。
 // 名称：pfkey_compile_policy
 // 地址：0xc06c73c0
 // 组件：Linux

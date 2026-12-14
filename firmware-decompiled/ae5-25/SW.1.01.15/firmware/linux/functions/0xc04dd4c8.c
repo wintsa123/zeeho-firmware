@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：VFAT 大小写敏感 dentry 重验证：拒绝 LOOKUP_RCU；负 dentry 通过比较父 inode 与 i_pos 判断缓存是否仍有效。
 // 名称：vfat_revalidate
 // 地址：0xc04dd4c8
 // 组件：Linux

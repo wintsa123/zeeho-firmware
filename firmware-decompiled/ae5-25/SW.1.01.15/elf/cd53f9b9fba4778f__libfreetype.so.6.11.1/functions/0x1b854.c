@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ft_mem_realloc 的调用。
+// 功能：实现 FT_CMap_Done：处理相关业务逻辑；调用 ft_mem_realloc、FUN_0001af78，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FT_CMap_Done
 // 地址：0x1b854
 // 组件：libfreetype.so.6.11.1

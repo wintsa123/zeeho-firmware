@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::ios_base、std::ios::init 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 block、std::ios_base::ios_base、std::ios::init、std::locale::locale、FUN_00072250，使用字符串 "Check failed:"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00072600
 // 地址：0x72600
 // 组件：gocsdk

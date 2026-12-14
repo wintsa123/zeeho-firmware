@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 little_endian_read_16、btMalloc 的调用。
+// 功能：解析 SDP 属性回调：识别属性 0x0d 下 UUID 0x001b/0x0311 并分别上报封面艺术通道 PSM 或 AVCP 功能指示事件。
 // 名称：FUN_00063cd8
 // 地址：0x63cd8
 // 组件：libbt-ipc.so

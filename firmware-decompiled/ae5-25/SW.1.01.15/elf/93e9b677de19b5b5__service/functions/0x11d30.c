@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、android::Parcel::readString16 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::Parcel::Parcel、android::Parcel::readString16、android::Parcel::~Parcel、android::String16::String16，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_00011d30
 // 地址：0x11d30
 // 组件：service

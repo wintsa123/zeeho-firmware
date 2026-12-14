@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB84、SBORROW4 的调用。
+// 功能：实现 nexttowardl：处理相关业务逻辑；调用 SBORROW4、coprocessor_movefromRt，操作全局量 LAB_41f271fe、LAB_41f271d6，根据条件分支处理，返回处理结果。
 // 名称：nexttowardl
 // 地址：0x41f270e0
 // 组件：libm-2.30.so

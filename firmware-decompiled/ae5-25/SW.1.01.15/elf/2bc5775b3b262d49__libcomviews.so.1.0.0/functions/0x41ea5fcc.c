@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：构建列表视图界面：遮罩背景 + QListView（禁用焦点与编辑）+ 上下弹簧，并设置窗口标题 "Form"。
 // 名称：setupUi
 // 地址：0x41ea5fcc
 // 组件：libcomviews.so.1.0.0

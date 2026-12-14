@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __log_print、UpgradeHostIFClientSendData 的调用。
+// 功能：实现 UpgradeHostIFDataSendData：设置、写入或发送数据；调用 malloc、memset、__log_print、UpgradeHostIFClientSendData、free，使用字符串 "UpgradeHostIFDataSendData remain:%d"，并访问全局量 DAT_00012e46，根据条件分支处理。
 // 名称：UpgradeHostIFDataSendData
 // 地址：0x123fc
 // 组件：libgocdfu.so

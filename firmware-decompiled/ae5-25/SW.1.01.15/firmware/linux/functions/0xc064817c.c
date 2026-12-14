@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netlink_unicast、netlink_broadcast 的调用。
+// 功能：发送 netlink 通知：指定目标 pid 时先 netlink_unicast，否则 netlink_broadcast 广播；按 report 标志决定单播失败后是否继续广播并返回错误码。
 // 名称：nlmsg_notify
 // 地址：0xc064817c
 // 组件：Linux

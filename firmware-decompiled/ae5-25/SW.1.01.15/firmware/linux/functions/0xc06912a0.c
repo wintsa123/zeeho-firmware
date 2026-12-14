@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、km_state_notify 的调用。
+// 功能：重放事件通知：比较升级前后的序号/计数，达到阈值时调用 km_state_notify 并重设定时器。
 // 名称：xfrm_replay_notify
 // 地址：0xc06912a0
 // 组件：Linux

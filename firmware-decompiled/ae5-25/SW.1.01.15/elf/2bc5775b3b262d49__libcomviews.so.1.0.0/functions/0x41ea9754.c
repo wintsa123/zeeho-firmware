@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRinput_free 的调用。
+// 功能：释放结构化输入容器：释放各段 QRinput 与链表节点。
 // 名称：QRinput_Struct_free
 // 地址：0x41ea9754
 // 组件：libcomviews.so.1.0.0

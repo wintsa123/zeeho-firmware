@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、sscanf 的调用。
+// 功能：sysfs 的 scaling_governor 写接口：解析 governor 名称并转换参数，调用 cpufreq_parse_governor 与 cpufreq_set_policy 更新调速器。
 // 名称：store_scaling_governor
 // 地址：0xc05f2310
 // 组件：Linux

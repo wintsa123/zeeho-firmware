@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_unique 的调用。
+// 功能：判断 shared_ptr 是否独占：比较内部计数块 use_count 是否为 1。
 // 名称：unique
 // 地址：0x3fc006
 // 组件：libaws-cpp-sdk-core.so

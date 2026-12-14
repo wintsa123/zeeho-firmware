@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getaddrinfo、memcpy 的调用。
+// 功能：调用 getaddrinfo 以数字主机/服务方式（SOCK_DGRAM）解析地址，成功则复制首条 sockaddr 到输出、回填长度与地址族并 freeaddrinfo。
 // 名称：FUN_0033cb48
 // 地址：0x33cb48
 // 组件：libaws-cpp-sdk-core.so

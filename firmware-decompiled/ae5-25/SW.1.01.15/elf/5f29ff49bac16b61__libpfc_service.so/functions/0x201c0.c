@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 system、__android_log_print 的调用。
+// 功能：实现 NET_Stop_iperf：清理、释放相关资源或注销对象；调用 spplfctrl::PlatformControl::NET_Stop_iperf、system、__android_log_print，使用字符串 "echo o > /sys/devices/platform/sp-udc.1/full_…"，返回处理结果。
 // 名称：NET_Stop_iperf
 // 地址：0x201c0
 // 组件：libpfc_service.so

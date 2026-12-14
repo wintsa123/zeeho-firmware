@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 slab_is_available、warn_slowpath_null 的调用。
+// 功能：启动内存无 panic 分配入口：slab 可用时按 GFP 标志调用 __kmalloc，否则用 __alloc_memory_core_early 从 memblock 分配指定对齐与范围的连续区，并对非预期路径发出告警。
 // 名称：___alloc_bootmem_nopanic.constprop.0
 // 地址：0xc07e6144
 // 组件：Linux

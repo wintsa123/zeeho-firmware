@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_bin2bn、BN_is_zero 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 BN_bin2bn、BN_is_zero、BN_is_one、BN_cmp、BN_CTX_new，操作全局量 LAB_000b0cb0，根据条件分支处理。
 // 名称：FUN_000b0c86
 // 地址：0xb0c86
 // 组件：wpa_supplicant

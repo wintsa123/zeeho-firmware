@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、put_pid 的调用。
+// 功能：释放 POSIX timer：从 idr 删除、释放 sigqueue、put_pid 并通过 RCU 回收结构
 // 名称：release_posix_timer
 // 地址：0xc044627c
 // 组件：Linux

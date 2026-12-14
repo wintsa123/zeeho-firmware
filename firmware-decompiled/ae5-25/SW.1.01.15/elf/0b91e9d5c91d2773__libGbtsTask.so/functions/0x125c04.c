@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrEq、__android_log_print 的调用。
+// 功能：实现 hfp_cancel_report_as_acl_disconnected：处理相关业务逻辑；调用 CsrBtBdAddrEq、ap_is_log_enable、get_log_level、__android_log_print、CsrSchedTimerCancel，使用字符串 "@@ %s"，并访问全局量 DAT_0047da50，根据条件分支处理。
 // 名称：hfp_cancel_report_as_acl_disconnected
 // 地址：0x125c04
 // 组件：libGbtsTask.so

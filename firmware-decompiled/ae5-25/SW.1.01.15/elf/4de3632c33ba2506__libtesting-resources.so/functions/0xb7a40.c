@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：另一参数化测试注册辅助：解析钩子、拷贝参数化名与代码位置并注册生成的 TestInfo。
 // 名称：FUN_000b7a40
 // 地址：0xb7a40
 // 组件：libtesting-resources.so

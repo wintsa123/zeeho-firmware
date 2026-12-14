@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的获取路径（yaffs_get_link），调用 yaffs_gross_lock、yaffs_get_symlink_alias、yaffs_gross_unlock。
+// 功能：读取符号链接 inode 目标：持全局锁调用 yaffs_get_symlink_alias 取得路径字符串，存入 delayed_call 的指针与释放回调 (0xc04aa6e9)，无 inode 返回 -ENOENT。
 // 名称：yaffs_get_link
 // 地址：0xc04efda0
 // 组件：Linux

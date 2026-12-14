@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _bip_ccmp_protect、printk 的调用。
+// 功能：实现 rtw_calculate_bip_mic：处理相关业务逻辑；调用 _bip_ccmp_protect、printk、_bip_gcmp_protect，使用字符串 "%s%sRTW: ERROR %s : _bip_ccmp_protect(128) fa…"，根据条件分支处理。
 // 名称：rtw_calculate_bip_mic
 // 地址：0x164cc
 // 组件：8821cs.ko

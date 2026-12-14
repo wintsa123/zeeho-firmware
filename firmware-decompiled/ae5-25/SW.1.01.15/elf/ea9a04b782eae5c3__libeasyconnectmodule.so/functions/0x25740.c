@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、EasyConnectModuleImpl::EasyConnectModuleImpl 的调用。
+// 功能：EasyConnectPlugin::startup：从插件取 this+0x10 的 EasyConnectModule（为空返回 -1），按与 initial 相同流程创建并托管 EasyConnectModuleImpl、连接信号槽并调用 startup。
 // 名称：startup
 // 地址：0x25740
 // 组件：libeasyconnectmodule.so

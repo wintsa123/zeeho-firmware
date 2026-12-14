@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 module_put、printk 的调用。
+// 功能：释放 socket：调用 ops->release，清空 ops 并释放模块引用；递减 sock_inuse，若未关联文件则 iput 对应 inode。
 // 名称：sock_release
 // 地址：0xc0616724
 // 组件：Linux

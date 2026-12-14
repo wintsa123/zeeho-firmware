@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QHeaderView::setSectionResizeMode。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4192ad86、FUN_4192b6e2。
 // 名称：FUN_4192bc52
 // 地址：0x4192bc52
 // 组件：libQt5Widgets.so.5.3.2

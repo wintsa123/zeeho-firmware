@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的移除路径（i2c_device_remove），调用 dev_pm_domain_detach、dev_pm_clear_wake_irq。
+// 功能：I2C 设备移除回调：若 device 为 i2c_client 且绑定驱动实现 remove 回调则调用，随后解除电源域、清除唤醒 IRQ 配置并清理相关标志位。
 // 名称：i2c_device_remove
 // 地址：0xc05eb6a0
 // 组件：Linux

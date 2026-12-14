@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、FUN_000a8b30、LZCOUNT、FUN_00045394、SBORROW4，操作全局量 LAB_0004605c、LAB_0004726c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000458ec
 // 地址：0x458ec
 // 组件：libfdk-aac.so.2.0.1

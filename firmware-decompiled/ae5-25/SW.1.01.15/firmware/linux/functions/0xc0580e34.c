@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IPC_FunctionCall、printk 的调用。
+// 功能：通过 IPC 向显示协处理器请求 UI 分辨率表。
 // 名称：_Get_UI_Res
 // 地址：0xc0580e34
 // 组件：Linux

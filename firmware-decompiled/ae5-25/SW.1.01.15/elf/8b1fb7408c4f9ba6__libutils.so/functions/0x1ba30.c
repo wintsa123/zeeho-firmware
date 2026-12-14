@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vasprintf、__android_log_print 的调用。
+// 功能：实现 printFormatLine：转换、编码或序列化数据；调用 android::Printer::printFormatLine、vasprintf、__android_log_print、free，使用字符串 "Printer"，根据条件分支处理，返回处理结果。
 // 名称：printFormatLine
 // 地址：0x1ba30
 // 组件：libutils.so

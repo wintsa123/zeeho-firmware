@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mutex_lock 的调用。
+// 功能：后台日志线程主循环：加锁获取队列长度并交换出待写日志行，解锁后逐行调用 writer vtable 写入并销毁字符串；收到关闭标志且队列空时退出
 // 名称：FUN_00577f14
 // 地址：0x577f14
 // 组件：libaws-cpp-sdk-core.so

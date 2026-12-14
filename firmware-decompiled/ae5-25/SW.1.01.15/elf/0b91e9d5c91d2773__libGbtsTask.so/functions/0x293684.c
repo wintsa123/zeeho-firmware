@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ble_config_read、strtol 的调用。
+// 功能：实现 ble_config_read_int：查询、读取或获取所需数据；调用 ble_config_read、strtol、__stack_chk_fail，根据条件分支处理。
 // 名称：ble_config_read_int
 // 地址：0x293684
 // 组件：libGbtsTask.so

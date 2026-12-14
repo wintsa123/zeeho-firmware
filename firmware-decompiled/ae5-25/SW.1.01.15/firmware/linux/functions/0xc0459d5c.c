@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：建立并初始化 cgroup 根：分配 root ID、初始化 percpu_ref 与默认 css_set 链接、创建 kernfs 根目录、绑定子系统并激活根 cgroup。
 // 名称：cgroup_setup_root
 // 地址：0xc0459d5c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：把 cputime 计入 cpuacct 的指定统计字段（如 user/system），更新 percpu 计数值。
 // 名称：cpuacct_account_field
 // 地址：0xc043a91c
 // 组件：Linux

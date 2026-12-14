@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Printer::Printer、Printer::PrintFieldValueToString 的调用。
+// 功能：实现 PrintFieldValueToString：输出日志或调试信息；调用 google::protobuf::TextFormat::PrintFieldValueToString、Printer::Printer、Printer::PrintFieldValueToString、Printer::~Printer，返回处理结果。
 // 名称：PrintFieldValueToString
 // 地址：0x8dfa8
 // 组件：libprotobuf.so.8.0.0

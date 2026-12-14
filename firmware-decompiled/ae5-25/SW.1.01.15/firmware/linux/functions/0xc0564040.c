@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：比较 serial_struct 与 uart_port 的类型/基址等字段，判断是否匹配目标串口。
 // 名称：serial_match_port
 // 地址：0xc0564040
 // 组件：Linux

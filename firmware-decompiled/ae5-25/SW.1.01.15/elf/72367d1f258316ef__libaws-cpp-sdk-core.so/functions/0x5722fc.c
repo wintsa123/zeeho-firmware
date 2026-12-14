@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_last_error 的调用。
+// 功能：XML 数组列表尾插：校验列表与元素指针，按当前长度写入新元素，错误码 10 且容量未扩时改报 27
 // 名称：FUN_005722fc
 // 地址：0x5722fc
 // 组件：libaws-cpp-sdk-core.so

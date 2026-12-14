@@ -1,4 +1,4 @@
-// 功能：功能未能确认；CallInfo ReInit 中可见启动定时器。
+// 功能：CallInfo::ReInit：蓝牙电话状态 <2 直接返回；否则清空通话历史、设 this+0xcc=0x14a 并启动 this+0xc4 定时器，随后条件满足时记录地址 HEX 并再次下发 app_btphone_historydown。
 // 名称：ReInit
 // 地址：0x124584
 // 组件：libdashclustoractivity.so

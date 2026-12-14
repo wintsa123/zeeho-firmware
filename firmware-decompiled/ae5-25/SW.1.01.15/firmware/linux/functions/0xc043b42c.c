@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：带超时获取 rt_mutex：调用 rt_mutex_slowlock 处理加锁，并把超时参数传给慢路径。
 // 名称：rt_mutex_timed_lock
 // 地址：0xc043b42c
 // 组件：Linux

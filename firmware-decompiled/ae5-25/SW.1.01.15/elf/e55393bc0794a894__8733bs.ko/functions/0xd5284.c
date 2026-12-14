@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 0x2c。
+// 功能：实现 phydm_rate_2_rate_digit：处理相关业务逻辑；根据条件分支处理，返回处理结果。
 // 名称：phydm_rate_2_rate_digit
 // 地址：0xd5284
 // 组件：8733bs.ko

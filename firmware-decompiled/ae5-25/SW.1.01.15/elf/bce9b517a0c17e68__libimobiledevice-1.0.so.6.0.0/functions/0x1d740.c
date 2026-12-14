@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 功能：实现 mobile_image_mounter_hangup：处理相关业务逻辑；调用 pthread_mutex_lock、plist_new_dict、plist_new_string、plist_dict_set_item、property_list_service_send_xml_plist，使用字符串 "Hangup"，根据条件分支处理，读写参数对象字段。
 // 名称：mobile_image_mounter_hangup
 // 地址：0x1d740
 // 组件：libimobiledevice-1.0.so.6.0.0

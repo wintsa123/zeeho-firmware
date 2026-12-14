@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：OTAControl::demo_ota_recv_handler()：OTA 消息回调，收到类型 0 且带 task 时初始化 aiot_download 句柄、配置 TLS 与回调、分配进度/大小计数；依据 task_desc 的 file_name 生成 /media/flash/userdata/ 下文件路径（缺省 update.zip），并解析 extra 数据后调用 emitUpdateInfo 上报固件版本信息。
 // 名称：demo_ota_recv_handler
 // 地址：0x34668
 // 组件：libapis.so.1.0.0

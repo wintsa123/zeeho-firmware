@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_priority_queue_is_valid、aws_fatal_assert 的调用。
+// 功能：向优先队列压入元素并可输出节点：先追加到容器尾部，按需懒创建 backpointers 列表并记录节点指针/index，随后上浮；失败回滚容器尾项并返回 -1
 // 名称：aws_priority_queue_push_ref
 // 地址：0x57a020
 // 组件：libaws-cpp-sdk-core.so

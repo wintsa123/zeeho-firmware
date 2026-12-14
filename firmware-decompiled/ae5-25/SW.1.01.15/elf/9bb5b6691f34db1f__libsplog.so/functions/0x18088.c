@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、pthread_cancel 的调用。
+// 功能：实现 serviceStop：清理、释放相关资源或注销对象；调用 splog::LogService::serviceStop、__android_log_print、pthread_cancel、pthread_join、sem_post，使用字符串 "Thread stopped "，并访问全局量 DAT_0001bc28，根据条件分支处理。
 // 名称：serviceStop
 // 地址：0x18088
 // 组件：libsplog.so

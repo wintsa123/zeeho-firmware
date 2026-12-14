@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::function::operator_cast_to_bool、aws_fatal_assert 的调用。
+// 功能：创建 HTTP 客户端连接：校验 setup/shutdown 回调与代理/TLS 配置，填写 aws_http_client_connection_options 并调用 aws_http_connection_new_http_client_connection，保存回调数据供后续事件使用。
 // 名称：CreateConnection
 // 地址：0x3f6152
 // 组件：libaws-cpp-sdk-core.so

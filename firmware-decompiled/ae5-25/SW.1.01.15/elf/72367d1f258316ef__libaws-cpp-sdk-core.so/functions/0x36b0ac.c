@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：从 unique_ptr 元组中读取第 0 个元素（JsonView* 裸指针）的引用；const 重载返回只读引用。（参数：std::_Tuple_impl<0u, Aws::Utils::Json::JsonView*, Aws::ArrayDeleter<Aws::Utils::Json::JsonView> > const&）
 // 名称：__get_helper<0u,Aws::Utils::Json::JsonView*,Aws::ArrayDeleter<Aws::Utils::Json::JsonView>>
 // 地址：0x36b0ac
 // 组件：libaws-cpp-sdk-core.so

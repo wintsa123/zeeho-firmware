@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：map<string, DocumentView>::emplace(pair)：以转发参数调用底层红黑树的唯一插入路径，返回插入结果迭代器及是否新建的标志。
 // 名称：emplace<std::pair<std::__cxx11::string,Aws::Utils::DocumentView>>
 // 地址：0x348064
 // 组件：libaws-cpp-sdk-core.so

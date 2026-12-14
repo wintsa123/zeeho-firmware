@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write_killable、mprotect_fixup 的调用。
+// 功能：为 exec 设置新的参数栈：搬迁参数字符串页到新 mm，调整栈顶/vma 边界与 bprm 指针，必要时复制页并释放旧页
 // 名称：setup_arg_pages
 // 地址：0xc0495e54
 // 组件：Linux

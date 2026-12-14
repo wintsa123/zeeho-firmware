@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、up_read 的调用。
+// 功能：crypto_spawn_alg：读锁下取 spawn->alg（+8），为空返回 -EAGAIN；调用 crypto_mod_get 取引用，若失败或算法已标记 DEAD 则置 CRYPTO_ALG_DEAD 标志并返回 -EAGAIN，否则释放锁返回算法。
 // 名称：crypto_spawn_alg
 // 地址：0xc0505c80
 // 组件：Linux

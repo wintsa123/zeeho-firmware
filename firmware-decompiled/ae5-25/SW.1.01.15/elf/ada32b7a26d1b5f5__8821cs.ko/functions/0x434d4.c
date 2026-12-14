@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_vht_use_default_setting、rtw_get_ie 的调用。
+// 功能：实现 rtw_restructure_vht_ie：处理相关业务逻辑；调用 rtw_vht_use_default_setting、rtw_get_ie、rtw_build_vht_cap_ie、rtw_set_ie、hal_largest_bw，使用字符串 "../sdk/wifi/drivers/rtl8821cs/core/rtw_vht.c"，并访问全局量 LAB_00043504，根据条件分支处理。
 // 名称：rtw_restructure_vht_ie
 // 地址：0x434d4
 // 组件：8821cs.ko

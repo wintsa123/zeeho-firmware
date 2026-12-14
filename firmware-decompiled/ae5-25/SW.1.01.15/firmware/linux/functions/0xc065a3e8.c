@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mod_timer_pending、mod_timer 的调用。
+// 功能：为 TIME_WAIT 套接字设置超时定时：按超时值和复用标志把定时器挂到待处理列表或修改已有定时器。
 // 名称：__inet_twsk_schedule
 // 地址：0xc065a3e8
 // 组件：Linux

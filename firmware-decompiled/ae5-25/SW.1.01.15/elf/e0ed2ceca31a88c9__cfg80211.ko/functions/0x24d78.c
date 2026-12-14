@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、software_udf 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 nla_parse、FUN_00024968、software_udf、wiphy_idx_to_wiphy，操作全局量 DAT_000353cc、DAT_000353fc，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00024d78
 // 地址：0x24d78
 // 组件：cfg80211.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qUnregisterResourceData 的调用。
+// 功能：qCleanupResources_ae4i：Qt 静态资源清理函数（ae4i 资源），调用 qUnregisterResourceData(1,"","","") 并返回 1。
 // 名称：qCleanupResources_ae4i
 // 地址：0x17c388
 // 组件：libdashclustoractivity.so

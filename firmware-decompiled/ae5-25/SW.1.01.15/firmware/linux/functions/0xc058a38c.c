@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __msecs_to_jiffies、round_jiffies 的调用。
+// 功能：计算 autosuspend 到期 jiffies：按 delay 与 last_busy 计算，delay 超过 999ms 时用 round_jiffies 对齐，已过期或无效返回 0。
 // 名称：pm_runtime_autosuspend_expiration.part.0
 // 地址：0xc058a38c
 // 组件：Linux

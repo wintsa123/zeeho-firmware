@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::endsWith、QFileInfo::QFileInfo 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::endsWith、FUN_415ca486、QFileInfo::QFileInfo、QFileInfo::fileName、FUN_414d7bdc，使用字符串 "inode/directory"，根据条件分支处理，返回处理结果。
 // 名称：FUN_415ca7e0
 // 地址：0x415ca7e0
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpufreq_table_validate_and_show、printk 的调用。
+// 功能：cpufreq 驱动通用初始化：校验并展示频率表，成功时设置当前频率并标记 policy 的初始化状态，失败打印错误。
 // 名称：cpufreq_generic_init
 // 地址：0xc05f0794
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_is_valid 的调用。
+// 功能：复制初始化字节缓冲区：校验源缓冲区，源数据为空时初始化空缓冲区，否则按容量申请内存并复制数据及长度容量信息。
 // 名称：aws_byte_buf_init_copy
 // 地址：0x55b7ac
 // 组件：libaws-cpp-sdk-core.so

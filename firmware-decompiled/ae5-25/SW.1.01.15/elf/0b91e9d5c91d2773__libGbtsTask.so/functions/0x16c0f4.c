@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtAvrcpUtilGetConnFromL2caCid、CsrBtAvrcpUtilPendingDataSend 的调用。
+// 功能：实现 CsrBtAvrcpCmL2caDataCfmHandler：处理相关业务逻辑；调用 CsrBtAvrcpUtilGetConnFromL2caCid、CsrBtAvrcpUtilPendingDataSend、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvrcpCmL2caDataCfmHandler
 // 地址：0x16c0f4
 // 组件：libGbtsTask.so

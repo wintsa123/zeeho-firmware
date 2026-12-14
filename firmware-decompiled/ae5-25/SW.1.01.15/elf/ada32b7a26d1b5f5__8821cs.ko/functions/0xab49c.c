@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ex_halbtc8821c2ant_init_coex_dm、ex_halbtc8821c1ant_init_coex_dm 的调用。
+// 功能：实现 EXhalbtcoutsrc_init_coex_dm：初始化、分配或创建对象并建立所需关联；调用 FUN_000a8fe0、ex_halbtc8821c2ant_init_coex_dm、ex_halbtc8821c1ant_init_coex_dm，根据条件分支处理，读写参数对象字段。
 // 名称：EXhalbtcoutsrc_init_coex_dm
 // 地址：0xab49c
 // 组件：8821cs.ko

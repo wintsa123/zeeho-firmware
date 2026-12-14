@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImageIOHandler::QImageIOHandler、QImage::QImage 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QImageIOHandler::QImageIOHandler、QImage::QImage、operator_new、FUN_000119d8，操作全局量 PTR_FUN_00012288_1_00023e30，读写参数对象字段，返回处理结果。
 // 名称：FUN_00011cc4
 // 地址：0x11cc4
 // 组件：libqgif.so

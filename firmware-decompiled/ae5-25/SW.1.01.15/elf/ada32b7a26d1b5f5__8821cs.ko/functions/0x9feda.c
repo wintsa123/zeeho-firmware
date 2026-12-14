@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetU1ByteIntegerFromStringInDecimal、GetS1ByteIntegerFromStringInDecimal 的调用。
+// 功能：实现 phy_set_tx_power_limit：设置、写入或发送数据；调用 FUN_0009b0d8、GetU1ByteIntegerFromStringInDecimal、GetS1ByteIntegerFromStringInDecimal、printk、strncmp，使用字符串 "%s%sRTW: Illegal index of power limit table […"，根据条件分支处理。
 // 名称：phy_set_tx_power_limit
 // 地址：0x9feda
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、seq_printf 的调用。
+// 功能：输出已注册块设备 major 列表（/proc/devices 块设备部分）：加锁遍历 major_names 并用 seq_printf "%3d %s" 输出。
 // 名称：blkdev_show
 // 地址：0xc0524dd0
 // 组件：Linux

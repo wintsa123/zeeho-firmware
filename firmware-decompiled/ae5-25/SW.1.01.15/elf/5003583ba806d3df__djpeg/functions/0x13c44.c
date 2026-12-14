@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jpeg_calc_output_dimensions 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 jpeg_calc_output_dimensions，操作全局量 DAT_0001377d、LAB_00013d10，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00013c44
 // 地址：0x13c44
 // 组件：djpeg

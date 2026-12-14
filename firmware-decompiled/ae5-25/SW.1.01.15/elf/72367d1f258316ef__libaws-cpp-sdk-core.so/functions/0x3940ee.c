@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0x194。
+// 功能：根据无响应体错误的状态码推断 CoreErrors 枚举：404→16（NOT_FOUND），401/403→15（ACCESS_DENIED），其余→100。
 // 名称：GuessBodylessErrorType
 // 地址：0x3940ee
 // 组件：libaws-cpp-sdk-core.so

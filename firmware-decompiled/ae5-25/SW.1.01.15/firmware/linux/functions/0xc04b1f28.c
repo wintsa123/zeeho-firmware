@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pagecache_get_page、unlock_page 的调用。
+// 功能：无 buffer_head 模式截断页尾：页无私有 buffer 时直接清零块内超出新 EOF 的部分并 set_page_dirty，否则回退 block_truncate_page 处理
 // 名称：nobh_truncate_page
 // 地址：0xc04b1f28
 // 组件：Linux

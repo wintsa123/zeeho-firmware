@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _nf_register_hook、_nf_unregister_hook 的调用。
+// 功能：批量注册旧式钩子数组：顺序调用 _nf_register_hook，失败时逆序回滚已注册项并返回错误码。
 // 名称：_nf_register_hooks
 // 地址：0xc0649dd0
 // 组件：Linux

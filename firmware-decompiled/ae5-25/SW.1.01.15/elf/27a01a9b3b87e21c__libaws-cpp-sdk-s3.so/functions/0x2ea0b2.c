@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_move_if_noexcept_a<std::shared_ptr<Aws::Client::AWSAuthSigner>*,std::shared_ptr<A…：复制、移动或整理数据；调用 std::allocator<std::shared_ptr<Aws::Client::AWSAuthSigner> > >、std::allocator<std::shared_ptr<Aws::Client::AWSAuthSigner>>>、std::move_iterato…
 // 名称：__uninitialized_move_if_noexcept_a<std::shared_ptr<Aws::Client::AWSAuthSigner>*,std::shared_ptr<Aws::Client::AWSAuthSigner>*,std::allocator<std::shared_ptr<Aws::Client::AWSAuthSigner>>>
 // 地址：0x2ea0b2
 // 组件：libaws-cpp-sdk-s3.so

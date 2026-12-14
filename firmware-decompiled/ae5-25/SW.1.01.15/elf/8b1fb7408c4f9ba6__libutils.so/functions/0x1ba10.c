@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 printLine：输出日志或调试信息；调用 android::PrefixPrinter::printLine，操作全局量 DAT_000205c4，返回处理结果。
 // 名称：printLine
 // 地址：0x1ba10
 // 组件：libutils.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_get_uname、mutex_lock 的调用。
+// 功能：处理 clocksource sysfs 的 unbind 写操作：解析用户输入的名称，在 mutex 下查找对应 clocksource 并调用 clocksource_unbind。
 // 名称：sysfs_unbind_clocksource
 // 地址：0xc044c42c
 // 组件：Linux

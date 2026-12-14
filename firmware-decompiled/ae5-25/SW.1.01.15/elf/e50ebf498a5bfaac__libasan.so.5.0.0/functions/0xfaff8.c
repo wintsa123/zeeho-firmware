@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_cplus_demangle_type 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000fba68、FUN_000fb0b4、FUN_000faa34、__asan_cplus_demangle_type，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_000faff8
 // 地址：0xfaff8
 // 组件：libasan.so.5.0.0

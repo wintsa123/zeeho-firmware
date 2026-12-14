@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 2 处的操作。
+// 功能：实现 nl_addr_fill_sockaddr：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xfffffff9，返回处理结果。
 // 名称：nl_addr_fill_sockaddr
 // 地址：0x16ac0
 // 组件：libnl-3.so.200.26.0

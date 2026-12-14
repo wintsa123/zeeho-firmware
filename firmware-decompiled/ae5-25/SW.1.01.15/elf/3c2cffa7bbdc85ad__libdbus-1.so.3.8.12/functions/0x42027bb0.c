@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 0。
+// 功能：实现 dbus_internal_do_not_use_create_uuid：初始化、分配或创建对象并建立所需关联；调用 FUN_4202c17c、FUN_42027ad8，根据条件分支处理，返回处理结果。
 // 名称：dbus_internal_do_not_use_create_uuid
 // 地址：0x42027bb0
 // 组件：libdbus-1.so.3.8.12

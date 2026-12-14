@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_from_empty_array、aws_device_random_buffer 的调用。
+// 功能：初始化随机 UUID：把 param_1 处 16 字节空缓冲交给 aws_device_random_buffer 填充，返回随机源调用结果
 // 名称：aws_uuid_init
 // 地址：0x571b7a
 // 组件：libaws-cpp-sdk-core.so

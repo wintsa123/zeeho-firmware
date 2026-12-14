@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_get_builtin_optmap、mnt_optstr_apply_flags 的调用。
+// 功能：实现 mnt_context_set_mflags：设置、写入或发送数据；调用 mnt_get_builtin_optmap、mnt_optstr_apply_flags，根据条件分支处理，读写参数对象字段。
 // 名称：mnt_context_set_mflags
 // 地址：0x26ddc
 // 组件：libmount.so.1.1.0

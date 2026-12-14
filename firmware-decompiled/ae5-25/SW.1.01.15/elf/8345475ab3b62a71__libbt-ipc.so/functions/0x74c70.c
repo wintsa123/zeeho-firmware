@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取特征描述符的包装：从描述符结构偏移 +2 取值句柄，转调按句柄读取接口。
 // 名称：gatt_client_read_characteristic_descriptor
 // 地址：0x74c70
 // 组件：libbt-ipc.so

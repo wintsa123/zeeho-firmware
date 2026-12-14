@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lookup_user_key、capable 的调用。
+// 功能：KEYCTL_INVALIDATE 实现：先按搜索权限查找密钥，无权限时若具备 CAP_SYS_ADMIN 则降级查找；检查 key 状态标志，失效中/已吊销则返回错误，否则调用 key_invalidate 立即失效。
 // 名称：keyctl_invalidate_key
 // 地址：0xc050151c
 // 组件：Linux

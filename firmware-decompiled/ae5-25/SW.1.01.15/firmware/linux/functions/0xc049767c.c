@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、fasync_helper 的调用。
+// 功能：管道异步通知处理：在 pipe->mutex 保护下按 FMODE_WRITE/FMODE_READ 分别对读写等待队列调用 fasync_helper，注册或注销 SIGIO 异步通知，失败时回滚另一方向的注册。
 // 名称：pipe_fasync
 // 地址：0xc049767c
 // 组件：Linux

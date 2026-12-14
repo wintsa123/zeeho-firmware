@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::ProcessState::self、android::ProcessState::startThreadPool 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_000145a8、android::ProcessState::self、android::ProcessState::startThreadPool、sp、android::IPCThreadState::self，使用字符串 "ServerPort"，并访问全局量 DAT_0002860d，返回处理结果。
 // 名称：FUN_000214a0
 // 地址：0x214a0
 // 组件：resourcemanager

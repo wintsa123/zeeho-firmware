@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_cb_clone、nl_cb_set 的调用。
+// 功能：实现 nl_pickup_keep_syserr：处理相关业务逻辑；调用 nl_cb_clone、nl_cb_set、nl_cb_err、nl_recvmsgs、nl_cb_put，操作全局量 LAB_0001c780_1，根据条件分支处理，读写参数对象字段。
 // 名称：nl_pickup_keep_syserr
 // 地址：0x1d640
 // 组件：libnl-3.so.200.26.0

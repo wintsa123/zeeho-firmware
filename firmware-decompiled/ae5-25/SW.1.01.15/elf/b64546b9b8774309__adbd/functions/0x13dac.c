@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、fwrite 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strcmp、fwrite、fflush、write、__errno_location，使用字符串 "kill"，并访问全局量 DAT_000ad668，根据条件分支处理。
 // 名称：FUN_00013dac
 // 地址：0x13dac
 // 组件：adbd

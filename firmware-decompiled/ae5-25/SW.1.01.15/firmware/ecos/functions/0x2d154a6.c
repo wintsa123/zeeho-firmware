@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d27902、FUN_ram_02e656f4。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_ram_02d27902、FUN_ram_02e656f4、FUN_ram_02d1da58、FUN_ram_02e2764c、FUN_ram_02e35c02，使用字符串 "Reverse Control Driver"，并访问全局量 LAB_ram_02d28a7a，根据条件分支处理。
 // 名称：FUN_ram_02d154a6
 // 地址：0x2d154a6
 // 组件：eCos

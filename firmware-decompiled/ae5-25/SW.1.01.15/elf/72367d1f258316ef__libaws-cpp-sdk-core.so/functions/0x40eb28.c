@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_buf、aws_byte_buf_append_dynamic 的调用。
+// 功能：把签名状态中第二段规范化缓冲内容追加到规范化请求主缓冲，返回追加结果。
 // 名称：FUN_0040eb28
 // 地址：0x40eb28
 // 组件：libaws-cpp-sdk-core.so

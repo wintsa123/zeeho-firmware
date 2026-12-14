@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reallocData、QArrayData::allocate 的调用。
+// 功能：QVector<QString> 写时复制分离：数据被共享时按其尺寸与容量调用 reallocData 复制，容量为 0 时重新分配空数据块。
 // 名称：detach
 // 地址：0x41f9eaa4
 // 组件：libappframework.so.1.0.0

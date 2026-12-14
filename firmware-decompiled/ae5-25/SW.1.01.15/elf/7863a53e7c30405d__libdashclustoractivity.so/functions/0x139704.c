@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。
+// 功能：MotoSet::RightOperator：取当前行，若为 type 2 功能项且（配置字节 0x19 bit1 为 0 或 this+0x60!=0）：按需创建 MenuPicInfo、SetMessageBox 单例，调用 MenuPicInfo::GetNextState(标题, item+0x1c, this+0x60) 计算下一状态，再经 SetMessageBox::LinkageSet 校验/联动，返回非 0 时调用 VHAL_Motoset(标题, 下一状态) 下发并打印日志；若为 type 3 子菜单项且 this+0x60>=0：按需用 ReflectFactory::newInstance(标题) 从 "MainMenu" 父控件创建页面、设几何、虚函数 +0x128 初始化、Menu::RegisetWidget 注册，最后 Menu::SetCurrentWidget 进入该页面。
 // 名称：RightOperator
 // 地址：0x139704
 // 组件：libdashclustoractivity.so

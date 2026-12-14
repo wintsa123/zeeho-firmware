@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hrtimer_cancel、kfree 的调用。
+// 功能：释放 fair 任务组资源：对每个 CPU 的 cfs_rq 取消带宽 hrtimer、释放限流链表并从组内摘除，再 kfree 分配的调度实体/队列数组。
 // 名称：free_fair_sched_group
 // 地址：0xc0438414
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_remap_buffer 的调用。
+// 功能：remap 分配器回调：以参数结构调用 __alloc_remap_buffer 完成分配
 // 名称：remap_allocator_alloc
 // 地址：0xc0412884
 // 组件：Linux

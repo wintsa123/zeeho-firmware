@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 userial_vendor_usb_ioctl：处理相关业务逻辑；操作全局量 LAB_0001511c、DAT_0003b418。
 // 名称：userial_vendor_usb_ioctl
 // 地址：0x18290
 // 组件：libbt-vendor.so

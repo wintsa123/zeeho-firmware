@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_next 的调用。
+// 功能：用于 /proc/key-users 的 seq 迭代 next 函数：通过 rb_next 在 key_user_tree 上取下一个节点并更新位置索引，返回与当前 pos 的关系。
 // 名称：proc_key_users_next
 // 地址：0xc05038b8
 // 组件：Linux

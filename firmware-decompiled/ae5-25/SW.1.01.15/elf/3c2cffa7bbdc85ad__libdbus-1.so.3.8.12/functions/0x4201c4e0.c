@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 dbus_connection_try_register_object_path：初始化、分配或创建对象并建立所需关联；调用 FUN_4202c04c、FUN_420191cc，使用字符串 "dbus_connection_try_register_object_path"，并访问全局量 DAT_42049414，根据条件分支处理。
 // 名称：dbus_connection_try_register_object_path
 // 地址：0x4201c4e0
 // 组件：libdbus-1.so.3.8.12

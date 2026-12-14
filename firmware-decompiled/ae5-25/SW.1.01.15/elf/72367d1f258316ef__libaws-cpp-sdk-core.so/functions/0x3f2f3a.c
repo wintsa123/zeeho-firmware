@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：只读访问 unique_ptr<aws_signable,...> 的 tuple 第 0 项：返回 aws_signable* 的 const 引用地址。
 // 名称：__get_helper<0u,aws_signable*,std::function<void(aws_signable*)>>
 // 地址：0x3f2f3a
 // 组件：libaws-cpp-sdk-core.so

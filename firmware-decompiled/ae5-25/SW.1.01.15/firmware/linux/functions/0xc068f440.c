@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xfrm_state_bump_genids、__xfrm_state_insert 的调用。
+// 功能：插入新 SA：加锁递增 genid、调用 __xfrm_state_insert 并关 BH。
 // 名称：xfrm_state_insert
 // 地址：0xc068f440
 // 组件：Linux

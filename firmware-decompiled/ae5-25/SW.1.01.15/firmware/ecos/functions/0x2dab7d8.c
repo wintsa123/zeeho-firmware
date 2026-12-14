@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 local_34 分派处理分支。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_ram_02da8e76、FUN_ram_02e6869e、FUN_ram_02dab43a、FUN_ram_02da8e94、FUN_ram_02da8efe，使用字符串 "ERROR, %s:%d\t%s "，并访问全局量 DAT_ram_02e9e010，按多分支选择处理路径。
 // 名称：FUN_ram_02dab7d8
 // 地址：0x2dab7d8
 // 组件：eCos

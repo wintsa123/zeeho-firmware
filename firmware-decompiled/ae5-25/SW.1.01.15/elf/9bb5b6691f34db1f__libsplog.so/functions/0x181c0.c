@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write、__aeabi_uidivmod 的调用。
+// 功能：实现 logBufRead2File：查询、读取或获取所需数据；调用 splog::LogService::logBufRead2File、pthread_mutex_lock、write、__aeabi_uidivmod、pthread_mutex_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：logBufRead2File
 // 地址：0x181c0
 // 组件：libsplog.so

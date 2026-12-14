@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d31168、FUN_ram_02d46ed4。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d31168、FUN_ram_02d46ed4、FUN_ram_02d462d4、FUN_ram_02d44cc2、FUN_ram_02d386d2，使用字符串 "assertion failed: signalType >= 0 && signalTy…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_ram_02d4604c
 // 地址：0x2d4604c
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_by_tbdaddr_acl_type、dm_sm_get_device_link_key 的调用。
+// 功能：实现 auth_key_required：处理相关业务逻辑；调用 dm_acl_find_by_tbdaddr_acl_type、dm_sm_get_device_link_key、tbdaddr_eq、dm_sm_mitm_services、__stack_chk_fail，操作全局量 DAT_0047f392、LAB_00265f24，根据条件分支处理，读写参数对象字段。
 // 名称：auth_key_required
 // 地址：0x265f08
 // 组件：libGbtsTask.so

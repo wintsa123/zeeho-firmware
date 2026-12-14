@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnknownField::Delete、std::__throw_length_error 的调用。
+// 功能：实现 DeleteByNumber：清理、释放相关资源或注销对象；调用 google::protobuf::UnknownFieldSet::DeleteByNumber、UnknownField::Delete、std::__throw_length_error、operator_new、memmove，使用字符串 "vector::_M_default_append"，并访问全局量 LAB_00091d50，根据条件分支处理。
 // 名称：DeleteByNumber
 // 地址：0x91b20
 // 组件：libprotobuf.so.8.0.0

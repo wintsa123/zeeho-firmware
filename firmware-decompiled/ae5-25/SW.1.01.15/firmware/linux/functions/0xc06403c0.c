@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 module_put、call_rcu_sched 的调用。
+// 功能：销毁单个 tc 过滤器：调用过滤器操作集的 destroy 回调删除过滤项，成功后 module_put 释放模块引用并用 call_rcu_sched 延迟释放过滤器内存，返回回调结果。
 // 名称：tcf_destroy
 // 地址：0xc06403c0
 // 组件：Linux

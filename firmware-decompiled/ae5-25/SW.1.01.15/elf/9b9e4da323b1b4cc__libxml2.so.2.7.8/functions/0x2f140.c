@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlGetEncodingAlias、__ctype_toupper_loc 的调用。
+// 功能：实现 xmlParseCharEncoding：解析输入并执行相应处理流程；调用 xmlGetEncodingAlias、__ctype_toupper_loc、strcmp，使用字符串 "UTF-8"，根据条件分支处理，包含循环遍历。
 // 名称：xmlParseCharEncoding
 // 地址：0x2f140
 // 组件：libxml2.so.2.7.8

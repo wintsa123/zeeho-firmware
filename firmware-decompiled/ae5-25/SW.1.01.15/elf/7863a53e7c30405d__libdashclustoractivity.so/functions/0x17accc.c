@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRinput_check、memcpy 的调用。
+// 功能：FUN_0017accc=QRinput_append 的段构造：先 QRinput_check 校验模式与数据，合法则 malloc 0x14 段结构、malloc 并 memcpy 数据字节，初始化 next 链指针，返回段指针（非法时 errno=22）。
 // 名称：FUN_0017accc
 // 地址：0x17accc
 // 组件：libdashclustoractivity.so

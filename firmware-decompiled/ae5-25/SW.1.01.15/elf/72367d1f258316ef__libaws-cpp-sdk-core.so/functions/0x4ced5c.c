@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uldivmod、__tls_get_addr 的调用。
+// 功能：TLS 会话恢复：校验会话票据年龄与当前时间是否在许可范围；主要调用 __aeabi_uldivmod；返回计算结果或状态码。
 // 名称：FUN_004ced5c
 // 地址：0x4ced5c
 // 组件：libaws-cpp-sdk-core.so

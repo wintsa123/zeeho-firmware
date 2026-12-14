@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kthread_stop 的调用。
+// 功能：停止指定节点的 kcompactd 线程：调用 kthread_stop 并清理 pgdat 中的 kcompactd 相关指针/状态。
 // 名称：kcompactd_stop
 // 地址：0xc0478508
 // 组件：Linux

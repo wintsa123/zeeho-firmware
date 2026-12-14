@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、OBJ_obj2nid 的调用。
+// 功能：实现 TS_RESP_verify_signature：检查条件或比较数据并返回判断结果；调用 ERR_put_error、OBJ_obj2nid、PKCS7_get_signer_info、OPENSSL_sk_num、OPENSSL_sk_value，使用字符串 "crypto/ts/ts_rsp_verify.c"，并访问全局量 LAB_00154264，根据条件分支处理。
 // 名称：TS_RESP_verify_signature
 // 地址：0x154214
 // 组件：libcrypto.so.1.1

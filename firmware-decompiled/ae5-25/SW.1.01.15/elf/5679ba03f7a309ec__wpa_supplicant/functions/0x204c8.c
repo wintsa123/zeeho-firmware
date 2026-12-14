@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsyslog、vfprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 vsyslog、FUN_00020458、vfprintf、fputc、vprintf，使用字符串 "WARNING"，并访问全局量 DAT_001718ec，根据条件分支处理。
 // 名称：FUN_000204c8
 // 地址：0x204c8
 // 组件：wpa_supplicant

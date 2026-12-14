@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 metadata_dst_alloc 的调用。
+// 功能：为隧道接收包分配metadata_dst并复制接收元数据（入口设备、mark等），用于上层处理。
 // 名称：iptunnel_metadata_reply
 // 地址：0xc0682fa4
 // 组件：Linux

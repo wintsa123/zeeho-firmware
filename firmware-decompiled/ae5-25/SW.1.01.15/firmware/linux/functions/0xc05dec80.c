@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__init_waitqueue_head 的调用。
+// 功能：配件功能初始化：kmem_cache_alloc 分配配件设备结构，初始化 read_wq/write_wq 等待队列、读/写/字符串请求链表头、定时器与状态字段，最后 misc_register 注册配件字符设备，失败时 kfree 并返回 -ENOMEM。
 // 名称：accessory_function_init
 // 地址：0xc05dec80
 // 组件：Linux

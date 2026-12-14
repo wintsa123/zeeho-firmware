@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的入队路径（blk_cleanup_queue），调用 mutex_lock、blk_set_queue_dying、mutex_unlock。
+// 功能：释放队列：在 sysfs 锁下标记死亡并冻结队列，排空遗留 I/O，清除 QUEUED 标志，删除定时器、同步工作、释放 MQ 标签与 percpu_ref，注销 bdi 并释放 kobject。
 // 名称：blk_cleanup_queue
 // 地址：0xc051a780
 // 组件：Linux

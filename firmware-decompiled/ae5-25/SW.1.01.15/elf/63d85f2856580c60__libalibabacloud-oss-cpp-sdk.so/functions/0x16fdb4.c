@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetBucketInfoRequest::GetBucketInfoRequest、GetBucketInfoRequest 的调用。
+// 功能：实现 GetBucketInfo：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::OssClient::GetBucketInfo、FUN_0017cf3a、GetBucketInfoRequest::GetBucketInfoRequest、FUN_0018a790、GetBucketInfoRequest::~GetBucketInfoRequest，返回处理结果。
 // 名称：GetBucketInfo
 // 地址：0x16fdb4
 // 组件：libalibabacloud-oss-cpp-sdk.so

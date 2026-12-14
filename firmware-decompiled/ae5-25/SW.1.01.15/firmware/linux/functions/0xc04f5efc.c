@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的关闭路径（yaffs_checkpt_close），调用 yaffs2_checkpt_flush_buffer。
+// 功能：关闭 checkpoint 数据流：写方向若缓冲未刷完则刷出并标记占用的块；读方向把发现列表中的块状态从 empty(0x30) 改为 checkpoint(0x70)，最后扣除 checkpoint 占用的块数与空闲 chunk 数。
 // 名称：yaffs_checkpt_close
 // 地址：0xc04f5efc
 // 组件：Linux

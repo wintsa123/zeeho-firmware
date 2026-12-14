@@ -1,4 +1,4 @@
-// 功能：功能未能确认；存储卡的读取路径（mmc_ioctl_cdrom_read_audio），调用 arm_copy_from_user、cdrom_read_cdda_old、blk_get_request。
+// 功能：处理 CDROMREADAUDIO：拷贝用户音频请求，构造块请求读取音频数据，复制结果并释放请求。
 // 名称：mmc_ioctl_cdrom_read_audio
 // 地址：0xc05b7e18
 // 组件：Linux

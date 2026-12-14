@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x3c 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00083ebc、FUN_00083ec4、FUN_00020a34、successfully，使用字符串 "CTRL-EVENT-EAP-SUCCESS EAP authentication com…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000855ec
 // 地址：0x855ec
 // 组件：wpa_supplicant

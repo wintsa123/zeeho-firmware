@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：可用设备对话框点击处理：确认时发送 0x15 事件，随后清理对话框。
 // 名称：showavailable_dialogClickedSlot
 // 地址：0x41e9a658
 // 组件：libcomviews.so.1.0.0

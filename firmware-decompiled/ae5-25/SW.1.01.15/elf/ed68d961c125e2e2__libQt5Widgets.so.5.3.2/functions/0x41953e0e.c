@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 wheelEvent：处理相关业务逻辑；调用 QGraphicsItem::wheelEvent，返回处理结果。
 // 名称：wheelEvent
 // 地址：0x41953e0e
 // 组件：libQt5Widgets.so.5.3.2

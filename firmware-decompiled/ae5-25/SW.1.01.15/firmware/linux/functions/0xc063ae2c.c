@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 读取设备载波状态 carrier：netif_running 为真时取 __LINK_STATE_NOCARRIER 位取反并以 %d 输出，否则返回 -EINVAL。
 // 名称：carrier_show
 // 地址：0xc063ae2c
 // 组件：Linux

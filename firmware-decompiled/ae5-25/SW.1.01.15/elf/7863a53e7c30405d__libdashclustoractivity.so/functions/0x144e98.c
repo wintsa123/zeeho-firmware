@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::getInstance、IpcModule::get_ipc_setItem4 的调用。
+// 功能：写入自定义按键 IPC 状态：读取当前按键功能值并组装 setItem4 数据写回，同时更新菜单图标状态。
 // 名称：VHAL_CustomButtons
 // 地址：0x144e98
 // 组件：libdashclustoractivity.so

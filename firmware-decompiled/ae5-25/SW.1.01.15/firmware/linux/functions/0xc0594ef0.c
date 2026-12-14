@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、sprintf 的调用。
+// 功能：输出当前环境光 lux：未使能时输出 -1，否则实时读取 ALS308。
 // 名称：sensor_lux_show
 // 地址：0xc0594ef0
 // 组件：Linux

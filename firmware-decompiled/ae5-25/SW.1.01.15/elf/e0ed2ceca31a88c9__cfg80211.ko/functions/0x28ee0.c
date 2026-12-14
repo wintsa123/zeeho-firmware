@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、warn_slowpath_null 的调用。
+// 功能：实现 cfg80211_ibss_wext_siwap：处理相关业务逻辑；调用 software_udf、warn_slowpath_null、mutex_lock、mutex_unlock、__cfg80211_leave_ibss，使用字符串 "net/wireless/ibss.c"，并访问全局量 LAB_00028f46，根据条件分支处理。
 // 名称：cfg80211_ibss_wext_siwap
 // 地址：0x28ee0
 // 组件：cfg80211.ko

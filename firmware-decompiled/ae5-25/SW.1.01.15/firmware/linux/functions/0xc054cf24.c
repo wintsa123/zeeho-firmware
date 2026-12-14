@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：向全局 clkdev 查找表添加一项：加互斥锁 DAT_c081d5c8，把 clk_lookup 节点插到全局链表头部（DAT_c081d5d4 哨兵，更新 DAT_c081d5d8 与相邻节点指针），然后解锁。
 // 名称：__clkdev_add
 // 地址：0xc054cf24
 // 组件：Linux

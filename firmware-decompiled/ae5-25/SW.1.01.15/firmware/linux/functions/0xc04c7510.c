@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、ptrace_may_access 的调用。
+// 功能：格式化 /proc/pid/stat：根据 task->state 与 exit_state 表映射进程状态字符，读取进程名、pid/ppid/pgrp/session/tty、minflt/majflt、utime/stime 与优先级，汇总线程组时间与内存统计（task_gtime、task_cputime_adjusted/thread_group_cputime_adjusted、task_vsize），输出 wchan、延迟统计 __delayacct_blkio_ticks 及 rss 各段；遵循 ptrace_may_access(0xd) 与权限决定是否暴露地址和 wchan，最后 mmput 返回 0。
 // 名称：do_task_stat
 // 地址：0xc04c7510
 // 组件：Linux

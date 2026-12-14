@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000a47f8。
+// 功能：取得并清空标准错误捕获内容。
 // 名称：GetCapturedStderr[abi:cxx11]
 // 地址：0xa48a0
 // 组件：libtesting-resources.so

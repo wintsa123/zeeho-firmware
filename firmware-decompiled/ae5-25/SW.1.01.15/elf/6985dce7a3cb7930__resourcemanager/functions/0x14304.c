@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::VectorImpl::finish_vector、VectorImpl 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::VectorImpl::finish_vector、android::VectorImpl::~VectorImpl，操作全局量 PTR_FUN_00014304_1_0003d780，返回处理结果。
 // 名称：FUN_00014304
 // 地址：0x14304
 // 组件：resourcemanager

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QUrl::QUrl 的调用。
+// 功能：实现 initialDirectory：处理相关业务逻辑；调用 QFileDialogOptions::initialDirectory、QUrl::QUrl，返回处理结果。
 // 名称：initialDirectory
 // 地址：0x41aef310
 // 组件：libQt5Gui.so.5.3.2

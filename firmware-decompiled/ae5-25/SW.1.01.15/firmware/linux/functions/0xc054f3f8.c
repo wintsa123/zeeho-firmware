@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的设置路径（clk_divider_set_rate），调用 divider_get_val。
+// 功能：设置 divider 时钟速率：调用 divider_get_val 求编码值，持 register lock 读改写寄存器中 shift/width 位域后返回 0
 // 名称：clk_divider_set_rate
 // 地址：0xc054f3f8
 // 组件：Linux

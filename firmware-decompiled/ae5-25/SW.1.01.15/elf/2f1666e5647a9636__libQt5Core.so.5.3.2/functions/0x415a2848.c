@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isRegistered 的调用。
+// 功能：实现 load：查询、读取或获取所需数据；调用 QMetaType::load、isRegistered、FUN_415a50d0、FUN_415a4c1c、FUN_415a46e0，操作全局量 LAB_415a2bd4，按多分支选择处理路径，读写参数对象字段。
 // 名称：load
 // 地址：0x415a2848
 // 组件：libQt5Core.so.5.3.2

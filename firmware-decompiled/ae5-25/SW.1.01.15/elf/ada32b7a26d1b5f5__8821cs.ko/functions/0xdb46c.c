@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 param_1 偏移 0x46e 处的操作。
+// 功能：实现 phydm_adaptivity_info_update：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，使用常量 0x46e、0x46f。
 // 名称：phydm_adaptivity_info_update
 // 地址：0xdb46c
 // 组件：8821cs.ko

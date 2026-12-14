@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、RTW_STATUS_CODE 的调用。
+// 功能：实现 _rtw_sd_iwrite32：处理相关业务逻辑；调用 printk、s、RTW_STATUS_CODE，使用字符串 "%s%sRTW: ERROR %s(%s) _sd_iwrite32 callback i…"，根据条件分支处理，读写参数对象字段。
 // 名称：_rtw_sd_iwrite32
 // 地址：0x2221c
 // 组件：8821cs.ko

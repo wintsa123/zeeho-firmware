@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::DateTime::Now、Utils::DateTime::Millis 的调用。
+// 功能：AWSCredentialsProvider 的 IsTimeToRefresh 实现：比较当前时间与上次刷新时间及刷新周期，判断是否已到重新加载凭据的时机。
 // 名称：IsTimeToRefresh
 // 地址：0x36b3d2
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_mc_find_dev_rcu_constprop_0、__local_bh_enable_ip 的调用。
+// 功能：getsockopt读取IPv6组播源过滤列表：定位组播组，取过滤模式与源计数，把源地址数组拷贝到用户缓冲并回写msf结构，处理ENODATA/EADDRNOTAVAIL等返回。
 // 名称：ip6_mc_msfget
 // 地址：0xc06b2ed4
 // 组件：Linux

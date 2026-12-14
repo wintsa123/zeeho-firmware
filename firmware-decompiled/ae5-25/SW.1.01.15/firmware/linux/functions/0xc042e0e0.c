@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按 pid 与类型查找任务：在 pid->tasks[type] 哈希表头遍历 task_struct 的 pid_links 节点，返回匹配项。
 // 名称：pid_task
 // 地址：0xc042e0e0
 // 组件：Linux

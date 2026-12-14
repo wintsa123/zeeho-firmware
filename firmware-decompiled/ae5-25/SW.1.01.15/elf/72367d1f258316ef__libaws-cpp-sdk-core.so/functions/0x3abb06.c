@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Mem 的调用。
+// 功能：返回 XMLPrinter 内部字符动态数组的缓冲区指针。
 // 名称：CStr
 // 地址：0x3abb06
 // 组件：libaws-cpp-sdk-core.so

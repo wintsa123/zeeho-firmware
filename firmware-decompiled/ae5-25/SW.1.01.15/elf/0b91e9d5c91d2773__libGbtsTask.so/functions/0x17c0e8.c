@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtCmWriteAuthPayloadTimeoutReq_struct 的调用。
+// 功能：实现 CsrBtHfSendHfServiceConnectInd：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、memset、CsrBtCmWriteAuthPayloadTimeoutReq_struct、CsrBtCmMsgTransport、CsrStrNCpyZero，使用字符串 "Audio Gateway"，并访问全局量 LAB_0017c182，根据条件分支处理。
 // 名称：CsrBtHfSendHfServiceConnectInd
 // 地址：0x17c0e8
 // 组件：libGbtsTask.so

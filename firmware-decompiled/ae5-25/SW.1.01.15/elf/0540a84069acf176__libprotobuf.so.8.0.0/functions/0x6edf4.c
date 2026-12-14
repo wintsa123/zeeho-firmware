@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MethodOptions::MethodOptions、MessageLite::SerializeAsString_abi_cxx11_ 的调用。
+// 功能：实现 AllocateOptionsImpl<google::protobuf::MethodDescriptor>：初始化、分配或创建对象并建立所需关联；调用 google::protobuf::DescriptorBuilder::AllocateOptionsImpl<google::protobuf::MethodDescriptor>、operator_new、MethodOptions::MethodOptions、emplace_back<google::protobuf::Message*>、…
 // 名称：AllocateOptionsImpl<google::protobuf::MethodDescriptor>
 // 地址：0x6edf4
 // 组件：libprotobuf.so.8.0.0

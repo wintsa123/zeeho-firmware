@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dynamic_cast、ExclusiveAccess 的调用。
+// 功能：qSharedPointerDynamicCast 实例：从 QSharedPointer<spappframework::Module> 动态转换为 QSharedPointer<MCUCOMPlugin>，用 __dynamic_cast 判定类型并管理 QObject 共享引用计数，失败返回空指针。
 // 名称：qSharedPointerDynamicCast<MCUCOMPlugin,spappframework::Module>
 // 地址：0x33afc
 // 组件：libapis.so.1.0.0

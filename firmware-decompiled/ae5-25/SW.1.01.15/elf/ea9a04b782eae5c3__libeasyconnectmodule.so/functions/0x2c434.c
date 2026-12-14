@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectModuleImpl::duckAudio：在状态对象存在且尚未 duck 时通过 SPAudioSetting::createVolume 创建音量对象执行音频闪避（虚表首项传 1，随后虚表 +4 传 0x2d），置标志 +0x10=1，销毁音量对象并记录结果日志。
 // 名称：duckAudio
 // 地址：0x2c434
 // 组件：libeasyconnectmodule.so

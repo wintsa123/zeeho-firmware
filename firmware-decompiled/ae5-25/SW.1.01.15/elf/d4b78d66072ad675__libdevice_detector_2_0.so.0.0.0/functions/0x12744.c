@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 dec：处理相关业务逻辑；调用 splus_shared_ptr::reference_count::dec、ExclusiveAccess、hasExclusiveAccess，包含循环遍历，返回处理结果。
 // 名称：dec
 // 地址：0x12744
 // 组件：libdevice_detector_2_0.so.0.0.0

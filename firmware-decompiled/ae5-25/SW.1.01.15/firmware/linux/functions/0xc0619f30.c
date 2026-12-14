@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netlink_has_listeners、sock_diag_broadcast_destroy 的调用。
+// 功能：释放 socket 前处理：当启用 sock_diag 且协议族/类型匹配时广播 SOCK_DESTROY，否则调用 sk_destruct 继续销毁。
 // 名称：__sk_free
 // 地址：0xc0619f30
 // 组件：Linux

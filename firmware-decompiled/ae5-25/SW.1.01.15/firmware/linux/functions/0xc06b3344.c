@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：套接字加入IPv6组播组：解析scope_id取接口设备，rt6_lookup校验路由可达，sock_kmalloc分配ipv6_mc_socklist并调用ipv6_dev_mc_inc后挂入套接字组播链表。
 // 名称：ipv6_sock_mc_join
 // 地址：0xc06b3344
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：壁纸校验应答超时处理：未收到应答且重试计数（this+300）小于 11 时递增并重发 wallpaperVerifyMessage，否则停止定时器并清零重试计数。
 // 名称：slots_recvWallPaperVerifyAckTimeout
 // 地址：0x4f28c
 // 组件：libapis.so.1.0.0

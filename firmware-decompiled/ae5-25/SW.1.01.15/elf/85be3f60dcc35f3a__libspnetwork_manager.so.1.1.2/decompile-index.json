@@ -9,7 +9,7 @@
     "external": 46,
     "entries": 154,
     "functions": 108,
-    "unconfirmed": 22,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -530,9 +530,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13050.c",
-      "sha256": "28a4c0a03f6a28409ed472dcda49d9b08920c7f9f5a1852a4681db0acbb3d323",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d37f4a6f1c23fcd7f4a4b884b720faa2d779e9357055f4db802b47d851f51dab",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026118、LAB_00012e50"
     },
     {
       "address": "0x13080",
@@ -608,9 +609,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,spnetwork::SPNetDevMsgListener*>>::do_splat",
       "relative_path": "functions/0x1314c.c",
-      "sha256": "46ab62ab907427f1c24d997ac8ef8ce23d0b3b10ba34fe86044dd2c106cdc4fb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "df536c77d97d2eda0338775de09a8738080df319c743dc8a8de40d6d143105fe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x13168",
@@ -629,9 +631,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,spnetwork::SPNetDevMsgListener*>>::do_move_forward",
       "relative_path": "functions/0x13182.c",
-      "sha256": "6c4ab325e8fb6fedc9f6f90c8b38921d591a618f0d9b75ae291aacb92948cc5f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "52b6a66285f05825eab09499de23cf1d851127b3f123a6a49e6364e59ff49fdc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00012fa8"
     },
     {
       "address": "0x1318c",
@@ -640,9 +643,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,spnetwork::SPNetDevMsgListener*>>::do_move_backward",
       "relative_path": "functions/0x1318c.c",
-      "sha256": "64b940f649fb2fcdcc69e060bcce17c0cb1123c470a4e9114acfc86e7cc748ea",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "44a8e0eeb58b1c4cbb25685ada97a08febdb4a33760d2c4148332638b11a4eff",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00012fa8"
     },
     {
       "address": "0x13196",
@@ -651,9 +655,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,spnetwork::SPNetDevMsgListener*>>::do_copy",
       "relative_path": "functions/0x13196.c",
-      "sha256": "31a6f66383b985cb20b192ff429ead07810d637b057755669290fa60d72cbcdf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "abba4b800914d24528a647c7cab156715d96233f96475c3460827880fd799f90",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00012eb4"
     },
     {
       "address": "0x131a0",
@@ -682,9 +687,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,spnetwork::SPNetDevMsgListener*>>::do_compare",
       "relative_path": "functions/0x131dc.c",
-      "sha256": "565c5613ad7984b8777b10d33bc3a2b53e67d4a1e023e4f2d2397b7b3b6d478f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f18d2e7ac328e79c7676b5fa672750a8bfeeff90217c58a32e3470b0eeb35a25",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理"
     },
     {
       "address": "0x131f4",
@@ -692,9 +698,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x131f4.c",
-      "sha256": "a96cdf2c8763e67ec85dc259d99f797b83fd3bfbfb96a700ba6968d29991fa25",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "297b5c0ec459cc7a34326084123f4d4b387d5c74d501a0255c7fa29c4e7d58d2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String8::String8、gettimeofday、__android_log_print、__assert_fail、NetworkAutoTrace::NetworkAutoTrace；使用字符串 \"tag\"；根据条件分支处理"
     },
     {
       "address": "0x132d8",
@@ -702,9 +709,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x132d8.c",
-      "sha256": "e11f205d2de8c0949917d66a965208d787ff3da8351a2598b4828941720a12ad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "43e48c5807b09341af54c0dab490e8bd15fe7ffbf1591b0041a335eee228fe9b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 gettimeofday、__android_log_print、android::String8::~String8；使用字符串 \"[%s][%s] [-OUT-] time[%lds][%ldus] duration[%…\"；根据条件分支处理"
     },
     {
       "address": "0x13334",
@@ -713,9 +721,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPNetworkManagerImpl::startup",
       "relative_path": "functions/0x13334.c",
-      "sha256": "ede072e62ea856a495b1aec2738187efe125841da216ea7b0916c37f299331ab",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "abffb900ae87e09454f44aa8fd6e2da49f3c8451d3472625fcbe37321ac7d544",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPNetworkManagerImpl::startup、FUN_000131f4、__assert_fail、get、FUN_000132d8；使用字符串 \"SPNetworkManagerImpl\"；根据条件分支处理"
     },
     {
       "address": "0x1339c",
@@ -724,9 +733,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPNetworkManagerImpl::shutdown",
       "relative_path": "functions/0x1339c.c",
-      "sha256": "9dffeed672a0ee825f03a4b31a5f5cb7239a74ae8ada7236d325c176cd839b6d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d2b64faff7e4e291d02606345024d7b3d8d7cb7b66b9d9e24cd93410fd48d0fd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPNetworkManagerImpl::shutdown、FUN_000131f4、__assert_fail、get、FUN_000132d8；使用字符串 \"SPNetworkManagerImpl\"；根据条件分支处理"
     },
     {
       "address": "0x13404",
@@ -805,9 +815,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPNetworkManagerImpl::getVersion",
       "relative_path": "functions/0x137fc.c",
-      "sha256": "e2dcf39d7499cf3d4e8643597fc8dc76111c67214f8c9d101c80bf4cc628fd7c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8b2c4259c5264fc3d5c1d65879837b7542801e526ba56251d26cc78fc67e494f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPNetworkManagerImpl::getVersion、FUN_000131f4、std::__cxx11::string::_M_assign、std::__cxx11::string::_M_dispose、FUN_000132d8；使用字符串 \"SPNetworkManagerImpl\"；返回处理结果"
     },
     {
       "address": "0x13868",
@@ -836,9 +847,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPNetworkMsgListenerImpl::attach",
       "relative_path": "functions/0x13880.c",
-      "sha256": "0aedd9c4a459f1d949b5ba1f3aca6564b8347c24a5f5da16b7264cdeb60e2559",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ccc65c28ddee4cb3d12a47e65469c9cf1e3bb209f75aeef7a2e5f851604ade43",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPNetworkMsgListenerImpl::attach、FUN_000131f4、android::Mutex::lock、__android_log_print、android::Mutex::Autolock::~Autolock；使用字符串 \"SPNetworkManagerImpl\"；根据条件分支处理"
     },
     {
       "address": "0x13924",
@@ -847,9 +859,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPNetworkMsgListenerImpl::detach",
       "relative_path": "functions/0x13924.c",
-      "sha256": "bb42db1621347499711bcb7e61b9be9f39713858670234450ea677bf63cc7705",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9f1195cf27b53565a602b0c43f5711ce92623b00c67dd27eeb2ebe912403f5e8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPNetworkMsgListenerImpl::detach、FUN_000131f4、android::Mutex::lock、__android_log_print、android::Mutex::Autolock::~Autolock；使用字符串 \"SPNetworkManagerImpl\"；根据条件分支处理"
     },
     {
       "address": "0x139c8",
@@ -858,9 +871,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPNetworkMsgListenerImpl::up",
       "relative_path": "functions/0x139c8.c",
-      "sha256": "4941a37586c6b51967539a6def08afc2e1ff1104003d78b2aaa18544664a708e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3187c4bdf3538a5f1ba1696ed95b3a6a20ee4eb6daa7e75ca445c46a7799047c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPNetworkMsgListenerImpl::up、FUN_000131f4、android::Mutex::lock、__android_log_print、android::Mutex::Autolock::~Autolock；使用字符串 \"SPNetworkManagerImpl\"；根据条件分支处理"
     },
     {
       "address": "0x13a68",
@@ -869,9 +883,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPNetworkMsgListenerImpl::down",
       "relative_path": "functions/0x13a68.c",
-      "sha256": "d5fa4531fe35dd57f079671ed58c2f715270e4290f71f87e538ac6d0cf0695fa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f31b66a7a942bcdbe8bb16da2a91690e8946f32f71774fc3f45bee63aab0ede1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPNetworkMsgListenerImpl::down、FUN_000131f4、android::Mutex::lock、__android_log_print、android::Mutex::Autolock::~Autolock；使用字符串 \"SPNetworkManagerImpl\"；根据条件分支处理"
     },
     {
       "address": "0x13b08",
@@ -880,9 +895,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPNetworkManager::ReleaseInstance",
       "relative_path": "functions/0x13b08.c",
-      "sha256": "c8bd63ccfd1a99d1a1be4155d4a4c9993595bd2a27ce1532887b99cf1ee07119",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f6985853b133944380093b2d8c8ee6b8a1b16a1f05615d819d3ac43c048d3c05",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPNetworkManager::ReleaseInstance、FUN_000131f4、__dynamic_cast、FUN_000132d8、__assert_fail；使用字符串 \"SPNetworkManagerImpl\"；根据条件分支处理"
     },
     {
       "address": "0x13ba4",
@@ -911,9 +927,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPNetworkMsgListenerImpl::self",
       "relative_path": "functions/0x13bb4.c",
-      "sha256": "a10d5b07fd2552e687ec219cda7a59568e67985ffb1311f9291132d1ab148c6d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b716560d744bf7bce4a0a93831166b459393cebd61394c01faf0010ec36a2079",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPNetworkMsgListenerImpl::self、FUN_000131f4、operator_new、SPNetworkMsgListenerImpl、android::RefBase::incStrong；使用字符串 \"SPNetworkManagerImpl\"；并访问全局量 DAT_0001474c"
     },
     {
       "address": "0x13cd8",
@@ -972,9 +989,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPNetworkMsgListenerImpl::registNetDevMsgListener",
       "relative_path": "functions/0x13d20.c",
-      "sha256": "e0aa6bd4fc574fce42a93f039f1db9640bbfeda3bbed685252b669fc631beb7d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0f13cb5a107810b6b10e78f766c8df3e9b0625dc9c79c75552c3e275f246786f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPNetworkMsgListenerImpl::registNetDevMsgListener、FUN_000131f4、__assert_fail、android::Mutex::lock、android::SortedVectorImpl::indexOf；使用字符串 \"SPNetworkManagerImpl\"；根据条件分支处理"
     },
     {
       "address": "0x13db8",
@@ -983,9 +1001,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPNetworkManagerImpl::registNetDevMsgListener",
       "relative_path": "functions/0x13db8.c",
-      "sha256": "12177714dd4100b60474f77a16bea14aa247137d9c1886c03b511649c8925606",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1efb6fd45feafdc751beed52a95daf3f7447d7993f5dbd68e970a5689d0a0dab",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPNetworkManagerImpl::registNetDevMsgListener、FUN_000131f4、__assert_fail、SPNetworkMsgListenerImpl::registNetDevMsgListener、FUN_000132d8；使用字符串 \"SPNetworkManagerImpl\"；根据条件分支处理"
     },
     {
       "address": "0x13e20",
@@ -994,9 +1013,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPNetworkMsgListenerImpl::unregistNetDevMsgListener",
       "relative_path": "functions/0x13e20.c",
-      "sha256": "863e097ca1032d8683448ebd9f2bafac1046f848972f6bce3bae403e761b94b7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6ae256ba20e1cfc960b5702951435b1d66ce32fa9c8ce825133ff2c42b80acf9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPNetworkMsgListenerImpl::unregistNetDevMsgListener、FUN_000131f4、android::Mutex::lock、android::SortedVectorImpl::indexOf、android::VectorImpl::removeItemsAt；使用字符串 \"SPNetworkManagerImpl\"；根据条件分支处理"
     },
     {
       "address": "0x13e8c",
@@ -1005,9 +1025,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPNetworkManagerImpl::unregistNetDevMsgListener",
       "relative_path": "functions/0x13e8c.c",
-      "sha256": "4c846c42d17bb6814ec71ebb680a7f94ad240d9703f07bea04adb588bf8d9063",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3b2a732d960fdeaa393afc5dc84f79f58c6fc2815bd17c5e519765140c6542f9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPNetworkManagerImpl::unregistNetDevMsgListener、FUN_000131f4、SPNetworkMsgListenerImpl::unregistNetDevMsgListener、FUN_000132d8；使用字符串 \"SPNetworkManagerImpl\"；返回处理结果"
     },
     {
       "address": "0x13ed4",
@@ -1096,9 +1117,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPNetworkManager::create",
       "relative_path": "functions/0x14188.c",
-      "sha256": "c0c0e86addb1404f9d83aedd6c4c3ddebaa83479eeae27c305e05ac7b0445d32",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8949fce3c386e882ab1d46be6e97f400b0544bf7458c9b1ce89d2deb8fe93890",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPNetworkManager::create、FUN_000131f4、operator_new、SPNetworkManagerImpl::SPNetworkManagerImpl、SPNetworkManagerImpl::checkVerion；使用字符串 \"SPNetworkManagerImpl\"；根据条件分支处理"
     },
     {
       "address": "0x14220",

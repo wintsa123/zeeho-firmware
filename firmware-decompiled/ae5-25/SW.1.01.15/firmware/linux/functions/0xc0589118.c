@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtoint、strcmp 的调用。
+// 功能：写入设备 latency tolerance：支持 auto、any 或整数值，校验后调用 dev_pm_qos_update_user_latency_tolerance 更新。
 // 名称：pm_qos_latency_tolerance_store
 // 地址：0xc0589118
 // 组件：Linux

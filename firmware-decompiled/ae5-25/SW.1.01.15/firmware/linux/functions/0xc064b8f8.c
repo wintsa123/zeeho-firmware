@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_checksum_help、skb_zerocopy_headlen 的调用。
+// 功能：把报文实际加入 nfqnetlink 队列：检查实例队列是否达上限，按 copy_mode 处理 skb（不拷贝时直接把 skb 交给用户态裁决，拷贝时构造 netlink 消息），处理 GSO、校验和，填充 nfgenmsg 与 packet_id、hook、indev/outdev、timestamp、payload 等属性，经 nfnetlink_unicast 发送给用户态并维护队列计数与丢包统计。
 // 名称：__nfqnl_enqueue_packet
 // 地址：0xc064b8f8
 // 组件：Linux

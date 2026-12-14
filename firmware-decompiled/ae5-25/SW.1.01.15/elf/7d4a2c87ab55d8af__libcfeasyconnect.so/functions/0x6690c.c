@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qt_metatype_id、QMetaType::typeName 的调用。
+// 功能：QMetaTypeId<std::vector<int>>::qt_metatype_id：单次初始化并缓存 std::vector<int> 的元类型 id——拼装含 int 类型名的规范名字节串，调用 qRegisterNormalizedMetaType 注册并存储，内存屏障后返回。
 // 名称：qt_metatype_id
 // 地址：0x6690c
 // 组件：libcfeasyconnect.so

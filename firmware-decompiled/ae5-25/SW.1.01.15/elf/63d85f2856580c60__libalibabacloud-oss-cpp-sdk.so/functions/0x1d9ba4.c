@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：实现 MethodToString[abi:cxx11]：处理相关业务逻辑；调用 AlibabaCloud::OSS::Http::MethodToString_abi_cxx11_、allocator、std::__cxx11::string::string，操作全局量 PTR_DAT_0027c134，返回处理结果。
 // 名称：MethodToString[abi:cxx11]
 // 地址：0x1d9ba4
 // 组件：libalibabacloud-oss-cpp-sdk.so

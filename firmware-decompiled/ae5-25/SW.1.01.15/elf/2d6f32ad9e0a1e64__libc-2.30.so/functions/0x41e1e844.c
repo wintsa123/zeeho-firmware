@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __resolv_context_get、__resolv_context_put 的调用。
+// 功能：实现 __nss_hostname_digits_dots：处理相关业务逻辑；调用 __resolv_context_get、FUN_41e1e59c、__resolv_context_put，根据条件分支处理，读写参数对象字段。
 // 名称：__nss_hostname_digits_dots
 // 地址：0x41e1e844
 // 组件：libc-2.30.so

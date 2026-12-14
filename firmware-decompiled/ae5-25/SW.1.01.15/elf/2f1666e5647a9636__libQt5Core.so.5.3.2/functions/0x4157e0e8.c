@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::cmp、QVariant::toString 的调用。
+// 功能：实现 match：检查条件或比较数据并返回判断结果；调用 QAbstractItemModel::match、FUN_414d7bdc、FUN_4157fc0e、QVariant::cmp、FUN_415802c0，操作全局量 LAB_4157e18e、LAB_4157e334，按多分支选择处理路径，包含循环遍历。
 // 名称：match
 // 地址：0x4157e0e8
 // 组件：libQt5Core.so.5.3.2

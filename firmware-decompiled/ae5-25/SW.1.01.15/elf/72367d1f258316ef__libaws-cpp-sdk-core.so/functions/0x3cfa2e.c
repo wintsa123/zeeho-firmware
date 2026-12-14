@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size、size 的调用。
+// 功能：计算 vector 扩容长度：若 max_size()-size() < n 则抛 length_error，否则返回 max(size()+n, size()*2)（封顶 max_size）。
 // 名称：_M_check_len
 // 地址：0x3cfa2e
 // 组件：libaws-cpp-sdk-core.so

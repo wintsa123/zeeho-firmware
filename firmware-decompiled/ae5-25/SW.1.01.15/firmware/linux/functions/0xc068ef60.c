@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_state_alloc、HintPreloadData 的调用。
+// 功能：查找或创建 ACQUIRE 状态：按 family/地址/SPI 查桶，命中返回，未命中时新建 SA 并初始化 acquire 字段。
 // 名称：__find_acq_core
 // 地址：0xc068ef60
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PrintServiceDescriptor、PrintServiceClass 的调用。
+// 功能：实现 PrintServices：输出日志或调试信息；调用 google::protobuf::compiler::python::Generator::PrintServices、PrintServiceDescriptor、PrintServiceClass、PrintServiceStub、google::protobuf::io::Printer::Print，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：PrintServices
 // 地址：0x6e1e4
 // 组件：libprotoc.so.8.0.0

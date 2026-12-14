@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 string、begin 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001bcb9e、FUN_001bd950、FUN_001bff9c、std::__cxx11::string::~string、FUN_001bd96c，使用字符串 "null"，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_001c0ac0
 // 地址：0x1c0ac0
 // 组件：libalibabacloud-oss-cpp-sdk.so

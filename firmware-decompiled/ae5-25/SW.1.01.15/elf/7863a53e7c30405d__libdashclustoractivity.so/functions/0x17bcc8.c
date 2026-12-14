@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：QRspec_clearCache：释放 40 个标准 QR 基础帧缓存并清零。
 // 名称：QRspec_clearCache
 // 地址：0x17bcc8
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：QDebug 输出无符号整数：把 uint 参数写入文本流并调用 maybeSpace 控制分隔。
 // 名称：operator<<
 // 地址：0xcd15a
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_new_null、OPENSSL_sk_num 的调用。
+// 功能：实现 PKCS7_add_attribute：设置、写入或发送数据；调用 OPENSSL_sk_new_null、OPENSSL_sk_num、OPENSSL_sk_value、X509_ATTRIBUTE_get0_object、OBJ_obj2nid，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：PKCS7_add_attribute
 // 地址：0x12de20
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_calloc 的调用。
+// 功能：创建服务器监听器：绑定监听 socket、注册接受连接回调并启动接受循环
 // 名称：aws_server_bootstrap_new_socket_listener
 // 地址：0x457072
 // 组件：libaws-cpp-sdk-core.so

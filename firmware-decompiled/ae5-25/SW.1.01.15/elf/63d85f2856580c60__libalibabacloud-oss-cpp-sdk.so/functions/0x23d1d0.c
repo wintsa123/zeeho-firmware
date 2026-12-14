@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 translate_nocase 的调用。
+// 功能：实现 _M_translate：转换、编码或序列化数据；调用 translate_nocase。
 // 名称：_M_translate
 // 地址：0x23d1d0
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的设置路径（blk_set_runtime_active），调用 __pm_runtime_suspend。
+// 功能：把队列标记为运行时活动：清除 rpm_status，并在关中断状态下复位设备电源错误、异步尝试挂起设备。
 // 名称：blk_set_runtime_active
 // 地址：0xc051a60c
 // 组件：Linux

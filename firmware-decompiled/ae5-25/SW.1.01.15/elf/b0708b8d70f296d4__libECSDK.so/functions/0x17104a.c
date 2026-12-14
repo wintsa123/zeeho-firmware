@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 ecLog、pthread_mutex_lock、pthread_mutex_unlock，使用字符串 "INFO"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0017104a
 // 地址：0x17104a
 // 组件：libECSDK.so

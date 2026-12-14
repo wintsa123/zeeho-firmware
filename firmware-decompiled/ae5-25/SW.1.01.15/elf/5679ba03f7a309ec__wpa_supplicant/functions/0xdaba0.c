@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_cb_put 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000d9e16、FUN_000dab7c、nl_cb_put、free，操作全局量 LAB_000dabcc，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000daba0
 // 地址：0xdaba0
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、HasPendingParts 的调用。
+// 功能：阻塞等待传输结束：在状态锁下循环等待，直到状态进入终态且不存在 pending 分片，等待使用条件变量 +0x270。
 // 名称：WaitUntilFinished
 // 地址：0x3e374
 // 组件：libvehiclesignalmodule.so

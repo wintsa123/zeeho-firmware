@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractGraphicsShapeItem::opaqueArea 的调用。
+// 功能：实现 opaqueArea：处理相关业务逻辑；调用 QGraphicsSimpleTextItem::opaqueArea、QAbstractGraphicsShapeItem::opaqueArea，返回处理结果。
 // 名称：opaqueArea
 // 地址：0x41958f7e
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_serial_port、open 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 driver_get_serial_port、open、driver_get_log_level、fprintf、tcgetattr，使用字符串 "[GOC-D] Mcu_Uart_Open %s fails %s"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00024044
 // 地址：0x24044
 // 组件：libGbtsDriver.so

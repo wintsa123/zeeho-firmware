@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 CsrBtAncsAppHandleCmPrim：解析输入并执行相应处理流程；调用 ap_is_log_enable、get_log_level、__android_log_print、__stack_chk_fail，使用字符串 "CsrBtAncsAppHandleCmPrim:%d"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrBtAncsAppHandleCmPrim
 // 地址：0x2c8290
 // 组件：libGbtsTask.so

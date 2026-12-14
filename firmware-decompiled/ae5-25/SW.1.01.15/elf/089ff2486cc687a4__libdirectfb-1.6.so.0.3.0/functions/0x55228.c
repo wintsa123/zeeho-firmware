@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Core_Resource_GetSlave、direct_messages_warn 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 Core_Resource_GetSlave、direct_messages_warn、FUN_000550e4、FUN_00054fb4，使用字符串 "preallocStartTransfer"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00055228
 // 地址：0x55228
 // 组件：libdirectfb-1.6.so.0.3.0

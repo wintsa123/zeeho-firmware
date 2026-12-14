@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：调整 HPACK 动态表容量上限，按需淘汰尾部条目并重建索引
 // 名称：aws_hpack_resize_dynamic_table
 // 地址：0x451806
 // 组件：libaws-cpp-sdk-core.so

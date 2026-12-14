@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Stream_Seek、FT_Stream_ReadFields 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FT_Stream_Seek、FT_Stream_ReadFields、FUN_00036e14、FT_Stream_EnterFrame、FT_Stream_GetUShortLE，使用字符串 "Regular"，并访问全局量 DAT_00051cc4，根据条件分支处理。
 // 名称：FUN_00036f3c
 // 地址：0x36f3c
 // 组件：libfreetype.so.6.11.1

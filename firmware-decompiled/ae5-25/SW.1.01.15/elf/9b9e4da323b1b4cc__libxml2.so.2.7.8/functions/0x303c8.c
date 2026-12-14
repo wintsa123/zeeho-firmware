@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlStructuredErrorContext、__xmlStructuredError 的调用。
+// 功能：实现 xmlSetStructuredErrorFunc：输出日志或调试信息；调用 __xmlStructuredErrorContext、__xmlStructuredError。
 // 名称：xmlSetStructuredErrorFunc
 // 地址：0x303c8
 // 组件：libxml2.so.2.7.8

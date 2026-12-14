@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：在指定协议族注册 xt match：按 family 加锁，把 match 插入该协议族 matches 链表（+0xc 处表头）并返回 0。
 // 名称：xt_register_match
 // 地址：0xc064d298
 // 组件：Linux

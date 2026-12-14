@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dentry_unlink_inode、___d_drop 的调用。
+// 功能：删除 dentry：若无其他引用（d_lockref.count==1）则 dentry_unlink_inode 解除 inode 并真正 unhash；否则仅用 ___d_drop 从哈希摘除，同时 __fsnotify_parent 发送删除通知。
 // 名称：d_delete
 // 地址：0xc04a0570
 // 组件：Linux

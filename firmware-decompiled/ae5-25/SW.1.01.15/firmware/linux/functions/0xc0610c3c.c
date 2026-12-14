@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、get_vm_area 的调用。
+// 功能：实现 binder mmap：限制最大 4MB、检查 vm_flags、分配内核虚拟区与页表数组、建立初始空闲缓冲区并设置 vma 操作。
 // 名称：binder_mmap
 // 地址：0xc0610c3c
 // 组件：Linux

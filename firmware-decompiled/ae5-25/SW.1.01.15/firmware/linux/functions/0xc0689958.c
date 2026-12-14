@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、inet_del_protocol 的调用。
+// 功能：注销IPv4 XFRM协议：mutex下从表移除handler并调用inet_del_protocol，最后synchronize_net。
 // 名称：xfrm4_protocol_deregister
 // 地址：0xc0689958
 // 组件：Linux

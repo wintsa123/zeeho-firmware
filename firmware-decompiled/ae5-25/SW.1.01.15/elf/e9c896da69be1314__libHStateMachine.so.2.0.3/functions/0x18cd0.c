@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、AutoTrace 的调用。
+// 功能：实现 haltedProcessMessage：解析输入并执行相应处理流程；调用 HierarchicalStateMachine::StateMachine::haltedProcessMessage、AutoTrace::AutoTrace、AutoTrace::~AutoTrace，使用字符串 "StateMachine"，返回处理结果。
 // 名称：haltedProcessMessage
 // 地址：0x18cd0
 // 组件：libHStateMachine.so.2.0.3

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_putc、seq_escape 的调用。
+// 功能：显示 overlayfs 挂载选项：依次输出 lowerdir、upperdir、workdir 路径及 default_permissions 标志。
 // 名称：ovl_show_options
 // 地址：0xc04e8d50
 // 组件：Linux

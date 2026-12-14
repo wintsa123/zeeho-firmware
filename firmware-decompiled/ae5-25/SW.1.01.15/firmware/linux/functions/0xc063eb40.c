@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _cond_resched、__nlmsg_put 的调用。
+// 功能：填充 tc 类消息：构造 RTM_GETTCLASS 响应头（family、ifindex、handle、parent、info），添加 TCA_KIND 属性，调用 class_ops->dump 回调并复制 basic/queue 统计，成功回填长度并返回 skb 长度，失败裁剪消息并返回 -1。
 // 名称：tc_fill_tclass
 // 地址：0xc063eb40
 // 组件：Linux

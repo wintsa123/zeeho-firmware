@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtk_vendor_cmd_to_fw 的调用。
+// 功能：实现 rtk_notify_profileinfo_to_fw：处理相关业务逻辑；调用 malloc、FUN_0001b100、rtk_vendor_cmd_to_fw、free，使用字符串 "rtk_notify_profileinfo_to_fw, BufferSize is %…"，根据条件分支处理，包含循环遍历。
 // 名称：rtk_notify_profileinfo_to_fw
 // 地址：0x1bb30
 // 组件：libbt-vendor.so

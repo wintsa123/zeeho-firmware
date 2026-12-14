@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset 的调用。
+// 功能：实现 rtw_init_wifi_display_info：初始化、分配或创建对象并建立所需关联；调用 _rtw_memset，读写参数对象字段，返回处理结果。
 // 名称：rtw_init_wifi_display_info
 // 地址：0x5d506
 // 组件：8733bs.ko

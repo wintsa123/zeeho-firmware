@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlSimpleError、xmlBufCreate 的调用。
+// 功能：实现 xmlAllocOutputBufferInternal：初始化、分配或创建对象并建立所需关联；调用 __xmlSimpleError、xmlBufCreate、xmlBufSetAllocationScheme、xmlBufCreateSize、xmlCharEncOutput，使用字符串 "creating output buffer"，并访问全局量 LAB_00051538，根据条件分支处理。
 // 名称：xmlAllocOutputBufferInternal
 // 地址：0x514d4
 // 组件：libxml2.so.2.9.4

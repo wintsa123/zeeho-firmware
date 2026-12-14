@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__assert_fail 的调用。
+// 功能：实现 __res_context_query：中止执行流程或报告断言失败；调用 FUN_00013a5c、FUN_00013c60、coprocessor_movefromRt、free、__assert_fail，使用字符串 "answerp == NULL || (void *) *answerp == (void…"，并访问全局量 LAB_00013e82，按多分支选择处理路径。
 // 名称：__res_context_query
 // 地址：0x13cd8
 // 组件：libresolv-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorUnsignedToFloat、SUB84 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00099516、FUN_000986b4、FUN_00097726、recv、FUN_000974ac，使用字符串 "recv(%s) error"，并访问全局量 DAT_000d9a80，根据条件分支处理。
 // 名称：FUN_00012e38
 // 地址：0x12e38
 // 组件：busybox

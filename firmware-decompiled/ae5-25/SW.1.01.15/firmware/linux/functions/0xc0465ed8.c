@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、free_pcppages_bulk 的调用。
+// 功能：排空指定 zone 的 per-cpu pageset：关中断后对 pcp 列表调用 free_pcppages_bulk 归还页，清零 pcp count。
 // 名称：drain_pages_zone.constprop.0
 // 地址：0xc0465ed8
 // 组件：Linux

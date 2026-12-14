@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0002f378。
+// 功能：实现 gcoHAL_Query3DCoreCount：查询、读取或获取所需数据；调用 FUN_0002f378，操作全局量 DAT_00055528。
 // 名称：gcoHAL_Query3DCoreCount
 // 地址：0x1f674
 // 组件：libGAL.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；内核线程的取消路径（__kthread_cancel_work），调用 del_timer。
+// 功能：取消 kthread 工作：关中断检查 work 是否挂在 worker 队列或定时器上，摘除并标记已取消，返回是否成功。
 // 名称：__kthread_cancel_work
 // 地址：0xc042fad8
 // 组件：Linux

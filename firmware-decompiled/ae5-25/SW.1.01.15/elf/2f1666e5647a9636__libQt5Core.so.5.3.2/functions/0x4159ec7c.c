@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isEnumType、QMetaType::type 的调用。
+// 功能：实现 read：查询、读取或获取所需数据；调用 QMetaProperty::read、isEnumType、FUN_4159c804、QMetaType::type、QMetaObject::propertyOffset，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，根据条件分支处理，读写参数对象字段。
 // 名称：read
 // 地址：0x4159ec7c
 // 组件：libQt5Core.so.5.3.2

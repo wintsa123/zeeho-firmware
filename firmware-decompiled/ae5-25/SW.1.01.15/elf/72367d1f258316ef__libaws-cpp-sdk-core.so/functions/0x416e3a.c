@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_credentials_provider_invoke_shutdown_callback、aws_mem_release 的调用。
+// 功能：销毁 IMDS 凭证提供者：调用关停回调并释放结构内存。
 // 名称：FUN_00416e3a
 // 地址：0x416e3a
 // 组件：libaws-cpp-sdk-core.so

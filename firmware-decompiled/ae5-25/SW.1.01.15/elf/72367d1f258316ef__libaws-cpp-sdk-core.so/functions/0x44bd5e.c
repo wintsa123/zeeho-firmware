@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_ref_count_init 的调用。
+// 功能：创建隧道 Kerberos 代理策略：校验分配器和 Kerberos 选项，分配 0x24 字节对象，复制令牌来源/范围字段，初始化引用计数并绑定虚表 DAT_0067383c，连接类型置为 2
 // 名称：aws_http_proxy_strategy_new_tunneling_kerberos
 // 地址：0x44bd5e
 // 组件：libaws-cpp-sdk-core.so

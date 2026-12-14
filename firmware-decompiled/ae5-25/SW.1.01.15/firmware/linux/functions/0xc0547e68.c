@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gpiod_free、kfree 的调用。
+// 功能：释放 GPIO 描述符数组：遍历计数个元素逐个 gpiod_free，最后 kfree 数组内存。
 // 名称：gpiod_put_array
 // 地址：0xc0547e68
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 update_sched_clock、hrtimer_cancel 的调用。
+// 功能：暂停调度时钟：更新并冻结当前值，取消维护调度时钟的 hrtimer，把读取函数切到暂停态并返回 0。
 // 名称：sched_clock_suspend
 // 地址：0xc044ee48
 // 组件：Linux

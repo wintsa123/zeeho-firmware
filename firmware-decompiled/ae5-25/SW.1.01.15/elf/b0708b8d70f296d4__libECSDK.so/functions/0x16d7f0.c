@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、memmove 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、memset、memmove、FUN_0016d8bc，使用字符串 "1 <= degree && degree <= qrcodegen_REED_SOLOM…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0016d7f0
 // 地址：0x16d7f0
 // 组件：libECSDK.so

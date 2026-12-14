@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_unlock 的调用。
+// 功能：实现 mtx_unlock：执行同步、等待或加解锁操作；调用 pthread_mutex_unlock，根据条件分支处理，返回处理结果。
 // 名称：mtx_unlock
 // 地址：0x420ffaac
 // 组件：libpthread-2.30.so

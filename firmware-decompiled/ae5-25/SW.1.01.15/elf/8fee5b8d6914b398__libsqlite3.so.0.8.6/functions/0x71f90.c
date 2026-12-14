@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_malloc64、sqlite3_exec 的调用。
+// 功能：实现 sqlite3_get_table：查询、读取或获取所需数据；调用 sqlite3_malloc64、sqlite3_exec、sqlite3_free_table、sqlite3_free、sqlite3_mprintf，使用字符串 "%s"，根据条件分支处理，读写参数对象字段。
 // 名称：sqlite3_get_table
 // 地址：0x71f90
 // 组件：libsqlite3.so.0.8.6

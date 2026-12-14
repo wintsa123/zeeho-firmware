@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_chbw_to_freq_range、printk 的调用。
+// 功能：实现 rtw_is_cac_reset_needed：清理、释放相关资源或注销对象；调用 rtw_chbw_to_freq_range、printk、warn_slowpath_null、rtw_chset_is_dfs_range，使用字符串 "%s%sRTW: ERROR request detection range ch:%u,…"，并访问全局量 LAB_0002ca70，根据条件分支处理。
 // 名称：rtw_is_cac_reset_needed
 // 地址：0x2ca54
 // 组件：8733bs.ko

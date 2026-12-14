@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注销网络层协议族操作表：持锁将对应索引清空，随后 synchronize_sched 等待 RCU 读者退出。
 // 名称：nf_unregister_afinfo
 // 地址：0xc06499e4
 // 组件：Linux

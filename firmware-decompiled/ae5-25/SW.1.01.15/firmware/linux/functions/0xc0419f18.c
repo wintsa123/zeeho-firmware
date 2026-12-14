@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Register_Sppsu_fops、printk 的调用。
+// 功能：按索引 0–0x45 将对应的 PSU 状态项名称传入 Register_Sppsu_fops 进行注册，未识别索引打印错误并返回 1。
 // 名称：Set_Register_Sppsu_fops
 // 地址：0xc0419f18
 // 组件：Linux

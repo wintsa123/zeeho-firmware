@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_log，使用字符串 "TNS filter order %d is greater than maximum %…"，并访问全局量 PTR_DAT_005acfd8，根据条件分支处理。
 // 名称：FUN_0005ac74
 // 地址：0x5ac74
 // 组件：libavcodec.so.56.13.100

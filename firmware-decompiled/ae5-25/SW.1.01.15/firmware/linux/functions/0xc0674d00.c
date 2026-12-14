@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、ip_check_mc_rcu 的调用。
+// 功能：IPv4 UDP 早期解复用：从 IP 头解析 UDP 端口与地址，查找并校验套接字（含多播源过滤、reuseport 组），增加引用后把套接字和 input 回调挂到 skb，避免后续完整查找。
 // 名称：udp_v4_early_demux
 // 地址：0xc0674d00
 // 组件：Linux

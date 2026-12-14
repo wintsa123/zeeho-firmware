@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcpy 的调用。
+// 功能：实现 rtw_wep_encrypt：转换、编码或序列化数据；调用 _rtw_memcpy、FUN_00014ec8、FUN_00014d88、FUN_00014dce，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：rtw_wep_encrypt
 // 地址：0x152bc
 // 组件：8821cs.ko

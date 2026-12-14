@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::_M_grow_words、SUB41 的调用。
+// 功能：std::ios_base::pword：返回格式数组扩展槽的 void* 引用，必要时分配扩展数组。
 // 名称：pword
 // 地址：0x3a41c0
 // 组件：libaws-cpp-sdk-core.so

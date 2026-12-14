@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、QtPrivate::RefCount::deref 的调用。
+// 功能：QList<QLabel*>::detach_helper_grow：写时复制扩容并腾出插入位置，分两段搬移节点，旧共享块引用归零时释放。
 // 名称：detach_helper_grow
 // 地址：0x111afa
 // 组件：libdashclustoractivity.so

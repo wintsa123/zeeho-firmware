@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：循环把 double 区间 [first, first+n) 赋值为给定值并返回尾指针。
 // 名称：__fill_n_a<double*,unsigned_int,double>
 // 地址：0xd32b8
 // 组件：libtesting-resources.so

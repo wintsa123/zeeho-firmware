@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、print_time_part_0 的调用。
+// 功能：生成 printk 输出前缀：拼接时间戳、日志级别标签（<N>）以及 continuation/调用者相关前缀信息。
 // 名称：print_prefix
 // 地址：0xc043c8e8
 // 组件：Linux

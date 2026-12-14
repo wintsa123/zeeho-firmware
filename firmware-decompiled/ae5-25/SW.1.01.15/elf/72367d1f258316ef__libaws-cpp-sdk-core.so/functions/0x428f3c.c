@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：校验列表后返回 aws_array_list 的当前元素个数（offset 8），供追加/插入时定位末尾
 // 名称：FUN_00428f3c
 // 地址：0x428f3c
 // 组件：libaws-cpp-sdk-core.so

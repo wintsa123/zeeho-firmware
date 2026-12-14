@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、av_pix_fmt_count_planes 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 av_pix_fmt_desc_get、av_pix_fmt_count_planes、av_log、abort、av_asprintf，使用字符串 "Mapping with out of range input and/or plane …"，并访问全局量 DAT_0007e490，根据条件分支处理。
 // 名称：FUN_000255fe
 // 地址：0x255fe
 // 组件：libavfilter.so.5.2.103

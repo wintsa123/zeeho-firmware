@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_mq_sysfs_unregister、mutex_lock 的调用。
+// 功能：调整队列的硬件队列上下文数组：按新 nr_hw_queues 分配/扩展 hctx，初始化定时器、sbitmap、flush queue、cpu hotplug 和 kobject，销毁多余 hctx。
 // 名称：blk_mq_realloc_hw_ctxs
 // 地址：0xc0521524
 // 组件：Linux

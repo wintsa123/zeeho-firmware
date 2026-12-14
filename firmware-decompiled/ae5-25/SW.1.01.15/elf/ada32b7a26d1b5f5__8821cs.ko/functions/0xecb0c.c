@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、printk 的调用。
+// 功能：实现 halrf_dump_rfk_reg：输出日志或调试信息；调用 memset、snprintf、printk、odm_get_bb_reg、sscanf，使用字符串 "CMD is Unsupported due to IC type!!! "，根据条件分支处理，包含循环遍历。
 // 名称：halrf_dump_rfk_reg
 // 地址：0xecb0c
 // 组件：8821cs.ko

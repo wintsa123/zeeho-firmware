@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 call 的调用。
+// 功能：实现 call：处理相关业务逻辑；调用 QDBusAbstractInterface::call，返回处理结果。
 // 名称：call
 // 地址：0x2ed34
 // 组件：libQt5DBus.so.5.3.2

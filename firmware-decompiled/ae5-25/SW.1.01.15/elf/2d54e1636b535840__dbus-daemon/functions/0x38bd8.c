@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x5c 处的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 thunk_FUN_000307cc、FUN_00030ce8、FUN_000343ec、FUN_0003096c、FUN_00023f68，使用字符串 "org.freedesktop.DBus.Error.NoMemory"，并访问全局量 LAB_00038c2c，根据条件分支处理。
 // 名称：FUN_00038bd8
 // 地址：0x38bd8
 // 组件：dbus-daemon

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tolower 的调用。
+// 功能：懒初始化月份缩写小写字符串表：将 jan、feb、mar、apr、may、jun、jul、aug、sep、oct、nov、dec 经 tolower 转换后按小端序打包存为全局常量。
 // 名称：FUN_00560448
 // 地址：0x560448
 // 组件：libaws-cpp-sdk-core.so

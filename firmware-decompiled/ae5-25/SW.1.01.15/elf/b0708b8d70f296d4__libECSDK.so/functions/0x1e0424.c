@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_new、sk_push 的调用。
+// 功能：实现 EVP_PKEY_asn1_add0：设置、写入或发送数据；调用 sk_new、sk_push、sk_sort，操作全局量 DAT_00372c1c、LAB_001e0290_1，根据条件分支处理，读写参数对象字段。
 // 名称：EVP_PKEY_asn1_add0
 // 地址：0x1e0424
 // 组件：libECSDK.so

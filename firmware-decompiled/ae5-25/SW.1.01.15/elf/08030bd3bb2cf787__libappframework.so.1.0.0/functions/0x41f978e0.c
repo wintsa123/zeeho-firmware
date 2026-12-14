@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QEvent::registerEventType 的调用。
+// 功能：注册 appframework 自定义 Qt 事件类型：依次为 CBKType、UserType、NotifyType、UIType、BaseType 调用 QEvent::registerEventType 申请 0x3e9–0x3ed，供框架内事件分发使用。
 // 名称：entry
 // 地址：0x41f978e0
 // 组件：libappframework.so.1.0.0

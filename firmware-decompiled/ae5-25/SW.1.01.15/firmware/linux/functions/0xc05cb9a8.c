@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的处理路径（usb_psu_handle），调用 mutex_lock、mutex_unlock、msleep_interruptible。
+// 功能：USB 端口自定义供电控制流程：按端口号加锁并等待供电就绪条件，操作电源控制位后延时等待完成并打印提示。
 // 名称：usb_psu_handle
 // 地址：0xc05cb9a8
 // 组件：Linux

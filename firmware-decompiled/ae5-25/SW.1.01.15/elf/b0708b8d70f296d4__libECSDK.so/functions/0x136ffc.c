@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Json::Reader::Reader、Json::Value::Value 的调用。
+// 功能：实现 resolveUpdateReportResponse：解析输入并执行相应处理流程；调用 CarbitECSDK::OTAManager::resolveUpdateReportResponse、Json::Reader::Reader、Json::Value::Value、Json::Reader::parse、Json::Value::isInt，使用字符串 "code"，并访问全局量 LAB_00137044，根据条件分支处理。
 // 名称：resolveUpdateReportResponse
 // 地址：0x136ffc
 // 组件：libECSDK.so

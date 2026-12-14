@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_write_4byte、_iqk_bb_reset_8821c 的调用。
+// 功能：实现 _iqk_afe_setting_8821c：处理相关业务逻辑；调用 odm_write_4byte、_iqk_bb_reset_8821c、odm_set_bb_reg，根据条件分支处理。
 // 名称：_iqk_afe_setting_8821c
 // 地址：0xfbf08
 // 组件：8821cs.ko

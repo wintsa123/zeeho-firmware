@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 startActivate、startConnecting 的调用。
+// 功能：实现 av2HandleAvAppPrim：解析输入并执行相应处理流程；调用 block、__stack_chk_fail、startActivate、startConnecting、startStream，使用字符串 "Disconnecting AV - please wait... "，并访问全局量 DAT_002fd634，按多分支选择处理路径。
 // 名称：av2HandleAvAppPrim
 // 地址：0x11ae40
 // 组件：libGbtsTask.so

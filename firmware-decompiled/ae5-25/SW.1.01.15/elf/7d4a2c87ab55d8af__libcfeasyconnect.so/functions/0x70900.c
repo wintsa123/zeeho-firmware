@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：驻车(Parking)指示灯：param_1==1 调用虚表 +0x2fc，否则调用 +0x300。
 // 名称：slots_lamp_parking
 // 地址：0x70900
 // 组件：libcfeasyconnect.so

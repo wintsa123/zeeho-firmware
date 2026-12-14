@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hrtimer_init 的调用。
+// 功能：初始化 alarmtimer 对象：绑定 alarmtimer 回调并调用 hrtimer_init 设置时钟基和模式，保存 timer type 与 enum。
 // 名称：alarm_init
 // 地址：0xc044d870
 // 组件：Linux

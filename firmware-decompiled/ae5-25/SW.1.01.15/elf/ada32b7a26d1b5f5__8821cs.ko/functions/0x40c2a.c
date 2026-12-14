@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_bcn_keys 的调用。
+// 功能：实现 rtw_get_bcn_keys：查询、读取或获取所需数据；调用 _rtw_get_bcn_keys，读写参数对象字段。
 // 名称：rtw_get_bcn_keys
 // 地址：0x40c2a
 // 组件：8821cs.ko

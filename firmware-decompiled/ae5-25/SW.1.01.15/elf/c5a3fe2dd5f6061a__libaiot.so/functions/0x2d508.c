@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、memcmp 的调用。
+// 功能：实现 mbedtls_x509_crt_verify_with_profile：检查条件或比较数据并返回判断结果；调用 memset、strlen、FUN_0002cb24、memcmp、mbedtls_pk_get_type，操作全局量 LAB_0002d560、DAT_0003fa44，根据条件分支处理，包含循环遍历。
 // 名称：mbedtls_x509_crt_verify_with_profile
 // 地址：0x2d508
 // 组件：libaiot.so

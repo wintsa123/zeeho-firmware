@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_fragment、xfrm6_local_dontfrag 的调用。
+// 功能：IPv6 xfrm输出核心：检查df与分片需求，必要时ip6_fragment分片；按结果调用xfrm_local_error或xfrm6_local_rxpmtu。
 // 名称：__xfrm6_output
 // 地址：0xc06bb994
 // 组件：Linux

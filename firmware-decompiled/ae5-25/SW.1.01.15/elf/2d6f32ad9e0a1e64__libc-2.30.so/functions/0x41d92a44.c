@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 _toupper：处理相关业务逻辑；调用 coprocessor_movefromRt，读写参数对象字段，返回处理结果。
 // 名称：_toupper
 // 地址：0x41d92a44
 // 组件：libc-2.30.so

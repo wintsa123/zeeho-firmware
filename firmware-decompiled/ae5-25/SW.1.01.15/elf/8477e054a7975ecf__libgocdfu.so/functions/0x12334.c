@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00012148。
+// 功能：实现 UpgradeHostDisconnectReq：清理、释放相关资源或注销对象；调用 FUN_00012148。
 // 名称：UpgradeHostDisconnectReq
 // 地址：0x12334
 // 组件：libgocdfu.so

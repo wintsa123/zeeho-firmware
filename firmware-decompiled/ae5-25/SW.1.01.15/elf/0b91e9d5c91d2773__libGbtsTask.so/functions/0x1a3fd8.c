@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrBtCmDmLocalQueueHandler 的调用。
+// 功能：实现 CsrBtCmDmModeSettingsReqHandler：处理相关业务逻辑；调用 CsrCmnListSearch、FUN_001a3d60、CsrBtCmDmLocalQueueHandler、CsrPmemFree、__stack_chk_fail，操作全局量 LAB_001a4008，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmDmModeSettingsReqHandler
 // 地址：0x1a3fd8
 // 组件：libGbtsTask.so

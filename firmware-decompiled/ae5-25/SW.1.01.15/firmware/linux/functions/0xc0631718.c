@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec_userhz_jiffies、neigh_proc_update 的调用。
+// 功能：用户 HZ 与内核 jiffies 转换的邻居 sysctl 参数读写：调用 proc_dointvec_userhz_jiffies，写成功后执行 neigh_proc_update。
 // 名称：neigh_proc_dointvec_userhz_jiffies
 // 地址：0xc0631718
 // 组件：Linux

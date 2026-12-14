@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：初始化 rtc_timer 结构：清零 timerqueue 节点及处理函数指针，作为入队前的初始化步骤。
 // 名称：rtc_timer_init
 // 地址：0xc05ea690
 // 组件：Linux

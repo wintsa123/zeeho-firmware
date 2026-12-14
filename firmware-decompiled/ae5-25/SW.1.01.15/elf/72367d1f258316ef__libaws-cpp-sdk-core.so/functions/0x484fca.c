@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：从 stuffer 取 8 字节并按大端序拆分高低字写回 64 位整数
 // 名称：FUN_00484fca
 // 地址：0x484fca
 // 组件：libaws-cpp-sdk-core.so

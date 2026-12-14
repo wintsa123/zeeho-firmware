@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 const、char_const 的调用。
+// 功能：错误码红黑树唯一插入模板实例：以 20 字节 C 字符串为键查找唯一位置，不存在则构造 string 到 AWSError 节点，重复则丢弃。
 // 名称：_M_emplace_unique<char_const(&)[20],Aws::Client::AWSError<Aws::Client::CoreErrors>>
 // 地址：0x3bc37e
 // 组件：libaws-cpp-sdk-core.so

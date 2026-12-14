@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_mod_exp_mont_word、BN_mod_exp_mont 的调用。
+// 功能：实现 BN_mod_exp：处理相关业务逻辑；调用 BN_mod_exp_mont_word、BN_mod_exp_mont、ERR_put_error、BN_num_bits、BN_set_word，使用字符串 "bn_exp.c"，并访问全局量 LAB_001fb33e，根据条件分支处理。
 // 名称：BN_mod_exp
 // 地址：0x1fbff0
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 schedule_hrtimeout_range 的调用。
+// 功能：微秒级范围睡眠(usleep_range)：把参数 min/max 的微秒数分别乘1000转为纳秒，以 min 作为相对到期时间、max-min 作为 slack 计算范围，设置 TASK_UNINTERRUPTIBLE(2) 并调用 schedule_hrtimeout_range 进行高精度睡眠。
 // 名称：usleep_range
 // 地址：0xc06ce710
 // 组件：Linux

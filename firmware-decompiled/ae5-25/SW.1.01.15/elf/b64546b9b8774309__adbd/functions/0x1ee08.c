@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、__isoc99_fscanf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 fopen、__isoc99_fscanf、strstr、fclose，使用字符串 "/proc/mounts"，并访问全局量 LAB_0001ee82，根据条件分支处理。
 // 名称：FUN_0001ee08
 // 地址：0x1ee08
 // 组件：adbd

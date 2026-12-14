@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableEventFilter、restoreCursor 的调用。
+// 功能：实现 cancel：处理相关业务逻辑；调用 QBasicDrag::cancel、disableEventFilter、restoreCursor、QWindow::setVisible，返回处理结果。
 // 名称：cancel
 // 地址：0x41addfb2
 // 组件：libQt5Gui.so.5.3.2

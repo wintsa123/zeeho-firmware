@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::_M_dispose 的调用。
+// 功能：std::function 内置函数对象（含一个 std::string 成员）的管理器：按操作码提供类型信息、复制/克隆对象、销毁克隆对象。
 // 名称：FUN_0003405c
 // 地址：0x3405c
 // 组件：libvehiclesignalmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a239e、FUN_0039c174。
+// 功能：调用器：取捕获上下文（3a239e/3a2dbc+3a2dd4）并调用 39c174，把 HTTP Outcome 转为 JsonValue 结果。
 // 名称：FUN_003a0ad4
 // 地址：0x3a0ad4
 // 组件：libaws-cpp-sdk-core.so

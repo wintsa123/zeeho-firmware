@@ -1,4 +1,4 @@
-// 功能：功能未能确认；AmbientLightSetting ModeaddOperator 中可见请求重绘。
+// 功能：AmbientLightSetting::ModeaddOperator：把当前亮度值 this+0xac 加 1，超过 0x18 时钳制为 0x18，并刷新控件。
 // 名称：ModeaddOperator
 // 地址：0x13ae8c
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、cancel_delayed_work_sync 的调用。
+// 功能：设置带超时的 PM QoS 请求：校验请求，cancel_delayed_work_sync 取消旧超时工作，更新目标值，并用 __usecs_to_jiffies 后 queue_delayed_work_on 排队超时恢复。
 // 名称：pm_qos_update_request_timeout
 // 地址：0xc043be24
 // 组件：Linux

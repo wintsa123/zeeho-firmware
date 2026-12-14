@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gpiochip_free_hogs、disableIRQinterrupts 的调用。
+// 功能：移除 gpio_chip：先释放所有 hog 描述符，清除芯片结构中相关指针；关中断遍历所有线检查是否仍有已申请 GPIO（desc flags&1），有则 dev_crit 打印 "REMOVING GPIOCHIP WITH GPIOS STILL REQUESTED"；随后 cdev_del 注销字符设备、device_del 删除设备并 put_device 释放引用。
 // 名称：gpiochip_remove
 // 地址：0xc0546a74
 // 组件：Linux

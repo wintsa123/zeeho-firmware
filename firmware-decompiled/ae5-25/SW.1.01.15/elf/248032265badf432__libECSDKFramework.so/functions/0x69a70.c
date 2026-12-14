@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：ECVariant 中转发信息类型内容的 type() 实现，返回该类型运行时信息。
 // 名称：type
 // 地址：0x69a70
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00094b7a、FUN_0004bac4。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00094b7a、FUN_0004bac4、FUN_00096e28、FUN_000986b4、FUN_00099778，使用字符串 "wait: pid %d is not a child of this shell"，并访问全局量 DAT_000d9a80，根据条件分支处理。
 // 名称：FUN_0004bb58
 // 地址：0x4bb58
 // 组件：busybox

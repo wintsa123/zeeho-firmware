@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_put、SBORROW4 的调用。
+// 功能：在父目录的 kernfs 子节点红黑树中定位 readdir 位置：若上次缓存的 pos 节点仍有效且匹配可复用，否则按 f_pos/ino 与目录名哈希在树中查找；跳过已删除节点并只返回当前 namespace 下的活动节点，找不到返回 NULL。
 // 名称：kernfs_dir_pos
 // 地址：0xc04cca14
 // 组件：Linux

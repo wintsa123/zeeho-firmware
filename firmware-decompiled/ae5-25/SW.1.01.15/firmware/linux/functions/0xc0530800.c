@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见在给定长度内比较字符串的操作。
+// 功能：把 uevent 动作字符串解析为 KOBJ_ACTION 枚举，未识别返回 0
 // 名称：kobject_action_type
 // 地址：0xc0530800
 // 组件：Linux

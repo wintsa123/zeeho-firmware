@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_netdevice_queue 的调用。
+// 功能：收集并注销 netns 中的 SIT(IPv4-in-IPv6)隧道设备：遍历 net->dev_base_head，rtnl_link_ops 等于 sit_link_ops(DAT_c08031bc) 的设备用 unregister_netdevice_queue 加入待注销链表；再从 net_generic(net+0x6c0) 取 SIT per-net 隧道哈希表，遍历各优先级哈希桶中残留的隧道节点加入注销队列，供调用者批量注销。
 // 名称：sit_destroy_tunnels
 // 地址：0xc06ccb00
 // 组件：Linux

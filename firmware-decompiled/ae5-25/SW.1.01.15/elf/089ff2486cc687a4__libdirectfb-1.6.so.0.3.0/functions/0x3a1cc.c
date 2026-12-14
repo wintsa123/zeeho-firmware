@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectFB::IGraphicsState_Real::SetSrcColorKey、DirectFB::IGraphicsState_Requestor::SetSrcColorKey 的调用。
+// 功能：实现 CoreGraphicsState_SetSrcColorKey：设置、写入或发送数据；调用 DirectFB::IGraphicsState_Real::SetSrcColorKey、DirectFB::IGraphicsState_Requestor::SetSrcColorKey，操作全局量 PTR_SetDrawingFlags_000bd780、PTR_SetDrawingFlags_000bd6e4，根据条件分支处理，读写参数对象字段。
 // 名称：CoreGraphicsState_SetSrcColorKey
 // 地址：0x3a1cc
 // 组件：libdirectfb-1.6.so.0.3.0

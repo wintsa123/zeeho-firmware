@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_sys_clock_get_ticks 的调用。
+// 功能：带超时等待条件变量：校验条件变量与互斥量已初始化，读取系统时钟纳秒值并加上相对超时构造绝对 timespec，调用 pthread_cond_timedwait；时钟读取失败返回 -1，其余错误经 FUN_0056aa40 映射。
 // 名称：aws_condition_variable_wait_for
 // 地址：0x56ac6c
 // 组件：libaws-cpp-sdk-core.so

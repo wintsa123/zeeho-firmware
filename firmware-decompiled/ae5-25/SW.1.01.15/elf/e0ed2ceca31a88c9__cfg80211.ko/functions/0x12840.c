@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、memcmp 的调用。
+// 功能：实现 cfg80211_is_gratuitous_arp_unsolicited_na：检查条件或比较数据并返回判断结果；调用 __pskb_pull_tail、memcmp，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：cfg80211_is_gratuitous_arp_unsolicited_na
 // 地址：0x12840
 // 组件：cfg80211.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、av_image_fill_linesizes 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_pix_fmt_desc_get、av_image_fill_linesizes、av_get_padded_bits_per_pixel、FUN_0003ce48、av_log，使用字符串 "Requested planes not available. "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004def0
 // 地址：0x4def0
 // 组件：libavfilter.so.5.2.103

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00218348、av_log，使用字符串 "Read invalid number of motion vectors %d "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00218a80
 // 地址：0x218a80
 // 组件：libavcodec.so.56.13.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blktrans_dev_get、mutex_lock 的调用。
+// 功能：块转换设备 ioctl 回调：取设备引用并持锁后，将 ioctl 转发给块转换驱动的 ioctl 实现。
 // 名称：blktrans_ioctl
 // 地址：0xc05ac714
 // 组件：Linux

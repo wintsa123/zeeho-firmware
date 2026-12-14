@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Reset 的调用。
+// 功能：设置 StrPair 的起止指针与类型标志：先 Reset 清除旧值，写入 start/end，并把标志位或上 0x100。
 // 名称：Set
 // 地址：0x3aafbe
 // 组件：libaws-cpp-sdk-core.so

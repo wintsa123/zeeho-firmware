@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 instproxy_command_get_name、property_list_service_receive_plist_with_timeout 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 instproxy_command_get_name、FUN_000190a0、property_list_service_receive_plist_with_timeout、FUN_000190cc、debug_info_real，使用字符串 "instproxy_receive_status_loop"，并访问全局量 DAT_00025424，根据条件分支处理。
 // 名称：FUN_00019a38
 // 地址：0x19a38
 // 组件：libimobiledevice.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusUnixFileDescriptor::QDBusUnixFileDescriptor、QDBusUnixFileDescriptor::giveFileDescriptor 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QDBusUnixFileDescriptor::QDBusUnixFileDescriptor、FUN_0003800e、QDBusUnixFileDescriptor::giveFileDescriptor，读写参数对象字段，返回处理结果。
 // 名称：FUN_00039e38
 // 地址：0x39e38
 // 组件：libQt5DBus.so.5.3.2

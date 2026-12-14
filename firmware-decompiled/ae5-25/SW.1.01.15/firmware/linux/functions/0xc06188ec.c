@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、skb_set_owner_w 的调用。
+// 功能：分配带写所有者的 skb：除非 force 且发送缓冲已满，否则检查 sk_wmem_alloc<sk_sndbuf 后 __alloc_skb 并调用 skb_set_owner_w。
 // 名称：sock_wmalloc
 // 地址：0xc06188ec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetBucketRefererRequest::GetBucketRefererRequest、GetBucketRefererRequest 的调用。
+// 功能：实现 GetBucketReferer：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::OssClient::GetBucketReferer、FUN_0017cf3a、GetBucketRefererRequest::GetBucketRefererRequest、FUN_0018acc8、GetBucketRefererRequest::~GetBucketRefererRequest，返回处理结果。
 // 名称：GetBucketReferer
 // 地址：0x16ff04
 // 组件：libalibabacloud-oss-cpp-sdk.so

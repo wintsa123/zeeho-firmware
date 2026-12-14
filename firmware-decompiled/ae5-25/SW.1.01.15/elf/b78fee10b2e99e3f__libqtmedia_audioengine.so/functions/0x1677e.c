@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAudioFormat、QAudioDeviceInfo 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_00016744、QAudioFormat::~QAudioFormat、QAudioDeviceInfo::~QAudioDeviceInfo、QUrl::~QUrl、FUN_000150d4，操作全局量 PTR_LAB_0001703c_1_00028e44，读写参数对象字段，返回处理结果。
 // 名称：FUN_0001677e
 // 地址：0x1677e
 // 组件：libqtmedia_audioengine.so

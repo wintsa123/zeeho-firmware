@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_0002524c 是否为空。
+// 功能：实现 _nss_compat_initgroups_dyn：处理相关业务逻辑；调用 __pthread_mutex_lock、__nss_database_lookup2、__nss_lookup_function、__pthread_mutex_unlock、fopen，使用字符串 "group_compat"，并访问全局量 DAT_00025230，根据条件分支处理。
 // 名称：_nss_compat_initgroups_dyn
 // 地址：0x13748
 // 组件：libnss_compat-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在原始字节存储上填充 n 个相同字节：通过 __uninitialized_fill_n_a 逐个/整块写入 value，返回填充区结束指针。
 // 名称：__uninitialized_fill_n_a<unsigned_char*,unsigned_int,unsigned_char,Aws::Crt::StlAllocator<unsigned_char>>
 // 地址：0x3ecd8c
 // 组件：libaws-cpp-sdk-core.so

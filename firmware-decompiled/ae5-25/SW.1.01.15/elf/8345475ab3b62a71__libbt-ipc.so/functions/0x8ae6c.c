@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtc_CreateBinaryDelayEstimator、WebRtc_FreeDelayEstimator 的调用。
+// 功能：创建延迟估计近端句柄：绑定远端句柄并分配历史数组和二元延迟估计器。
 // 名称：WebRtc_CreateDelayEstimator
 // 地址：0x8ae6c
 // 组件：libbt-ipc.so

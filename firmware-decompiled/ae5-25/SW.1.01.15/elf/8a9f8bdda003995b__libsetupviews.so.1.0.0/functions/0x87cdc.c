@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPointF::toPoint、QMessageLogger::debug 的调用。
+// 功能：Parklines::mouseMoveEvent：拖动控制点时把鼠标位置限制在 15 像素边距内，移动对应的调节按钮并把相对位移写入点数组，随后重绘；越界时输出 out of region 日志。
 // 名称：mouseMoveEvent
 // 地址：0x87cdc
 // 组件：libsetupviews.so.1.0.0

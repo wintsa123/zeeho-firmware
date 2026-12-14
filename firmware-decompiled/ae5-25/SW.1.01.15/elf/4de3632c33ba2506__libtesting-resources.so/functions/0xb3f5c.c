@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 impl、internal::UnitTestImpl::disabled_test_count 的调用。
+// 功能：返回被禁用测试总数（委托给 UnitTestImpl）。
 // 名称：disabled_test_count
 // 地址：0xb3f5c
 // 组件：libtesting-resources.so

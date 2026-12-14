@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：初始化 noop 电梯队列：elevator_alloc 创建电梯对象，分配 noop_data 并初始化 fifo 链表，挂到 request_queue。
 // 名称：noop_init_queue
 // 地址：0xc052b40c
 // 组件：Linux

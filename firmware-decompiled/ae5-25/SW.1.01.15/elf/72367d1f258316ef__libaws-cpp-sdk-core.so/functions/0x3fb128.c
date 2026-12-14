@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_cast_to_bool 的调用。
+// 功能：获取 ClientBootstrap 底层 aws_client_bootstrap*：对象有效时返回内部指针，否则返回空。
 // 名称：GetUnderlyingHandle
 // 地址：0x3fb128
 // 组件：libaws-cpp-sdk-core.so

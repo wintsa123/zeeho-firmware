@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 refreshCloseTimer、Api_BtPhone::addCurrentVolume 的调用。
+// 功能：FnClickDialog::button_fn_up：Fn 菜单向上键；可见时先重启关闭定时器：音量页(1)调用 Api_BtPhone::addCurrentVolume 并刷新进度条，手把页(2)在车速>1000 且当前档位<6 时把档位循环减一（0→5）写回 IPC 并调用 changeHandlebar，自动大灯页(0)调用 changeAutoLight。
 // 名称：button_fn_up
 // 地址：0x10f24a
 // 组件：libdashclustoractivity.so

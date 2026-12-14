@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：把系统/IO 错误码翻译并抛出为 AWS 错误：按错误号映射到权限、路径不存在、类型不符、无效参数等错误码，未列出的情况使用备用错误码。
 // 名称：aws_translate_and_raise_io_error_or
 // 地址：0x5631b2
 // 组件：libaws-cpp-sdk-core.so

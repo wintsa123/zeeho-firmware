@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 *param_1 与掩码 4 按位与的结果是否为零。
+// 功能：实现 opus_packet_get_nb_channels：查询、读取或获取所需数据；根据条件分支处理，返回处理结果。
 // 名称：opus_packet_get_nb_channels
 // 地址：0x314e4
 // 组件：libopus.so.0.5.3

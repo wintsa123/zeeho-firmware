@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStyleHintReturnMask::QStyleHintReturnMask、QStyleOption::QStyleOption 的调用。
+// 功能：实现 event：处理相关业务逻辑；调用 QMenu::event、QStyleHintReturnMask::QStyleHintReturnMask、QStyleOption::QStyleOption、QStyleOption::init、QWidget::style，操作全局量 DAT_41a3a628，根据条件分支处理，读写参数对象字段。
 // 名称：event
 // 地址：0x418ec404
 // 组件：libQt5Widgets.so.5.3.2

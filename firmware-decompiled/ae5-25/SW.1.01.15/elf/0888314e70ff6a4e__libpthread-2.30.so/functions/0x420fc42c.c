@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ExclusiveAccess 的调用。
+// 功能：实现 pthread_setcancelstate：处理相关业务逻辑；调用 coprocessor_movefromRt、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、__pthread_unwind，操作全局量 LAB_420fc476、LAB_420fc4b0，根据条件分支处理，包含循环遍历。
 // 名称：pthread_setcancelstate
 // 地址：0x420fc42c
 // 组件：libpthread-2.30.so

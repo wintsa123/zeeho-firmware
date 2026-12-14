@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 av_get_channel_layout_nb_channels：查询、读取或获取所需数据；使用常量 0x55555555、0x33333333、0xf0f0f0f，返回处理结果。
 // 名称：av_get_channel_layout_nb_channels
 // 地址：0x1c438
 // 组件：libavutil.so.54.15.100

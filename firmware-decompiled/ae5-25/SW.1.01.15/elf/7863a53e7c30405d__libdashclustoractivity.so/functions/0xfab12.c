@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、BLE_SIGNAL_TIRE_FAULT_POPUP 的调用。
+// 功能：BaseWidget::slot_BLEpopupTimeout：BLE 弹窗超时槽；以 this+300 的 vector<unsigned char> 字段拷贝构造临时向量，调用 BLE_SIGNAL_TIRE_FAULT_POPUP(this,temp) 转交弹窗/胎压故障处理。
 // 名称：slot_BLEpopupTimeout
 // 地址：0xfab12
 // 组件：libdashclustoractivity.so

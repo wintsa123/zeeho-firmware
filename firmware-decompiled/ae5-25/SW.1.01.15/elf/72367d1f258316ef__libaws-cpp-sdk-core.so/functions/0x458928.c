@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_ref_count_acquire 的调用。
+// 功能：增加事件循环组引用计数
 // 名称：aws_event_loop_group_acquire
 // 地址：0x458928
 // 组件：libaws-cpp-sdk-core.so

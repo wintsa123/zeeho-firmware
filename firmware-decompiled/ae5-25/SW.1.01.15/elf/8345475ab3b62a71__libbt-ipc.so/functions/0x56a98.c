@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_is_packet_buffer_reserved、hci_can_send_command_packet_now 的调用。
+// 功能：汇总 HCI 传输层状态位图：组合传输层就绪、包缓冲保留、命令可发、主连接 ACL/SCO 可发等状态位。
 // 名称：lib_hci_get_transport_status
 // 地址：0x56a98
 // 组件：libbt-ipc.so

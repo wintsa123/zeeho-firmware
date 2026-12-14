@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedInputStream::ReadTagFallback、internal::RepeatedPtrFieldBase::Reserve 的调用。
+// 功能：实现 MergePartialFromCodedStream：复制、移动或整理数据；调用 google::protobuf::UninterpretedOption::MergePartialFromCodedStream、io::CodedInputStream::ReadTagFallback、internal::RepeatedPtrFieldBase::Reserve、operator_new、UninterpretedOption_NamePart::UninterpretedOption_Name…
 // 名称：MergePartialFromCodedStream
 // 地址：0x76970
 // 组件：libprotobuf.so.8.0.0

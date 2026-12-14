@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCss::Selector::pseudoClass、QWidget::setAttribute 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418a9454、FUN_418b4e60、FUN_418a9c4c、FUN_418b6048、FUN_418b6308，使用字符串 "1update()"，并访问全局量 DAT_41a3a5f0，根据条件分支处理。
 // 名称：FUN_418aec68
 // 地址：0x418aec68
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ctype_b_loc、BN_free 的调用。
+// 功能：实现 BN_dec2bn：处理相关业务逻辑；调用 __ctype_b_loc、BN_free、BN_new、BN_set_word、bn_expand2，操作全局量 LAB_001c38fa，根据条件分支处理，包含循环遍历。
 // 名称：BN_dec2bn
 // 地址：0x1c3800
 // 组件：libECSDK.so

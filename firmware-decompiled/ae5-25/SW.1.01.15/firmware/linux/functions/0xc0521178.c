@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：重新排队前清除请求的 STARTED 状态；若请求此前按 hctx 的 pending 规则记账且队列支持，则回退 rq 中 0x90 的计数。
 // 名称：__blk_mq_requeue_request
 // 地址：0xc0521178
 // 组件：Linux

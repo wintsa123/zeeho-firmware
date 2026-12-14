@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：用 __cxa_guard_acquire/release 线程安全地惰性初始化全局 shared_ptr<Aws::Http::HttpClientFactory>（DAT_00688278），并注册退出析构，返回该共享指针地址
 // 名称：FUN_0031e96c
 // 地址：0x31e96c
 // 组件：libaws-cpp-sdk-core.so

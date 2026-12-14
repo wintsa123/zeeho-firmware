@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qt_find_ellipse_coords、moveTo 的调用。
+// 功能：实现 arcMoveTo：复制、移动或整理数据；调用 QPainterPath::arcMoveTo、FUN_41b930aa、qt_find_ellipse_coords、moveTo，根据条件分支处理，返回处理结果。
 // 名称：arcMoveTo
 // 地址：0x41b9098c
 // 组件：libQt5Gui.so.5.3.2

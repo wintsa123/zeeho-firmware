@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：驱动 FIB6 树遍历状态机：按当前状态推进节点并调用处理回调，完成或遇到叶节点时返回。
 // 名称：fib6_walk_continue
 // 地址：0xc06a6fcc
 // 组件：Linux

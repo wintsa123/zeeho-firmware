@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Failed 的调用。
+// 功能：TestResult::Skipped：判断当前测试结果是否仅有跳过标记且未失败。
 // 名称：Skipped
 // 地址：0xaad7e
 // 组件：libtesting-resources.so

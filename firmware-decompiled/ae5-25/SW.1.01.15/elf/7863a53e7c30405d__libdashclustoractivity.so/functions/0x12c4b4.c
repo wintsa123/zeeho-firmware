@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::number、QString::append 的调用。
+// 功能：RideDataInfo::SetRideInfo：按传入条数遍历 RIDE_INFO 数组（步长 0x144），从每条记录读取 int 字段 +0x138、ushort +0x136/+0x13c/+0x13e/+0x140、byte +0x134/+0x142，并由 +0x142 高字节加 2000 作年份、低字节两位补零作月份拼成 "yyyy.MM" 文本，与字段一起组装为 RideInfo_t（+0xb8 存文本）追加到 this+0x88 列表并打日志；遍历后列表为空则 this+0x90=4，否则置 this+0xe0=1、把最后一条记录复制到 this+0x90、this+0xbc=size-1 并调用 InitMouthMapFromData 重建月份映射。
 // 名称：SetRideInfo
 // 地址：0x12c4b4
 // 组件：libdashclustoractivity.so

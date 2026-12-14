@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 读取合并策略：把 QUEUE_FLAG_NOMERGES/QUEUE_FLAG_NOXBM 等标志组合映射为 0/1/2 的 nomerges 模式文本。
 // 名称：queue_nomerges_show
 // 地址：0xc051cc24
 // 组件：Linux

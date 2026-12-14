@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：QWeakPointer<QObject>::data：弱指针有效且对象尚未析构时返回对象指针，否则返回 0。
 // 名称：data
 // 地址：0x6a028
 // 组件：libsetupviews.so.1.0.0

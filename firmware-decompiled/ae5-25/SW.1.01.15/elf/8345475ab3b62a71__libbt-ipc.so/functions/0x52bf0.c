@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fread、checksum_calc 的调用。
+// 功能：从电话本数据库文件读取一条联系人记录：读取名称/号码长度及内容并校验校验和。
 // 名称：phonebook_db_item_get
 // 地址：0x52bf0
 // 组件：libbt-ipc.so

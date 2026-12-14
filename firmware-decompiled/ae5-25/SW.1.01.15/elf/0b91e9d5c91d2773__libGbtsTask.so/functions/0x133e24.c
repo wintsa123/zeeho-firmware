@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_passkey、ap_get_default_pin_code 的调用。
+// 功能：实现 gap_get_passkey：查询、读取或获取所需数据；调用 read_passkey、ap_get_default_pin_code、strcpy、__stack_chk_fail，根据条件分支处理。
 // 名称：gap_get_passkey
 // 地址：0x133e24
 // 组件：libGbtsTask.so

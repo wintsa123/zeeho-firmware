@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的打开路径（fuse_atomic_open），调用 fuse_lookup、fuse_create_open、fuse_mknod。
+// 功能：FUSE 原子打开：带 LOOKUP_OPEN 时先 lookup 复用已有 dentry；O_CREAT 且目录项为负时根据协议能力调用 fuse_create_open 创建并打开，否则走 finish_no_open 路径并返回。
 // 名称：fuse_atomic_open
 // 地址：0xc04e26f4
 // 组件：Linux

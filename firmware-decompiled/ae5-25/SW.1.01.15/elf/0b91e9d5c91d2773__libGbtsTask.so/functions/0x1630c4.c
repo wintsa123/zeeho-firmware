@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedTimerSet、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtAvGetStreamChannelInfoReqHandler：查询、读取或获取所需数据；调用 CsrSchedTimerSet、CsrPmemAlloc、CsrSchedMessagePut、__stack_chk_fail，操作全局量 DAT_000f4240、DAT_00162aa9，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvGetStreamChannelInfoReqHandler
 // 地址：0x1630c4
 // 组件：libGbtsTask.so

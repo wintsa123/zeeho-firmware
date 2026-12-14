@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_remove_link 的调用。
+// 功能：移除设备与驱动之间的 sysfs 链接。
 // 名称：driver_sysfs_remove
 // 地址：0xc0585560
 // 组件：Linux

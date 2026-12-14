@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_push、memmove 的调用。
+// 功能：IPv4 BEET模式输入：校验BEET头、剥离并还原内层IPv4头，调整skb数据指针。
 // 名称：xfrm4_beet_input
 // 地址：0xc068685c
 // 组件：Linux

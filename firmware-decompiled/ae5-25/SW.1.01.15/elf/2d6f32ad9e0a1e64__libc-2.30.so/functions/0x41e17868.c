@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、getnetgrent_r 的调用。
+// 功能：实现 getnetgrent：处理相关业务逻辑；调用 malloc、coprocessor_movefromRt、getnetgrent_r，操作全局量 DAT_41e6467c、DAT_41e63aa4，根据条件分支处理，返回处理结果。
 // 名称：getnetgrent
 // 地址：0x41e17868
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s2n_config_load_system_certs 的调用。
+// 功能：初始化 default、default_fips、default_tls13 三套全局配置并加载系统证书
 // 名称：FUN_00495bbc
 // 地址：0x495bbc
 // 组件：libaws-cpp-sdk-core.so

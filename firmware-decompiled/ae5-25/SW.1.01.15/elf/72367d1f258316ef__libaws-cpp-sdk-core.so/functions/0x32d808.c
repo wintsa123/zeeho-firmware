@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、std::__cxx11::stringstream::str 的调用。
+// 功能：构造带 Authorization 请求头的 HTTP 请求访问资源，调用 WebService 结果接口并返回 payload
 // 名称：GetResourceWithAWSWebServiceResult[abi:cxx11]
 // 地址：0x32d808
 // 组件：libaws-cpp-sdk-core.so

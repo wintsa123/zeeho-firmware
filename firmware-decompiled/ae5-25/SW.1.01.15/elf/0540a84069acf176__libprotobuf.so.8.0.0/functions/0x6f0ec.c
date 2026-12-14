@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、std::__detail::_Prime_rehash_policy::_M_need_rehash 的调用。
+// 功能：实现 _M_insert<google::protobuf::Descriptor_const*const&,std::__detail::_AllocNode<std::allocator<std:…：设置、写入或发送数据；调用 std::__detail::_Hash_node<google::protobuf::Descriptor const*, true> > > >、std::__detail::_Hash_node<google::protobuf::Descriptor_const*,true…
 // 名称：_M_insert<google::protobuf::Descriptor_const*const&,std::__detail::_AllocNode<std::allocator<std::__detail::_Hash_node<google::protobuf::Descriptor_const*,true>>>>
 // 地址：0x6f0ec
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：初始化 dynamic_queue_limits：设置初始最大/最小深度与默认阈值，并调用 dql_reset 清零完成统计。
 // 名称：dql_init
 // 地址：0xc054478c
 // 组件：Linux

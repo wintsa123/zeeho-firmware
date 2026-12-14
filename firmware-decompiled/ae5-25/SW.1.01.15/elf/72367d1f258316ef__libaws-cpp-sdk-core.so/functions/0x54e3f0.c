@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_ref_count_acquire 的调用。
+// 功能：增加已解析端点结果引用计数；入参 param_1，主要调用 aws_ref_count_acquire，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_endpoints_resolved_endpoint_acquire
 // 地址：0x54e3f0
 // 组件：libaws-cpp-sdk-core.so

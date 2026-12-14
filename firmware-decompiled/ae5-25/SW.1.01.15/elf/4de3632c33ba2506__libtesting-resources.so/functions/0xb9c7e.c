@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *param_1 + 4 处的函数指针间接调用。
+// 功能：删除线程本地存储对象：非空时调用其虚析构槽释放内存。
 // 名称：DeleteThreadLocalValue
 // 地址：0xb9c7e
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、dentry_path 的调用。
+// 功能：向 seq_file 输出 dentry 路径：dentry_path 解析到缓冲区，mangle_path 转义后追加到 seq_file，返回写入长度，失败返回 -1 并置满 count
 // 名称：seq_dentry
 // 地址：0xc04a8744
 // 组件：Linux

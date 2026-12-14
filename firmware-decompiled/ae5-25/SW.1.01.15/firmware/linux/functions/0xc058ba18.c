@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_pm_get_subsys_data、dev_pm_domain_set 的调用。
+// 功能：bus notifier 回调：设备绑定时获取 subsys_data、挂载 PM clock domain 并添加时钟，解绑时销毁。
 // 名称：pm_clk_notify
 // 地址：0xc058ba18
 // 组件：Linux

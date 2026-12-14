@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPersistentModelIndex::parent、QPersistentModelIndex::row 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41585700、FUN_4158570e、FUN_41585718、QPersistentModelIndex::parent、FUN_414d7c6a，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_41583a8c
 // 地址：0x41583a8c
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41577040、FUN_4155690c。
+// 功能：实现 permission：处理相关业务逻辑；调用 QFileInfo::permission、FUN_41577040、FUN_4155690c，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：permission
 // 地址：0x41556eb0
 // 组件：libQt5Core.so.5.3.2

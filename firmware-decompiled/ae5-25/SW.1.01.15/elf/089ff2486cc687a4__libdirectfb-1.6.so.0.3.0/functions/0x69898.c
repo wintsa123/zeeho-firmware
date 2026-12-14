@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、IDirectFBDataBuffer_Construct 的调用。
+// 功能：实现 IDirectFBDataBuffer_Client_Construct：处理相关业务逻辑；调用 direct_calloc、IDirectFBDataBuffer_Construct、dfb_core_world、fusion_call_init_from、fusion_call_get_owner，操作全局量 LAB_00069868_1、LAB_00069848_1，根据条件分支处理，读写参数对象字段。
 // 名称：IDirectFBDataBuffer_Client_Construct
 // 地址：0x69898
 // 组件：libdirectfb-1.6.so.0.3.0

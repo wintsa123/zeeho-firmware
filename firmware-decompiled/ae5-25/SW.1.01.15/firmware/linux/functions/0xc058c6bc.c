@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、kfree 的调用。
+// 功能：批量原始写多寄存器：把 reg/val 序列转为原始写缓冲并调用底层 raw write。
 // 名称：_regmap_raw_multi_reg_write
 // 地址：0xc058c6bc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBrush::QBrush、QPainterPath::isEmpty 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_418b4f84、QBrush::QBrush、FUN_418a9372、FUN_418aafc0、QPainterPath::isEmpty，操作全局量 LAB_418ab80c，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_418ab75c
 // 地址：0x418ab75c
 // 组件：libQt5Widgets.so.5.3.2

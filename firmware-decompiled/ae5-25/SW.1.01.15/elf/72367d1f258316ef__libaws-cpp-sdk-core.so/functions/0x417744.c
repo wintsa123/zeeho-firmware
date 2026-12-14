@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire_many、aws_credentials_provider_init_base 的调用。
+// 功能：创建进程凭证提供者：分配 provider 与命令字符串槽，解析 credentials_process 命令并初始化基类（vtable DAT_006726dc）、保存配置和回调字段，失败释放返回空。
 // 名称：aws_credentials_provider_new_process
 // 地址：0x417744
 // 组件：libaws-cpp-sdk-core.so

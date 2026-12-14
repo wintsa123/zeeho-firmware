@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractEventDispatcher::instance、QListData::prepend 的调用。
+// 功能：实现 installNativeEventFilter：处理相关业务逻辑；调用 QCoreApplication::installNativeEventFilter、QAbstractEventDispatcher::instance、FUN_41598d7e、QListData::prepend、FUN_41598df4，根据条件分支处理，返回处理结果。
 // 名称：installNativeEventFilter
 // 地址：0x41599f14
 // 组件：libQt5Core.so.5.3.2

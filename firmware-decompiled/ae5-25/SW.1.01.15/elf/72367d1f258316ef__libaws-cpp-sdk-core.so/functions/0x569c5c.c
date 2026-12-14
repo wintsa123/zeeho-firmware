@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：注销日志主题信息列表：断言列表指针、条目数组和数量非空，计算槽号并校验不超过 31，失败触发致命断言，成功把全局主题表对应槽清空。
 // 名称：aws_unregister_log_subject_info_list
 // 地址：0x569c5c
 // 组件：libaws-cpp-sdk-core.so

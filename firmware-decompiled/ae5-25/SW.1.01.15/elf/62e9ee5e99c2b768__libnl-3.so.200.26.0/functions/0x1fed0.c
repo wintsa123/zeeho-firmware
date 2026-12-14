@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、LZCOUNT 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 CARRY4、LZCOUNT、SBORROW4、SCARRY4，操作全局量 LAB_0001fcdc、LAB_0001fd54，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001fed0
 // 地址：0x1fed0
 // 组件：libnl-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lookup_user_key、key_task_permission 的调用。
+// 功能：KEYCTL_READ 实现：查找带读权限的密钥，读锁下校验 key_validate 后调用该钥匙类型的 read 回调把 payload 读入用户缓冲，处理长度不足与拷贝错误并返回读取字节数。
 // 名称：keyctl_read_key
 // 地址：0xc05018c0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：获取 tty 前台进程组 pid 并增加引用计数，返回该 pid 或 NULL
 // 名称：tty_get_pgrp
 // 地址：0xc055140c
 // 组件：Linux

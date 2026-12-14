@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 bleDeinit：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::bleDeinit、__android_log_print，使用字符串 "IBlueTooth"，返回处理结果。
 // 名称：bleDeinit
 // 地址：0x47cd8
 // 组件：libbluetooth_service.so

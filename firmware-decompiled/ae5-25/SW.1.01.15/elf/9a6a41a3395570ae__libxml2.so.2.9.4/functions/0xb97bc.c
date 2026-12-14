@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlOutputBufferCreateFilename、xmlNewTextWriter 的调用。
+// 功能：实现 xmlNewTextWriterFilename：初始化、分配或创建对象并建立所需关联；调用 xmlOutputBufferCreateFilename、FUN_000b951c、xmlNewTextWriter、xmlOutputBufferClose，使用字符串 "xmlNewTextWriterFilename : cannot open uri "，根据条件分支处理，读写参数对象字段。
 // 名称：xmlNewTextWriterFilename
 // 地址：0xb97bc
 // 组件：libxml2.so.2.9.4

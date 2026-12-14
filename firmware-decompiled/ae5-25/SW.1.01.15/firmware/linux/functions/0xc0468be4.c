@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 I_BDEV、blk_get_backing_dev_info 的调用。
+// 功能：页被标脏时的统计记账：更新 memcg、wb 脏页计数与 page cache 的 radix 脏标签。
 // 名称：account_page_dirtied
 // 地址：0xc0468be4
 // 组件：Linux

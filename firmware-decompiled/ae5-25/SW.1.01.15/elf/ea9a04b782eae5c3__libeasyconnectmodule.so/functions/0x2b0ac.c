@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：QSharedPointer<spappframework::ImplicitSource>::reset：为新对象按需分配 0x10 字节控制块（引用计数 1、删除器为 ExternalRefCountWithCustomDeleter<ImplicitSource>），替换旧指针并释放旧控制块。
 // 名称：reset
 // 地址：0x2b0ac
 // 组件：libeasyconnectmodule.so

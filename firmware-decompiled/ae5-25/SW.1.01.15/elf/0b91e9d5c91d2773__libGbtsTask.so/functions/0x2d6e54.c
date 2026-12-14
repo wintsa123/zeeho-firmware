@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtGattDisconnectReq_struct、CsrBtGattNewReqHandler 的调用。
+// 功能：实现 CsrBtGattConnFsmCancelledQueued：处理相关业务逻辑；调用 CsrBtGattDisconnectReq_struct、CsrBtGattNewReqHandler、CsrBtGattConnFsmDisconnectInd、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtGattConnFsmCancelledQueued
 // 地址：0x2d6e54
 // 组件：libGbtsTask.so

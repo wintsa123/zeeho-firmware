@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DashTheme01 slot_volumeTimeout 中可见停止定时器。
+// 功能：DashTheme01::slot_volumeTimeout：音量弹窗超时处理，调用 HideVolume 隐藏音量条并停止定时器。
 // 名称：slot_volumeTimeout
 // 地址：0x4ce10
 // 组件：libcfeasyconnect.so

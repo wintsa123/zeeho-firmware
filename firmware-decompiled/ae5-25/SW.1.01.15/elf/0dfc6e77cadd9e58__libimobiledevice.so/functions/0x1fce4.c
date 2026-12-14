@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usbmuxd_subscribe、debug_info_real 的调用。
+// 功能：实现 idevice_event_subscribe：处理相关业务逻辑；调用 usbmuxd_subscribe、debug_info_real，使用字符串 "idevice_event_subscribe"，并访问全局量 DAT_0003ab14，根据条件分支处理。
 // 名称：idevice_event_subscribe
 // 地址：0x1fce4
 // 组件：libimobiledevice.so

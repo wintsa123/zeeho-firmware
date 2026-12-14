@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 libMessageCancel、btMalloc 的调用。
+// 功能：投递带回调与参数的延时消息到运行循环，并记录到期时间戳。
 // 名称：libMessageSendLater
 // 地址：0x53ba0
 // 组件：libbt-ipc.so

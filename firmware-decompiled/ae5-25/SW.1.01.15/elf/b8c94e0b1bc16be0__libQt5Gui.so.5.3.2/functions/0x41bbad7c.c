@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStandardItem::rowCount、QStandardItem::columnCount 的调用。
+// 功能：实现 index：处理相关业务逻辑；调用 QStandardItemModel::index、FUN_41bbda48、QStandardItem::rowCount、QStandardItem::columnCount，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：index
 // 地址：0x41bbad7c
 // 组件：libQt5Gui.so.5.3.2

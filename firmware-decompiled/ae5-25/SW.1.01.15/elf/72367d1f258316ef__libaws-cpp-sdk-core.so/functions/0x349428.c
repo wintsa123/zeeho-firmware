@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 key_comp 的调用。
+// 功能：map<int,string>::key_comp：返回内部键比较器（std::less<int>）副本。
 // 名称：key_comp
 // 地址：0x349428
 // 组件：libaws-cpp-sdk-core.so

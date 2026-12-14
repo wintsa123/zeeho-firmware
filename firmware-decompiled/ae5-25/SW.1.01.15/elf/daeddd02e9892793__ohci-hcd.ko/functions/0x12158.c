@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、dev_err 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 DataSynchronizationBarrier、dev_err、FUN_00010e28，使用字符串 "bad entry %8x "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00012158
 // 地址：0x12158
 // 组件：ohci-hcd.ko

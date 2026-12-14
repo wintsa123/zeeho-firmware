@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、cdrom_mrw_probe_pc 的调用。
+// 功能：判断设备是否为 MRW 驱动器：执行探测并依据结果返回标志。
 // 名称：cdrom_is_mrw
 // 地址：0xc05b5eec
 // 组件：Linux

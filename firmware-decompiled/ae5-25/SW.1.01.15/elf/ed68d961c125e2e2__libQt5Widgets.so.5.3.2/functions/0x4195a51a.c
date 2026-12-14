@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sceneTransform、QTransform::mapRect 的调用。
+// 功能：实现 ensureVisible：处理相关业务逻辑；调用 QGraphicsItem::ensureVisible、FUN_4195f6d2、sceneTransform、QTransform::mapRect、sceneBoundingRect，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：ensureVisible
 // 地址：0x4195a51a
 // 组件：libQt5Widgets.so.5.3.2

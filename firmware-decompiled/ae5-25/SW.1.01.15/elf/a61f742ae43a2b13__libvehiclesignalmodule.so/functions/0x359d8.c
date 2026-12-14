@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shared_ptr、__shared_count 的调用。
+// 功能：按操作类型克隆或销毁携带 TransferHandle 与 PartState 两个 shared_ptr 的 0x14 字节回调包装对象，析构释放 vtable 0x5bc1c 对象。
 // 名称：FUN_000359d8
 // 地址：0x359d8
 // 组件：libvehiclesignalmodule.so

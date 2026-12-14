@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fputs、xmlDebugDumpAttr 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 fputs、xmlDebugDumpAttr、xmlDebugDumpOneNode，使用字符串 "Node is NULL ! "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000595b8
 // 地址：0x595b8
 // 组件：libxml2.so.2.7.8

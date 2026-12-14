@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：ashmem llseek：检查区域已设大小且有后备文件后调用 vfs_llseek，并回写偏移。
 // 名称：ashmem_llseek
 // 地址：0xc060d2f4
 // 组件：Linux

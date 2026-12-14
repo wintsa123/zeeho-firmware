@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wcslen、append 的调用。
+// 功能：实现 operator+=：处理相关业务逻辑；调用 std::wstring::TEMPNAMEPLACEHOLDERVALUE、wcslen、append。
 // 名称：operator+=
 // 地址：0x41ccf2bc
 // 组件：libstdc++.so.6.0.28

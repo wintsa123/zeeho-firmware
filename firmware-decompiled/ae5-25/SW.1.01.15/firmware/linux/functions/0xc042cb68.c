@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：释放工作队列属性：kfree 属性对象及其中的 cpumask 存储，配合 alloc_workqueue_attrs 使用。
 // 名称：free_workqueue_attrs
 // 地址：0xc042cb68
 // 组件：Linux

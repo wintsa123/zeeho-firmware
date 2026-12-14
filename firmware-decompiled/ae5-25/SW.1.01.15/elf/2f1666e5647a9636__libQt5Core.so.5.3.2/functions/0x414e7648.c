@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::arguments、process 的调用。
+// 功能：实现 process：解析输入并执行相应处理流程；调用 QCommandLineParser::process、QCoreApplication::arguments、FUN_414dac86，返回处理结果。
 // 名称：process
 // 地址：0x414e7648
 // 组件：libQt5Core.so.5.3.2

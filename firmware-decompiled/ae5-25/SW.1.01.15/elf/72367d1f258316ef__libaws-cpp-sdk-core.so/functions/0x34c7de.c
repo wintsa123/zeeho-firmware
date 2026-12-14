@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RTrim_abi_cxx11_、std::__cxx11::string::c_str 的调用。
+// 功能：StringUtils::Trim(const char*)：先从右侧 trim，再从左侧 trim，返回两端空白均去掉的字符串。
 // 名称：Trim[abi:cxx11]
 // 地址：0x34c7de
 // 组件：libaws-cpp-sdk-core.so

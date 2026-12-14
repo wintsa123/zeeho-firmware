@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_data、nla_len 的调用。
+// 功能：实现 nl_addr_alloc_attr：初始化、分配或创建对象并建立所需关联；调用 nla_data、nla_len、nl_addr_build。
 // 名称：nl_addr_alloc_attr
 // 地址：0x16860
 // 组件：libnl-3.so.200.26.0

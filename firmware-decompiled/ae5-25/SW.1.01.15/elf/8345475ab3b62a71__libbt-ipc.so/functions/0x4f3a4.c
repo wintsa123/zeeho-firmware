@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_is_profile_enabled、bw_debug 的调用。
+// 功能：PBAP 状态机切换：更新 profile 状态、启动/关闭下载流程、创建目录并安排超时消息。
 // 名称：pbapc_set_state
 // 地址：0x4f3a4
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::normalizedSignature 的调用。
+// 功能：实现 indexOfSignal：执行同步、等待或加解锁操作；调用 QMetaObjectBuilder::indexOfSignal、QMetaObject::normalizedSignature、FUN_415a7e74、FUN_415a8960、FUN_414d7b48，操作全局量 LAB_415a6284，根据条件分支处理，包含循环遍历。
 // 名称：indexOfSignal
 // 地址：0x415a6238
 // 组件：libQt5Core.so.5.3.2

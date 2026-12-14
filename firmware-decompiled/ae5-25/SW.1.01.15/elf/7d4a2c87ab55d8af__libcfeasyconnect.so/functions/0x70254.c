@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：电池故障指示灯：param_1==1 调用虚表 +0x314，否则调用 +0x318。
 // 名称：slots_power_battery_fault
 // 地址：0x70254
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::getEventType、CarbitECSDK::ECSDK::getInstance 的调用。
+// 功能：分派音频管理事件：处理手机/系统音频开关和播放结束，校验载荷后调用 SDK 虚接口。
 // 名称：callECSDKEvent
 // 地址：0x52bf0
 // 组件：libECSDKFramework.so

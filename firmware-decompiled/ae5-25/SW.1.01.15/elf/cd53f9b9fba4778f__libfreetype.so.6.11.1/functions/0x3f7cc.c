@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Stream_Pos、FT_Stream_Skip 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FT_Stream_Pos、FT_Stream_Skip、FT_Stream_ReadUShort、ft_mem_realloc、FT_Stream_Read，操作全局量 LAB_0003f822、LAB_0003fa2e，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0003f7cc
 // 地址：0x3f7cc
 // 组件：libfreetype.so.6.11.1

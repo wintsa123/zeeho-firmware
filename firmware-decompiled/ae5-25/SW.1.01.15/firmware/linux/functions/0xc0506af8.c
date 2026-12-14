@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_get_default_rng、crypto_put_default_rng 的调用。
+// 功能：初始化 geniv 包装：取默认 RNG 生成随机 IV/geniv 参数，再取得默认 null skcipher 供无加密算法使用，失败路径逐项回滚。
 // 名称：aead_init_geniv
 // 地址：0xc0506af8
 // 组件：Linux

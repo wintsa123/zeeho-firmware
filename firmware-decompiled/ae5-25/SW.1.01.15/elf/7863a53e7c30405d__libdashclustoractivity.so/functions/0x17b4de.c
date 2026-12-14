@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 malloc 的调用。
+// 功能：QRinput_Struct_new：malloc 0x10 字节结构化输入容器，size=0、parity=-1、头尾链表指针清零。
 // 名称：QRinput_Struct_new
 // 地址：0x17b4de
 // 组件：libdashclustoractivity.so

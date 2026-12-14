@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4197f7ea。
+// 功能：实现 getWindowFrameMargins：查询、读取或获取所需数据；调用 QGraphicsWidget::getWindowFrameMargins、FUN_4197f7ea，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：getWindowFrameMargins
 // 地址：0x4197d4f8
 // 组件：libQt5Widgets.so.5.3.2

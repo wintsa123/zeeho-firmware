@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffffffff 写入 param_1 偏移 4 处的操作。
+// 功能：实现 nl_socket_get_local_port：查询、读取或获取所需数据；调用 FUN_0001ddd4，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：nl_socket_get_local_port
 // 地址：0x1e174
 // 组件：libnl-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TlsContextOptions、aws_byte_cursor_from_c_str 的调用。
+// 功能：从 PKCS#12 文件路径初始化 mTLS 客户端 TLS 选项：把路径转 ByteCursor 调用 aws_tls_ctx_options_init_client_mtls_pkcs12_from_path。
 // 名称：InitClientWithMtlsPkcs12
 // 地址：0x3fff64
 // 组件：libaws-cpp-sdk-core.so

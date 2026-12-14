@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的检查路径（__tty_check_change），调用 __tty_check_change_part_0。
+// 功能：检查 tty 前台进程组权限，若当前 tty 匹配则调用 __tty_check_change_part_0 决定是否允许修改
 // 名称：__tty_check_change
 // 地址：0xc0552b54
 // 组件：Linux

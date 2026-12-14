@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、CARRY4 的调用。
+// 功能：读取并换算 CLOCK_MONOTONIC 为 ktime：保护性循环读取 clocksource 周期差，乘以 timekeeper 的 mult 并右移 shift，加上基准时间。
 // 名称：ktime_get
 // 地址：0xc0449508
 // 组件：Linux

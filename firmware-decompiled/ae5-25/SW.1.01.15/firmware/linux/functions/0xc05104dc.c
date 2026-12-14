@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_authenc_esn_copy、scatterwalk_map_and_copy 的调用。
+// 功能：ESN 解密入口：计算并设置 src/dst 的 scatterwalk 偏移，调用 crypto_authenc_esn_copy 处理 ESN 序列号区域，再调用 crypto_ahash_digest 计算认证摘要并进入 decrypt_tail 路径。
 // 名称：crypto_authenc_esn_decrypt
 // 地址：0xc05104dc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、down_interruptible 的调用。
+// 功能：输出 HID 设备报告描述符：按十六进制打印原始描述符，再用 hid_dump_device 列出字段并解析 usage。
 // 名称：hid_debug_rdesc_show
 // 地址：0xc060c2d8
 // 组件：Linux

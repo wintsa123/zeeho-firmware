@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_CTX_get0_pkey、unpack_cp_signature 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_PKEY_CTX_get0_pkey、unpack_cp_signature、EVP_PKEY_get0、gost_do_verify、DSA_SIG_free，根据条件分支处理。
 // 名称：FUN_0001e9f4
 // 地址：0x1e9f4
 // 组件：libgost.so

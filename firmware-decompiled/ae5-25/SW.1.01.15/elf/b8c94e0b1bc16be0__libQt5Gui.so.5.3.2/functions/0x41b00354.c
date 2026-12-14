@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIconLoader::instance 的调用。
+// 功能：实现 themeName：处理相关业务逻辑；调用 QIcon::themeName、QIconLoader::instance、FUN_41ad6a76，根据条件分支处理，返回处理结果。
 // 名称：themeName
 // 地址：0x41b00354
 // 组件：libQt5Gui.so.5.3.2

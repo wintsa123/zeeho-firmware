@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_free_ex_data、CRYPTO_free 的调用。
+// 功能：实现 UI_destroy_method：清理、释放相关资源或注销对象；调用 CRYPTO_free_ex_data、CRYPTO_free，根据条件分支处理。
 // 名称：UI_destroy_method
 // 地址：0x156560
 // 组件：libcrypto.so.1.1

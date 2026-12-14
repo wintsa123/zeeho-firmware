@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的添加路径（usb_add_config_only），调用 __memzero。
+// 功能：把配置加入 composite 设备链表：校验 bConfigurationValue 非零，按配置号插入链表并初始化函数链表与字符串 ID 数组。
 // 名称：usb_add_config_only
 // 地址：0xc05cee6c
 // 组件：Linux

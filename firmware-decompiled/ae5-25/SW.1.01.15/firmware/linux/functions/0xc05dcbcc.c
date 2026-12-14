@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_printk、HintPreloadData 的调用。
+// 功能：NCM 通知请求完成回调：status 为 0 时打印已发送的通知字节、递减未完成通知计数 +0xbc 并再次调用 ncm_do_notify 发送下一通知；遇 -ENOENT 把通知状态清零后重发；遇 -ECONNRESET 忽略，其他错误打印 event 状态。
 // 名称：ncm_notify_complete
 // 地址：0xc05dcbcc
 // 组件：Linux

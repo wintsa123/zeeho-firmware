@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_frame_alloc、av_mallocz 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00043758、av_frame_alloc、av_mallocz、FUN_00043a94、FUN_0004c4b8，操作全局量 UNK_0002c2d8、DAT_004aa0b4，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00043aca
 // 地址：0x43aca
 // 组件：libavcodec.so.56.13.100

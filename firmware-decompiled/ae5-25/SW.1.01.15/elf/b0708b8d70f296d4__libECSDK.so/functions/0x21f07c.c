@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_MONT_CTX_free、BN_clear_free 的调用。
+// 功能：实现 ec_GFp_mont_group_copy：复制、移动或整理数据；调用 BN_MONT_CTX_free、BN_clear_free、ec_GFp_simple_group_copy、BN_MONT_CTX_new、BN_MONT_CTX_copy，操作全局量 LAB_0021f0de，根据条件分支处理，读写参数对象字段。
 // 名称：ec_GFp_mont_group_copy
 // 地址：0x21f07c
 // 组件：libECSDK.so

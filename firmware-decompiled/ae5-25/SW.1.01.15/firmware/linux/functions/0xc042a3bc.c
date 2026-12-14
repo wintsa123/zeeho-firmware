@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、__wake_up 的调用。
+// 功能：设置 usermodehelper 禁用深度：在写锁下更新 disable_depth 并唤醒等待队列，使等待中的请求重新评估是否可启动用户态程序。
 // 名称：__usermodehelper_set_disable_depth
 // 地址：0xc042a3bc
 // 组件：Linux

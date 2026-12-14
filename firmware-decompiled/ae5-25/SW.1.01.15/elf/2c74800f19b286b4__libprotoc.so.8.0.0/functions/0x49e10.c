@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::SimpleItoa_abi_cxx11_、google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 GenerateOffsets：处理相关业务逻辑；调用 google::protobuf::compiler::cpp::MessageGenerator::GenerateOffsets、google::protobuf::SimpleItoa_abi_cxx11_、google::protobuf::io::Printer::Print、operator_delete、google::protobuf::io::Printer::Indent，使用字符串 "static const int $cla…
 // 名称：GenerateOffsets
 // 地址：0x49e10
 // 组件：libprotoc.so.8.0.0

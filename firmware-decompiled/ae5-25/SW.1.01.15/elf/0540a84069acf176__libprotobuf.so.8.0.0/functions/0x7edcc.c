@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DescriptorPool::FindMessageTypeByName、DescriptorPool::FindAllExtensions 的调用。
+// 功能：实现 FindAllExtensionNumbers：查询、读取或获取所需数据；调用 google::protobuf::DescriptorPoolDatabase::FindAllExtensionNumbers、DescriptorPool::FindMessageTypeByName、DescriptorPool::FindAllExtensions、std::__throw_length_error、operator_new，使用字符串 "vector::_M_realloc_insert"，并访问…
 // 名称：FindAllExtensionNumbers
 // 地址：0x7edcc
 // 组件：libprotobuf.so.8.0.0

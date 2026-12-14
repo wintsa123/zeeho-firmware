@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存、移动可重叠的内存区间的操作。
+// 功能：实现 xmlBufferResize：处理相关业务逻辑；调用 FUN_00040268、memcpy、memmove，使用字符串 "growing buffer"，并访问全局量 LAB_000451ce，根据条件分支处理。
 // 名称：xmlBufferResize
 // 地址：0x45178
 // 组件：libxml2.so.2.7.8

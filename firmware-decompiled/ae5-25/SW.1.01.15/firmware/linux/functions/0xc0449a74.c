@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__udivsi3 的调用。
+// 功能：切换 timekeeper 的底层 clocksource：安装新的 mult/shift、cycle_last 和秒/纳秒基准，按新旧时钟源频率差修正偏移并重置快速时间计算参数。
 // 名称：tk_setup_internals.constprop.0
 // 地址：0xc0449a74
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_hw_get_flags、clk_hw_get_parent 的调用。
+// 功能：计算倍频器最佳倍率与速率：在 1..(2^width-1) 范围搜索使输出最接近目标的倍率，必要时调用 clk_hw_round_rate 父时钟并回写父速率
 // 名称：clk_multiplier_round_rate
 // 地址：0xc0550020
 // 组件：Linux

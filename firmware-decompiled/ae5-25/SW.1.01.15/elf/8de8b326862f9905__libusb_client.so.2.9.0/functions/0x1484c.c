@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::defaultServiceManager、android::String16::String16 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread_mutex_lock、android::defaultServiceManager、android::String16::String16、android::RefBase::incStrong、android::RefBase::decStrong，使用字符串 "UsbManager"，并访问全局量 DAT_00026110，根据条件分支处理。
 // 名称：FUN_0001484c
 // 地址：0x1484c
 // 组件：libusb_client.so.2.9.0

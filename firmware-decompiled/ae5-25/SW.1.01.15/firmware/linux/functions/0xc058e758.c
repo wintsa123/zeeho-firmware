@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x101 写入 param_1 偏移 0x10c 处的操作。
+// 功能：标记整个 regcache 为脏，强制下次同步全部回写。
 // 名称：regcache_mark_dirty
 // 地址：0xc058e758
 // 组件：Linux

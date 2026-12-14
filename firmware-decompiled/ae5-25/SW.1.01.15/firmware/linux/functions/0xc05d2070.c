@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、strchr 的调用。
+// 功能：创建配置目录项：解析 name.attr 形式，按配置名创建 config_group 并 kstrtou8 解析配置值，设置配置描述符属性，调用 usb_add_config_only 绑定配置。
 // 名称：config_desc_make
 // 地址：0xc05d2070
 // 组件：Linux

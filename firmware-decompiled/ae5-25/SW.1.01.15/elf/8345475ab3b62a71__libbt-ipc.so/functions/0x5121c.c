@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memset 的调用。
+// 功能：反初始化 vCard 解析器状态区（清零0x278字节），未初始化时直接跳过。
 // 名称：vcard_parser_deinit
 // 地址：0x5121c
 // 组件：libbt-ipc.so

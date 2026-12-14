@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __vfs_getxattr 的调用。
+// 功能：cap_inode_need_killpriv 回调：查询 inode 上是否存在 security.capability 扩展属性，存在（长度>0）返回 1，否则返回 0，用于决定写文件时是否清除文件能力。
 // 名称：cap_inode_need_killpriv
 // 地址：0xc0503c68
 // 组件：Linux

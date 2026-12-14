@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_release 的调用。
+// 功能：释放主机缓存清理回调包装对象并调用其回调
 // 名称：FUN_0045cd1e
 // 地址：0x45cd1e
 // 组件：libaws-cpp-sdk-core.so

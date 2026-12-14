@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nulTerminated、QLocaleData::bytearrayToUnsLongLong 的调用。
+// 功能：实现 toUInt：处理相关业务逻辑；调用 QByteArray::toUInt、nulTerminated、QLocaleData::bytearrayToUnsLongLong、FUN_414d7bbc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：toUInt
 // 地址：0x414e3850
 // 组件：libQt5Core.so.5.3.2

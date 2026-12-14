@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、sendUserEvent 的调用。
+// 功能：刷新音频流类型：向 setupmodule 模块发送用户事件(0x19)。
 // 名称：refreshAudioStreamType
 // 地址：0x41e9a060
 // 组件：libcomviews.so.1.0.0

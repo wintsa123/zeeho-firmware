@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：清除单页 mlocked 状态：按要求加页锁，检查 PG_mlocked 并更新 NR_MLOCK，将页从 unevictable LRU 摘除后尝试放回普通 LRU，返回是否仍有待处理页面。
 // 名称：munlock_vma_page
 // 地址：0xc047d3fc
 // 组件：Linux

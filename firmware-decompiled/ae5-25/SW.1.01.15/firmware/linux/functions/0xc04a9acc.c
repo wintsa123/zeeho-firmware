@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _cond_resched、dput 的调用。
+// 功能：在 dcache 中定位目录流位置：从 param_2 链表头出发遍历目录项，跳过 d_inode/d_count 为空的负 dentry，按页内偏移与 64 位序号递进计数找到目标项；命中时分配新游标 dentry 写入 *param_5 并更新该项 d_time；若检测到待处理信号(need_resched)则将剩余子项迁移到 inode 的临时链表并 _cond_resched；最后 dput 旧游标并返回新链表位置。
 // 名称：scan_positives
 // 地址：0xc04a9acc
 // 组件：Linux

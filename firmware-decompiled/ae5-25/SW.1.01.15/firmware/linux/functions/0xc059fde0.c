@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、kstrtobool 的调用。
+// 功能：sysfs manage_start_stop 写回调：需 CAP_SYS_ADMIN，解析布尔值并按位更新 scsi_disk 的 manage_start_stop 标志。
 // 名称：manage_start_stop_store
 // 地址：0xc059fde0
 // 组件：Linux

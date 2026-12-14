@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0。
+// 功能：实现 dfb_font_decode_character：解析输入并执行相应处理流程；根据条件分支处理，读写参数对象字段，使用常量 0x470、0x192fa3bc、0x00047f4c。
 // 名称：dfb_font_decode_character
 // 地址：0x47f14
 // 组件：libdirectfb-1.6.so.0.3.0

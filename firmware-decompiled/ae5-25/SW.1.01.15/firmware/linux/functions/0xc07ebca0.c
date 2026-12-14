@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_strtoul 的调用。
+// 功能：解析 mount= 启动参数：用 simple_strtoul 读取数值并写入全局挂载参数变量，返回 1。
 // 名称：mount_param
 // 地址：0xc07ebca0
 // 组件：Linux

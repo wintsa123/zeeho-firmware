@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 SBORROW4、std::__cxx11::ostringstream::ostringstream、std::__cxx11::ostringstream::str、std::__cxx11::string::string、std::__cxx11::string::~string，操作全局量 LAB_001f71ee，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001f715c
 // 地址：0x1f715c
 // 组件：libalibabacloud-oss-cpp-sdk.so

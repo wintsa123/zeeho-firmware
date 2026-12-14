@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、composite_resume 的调用。
+// 功能：configfs 复合设备 resume 回调：检查 composite_dev 存在且未处于挂起标志状态后调用 composite_resume 前向恢复各 function。
 // 名称：configfs_composite_resume
 // 地址：0xc05d1ad8
 // 组件：Linux

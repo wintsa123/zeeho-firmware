@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 rtw_dump_fifo：输出日志或调试信息；调用 printk、seq_printf、_rtw_zvmalloc、rtw_halmac_dump_fifo、RTW_BUF_DUMP_SEL，使用字符串 "%s%sRTW: ERROR fifo_sel:%d invalid "，并访问全局量 PTR_DAT_00122c74，根据条件分支处理。
 // 名称：rtw_dump_fifo
 // 地址：0x9523e
 // 组件：8733bs.ko

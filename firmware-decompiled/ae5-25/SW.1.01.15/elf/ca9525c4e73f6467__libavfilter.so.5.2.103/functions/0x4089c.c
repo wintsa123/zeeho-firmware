@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_frame_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_log、av_frame_free、FUN_0004067c、av_rescale_q，使用字符串 "Buffer queue overflow, dropping. "，并访问全局量 LAB_000408d4，根据条件分支处理。
 // 名称：FUN_0004089c
 // 地址：0x4089c
 // 组件：libavfilter.so.5.2.103

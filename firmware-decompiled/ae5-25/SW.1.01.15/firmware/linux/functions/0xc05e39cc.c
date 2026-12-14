@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 显示 serio 端口类型，输出两位十六进制 type 字段。
 // 名称：type_show
 // 地址：0xc05e39cc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_times_out 的调用。
+// 功能：请求超时回调入口，转调 scsi_times_out 处理命令超时。
 // 名称：scsi_timeout
 // 地址：0xc0599664
 // 组件：Linux

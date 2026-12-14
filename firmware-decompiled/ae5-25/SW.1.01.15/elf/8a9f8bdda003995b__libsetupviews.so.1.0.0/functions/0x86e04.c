@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFontMetrics::QFontMetrics、QFontMetrics::height 的调用。
+// 功能：StringWheelWidget::itemHeight：用当前字体 QFontMetrics::height() 加 10 像素作为单项高度。
 // 名称：itemHeight
 // 地址：0x86e04
 // 组件：libsetupviews.so.1.0.0

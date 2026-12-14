@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_size、HMAC_CTX_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_MD_size、FUN_001714bc、HMAC_CTX_new、HMAC_Init_ex、HMAC_Update，操作全局量 LAB_00113bc8，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00113acc
 // 地址：0x113acc
 // 组件：libcrypto.so.1.1

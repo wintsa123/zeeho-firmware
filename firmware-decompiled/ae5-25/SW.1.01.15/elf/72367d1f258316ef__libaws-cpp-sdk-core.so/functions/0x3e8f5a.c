@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ApiAllocator、aws_json_value_new_number 的调用。
+// 功能：用 ApiAllocator 将 double 值封装为 JSON 数值节点（WithDouble 重载，键为 const char*），再调用 WithNewKeyValue 写入当前对象。
 // 名称：WithDouble
 // 地址：0x3e8f5a
 // 组件：libaws-cpp-sdk-core.so

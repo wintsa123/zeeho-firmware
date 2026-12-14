@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TestInfo::test_suite_name、TestInfo::name 的调用。
+// 功能：Pretty 打印器处理单条测试开始：输出 "[ RUN      ] 套件.测试名"。
 // 名称：OnTestStart
 // 地址：0xacb1c
 // 组件：libtesting-resources.so

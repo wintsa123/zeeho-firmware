@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avrcp_request_can_send_now 的调用。
+// 功能：发送 AVRCP Pause 控制命令。
 // 名称：lib_avctp_controller_pause
 // 地址：0x65224
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、__aeabi_idiv 的调用。
+// 功能：实现 notchSize：检查条件或比较数据并返回判断结果；调用 QDial::notchSize、VectorSignedToFloat、__aeabi_idiv，根据条件分支处理，返回处理结果。
 // 名称：notchSize
 // 地址：0x418d329a
 // 组件：libQt5Widgets.so.5.3.2

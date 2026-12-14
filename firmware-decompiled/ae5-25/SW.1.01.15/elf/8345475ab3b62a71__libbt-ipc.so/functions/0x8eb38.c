@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idiv 的调用。
+// 功能：执行有符号 32 位除以有符号 16 位，除数为零返回 INT_MAX。
 // 名称：WebRtcSpl_DivW32W16
 // 地址：0x8eb38
 // 组件：libbt-ipc.so

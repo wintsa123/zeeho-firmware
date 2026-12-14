@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、forced_memzero 的调用。
+// 功能：实现 str_clear_free：清理、释放相关资源或注销对象；调用 strlen、free，根据条件分支处理。
 // 名称：str_clear_free
 // 地址：0x1a650
 // 组件：libwpa_cli.so

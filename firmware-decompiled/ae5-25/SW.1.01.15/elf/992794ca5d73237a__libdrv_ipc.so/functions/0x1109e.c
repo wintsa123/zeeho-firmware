@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpagesize、munmap 的调用。
+// 功能：实现 ipc_munmap：处理相关业务逻辑；调用 getpagesize、munmap，读写参数对象字段。
 // 名称：ipc_munmap
 // 地址：0x1109e
 // 组件：libdrv_ipc.so

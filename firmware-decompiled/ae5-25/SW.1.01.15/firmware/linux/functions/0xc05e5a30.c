@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、input_pass_values_part_0 的调用。
+// 功能：软件按键重复定时回调：关中断检查重复键状态，把新事件通过 input_pass_values 上报并按周期重新布置定时器。
 // 名称：input_repeat_key
 // 地址：0xc05e5a30
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、__memzero 的调用。
+// 功能：从用户态拷贝 32 字节选择映射表到全局 selection LUT，供控制台选区编码转换使用。
 // 名称：sel_loadlut
 // 地址：0xc055c058
 // 组件：Linux

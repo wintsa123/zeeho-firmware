@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 SSL_CTX_sess_get_new_cb：初始化、分配或创建对象并建立所需关联；返回处理结果。
 // 名称：SSL_CTX_sess_get_new_cb
 // 地址：0x3a840
 // 组件：libssl.so.1.1

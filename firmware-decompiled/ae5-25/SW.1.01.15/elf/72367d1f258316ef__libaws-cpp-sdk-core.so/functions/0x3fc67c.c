@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__shared_ptr::operator_cast_to_bool、std::__throw_future_error 的调用。
+// 功能：校验共享 future 状态非空：若 shared_ptr 为空则抛出 future_error(no_state)。
 // 名称：_S_check<std::__future_base::_State_baseV2>
 // 地址：0x3fc67c
 // 组件：libaws-cpp-sdk-core.so

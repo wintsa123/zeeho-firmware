@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EFUSE_GetEfuseDefinition、rtw_efuse_map_read 的调用。
+// 功能：实现 rtw_efuse_mask_map_read：查询、读取或获取所需数据；调用 EFUSE_GetEfuseDefinition、rtw_efuse_map_read、FUN_0006105a。
 // 名称：rtw_efuse_mask_map_read
 // 地址：0x616e8
 // 组件：8733bs.ko

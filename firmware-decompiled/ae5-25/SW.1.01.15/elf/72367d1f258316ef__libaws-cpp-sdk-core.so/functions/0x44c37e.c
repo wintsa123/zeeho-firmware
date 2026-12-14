@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_destroy、aws_http_proxy_strategy_release 的调用。
+// 功能：销毁 NTLM 隧道策略对象：释放保存的挑战字符串、释放基础策略引用并释放分配器内存
 // 名称：FUN_0044c37e
 // 地址：0x44c37e
 // 组件：libaws-cpp-sdk-core.so

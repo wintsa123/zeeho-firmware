@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextureGlyphCache::textureMapForGlyph、QImage::bits 的调用。
+// 功能：实现 fillTexture：处理相关业务逻辑；调用 QImageTextureGlyphCache::fillTexture、QTextureGlyphCache::textureMapForGlyph、QImage::bits、QImage::bytesPerLine、QImage::width，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：fillTexture
 // 地址：0x41ba2cd8
 // 组件：libQt5Gui.so.5.3.2

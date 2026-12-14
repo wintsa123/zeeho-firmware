@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TS_RESP_new、ERR_put_error 的调用。
+// 功能：实现 TS_RESP_create_response：初始化、分配或创建对象并建立所需关联；调用 TS_RESP_new、ERR_put_error、d2i_TS_REQ_bio、TS_RESP_CTX_set_status_info、TS_RESP_CTX_add_failure_info，使用字符串 "crypto/ts/ts_rsp_sign.c"，并访问全局量 LAB_00152f56，根据条件分支处理。
 // 名称：TS_RESP_create_response
 // 地址：0x152f14
 // 组件：libcrypto.so.1.1

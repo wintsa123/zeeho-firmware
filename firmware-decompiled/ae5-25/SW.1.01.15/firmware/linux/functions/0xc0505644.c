@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、mmiocpy 的调用。
+// 功能：cipher setkey 包装：清除并校验密钥长度（不在 [cra_keysize_min, cra_keysize_max] 时置 CRYPTO_TFM_RES_BAD_KEY_LEN 0x200000），地址未对齐时用 __kmalloc 分配对齐缓冲拷贝密钥后调用 cia_setkey，最后清零并释放临时缓冲。
 // 名称：setkey
 // 地址：0xc0505644
 // 组件：Linux

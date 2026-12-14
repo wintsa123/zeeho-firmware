@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fwrite、ferror 的调用。
+// 功能：文件日志写入回调：调用 fwrite 写日志行缓冲，短写时读取 ferror/errno 并翻译为 IO 错误或错误码 0x3b
 // 名称：FUN_005786d2
 // 地址：0x5786d2
 // 组件：libaws-cpp-sdk-core.so

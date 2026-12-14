@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 1。
+// 功能：实现 ieee80211_channel_to_frequency：处理相关业务逻辑；根据条件分支处理，使用常量 0x870、0xdb60、0x9b4，返回处理结果。
 // 名称：ieee80211_channel_to_frequency
 // 地址：0x12960
 // 组件：cfg80211.ko

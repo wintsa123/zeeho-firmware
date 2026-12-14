@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_00162c9f 的操作。
+// 功能：设置 AVDTP 最大 bitpool：仅在 SBC 编解码配置状态（1）下保存新值。
 // 名称：lib_avdtp_set_max_bitpool
 // 地址：0x67bbc
 // 组件：libbt-ipc.so

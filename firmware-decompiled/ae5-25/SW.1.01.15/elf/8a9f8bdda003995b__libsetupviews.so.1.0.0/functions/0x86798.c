@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::maybeSpace 的调用。
+// 功能：SetupTime::modeChangeSlot：校验模式索引在列表长度内后，仅以调试日志打印所选模式字符串，无业务写入。
 // 名称：modeChangeSlot
 // 地址：0x86798
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle 的调用。
+// 功能：标记指定连接进入安全阻断状态，在连接记录的标志字段 +0x5c 置位 bit3。
 // 名称：hci_disconnect_security_block
 // 地址：0x57280
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 class_dev_iter_next 的调用。
+// 功能：磁盘序列迭代器取下一项：使用 class_dev_iter_next 获取下一个块设备。
 // 名称：disk_seqf_next
 // 地址：0xc052488c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __free_pages、warn_slowpath_fmt 的调用。
+// 功能：释放连续 PFN 范围的页，逐页 __free_pages，若页仍被占用则打印 “%d pages are still in use!” 告警。
 // 名称：free_contig_range
 // 地址：0xc04686c0
 // 组件：Linux

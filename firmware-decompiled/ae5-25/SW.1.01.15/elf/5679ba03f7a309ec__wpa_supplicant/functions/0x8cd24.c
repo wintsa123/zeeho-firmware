@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0008bbec、FUN_0008b4a8。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_0008bbec、FUN_0008b4a8、FUN_00091220、FUN_00020d64，使用字符串 "Could not add STA to kernel driver"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0008cd24
 // 地址：0x8cd24
 // 组件：wpa_supplicant

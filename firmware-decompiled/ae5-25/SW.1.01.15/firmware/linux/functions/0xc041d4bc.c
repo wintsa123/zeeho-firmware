@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、cgroup_free 的调用。
+// 功能：递减任务 usage 计数，释放 cgroup、cred、sighand 等资源，信号结构计数归零时释放 signal_struct，最终 free_task。
 // 名称：__put_task_struct
 // 地址：0xc041d4bc
 // 组件：Linux

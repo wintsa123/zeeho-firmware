@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：转译 GIC 中断域描述：校验参数类型为 5 且参数个数为 2，否则返回 -EINVAL；把第 1 个参数写入 *param_3（hwirq）、第 2 个写入 *param_4（中断类型），返回 0。
 // 名称：gic_irq_domain_translate
 // 地址：0xc05452dc
 // 组件：Linux

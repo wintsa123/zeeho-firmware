@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIconEngine 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41b02424、QIconEngine::~QIconEngine，操作全局量 PTR_FUN_41b00a08_1_41bf1a58，读写参数对象字段，返回处理结果。
 // 名称：FUN_41b00a08
 // 地址：0x41b00a08
 // 组件：libQt5Gui.so.5.3.2

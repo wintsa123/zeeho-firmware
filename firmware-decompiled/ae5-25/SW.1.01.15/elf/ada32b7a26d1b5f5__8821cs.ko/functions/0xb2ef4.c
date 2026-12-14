@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_read8、GetHwReg 的调用。
+// 功能：实现 rtl8821c_gethwreg：处理相关业务逻辑；调用 _rtw_read8、GetHwReg、printk、s、Port，使用字符串 "%s%sRTW: ERROR %s(%s) HW Port(%d) invalid "，并访问全局量 DAT_001219d8，按多分支选择处理路径。
 // 名称：rtl8821c_gethwreg
 // 地址：0xb2ef4
 // 组件：8821cs.ko

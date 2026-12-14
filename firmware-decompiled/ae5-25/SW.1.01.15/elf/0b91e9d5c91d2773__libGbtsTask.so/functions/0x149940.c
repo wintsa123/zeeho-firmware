@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCml2caRegisterReq_struct、CsrBtCmPutMessageDownstream 的调用。
+// 功能：实现 idleCmHandler：处理相关业务逻辑；调用 CsrBtCml2caRegisterReq_struct、CsrBtCmPutMessageDownstream、CsrStateEventExceptionWithInfo、CsrBtCmFreeUpstreamMessageContents、__stack_chk_fail，使用字符串 "D:/PROJECT/CFMOTO_RG450_J_P/Q23015_8368U_RG45…"，并访问全局量 DAT_003114e0，根据条件分支处理。
 // 名称：idleCmHandler
 // 地址：0x149940
 // 组件：libGbtsTask.so

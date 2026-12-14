@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回当前控制器可用的 ACL 单包最大负载长度，优先取 LE ACL 长度，未配置 LE 长度时回退到 BR/EDR ACL 长度。
 // 名称：hci_max_acl_le_data_packet_length
 // 地址：0x56b0c
 // 组件：libbt-ipc.so

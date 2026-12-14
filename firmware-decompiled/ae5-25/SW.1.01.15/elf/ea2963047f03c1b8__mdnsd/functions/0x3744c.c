@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fcntl、listen 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 fcntl、listen、thunk_FUN_00012be0、FUN_0003cd9c、FUN_00036178，使用字符串 "%3d: Listening for incoming Unix Domain Socke…"，并访问全局量 DAT_0007ad18，根据条件分支处理。
 // 名称：FUN_0003744c
 // 地址：0x3744c
 // 组件：mdnsd

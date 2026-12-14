@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 malloc 的调用。
+// 功能：实现 debugserver_decode_string：解析输入并执行相应处理流程；调用 malloc，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：debugserver_decode_string
 // 地址：0x207b4
 // 组件：libimobiledevice-1.0.so.6.0.1

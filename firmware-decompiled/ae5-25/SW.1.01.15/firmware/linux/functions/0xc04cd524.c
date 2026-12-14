@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_new_node、kernfs_add_one 的调用。
+// 功能：创建 kernfs 目录节点：kernfs_new_node(parent,name,mode|S_IFDIR,KERNFS_DIR) 分配；设置私有数据、root 指针和 namespace，调用 kernfs_add_one 挂入父目录；成功返回节点，分配失败返回 -ENOMEM(-12)，挂接失败 kernfs_put 后返回错误码。
 // 名称：kernfs_create_dir_ns
 // 地址：0xc04cd524
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 std::_Sp_counted_base::_M_weak_release。
+// 功能：shared_ptr 引用计数增加的运行时分派：调用 FUN_003ecf0c 探测原子能力，为 0 走非原子 FUN_003ecf9e，否则走带屏障 FUN_003ecf38。
 // 名称：FUN_003ecfea
 // 地址：0x3ecfea
 // 组件：libaws-cpp-sdk-core.so

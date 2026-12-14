@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 1,385 · 未确认 800 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 13 · 已解释 0 · 剩余疑点 13
+正文 1,385 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 13 · 已解释 0 · 剩余疑点 13
 
 原件路径 `filesystems/spsdk/lib/libssl.so.1.1`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · BIO\_f\_ssl、TLS\_method、TLS\_server\_method。以下功能依据静态注释推断。
+共享库 · BIO\_new\_ssl、BIO\_new\_ssl\_connect、BIO\_new\_buffer\_ssl\_connect。以下功能依据静态注释推断。
 
-- [0x227f8](functions/0x227f8.c) 返回表达式 (BIO\_METHOD \*)&amp;DAT\_0006d924 的值。
-- [0x2396c](functions/0x2396c.c) 返回表达式 &amp;DAT\_00070cac 的值。
-- [0x239b0](functions/0x239b0.c) 返回表达式 &amp;DAT\_00070ef0 的值。
+- [0x22804](functions/0x22804.c) 实现 BIO\_new\_ssl：初始化、分配或创建对象并建立所需关联；调用 BIO\_f\_ssl、BIO\_new、SSL\_new、BIO\_free、SSL\_set\_accept\_state，根据条件分支处理，返回处理结果。
+- [0x22848](functions/0x22848.c) 实现 BIO\_new\_ssl\_connect：初始化、分配或创建对象并建立所需关联；调用 BIO\_s\_connect、BIO\_new、BIO\_new\_ssl、BIO\_push、BIO\_free，根据条件分支处理，返回处理结果。
+- [0x22878](functions/0x22878.c) 实现 BIO\_new\_buffer\_ssl\_connect：初始化、分配或创建对象并建立所需关联；调用 BIO\_f\_buffer、BIO\_new、BIO\_new\_ssl\_connect、BIO\_push、BIO\_free，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 
-[0x20acc](functions/0x20acc.c) → [0x22038](functions/0x22038.c) · [0x220bc](functions/0x220bc.c) → [0x2205c](functions/0x2205c.c) · [0x22284](functions/0x22284.c) → [0x33fa0](functions/0x33fa0.c) · [0x22284](functions/0x22284.c) → [0x35b38](functions/0x35b38.c) · [0x22284](functions/0x22284.c) → [0x34214](functions/0x34214.c)
+[0x22804](functions/0x22804.c) → [0x227f8](functions/0x227f8.c) · [0x22804](functions/0x22804.c) → [0x36840](functions/0x36840.c) · [0x22804](functions/0x22804.c) → [0x36020](functions/0x36020.c) · [0x22804](functions/0x22804.c) → [0x36150](functions/0x36150.c) · [0x22848](functions/0x22848.c) → [0x22804](functions/0x22804.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

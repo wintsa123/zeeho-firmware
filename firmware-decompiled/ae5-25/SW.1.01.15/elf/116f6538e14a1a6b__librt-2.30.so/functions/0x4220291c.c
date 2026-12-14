@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__assert_fail 的调用。
+// 功能：实现 lio_listio64：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、pthread_mutex_lock、FUN_422020ac、pthread_mutex_unlock、FUN_42202c58，使用字符串 "requests[cnt] == NULL || list[cnt] != NULL"，并访问全局量 DAT_42215174，根据条件分支处理。
 // 名称：lio_listio64
 // 地址：0x4220291c
 // 组件：librt-2.30.so

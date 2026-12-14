@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_get_int、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_get_int、FUN_0003ff4c、FUN_0003fff4、FUN_0004000c、FUN_00040048，使用字符串 "Cannot allocate output samplerates. "，并访问全局量 DAT_0007eacc，根据条件分支处理。
 // 名称：FUN_0002b154
 // 地址：0x2b154
 // 组件：libavfilter.so.5.2.103

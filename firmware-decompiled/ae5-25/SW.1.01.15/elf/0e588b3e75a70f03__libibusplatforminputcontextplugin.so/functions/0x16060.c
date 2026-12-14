@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、QVariant 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_00015f30、QVariant::QVariant、FUN_00014b7a、QVariant::~QVariant、QString::fromLatin1_helper，使用字符串 "RegisterComponent"，返回处理结果。
 // 名称：FUN_00016060
 // 地址：0x16060
 // 组件：libibusplatforminputcontextplugin.so

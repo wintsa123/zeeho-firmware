@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 3。
+// 功能：实现 __b64_ntop：处理相关业务逻辑；使用字符串 "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrs…"，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：__b64_ntop
 // 地址：0x163e4
 // 组件：libresolv-2.30.so

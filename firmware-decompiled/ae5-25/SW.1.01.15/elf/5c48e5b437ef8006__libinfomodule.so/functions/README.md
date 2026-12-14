@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 394 · 未确认 47 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 394 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
-建议从 0x42096e5c → 0x42096f24 → 0x42096f28 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x42096e5c → 0x42096f28 → 0x42096f34 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -235,13 +235,13 @@
 | [0x42096ee0](0x42096ee0.c) | `_FINI_0` | ELF 退出清理，0x420b06c8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x42096dc8 调用 \_\_cxa\_finalize，再调用 0x42096e80 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x42096f20](0x42096f20.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x42096f24](0x42096f24.c) | `spappframework::Module::getModuleObj` | Module：读取 ModuleObj。 | 已注释 | — |
-| [0x42096f28](0x42096f28.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<InfoModuleImpl,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x42096f30） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
-| [0x42096f34](0x42096f34.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<InfoModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已注释 | unresolved 跳转目标未完全恢复（0x42096f3c） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x42096f28](0x42096f28.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<InfoModuleImpl,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x42096f30） 原始 ELF Thumb 线性反汇编可达警告点 0x42096f30，删除器尾部为 ldr r0, \[r0, #0xc\]；cbz r0, #0x42096f32；ldr r3, \[r0\]；ldr r3, \[r3, #0x10\]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。 |
+| [0x42096f34](0x42096f34.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<InfoModule,QtSharedPointer::NormalDeleter>::deleter` | 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x42096f3c） 原始 ELF Thumb 线性反汇编可达警告点 0x42096f3c，删除器尾部为 ldr r0, \[r0, #0xc\]；cbz r0, #0x42096f3e；ldr r3, \[r0\]；ldr r3, \[r3, #0x10\]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。 |
 | [0x42096f40](0x42096f40.c) | `QString::QString` | 构造 QString 对象。 | 已注释 | — |
 | [0x42096f62](0x42096f62.c) | `QDebug::maybeSpace` | 检查调试流的自动空格标志，启用时追加一个空格并返回当前流。 | 已注释 | — |
-| [0x42096f78](0x42096f78.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
-| [0x42096fa0](0x42096fa0.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
-| [0x42096fb4](0x42096fb4.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
+| [0x42096f78](0x42096f78.c) | `QDebug::operator<<` | QDebug 输出 bool 值（true/false）并结束本次输出。 | 已确认（静态）、重点复核 | — |
+| [0x42096fa0](0x42096fa0.c) | `QDebug::operator<<` | QDebug 输出 int 值并结束本次输出。 | 已确认（静态）、重点复核 | — |
+| [0x42096fb4](0x42096fb4.c) | `QDebug::operator<<` | QDebug 以双引号包裹形式输出 QString 并结束本次输出。 | 已确认（静态）、重点复核 | — |
 | [0x42096fd8](0x42096fd8.c) | `InfoModule::InfoModule` | 构造 InfoModule 对象。 | 已注释 | — |
 | [0x42097000](0x42097000.c) | `InfoModule::isActivityReady` | 信息服务接口 isActivityReady 调用 InfoModuleImpl::parserReadyActivity。 | 已注释 | — |
 | [0x4209700a](0x4209700a.c) | `InfoModule::activityReady` | 信息服务接口 activityReady 调用 InfoModuleImpl::activityReady。 | 已注释 | — |
@@ -260,89 +260,89 @@
 | [0x4209709e](0x4209709e.c) | `QtPrivate::RefCount::ref` | 原子递增引用计数，对零值和静态引用标记 -1 单独处理。 | 已注释 | — |
 | [0x420970b4](0x420970b4.c) | `QSharedPointer<QStringList>::QSharedPointer` | 构造 QSharedPointer 对象。 | 已注释 | — |
 | [0x420970d2](0x420970d2.c) | `InfoModulePlugin::getProperty` | 复制模块属性的共享指针到输出区，控制块存在时增加引用。 | 已注释 | — |
-| [0x420970e8](0x420970e8.c) | `InfoModulePlugin::getInfoModule` | 功能未能确认。 | 待确认 | — |
+| [0x420970e8](0x420970e8.c) | `InfoModulePlugin::getInfoModule` | 从 InfoModulePlugin 拷贝 InfoModule 的共享指针并增加引用计数。 | 已确认（静态）、重点复核 | — |
 | [0x42097106](0x42097106.c) | `QBasicAtomicOps<4>::deref<int>` | 通过独占访问更新原子值，失败时按循环条件重试，操作为 deref&lt;int&gt;。 | 已注释 | — |
 | [0x42097120](0x42097120.c) | `QtPrivate::RefCount::deref` | 原子递减引用计数，对零值和静态引用标记 -1 单独处理。 | 已注释 | — |
 | [0x42097134](0x42097134.c) | `QString::~QString` | 析构 QString 对象。 | 已注释 | — |
-| [0x4209714e](0x4209714e.c) | `QDebug::operator<<` | 功能未能确认；可见对 strlen、QString::fromUtf8\_helper 的调用。 | 待确认 | — |
+| [0x4209714e](0x4209714e.c) | `QDebug::operator<<` | QDebug 将 const char\* 转成 UTF-8 QString 输出后释放临时对象。 | 已确认（静态）、重点复核 | — |
 | [0x42097194](0x42097194.c) | `InfoModule::getSysState` | InfoModule：读取 SysState。 | 已注释 | — |
-| [0x420971d2](0x420971d2.c) | `FUN_420971d2` | 功能未能确认；可见对 QString、QListData::dispose 的调用。 | 待确认 | — |
+| [0x420971d2](0x420971d2.c) | `FUN_420971d2` | 销毁 QStringList 底层数据：析构区间内所有 QString 元素并释放列表数据。 | 已确认（静态）、重点复核 | — |
 | [0x420971fe](0x420971fe.c) | `QList<QString>::~QList` | 析构 QList 对象。 | 已注释 | — |
-| [0x42097214](0x42097214.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见对 QList 的调用。 | 待确认 | — |
-| [0x4209722c](0x4209722c.c) | `FUN_4209722c` | 功能未能确认；可见调用方 InfoModulePlugin::initial。 | 待确认 | — |
-| [0x42097254](0x42097254.c) | `InfoModulePlugin::initial` | 功能未能确认；可见对 InfoModule::InfoModule、QtSharedPointer::ExternalRefCountData::setQObjectShared 的调用。 | 待确认 | — |
+| [0x42097214](0x42097214.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter` | Qt 共享指针 QStringList 的自定义删除器。 | 已确认（静态）、重点复核 | — |
+| [0x4209722c](0x4209722c.c) | `FUN_4209722c` | QSharedPointer 控制块释放例程：弱计数归零调用删除器、强计数归零释放控制块。 | 已确认（静态）、重点复核 | — |
+| [0x42097254](0x42097254.c) | `InfoModulePlugin::initial` | 插件初始化：首次创建 InfoModule 实例并装入共享指针。 | 已确认（静态）、重点复核 | — |
 | [0x420972ac](0x420972ac.c) | `InfoModulePlugin::~InfoModulePlugin` | 析构 InfoModulePlugin 对象。 | 已注释 | — |
 | [0x420972ec](0x420972ec.c) | `InfoModulePlugin::~InfoModulePlugin` | 析构 InfoModulePlugin 对象。 | 已注释 | — |
 | [0x420972fe](0x420972fe.c) | `QSharedPointer<QStringList>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
-| [0x4209730e](0x4209730e.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleProperty,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见对 QSharedPointer、QString 的调用。 | 待确认 | — |
+| [0x4209730e](0x4209730e.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleProperty,QtSharedPointer::NormalDeleter>::deleter` | Qt 共享指针 spappframework::ModuleProperty 的自定义删除器。 | 已确认（静态）、重点复核 | — |
 | [0x42097334](0x42097334.c) | `InfoModulePlugin::InfoModulePlugin` | 构造 InfoModulePlugin 对象。 | 已注释 | — |
 | [0x4209746c](0x4209746c.c) | `QSharedPointer<EventPrivateData>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
-| [0x4209747c](0x4209747c.c) | `QList<QString>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
+| [0x4209747c](0x4209747c.c) | `QList<QString>::detach_helper_grow` | QList&lt;QString&gt; 扩容分离辅助：拷贝旧数据、搬运字符串引用并释放旧数据块。 | 已确认（静态）、重点复核 | — |
 | [0x4209751a](0x4209751a.c) | `QList<QString>::append` | QList：在末尾追加内容。 | 已注释 | — |
 | [0x4209756c](0x4209756c.c) | `InfoModule::isModuleReady` | InfoModule：判断是否为 ModuleReady。 | 已注释 | — |
 | [0x420975b0](0x420975b0.c) | `QDebug::~QDebug` | 析构 QDebug 对象。 | 已注释 | — |
-| [0x4209761c](0x4209761c.c) | `InfoModule::initial` | 功能未能确认；信息服务 initial 中可见建立信号连接，间接调用目标待核。 | 待确认 | — |
-| [0x4209778c](0x4209778c.c) | `InfoModulePlugin::startup` | 功能未能确认；InfoModulePlugin startup 中可见建立信号连接，间接调用目标待核。 | 待确认 | — |
+| [0x4209761c](0x4209761c.c) | `InfoModule::initial` | InfoModule 初始化：创建 InfoModuleImpl 并连接其 entryChangedSig 信号。 | 已确认（静态）、重点复核 | — |
+| [0x4209778c](0x4209778c.c) | `InfoModulePlugin::startup` | 插件启动：在已有 InfoModule 上创建实现对象并连接 entryChangedSig 信号。 | 已确认（静态）、重点复核 | — |
 | [0x4209779c](0x4209779c.c) | `InfoModule::setSysState` | InfoModule：设置 SysState。 | 已注释 | — |
-| [0x420978a8](0x420978a8.c) | `InfoModule::allServiceReady` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x42097920](0x42097920.c) | `InfoModule::activityEnable` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x420978a8](0x420978a8.c) | `InfoModule::allServiceReady` | 通知信息模块所有服务已就绪。 | 已确认（静态）、重点复核 | — |
+| [0x42097920](0x42097920.c) | `InfoModule::activityEnable` | 设置活动使能状态：更新实现层的系统状态并向外部发出 entryChanged 信号。 | 已确认（静态）、重点复核 | — |
 | [0x420979ec](0x420979ec.c) | `InfoModule::setBluetoohVisible` | InfoModule：设置 BluetoohVisible。 | 已注释 | — |
-| [0x42097c88](0x42097c88.c) | `InfoModule::baseKeyEvent` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x42097d94](0x42097d94.c) | `InfoModule::customEvent` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x420987ac](0x420987ac.c) | `FUN_420987ac` | 功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
+| [0x42097c88](0x42097c88.c) | `InfoModule::baseKeyEvent` | 按按键码分发基础按键事件到音量、播放、ASR、蓝牙可见性等处理函数。 | 已确认（静态）、重点复核 | — |
+| [0x42097d94](0x42097d94.c) | `InfoModule::customEvent` | 处理信息模块自定义系统事件：按事件索引读写系统状态、智能手机信息和活动依赖。 | 已确认（静态）、重点复核 | — |
+| [0x420987ac](0x420987ac.c) | `FUN_420987ac` | QList&lt;QString&gt; 区间复制辅助：把源区间的 QString 数据指针写入目标并对每项加引用计数。 | 已确认（静态）、重点复核 | — |
 | [0x420987c8](0x420987c8.c) | `QString::operator==` | QString：比较两个值是否相等。 | 已注释 | — |
-| [0x420987ea](0x420987ea.c) | `operator==` | 功能未能确认；可见对 QString::compare\_helper 的调用。 | 待确认 | — |
-| [0x4209880c](0x4209880c.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
+| [0x420987ea](0x420987ea.c) | `operator==` | 以忽略大小写方式比较 C 字符串与 QString 是否相等。 | 已确认（静态）、重点复核 | — |
+| [0x4209880c](0x4209880c.c) | `QDebug::operator<<` | QDebug 输出单个字符并结束本次输出。 | 已确认（静态）、重点复核 | — |
 | [0x42098820](0x42098820.c) | `InfoModuleImpl::setBluetoohReadStatus` | InfoModuleImpl：设置 BluetoohReadStatus。 | 已注释 | — |
 | [0x42098824](0x42098824.c) | `InfoModuleImpl::getBluetoothReadStatus` | InfoModuleImpl：读取 BluetoothReadStatus。 | 已注释 | — |
 | [0x42098828](0x42098828.c) | `InfoModuleImpl::initVolumeInfo` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x4209882a](0x4209882a.c) | `QList<QString>::QList` | 构造 QList 对象。 | 已注释 | — |
-| [0x4209886a](0x4209886a.c) | `FUN_4209886a` | 功能未能确认；可见对 QString、QListData::dispose 的调用。 | 待确认 | — |
+| [0x4209886a](0x4209886a.c) | `FUN_4209886a` | 销毁另一处 QStringList 底层数据：析构元素并调用 QListData::dispose。 | 已确认（静态）、重点复核 | — |
 | [0x42098896](0x42098896.c) | `QList<QString>::removeOne` | QList：移除 One。 | 已注释 | — |
-| [0x42098948](0x42098948.c) | `FUN_42098948` | 功能未能确认；可见调用方 QSharedPointer::\~QSharedPointer。 | 待确认 | — |
+| [0x42098948](0x42098948.c) | `FUN_42098948` | 另一模板实例的 QSharedPointer 控制块释放例程。 | 已确认（静态）、重点复核 | — |
 | [0x4209896e](0x4209896e.c) | `QSharedPointer<spappframework::Module>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x4209897e](0x4209897e.c) | `QSharedPointer<spappframework::ModuleManager>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
-| [0x4209898e](0x4209898e.c) | `InfoModuleImpl::moduleAlready` | 功能未能确认；可见对 QtPrivate::QStringList\_contains、append 的调用。 | 待确认 | — |
+| [0x4209898e](0x4209898e.c) | `InfoModuleImpl::moduleAlready` | 登记已就绪模块：若列表不含该模块名则追加。 | 已确认（静态）、重点复核 | — |
 | [0x420989ae](0x420989ae.c) | `QMapData<QString,QVariant>::createNode` | QMapData：创建 Node。 | 已注释 | — |
 | [0x42098a10](0x42098a10.c) | `QForeachContainer<QStringList>::QForeachContainer` | 构造 QForeachContainer 对象。 | 已注释 | — |
 | [0x42098a36](0x42098a36.c) | `QMapData<QString,QStringList>::createNode` | QMapData：创建 Node。 | 已注释 | — |
-| [0x42098a98](0x42098a98.c) | `QMapNode<QString,QStringList>::copy` | 功能未能确认；可见对 createNode、copy 的调用。 | 待确认 | — |
+| [0x42098a98](0x42098a98.c) | `QMapNode<QString,QStringList>::copy` | 深拷贝 QMap&lt;QString,QStringList&gt; 节点及其左右子树。 | 已确认（静态）、重点复核 | — |
 | [0x42098b00](0x42098b00.c) | `QMap<QString,QStringList>::QMap` | 构造 QMap 对象。 | 已注释 | — |
 | [0x42098b46](0x42098b46.c) | `QMapData<QString,QVariant>::findNode` | QMapData：查找 Node。 | 已注释 | — |
 | [0x42098b82](0x42098b82.c) | `QMapNode<QString,QVariant>::destroySubTree` | QMapNode：销毁 SubTree。 | 已注释 | — |
-| [0x42098ba6](0x42098ba6.c) | `QMapData<QString,QVariant>::destroy` | 功能未能确认；可见对 destroySubTree、QMapDataBase::freeTree 的调用。 | 待确认 | — |
+| [0x42098ba6](0x42098ba6.c) | `QMapData<QString,QVariant>::destroy` | 销毁 QMap&lt;QString,QVariant&gt; 的整棵树与 QMapData 头部。 | 已确认（静态）、重点复核 | — |
 | [0x42098bc6](0x42098bc6.c) | `QMap<QString,QVariant>::~QMap` | 析构 QMap 对象。 | 已注释 | — |
 | [0x42098bdc](0x42098bdc.c) | `QMapNode<QString,QStringList>::destroySubTree` | QMapNode：销毁 SubTree。 | 已注释 | — |
-| [0x42098c00](0x42098c00.c) | `QMapData<QString,QStringList>::destroy` | 功能未能确认；可见对 destroySubTree、QMapDataBase::freeTree 的调用。 | 待确认 | — |
+| [0x42098c00](0x42098c00.c) | `QMapData<QString,QStringList>::destroy` | 销毁 QMap&lt;QString,QStringList&gt; 的整棵树与 QMapData 头部。 | 已确认（静态）、重点复核 | — |
 | [0x42098c20](0x42098c20.c) | `QMap<QString,QStringList>::~QMap` | 析构 QMap 对象。 | 已注释 | — |
 | [0x42098c38](0x42098c38.c) | `InfoModuleImpl::~InfoModuleImpl` | 析构 InfoModuleImpl 对象。 | 已注释 | — |
 | [0x42098cb0](0x42098cb0.c) | `InfoModuleImpl::~InfoModuleImpl` | 析构 InfoModuleImpl 对象。 | 已注释 | — |
-| [0x42098cc2](0x42098cc2.c) | `QMap<QString,QStringList>::detach` | 功能未能确认；可见对 QMapDataBase::createData、copy 的调用。 | 待确认 | — |
-| [0x42098d0c](0x42098d0c.c) | `QMap<QString,QStringList>::remove` | 功能未能确认；可见对 detach、QString 的调用。 | 待确认 | — |
-| [0x42098d76](0x42098d76.c) | `InfoModuleImpl::regActivityDepends` | 功能未能确认；可见对 detach、createNode 的调用。 | 待确认 | — |
-| [0x42098e00](0x42098e00.c) | `QMapNode<QString,QVariant>::copy` | 功能未能确认；可见对 createNode、copy 的调用。 | 待确认 | — |
-| [0x42098e68](0x42098e68.c) | `QMap<QString,QVariant>::detach` | 功能未能确认；可见对 QMapDataBase::createData、copy 的调用。 | 待确认 | — |
+| [0x42098cc2](0x42098cc2.c) | `QMap<QString,QStringList>::detach` | 对 QMap&lt;QString,QStringList&gt; 做写时复制分离，重建节点树并释放旧数据。 | 已确认（静态）、重点复核 | — |
+| [0x42098d0c](0x42098d0c.c) | `QMap<QString,QStringList>::remove` | 从 QMap&lt;QString,QStringList&gt; 中按键删除节点并返回删除数量。 | 已确认（静态）、重点复核 | — |
+| [0x42098d76](0x42098d76.c) | `InfoModuleImpl::regActivityDepends` | 在活动依赖表（this+0x10 的 QMap&lt;QString,QStringList&gt;）中登记活动到其依赖列表的映射。 | 已确认（静态）、重点复核 | — |
+| [0x42098e00](0x42098e00.c) | `QMapNode<QString,QVariant>::copy` | 深拷贝 QMap&lt;QString,QVariant&gt; 节点及其左右子树。 | 已确认（静态）、重点复核 | — |
+| [0x42098e68](0x42098e68.c) | `QMap<QString,QVariant>::detach` | 对 QMap&lt;QString,QVariant&gt; 做写时复制分离，重建节点树并释放旧数据。 | 已确认（静态）、重点复核 | — |
 | [0x42098eb2](0x42098eb2.c) | `QMap<QString,QVariant>::insert` | QMap：插入元素。 | 已注释 | — |
 | [0x42098f28](0x42098f28.c) | `InfoModuleImpl::InfoModuleImpl` | 构造 InfoModuleImpl 对象。 | 已注释 | — |
-| [0x420993ac](0x420993ac.c) | `InfoModuleImpl::activityReady` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x42099448](0x42099448.c) | `InfoModuleImpl::parserReadyActivity` | 功能未能确认；可见对 QMap、QMapNodeBase::nextNode 的调用。 | 待确认 | — |
-| [0x4209957a](0x4209957a.c) | `InfoModuleImpl::isActivityReady` | 功能未能确认；可见对 parserReadyActivity、QtPrivate::QStringList\_contains 的调用。 | 待确认 | — |
+| [0x420993ac](0x420993ac.c) | `InfoModuleImpl::activityReady` | 将活动标记为就绪，加入 this+8 的就绪列表。 | 已确认（静态）、重点复核 | — |
+| [0x42099448](0x42099448.c) | `InfoModuleImpl::parserReadyActivity` | 扫描活动依赖表：把依赖为空或依赖全部已满足的活动标记为就绪并移出依赖表。 | 已确认（静态）、重点复核 | — |
+| [0x4209957a](0x4209957a.c) | `InfoModuleImpl::isActivityReady` | 判断指定活动是否就绪：先刷新依赖解析再在就绪列表中查找。 | 已确认（静态）、重点复核 | — |
 | [0x42099594](0x42099594.c) | `InfoModuleImpl::checkModuleReady` | InfoModuleImpl：检查 ModuleReady。 | 已注释 | — |
 | [0x42099680](0x42099680.c) | `InfoModuleImpl::getSysState` | InfoModuleImpl：读取 SysState。 | 已注释 | — |
 | [0x420997ac](0x420997ac.c) | `InfoModuleImpl::setSysState` | InfoModuleImpl：设置 SysState。 | 已注释 | — |
-| [0x42099910](0x42099910.c) | `InfoModuleImpl::entryChange` | 功能未能确认；可见对 QtPrivate::RefCount::ref、QVariant::QVariant 的调用。 | 待确认 | — |
-| [0x420999c4](0x420999c4.c) | `InfoModuleImpl::btSignalChangedSlot` | 功能未能确认；可见对 QString::QString、QVariant::QVariant 的调用。 | 待确认 | — |
-| [0x42099a48](0x42099a48.c) | `operator<<` | 功能未能确认；可见对 QDebug、QMapNodeBase::nextNode 的调用。 | 待确认 | — |
+| [0x42099910](0x42099910.c) | `InfoModuleImpl::entryChange` | 根据活动名设置系统状态，并对蓝牙/手机互联类活动触发通话状态检查。 | 已确认（静态）、重点复核 | — |
+| [0x420999c4](0x420999c4.c) | `InfoModuleImpl::btSignalChangedSlot` | 更新蓝牙信号强度系统状态并向 InfoModule 发出变更信号。 | 已确认（静态）、重点复核 | — |
+| [0x42099a48](0x42099a48.c) | `operator<<` | QDebug 格式化输出 QMap&lt;QString,QVariant&gt;：打印键值对列表。 | 已确认（静态）、重点复核 | — |
 | [0x42099b10](0x42099b10.c) | `InfoModuleImpl::setSmartPhoneInfo` | InfoModuleImpl：设置 SmartPhoneInfo。 | 已注释 | — |
 | [0x42099dc8](0x42099dc8.c) | `InfoModuleImpl::changePlayCtrlConnection` | InfoModuleImpl changePlayCtrlConnection 中可见断开信号连接、建立信号连接，间接调用目标待核。 | 已注释 | — |
-| [0x4209a0a8](0x4209a0a8.c) | `InfoModuleImpl::btPhoneCallStatesChangedSlot` | 功能未能确认；可见对 QString::QString、QVariant::QVariant 的调用。 | 待确认 | — |
-| [0x4209a254](0x4209a254.c) | `InfoModuleImpl::btPhoneCallStatesChangedSlot` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x4209a320](0x4209a320.c) | `InfoModuleImpl::cpPhoneCallStatesChangedSlot` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x4209a3ec](0x4209a3ec.c) | `InfoModuleImpl::hcPhoneCallStatesChangedSlot` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x4209a0a8](0x4209a0a8.c) | `InfoModuleImpl::btPhoneCallStatesChangedSlot` | 处理蓝牙通话状态事件：按 BtCallEvent 枚举更新 btPhoneCallState 系统状态。 | 已确认（静态）、重点复核 | — |
+| [0x4209a254](0x4209a254.c) | `InfoModuleImpl::btPhoneCallStatesChangedSlot` | 处理蓝牙电话 bool 通话状态变化并写入系统状态。 | 已确认（静态）、重点复核 | — |
+| [0x4209a320](0x4209a320.c) | `InfoModuleImpl::cpPhoneCallStatesChangedSlot` | 处理 CarPlay 通话 bool 状态变化并写入系统状态。 | 已确认（静态）、重点复核 | — |
+| [0x4209a3ec](0x4209a3ec.c) | `InfoModuleImpl::hcPhoneCallStatesChangedSlot` | 处理 HiCar VoIP 通话 bool 状态变化并写入系统状态。 | 已确认（静态）、重点复核 | — |
 | [0x4209a4b8](0x4209a4b8.c) | `InfoModuleImpl::checkDiscIsInsidedSlot` | InfoModuleImpl：检查 DiscIsInsidedSlot。 | 已注释 | — |
-| [0x4209a584](0x4209a584.c) | `InfoModuleImpl::moduleFinalBeginhandle` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x4209a610](0x4209a610.c) | `InfoModuleImpl::moduleInitialized` | 功能未能确认；InfoModuleImpl moduleInitialized 中可见建立信号连接，间接调用目标待核。 | 待确认 | — |
-| [0x4209ae58](0x4209ae58.c) | `InfoModuleImpl::moduleStateChanged` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x4209a584](0x4209a584.c) | `InfoModuleImpl::moduleFinalBeginhandle` | 模块结束前处理：断开全部蓝牙设备 Profile。 | 已确认（静态）、重点复核 | — |
+| [0x4209a610](0x4209a610.c) | `InfoModuleImpl::moduleInitialized` | 根据模块初始化事件把对应服务信号接到信息模块的处理槽上。 | 已确认（静态）、重点复核 | — |
+| [0x4209ae58](0x4209ae58.c) | `InfoModuleImpl::moduleStateChanged` | 响应模块状态变化：初始完成/已存在/移除分别登记或从列表移除模块。 | 已确认（静态）、重点复核 | — |
 | [0x4209af30](0x4209af30.c) | `InfoModulePlugin::metaObject` | InfoModulePlugin：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x4209af58](0x4209af58.c) | `InfoModule::metaObject` | InfoModule：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x4209af80](0x4209af80.c) | `InfoModule::entryChangedSig` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | — |
@@ -381,9 +381,9 @@
 | [0x4209b590](0x4209b590.c) | `InfoModule::~InfoModule` | 析构 InfoModule 对象。 | 已注释 | — |
 | [0x4209b5a2](0x4209b5a2.c) | `QWeakPointer<QObject>::~QWeakPointer` | 析构 QWeakPointer 对象。 | 已注释 | — |
 | [0x4209b5bc](0x4209b5bc.c) | `QPointer<QObject>::~QPointer` | 析构 QPointer 对象。 | 已注释 | — |
-| [0x4209b5c8](0x4209b5c8.c) | `QWeakPointer<QObject>::assign<QObject>` | 功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、QWeakPointer 的调用。 | 待确认 | — |
-| [0x4209b610](0x4209b610.c) | `qt_plugin_instance` | 功能未能确认；可见对 DataMemoryBarrier、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
-| [0x4209b6b0](0x4209b6b0.c) | `QMapNode<QString,int>::copy` | 功能未能确认；可见对 QMapDataBase::createNode、QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
+| [0x4209b5c8](0x4209b5c8.c) | `QWeakPointer<QObject>::assign<QObject>` | QWeakPointer&lt;QObject&gt;::assign：获取对象共享计数并替换弱指针内容。 | 已确认（静态）、重点复核 | — |
+| [0x4209b610](0x4209b610.c) | `qt_plugin_instance` | Qt 插件实例入口：线程安全地首次创建 InfoModulePlugin 并返回其指针。 | 已确认（静态）、重点复核 | — |
+| [0x4209b6b0](0x4209b6b0.c) | `QMapNode<QString,int>::copy` | 深拷贝 QMap&lt;QString,int&gt; 节点及其左右子树。 | 已确认（静态）、重点复核 | — |
 | [0x4209b720](0x4209b720.c) | `QMap<QString,int>::QMap` | 构造 QMap 对象。 | 已注释 | — |
 | [0x4209b766](0x4209b766.c) | `QMapNode<QString,int>::destroySubTree` | QMapNode：销毁 SubTree。 | 已注释 | — |
 | [0x4209b782](0x4209b782.c) | `QMap<QString,int>::~QMap` | 析构 QMap 对象。 | 已注释 | — |

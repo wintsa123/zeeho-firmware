@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_bit_value_from_ieee_value、rtw_ht_mcs_set_to_bitmap 的调用。
+// 功能：实现 rtw_hal_update_sta_rate_mask：设置、写入或发送数据；调用 rtw_get_bit_value_from_ieee_value、rtw_ht_mcs_set_to_bitmap、get_highest_rate_idx，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：rtw_hal_update_sta_rate_mask
 // 地址：0x93db2
 // 组件：8733bs.ko

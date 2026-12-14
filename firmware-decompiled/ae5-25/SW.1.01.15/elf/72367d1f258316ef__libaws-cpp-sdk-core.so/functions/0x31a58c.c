@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB84 的调用。
+// 功能：把数值写入节点：设置 valuedouble 与 type=8，按范围饱和设置 valueint，并与原整数比较决定是否转存字符串以保精度
 // 名称：cJSON_AS4CPP_SetNumberHelper
 // 地址：0x31a58c
 // 组件：libaws-cpp-sdk-core.so

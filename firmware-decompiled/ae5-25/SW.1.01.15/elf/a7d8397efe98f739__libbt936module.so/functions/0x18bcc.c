@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::substr、std::__cxx11::stoi 的调用。
+// 功能：解析电量与地址并把电量整数及地址回调给上层。
 // 名称：responseBatteryStatus
 // 地址：0x18bcc
 // 组件：libbt936module.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RtbQueueIsEmpty、RtbRemoveNode 的调用。
+// 功能：实现 RtbEmptyQueue：检查条件或比较数据并返回判断结果；调用 pthread_mutex_lock、RtbQueueIsEmpty、RtbRemoveNode、RtbFree、pthread_mutex_unlock，包含循环遍历，读写参数对象字段。
 // 名称：RtbEmptyQueue
 // 地址：0x1c2f8
 // 组件：librtkvnd.so

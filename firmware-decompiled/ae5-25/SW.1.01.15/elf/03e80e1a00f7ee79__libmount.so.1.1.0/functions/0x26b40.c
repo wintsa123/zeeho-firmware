@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 mnt_context_get_fstab_userdata：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mnt_context_get_fstab_userdata
 // 地址：0x26b40
 // 组件：libmount.so.1.1.0

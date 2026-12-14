@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、assoc_array_clear 的调用。
+// 功能：清空 keyring：写锁下调用 assoc_array_clear 生成清空编辑，apply_edit 提交并把 keyring payload 配额下调为 0。
 // 名称：keyring_clear
 // 地址：0xc05009a4
 // 组件：Linux

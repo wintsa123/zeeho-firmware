@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、propagation_next_part_0 的调用。
+// 功能：清除该挂载点在传播挂载上的 MNT_UMOUNT/LOCK 标志：若 mnt 是根挂载触发 software_udf BUG；否则遍历该挂载点的所有传播挂载(peer 组及子挂载)，对每个 __lookup_mnt 查找到的挂载清除 0x00800000 位（&=0xff7fffff）。
 // 名称：propagate_mount_unlock
 // 地址：0xc04ac45c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fcntl_setlease、fcntl_getlease 的调用。
+// 功能：fcntl(2) 系统调用分发：处理 F_DUPFD/F_DUPFD_CLOEXEC、F_GETFD/F_SETFD、F_GETFL/F_SETFL、F_GETLK/F_SETLK/F_SETLKW、F_SETOWN/F_SETOWN_EX/F_GETOWN_EX、F_SETLEASE/F_GETLEASE、F_SETPIPE_SZ/F_GETPIPE_SZ 及 F_GETOWN，调用文件系统 fcntl/pipe_fcntl/shmem_fcntl，最后走 file->f_op->fcntl。
 // 名称：do_fcntl
 // 地址：0xc049cf50
 // 组件：Linux

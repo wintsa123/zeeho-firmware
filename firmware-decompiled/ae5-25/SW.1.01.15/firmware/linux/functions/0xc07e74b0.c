@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、memblock_is_region_reserved 的调用。
+// 功能：初始化 CMA 保留内存描述：检查区间未与保留区冲突并校验对齐/顺序，登记 CMA 区域的名称、基址、大小和位图字段，参数错误时打印失败信息。
 // 名称：cma_init_reserved_mem
 // 地址：0xc07e74b0
 // 组件：Linux

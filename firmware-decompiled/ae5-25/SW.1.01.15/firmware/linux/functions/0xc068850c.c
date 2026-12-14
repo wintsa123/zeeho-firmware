@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get_with_offset、CARRY4 的调用。
+// 功能：初始化CUBIC拥塞控制状态：epoch、last_max_cwnd、delay_min等归零并设置初始参数。
 // 名称：bictcp_init
 // 地址：0xc068850c
 // 组件：Linux

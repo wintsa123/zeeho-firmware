@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_core_is_master、dfb_gfxcard_texture_triangles 的调用。
+// 功能：实现 CoreGraphicsStateClient_TextureTriangles：处理相关业务逻辑；调用 dfb_core_is_master、dfb_gfxcard_texture_triangles、CoreGraphicsStateClient_Update、DirectFB::IGraphicsState_Real::TextureTriangles、DirectFB::IGraphicsState_Requestor::TextureTriangles，操作全局量 PTR_SetDrawing…
 // 名称：CoreGraphicsStateClient_TextureTriangles
 // 地址：0x3cb80
 // 组件：libdirectfb-1.6.so.0.3.0

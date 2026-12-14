@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 try_to_grab_pending、set_work_pool_and_clear_pending 的调用。
+// 功能：取消已排队但未执行的 work：调用 try_to_grab_pending 尝试摘除，成功后清理 pool/pending 标志，返回取消结果。
 // 名称：__cancel_work
 // 地址：0xc042be24
 // 组件：Linux

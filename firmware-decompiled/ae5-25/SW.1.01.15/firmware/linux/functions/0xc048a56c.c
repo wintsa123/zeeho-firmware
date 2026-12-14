@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 slab 占用的物理页：按页标志更新 zone 与 memcg 计数并调用 __free_pages 归还页，带内存分配器统计同步
 // 名称：kmem_freepages
 // 地址：0xc048a56c
 // 组件：Linux

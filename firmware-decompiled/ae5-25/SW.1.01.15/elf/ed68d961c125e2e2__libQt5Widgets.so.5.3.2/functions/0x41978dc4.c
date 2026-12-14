@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::type、QVariant::toRectF 的调用。
+// 功能：实现 inputMethodQuery：查询、读取或获取所需数据；调用 QGraphicsView::inputMethodQuery、FUN_4186e0fe、QVariant::type、QVariant::toRectF、QGraphicsViewPrivate::mapRectFromScene，操作全局量 LAB_41978e3c、LAB_41978e4a，根据条件分支处理，读写参数对象字段。
 // 名称：inputMethodQuery
 // 地址：0x41978dc4
 // 组件：libQt5Widgets.so.5.3.2

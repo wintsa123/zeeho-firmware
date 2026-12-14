@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _cond_resched、disableIRQinterrupts 的调用。
+// 功能：回收核心：遍历待回收页链表，处理脏页回写、匿名页交换、解除映射、释放及激活页回填。
 // 名称：shrink_page_list
 // 地址：0xc046e244
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：percpu_ref kill 确认回调：递减 css 引用计数，归零时把工作项绑定到 css_killed_work_fn 并排入 cgroup 工作队列。
 // 名称：css_killed_ref_fn
 // 地址：0xc045751c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetSlot、aws_channel_slot_on_handler_shutdown_complete 的调用。
+// 功能：通知本处理器关闭完成：调用 aws_channel_slot_on_handler_shutdown_complete(slot, dir, err, free_io_message)。
 // 名称：OnShutdownComplete
 // 地址：0x401972
 // 组件：libaws-cpp-sdk-core.so

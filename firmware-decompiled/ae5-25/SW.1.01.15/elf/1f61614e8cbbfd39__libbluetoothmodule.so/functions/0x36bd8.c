@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *spbluetooth + 0x1e4 处的函数指针间接调用。
+// 功能：枚举播放器重复模式设置的合法取值并返回是否成功。
 // 名称：BTAudioIMPL_listPlayerSettingRepeatValidValues
 // 地址：0x36bd8
 // 组件：libbluetoothmodule.so

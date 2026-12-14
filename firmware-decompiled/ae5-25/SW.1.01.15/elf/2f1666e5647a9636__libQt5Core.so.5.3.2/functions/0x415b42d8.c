@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaType::hasRegisteredConverterFunction、QMetaType::typeFlags 的调用。
+// 功能：实现 canConvert：转换、编码或序列化数据；调用 QVariant::canConvert、FUN_415b7044、QMetaType::hasRegisteredConverterFunction、FUN_415b70d0、FUN_415b731c，操作全局量 LAB_415b42fc、LAB_415b44da，按多分支选择处理路径，包含循环遍历。
 // 名称：canConvert
 // 地址：0x415b42d8
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fatally_failed、nonfatally_failed 的调用。
+// 功能：判断 TestPartResult 是否为致命或非致命失败。
 // 名称：failed
 // 地址：0xba9fe
 // 组件：libtesting-resources.so

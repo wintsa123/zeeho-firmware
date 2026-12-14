@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、send_at_cmd 的调用。
+// 功能：启动蓝牙设备发现：发送带扫描参数（%s=1,20,,,,000400）的 AT+SCAN 命令。
 // 名称：BTSrv_startDiscovery
 // 地址：0x34988
 // 组件：libbt-ipc.so

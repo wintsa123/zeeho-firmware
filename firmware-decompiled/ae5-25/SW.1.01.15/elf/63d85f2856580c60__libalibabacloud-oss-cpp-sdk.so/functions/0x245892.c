@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::data 的调用。
+// 功能：实现 transform<char*>：转换、编码或序列化数据；调用 std::__cxx11::regex_traits<char>::transform<char*>、std::use_facet<std::__cxx11::collate<char>>、allocator、string::string<char*,void>、std::__cxx11::string::data，返回处理结果。
 // 名称：transform<char*>
 // 地址：0x245892
 // 组件：libalibabacloud-oss-cpp-sdk.so

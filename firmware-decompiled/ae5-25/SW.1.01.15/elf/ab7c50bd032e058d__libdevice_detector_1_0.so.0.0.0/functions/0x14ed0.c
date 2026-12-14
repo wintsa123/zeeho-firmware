@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、__android_log_print 的调用。
+// 功能：实现 MFiLogTypeVNL：输出日志或调试信息；调用 malloc、vsnprintf、__android_log_print、free，操作全局量 DAT_0002718c、LAB_00014f12，按多分支选择处理路径。
 // 名称：MFiLogTypeVNL
 // 地址：0x14ed0
 // 组件：libdevice_detector_1_0.so.0.0.0

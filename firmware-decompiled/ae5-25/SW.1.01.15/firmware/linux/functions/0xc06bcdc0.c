@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_route_output_flow、dst_release 的调用。
+// 功能：为SIT隧道绑定物理出口设备：按remote地址经ip_route_output_flow查IPv4路由取出口dev，默认回退到lo或指定设备。
 // 名称：ipip6_tunnel_bind_dev
 // 地址：0xc06bcdc0
 // 组件：Linux

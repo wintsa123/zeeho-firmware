@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_percpu、queue_work_on 的调用。
+// 功能：在全部在线 CPU 上运行函数：分配 percpu work 数组，为每个 CPU 调用 queue_work_on 排队，再逐个 flush_work 等待执行，最后释放 percpu 内存。
 // 名称：schedule_on_each_cpu
 // 地址：0xc042cb20
 // 组件：Linux

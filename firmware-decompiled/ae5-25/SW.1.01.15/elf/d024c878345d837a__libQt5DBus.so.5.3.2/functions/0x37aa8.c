@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::indexOfClassInfo、QMetaObject::classInfoOffset 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QMetaObject::indexOfClassInfo、QMetaObject::classInfoOffset、QMetaObject::className、FUN_0002421c、FUN_0002ad54，使用字符串 "QDBus"，并访问全局量 DAT_00044a74，根据条件分支处理。
 // 名称：FUN_00037aa8
 // 地址：0x37aa8
 // 组件：libQt5DBus.so.5.3.2

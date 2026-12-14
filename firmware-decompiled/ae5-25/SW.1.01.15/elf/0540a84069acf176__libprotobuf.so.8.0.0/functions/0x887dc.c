@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_logic_error、std::__cxx11::string::_M_create 的调用。
+// 功能：实现 GetTypeName[abi:cxx11]：查询、读取或获取所需数据；调用 google::protobuf::Message::GetTypeName_abi_cxx11_、std::__throw_logic_error、std::__cxx11::string::_M_create、memcpy，使用字符串 "basic_string::_M_construct null not valid"，并访问全局量 LAB_00088816，根据条件分支处理。
 // 名称：GetTypeName[abi:cxx11]
 // 地址：0x887dc
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：QDebug::operator<<(long)：对当前 QTextStream 输出 long 值，再调用 maybeSpace 补空格分隔。
 // 名称：operator<<
 // 地址：0x63a6c
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。
+// 功能：ZeehoSet::UpOperator：取当前行；若配置位允许（ConfigWord 字节 0x19 的 bit1 为 0）且该行文本为 RideDataInfo、其控件共享指针有效且 +0x1a==1，则调用控件虚函数 +0xc8(param_1) 并结束；否则在列表中上移一行（当前为 0 时经模型行数回绕到末行），跳过隐藏行后 SetSelectRow，并 ShowChildView(原行)。
 // 名称：UpOperator
 // 地址：0x125e00
 // 组件：libdashclustoractivity.so

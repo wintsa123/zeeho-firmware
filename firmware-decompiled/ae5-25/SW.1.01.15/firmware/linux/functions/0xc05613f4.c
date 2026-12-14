@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock、set_cursor 的调用。
+// 功能：刷新控制台字符：console_lock 下调用 set_cursor 更新硬件光标并解锁。
 // 名称：con_flush_chars
 // 地址：0xc05613f4
 // 组件：Linux

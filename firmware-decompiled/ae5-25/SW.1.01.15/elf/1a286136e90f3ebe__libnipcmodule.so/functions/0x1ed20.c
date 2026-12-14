@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：get_ipc_setItem2：把 this+0x153 起16字节 setItem2 字段拷入返回结构并打印日志。
 // 名称：get_ipc_setItem2
 // 地址：0x1ed20
 // 组件：libnipcmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::getInstance、IpcModule::get_ipc_setItem1 的调用。
+// 功能：SystemSet::VHAL_Systemset：IpcModule 存在时先读取 setItem1 与 setItem4 当前报文，按名称写字段下发：DAT_0019f4c9 分支调用 ipc_set_setItem1(iVar1, param_3, ...)，DAT_0019f4d6 分支把 param_3 写入 setItem4 中间字节后调用 ipc_set_setItem4；其他名称直接返回。
 // 名称：VHAL_Systemset
 // 地址：0x13e81c
 // 组件：libdashclustoractivity.so

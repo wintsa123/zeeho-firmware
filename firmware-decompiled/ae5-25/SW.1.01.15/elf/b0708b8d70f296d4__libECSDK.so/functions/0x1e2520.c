@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_nid、OBJ_nid2sn 的调用。
+// 功能：实现 PEM_ASN1_write_bio：设置、写入或发送数据；调用 EVP_CIPHER_nid、OBJ_nid2sn、EVP_CIPHER_iv_length、ERR_put_error、OPENSSL_cleanse，使用字符串 "pem_lib.c"，并访问全局量 LAB_001e2602，根据条件分支处理。
 // 名称：PEM_ASN1_write_bio
 // 地址：0x1e2520
 // 组件：libECSDK.so

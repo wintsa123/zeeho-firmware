@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fxstat64、coprocessor_movefromRt 的调用。
+// 功能：实现 fdopendir：处理相关业务逻辑；调用 __fxstat64、FUN_41e02a7c、coprocessor_movefromRt、FUN_41de14a0，根据条件分支处理，返回处理结果。
 // 名称：fdopendir
 // 地址：0x41de1cb0
 // 组件：libc-2.30.so

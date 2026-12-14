@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 findGlyph、QImage::QImage 的调用。
+// 功能：实现 alphaMapForGlyph：处理相关业务逻辑；调用 QFontEngineQPA::alphaMapForGlyph、findGlyph、QImage::QImage、QPaintDevice::QPaintDevice、QImage::~QImage，操作全局量 PTR__QImage_41bf1754，根据条件分支处理，读写参数对象字段。
 // 名称：alphaMapForGlyph
 // 地址：0x41b53aa4
 // 组件：libQt5Gui.so.5.3.2

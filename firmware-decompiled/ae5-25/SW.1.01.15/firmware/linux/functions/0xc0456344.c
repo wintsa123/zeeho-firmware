@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：清理 cftype 数组中的已初始化项：释放按需复制的 cftype，清除 slab 标记、release/notify 指针和 flags 位。
 // 名称：cgroup_exit_cftypes
 // 地址：0xc0456344
 // 组件：Linux

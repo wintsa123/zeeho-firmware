@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_http_message_new_request 的调用。
+// 功能：发送 STS Web Identity HTTP 请求：断言连接存在，构造 POST 请求体（请求参数游标），添加 Content-Length、Host、Content-Type 等头并设置 body stream、路径、方法，保存到上下文后经连接 vtable 发起请求（完成/流/响应回调 0x41b165/0x41b021/0x41b251）；失败清理请求对象并返回 -1。
 // 名称：FUN_0041b2e0
 // 地址：0x41b2e0
 // 组件：libaws-cpp-sdk-core.so

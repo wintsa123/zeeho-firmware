@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Menu::GetInstance、Menu::slot_keyReleaseUp 的调用。
+// 功能：上键释放：取 Menu 单例并调用 slot_keyReleaseUp。
 // 名称：keyReleaseUp
 // 地址：0x16b038
 // 组件：libdashclustoractivity.so

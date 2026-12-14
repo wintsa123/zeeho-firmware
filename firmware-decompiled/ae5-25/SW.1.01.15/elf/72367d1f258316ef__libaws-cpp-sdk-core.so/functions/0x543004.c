@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2n kTLS 校验；入参 param_1、param_2，主要调用 FUN_00542f3c、FUN_004acf80、FUN_004a641c、FUN_004fbab4，并写入 p1+0x560、p1+0xac、p1+0x5c8 字段，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00543004
 // 地址：0x543004
 // 组件：libaws-cpp-sdk-core.so

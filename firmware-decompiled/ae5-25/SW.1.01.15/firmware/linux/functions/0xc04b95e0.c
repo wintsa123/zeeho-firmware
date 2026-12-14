@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、fsnotify_recalc_mask 的调用。
+// 功能：销毁 vfsmount mark：从 vfsmount 的 mark 链表摘除，清空相关指针并重算 vfsmount 事件掩码；带软件 UDF 断言检查
 // 名称：fsnotify_destroy_vfsmount_mark
 // 地址：0xc04b95e0
 // 组件：Linux

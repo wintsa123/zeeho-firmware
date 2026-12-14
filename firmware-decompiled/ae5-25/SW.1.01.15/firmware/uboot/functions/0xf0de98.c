@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00f577c8、FUN_00f0db90。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f577c8、FUN_00f0db90，使用字符串 ".callbacks:callbacks,.flags:flags,baudrate:ba…"，并访问全局量 DAT_00f727e8，返回处理结果。
 // 名称：FUN_00f0de98
 // 地址：0xf0de98
 // 组件：U-Boot

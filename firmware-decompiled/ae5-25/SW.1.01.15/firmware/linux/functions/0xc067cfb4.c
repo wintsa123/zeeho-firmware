@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtm_to_fib_config_constprop_0、fib_new_table 的调用。
+// 功能：处理RTM_NEWROUTE：解析fib_config，取或新建目标表(fib_new_table)，再fib_table_insert插入路由。
 // 名称：inet_rtm_newroute
 // 地址：0xc067cfb4
 // 组件：Linux

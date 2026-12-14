@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Deflate、internal::LogMessage::LogMessage 的调用。
+// 功能：实现 Next：处理相关业务逻辑；调用 google::protobuf::io::GzipOutputStream::Next、Deflate、internal::LogMessage::LogMessage、internal::LogMessage::~LogMessage，使用字符串 "google/protobuf/io/gzip_stream.cc"，根据条件分支处理，读写参数对象字段。
 // 名称：Next
 // 地址：0x946c8
 // 组件：libprotobuf.so.8.0.0

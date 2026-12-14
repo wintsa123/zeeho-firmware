@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001810d4。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::forward<std::__cxx11::string_const&>、std::shared_ptr<AlibabaCloud::OSS::CredentialsProvider>const&>、std::forward<AlibabaCloud::OSS::ClientConfiguration_const&>、FUN_001810d4。
 // 名称：FUN_0017ff80
 // 地址：0x17ff80
 // 组件：libalibabacloud-oss-cpp-sdk.so

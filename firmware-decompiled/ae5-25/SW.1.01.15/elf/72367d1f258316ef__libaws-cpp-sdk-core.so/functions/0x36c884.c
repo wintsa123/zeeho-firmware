@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Threading::ReaderLockGuard::ReaderLockGuard、AWSCredentials::IsExpiredOrEmpty 的调用。
+// 功能：在共享锁下检查缓存凭据 IsExpiredOrEmpty，过期时升级写锁并重新执行凭据进程刷新缓存，返回最新 AWSCredentials。
 // 名称：RefreshIfExpired
 // 地址：0x36c884
 // 组件：libaws-cpp-sdk-core.so

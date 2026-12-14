@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _find_first_bit_le、seq_printf 的调用。
+// 功能：把子系统位掩码逐位展开为控制器名称列表写入 seq_file，名称之间以空格分隔并以换行结束。
 // 名称：cgroup_print_ss_mask
 // 地址：0xc04572a8
 // 组件：Linux

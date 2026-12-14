@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNextChar、xmlParserInputGrow 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00050c10、xmlNextChar、xmlParserInputGrow、FUN_00050c60、xmlStrEqual，使用字符串 "htmlParseStartTag: context error "，并访问全局量 DAT_000ab580，根据条件分支处理。
 // 名称：FUN_00053344
 // 地址：0x53344
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getsockopt、__errno_location 的调用。
+// 功能：获取 socket 最近一次系统错误码
 // 名称：aws_socket_get_error
 // 地址：0x466de8
 // 组件：libaws-cpp-sdk-core.so

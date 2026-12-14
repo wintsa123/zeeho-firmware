@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AudioProcessingImpl::crit、ProcessingComponent::EnableComponent 的调用。
+// 功能：实现 Enable：初始化、分配或创建对象并建立所需关联；调用 webrtc::HighPassFilterImpl::Enable、AudioProcessingImpl::crit、ProcessingComponent::EnableComponent，返回处理结果。
 // 名称：Enable
 // 地址：0x3a272
 // 组件：libwapm.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000e9ed4、FUN_000e3ad8。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_000e9ed4、FUN_000e3ad8、FUN_000e3604、FUN_000e6f10、d，使用字符串 "Could not detach from thread %d (errno %d). "，并访问全局量 DAT_00189984，根据条件分支处理。
 // 名称：FUN_000e9fa8
 // 地址：0xe9fa8
 // 组件：libasan.so.5.0.0

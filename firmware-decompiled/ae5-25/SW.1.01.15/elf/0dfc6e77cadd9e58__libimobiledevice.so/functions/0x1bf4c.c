@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、debug_info_real 的调用。
+// 功能：实现 afc_make_link：处理相关业务逻辑；调用 strlen、malloc、FUN_0001aee0、debug_info_real、memcpy，使用字符串 "afc_make_link"，根据条件分支处理，读写参数对象字段。
 // 名称：afc_make_link
 // 地址：0x1bf4c
 // 组件：libimobiledevice.so

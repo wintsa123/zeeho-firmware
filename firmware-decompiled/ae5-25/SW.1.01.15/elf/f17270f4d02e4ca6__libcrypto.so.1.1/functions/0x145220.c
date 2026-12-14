@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、VectorShiftRight 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 undefined1、DataMemoryBarrier、VectorShiftRight、VectorShiftLeftInsert、vrev，操作全局量 DAT_001dc920、DAT_00144f80，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00145220
 // 地址：0x145220
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：实现 SSL_extension_supported：处理相关业务逻辑；按多分支选择处理路径，使用常量 0x3374、0xff01，返回处理结果。
 // 名称：SSL_extension_supported
 // 地址：0x3f53c
 // 组件：libssl.so.1.1

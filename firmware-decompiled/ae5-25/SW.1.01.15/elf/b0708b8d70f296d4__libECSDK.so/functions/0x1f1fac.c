@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NCONF_new、CONF_get1_default_config_file 的调用。
+// 功能：实现 CONF_modules_load_file：查询、读取或获取所需数据；调用 NCONF_new、CONF_get1_default_config_file、NCONF_load、ERR_peek_last_error、ERR_clear_error，操作全局量 LAB_001f2000，根据条件分支处理，返回处理结果。
 // 名称：CONF_modules_load_file
 // 地址：0x1f1fac
 // 组件：libECSDK.so

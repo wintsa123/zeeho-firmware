@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedOutputStream::VarintSize32Fallback 的调用。
+// 功能：实现 MessageSetItemByteSize：输出日志或调试信息；调用 google::protobuf::internal::WireFormat::MessageSetItemByteSize、io::CodedOutputStream::VarintSize32Fallback，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：MessageSetItemByteSize
 // 地址：0x93c2c
 // 组件：libprotobuf.so.8.0.0

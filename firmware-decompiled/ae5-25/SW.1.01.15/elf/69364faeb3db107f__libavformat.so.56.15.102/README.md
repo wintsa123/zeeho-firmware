@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 1,321 · 未确认 965 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 13 · 已解释 0 · 剩余疑点 13
+正文 1,321 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 13 · 已解释 0 · 剩余疑点 13
 
 原件路径 `filesystems/spsdk/lib/libavformat.so.56.15.102`
 
@@ -16,13 +16,13 @@
 
 音视频处理。以下功能依据静态注释推断。
 
-- [0x2d5f4](functions/0x2d5f4.c) 用临时指针转交 URL 关闭逻辑，将底层状态原样返回。
-- [0x2d5a8](functions/0x2d5a8.c) 关闭有效的 URL 协议对象，按标记清理网络资源和私有选项，释放并清空调用方指针。
-- [0x2e878](functions/0x2e878.c) 将调用转交给 avio\_seek，不传入参数。
+- [0x234d8](functions/0x234d8.c) 实现 av\_register\_all：初始化、分配或创建对象并建立所需关联；调用 avcodec\_register\_all、av\_register\_input\_format、FUN\_00085bf8、FUN\_0007be58、FUN\_0002d25c，操作全局量 DAT\_000ec270、DAT\_000e5bc0，根据条件分支处理。
+- [0x2d22c](functions/0x2d22c.c) 实现 avio\_enum\_protocols：处理相关业务逻辑；调用 FUN\_0002d138，根据条件分支处理，包含循环遍历，读写参数对象字段。
+- [0x2d508](functions/0x2d508.c) 实现 ffurl\_seek：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x0002d51e，返回处理结果。
 
 ## 调用线索
 
-[0x2d5a8](functions/0x2d5a8.c) → [0x70344](functions/0x70344.c) · [0x2d5f4](functions/0x2d5f4.c) → [0x2d5a8](functions/0x2d5a8.c) · [0x2e878](functions/0x2e878.c) → [0x2e5d0](functions/0x2e5d0.c) · [0x1da14](functions/0x1da14.c) → [0x218f4](functions/0x218f4.c) · [0x1e8b8](functions/0x1e8b8.c) → [0x2d5f4](functions/0x2d5f4.c)
+[0x234d8](functions/0x234d8.c) → [0x3e304](functions/0x3e304.c) · [0x234d8](functions/0x234d8.c) → [0x85bf8](functions/0x85bf8.c) · [0x234d8](functions/0x234d8.c) → [0x7be58](functions/0x7be58.c) · [0x234d8](functions/0x234d8.c) → [0x2d25c](functions/0x2d25c.c) · [0x2d22c](functions/0x2d22c.c) → [0x2d138](functions/0x2d138.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

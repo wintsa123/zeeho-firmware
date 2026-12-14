@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 功能：keyring GC 判定迭代器：检查 key 是否已失效/吊销（flags & 0x21）或过期时间早于给定阈值，并据此决定该 key 是否应从 keyring 中清除。
 // 名称：keyring_gc_check_iterator
 // 地址：0xc05002f8
 // 组件：Linux

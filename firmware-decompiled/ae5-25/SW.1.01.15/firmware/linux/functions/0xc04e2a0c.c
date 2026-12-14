@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的刷新路径（fuse_flush_times），调用 __memzero、fuse_simple_request。
+// 功能：通过 FUSE_SETATTR 请求把 inode 的 atime/mtime/ctime 写回守护进程，同时携带文件上下文（fh、lock_owner、uid/gid）供 release/flush 时同步时间戳。
 // 名称：fuse_flush_times
 // 地址：0xc04e2a0c
 // 组件：Linux

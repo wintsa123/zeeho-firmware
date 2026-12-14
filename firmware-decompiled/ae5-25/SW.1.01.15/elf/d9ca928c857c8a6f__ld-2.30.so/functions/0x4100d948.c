@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41011fe0。
+// 功能：实现 _dl_make_stack_executable：处理相关业务逻辑；调用 FUN_41011fe0，操作全局量 DAT_41028ab8、DAT_41029954，根据条件分支处理，读写参数对象字段。
 // 名称：_dl_make_stack_executable
 // 地址：0x4100d948
 // 组件：ld-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time、localtime 的调用。
+// 功能：实现 hci_log_firmware_debug_packet_rtk：输出日志或调试信息；调用 time、localtime、gettimeofday、write，根据条件分支处理，读写参数对象字段。
 // 名称：hci_log_firmware_debug_packet_rtk
 // 地址：0x28404
 // 组件：librtkvnd.so

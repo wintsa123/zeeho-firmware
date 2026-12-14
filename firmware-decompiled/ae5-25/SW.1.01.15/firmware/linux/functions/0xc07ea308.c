@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data、__register_chrdev 的调用。
+// 功能：初始化 framebuffer 子系统：创建 /proc/fb 并注册主设备号 29 的 fb 字符设备，创建 graphics 类；任一步失败时移除 proc 项、注销字符设备并返回错误码。
 // 名称：fbmem_init
 // 地址：0xc07ea308
 // 组件：Linux

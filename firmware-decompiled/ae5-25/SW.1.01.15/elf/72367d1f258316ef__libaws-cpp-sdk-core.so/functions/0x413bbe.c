@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_clean_up、aws_retry_token_release 的调用。
+// 功能：销毁 Cognito 请求上下文：调用 FUN_00413b50 清理请求资源，释放暂存缓冲、重试令牌、提供者与凭证引用并释放内存。
 // 名称：FUN_00413bbe
 // 地址：0x413bbe
 // 组件：libaws-cpp-sdk-core.so

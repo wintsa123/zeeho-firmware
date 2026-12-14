@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 assoc_array_subtree_iterate 的调用。
+// 功能：遍历整个 assoc_array：从根节点调用 assoc_array_subtree_iterate，把用户回调与数据原样传递并返回结果。
 // 名称：assoc_array_iterate
 // 地址：0xc053eecc
 // 组件：Linux

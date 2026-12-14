@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write 的调用。
+// 功能：实现 td_ta_thr_iter：处理相关业务逻辑；调用 write、FUN_00012d4c、FUN_000114ec，使用字符串 "td_ta_thr_iter "，并访问全局量 DAT_00025190，根据条件分支处理。
 // 名称：td_ta_thr_iter
 // 地址：0x11648
 // 组件：libthread_db-1.0.so

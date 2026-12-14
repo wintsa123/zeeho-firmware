@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_1[1] 与掩码 0xffff0000 按位与的结果是否为零。
+// 功能：将用户态 ipc64_perm 转换为内核 ipc_perm：复制权限字段到 IPC_SET 使用的临时结构。
 // 名称：ipc64_perm_to_ipc_perm
 // 地址：0xc04fb438
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_get_command_argument_i4 的调用。
+// 功能：实现 _gfortran_get_command_argument_i8：查询、读取或获取所需数据；调用 _gfortran_get_command_argument_i4，根据条件分支处理，读写参数对象字段。
 // 名称：_gfortran_get_command_argument_i8
 // 地址：0x9d748
 // 组件：libgfortran.so.5.0.0

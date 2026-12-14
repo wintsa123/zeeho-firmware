@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_THREAD_write_lock、OPENSSL_sk_new_null 的调用。
+// 功能：实现 X509_STORE_CTX_get1_certs：设置、写入或发送数据；调用 CRYPTO_THREAD_write_lock、FUN_0015b500、OPENSSL_sk_new_null、OPENSSL_sk_value、X509_up_ref，操作全局量 LAB_0015bb12，根据条件分支处理，包含循环遍历。
 // 名称：X509_STORE_CTX_get1_certs
 // 地址：0x15bae0
 // 组件：libcrypto.so.1.1

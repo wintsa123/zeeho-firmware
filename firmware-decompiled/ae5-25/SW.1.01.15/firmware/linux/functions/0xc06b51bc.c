@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断TCP流发送内存是否已回落：读取tcp内存计数与sndbuf阈值比较，返回可用于发送的布尔结果。
 // 名称：tcp_stream_memory_free
 // 地址：0xc06b51bc
 // 组件：Linux

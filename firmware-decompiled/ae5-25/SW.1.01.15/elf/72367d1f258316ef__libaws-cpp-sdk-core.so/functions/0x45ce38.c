@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_release、aws_ref_count_release 的调用。
+// 功能：异步缓存清理任务：执行用户清理回调并释放任务资源
 // 名称：FUN_0045ce38
 // 地址：0x45ce38
 // 组件：libaws-cpp-sdk-core.so

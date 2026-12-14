@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::ProcessState::self、android::ProcessState::setProcessName 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_0001631c、android::ProcessState::self、android::ProcessState::setProcessName、FUN_00017fbe、android::ProcessState::startThreadPool，使用字符串 "[ServiceFramework]"，根据条件分支处理。
 // 名称：FUN_000193b4
 // 地址：0x193b4
 // 组件：libservice_framework_2_0.so.1.0.4

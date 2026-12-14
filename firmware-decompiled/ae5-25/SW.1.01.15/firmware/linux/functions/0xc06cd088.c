@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、software_udf 的调用。
+// 功能：调度让出辅助(yield_to)：关闭中断后检查全局调度器状态 DAT_c0809868 是否等于1，不等则 software_udf(2,...) 崩溃，否则返回 -3(0xfffffffd)；其余调度让出逻辑在该反编译版本中被识别为不可达块移除。
 // 名称：yield_to
 // 地址：0xc06cd088
 // 组件：Linux

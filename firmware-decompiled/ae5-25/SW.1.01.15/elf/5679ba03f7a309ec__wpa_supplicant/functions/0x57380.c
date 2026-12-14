@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x4a4 处的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00054846、state、FUN_00054886、FUN_0005b6c0、FUN_00054a78，使用字符串 "Driver ended Listen state (freq=%u)"，并访问全局量 LAB_000573b6，根据条件分支处理。
 // 名称：FUN_00057380
 // 地址：0x57380
 // 组件：wpa_supplicant

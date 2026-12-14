@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、_IO_list_lock 的调用。
+// 功能：实现 fork：处理相关业务逻辑；调用 coprocessor_movefromRt、FUN_41dc36d8、_IO_list_lock、FUN_41dc6e18、FUN_41d88d10，操作全局量 DAT_41e64680、DAT_41e6467c，根据条件分支处理，包含循环遍历。
 // 名称：fork
 // 地址：0x41de4cb4
 // 组件：libc-2.30.so

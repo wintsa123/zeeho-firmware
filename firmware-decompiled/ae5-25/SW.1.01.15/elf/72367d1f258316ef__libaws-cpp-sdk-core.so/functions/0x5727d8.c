@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_array_list_ensure_capacity 的调用。
+// 功能：按索引写入 XML 数组元素并扩展长度：确保容量后 memcpy，索引不小于长度时用检查加法更新长度
 // 名称：FUN_005727d8
 // 地址：0x5727d8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value、Threading::WriterLockGuard::WriterLockGuard 的调用。
+// 功能：实现 Transform：转换、编码或序列化数据；调用 Value、Threading::WriterLockGuard::WriterLockGuard、function、Threading::WriterLockGuard::~WriterLockGuard。
 // 名称：Transform
 // 地址：0x2bcf6c
 // 组件：libaws-cpp-sdk-s3.so

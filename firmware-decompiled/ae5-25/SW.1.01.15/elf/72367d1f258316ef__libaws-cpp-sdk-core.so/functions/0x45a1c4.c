@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_future_impl_get_result_address、aws_condition_variable_clean_up 的调用。
+// 功能：销毁 future 实现对象：清理结果、条件变量和结果缓冲区
 // 名称：FUN_0045a1c4
 // 地址：0x45a1c4
 // 组件：libaws-cpp-sdk-core.so

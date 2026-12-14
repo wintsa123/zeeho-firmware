@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a1684、FUN_003841d0。
+// 功能：EndpointParameter 拷贝/赋值辅助：由 384188 取源对象并构造到目标缓冲区。
 // 名称：FUN_003a169a
 // 地址：0x3a169a
 // 组件：libaws-cpp-sdk-core.so

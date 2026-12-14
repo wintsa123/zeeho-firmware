@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _regmap_multi_reg_write 的调用。
+// 功能：绕过缓存的批量多寄存器写接口。
 // 名称：regmap_multi_reg_write_bypassed
 // 地址：0xc058e620
 // 组件：Linux

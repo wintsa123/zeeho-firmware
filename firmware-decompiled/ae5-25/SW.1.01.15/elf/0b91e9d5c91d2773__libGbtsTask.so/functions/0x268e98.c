@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、memcpy_unpack128 的调用。
+// 功能：实现 sm_send_hci_long_term_key_request_reply：设置、写入或发送数据；调用 CsrPmemAlloc、memcpy_unpack128、__stack_chk_fail、send_to_hci，根据条件分支处理，读写参数对象字段。
 // 名称：sm_send_hci_long_term_key_request_reply
 // 地址：0x268e98
 // 组件：libGbtsTask.so

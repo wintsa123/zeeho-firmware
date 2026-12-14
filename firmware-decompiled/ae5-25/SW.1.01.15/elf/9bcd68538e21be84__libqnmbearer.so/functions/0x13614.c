@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、QDBusAbstractInterface::call 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_00015fca、FUN_00015fe0、FUN_00016114、QVariant::QVariant、QDBusAbstractInterface::call，使用字符串 "DeactivateConnection"，读写参数对象字段。
 // 名称：FUN_00013614
 // 地址：0x13614
 // 组件：libqnmbearer.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_strtoul 的调用。
+// 功能：解析 usb-storage quirks 字符串（vid:pid:flags 形式），按设备 VID/PID 匹配并把标志位合并到 us->flags。
 // 名称：usb_stor_adjust_quirks
 // 地址：0xc05cd900
 // 组件：Linux

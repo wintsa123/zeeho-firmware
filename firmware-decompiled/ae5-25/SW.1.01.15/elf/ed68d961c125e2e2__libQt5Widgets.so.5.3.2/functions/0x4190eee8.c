@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4186dff2、FUN_4190e958。
+// 功能：实现 stripString：处理相关业务逻辑；调用 QWidgetLineControl::stripString、FUN_4186dff2、FUN_4190e958、FUN_418c7fde、FUN_4186e0ca，操作全局量 LAB_4190ef38，根据条件分支处理，包含循环遍历。
 // 名称：stripString
 // 地址：0x4190eee8
 // 组件：libQt5Widgets.so.5.3.2

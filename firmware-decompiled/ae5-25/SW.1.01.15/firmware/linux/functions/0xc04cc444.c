@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iget_locked、kernfs_get 的调用。
+// 功能：根据 kernfs_node 获取或创建 VFS inode：iget_locked 按节点 ino 查找；新 inode 设置 i_op/f_op、复制 mode 与时间、挂接节点引用并刷新属性；按节点类型设置目录/文件/符号链接操作表和 symlink 目标，最后 unlock_new_inode 并返回 inode。
 // 名称：kernfs_get_inode
 // 地址：0xc04cc444
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mark_page_accessed、HintPreloadData 的调用。
+// 功能：释放 shmem 符号链接页：标记页访问、清除引用并 __put_page。
 // 名称：shmem_put_link
 // 地址：0xc0470520
 // 组件：Linux

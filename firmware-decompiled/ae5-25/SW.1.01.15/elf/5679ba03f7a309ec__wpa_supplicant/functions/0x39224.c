@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xfb0 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00024f92、FUN_0003907a、FUN_000257a0、FUN_000256e6、FUN_000204c8，使用字符串 "DPP: Initiate on %u MHz and move to neg_freq …"，并访问全局量 DAT_000ff335，根据条件分支处理。
 // 名称：FUN_00039224
 // 地址：0x39224
 // 组件：wpa_supplicant

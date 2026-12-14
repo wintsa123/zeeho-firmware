@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_main 的调用。
+// 功能：实现 _M_search_from_first：查询、读取或获取所需数据；调用 _M_main，读写参数对象字段，返回处理结果。
 // 名称：_M_search_from_first
 // 地址：0x231b96
 // 组件：libalibabacloud-oss-cpp-sdk.so

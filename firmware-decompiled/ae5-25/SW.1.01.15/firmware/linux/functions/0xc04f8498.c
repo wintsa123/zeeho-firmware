@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_calc_oldest_dirty_seq_part_0 的调用。
+// 功能：按需查找最旧脏序列：YAFFS2 且 dev+0xe18 当前为 0 时调用 yaffs_calc_oldest_dirty_seq_part_0 重新计算。
 // 名称：yaffs2_find_oldest_dirty_seq
 // 地址：0xc04f8498
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：套接字退出IPv6组播组：在sock_mc_list查找匹配组，ip6_mc_leave_src清源、__ipv6_dev_mc_dec递减设备引用，call_rcu_sched回收节点。
 // 名称：ipv6_sock_mc_drop
 // 地址：0xc06b354c
 // 组件：Linux

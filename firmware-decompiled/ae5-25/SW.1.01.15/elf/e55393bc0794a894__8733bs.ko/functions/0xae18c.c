@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Init_ODM_ComInfo、odm_cmn_info_init 的调用。
+// 功能：实现 rtl8733b_phy_init_dm_priv：初始化、分配或创建对象并建立所需关联；调用 Init_ODM_ComInfo、odm_cmn_info_init、printk、odm_init_all_timers，使用字符串 "%s%sRTW: %s: Fv=%d Cv=%d "，根据条件分支处理，读写参数对象字段。
 // 名称：rtl8733b_phy_init_dm_priv
 // 地址：0xae18c
 // 组件：8733bs.ko

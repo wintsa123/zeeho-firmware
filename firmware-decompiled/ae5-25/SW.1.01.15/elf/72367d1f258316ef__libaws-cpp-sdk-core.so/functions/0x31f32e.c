@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：根据 ClientConfiguration 构造 CurlHttpClient 并返回共享指针
 // 名称：MakeShared<Aws::Http::CurlHttpClient,Aws::Client::ClientConfiguration_const&>
 // 地址：0x31f32e
 // 组件：libaws-cpp-sdk-core.so

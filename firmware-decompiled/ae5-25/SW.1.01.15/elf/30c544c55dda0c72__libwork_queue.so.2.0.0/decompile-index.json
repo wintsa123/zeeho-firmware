@@ -9,7 +9,7 @@
     "external": 39,
     "entries": 126,
     "functions": 87,
-    "unconfirmed": 13,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -628,9 +628,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::AccSemaphore::down",
       "relative_path": "functions/0x11d08.c",
-      "sha256": "afbddbf77cbe27e83fb6b16733e787ce82dfc57a74bb8c4781af690d072e4c57",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "53621084f51c991a47496b4684282445e8211bcfc6696d84fc47d786340c4f35",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::AccSemaphore::down、sem_wait；返回处理结果"
     },
     {
       "address": "0x11d16",
@@ -639,9 +640,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::AccSemaphore::up",
       "relative_path": "functions/0x11d16.c",
-      "sha256": "46e36cbade3e30df5eec754d17de7f6cf2d06b6b683e053dff4a270abc9f8a39",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6e78a274cbd4d2442fcf639670281a2e47f5e8d1caa5987f59e75f354dc3ca0f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::AccSemaphore::up、sem_post；返回处理结果"
     },
     {
       "address": "0x11d24",
@@ -650,9 +652,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::AccThread::callback",
       "relative_path": "functions/0x11d24.c",
-      "sha256": "918cb589bfe9af31a7a0e844528a0cb0adde2b97ec9c819d78f6e1e7381e2444",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aab6ee9e2cbf3e745a6e0823257244d7a3eda89d2ec2e44994bb14bb4e2fcc84",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::AccThread::callback；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x11d30",
@@ -681,9 +684,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::AccThread::start",
       "relative_path": "functions/0x11d78.c",
-      "sha256": "05263dd6ecb4cffbb6eefe1bb21246a3c65baf3b23aac32322d4c205ef576792",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6748f9ce9a5a6342041eb4c08bfea30ffca31190b0e36247423bdec6ce06b5ff",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::AccThread::start、pthread_attr_init、__android_log_print、pthread_attr_setschedparam、pthread_attr_setschedpolicy；操作全局量 DAT_00012338；根据条件分支处理"
     },
     {
       "address": "0x11de4",
@@ -692,9 +696,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::AccThread::join",
       "relative_path": "functions/0x11de4.c",
-      "sha256": "47ce80f30cbd1c68adc805e26aa0223ffbf4ce0486bbf90c50efb1f5cbd173d3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4567036d020e5ef24fa680ea6f9e3120d59efa6b2c3cb8955e7d967fbfac7fb7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::AccThread::join、pthread_join；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x11e02",
@@ -753,9 +758,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::AccWorkQueue::start",
       "relative_path": "functions/0x11e60.c",
-      "sha256": "9262463d79aea3ca74652daf87e298d3298258d792268de3929d7b92a3bb926d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3e01f27711b4ba98d9a0c22d801f78dc4fd5bdc1bc74a35d21476bfc9234abb4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::AccWorkQueue::start、operator_new__、AccThread::setPriority、AccThread::start；操作全局量 PTR__AccWorkQueueThread_00022ed4；根据条件分支处理"
     },
     {
       "address": "0x11ef8",
@@ -764,9 +770,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::AccWorkQueue::shutdown",
       "relative_path": "functions/0x11ef8.c",
-      "sha256": "941894cb096663a01c8832c78758070b5262bafaa4d35eac967a4a685d529c8c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f2ea05c3305ea90d309b37f8921f2eb316d0bf80658816d6ceda82c05935658d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::AccWorkQueue::shutdown、AccSemaphore::up、AccThread::join、operator_delete__；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x11f6a",
@@ -805,9 +812,10 @@
       "mode": "Thumb",
       "qualified_name": "std::operator-",
       "relative_path": "functions/0x11fc6.c",
-      "sha256": "480a0a84fc8e9dbcfb49f1714fdfc66d5070e317601e2d145d52f08555ff4ad3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1e6af8ced4b460c55b6810846891a488ad6232f67ab6103f8713cd069d659ef4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::TEMPNAMEPLACEHOLDERVALUE；读写参数对象字段"
     },
     {
       "address": "0x11fe8",
@@ -816,9 +824,10 @@
       "mode": "Thumb",
       "qualified_name": "std::deque<android::sp<service_utils::AccWorkItem>,std::allocator<android::sp<service_utils::AccWorkItem>>>::_M_push_back_aux<android::sp<service_utils::AccWorkItem>const&>",
       "relative_path": "functions/0x11fe8.c",
-      "sha256": "2f081c1c573b5fbad89cd8deeaa79581cbb22f2ce5320d748395bdf40d835fe6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "86ad8475b9192a6bc3f01ee2606ad9e4c562ae972c2f6685ccaf82ddcef15e5d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _M_push_back_aux<android::sp<service_utils::AccWorkItem> const&>、std::__throw_length_error、max_size、memmove、std::__throw_bad_alloc；使用字符串 \"cannot create std::deque larger than max_size…\"；并访问全局量 LAB_0001205c"
     },
     {
       "address": "0x120fc",
@@ -827,9 +836,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::AccWorkQueue::queueWork",
       "relative_path": "functions/0x120fc.c",
-      "sha256": "5300231a1be79455dd5c7d2825c8766df671a811af71b5d6cf50eef39f848737",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "57889e8583c2e4864204f4c573bfa258f0dfbbd0437e146081e55ebdeab169e5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::AccWorkQueue::queueWork、pthread_mutex_lock、_M_push_back_aux<android::sp<service_utils::AccWorkItem>const&>、sp、pthread_mutex_unlock；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x12146",
@@ -838,9 +848,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::AccWorkQueue::dequeueWork",
       "relative_path": "functions/0x12146.c",
-      "sha256": "d989d55b65fe49ef3bb66ca1be4d7a0fd3baefbd25b9a2df3d75801875e97950",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0e1d5eda2f815766c1396971b22d32600c7651604ae1bdb57fd0068c768fe189",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::AccWorkQueue::dequeueWork、AccSemaphore::down、pthread_mutex_lock、sp、operator_delete；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x121d8",
@@ -849,9 +860,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::AccWorkQueueThread::run",
       "relative_path": "functions/0x121d8.c",
-      "sha256": "b042f9d39d620eb42f0e4364e4c6f6b18d5a9ffc890ea7d94e8bc81aef075dce",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8637ed2972a4a79a13bc85885eeab096c394a177ca331f7c679915e68d3ba6a3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::AccWorkQueueThread::run、prctl、AccWorkQueue::dequeueWork、AccThread::yield、sp；使用字符串 \"AccWorkQueue\"；根据条件分支处理"
     },
     {
       "address": "0x12238",
@@ -860,9 +872,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Destroy_aux<false>::__destroy<android::sp<service_utils::AccWorkItem>*>",
       "relative_path": "functions/0x12238.c",
-      "sha256": "4d707d464bb7792c24f6ab06cd7e6c66125a517997fa761458f31b1d17ca9f30",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8805f73b3e9846303099b3a35f9606dca3dca390123fa92da6d72d1aa92156dd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::_Destroy_aux<false>::__destroy<android::sp<service_utils::AccWorkItem>*>、sp；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1224e",

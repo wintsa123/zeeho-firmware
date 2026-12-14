@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::localeAwareCompare、QDateTime 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_4191fd28、FUN_4191c26a、FUN_4191c0a2、QString::localeAwareCompare、FUN_4186e0ca，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：FUN_4191fdc2
 // 地址：0x4191fdc2
 // 组件：libQt5Widgets.so.5.3.2

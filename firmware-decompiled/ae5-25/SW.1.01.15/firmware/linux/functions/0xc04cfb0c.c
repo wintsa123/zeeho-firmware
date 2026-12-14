@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、CARRY4 的调用。
+// 功能：写入 configfs 二进制属性文件：mutex 保护，按写入总长度 vmalloc 或扩展缓冲并搬移旧数据，simple_write_to_buffer 写入用户数据，标记已修改，关闭时由 release 回调提交。
 // 名称：configfs_write_bin_file
 // 地址：0xc04cfb0c
 // 组件：Linux

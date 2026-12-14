@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckKERNEL_FindDatabase、seq_printf 的调用。
+// 功能：vidmem debugfs show 回调：从当前进程取数据库，调用 gckKERNEL_FindDatabase 定位进程上下文后打印 VidMem Usage 并调用 _ShowCounters 输出统计。
 // 名称：vidmem_show
 // 地址：0xc056f4b4
 // 组件：Linux

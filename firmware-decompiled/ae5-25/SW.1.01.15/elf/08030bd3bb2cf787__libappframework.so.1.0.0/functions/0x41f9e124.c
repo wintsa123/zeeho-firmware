@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::detach_helper、QtPrivate::RefCount::deref 的调用。
+// 功能：活动哈希表写时复制分离：引用计数大于 1 时复制节点表并递减旧表引用，旧表计数归零时释放；否则直接返回。
 // 名称：detach
 // 地址：0x41f9e124
 // 组件：libappframework.so.1.0.0

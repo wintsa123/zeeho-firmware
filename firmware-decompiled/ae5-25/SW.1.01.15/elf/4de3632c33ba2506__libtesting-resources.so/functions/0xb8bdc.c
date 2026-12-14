@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000b8c54、FUN_000b8c7c。
+// 功能：在 std::string 向量区间中查找目标字符串并返回是否找到。
 // 名称：FUN_000b8bdc
 // 地址：0xb8bdc
 // 组件：libtesting-resources.so

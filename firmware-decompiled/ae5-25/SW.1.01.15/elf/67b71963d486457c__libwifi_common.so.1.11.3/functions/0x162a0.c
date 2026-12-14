@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_S_copy_chars、sprintf 的调用。
+// 功能：实现 toString[abi:cxx11]：处理相关业务逻辑；调用 network::VendorSpecificConfig::toString_abi_cxx11_、std::__cxx11::string::_S_copy_chars、sprintf、std::__cxx11::string::append，使用字符串 "%02X"，根据条件分支处理，包含循环遍历。
 // 名称：toString[abi:cxx11]
 // 地址：0x162a0
 // 组件：libwifi_common.so.1.11.3

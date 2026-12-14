@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 109 · 未确认 54 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 109 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
 原件路径 `filesystems/spsdk/bin/mtdinfo`
 
@@ -17,12 +17,12 @@
 用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x11014](functions/0x11014.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x11044](functions/0x11044.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x11068](functions/0x11068.c) 直接返回，伪代码中未见其他操作。
+- [0x10d60](functions/0x10d60.c) 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 getopt\_long、fwrite、fprintf、printf、s，使用字符串 "auMhV"，并访问全局量 DAT\_000160b8，按多分支选择处理路径。
+- [0x110d4](functions/0x110d4.c) 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN\_000133a8、\_\_errno\_location、fprintf、strerror、d，使用字符串 "%s: error!: "%s" does not correspond to any e…"，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 
-[0x10b48](functions/0x10b48.c) → [0x11044](functions/0x11044.c) · [0x10d60](functions/0x10d60.c) → [0x12c78](functions/0x12c78.c) · [0x10d60](functions/0x10d60.c) → [0x12e94](functions/0x12e94.c) · [0x10d60](functions/0x10d60.c) → [0x11720](functions/0x11720.c) · [0x10d60](functions/0x10d60.c) → [0x110d4](functions/0x110d4.c)
+[0x10d60](functions/0x10d60.c) → [0x12c78](functions/0x12c78.c) · [0x10d60](functions/0x10d60.c) → [0x12e94](functions/0x12e94.c) · [0x10d60](functions/0x10d60.c) → [0x11720](functions/0x11720.c) · [0x10d60](functions/0x10d60.c) → [0x110d4](functions/0x110d4.c) · [0x10d60](functions/0x10d60.c) → [0x11364](functions/0x11364.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

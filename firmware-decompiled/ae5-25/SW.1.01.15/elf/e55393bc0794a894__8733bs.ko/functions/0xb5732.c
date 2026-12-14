@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、_rtw_memcpy 的调用。
+// 功能：实现 rtw_halmac_get_mac_address：查询、读取或获取所需数据；调用 _rtw_memset、_rtw_memcpy，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：rtw_halmac_get_mac_address
 // 地址：0xb5732
 // 组件：8733bs.ko

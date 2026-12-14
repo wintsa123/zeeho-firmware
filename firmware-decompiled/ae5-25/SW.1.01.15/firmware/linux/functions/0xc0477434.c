@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 congestion_wait、_cond_resched 的调用。
+// 功能：隔离 zone 内可迁移页：按 pageblock 扫描 LRU 页，检查可迁移条件后调用 __isolate_lru_page/isolate_movable_page，更新跳过状态。
 // 名称：isolate_migratepages_block
 // 地址：0xc0477434
 // 组件：Linux

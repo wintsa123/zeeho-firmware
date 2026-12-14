@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__lock_page 的调用。
+// 功能：锁定 zspage 的所有页：沿页链逐页检查并 __lock_page，防止并发迁移或释放；关中断以稳定遍历
 // 名称：lock_zspage
 // 地址：0xc048ea7c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MessageCancel、bw_debug 的调用。
+// 功能：停止连接器：清除指定 profile 掩码并取消相关 0x20/0x1f/0x18 消息，若仍有其他 profile 待连接则重新发起连接器。
 // 名称：app_stop_connector
 // 地址：0x40b5c
 // 组件：libbt-ipc.so

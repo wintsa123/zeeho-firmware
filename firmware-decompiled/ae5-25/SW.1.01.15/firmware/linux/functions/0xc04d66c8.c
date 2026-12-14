@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_to_user 的调用。
+// 功能：FAT 目录 ioctl 读目录的回调：把条目名和属性/簇等字段复制到用户缓冲（arm_copy_to_user）。
 // 名称：fat_ioctl_filldir
 // 地址：0xc04d66c8
 // 组件：Linux

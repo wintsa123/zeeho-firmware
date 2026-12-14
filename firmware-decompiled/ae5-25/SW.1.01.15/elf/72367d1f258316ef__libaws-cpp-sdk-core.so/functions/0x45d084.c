@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_host_address_clean_up 的调用。
+// 功能：释放主机地址数组中的全部地址对象并清空列表
 // 名称：FUN_0045d084
 // 地址：0x45d084
 // 组件：libaws-cpp-sdk-core.so

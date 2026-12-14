@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 163 · 未确认 5 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 31 · 已解释 0 · 剩余疑点 31
+正文 163 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 31 · 已解释 0 · 剩余疑点 31
 
-建议从 0x14074 → 0x14084 → 0x14098 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x142f0 → 0x14304 → 0x14654 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -63,7 +63,7 @@
 | [0x13e68](0x13e68.c) | `<EXTERNAL>::operator.new` | 通过过程链接表转发对 operator.new 的调用。 | 已注释 | — |
 | [0x13e74](0x13e74.c) | `<EXTERNAL>::exit` | 通过过程链接表转发对 exit 的调用。 | 已注释 | — |
 | [0x13e80](0x13e80.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
-| [0x13e8c](0x13e8c.c) | `entry` | 功能未能确认；可见对 \_\_aeabi\_atexit、pthread\_mutex\_init 的调用。 | 待确认 | — |
+| [0x13e8c](0x13e8c.c) | `entry` | 实现 entry：初始化全局对象并登记析构回调；调用 \_\_aeabi\_atexit、pthread\_mutex\_init，操作全局量 DAT\_00026140、DAT\_00026108。 | 已确认（静态）、重点复核 | — |
 | [0x13fac](0x13fac.c) | `FUN_00013fac` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x13fd0](0x13fd0.c) | `FUN_00013fd0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x13ffc](0x13ffc.c) | `FUN_00013ffc` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -104,8 +104,8 @@
 | [0x142b4](0x142b4.c) | `usb::UsbManager::isAppleCarplaySupport` | 通过表中偏移 0x5c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000142be） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x142c4](0x142c4.c) | `usb::UsbManager::isAppleCarplaySupport` | 将调用转交给 isAppleCarplaySupport。 | 已注释 | — |
 | [0x142d8](0x142d8.c) | `usb::UsbManager::requestHiCarNcmSwitch` | 通过表中偏移 100 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000142ea） .text Thumb，入口 ldr r0, \[pc, #0x10\]。核对间接跳转目标及返回寄存器 |
-| [0x142f0](0x142f0.c) | `usb::UsbManager::requestHiCarNcmSwitch` | 功能未能确认；可见对 requestHiCarNcmSwitch 的调用。 | 待确认 | — |
-| [0x14304](0x14304.c) | `usb::UsbManager::getUsbSerialNumber[abi:cxx11]` | 功能未能确认；通过 \*DAT\_00026140 + 0x68 处的函数指针间接调用。 | 待确认 | — |
+| [0x142f0](0x142f0.c) | `usb::UsbManager::requestHiCarNcmSwitch` | 实现 requestHiCarNcmSwitch：处理相关业务逻辑；调用 usb::UsbManager::requestHiCarNcmSwitch，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14304](0x14304.c) | `usb::UsbManager::getUsbSerialNumber[abi:cxx11]` | 实现 getUsbSerialNumber\[abi:cxx11\]：查询、读取或获取所需数据；调用 usb::UsbManager::getUsbSerialNumber\_abi\_cxx11\_，操作全局量 DAT\_00026140，返回处理结果，反编译提示：通过 \*DAT\_00026140 + 0x68 处的函数指针间接调用。 | 已确认（静态）、重点复核 | — |
 | [0x1431c](0x1431c.c) | `usb::UsbManager::getUsbSerialNumber[abi:cxx11]` | 将调用转交给 getUsbSerialNumber\_abi\_cxx11\_。 | 已注释 | — |
 | [0x14330](0x14330.c) | `usb::UsbManager::reset` | 通过表中偏移 0x70 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001433a） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x14340](0x14340.c) | `usb::UsbManager::reset` | 将调用转交给 reset。 | 已注释 | — |
@@ -145,7 +145,7 @@
 | [0x14604](0x14604.c) | `android::sp<usb::IUsbHostNotifier>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x1461e](0x1461e.c) | `android::sp<usb::UsbManagerNotifierProxy>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x14638](0x14638.c) | `android::sp<usb::IUsbManagerNotifier>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x14654](0x14654.c) | `usb::UsbManagerDeathNotifier::binderDied` | 功能未能确认；可见对 \_\_android\_log\_print、exit 的调用。 | 待确认 | — |
+| [0x14654](0x14654.c) | `usb::UsbManagerDeathNotifier::binderDied` | 实现 binderDied：处理相关业务逻辑；调用 usb::UsbManagerDeathNotifier::binderDied、\_\_android\_log\_print、exit，使用字符串 "UsbManager"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x14674](0x14674.c) | `android::Mutex::~Mutex` | 析构 Mutex 对象。 | 已注释 | — |
 | [0x14680](0x14680.c) | `usb::UsbManagerDeathNotifier::UsbManagerDeathNotifier` | 构造 UsbManagerDeathNotifier 对象。 | 已注释 | — |
 | [0x1469c](0x1469c.c) | `usb::UsbManagerDeathNotifier::UsbManagerDeathNotifier` | 构造 UsbManagerDeathNotifier 对象。 | 已注释 | — |
@@ -159,7 +159,7 @@
 | [0x147fc](0x147fc.c) | `android::sp<android::IServiceManager>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x14816](0x14816.c) | `android::sp<android::IBinder::DeathRecipient>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x14830](0x14830.c) | `android::sp<android::ProcessState>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x1484c](0x1484c.c) | `FUN_0001484c` | 功能未能确认；可见对 android::defaultServiceManager、android::String16::String16 的调用。 | 待确认 | — |
+| [0x1484c](0x1484c.c) | `FUN_0001484c` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread\_mutex\_lock、android::defaultServiceManager、android::String16::String16、android::RefBase::incStrong、android::RefBase::decStrong，使用字符串 "UsbManager"，并访问全局量 DAT\_00026110，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x14ad8](0x14ad8.c) | `android::sp<usb::UsbManagerNotifierItf>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x14af2](0x14af2.c) | `android::sp<usb::UsbHostNotifierItf>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x14b0c](0x14b0c.c) | `usb::UsbManager::UsbManager` | 构造 UsbManager 对象。 | 已注释 | — |

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、HintPreloadData 的调用。
+// 功能：原子递减模块引用计数，若计数已小于零则输出 kernel/module.c 的 warn_slowpath_null 告警并放弃。
 // 名称：module_put
 // 地址：0xc0452784
 // 组件：Linux

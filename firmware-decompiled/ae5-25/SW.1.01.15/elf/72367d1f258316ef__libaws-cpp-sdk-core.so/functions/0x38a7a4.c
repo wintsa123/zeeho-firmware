@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将响应流工厂 std::function<std::iostream*()> 写入请求对象 +0x138 槽位。
 // 名称：SetResponseStreamFactory
 // 地址：0x38a7a4
 // 组件：libaws-cpp-sdk-core.so

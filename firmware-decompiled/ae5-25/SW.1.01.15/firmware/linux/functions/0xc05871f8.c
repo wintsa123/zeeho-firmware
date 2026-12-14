@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、kfree 的调用。
+// 功能：初始化 kobject 号段映射表：分配 255 桶指针数组与默认 probe 结构，全部桶指向默认项并保存外部互斥锁。
 // 名称：kobj_map_init
 // 地址：0xc05871f8
 // 组件：Linux

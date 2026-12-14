@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pwq_activate_delayed_work、HintPreloadData 的调用。
+// 功能：减少 pwq 在途工作计数：按工作类别更新计数，归零时更新 flush 颜色并唤醒等待者，同时激活延迟工作或释放 pwq 引用。
 // 名称：pwq_dec_nr_in_flight
 // 地址：0xc042bcd4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlExpFree 的调用。
+// 功能：实现 xmlExpNewSeq：初始化、分配或创建对象并建立所需关联；调用 xmlExpFree、FUN_00088b40，根据条件分支处理，返回处理结果。
 // 名称：xmlExpNewSeq
 // 地址：0x89cb0
 // 组件：libxml2.so.2.9.4

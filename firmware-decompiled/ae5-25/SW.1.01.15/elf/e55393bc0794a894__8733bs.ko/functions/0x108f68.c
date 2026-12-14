@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_write_1byte、odm_set_bb_reg 的调用。
+// 功能：实现 _dpk_tx_pause_8733b：处理相关业务逻辑；调用 odm_write_1byte、odm_set_bb_reg、odm_get_rf_reg、ODM_delay_us、printk，使用字符串 "%s%sRTW: [RF] [DPK] Tx pause!! "，根据条件分支处理，包含循环遍历。
 // 名称：_dpk_tx_pause_8733b
 // 地址：0x108f68
 // 组件：8733bs.ko

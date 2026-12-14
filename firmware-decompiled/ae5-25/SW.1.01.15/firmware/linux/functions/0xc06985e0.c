@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：seq_file 结束任播遍历回调：释放锁/引用。
 // 名称：ac6_seq_stop
 // 地址：0xc06985e0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：释放电话资源：处理 CP 通话 UI 弹窗隐藏，按状态位释放通话 UI 源（this+0x18 虚表 +0x1c）与音频源（this+8 虚表 +0x1c），并在仍有 A2DP 连接时重新获取蓝牙音频源。
 // 名称：releasePhoneSource
 // 地址：0x3351c
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、open 的调用。
+// 功能：实现 ts_open：初始化、分配或创建对象并建立所需关联；调用 calloc、open、__errno_location、free，根据条件分支处理，返回处理结果。
 // 名称：ts_open
 // 地址：0x10f68
 // 组件：libts.so.0.7.1

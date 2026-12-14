@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mark_buffer_dirty_inode、__brelse 的调用。
+// 功能：删除目录项并更新目录项时间戳：调用 __fat_remove_entries、写脏/同步 buffer、更新 inode 时间并标记目录 inode 脏。
 // 名称：fat_remove_entries
 // 地址：0xc04d6acc
 // 组件：Linux

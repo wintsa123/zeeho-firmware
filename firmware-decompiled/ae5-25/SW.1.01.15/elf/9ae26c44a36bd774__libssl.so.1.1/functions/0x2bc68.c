@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_sha256、OPENSSL_sk_num 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_sha256、OPENSSL_sk_num、OPENSSL_sk_value、OPENSSL_sk_new_reserve、OPENSSL_sk_push，操作全局量 LAB_0002bc9c、LAB_0002beb4，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0002bc68
 // 地址：0x2bc68
 // 组件：libssl.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_2 分派处理分支。
+// 功能：设置 sdev 状态，校验状态机允许的迁移路径（created/running/offline/quiesced 等）。
 // 名称：scsi_device_set_state
 // 地址：0xc0598b0c
 // 组件：Linux

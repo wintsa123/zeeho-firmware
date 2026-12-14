@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：实现 OPENSSL_strlcpy：处理相关业务逻辑；调用 strlen，操作全局量 LAB_001202da，根据条件分支处理，包含循环遍历。
 // 名称：OPENSSL_strlcpy
 // 地址：0x1202ac
 // 组件：libcrypto.so.1.1

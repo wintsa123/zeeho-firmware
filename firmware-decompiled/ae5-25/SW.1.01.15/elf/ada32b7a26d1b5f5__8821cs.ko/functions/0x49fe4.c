@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_stainfo、printk 的调用。
+// 功能：实现 recvframe_chkmic：处理相关业务逻辑；调用 rtw_get_stainfo、printk、rtw_seccalctkipmic、rtw_handle_tkip_mic_err，使用字符串 "%s%sRTW: recvframe_chkmic:didn\'t install g…"，根据条件分支处理，包含循环遍历。
 // 名称：recvframe_chkmic
 // 地址：0x49fe4
 // 组件：8821cs.ko

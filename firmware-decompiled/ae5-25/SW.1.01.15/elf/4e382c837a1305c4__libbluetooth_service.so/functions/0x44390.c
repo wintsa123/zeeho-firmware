@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_increment 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::_Rb_tree_increment，读写参数对象字段，返回处理结果。
 // 名称：FUN_00044390
 // 地址：0x44390
 // 组件：libbluetooth_service.so

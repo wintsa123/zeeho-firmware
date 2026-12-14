@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_string_id、printk 的调用。
+// 功能：NCM 功能配置绑定：检查 gadget 速度能力后分配 ncm_dev 结构；若传入主机 MAC，则通过 usb_string_id 分配字符串 ID 并用 snprintf %02X%02X%02X%02X%02X%02X 生成 MAC 字符串写入 iMAC 描述符，随后调用 usb_add_function 把 NCM 功能挂入配置；失败时 kfree 并打印 ncm_bind_config 错误，返回错误码。
 // 名称：ncm_bind_config
 // 地址：0xc05e13e4
 // 组件：Linux

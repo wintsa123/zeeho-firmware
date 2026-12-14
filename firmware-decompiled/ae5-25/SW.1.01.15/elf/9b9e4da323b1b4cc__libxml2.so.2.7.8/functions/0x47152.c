@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlHashScanFull 的调用。
+// 功能：实现 xmlHashScan：解析输入并执行相应处理流程；调用 xmlHashScanFull，操作全局量 LAB_000468e4_1。
 // 名称：xmlHashScan
 // 地址：0x47152
 // 组件：libxml2.so.2.7.8

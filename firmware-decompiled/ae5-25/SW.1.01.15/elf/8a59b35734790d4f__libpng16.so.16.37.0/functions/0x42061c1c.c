@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_chunk_error、png_get_uint_31 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 png_chunk_error、FUN_42061734、FUN_420617cc、png_get_uint_31、png_set_IHDR，使用字符串 "out of place"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_42061c1c
 // 地址：0x42061c1c
 // 组件：libpng16.so.16.37.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memchr、aws_byte_cursor_advance 的调用。
+// 功能：URI 路径与查询串拆分阶段：保存当前游标，按 ? 切分 path 和 query_string，更新解析状态并推进游标
 // 名称：FUN_00571700
 // 地址：0x571700
 // 组件：libaws-cpp-sdk-core.so

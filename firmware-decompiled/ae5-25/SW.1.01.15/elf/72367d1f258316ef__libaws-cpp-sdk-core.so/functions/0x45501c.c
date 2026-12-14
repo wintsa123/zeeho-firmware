@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_ref_count_acquire 的调用。
+// 功能：增加 client_connection_args 引用计数并返回该参数对象
 // 名称：FUN_0045501c
 // 地址：0x45501c
 // 组件：libaws-cpp-sdk-core.so

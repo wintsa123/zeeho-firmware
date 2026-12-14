@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_free 的调用。
+// 功能：实现 OSSL_STORE_close：清理、释放相关资源或注销对象；调用 CRYPTO_free，读写参数对象字段，返回处理结果。
 // 名称：OSSL_STORE_close
 // 地址：0x15013c
 // 组件：libcrypto.so.1.1

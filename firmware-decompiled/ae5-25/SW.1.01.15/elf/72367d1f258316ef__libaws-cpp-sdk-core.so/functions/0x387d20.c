@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StrPair::ParseName、XMLUtil::SkipWhiteSpace 的调用。
+// 功能：XMLAttribute::ParseDeep 解析属性：先用 ParseName 读属性名写入 name，跳过空白后要求 "=" 并跳过空白，再根据单/双引号调用 ParseText 读取属性值写入 value，格式或结束符错误由 SetError 上报。
 // 名称：ParseDeep
 // 地址：0x387d20
 // 组件：libaws-cpp-sdk-core.so

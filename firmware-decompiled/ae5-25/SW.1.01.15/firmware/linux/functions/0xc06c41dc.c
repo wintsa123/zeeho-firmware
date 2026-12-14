@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 packet_lookup_frame 的调用。
+// 功能：在已经禁止 BH/持锁的前提下判断接收环是否还有空位：TPACKET_V3 按 po->rx_ring 的块指针与帧尾状态判断，V1/V2 根据 head/tail 与 packet_lookup_frame 探测可用帧；非环形路径比较 sk_rmem_alloc 与 sk_rcvbuf 的四分之三阈值，返回0无空间、1有空间、2默认状态。
 // 名称：__packet_rcv_has_room
 // 地址：0xc06c41dc
 // 组件：Linux

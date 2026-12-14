@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_bad_alloc、memmove 的调用。
+// 功能：ECVariant::Content<std::vector<float>>::clone 克隆函数，深拷贝 float 向量内容。
 // 名称：clone
 // 地址：0x5a990
 // 组件：libECSDKFramework.so

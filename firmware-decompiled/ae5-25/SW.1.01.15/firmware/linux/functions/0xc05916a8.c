@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 loop_get_status、__memzero 的调用。
+// 功能：获取当前 loop 状态并转换为旧版 loop_info 结构，字段超出 32/16 位范围时返回 -EOVERFLOW，最后写回用户空间。
 // 名称：loop_get_status_old
 // 地址：0xc05916a8
 // 组件：Linux

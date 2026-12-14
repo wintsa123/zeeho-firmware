@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、coprocessor_movefromRt 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_41e1700c、FUN_41e170c8、strlen、malloc、coprocessor_movefromRt，使用字符串 "setnetgrent"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41e17140
 // 地址：0x41e17140
 // 组件：libc-2.30.so

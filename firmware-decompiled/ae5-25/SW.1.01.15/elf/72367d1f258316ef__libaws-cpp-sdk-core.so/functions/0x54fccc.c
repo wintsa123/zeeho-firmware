@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_json_const_iterate_object 的调用。
+// 功能：解析端点规则 JSON 对象：遍历成员字段并插入哈希表/返回值回调；入参 param_1、param_2、param_3、param_4，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0054fccc
 // 地址：0x54fccc
 // 组件：libaws-cpp-sdk-core.so

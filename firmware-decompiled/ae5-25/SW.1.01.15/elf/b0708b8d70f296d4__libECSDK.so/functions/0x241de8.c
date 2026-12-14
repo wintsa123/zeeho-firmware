@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __num_base::_S_format_float、locale::facet::_S_get_c_locale 的调用。
+// 功能：实现 _M_insert_float<double>：设置、写入或发送数据；调用 std::ostreambuf_iterator<char, std::char_traits<char> > >::_M_insert_float<double>、std::ostreambuf_iterator<char,std::char_traits<char>>>::_M_insert_float<double>、operator、__num_base::_S_format_float、locale::facet::_…
 // 名称：_M_insert_float<double>
 // 地址：0x241de8
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_init_functor 的调用。
+// 功能：把函数指针形式的可调用对象 move 构造到 _Any_data 存储中，用于 std::function 初始化。
 // 名称：_M_init_functor
 // 地址：0x3b8e9a
 // 组件：libaws-cpp-sdk-core.so

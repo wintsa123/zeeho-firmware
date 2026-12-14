@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_DetachItemFromObjectCaseSensitive、cJSON_Delete 的调用。
+// 功能：从 cJSON 对象按大小写敏感名称删除节点：摘除后释放
 // 名称：cJSON_DeleteItemFromObjectCaseSensitive
 // 地址：0x576102
 // 组件：libaws-cpp-sdk-core.so

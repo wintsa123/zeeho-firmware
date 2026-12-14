@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 narrow、strchr 的调用。
+// 功能：实现 _M_scan_normal：解析输入并执行相应处理流程；调用 narrow、strchr、std::__cxx11::string::assign、__throw_regex_error、_ScannerBase::_M_is_basic，使用字符串 "Unexpected end of regex when escaping."，根据条件分支处理，包含循环遍历。
 // 名称：_M_scan_normal
 // 地址：0x232f28
 // 组件：libalibabacloud-oss-cpp-sdk.so

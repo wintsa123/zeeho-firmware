@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_rescan_device 的调用。
+// 功能：sysfs rescan 写回调：直接调用 scsi_rescan_device 触发对已连接 SCSI 设备的重新扫描。
 // 名称：store_rescan_field
 // 地址：0xc059db4c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、MessageCenter::slot_rxMessageCenterUpdate 的调用。
+// 功能：MessageCenter 元调用分派：调用类型0、索引0 时复制三个 QString 参数及附加字段，调用 slot_rxMessageCenterUpdate(消息类型对象, 两个 QString 参数) 后析构局部 QString。
 // 名称：FUN_00187118
 // 地址：0x187118
 // 组件：libdashclustoractivity.so

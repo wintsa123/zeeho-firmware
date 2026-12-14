@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：显示当前接口 altsetting 的 bInterfaceSubClass 字段。
 // 名称：bInterfaceSubClass_show
 // 地址：0xc05c6558
 // 组件：Linux

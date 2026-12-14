@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：调用 rmdir 删除目录；成功、ENOENT 或 ENOTEMPTY 均视为成功，记录删除日志并返回布尔结果。
 // 名称：RemoveDirectoryIfExists
 // 地址：0x38b630
 // 组件：libaws-cpp-sdk-core.so

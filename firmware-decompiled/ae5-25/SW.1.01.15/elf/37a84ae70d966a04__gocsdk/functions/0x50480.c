@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorUnsignedToFloat 的调用。
+// 功能：实现 BlockBasedMovingAverage：处理相关业务逻辑；调用 webrtc::intelligibility::VarianceArray::BlockBasedMovingAverage、FUN_00088518、VectorUnsignedToFloat，操作全局量 LAB_00050714，根据条件分支处理，包含循环遍历。
 // 名称：BlockBasedMovingAverage
 // 地址：0x50480
 // 组件：gocsdk

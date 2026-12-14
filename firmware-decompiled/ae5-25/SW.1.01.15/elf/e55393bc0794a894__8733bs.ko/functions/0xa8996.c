@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_btc_ex_init_coex_dm 的调用。
+// 功能：实现 EXhalbtcoutsrc_init_coex_dm：初始化、分配或创建对象并建立所需关联；调用 FUN_000a651c、rtw_btc_ex_init_coex_dm，根据条件分支处理，读写参数对象字段。
 // 名称：EXhalbtcoutsrc_init_coex_dm
 // 地址：0xa8996
 // 组件：8733bs.ko

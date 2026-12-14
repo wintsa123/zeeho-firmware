@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_host_address_copy 的调用。
+// 功能：拷贝主机地址缓存条目，复制键和地址数组
 // 名称：aws_host_address_cache_entry_copy
 // 地址：0x45ccb4
 // 组件：libaws-cpp-sdk-core.so

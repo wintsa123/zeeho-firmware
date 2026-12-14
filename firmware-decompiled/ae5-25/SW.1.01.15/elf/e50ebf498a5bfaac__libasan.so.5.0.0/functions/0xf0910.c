@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000e39e4、FUN_000ed6e4。
+// 功能：实现 __lsan_unregister_root_region：清理、释放相关资源或注销对象；调用 FUN_000e39e4、FUN_000ed6e4、FUN_000e6f10、FUN_000e3a54、FUN_000ed68c，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 DAT_0058a0d0，根据条件分支处理。
 // 名称：__lsan_unregister_root_region
 // 地址：0xf0910
 // 组件：libasan.so.5.0.0

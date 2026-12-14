@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FirstBaseWidget UpdateSelectRow 中可见请求重绘。
+// 功能：FirstBaseWidget::UpdateSelectRow：按已记录的选中行重新选择 QTableView 当前行并刷新。
 // 名称：UpdateSelectRow
 // 地址：0x119b62
 // 组件：libdashclustoractivity.so

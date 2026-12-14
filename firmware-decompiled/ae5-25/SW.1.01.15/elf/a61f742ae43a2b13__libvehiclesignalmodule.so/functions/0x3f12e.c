@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、_Rb_tree 的调用。
+// 功能：加锁后将 pending 分片映射（句柄 +0x38）拷贝构造到输出参数。
 // 名称：GetPendingParts
 // 地址：0x3f12e
 // 组件：libvehiclesignalmodule.so

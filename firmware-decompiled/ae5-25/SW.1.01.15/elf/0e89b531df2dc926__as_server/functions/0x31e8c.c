@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xe0 处的操作。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread_mutex_lock、FUN_00037a60、operator_delete、FUN_0003baec、pthread_mutex_unlock，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00031e8c
 // 地址：0x31e8c
 // 组件：as_server

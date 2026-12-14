@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __radix_tree_lookup 的调用。
+// 功能：查找 radix 树指定索引对应的 slot 指针，不返回值
 // 名称：radix_tree_lookup_slot
 // 地址：0xc0531d20
 // 组件：Linux

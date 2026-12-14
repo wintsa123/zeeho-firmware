@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImage::trueMatrix 的调用。
+// 功能：实现 trueMatrix：处理相关业务逻辑；调用 QPixmap::trueMatrix、QImage::trueMatrix，返回处理结果。
 // 名称：trueMatrix
 // 地址：0x41afac20
 // 组件：libQt5Gui.so.5.3.2

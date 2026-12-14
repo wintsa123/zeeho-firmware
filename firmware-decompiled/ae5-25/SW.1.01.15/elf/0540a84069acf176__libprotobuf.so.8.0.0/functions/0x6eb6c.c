@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EnumOptions::EnumOptions、MessageLite::SerializeAsString_abi_cxx11_ 的调用。
+// 功能：实现 AllocateOptionsImpl<google::protobuf::EnumDescriptor>：初始化、分配或创建对象并建立所需关联；调用 google::protobuf::DescriptorBuilder::AllocateOptionsImpl<google::protobuf::EnumDescriptor>、operator_new、EnumOptions::EnumOptions、emplace_back<google::protobuf::Message*>、MessageL…
 // 名称：AllocateOptionsImpl<google::protobuf::EnumDescriptor>
 // 地址：0x6eb6c
 // 组件：libprotobuf.so.8.0.0

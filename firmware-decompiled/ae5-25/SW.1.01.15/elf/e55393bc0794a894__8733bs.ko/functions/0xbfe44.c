@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dl_rsvd_page_87xx、set_h2c_pkt_hdr_87xx 的调用。
+// 功能：实现 download_flash_87xx：处理相关业务逻辑；调用 memset、dl_rsvd_page_87xx、set_h2c_pkt_hdr_87xx、send_h2c_pkt_87xx，使用字符串 "[TRACE]%s ===> "，根据条件分支处理，包含循环遍历。
 // 名称：download_flash_87xx
 // 地址：0xbfe44
 // 组件：8733bs.ko

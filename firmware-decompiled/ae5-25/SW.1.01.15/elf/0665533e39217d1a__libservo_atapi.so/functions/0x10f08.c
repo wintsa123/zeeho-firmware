@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x4c0c 写入 param_1 偏移 2 处的操作。
+// 功能：实现 atapiInitRequest：初始化、分配或创建对象并建立所需关联；调用 memset，根据条件分支处理，读写参数对象字段。
 // 名称：atapiInitRequest
 // 地址：0x10f08
 // 组件：libservo_atapi.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_004bfaf0、FUN_004fbab4。
+// 功能：设置连接对象的协议偏好列表：将连接偏移 +0xc54 的偏好字段及参数交给 FUN_004bfaf0，检查结果后成功返回 0、失败返回 -1。
 // 名称：s2n_connection_set_protocol_preferences
 // 地址：0x4c03fe
 // 组件：libaws-cpp-sdk-core.so

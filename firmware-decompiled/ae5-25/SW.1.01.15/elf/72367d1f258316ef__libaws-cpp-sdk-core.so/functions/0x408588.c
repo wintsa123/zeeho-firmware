@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 0。
+// 功能：减少 IMDS 客户端引用计数，计数归零时调用 FUN_00408500 销毁。
 // 名称：aws_imds_client_release
 // 地址：0x408588
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_rq_bio_prep、ll_back_merge_fn 的调用。
+// 功能：把 bio 追加到请求：若请求尚无 bio 则用该 bio 初始化请求字段，否则检查可合并性并把 bio 接到链尾、累加数据长度，失败返回 -EINVAL。
 // 名称：blk_rq_append_bio
 // 地址：0xc051e4e0
 // 组件：Linux

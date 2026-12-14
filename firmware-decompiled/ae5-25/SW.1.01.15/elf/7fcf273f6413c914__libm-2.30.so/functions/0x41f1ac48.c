@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __hypotf_finite、ABS 的调用。
+// 功能：实现 hypotf32：处理相关业务逻辑；调用 __hypotf_finite、ABS、FUN_41f1b7b4，根据条件分支处理，返回处理结果。
 // 名称：hypotf32
 // 地址：0x41f1ac48
 // 组件：libm-2.30.so

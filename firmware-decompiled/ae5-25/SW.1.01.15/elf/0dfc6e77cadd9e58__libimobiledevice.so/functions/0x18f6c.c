@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen64、fwrite 的调用。
+// 功能：实现 buffer_write_to_filename：设置、写入或发送数据；调用 fopen64、fwrite、fclose，使用字符串 "wb"，根据条件分支处理。
 // 名称：buffer_write_to_filename
 // 地址：0x18f6c
 // 组件：libimobiledevice.so

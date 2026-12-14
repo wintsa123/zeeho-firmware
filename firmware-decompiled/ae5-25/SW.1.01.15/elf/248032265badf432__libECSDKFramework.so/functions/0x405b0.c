@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidiv 的调用。
+// 功能：按音频类型、采样率和通道数计算单帧播放时长。
 // 名称：calculateFrameTimeSpan
 // 地址：0x405b0
 // 组件：libECSDKFramework.so

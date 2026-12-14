@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Http::URI::GetAuthority_abi_cxx11_、std::__cxx11::string::rfind 的调用。
+// 功能：AWSEndpoint 的 AddPrefixIfMissing 实现：检查 URL/字符串前缀，前缀缺失时把指定前缀拼接到开头并返回结果。
 // 名称：AddPrefixIfMissing
 // 地址：0x3836e8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_backtrace_qsort 的调用。
+// 功能：实现 __asan_backtrace_qsort：处理相关业务逻辑；操作全局量 LAB_0002e6ba，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：__asan_backtrace_qsort
 // 地址：0x2e66c
 // 组件：libubsan.so.1.0.0

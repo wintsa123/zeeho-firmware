@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_empty_filp、vfs_open 的调用。
+// 功能：克隆打开已有 file 的路径与标志：分配新 file、复制 f_flags、用原 path 调 vfs_open 打开后返回新 file
 // 名称：filp_clone_open
 // 地址：0xc04915fc
 // 组件：Linux

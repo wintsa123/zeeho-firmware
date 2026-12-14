@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 CsrH4LowLevelPacketReassembly。
+// 功能：内部函数：作为内部辅助例程执行数据处理；使用常量 0x2a5c8。
 // 名称：FUN_0002a5b0
 // 地址：0x2a5b0
 // 组件：libGbtsDriver.so

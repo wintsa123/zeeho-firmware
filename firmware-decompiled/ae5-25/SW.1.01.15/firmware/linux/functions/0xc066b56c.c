@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 listening_get_next、established_get_first 的调用。
+// 功能：seq_file 起始定位：根据 pos 决定从监听还是已建立哈希起步，pos 为 0 取首条，否则循环 tcp_get_idx 定位目标；维护状态并返回对应 sock。
 // 名称：tcp_seq_start
 // 地址：0xc066b56c
 // 组件：Linux

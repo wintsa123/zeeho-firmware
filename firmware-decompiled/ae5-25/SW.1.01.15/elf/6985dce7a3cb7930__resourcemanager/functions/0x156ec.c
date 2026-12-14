@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::RefBase、android::String8::String8 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 android::RefBase::RefBase、android::String8::String8、android::String8::setTo、operator_new__、memcpy，操作全局量 PTR_FUN_000157b8_1_0003d90c、PTR_LAB_000157c0_1_0003d930，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000156ec
 // 地址：0x156ec
 // 组件：resourcemanager

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FS_Read 的调用。
+// 功能：实现 IPC_FS_ReadHandler：查询、读取或获取所需数据；调用 printf、puts、FS_Read，使用字符串 "[%s] "，根据条件分支处理，读写参数对象字段。
 // 名称：IPC_FS_ReadHandler
 // 地址：0x278ec
 // 组件：libadriver.so.2.14.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_valptr 的调用。
+// 功能：取 map<string,TypeParameterizedTestSuiteInfo> 节点保存的 pair 并用 _Select1st 提取 string 键。
 // 名称：_S_key
 // 地址：0xc9dec
 // 组件：libtesting-resources.so

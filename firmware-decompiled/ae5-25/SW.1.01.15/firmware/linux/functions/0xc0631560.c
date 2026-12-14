@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec_jiffies、neigh_proc_update 的调用。
+// 功能：邻居 sysctl 的 jiffies 型整数参数读写：调用 proc_dointvec_jiffies 做秒/jiffies 转换，写操作后调用 neigh_proc_update。
 // 名称：neigh_proc_dointvec_jiffies
 // 地址：0xc0631560
 // 组件：Linux

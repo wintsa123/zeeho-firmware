@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 feclearexcept、feraiseexcept 的调用。
+// 功能：实现 __ieee_exceptions_MOD_ieee_set_flag：设置、写入或发送数据；调用 feclearexcept、feraiseexcept，根据条件分支处理，读写参数对象字段。
 // 名称：__ieee_exceptions_MOD_ieee_set_flag
 // 地址：0xa53e8
 // 组件：libgfortran.so.5.0.0

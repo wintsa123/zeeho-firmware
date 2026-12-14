@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的映射路径（blk_rq_map_user_iov），调用 iov_iter_alignment、iov_iter_gap_alignment、bio_copy_user_iov。
+// 功能：把用户态 iovec 映射为请求 bio 链：通过 iov_iter 逐页映射或拷贝数据，构造 bio 并调整数据长度与方向，异常时回滚已建链表。
 // 名称：blk_rq_map_user_iov
 // 地址：0xc051e518
 // 组件：Linux

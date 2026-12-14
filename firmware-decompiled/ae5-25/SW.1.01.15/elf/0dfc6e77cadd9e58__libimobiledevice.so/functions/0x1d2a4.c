@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 功能：实现 sbservices_get_interface_orientation：查询、读取或获取所需数据；调用 plist_new_dict、plist_new_string、plist_dict_set_item、FUN_0001cf58、property_list_service_send_binary_plist，使用字符串 "getInterfaceOrientation"，并访问全局量 LAB_0001d340，根据条件分支处理。
 // 名称：sbservices_get_interface_orientation
 // 地址：0x1d2a4
 // 组件：libimobiledevice.so

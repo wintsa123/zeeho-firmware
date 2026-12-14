@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把整数秒的 duration<long long,ratio<1,1>> 转换为 double 秒的 duration<double,ratio<1,1>>，通过 __duration_cast_impl 计算浮点计数值。
 // 名称：duration_cast<std::chrono::duration<double,std::ratio<1ll,1ll>>,long_long,std::ratio<1ll,1ll>>
 // 地址：0x3c4f24
 // 组件：libaws-cpp-sdk-core.so

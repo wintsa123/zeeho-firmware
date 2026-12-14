@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的解绑路径（usb_unbind_device），调用 __pm_runtime_suspend。
+// 功能：设备解绑回调：调用 usb_device_driver 的 disconnect，若允许 autosuspend 则再触发运行时挂起。
 // 名称：usb_unbind_device
 // 地址：0xc05c3cdc
 // 组件：Linux

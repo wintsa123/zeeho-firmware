@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：输出 /proc/net/route 缓存文件表头：当 seq 位置为 1 时用 seq_printf('%-127s\n') 打印 'Iface Destination Gateway Flags RefCnt Use Metric Source MTU Window IRTT TOS HHRef HHUptod SpecDst' 列标题，否则返回 0。
 // 名称：rt_cache_seq_show
 // 地址：0xc0650634
 // 组件：Linux

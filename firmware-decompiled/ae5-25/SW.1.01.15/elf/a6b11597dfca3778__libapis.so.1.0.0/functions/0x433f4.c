@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 keys、QList 的调用。
+// 功能：按 AudioTag 步进调整主音轨（哈希 this+0x14）或副音轨（哈希 this+0x18）的档位音量：解析当前音源名、映射到分组名、按组写入音量百分比并同步同组其余音轨。
 // 名称：changeCurTrackVolume
 // 地址：0x433f4
 // 组件：libapis.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __class_create、debugfs_create_dir 的调用。
+// 功能：创建 bdi 设备类与 debugfs 的 bdi 目录，为回写设备注册 sysfs 类和调试信息接口，失败时返回错误。
 // 名称：bdi_class_init
 // 地址：0xc07e5644
 // 组件：Linux

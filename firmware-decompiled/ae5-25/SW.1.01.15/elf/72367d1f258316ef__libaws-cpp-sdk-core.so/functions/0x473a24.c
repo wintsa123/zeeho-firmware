@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：调用 C_OpenSession 打开 PKCS#11 读写会话并记录会话句柄
 // 名称：aws_pkcs11_lib_open_session
 // 地址：0x473a24
 // 组件：libaws-cpp-sdk-core.so

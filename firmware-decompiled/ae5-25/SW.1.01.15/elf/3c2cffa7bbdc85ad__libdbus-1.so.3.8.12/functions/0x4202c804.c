@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 1。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4202bff8、FUN_4202d4e4、FUN_4202d5bc、FUN_4202d738、thunk_FUN_4202d47c，使用字符串 "insert_at = %d string len = %d data_len = %d "，并访问全局量 LAB_4202c89c，根据条件分支处理。
 // 名称：FUN_4202c804
 // 地址：0x4202c804
 // 组件：libdbus-1.so.3.8.12

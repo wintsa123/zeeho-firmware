@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtAvStartCfmSend、CsrBtCmLogicalChannelTypeReq_struct 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 CsrBtAvStartCfmSend、CsrBtCmLogicalChannelTypeReq_struct、CsrBtCmMsgTransport、CsrBtAvStopStreamTimer、__stack_chk_fail，操作全局量 LAB_00165db6、LAB_00165d76，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00165d34
 // 地址：0x165d34
 // 组件：libGbtsTask.so

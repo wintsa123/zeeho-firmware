@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_digital_string、AT_INDICATE_HFP_AT_ACK 的调用。
+// 功能：向 HFP 发送 DTMF 按键字符：校验输入为数字或 #、*、A-D，按 DAT_00126e68 条件选择返回 0x53 或调用 lib_hfp_hf_general_operations(10,...) 发送。
 // 名称：FUN_0003b578
 // 地址：0x3b578
 // 组件：libbt-ipc.so

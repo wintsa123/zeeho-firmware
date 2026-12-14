@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：判断两个 C 字符串是否相等（空指针视为相等，否则 strcmp==0）。
 // 名称：CStringEquals
 // 地址：0xa8052
 // 组件：libtesting-resources.so

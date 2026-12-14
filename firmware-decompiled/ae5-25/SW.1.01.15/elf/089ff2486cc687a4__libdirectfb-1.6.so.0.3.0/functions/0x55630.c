@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_layer_id 的调用。
+// 功能：实现 dfb_screen_get_layer_dimension：查询、读取或获取所需数据；调用 dfb_layer_id，操作全局量 LAB_00055662、LAB_000556b4，根据条件分支处理，包含循环遍历。
 // 名称：dfb_screen_get_layer_dimension
 // 地址：0x55630
 // 组件：libdirectfb-1.6.so.0.3.0

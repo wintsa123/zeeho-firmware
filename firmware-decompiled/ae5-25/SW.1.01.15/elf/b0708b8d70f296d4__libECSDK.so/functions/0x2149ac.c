@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、X509V3_EXT_get_nid 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ERR_put_error、X509V3_EXT_get_nid、OBJ_nid2sn、ERR_add_error_data、NCONF_get_section，使用字符串 "v3_conf.c"，并访问全局量 LAB_00214a3a，根据条件分支处理。
 // 名称：FUN_002149ac
 // 地址：0x2149ac
 // 组件：libECSDK.so

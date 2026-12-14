@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 os_strlen、hmac_sha256_vector 的调用。
+// 功能：实现 sha256_prf_bits：处理相关业务逻辑；调用 os_strlen、hmac_sha256_vector、_rtw_memcpy，操作全局量 LAB_00067566，根据条件分支处理，包含循环遍历。
 // 名称：sha256_prf_bits
 // 地址：0x67498
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetProgress、BT936Module::responseDFUProgress 的调用。
+// 功能：DFU 进度线程主循环：周期查询进度并回调，完成或 420 秒超时后退出。
 // 名称：run
 // 地址：0x1c24c
 // 组件：libbt936module.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、mmiocpy 的调用。
+// 功能：创建IP隧道网络设备：校验名称与参数，alloc_netdev_mqs分配并初始化，register_netdevice注册，失败释放并返回错误。
 // 名称：__ip_tunnel_create
 // 地址：0xc0684610
 // 组件：Linux

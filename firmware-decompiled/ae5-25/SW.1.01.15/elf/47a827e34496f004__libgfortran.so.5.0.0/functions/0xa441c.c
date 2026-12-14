@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kill、__errno_location 的调用。
+// 功能：实现 _gfortran_kill_sub：处理相关业务逻辑；调用 kill、__errno_location，根据条件分支处理，读写参数对象字段。
 // 名称：_gfortran_kill_sub
 // 地址：0xa441c
 // 组件：libgfortran.so.5.0.0

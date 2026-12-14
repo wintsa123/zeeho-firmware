@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lockref_get_not_zero、dput_part_0 的调用。
+// 功能：获取 dentry 的父目录引用：先对 d_parent 做 lockref_get_not_zero 快路径并确认父指针未变，失败则重读父指针、处理并发 dput 后重试，返回带引用的父 dentry。
 // 名称：dget_parent
 // 地址：0xc04a1078
 // 组件：Linux

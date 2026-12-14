@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_get_uint_31、png_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_42058e78、png_get_uint_31、FUN_42054d18、FUN_42061734、FUN_42063b58，使用字符串 "Missing IHDR before IDAT"，并访问全局量 LAB_4205930e，根据条件分支处理。
 // 名称：FUN_42059cc0
 // 地址：0x42059cc0
 // 组件：libpng16.so.16.37.0

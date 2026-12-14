@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_ctl_sock_create、printk 的调用。
+// 功能：为网络命名空间初始化 IGMPv6 支持：创建两个 ICMPv6 控制 socket、设置 socket 标志，并创建 igmp6 与 mcfilter6 proc 文件，失败时清理。
 // 名称：igmp6_net_init
 // 地址：0xc07f2a28
 // 组件：Linux

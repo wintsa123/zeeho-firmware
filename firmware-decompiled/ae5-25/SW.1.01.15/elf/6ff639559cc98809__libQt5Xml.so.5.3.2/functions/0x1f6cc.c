@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::firstNode 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QHashData::firstNode、FUN_00021d8c、FUN_00021d6a、FUN_00021e78，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_0001f6cc
 // 地址：0x1f6cc
 // 组件：libQt5Xml.so.5.3.2

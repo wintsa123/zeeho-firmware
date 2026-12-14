@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pipe_info、import_iovec 的调用。
+// 功能：vmsplice 向用户态方向传输：get_pipe_info 取得 pipe，import_iovec 导入用户 iovec，初始化 splice_desc 后加锁 pipe，调用 __splice_from_pipe(actor=pipe_to_user) 把 pipe 数据拷给用户，解锁并释放逆序数组；无 pipe 返回 -EBADF。
 // 名称：vmsplice_to_user
 // 地址：0xc04ad35c
 // 组件：Linux

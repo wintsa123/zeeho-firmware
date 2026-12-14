@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：zsmalloc 的 zspage 映射辅助函数的异常分支：反编译仅保留调用 software_udf 的 BUG trap，正常映射逻辑已被内联到调用方
 // 名称：get_zspage_mapping.part.0
 // 地址：0xc048de04
 // 组件：Linux

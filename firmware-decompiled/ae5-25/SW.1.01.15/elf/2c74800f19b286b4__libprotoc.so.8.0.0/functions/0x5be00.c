@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ClassName_abi_cxx11_、google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 GenerateCommonBuilderMethods：处理相关业务逻辑；调用 google::protobuf::compiler::java::MessageGenerator::GenerateCommonBuilderMethods、ClassName_abi_cxx11_、google::protobuf::io::Printer::Print、newBuilder、Builder，使用字符串 "// Construct using $classname$.newBuilder() p…"，…
 // 名称：GenerateCommonBuilderMethods
 // 地址：0x5be00
 // 组件：libprotoc.so.8.0.0

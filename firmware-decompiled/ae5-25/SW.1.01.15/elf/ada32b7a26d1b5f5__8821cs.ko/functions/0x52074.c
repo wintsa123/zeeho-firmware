@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 send_delba、issue_deauth 的调用。
+// 功能：实现 ap_free_sta：清理、释放相关资源或注销对象；调用 send_delba、issue_deauth、wakeup_sta_to_xmit、dbg_rtw_mfree、__local_bh_enable_ip，使用字符串 "ap_free_sta"，根据条件分支处理，读写参数对象字段。
 // 名称：ap_free_sta
 // 地址：0x52074
 // 组件：8821cs.ko

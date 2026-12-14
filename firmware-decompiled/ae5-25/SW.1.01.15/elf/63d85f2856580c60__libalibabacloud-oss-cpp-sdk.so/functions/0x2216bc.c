@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、string 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 AlibabaCloud::OSS::OssResumableBaseRequest::ObjectMtime_abi_cxx11_、FUN_001bc4d0、std::__cxx11::stringstream::stringstream、FUN_001c3b44、FUN_0022a14c，操作全局量 LAB_00221708，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_002216bc
 // 地址：0x2216bc
 // 组件：libalibabacloud-oss-cpp-sdk.so

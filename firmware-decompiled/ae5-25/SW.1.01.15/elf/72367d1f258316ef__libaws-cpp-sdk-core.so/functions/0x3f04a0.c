@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：以另一个 provider 指针为参数在存储上构造指针元素，用于未初始化拷贝提供器向量。
 // 名称：_S_construct<aws_credentials_provider*,aws_credentials_provider*>
 // 地址：0x3f04a0
 // 组件：libaws-cpp-sdk-core.so

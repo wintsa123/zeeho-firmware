@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dup_fd 的调用。
+// 功能：在 clone/share fd 语义下复制当前进程文件描述符表，成功时通过出参返回新 files_struct。
 // 名称：unshare_fd
 // 地址：0xc041d28c
 // 组件：Linux

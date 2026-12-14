@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_sample_fmt_is_planar 的调用。
+// 功能：实现 av_frame_get_plane_buffer：查询、读取或获取所需数据；调用 av_sample_fmt_is_planar，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：av_frame_get_plane_buffer
 // 地址：0x20c2c
 // 组件：libavutil.so.54.15.100

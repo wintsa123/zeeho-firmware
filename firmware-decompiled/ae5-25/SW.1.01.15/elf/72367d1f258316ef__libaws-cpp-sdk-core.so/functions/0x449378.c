@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_error_str 的调用。
+// 功能：CONNECT 请求流创建失败回调：记录失败日志并保存错误，随后销毁代理连接上下文
 // 名称：FUN_00449378
 // 地址：0x449378
 // 组件：libaws-cpp-sdk-core.so

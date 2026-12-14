@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 callback：处理相关业务逻辑；调用 OALThread::callback，读写参数对象字段，返回处理结果。
 // 名称：callback
 // 地址：0x591e4
 // 组件：libECSink.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、QtPrivate::RefCount::ref 的调用。
+// 功能：QList<QString>::detach_helper_grow：调用 QListData::detach_grow 为在指定位置插入腾空间，随后把原有 QString 指针分两段搬移到新位置并对每个元素 ref，递减旧共享数据并归零时析构，返回新插入区域首地址。
 // 名称：detach_helper_grow
 // 地址：0x4212c39c
 // 组件：libsysset.so.1.0.0

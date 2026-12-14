@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dump_page 的调用。
+// 功能：检测到坏 PTE 时的诊断输出：打印进程名、虚拟地址、PTE/PMD 值、VMA 范围及对应 page 的 refcount/mapcount/mapping/index，并输出栈回溯。
 // 名称：print_bad_pte
 // 地址：0xc0479c20
 // 组件：Linux

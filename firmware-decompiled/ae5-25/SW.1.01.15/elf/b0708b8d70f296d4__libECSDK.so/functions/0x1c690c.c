@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bn_mul_mont_fixed_top 的调用。
+// 功能：实现 BN_mod_mul_montgomery：处理相关业务逻辑；调用 bn_mul_mont_fixed_top，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：BN_mod_mul_montgomery
 // 地址：0x1c690c
 // 组件：libECSDK.so

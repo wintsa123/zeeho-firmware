@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qt_window_private、QEvent::QEvent 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 qt_window_private、QEvent::QEvent、QCoreApplication::sendEvent、FUN_41ae40d8、FUN_41ad784e，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_41ae0908
 // 地址：0x41ae0908
 // 组件：libQt5Gui.so.5.3.2

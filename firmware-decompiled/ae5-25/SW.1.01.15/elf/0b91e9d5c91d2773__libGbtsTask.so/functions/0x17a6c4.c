@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sendCodecSupport、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtHfXStateHfUpdateCodecSupportReqHandler：设置、写入或发送数据；调用 sendCodecSupport、__stack_chk_fail、CsrPmemAlloc、CsrSchedMessagePut，操作全局量 LAB_0017a6ea，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtHfXStateHfUpdateCodecSupportReqHandler
 // 地址：0x17a6c4
 // 组件：libGbtsTask.so

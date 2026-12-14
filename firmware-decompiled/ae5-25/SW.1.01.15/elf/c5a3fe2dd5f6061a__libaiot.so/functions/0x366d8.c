@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、core_log2 的调用。
+// 功能：实现 aiot_mqtt_unsub：处理相关业务逻辑；调用 strlen、FUN_00034ad4、FUN_00034766、core_log2、memcmp，使用字符串 "unsub: %.*s\r "，根据条件分支处理，包含循环遍历。
 // 名称：aiot_mqtt_unsub
 // 地址：0x366d8
 // 组件：libaiot.so

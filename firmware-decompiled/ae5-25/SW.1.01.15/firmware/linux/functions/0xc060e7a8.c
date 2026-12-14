@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、rb_insert_color 的调用。
+// 功能：在 proc 的 nodes 红黑树中按节点指针查找或新建 binder_node：分配节点、设置 node 指针/cookie、初始化待处理事务与引用链表并插入树中。
 // 名称：binder_new_node
 // 地址：0xc060e7a8
 // 组件：Linux

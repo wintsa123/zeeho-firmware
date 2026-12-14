@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_logic_error、std::__cxx11::string::_M_create 的调用。
+// 功能：由字符区间构造 std::string，供回调事件管理器复制字符串。
 // 名称：FUN_00053e68
 // 地址：0x53e68
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __deque_buf_size、allocate 的调用。
+// 功能：实现 _M_allocate_node：初始化、分配或创建对象并建立所需关联；调用 __deque_buf_size、allocate。
 // 名称：_M_allocate_node
 // 地址：0x53e0c
 // 组件：libECSink.so

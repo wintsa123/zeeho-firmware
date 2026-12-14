@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlGenericError、__xmlGenericErrorContext 的调用。
+// 功能：实现 xmlConvertSGMLCatalog：转换、编码或序列化数据；调用 __xmlGenericError、__xmlGenericErrorContext、xmlHashScan，使用字符串 "Converting SGML catalog to XML "，并访问全局量 DAT_000d7244，根据条件分支处理。
 // 名称：xmlConvertSGMLCatalog
 // 地址：0x6b6b4
 // 组件：libxml2.so.2.7.8

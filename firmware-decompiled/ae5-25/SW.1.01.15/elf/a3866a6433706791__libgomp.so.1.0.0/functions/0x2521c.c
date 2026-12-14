@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、pthread_self 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 coprocessor_movefromRt、pthread_self、FUN_0002608c、DataMemoryBarrier、ExclusiveAccess，操作全局量 DAT_00024175、LAB_000252aa，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0002521c
 // 地址：0x2521c
 // 组件：libgomp.so.1.0.0

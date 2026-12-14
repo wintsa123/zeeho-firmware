@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、close 的调用。
+// 功能：实现 IPC_CMA_Finalize：清理、释放相关资源或注销对象；调用 __android_log_print、close，使用字符串 "CmaIPC"，根据条件分支处理，返回处理结果。
 // 名称：IPC_CMA_Finalize
 // 地址：0x10ba0
 // 组件：libcmaipchandler.so

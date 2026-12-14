@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：实现 _M_ready：处理相关业务逻辑；调用 begin、end、__gnu_cxx::__normal_iterator<char*,std::vector<char,std::allocator<char>>>>、std::vector<char,std::allocator<char>>>:: __normal_iterator<char*>、erase，返回处理结果。
 // 名称：_M_ready
 // 地址：0x23adf8
 // 组件：libalibabacloud-oss-cpp-sdk.so

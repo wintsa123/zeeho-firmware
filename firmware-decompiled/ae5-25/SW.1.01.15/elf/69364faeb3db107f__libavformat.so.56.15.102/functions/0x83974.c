@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_sha_alloc、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、av_sha_alloc、memcpy、av_sha_init、av_sha_update，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00083974
 // 地址：0x83974
 // 组件：libavformat.so.56.15.102

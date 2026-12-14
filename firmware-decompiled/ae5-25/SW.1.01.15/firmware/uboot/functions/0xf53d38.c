@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、CARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00f19ce4、FUN_00f1a4a8、yaffs2_scan_backwards、FUN_00f4a5e4、FUN_00f1a278，使用字符串 "yaffs: yaffs2_scan_backwards starts intstart…"，并访问全局量 LAB_00f53e64，根据条件分支处理。
 // 名称：FUN_00f53d38
 // 地址：0xf53d38
 // 组件：U-Boot

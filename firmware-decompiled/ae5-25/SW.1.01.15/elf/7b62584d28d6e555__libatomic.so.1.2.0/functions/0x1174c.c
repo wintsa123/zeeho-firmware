@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __atomic_load_1、__atomic_load_2 的调用。
+// 功能：实现 __atomic_load：查询、读取或获取所需数据；调用 __atomic_load_1、__atomic_load_2、__atomic_load_4、__atomic_load_8、libat_lock_n，操作全局量 LAB_000117ec、LAB_00011790，按多分支选择处理路径，读写参数对象字段。
 // 名称：__atomic_load
 // 地址：0x1174c
 // 组件：libatomic.so.1.2.0

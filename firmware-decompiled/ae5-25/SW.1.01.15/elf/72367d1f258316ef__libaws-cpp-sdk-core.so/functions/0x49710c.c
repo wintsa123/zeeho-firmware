@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：清空配置的 X.509 信任库并重建空存储
 // 名称：s2n_config_wipe_trust_store
 // 地址：0x49710c
 // 组件：libaws-cpp-sdk-core.so

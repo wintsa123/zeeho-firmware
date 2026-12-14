@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 功能：实现 misagent_copy：复制、移动或整理数据；调用 plist_new_dict、plist_new_string、plist_dict_set_item、property_list_service_send_xml_plist、plist_free，使用字符串 "MessageType"，并访问全局量 DAT_00025a88，根据条件分支处理。
 // 名称：misagent_copy
 // 地址：0x1f3d0
 // 组件：libimobiledevice-1.0.so.6.0.0

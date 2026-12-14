@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、snprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_001ceaa6、operator_new__、FUN_001d1da4、snprintf、d，使用字符串 "Error=%s ErrorID=%d (0x%x) Line number=%d"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001d1cd8
 // 地址：0x1d1cd8
 // 组件：libalibabacloud-oss-cpp-sdk.so

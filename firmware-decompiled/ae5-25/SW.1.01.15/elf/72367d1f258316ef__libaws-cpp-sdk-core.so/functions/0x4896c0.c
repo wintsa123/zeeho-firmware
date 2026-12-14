@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_004a8bc4、FUN_004fbab4。
+// 功能：判断当前连接状态是否允许 early data（调用 0x4a8bc4）
 // 名称：FUN_004896c0
 // 地址：0x4896c0
 // 组件：libaws-cpp-sdk-core.so

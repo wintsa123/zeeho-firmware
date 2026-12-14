@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::writeInt32、sp 的调用。
+// 功能：实现 serializeUsbDevice：转换、编码或序列化数据；调用 usb::serializeUsbDevice、android::Parcel::writeInt32、sp，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：serializeUsbDevice
 // 地址：0x2cf84
 // 组件：libusb_common.so.2.9.0

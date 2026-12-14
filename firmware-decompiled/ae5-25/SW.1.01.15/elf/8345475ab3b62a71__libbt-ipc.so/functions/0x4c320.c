@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_gap_disconnect_by_handle 的调用。
+// 功能：断开 BLE 外设连接：状态≥3时调用 lib_gap_disconnect_by_handle，返回0x50。
 // 名称：btAPI_Peripheral_Disconnect
 // 地址：0x4c320
 // 组件：libbt-ipc.so

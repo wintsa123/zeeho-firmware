@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_by_bd_addr、dm_acl_clear_active_mode 的调用。
+// 功能：实现 dm_acl_hci_role_change：处理相关业务逻辑；调用 dm_acl_find_by_bd_addr、dm_acl_clear_active_mode、dm_acl_policy_manager_reset、__stack_chk_fail、CsrPmemAlloc，根据条件分支处理，读写参数对象字段。
 // 名称：dm_acl_hci_role_change
 // 地址：0x25f0bc
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_write_bbreg、printk 的调用。
+// 功能：实现 mpt_SetRFPath_819X：设置、写入或发送数据；调用 rtw_hal_write_bbreg、printk，使用字符串 "%s%sRTW: Unsupported RFChipID for switching a…"，并访问全局量 LAB_000ad9a0，根据条件分支处理。
 // 名称：mpt_SetRFPath_819X
 // 地址：0xad8e4
 // 组件：8821cs.ko

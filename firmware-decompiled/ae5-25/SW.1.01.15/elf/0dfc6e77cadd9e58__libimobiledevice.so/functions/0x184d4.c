@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usbmuxd_config_pair_record、strdup 的调用。
+// 功能：实现 userpref_config_pair_record：处理相关业务逻辑；调用 usbmuxd_config_pair_record、strdup、free、string_concat、strlen，使用字符串 "/var/run"，并访问全局量 DAT_0003ab0c，根据条件分支处理。
 // 名称：userpref_config_pair_record
 // 地址：0x184d4
 // 组件：libimobiledevice.so

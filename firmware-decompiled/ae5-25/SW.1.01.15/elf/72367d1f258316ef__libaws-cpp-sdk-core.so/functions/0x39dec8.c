@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：XML 代理结果转换：将 HTTP Outcome 移动为 AmazonWebServiceResult<XmlDocument> 的 Outcome 返回。
 // 名称：FUN_0039dec8
 // 地址：0x39dec8
 // 组件：libaws-cpp-sdk-core.so

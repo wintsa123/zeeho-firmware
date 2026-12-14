@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_for_each、idr_destroy 的调用。
+// 功能：释放 inotify group 私有数据：用 idr_for_each 遍历 idr 清理残留 marks 并 idr_destroy，随后递减 group 用户信息引用并在归零时 free_uid 释放
 // 名称：inotify_free_group_priv
 // 地址：0xc04b9818
 // 组件：Linux

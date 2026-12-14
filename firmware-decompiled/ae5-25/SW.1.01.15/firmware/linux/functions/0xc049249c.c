@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、CARRY4 的调用。
+// 功能：校验文件读写区间：检查长度/offset 负数、超过最大文件偏移、rw_verify_area 的写计数与强制锁检查，返回 0 或错误码
 // 名称：rw_verify_area
 // 地址：0xc049249c
 // 组件：Linux

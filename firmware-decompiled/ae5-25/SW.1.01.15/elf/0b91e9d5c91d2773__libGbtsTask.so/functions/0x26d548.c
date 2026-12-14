@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_is_ble、dm_acl_is_connected 的调用。
+// 功能：实现 CH_DataSendQueued：设置、写入或发送数据；调用 dm_acl_is_ble、dm_acl_is_connected、SIGH_SignalPresend、FLOW_DataPresend、CH_EmptyAbortQueue，操作全局量 LAB_0026d5ca、LAB_0026d5e8，根据条件分支处理，包含循环遍历。
 // 名称：CH_DataSendQueued
 // 地址：0x26d548
 // 组件：libGbtsTask.so

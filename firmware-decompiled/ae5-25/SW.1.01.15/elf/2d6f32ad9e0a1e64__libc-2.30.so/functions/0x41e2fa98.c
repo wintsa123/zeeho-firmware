@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、free、FUN_41d916ec、__assert_fail、munmap，使用字符串 "archmapped == &headmap"，并访问全局量 DAT_41e620d0，根据条件分支处理。
 // 名称：FUN_41e2fa98
 // 地址：0x41e2fa98
 // 组件：libc-2.30.so

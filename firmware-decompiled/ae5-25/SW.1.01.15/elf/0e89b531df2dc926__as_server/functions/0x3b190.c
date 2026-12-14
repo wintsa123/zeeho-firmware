@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_gettime、exit 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 clock_gettime、FUN_0003a7c0、exit、__aeabi_uldivmod，使用字符串 "<4>[%s %s %s %d] BUG:"，并访问全局量 DAT_0003e11c，根据条件分支处理。
 // 名称：FUN_0003b190
 // 地址：0x3b190
 // 组件：as_server

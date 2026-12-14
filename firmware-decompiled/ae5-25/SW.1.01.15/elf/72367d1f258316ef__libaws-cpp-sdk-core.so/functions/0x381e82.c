@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Threading::ReaderLockGuard::ReaderLockGuard、AWSProfileConfigLoader::GetProfiles_abi_cxx11_ 的调用。
+// 功能：ConfigAndCredentialsCacheManager 的 GetConfig 实现：按 profile 名与键名从配置缓存读取配置值，缓存未初始化时返回空字符串。
 // 名称：GetConfig
 // 地址：0x381e82
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_dequeue_err_skb、skb_copy_datagram_iter 的调用。
+// 功能：从错误队列读取IPv6异步错误：取出err skb并拷贝原始报文，经ip6_datagram_recv_common_ctl/specific_ctl与put_cmsg构造错误控制消息返回用户。
 // 名称：ipv6_recv_error
 // 地址：0xc06b932c
 // 组件：Linux

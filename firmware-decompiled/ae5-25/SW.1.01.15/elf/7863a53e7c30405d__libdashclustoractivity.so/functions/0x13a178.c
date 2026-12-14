@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::getInstance、IpcModule::get_ipc_setItem3 的调用。
+// 功能：AmbientLight::ReInit：IpcModule 单例存在时读取 setItem3 当前报文并调用 slot_setItem3_updata 刷新界面。
 // 名称：ReInit
 // 地址：0x13a178
 // 组件：libdashclustoractivity.so

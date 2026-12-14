@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strdup、strchr 的调用。
+// 功能：实现 ssid_parse：解析输入并执行相应处理流程；调用 strdup、strchr、free、wpa_config_parse_string、memcpy，操作全局量 LAB_0001a5b6，根据条件分支处理，读写参数对象字段。
 // 名称：ssid_parse
 // 地址：0x1a552
 // 组件：libwpa_cli.so

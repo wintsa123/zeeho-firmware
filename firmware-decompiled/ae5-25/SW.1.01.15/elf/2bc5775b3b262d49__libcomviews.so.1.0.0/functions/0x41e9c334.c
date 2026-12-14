@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getMuteState、setSysVolume 的调用。
+// 功能：音量减小：未静音时按步长降低音量并钳制下限 0，已静音时取消静音，随后重置定时器。
 // 名称：volumeDown
 // 地址：0x41e9c334
 // 组件：libcomviews.so.1.0.0

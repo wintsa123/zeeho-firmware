@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 DAT_00048fa8 的操作。
+// 功能：实现 BTHidMgr_unregHidDataCallback：清理、释放相关资源或注销对象；调用 block，操作全局量 DAT_00048fa8，根据条件分支处理。
 // 名称：BTHidMgr_unregHidDataCallback
 // 地址：0x17de0
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_free_pages、HintPreloadData 的调用。
+// 功能：environ_read：读 /proc/pid/environ；从 mm->env_start/env_end（0x94/0x98）取环境区范围，按 file 位置分块 access_remote_vm 读取到临时页，arm_copy_to_user 拷贝，更新位置并返回读取字节数，失败返回 -ENOMEM/-EFAULT。
 // 名称：environ_read
 // 地址：0xc04c4ee4
 // 组件：Linux

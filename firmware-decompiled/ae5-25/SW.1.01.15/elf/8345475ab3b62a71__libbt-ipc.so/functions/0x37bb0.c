@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：注册 SPP 回调：参数非空时保存到全局 mBTSppCbk。
 // 名称：BTSppMgr_regSppCallback
 // 地址：0x37bb0
 // 组件：libbt-ipc.so

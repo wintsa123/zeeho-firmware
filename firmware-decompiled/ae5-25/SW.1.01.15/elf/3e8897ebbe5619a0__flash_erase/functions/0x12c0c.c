@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、ioctl 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 __errno_location、ioctl、fprintf、strerror、d，使用字符串 "%s: error!: %s ioctl failed for erase region …"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00012c0c
 // 地址：0x12c0c
 // 组件：flash_erase

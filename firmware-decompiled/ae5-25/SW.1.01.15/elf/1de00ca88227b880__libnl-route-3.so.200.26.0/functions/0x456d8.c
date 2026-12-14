@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_tc_data_check 的调用。
+// 功能：实现 rtnl_htb_get_level：查询、读取或获取所需数据；调用 rtnl_tc_data_check，操作全局量 DAT_00072518，根据条件分支处理，返回处理结果。
 // 名称：rtnl_htb_get_level
 // 地址：0x456d8
 // 组件：libnl-route-3.so.200.26.0

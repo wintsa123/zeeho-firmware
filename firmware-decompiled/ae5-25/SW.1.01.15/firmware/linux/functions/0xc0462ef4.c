@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、filemap_write_and_wait_range 的调用。
+// 功能：O_DIRECT 写路径：等待并 invalidate 目标页缓存范围，调用文件系统 direct_IO 回写数据，推进 iocb 位置与字节数，必要时标记 inode 为脏。
 // 名称：generic_file_direct_write
 // 地址：0xc0462ef4
 // 组件：Linux

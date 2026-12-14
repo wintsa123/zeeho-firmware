@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：由 AWS 错误码构造 h2 错误结构：协议错误码固定设为 INTERNAL_ERROR（2），并保存传入的 AWS 错误码
 // 名称：aws_h2err_from_aws_code
 // 地址：0x43e420
 // 组件：libaws-cpp-sdk-core.so

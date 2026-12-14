@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedOutputStream::WriteVarint32、io::CodedOutputStream::WriteRaw 的调用。
+// 功能：实现 SerializeLengthDelimitedNoTag：转换、编码或序列化数据；调用 google::protobuf::UnknownField::SerializeLengthDelimitedNoTag、io::CodedOutputStream::WriteVarint32、io::CodedOutputStream::WriteRaw，返回处理结果。
 // 名称：SerializeLengthDelimitedNoTag
 // 地址：0x916c0
 // 组件：libprotobuf.so.8.0.0

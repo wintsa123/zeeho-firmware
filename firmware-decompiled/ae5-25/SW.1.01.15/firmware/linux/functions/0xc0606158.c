@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hid_get_report、printk 的调用。
+// 功能：解析原始输入报告并分发给上层：按报告 ID 找到 hid_report，逐字段复制数据更新 value，再按报告类型调用 hidraw 或 input 事件，最后清除缓冲。
 // 名称：hid_report_raw_event
 // 地址：0xc0606158
 // 组件：Linux

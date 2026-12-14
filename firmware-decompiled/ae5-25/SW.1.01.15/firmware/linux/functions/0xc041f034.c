@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：NMI panic 时让当前 CPU 永久停机等待。
 // 名称：nmi_panic_self_stop
 // 地址：0xc041f034
 // 组件：Linux

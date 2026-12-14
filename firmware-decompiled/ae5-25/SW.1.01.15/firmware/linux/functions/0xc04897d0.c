@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：汇总系统 swap 信息：遍历 swap_info 列表累加 total_swap_pages/free_swap_pages 等，并折算为 sysinfo 的 units，写入 freeswap/totalswap 字段。
 // 名称：si_swapinfo
 // 地址：0xc04897d0
 // 组件：Linux

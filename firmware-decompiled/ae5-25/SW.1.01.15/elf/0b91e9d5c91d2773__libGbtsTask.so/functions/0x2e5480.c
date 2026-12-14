@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtUtilSdcInit、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtGattInitHandler：初始化、分配或创建对象并建立所需关联；调用 CsrBtUtilSdcInit、CsrPmemAlloc、CsrCmnListInit、CsrCmnListElementAddLast、CsrCmnListElementAddFirst，操作全局量 DAT_002e22c1、DAT_002e28a1，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtGattInitHandler
 // 地址：0x2e5480
 // 组件：libGbtsTask.so

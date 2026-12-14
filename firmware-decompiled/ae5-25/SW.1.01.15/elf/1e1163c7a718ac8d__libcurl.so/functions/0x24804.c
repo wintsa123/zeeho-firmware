@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xff 写入 param_1 偏移 0x7e0 处的操作。
+// 功能：实现 curl_easy_reset：清理、释放相关资源或注销对象；调用 FUN_0004bd08、FUN_0004b8e8、memset、FUN_0004b98c、FUN_0002a908，读写参数对象字段。
 // 名称：curl_easy_reset
 // 地址：0x24804
 // 组件：libcurl.so

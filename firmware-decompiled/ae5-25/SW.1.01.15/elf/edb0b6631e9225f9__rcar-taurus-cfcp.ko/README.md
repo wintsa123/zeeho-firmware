@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 112 · 未确认 57 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 112 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/drivers/rcar-taurus-cfcp.ko`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-内核模块 · is\_use\_ack\_store、send\_data\_log\_status\_store、cfcp\_upstream\_switch\_show。以下功能依据静态注释推断。
+内核模块 · cfcp\_device\_map\_ioctl、cfcp\_upstream\_switch\_store、xchange\_data\_print\_store。以下功能依据静态注释推断。
 
-- [0x10394](functions/0x10394.c) 判断是否为 use\_ack\_store。
-- [0x103d4](functions/0x103d4.c) 发送 data\_log\_status\_store。
-- [0x10414](functions/0x10414.c) 将调用转交给 sprintf。
+- [0x10028](functions/0x10028.c) 实现 cfcp\_device\_map\_ioctl：处理相关业务逻辑；调用 \_\_memzero、arm\_copy\_from\_user、printk、get\_prop\_data\_length、CARRY4，使用字符串 "cfcp\_device\_map\_ioctl"，并访问全局量 LAB\_000100c8，根据条件分支处理。
+- [0x10330](functions/0x10330.c) 实现 cfcp\_upstream\_switch\_store：设置、写入或发送数据；调用 simple\_strtoul，操作全局量 DAT\_00015781。
+- [0x10354](functions/0x10354.c) 实现 xchange\_data\_print\_store：设置、写入或发送数据；调用 simple\_strtoul。
 
 ## 调用线索
 

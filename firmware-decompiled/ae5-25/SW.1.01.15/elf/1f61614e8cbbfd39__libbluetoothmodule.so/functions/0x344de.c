@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_erase、std::__cxx11::string::_M_dispose 的调用。
+// 功能：红黑树节点释放：递归释放右子树，沿左链循环析构节点内 std::string 并 operator_delete 每个节点。
 // 名称：_M_erase
 // 地址：0x344de
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：按 call/async/reply 类型格式化一条 binder 事务日志到 seq_file。
 // 名称：print_binder_transaction_log_entry
 // 地址：0xc060e17c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 isSequential：检查条件或比较数据并返回判断结果；调用 QFileDevice::isSequential，根据条件分支处理，返回处理结果。
 // 名称：isSequential
 // 地址：0x41555b54
 // 组件：libQt5Core.so.5.3.2

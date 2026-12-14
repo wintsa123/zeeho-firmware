@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：自动锁车状态灯：参数0或配置字位不允许时调用 +0x4ec，否则调用 +0x4e8。
 // 名称：slots_lamp_autolock_status
 // 地址：0x765c0
 // 组件：libcfeasyconnect.so

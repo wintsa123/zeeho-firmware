@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 parse_mount_options 的调用。
+// 功能：重新挂载 devpts：parse_mount_options 重新解析选项并写回 sb_info，同时同步 ptmx inode 的权限位（或上 02000 粘滞位）。
 // 名称：devpts_remount
 // 地址：0xc04d1bec
 // 组件：Linux

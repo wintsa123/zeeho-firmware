@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TraverseDepthFirst、Directory::GetPath_abi_cxx11_ 的调用。
+// 功能：DirectoryTree::TraverseBreadthFirst 入口：以空字符串为起始路径调用递归广度优先版本逐层遍历目录树。
 // 名称：TraverseDepthFirst
 // 地址：0x34237e
 // 组件：libaws-cpp-sdk-core.so

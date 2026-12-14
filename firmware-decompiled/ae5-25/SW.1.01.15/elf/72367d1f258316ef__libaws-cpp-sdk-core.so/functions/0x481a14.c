@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：校验 reservation 的预留标记、游标位置与长度，并在回填前检查未越过 stuffer 边界
 // 名称：FUN_00481a14
 // 地址：0x481a14
 // 组件：libaws-cpp-sdk-core.so

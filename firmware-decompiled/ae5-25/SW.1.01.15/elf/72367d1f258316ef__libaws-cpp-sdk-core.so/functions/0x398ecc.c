@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Endpoint::AWSEndpoint::GetURI、Endpoint::AWSEndpoint::GetAttributes 的调用。
+// 功能：MakeRequestWithEventStream 重载：解析端点与事件流认证方案并构造请求输入。
 // 名称：MakeRequestWithEventStream
 // 地址：0x398ecc
 // 组件：libaws-cpp-sdk-core.so

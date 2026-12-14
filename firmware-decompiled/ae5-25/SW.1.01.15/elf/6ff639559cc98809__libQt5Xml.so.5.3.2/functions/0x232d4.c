@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00021d28。
+// 功能：实现 message：输出日志或调试信息；调用 QXmlParseException::message、FUN_00021d28，返回处理结果。
 // 名称：message
 // 地址：0x232d4
 // 组件：libQt5Xml.so.5.3.2

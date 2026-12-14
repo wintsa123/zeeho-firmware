@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 iVar1 * iVar2。
+// 功能：实现 num_handles_required：处理相关业务逻辑；调用 webrtc::EchoCancellationImpl::num_handles_required，返回处理结果。
 // 名称：num_handles_required
 // 地址：0x38b74
 // 组件：libwapm.so

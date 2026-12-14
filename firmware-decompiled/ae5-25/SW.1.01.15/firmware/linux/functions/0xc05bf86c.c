@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtobool、disableIRQinterrupts 的调用。
+// 功能：设置接口默认授权 sysfs 属性：解析布尔值并置位/清除设备 flags 的 0x80 位。
 // 名称：interface_authorized_default_store
 // 地址：0xc05bf86c
 // 组件：Linux

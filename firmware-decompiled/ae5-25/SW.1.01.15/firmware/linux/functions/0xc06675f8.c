@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __divsi3 的调用。
+// 功能：计算 TCP 接收窗口：依据 sk_rcvbuf 剩余空间、MSS 与窗口缩放决定可通告的窗口值，必要时更新 rcv_wnd。
 // 名称：__tcp_select_window
 // 地址：0xc06675f8
 // 组件：Linux

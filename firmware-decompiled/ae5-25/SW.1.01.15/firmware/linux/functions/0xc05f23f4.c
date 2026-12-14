@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、find_governor 的调用。
+// 功能：初始化 policy 调速器配置：按 policy->governor 名称查找调速器，找不到则用默认调速器，填充频率约束并调用 cpufreq_set_policy。
 // 名称：cpufreq_init_policy
 // 地址：0xc05f23f4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _cond_resched、__nlmsg_put 的调用。
+// 功能：填充 qdisc 消息：构造 RTM_GETQDISC 响应头（family、ifindex、handle、parent、refcnt），添加 kind 名称，调用 qdisc ops->dump 回调和 stab 属性，覆盖 basic/rate/queue 统计，成功回填长度返回 skb 长度，失败裁剪并返回 -1。
 // 名称：tc_fill_qdisc
 // 地址：0xc063ed9c
 // 组件：Linux

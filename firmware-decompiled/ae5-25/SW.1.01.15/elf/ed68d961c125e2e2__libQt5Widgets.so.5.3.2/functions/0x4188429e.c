@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 naturalWidgetPalette、QPalette::resolve 的调用。
+// 功能：实现 resolvePalette：解析输入并执行相应处理流程；调用 QWidgetPrivate::resolvePalette、naturalWidgetPalette、QPalette::resolve、setPalette_helper、QPalette::~QPalette，返回处理结果。
 // 名称：resolvePalette
 // 地址：0x4188429e
 // 组件：libQt5Widgets.so.5.3.2

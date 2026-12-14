@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_init_functor 的调用。
+// 功能：将返回 string const& 的 Profile const 成员函数指针存储到 _Simple_type_wrapper 中供 std::function 持有。
 // 名称：_M_init_functor
 // 地址：0x3bd824
 // 组件：libaws-cpp-sdk-core.so

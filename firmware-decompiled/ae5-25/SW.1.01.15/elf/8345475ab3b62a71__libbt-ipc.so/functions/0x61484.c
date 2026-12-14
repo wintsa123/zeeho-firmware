@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 de_get_element_type、de_get_size_type 的调用。
+// 功能：计算 SDP 数据元素的数据区长度：按头类型和长度编码解析 1/2/4 字节长度字段。
 // 名称：de_get_data_size
 // 地址：0x61484
 // 组件：libbt-ipc.so

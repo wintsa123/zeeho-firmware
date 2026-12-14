@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 move_iterator 的调用。
+// 功能：用给定 testing::internal::edit_distance::EditType* 构造 move_iterator 并返回，供 vector<testing::internal::edit_distance::EditType> 搬迁元素时使用。
 // 名称：__make_move_if_noexcept_iterator<testing::internal::edit_distance::EditType,std::move_iterator<testing::internal::edit_distance::EditType*>>
 // 地址：0xce6ec
 // 组件：libtesting-resources.so

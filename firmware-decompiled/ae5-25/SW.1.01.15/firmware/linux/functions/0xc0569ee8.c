@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckKERNEL_Notify、up 的调用。
+// 功能：galcore 2D GPU 中断处理：通知 2D 内核对象，成功后 up 唤醒其信号量并返回 IRQ_HANDLED。
 // 名称：isrRoutine2D
 // 地址：0xc0569ee8
 // 组件：Linux

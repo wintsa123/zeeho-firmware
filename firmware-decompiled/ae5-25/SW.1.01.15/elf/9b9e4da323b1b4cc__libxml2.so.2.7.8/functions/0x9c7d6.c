@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlAddNotationDecl、xmlValidateNotationDecl 的调用。
+// 功能：实现 xmlSAX2NotationDecl：处理相关业务逻辑；调用 FUN_0009c77c、xmlAddNotationDecl、xmlValidateNotationDecl，使用字符串 "SAX.xmlSAX2NotationDecl(%s) externalID or Pub…"，并访问全局量 LAB_0009c7ec，根据条件分支处理。
 // 名称：xmlSAX2NotationDecl
 // 地址：0x9c7d6
 // 组件：libxml2.so.2.7.8

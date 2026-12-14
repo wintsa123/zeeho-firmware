@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：充电功率显示：0/0xffff 归零；非0x1b 配置车型把参数扣除 0x7530 偏置后显示。
 // 名称：slots_charge_power
 // 地址：0x7458c
 // 组件：libcfeasyconnect.so

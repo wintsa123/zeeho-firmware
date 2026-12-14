@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414fc2bc、FUN_4150d03c。
+// 功能：实现 indexOf：处理相关业务逻辑；调用 QStringRef::indexOf、FUN_414fc2bc、FUN_4150d03c，返回处理结果。
 // 名称：indexOf
 // 地址：0x4150db74
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、ExclusiveAccess 的调用。
+// 功能：分配 TIME_WAIT 套接字：按协议缓存分配，清零并初始化定时器、引用计数、网络命名空间和协议模块计数。
 // 名称：inet_twsk_alloc
 // 地址：0xc065a308
 // 组件：Linux

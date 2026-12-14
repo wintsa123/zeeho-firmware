@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的添加路径（blk_mq_add_to_requeue_list），调用 blk_mq_requeue_request_part_0。
+// 功能：将请求加入队列的 requeue_list：按 param_2 选择头插或尾插并设置 REQ_MQ_INFLIGHT 类标志位，全程关中断；非法状态触发 software_udf。
 // 名称：blk_mq_add_to_requeue_list
 // 地址：0xc0521404
 // 组件：Linux

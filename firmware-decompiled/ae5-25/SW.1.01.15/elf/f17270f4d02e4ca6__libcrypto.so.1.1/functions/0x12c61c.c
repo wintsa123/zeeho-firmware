@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_OCTET_STRING_new、ASN1_STRING_set 的调用。
+// 功能：实现 PKCS7_add1_attrib_digest：设置、写入或发送数据；调用 ASN1_OCTET_STRING_new、ASN1_STRING_set、PKCS7_add_signed_attribute、ASN1_OCTET_STRING_free，根据条件分支处理，返回处理结果。
 // 名称：PKCS7_add1_attrib_digest
 // 地址：0x12c61c
 // 组件：libcrypto.so.1.1

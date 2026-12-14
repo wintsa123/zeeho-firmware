@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gethostbyname、memcpy 的调用。
+// 功能：实现 socket_network_client_timeout：执行同步、等待或加解锁操作；调用 gethostbyname、memcpy、socket、fcntl64、connect，操作全局量 LAB_421845fc、LAB_4218462c，根据条件分支处理，包含循环遍历。
 // 名称：socket_network_client_timeout
 // 地址：0x42184584
 // 组件：libcutils.so

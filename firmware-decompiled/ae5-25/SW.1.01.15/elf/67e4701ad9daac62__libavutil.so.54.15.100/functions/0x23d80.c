@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_mul_q、SBORROW4 的调用。
+// 功能：实现 av_add_stable：设置、写入或发送数据；调用 av_mul_q、FUN_0003e9f8、SBORROW4、av_rescale_q，根据条件分支处理，返回处理结果。
 // 名称：av_add_stable
 // 地址：0x23d80
 // 组件：libavutil.so.54.15.100

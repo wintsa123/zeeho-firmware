@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_get_tssi_trim_de_8723f、phydm_get_tssi_trim_de_8814b 的调用。
+// 功能：实现 phydm_get_tssi_trim_de：查询、读取或获取所需数据；调用 phydm_get_tssi_trim_de_8723f、phydm_get_tssi_trim_de_8814b、phydm_get_tssi_trim_de_8197g、phydm_get_tssi_trim_de_8812f、phydm_get_tssi_trim_de_8822c，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_get_tssi_trim_de
 // 地址：0xf617a
 // 组件：8821cs.ko

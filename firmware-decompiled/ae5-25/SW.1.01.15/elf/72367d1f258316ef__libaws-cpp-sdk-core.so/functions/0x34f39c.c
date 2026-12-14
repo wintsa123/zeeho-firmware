@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::istream::tellg、fpos 的调用。
+// 功能：CRC32CImpl::Calculate(istream)：保存流状态后分块读取输入流并用 aws_checksums_crc32c 累计，流异常返回失败 Outcome，成功返回 4 字节校验数组。
 // 名称：Calculate
 // 地址：0x34f39c
 // 组件：libaws-cpp-sdk-core.so

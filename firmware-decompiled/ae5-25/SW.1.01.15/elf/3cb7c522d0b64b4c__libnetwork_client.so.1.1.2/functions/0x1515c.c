@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NMSItemManagerCommon::NMSItemManagerCommon、__assert_fail 的调用。
+// 功能：实现 getVersion[abi:cxx11]：中止执行流程或报告断言失败；调用 network::NetworkManager::getVersion_abi_cxx11_、FUN_00014330、operator_new、NMSItemManagerCommon::NMSItemManagerCommon、android::sp<accessory::ServiceItem>::sp<network::NMSItemManagerCommon>，使用字符串 "NetworkManager"，根据条件分…
 // 名称：getVersion[abi:cxx11]
 // 地址：0x1515c
 // 组件：libnetwork_client.so.1.1.2

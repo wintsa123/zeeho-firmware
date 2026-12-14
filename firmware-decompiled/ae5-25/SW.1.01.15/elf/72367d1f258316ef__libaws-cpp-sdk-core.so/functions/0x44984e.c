@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：经非隧道 HTTP 代理连接：断言无目标 TLS 选项并记录连接日志，创建代理用户数据，复制连接选项但把主机和端口替换为代理地址，设置代理回调与用户数据后调用 aws_http_client_connect_internal，失败销毁用户数据
 // 名称：FUN_0044984e
 // 地址：0x44984e
 // 组件：libaws-cpp-sdk-core.so

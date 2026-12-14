@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：实现 cfcp_device_uart_block：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x800、0xfffff7ff，返回处理结果。
 // 名称：cfcp_device_uart_block
 // 地址：0x12ae8
 // 组件：rcar-taurus-cfcp.ko

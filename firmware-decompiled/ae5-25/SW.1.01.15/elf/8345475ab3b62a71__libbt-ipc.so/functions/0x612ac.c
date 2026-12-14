@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_add、hci_add_event_handler 的调用。
+// 功能：初始化 L2CAP 协议层：清零全局状态，预置固定信道/服务链表项，注册 HCI 事件与 ACL 数据回调并关闭可连接模式控制。
 // 名称：l2cap_init
 // 地址：0x612ac
 // 组件：libbt-ipc.so

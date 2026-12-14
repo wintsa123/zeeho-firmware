@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 del_timer 的调用。
+// 功能：laptop 模式同步完成处理：遍历 bdi 列表删除各 wb 的 laptop 定时器。
 // 名称：laptop_sync_completion
 // 地址：0xc046a5b4
 // 组件：Linux

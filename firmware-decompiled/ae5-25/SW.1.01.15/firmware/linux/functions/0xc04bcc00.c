@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：归还 AIO 请求配额：关中断把 param_2 加到 ctx+0x40 指向的请求计数上，当计数达到 ctx+0x44 批次大小的两倍时，循环用原子加把一批配额转移到 ctx+0x7c 的全局可用请求计数并从本地计数中扣除，直到低于阈值
 // 名称：put_reqs_available
 // 地址：0xc04bcc00
 // 组件：Linux

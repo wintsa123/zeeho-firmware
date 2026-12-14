@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的解绑路径（usb_forced_unbind_intf），调用 usb_driver_release_interface。
+// 功能：强制解绑接口：调用 usb_driver_release_interface 释放驱动绑定，并设置接口强制重绑标记。
 // 名称：usb_forced_unbind_intf
 // 地址：0xc05c43c0
 // 组件：Linux

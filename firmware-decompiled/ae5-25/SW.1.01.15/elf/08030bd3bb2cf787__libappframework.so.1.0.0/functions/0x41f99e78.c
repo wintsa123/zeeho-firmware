@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 finalAllModules4PowerOff 的调用。
+// 功能：ModuleManagerImpl::powerOff：关机流程入口，直接调用 finalAllModules4PowerOff 终结所有模块。
 // 名称：powerOff
 // 地址：0x41f99e78
 // 组件：libappframework.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_freep、avpriv_request_sample 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_freep、avpriv_request_sample、FUN_003e7f94、av_reallocp、av_log，使用字符串 "iframe"，并访问全局量 LAB_00100ac2，根据条件分支处理。
 // 名称：FUN_00100134
 // 地址：0x100134
 // 组件：libavcodec.so.56.13.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcspn、av_bprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strcspn、av_bprintf、strchr、strtol，使用字符串 " "，并访问全局量 DAT_0040156c，根据条件分支处理。
 // 名称：FUN_0008d39c
 // 地址：0x8d39c
 // 组件：libavcodec.so.56.13.100

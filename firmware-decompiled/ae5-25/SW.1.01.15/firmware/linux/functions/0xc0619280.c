@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __release_sock、__wake_up 的调用。
+// 功能：释放 socket 锁：有 backlog 时先 __release_sock，调用协议的 release_cb，清除 owned 位并唤醒 sk_lock 等待队列，最后启用 BH。
 // 名称：release_sock
 // 地址：0xc0619280
 // 组件：Linux

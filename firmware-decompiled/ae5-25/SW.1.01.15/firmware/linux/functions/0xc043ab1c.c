@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：非阻塞尝试获取 rwsem 写锁：检查 owner 为空并尝试设置 owner 与写计数，成功返回 1，失败返回 0。
 // 名称：down_write_trylock
 // 地址：0xc043ab1c
 // 组件：Linux

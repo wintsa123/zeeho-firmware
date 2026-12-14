@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::getEventType、handleStopOTAUpdate 的调用。
+// 功能：ECSDKOTAManagerImpl::callECSDKEvent，分发 OTA 检查/开始/停止事件。
 // 名称：callECSDKEvent
 // 地址：0x64e00
 // 组件：libECSDKFramework.so

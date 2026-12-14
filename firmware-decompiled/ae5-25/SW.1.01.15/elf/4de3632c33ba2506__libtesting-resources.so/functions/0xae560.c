@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strstr、std::ostream::write 的调用。
+// 功能：向输出流写入 XML CDATA 段，并对含 "]]>" 的文本进行分段转义处理。
 // 名称：OutputXmlCDataSection
 // 地址：0xae560
 // 组件：libtesting-resources.so

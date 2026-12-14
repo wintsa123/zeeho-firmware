@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 print_sbc_header 的调用。
+// 功能：处理 RTL 共存发送方向 HCI ACL 包：解析 ACL 负载并更新对应流节点的事务状态，完成后释放临时缓冲。
 // 名称：rtl_coex_hci_process_txacl
 // 地址：0x7bedc
 // 组件：libbt-ipc.so

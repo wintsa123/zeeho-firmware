@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：返回请求的 UserAgent 字符串（未配置时返回原成员值）
 // 名称：GetUserAgent[abi:cxx11]
 // 地址：0x336ee4
 // 组件：libaws-cpp-sdk-core.so

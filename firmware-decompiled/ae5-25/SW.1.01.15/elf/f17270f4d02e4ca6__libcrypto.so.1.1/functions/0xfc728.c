@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_md_data、EVP_MD_CTX_md 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_MD_CTX_md_data、EVP_MD_CTX_md、EVP_MD_type、ioctl，操作全局量 LAB_000fc76a、DAT_0019688c，根据条件分支处理，返回处理结果。
 // 名称：FUN_000fc728
 // 地址：0xfc728
 // 组件：libcrypto.so.1.1

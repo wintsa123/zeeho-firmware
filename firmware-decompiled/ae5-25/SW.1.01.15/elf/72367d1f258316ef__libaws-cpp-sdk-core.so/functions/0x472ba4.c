@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_default_allocator、aws_mem_calloc 的调用。
+// 功能：分配并初始化 PKCS#11 互斥锁，失败时记录 CreateMutex 错误并清理内存
 // 名称：FUN_00472ba4
 // 地址：0x472ba4
 // 组件：libaws-cpp-sdk-core.so

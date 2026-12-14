@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _download_deep_free_task_desc 的调用。
+// 功能：实现 _download_deep_copy_task_desc：复制、移动或整理数据；调用 memset、FUN_0001c2bc、_download_deep_free_task_desc，使用字符串 "DOWNLOAD"，并访问全局量 LAB_0001cb5a，根据条件分支处理。
 // 名称：_download_deep_copy_task_desc
 // 地址：0x1cae0
 // 组件：libaiot.so

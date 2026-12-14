@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：注销 IPv4 协议处理函数：从 inet_protos 清除对应表项并调用 synchronize_net 等待读者退出。
 // 名称：inet_del_protocol
 // 地址：0xc0652e44
 // 组件：Linux

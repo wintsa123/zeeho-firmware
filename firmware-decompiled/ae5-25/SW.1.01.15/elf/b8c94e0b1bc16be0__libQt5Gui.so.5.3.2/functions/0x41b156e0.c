@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::append 的调用。
+// 功能：实现 families：处理相关业务逻辑；调用 QFontDatabase::families、FUN_41b13978、FUN_41ad9c3a、FUN_41b1562c、FUN_41ad6ade，操作全局量 LAB_41b157c0、LAB_41b157d6，根据条件分支处理，包含循环遍历。
 // 名称：families
 // 地址：0x41b156e0
 // 组件：libQt5Gui.so.5.3.2

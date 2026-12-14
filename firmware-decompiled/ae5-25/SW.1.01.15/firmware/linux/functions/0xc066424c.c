@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x43c 处的操作。
+// 功能：清空 TCP 重传状态：重置重传队列、丢失计数、SACK/DSACK 标志与 ca 状态。
 // 名称：tcp_clear_retrans
 // 地址：0xc066424c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_slot_new、aws_logger_get 的调用。
+// 功能：在 channel 尾部创建并挂载 HTTP 连接 handler：按 TLS ALPN 协商结果或配置选择 HTTP/1.1 或 HTTP/2（未知回退 1.1），创建对应客户端/服务端连接对象绑定到新槽，设置 prior-knowledge 与自定义 ALPN 映射，失败记录日志并清理槽。
 // 名称：aws_http_connection_new_channel_handler
 // 地址：0x421c68
 // 组件：libaws-cpp-sdk-core.so

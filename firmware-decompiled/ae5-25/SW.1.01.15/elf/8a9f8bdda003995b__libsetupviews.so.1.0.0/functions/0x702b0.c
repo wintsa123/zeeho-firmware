@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DisplayControl::getInstance、QVariant::toString 的调用。
+// 功能：SetupCvbsPage::setupSetFunc：setupCvbsSwitch 时取反后调用 DisplayControl::setCvbsOutDisable，setupCvbsOutType 时按值是否为 "PAL" 调用 DisplayControl::setDispCVBSMode。
 // 名称：setupSetFunc
 // 地址：0x702b0
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __init_waitqueue_head、usb_submit_urb 的调用。
+// 功能：usb-storage 通用 URB 提交与等待：初始化栈上等待队列、设置中断/自动挂起相关字段，usb_submit_urb 后按超时可中断等待，超时或中断时 unlink/kill URB。
 // 名称：usb_stor_msg_common
 // 地址：0xc05ccb54
 // 组件：Linux

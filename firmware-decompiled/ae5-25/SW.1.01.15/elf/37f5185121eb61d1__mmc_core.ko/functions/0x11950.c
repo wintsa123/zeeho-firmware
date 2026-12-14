@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar5 与掩码 0x800000 按位与的结果是否为零。
+// 功能：实现 mmc_select_drive_strength：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，使用常量 0x144、0x174、0x800000。
 // 名称：mmc_select_drive_strength
 // 地址：0x11950
 // 组件：mmc_core.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 piVar1 偏移 0x84 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02db240e、FUN_ram_02d1adfc、FUN_ram_02d10b6c、FUN_ram_02db2476、FUN_ram_02db22da，使用字符串 "[%s][%d], Stop in non-seamless playback state"，并访问全局量 LAB_ram_02db2bd8，根据条件分支处理。
 // 名称：FUN_ram_02db2b40
 // 地址：0x2db2b40
 // 组件：eCos

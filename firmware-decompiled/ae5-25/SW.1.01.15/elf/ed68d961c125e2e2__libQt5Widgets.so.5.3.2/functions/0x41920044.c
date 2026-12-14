@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::prepend 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_4186dff2、QListData::prepend、FUN_41898e74，根据条件分支处理。
 // 名称：FUN_41920044
 // 地址：0x41920044
 // 组件：libQt5Widgets.so.5.3.2

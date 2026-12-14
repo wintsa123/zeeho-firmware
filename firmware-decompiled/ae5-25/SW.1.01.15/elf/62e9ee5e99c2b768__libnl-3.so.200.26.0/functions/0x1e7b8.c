@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 nl_socket_disable_msg_peek：清理、释放相关资源或注销对象；读写参数对象字段，使用常量 0xfffffff7。
 // 名称：nl_socket_disable_msg_peek
 // 地址：0x1e7b8
 // 组件：libnl-3.so.200.26.0

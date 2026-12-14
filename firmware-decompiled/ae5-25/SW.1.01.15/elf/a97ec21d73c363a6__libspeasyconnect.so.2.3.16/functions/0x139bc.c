@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fputs、fputc 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、fputs、fputc、service_framework::Discoverer::self、FUN_000164b4，使用字符串 "Binder"，并访问全局量 PTR_FUN_00012ddc_1_0002c3c4，根据条件分支处理。
 // 名称：FUN_000139bc
 // 地址：0x139bc
 // 组件：libspeasyconnect.so.2.3.16

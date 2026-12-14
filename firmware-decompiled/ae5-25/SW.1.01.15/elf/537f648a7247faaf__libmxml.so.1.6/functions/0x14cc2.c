@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncmp、strchr 的调用。
+// 功能：实现 mxmlFindPath：查询、读取或获取所需数据；调用 strncmp、strchr、strlen、memcpy、mxmlFindElement，使用字符串 "*/"，并访问全局量 LAB_00014cce，根据条件分支处理。
 // 名称：mxmlFindPath
 // 地址：0x14cc2
 // 组件：libmxml.so.1.6

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __num_base::_S_format_float、locale::facet::_S_get_c_locale 的调用。
+// 功能：实现 _M_insert_float<long_double>：设置、写入或发送数据；调用 std::char_traits<wchar_t> > >::_M_insert_float<long double>、std::char_traits<wchar_t>>>:: _M_insert_float<long_double>、operator、__num_base::_S_format_float、locale::facet::_S_get_c_locale，操作全局量 LAB_00276146、LAB_0…
 // 名称：_M_insert_float<long_double>
 // 地址：0x27608c
 // 组件：libECSDK.so

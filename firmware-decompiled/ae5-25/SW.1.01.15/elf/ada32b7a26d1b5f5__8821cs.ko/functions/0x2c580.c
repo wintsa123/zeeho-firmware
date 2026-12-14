@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 correct_TSF、rtw_hal_set_hwreg 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 correct_TSF、rtw_hal_set_hwreg、rtw_hal_rcr_set_chk_bssid、printk、warn_slowpath_null，使用字符串 "%s%sRTW: state:0x%x "，并访问全局量 LAB_0002c664，根据条件分支处理。
 // 名称：FUN_0002c580
 // 地址：0x2c580
 // 组件：8821cs.ko

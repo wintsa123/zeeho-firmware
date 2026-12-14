@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、ERR_put_error 的调用。
+// 功能：实现 ASN1_i2d_bio：处理相关业务逻辑；调用 CRYPTO_malloc、ERR_put_error、BIO_write、CRYPTO_free，使用字符串 "a_i2d_fp.c"，并访问全局量 LAB_0020e106，根据条件分支处理。
 // 名称：ASN1_i2d_bio
 // 地址：0x20e0b4
 // 组件：libECSDK.so

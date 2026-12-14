@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 od_set_powersave_bias 的调用。
+// 功能：注册 powersave bias 处理：设置全局目标频率偏置回调并立即应用初始偏置值。
 // 名称：od_register_powersave_bias_handler
 // 地址：0xc05f31ac
 // 组件：Linux

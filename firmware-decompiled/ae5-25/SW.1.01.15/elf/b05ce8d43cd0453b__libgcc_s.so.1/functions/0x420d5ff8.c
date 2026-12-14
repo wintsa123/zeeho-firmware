@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0xffffffff。
+// 功能：实现 __gnu_satfractdaqq：处理相关业务逻辑；根据条件分支处理，使用常量 0xfffffffe、0xffffffff、0x7fffffff，返回处理结果。
 // 名称：__gnu_satfractdaqq
 // 地址：0x420d5ff8
 // 组件：libgcc_s.so.1

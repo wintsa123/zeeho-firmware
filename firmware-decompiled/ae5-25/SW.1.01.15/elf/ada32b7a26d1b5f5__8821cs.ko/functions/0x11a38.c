@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_zmalloc、_rtw_init_listhead 的调用。
+// 功能：实现 rtw_iqk_cmd：处理相关业务逻辑；调用 dbg_rtw_zmalloc、_rtw_init_listhead、rtw_enqueue_cmd、rtw_sctx_init、rtw_sctx_wait，使用字符串 "rtw_iqk_cmd"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_iqk_cmd
 // 地址：0x11a38
 // 组件：8821cs.ko

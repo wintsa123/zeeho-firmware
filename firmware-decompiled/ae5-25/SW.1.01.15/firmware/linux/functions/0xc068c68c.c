@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：转发路径 xfrm 策略查找：对 skb 调 xfrm_lookup 得到 dst，失败时释放并丢弃报文。
 // 名称：__xfrm_route_forward
 // 地址：0xc068c68c
 // 组件：Linux

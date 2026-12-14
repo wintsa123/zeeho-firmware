@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的新建路径（i2c_new_device），调用 kmem_cache_alloc、dev_err、i2c_check_addr_busy。
+// 功能：创建并注册 I2C 客户端设备：校验 7/10 位地址合法性与占用，分配 client、设置名称并 device_register，失败时回滚释放并打印错误。
 // 名称：i2c_new_device
 // 地址：0xc05ecaf4
 // 组件：Linux

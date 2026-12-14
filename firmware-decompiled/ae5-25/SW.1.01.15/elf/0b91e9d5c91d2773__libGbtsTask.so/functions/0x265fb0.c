@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sm_find_by_tbdaddr、CsrPmemFree 的调用。
+// 功能：实现 dm_sm_handle_io_capability_request_rsp：解析输入并执行相应处理流程；调用 sm_find_by_tbdaddr、CsrPmemFree、sm_pairing_complete、memcpy_pack128、sm_acl_from_pairing，操作全局量 LAB_0026aaf4、DAT_0047f390，根据条件分支处理，读写参数对象字段。
 // 名称：dm_sm_handle_io_capability_request_rsp
 // 地址：0x265fb0
 // 组件：libGbtsTask.so

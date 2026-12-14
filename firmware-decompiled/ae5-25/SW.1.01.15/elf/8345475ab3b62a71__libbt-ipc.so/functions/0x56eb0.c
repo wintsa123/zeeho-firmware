@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 little_endian_read_16、reverse_bd_addr 的调用。
+// 功能：发送 HCI 命令包并维护相关连接状态：为建立连接/认证/加密/SSP 等特定 opcode 预建或更新连接记录，然后经传输层类型 1 发出并维护待发命令计数。
 // 名称：hci_send_cmd_packet
 // 地址：0x56eb0
 // 组件：libbt-ipc.so

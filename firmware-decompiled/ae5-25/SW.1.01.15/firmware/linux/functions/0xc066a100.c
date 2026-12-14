@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_copy、__sk_mem_reclaim 的调用。
+// 功能：为监听套接字发送 SYN-ACK：从写队列取 SYN 段，必要时复制并重新挂队；设置 SYNACK 标志与 MSS/窗口等选项，调用 __tcp_transmit_skb 发送。
 // 名称：tcp_send_synack
 // 地址：0xc066a100
 // 组件：Linux

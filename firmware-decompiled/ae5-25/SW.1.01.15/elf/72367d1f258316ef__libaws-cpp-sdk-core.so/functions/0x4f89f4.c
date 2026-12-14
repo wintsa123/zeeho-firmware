@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_cert_chain_and_key_set_ocsp_data。
+// 功能：释放并重置字节块：先调用 FUN_004f3dc8 重置，再调用 FUN_004f8a20 释放其缓冲区；后者失败返回 -1，否则返回重置操作的结果。
 // 名称：FUN_004f89f4
 // 地址：0x4f89f4
 // 组件：libaws-cpp-sdk-core.so

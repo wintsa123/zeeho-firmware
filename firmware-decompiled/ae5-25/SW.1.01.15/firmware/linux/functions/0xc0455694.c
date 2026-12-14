@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sprint_symbol、printk 的调用。
+// 功能：调用 __sprint_symbol 生成符号描述串，再以调用者提供的格式串通过 printk 输出。
 // 名称：__print_symbol
 // 地址：0xc0455694
 // 组件：Linux

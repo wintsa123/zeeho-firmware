@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 != 0。
+// 功能：返回指定层的真实挂载：上层标记为真时返回 overlay 的 upper 挂载，否则层数非零时返回 ovl_entry+0x1c 记录的 lower 挂载。
 // 名称：ovl_entry_mnt_real
 // 地址：0xc04e9a20
 // 组件：Linux

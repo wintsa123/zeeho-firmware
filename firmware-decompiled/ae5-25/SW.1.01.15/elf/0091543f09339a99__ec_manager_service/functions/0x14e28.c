@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign 的调用。
+// 功能：复制构造 0x60 字节 IPC 记录：设置 vtable 0x2a7ac，复制源记录的 +8/+0x10/+0x50 标量、两个 IPCString 内的字符串，并调用 0x14d64 重建字段地址向量。
 // 名称：FUN_00014e28
 // 地址：0x14e28
 // 组件：ec_manager_service

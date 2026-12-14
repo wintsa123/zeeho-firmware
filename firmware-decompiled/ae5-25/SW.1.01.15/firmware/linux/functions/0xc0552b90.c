@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_clear_tty 的调用。
+// 功能：清除指定会话内所有进程的控制 tty 指针：遍历 session 的进程链表，对每个进程调用 proc_clear_tty
 // 名称：session_clear_tty
 // 地址：0xc0552b90
 // 组件：Linux

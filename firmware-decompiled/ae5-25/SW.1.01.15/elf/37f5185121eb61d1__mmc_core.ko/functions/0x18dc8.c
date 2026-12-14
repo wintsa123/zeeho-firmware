@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmc_io_rw_direct 的调用。
+// 功能：实现 sdio_set_block_size：检查条件或比较数据并返回判断结果；调用 mmc_io_rw_direct，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：sdio_set_block_size
 // 地址：0x18dc8
 // 组件：mmc_core.ko

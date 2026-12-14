@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_ref_count_init 的调用。
+// 功能：创建顺序隧道代理策略：分配 0x30 字节并初始化引用计数与策略列表，依次追加并获取每个子策略引用，失败时释放已建对象并返回空
 // 名称：aws_http_proxy_strategy_new_tunneling_sequence
 // 地址：0x44cb56
 // 组件：libaws-cpp-sdk-core.so

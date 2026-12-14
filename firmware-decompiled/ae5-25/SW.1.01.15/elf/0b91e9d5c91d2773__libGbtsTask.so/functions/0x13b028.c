@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_chinese_ch、__android_log_print 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、is_chinese_ch、ap_is_log_enable、get_log_level、__android_log_print，操作全局量 DAT_0047dd80、DAT_0047dc80，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0013b028
 // 地址：0x13b028
 // 组件：libGbtsTask.so

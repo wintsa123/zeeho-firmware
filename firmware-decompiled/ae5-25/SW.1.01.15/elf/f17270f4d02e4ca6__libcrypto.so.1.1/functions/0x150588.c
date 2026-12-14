@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *param_1 + 0x14 处的函数指针间接调用。
+// 功能：实现 OSSL_STORE_supports_search：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，返回处理结果，反编译提示：通过 *param_1 + 0x14 处的函数指针间接调用。
 // 名称：OSSL_STORE_supports_search
 // 地址：0x150588
 // 组件：libcrypto.so.1.1

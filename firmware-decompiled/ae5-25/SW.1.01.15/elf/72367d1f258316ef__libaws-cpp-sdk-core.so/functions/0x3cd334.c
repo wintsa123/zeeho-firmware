@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Rb_tree_iterator 的调用。
+// 功能：把红黑树 const_iterator<std::pair<std::string const, Aws::Config::Profile::SsoSession>> 转换为可修改的 iterator（仅做指针类型转换）。
 // 名称：_M_const_cast
 // 地址：0x3cd334
 // 组件：libaws-cpp-sdk-core.so

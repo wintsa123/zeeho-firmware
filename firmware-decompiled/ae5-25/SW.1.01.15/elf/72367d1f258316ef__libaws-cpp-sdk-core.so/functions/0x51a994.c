@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2n 客户端 early data 指示接收；入参 param_1，主要调用 FUN_00519e00、FUN_004fbab4、FUN_004a7a88，并写入 p1+0x6a0 字段，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0051a994
 // 地址：0x51a994
 // 组件：libaws-cpp-sdk-core.so

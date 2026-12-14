@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netlink_net_capable 的调用。
+// 功能：审计inet_diag字节码过滤程序：逐条校验操作码与参数长度、范围及权限，防止越界/非法访问。
 // 名称：inet_diag_bc_audit
 // 地址：0xc06873f4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error 的调用。
+// 功能：加锁交换内部 ABuffer 向量与调用方缓冲区，用于取出并清空待播队列。
 // 名称：getBuffer
 // 地址：0x41960
 // 组件：libECSDKFramework.so

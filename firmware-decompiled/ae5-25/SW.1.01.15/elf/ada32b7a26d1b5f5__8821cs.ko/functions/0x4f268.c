@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_bmp_not_empty、rtw_bmp_is_set 的调用。
+// 功能：实现 rtw_set_tim_ie：设置、写入或发送数据；调用 rtw_bmp_not_empty、rtw_bmp_is_set、_rtw_memcpy，操作全局量 LAB_0004f2a6，根据条件分支处理，包含循环遍历。
 // 名称：rtw_set_tim_ie
 // 地址：0x4f268
 // 组件：8821cs.ko

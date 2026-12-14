@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_reset、OPENSSL_cleanse 的调用。
+// 功能：实现 HMAC_CTX_free：清理、释放相关资源或注销对象；调用 EVP_MD_CTX_reset、OPENSSL_cleanse、EVP_MD_CTX_free、CRYPTO_free，根据条件分支处理，读写参数对象字段。
 // 名称：HMAC_CTX_free
 // 地址：0x112060
 // 组件：libcrypto.so.1.1

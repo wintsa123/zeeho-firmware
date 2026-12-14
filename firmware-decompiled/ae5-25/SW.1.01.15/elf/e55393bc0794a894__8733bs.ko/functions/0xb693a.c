@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_halmac_get_physical_efuse_size、_rtw_zmalloc 的调用。
+// 功能：实现 rtw_halmac_read_physical_efuse：查询、读取或获取所需数据；调用 rtw_halmac_get_physical_efuse_size、_rtw_zmalloc、rtw_halmac_read_physical_efuse_map、_rtw_memcpy、_rtw_mfree，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：rtw_halmac_read_physical_efuse
 // 地址：0xb693a
 // 组件：8733bs.ko

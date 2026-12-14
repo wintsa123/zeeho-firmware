@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把新数据计入 skb 的第 param_2 个接收分片，并同步增加 skb 的 len、data_len 与 truesize，用于把页分片合并进已有 RX 分片。
 // 名称：skb_coalesce_rx_frag
 // 地址：0xc061ae94
 // 组件：Linux

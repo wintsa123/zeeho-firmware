@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：SipHash-2-4 通用实现(8字节对齐数据)：用16字节 key 与 SipHash 初始常量异或初始化 v0..v3，按8字节字逐块做两轮 SipRound 压缩并累加，尾部按 (len & 7) 构造 last word 并混入长度字节，最后做4轮 finalization，返回64位 MAC。
 // 名称：__siphash_aligned
 // 地址：0xc06c91ac
 // 组件：Linux

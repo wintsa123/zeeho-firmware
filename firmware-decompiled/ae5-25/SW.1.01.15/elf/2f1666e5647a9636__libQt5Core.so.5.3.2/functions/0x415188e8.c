@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：实现 query：初始化全局对象并登记析构回调；调用 QSystemLocale::query、DataMemoryBarrier、__cxa_guard_acquire、FUN_41519130、__cxa_guard_release，使用字符串 "Metric"，并访问全局量 DAT_4178d568，按多分支选择处理路径。
 // 名称：query
 // 地址：0x415188e8
 // 组件：libQt5Core.so.5.3.2

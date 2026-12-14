@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_get_media_type_string、av_log 的调用。
+// 功能：实现 avfilter_graph_config：中止执行流程或报告断言失败；调用 av_get_media_type_string、av_log、avfilter_get_by_name、snprintf、avfilter_graph_create_filter，使用字符串 "Input pad "%s" with type %s of the filter ins…"，并访问全局量 LAB_0003aa1e，根据条件分支处理。
 // 名称：avfilter_graph_config
 // 地址：0x3a9bc
 // 组件：libavfilter.so.5.2.103

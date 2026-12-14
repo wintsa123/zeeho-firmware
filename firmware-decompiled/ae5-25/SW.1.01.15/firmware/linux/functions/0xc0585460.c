@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：把设备加入延迟探测待处理链表：在全局延迟探测锁保护下检查并插入设备节点的 deferred 链。
 // 名称：driver_deferred_probe_add
 // 地址：0xc0585460
 // 组件：Linux

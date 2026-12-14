@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、std::__throw_invalid_argument 的调用。
+// 功能：std::stoi 底层转换模板：保存/清零 errno，调用 strtol 并按 endptr 未消费（invalid_argument）与 ERANGE（out_of_range）抛异常，可选输出已消费字符数。
 // 名称：__stoa<long,int,char,int>
 // 地址：0x4a8dc
 // 组件：libapis.so.1.0.0

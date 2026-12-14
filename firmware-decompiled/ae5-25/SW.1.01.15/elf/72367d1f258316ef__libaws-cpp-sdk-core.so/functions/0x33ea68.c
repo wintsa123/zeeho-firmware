@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0033e7ac。
+// 功能：find_if 主循环：解引用当前 std::string 迭代器得到标签，对其调用 IsValidDnsLabel 并据此推进查找。
 // 名称：FUN_0033ea68
 // 地址：0x33ea68
 // 组件：libaws-cpp-sdk-core.so

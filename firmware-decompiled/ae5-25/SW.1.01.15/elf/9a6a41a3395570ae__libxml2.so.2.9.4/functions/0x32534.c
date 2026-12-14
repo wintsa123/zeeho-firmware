@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBufAvail、xmlBufUse 的调用。
+// 功能：实现 xmlCharEncOutput：处理相关业务逻辑；调用 xmlBufAvail、xmlBufUse、xmlBufGrow、FUN_00030df0、xmlBufEnd，使用字符串 "xmlCharEncOutFunc: no output function ! "，并访问全局量 LAB_000325ee，根据条件分支处理。
 // 名称：xmlCharEncOutput
 // 地址：0x32534
 // 组件：libxml2.so.2.9.4

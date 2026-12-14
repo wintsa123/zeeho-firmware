@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：查询 radix 树指定索引是否带有给定 tag
 // 名称：radix_tree_tag_get
 // 地址：0xc05319b8
 // 组件：Linux

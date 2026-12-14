@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_get_bb_reg 的调用。
+// 功能：实现 _phy_query_rf_path_switch_8733b：查询、读取或获取所需数据；调用 odm_get_bb_reg。
 // 名称：_phy_query_rf_path_switch_8733b
 // 地址：0x1018ca
 // 组件：8733bs.ko

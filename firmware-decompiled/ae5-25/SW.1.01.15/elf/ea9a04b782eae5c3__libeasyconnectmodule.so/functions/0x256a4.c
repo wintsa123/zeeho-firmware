@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、EasyConnectModuleImpl::EasyConnectModuleImpl 的调用。
+// 功能：EasyConnectModule::initial：首次调用时创建 EasyConnectModuleImpl（0x118 字节）并用 QSharedPointer 托管，保存到 this+8/+0xc，连接信号槽后调用其 startup；已创建时返回 0。
 // 名称：initial
 // 地址：0x256a4
 // 组件：libeasyconnectmodule.so

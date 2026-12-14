@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的释放路径（yaffs_verify_free_chunks），调用 yaffs_count_free_chunks。
+// 功能：调试检查空闲块计数：调用 yaffs_count_free_chunks 统计实际空闲块数，与 dev->n_free_chunks（+0xd70）对比，不一致时 printk 并累加全局错误计数。
 // 名称：yaffs_verify_free_chunks
 // 地址：0xc04faacc
 // 组件：Linux

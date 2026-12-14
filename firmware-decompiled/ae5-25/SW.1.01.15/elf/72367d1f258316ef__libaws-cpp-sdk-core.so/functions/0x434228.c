@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_unlock、aws_fatal_assert 的调用。
+// 功能：按相反顺序释放 H2 流锁和连接锁：先解除 stream+0x238，再解除 connection+0x138，失败断言
 // 名称：FUN_00434228
 // 地址：0x434228
 // 组件：libaws-cpp-sdk-core.so

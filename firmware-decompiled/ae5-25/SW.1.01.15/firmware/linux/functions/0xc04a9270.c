@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：由带前缀的 xattr 全名反推 handler 前缀起始地址：若 handler->prefix 非空则减去 prefix 长度，否则减去 handler->name 长度
 // 名称：xattr_full_name
 // 地址：0xc04a9270
 // 组件：Linux

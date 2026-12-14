@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max、min 的调用。
+// 功能：char_traits<char>::_s_compare：比较两个整数值（字符差）并钳制到 -1、0、1 返回。
 // 名称：_s_compare
 // 地址：0x3f5dfc
 // 组件：libaws-cpp-sdk-core.so

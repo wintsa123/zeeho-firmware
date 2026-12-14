@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、strerror 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_000133a8、__errno_location、fprintf、strerror、d，使用字符串 "%s: error!: "%s" does not correspond to any e…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_000110d4
 // 地址：0x110d4
 // 组件：mtdinfo

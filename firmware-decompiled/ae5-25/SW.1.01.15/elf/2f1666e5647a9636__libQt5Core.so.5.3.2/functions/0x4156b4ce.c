@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar2 + 0x10 处的函数指针间接调用。
+// 功能：实现 contains：处理相关业务逻辑；调用 QSettings::contains、FUN_4156b3fa、FUN_414d7bdc，读写参数对象字段，返回处理结果，反编译提示：通过 *piVar2 + 0x10 处的函数指针间接调用。
 // 名称：contains
 // 地址：0x4156b4ce
 // 组件：libQt5Core.so.5.3.2

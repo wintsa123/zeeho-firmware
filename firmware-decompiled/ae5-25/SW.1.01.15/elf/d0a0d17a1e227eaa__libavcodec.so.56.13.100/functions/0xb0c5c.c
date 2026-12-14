@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、pow 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 VectorSignedToFloat、pow、memset、memcpy、FUN_000b0bf0，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_000b0c5c
 // 地址：0xb0c5c
 // 组件：libavcodec.so.56.13.100

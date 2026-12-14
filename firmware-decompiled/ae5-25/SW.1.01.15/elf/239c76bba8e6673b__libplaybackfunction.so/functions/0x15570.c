@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IPC_Init 的调用。
+// 功能：实现 run_rpc_server：解析输入并执行相应处理流程；调用 IPC_Init，返回处理结果。
 // 名称：run_rpc_server
 // 地址：0x15570
 // 组件：libplaybackfunction.so

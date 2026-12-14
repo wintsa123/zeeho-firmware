@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isValid、aws_tls_connection_options_set_alpn_list 的调用。
+// 功能：设置 TLS 连接 ALPN 列表：校验连接选项有效后调用 aws_tls_connection_options_set_alpn_list。
 // 名称：SetAlpnList
 // 地址：0x400776
 // 组件：libaws-cpp-sdk-core.so

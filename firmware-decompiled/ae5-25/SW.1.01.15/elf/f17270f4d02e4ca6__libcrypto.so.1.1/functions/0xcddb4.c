@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_new、BN_CTX_start 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 BN_CTX_new、BN_CTX_start、BN_get0_nist_prime_192、BN_ucmp、BN_get0_nist_prime_224，使用字符串 "crypto/ec/ecp_nist.c"，并访问全局量 LAB_000cddf6，根据条件分支处理。
 // 名称：FUN_000cddb4
 // 地址：0xcddb4
 // 组件：libcrypto.so.1.1

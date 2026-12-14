@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_buf、aws_byte_cursor_advance 的调用。
+// 功能：读取 headers 长度：从消息缓冲偏移 8 字节处用 read_be32 取 prelude.headers_len。
 // 名称：aws_event_stream_message_headers_len
 // 地址：0x403886
 // 组件：libaws-cpp-sdk-core.so

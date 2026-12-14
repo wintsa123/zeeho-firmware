@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、FUN_00059372、FUN_000595b4、FUN_00053cd6、FUN_000591b2，使用字符串 "Group common freqs before iterating members"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000619f8
 // 地址：0x619f8
 // 组件：wpa_supplicant

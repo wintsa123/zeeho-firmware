@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 __cxa_free_dependent_exception、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、__cxa_free_exception，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_41c9c4a4
 // 地址：0x41c9c4a4
 // 组件：libstdc++.so.6.0.28

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::normalizedType、QMetaType::registerNormalizedType 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_0001310c、QMetaObject::normalizedType、QMetaType::registerNormalizedType、FUN_00015fb0、QDBusArgument::beginMap，操作全局量 DAT_0002a2ec、LAB_00015dba_1，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00016214
 // 地址：0x16214
 // 组件：libqnmbearer.so

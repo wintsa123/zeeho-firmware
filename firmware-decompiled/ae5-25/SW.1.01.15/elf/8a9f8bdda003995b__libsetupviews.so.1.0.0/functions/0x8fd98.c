@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 0。
+// 功能：QList<int>::indexOf：从指定位置（负数按尾部折算）开始线性查找首个等于目标值的 int，返回索引或 -1。
 // 名称：indexOf
 // 地址：0x8fd98
 // 组件：libsetupviews.so.1.0.0

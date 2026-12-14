@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x30 处的操作。
+// 功能：实现 nl_socket_set_msg_buf_size：检查条件或比较数据并返回判断结果；读写参数对象字段，返回处理结果。
 // 名称：nl_socket_set_msg_buf_size
 // 地址：0x1e96c
 // 组件：libnl-3.so.200.26.0

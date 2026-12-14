@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 allocate_shared<Aws::S3::Endpoint::S3EndpointProvider,std::allocator<Aws::S3::Endpoint::S3Endpoin…：初始化、分配或创建对象并建立所需关联；调用 std::allocator<Aws::S3::Endpoint::S3EndpointProvider>>、shared_ptr<std::allocator<Aws::S3::Endpoint::S3EndpointProvider>>。
 // 名称：allocate_shared<Aws::S3::Endpoint::S3EndpointProvider,std::allocator<Aws::S3::Endpoint::S3EndpointProvider>>
 // 地址：0x2dc4a2
 // 组件：libaws-cpp-sdk-s3.so

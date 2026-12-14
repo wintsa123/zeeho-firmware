@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的释放路径（blk_free_tags），调用 _find_first_bit_le、software_udf。
+// 功能：释放标签表引用：递减 tag_map 引用计数，若归零则检查没有活动标签后释放位图、请求数组和 tag_map 本体。
 // 名称：blk_free_tags
 // 地址：0xc051cb04
 // 组件：Linux

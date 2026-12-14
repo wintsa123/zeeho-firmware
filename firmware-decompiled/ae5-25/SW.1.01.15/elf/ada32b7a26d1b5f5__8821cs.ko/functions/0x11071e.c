@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1 + 0x38c 处的函数指针间接调用。
+// 功能：实现 ex_halbtc8821c2ant_pre_load_firmware：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，使用常量 0x300、0x38c、0xfe08，反编译提示：通过 param_1 + 0x38c 处的函数指针间接调用。
 // 名称：ex_halbtc8821c2ant_pre_load_firmware
 // 地址：0x11071e
 // 组件：8821cs.ko

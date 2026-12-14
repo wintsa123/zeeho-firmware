@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、seq_printf 的调用。
+// 功能：/proc/net/igmp_mcf行输出：以seq_printf打印组播组索引、设备名、组地址、源地址及INCLUDE/EXCLUDE计数。
 // 名称：igmp_mcf_seq_show
 // 地址：0xc067bbfc
 // 组件：Linux

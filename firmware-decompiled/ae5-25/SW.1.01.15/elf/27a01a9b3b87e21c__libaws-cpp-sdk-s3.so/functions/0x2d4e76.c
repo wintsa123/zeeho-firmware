@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _Destroy<Aws::S3::Model::OwnershipControlsRule*,Aws::S3::Model::OwnershipControlsRule>：清理、释放相关资源或注销对象；调用 _Destroy<Aws::S3::Model::OwnershipControlsRule*>。
 // 名称：_Destroy<Aws::S3::Model::OwnershipControlsRule*,Aws::S3::Model::OwnershipControlsRule>
 // 地址：0x2d4e76
 // 组件：libaws-cpp-sdk-s3.so

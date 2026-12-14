@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_destroy、gcoOS_Free 的调用。
+// 功能：实现 gcoOS_DeleteMutex：清理、释放相关资源或注销对象；调用 pthread_mutex_destroy、gcoOS_Free，返回处理结果。
 // 名称：gcoOS_DeleteMutex
 // 地址：0x36108
 // 组件：libGAL.so

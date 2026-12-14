@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __isoc99_sscanf、strtol 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 __isoc99_sscanf、strtol，使用字符串 "%u:%u:%u.%u"，根据条件分支处理，返回处理结果。
 // 名称：FUN_0007becc
 // 地址：0x7becc
 // 组件：libavformat.so.56.15.102

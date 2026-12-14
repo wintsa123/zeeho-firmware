@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_endpoints_argv_expect、aws_uri_init_parse 的调用。
+// 功能：端点标准库函数 parseURL：解析 URL 为包含 scheme/authority/path/query 等字段的 JSON 对象；入参 param_1、param_2、param_3、param_4，返回处理结果。
 // 名称：FUN_00552ad6
 // 地址：0x552ad6
 // 组件：libaws-cpp-sdk-core.so

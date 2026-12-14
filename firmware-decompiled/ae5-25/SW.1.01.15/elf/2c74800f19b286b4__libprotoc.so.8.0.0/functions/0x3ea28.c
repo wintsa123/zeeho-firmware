@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：实现 SharedDtor：处理相关业务逻辑；调用 google::protobuf::compiler::CodeGeneratorResponse_File::SharedDtor、operator_delete，操作全局量 LAB_0003ea74、LAB_0003ea94，根据条件分支处理，返回处理结果。
 // 名称：SharedDtor
 // 地址：0x3ea28
 // 组件：libprotoc.so.8.0.0

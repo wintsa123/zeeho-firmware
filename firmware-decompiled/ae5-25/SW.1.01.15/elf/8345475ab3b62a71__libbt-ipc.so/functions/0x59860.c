@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_is_le_connection、blueware_create_event 的调用。
+// 功能：取消正在进行的 LE 连接：扫描连接链表定位 LE 且状态小于 2 的记录，建立中则改为状态 2 由状态机取消，否则上报 LE 连接完成失败事件并删除该记录。
 // 名称：lib_gap_le_connect_cancel
 // 地址：0x59860
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable、arm_copy_from_user 的调用。
+// 功能：ioctl 删除 IPv6 接口地址：校验命名空间权限、复制 in6_ifreq，持 RTNL 锁调用 inet6_addr_del。
 // 名称：addrconf_del_ifaddr
 // 地址：0xc06a23bc
 // 组件：Linux

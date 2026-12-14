@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nlmsg_put、nla_put 的调用。
+// 功能：填充 NETCONF 设备配置通知：按请求的属性序号输出 DEVINDEX 及转发、组播转发、反向路径过滤、代理 ARP、忽略链路断开路由等属性，属性序号为 -1 时输出全部，空间不足回滚并返回 -EMSGSIZE。
 // 名称：inet_netconf_fill_devconf.constprop.0
 // 地址：0xc0678750
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_004acf80。
+// 功能：s2n 是否 early dataio；入参 param_1，主要调用 FUN_004acf80，并写入 p1+0x68、p1+0xc7c 字段，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00536e86
 // 地址：0x536e86
 // 组件：libaws-cpp-sdk-core.so

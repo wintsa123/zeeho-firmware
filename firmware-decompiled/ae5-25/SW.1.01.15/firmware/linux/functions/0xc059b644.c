@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的映射路径（scsi_dma_map），调用 sg_next、software_udf。
+// 功能：把命令的 sg 表按 DMA 方向映射为设备 DMA 地址，返回映射段数并记录到 cmd。
 // 名称：scsi_dma_map
 // 地址：0xc059b644
 // 组件：Linux

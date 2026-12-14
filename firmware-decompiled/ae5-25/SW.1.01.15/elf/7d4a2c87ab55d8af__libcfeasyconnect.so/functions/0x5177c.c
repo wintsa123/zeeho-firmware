@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectWidget::jumpToAbout：记录日志后调用 refreshEasyConnectView(this,2) 切换到关于页面。
 // 名称：jumpToAbout
 // 地址：0x5177c
 // 组件：libcfeasyconnect.so

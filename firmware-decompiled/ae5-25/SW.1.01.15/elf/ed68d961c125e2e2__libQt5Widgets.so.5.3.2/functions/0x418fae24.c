@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 currentWidget：处理相关业务逻辑；调用 QTabWidget::currentWidget，操作全局量 LAB_4185edb0，返回处理结果。
 // 名称：currentWidget
 // 地址：0x418fae24
 // 组件：libQt5Widgets.so.5.3.2

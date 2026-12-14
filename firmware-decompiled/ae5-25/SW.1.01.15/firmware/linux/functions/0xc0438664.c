@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[9] == 0。
+// 功能：把 RT 调度实体从 rt_rq 的优先级数组链表中摘除：维护链表前后指针、清除 rt_prio_array 位图对应位，并递减 rt_nr_running 计数。
 // 名称：__delist_rt_entity
 // 地址：0xc0438664
 // 组件：Linux

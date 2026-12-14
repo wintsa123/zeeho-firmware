@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_disconnect、btMalloc 的调用。
+// 功能：关闭当前 A2DP/AVDTP 流与信道：断开活动 L2CAP 信道、清状态并上报 A2DP_CLOSED 指示。
 // 名称：FUN_000661fc
 // 地址：0x661fc
 // 组件：libbt-ipc.so

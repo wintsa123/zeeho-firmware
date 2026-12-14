@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtm_to_fib6_config、ip6_route_add 的调用。
+// 功能：处理 RTM_NEWROUTE 请求：解析配置后，单路径调用 ip6_route_add，多路径调用 ip6_route_multipath_add。
 // 名称：inet6_rtm_newroute
 // 地址：0xc06a6858
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_malloc、pthread_mutex_init 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_malloc、pthread_mutex_init、av_free、DataMemoryBarrier、ExclusiveAccess，操作全局量 LAB_0033f900、LAB_0033f8c0，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_0033f87c
 // 地址：0x33f87c
 // 组件：libavcodec.so.56.13.100

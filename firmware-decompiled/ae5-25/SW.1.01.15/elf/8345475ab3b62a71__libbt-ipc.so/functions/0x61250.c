@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：注销指定 PSM 的 L2CAP 服务并释放其服务记录。
 // 名称：l2cap_unregister_service
 // 地址：0x61250
 // 组件：libbt-ipc.so

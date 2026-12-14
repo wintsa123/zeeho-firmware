@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__usb_unanchor_urb 的调用。
+// 功能：关中断遍历 anchor 链表，逐个把 URB 摘除并释放引用（仅清理链表，不取消传输）。
 // 名称：usb_scuttle_anchored_urbs
 // 地址：0xc05c1a08
 // 组件：Linux

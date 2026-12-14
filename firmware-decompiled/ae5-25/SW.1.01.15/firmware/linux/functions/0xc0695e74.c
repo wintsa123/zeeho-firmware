@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_queue_purge、warn_slowpath_null 的调用。
+// 功能：unix 套接字析构：清空接收/发送队列、检查无 inflight 并告警残留、释放对象。
 // 名称：unix_sock_destructor
 // 地址：0xc0695e74
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
+// 功能：实现 CsrBtHoghPrimHandler：处理相关业务逻辑；调用 block、CsrPmemAlloc、__stack_chk_fail、CsrSchedMessagePut、CsrBtHoghAddConnInst，操作全局量 LAB_000df330、LAB_002e8ab6，按多分支选择处理路径，读写参数对象字段。
 // 名称：CsrBtHoghPrimHandler
 // 地址：0x2e89f8
 // 组件：libGbtsTask.so

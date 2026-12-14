@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：空闲 worker 超时回收：关中断检查 worker 的空闲状态与池计数，超时后调用 destroy_worker 销毁该线程，并重启定时器。
 // 名称：idle_worker_timeout
 // 地址：0xc042b230
 // 组件：Linux

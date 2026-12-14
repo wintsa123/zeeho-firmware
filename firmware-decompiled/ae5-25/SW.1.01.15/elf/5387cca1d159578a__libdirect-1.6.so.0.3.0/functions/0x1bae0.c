@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_snprintf、getaddrinfo 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_0001b99c、direct_snprintf、getaddrinfo、FUN_0001b1b0、direct_messages_error，使用字符串 "%d"，并访问全局量 LAB_0001beb8_1，根据条件分支处理。
 // 名称：FUN_0001bae0
 // 地址：0x1bae0
 // 组件：libdirect-1.6.so.0.3.0

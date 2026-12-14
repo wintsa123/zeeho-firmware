@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPlatformBackingStore::QPlatformBackingStore、QImage::QImage 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QPlatformBackingStore::QPlatformBackingStore、QImage::QImage、QWindow::handle、QWindow::screen、QScreen::handle，操作全局量 PTR_FUN_0001be7c_1_00033938，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001be18
 // 地址：0x1be18
 // 组件：libqlinuxfb.so

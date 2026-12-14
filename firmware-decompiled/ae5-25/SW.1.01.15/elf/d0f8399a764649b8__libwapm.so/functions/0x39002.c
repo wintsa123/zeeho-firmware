@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AudioProcessingImpl::crit、CriticalSectionScoped::CriticalSectionScoped 的调用。
+// 功能：实现 GetDelayMetrics：执行同步、等待或加解锁操作；调用 webrtc::EchoCancellationImpl::GetDelayMetrics、AudioProcessingImpl::crit、CriticalSectionScoped::CriticalSectionScoped、ProcessingComponent::is_component_enabled、ProcessingComponent::handle，根据条件分支处理，返回处理结果。
 // 名称：GetDelayMetrics
 // 地址：0x39002
 // 组件：libwapm.so

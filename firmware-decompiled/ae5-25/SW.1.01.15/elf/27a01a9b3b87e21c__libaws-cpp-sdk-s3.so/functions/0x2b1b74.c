@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、allocator 的调用。
+// 功能：实现 GetHeaders[abi:cxx11]：查询、读取或获取所需数据；调用 Aws::S3::S3Request::GetHeaders_abi_cxx11_、size、allocator、std::__cxx11::string::string、count，使用字符串 "application/xml"，并访问全局量 LAB_002b1be8，根据条件分支处理。
 // 名称：GetHeaders[abi:cxx11]
 // 地址：0x2b1b74
 // 组件：libaws-cpp-sdk-s3.so

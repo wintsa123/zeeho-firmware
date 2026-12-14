@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_copy_bits、software_udf 的调用。
+// 功能：xt u32 match：按配置的 u32 匹配节点链表（offset、mask、value、操作码），用 skb_copy_bits 从指定偏移读取数据（支持 AT/NOW/AND/OR 等操作链），全部条件满足按 invert 返回匹配结果。
 // 名称：u32_mt
 // 地址：0xc064fad8
 // 组件：Linux

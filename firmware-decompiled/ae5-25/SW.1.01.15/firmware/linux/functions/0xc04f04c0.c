@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的查找路径（yaffs_lookup），调用 yaffs_gross_lock、yaffs_find_by_name、yaffs_get_equivalent_obj。
+// 功能：目录查找：必要时持全局锁，用 yaffs_find_by_name 按名称查找子对象并 yaffs_get_equivalent_obj，通过 yaffs_get_inode 取得 inode，d_add 绑定 dentry 后解锁返回。
 // 名称：yaffs_lookup
 // 地址：0xc04f04c0
 // 组件：Linux

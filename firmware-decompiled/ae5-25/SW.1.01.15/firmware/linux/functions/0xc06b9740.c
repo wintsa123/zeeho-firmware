@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar5 偏移 4 处的操作。
+// 功能：/proc/net/ip6_flowlabel序列迭代器next：沿哈希桶取下一flowlabel节点，到末尾递增序号。
 // 名称：ip6fl_seq_next
 // 地址：0xc06b9740
 // 组件：Linux

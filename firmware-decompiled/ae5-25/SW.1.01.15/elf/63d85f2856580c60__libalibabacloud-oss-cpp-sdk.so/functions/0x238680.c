@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、max_size 的调用。
+// 功能：实现 _M_push_back_aux<std::__detail::_StateSeq<std::__cxx11::regex_traits<char>>>：设置、写入或发送数据；调用 std::__detail::_StateSeq<std::__cxx11::regex_traits<char> > >、size、max_size、std::__throw_length_error、_M_reserve_map_at_back，使用字符串 "cannot create std::deque larger…
 // 名称：_M_push_back_aux<std::__detail::_StateSeq<std::__cxx11::regex_traits<char>>>
 // 地址：0x238680
 // 组件：libalibabacloud-oss-cpp-sdk.so

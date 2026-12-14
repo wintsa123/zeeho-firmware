@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 87 · 未确认 39 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 87 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libuuid.so.1.3.0`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库。以下功能依据静态注释推断。
+共享库 · uuid\_clear、uuid\_compare、uuid\_copy。以下功能依据静态注释推断。
 
-- [0x1120c](functions/0x1120c.c) 直接返回，伪代码中未见其他操作。
-- [0x11238](functions/0x11238.c) 直接返回，伪代码中未见其他操作。
-- [0x112ac](functions/0x112ac.c) 直接返回，伪代码中未见其他操作。
+- [0x112b0](functions/0x112b0.c) 实现 uuid\_clear：清理、释放相关资源或注销对象；读写参数对象字段。
+- [0x112bc](functions/0x112bc.c) 实现 uuid\_compare：检查条件或比较数据并返回判断结果；调用 FUN\_00011c18、memcmp，根据条件分支处理，返回处理结果。
+- [0x1131c](functions/0x1131c.c) 实现 uuid\_copy：复制、移动或整理数据；包含循环遍历，读写参数对象字段。
 
 ## 调用线索
 
-[0x10f74](functions/0x10f74.c) → [0x111e8](functions/0x111e8.c) · [0x1126c](functions/0x1126c.c) → [0x1120c](functions/0x1120c.c) · [0x112bc](functions/0x112bc.c) → [0x11c18](functions/0x11c18.c) · [0x113fc](functions/0x113fc.c) → [0x11330](functions/0x11330.c) · [0x113fc](functions/0x113fc.c) → [0x11f0c](functions/0x11f0c.c)
+[0x112bc](functions/0x112bc.c) → [0x11c18](functions/0x11c18.c) · [0x10f74](functions/0x10f74.c) → [0x111e8](functions/0x111e8.c) · [0x1126c](functions/0x1126c.c) → [0x1120c](functions/0x1120c.c) · [0x113fc](functions/0x113fc.c) → [0x11330](functions/0x11330.c) · [0x113fc](functions/0x113fc.c) → [0x11f0c](functions/0x11f0c.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

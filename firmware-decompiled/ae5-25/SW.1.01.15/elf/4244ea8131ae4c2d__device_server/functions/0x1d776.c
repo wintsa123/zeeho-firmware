@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement、std::_Rb_tree_insert_and_rebalance 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 operator_new、std::_Rb_tree_decrement、FUN_0001d73e、operator_delete、std::_Rb_tree_insert_and_rebalance，操作全局量 LAB_0001d7fc、LAB_0001d818，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001d776
 // 地址：0x1d776
 // 组件：device_server

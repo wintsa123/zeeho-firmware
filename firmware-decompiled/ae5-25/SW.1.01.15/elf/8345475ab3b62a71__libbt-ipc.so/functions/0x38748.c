@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_is_profile_enabled、app_start_watchdog 的调用。
+// 功能：按位掩码启用 APP 状态：置位时执行上电/可发现/可连接/查询/LE 广播/LE 扫描等控制、启动看门狗并发送延迟消息及状态指示。
 // 名称：app_set_state
 // 地址：0x38748
 // 组件：libbt-ipc.so

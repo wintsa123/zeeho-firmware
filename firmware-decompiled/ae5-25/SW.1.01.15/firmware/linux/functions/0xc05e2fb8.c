@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、disableIRQinterrupts 的调用。
+// 功能：解绑 EAP/EAN 接口：统计并清理事件链表，usb_ep_dequeue 取消挂起请求，释放缓冲与 usb_request，最后注销字符设备并调用 ean_unbind_config。
 // 名称：eap_function_unbind_config
 // 地址：0xc05e2fb8
 // 组件：Linux

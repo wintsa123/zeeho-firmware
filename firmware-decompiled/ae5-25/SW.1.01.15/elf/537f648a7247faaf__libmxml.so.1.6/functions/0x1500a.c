@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_once、pthread_getspecific 的调用。
+// 功能：实现 _mxml_global：处理相关业务逻辑；调用 pthread_once、pthread_getspecific、calloc、pthread_setspecific，操作全局量 DAT_00027110、LAB_00014fe4_1，根据条件分支处理，返回处理结果。
 // 名称：_mxml_global
 // 地址：0x1500a
 // 组件：libmxml.so.1.6

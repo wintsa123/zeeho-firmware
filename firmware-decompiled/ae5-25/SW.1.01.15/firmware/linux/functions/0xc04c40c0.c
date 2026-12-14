@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、HintPreloadData 的调用。
+// 功能：proc_single_show：single_open 型 proc 文件的 show 包装；从 seq_file 私有区取 pid 与 pidns，get_pid_task 获取目标任务，调用 proc inode 保存的 show 回调（proc_inode-0x20），返回 -ESRCH 或回调结果，并释放 task 引用。
 // 名称：proc_single_show
 // 地址：0xc04c40c0
 // 组件：Linux

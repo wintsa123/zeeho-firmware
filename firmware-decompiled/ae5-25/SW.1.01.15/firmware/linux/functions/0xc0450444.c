@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：根据用户态 futex 中的 tid 找到目标任务，获取 task 引用和 nr 计数，校验该任务可持有 PI 锁后创建或初始化 pi_state 并挂到任务的 pi_state 链表。
 // 名称：attach_to_pi_owner
 // 地址：0xc0450444
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：服务端密钥交换消息：解析 KEM 服务端密钥交换参数；先检查 param_1 是否为空；主要调用 FUN_0049fb44、FUN_004b31be；返回计算结果或状态码。
 // 名称：FUN_004ddd10
 // 地址：0x4ddd10
 // 组件：libaws-cpp-sdk-core.so

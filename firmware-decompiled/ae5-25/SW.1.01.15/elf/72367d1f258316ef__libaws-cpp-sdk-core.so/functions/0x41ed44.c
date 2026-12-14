@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0041eb90。
+// 功能：规范化请求 signable 的 get_property_list 桩实现：输出置 0 并上报错误码 6 表示不支持属性列表。
 // 名称：FUN_0041ed44
 // 地址：0x41ed44
 // 组件：libaws-cpp-sdk-core.so

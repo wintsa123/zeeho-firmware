@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0。
+// 功能：从 zsmalloc 链表摘取一个 zspage（隔离）：按传入的 fullness 组与页类型遍历桶，排除迁移中页并摘链，返回 zspage 指针或 NULL
 // 名称：isolate_zspage
 // 地址：0xc048d7f4
 // 组件：Linux

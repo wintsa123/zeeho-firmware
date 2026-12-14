@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_THREAD_get_current_id、ERR_get_error_line_data 的调用。
+// 功能：实现 ERR_print_errors_cb：输出日志或调试信息；调用 CRYPTO_THREAD_get_current_id、ERR_get_error_line_data、ERR_error_string_n、BIO_snprintf、strlen，使用字符串 "%lu:%s:%s:%d:%s "，根据条件分支处理，包含循环遍历。
 // 名称：ERR_print_errors_cb
 // 地址：0x100fa0
 // 组件：libcrypto.so.1.1

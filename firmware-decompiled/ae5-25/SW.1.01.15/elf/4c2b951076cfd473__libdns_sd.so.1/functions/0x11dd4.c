@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 syslog、getenv 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 syslog、malloc、getenv、strlen、socket，使用字符串 "dnssd_clientstub DNSService operation with NU…"，并访问全局量 LAB_00011de6，根据条件分支处理。
 // 名称：FUN_00011dd4
 // 地址：0x11dd4
 // 组件：libdns_sd.so.1

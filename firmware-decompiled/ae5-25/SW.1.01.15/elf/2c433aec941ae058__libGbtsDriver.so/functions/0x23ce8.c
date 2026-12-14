@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、pipe 的调用。
+// 功能：实现 popen_ext：处理相关业务逻辑；调用 block、__errno_location、pipe、pthread_once、close，使用字符串 "execvp():%s "，并访问全局量 DAT_00133134，根据条件分支处理。
 // 名称：popen_ext
 // 地址：0x23ce8
 // 组件：libGbtsDriver.so

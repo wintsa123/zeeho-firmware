@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、read_device_info_by_addr 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 FUN_0001e62c、get_log_level、__android_log_print、stats、memset，使用字符串 "stop"，并访问全局量 DAT_000c0594，按多分支选择处理路径。
 // 名称：FUN_00024e48
 // 地址：0x24e48
 // 组件：gocsdk

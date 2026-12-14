@@ -9,7 +9,7 @@
     "external": 29,
     "entries": 73,
     "functions": 44,
-    "unconfirmed": 6,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -290,9 +290,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10e34.c",
-      "sha256": "23ff2f95ccdc03b739f20865c2c9f5d2a4578a3d27f23177556209df7697b909",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "27ae8c54731a2507da761db73ab3e91cb8e5c809063e0613f60ed21f9c4b28f9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、sigaction、__errno_location、strerror、fprintf；使用字符串 \"Unable to configure SIGHUP handler: %s \"；并访问全局量 DAT_00022128"
     },
     {
       "address": "0x11114",
@@ -356,9 +357,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x111fc.c",
-      "sha256": "74f1d59a500a98d2ef8588dbf073a57ab3087dd9c26e8d4da72a1c903ca1d924",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3ac3767748df32ca3195d8b87c74ac8b8d372c354d22a60f15be9d291fb821c4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 fprintf；使用字符串 \"mbr path     [%s] \"；读写参数对象字段"
     },
     {
       "address": "0x11370",
@@ -375,9 +377,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1149c.c",
-      "sha256": "1c3257999cdbc5b0f34bf4520afc2c366dc4a3c6fc4994740f8a4b6953793802",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4d0a56cf41b04d358a27b581bf9b21594d22efdea41b3f73953dcbc581890802",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::RefBase；操作全局量 PTR_LAB_000113bc_1_00021e70、PTR_LAB_00011594_1_00021ea0；读写参数对象字段"
     },
     {
       "address": "0x114c4",
@@ -385,9 +388,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x114c4.c",
-      "sha256": "49a82d70c565c2a857d505bd24a503ac488719d28bd168faf809930d6deac1ad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "217fd4c6a07adcd728521e277a96c251619c3e8dd51a3168c01ce429564736c0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::incStrong；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x114e0",
@@ -395,9 +399,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x114e0.c",
-      "sha256": "4f3528b51fc47558485d86cb99fc0930f86fdedec6b252425c96c2856ecf7924",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "754130b84e754fa1349b825798a62644ae30b3280142a18613a5ee00f1019fe0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::decStrong；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x114fa",
@@ -425,9 +430,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11530.c",
-      "sha256": "3ec44a5e1eaa6f5160ff8fa7703811fb587856927def93dbc0e0c4641d2a9ac5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6ce25b34d0bb2ae21561b83b26831d5ea729d31f7b15fb94befcbd15fdf5b90d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::~RefBase；操作全局量 PTR_LAB_000113bc_1_00021e70、PTR_LAB_00011594_1_00021ea0；根据条件分支处理"
     },
     {
       "address": "0x1158c",

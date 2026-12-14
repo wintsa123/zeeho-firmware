@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、EC_KEY_new 的调用。
+// 功能：实现 d2i_ECParameters：处理相关业务逻辑；调用 ERR_put_error、EC_KEY_new、d2i_ECPKParameters、EC_KEY_free，使用字符串 "ec_asn1.c"，并访问全局量 LAB_001c84a2，根据条件分支处理。
 // 名称：d2i_ECParameters
 // 地址：0x1c8480
 // 组件：libECSDK.so

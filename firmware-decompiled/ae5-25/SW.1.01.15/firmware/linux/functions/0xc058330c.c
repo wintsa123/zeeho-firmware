@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：过滤 uevent 目标 kobject：只接受 device 类型，且必须有 parent 或 bus 的设备。
 // 名称：dev_uevent_filter
 // 地址：0xc058330c
 // 组件：Linux

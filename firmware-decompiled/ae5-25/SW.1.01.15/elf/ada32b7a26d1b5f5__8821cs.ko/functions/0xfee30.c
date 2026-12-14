@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_read_4byte、odm_set_bb_reg 的调用。
+// 功能：实现 _dpk_toggle_rxagc：处理相关业务逻辑；调用 odm_read_4byte、odm_set_bb_reg、ODM_delay_us、odm_write_4byte。
 // 名称：_dpk_toggle_rxagc
 // 地址：0xfee30
 // 组件：8821cs.ko

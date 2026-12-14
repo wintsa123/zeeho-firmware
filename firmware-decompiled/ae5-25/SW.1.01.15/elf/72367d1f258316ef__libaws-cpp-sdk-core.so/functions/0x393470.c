@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock 的调用。
+// 功能：Semaphore::WaitOneFor：带超时等待信号量计数，超时返回 false，成功则计数减一并返回 true。
 // 名称：WaitOneFor
 // 地址：0x393470
 // 组件：libaws-cpp-sdk-core.so

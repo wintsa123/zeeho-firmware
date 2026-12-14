@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的销毁路径（fuse_sb_destroy），调用 fuse_request_send、fuse_put_request、fuse_abort_conn。
+// 功能：销毁 FUSE 超级块连接：若启用 destroy 标志则发送 FUSE_DESTROY（opcode 0x26），随后 abort 连接、等待中止完成并在写锁下清除连接用户指针。
 // 名称：fuse_sb_destroy
 // 地址：0xc04e6f50
 // 组件：Linux

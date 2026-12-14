@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_freep、av_image_check_size 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_freep、FUN_0027a874、av_image_check_size、FUN_0027ad08、FUN_0027e030，操作全局量 LAB_0027e2b8、LAB_0027e2a0，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0027e210
 // 地址：0x27e210
 // 组件：libavcodec.so.56.13.100

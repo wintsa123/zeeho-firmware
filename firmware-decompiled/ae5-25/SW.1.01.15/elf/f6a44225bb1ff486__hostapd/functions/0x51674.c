@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 builtin_strncpy、FUN_00033848、memcpy、snprintf、FUN_000342de，使用字符串 "PNOSETUP S120"，并访问全局量 DAT_000d02ec，根据条件分支处理。
 // 名称：FUN_00051674
 // 地址：0x51674
 // 组件：hostapd

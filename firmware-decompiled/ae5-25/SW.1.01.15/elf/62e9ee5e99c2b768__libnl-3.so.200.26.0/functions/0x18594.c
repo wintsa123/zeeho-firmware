@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、nl_cache_remove 的调用。
+// 功能：实现 nl_cache_clear：清理、释放相关资源或注销对象；调用 __errno_location、fprintf、nl_cache_remove，使用字符串 "unknown"，根据条件分支处理，包含循环遍历。
 // 名称：nl_cache_clear
 // 地址：0x18594
 // 组件：libnl-3.so.200.26.0

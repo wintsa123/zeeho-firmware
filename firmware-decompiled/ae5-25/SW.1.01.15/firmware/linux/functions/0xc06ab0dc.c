@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_chk_addr_and_flags、ndisc_send_ns 的调用。
+// 功能：邻居解析触发：根据邻居状态决定是否发送邻居请求，并通知邻居应用层。
 // 名称：ndisc_solicit
 // 地址：0xc06ab0dc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、page_evictable 的调用。
+// 功能：把隔离页放回 LRU：判断页是否可回收到活动/非活动链表或 unevictable 列表。
 // 名称：putback_lru_page
 // 地址：0xc046e18c
 // 组件：Linux

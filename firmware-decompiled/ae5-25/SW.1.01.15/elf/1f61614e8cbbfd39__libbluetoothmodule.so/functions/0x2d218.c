@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：获取蓝牙音频源（ATE 路径）：若当前未持有音频源，则调用 *(this+0x10) 虚表 +0x10 申请，成功则 setBtAudio(this,true)，失败记录错误。
 // 名称：alTakebtAudioSource
 // 地址：0x2d218
 // 组件：libbluetoothmodule.so

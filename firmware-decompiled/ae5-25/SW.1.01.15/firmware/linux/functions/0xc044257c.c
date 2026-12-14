@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的生成输出路径（irq_spurious_proc_show），调用 irq_to_desc、jiffies_to_msecs、seq_printf。
+// 功能：输出指定 IRQ 的 spurious 统计：count、unhandled 次数与 last_unhandled 毫秒数
 // 名称：irq_spurious_proc_show
 // 地址：0xc044257c
 // 组件：Linux

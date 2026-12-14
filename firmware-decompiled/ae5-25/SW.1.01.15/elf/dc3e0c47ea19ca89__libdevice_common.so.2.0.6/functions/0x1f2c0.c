@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IDeviceManagerNotifier::getInterfaceDescriptor 的调用。
+// 功能：实现 detach：清理、释放相关资源或注销对象；调用 device::BpDeviceManagerNotifier::detach、android::Parcel::Parcel、IDeviceManagerNotifier::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、serializeDevice，返回处理结果。
 // 名称：detach
 // 地址：0x1f2c0
 // 组件：libdevice_common.so.2.0.6

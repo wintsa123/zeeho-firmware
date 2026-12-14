@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 itemFromIndex 的调用。
+// 功能：实现 insertColumns：设置、写入或发送数据；调用 QStandardItemModel::insertColumns、FUN_41bbd9b6、itemFromIndex、FUN_41bbb90e、FUN_41bbda8e，根据条件分支处理，返回处理结果。
 // 名称：insertColumns
 // 地址：0x41bbc242
 // 组件：libQt5Gui.so.5.3.2

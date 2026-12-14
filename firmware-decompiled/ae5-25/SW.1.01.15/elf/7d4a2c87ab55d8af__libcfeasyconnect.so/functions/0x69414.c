@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件 app_key_left 中可见启动定时器。
+// 功能：BaseWidget::app_key_left：左键按下处理——启动 this+0x98、this+0xac 两个 QTimer，并打印带时间戳的 app_key_left 调试日志。
 // 名称：app_key_left
 // 地址：0x69414
 // 组件：libcfeasyconnect.so

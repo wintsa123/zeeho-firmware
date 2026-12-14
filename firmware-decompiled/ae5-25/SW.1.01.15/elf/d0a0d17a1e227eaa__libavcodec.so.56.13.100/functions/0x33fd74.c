@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、avcodec_align_dimensions2 的调用。
+// 功能：实现 avcodec_align_dimensions：处理相关业务逻辑；调用 av_pix_fmt_desc_get、avcodec_align_dimensions2，根据条件分支处理，读写参数对象字段。
 // 名称：avcodec_align_dimensions
 // 地址：0x33fd74
 // 组件：libavcodec.so.56.13.100

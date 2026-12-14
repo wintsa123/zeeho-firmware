@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SdsRoleRegister、StateChange 的调用。
+// 功能：实现 CsrBtBslSdsRegisterStateCmSdsRegisterCfmHandler：初始化、分配或创建对象并建立所需关联；调用 SdsRoleRegister、StateChange、SdsRoleDeregister、FUN_001b923c、FUN_001b9348，操作全局量 LAB_001b99d4，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtBslSdsRegisterStateCmSdsRegisterCfmHandler
 // 地址：0x1b98f0
 // 组件：libGbtsTask.so

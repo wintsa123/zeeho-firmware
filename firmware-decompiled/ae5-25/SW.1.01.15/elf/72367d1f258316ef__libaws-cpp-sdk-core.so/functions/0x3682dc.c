@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对可平凡复制类型启用 memmove 路径，将 const unsigned char* 区间复制到未初始化存储并返回终点。
 // 名称：__uninit_copy<unsigned_char_const*,unsigned_char*>
 // 地址：0x3682dc
 // 组件：libaws-cpp-sdk-core.so

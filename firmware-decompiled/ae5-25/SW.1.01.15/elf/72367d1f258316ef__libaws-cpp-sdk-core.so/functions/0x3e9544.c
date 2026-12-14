@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 JsonView::JsonView 的调用。
+// 功能：将当前 JsonObject 包装为 JsonView，返回其内部 aws_json_value* 句柄视图。
 // 名称：View
 // 地址：0x3e9544
 // 组件：libaws-cpp-sdk-core.so

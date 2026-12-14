@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_length_error、std::__cxx11::string::_M_append 的调用。
+// 功能：实现 runRvCmd：解析输入并执行相应处理流程；调用 CarbitECSDK::RVMirror::runRvCmd、FUN_000f7d14、std::__throw_length_error、std::__cxx11::string::_M_append、operator_delete，使用字符串 "basic_string::append"，并访问全局量 LAB_000f8424，根据条件分支处理。
 // 名称：runRvCmd
 // 地址：0xf831c
 // 组件：libECSDK.so

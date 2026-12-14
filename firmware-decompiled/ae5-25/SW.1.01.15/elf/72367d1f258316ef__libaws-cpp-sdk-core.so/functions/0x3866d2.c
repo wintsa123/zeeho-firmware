@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *param_3 分派处理分支。
+// 功能：XMLUtil 的 ConvertUTF32ToUTF8 实现：将 UTF-32 码点编码为 UTF-8 字节序列，返回写入字节数或错误标记。
 // 名称：ConvertUTF32ToUTF8
 // 地址：0x3866d2
 // 组件：libaws-cpp-sdk-core.so

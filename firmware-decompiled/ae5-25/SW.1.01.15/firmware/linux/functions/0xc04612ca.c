@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、printk_deferred 的调用。
+// 功能：记录任务睡眠时间调试统计：根据睡眠纳秒数计算 CLZ 分桶并递增全局直方图，同时 printk_deferred 输出时长。
 // 名称：tk_debug_account_sleep_time
 // 地址：0xc04612ca
 // 组件：Linux

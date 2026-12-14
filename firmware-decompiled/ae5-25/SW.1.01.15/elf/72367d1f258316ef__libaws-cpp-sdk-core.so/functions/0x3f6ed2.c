@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StlAllocator 的调用。
+// 功能：初始化 __shared_ptr<HttpClientStream>：保存裸指针，分配控制块并调用 _M_enable_shared_from_this_with 绑定弱引用。
 // 名称：FUN_003f6ed2
 // 地址：0x3f6ed2
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：初始化 cgroup 任务迭代器：清零 css_task_iter，记录起始 css_set 和当前 css_set 的链表游标，然后推进到第一个有效位置。
 // 名称：css_task_iter_start
 // 地址：0xc045a7ac
 // 组件：Linux

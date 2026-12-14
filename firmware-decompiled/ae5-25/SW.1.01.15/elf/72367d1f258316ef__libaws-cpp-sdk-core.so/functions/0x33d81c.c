@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetLength、__assert_fail 的调用。
+// 功能：CryptoBuffer::Slice：断言 sizeOfSlice 不超过当前长度，按 sliceSize 向上取整创建 Array<CryptoBuffer>，逐块拷贝源字节填充每个分片。
 // 名称：Slice
 // 地址：0x33d81c
 // 组件：libaws-cpp-sdk-core.so

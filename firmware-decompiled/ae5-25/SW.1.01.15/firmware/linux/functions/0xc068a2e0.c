@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_bundle_ok 的调用。
+// 功能：检查 xfrm bundle flow 对象是否有效：路由引用存在且 xfrm_bundle_ok 校验整条 bundle 通过时返回真。
 // 名称：xfrm_bundle_flo_check
 // 地址：0xc068a2e0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 radix_tree_delete、disableIRQinterrupts 的调用。
+// 功能：从 swap cache 删除页：校验页锁定且 PageSwapCache，按 page->index 从 swapper_space radix tree 删除，清 PageSwapCache，递减 address_space nrpages 与 swapcache 统计。
 // 名称：__delete_from_swap_cache
 // 地址：0xc0486a2c
 // 组件：Linux

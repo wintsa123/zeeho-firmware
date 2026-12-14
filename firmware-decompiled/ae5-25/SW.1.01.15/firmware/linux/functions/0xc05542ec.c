@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy 的调用。
+// 功能：让自定义线路规程继承 n_tty 默认 ops：复制 0x50 字节模板并清空 open/close/write_wakeup 等需自定义的回调
 // 名称：n_tty_inherit_ops
 // 地址：0xc05542ec
 // 组件：Linux

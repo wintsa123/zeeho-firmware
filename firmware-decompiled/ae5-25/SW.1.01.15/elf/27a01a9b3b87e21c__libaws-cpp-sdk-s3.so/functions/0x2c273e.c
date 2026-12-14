@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、string 的调用。
+// 功能：实现 AddPathSegments<std::__cxx11::string_const&>：设置、写入或发送数据；调用 Aws::Endpoint::AWSEndpoint::AddPathSegments<std::__cxx11::string const&>、Aws::Endpoint::AWSEndpoint::AddPathSegments<std::__cxx11::string_const&>、std::forward<std::__cxx11::string_const&>、std::__…
 // 名称：AddPathSegments<std::__cxx11::string_const&>
 // 地址：0x2c273e
 // 组件：libaws-cpp-sdk-s3.so

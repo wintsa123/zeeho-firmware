@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、vfat_find 的调用。
+// 功能：VFAT 重命名：查找源与目标项，检查类型与大小，添加新目录项并删除旧项，更新 i_pos 与目录 inode，处理目录链接数。
 // 名称：vfat_rename
 // 地址：0xc04dcd5c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、yaffs_find_chunk_cache 的调用。
+// 功能：从对象按文件偏移读取数据：将偏移换算为 chunk 与页内偏移，逐段查 chunk 缓存或临时缓冲读取，缓存命中则直接拷贝；支持跨 chunk 连续读并返回读取字节数。
 // 名称：yaffs_file_rd
 // 地址：0xc04f3a90
 // 组件：Linux

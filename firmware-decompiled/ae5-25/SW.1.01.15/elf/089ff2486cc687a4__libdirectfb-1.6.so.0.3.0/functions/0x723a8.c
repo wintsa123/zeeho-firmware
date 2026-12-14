@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、strrchr 的调用。
+// 功能：实现 dfb_config_read：查询、读取或获取所需数据；调用 FUN_0007212c、fopen、strrchr、malloc、fclose，使用字符串 "dfb_config_read"，并访问全局量 LAB_000724d6，根据条件分支处理。
 // 名称：dfb_config_read
 // 地址：0x723a8
 // 组件：libdirectfb-1.6.so.0.3.0

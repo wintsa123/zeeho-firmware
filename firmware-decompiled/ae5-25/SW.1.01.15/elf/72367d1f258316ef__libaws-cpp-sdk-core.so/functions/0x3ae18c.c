@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、operator_cast_to_function_pointer 的调用。
+// 功能：将 call_once 的 lambda 包装对象转换为函数指针，返回静态跳板 _FUN。
 // 名称：operator.cast.to.function.pointer
 // 地址：0x3ae18c
 // 组件：libaws-cpp-sdk-core.so

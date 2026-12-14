@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_once 的调用。
+// 功能：实现 CRYPTO_THREAD_run_once：解析输入并执行相应处理流程；调用 pthread_once，返回处理结果。
 // 名称：CRYPTO_THREAD_run_once
 // 地址：0x150d58
 // 组件：libcrypto.so.1.1

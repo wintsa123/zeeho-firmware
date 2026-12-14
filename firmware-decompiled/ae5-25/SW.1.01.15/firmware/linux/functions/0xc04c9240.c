@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_avenrun、nr_running 的调用。
+// 功能：读取 /proc/loadavg：get_avenrun 取 1/5/15 分钟负载（定点数右移 11 位转成整数与百分数）、nr_running 取当前运行任务数、nr_threads 取总线程数，并通过 task_active_pid_ns(current) 取 last_pid，按 "%lu.%02lu %lu.%02lu %lu.%02lu %ld/%d %d\n" 输出负载、可运行/总进程数及最近分配的 pid。
 // 名称：loadavg_proc_show
 // 地址：0xc04c9240
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 iVar1 + 1。
+// 功能：实现 __sanitizer_install_malloc_and_free_hooks：初始化、分配或创建对象并建立所需关联；操作全局量 DAT_00187948、DAT_0018794c，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：__sanitizer_install_malloc_and_free_hooks
 // 地址：0xde774
 // 组件：libasan.so.5.0.0

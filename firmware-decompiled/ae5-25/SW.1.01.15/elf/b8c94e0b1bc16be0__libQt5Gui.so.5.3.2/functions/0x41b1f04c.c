@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextEngine::alignLine、VectorSignedToFloat 的调用。
+// 功能：实现 naturalTextRect：处理相关业务逻辑；调用 QTextLine::naturalTextRect、FUN_41b22946、QTextEngine::alignLine、VectorSignedToFloat、FUN_41b2279e，根据条件分支处理，返回处理结果。
 // 名称：naturalTextRect
 // 地址：0x41b1f04c
 // 组件：libQt5Gui.so.5.3.2

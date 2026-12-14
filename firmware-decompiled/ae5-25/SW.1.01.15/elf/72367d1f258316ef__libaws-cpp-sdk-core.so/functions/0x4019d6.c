@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetSlot、aws_channel_slot_upstream_message_overhead 的调用。
+// 功能：读取上游消息开销：调用 aws_channel_slot_upstream_message_overhead 返回开销字节数。
 // 名称：UpstreamMessageOverhead
 // 地址：0x4019d6
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_num、sk_value 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 sk_num、sk_value、OBJ_obj2nid、BIO_printf、BIO_puts，使用字符串 "%*sCPS: %s "，并访问全局量 LAB_001ec88e，根据条件分支处理。
 // 名称：FUN_001ec7d0
 // 地址：0x1ec7d0
 // 组件：libECSDK.so

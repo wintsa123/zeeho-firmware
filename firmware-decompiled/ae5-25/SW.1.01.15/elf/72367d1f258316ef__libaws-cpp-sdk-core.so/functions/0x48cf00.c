@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：解析客户端 ECC 密钥份额，提取公钥点并存入连接协商密钥数据
 // 名称：FUN_0048cf00
 // 地址：0x48cf00
 // 组件：libaws-cpp-sdk-core.so

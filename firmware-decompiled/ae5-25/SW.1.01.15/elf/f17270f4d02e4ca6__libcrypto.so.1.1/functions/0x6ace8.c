@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_gmtime_adj 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000a5114、OPENSSL_gmtime_adj，操作全局量 DAT_00173060、DAT_00173088，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_0006ace8
 // 地址：0x6ace8
 // 组件：libcrypto.so.1.1

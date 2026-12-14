@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 assoc_array_iterate 的调用。
+// 功能：读取 keyring 内容：调用 assoc_array_iterate 配合 keyring_read_iterator 把 keyring 中所有密钥的序列号写入用户缓冲，返回写入字节数。
 // 名称：keyring_read
 // 地址：0xc050031c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 0。
+// 功能：mntget：若 vfsmount 非空则对 mount 引用计数原子加一，并返回；用于 path/mount 引用的显式获取。
 // 名称：mntget
 // 地址：0xc04a500c
 // 组件：Linux

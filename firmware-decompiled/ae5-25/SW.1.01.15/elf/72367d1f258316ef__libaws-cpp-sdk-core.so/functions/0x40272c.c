@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_last_error 的调用。
+// 功能：向 aws_array_list 尾部追加元素：校验参数并取长度，按当前长度调用 set_at（ensure_capacity + memcpy），特殊处理空分配器错误码 0x1b。
 // 名称：FUN_0040272c
 // 地址：0x40272c
 // 组件：libaws-cpp-sdk-core.so

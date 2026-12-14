@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_user_4、__memzero 的调用。
+// 功能：获取 SOL_SOCKET 层选项：读取用户 optlen，按 optname 分支取 SO_TYPE/SO_ERROR/SO_SNDBUF/SO_RCVBUF/peercred/时间戳等字段，经 copy_to_user 写回并更新长度。
 // 名称：sock_getsockopt
 // 地址：0xc0619a18
 // 组件：Linux

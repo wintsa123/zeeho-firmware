@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：FormatForComparison<unsigned int,unsigned long long>::Format：把两个比较值分别格式化为字符串并拼接。
 // 名称：Format[abi:cxx11]
 // 地址：0x9eff0
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、size 的调用。
+// 功能：全局监控事件分发：检查全局监控实例列表，断言上下文数量匹配并逐个调用 OnRequestStarted
 // 名称：OnRequestStarted
 // 地址：0x33a64c
 // 组件：libaws-cpp-sdk-core.so

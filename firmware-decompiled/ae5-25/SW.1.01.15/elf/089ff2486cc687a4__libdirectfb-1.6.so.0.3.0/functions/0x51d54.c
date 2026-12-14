@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_layer_at、dfb_layer_context_lock 的调用。
+// 功能：实现 dfb_layer_context_find_window：查询、读取或获取所需数据；调用 dfb_layer_at、dfb_layer_context_lock、dfb_wm_window_lookup、fusion_ref_up、dfb_layer_context_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：dfb_layer_context_find_window
 // 地址：0x51d54
 // 组件：libdirectfb-1.6.so.0.3.0

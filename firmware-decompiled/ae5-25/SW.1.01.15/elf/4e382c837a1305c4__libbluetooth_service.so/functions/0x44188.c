@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、isDeviceConnectNumberFull 的调用。
+// 功能：实现 BTConnectionCbk：处理相关业务逻辑；调用 spbt::AutoConnectDevice::BTConnectionCbk、memcmp、_M_realloc_insert<spbt::_BTAddr_const&>、isDeviceConnectNumberFull、connectFisrtDevice，使用字符串 "No next device profile to auto connect.So sto…"，并访问全局量 LAB_00044206，根据条件分支处理。
 // 名称：BTConnectionCbk
 // 地址：0x44188
 // 组件：libbluetooth_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet6_ehashfn、warn_slowpath_null 的调用。
+// 功能：检查并插入IPv6 TCP连接到ehash：处理端口复用与时间等待冲突，设置本地地址后加入哈希并更新inuse计数。
 // 名称：__inet6_check_established
 // 地址：0xc06bfe78
 // 组件：Linux

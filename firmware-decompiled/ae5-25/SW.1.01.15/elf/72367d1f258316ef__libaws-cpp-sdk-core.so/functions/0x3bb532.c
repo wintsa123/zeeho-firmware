@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在只读字符串 vector 区间内线性查找等于目标值的首个元素，比较通过字符串 operator== 完成。
 // 名称：__find_if<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,__gnu_cxx::__ops::_Iter_equals_val<std::__cxx11::string_const>>
 // 地址：0x3bb532
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__rwsem_mark_wake 的调用。
+// 功能：释放 rwsem 锁后的唤醒包装：关中断调用 __rwsem_mark_wake 收集待唤醒任务，随后 wake_up_q 执行唤醒。
 // 名称：rwsem_wake
 // 地址：0xc043b778
 // 组件：Linux

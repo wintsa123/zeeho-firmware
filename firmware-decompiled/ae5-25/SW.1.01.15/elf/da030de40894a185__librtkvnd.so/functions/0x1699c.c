@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、poll 的调用。
+// 功能：实现 Skt_Read_noblock：查询、读取或获取所需数据；调用 bw_debug、poll、recv，使用字符串 "UIPC_Read_noblock closed"，根据条件分支处理，返回处理结果。
 // 名称：Skt_Read_noblock
 // 地址：0x1699c
 // 组件：librtkvnd.so

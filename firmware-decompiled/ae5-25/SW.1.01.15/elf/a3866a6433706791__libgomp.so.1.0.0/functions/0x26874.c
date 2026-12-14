@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、omp_set_schedule 的调用。
+// 功能：实现 omp_set_schedule_8_：设置、写入或发送数据；调用 SBORROW4、omp_set_schedule，根据条件分支处理。
 // 名称：omp_set_schedule_8_
 // 地址：0x26874
 // 组件：libgomp.so.1.0.0

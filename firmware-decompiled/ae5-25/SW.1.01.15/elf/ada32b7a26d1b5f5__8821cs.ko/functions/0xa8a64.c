@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 rtw_acs_chan_info_dump：输出日志或调试信息；调用 printk、seq_printf、rtw_get_ch_num_by_idx，使用字符串 "Index"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_acs_chan_info_dump
 // 地址：0xa8a64
 // 组件：8821cs.ko

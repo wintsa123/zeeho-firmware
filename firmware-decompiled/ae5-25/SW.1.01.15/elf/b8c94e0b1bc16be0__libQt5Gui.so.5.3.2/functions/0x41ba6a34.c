@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 this 偏移 0x34 处的操作。
+// 功能：实现 processCommands：解析输入并执行相应处理流程；调用 QPainterReplayer::processCommands，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：processCommands
 // 地址：0x41ba6a34
 // 组件：libQt5Gui.so.5.3.2

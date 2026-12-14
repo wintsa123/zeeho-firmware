@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算前导零位数的操作。
+// 功能：实现 childItems：处理相关业务逻辑；调用 QGraphicsItem::childItems、FUN_4195ffbe、FUN_419609e8、FUN_419609da、FUN_4196145c，操作全局量 DAT_4195fb59，根据条件分支处理，包含循环遍历。
 // 名称：childItems
 // 地址：0x4195cc60
 // 组件：libQt5Widgets.so.5.3.2

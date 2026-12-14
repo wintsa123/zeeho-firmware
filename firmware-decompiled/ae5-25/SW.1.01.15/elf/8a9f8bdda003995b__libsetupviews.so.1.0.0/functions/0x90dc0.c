@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::translate、QWidget::setWindowTitle 的调用。
+// 功能：Ui_BongioviForm::retranslateUi：设置 Bongiovi 音效界面标题、Return 以及 Output、DPS、On、Off、None、Volume、Profile mode、default mode、Stereo controls、Bass/Treble 等标签与单选项文本。
 // 名称：retranslateUi
 // 地址：0x90dc0
 // 组件：libsetupviews.so.1.0.0

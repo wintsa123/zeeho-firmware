@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 update_rq_clock、CARRY4 的调用。
+// 功能：解除 cfs_rq 限流：沿任务组链更新时钟基准并逐级 enqueue_entity 把被限流的实体放回队列，队列变为可运行时 resched_curr 触发调度。
 // 名称：unthrottle_cfs_rq
 // 地址：0xc0437e14
 // 组件：Linux

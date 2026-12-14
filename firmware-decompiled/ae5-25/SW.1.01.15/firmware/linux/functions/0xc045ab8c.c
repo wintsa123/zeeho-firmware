@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：把源 cgroup 的全部任务迁移到目标 cgroup：持 cgroup_mutex 和 percpu_rwsem，遍历源 cgroup 的任务构造迁移集合并分阶段执行，最后清理 css_set 引用。
 // 名称：cgroup_transfer_tasks
 // 地址：0xc045ab8c
 // 组件：Linux

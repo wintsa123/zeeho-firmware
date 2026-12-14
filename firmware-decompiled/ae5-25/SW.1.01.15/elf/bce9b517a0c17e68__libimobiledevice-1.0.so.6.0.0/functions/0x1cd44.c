@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 instproxy_client_options_new、instproxy_client_options_add 的调用。
+// 功能：实现 instproxy_client_get_path_for_bundle_identifier：查询、读取或获取所需数据；调用 instproxy_client_options_new、instproxy_client_options_add、instproxy_client_options_set_return_attributes、instproxy_lookup、instproxy_client_options_free，使用字符串 "ApplicationType"，并访问全局量 DAT_000…
 // 名称：instproxy_client_get_path_for_bundle_identifier
 // 地址：0x1cd44
 // 组件：libimobiledevice-1.0.so.6.0.0

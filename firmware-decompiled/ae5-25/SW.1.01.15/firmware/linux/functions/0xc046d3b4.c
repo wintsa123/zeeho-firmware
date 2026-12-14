@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：把活动页链表批量移入对应 LRU 链表，更新 lruvec 计数并处理 unevictable 页。
 // 名称：move_active_pages_to_lru
 // 地址：0xc046d3b4
 // 组件：Linux

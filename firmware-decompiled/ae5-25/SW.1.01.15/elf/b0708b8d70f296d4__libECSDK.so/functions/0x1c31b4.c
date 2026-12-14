@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_num_bits、CRYPTO_malloc 的调用。
+// 功能：实现 BN_bn2dec：处理相关业务逻辑；调用 BN_num_bits、CRYPTO_malloc、ERR_put_error、CRYPTO_free、BN_dup，使用字符串 "bn_print.c"，并访问全局量 LAB_001c32ea，根据条件分支处理。
 // 名称：BN_bn2dec
 // 地址：0x1c31b4
 // 组件：libECSDK.so

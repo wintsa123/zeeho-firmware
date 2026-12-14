@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pcpu_alloc_alloc_info、memblock_virt_alloc_try_nid_nopanic 的调用。
+// 功能：初始化每 CPU 区：分配 pcpu_alloc_info 并按各单元需要计算单元大小，用 memblock 申请首块空间后调用 pcpu_setup_first_chunk，任一步失败打印错误并 panic。
 // 名称：setup_per_cpu_areas
 // 地址：0xc07e5be4
 // 组件：Linux

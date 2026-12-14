@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、refreshEasyConnectView 的调用。
+// 功能：EasyConnectWidget::activeStateChanged：打印设备状态变化，若与 this+0x20 保存值不同则更新，并把状态 2/4 分别映射为刷新页 4/5、其余为 0 调 refreshEasyConnectView。
 // 名称：activeStateChanged
 // 地址：0x17813c
 // 组件：libdashclustoractivity.so

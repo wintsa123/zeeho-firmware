@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：结束 css_task_iter：把当前 css_set 从游标链表摘除并释放 css_set 引用，同时释放最后持有的任务引用。
 // 名称：css_task_iter_end
 // 地址：0xc045a870
 // 组件：Linux

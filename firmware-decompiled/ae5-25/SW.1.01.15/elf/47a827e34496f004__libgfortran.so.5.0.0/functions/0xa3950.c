@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：实现 _gfortran_itime_i8：中止执行流程或报告断言失败；调用 FUN_000a3584、__assert_fail，使用字符串 "len >= 3"，根据条件分支处理，读写参数对象字段。
 // 名称：_gfortran_itime_i8
 // 地址：0xa3950
 // 组件：libgfortran.so.5.0.0

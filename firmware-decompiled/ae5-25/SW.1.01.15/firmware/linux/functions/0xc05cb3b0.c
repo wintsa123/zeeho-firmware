@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：释放 usb_port 设备：释放端口私有数据与 port_dev 结构。
 // 名称：usb_port_device_release
 // 地址：0xc05cb3b0
 // 组件：Linux

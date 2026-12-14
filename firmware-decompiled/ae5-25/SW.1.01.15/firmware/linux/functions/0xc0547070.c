@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dev_warn 的调用。
+// 功能：配置 GPIO 为输出并设定逻辑电平：校验描述符与芯片，若为低有效则对电平取反，再调用 _gpiod_direction_output_raw 设置方向与初值。
 // 名称：gpiod_direction_output
 // 地址：0xc0547070
 // 组件：Linux

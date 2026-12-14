@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：交换两个 AssertionResult 的成功标志与失败消息所有权。
 // 名称：swap
 // 地址：0xa04f2
 // 组件：libtesting-resources.so

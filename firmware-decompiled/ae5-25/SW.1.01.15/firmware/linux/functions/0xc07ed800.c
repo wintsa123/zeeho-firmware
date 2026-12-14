@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_chrdev_region、printk 的调用。
+// 功能：初始化 hidraw 驱动：申请字符设备号、创建 hidraw 类并添加 cdev，失败时逐级回滚。
 // 名称：hidraw_init
 // 地址：0xc07ed800
 // 组件：Linux

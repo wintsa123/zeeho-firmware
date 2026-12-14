@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：控制扫描流程：DFU 升级期间拒绝操作，否则按开关参数向蓝牙控制对象发送对应扫描命令。
 // 名称：ScanDevice
 // 地址：0x19488
 // 组件：libbt936module.so

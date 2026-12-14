@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 new_inode、get_next_ino 的调用。
+// 功能：分配新的 debugfs inode：new_inode 获取 inode，get_next_ino 设置 inode 号，并用 current_time 初始化 atime/mtime/ctime。
 // 名称：debugfs_get_inode
 // 地址：0xc04ec9b8
 // 组件：Linux

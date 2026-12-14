@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0009e806、VectorSignedToFloat，操作全局量 DAT_000d9a80。
 // 名称：FUN_000129f8
 // 地址：0x129f8
 // 组件：busybox

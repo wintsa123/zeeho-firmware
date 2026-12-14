@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、DataMemoryBarrier 的调用。
+// 功能：实现 __pthread_initialize_minimal：初始化、分配或创建对象并建立所需关联；调用 coprocessor_movefromRt、FUN_420ffc30、DataMemoryBarrier、FUN_420febb8、_dl_get_tls_static_info，操作全局量 DAT_4211432c、DAT_421142e8，根据条件分支处理，包含循环遍历。
 // 名称：__pthread_initialize_minimal
 // 地址：0x420f4c10
 // 组件：libpthread-2.30.so

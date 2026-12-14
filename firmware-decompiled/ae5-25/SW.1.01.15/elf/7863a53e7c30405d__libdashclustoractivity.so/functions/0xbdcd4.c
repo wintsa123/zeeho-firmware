@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::update 的调用。
+// 功能：DashTheme01::slot_getKm_Mile：接收续航里程数值，若里程表项 this+0x688 存在则缓存到 this+0x6e8 与子项 +0x168，设置单位文本 "W" 并刷新图形项。
 // 名称：slot_getKm_Mile
 // 地址：0xbdcd4
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::Tokenizer::ParseInteger、std::__cxx11::string::_M_create 的调用。
+// 功能：实现 ConsumeInteger64：处理相关业务逻辑；调用 google::protobuf::compiler::Parser::ConsumeInteger64、io::Tokenizer::ParseInteger、std::__cxx11::string::_M_create、AddError、operator_delete，使用字符串 "basic_string::_M_construct null not valid"，并访问全局量 LAB_000995b4，根据条件分支处理。
 // 名称：ConsumeInteger64
 // 地址：0x99500
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pmap_getport 的调用。
+// 功能：实现 getrpcport：处理相关业务逻辑；调用 FUN_41e27ab0、pmap_getport，根据条件分支处理，返回处理结果。
 // 名称：getrpcport
 // 地址：0x41e1f4ec
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 RecreateNATMappings：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0x27b8、0x100。
 // 名称：RecreateNATMappings
 // 地址：0x14a448
 // 组件：libECSDK.so

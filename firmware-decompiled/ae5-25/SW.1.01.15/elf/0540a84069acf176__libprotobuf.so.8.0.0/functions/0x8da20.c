@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Parser::Parser、Parser::Merge 的调用。
+// 功能：实现 Merge：复制、移动或整理数据；调用 google::protobuf::TextFormat::Merge、Parser::Parser、Parser::Merge、Parser::~Parser，返回处理结果。
 // 名称：Merge
 // 地址：0x8da20
 // 组件：libprotobuf.so.8.0.0

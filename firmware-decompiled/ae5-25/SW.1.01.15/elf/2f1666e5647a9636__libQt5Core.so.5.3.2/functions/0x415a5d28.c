@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_415a7dcc、FUN_4155669e。
+// 功能：实现 indexOfClassInfo：处理相关业务逻辑；调用 QMetaObjectBuilder::indexOfClassInfo、FUN_415a7dcc、FUN_4155669e、FUN_414d7b48，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：indexOfClassInfo
 // 地址：0x415a5d28
 // 组件：libQt5Core.so.5.3.2

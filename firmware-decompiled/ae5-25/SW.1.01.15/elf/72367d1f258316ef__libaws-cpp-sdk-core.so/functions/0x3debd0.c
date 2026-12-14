@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 param_1 + param_2。
+// 功能：对 unsigned_int,unsigned_char 数组区间按值填充（__fill_n_a 的 std::fill 家族实现），逐元素写入给定字节/值。
 // 名称：__fill_n_a<unsigned_int,unsigned_char>
 // 地址：0x3debd0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBuildQName、xmlGetDtdAttrDesc 的调用。
+// 功能：实现 xmlValidateOneAttribute：检查条件或比较数据并返回判断结果；调用 xmlBuildQName、xmlGetDtdAttrDesc、xmlHashLookup3、FUN_00056280、FUN_000554e8，使用字符串 "Syntax of value for attribute %s of %s is not…"，并访问全局量 LAB_00059348，根据条件分支处理。
 // 名称：xmlValidateOneAttribute
 // 地址：0x59118
 // 组件：libxml2.so.2.9.4

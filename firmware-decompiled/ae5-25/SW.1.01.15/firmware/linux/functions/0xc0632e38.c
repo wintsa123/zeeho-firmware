@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、netdev_master_upper_dev_get 的调用。
+// 功能：计算 RTM_NEWLINK 响应所需 skb 大小：累加 ifinfomsg、IFLA_IFNAME、IFLA_LINKINFO（kind/data）、IFLA_STATS、地址族 af_spec 及 alias/master/phys_port 等属性长度。
 // 名称：if_nlmsg_size
 // 地址：0xc0632e38
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0007c2f0、FUN_0007c310、FUN_000252fa、FUN_000204c8、FUN_00020888，使用字符串 "EAP-IKEV2: Unknown INTEG transform / cannot v…"，并访问全局量 LAB_0007c24a，根据条件分支处理。
 // 名称：FUN_0007c228
 // 地址：0x7c228
 // 组件：wpa_supplicant

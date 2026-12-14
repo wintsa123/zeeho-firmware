@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrSchedTimerCancel 的调用。
+// 功能：实现 hfp_sco_tun_by_answer_type：处理相关业务逻辑；调用 ap_is_log_enable、get_log_level、__android_log_print、CsrSchedTimerCancel、CsrSchedTimerSet，使用字符串 "hfp_sco_tun_by_answer_type callsetup:%d,conne…"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：hfp_sco_tun_by_answer_type
 // 地址：0x12bb74
 // 组件：libGbtsTask.so

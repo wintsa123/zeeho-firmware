@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、re_compile_fastmap 的调用。
+// 功能：实现 regcomp：处理相关业务逻辑；调用 malloc、strlen、FUN_41df4204、re_compile_fastmap、free，根据条件分支处理，返回处理结果。
 // 名称：regcomp
 // 地址：0x41df5264
 // 组件：libc-2.30.so

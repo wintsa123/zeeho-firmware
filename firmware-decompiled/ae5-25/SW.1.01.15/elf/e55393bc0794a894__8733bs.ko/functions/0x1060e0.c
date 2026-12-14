@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_set_bb_reg 的调用。
+// 功能：实现 _halrf_tssi_set_txpwr_bb_com_8733b：设置、写入或发送数据；调用 printk、odm_set_bb_reg、_halrf_tssi_set_powerlevel_8733b，使用字符串 "%s%sRTW: [RF] [RF][TSSI] ======>%s "，根据条件分支处理，读写参数对象字段。
 // 名称：_halrf_tssi_set_txpwr_bb_com_8733b
 // 地址：0x1060e0
 // 组件：8733bs.ko

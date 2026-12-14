@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、dev_pm_qos_add_request 的调用。
+// 功能：暴露设备 latency limit sysfs：分配并添加 latency limit 请求、创建 resume_latency 属性，失败回滚。
 // 名称：dev_pm_qos_expose_latency_limit
 // 地址：0xc0589cb4
 // 组件：Linux

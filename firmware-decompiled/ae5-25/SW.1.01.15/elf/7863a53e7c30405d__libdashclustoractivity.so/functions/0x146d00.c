@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString::arg 的调用。
+// 功能：节日彩蛋索引同步：把内部索引栈/时间栈拼成 "%1:%2" 字符串，写入 persist.sys.festivalindex 与 persist.sys.festivaltime 属性并记日志。
 // 名称：property_Stack_sync
 // 地址：0x146d00
 // 组件：libdashclustoractivity.so

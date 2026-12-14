@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 task_cputime、cputime_adjust 的调用。
+// 功能：获取单任务 cputime 后调用 cputime_adjust，使 utime/stime 与 sum_exec_runtime 对齐并输出。
 // 名称：task_cputime_adjusted
 // 地址：0xc0436738
 // 组件：Linux

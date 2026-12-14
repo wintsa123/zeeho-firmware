@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：proc_map_release：maps/smaps 序列文件释放；先取 seq_file private 中的 mm 并原子递减引用计数，归零时 __mmdrop 释放 mm_struct，最后调用 seq_release_private 释放 seq 私有数据。
 // 名称：proc_map_release
 // 地址：0xc04c2860
 // 组件：Linux

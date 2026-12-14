@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_pixelformat_for_depth、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dfb_pixelformat_for_depth、FUN_00013244、FUN_00013ca0、__errno_location、errno2result，根据条件分支处理，返回处理结果。
 // 名称：FUN_00014f5c
 // 地址：0x14f5c
 // 组件：libdirectfb_fbdev.so

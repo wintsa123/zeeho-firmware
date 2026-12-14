@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextBlock::position 的调用。
+// 功能：实现 positionInBlock：处理相关业务逻辑；调用 QTextCursor::positionInBlock、FUN_41b3f9e2、QTextBlock::position，根据条件分支处理，返回处理结果。
 // 名称：positionInBlock
 // 地址：0x41b3d7f8
 // 组件：libQt5Gui.so.5.3.2

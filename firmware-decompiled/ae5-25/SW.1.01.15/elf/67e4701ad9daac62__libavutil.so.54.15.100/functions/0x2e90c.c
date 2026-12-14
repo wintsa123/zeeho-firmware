@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_sample_fmt_is_planar、av_get_bytes_per_sample 的调用。
+// 功能：实现 av_samples_set_silence：设置、写入或发送数据；调用 av_sample_fmt_is_planar、av_get_bytes_per_sample、memset，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：av_samples_set_silence
 // 地址：0x2e90c
 // 组件：libavutil.so.54.15.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtUtilSdcVerifyCmMsg 的调用。
+// 功能：实现 CsrBtUtilRfcConVerifyCmMsg：检查条件或比较数据并返回判断结果；调用 CsrBtUtilSdcVerifyCmMsg、__stack_chk_fail，操作全局量 DAT_00465b80，根据条件分支处理。
 // 名称：CsrBtUtilRfcConVerifyCmMsg
 // 地址：0x28f6a0
 // 组件：libGbtsTask.so

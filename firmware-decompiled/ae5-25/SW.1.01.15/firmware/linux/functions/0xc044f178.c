@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 update_process_times 的调用。
+// 功能：处理调度器 tick：根据 tick 计数维护 nohz 统计，并按当前任务是否处于用户态调用 update_process_times。
 // 名称：tick_sched_handle
 // 地址：0xc044f178
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 string、number 的调用。
+// 功能：格式化 struct resource：输出起始/结束地址、长度、标志与资源名
 // 名称：resource_string
 // 地址：0xc0534cc8
 // 组件：Linux

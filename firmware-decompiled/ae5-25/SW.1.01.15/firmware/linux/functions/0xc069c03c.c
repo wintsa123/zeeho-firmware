@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_route_input 的调用。
+// 功能：IPv6 接入路由收尾：根据丢包/转发标志确定路由输入并调用 ip6_route_input。
 // 名称：ip6_rcv_finish
 // 地址：0xc069c03c
 // 组件：Linux

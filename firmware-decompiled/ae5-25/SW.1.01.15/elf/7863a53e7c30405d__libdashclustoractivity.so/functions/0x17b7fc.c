@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location 的调用。
+// 功能：QRinput_setFNC1First：非 Micro 输入时把 FNC1 模式字段(+0x14) 置 1，否则 errno=22 返回 -1。
 // 名称：QRinput_setFNC1First
 // 地址：0x17b7fc
 // 组件：libdashclustoractivity.so

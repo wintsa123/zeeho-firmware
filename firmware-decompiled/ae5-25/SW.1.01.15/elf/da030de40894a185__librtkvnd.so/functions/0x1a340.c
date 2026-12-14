@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、tcgetattr 的调用。
+// 功能：实现 userial_vendor_set_hw_fctrl：设置、写入或发送数据；调用 bw_debug、tcgetattr、tcsetattr，使用字符串 "vnd_userial.fd is -1"，并访问全局量 DAT_00046f70，根据条件分支处理。
 // 名称：userial_vendor_set_hw_fctrl
 // 地址：0x1a340
 // 组件：librtkvnd.so

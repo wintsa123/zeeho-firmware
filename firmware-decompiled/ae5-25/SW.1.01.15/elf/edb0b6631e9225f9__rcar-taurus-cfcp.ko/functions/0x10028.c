@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、arm_copy_from_user 的调用。
+// 功能：实现 cfcp_device_map_ioctl：处理相关业务逻辑；调用 __memzero、arm_copy_from_user、printk、get_prop_data_length、CARRY4，使用字符串 "cfcp_device_map_ioctl"，并访问全局量 LAB_000100c8，根据条件分支处理。
 // 名称：cfcp_device_map_ioctl
 // 地址：0x10028
 // 组件：rcar-taurus-cfcp.ko

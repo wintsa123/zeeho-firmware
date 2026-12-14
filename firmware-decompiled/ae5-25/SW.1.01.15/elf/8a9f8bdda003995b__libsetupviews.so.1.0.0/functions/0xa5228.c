@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList 的调用。
+// 功能：Qt 元类型创建辅助（QList<int>）：分配并构造 QList<int> 实例返回。
 // 名称：Create
 // 地址：0xa5228
 // 组件：libsetupviews.so.1.0.0

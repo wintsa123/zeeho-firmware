@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 0xffffb1e1。
+// 功能：把微秒数换算为 jiffies，按 HZ 向上取整并限制溢出
 // 名称：__usecs_to_jiffies
 // 地址：0xc04434e0
 // 组件：Linux

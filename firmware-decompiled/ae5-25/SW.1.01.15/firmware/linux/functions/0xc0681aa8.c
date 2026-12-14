@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 0x40。
+// 功能：在ping协议哈希表中查找首个匹配socket：按saddr/port或family遍历桶，返回匹配的socket。
 // 名称：ping_get_first
 // 地址：0xc0681aa8
 // 组件：Linux

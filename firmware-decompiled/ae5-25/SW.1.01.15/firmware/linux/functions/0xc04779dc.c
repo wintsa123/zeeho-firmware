@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 map_pages、__pageblock_pfn_to_page 的调用。
+// 功能：按 PFN 范围隔离空闲页：pageblock 边界检查、隔离并 map_pages，失败时释放已隔离页。
 // 名称：isolate_freepages_range
 // 地址：0xc04779dc
 // 组件：Linux

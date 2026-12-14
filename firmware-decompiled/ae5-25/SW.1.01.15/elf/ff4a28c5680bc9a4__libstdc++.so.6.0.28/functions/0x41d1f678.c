@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __cxx11::path::_List::_List、getcwd 的调用。
+// 功能：实现 current_path[abi:cxx11]：处理相关业务逻辑；调用 std::filesystem::current_path_abi_cxx11_、__cxx11::path::_List::_List、getcwd、__errno_location、_V2::generic_category，操作全局量 LAB_41d1f6f4，根据条件分支处理，读写参数对象字段。
 // 名称：current_path[abi:cxx11]
 // 地址：0x41d1f678
 // 组件：libstdc++.so.6.0.28

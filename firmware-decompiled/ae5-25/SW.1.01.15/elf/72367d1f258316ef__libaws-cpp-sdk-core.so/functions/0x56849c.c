@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_IsObject、aws_byte_cursor_from_c_str 的调用。
+// 功能：只读遍历 JSON 对象成员：确认节点为对象否则上报错误0x22；遍历子节点链表，对每个成员的键构造字节游标并调用回调（传入值节点、继续标志和用户数据），回调返回非0立即中止返回 -1，正常结束返回0。
 // 名称：aws_json_const_iterate_object
 // 地址：0x56849c
 // 组件：libaws-cpp-sdk-core.so

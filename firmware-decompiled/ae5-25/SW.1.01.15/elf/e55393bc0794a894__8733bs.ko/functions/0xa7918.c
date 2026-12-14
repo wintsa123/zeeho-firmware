@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、mutex_unlock 的调用。
+// 功能：实现 halbtcoutsrc_LnaConstrainLvl：处理相关业务逻辑；调用 FUN_000a652c、mutex_lock_interruptible、FUN_000a6744、mutex_unlock、printk，使用字符串 "%s%sRTW: %s halbtcoutsrc_IsHwMailboxExist(pBt…"，根据条件分支处理，返回处理结果。
 // 名称：halbtcoutsrc_LnaConstrainLvl
 // 地址：0xa7918
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见移动可重叠的内存区间的操作。
+// 功能：实现 __relocate_a_1<Aws::S3::Model::Event,Aws::S3::Model::Event>：处理相关业务逻辑；调用 std::__relocate_a_1<Aws::S3::Model::Event, Aws::S3::Model::Event>、std::__relocate_a_1<Aws::S3::Model::Event,Aws::S3::Model::Event>、memmove，根据条件分支处理，读写参数对象字段。
 // 名称：__relocate_a_1<Aws::S3::Model::Event,Aws::S3::Model::Event>
 // 地址：0x2fd0f0
 // 组件：libaws-cpp-sdk-s3.so

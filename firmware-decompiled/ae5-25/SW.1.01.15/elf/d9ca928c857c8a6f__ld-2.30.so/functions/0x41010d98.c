@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _dl_exception_create 的调用。
+// 功能：实现 _dl_signal_error：执行同步、等待或加解锁操作；调用 _dl_exception_create、FUN_410120f0、FUN_41010cd8，使用字符串 "DYNAMIC LINKER BUG!!!"，并访问全局量 DAT_41029928，根据条件分支处理。
 // 名称：_dl_signal_error
 // 地址：0x41010d98
 // 组件：ld-2.30.so

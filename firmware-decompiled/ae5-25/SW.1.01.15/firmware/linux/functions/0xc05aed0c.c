@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的释放路径（nand_release），调用 mtd_device_unregister、nand_cleanup。
+// 功能：注销 NAND 设备：调用 mtd_device_unregister 移除 MTD 设备并调用 nand_cleanup 清理芯片资源。
 // 名称：nand_release
 // 地址：0xc05aed0c
 // 组件：Linux

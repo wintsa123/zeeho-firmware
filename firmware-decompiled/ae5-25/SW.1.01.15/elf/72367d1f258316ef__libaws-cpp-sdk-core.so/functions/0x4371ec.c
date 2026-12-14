@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_h2err_from_h2_code 的调用。
+// 功能：处理入站 GOAWAY：先校验 last-stream-id 不大于旧值（conn+0x1f0），否则报协议错误；加锁记录错误码 0x81c、last-stream-id（+0x2bc）和 H2 错误码（+0x2c0），解锁后记录日志并遍历活动流哈希表，关闭所有 ID 大于 last-stream-id 的流并传播错误
 // 名称：s_decoder_on_goaway
 // 地址：0x4371ec
 // 组件：libaws-cpp-sdk-core.so

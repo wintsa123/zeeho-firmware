@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、QDragManager::self 的调用。
+// 功能：实现 start：初始化、分配或创建对象并建立所需关联；调用 QDrag::start、QMessageLogger::warning、QDragManager::self、QDragManager::drag，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，读写参数对象字段。
 // 名称：start
 // 地址：0x41ae7456
 // 组件：libQt5Gui.so.5.3.2

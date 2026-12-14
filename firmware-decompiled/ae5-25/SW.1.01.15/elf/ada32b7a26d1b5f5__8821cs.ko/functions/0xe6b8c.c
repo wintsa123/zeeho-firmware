@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、snprintf 的调用。
+// 功能：实现 phydm_psd_debug：输出日志或调试信息；调用 memset、strcmp、snprintf、IGI、sscanf，使用字符串 "{0} {sw_avg} {hw_avg 0:3} {1:I,2:Q,3:IQ} {fft…"，根据条件分支处理，包含循环遍历。
 // 名称：phydm_psd_debug
 // 地址：0xe6b8c
 // 组件：8821cs.ko

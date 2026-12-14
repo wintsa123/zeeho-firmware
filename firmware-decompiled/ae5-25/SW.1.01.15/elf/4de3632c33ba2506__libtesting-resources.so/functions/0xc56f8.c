@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、_S_max_size 的调用。
+// 功能：vector<double>::_S_check_init_len：用 _S_max_size 校验请求长度不超过上限，否则抛出 length_error("cannot create std::vector larger than max_size()")。
 // 名称：_S_check_init_len
 // 地址：0xc56f8
 // 组件：libtesting-resources.so

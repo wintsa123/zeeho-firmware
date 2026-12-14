@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 _gfortran_stop_numeric。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00024054、FUN_000237c4，使用字符串 "Note: The following floating-point exceptions…"，并访问全局量 DAT_000c49d0，根据条件分支处理。
 // 名称：FUN_00024260
 // 地址：0x24260
 // 组件：libgfortran.so.5.0.0

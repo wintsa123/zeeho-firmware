@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SystemInfo DownOperator 中可见请求重绘。
+// 功能：系统信息页下操作：若存在下一页且当前页状态为 0，则切换到状态 1 并刷新界面。
 // 名称：DownOperator
 // 地址：0x14beca
 // 组件：libdashclustoractivity.so

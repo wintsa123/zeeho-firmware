@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_compare_ts、avio_seek 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000961a0、FUN_00095f54、av_compare_ts、avio_seek、CARRY4，操作全局量 LAB_000a65f0、LAB_000a6892，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000a65c4
 // 地址：0xa65c4
 // 组件：libavformat.so.56.15.102

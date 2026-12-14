@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、std::string::reserve 的调用。
+// 功能：实现 _M_extract_float：查询、读取或获取所需数据；调用 operator、DataMemoryBarrier、std::string::reserve、std::string::push_back、FUN_41cf0a28，操作全局量 LAB_41cf849e、LAB_41cf84b6，根据条件分支处理，包含循环遍历。
 // 名称：_M_extract_float
 // 地址：0x41cf7d50
 // 组件：libstdc++.so.6.0.28

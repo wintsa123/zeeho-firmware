@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable、arm_copy_from_user 的调用。
+// 功能：ioctl 添加 IPv6 接口地址：校验命名空间权限、从用户空间复制 in6_ifreq，持 RTNL 锁调用 inet6_addr_add。
 // 名称：addrconf_add_ifaddr
 // 地址：0xc06a2338
 // 组件：Linux

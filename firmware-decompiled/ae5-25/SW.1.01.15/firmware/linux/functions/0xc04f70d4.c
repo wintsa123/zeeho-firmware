@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的写入路径（yaffs_mtd_write），调用 __memzero、mtd_write_oob。
+// 功能：MTD 写回调：处理数据/OOB 指针为空时清零，构造 mtd_oob_ops 调用 mtd_write_oob 写一页数据与标签，失败时打印调试信息并返回是否成功。
 // 名称：yaffs_mtd_write
 // 地址：0xc04f70d4
 // 组件：Linux

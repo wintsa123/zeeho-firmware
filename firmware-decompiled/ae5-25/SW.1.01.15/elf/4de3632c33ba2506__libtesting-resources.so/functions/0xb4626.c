@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::GTestMutexLock::GTestMutexLock、internal::UnitTestImpl::gtest_trace_stack 的调用。
+// 功能：将 TraceInfo（文件、行号、消息）压入 gtest 跟踪栈（加锁保护）。
 // 名称：PushGTestTrace
 // 地址：0xb4626
 // 组件：libtesting-resources.so

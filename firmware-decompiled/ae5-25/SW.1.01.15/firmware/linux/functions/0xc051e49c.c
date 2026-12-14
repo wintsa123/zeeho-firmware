@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的撤销映射路径（blk_rq_unmap_user），调用 __blk_rq_unmap_user、bio_put。
+// 功能：解除请求的用户空间映射：遍历 bio 链逐个撤销映射并释放 bio，收集首个错误码返回。
 // 名称：blk_rq_unmap_user
 // 地址：0xc051e49c
 // 组件：Linux

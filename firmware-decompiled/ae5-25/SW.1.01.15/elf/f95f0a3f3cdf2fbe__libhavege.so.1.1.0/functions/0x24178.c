@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、send 的调用。
+// 功能：实现 safeout：处理相关业务逻辑；调用 __errno_location、send、error_exit，使用字符串 "Unable to write to socket: %d"，并访问全局量 LAB_000241a4，根据条件分支处理。
 // 名称：safeout
 // 地址：0x24178
 // 组件：libhavege.so.1.1.0

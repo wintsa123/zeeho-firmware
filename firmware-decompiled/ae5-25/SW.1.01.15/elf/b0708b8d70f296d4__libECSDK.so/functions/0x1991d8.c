@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00196ee0、FUN_001a1ef0、FUN_001a9238、FUN_00197ec8、FUN_00198f5c，使用字符串 "Resolving timed out after %lld milliseconds"，并访问全局量 LAB_00199214，按多分支选择处理路径。
 // 名称：FUN_001991d8
 // 地址：0x1991d8
 // 组件：libECSDK.so

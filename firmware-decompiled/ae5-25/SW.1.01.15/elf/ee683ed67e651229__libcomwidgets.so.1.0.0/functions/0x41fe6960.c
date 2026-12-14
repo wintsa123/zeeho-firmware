@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：SpMaskBackground::painterColor() const：以值返回偏移 0x18 处保存的掩膜画笔颜色 QColor。
 // 名称：painterColor
 // 地址：0x41fe6960
 // 组件：libcomwidgets.so.1.0.0

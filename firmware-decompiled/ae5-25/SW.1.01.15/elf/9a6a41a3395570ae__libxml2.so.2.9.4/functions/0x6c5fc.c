@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 valuePush、xmlNodeGetContent 的调用。
+// 功能：实现 xmlXPathStringLengthFunction：检查条件或比较数据并返回判断结果；调用 FUN_0006b70c、valuePush、xmlNodeGetContent、FUN_00067d50、xmlUTF8Strlen，操作全局量 LAB_0006c6aa，根据条件分支处理，读写参数对象字段。
 // 名称：xmlXPathStringLengthFunction
 // 地址：0x6c5fc
 // 组件：libxml2.so.2.9.4

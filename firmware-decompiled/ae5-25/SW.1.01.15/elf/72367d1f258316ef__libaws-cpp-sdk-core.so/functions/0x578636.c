@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc 的调用。
+// 功能：初始化默认日志格式器：分配 4 字节保存 param_3 传入的行格式配置，设置 formatter vtable 和 allocator，返回 0
 // 名称：aws_log_formatter_init_default
 // 地址：0x578636
 // 组件：libaws-cpp-sdk-core.so

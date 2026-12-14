@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：初始化链表迭代器：保存链表头、当前节点及其前驱。
 // 名称：linked_list_iterator_init
 // 地址：0x53fa8
 // 组件：libbt-ipc.so

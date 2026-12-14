@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __genl_register_family、register_pernet_subsys 的调用。
+// 功能：初始化 generic netlink：初始化通知链表，注册 genl 控制族 notify 及 pernet 子系统，失败时触发 panic。
 // 名称：genl_init
 // 地址：0xc07ee86e
 // 组件：Linux

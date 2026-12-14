@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_new_fs、strlen 的调用。
+// 功能：实现 mnt_copy_fs：复制、移动或整理数据；调用 mnt_new_fs、strlen、malloc、memcpy、mnt_free_fs，操作全局量 LAB_0001a420、LAB_0001a486，根据条件分支处理，读写参数对象字段。
 // 名称：mnt_copy_fs
 // 地址：0x1a370
 // 组件：libmount.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spp_fifo_init、__android_log_print 的调用。
+// 功能：实现 spp_fifo_input：处理相关业务逻辑；调用 spp_fifo_init、ap_is_log_enable、get_log_level、__android_log_print、profile_ckfifo_len，使用字符串 "spp_fifo_input spp %d in fifo not init"，并访问全局量 DAT_0047f17c，根据条件分支处理。
 // 名称：spp_fifo_input
 // 地址：0x1456a4
 // 组件：libGbtsTask.so

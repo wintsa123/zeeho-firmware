@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：从链表中摘除指定节点：校验其前后回链后让 prev->next 指向 next、next->prev 指向 prev，再清零节点链接
 // 名称：FUN_0043343c
 // 地址：0x43343c
 // 组件：libaws-cpp-sdk-core.so

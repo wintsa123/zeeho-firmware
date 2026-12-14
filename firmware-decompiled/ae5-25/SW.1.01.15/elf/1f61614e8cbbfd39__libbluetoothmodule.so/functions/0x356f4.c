@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、AutoPrint::point 的调用。
+// 功能：更新通话号码：号码非空时，将当前号码缓冲 this+0x130 与两路号码槽 this+0x20/this+0xa8 比较，命中某槽后将新号码 0x80 字节拷贝到该槽。
 // 名称：upDateCallNumber
 // 地址：0x356f4
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 DAT_0047a83c 的操作。
+// 功能：实现 hid_handle_pos_ex：解析输入并执行相应处理流程；调用 FUN_00102b58、__stack_chk_fail，操作全局量 DAT_0047a838、DAT_0047a83c，根据条件分支处理。
 // 名称：hid_handle_pos_ex
 // 地址：0x1049ac
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scatterwalk_copychunks、kfree 的调用。
+// 功能：处理 ablkcipher walk 的异步完成：遍历待完成请求链表，把结果拷贝回 scatterwalk 并释放请求结构。
 // 名称：__ablkcipher_walk_complete
 // 地址：0xc0506f80
 // 组件：Linux

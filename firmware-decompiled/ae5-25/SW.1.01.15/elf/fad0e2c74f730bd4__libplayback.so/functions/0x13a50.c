@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XOSAL::RemoteCall::allocParameter、LogPrint 的调用。
+// 功能：实现 videoAttr：处理相关业务逻辑；调用 playback::ClientMetaData::videoAttr、XOSAL::RemoteCall::allocParameter、LogPrint、exit、Parameter::writeInt，使用字符串 "<4>[-lplayback][%s %s %s %d] BUG:"，根据条件分支处理，返回处理结果。
 // 名称：videoAttr
 // 地址：0x13a50
 // 组件：libplayback.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的释放路径（scsi_target_dev_release），调用 put_device。
+// 功能：target 设备 release 回调：释放 target 结构并放下父设备引用。
 // 名称：scsi_target_dev_release
 // 地址：0xc059b75c
 // 组件：Linux

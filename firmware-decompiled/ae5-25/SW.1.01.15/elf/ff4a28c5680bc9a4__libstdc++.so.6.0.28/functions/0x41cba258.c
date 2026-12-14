@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、floor 的调用。
+// 功能：实现 _M_next_bkt：处理相关业务逻辑；调用 std::__detail::_Prime_rehash_policy::_M_next_bkt、VectorSignedToFloat、floor、VectorUnsignedToFloat，操作全局量 DAT_41d3eb74，根据条件分支处理，包含循环遍历。
 // 名称：_M_next_bkt
 // 地址：0x41cba258
 // 组件：libstdc++.so.6.0.28

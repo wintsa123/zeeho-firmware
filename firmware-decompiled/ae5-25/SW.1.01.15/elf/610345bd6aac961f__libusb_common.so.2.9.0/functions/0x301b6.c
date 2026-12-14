@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Mutex::lock、promote 的调用。
+// 功能：实现 attach：处理相关业务逻辑；调用 usb::UsbDeviceNotifierProxy::attach、android::Mutex::lock、promote、sp、android::Mutex::Autolock::~Autolock，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：attach
 // 地址：0x301b6
 // 组件：libusb_common.so.2.9.0

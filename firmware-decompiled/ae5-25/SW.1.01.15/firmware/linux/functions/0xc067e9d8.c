@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nlmsg_put、nla_put 的调用。
+// 功能：将一条FIB路由项编码为RTM_NEWROUTE netlink消息：填充rtmsg头、RTA_DST/OIF/GW/PRIORITY/PREFSRC/TABLE及metrics属性。
 // 名称：fib_dump_info
 // 地址：0xc067e9d8
 // 组件：Linux

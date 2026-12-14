@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_endpoints_argv_expect、aws_resource_name_init_from_cur 的调用。
+// 功能：端点标准库函数 parseArn：解析 ARN 字符串为 partition/service/region/account/resource 对象；入参 param_1、param_2、param_3、param_4，返回处理结果。
 // 名称：FUN_00553518
 // 地址：0x553518
 // 组件：libaws-cpp-sdk-core.so

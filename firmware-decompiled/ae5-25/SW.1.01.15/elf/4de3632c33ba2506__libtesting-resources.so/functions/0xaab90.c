@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：检查属性键是否属于保留键列表，命中时通过 AssertHelper 报告 "Reserved key used in RecordProperty()"。
 // 名称：FUN_000aab90
 // 地址：0xaab90
 // 组件：libtesting-resources.so

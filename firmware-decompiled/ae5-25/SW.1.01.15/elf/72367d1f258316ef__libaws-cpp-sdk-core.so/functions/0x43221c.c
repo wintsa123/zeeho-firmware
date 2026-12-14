@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：提交流式 chunk 写操作：校验非零数据配非空指针（否则错误 0x22），用 aws_h1_chunk_new 构造块，加锁检查流打开且允许 chunk、未写最终块，把块加入待发链并记录末尾标志、调度流任务；非法状态记录对应日志并返回错误
 // 名称：FUN_0043221c
 // 地址：0x43221c
 // 组件：libaws-cpp-sdk-core.so

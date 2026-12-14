@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、avio_rl64 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0007c668、memcmp、avio_rl64、avio_rl32、avio_r8，使用字符串 "gpos mismatch our pos=%llu, end=%lld "，并访问全局量 DAT_000ae9ec，根据条件分支处理。
 // 名称：FUN_00028150
 // 地址：0x28150
 // 组件：libavformat.so.56.15.102

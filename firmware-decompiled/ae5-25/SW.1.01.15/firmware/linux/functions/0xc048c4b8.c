@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：隔离可移动页：锁页并校验引用计数、PageMovable 与 mapping 的 isolate_page 回调，成功后标记 PG_isolated，失败解锁并归还引用
 // 名称：isolate_movable_page
 // 地址：0xc048c4b8
 // 组件：Linux

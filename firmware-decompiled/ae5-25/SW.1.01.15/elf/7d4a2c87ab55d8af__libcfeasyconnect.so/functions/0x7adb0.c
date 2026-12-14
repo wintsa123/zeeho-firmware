@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QWidget::setStyleSheet 的调用。
+// 功能：自动灯光控件的选中样式：把控件样式设为 20% 白色背景、100% 白色文字。
 // 名称：autoLightOn
 // 地址：0x7adb0
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：RCU回调释放SIT隧道代理路由列表节点：kfree。
 // 名称：prl_list_destroy_rcu
 // 地址：0xc06bcf90
 // 组件：Linux

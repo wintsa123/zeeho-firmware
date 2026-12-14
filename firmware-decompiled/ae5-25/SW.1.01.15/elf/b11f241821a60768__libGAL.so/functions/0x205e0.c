@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_Print、gcoBUFFER_Write 的调用。
+// 功能：实现 gcoBUFFER_EndTEMPCMDBUF：处理相关业务逻辑；调用 gcoOS_Print、gcoBUFFER_Write，使用字符串 "Temp command buffer is overflowed!"，并访问全局量 DAT_00055530，根据条件分支处理。
 // 名称：gcoBUFFER_EndTEMPCMDBUF
 // 地址：0x205e0
 // 组件：libGAL.so

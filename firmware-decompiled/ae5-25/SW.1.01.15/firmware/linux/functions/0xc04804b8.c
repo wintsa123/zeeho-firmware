@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read_trylock、software_udf 的调用。
+// 功能：mm_take_all_locks 的失败回滚路径：释放已获取的 VMA 级锁并恢复 mmap_sem 状态；反编译主体只保留 down_read_trylock 与 software_udf 陷阱分支，锁遍历/解锁序列被内核锁调试宏折叠。
 // 名称：mm_drop_all_locks
 // 地址：0xc04804b8
 // 组件：Linux

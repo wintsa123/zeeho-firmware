@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：显示远光灯：若父对象 +0x34 的图形项存在则 addItem 加入场景并打印日志。
 // 名称：NewHighBeamLight
 // 地址：0x16d384
 // 组件：libdashclustoractivity.so

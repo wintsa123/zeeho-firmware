@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLNode::FirstChild、XMLNode::NextSibling 的调用。
+// 功能：调用访问器 VisitEnter(*this, attribute)，子节点递归接受后再调用 VisitExit，按两层返回值决定是否短路。
 // 名称：Accept
 // 地址：0x388c92
 // 组件：libaws-cpp-sdk-core.so

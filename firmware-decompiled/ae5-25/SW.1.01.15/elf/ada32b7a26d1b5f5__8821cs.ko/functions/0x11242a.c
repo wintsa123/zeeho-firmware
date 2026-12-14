@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、ex_halbtc8821c2ant_scan_notify 的调用。
+// 功能：实现 ex_halbtc8821c2ant_switchband_notify：处理相关业务逻辑；调用 printk、FUN_0010dd3c、BTC_SWITCH_TO_2G、ex_halbtc8821c2ant_scan_notify，使用字符串 "[BTCoex], switchband_notify --- switch to 5G…"，根据条件分支处理，包含循环遍历。
 // 名称：ex_halbtc8821c2ant_switchband_notify
 // 地址：0x11242a
 // 组件：8821cs.ko

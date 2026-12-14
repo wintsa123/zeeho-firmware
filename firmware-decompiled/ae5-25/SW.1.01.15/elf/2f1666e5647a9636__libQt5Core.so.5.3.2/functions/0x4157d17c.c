@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromLatin1_helper 的调用。
+// 功能：实现 mimeTypes：处理相关业务逻辑；调用 QAbstractItemModel::mimeTypes、QString::fromLatin1_helper、FUN_414dc9cc、FUN_414d7bdc，使用字符串 "application/x-qabstractitemmodeldatalist"，返回处理结果。
 // 名称：mimeTypes
 // 地址：0x4157d17c
 // 组件：libQt5Core.so.5.3.2

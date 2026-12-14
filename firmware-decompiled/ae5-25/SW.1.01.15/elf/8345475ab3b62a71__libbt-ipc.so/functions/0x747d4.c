@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle、libMessageSendLater 的调用。
+// 功能：按值句柄发起特征值读取：绑定连接、设置 30 秒超时，保存句柄，置状态 0xf 并驱动 ATT Read Request。
 // 名称：gatt_client_read_value_of_characteristic_using_value_handle
 // 地址：0x747d4
 // 组件：libbt-ipc.so

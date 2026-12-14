@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、dma_pool_alloc 的调用。
+// 功能：为 HCD 分配 DMA 缓冲：按请求大小选择 dma_pool 分配，其他路径尝试 coherent 内存或 HCD 驱动提供的自定义分配回调。
 // 名称：hcd_buffer_alloc
 // 地址：0xc05c6000
 // 组件：Linux

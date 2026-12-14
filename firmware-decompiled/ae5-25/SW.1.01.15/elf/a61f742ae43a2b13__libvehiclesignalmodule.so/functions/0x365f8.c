@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_bad_function_call、AWSError 的调用。
+// 功能：执行 ListObjectsV2 异步回调的通用调用包装：复制结果与错误并转发给 std::function 订阅者，回调为空时抛出 bad_function_call。
 // 名称：FUN_000365f8
 // 地址：0x365f8
 // 组件：libvehiclesignalmodule.so

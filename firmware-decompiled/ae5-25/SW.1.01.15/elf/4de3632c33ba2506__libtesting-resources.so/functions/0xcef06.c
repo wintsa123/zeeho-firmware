@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：循环遍历 [first,last) 内每个 testing::TestProperty 对象，调用 _Destroy<testing::TestProperty> 逐个析构。
 // 名称：__destroy<testing::TestProperty*>
 // 地址：0xcef06
 // 组件：libtesting-resources.so

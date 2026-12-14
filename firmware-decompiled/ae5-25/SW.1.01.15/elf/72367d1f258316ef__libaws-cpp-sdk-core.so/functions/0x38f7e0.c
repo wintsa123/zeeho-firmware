@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将给定 LogSystemInterface 压入全局日志系统栈并设为当前生效日志器。
 // 名称：PushLogger
 // 地址：0x38f7e0
 // 组件：libaws-cpp-sdk-core.so

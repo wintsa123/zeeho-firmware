@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：实现 rtw_get_txpwr_lmt_names_str：查询、读取或获取所需数据；调用 snprintf，使用字符串 "%s%s"，并访问全局量 LAB_00048bae，根据条件分支处理。
 // 名称：rtw_get_txpwr_lmt_names_str
 // 地址：0x48b5c
 // 组件：8733bs.ko

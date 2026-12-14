@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_clear、aws_mem_calloc 的调用。
+// 功能：重建 HPACK 动态表：分配新槽数组、线性化环形内容并清空重建两个哈希索引
 // 名称：FUN_004514c4
 // 地址：0x4514c4
 // 组件：libaws-cpp-sdk-core.so

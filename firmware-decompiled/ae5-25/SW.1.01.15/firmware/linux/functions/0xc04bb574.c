@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_unused_fd_flags、anon_inode_getfile 的调用。
+// 功能：创建匿名 inode 文件并分配文件描述符：get_unused_fd_flags 取空闲 fd，anon_inode_getfile 创建文件，成功则 fd_install 安装并返回 fd，失败 put_unused_fd 回滚并返回错误码
 // 名称：anon_inode_getfd
 // 地址：0xc04bb574
 // 组件：Linux

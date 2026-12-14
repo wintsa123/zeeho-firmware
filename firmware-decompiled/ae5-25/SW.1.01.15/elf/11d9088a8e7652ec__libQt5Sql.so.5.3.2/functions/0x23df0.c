@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 iVar3 偏移 0x38 处的操作。
+// 功能：实现 bindValue：初始化、分配或创建对象并建立所需关联；调用 QSqlResult::bindValue、FUN_000241e8、FUN_00023f60、FUN_000247a8、FUN_000248fe，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：bindValue
 // 地址：0x23df0
 // 组件：libQt5Sql.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_ioctl_common 的调用。
+// 功能：32 位兼容目录 ioctl：连接协议次版本低于 0x12 时返回 -ENOTTY，否则调用 fuse_ioctl_common。
 // 名称：fuse_dir_compat_ioctl
 // 地址：0xc04e11c0
 // 组件：Linux

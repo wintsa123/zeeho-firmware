@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：Ui_BongioviForm::setupUi：构建 Bongiovi 音效界面，背景 01_bg.png，返回按钮、4 个 SpBackgroundImage（bonjovi_on/off、widen_bg/ctrl、reset）、4 个 SpDisLabel、4 个 SpIconButton、4 个 QRadioButton（DPS On/Off、Stereo controls 等）、1 个 SpLockButton、SpTableList、音量与 Bass/Treble 提示图（06_bass/xy_ball/treble.png），含自定义样式表与复杂嵌套布局。
 // 名称：setupUi
 // 地址：0x9896c
 // 组件：libsetupviews.so.1.0.0

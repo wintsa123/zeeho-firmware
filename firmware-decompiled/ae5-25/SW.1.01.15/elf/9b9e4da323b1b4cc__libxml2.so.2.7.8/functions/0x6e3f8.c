@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0006dee8、stack、FUN_0006e31c，使用字符串 "searching namespaces stack (exc c14n)"，并访问全局量 DAT_000befd6，根据条件分支处理。
 // 名称：FUN_0006e3f8
 // 地址：0x6e3f8
 // 组件：libxml2.so.2.7.8

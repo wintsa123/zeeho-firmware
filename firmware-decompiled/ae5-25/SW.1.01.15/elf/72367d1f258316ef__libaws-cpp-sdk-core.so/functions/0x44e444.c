@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_is_valid 的调用。
+// 功能：设置 HTTP 头：先按伪首部规则插入新头，再在旧条目范围内删除所有同名旧头；插入失败返回 -1
 // 名称：aws_http_headers_set
 // 地址：0x44e444
 // 组件：libaws-cpp-sdk-core.so

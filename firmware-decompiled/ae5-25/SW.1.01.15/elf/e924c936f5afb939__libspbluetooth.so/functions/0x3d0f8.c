@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、__android_log_print 的调用。
+// 功能：实现 btAudioMgr_isAvrcp14BrowsingChanelSupported：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueToothImpl::btAudioMgr_isAvrcp14BrowsingChanelSupported、android::Parcel::Parcel、__android_log_print、IBlueTooth::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "…
 // 名称：btAudioMgr_isAvrcp14BrowsingChanelSupported
 // 地址：0x3d0f8
 // 组件：libspbluetooth.so

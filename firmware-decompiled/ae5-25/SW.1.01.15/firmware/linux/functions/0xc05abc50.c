@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memparse、printk 的调用。
+// 功能：解析 MTD 分区参数：解析 name=size[@offset] 形式的字符串，memparse 解析大小与偏移，分配 mtd_partition 并生成默认名称 Partition_%03d、设置 name/offset/size 与掩码标志。
 // 名称：newpart
 // 地址：0xc05abc50
 // 组件：Linux

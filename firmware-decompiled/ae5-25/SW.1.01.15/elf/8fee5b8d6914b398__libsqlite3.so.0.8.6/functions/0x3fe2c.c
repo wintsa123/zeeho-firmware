@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、sqlite3_randomness 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 getpid、sqlite3_randomness、memset、FUN_00017a50、FUN_0003fab8，使用字符串 "modeof"，并访问全局量 DAT_0009a370，根据条件分支处理。
 // 名称：FUN_0003fe2c
 // 地址：0x3fe2c
 // 组件：libsqlite3.so.0.8.6

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_system_info_processor_count 的调用。
+// 功能：统计指定 CPU 组内处理器数量：若未提供 numa_node_of_cpu 函数则返回在线处理器总数，否则遍历全部处理器并用该函数判断归属组，统计等于给定组号的处理器数。
 // 名称：aws_get_cpu_count_for_group
 // 地址：0x56bd90
 // 组件：libaws-cpp-sdk-core.so

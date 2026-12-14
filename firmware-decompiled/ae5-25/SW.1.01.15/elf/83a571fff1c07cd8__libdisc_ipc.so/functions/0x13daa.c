@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IPC_FunctionCall 的调用。
+// 功能：实现 DVD_IF_Get_CurrentTitleElapsedTime：查询、读取或获取所需数据；调用 IPC_FunctionCall，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：DVD_IF_Get_CurrentTitleElapsedTime
 // 地址：0x13daa
 // 组件：libdisc_ipc.so

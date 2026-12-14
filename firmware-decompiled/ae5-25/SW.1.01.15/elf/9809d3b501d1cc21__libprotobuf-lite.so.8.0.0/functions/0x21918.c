@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 MergeFromCodedStream：复制、移动或整理数据；调用 google::protobuf::MessageLite::MergeFromCodedStream、internal::LogMessage::LogMessage、FUN_0002147c、operator_delete、internal::LogMessage::~LogMessage，使用字符串 "google/protobuf/message_lite.cc"，根据条件分支处理，读写参数对象字段。
 // 名称：MergeFromCodedStream
 // 地址：0x21918
 // 组件：libprotobuf-lite.so.8.0.0

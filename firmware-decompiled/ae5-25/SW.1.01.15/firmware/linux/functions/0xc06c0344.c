@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断packet socket所属fanout组是否与目标组匹配：比较fanout组指针与ID。
 // 名称：match_fanout_group
 // 地址：0xc06c0344
 // 组件：Linux

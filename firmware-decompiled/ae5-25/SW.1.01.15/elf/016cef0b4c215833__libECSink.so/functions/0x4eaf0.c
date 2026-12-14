@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcpy、eventCenter 的调用。
+// 功能：实现 getQRCodeUrlRequest：查询、读取或获取所需数据；调用 ECIntegration::getQRCodeUrlRequest、strcpy、eventCenter、operator_new、GetQRCodeUrlECReport::GetQRCodeUrlECReport，返回处理结果。
 // 名称：getQRCodeUrlRequest
 // 地址：0x4eaf0
 // 组件：libECSink.so

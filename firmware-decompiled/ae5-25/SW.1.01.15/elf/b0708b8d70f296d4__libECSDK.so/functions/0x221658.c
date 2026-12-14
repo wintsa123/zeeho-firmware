@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_KEY_get_key_method_data、CRYPTO_malloc 的调用。
+// 功能：实现 ecdh_check：检查条件或比较数据并返回判断结果；调用 EC_KEY_get_key_method_data、CRYPTO_malloc、ECDH_get_default_method、ENGINE_get_default_ECDH、ENGINE_get_ECDH，使用字符串 "ech_lib.c"，根据条件分支处理，返回处理结果。
 // 名称：ecdh_check
 // 地址：0x221658
 // 组件：libECSDK.so

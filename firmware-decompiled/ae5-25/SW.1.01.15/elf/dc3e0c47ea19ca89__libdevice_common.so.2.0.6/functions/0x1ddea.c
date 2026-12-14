@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IDeviceManager::getInterfaceDescriptor 的调用。
+// 功能：实现 query：查询、读取或获取所需数据；调用 device::BpDeviceManager::query、android::Parcel::Parcel、IDeviceManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeString8，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：query
 // 地址：0x1ddea
 // 组件：libdevice_common.so.2.0.6

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_STORE_free、OPENSSL_sk_pop_free 的调用。
+// 功能：实现 TS_VERIFY_CTX_cleanup：清理、释放相关资源或注销对象；调用 X509_STORE_free、OPENSSL_sk_pop_free、ASN1_OBJECT_free、X509_ALGOR_free、CRYPTO_free，根据条件分支处理，读写参数对象字段。
 // 名称：TS_VERIFY_CTX_cleanup
 // 地址：0x154a74
 // 组件：libcrypto.so.1.1

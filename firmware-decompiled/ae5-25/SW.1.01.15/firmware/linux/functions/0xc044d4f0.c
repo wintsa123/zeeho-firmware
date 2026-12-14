@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_clock_desc、up_read 的调用。
+// 功能：POSIX 定时器 gettime 辅助：通过 get_clock_desc 取得目标时钟与文件引用，调用 clock_gettime 回调读取当前时间，随后释放描述符。
 // 名称：pc_timer_gettime
 // 地址：0xc044d4f0
 // 组件：Linux

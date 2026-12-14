@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、LZCOUNT 的调用。
+// 功能：实现 __floatdidf：处理相关业务逻辑；调用 CARRY4、LZCOUNT、SBORROW4、SCARRY4，操作全局量 LAB_420d01fc、LAB_420d0274，根据条件分支处理，读写参数对象字段。
 // 名称：__floatdidf
 // 地址：0x420d0400
 // 组件：libgcc_s.so.1

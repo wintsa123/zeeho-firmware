@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::Init::Init、__aeabi_atexit 的调用。
+// 功能：静态初始化器：初始化位于 DAT_000ef5d8 的 std::ios_base::Init 全局对象并登记析构。
 // 名称：FUN_0009e1d2
 // 地址：0x9e1d2
 // 组件：libtesting-resources.so

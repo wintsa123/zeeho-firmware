@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、disableIRQinterrupts 的调用。
+// 功能：设置系统墙上时间：校验 timespec64 合法性，停止计时并前推当前时间，计算新的 wall_to_mono 偏移后刷新 timekeeper 并调用 clock_was_set 通知用户态。
 // 名称：do_settimeofday64
 // 地址：0xc04498f0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::append 的调用。
+// 功能：实现 staticInstances：处理相关业务逻辑；调用 QPluginLoader::staticInstances、FUN_41593050、QListData::append、FUN_41593acc，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：staticInstances
 // 地址：0x415934ba
 // 组件：libQt5Core.so.5.3.2

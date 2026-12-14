@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_bad_area 的调用。
+// 功能：段错误处理入口：直接进入 do_bad_area 按异常来源处理
 // 名称：do_sect_fault
 // 地址：0xc0412c98
 // 组件：Linux

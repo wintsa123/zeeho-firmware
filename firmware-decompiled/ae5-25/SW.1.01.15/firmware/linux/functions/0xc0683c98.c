@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：注销隧道封装类型：在数组中找到对应ops并清除，等待RCU/synchronize_net后返回。
 // 名称：ip_tunnel_encap_del_ops
 // 地址：0xc0683c98
 // 组件：Linux

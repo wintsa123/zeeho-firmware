@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、av_freep 的调用。
+// 功能：实现 av_read_frame：查询、读取或获取所需数据；调用 FUN_000a067c、memcpy、av_freep、FUN_0009e5a0、av_add_index_entry，操作全局量 LAB_000a0e50、LAB_000a0f34，根据条件分支处理，包含循环遍历。
 // 名称：av_read_frame
 // 地址：0xa0d4c
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::condition_variable::wait 的调用。
+// 功能：条件变量等待循环：在 unique_lock 下反复 wait，直到谓词 3913bc 返回真（缓冲区已有足够空间或 EOF）。
 // 名称：FUN_0039f0c0
 // 地址：0x39f0c0
 // 组件：libaws-cpp-sdk-core.so

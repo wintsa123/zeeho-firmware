@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：读取链表头节点指针
 // 名称：FUN_0045fa64
 // 地址：0x45fa64
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netif_carrier_off 的调用。
+// 功能：实现 _rtw_mi_netif_carrier_off：处理相关业务逻辑；调用 netif_carrier_off，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_rtw_mi_netif_carrier_off
 // 地址：0x3c0de
 // 组件：8733bs.ko

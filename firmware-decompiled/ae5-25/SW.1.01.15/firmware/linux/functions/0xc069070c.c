@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 secpath_dup、HintPreloadData 的调用。
+// 功能：xfrm 入站处理：解析 SPI 查 SA、重放检查、解密/校验并解封装，更新 secpath 后交给上层协议。
 // 名称：xfrm_input
 // 地址：0xc069070c
 // 组件：Linux

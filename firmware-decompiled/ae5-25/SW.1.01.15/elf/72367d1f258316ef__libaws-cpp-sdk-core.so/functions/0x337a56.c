@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：返回容器拷贝构造时应使用的分配器实例（allocator_traits 默认返回原分配器）
 // 名称：select_on_container_copy_construction
 // 地址：0x337a56
 // 组件：libaws-cpp-sdk-core.so

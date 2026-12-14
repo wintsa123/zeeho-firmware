@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlUTF8Strlen、__xmlGenericError 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlUTF8Strlen、__xmlGenericError、__xmlGenericErrorContext、FUN_000a1d70，使用字符串 "Unimplemented block at %s:%d "，并访问全局量 LAB_000a1ece，按多分支选择处理路径。
 // 名称：FUN_000a1e54
 // 地址：0xa1e54
 // 组件：libxml2.so.2.9.4

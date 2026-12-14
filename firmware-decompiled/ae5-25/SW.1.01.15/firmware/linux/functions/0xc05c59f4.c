@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：释放设备的 BOS 描述符缓存：释放内部描述符缓冲与容器结构并清空 dev->bos。
 // 名称：usb_release_bos_descriptor
 // 地址：0xc05c59f4
 // 组件：Linux

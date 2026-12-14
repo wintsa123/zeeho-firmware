@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：解析设备地址与名称响应，按索引回调设备信息。
 // 名称：responseDeviceAddrName
 // 地址：0x18420
 // 组件：libbt936module.so

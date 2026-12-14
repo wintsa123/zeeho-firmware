@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_open、__android_log_print 的调用。
+// 功能：实现 db_open：中止执行流程或报告断言失败；调用 sqlite3_open、__android_log_print、sqlite3_extended_result_codes、malloc、memset，使用字符串 "database"，并访问全局量 DAT_0002eb50，根据条件分支处理。
 // 名称：db_open
 // 地址：0x17048
 // 组件：libmedialibrary.so.2.20.4

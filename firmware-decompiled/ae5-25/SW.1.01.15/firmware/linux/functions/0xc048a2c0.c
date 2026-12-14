@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DMA的销毁路径（dma_pool_destroy），调用 mutex_lock、mutex_unlock、device_remove_file。
+// 功能：销毁 DMA 池：标记池失效，移除设备 sysfs 属性，遍历并释放所有块与页，仍有未归还块时打印 busy 告警，最后释放池结构
 // 名称：dma_pool_destroy
 // 地址：0xc048a2c0
 // 组件：Linux

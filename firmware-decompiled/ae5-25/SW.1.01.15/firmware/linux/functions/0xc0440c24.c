@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_domain_activate_irq、irq_enable 的调用。
+// 功能：启动 IRQ：先激活 irq_domain，再调用芯片 irq_startup 或 irq_enable，并检查是否需要重发挂起中断
 // 名称：irq_startup
 // 地址：0xc0440c24
 // 组件：Linux

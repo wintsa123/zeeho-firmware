@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b1dfc0。
+// 功能：实现 textPosition：处理相关业务逻辑；调用 QTextInlineObject::textPosition、FUN_41b1dfc0，返回处理结果。
 // 名称：textPosition
 // 地址：0x41b211a0
 // 组件：libQt5Gui.so.5.3.2

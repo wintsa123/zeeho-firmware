@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::Message::Message、testing::internal::posix::Read 的调用。
+// 功能：读取并记录死亡测试内部管道的错误输出。
 // 名称：FUN_000a09ec
 // 地址：0xa09ec
 // 组件：libtesting-resources.so

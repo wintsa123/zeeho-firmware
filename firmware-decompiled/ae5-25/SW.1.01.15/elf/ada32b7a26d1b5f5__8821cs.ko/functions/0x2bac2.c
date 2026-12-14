@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcmp、process_p2p_presence_req 的调用。
+// 功能：实现 OnAction_p2p：处理相关业务逻辑；调用 _rtw_memcmp、process_p2p_presence_req、rtw_cfg80211_rx_action_p2p，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：OnAction_p2p
 // 地址：0x2bac2
 // 组件：8821cs.ko

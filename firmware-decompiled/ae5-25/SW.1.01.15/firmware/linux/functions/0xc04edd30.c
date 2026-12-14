@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：写入 bool 型 debugfs 文件：从用户空间拷贝最多 31 字节并 kstrtobool 解析，在 SRCU 锁保护下更新目标 bool 变量，解析失败返回 -EINVAL。
 // 名称：debugfs_write_file_bool
 // 地址：0xc04edd30
 // 组件：Linux

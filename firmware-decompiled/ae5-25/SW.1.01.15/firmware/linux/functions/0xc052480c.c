@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 显示磁盘可移除标志（%d）。
 // 名称：disk_removable_show
 // 地址：0xc052480c
 // 组件：Linux

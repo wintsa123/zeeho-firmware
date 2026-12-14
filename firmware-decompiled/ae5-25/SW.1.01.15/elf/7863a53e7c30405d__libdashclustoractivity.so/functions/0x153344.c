@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、DeviceListModel::GetRowById 的调用。
+// 功能：刷新蓝牙设备列表：对比模型与已配对列表，移除已不存在项、插入“删除设备”项、添加新设备并选中第 0 行。
 // 名称：UpdateDeviceList
 // 地址：0x153344
 // 组件：libdashclustoractivity.so

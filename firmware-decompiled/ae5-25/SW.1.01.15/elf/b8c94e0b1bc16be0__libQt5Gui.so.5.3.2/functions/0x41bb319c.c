@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NAN、QBitArray::testBit 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 NAN、FUN_41b7cb26、FUN_41b1e27a、FUN_41bb2514、QBitArray::testBit，操作全局量 LAB_41bb3676、LAB_41bb33fc，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41bb319c
 // 地址：0x41bb319c
 // 组件：libQt5Gui.so.5.3.2

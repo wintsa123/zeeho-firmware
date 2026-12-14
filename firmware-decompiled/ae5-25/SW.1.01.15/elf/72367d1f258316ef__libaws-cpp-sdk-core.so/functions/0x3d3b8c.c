@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：uninitialized_copy 的内层实现：对源迭代器区间的 std::reference_wrapper<std::vector<Aws::Endpoint::EndpointParameter, allocator<Aws::Endpoint::EndpointParameter> > const> 元素逐个调用 _Construct 拷贝构造到 std::reference_wrapper<std::vector<Aws::Endpoint::EndpointParameter, allocator<Aws::Endpoint::EndpointParameter> > const>* 并返回尾指针，异常时回滚已构造对象。
 // 名称：__uninit_copy<std::reference_wrapper<std::vector<Aws::Endpoint::EndpointParameter,std::allocator<Aws::Endpoint::EndpointParameter>>const>const*,std::reference_wrapper<std::vector<Aws::Endpoint::EndpointParameter,std::allocator<Aws::Endpoint::EndpointParameter>>const>*>
 // 地址：0x3d3b8c
 // 组件：libaws-cpp-sdk-core.so

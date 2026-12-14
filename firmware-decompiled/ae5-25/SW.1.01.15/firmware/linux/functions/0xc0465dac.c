@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nr_blockdev_pages 的调用。
+// 功能：填充 sysinfo 结构：写入 totalram/freeram/totalswap/freeswap、sharedram、bufferram 与 mem_unit，并统计块设备页数。
 // 名称：si_meminfo
 // 地址：0xc0465dac
 // 组件：Linux

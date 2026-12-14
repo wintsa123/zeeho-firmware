@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Send_SDS_UnRegister_Cfm、fsm_16bit_run 的调用。
+// 功能：实现 sdp_ts_handler：处理相关业务逻辑；调用 block、Send_SDS_UnRegister_Cfm、fsm_16bit_run、__stack_chk_fail、CsrMemDup，操作全局量 DAT_00476988、LAB_002581a0，根据条件分支处理，包含循环遍历。
 // 名称：sdp_ts_handler
 // 地址：0x256fbc
 // 组件：libGbtsTask.so

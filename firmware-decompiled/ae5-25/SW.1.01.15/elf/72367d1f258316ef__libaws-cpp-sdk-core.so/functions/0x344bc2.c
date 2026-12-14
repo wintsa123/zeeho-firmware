@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Tp_allocator、_M_deallocate_node 的调用。
+// 功能：deque<DirectoryEntry>::_M_pop_front_aux：析构当前首元素、释放其缓冲区节点并调用 _M_set_node 切换到下一个节点。
 // 名称：_M_pop_front_aux
 // 地址：0x344bc2
 // 组件：libaws-cpp-sdk-core.so

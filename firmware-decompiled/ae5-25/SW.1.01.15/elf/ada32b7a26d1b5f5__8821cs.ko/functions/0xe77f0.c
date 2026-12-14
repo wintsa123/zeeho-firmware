@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_get_bb_reg、snprintf 的调用。
+// 功能：实现 phydm_dbg_port_dump_ac：输出日志或调试信息；调用 odm_get_bb_reg、snprintf、odm_set_bb_reg，使用字符串 "\r %-35s = 0x%x"，并访问全局量 LAB_000e7b3e，根据条件分支处理。
 // 名称：phydm_dbg_port_dump_ac
 // 地址：0xe77f0
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、xmlNanoHTTPScanProxy 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 getenv、xmlNanoHTTPScanProxy，使用字符串 "no_proxy"，并访问全局量 DAT_000f72b8，根据条件分支处理。
 // 名称：FUN_00078c5c
 // 地址：0x78c5c
 // 组件：libxml2.so.2.9.4

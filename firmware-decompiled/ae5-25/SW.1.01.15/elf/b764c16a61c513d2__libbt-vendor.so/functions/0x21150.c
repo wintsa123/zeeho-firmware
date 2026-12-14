@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shutdown、pthread_join 的调用。
+// 功能：实现 rtk_btsnoop_net_close：清理、释放相关资源或注销对象；调用 shutdown、pthread_join，操作全局量 DAT_0003d82c、DAT_000361f4，根据条件分支处理。
 // 名称：rtk_btsnoop_net_close
 // 地址：0x21150
 // 组件：libbt-vendor.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：安全拷贝辅助：带错误栈记录的 memmove 安全封装；先检查 param_1、param_2 是否为空；复制输入数据到目标缓冲；返回计算结果或状态码。
 // 名称：FUN_004f4544
 // 地址：0x4f4544
 // 组件：libaws-cpp-sdk-core.so

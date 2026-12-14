@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：DocumentView::WriteReadable() const：m_json 为空时返回 "null"；否则用 cJSON_Print 生成带缩进换行的 JSON，复制后释放原缓冲。
 // 名称：WriteReadable[abi:cxx11]
 // 地址：0x34783c
 // 组件：libaws-cpp-sdk-core.so

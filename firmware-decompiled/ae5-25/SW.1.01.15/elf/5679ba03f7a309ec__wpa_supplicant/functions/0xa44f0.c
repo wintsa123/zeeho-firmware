@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000a42e6、FUN_000204c8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000a42e6、FUN_000204c8、FUN_000a42d4、FUN_000a4302，使用字符串 "ANQP: No room for InfoID %u payload"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000a44f0
 // 地址：0xa44f0
 // 组件：wpa_supplicant

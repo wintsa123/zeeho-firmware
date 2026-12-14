@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ieee80211_get_num_supported_channels、__kmalloc 的调用。
+// 功能：实现 cfg80211_wext_siwscan：处理相关业务逻辑；调用 FUN_00016d10、ieee80211_get_num_supported_channels、__kmalloc、cfg80211_wext_freq、memcpy，操作全局量 LAB_00017058、LAB_000170fa，根据条件分支处理，包含循环遍历。
 // 名称：cfg80211_wext_siwscan
 // 地址：0x17010
 // 组件：cfg80211.ko

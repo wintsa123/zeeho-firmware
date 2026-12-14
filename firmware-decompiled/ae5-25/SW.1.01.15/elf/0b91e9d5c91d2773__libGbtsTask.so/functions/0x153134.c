@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrStateEventExceptionWithInfo 的调用。
+// 功能：实现 CsrBtMapcHandler：处理相关业务逻辑；调用 CsrSchedMessageGet、CsrStateEventExceptionWithInfo、CsrBtMapcFreeDownstreamMessageContents、ObexUtilGetInstIdentifierFromCmUpstreamMessage、ObexUtilCmMsgHandler，使用字符串 "D:/PROJECT/CFMOTO_RG450_J_P/Q23015_8368U_RG45…"，并访问全局量 PTR_Cs…
 // 名称：CsrBtMapcHandler
 // 地址：0x153134
 // 组件：libGbtsTask.so

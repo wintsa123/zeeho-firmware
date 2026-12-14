@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_obtain_object_check、ipcperms 的调用。
+// 功能：shmat 核心：获取段并检查权限/删除标记，处理 SHM_RDONLY/SHM_EXEC/SHM_REMAP 与地址对齐，构造 shm 文件并 do_mmap 映射，更新附加计数与时间。
 // 名称：do_shmat
 // 地址：0xc04feca4
 // 组件：Linux

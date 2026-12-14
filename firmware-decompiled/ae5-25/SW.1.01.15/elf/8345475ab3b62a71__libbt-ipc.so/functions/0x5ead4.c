@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_can_send_acl_packet_now、hci_disconnect_security_block 的调用。
+// 功能：L2CAP 主状态机：针对各连接/信道推进建连、配置协商、ERTM 重传、信用更新、断开及安全请求等发送步骤。
 // 名称：FUN_0005ead4
 // 地址：0x5ead4
 // 组件：libbt-ipc.so

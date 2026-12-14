@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fput、free_uid 的调用。
+// 功能：释放 SCM 控制数据：遍历 scm_fp_list 中的文件数组逐个 fput，释放用户结构（free_uid）并 kfree 文件列表，最后清理 scm 自身。
 // 名称：__scm_destroy
 // 地址：0xc0621154
 // 组件：Linux

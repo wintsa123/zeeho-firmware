@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：为 request_key 确定目标 keyring：根据 cred->jit_keyring 类型选择线程/进程/会话/用户 keyring，必要时安装或创建，并通过 key_task_permission 校验写权限，返回带引用的目标 keyring。
 // 名称：construct_get_dest_keyring
 // 地址：0xc05029ac
 // 组件：Linux

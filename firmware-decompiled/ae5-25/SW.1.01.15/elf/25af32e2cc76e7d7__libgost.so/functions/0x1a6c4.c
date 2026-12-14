@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_get0、EVP_PKEY_base_id 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_PKEY_get0、EVP_PKEY_base_id、OBJ_nid2obj、FUN_0001a0d8、BN_num_bits，使用字符串 "gost_ameth.c"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001a6c4
 // 地址：0x1a6c4
 // 组件：libgost.so

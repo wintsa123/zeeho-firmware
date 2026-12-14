@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 systemTime 的调用。
+// 功能：实现 reset：清理、释放相关资源或注销对象；调用 android::StopWatch::reset、systemTime，读写参数对象字段，返回处理结果。
 // 名称：reset
 // 地址：0x1c136
 // 组件：libutils.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_num、X509v3_asid_inherits 的调用。
+// 功能：实现 X509v3_asid_validate_resource_set：检查条件或比较数据并返回判断结果；调用 block、OPENSSL_sk_num、X509v3_asid_inherits、OPENSSL_sk_value、X509v3_asid_is_canonical，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：X509v3_asid_validate_resource_set
 // 地址：0x169a30
 // 组件：libcrypto.so.1.1

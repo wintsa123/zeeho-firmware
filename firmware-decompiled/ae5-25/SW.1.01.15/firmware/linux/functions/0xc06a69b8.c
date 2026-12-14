@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、HintPreloadData 的调用。
+// 功能：清除 IPv6 默认路由：遍历 FIB 表并删除匹配的默认路由项，释放对应目的项。
 // 名称：rt6_purge_dflt_routers
 // 地址：0xc06a69b8
 // 组件：Linux

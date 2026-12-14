@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：GPIO 行事件 poll：若 poll_table 非空且含 _qproc 回调则调用它注册等待队列；随后比较事件环形缓冲的头尾指针（+0x20 与 +0x24），有未读事件返回 0x41（POLLIN|POLLRDNORM），否则返回 0。
 // 名称：lineevent_poll
 // 地址：0xc0545b74
 // 组件：Linux

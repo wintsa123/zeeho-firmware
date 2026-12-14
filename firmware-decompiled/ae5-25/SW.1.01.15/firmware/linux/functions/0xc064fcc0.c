@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：处理 /proc/sys/net/ipv4/route/flush 写入：参数非 0 时原子递增 net->ipv4.route_genid 与 rt_genid 使路由缓存整体失效并返回 0，参数为 0 返回 -EINVAL。
 // 名称：ipv4_sysctl_rtcache_flush
 // 地址：0xc064fcc0
 // 组件：Linux

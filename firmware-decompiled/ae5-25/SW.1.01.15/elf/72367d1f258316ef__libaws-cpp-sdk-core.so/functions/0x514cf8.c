@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：HMAC 计算层：把 HMAC 算法映射为底层哈希算法；先检查 param_2 是否为空；把结果写入输出参数 *param_2；失败返回 -1。
 // 名称：FUN_00514cf8
 // 地址：0x514cf8
 // 组件：libaws-cpp-sdk-core.so

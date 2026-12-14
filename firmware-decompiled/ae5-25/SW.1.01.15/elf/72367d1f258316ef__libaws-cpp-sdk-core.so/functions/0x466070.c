@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_mem_release 的调用。
+// 功能：socket 写完成回调：推进写队列并触发后续写
 // 名称：FUN_00466070
 // 地址：0x466070
 // 组件：libaws-cpp-sdk-core.so

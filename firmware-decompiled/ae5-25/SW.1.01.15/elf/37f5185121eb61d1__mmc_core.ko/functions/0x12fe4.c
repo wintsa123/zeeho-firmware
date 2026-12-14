@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmc_send_status、mmc_switch_status_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 mmc_send_status、mmc_switch_status_error，根据条件分支处理。
 // 名称：FUN_00012fe4
 // 地址：0x12fe4
 // 组件：mmc_core.ko

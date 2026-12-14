@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：devres 时钟资源匹配回调：若资源指针为空或其记录的 clk 为 0，调用 warn_slowpath_null("drivers/clk/clk-devres.c",0x29) 并返回 false；否则判断资源中保存的 clk 是否等于传入的 clk 并返回比较结果。
 // 名称：devm_clk_match
 // 地址：0xc054cf00
 // 组件：Linux

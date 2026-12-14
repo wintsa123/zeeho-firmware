@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 aws_event_stream_create_int32_header。
+// 功能：写入大端 32 位值：调用 FUN_00402c00(h)n 后把结果写到 *param_2。
 // 名称：FUN_00402cd6
 // 地址：0x402cd6
 // 组件：libaws-cpp-sdk-core.so

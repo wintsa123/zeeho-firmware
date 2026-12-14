@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setlocale、bindtextdomain 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 memset、setlocale、bindtextdomain、bind_textdomain_codeset、textdomain，使用字符串 "print-all"，并访问全局量 DAT_00019664，根据条件分支处理。
 // 名称：FUN_0000f400
 // 地址：0xf400
 // 组件：gst-inspect-1.0

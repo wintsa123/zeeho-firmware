@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、android::Mutex::lock 的调用。
+// 功能：实现 releaseArbitrationRight：清理、释放相关资源或注销对象；调用 resourcemanager::CResourceManager::releaseArbitrationRight、AutoTrace::AutoTrace、android::Mutex::lock、android::Parcel::Parcel、android::Parcel::writeInt32，使用字符串 "CResourceManager"，根据条件分支处理，返回处理结果。
 // 名称：releaseArbitrationRight
 // 地址：0x22790
 // 组件：libresourcemanager_client.so

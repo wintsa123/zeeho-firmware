@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的注销路径（input_unregister_device），调用 devres_destroy、warn_slowpath_null、__input_unregister_device。
+// 功能：注销输入设备：devm 设备走 devres_destroy，否则调用 __input_unregister_device 并 put_device 释放。
 // 名称：input_unregister_device
 // 地址：0xc05e6850
 // 组件：Linux

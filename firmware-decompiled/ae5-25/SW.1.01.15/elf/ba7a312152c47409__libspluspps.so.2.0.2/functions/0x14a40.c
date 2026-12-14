@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 splus_pps::SubscriberImpl::parseNotification。
+// 功能：内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB_00012fec。
 // 名称：FUN_00014a40
 // 地址：0x14a40
 // 组件：libspluspps.so.2.0.2

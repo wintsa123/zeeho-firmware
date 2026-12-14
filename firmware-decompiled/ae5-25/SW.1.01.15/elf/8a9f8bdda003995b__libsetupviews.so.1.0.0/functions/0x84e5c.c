@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray、QListData::dispose 的调用。
+// 功能：QList<QByteArray> 数据块清理辅助：从尾部逐项析构 QByteArray 元素，再调用 QListData::dispose 释放列表头。
 // 名称：FUN_00084e5c
 // 地址：0x84e5c
 // 组件：libsetupviews.so.1.0.0

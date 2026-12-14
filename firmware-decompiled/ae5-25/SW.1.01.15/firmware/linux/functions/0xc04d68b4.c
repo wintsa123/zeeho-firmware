@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fat_get_short_entry、strncmp 的调用。
+// 功能：定位 ".." 目录项：读取目录首项并 strncmp 匹配 ".."，返回其目录项信息。
 // 名称：fat_get_dotdot_entry
 // 地址：0xc04d68b4
 // 组件：Linux

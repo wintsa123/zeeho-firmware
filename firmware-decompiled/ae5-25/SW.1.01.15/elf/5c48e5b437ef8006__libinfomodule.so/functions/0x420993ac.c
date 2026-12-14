@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：将活动标记为就绪，加入 this+8 的就绪列表。
 // 名称：activityReady
 // 地址：0x420993ac
 // 组件：libinfomodule.so

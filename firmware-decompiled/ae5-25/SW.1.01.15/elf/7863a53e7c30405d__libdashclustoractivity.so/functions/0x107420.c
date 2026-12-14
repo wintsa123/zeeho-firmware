@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件 slots_wifi_timeout 中可见建立信号连接。
+// 功能：BaseWidget::slots_wifi_timeout：WiFi 控制初始化槽；获取 WifiControl 单例保存到 this+500（0x1f4），并把它发出的 staConnComplete(string,string,bool) 信号连接到本对象 slots_lamp_wificontrol 槽。
 // 名称：slots_wifi_timeout
 // 地址：0x107420
 // 组件：libdashclustoractivity.so

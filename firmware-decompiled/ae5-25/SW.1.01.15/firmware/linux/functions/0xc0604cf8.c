@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc 的调用。
+// 功能：注册一个 HID 报告：按 report type 与 id 在 report_enum 中查找是否已存在，不存在则分配 hid_report 并初始化字段，返回报告指针。
 // 名称：hid_register_report
 // 地址：0xc0604cf8
 // 组件：Linux

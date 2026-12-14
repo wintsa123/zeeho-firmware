@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 fopencookie：处理相关业务逻辑；调用 coprocessor_movefromRt、malloc、FUN_41db8544，根据条件分支处理，返回处理结果。
 // 名称：fopencookie
 // 地址：0x41db85c8
 // 组件：libc-2.30.so

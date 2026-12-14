@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见使用数据同步屏障的操作。
+// 功能：实现 ehci_poll_ASS：执行同步、等待或加解锁操作；调用 DataSynchronizationBarrier、FUN_00010bd4，根据条件分支处理，读写参数对象字段。
 // 名称：ehci_poll_ASS
 // 地址：0x13680
 // 组件：ehci-hcd.ko

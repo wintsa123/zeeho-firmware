@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Message::Message、std::__cxx11::string::size 的调用。
+// 功能：转义 JSON 字符串中的引号、反斜杠、控制字符与换行等特殊字符。
 // 名称：EscapeJson
 // 地址：0xb0cb2
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 10 写入 param_1 偏移 0x9a 处的操作。
+// 功能：按IPv6 xfrm_tmpl初始化模板解析属性：设置模式、地址族、ID、reqid与算法字段。
 // 名称：xfrm6_init_temprop
 // 地址：0xc06bb414
 // 组件：Linux

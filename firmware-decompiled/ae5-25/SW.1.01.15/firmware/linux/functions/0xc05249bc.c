@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __request_module 的调用。
+// 功能：block class 设备探测回调：根据传入 dev_t 的 major/minor 调用 __request_module 自动加载对应块设备驱动模块。
 // 名称：base_probe
 // 地址：0xc05249bc
 // 组件：Linux

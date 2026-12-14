@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlRecord::isGenerated、QSqlQuery::seek 的调用。
+// 功能：实现 data：处理相关业务逻辑；调用 QSqlQueryModel::data、FUN_00025d70、QSqlRecord::isGenerated、FUN_000252cc、QSqlQuery::seek，操作全局量 LAB_000254a6，根据条件分支处理，读写参数对象字段。
 // 名称：data
 // 地址：0x25468
 // 组件：libQt5Sql.so.5.3.2

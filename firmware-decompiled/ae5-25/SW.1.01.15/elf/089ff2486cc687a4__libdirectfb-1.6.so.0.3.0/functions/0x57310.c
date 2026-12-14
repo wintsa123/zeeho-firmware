@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、dfb_surface_notify 的调用。
+// 功能：实现 dfb_surface_flip：处理相关业务逻辑；调用 __aeabi_uidivmod、dfb_surface_notify，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：dfb_surface_flip
 // 地址：0x57310
 // 组件：libdirectfb-1.6.so.0.3.0

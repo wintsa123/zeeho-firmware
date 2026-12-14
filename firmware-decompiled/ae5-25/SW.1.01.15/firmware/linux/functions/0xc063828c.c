@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bpf_prog_alloc、CARRY4 的调用。
+// 功能：从用户态创建 BPF 过滤器：分配 bpf_prog，arm_copy_from_user 拷贝指令数组，保存原始过滤器并调用 bpf_prepare_filter；拷贝或准备失败时释放返回错误。
 // 名称：bpf_prog_create_from_user
 // 地址：0xc063828c
 // 组件：Linux

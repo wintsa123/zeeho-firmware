@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr 的调用。
+// 功能：返回 std::set<string> 红黑树结点的 const string 值指针。
 // 名称：_M_valptr
 // 地址：0xd01b0
 // 组件：libtesting-resources.so

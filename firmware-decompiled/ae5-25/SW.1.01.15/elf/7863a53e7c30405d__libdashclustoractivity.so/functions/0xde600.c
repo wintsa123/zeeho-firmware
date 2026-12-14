@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::mcucom_get_power_on_passwd、QString::QString 的调用。
+// 功能：PasswordULAE4::VertifyPasswd(QString)：AE4 本地密码校验；要求 MCU 实例非空且输入长度 4：mcucom_get_power_on_passwd 取得 4 字节期望密码到栈缓冲，与 QString 的 4 个字符逐个比较；全等则 PasswordUL::PowerOn 并返回 1，否则按错误次数进入 StateError 或（>=2）写次数 3、SetStop2Mcu、StateStop，deleteLater 自身并返回 0。
 // 名称：VertifyPasswd
 // 地址：0xde600
 // 组件：libdashclustoractivity.so

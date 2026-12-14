@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector 的调用。
+// 功能：接管堆上的注入 argv 向量指针并释放旧向量。
 // 名称：SetInjectableArgvs
 // 地址：0xa49b4
 // 组件：libtesting-resources.so

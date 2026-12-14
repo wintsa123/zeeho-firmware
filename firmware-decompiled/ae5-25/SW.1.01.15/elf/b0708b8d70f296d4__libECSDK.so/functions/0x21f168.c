@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、BN_mod_mul_montgomery 的调用。
+// 功能：实现 ec_GFp_mont_field_encode：转换、编码或序列化数据；调用 ERR_put_error、BN_mod_mul_montgomery，使用字符串 "ecp_mont.c"，根据条件分支处理，读写参数对象字段。
 // 名称：ec_GFp_mont_field_encode
 // 地址：0x21f168
 // 组件：libECSDK.so

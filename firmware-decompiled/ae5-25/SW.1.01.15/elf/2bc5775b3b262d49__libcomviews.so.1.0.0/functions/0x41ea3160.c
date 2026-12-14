@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList、QtPrivate::RefCount::ref 的调用。
+// 功能：刷新设备列表：清空旧列表，从 QHash<quint64,QString> 重建 SetupDeviceInfo 列表、匹配当前设备索引，并同步设备模型。
 // 名称：refreshDeiviceList
 // 地址：0x41ea3160
 // 组件：libcomviews.so.1.0.0

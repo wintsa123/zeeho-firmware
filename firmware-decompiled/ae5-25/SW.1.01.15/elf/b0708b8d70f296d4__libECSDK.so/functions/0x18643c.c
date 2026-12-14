@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CarbitECSDK::ECTimerManager::addTimer、DataMemoryBarrier 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 block、CarbitECSDK::ECTimerManager::addTimer、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess，操作全局量 LAB_00185ef0_1、DAT_002cc49c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0018643c
 // 地址：0x18643c
 // 组件：libECSDK.so

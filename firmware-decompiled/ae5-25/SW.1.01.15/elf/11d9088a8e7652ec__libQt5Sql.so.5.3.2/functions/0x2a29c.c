@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::number、QString::insert 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::number、FUN_00022d2e、QString::insert、FUN_0001f3dc、FUN_0001f4a6，使用字符串 "relTblAl_"，读写参数对象字段，返回处理结果。
 // 名称：FUN_0002a29c
 // 地址：0x2a29c
 // 组件：libQt5Sql.so.5.3.2

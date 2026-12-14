@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的申请路径（blk_end_request_err），调用 warn_slowpath_null、blk_rq_err_bytes、blk_end_bidi_request。
+// 功能：按错误结束请求：校验错误码为负值，计算需失败的字节数并调用 blk_end_bidi_request 完成该部分，返回剩余量。
 // 名称：blk_end_request_err
 // 地址：0xc051bba0
 // 组件：Linux

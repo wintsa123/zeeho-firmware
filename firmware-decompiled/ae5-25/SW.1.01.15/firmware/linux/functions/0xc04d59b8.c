@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：合并 FAT 缓存项：遍历 inode 的 fat_cache 链表按起始簇匹配，命中后校验簇并更新最大簇数。
 // 名称：fat_cache_merge
 // 地址：0xc04d59b8
 // 组件：Linux

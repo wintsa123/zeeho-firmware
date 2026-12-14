@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：哈希抽象层：为哈希对象选择算法并初始化摘要；先检查 param_1 是否为空；主要调用 FUN_005120ce、FUN_0050c710、FUN_004fbab4、FUN_0050e9bc；返回计算结果或状态码。
 // 名称：FUN_005124f0
 // 地址：0x5124f0
 // 组件：libaws-cpp-sdk-core.so

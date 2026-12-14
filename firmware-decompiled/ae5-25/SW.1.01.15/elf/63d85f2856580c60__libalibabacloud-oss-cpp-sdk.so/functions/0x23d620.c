@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0022df26、FUN_00240c3a。
+// 功能：实现 unique<__gnu_cxx::__normal_iterator<char*,std::vector<char,std::allocator<char>>>>：处理相关业务逻辑；调用 __gnu_cxx::__normal_iterator<char*, std::vector<char, std::allocator<char> > > >、__gnu_cxx::__normal_iterator<char*,std::vector<char,std::allocator<char>>>>、FU…
 // 名称：unique<__gnu_cxx::__normal_iterator<char*,std::vector<char,std::allocator<char>>>>
 // 地址：0x23d620
 // 组件：libalibabacloud-oss-cpp-sdk.so

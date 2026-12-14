@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 net_ratelimit、printk 的调用。
+// 功能：配置或释放 PACKET_RX_RING/TX_RING：校验块大小与块数(页对齐、帧大小、TPACKET 版本)，按 pg_vec 分配每块页面(__get_free_pages/vmalloc/__kmalloc)，计算帧指针并填充 tx_ring/rx_ring，加 rtnl 锁暂停包接收、注册钩子，替换后 free_pg_vec 释放旧环。
 // 名称：packet_set_ring
 // 地址：0xc06c31b8
 // 组件：Linux

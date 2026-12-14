@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__kmalloc_reserve_constprop_0 的调用。
+// 功能：重新分配 skb 头部存储：为线性数据增加 headroom/tailroom，复制原数据并调整各指针与共享信息，必要时复制 ubufs。
 // 名称：pskb_expand_head
 // 地址：0xc061d89c
 // 组件：Linux

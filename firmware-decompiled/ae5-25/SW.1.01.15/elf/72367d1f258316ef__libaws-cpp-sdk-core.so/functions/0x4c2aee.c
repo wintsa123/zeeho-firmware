@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：释放 offered-psk 对象：参数为空返回 0，否则调用 FUN_004f7fdc 按 0x18 字节长度释放并返回释放结果。
 // 名称：s2n_offered_psk_free
 // 地址：0x4c2aee
 // 组件：libaws-cpp-sdk-core.so

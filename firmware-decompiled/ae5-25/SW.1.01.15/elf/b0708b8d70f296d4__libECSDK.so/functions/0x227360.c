@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DES_set_key_unchecked、DES_check_key_parity 的调用。
+// 功能：实现 DES_set_key：设置、写入或发送数据；调用 DES_set_key_unchecked、DES_check_key_parity、DES_is_weak_key，根据条件分支处理，返回处理结果。
 // 名称：DES_set_key
 // 地址：0x227360
 // 组件：libECSDK.so

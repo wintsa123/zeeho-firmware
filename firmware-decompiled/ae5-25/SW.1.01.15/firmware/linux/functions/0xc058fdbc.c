@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、snprintf 的调用。
+// 功能：读取 regmap 所属设备名称并格式化为一行返回用户空间。
 // 名称：regmap_name_read_file
 // 地址：0xc058fdbc
 // 组件：Linux

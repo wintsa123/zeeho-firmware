@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、VectorShiftRight 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00011d64、CARRY4、VectorShiftRight、FUN_00015098、FUN_00011ba8，使用字符串 "failed to write cluster %#x"，并访问全局量 LAB_0001258a，根据条件分支处理。
 // 名称：FUN_000124fc
 // 地址：0x124fc
 // 组件：mount.exfat-fuse

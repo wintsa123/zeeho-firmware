@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：/proc/net/igmp序列遍历起始：按seq位置定位网络设备，返回该设备mc_list组播链表头（或首个ip_mc_list）。
 // 名称：igmp_mc_seq_start
 // 地址：0xc067b2c0
 // 组件：Linux

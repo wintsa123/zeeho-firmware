@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、cn_queue_release_callback 的调用。
+// 功能：从连接器队列删除指定回调：遍历链表按 ID 对匹配，摘除节点并释放引用。
 // 名称：cn_queue_del_callback
 // 地址：0xc0581ffc
 // 组件：Linux

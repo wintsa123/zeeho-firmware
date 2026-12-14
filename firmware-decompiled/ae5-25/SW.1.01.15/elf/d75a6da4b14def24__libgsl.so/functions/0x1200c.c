@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_attr_init、strerror 的调用。
+// 功能：实现 GL_TaskCreate：初始化、分配或创建对象并建立所需关联；调用 malloc、memset、pthread_attr_init、strerror、s，使用字符串 "[gsl][gsl]Err-%s(),line=%d: pthread_attr_init…"，并访问全局量 LAB_00012060，根据条件分支处理。
 // 名称：GL_TaskCreate
 // 地址：0x1200c
 // 组件：libgsl.so

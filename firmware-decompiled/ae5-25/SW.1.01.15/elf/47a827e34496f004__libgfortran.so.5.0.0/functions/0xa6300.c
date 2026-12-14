@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_2 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000a613c、FUN_000a6100、FUN_000a5d08、FUN_000a6084、FUN_000a60b4，使用字符串 "unrecognized address size"，按多分支选择处理路径。
 // 名称：FUN_000a6300
 // 地址：0xa6300
 // 组件：libgfortran.so.5.0.0

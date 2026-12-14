@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 timer_delete：清理、释放相关资源或注销对象；调用 FUN_42203790、coprocessor_movefromRt、pthread_mutex_lock、pthread_mutex_unlock、free，操作全局量 DAT_42215224、DAT_42215244，根据条件分支处理，包含循环遍历。
 // 名称：timer_delete
 // 地址：0x42202f1c
 // 组件：librt-2.30.so

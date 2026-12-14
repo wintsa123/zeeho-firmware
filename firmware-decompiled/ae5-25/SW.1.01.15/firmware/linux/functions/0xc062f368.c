@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__kmalloc 的调用。
+// 功能：为邻居表分配哈希表：按所需桶数计算哈希表大小，大表用 __get_free_pages 分配并清零，小表用 kmalloc；初始化桶数组和随机哈希种子。
 // 名称：neigh_hash_alloc
 // 地址：0xc062f368
 // 组件：Linux

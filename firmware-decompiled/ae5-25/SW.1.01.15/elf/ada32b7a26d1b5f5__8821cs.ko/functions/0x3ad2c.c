@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 send_beacon、printk 的调用。
+// 功能：实现 tx_beacon_hdl：处理相关业务逻辑；调用 send_beacon、printk、chk_bmc_sleepq_hdl，使用字符串 "%s%sRTW: issue_beacon, fail! "，根据条件分支处理，返回处理结果。
 // 名称：tx_beacon_hdl
 // 地址：0x3ad2c
 // 组件：8821cs.ko

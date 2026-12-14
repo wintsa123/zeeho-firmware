@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 5 写入 param_1 偏移 8 处的操作。
+// 功能：初始化 xfrm_state 遍历器：设置状态字段、协议过滤、family 过滤和起始索引。
 // 名称：xfrm_state_walk_init
 // 地址：0xc068d69c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见分配内存、复制指定字节数的内存的操作。
+// 功能：实现 CsrBtObexUtilAddApplicationParametersHeaderField：设置、写入或发送数据；调用 CsrPmemAlloc、memcpy、CsrPmemFree、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtObexUtilAddApplicationParametersHeaderField
 // 地址：0x154098
 // 组件：libGbtsTask.so

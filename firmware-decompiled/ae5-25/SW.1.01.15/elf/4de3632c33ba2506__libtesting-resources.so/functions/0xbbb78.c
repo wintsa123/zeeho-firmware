@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按下标安全读取测试套件，索引越界时返回空。
 // 名称：GetTestSuite
 // 地址：0xbbb78
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：显示左转向灯：若父对象 +0x2c 的图形项存在则 addItem 加入场景并打印日志。
 // 名称：NewTurnLeftLight
 // 地址：0x16d2a4
 // 组件：libdashclustoractivity.so

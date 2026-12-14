@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 link_group_part_0 的调用。
+// 功能：解除 config_item 依赖：递减父 dirent 的依赖计数，计数小于 1 时进入断言陷阱。
 // 名称：configfs_undepend_item
 // 地址：0xc04d0324
 // 组件：Linux

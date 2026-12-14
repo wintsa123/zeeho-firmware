@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_config_add_dhparams。
+// 功能：重置 stuffer 读游标并复制/清空当前内容
 // 名称：FUN_0048213e
 // 地址：0x48213e
 // 组件：libaws-cpp-sdk-core.so

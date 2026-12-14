@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 utf8codepointcalcsize：处理相关业务逻辑；根据条件分支处理，返回处理结果。
 // 名称：utf8codepointcalcsize
 // 地址：0x142c44
 // 组件：libECSDK.so

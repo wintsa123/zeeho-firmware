@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRspec_clearCache、MQRspec_clearCache 的调用。
+// 功能：QRcode_clearCache：清空 QR 全局缓存：调用 QRspec_clearCache 与 MQRspec_clearCache，并遍历 DAT_021370e8 的 RS 缓存链表逐项 free_rs_char。
 // 名称：QRcode_clearCache
 // 地址：0x17a934
 // 组件：libdashclustoractivity.so

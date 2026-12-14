@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMemDup、CsrSchedMessagePut 的调用。
+// 功能：实现 SDS_Config_Request：处理相关业务逻辑；调用 block、CsrMemDup、__stack_chk_fail、CsrSchedMessagePut，操作全局量 DAT_00476988，根据条件分支处理，读写参数对象字段。
 // 名称：SDS_Config_Request
 // 地址：0x2583e4
 // 组件：libGbtsTask.so

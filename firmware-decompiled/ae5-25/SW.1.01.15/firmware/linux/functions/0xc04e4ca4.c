@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的打开路径（fuse_finish_open），调用 invalidate_inode_pages2、stream_open、nonseekable_open。
+// 功能：打开完成收尾：依据 FUSE_OPEN 返回的 open_flags 切换直接 IO 操作表、按需失效页缓存、设置流式/不可寻址打开，并在原子截断条件下清零 inode 大小、失效属性、更新时间。
 // 名称：fuse_finish_open
 // 地址：0xc04e4ca4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size、size 的调用。
+// 功能：计算 vector<token_pair> 扩容长度：比较 size 与新增 n，检查最大尺寸后返回增长后的容量，防溢出抛 length_error。
 // 名称：_M_check_len
 // 地址：0x3f0080
 // 组件：libaws-cpp-sdk-core.so

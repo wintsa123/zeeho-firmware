@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_net_sysctl_table、kfree 的调用。
+// 功能：注销邻居表的 sysctl：从对应 net 命名空间注销 ctl 表并释放名称/表副本。
 // 名称：neigh_sysctl_unregister
 // 地址：0xc062f6b0
 // 组件：Linux

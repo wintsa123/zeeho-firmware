@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_camid_search、__local_bh_enable_ip 的调用。
+// 功能：实现 rtw_camid_search：查询、读取或获取所需数据；调用 _rtw_camid_search、__local_bh_enable_ip，返回处理结果。
 // 名称：rtw_camid_search
 // 地址：0x3e4fe
 // 组件：8733bs.ko

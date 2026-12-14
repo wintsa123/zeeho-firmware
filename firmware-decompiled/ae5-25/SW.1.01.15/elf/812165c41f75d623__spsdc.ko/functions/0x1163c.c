@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、printk 的调用。
+// 功能：实现 spsdc_set_ios：设置、写入或发送数据；调用 mutex_lock、printk、pm_runtime_force_resume、pm_runtime_enable、FUN_000115b0，使用字符串 "SPSDC [DEBUG] set MMC_POWER_UP "，并访问全局量 LAB_0001167e，根据条件分支处理。
 // 名称：spsdc_set_ios
 // 地址：0x1163c
 // 组件：spsdc.ko

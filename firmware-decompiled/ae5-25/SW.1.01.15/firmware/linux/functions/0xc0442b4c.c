@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：进入 rcu_sync 临界区：递增读者计数，首次进入时置 GP_ENTER、启动 RCU 宽限期并等待进入 PASSIVE
 // 名称：rcu_sync_enter
 // 地址：0xc0442b4c
 // 组件：Linux

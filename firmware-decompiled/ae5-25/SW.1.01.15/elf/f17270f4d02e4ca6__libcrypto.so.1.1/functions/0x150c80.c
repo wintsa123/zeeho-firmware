@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_LH_doall_arg 的调用。
+// 功能：实现 OSSL_STORE_do_all_loaders：设置、写入或发送数据；调用 OPENSSL_LH_doall_arg，操作全局量 DAT_001de344、DAT_001de338。
 // 名称：OSSL_STORE_do_all_loaders
 // 地址：0x150c80
 // 组件：libcrypto.so.1.1

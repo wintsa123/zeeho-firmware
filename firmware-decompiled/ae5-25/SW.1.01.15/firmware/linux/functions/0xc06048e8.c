@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、coprocessor_moveto 的调用。
+// 功能：虚拟定时器中断处理：读取 CNTV_CTL，若 ISTATUS 置位则清除中断状态、屏障同步并调用注册的 timer 回调，返回 1 表示已处理，否则返回 0。
 // 名称：arch_timer_handler_virt
 // 地址：0xc06048e8
 // 组件：Linux

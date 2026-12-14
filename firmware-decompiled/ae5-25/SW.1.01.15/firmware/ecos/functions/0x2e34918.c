@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(byte *)(iVar6 + 0x12) 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02ddc432、FUN_ram_02d19c30、FUN_ram_02e6869e、FUN_ram_02ddc408、FUN_ram_02e34872，使用字符串 "[TCON]error unknown header "，并访问全局量 LAB_ram_02e34b32，按多分支选择处理路径。
 // 名称：FUN_ram_02e34918
 // 地址：0x2e34918
 // 组件：eCos

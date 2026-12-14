@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00034ae4、FUN_00034b4c。
+// 功能：实现 gcoOS_Print：输出日志或调试信息；调用 FUN_00034ae4、FUN_00034b4c。
 // 名称：gcoOS_Print
 // 地址：0x34d54
 // 组件：libGAL.so

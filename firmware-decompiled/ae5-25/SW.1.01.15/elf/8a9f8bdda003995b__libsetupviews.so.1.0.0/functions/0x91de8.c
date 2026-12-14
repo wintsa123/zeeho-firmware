@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reserve、append 的调用。
+// 功能：QMap<QString,QString>::values：预分配结果列表并按中序顺序收集所有值（节点 +0x10）返回。
 // 名称：values
 // 地址：0x91de8
 // 组件：libsetupviews.so.1.0.0

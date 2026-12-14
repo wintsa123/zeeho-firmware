@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：编译器拆分出的空桩函数：直接调用 software_udf 触发未定义指令陷入，不返回。
 // 名称：icmp_timestamp.part.0
 // 地址：0xc0676ed8
 // 组件：Linux

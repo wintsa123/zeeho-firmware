@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x7fe0 处的操作。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 block、FUN_00015dd8、FUN_00033204、FUN_00034734、FUN_0001a0d0，使用字符串 "ProcessQuery ERROR m->CurrentRecord already s…"，并访问全局量 LAB_0001f0f2，根据条件分支处理。
 // 名称：FUN_0001e9cc
 // 地址：0x1e9cc
 // 组件：mdnsd

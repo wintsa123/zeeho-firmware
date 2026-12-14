@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 param_1 偏移 4 处的操作。
+// 功能：初始化 crypto_queue：把队列链表头设为自环、qlen 清 0，并把 backlog 指针设为传入参数。
 // 名称：crypto_init_queue
 // 地址：0xc0505830
 // 组件：Linux

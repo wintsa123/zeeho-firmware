@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer、QString 的调用。
+// 功能：Qt 共享指针 ModuleProperty 的自定义删除器，析构其字符串与两个 QStringList 指针成员后释放对象。
 // 名称：deleter
 // 地址：0x16ae2
 // 组件：libbt936module.so

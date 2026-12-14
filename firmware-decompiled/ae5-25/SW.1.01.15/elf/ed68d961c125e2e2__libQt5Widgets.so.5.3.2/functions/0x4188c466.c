@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGesture::gestureType、QMapDataBase::createNode 的调用。
+// 功能：实现 ignore：处理相关业务逻辑；调用 QGestureEvent::ignore、QGesture::gestureType、FUN_4188cc7a、FUN_4188cc32、QMapDataBase::createNode，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：ignore
 // 地址：0x4188c466
 // 组件：libQt5Widgets.so.5.3.2

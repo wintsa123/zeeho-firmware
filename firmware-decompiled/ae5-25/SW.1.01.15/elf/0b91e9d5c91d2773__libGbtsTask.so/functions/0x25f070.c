@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_policy_manager_reset 的调用。
+// 功能：实现 dm_acl_clear_active_mode：清理、释放相关资源或注销对象；调用 block、dm_acl_policy_manager_reset，根据条件分支处理，读写参数对象字段。
 // 名称：dm_acl_clear_active_mode
 // 地址：0x25f070
 // 组件：libGbtsTask.so

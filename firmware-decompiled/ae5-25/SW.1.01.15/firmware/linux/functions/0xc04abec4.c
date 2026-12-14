@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_flush_plug_list、get_nr_dirty_inodes 的调用。
+// 功能：唤醒 flusher 线程执行写回：先检查当前进程 plug 链表，非空则 blk_flush_plug_list(plug,1) 刷出；若 nr_to_write 参数为 0 则以全局脏 inode 数(get_nr_dirty_inodes()+全局计数)代替；遍历全局 bdi_writeback 链表 DAT_c08189e8，对每个 wb 若有脏数据且其 dirty_time 链表(wb+0xf8) 中的 inode 带 WB_has_dirty_io 标志，则调用 wb_start_writeback_part_0(wb, nr, 0, reason) 启动该 wb 的后台写回。
 // 名称：wakeup_flusher_threads
 // 地址：0xc04abec4
 // 组件：Linux

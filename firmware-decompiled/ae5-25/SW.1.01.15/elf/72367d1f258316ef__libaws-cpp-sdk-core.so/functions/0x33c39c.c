@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：__uninitialized_copy<true>::__uninit_copy 处理 unique_ptr 的 move_iterator 输入，构造到未初始化目标并返回尾指针。
 // 名称：__uninit_copy<std::move_iterator<std::unique_ptr<Aws::Monitoring::MonitoringInterface,Aws::Deleter<Aws::Monitoring::MonitoringInterface>>*>,std::unique_ptr<Aws::Monitoring::MonitoringInterface,Aws::Deleter<Aws::Monitoring::MonitoringInterface>>*>
 // 地址：0x33c39c
 // 组件：libaws-cpp-sdk-core.so

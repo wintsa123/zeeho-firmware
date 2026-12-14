@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_from_empty_array 的调用。
+// 功能：定位 XML 闭合标签并返回正文：拼出 <name 与 </name> 匹配串，按嵌套深度查找配对闭合标签，名字过长或未找到报 Invalid XML
 // 名称：s_advance_to_closing_tag
 // 地址：0x572e38
 // 组件：libaws-cpp-sdk-core.so

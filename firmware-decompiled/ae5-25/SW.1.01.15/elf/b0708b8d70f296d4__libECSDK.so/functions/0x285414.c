@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ostream::sentry::sentry、__throw_bad_cast 的调用。
+// 功能：实现 __ostream_insert<char,std::char_traits<char>>：设置、写入或发送数据；调用 std::__ostream_insert<char, std::char_traits<char> >、std::__ostream_insert<char,std::char_traits<char>>、ostream::sentry::sentry、__throw_bad_cast、_M_widen_init，操作全局量 LAB_0028548a、LAB_00285494，根据条…
 // 名称：__ostream_insert<char,std::char_traits<char>>
 // 地址：0x285414
 // 组件：libECSDK.so

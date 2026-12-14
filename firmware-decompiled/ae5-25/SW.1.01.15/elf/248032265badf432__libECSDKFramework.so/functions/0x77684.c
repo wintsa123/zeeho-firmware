@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、Value::isArray 的调用。
+// 功能：Json::Path::make(Value&) const：按路径逐级创建/访问数组和对象成员（不检查存在性），返回最终 Value 引用。
 // 名称：make
 // 地址：0x77684
 // 组件：libECSDKFramework.so

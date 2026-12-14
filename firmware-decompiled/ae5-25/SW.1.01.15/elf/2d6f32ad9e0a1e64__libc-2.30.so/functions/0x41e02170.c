@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fcntl、__fxstat64 的调用。
+// 功能：实现 posix_fallocate：处理相关业务逻辑；调用 FUN_41d88d10、fcntl、__fxstat64、SBORROW4、ftruncate，操作全局量 LAB_41e0225c、DAT_41e45c00，根据条件分支处理，包含循环遍历。
 // 名称：posix_fallocate
 // 地址：0x41e02170
 // 组件：libc-2.30.so

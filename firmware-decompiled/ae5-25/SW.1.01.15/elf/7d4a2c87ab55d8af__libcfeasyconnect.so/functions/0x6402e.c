@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：BaseWidget::slots_setItem3_data：取信号参数 param_3 的第 2 个字节（>>8），据此调用仪表对象虚表 +0x228 槽设置第三项数据显示。
 // 名称：slots_setItem3_data
 // 地址：0x6402e
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x3389 处的操作。
+// 功能：实现 odm_clear_txpowertracking_state：清理、释放相关资源或注销对象；包含循环遍历，读写参数对象字段，使用常量 0x5778、0x577a、0x5776。
 // 名称：odm_clear_txpowertracking_state
 // 地址：0xf369c
 // 组件：8733bs.ko

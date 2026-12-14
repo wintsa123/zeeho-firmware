@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlDefaultSAXHandlerInit、__xmlDefaultSAXLocator 的调用。
+// 功能：实现 xmlParseExtParsedEnt：解析输入并执行相应处理流程；调用 xmlDefaultSAXHandlerInit、FUN_00036510、FUN_00037af0、__xmlDefaultSAXLocator、xmlDetectCharEncoding，使用字符串 "1.0"，并访问全局量 LAB_00044492，根据条件分支处理。
 // 名称：xmlParseExtParsedEnt
 // 地址：0x443e0
 // 组件：libxml2.so.2.9.4

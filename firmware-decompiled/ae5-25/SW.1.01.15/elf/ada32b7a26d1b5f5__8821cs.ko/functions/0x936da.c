@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_set_tx_power_level、rtw_rfctl_update_op_mode 的调用。
+// 功能：实现 rtw_hal_update_txpwr_level：设置、写入或发送数据；调用 rtw_hal_set_tx_power_level、rtw_rfctl_update_op_mode、_update_beacon，使用字符串 "rtw_hal_update_txpwr_level"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_hal_update_txpwr_level
 // 地址：0x936da
 // 组件：8821cs.ko

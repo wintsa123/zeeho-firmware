@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIODevicePrivate::QIODevicePrivate 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QIODevicePrivate::QIODevicePrivate、FUN_414e5288、FUN_414d7bbc、FUN_415566b8，操作全局量 PTR_FUN_41555da8_1_41786f80，读写参数对象字段，返回处理结果。
 // 名称：FUN_41555dee
 // 地址：0x41555dee
 // 组件：libQt5Core.so.5.3.2

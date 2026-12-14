@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_mem_acquire 的调用。
+// 功能：初始化内存池：分配初始 slab 列表并注册空闲块
 // 名称：aws_memory_pool_init
 // 地址：0x461b3c
 // 组件：libaws-cpp-sdk-core.so

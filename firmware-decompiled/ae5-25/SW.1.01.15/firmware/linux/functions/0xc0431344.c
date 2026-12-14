@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blocking_notifier_call_chain、__usermodehelper_disable 的调用。
+// 功能：执行内核停机：发送 halt 通知、禁用 usermodehelper、关闭设备与 syscore，迁移 CPU 后调用 machine_halt。
 // 名称：kernel_halt
 // 地址：0xc0431344
 // 组件：Linux

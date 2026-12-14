@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_ensure_writable、CARRY4 的调用。
+// 功能：BPF 辅助函数 bpf_l3_csum_replace：校验 offset 与标志，确保目标位置可写，按旧值/新值或差值更新 IPv4 头校验和并折叠进位，写回 skb 数据区。
 // 名称：bpf_l3_csum_replace
 // 地址：0xc0637504
 // 组件：Linux

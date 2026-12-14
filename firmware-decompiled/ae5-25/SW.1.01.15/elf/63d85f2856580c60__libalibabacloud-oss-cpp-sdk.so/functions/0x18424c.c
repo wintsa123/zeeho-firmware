@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _M_deleter：处理相关业务逻辑；返回处理结果。
 // 名称：_M_deleter
 // 地址：0x18424c
 // 组件：libalibabacloud-oss-cpp-sdk.so

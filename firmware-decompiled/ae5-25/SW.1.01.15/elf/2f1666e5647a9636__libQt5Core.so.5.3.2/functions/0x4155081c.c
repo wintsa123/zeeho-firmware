@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 separator、QString::replace 的调用。
+// 功能：实现 cleanPath：清理、释放相关资源或注销对象；调用 QDir::cleanPath、FUN_414d5462、separator、QString::replace、FUN_41550428，根据条件分支处理，返回处理结果。
 // 名称：cleanPath
 // 地址：0x4155081c
 // 组件：libQt5Core.so.5.3.2

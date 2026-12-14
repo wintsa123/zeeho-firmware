@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hid_kbd_get_state、UPRINT 的调用。
+// 功能：HID 状态查询命令：读取 hid_kbd_get_state() 并通过 UPRINT 输出 "命令名=值"。
 // 名称：cmdHidQueryStatus
 // 地址：0x3a078
 // 组件：libbt-ipc.so

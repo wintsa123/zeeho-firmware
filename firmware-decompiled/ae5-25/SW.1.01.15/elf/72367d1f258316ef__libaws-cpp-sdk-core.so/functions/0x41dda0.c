@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_from_c_str 的调用。
+// 功能：从 JSON 对象解析 AWS 凭据：按选项访问密钥、秘密密钥、token 与过期时间字段名取值，校验必填字段与可选 token 非空，成功构造 aws_credentials，否则记录具体解析失败日志并报错 0x180c。
 // 名称：aws_parse_credentials_from_aws_json_object
 // 地址：0x41dda0
 // 组件：libaws-cpp-sdk-core.so

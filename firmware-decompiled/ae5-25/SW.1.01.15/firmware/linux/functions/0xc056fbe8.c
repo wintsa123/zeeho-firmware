@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckDEBUGFS_DIR_Init、gckDEBUGFS_DIR_CreateFiles 的调用。
+// 功能：初始化默认分配器的 debugfs 目录并创建对应调试文件。
 // 名称：_DefaultAllocatorDebugfsInit
 // 地址：0xc056fbe8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_free、strlen 的调用。
+// 功能：实现 SSL_CTX_set_srp_username：设置、写入或发送数据；调用 block、CRYPTO_free、strlen、CRYPTO_strdup、ERR_put_error，使用字符串 "ssl/s3_lib.c"，根据条件分支处理，读写参数对象字段。
 // 名称：SSL_CTX_set_srp_username
 // 地址：0x53c38
 // 组件：libssl.so.1.1

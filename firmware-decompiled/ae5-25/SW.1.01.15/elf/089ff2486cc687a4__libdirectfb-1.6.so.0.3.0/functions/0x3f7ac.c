@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_call_execute3、direct_messages_derror 的调用。
+// 功能：实现 WaitVSync：执行同步、等待或加解锁操作；调用 DirectFB::IScreen_Requestor::WaitVSync、fusion_call_execute3、direct_messages_derror、CoreScreen_Call，使用字符串 "%s: CoreScreen_Call( CoreScreen_WaitVSync ) f…"，根据条件分支处理，返回处理结果。
 // 名称：WaitVSync
 // 地址：0x3f7ac
 // 组件：libdirectfb-1.6.so.0.3.0

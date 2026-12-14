@@ -9,7 +9,7 @@
     "external": 22,
     "entries": 105,
     "functions": 83,
-    "unconfirmed": 11,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -507,9 +507,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11b8c.c",
-      "sha256": "f5d9d14ecefaf9cb863ce20d2829d6adb33ddf049339edd9d820a315aa1f40bf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b565c188e8e53e7ebd92b5780f13d9b250427be7a6e515cf02dbdbf44cda320",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::incStrong、android::RefBase::decStrong；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11bba",
@@ -548,9 +549,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,android::sp<android::IInterface>>,std::_Select1st<std::pair<int_const,android::sp<android::IInterface>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<android::IInterface>>>>::_M_erase",
       "relative_path": "functions/0x11c10.c",
-      "sha256": "842f38dac155006572a2762f48a2c0a344a2227b7d647ab4c0c8b4d474eaef20",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bc988cfe503ef1954f3f9e7637d04b588fdc88fd16413debcb558a7c400af6eb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp、operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x11c36",
@@ -559,9 +561,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::_M_erase",
       "relative_path": "functions/0x11c36.c",
-      "sha256": "1d2a128176a062367fce3760fcbe55e8202b6549965eb3d4d652d0e1087ab179",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "27ec1b3b4586c2a54acb4d450146344976fc560c59b943d989e3136b59a10333",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x11c54",
@@ -590,9 +593,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,android::sp<android::IInterface>>,std::_Select1st<std::pair<int_const,android::sp<android::IInterface>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<android::IInterface>>>>::_M_emplace_unique<std::pair<int,android::sp<android::IInterface>>>",
       "relative_path": "functions/0x11c9a.c",
-      "sha256": "042eee2d1cb85103f261d97e51845adbae71bc31f5ea1b8b58ffd647c56e45b5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cb3af2ec84ae93a18d3e629a3b0dc25f839e2dda7bce96c855d42203238dcd37",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _M_emplace_unique<std::pair<int, android::sp<android::IInterface> > >、operator_new、sp、std::_Rb_tree_decrement、operator_delete；操作全局量 LAB_00011d06、LAB_00011d22；根据条件分支处理"
     },
     {
       "address": "0x11d58",
@@ -611,9 +615,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_M_erase",
       "relative_path": "functions/0x11dae.c",
-      "sha256": "5cee784de684fa964fca9d352f9242e15a861a92fa65f0c7df07d26455f49b34",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6d509395c6d8370ba9a47f73e34ca06948a983cc891b44aa2566683b86419366",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x11dcc",
@@ -642,9 +647,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>,std::_Select1st<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>,std::less<int>,std::allocator<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>>::_M_erase",
       "relative_path": "functions/0x11ee4.c",
-      "sha256": "2731240f0210a05dda0f8702fa13d52394339686e365ee6193593996ec243dca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d845cbb4ff7572aada1d239aa9f31e1e6879d21a6081c65075dab0dab5430791",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _Rb_tree、operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x11f0a",
@@ -673,9 +679,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::_M_emplace_unique<std::pair<int,int>>",
       "relative_path": "functions/0x11fe8.c",
-      "sha256": "c3f0b65099aaa7dc7aedacecf575ef64962cc53f111063e4ecbd3fe3caf4a013",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "997bab950029b4e2eaf4d312d762bbf5306fb39b248aa3ef1db2ff722fb85f03",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _M_emplace_unique<std::pair<int, int> >、std::pair<int_const,int>>> ::_M_emplace_unique<std::pair<int,int>>、operator_new、std::_Rb_tree_decrement、operator_delete；操作全局量 LAB_00012036、LAB_0001204a；根据条件分支处理"
     },
     {
       "address": "0x1207e",
@@ -694,9 +701,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>,std::_Select1st<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>,std::less<int>,std::allocator<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>>::_M_emplace_unique<std::pair<int,std::set<int,std::less<int>,std::allocator<int>>>>",
       "relative_path": "functions/0x120a8.c",
-      "sha256": "ca8bbda48c04f0faed8bc3fce5535529f5e6f878ee0a49c0b55b62c1309bf116",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5f73f7f74c4a3bc2a05b1e351741d407a4522f5ad0d3e73eb1e08822ab74d802",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::set<int, std::less<int>, std::allocator<int> > > >、std::pair<int,std::set<int,std::less<int>,std::allocator<int>>>>、operator_new、std::_Rb_tree_decrement、_Rb_tree；操作全局量 LAB_00012128、LAB_00012144；根据条件分支处理"
     },
     {
       "address": "0x12178",
@@ -715,9 +723,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_M_insert_unique<int_const&>",
       "relative_path": "functions/0x121a2.c",
-      "sha256": "e20be54242233b30c931fcccb340e3874edc98f04c5d07276c809d1710553f29",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "71f18f58d46e243c66096b03863f9ffa787d1a98f8155b5f6e7fdcdca4dd1dba",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::less<int>, std::allocator<int> >::_M_insert_unique<int const&>、std::allocator<int>>:: _M_insert_unique<int_const&>、std::_Rb_tree_decrement、operator_new、std::_Rb_tree_insert_and_rebalance；操作全局量 LAB_000121dc、LAB_000121e8；根据条件分支处理"
     },
     {
       "address": "0x12234",
@@ -756,9 +765,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_M_copy<std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_Alloc_node>",
       "relative_path": "functions/0x12424.c",
-      "sha256": "b2d5b50805a9bae0d0a206546e887682d50a751b5b0a333f981b07e9aaa2457b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d4a5579ca3e83d0be55a33d07da057529fbe2184b774651c5a8776cd69d63589",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::_Identity<int>, std::less<int>, std::allocator<int> >::_Alloc_node>、std::_Identity<int>,std::less<int>,std::allocator<int>>::_Alloc_node>、operator_new；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x124b2",
@@ -807,9 +817,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_M_copy<std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_Reuse_or_alloc_node>",
       "relative_path": "functions/0x126a4.c",
-      "sha256": "f6105f81dd483820e8810418eec1c21a15d90792f1ae53035fa4447c0fbd45aa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "53e72e44748ca8705a444070af7a431c0bd14105031efe2f530074f19f12af8c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::less<int>, std::allocator<int> >::_Reuse_or_alloc_node>、std::less<int>,std::allocator<int>>::_Reuse_or_alloc_node>、_Reuse_or_alloc_node::operator；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x12730",

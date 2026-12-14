@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：_Destroy_aux<false>::__destroy<DirectoryEntry*>：逐个调用 DirectoryEntry 的析构函数释放 std::string 等成员。
 // 名称：__destroy<Aws::FileSystem::DirectoryEntry*>
 // 地址：0x345a20
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pipe_lock、pipe_unlock 的调用。
+// 功能：pipe 读端准备(带锁版本)：pipe_lock 后若 pipe 无缓冲，则检查信号(-ERESTARTSYS)、写端是否已关闭(0x24 为 0 则退出返回 0)，非阻塞且无写等待者时返回 -EAGAIN，否则 pipe_wait 等待数据；最后 pipe_unlock 返回 0。
 // 名称：ipipe_prep.part.0
 // 地址：0xc04ad5e4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_btc_ex_lps_notify 的调用。
+// 功能：实现 EXhalbtcoutsrc_lps_notify：处理相关业务逻辑；调用 FUN_000a651c、rtw_btc_ex_lps_notify，根据条件分支处理，读写参数对象字段。
 // 名称：EXhalbtcoutsrc_lps_notify
 // 地址：0xa89f0
 // 组件：8733bs.ko

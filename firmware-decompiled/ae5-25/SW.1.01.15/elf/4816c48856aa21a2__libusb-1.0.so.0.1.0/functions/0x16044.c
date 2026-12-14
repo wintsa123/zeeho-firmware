@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_lock、pthread_mutex_unlock 的调用。
+// 功能：实现 libusb_cancel_transfer：处理相关业务逻辑；调用 FUN_00013230、pthread_mutex_lock、FUN_00017898、pthread_mutex_unlock，使用字符串 "libusb_cancel_transfer"，根据条件分支处理，读写参数对象字段。
 // 名称：libusb_cancel_transfer
 // 地址：0x16044
 // 组件：libusb-1.0.so.0.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 ReturnTrace：输出日志或调试信息；调用 webrtc::Trace::ReturnTrace，操作全局量 LAB_00026318，返回处理结果。
 // 名称：ReturnTrace
 // 地址：0x427da
 // 组件：libwapm.so

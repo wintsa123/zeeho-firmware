@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__memzero 的调用。
+// 功能：实现 nat25_db_handle：解析输入并执行相应处理流程；调用 printk、__memzero、FUN_0005f1e0、FUN_0005ef50、FUN_0005ef74，使用字符串 "%s%sRTW: NAT25: Insert IP, SA=%08x, DA=%08x "，并访问全局量 LAB_0005f95e，根据条件分支处理。
 // 名称：nat25_db_handle
 // 地址：0x5f564
 // 组件：8821cs.ko

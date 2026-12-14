@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 200 · 未确认 21 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 200 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 建议从 0x14c90 → 0x15c2c → 0x14868 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -117,13 +117,13 @@
 | [0x149ce](0x149ce.c) | `QChar::QChar` | 构造 QChar 对象。 | 已注释 | — |
 | [0x149f2](0x149f2.c) | `QtPrivate::RefCount::deref` | 释放 Qt 引用时先取计数，零返回假，-1 保持静态引用并返回真，其他值交给 0x14f3c 原子递减并返回其结果。 | 已确认（静态）、重点复核 | — |
 | [0x14a2e](0x14a2e.c) | `QByteArray::~QByteArray` | 析构 QByteArray 对象。 | 已注释 | — |
-| [0x14a60](0x14a60.c) | `QString::fromUtf8` | 功能未能确认；可见计算字符串长度、将 UTF-8 数据转换为 Qt 字符串数据的操作。 | 待确认 | — |
+| [0x14a60](0x14a60.c) | `QString::fromUtf8` | 将 UTF-8 字节串按指定长度封装为 QString 对象，长度为 -1 时按 NUL 结尾字符串处理。 | 已确认（静态） | — |
 | [0x14a98](0x14a98.c) | `QString::~QString` | 析构 QString 对象。 | 已注释 | — |
-| [0x14aca](0x14aca.c) | `QTextCodec::codecForName` | 功能未能确认；可见对 QByteArray::QByteArray、QTextCodec::codecForName 的调用。 | 待确认 | — |
+| [0x14aca](0x14aca.c) | `QTextCodec::codecForName` | 按编码名称查找对应的 QTextCodec 编解码器。 | 已确认（静态） | — |
 | [0x14b14](0x14b14.c) | `QDebug::Stream::~Stream` | 析构 Stream 对象。 | 已注释 | — |
 | [0x14b38](0x14b38.c) | `QDebug::~QDebug` | 析构 QDebug 对象。 | 已注释 | — |
 | [0x14c10](0x14c10.c) | `QDebug::maybeSpace` | 检查调试流的自动空格标志，启用时追加一个空格并返回当前流。 | 已注释 | — |
-| [0x14c38](0x14c38.c) | `QDebug::operator<<` | 功能未能确认；可见对 QString::fromUtf8、QString 的调用。 | 待确认 | — |
+| [0x14c38](0x14c38.c) | `QDebug::operator<<` | 向 QDebug 输出流写入 UTF-8 C 字符串，并按需补分隔空格。 | 已确认（静态） | — |
 | [0x14c90](0x14c90.c) | `main` | 创建 Qt 应用并安装日志处理器，设置 UTF-8 编码，启动 MainStart 后进入事件循环。 | 已注释、重点复核 | — |
 | [0x14f20](0x14f20.c) | `QBasicAtomicInteger<int>::load` | 返回表达式 \*(undefined4 \*)this 的值。 | 已注释 | — |
 | [0x14f3c](0x14f3c.c) | `QBasicAtomicInteger<int>::deref` | 原子递减引用计数并返回操作结果。 | 已注释 | — |
@@ -148,8 +148,8 @@
 | [0x153e6](0x153e6.c) | `QSharedPointer<spappframework::ActivityManager>::deref` | 减少共享引用计数，按计数结果销毁所持对象并处理控制块的释放。 | 已注释 | — |
 | [0x15440](0x15440.c) | `QArrayData::sharedNull` | 返回 Qt 数组使用的共享空数据地址。 | 已注释 | — |
 | [0x15460](0x15460.c) | `QString::QString` | 构造 QString 对象。 | 已注释 | — |
-| [0x1547c](0x1547c.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
-| [0x154c0](0x154c0.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
+| [0x1547c](0x1547c.c) | `QDebug::operator<<` | 向 QDebug 输出流写入布尔值对应的 true/false 文本并补分隔空格。 | 已确认（静态） | — |
+| [0x154c0](0x154c0.c) | `QDebug::operator<<` | 以双引号包裹的形式向 QDebug 输出流写入 QString 并补分隔空格。 | 已确认（静态） | — |
 | [0x154fa](0x154fa.c) | `SysConfig::SysConfig` | 构造 SysConfig 对象。 | 已注释 | — |
 | [0x15514](0x15514.c) | `SysConfig::~SysConfig` | 析构 SysConfig 对象。 | 已注释 | — |
 | [0x1552a](0x1552a.c) | `SysConfig::exeDisConfig` | 依次读取语言与布局配置，完成显示初始化。 | 已注释、重点复核 | — |
@@ -162,7 +162,7 @@
 | [0x15848](0x15848.c) | `SystemStartup::d_func` | 调用 FUN\_000162fc 并返回其结果。 | 已注释 | — |
 | [0x15864](0x15864.c) | `SystemStartupPrivate::SystemStartupPrivate` | 构造 SystemStartupPrivate 对象。 | 已注释 | — |
 | [0x15894](0x15894.c) | `SystemStartupPrivate::~SystemStartupPrivate` | 析构 SystemStartupPrivate 对象。 | 已注释 | — |
-| [0x15924](0x15924.c) | `SystemStartupPrivate::_stageReady` | 功能未能确认；可见对 directStageReady、normalStageReady 的调用。 | 待确认 | — |
+| [0x15924](0x15924.c) | `SystemStartupPrivate::_stageReady` | 按执行阶段值分派启动流程：1 进入直接就绪流程，2 进入普通就绪流程。 | 已确认（静态） | — |
 | [0x15954](0x15954.c) | `SystemStartupPrivate::_startupSvcThread` | 启动调度 \_startupSvcThread 中可见执行服务启动阶段。 | 已注释 | — |
 | [0x159ec](0x159ec.c) | `SystemStartupPrivate::directStageReady` | 将调用转交给 SvcControl::exeStage。 | 已注释 | — |
 | [0x15a0a](0x15a0a.c) | `SystemStartupPrivate::normalStageReady` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -172,22 +172,22 @@
 | [0x15c0c](0x15c0c.c) | `SystemStartup::~SystemStartup` | 析构 SystemStartup 对象。 | 已注释 | — |
 | [0x15c2c](0x15c2c.c) | `SystemStartup::bgStart` | 建立模块就绪、服务启动与定时器的信号连接，在对应分支运行默认活动。 | 已注释、重点复核 | — |
 | [0x15fc0](0x15fc0.c) | `SystemStartup::directStart` | 直接启动默认活动并接入模块服务就绪回调。 | 已注释、重点复核 | — |
-| [0x16154](0x16154.c) | `FUN_00016154` | 功能未能确认；可见对 SystemStartup::d\_func、SystemStartupPrivate::\_stageReady 的调用。 | 待确认 | — |
+| [0x16154](0x16154.c) | `FUN_00016154` | 处理 SystemStartup 的启动阶段事件：按事件码启动服务线程、标记服务执行结束或上报阶段就绪。 | 已确认（静态） | — |
 | [0x161c8](0x161c8.c) | `SystemStartup::metaObject` | SystemStartup：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x16208](0x16208.c) | `SystemStartup::qt_metacast` | SystemStartup：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x16250](0x16250.c) | `SystemStartup::qt_metacall` | SystemStartup：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x162c0](0x162c0.c) | `QScopedPointer<QObjectData,QScopedPointerDeleter<QObjectData>>::operator->` | QScopedPointer：提供指针式成员访问。 | 已注释 | — |
-| [0x162fc](0x162fc.c) | `FUN_000162fc` | 功能未能确认；可见对 data 的调用。 | 待确认 | — |
+| [0x162fc](0x162fc.c) | `FUN_000162fc` | 取出 QScopedPointer&lt;SystemStartupPrivate&gt; 中保存的裸指针。 | 已确认（静态） | — |
 | [0x16314](0x16314.c) | `QScopedPointer<SystemStartupPrivate,QScopedPointerDeleter<SystemStartupPrivate>>::QScopedPointer` | 构造 QScopedPointer 对象。 | 已注释 | — |
 | [0x16332](0x16332.c) | `QScopedPointer<SystemStartupPrivate,QScopedPointerDeleter<SystemStartupPrivate>>::~QScopedPointer` | 析构 QScopedPointer 对象。 | 已注释 | — |
 | [0x16350](0x16350.c) | `QScopedPointer<SystemStartupPrivate,QScopedPointerDeleter<SystemStartupPrivate>>::operator->` | QScopedPointer：提供指针式成员访问。 | 已注释 | — |
 | [0x1638c](0x1638c.c) | `QSharedPointer<spappframework::ActivityManager>::operator->` | QSharedPointer：提供指针式成员访问。 | 已注释 | — |
 | [0x163a4](0x163a4.c) | `QSharedPointer<spappframework::ModuleManager>::operator->` | QSharedPointer：提供指针式成员访问。 | 已注释 | — |
 | [0x163bc](0x163bc.c) | `QSharedPointer<spappframework::Module>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
-| [0x163d4](0x163d4.c) | `QSharedPointer::operator.cast.to.*` | 功能未能确认；可见对 isNull 的调用。 | 待确认 | — |
+| [0x163d4](0x163d4.c) | `QSharedPointer::operator.cast.to.*` | QSharedPointer 的成员指针转换运算符：空指针转换为空成员指针（0），非空转换为 -1 哨兵。 | 已确认（静态） | — |
 | [0x163f8](0x163f8.c) | `QSharedPointer<spappframework::Module>::operator->` | QSharedPointer：提供指针式成员访问。 | 已注释 | — |
 | [0x16410](0x16410.c) | `QScopedPointer<SystemStartupPrivate,QScopedPointerDeleter<SystemStartupPrivate>>::data` | 返回表达式 \*(undefined4 \*)this 的值。 | 已注释 | — |
-| [0x16428](0x16428.c) | `QScopedPointerDeleter<SystemStartupPrivate>::cleanup` | 功能未能确认；可见对 SystemStartupPrivate 的调用。 | 待确认 | — |
+| [0x16428](0x16428.c) | `QScopedPointerDeleter<SystemStartupPrivate>::cleanup` | 销毁并释放非空的 SystemStartupPrivate 对象（QScopedPointerDeleter 的清理实现）。 | 已确认（静态） | — |
 | [0x1644c](0x1644c.c) | `QSharedPointer<spappframework::ActivityManager>::data` | 返回表达式 \*(undefined4 \*)this 的值。 | 已注释 | — |
 | [0x16464](0x16464.c) | `QSharedPointer<spappframework::ModuleManager>::data` | 返回表达式 \*(undefined4 \*)this 的值。 | 已注释 | — |
 | [0x1647c](0x1647c.c) | `QSharedPointer<spappframework::Module>::deref` | 将调用转交给 deref。 | 已注释 | — |
@@ -196,23 +196,23 @@
 | [0x164d0](0x164d0.c) | `QSharedPointer<spappframework::Module>::deref` | 减少共享引用计数，按计数结果销毁所持对象并处理控制块的释放。 | 已注释 | — |
 | [0x1652a](0x1652a.c) | `QtPrivate::RefCount::isSharable` | RefCount：判断是否为 Sharable。 | 已注释 | — |
 | [0x1654e](0x1654e.c) | `QtPrivate::RefCount::isShared` | RefCount：判断是否为 Shared。 | 已注释 | — |
-| [0x1657c](0x1657c.c) | `QArrayData::data` | 功能未能确认；可见对 qt\_assert、qt\_noop 的调用。 | 待确认 | — |
-| [0x165cc](0x165cc.c) | `QArrayData::detachFlags` | 功能未能确认；可见对 QtPrivate::RefCount::isSharable 的调用。 | 待确认 | — |
+| [0x1657c](0x1657c.c) | `QArrayData::data` | 返回 QArrayData 的数据区指针，并在调试构建中检查 offset 的合法性。 | 已确认（静态） | — |
+| [0x165cc](0x165cc.c) | `QArrayData::detachFlags` | 计算 QArrayData 隐式共享数据的重新分配标志：引用不可共享或只读时需复制。 | 已确认（静态） | — |
 | [0x1661c](0x1661c.c) | `QByteArray::data` | QByteArray：获取底层数据的指针。 | 已注释 | — |
-| [0x1663e](0x1663e.c) | `QByteArray::detach` | 功能未能确认；可见对 QtPrivate::RefCount::isShared、QArrayData::detachFlags 的调用。 | 待确认 | — |
+| [0x1663e](0x1663e.c) | `QByteArray::detach` | QByteArray 写时复制：数据被共享或偏移异常时重新分配并复制原内容。 | 已确认（静态） | — |
 | [0x16690](0x16690.c) | `QString::size` | 读取 QString 的尺寸。 | 已注释 | — |
-| [0x166aa](0x166aa.c) | `QString::toLocal8Bit` | 功能未能确认；可见对 constData、size 的调用。 | 待确认 | — |
-| [0x166d6](0x166d6.c) | `QString::constData` | 功能未能确认；可见对 data 的调用。 | 待确认 | — |
-| [0x166f4](0x166f4.c) | `FUN_000166f4` | 功能未能确认；可见对 QString::toLocal8Bit、QByteArray::data 的调用。 | 待确认 | — |
+| [0x166aa](0x166aa.c) | `QString::toLocal8Bit` | 将 QString 转换为本地 8 位编码字节串并返回 QByteArray 临时对象。 | 已确认（静态） | — |
+| [0x166d6](0x166d6.c) | `QString::constData` | 返回 QString 底层 UTF-16 数据的只读指针。 | 已确认（静态） | — |
+| [0x166f4](0x166f4.c) | `FUN_000166f4` | 将 QString 转为本地编码并按参数 0..3 映射到 Android 日志级别（3/5/6/7，默认 2）输出日志。 | 已确认（静态） | — |
 | [0x16788](0x16788.c) | `installLogcatMessageHandler` | 通过 qInstallMessageHandler 安装 Qt 日志转发器。 | 已注释、重点复核 | — |
 | [0x167c4](0x167c4.c) | `QFlags<QArrayData::AllocationOption>::operator\|=` | 将传入的选项位合入当前标志集，返回对象自身。 | 已注释 | — |
 | [0x167e8](0x167e8.c) | `QTypedArrayData<char>::data` | 调用 QArrayData::data 并返回其结果。 | 已注释 | — |
 | [0x16802](0x16802.c) | `QTypedArrayData<unsigned_short>::data` | 调用 QArrayData::data 并返回其结果。 | 已注释 | — |
-| [0x1681c](0x1681c.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
-| [0x16842](0x16842.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
-| [0x16868](0x16868.c) | `FUN_00016868` | 功能未能确认；可见对 QMessageLogger::QMessageLogger、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x16940](0x16940.c) | `FUN_00016940` | 功能未能确认；可见对 fwrite、QMessageLogger::QMessageLogger 的调用。 | 待确认 | — |
+| [0x1681c](0x1681c.c) | `QDebug::operator<<` | 向 QDebug 输出流写入整数并补分隔空格。 | 已确认（静态） | — |
+| [0x16842](0x16842.c) | `QDebug::operator<<` | 向 QDebug 输出流写入指针值并补分隔空格。 | 已确认（静态） | — |
+| [0x16868](0x16868.c) | `FUN_00016868` | 按信号编号查找内置信号名称表，未命中时输出错误日志并返回 "unknow"。 | 已确认（静态） | — |
+| [0x16940](0x16940.c) | `FUN_00016940` | SIGSEGV 信号处理器：记录信号与故障信息、线程名和回溯栈，复位信号处理并以 -1 退出进程。 | 已确认（静态） | — |
 | [0x16ff4](0x16ff4.c) | `init_sig` | 初始化 sig。 | 已注释 | — |
-| [0x1710c](0x1710c.c) | `__libc_csu_init` | 功能未能确认；可见对 \_DT\_INIT 的调用。 | 待确认 | — |
+| [0x1710c](0x1710c.c) | `__libc_csu_init` | libc 启动初始化例程：执行 \_DT\_INIT 和 .init\_array 中的初始化函数。 | 已确认（静态） | — |
 | [0x1714c](0x1714c.c) | `__libc_csu_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x17150](0x17150.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

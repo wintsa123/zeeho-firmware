@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_maprintf、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 curl_maprintf、strlen、FUN_00019d10，操作全局量 DAT_00061ae0、DAT_00061b04，根据条件分支处理。
 // 名称：FUN_00051d2c
 // 地址：0x51d2c
 // 组件：libcurl.so

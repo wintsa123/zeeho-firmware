@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、dev_warn 的调用。
+// 功能：使能设备 runtime PM：递减 disable_depth，若计数不平衡则 dev_warn。
 // 名称：pm_runtime_enable
 // 地址：0xc058a330
 // 组件：Linux

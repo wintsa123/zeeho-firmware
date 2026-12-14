@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _find_first_bit_le、_find_next_bit_le 的调用。
+// 功能：向下传播 cgroup 子树控制器状态：按 cgroup->subtree_control 与有效掩码计算各子系统启用位，用 find_first_bit 迭代控制器并更新每个后代 cgroup 的 ss_mask/控制字段。
 // 名称：cgroup_propagate_control
 // 地址：0xc045863c
 // 组件：Linux

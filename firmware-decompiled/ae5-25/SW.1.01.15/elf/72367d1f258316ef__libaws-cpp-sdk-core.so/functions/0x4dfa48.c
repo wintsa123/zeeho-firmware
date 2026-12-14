@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：服务端 NewSessionTicket 消息：随机生成会话票据 nonce；先检查 param_2 是否为空；主要调用 FUN_00481d3c、FUN_00484d10；返回计算结果或状态码。
 // 名称：FUN_004dfa48
 // 地址：0x4dfa48
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_is_profile_enabled、hci_add_event_handler 的调用。
+// 功能：初始化 HFP Sink：按 profile 开关清空状态、注册 RFCOMM 服务与 HCI 事件处理器。
 // 名称：hfp_sink_init
 // 地址：0x4b804
 // 组件：libbt-ipc.so

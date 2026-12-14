@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AUDIF_Get_Bsbuf_Base、AUDIF_Get_Bsbuf_Size 的调用。
+// 功能：实现 init：初始化、分配或创建对象并建立所需关联；调用 SpAdc::init、AUDIF_Get_Bsbuf_Base、AUDIF_Get_Bsbuf_Size，读写参数对象字段，返回处理结果。
 // 名称：init
 // 地址：0x18b2c
 // 组件：libadriver.so.2.14.4

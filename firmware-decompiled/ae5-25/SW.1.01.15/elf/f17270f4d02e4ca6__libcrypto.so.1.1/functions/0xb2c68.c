@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、VectorSub 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 undefined1、FUN_000b24b8、CARRY4、VectorSub、VectorAdd，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000b2c68
 // 地址：0xb2c68
 // 组件：libcrypto.so.1.1

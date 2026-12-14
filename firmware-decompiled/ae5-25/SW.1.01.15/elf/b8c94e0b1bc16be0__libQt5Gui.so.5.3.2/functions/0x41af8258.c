@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::toLower、DataMemoryBarrier 的调用。
+// 功能：内部函数：初始化全局对象并登记析构回调；调用 QByteArray::toLower、DataMemoryBarrier、__cxa_guard_acquire、QMutex::QMutex、__cxa_guard_release，使用字符串 "png"，并访问全局量 DAT_41bfaabc，按多分支选择处理路径。
 // 名称：FUN_41af8258
 // 地址：0x41af8258
 // 组件：libQt5Gui.so.5.3.2

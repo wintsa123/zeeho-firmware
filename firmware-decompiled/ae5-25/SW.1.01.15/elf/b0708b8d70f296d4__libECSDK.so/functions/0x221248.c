@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_new、BN_CTX_start 的调用。
+// 功能：实现 dsa_paramgen_check_g：检查条件或比较数据并返回判断结果；调用 BN_CTX_new、BN_CTX_start、BN_value_one、BN_cmp、BN_CTX_get，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：dsa_paramgen_check_g
 // 地址：0x221248
 // 组件：libECSDK.so

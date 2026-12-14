@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、Aws::Utils::HashingUtils::HashString 的调用。
+// 功能：实现 GetMFADeleteForName：清理、释放相关资源或注销对象；调用 Aws::S3::Model::MFADeleteMapper::GetMFADeleteForName、std::__cxx11::string::c_str、Aws::Utils::HashingUtils::HashString、Aws::GetEnumOverflowContainer、Aws::Utils::EnumParseOverflowContainer::StoreOverflow，操作全局量 DAT_0034…
 // 名称：GetMFADeleteForName
 // 地址：0x201104
 // 组件：libaws-cpp-sdk-s3.so

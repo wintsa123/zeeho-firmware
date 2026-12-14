@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sched_clock、__printk_ratelimit 的调用。
+// 功能：通用 IRQ 分发：调用 irq_desc 的 handle_irq 回调；profiling 开启时用 sched_clock 计量耗时，超过 10ms 且速率限制允许时打印 WARN 告警并更新最大耗时/计数统计。
 // 名称：generic_handle_irq
 // 地址：0xc043e60c
 // 组件：Linux

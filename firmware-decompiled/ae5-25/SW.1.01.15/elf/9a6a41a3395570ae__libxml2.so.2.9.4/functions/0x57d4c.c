@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBufferWriteChar、xmlBufferWriteCHAR 的调用。
+// 功能：实现 xmlDumpAttributeDecl：输出日志或调试信息；调用 xmlBufferWriteChar、xmlBufferWriteCHAR、NOTATION、FUN_00055a78、FUN_0005544c，使用字符串 "<!ATTLIST"，并访问全局量 DAT_000cfb60，按多分支选择处理路径。
 // 名称：xmlDumpAttributeDecl
 // 地址：0x57d4c
 // 组件：libxml2.so.2.9.4

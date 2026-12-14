@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的添加路径（scsi_add_device），调用 __scsi_add_device、scsi_device_put。
+// 功能：添加单个 SCSI 设备的对外入口，成功后释放 sdev 引用并返回 0。
 // 名称：scsi_add_device
 // 地址：0xc059cb38
 // 组件：Linux

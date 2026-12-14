@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_pbap_pull_phonebook_first、bw_debug 的调用。
+// 功能：PBAP 客户端拉取电话本首包：已连接时调用 lib_pbap_pull_phonebook_first 并记录参数。
 // 名称：pbapc_pull_first_packet
 // 地址：0x4eff4
 // 组件：libbt-ipc.so

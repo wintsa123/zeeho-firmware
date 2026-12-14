@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：当操作标记需要校验时先用 verify_signature 校验证书公钥与签名，再把签名输出交给连接的签名结果回调
 // 名称：FUN_004933c4
 // 地址：0x4933c4
 // 组件：libaws-cpp-sdk-core.so

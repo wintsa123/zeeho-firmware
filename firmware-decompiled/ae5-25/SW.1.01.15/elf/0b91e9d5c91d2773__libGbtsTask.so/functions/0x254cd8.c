@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、rdpdu_struct 的调用。
+// 功能：实现 hcievt_cmd_complete_deserialise：处理相关业务逻辑；调用 CsrPmemAlloc、memset、rdpdu_struct、hcicmd_id_ret_pdufmt、hcievt_array_deserialise_got_count，使用字符串 "HCI_ULP_SET_DATA_LENGTH..."，并访问全局量 LAB_00254d28，根据条件分支处理。
 // 名称：hcievt_cmd_complete_deserialise
 // 地址：0x254cd8
 // 组件：libGbtsTask.so

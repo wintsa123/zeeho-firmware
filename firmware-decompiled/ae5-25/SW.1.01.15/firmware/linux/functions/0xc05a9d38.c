@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mtd_is_partition 的调用。
+// 功能：获取 MTD 所属设备总容量：若为分区则返回父设备 size，否则返回自身 size 字段。
 // 名称：mtd_get_device_size
 // 地址：0xc05a9d38
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hrtimer_forward、CARRY4 的调用。
+// 功能：CFS 带宽周期定时器：循环 hrtimer_forward 判断周期是否到期；连续多次未及时处理时倍增 period 并限速 printk 告警，随后用 sched_clock_cpu 采样、distribute_cfs_runtime 分发本周期配额并重启动 hrtimer。
 // 名称：sched_cfs_period_timer
 // 地址：0xc0438074
 // 组件：Linux

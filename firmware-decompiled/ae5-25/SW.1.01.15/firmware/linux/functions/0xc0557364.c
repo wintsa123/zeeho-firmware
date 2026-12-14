@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、set_termios 的调用。
+// 功能：终端模式 ioctl 分发：处理 TCGETS/TCSETS/TCSETSW/TCSETSF、TCGETA/TCSETA*、TIOCGWINSZ/TIOCSWINSZ、TIOCGPGRP/TIOCSPGRP 等，调用 set_termios 并读写用户数据
 // 名称：tty_mode_ioctl
 // 地址：0xc0557364
 // 组件：Linux

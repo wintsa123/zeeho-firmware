@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::compare 的调用。
+// 功能：实现 _M_emplace_unique<std::pair<std::__cxx11::string,int>>：处理相关业务逻辑；调用 _M_emplace_unique<std::pair<std::__cxx11::string, int> >、operator_new、std::__cxx11::string::string、std::__cxx11::string::compare、std::_Rb_tree_decrement，操作全局量 LAB_000138d6、LAB_000138f6，根据…
 // 名称：_M_emplace_unique<std::pair<std::__cxx11::string,int>>
 // 地址：0x13872
 // 组件：libspluspps.so.2.0.2

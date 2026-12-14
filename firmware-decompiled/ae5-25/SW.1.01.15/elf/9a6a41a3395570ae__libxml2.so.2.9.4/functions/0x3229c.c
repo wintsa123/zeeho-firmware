@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBufUse、xmlBufAvail 的调用。
+// 功能：实现 xmlCharEncInput：处理相关业务逻辑；调用 xmlBufUse、xmlBufAvail、xmlBufGrow、xmlBufEnd、xmlBufContent，使用字符串 "cBreakpoint"，并访问全局量 LAB_000322fa，根据条件分支处理。
 // 名称：xmlCharEncInput
 // 地址：0x3229c
 // 组件：libxml2.so.2.9.4

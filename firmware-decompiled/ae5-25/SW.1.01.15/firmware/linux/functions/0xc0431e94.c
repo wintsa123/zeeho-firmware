@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__smpboot_create_thread_part_0 的调用。
+// 功能：CPU 上线时创建其 smpboot 线程：加锁调用创建路径并解锁，失败返回错误码。
 // 名称：smpboot_create_threads
 // 地址：0xc0431e94
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：netlink skb 析构回调：若 skb 数据区为 vmalloc 且无共享引用则 vfree 释放，清零数据指针；若 skb 仍归属 socket 则调用 sock_rfree 归还接收内存。
 // 名称：netlink_skb_destructor
 // 地址：0xc0645f0c
 // 组件：Linux

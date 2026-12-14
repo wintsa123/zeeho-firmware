@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettimeofday、__android_log_print 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 gettimeofday、__android_log_print、android::String8::~String8，使用字符串 "[%s][%s] [-OUT-] time[%lds][%ldus] duration[%…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00015f04
 // 地址：0x15f04
 // 组件：libspwifi_manager.so.1.11.3

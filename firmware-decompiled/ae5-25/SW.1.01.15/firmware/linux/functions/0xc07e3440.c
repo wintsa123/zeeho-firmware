@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 DAT_c080a5a4 的操作。
+// 功能：处理 no_console_suspend 启动参数：将 console_suspend_enabled 清零，使系统挂起时不关闭控制台。
 // 名称：console_suspend_disable
 // 地址：0xc07e3440
 // 组件：Linux

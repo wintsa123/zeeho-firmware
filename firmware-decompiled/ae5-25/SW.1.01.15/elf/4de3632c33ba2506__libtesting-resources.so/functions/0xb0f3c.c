@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_ldivmod、testing::internal::String::FormatIntWidth2_abi_cxx11_ 的调用。
+// 功能：将毫秒时间戳转换为 ISO8601 本地日期时间字符串，供 JSON 报告使用。
 // 名称：FUN_000b0f3c
 // 地址：0xb0f3c
 // 组件：libtesting-resources.so

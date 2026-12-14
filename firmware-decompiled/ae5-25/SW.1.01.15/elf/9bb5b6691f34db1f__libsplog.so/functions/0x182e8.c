@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、system 的调用。
+// 功能：实现 shellexecute：处理相关业务逻辑；调用 splog::LogService::shellexecute、memset、vsnprintf、system、__android_log_print，使用字符串 "system error! "，并访问全局量 DAT_0001bc28，根据条件分支处理。
 // 名称：shellexecute
 // 地址：0x182e8
 // 组件：libsplog.so

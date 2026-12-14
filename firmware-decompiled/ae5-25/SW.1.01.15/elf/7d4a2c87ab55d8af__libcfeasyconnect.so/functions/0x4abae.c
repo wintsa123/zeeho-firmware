@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：DashTheme01::clickDown：调用成员 +0x238 所指对象的 +0x30 虚函数（下键动作），返回 1。
 // 名称：clickDown
 // 地址：0x4abae
 // 组件：libcfeasyconnect.so

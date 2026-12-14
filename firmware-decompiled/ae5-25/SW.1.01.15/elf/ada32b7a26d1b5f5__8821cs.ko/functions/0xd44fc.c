@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_init_hw_info_by_rfe、halrf_cmn_info_set 的调用。
+// 功能：实现 odm_cmn_info_init：初始化、分配或创建对象并建立所需关联；调用 phydm_init_hw_info_by_rfe、halrf_cmn_info_set，按多分支选择处理路径，读写参数对象字段。
 // 名称：odm_cmn_info_init
 // 地址：0xd44fc
 // 组件：8821cs.ko

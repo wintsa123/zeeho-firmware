@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cgroup_apply_cftypes、cgroup_exit_cftypes 的调用。
+// 功能：在持 cgroup_mutex 下移除 cftype 数组：如子系统无活动 css，则摘除 cftypes 链表节点、删除各 cgroup 中的文件并调用 cgroup_exit_cftypes 完成清理。
 // 名称：cgroup_rm_cftypes_locked
 // 地址：0xc045852c
 // 组件：Linux

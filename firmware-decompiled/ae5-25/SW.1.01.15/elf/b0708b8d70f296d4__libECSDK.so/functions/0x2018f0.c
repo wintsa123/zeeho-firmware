@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_POINT_is_at_infinity、EC_POINT_make_affine 的调用。
+// 功能：实现 ec_GF2m_simple_invert：处理相关业务逻辑；调用 EC_POINT_is_at_infinity、EC_POINT_make_affine、BN_GF2m_add，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：ec_GF2m_simple_invert
 // 地址：0x2018f0
 // 组件：libECSDK.so

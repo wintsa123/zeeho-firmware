@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 asctime_r 的调用。
+// 功能：实现 ctime_r：处理相关业务逻辑；调用 FUN_41dd8a70、asctime_r，返回处理结果。
 // 名称：ctime_r
 // 地址：0x41dd89a4
 // 组件：libc-2.30.so

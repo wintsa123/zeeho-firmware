@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netlink_ack、skb_pull 的调用。
+// 功能：netlink 接收 skb 通用分发：校验 nlmsghdr 长度并循环处理，调用上层提供的回调，按错误码或 NLM_F_ACK 构造 netlink_ack，未处理完返回 0。
 // 名称：netlink_rcv_skb
 // 地址：0xc064855c
 // 组件：Linux

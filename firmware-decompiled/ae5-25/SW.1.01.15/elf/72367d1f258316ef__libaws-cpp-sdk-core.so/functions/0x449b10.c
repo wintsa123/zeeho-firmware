@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：经隧道代理连接入口：断言代理选项存在并记录隧道连接日志，调用 aws_http_proxy_user_data_new 创建用户数据，再调用 0x4499f4 发起代理连接
 // 名称：FUN_00449b10
 // 地址：0x449b10
 // 组件：libaws-cpp-sdk-core.so

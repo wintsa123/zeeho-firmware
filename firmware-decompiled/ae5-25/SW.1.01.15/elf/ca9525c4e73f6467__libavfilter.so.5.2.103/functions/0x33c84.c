@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avfilter_register 的调用。
+// 功能：实现 avfilter_register_all：初始化、分配或创建对象并建立所需关联；调用 avfilter_register，操作全局量 DAT_000b8918、PTR_s_adelay_000b6760，根据条件分支处理。
 // 名称：avfilter_register_all
 // 地址：0x33c84
 // 组件：libavfilter.so.5.2.103

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、nla_put_64bit 的调用。
+// 功能：开始转储统计：按兼容模式选择 TCA_STATS2 嵌套属性或旧式 tc_stats 属性，调用 nla_put_64bit 建立统计属性头，初始化 gnet_dump（skb、锁、CPU 统计指针与计数），失败返回 -1。
 // 名称：gnet_stats_start_copy_compat
 // 地址：0xc0621918
 // 组件：Linux

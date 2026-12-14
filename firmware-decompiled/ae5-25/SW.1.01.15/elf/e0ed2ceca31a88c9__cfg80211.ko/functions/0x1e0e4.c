@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cfg80211_reg_can_beacon_relax、cfg80211_chandef_dfs_required 的调用。
+// 功能：实现 nl80211_tdls_channel_switch：处理相关业务逻辑；调用 FUN_0001e034、cfg80211_reg_can_beacon_relax、cfg80211_chandef_dfs_required、mutex_lock、mutex_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：nl80211_tdls_channel_switch
 // 地址：0x1e0e4
 // 组件：cfg80211.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 import_iovec、rw_verify_area 的调用。
+// 功能：readv/writev 系统调用核心：import_iovec 导入 iov 并校验，rw_verify_area 检查区间，读写前加 sb 写锁，调用 f_op->read_iter/write_iter 或 read/write，必要时 fsnotify 并释放 iov
 // 名称：do_readv_writev
 // 地址：0xc0492738
 // 组件：Linux

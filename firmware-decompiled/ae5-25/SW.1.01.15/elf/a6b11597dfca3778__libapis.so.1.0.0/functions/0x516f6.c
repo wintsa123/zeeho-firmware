@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、node_copy 的调用。
+// 功能：QList<WifiApP2pInfo> 分离并扩容插入辅助：detach_grow 后两次 node_copy 复制插入点前后节点，旧引用归零时 FUN_000503e4，返回新元素槽。
 // 名称：detach_helper_grow
 // 地址：0x516f6
 // 组件：libapis.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ATOMIC_INC_RETURN 的调用。
+// 功能：实现 rtw_inc_and_chk_continual_no_rx_packet：处理相关业务逻辑；调用 ATOMIC_INC_RETURN，读写参数对象字段，返回处理结果。
 // 名称：rtw_inc_and_chk_continual_no_rx_packet
 // 地址：0x4d5e0
 // 组件：8821cs.ko

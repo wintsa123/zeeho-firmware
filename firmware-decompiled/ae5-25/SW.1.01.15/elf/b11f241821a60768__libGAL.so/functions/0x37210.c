@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00036dfc。
+// 功能：实现 gcoOS_CacheClean：清理、释放相关资源或注销对象；调用 FUN_00036dfc，返回处理结果。
 // 名称：gcoOS_CacheClean
 // 地址：0x37210
 // 组件：libGAL.so

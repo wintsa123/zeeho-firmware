@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 uVar2 & 0xffff。
+// 功能：实现 toUShort：处理相关业务逻辑；调用 QLocale::toUShort、FUN_414fdd9a，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：toUShort
 // 地址：0x414fdee6
 // 组件：libQt5Core.so.5.3.2

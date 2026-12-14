@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 SDK 版本号字符串 1.11.308
 // 名称：GetVersionString
 // 地址：0x319f78
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、tbdaddr_copy 的调用。
+// 功能：实现 sm_send_csrk_counter_change_ind：设置、写入或发送数据；调用 CsrPmemAlloc、memset、tbdaddr_copy、__stack_chk_fail、DM_SendMessageAMphandle，根据条件分支处理，读写参数对象字段。
 // 名称：sm_send_csrk_counter_change_ind
 // 地址：0x26b3e4
 // 组件：libGbtsTask.so

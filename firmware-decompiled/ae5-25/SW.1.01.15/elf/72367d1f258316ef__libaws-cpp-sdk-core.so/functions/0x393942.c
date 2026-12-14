@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 External::tinyxml2::XMLNode::NextSiblingElement、XmlNode 的调用。
+// 功能：按标签名取下一个兄弟元素（NextSiblingElement(name)）并包装为 XmlNode。
 // 名称：NextNode
 // 地址：0x393942
 // 组件：libaws-cpp-sdk-core.so

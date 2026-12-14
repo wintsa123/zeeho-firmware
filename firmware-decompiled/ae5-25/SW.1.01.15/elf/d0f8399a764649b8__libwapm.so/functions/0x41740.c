@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向文件流写入数据的操作。
+// 功能：实现 Write：设置、写入或发送数据；调用 webrtc::FileWrapperImpl::Write、fwrite，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：Write
 // 地址：0x41740
 // 组件：libwapm.so

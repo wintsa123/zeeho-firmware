@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_1 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e35908、FUN_ram_02e377ca、FUN_ram_02e3778c、FUN_ram_02e3c0e8、FUN_ram_02e38bcc，使用字符串 "[SwitchOutMode] Same fps %d, not setting "，并访问全局量 LAB_ram_02e36bba，根据条件分支处理。
 // 名称：FUN_ram_02e36aa6
 // 地址：0x2e36aa6
 // 组件：eCos

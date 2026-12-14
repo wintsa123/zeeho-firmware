@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_get_rf_reg 的调用。
+// 功能：实现 _phy_x2_calibrate_8733b：处理相关业务逻辑；调用 printk、odm_get_rf_reg、odm_set_rf_reg、ODM_delay_ms，使用字符串 "%s%sRTW: [RF] [X2K]X2K start!!!!!!! "，并访问全局量 DAT_00010508，根据条件分支处理。
 // 名称：_phy_x2_calibrate_8733b
 // 地址：0x1015f8
 // 组件：8733bs.ko

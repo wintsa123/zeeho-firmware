@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_is_valid、aws_fatal_assert 的调用。
+// 功能：比较字节游标与字节缓冲区内容：校验两者有效后调用 aws_array_eq。
 // 名称：aws_byte_cursor_eq_byte_buf
 // 地址：0x55ca98
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 qIsFinite：检查条件或比较数据并返回判断结果；根据条件分支处理，使用常量 0x7fffffff、0xffffff，返回处理结果。
 // 名称：qIsFinite
 // 地址：0x414dadc8
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、software_udf 的调用。
+// 功能：读取TPACKET帧或块状态：按版本定位ring frame并取tp_status，刷新dcache。
 // 名称：__packet_get_status
 // 地址：0xc06c0cb8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_neigh_parse、rtnl_neigh_put 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rtnl_neigh_parse、rtnl_neigh_put，根据条件分支处理，返回处理结果。
 // 名称：FUN_00040f50
 // 地址：0x40f50
 // 组件：libnl-route-3.so.200.26.0

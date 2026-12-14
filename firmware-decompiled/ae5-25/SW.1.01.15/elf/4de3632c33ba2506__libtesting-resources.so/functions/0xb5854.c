@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 posix::GetEnv、Message::Message 的调用。
+// 功能：从指定环境变量读取整数；未设置时返回默认值，解析失败时输出错误信息并终止进程。
 // 名称：Int32FromEnvOrDie
 // 地址：0xb5854
 // 组件：libtesting-resources.so

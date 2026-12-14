@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sched_clock_cpu 的调用。
+// 功能：补充 CFS 带宽周期配额：用 sched_clock_cpu 取当前时间作为新的 expires，把 quota 预算重新写入 cfs_bandwidth 的 runtime 字段。
 // 名称：__refill_cfs_bandwidth_runtime
 // 地址：0xc0437de0
 // 组件：Linux

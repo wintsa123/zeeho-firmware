@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、driver_get_log_level 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strlen、driver_get_log_level、get_day_of_month、fprintf、sleep，使用字符串 "[GOC-E] heart handle %d,time:%d%s"，并访问全局量 DAT_00131548，根据条件分支处理。
 // 名称：FUN_00020670
 // 地址：0x20670
 // 组件：libGbtsDriver.so

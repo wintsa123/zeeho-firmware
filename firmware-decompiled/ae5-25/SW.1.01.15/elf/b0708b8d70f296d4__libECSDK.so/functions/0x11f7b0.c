@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、AEvent::setInt32 的调用。
+// 功能：实现 makeEvent：处理相关业务逻辑；调用 block、CarbitECSDK::ECCustomManager::makeEvent、builtin_strncpy、AEvent::setInt32、operator_delete，使用字符串 "cmdType"，并访问全局量 PTR___Sp_counted_ptr_inplace_00321edc，根据条件分支处理。
 // 名称：makeEvent
 // 地址：0x11f7b0
 // 组件：libECSDK.so

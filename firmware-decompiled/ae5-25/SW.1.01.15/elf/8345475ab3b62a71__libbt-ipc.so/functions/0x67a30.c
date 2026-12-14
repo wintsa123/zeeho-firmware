@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：向指定 AVDTP 流端点发起 Suspend 命令。
 // 名称：lib_avdtp_suspend
 // 地址：0x67a30
 // 组件：libbt-ipc.so

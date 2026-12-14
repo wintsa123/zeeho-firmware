@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的入队路径（blk_queue_end_tag），调用 software_udf、_clear_bit。
+// 功能：结束请求标签：从活动标签链表中删除请求，清空 rq->tag，清除位图对应位并释放标签槽位，标签未设置时发出告警。
 // 名称：blk_queue_end_tag
 // 地址：0xc051c914
 // 组件：Linux

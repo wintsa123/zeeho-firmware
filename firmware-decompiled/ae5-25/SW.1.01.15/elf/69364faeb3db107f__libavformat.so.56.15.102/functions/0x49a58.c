@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_seek、SBORROW4 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 avio_seek、SBORROW4、av_get_packet、av_log、abort，使用字符串 "Assertion %s failed at %s:%d "，并访问全局量 LAB_00049b1a，根据条件分支处理。
 // 名称：FUN_00049a58
 // 地址：0x49a58
 // 组件：libavformat.so.56.15.102

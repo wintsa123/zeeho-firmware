@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btcoex_chr_send、udpsocket_send 的调用。
+// 功能：实现 rtk_notify_regester_to_wifi：处理相关业务逻辑；调用 FUN_0001b100、btcoex_chr_send、udpsocket_send，使用字符串 "bt register, register type is %x"，根据条件分支处理，读写参数对象字段。
 // 名称：rtk_notify_regester_to_wifi
 // 地址：0x1ce88
 // 组件：libbt-vendor.so

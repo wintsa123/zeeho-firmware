@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::contentsRect 的调用。
+// 功能：实现 frameRect：处理相关业务逻辑；调用 QFrame::frameRect、QWidget::contentsRect，返回处理结果。
 // 名称：frameRect
 // 地址：0x418dd81c
 // 组件：libQt5Widgets.so.5.3.2

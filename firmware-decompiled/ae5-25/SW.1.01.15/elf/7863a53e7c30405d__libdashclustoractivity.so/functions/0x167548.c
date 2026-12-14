@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QtPrivate::RefCount::ref 的调用。
+// 功能：向设备列表追加设备：由蓝牙地址构造 QString 和 0x2c 字节 DeviceListItemData（含样式指针与名称），经 beginResetModel/endResetModel 插入模型 +8 的 QList<DeviceListItemData*>。
 // 名称：AddDevice
 // 地址：0x167548
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、abort 的调用。
+// 功能：实现 __pthread_unwind：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、FUN_420fef70、abort，操作全局量 DAT_420fd91d，读写参数对象字段。
 // 名称：__pthread_unwind
 // 地址：0x420fd92c
 // 组件：libpthread-2.30.so

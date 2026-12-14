@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、strncmp 的调用。
+// 功能：内置忽略列表判断：对给定 HID 设备匹配已知问题设备的 vendor/product 与 bus 条目，命中返回 true。
 // 名称：hid_ignore.part.0
 // 地址：0xc06068b0
 // 组件：Linux

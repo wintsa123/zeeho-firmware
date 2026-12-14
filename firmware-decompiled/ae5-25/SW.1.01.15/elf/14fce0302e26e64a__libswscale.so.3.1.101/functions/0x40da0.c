@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sws_freeContext、sws_alloc_context 的调用。
+// 功能：实现 sws_getCachedContext：查询、读取或获取所需数据；调用 sws_freeContext、sws_alloc_context、sws_init_context，操作全局量 UNK_000479f8，根据条件分支处理，读写参数对象字段。
 // 名称：sws_getCachedContext
 // 地址：0x40da0
 // 组件：libswscale.so.3.1.101

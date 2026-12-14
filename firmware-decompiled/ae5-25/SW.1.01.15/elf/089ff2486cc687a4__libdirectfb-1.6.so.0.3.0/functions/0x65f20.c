@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、CoreWindow_GetInsets 的调用。
+// 功能：实现 IDirectFBSurface_Window_Construct：处理相关业务逻辑；调用 direct_calloc、CoreWindow_GetInsets、CoreWindow_GetSurface、IDirectFBSurface_Construct、fusion_ref_down，使用字符串 "IDirectFBSurface_Window_Construct"，并访问全局量 LAB_000658cc_1，根据条件分支处理。
 // 名称：IDirectFBSurface_Window_Construct
 // 地址：0x65f20
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、mmiocpy 的调用。
+// 功能：分配 simple_xattr 结构：为 name/value 结构体 kmalloc size+16 字节，初始化 value 长度字段并 mmiocpy 复制值数据，失败返回 NULL
 // 名称：simple_xattr_alloc
 // 地址：0xc04a976c
 // 组件：Linux

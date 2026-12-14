@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::createNode、QtPrivate::RefCount::ref 的调用。
+// 功能：QMapNode<QString,QSharedPointer<_DependModuleInfo>>::copy：为映射分离递归复制节点，createNode(0x18) 复制 QString key 引用和 QSharedPointer 值，复制颜色位并递归复制左右子树、修正父指针。
 // 名称：copy
 // 地址：0x421e5ca8
 // 组件：libexesvc.so.1.0.0

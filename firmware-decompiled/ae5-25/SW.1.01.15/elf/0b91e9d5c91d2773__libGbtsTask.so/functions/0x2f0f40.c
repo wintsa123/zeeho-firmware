@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 sbc_decoder_reconst_normalization_4：处理相关业务逻辑；调用 __stack_chk_fail，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：sbc_decoder_reconst_normalization_4
 // 地址：0x2f0f40
 // 组件：libGbtsTask.so

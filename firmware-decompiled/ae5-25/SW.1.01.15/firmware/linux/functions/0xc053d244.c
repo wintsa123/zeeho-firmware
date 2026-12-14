@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__mutex_init 的调用。
+// 功能：初始化 rhashtable：清零结构、初始化互斥锁、校验并计算初始桶数掩码、分配初始桶表，失败返回 -EINVAL/-ENOMEM。
 // 名称：rhashtable_init
 // 地址：0xc053d244
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_new、ERR_GOST_error 的调用。
+// 功能：实现 gost_sign_keygen：转换、编码或序列化数据；调用 BN_new、ERR_GOST_error、BN_rand_range、gost94_compute_public，使用字符串 "gost_sign.c"，根据条件分支处理，读写参数对象字段。
 // 名称：gost_sign_keygen
 // 地址：0x1f8bc
 // 组件：libgost.so

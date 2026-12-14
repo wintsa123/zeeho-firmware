@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02d1c09a。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02d1c09a、FUN_ram_02d1c118、FUN_ram_02d9c2ea、FUN_ram_02d9c31a，使用字符串 "MP4 TimeOut!! "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_ram_02d9e86e
 // 地址：0x2d9e86e
 // 组件：eCos

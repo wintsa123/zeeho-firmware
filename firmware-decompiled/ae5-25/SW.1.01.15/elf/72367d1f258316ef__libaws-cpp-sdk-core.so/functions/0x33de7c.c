@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr、get_deleter 的调用。
+// 功能：unique_ptr<unsigned char, ArrayDeleter>::reset：与传入新指针交换后，若旧指针非空则调用 ArrayDeleter 释放旧数组。
 // 名称：reset
 // 地址：0x33de7c
 // 组件：libaws-cpp-sdk-core.so

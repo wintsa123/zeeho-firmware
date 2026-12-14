@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、ModuleLevelServiceDescriptorName_abi_cxx11_ 的调用。
+// 功能：实现 PrintServiceDescriptor：输出日志或调试信息；调用 google::protobuf::compiler::python::Generator::PrintServiceDescriptor、google::protobuf::io::Printer::Print、ModuleLevelServiceDescriptorName_abi_cxx11_、google::protobuf::MessageLite::SerializeToString、ServiceDescriptor，…
 // 名称：PrintServiceDescriptor
 // 地址：0x6d2ec
 // 组件：libprotoc.so.8.0.0

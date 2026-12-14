@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_IA5STRING_free 的调用。
+// 功能：实现 NAMING_AUTHORITY_set0_authorityText：设置、写入或发送数据；调用 ASN1_IA5STRING_free，读写参数对象字段。
 // 名称：NAMING_AUTHORITY_set0_authorityText
 // 地址：0x1679ec
 // 组件：libcrypto.so.1.1

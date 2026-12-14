@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlPatternMaxDepth、xmlPatternMinDepth 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlPatternMaxDepth、xmlPatternMinDepth、xmlPatternFromRoot、FUN_0006ada4、xmlXPathNodeSetAddUnique，操作全局量 LAB_0006aea8、LAB_0006aee2，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_0006ae34
 // 地址：0x6ae34
 // 组件：libxml2.so.2.9.4

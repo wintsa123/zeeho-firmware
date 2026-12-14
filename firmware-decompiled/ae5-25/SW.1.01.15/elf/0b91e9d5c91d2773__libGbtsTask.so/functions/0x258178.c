@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fsm_16bit_run、CsrPmemFree 的调用。
+// 功能：实现 SDS_Register_Request：初始化、分配或创建对象并建立所需关联；调用 FUN_00257a64、FUN_002579e0、FUN_00257928、FUN_00257b38、fsm_16bit_run，操作全局量 LAB_002581a0、LAB_00258218，根据条件分支处理，包含循环遍历。
 // 名称：SDS_Register_Request
 // 地址：0x258178
 // 组件：libGbtsTask.so

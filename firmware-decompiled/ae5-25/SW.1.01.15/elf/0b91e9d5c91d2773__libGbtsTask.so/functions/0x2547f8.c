@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hcicmd_id_pdufmt、wrpdu_struct 的调用。
+// 功能：实现 CsrBtConvertHciCommand：转换、编码或序列化数据；调用 hcicmd_id_pdufmt、wrpdu_struct、hcicmd_set_event_filter、hcicmd_array_serialise_no_header、wrpdu_type，操作全局量 LAB_0025486a，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtConvertHciCommand
 // 地址：0x2547f8
 // 组件：libGbtsTask.so

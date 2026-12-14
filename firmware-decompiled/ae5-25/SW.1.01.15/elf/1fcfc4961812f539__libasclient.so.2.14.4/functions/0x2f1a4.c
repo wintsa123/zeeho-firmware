@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sleep、usleep 的调用。
+// 功能：实现 AudioSleep：执行同步、等待或加解锁操作；调用 sleep、usleep，根据条件分支处理，返回处理结果。
 // 名称：AudioSleep
 // 地址：0x2f1a4
 // 组件：libasclient.so.2.14.4

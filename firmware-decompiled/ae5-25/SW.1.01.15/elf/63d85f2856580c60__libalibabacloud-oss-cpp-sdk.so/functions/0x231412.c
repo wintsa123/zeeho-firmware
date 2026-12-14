@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 top、pop 的调用。
+// 功能：实现 _M_pop：处理相关业务逻辑；调用 top、pop，返回处理结果。
 // 名称：_M_pop
 // 地址：0x231412
 // 组件：libalibabacloud-oss-cpp-sdk.so

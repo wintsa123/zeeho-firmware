@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMutex::lock、QThread::currentThread 的调用。
+// 功能：实现 finish：处理相关业务逻辑；调用 QThreadStorageData::finish、FUN_414e0e48、FUN_414e14b4、FUN_414e1484、QMutex::lock，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，并访问全局量 DAT_4178d438，根据条件分支处理。
 // 名称：finish
 // 地址：0x414e1124
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、__sched_setscheduler 的调用。
+// 功能：开机时遍历进程线程归一化调度状态：跳过内核线程（0x200000 标志），实时任务（prio<100）用 __sched_setscheduler 改回普通策略，普通任务用 set_user_nice 把 nice 归零。
 // 名称：normalize_rt_tasks
 // 地址：0xc04352b8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::empty、Utils::StringUtils::Split 的调用。
+// 功能：按 / 拆分路径段，逐段执行 RFC3986 编码后重新拼成路径
 // 名称：URLEncodePathRFC3986
 // 地址：0x323698
 // 组件：libaws-cpp-sdk-core.so

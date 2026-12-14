@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netlink_has_listeners 的调用。
+// 功能：检查 xfrm netlink 套接字是否有监听者，用于决定是否发送事件。
 // 名称：xfrm_is_alive
 // 地址：0xc0692864
 // 组件：Linux

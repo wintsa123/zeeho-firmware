@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_in_init、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 SSL_in_init、FUN_000428e4、ERR_put_error、FUN_000251bc，使用字符串 "ssl/d1_msg.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000236ec
 // 地址：0x236ec
 // 组件：libssl.so.1.1

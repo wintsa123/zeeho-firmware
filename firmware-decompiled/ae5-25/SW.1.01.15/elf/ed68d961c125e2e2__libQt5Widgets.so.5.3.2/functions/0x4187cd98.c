@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::cast、QBoxLayout::spacing 的调用。
+// 功能：实现 spacing：处理相关业务逻辑；调用 QLayout::spacing、QMetaObject::cast、QBoxLayout::spacing、QGridLayout::horizontalSpacing、QGridLayout::verticalSpacing，根据条件分支处理，返回处理结果。
 // 名称：spacing
 // 地址：0x4187cd98
 // 组件：libQt5Widgets.so.5.3.2

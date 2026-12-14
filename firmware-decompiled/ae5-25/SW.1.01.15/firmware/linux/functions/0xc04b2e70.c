@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 filemap_write_and_wait_range、blkdev_issue_flush 的调用。
+// 功能：块设备 fsync：先用 filemap_write_and_wait_range 写回并等待 bdev 页缓存指定范围，成功后再用 blkdev_issue_flush 刷磁盘写缓存，忽略设备不支持 flush 的 -EOPNOTSUPP
 // 名称：blkdev_fsync
 // 地址：0xc04b2e70
 // 组件：Linux

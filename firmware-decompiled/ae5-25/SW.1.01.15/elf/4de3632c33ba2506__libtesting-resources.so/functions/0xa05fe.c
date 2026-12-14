@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::empty 的调用。
+// 功能：判断当前是否运行在死亡测试子进程中。
 // 名称：InDeathTestChild
 // 地址：0xa05fe
 // 组件：libtesting-resources.so

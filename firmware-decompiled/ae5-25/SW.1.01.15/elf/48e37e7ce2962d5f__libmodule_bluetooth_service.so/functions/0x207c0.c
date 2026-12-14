@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BTAudioMgr_isDeviceAudioOccupied 的调用。
+// 功能：实现 btAudioMgr_isDeviceAudioOccupied：检查条件或比较数据并返回判断结果；调用 spbt::RG440_BlueTooth::btAudioMgr_isDeviceAudioOccupied、__android_log_print、pstBtAddr、BTAudioMgr_isDeviceAudioOccupied，使用字符串 "RG440_BlueTooth"，返回处理结果。
 // 名称：btAudioMgr_isDeviceAudioOccupied
 // 地址：0x207c0
 // 组件：libmodule_bluetooth_service.so

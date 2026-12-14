@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_larval_lookup_part_0 的调用。
+// 功能：crypto_larval_lookup 对外包装：名称为空时返回 -ENOENT，否则转调 crypto_larval_lookup.part.0 完成查找/等待流程。
 // 名称：crypto_larval_lookup
 // 地址：0xc0505234
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Free 的调用。
+// 功能：非空时调用 AWSErrorMarshaller 虚析构并释放对象内存
 // 名称：Delete<Aws::Client::AWSErrorMarshaller>
 // 地址：0x33364a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable_wrt_inode_uidgid 的调用。
+// 功能：初始化新 inode 的 owner：把 inode->i_uid 设为当前 fsuid；若父目录带 S_ISGID 则继承其 gid 并按规则清 S_ISGID，否则 gid 由调用者传入。
 // 名称：inode_init_owner
 // 地址：0xc04a2ac0
 // 组件：Linux

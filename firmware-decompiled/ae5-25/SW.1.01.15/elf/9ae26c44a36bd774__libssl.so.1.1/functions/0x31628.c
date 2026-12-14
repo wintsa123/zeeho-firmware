@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_CIPHER_get_digest_nid、OBJ_nid2sn 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 SSL_CIPHER_get_digest_nid、OBJ_nid2sn、EVP_get_digestbyname、EVP_MD_size、SSL_CIPHER_get_cipher_nid，操作全局量 LAB_00031644，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00031628
 // 地址：0x31628
 // 组件：libssl.so.1.1

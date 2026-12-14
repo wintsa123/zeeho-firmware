@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qdisc_reset、__local_bh_enable_ip 的调用。
+// 功能：为网络设备队列替换 qdisc：旧队列 qdisc 存在且引用计数小于 2 时先 qdisc_reset，将队列 qdisc 指针替换为新 qdisc（空则用 noop_qdisc 默认实例）并重置 qdisc_sleeping，返回旧 qdisc。
 // 名称：dev_graft_qdisc
 // 地址：0xc063d6a4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、g_variant_type_dup_string 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcpy、g_variant_type_dup_string、g_markup_error_quark、g_set_error、g_free，使用字符串 "<range> not allowed for keys of type \'%s\'"，并访问全局量 DAT_00011360，根据条件分支处理。
 // 名称：FUN_0000c984
 // 地址：0xc984
 // 组件：glib-compile-schemas

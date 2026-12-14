@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_memcpy、gettimeofday 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 builtin_memcpy、gettimeofday、SSL_get_rbio、BIO_ctrl，使用字符串 "@B\x0f"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00022b68
 // 地址：0x22b68
 // 组件：libssl.so.1.1

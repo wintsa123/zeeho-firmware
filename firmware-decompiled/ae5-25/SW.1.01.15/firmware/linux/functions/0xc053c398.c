@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、warn_slowpath_null 的调用。
+// 功能：重新初始化已死亡的 percpu_ref：把引用计数恢复为 1 并切回每 CPU 模式，供对象复用时重新启用。
 // 名称：percpu_ref_reinit
 // 地址：0xc053c398
 // 组件：Linux

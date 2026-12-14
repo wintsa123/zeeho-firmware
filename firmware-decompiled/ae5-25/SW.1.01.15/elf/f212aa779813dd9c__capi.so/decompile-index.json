@@ -9,7 +9,7 @@
     "external": 4,
     "entries": 14,
     "functions": 10,
-    "unconfirmed": 1,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -96,9 +96,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x103e8.c",
-      "sha256": "b98ff8878f9c7635026864a40284eb438d5194114c0299a7597a51c79f6560b8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c7cb52c31e741a7c389584d04ab31f3bdacb721e55c4848e81aa1e689681d689",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x30000；返回处理结果"
     },
     {
       "address": "0x103f8",

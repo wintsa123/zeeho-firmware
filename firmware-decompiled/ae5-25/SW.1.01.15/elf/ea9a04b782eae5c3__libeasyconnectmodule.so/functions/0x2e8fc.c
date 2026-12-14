@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectModuleImpl::SendQRCodeUrl：记录日志后把成员 this+0x44 的二维码 URL 与 this+0xb4 的 P2P 名称分别拷贝并通过 GetQRCodeUrlSigal、sendP2pNameSigal 信号发出。
 // 名称：SendQRCodeUrl
 // 地址：0x2e8fc
 // 组件：libeasyconnectmodule.so

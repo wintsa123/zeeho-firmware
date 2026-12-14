@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_nid2obj、sk_num 的调用。
+// 功能：实现 X509v3_get_ext_by_NID：查询、读取或获取所需数据；调用 OBJ_nid2obj、sk_num、sk_value、OBJ_cmp，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：X509v3_get_ext_by_NID
 // 地址：0x1e6760
 // 组件：libECSDK.so

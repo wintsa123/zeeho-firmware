@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *param_1 + 0xc 处的函数指针间接调用。
+// 功能：设置日志记录器级别：校验记录器及其 vtable 非空（否则报错 0x22），若 vtable 未提供 set_log_level 槽则报错 0x25，否则调用该回调并返回其结果。
 // 名称：aws_logger_set_log_level
 // 地址：0x56a054
 // 组件：libaws-cpp-sdk-core.so

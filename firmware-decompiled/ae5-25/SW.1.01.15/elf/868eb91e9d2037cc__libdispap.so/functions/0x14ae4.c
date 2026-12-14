@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 DispSrv_GetATGFormat：转换、编码或序列化数据；调用 dispctrl::SPDispControlImpl::DispSrv_GetATGFormat、__android_log_print，使用字符串 "SPDispControl"，根据条件分支处理，返回处理结果。
 // 名称：DispSrv_GetATGFormat
 // 地址：0x14ae4
 // 组件：libdispap.so

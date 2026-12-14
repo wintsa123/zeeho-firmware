@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：QList<QString> 元素引用复制辅助：把源数组(从 param_3-4 起)的 QString 数据指针复制到目标区间 [param_1,param_2) 并逐个 ref，用于 detach 扩容时搬移元素。
 // 名称：FUN_421e5302
 // 地址：0x421e5302
 // 组件：libexesvc.so.1.0.0

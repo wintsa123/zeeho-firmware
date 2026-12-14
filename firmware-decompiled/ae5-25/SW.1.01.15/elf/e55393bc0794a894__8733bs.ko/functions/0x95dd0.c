@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_sctx_wait、printk 的调用。
+// 功能：实现 rtw_lps_state_chk：处理相关业务逻辑；调用 rtw_sctx_wait、printk、rtw_get_stainfo、issue_nulldata、s，使用字符串 "rtw_lps_state_chk"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_lps_state_chk
 // 地址：0x95dd0
 // 组件：8733bs.ko

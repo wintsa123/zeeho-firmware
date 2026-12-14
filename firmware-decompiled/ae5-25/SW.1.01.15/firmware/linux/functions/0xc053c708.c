@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_percpu、free_pages 的调用。
+// 功能：销毁 percpu_ida 池：释放全局空闲标签页（free_pages）和各 CPU 的本地标签存储（free_percpu），用 LZCOUNT 计算需释放的页数。
 // 名称：percpu_ida_destroy
 // 地址：0xc053c708
 // 组件：Linux

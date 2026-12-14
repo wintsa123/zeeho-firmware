@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、_dl_signal_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_41010b3c、FUN_410131d0、FUN_4100f4d8、DataMemoryBarrier、FUN_4100bea0，使用字符串 "idx == nloaded"，并访问全局量 DAT_41029908，根据条件分支处理。
 // 名称：FUN_4100e4d8
 // 地址：0x4100e4d8
 // 组件：ld-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6addrlbl_alloc_constprop_0、__ip6addrlbl_add 的调用。
+// 功能：为网络命名空间添加 10 条默认 IPv6 地址标签策略，返回首个失败错误码。
 // 名称：ip6addrlbl_net_init
 // 地址：0xc07f22fc
 // 组件：Linux

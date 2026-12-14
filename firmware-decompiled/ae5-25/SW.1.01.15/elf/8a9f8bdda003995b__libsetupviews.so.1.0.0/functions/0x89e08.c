@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::translate、QWidget::setWindowTitle 的调用。
+// 功能：Ui_SetupUsbForm::retranslateUi：批量设置 USB 测试界面的分组标题、标签与按钮文本，包括 Return、USB Port、Port0/Port1、USB Speed、High/Full Speed、UPHY Parameter、Disconnect、Swing、Test Pattern 下的 Eye Diagram/Test J/Test K/SE0/None、Use UPHY、Read、Set Test Mode、Host/Device Mode。
 // 名称：retranslateUi
 // 地址：0x89e08
 // 组件：libsetupviews.so.1.0.0

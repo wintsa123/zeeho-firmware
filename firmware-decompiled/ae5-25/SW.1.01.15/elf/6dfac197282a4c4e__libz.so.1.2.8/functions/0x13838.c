@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 deflate 的调用。
+// 功能：实现 deflateParams：处理相关业务逻辑；调用 deflate，操作全局量 DAT_0002ce68、DAT_0002ce62，根据条件分支处理，读写参数对象字段。
 // 名称：deflateParams
 // 地址：0x13838
 // 组件：libz.so.1.2.8

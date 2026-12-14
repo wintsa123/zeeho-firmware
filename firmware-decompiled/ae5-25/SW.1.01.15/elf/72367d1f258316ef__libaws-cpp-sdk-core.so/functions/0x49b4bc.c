@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：设置签名后是否执行校验
 // 名称：s2n_config_set_verify_after_sign
 // 地址：0x49b4bc
 // 组件：libaws-cpp-sdk-core.so

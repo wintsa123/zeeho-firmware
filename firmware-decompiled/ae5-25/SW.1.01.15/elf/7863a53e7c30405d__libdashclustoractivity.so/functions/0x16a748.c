@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 append 的调用。
+// 功能：注册 BoardBottomBar 刷新回调：向 +0x24 列表依次追加 11 个成员回调（NewTurtleLight、NewCommonFaultLight、NewTireLight、NewBatteryImg、NewChargeImg、NewMaintenceTxt、NewDayTxt、NewTimeTxt、NewWeatherImg、NewTempTxt、NewWeatherTxt）。
 // 名称：InitConfigList
 // 地址：0x16a748
 // 组件：libdashclustoractivity.so

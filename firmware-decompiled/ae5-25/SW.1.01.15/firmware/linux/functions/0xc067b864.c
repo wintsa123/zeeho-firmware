@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：增加组播组引用：在inet_device的mc_list查找目标组，不存在则分配ip_mc_list并初始化源过滤，加入硬件过滤并通知ip_rt_multicast_event。
 // 名称：ip_mc_inc_group
 // 地址：0xc067b864
 // 组件：Linux

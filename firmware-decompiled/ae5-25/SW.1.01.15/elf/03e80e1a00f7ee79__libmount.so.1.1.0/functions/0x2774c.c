@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bindtextdomain、dcgettext 的调用。
+// 功能：实现 mnt_context_get_excode：查询、读取或获取所需数据；调用 bindtextdomain、FUN_0002d7fc、FUN_00030638、dcgettext、FUN_000276e0，使用字符串 "util-linux"，并访问全局量 DAT_00058808，根据条件分支处理。
 // 名称：mnt_context_get_excode
 // 地址：0x2774c
 // 组件：libmount.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 BTCall_deinit：清理、释放相关资源或注销对象；调用 __android_log_print，使用字符串 "deinit "，返回处理结果。
 // 名称：BTCall_deinit
 // 地址：0x3e8cc
 // 组件：libbluetooth_service.so

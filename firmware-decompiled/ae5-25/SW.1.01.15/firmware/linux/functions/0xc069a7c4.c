@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __skb_warn_lro_forwarding、__xfrm_policy_check 的调用。
+// 功能：IPv6 转发主逻辑：检查转发条件、策略、hoplimit、MTU 与分片，更新统计后转发或发送 ICMP 错误。
 // 名称：ip6_forward
 // 地址：0xc069a7c4
 // 组件：Linux

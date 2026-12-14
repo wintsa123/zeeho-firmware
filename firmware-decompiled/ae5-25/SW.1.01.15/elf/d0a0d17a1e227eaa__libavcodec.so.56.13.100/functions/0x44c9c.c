@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_audio_fifo_size、av_audio_fifo_drain 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、av_audio_fifo_size、av_audio_fifo_drain、swr_close、FUN_002b662c，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00044c9c
 // 地址：0x44c9c
 // 组件：libavcodec.so.56.13.100

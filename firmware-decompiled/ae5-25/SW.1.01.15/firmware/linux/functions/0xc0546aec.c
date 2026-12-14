@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的添加路径（devm_gpiochip_add_data），调用 devres_alloc_node、gpiochip_add_data、devres_free。
+// 功能：设备资源管理版 gpio_chip 注册：分配 devres 记录（失败返回 -ENOMEM），调用 gpiochip_add_data(chip, data) 注册 GPIO 芯片，失败释放记录并返回错误码，成功保存 chip 指针并 devres_add 托管、返回 0。
 // 名称：devm_gpiochip_add_data
 // 地址：0xc0546aec
 // 组件：Linux

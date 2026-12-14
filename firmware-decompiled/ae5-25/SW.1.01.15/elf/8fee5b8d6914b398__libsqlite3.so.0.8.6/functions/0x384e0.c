@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0001d5c0、FUN_000355e4。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001d5c0、FUN_000355e4、FUN_0001cfe0，使用字符串 "foreign key mismatch - "%w" referencing "%w""，并访问全局量 DAT_000842d0，根据条件分支处理。
 // 名称：FUN_000384e0
 // 地址：0x384e0
 // 组件：libsqlite3.so.0.8.6

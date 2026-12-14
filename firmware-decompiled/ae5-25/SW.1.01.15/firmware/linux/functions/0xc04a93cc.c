@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncpy_from_user、vfs_setxattr 的调用。
+// 功能：setxattr 系统调用实现：校验 flags 仅含 XATTR_CREATE/REPLACE，拷贝属性名，按值大小分配内核缓冲并 arm_copy_from_user 复制用户值（ACL 属性做格式转换），随后调用 vfs_setxattr 写入
 // 名称：setxattr
 // 地址：0xc04a93cc
 // 组件：Linux

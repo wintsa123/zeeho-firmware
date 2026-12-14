@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_next、software_udf 的调用。
+// 功能：把内核缓冲区拆分成 scatterlist 描述：按 0x1000 页边界切段、用 sg_next 串联条目并累加长度，遇到不再连续的页停止。
 // 名称：setup_sgl_buf.part.0
 // 地址：0xc053be94
 // 组件：Linux

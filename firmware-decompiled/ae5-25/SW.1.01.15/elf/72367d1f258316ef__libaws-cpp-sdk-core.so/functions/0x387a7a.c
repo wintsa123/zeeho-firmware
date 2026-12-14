@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StrPair::ParseText、XMLDocument::SetError 的调用。
+// 功能：XMLDeclaration::ParseDeep 读取 XML 声明节点 body，使用 ParseText 扫描到 "?>"，解析失败或缺少结束符时调用 SetError 报告声明未结束。
 // 名称：ParseDeep
 // 地址：0x387a7a
 // 组件：libaws-cpp-sdk-core.so

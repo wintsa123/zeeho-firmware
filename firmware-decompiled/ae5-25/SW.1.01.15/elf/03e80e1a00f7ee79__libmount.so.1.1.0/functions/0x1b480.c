@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、mnt_fs_get_source 的调用。
+// 功能：实现 mnt_fs_to_mntent：处理相关业务逻辑；调用 calloc、mnt_fs_get_source、free、mnt_fs_get_target、strlen，使用字符串 "none"，并访问全局量 LAB_0001b4c2，根据条件分支处理。
 // 名称：mnt_fs_to_mntent
 // 地址：0x1b480
 // 组件：libmount.so.1.1.0

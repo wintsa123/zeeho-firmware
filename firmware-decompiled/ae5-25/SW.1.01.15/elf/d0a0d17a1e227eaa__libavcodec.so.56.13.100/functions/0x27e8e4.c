@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_pix_fmt_get_chroma_sub_sample 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_002c2b8c、av_log、FUN_0027d6dc、FUN_0027e840、FUN_0027d740，使用字符串 "Attempt to start a frame outside SETUP state "，并访问全局量 LAB_0027e9b4，根据条件分支处理。
 // 名称：FUN_0027e8e4
 // 地址：0x27e8e4
 // 组件：libavcodec.so.56.13.100

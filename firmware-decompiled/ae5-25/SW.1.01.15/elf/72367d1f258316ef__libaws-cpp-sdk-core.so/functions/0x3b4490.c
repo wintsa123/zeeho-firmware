@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：字符串映射的双字符串 emplace 模板：转发 key 与 value，在红黑树中构造节点并返回插入结果。
 // 名称：emplace<std::__cxx11::string,std::__cxx11::string>
 // 地址：0x3b4490
 // 组件：libaws-cpp-sdk-core.so

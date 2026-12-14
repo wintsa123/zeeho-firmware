@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：governor 属性统一写包装：加锁检查 gov_attr_set 引用计数非零，再调用具体属性的 store 回调。
 // 名称：governor_store
 // 地址：0xc05f3b20
 // 组件：Linux

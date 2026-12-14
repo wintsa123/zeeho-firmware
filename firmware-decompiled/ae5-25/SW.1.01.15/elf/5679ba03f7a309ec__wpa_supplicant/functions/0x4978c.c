@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000204c8、FUN_00049468。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_00049468，使用字符串 "P2P: Frequency conflict - terminate group"。
 // 名称：FUN_0004978c
 // 地址：0x4978c
 // 组件：wpa_supplicant

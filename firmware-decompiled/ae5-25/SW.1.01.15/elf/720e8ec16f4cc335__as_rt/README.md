@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 23 · 未确认 4 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 23 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/bin/as_rt`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-用户态程序 · entry。以下功能依据静态注释推断。
+用户态程序 · entry、write、read。以下功能依据静态注释推断。
 
 - [0x10a00](functions/0x10a00.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x10a30](functions/0x10a30.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x10a54](functions/0x10a54.c) 直接返回，伪代码中未见其他操作。
+- [0x10ac0](functions/0x10ac0.c) 实现 write：设置、写入或发送数据；调用 AudioTrack::write，读写参数对象字段，返回处理结果。
+- [0x10ad4](functions/0x10ad4.c) 实现 read：查询、读取或获取所需数据；调用 AudioRecord::read，读写参数对象字段，返回处理结果。
 
 ## 调用线索
 

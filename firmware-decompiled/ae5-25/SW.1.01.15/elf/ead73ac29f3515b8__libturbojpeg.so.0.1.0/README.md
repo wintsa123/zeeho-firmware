@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 352 · 未确认 283 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 17 · 已解释 0 · 剩余疑点 17
+正文 352 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 17 · 已解释 0 · 剩余疑点 17
 
 原件路径 `filesystems/spsdk/lib/libturbojpeg.so.0.1.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · tjAlloc、TJBUFSIZEYUV、tjEncodeYUV2。以下功能依据静态注释推断。
+共享库 · thunk\_FUN\_0001ef08、thunk\_FUN\_0001eee0。以下功能依据静态注释推断。
 
-- [0x3f520](functions/0x3f520.c) 分配堆内存 并返回调用结果。
-- [0x3f7c4](functions/0x3f7c4.c) 将调用转交给 tjBufSizeYUV，不传入参数。
-- [0x40594](functions/0x40594.c) 将调用转交给 tjEncodeYUV3，不传入参数。
+- [0x11800](functions/0x11800.c) 实现 thunk\_FUN\_0001ef08：处理相关业务逻辑；根据条件分支处理，读写参数对象字段。
+- [0x11804](functions/0x11804.c) 实现 thunk\_FUN\_0001eee0：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x130。
+- [0x22190](functions/0x22190.c) 实现 thunk\_FUN\_0001ef08：处理相关业务逻辑；根据条件分支处理，读写参数对象字段。
 
 ## 调用线索
 

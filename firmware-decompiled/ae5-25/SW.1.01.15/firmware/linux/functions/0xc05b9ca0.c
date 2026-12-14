@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的禁用路径（usb_disable_remote_wakeup），调用 usb_control_msg。
+// 功能：清除 USB 设备的远程唤醒使能位。
 // 名称：usb_disable_remote_wakeup
 // 地址：0xc05b9ca0
 // 组件：Linux

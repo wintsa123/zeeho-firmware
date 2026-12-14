@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_open_net 的调用。
+// 功能：打开 IPv4 raw 序列文件：绑定 raw_seq_start 操作表与 raw_v4_hashinfo 哈希信息。
 // 名称：raw_v4_seq_open
 // 地址：0xc06714f0
 // 组件：Linux

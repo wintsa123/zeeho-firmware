@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_num_bits、OPENSSL_cleanse 的调用。
+// 功能：实现 bn_bn2lebinpad：处理相关业务逻辑；调用 BN_num_bits、OPENSSL_cleanse，操作全局量 LAB_001c178e，根据条件分支处理，包含循环遍历。
 // 名称：bn_bn2lebinpad
 // 地址：0x1c16c4
 // 组件：libECSDK.so

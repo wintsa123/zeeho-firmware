@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：处理 RTM_GETQDISC 转储：在 RTNL 锁下遍历全局 qdisc 链表，按 dump 索引跳过并逐设备输出根 qdisc、所有散列表 qdisc 及 ingress qdisc 的 tc_fill_qdisc 消息，更新 ctx->dump_index，返回 skb 长度。
 // 名称：tc_dump_qdisc
 // 地址：0xc063f7ec
 // 组件：Linux

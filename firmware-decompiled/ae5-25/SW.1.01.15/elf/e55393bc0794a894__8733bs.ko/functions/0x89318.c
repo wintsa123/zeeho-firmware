@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_mkdir_data、warn_slowpath_null 的调用。
+// 功能：实现 rtw_drv_proc_init：初始化、分配或创建对象并建立所需关联；调用 proc_mkdir_data、warn_slowpath_null、proc_create_data，使用字符串 "rtl8733bs"，并访问全局量 DAT_001c9d70，根据条件分支处理。
 // 名称：rtw_drv_proc_init
 // 地址：0x89318
 // 组件：8733bs.ko

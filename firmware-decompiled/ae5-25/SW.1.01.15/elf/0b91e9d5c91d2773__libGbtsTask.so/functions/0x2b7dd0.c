@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrTmBluecoreResetInd_struct、CsrSchedMessagePut 的调用。
+// 功能：实现 profile_CsrTmBluecoreResetIndSend：清理、释放相关资源或注销对象；调用 CsrTmBluecoreResetInd_struct、__stack_chk_fail、CsrSchedMessagePut，根据条件分支处理。
 // 名称：profile_CsrTmBluecoreResetIndSend
 // 地址：0x2b7dd0
 // 组件：libGbtsTask.so

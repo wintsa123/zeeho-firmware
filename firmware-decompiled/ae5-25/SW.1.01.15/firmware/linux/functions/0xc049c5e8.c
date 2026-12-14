@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getname_kernel、path_openat 的调用。
+// 功能：相对指定 root 打开文件：getname_kernel 包装路径名，设置 path_openat 的 root/flags（LOOKUP_ROOT），解析并打开后恢复 nameidata、putname，返回 file。
 // 名称：do_file_open_root
 // 地址：0xc049c5e8
 // 组件：Linux

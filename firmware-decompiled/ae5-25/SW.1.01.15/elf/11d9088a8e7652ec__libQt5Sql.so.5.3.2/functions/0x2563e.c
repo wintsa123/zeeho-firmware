@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffffffff 写入 param_1 偏移 4 处的操作。
+// 功能：实现 indexInQuery：查询、读取或获取所需数据；调用 QSqlQueryModel::indexInQuery、FUN_000251c0，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：indexInQuery
 // 地址：0x2563e
 // 组件：libQt5Sql.so.5.3.2

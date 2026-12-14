@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_1 != 0。
+// 功能：初始化已持锁的代理 rt_mutex：设置 owner 与 wait_lock，供 futex PI 代理锁路径使用。
 // 名称：rt_mutex_init_proxy_locked
 // 地址：0xc043b530
 // 组件：Linux

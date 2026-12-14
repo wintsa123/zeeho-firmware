@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 iVar1 == 0。
+// 功能：std::mutex::try_lock 包装：直接调用底层 pthread_mutex_trylock 并返回是否加锁成功。
 // 名称：try_lock
 // 地址：0x3a379c
 // 组件：libaws-cpp-sdk-core.so

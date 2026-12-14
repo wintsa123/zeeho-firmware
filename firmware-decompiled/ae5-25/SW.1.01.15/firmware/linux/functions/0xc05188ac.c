@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、bio_set_pages_dirty 的调用。
+// 功能：完成脏页处理的工作队列函数：原子摘取全局 bio 链表，对每个 bio 调用 bio_set_pages_dirty，释放各页引用和 bvec 页，再 bio_put 释放 bio，循环到链表为空。
 // 名称：bio_dirty_fn
 // 地址：0xc05188ac
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：系统故障灯：param_1==0 调用虚表 +0x3f0，非0调用 +0x3ec。
 // 名称：slots_lamp_systemFault
 // 地址：0x76724
 // 组件：libcfeasyconnect.so

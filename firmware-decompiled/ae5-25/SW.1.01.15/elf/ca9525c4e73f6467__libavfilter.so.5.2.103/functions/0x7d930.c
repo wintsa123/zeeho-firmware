@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorUnsignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 VectorUnsignedToFloat，返回处理结果。
 // 名称：FUN_0007d930
 // 地址：0x7d930
 // 组件：libavfilter.so.5.2.103

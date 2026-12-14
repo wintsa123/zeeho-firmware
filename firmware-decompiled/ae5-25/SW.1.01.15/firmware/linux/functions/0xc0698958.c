@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：在设备上删除任播地址：校验并摘除 anycast 项、离开 solicitation 组并释放。
 // 名称：__ipv6_dev_ac_dec
 // 地址：0xc0698958
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_from_array 的调用。
+// 功能：读取 header 的 UUID 值：断言 header 非空后用 aws_byte_buf_from_array 返回 16 字节 UUID 视图。
 // 名称：aws_event_stream_header_value_as_uuid
 // 地址：0x404fe8
 // 组件：libaws-cpp-sdk-core.so

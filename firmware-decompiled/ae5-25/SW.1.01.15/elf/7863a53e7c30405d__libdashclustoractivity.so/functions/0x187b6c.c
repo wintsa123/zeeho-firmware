@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见触发 Qt 信号分发的操作。
+// 功能：ecConnectingView 元调用分派：调用类型0 时索引0 激活 aboutSignal（信号序号0）、索引1 激活 returnSignal（序号1）；调用类型10（信号回调）时按函数指针匹配 aboutSignal/returnSignal 并把结果*param4 置 0/1。
 // 名称：FUN_00187b6c
 // 地址：0x187b6c
 // 组件：libdashclustoractivity.so

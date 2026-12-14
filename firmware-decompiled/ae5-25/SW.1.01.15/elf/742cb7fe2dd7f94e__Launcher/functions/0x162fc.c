@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 data 的调用。
+// 功能：取出 QScopedPointer<SystemStartupPrivate> 中保存的裸指针。
 // 名称：FUN_000162fc
 // 地址：0x162fc
 // 组件：Launcher

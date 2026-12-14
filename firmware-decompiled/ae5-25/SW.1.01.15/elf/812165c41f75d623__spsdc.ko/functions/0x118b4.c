@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_create_file、device_remove_file 的调用。
+// 功能：实现 spsdc_drv_probe：处理相关业务逻辑；调用 device_create_file、device_remove_file、mmc_alloc_host、request_threaded_irq、printk，使用字符串 "SPSDC [INFO] spsdc driver probe, reg base:0x%…"，并访问全局量 DAT_0001364c，根据条件分支处理。
 // 名称：spsdc_drv_probe
 // 地址：0x118b4
 // 组件：spsdc.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_append_data、ip_flush_pending_frames 的调用。
+// 功能：构造并发送 ICMP 应答：调用 ip_append_data 把 ICMP 头及负载加入待发送队列，遍历 skb 累加计算 ICMP 校验和并回填，清除校验状态位后 ip_push_pending_frames 发出。
 // 名称：icmp_push_reply
 // 地址：0xc0676d94
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isNull、width 的调用。
+// 功能：实现 copy：复制、移动或整理数据；调用 QPixmap::copy、isNull、width、height、QPixmap，根据条件分支处理，返回处理结果。
 // 名称：copy
 // 地址：0x41afaf9c
 // 组件：libQt5Gui.so.5.3.2

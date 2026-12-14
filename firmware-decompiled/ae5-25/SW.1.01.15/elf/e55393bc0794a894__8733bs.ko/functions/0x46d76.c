@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、rtw_end_of_queue_search 的调用。
+// 功能：实现 rtw_regd_exc_list_free：清理、释放相关资源或注销对象；调用 mutex_lock_interruptible、rtw_end_of_queue_search、strlen、_rtw_mfree、mutex_unlock，包含循环遍历，读写参数对象字段。
 // 名称：rtw_regd_exc_list_free
 // 地址：0x46d76
 // 组件：8733bs.ko

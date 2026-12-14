@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_1 != 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02d1b5ec、FUN_ram_02e46ab6、FUN_ram_02e46a46，使用字符串 "Error! %s failed due to NULL hWorkMp!!! "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02e6608c
 // 地址：0x2e6608c
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_DigestUpdate、__tls_get_addr 的调用。
+// 功能：TLS 伪随机函数与密钥派生：向 P_hash 内部摘要追加数据；主要调用 EVP_DigestUpdate；返回计算结果或状态码。
 // 名称：FUN_004ba718
 // 地址：0x4ba718
 // 组件：libaws-cpp-sdk-core.so

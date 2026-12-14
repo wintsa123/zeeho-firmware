@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vendor_data_get_lock、vendor_data_write 的调用。
+// 功能：实现 sp_vendor_data_write_string：设置、写入或发送数据；调用 vendor_data_get_lock、vendor_data_write、vendor_data_release_lock、__android_log_print，使用字符串 "%s [%s %d] can not write now, current state i…"，根据条件分支处理。
 // 名称：sp_vendor_data_write_string
 // 地址：0x13f58
 // 组件：libspvendordata.so

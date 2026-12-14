@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、send_at_cmd 的调用。
+// 功能：停止 BLE 广播：发送 AT+ADVEN 指令并返回失败标志。
 // 名称：BleStopAdv
 // 地址：0x385ec
 // 组件：libbt-ipc.so

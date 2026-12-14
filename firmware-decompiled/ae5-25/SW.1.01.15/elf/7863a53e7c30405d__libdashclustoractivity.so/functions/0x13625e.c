@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DialogConnect RightLongOperator 中可见请求重绘。
+// 功能：DialogConnect::RightLongOperator：通话状态 this+0x44==1（来电振铃）时调用 AcceptCall(this,this+0x90) 接听，刷新界面，并取 Menu 单例调用 FUN_00135a68(menu+0x88) 停止菜单定时器。
 // 名称：RightLongOperator
 // 地址：0x13625e
 // 组件：libdashclustoractivity.so

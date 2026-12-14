@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isNull、isArray 的调用。
+// 功能：实现 empty：检查条件或比较数据并返回判断结果；调用 Json::Value::empty、isNull、isArray、isObject、size，根据条件分支处理，返回处理结果。
 // 名称：empty
 // 地址：0x17a8fc
 // 组件：libECSDK.so

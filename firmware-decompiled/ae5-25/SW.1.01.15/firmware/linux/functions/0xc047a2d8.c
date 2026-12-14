@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算前导零位数的操作。
+// 功能：写 sysctl fault_around_bytes：仅接受小于 0x201000 的值，>=0x1001 时换算为 0x80000000 按前导零计数右移的 2 的幂，否则取 0x1000；写入全局 fault_around_bytes，非法返回 -EINVAL。
 // 名称：fault_around_bytes_set
 // 地址：0xc047a2d8
 // 组件：Linux

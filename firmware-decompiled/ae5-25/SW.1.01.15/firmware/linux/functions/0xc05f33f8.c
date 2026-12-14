@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、gov_update_cpu_data 的调用。
+// 功能：sysfs 的 io_is_busy 写接口：解析布尔值写入 dbs_data 并调用 gov_update_cpu_data 刷新负载统计。
 // 名称：store_io_is_busy
 // 地址：0xc05f33f8
 // 组件：Linux

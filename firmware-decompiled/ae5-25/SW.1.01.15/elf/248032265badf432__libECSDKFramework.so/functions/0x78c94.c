@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uldivmod、std::__throw_logic_error 的调用。
+// 功能：Json::valueToString(long long)：把 64 位有符号整数按十进制转为 std::string，使用 __aeabi_uldivmod 逐位求余；对 INT64_MIN 做取绝对值与负号的特殊处理。
 // 名称：valueToString[abi:cxx11]
 // 地址：0x78c94
 // 组件：libECSDKFramework.so

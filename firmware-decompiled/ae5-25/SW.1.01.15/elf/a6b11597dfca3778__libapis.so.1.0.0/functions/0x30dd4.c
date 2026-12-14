@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strstr、QMessageLogger::debug 的调用。
+// 功能：BT936Control::bt_serial_write()：记录待发数据是否含 "IQ"，fd 无效返回 -2；否则打印日志后 write 整串，写入长度不符打印错误，返回 0。
 // 名称：bt_serial_write
 // 地址：0x30dd4
 // 组件：libapis.so.1.0.0

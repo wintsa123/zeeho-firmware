@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HAL_Delay_Ms、get_global_config 的调用。
+// 功能：通过翻转 BPIO、打开配置串口并发送 8 字节探测帧来检测蓝牙芯片是否存在并返回检测值。
 // 名称：bt_chipset_detect
 // 地址：0x31a10
 // 组件：libbt-ipc.so

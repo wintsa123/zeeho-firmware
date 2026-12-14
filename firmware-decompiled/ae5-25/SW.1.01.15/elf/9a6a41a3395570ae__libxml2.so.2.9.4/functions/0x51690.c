@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBufFree、xmlCharEncCloseFunc 的调用。
+// 功能：实现 xmlFreeParserInputBuffer：清理、释放相关资源或注销对象；调用 xmlBufFree、xmlCharEncCloseFunc，根据条件分支处理。
 // 名称：xmlFreeParserInputBuffer
 // 地址：0x51690
 // 组件：libxml2.so.2.9.4

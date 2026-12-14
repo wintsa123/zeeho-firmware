@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clog 的调用。
+// 功能：实现 _gfortran_f2c_specific__log_c8：输出日志或调试信息；调用 clog，读写参数对象字段。
 // 名称：_gfortran_f2c_specific__log_c8
 // 地址：0xa58b0
 // 组件：libgfortran.so.5.0.0

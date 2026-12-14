@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 8 处的函数指针间接调用。
+// 功能：CreateAES_CBCImplementation(key)：调用 FUN_003541e4 取 AES-CBC 工厂并调用虚表偏移 8 的单参数重载，以密钥缓冲区创建 CBC 加密实现。
 // 名称：CreateAES_CBCImplementation
 // 地址：0x354ff0
 // 组件：libaws-cpp-sdk-core.so

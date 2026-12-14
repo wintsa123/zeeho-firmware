@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：实现 dbus_message_type_to_string：输出日志或调试信息；使用字符串 "method_call"，按多分支选择处理路径，返回处理结果。
 // 名称：dbus_message_type_to_string
 // 地址：0x42024f44
 // 组件：libdbus-1.so.3.8.12

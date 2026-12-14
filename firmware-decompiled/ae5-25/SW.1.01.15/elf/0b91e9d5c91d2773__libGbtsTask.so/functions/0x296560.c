@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_destroy、close 的调用。
+// 功能：实现 btsnoop_close：清理、释放相关资源或注销对象；调用 pthread_mutex_destroy、close、free、fprintf，使用字符串 "[GOC-D] stop dump hci data %s"，并访问全局量 DAT_00485c1c，根据条件分支处理。
 // 名称：btsnoop_close
 // 地址：0x296560
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_net_sysctl_table、unregister_pernet_subsys 的调用。
+// 功能：注销IPv6 sysctl表与pernet子系统。
 // 名称：ipv6_sysctl_unregister
 // 地址：0xc06bae10
 // 组件：Linux

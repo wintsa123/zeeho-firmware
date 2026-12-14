@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_connected_by_bd_addr、tbdaddr_copy_from_public_bd_addr 的调用。
+// 功能：实现 dm_sm_handle_encrypt_req：转换、编码或序列化数据；调用 dm_acl_find_connected_by_bd_addr、FUN_00264a18、FUN_00264e64、tbdaddr_copy_from_public_bd_addr、FUN_00266d90，操作全局量 LAB_00266e30，根据条件分支处理，读写参数对象字段。
 // 名称：dm_sm_handle_encrypt_req
 // 地址：0x266df0
 // 组件：libGbtsTask.so

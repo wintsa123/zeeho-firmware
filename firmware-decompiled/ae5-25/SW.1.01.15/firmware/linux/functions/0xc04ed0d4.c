@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：debugfs u8 属性读回调：读取 u8 存储并零扩展为 64 位值写入 simple_attr 的结果缓冲。
 // 名称：debugfs_u8_get
 // 地址：0xc04ed0d4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_init_table、sg_next 的调用。
+// 功能：把 scatterwalk 游标向前推进指定字节数：跳过完整 sg 项，部分偏移时新建两项的 sg 表并截断长度，末尾返回游标。
 // 名称：scatterwalk_ffwd
 // 地址：0xc0506734
 // 组件：Linux

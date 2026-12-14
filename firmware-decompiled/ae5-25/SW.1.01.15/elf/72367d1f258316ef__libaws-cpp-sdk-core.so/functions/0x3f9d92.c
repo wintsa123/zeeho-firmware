@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__shared_ptr::operator_cast_to_bool、Io::InputStream::operator_cast_to_bool 的调用。
+// 功能：设置请求体（InputStream 重载）：保存 shared_ptr<InputStream>，若非空且 isValid 则取 GetUnderlyingStream 原生流，调用 aws_http_message_set_body_stream 绑定。
 // 名称：SetBody
 // 地址：0x3f9d92
 // 组件：libaws-cpp-sdk-core.so

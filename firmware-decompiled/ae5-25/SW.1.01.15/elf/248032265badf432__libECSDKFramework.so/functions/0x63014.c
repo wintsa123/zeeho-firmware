@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_replace 的调用。
+// 功能：ECSDKHelper::transferLanguage，把语言枚举转换为语言字符串。
 // 名称：transferLanguage[abi:cxx11]
 // 地址：0x63014
 // 组件：libECSDKFramework.so

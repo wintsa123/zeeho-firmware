@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 findNode 的调用。
+// 功能：QHash<QString,unsigned char>::value(QString const&, unsigned char const&) const：哈希非空且找到键时返回对应节点的字节值，否则返回默认值。
 // 名称：value
 // 地址：0x41d42
 // 组件：libapis.so.1.0.0

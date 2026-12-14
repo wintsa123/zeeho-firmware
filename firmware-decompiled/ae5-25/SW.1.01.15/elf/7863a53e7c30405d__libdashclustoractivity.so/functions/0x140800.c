@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。
+// 功能：切换自动亮度开关：修改光感使能 sysfs 文件并保存自动亮度属性，同步背光等级和界面状态。
 // 名称：RightOperator
 // 地址：0x140800
 // 组件：libdashclustoractivity.so

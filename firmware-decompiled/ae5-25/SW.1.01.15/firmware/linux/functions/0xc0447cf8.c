@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_cpu_nanosleep、arm_copy_to_user 的调用。
+// 功能：CPU nanosleep 入口：调用 do_cpu_nanosleep 并把未睡完的时间复制回用户态
 // 名称：posix_cpu_nsleep
 // 地址：0xc0447cf8
 // 组件：Linux

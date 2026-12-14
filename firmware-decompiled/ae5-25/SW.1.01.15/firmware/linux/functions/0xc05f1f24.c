@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、__cpufreq_driver_target 的调用。
+// 功能：对外设置目标频率：在 policy 写锁下调用 __cpufreq_driver_target。
 // 名称：cpufreq_driver_target
 // 地址：0xc05f1f24
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement、std::_Rb_tree_insert_and_rebalance 的调用。
+// 功能：实现 _M_insert_unique<std::pair<unsigned_int_const,unsigned_long_long>>：设置、写入或发送数据；调用 _M_insert_unique<std::pair<unsigned int const, unsigned long long> >、std::_Rb_tree_decrement、operator_new、std::_Rb_tree_insert_and_rebalance，操作全局量 LAB_0001a6e0、LAB_0001a6ec，…
 // 名称：_M_insert_unique<std::pair<unsigned_int_const,unsigned_long_long>>
 // 地址：0x1a6a6
 // 组件：libmedialibrary.so.2.20.4

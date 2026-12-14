@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::wstring::wstring、DataMemoryBarrier 的调用。
+// 功能：实现 __money_get<wchar_t>：查询、读取或获取所需数据；调用 block、std::char_traits<wchar_t> > std::__facet_shims::__money_get<wchar_t>、std::__facet_shims::__money_get<wchar_t>、std::wstring::wstring、DataMemoryBarrier，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：__money_get<wchar_t>
 // 地址：0x263868
 // 组件：libECSDK.so

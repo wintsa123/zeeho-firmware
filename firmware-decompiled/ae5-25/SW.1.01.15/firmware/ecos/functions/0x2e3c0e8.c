@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_2 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e3c0d4、FUN_ram_02e3c0c0、FUN_ram_02e6869e、BIST，使用字符串 "[Disp][%s:%d] Invalid VPP BIST(color-bar) mod…"，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_ram_02e3c0e8
 // 地址：0x2e3c0e8
 // 组件：eCos

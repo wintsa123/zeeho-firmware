@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PKCS12_SAFEBAG_get0_attr、PKCS12_SAFEBAG_get_nid 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 PKCS12_SAFEBAG_get0_attr、PKCS12_SAFEBAG_get_nid、PKCS12_SAFEBAG_get0_p8inf、EVP_PKCS82PKEY、PKCS12_decrypt_skey，操作全局量 LAB_0012ad84，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_0012ac90
 // 地址：0x12ac90
 // 组件：libcrypto.so.1.1

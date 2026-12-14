@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00f57fa0、FUN_00f1deb8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f57fa0、FUN_00f1deb8、FUN_00f57d7c、FUN_00f2fb3c，使用字符串 "Error:"。
 // 名称：FUN_00f2ffa8
 // 地址：0xf2ffa8
 // 组件：U-Boot

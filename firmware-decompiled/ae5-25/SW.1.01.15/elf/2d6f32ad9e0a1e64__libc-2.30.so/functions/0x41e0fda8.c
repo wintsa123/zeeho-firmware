@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 flockfile、argp_state_help 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 flockfile、FUN_41dbdf14、FUN_41db7a70、free、argp_state_help，使用字符串 "%s: %s "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41e0fda8
 // 地址：0x41e0fda8
 // 组件：libc-2.30.so

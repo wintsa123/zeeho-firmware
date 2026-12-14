@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000272b4。
+// 功能：实现 rtnl_act_build_change_request：处理相关业务逻辑；调用 FUN_000272b4。
 // 名称：rtnl_act_build_change_request
 // 地址：0x27364
 // 组件：libnl-route-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gpio_pupd_part_0 的调用。
+// 功能：GPIO 上下拉接口：mode(param_2) 为 0 时直接返回 0，否则调用 gpio_pupd.part.0 设置上下拉并返回结果。
 // 名称：gpio_pupd
 // 地址：0xc0549760
 // 组件：Linux

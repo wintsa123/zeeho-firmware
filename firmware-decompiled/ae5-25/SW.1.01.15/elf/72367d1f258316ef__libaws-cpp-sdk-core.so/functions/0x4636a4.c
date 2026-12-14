@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_calloc 的调用。
+// 功能：初始化 socket 对象：分配状态、复制选项并设置内存分配器
 // 名称：FUN_004636a4
 // 地址：0x4636a4
 // 组件：libaws-cpp-sdk-core.so

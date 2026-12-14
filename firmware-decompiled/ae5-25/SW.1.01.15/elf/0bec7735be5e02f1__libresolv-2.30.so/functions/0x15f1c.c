@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、sprintf 的调用。
+// 功能：实现 inet_net_ntop：处理相关业务逻辑；调用 coprocessor_movefromRt、sprintf，使用字符串 "%u"，并访问全局量 LAB_00015ff0，根据条件分支处理。
 // 名称：inet_net_ntop
 // 地址：0x15f1c
 // 组件：libresolv-2.30.so

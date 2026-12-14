@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFormat、QArrayData::deallocate 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4186e0b6、QTextFormat::~QTextFormat、QArrayData::deallocate，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_41945c90
 // 地址：0x41945c90
 // 组件：libQt5Widgets.so.5.3.2

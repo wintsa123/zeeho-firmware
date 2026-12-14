@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrUint16Des、CsrPmemAlloc 的调用。
+// 功能：实现 namePartDeserialise：处理相关业务逻辑；调用 CsrUint16Des、CsrPmemAlloc、memset、__stack_chk_fail，操作全局量 LAB_00215ed2，根据条件分支处理，包含循环遍历。
 // 名称：namePartDeserialise
 // 地址：0x215e44
 // 组件：libGbtsTask.so

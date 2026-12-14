@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc 的调用。
+// 功能：分配并初始化 regmap_field：记录 map、reg、shift、msb/lsb 掩码、id 等字段。
 // 名称：regmap_field_alloc
 // 地址：0xc058c660
 // 组件：Linux

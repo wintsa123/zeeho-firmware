@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：QScopedPointer 清理器：非空 WifiControlPrivate 指针时通过对象首字段的虚表 +0x10 槽调用其删除析构函数。
 // 名称：cleanup
 // 地址：0x567a4
 // 组件：libapis.so.1.0.0

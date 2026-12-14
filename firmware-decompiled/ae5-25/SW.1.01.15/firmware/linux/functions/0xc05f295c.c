@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、cpufreq_boost_trigger_state 的调用。
+// 功能：sysfs 的 boost 写接口：解析 0/1 并调用 cpufreq_boost_trigger_state 切换全局 boost，失败打印提示并返回 -EINVAL。
 // 名称：store_boost
 // 地址：0xc05f295c
 // 组件：Linux

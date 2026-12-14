@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusAbstractInterface::internalConstCall、QDBusError::QDBusError 的调用。
+// 功能：实现 registeredServiceNames：处理相关业务逻辑；调用 QDBusConnectionInterface::registeredServiceNames、FUN_0002421c、FUN_00024232、QDBusAbstractInterface::internalConstCall、QDBusError::QDBusError，使用字符串 "ListNames"，读写参数对象字段，返回处理结果。
 // 名称：registeredServiceNames
 // 地址：0x237bc
 // 组件：libQt5DBus.so.5.3.2

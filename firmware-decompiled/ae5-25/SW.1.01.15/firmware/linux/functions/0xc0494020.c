@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：反激活已持锁超级块：若活跃则标记 dying、释放 s_umount、注销 shrinker、cleancache 失效、调用 kill_sb，销毁 list_lru 并递减引用，必要时销毁超级块
 // 名称：deactivate_locked_super
 // 地址：0xc0494020
 // 组件：Linux

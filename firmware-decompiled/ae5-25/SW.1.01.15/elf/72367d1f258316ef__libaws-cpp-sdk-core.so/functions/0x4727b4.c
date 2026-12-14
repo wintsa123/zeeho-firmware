@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：将 CK_KEY_TYPE 枚举转换为 CKK_RSA、CKK_ECDSA 等名称字符串，未知类型返回占位文本
 // 名称：FUN_004727b4
 // 地址：0x4727b4
 // 组件：libaws-cpp-sdk-core.so

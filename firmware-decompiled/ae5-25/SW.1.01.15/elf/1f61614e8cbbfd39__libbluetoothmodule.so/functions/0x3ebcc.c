@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：加载电话本数据：来源枚举仅接受 1/2，其余归 0 后调用底层加载。
 // 名称：BTPhonebookIMPL_loadPhonebookData
 // 地址：0x3ebcc
 // 组件：libbluetoothmodule.so

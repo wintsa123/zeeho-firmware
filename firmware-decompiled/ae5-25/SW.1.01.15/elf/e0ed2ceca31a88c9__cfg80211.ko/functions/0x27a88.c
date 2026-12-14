@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、software_udf 的调用。
+// 功能：实现 cfg80211_rx_mlme_mgmt：处理相关业务逻辑；调用 warn_slowpath_null、software_udf、nl80211_send_rx_auth、cfg80211_sme_rx_auth、FUN_00027970，使用字符串 "net/wireless/mlme.c"，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_rx_mlme_mgmt
 // 地址：0x27a88
 // 组件：cfg80211.ko

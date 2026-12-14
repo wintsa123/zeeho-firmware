@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Consume、LocationRecorder::LocationRecorder 的调用。
+// 功能：实现 ParseServiceMethod：解析输入并执行相应处理流程；调用 google::protobuf::compiler::Parser::ParseServiceMethod、Consume、LocationRecorder::LocationRecorder、LocationRecorder::RecordLegacyLocation、operator_new，使用字符串 "rpc"，并访问全局量 LAB_0009d0b2，根据条件分支处理。
 // 名称：ParseServiceMethod
 // 地址：0x9cf78
 // 组件：libprotobuf.so.8.0.0

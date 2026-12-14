@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_allocate_buckets、_M_begin 的调用。
+// 功能：把 std::thread::id→std::thread 重新哈希到 n 个新桶：分配较小/较大桶数组并逐节点按新桶索引重链，最后替换 _M_buckets 并释放旧桶。
 // 名称：_M_rehash_aux
 // 地址：0x3da99c
 // 组件：libaws-cpp-sdk-core.so

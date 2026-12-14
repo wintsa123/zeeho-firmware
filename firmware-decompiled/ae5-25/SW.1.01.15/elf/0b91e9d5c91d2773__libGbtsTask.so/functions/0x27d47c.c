@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_uint8、__aeabi_uidivmod 的调用。
+// 功能：实现 att_handle_read_by_group_type_rsp：解析输入并执行相应处理流程；调用 read_uint8、__aeabi_uidivmod、read_uint16、ap_is_log_enable、get_log_level，操作全局量 DAT_002fd634，根据条件分支处理，包含循环遍历。
 // 名称：att_handle_read_by_group_type_rsp
 // 地址：0x27d47c
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_get_mac_addr 的调用。
+// 功能：解析设备 MAC 地址：按 mac-address、local-mac-address、address 顺序尝试读取，首个有效值返回。
 // 名称：device_get_mac_address
 // 地址：0xc0588688
 // 组件：Linux

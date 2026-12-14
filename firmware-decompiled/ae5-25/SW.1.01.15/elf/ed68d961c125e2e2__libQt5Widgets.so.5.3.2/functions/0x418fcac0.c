@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetTextControl::textCursor、QTextCursor::charFormat 的调用。
+// 功能：实现 fontWeight：处理相关业务逻辑；调用 QTextEdit::fontWeight、QWidgetTextControl::textCursor、QTextCursor::charFormat、QTextFormat::intProperty、QTextFormat::~QTextFormat，根据条件分支处理，返回处理结果。
 // 名称：fontWeight
 // 地址：0x418fcac0
 // 组件：libQt5Widgets.so.5.3.2

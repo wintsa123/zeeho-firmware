@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetDouble、__aeabi_d2lz 的调用。
+// 功能：按键（CrtString）从 JsonView 子对象读取 int64_t 值；键不存在或类型不符时返回 0，否则经 AsInt64 转换。
 // 名称：GetInt64
 // 地址：0x3e98bc
 // 组件：libaws-cpp-sdk-core.so

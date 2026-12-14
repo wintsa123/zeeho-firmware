@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRinput_isSplittableMode 的调用。
+// 功能：QRspec_lengthIndicator：返回指定模式与版本下的长度指示符位数，查表 DAT_001a9684，按版本 <10、<27、否则分档。
 // 名称：QRspec_lengthIndicator
 // 地址：0x17b92c
 // 组件：libdashclustoractivity.so

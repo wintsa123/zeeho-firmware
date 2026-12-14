@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::api_getCalltime、QString 的调用。
+// 功能：取通话时长：先构造空 QString，持有 Api_BtPhone 实例时调用 api_getCalltime 填充结果并记录日志后返回。
 // 名称：dashclutorModule_btPhoneGetCalltime
 // 地址：0x2a190
 // 组件：libdashclustormodule.so

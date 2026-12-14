@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 sdio_local_reg_dump：输出日志或调试信息；调用 printk、seq_printf、_rtw_read32，使用字符串 "%s%sRTW: 0x%02x"，并访问全局量 LAB_00017346，根据条件分支处理。
 // 名称：sdio_local_reg_dump
 // 地址：0x17308
 // 组件：8821cs.ko

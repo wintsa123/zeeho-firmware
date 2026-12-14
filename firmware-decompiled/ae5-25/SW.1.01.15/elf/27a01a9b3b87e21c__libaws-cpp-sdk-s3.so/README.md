@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 21,090 · 未确认 3,989 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 21,090 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libaws-cpp-sdk-s3.so`
 
@@ -17,8 +17,8 @@
 AWS SDK。以下功能依据静态注释推断。
 
 - [0x1b79d0](functions/0x1b79d0.c) 通过过程链接表转发对 std::\_\_shared\_ptr::\~\_\_shared\_ptr 的调用。
-- [0x1c8220](functions/0x1c8220.c) 构造 S3ClientConfiguration 对象。
-- [0x1c82a4](functions/0x1c82a4.c) 构造 S3ClientConfiguration 对象。
+- [0x1c7b62](functions/0x1c7b62.c) 实现 LoadS3SpecificConfig：查询、读取或获取所需数据；调用 Aws::S3::S3ClientConfiguration::LoadS3SpecificConfig、allocator、std::\_\_cxx11::string::string、vector、Aws::Client::ClientConfiguration::LoadConfigFromEnvOrProfile，使用字符串 "AWS\_S3\_US\_EAST\_1\_REGIONAL\_ENDPOINT"，根据条件分支处理，包含循环遍历。
+- [0x1c8470](functions/0x1c8470.c) 实现 SetForcePathStyle：设置、写入或发送数据；调用 Aws::S3::Endpoint::S3ClientContextParameters::SetForcePathStyle、allocator、std::\_\_cxx11::string::string、Aws::Endpoint::ClientContextParameters::SetBooleanParameter、std::\_\_cxx11::string::\~string，使用字符串 "ForcePathStyle"，返回处理结果。
 
 ## 调用线索
 

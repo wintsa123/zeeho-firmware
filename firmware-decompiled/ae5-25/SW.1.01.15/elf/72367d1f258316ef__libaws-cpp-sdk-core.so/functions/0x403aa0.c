@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_event_stream_headers_list_init 的调用。
+// 功能：把消息格式化为调试字符串：解析 headers 并调用 aws_event_stream_message_to_debug_str 输出类型、长度和 header 内容。
 // 名称：aws_event_stream_message_to_debug_str
 // 地址：0x403aa0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_message_get_body_stream 的调用。
+// 功能：获取 HTTP 请求 signable 的 body 流并写入输出参数。
 // 名称：FUN_0041f678
 // 地址：0x41f678
 // 组件：libaws-cpp-sdk-core.so

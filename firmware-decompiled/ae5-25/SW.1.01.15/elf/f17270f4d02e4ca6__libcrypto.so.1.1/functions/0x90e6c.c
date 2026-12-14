@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_num_bits、OPENSSL_cleanse 的调用。
+// 功能：实现 BN_bn2binpad：处理相关业务逻辑；调用 BN_num_bits、FUN_00090da4、OPENSSL_cleanse，操作全局量 LAB_00090f0a，根据条件分支处理，包含循环遍历。
 // 名称：BN_bn2binpad
 // 地址：0x90e6c
 // 组件：libcrypto.so.1.1

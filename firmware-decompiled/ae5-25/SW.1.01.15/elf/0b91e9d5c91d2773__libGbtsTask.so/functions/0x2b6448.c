@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 CsrCmnListSearchOffsetUint16：查询、读取或获取所需数据；调用 block，包含循环遍历，读写参数对象字段。
 // 名称：CsrCmnListSearchOffsetUint16
 // 地址：0x2b6448
 // 组件：libGbtsTask.so

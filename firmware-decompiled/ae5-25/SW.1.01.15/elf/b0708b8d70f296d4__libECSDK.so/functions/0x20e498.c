@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_init、ASN1_TYPE_free 的调用。
+// 功能：实现 ASN1_sign：转换、编码或序列化数据；调用 EVP_MD_CTX_init、ASN1_TYPE_free、ASN1_TYPE_new、ASN1_OBJECT_free、OBJ_nid2obj，使用字符串 "a_sign.c"，并访问全局量 LAB_0020e70e，根据条件分支处理。
 // 名称：ASN1_sign
 // 地址：0x20e498
 // 组件：libECSDK.so

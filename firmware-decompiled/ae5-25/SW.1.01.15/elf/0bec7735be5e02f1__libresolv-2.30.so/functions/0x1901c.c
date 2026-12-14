@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、rewind 的调用。
+// 功能：实现 _sethtent：处理相关业务逻辑；调用 fopen、rewind，使用字符串 "/etc/hosts"，并访问全局量 DAT_0002c658，根据条件分支处理。
 // 名称：_sethtent
 // 地址：0x1901c
 // 组件：libresolv-2.30.so

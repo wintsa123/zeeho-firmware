@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Destroy、cJSON_AS4CPP_CreateInt64 的调用。
+// 功能：JsonValue::AsInt64：把 JsonValue 重建为 64 位整数 cJSON 数值节点。
 // 名称：AsInt64
 // 地址：0x368bdc
 // 组件：libaws-cpp-sdk-core.so

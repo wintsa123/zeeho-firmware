@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、nla_parse 的调用。
+// 功能：执行清空动作请求（RTM_DELACTION flush）：分配 skb 并解析 TCA_ACT_* 属性取得 kind，查找动作 ops，构造带 TCA_ACT_KIND 属性的 RTM_DELACTION 消息并调用 ops 的遍历回调处理，成功则回填长度、置 NLM_F_ROOT 标志并通过 rtnetlink_send 发送，最后 module_put 并释放 skb。
 // 名称：tca_action_flush.constprop.0
 // 地址：0xc0641508
 // 组件：Linux

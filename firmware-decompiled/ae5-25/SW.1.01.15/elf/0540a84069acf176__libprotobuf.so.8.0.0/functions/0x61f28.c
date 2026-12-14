@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 GetLocationPath：查询、读取或获取所需数据；调用 google::protobuf::ServiceDescriptor::GetLocationPath、std::vector<int,std::allocator<int>>::_M_realloc_insert<int_const&>、std::vector<int,std::allocator<int>>::emplace_back<int>，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：GetLocationPath
 // 地址：0x61f28
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000ba09c。
+// 功能：QSequentialIterableImpl::atImpl 对 QList<QString> 的特化：由容器首地址加索引取元素地址，经 FUN_000ba09c 偏移后返回。
 // 名称：atImpl<QList<QString>>
 // 地址：0xba0ac
 // 组件：libdashclustoractivity.so

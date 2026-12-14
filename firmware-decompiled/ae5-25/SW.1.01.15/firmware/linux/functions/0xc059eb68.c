@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的启动路径（scsi_seq_start），调用 bus_find_device、put_device。
+// 功能：scsi 设备序列起始定位：通过 bus_find_device 逐个枚举总线设备，跳过 seq_pos 指定的前若干项，返回当前位置设备。
 // 名称：scsi_seq_start
 // 地址：0xc059eb68
 // 组件：Linux

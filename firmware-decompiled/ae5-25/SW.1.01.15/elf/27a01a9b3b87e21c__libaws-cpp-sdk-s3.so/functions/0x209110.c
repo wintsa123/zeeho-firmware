@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、Aws::Utils::HashingUtils::HashString 的调用。
+// 功能：实现 GetPartitionDateSourceForName：查询、读取或获取所需数据；调用 Aws::S3::Model::PartitionDateSourceMapper::GetPartitionDateSourceForName、std::__cxx11::string::c_str、Aws::Utils::HashingUtils::HashString、Aws::GetEnumOverflowContainer、Aws::Utils::EnumParseOverflowContainer::…
 // 名称：GetPartitionDateSourceForName
 // 地址：0x209110
 // 组件：libaws-cpp-sdk-s3.so

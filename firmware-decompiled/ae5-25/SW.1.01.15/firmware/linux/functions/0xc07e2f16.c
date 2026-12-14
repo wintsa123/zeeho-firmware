@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_create_and_add、sysfs_create_group 的调用。
+// 功能：建立 /sys/kernel 对象并注册内核属性组与二进制属性，失败时移除分组并释放 kobject。
 // 名称：ksysfs_init
 // 地址：0xc07e2f16
 // 组件：Linux

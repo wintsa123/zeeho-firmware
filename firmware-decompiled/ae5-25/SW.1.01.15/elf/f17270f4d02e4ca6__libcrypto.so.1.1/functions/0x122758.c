@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_get_subject_name、OCSP_request_set1_name 的调用。
+// 功能：实现 OCSP_request_sign：转换、编码或序列化数据；调用 X509_get_subject_name、OCSP_request_set1_name、OCSP_SIGNATURE_new、X509_check_private_key、ERR_put_error，使用字符串 "crypto/ocsp/ocsp_cl.c"，并访问全局量 LAB_0012277e，根据条件分支处理。
 // 名称：OCSP_request_sign
 // 地址：0x122758
 // 组件：libcrypto.so.1.1

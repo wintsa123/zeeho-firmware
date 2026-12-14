@@ -1,4 +1,4 @@
-// 功能：功能未能确认；CallInfo slot_BtConnectChange 中可见请求重绘。
+// 功能：CallInfo::slot_BtConnectChange：处理蓝牙连接状态变化；传入地址为空且变更地址为空、或变更地址与本对象保存地址相同（或传入地址为空且比对一致）时走断开分支：清空本对象地址与状态字段、清空历史列表、清空电话记录模型并重新加载 this+0xc0 历史；state==2 且新地址不同时走连接分支：置 this+0xb0=2、保存 6 字节地址、清空历史；其余情况打印 WARNING 状态日志；末尾刷新界面。
 // 名称：slot_BtConnectChange
 // 地址：0x124850
 // 组件：libdashclustoractivity.so

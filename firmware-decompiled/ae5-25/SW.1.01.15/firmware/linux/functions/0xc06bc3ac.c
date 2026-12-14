@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nf_unregister_afinfo 的调用。
+// 功能：注销IPv6 netfilter钩子：nf_unregister_afinfo卸载nf_ip6_ops。
 // 名称：ipv6_netfilter_fini
 // 地址：0xc06bc3ac
 // 组件：Linux

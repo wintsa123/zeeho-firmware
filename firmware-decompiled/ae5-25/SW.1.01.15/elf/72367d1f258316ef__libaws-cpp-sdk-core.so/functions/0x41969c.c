@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_apply_signing_result_to_http_request 的调用。
+// 功能：STS 签名完成回调：成功时把签名结果应用到 HTTP 请求并发送（连接回调 0x419579）；失败记录错误码并设置上下文错误后清理。
 // 名称：s_on_signing_complete
 // 地址：0x41969c
 // 组件：libaws-cpp-sdk-core.so

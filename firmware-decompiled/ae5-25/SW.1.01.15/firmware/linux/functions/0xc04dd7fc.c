@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 msdos_format_name、full_name_hash 的调用。
+// 功能：MSDOS 名称哈希：msdos_format_name 格式化后调用 full_name_hash 计算哈希。
 // 名称：msdos_hash
 // 地址：0xc04dd7fc
 // 组件：Linux

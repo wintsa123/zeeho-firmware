@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、hid_dump_field 的调用。
+// 功能：在 HID debugfs 设备描述中打印 Field 标题，并逐个调用 hid_dump_field 输出每个 report field。
 // 名称：hid_dump_device
 // 地址：0xc060be98
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的变更路径（clk_change_rate），调用 clk_core_prepare_enable、clk_core_prepare、clk_enable_lock。
+// 功能：按预演结果提交时钟速率和父切换：读取 new_parent/new_rate 与当前 rate，按需临时 prepare/enable 当前父或新父（CLK_OPS_PARENT_ENABLE）；切换父时经 __clk_set_parent_before 调整引用，调用 ops->set_parent（+0x38）或简化回调（+0x2c）后 __clk_set_parent_after 收尾；调用 recalc_rate（+0x20）得到硬件实际速率并更新 core->rate，撤销临时使能/准备；速率变化且有 notifier 时发送 POST_RATE_CHANGE(2) 事件；若 flags 位 9 置位则重新调用 clk_calc_new_rates 预演子节点；最后递归提交子时钟及临时父指针（core+0x30）指向的时钟。
 // 名称：clk_change_rate
 // 地址：0xc054e3d8
 // 组件：Linux

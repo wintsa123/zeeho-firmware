@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight、__aeabi_uldivmod 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000948bc、FUN_000929a8、VectorShiftRight、__aeabi_uldivmod、_gfortran_generate_error，使用字符串 "Bad value during integer read"，并访问全局量 LAB_00093122，按多分支选择处理路径。
 // 名称：FUN_00093054
 // 地址：0x93054
 // 组件：libgfortran.so.5.0.0

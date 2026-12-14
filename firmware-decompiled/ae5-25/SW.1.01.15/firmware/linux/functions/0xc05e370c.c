@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、serio_disconnect_port 的调用。
+// 功能：注销 serio 端口：持全局 serio 互斥锁断开并销毁端口，最后解锁。
 // 名称：serio_unregister_port
 // 地址：0xc05e370c
 // 组件：Linux

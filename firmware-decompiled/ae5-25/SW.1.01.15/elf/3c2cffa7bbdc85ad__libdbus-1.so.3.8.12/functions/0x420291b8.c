@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_signature_iter_get_current_type 的调用。
+// 功能：实现 dbus_signature_iter_get_element_type：查询、读取或获取所需数据；调用 dbus_signature_iter_get_current_type、FUN_4202c04c，使用字符串 "dbus_signature_iter_get_element_type"，并访问全局量 DAT_42049414，根据条件分支处理。
 // 名称：dbus_signature_iter_get_element_type
 // 地址：0x420291b8
 // 组件：libdbus-1.so.3.8.12

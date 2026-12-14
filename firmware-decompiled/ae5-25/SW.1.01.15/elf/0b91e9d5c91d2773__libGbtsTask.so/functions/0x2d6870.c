@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmLeScanReq_struct、CsrBtCmPutMessageDownstream 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 CsrBtCmLeScanReq_struct、CsrBtCmPutMessageDownstream、CsrCmnListSearch、fsm_32bit_run、CsrStateEventExceptionWithInfo，使用字符串 "GATT FSM invalid state"，并访问全局量 LAB_002d68e6，根据条件分支处理。
 // 名称：FUN_002d6870
 // 地址：0x2d6870
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open64、__errno_location 的调用。
+// 功能：实现 kernelLogReader：输出日志或调试信息；调用 splog::LogService::kernelLogReader、open64、__errno_location、strerror、__android_log_print，使用字符串 "/proc/kmsg"，并访问全局量 DAT_0001bc28，根据条件分支处理。
 // 名称：kernelLogReader
 // 地址：0x186d8
 // 组件：libsplog.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_1 与掩码 1 按位与的结果是否为零。
+// 功能：实现 efuse_WordEnableDataRead：初始化、分配或创建对象并建立所需关联；根据条件分支处理，读写参数对象字段。
 // 名称：efuse_WordEnableDataRead
 // 地址：0x6299c
 // 组件：8733bs.ko

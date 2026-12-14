@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00293af8、FUN_0010e578、FUN_00295558、FUN_00294820、av_log，使用字符串 " error while decoding block: %d x %d (%d) "，并访问全局量 DAT_00ac8ae4，根据条件分支处理。
 // 名称：FUN_002956a4
 // 地址：0x2956a4
 // 组件：libavcodec.so.56.13.100

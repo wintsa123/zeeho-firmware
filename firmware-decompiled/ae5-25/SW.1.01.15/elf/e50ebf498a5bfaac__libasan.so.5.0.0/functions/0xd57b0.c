@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 功能：实现 __asan_poison_stack_memory：处理相关业务逻辑；调用 FUN_000e6f10、FUN_000d39f0、FUN_000ed6e4、AddrIsInMem、SBORROW4，使用字符串 "poisoning: %p %zx "，并访问全局量 DAT_00189984，根据条件分支处理。
 // 名称：__asan_poison_stack_memory
 // 地址：0xd57b0
 // 组件：libasan.so.5.0.0

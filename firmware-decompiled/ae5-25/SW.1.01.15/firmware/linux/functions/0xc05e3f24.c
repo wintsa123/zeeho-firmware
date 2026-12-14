@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、strncmp 的调用。
+// 功能：sysfs drvctl 写接口：支持 none/reconnect/rescan 及按驱动名绑定，依次断开端口、匹配 id_table、调用 probe 并 device_bind_driver。
 // 名称：drvctl_store
 // 地址：0xc05e3f24
 // 组件：Linux

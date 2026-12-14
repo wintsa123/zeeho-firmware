@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtAvrcpCtPassThroughCfmBuild、CsrCmnListSearchOffsetUint8 的调用。
+// 功能：实现 CsrBtAvrcpCtPassThroughReqHandler：处理相关业务逻辑；调用 CsrBtAvrcpCtPassThroughCfmBuild、CsrCmnListSearchOffsetUint8、CsrBtAvrcpCtUtilCheckRemoteRdy、CsrBtAvrcpCtUtilMsgQueueAdd、CsrBtAvrcpCtGroupNavigationCmdSend，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvrcpCtPassThroughReqHandler
 // 地址：0x16e96c
 // 组件：libGbtsTask.so

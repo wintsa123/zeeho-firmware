@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：line discipline seq 文件下一项回调：pos 自增，超过 30 返回 NULL
 // 名称：tty_ldiscs_seq_next
 // 地址：0xc0557940
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfs_getxattr 的调用。
+// 功能：判断目录是否为 opaque：仅对目录 dentry 读取 trusted.overlay.opaque xattr 长度为 1 且值为字符 y 时返回真。
 // 名称：ovl_is_opaquedir
 // 地址：0xc04e98cc
 // 组件：Linux

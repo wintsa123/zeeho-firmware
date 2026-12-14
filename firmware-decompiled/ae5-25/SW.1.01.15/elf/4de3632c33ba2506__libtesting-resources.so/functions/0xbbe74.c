@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ParseInternalRunDeathTestFlag、reset 的调用。
+// 功能：解析命令行中的死亡测试子进程控制标志并保存到 unique_ptr。
 // 名称：InitDeathTestSubprocessControlInfo
 // 地址：0xbbe74
 // 组件：libtesting-resources.so

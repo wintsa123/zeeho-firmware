@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_list_next 的调用。
+// 功能：proc handlers 序列遍历下一个节点：调用 seq_list_next 在 handler 链表中前进。
 // 名称：input_handlers_seq_next
 // 地址：0xc05e5940
 // 组件：Linux

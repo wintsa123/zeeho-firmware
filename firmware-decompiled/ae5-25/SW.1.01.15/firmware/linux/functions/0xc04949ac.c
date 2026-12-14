@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 trylock_super、list_lru_count_one 的调用。
+// 功能：super shrinker 扫描回调：按目标对象数确定 dentry/inode 扫描量，调用 prune_dcache_sb/prune_icache_sb 回收，并用 trylock_super 保护，处理 free_cached_objects
 // 名称：super_cache_scan
 // 地址：0xc04949ac
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QChar::currentUnicodeVersion、QChar::unicodeVersion 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QChar::currentUnicodeVersion、FUN_4150c7a4、FUN_415126f8、FUN_4150c068、QChar::unicodeVersion，操作全局量 DAT_41621964、LAB_4150ff1a，根据条件分支处理，包含循环遍历。
 // 名称：FUN_4150fdce
 // 地址：0x4150fdce
 // 组件：libQt5Core.so.5.3.2

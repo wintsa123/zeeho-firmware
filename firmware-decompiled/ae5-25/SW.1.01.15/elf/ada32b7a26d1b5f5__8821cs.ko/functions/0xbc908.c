@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidiv、dl_rsvd_page_88xx 的调用。
+// 功能：实现 dl_drv_rsvd_page_88xx：处理相关业务逻辑；调用 __aeabi_uidiv、dl_rsvd_page_88xx，使用字符串 "[TRACE]%s ===> "，根据条件分支处理，读写参数对象字段。
 // 名称：dl_drv_rsvd_page_88xx
 // 地址：0xbc908
 // 组件：8821cs.ko

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 124 · 未确认 56 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 124 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libthai.so.0.1.4`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · th\_istis、th\_iseng、th\_isthcons。以下功能依据静态注释推断。
+共享库 · th\_isthai、TACio\_op、th\_normalize。以下功能依据静态注释推断。
 
-- [0x11888](functions/0x11888.c) 返回表达式 \*(ushort \*)(\_th\_ctype\_tbl + param\_1 \* 2) &amp; 1 的值。
-- [0x118b4](functions/0x118b4.c) 返回表达式 (param\_1 &amp; 0x80) == 0 的值。
-- [0x118c0](functions/0x118c0.c) 返回表达式 \*(ushort \*)(\_th\_ctype\_tbl + param\_1 \* 2) &amp; 2 的值。
+- [0x118a4](functions/0x118a4.c) 实现 th\_isthai：处理相关业务逻辑；调用 th\_istis，根据条件分支处理，返回处理结果。
+- [0x11ad4](functions/0x11ad4.c) 实现 TACio\_op：处理相关业务逻辑；返回处理结果。
+- [0x11b08](functions/0x11b08.c) 实现 th\_normalize：处理相关业务逻辑；操作全局量 LAB\_00011b2e、LAB\_00011c08，按多分支选择处理路径，读写参数对象字段，使用常量 0xffffffff。
 
 ## 调用线索
 

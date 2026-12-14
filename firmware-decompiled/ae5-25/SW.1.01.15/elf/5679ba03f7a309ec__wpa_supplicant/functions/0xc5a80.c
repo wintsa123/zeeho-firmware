@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 atoi、strchr 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000252ba、atoi、strchr、FUN_000204c8、free，使用字符串 "bgscan simple: Missing scan interval for high…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000c5a80
 // 地址：0xc5a80
 // 组件：wpa_supplicant

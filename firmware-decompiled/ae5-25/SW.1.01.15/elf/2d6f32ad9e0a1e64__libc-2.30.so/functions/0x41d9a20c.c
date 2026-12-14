@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 __strtoll_internal：处理相关业务逻辑；调用 coprocessor_movefromRt、FUN_41d9a950。
 // 名称：__strtoll_internal
 // 地址：0x41d9a20c
 // 组件：libc-2.30.so

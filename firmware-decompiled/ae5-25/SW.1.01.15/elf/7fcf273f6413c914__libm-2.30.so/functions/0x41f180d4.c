@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __scalb_finite、ABS 的调用。
+// 功能：实现 scalbl：处理相关业务逻辑；调用 block、__scalb_finite、ABS、NAN、coprocessor_movefromRt，根据条件分支处理，返回处理结果。
 // 名称：scalbl
 // 地址：0x41f180d4
 // 组件：libm-2.30.so

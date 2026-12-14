@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QDBusError::QDBusError 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_0002421c、QString::QString、FUN_0002d30e、QDBusError::QDBusError、FUN_00022f22，使用字符串 "member"，并访问全局量 LAB_0002d556，根据条件分支处理。
 // 名称：FUN_0002d4d0
 // 地址：0x2d4d0
 // 组件：libQt5DBus.so.5.3.2

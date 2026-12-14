@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_next_split、aws_byte_cursor_utf8_parse_u64_hex 的调用。
+// 功能：解析入站 chunk 首行：在分号处截断 chunk-extension，把十六进制块大小写入 offset 0x38；大小为 0 时通知 body 结束并切换到 trailer 解析（0x42e2b1），否则重置块内进度并切到 0x42dfc1；格式错误记录日志并抛 0x81a
 // 名称：FUN_0042e0bc
 // 地址：0x42e0bc
 // 组件：libaws-cpp-sdk-core.so

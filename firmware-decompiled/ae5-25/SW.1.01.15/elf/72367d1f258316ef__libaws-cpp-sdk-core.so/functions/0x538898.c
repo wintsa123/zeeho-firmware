@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2n 密钥日志 TLS 1.3 秘密；入参 param_1、param_2、param_3，主要调用 builtin_strncpy、FUN_00484bca，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00538898
 // 地址：0x538898
 // 组件：libaws-cpp-sdk-core.so

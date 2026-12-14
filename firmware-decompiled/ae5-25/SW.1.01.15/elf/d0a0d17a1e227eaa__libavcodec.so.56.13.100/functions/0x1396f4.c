@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、software_udf 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_log、software_udf、LZCOUNT，使用字符串 "AVC-parser: nal length size invalid "，并访问全局量 LAB_0013976e，根据条件分支处理。
 // 名称：FUN_001396f4
 // 地址：0x1396f4
 // 组件：libavcodec.so.56.13.100

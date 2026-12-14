@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 slot_shortClick 的调用。
+// 功能：PasswordUL::clickEnter：确认键处理；条件满足时调用 slot_shortClick(this,4)，始终返回 1。
 // 名称：clickEnter
 // 地址：0xdc320
 // 组件：libdashclustoractivity.so

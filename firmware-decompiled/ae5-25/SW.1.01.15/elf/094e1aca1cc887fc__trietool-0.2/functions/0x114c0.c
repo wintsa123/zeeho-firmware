@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、iconv_open 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strcmp、fprintf、iconv_open、fwrite、fopen，使用字符串 "--encoding"，并访问全局量 LAB_00011634，根据条件分支处理。
 // 名称：FUN_000114c0
 // 地址：0x114c0
 // 组件：trietool-0.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：request_key_auth 类型的 revoke 回调：递减并释放 payload 中保存的调用者 cred 引用，若计数归零则 __put_cred，并清空该 cred 指针。
 // 名称：request_key_auth_revoke
 // 地址：0xc05031d8
 // 组件：Linux

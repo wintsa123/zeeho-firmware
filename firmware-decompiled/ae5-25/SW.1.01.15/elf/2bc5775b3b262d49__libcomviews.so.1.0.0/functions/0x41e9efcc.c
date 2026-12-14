@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QModelIndex::isValid、QVariant::QVariant 的调用。
+// 功能：SetupDevicesModel::data：按角色返回前景色、位图、设备名或选中状态。
 // 名称：data
 // 地址：0x41e9efcc
 // 组件：libcomviews.so.1.0.0

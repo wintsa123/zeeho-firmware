@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41ad6b32、FUN_41ad6b1e。
+// 功能：实现 operator<<：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、FUN_41ad6b32、TouchPoint、FUN_41ad6b1e、FUN_41ad6b0a，使用字符串 "TouchPoint("，并访问全局量 DAT_41bc34fb，读写参数对象字段。
 // 名称：operator<<
 // 地址：0x41ad9b08
 // 组件：libQt5Gui.so.5.3.2

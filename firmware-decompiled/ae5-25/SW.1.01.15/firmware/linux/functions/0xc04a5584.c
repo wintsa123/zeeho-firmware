@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、clone_mnt 的调用。
+// 功能：为指定 path 克隆一个私有 mount（内核内部使用，如 open_tree 的前身接口）：持 mount_lock 读锁调用 clone_mnt 并设置 CL_PRIVATE，成功后返回新 vfsmount。
 // 名称：clone_private_mount
 // 地址：0xc04a5584
 // 组件：Linux

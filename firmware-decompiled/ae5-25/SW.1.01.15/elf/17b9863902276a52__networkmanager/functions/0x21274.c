@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HierarchicalStateMachine::StateMachine::getCurrentState、putRef 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00017c9c、HierarchicalStateMachine::StateMachine::getCurrentState、putRef、FUN_00017d80，使用字符串 "WifiStateMachine"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00021274
 // 地址：0x21274
 // 组件：networkmanager

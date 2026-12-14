@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 supportsCharacter：处理相关业务逻辑；调用 QRawFont::supportsCharacter，操作全局量 LAB_41ac90c0，返回处理结果。
 // 名称：supportsCharacter
 // 地址：0x41b4fd0e
 // 组件：libQt5Gui.so.5.3.2

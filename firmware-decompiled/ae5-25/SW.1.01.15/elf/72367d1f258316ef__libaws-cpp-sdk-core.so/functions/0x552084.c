@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_endpoints_argv_expect、aws_logger_get 的调用。
+// 功能：端点标准库函数 isSet：取参数值并判断作用域变量是否存在，返回布尔值；入参 param_1、param_2、param_3、param_4，返回处理结果。
 // 名称：FUN_00552084
 // 地址：0x552084
 // 组件：libaws-cpp-sdk-core.so

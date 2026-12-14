@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：实现 __get_helper<1u,Aws::S3::DefaultAsyncS3ExpressIdentityProvider*,std::chrono::duration<long_long,s…：查询、读取或获取所需数据；调用 std::chrono::duration<long long, std::ratio<60ll, 1ll> > >、std::chrono::duration<long_long,std::ratio<60ll,1ll>>>、_M_head。
 // 名称：__get_helper<1u,Aws::S3::DefaultAsyncS3ExpressIdentityProvider*,std::chrono::duration<long_long,std::ratio<60ll,1ll>>>
 // 地址：0x30e2b8
 // 组件：libaws-cpp-sdk-s3.so

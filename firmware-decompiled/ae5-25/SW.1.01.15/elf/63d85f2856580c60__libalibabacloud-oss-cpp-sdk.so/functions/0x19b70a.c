@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Part 的调用。
+// 功能：实现 _Destroy<AlibabaCloud::OSS::Part>：清理、释放相关资源或注销对象；调用 std::_Destroy<AlibabaCloud::OSS::Part>、AlibabaCloud::OSS::Part::~Part，返回处理结果。
 // 名称：_Destroy<AlibabaCloud::OSS::Part>
 // 地址：0x19b70a
 // 组件：libalibabacloud-oss-cpp-sdk.so

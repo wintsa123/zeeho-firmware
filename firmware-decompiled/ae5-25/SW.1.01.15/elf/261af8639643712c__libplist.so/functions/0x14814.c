@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gmtime64_r、timegm64 的调用。
+// 功能：实现 localtime64_r：处理相关业务逻辑；调用 gmtime64_r、FUN_00013eec、timegm64、localtime_r、copy_tm_to_TM64，操作全局量 LAB_00014894，根据条件分支处理，读写参数对象字段。
 // 名称：localtime64_r
 // 地址：0x14814
 // 组件：libplist.so

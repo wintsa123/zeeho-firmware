@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 功能：QList<ComDeviceInfo> 分离共享：分配独立数据并全量 node_copy 设备元素。
 // 名称：detach_helper
 // 地址：0x41ea03bc
 // 组件：libcomviews.so.1.0.0

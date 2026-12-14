@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 file_ns_capable、__local_bh_enable_ip 的调用。
+// 功能：判断当前发送是否具备 TX 时间戳权限：经 skb 关联 socket 的文件定位其用户命名空间并检查 CAP_NET_RAW(13) 能力。
 // 名称：skb_may_tx_timestamp.part.0
 // 地址：0xc061d488
 // 组件：Linux

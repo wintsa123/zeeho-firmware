@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PowerManagerModule::final 的调用。
+// 功能：PowerManagerModulePlugin::final：若插件持有模块(this+0x10)非空则调用 PowerManagerModule::final 停止该模块，返回 0。
 // 名称：final
 // 地址：0x168b0
 // 组件：libpowermanagermodule.so

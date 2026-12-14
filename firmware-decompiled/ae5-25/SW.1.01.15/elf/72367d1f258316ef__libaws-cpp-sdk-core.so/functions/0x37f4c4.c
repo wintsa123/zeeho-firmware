@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：Client 的 GetCompressionAlgorithmId 实现：把压缩算法枚举映射为字符串标识（如 gzip），供请求头/端点参数使用。
 // 名称：GetCompressionAlgorithmId[abi:cxx11]
 // 地址：0x37f4c4
 // 组件：libaws-cpp-sdk-core.so

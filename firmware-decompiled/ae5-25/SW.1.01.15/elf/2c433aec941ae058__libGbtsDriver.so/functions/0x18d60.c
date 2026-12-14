@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rand、driver_get_module 的调用。
+// 功能：实现 watch_eye：处理相关业务逻辑；调用 rand、driver_get_module、get_enc_pwdtype、Pwd_flag_inter、pwd_flag_513b_pwd5，使用字符串 "[GOC-E] watch_eye check ic fail.%s"，并访问全局量 LAB_00018f86，根据条件分支处理。
 // 名称：watch_eye
 // 地址：0x18d60
 // 组件：libGbtsDriver.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cdrom_count_tracks 的调用。
+// 功能：判断当前光盘是否为音频盘：调用 cdrom_count_tracks 后检查音频轨道计数。
 // 名称：check_for_audio_disc.part.0
 // 地址：0xc05b6a34
 // 组件：Linux

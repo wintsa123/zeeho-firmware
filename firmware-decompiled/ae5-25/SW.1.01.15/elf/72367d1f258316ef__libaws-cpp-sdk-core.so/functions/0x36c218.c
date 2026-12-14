@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：检查 EC2 Metadata 配置加载器非空后调用 Load 重新拉取实例元数据凭据/profile 并替换本地缓存，失败时记录日志。
 // 名称：Reload
 // 地址：0x36c218
 // 组件：libaws-cpp-sdk-core.so

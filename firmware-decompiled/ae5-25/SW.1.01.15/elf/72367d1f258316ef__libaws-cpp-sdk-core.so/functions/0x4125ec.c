@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：校验 array_list 有效性：检查 item_size、容量、长度与数据指针一致性。
 // 名称：FUN_004125ec
 // 地址：0x4125ec
 // 组件：libaws-cpp-sdk-core.so

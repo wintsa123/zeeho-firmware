@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_raise_error_private 的调用。
+// 功能：统一错误上报桩：把参数错误码交给 aws_raise_error_private 记录并返回 -1，供本组包装函数在参数/状态无效时复用。
 // 名称：FUN_003f16f0
 // 地址：0x3f16f0
 // 组件：libaws-cpp-sdk-core.so

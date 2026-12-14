@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prepare_to_wait、finish_wait 的调用。
+// 功能：通用等待位清除(__wait_on_bit)：循环调用 prepare_to_wait 把当前任务挂入等待队列，检查 wait_bit_key 中对应位是否已清除，已清除则 finish_wait 返回0；仍置位则调用 action(param_3) 等待，action 返回0且位已清除时退出返回0，否则返回 action 的返回值，直到条件满足。
 // 名称：__wait_on_bit
 // 地址：0xc06cd270
 // 组件：Linux

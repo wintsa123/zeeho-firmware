@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_read_and_config_mp_8733b_cal_init、phydm_set_reg_by_fw 的调用。
+// 功能：实现 halrf_config_rfk_with_header_file：处理相关业务逻辑；调用 odm_read_and_config_mp_8733b_cal_init、phydm_set_reg_by_fw、printk，使用字符串 "%s%sRTW: [RF] phy param offload end!result = …"，根据条件分支处理，读写参数对象字段。
 // 名称：halrf_config_rfk_with_header_file
 // 地址：0xf0cb6
 // 组件：8733bs.ko

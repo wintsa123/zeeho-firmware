@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_2 分派处理分支。
+// 功能：实现 opus_encoder_ctl：处理相关业务逻辑；调用 FUN_0001789c、FUN_00036c28、memset、FUN_00020a7c、FUN_000286a0，操作全局量 LAB_00034188、LAB_0003414c，按多分支选择处理路径，读写参数对象字段。
 // 名称：opus_encoder_ctl
 // 地址：0x33c8c
 // 组件：libopus.so.0.5.3

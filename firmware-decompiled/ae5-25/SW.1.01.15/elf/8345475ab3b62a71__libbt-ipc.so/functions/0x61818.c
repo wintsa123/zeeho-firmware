@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 de_get_element_type、de_get_header_size 的调用。
+// 功能：判断 SDP 属性 ID 列表中是否包含指定属性 ID，支持单个 16 位范围和连续范围列表。
 // 名称：sdp_attribute_list_constains_id
 // 地址：0x61818
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、CARRY4 的调用。
+// 功能：保留物理内存 [base,size)：调用 memblock_add_range 把范围以 MEMBLOCK_NONE 加入 memblock.reserved，使该段不再参与空闲分配，返回错误码。
 // 名称：memblock_reserve
 // 地址：0xc0485bf0
 // 组件：Linux

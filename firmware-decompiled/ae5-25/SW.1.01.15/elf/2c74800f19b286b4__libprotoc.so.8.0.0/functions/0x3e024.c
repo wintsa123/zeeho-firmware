@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar3 与掩码 0xff 按位与的结果是否为零。
+// 功能：实现 ByteSize：检查条件或比较数据并返回判断结果；调用 google::protobuf::compiler::CodeGeneratorResponse_File::ByteSize、google::protobuf::io::CodedOutputStream::VarintSize32Fallback、google::protobuf::internal::WireFormat::ComputeUnknownFieldsSize，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：ByteSize
 // 地址：0x3e024
 // 组件：libprotoc.so.8.0.0

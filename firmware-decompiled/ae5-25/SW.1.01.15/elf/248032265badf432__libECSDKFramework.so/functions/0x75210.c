@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Json::Value::dupMeta：复制 Value 的注释元数据，包括 Comments 对象与偏移相关字段。
 // 名称：dupMeta
 // 地址：0x75210
 // 组件：libECSDKFramework.so

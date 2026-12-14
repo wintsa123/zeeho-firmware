@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::setState、QAbstractItemView::currentIndex 的调用。
+// 功能：实现 _q_columnsAboutToBeRemoved：处理相关业务逻辑；调用 QTreeViewPrivate::_q_columnsAboutToBeRemoved、FUN_41942d68、QAbstractItemView::setState、QAbstractItemView::currentIndex、FUN_418cd85a，操作全局量 LAB_41926ade、LAB_41926a72，根据条件分支处理，包含循环遍历。
 // 名称：_q_columnsAboutToBeRemoved
 // 地址：0x419427d0
 // 组件：libQt5Widgets.so.5.3.2

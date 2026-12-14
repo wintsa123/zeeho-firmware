@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_read_16 的调用。
+// 功能：返回当前 OBEX 头字段的数据长度（Byte=1、Word=4、Variable=Length-3）。
 // 名称：obex_iterator_get_data_len
 // 地址：0x6f4f8
 // 组件：libbt-ipc.so

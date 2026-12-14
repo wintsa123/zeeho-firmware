@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_calloc 的调用。
+// 功能：创建 HTTP 头集合：分配 0x1c 字节结构，保存分配器，初始化引用计数与初始容量 16、元素大小 0x14 的头数组，失败时释放对象返回空
 // 名称：aws_http_headers_new
 // 地址：0x44dcb0
 // 组件：libaws-cpp-sdk-core.so

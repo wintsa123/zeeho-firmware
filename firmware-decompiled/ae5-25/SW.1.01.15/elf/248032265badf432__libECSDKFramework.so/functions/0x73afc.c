@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value::CZString::CZString、Value::CZString::data 的调用。
+// 功能：ValueIteratorBase::index：复制当前节点 CZString，若其 data 为空（索引键）返回 CZString::index，否则返回 0xffffffff 表示成员名键。
 // 名称：index
 // 地址：0x73afc
 // 组件：libECSDKFramework.so

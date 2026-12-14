@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000de050、FUN_000e44b8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000de050、FUN_000e44b8、FUN_000e6f10、FUN_000de08c、FUN_000ed68c，使用字符串 "pvalloc-overflow"，并访问全局量 DAT_0012f958，根据条件分支处理。
 // 名称：FUN_000dde9c
 // 地址：0xdde9c
 // 组件：libasan.so.5.0.0

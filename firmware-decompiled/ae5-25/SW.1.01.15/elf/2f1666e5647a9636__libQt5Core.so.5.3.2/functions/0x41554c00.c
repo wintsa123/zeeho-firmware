@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFile、link 的调用。
+// 功能：实现 link：处理相关业务逻辑；调用 QFile::link、QFile，返回处理结果。
 // 名称：link
 // 地址：0x41554c00
 // 组件：libQt5Core.so.5.3.2

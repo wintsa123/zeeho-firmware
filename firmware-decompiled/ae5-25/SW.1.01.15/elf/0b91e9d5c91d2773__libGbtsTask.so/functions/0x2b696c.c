@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 DAT_00485c2c + 0x10 处的函数指针间接调用。
+// 功能：实现 CsrMsgConvSerialize：转换、编码或序列化数据；调用 __stack_chk_fail，操作全局量 DAT_00485c2c，根据条件分支处理，读写参数对象字段。
 // 名称：CsrMsgConvSerialize
 // 地址：0x2b696c
 // 组件：libGbtsTask.so

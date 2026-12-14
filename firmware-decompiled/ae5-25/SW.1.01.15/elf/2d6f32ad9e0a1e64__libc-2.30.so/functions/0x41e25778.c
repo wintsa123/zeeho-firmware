@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clnttcp_create、clntudp_bufcreate 的调用。
+// 功能：实现 __libc_rpc_getport：处理相关业务逻辑；调用 FUN_41e25724、clnttcp_create、clntudp_bufcreate、__rpc_thread_createerr、close，操作全局量 LAB_41e257ce、LAB_41e25830，根据条件分支处理，返回处理结果。
 // 名称：__libc_rpc_getport
 // 地址：0x41e25778
 // 组件：libc-2.30.so

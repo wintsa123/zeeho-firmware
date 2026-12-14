@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_by_tbdaddr_acl_type 的调用。
+// 功能：实现 p256_key_required：处理相关业务逻辑；调用 dm_acl_find_by_tbdaddr_acl_type、__stack_chk_fail，操作全局量 DAT_0047f392、DAT_0047f390，根据条件分支处理。
 // 名称：p256_key_required
 // 地址：0x2660e8
 // 组件：libGbtsTask.so

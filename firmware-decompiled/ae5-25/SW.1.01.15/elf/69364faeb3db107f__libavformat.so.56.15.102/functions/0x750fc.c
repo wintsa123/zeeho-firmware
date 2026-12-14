@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_realloc、av_malloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000ad060、av_realloc、memset、av_malloc、avformat_new_stream，使用字符串 "New streams are not supposed to be added in b…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000750fc
 // 地址：0x750fc
 // 组件：libavformat.so.56.15.102

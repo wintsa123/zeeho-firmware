@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、AutoPrint::point 的调用。
+// 功能：BtAudioTransferProgram::taked：记录 taked 打点后，调用 BlueToothModule::setBtAudio(*(this+4),false) 关闭蓝牙音频。
 // 名称：taked
 // 地址：0x2e1a4
 // 组件：libbluetoothmodule.so

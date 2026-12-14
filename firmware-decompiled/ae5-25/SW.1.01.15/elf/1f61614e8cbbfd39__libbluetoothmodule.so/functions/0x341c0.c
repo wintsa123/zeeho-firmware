@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理自定义事件：打印事件类型；当事件类型为 UserType 且 SysEvent 事件索引为 0xf 时执行 showBluetoohVisible_OKClicked 并写回返回值。
 // 名称：customEvent
 // 地址：0x341c0
 // 组件：libbluetoothmodule.so

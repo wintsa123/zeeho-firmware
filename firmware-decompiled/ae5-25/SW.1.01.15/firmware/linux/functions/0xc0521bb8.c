@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的入队路径（blk_mq_freeze_queue），调用 blk_mq_freeze_queue_start、blk_mq_freeze_queue_wait。
+// 功能：冻结 mq 队列并等待完成：先调用 blk_mq_freeze_queue_start 开始冻结，再调用 blk_mq_freeze_queue_wait 等待所有请求结束。
 // 名称：blk_mq_freeze_queue
 // 地址：0xc0521bb8
 // 组件：Linux

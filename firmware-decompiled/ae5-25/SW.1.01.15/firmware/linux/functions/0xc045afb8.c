@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _find_first_bit_le、_find_next_bit_le 的调用。
+// 功能：fork 前遍历已启用 cgroup 子系统并调用 can_fork 回调，任一子系统判定失败时逆序调用 cancel_fork 回滚，失败返回错误码。
 // 名称：cgroup_can_fork
 // 地址：0xc045afb8
 // 组件：Linux

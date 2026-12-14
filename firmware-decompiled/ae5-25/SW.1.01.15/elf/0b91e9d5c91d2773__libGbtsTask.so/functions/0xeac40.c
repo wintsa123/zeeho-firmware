@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcgetattr、tcsetattr 的调用。
+// 功能：实现 _kbhit：处理相关业务逻辑；调用 tcgetattr、tcsetattr、setbuf、FUN_002fd5c4、ioctl，操作全局量 DAT_004787cc、DAT_00478790，根据条件分支处理。
 // 名称：_kbhit
 // 地址：0xeac40
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、strncpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0003d550、FUN_0003dc54、FUN_00033134、strchr、strncpy，使用字符串 "partition"，并访问全局量 LAB_0003fd46，根据条件分支处理。
 // 名称：FUN_0003fbbc
 // 地址：0x3fbbc
 // 组件：libmount.so.1.1.0

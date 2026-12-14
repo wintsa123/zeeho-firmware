@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nonseekable_open、kmem_cache_alloc 的调用。
+// 功能：logger 打开：先做 nonseekable_open，再按设备类型查找 logger；每读者模式下分配并初始化 reader，记录 uid、权限与读位置后挂链。
 // 名称：logger_open
 // 地址：0xc060dd80
 // 组件：Linux

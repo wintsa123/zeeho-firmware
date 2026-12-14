@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_free、BN_clear_free 的调用。
+// 功能：实现 SRP_user_pwd_free：清理、释放相关资源或注销对象；调用 BN_free、BN_clear_free、CRYPTO_free，根据条件分支处理。
 // 名称：SRP_user_pwd_free
 // 地址：0x14d900
 // 组件：libcrypto.so.1.1

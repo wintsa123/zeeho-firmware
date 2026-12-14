@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：net 命名空间 sysctl 属主设置回调的简化实现：直接把输出参数 uid 与 gid 都写成0(root)，不做 user_ns 到 kuid/kgid 的映射。
 // 名称：net_ctl_set_ownership
 // 地址：0xc06c89f4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __put_user_4、first_packet_length 的调用。
+// 功能：UDP ioctl：SIOCGSTAMP 把套接字接收时间戳拷回用户；SIOCINQ/FIONREAD 调用 first_packet_length 取得首包长度并把负值截为 0 后回写。
 // 名称：udp_ioctl
 // 地址：0xc06728fc
 // 组件：Linux

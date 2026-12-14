@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_add、sysfs_create_file_ns 的调用。
+// 功能：注册队列的调度器 sysfs 接口：在队列 kobject 下创建 iosched 子对象，按调度器属性表逐个创建 sysfs 文件，发送 uevent、标记已注册并调用调度器的 register 回调。
 // 名称：elv_register_queue
 // 地址：0xc0518f8c
 // 组件：Linux

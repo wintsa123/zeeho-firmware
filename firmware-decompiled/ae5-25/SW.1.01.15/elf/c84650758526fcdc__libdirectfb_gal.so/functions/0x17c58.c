@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_3 分派处理分支。
+// 功能：实现 gal_config_accelerated：处理相关业务逻辑；操作全局量 LAB_00017c7c，按多分支选择处理路径，读写参数对象字段，使用常量 0x20000、0x505、0x80000。
 // 名称：gal_config_accelerated
 // 地址：0x17c58
 // 组件：libdirectfb_gal.so

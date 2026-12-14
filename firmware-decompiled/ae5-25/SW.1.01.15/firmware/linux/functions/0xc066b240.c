@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：缓存接收路径目的项：增加 dst 引用后原子替换 sk_rx_dst，并更新入接口索引与路由 cookie，条件不满足时释放新引用。
 // 名称：inet_sk_rx_dst_set
 // 地址：0xc066b240
 // 组件：Linux

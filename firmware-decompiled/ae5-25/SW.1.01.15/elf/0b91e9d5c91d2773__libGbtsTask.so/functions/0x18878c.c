@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtScMapSecOutLevel 的调用。
+// 功能：实现 CsrBtScSetSecOutLevel：设置、写入或发送数据；调用 CsrBtScMapSecOutLevel、__stack_chk_fail，操作全局量 LAB_001887c0，根据条件分支处理。
 // 名称：CsrBtScSetSecOutLevel
 // 地址：0x18878c
 // 组件：libGbtsTask.so

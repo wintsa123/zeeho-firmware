@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 misc_deregister、kfree 的调用。
+// 功能：释放 sp_bootup_prot 启动保护模块持有的杂项设备：注销 misc 设备、释放其结构并将全局句柄清零。
 // 名称：_einittext
 // 地址：0xc07f3648
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 impl、internal::UnitTestImpl::elapsed_time 的调用。
+// 功能：返回整个测试运行的耗时毫秒数（委托给 UnitTestImpl）。
 // 名称：elapsed_time
 // 地址：0xb4000
 // 组件：libtesting-resources.so

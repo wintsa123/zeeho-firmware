@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hpack_get_header_size、VectorUnsignedToFloat 的调用。
+// 功能：把新的头字段插入 HPACK 动态表，更新正反向哈希索引并在超限时逐出旧条目
 // 名称：aws_hpack_insert_header
 // 地址：0x45164c
 // 组件：libaws-cpp-sdk-core.so

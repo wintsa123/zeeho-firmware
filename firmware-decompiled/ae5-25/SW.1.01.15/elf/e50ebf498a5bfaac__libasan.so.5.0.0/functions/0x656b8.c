@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __isoc99_vscanf 的调用。
+// 功能：实现 __interceptor___isoc99_scanf：处理相关业务逻辑；调用 FUN_000d9ddc、__isoc99_vscanf，操作全局量 DAT_0015ea00、DAT_0015b268，根据条件分支处理。
 // 名称：__interceptor___isoc99_scanf
 // 地址：0x656b8
 // 组件：libasan.so.5.0.0

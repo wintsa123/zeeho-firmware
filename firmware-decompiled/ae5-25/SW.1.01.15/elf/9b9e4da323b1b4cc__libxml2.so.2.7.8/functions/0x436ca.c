@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNewTextLen、xmlAddChild 的调用。
+// 功能：实现 xmlNodeAddContentLen：设置、写入或发送数据；调用 xmlNewTextLen、xmlAddChild、xmlTextMerge、xmlDictOwns、xmlStrncatNew，按多分支选择处理路径，读写参数对象字段。
 // 名称：xmlNodeAddContentLen
 // 地址：0x436ca
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_raise_error_private 的调用。
+// 功能：通用错误抛出辅助：调用 aws_raise_error_private 设置传入错误码并返回 -1
 // 名称：FUN_0043fe40
 // 地址：0x43fe40
 // 组件：libaws-cpp-sdk-core.so

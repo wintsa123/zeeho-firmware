@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Stream_Seek、ft_mem_alloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、FUN_0002ad64、FT_Stream_Seek、FUN_000294f8、ft_mem_alloc，使用字符串 "%!PS-AdobeFont"，并访问全局量 LAB_0002af36，根据条件分支处理。
 // 名称：FUN_0002ae18
 // 地址：0x2ae18
 // 组件：libfreetype.so.6.11.1

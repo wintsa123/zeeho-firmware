@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 FastHex64ToBuffer：处理相关业务逻辑；调用 google::protobuf::FastHex64ToBuffer，操作全局量 LAB_00052608，返回处理结果。
 // 名称：FastHex64ToBuffer
 // 地址：0x5d814
 // 组件：libprotobuf.so.8.0.0

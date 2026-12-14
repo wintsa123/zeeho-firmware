@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStyle::proxy、QApplication::globalStrut 的调用。
+// 功能：实现 pixelMetric：处理相关业务逻辑；调用 QCommonStyle::pixelMetric、QStyle::proxy、FUN_418a8060、QApplication::globalStrut、FUN_418a7fba，使用字符串 "youtD0Ev"，并访问全局量 LAB_4189cbae，按多分支选择处理路径。
 // 名称：pixelMetric
 // 地址：0x4189c9e4
 // 组件：libQt5Widgets.so.5.3.2

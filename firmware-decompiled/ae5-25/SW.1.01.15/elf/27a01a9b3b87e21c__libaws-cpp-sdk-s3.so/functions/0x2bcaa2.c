@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 emplace<std::__cxx11::string_const&,std::shared_ptr<std::mutex>&>：处理相关业务逻辑；调用 emplace<std::__cxx11::string const&, std::shared_ptr<std::mutex>&>、_M_emplace_unique<std::__cxx11::string_const&,std::shared_ptr<std::mutex>&>。
 // 名称：emplace<std::__cxx11::string_const&,std::shared_ptr<std::mutex>&>
 // 地址：0x2bcaa2
 // 组件：libaws-cpp-sdk-s3.so

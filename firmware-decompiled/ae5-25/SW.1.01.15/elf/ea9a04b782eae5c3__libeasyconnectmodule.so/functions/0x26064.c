@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectModule::keyDispatch：记录入口日志并把按键码与按下状态转发给 EasyConnectModuleImpl::keyDispatch；mImpl 为空时打印警告。
 // 名称：keyDispatch
 // 地址：0x26064
 // 组件：libeasyconnectmodule.so

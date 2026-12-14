@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：激活新接收的 H2 流：通道线程内先检查并发流上限 conn+0x150，未满则把流插入活动流哈希表并调用 aws_h2_stream_on_activated；按返回的 1/2 把流挂在可写/可读待处理链表，记录首个活动流时间戳；超限或激活失败则记录日志并走完成/错误收尾
 // 名称：FUN_00437aa0
 // 地址：0x437aa0
 // 组件：libaws-cpp-sdk-core.so

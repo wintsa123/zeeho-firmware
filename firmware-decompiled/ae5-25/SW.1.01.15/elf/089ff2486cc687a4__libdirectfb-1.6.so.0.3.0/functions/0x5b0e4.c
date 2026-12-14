@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_shfree、fusion_skirmish_destroy 的调用。
+// 功能：实现 dfb_surface_pool_destroy：清理、释放相关资源或注销对象；调用 fusion_shfree、FUN_0005aa94、fusion_skirmish_destroy、fusion_vector_destroy，操作全局量 DAT_000c0cf8、DAT_000c0cb8，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_surface_pool_destroy
 // 地址：0x5b0e4
 // 组件：libdirectfb-1.6.so.0.3.0

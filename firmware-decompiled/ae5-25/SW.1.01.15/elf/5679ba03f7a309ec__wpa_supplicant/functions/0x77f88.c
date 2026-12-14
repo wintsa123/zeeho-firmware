@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000204c8、FUN_00077bbc。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、State、FUN_00077bbc、FUN_00020f7a，使用字符串 "WPS: * Wi-Fi Protected Setup State (%d)"。
 // 名称：FUN_00077f88
 // 地址：0x77f88
 // 组件：wpa_supplicant

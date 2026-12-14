@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_count_paired_device、bw_debug 的调用。
+// 功能：查询已配对设备数量并输出。
 // 名称：BTSrv_getBondedDevicesNum
 // 地址：0x34d18
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的生成输出路径（input_handlers_seq_show），调用 seq_printf、seq_puts、seq_putc。
+// 功能：proc handlers 序列输出：打印 handler 编号、名称、过滤标志及对应的 minor 范围。
 // 名称：input_handlers_seq_show
 // 地址：0xc05e58e0
 // 组件：Linux

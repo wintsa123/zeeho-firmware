@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 readyToControlUILayer：处理相关业务逻辑；调用 videoin::VideoIn::readyToControlUILayer、__android_log_print，使用字符串 "VideoInImpl"，返回处理结果。
 // 名称：readyToControlUILayer
 // 地址：0x1bf74
 // 组件：libvideoin_service.so

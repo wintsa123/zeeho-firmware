@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DateTime、std::chrono::_V2::system_clock::now 的调用。
+// 功能：DateTime::Now：调用 system_clock::now 取得当前时间点并构造 DateTime 返回。
 // 名称：Now
 // 地址：0x340c5e
 // 组件：libaws-cpp-sdk-core.so

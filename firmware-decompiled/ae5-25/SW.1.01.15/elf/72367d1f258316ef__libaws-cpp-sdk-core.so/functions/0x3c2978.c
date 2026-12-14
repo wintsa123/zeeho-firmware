@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get、_M_ptr 的调用。
+// 功能：放弃 unique_ptr 对 NoopTracerProvider 的所有权并返回当前裸指针。
 // 名称：release
 // 地址：0x3c2978
 // 组件：libaws-cpp-sdk-core.so

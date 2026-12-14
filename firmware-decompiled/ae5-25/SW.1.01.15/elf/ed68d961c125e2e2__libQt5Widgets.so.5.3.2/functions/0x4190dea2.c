@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextDocumentFragment::isEmpty、QString::fromLatin1_helper 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QTextDocumentFragment::isEmpty、QString::fromLatin1_helper、FUN_41898f30、FUN_41873a58、FUN_4186e0ca，使用字符串 "text/plain"，根据条件分支处理，返回处理结果。
 // 名称：FUN_4190dea2
 // 地址：0x4190dea2
 // 组件：libQt5Widgets.so.5.3.2

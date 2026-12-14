@@ -1,4 +1,4 @@
-// 功能：功能未能确认；Upgrade slot_finishedVerifyPackBinFile 中可见请求重绘。
+// 功能：Bin 文件校验完成槽：界面可见时按结果显示校验进度，失败分别调用 slot_vertifyFailed 或 slot_conditionFailed。
 // 名称：slot_finishedVerifyPackBinFile
 // 地址：0x161b54
 // 组件：libdashclustoractivity.so

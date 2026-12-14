@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、established_get_first 的调用。
+// 功能：遍历下一个已建立连接：递增桶计数，从当前 sock 的哈希链表后继寻找同协议条目；到桶末尾则退出 bh 区并调用 established_get_first 进入后续桶。
 // 名称：established_get_next
 // 地址：0xc066b4ac
 // 组件：Linux

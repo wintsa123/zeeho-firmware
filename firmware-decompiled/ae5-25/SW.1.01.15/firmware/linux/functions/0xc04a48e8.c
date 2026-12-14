@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fd_install 的调用。
+// 功能：fd_install：加 files->file_lock 后调用 __fd_install 把 file 发布到 fd 槽，再解锁。
 // 名称：fd_install
 // 地址：0xc04a48e8
 // 组件：Linux

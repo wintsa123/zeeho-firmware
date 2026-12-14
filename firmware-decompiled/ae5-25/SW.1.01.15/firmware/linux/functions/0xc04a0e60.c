@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d_walk、shrink_dentry_list 的调用。
+// 功能：回收某个 dentry 下所有未使用的子 dentry：d_walk 遍历子树，命中未使用节点则收集后 shrink_dentry_list，支持释放。
 // 名称：shrink_dcache_parent
 // 地址：0xc04a0e60
 // 组件：Linux

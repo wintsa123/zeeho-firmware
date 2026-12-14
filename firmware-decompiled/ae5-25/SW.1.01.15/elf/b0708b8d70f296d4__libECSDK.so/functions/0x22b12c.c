@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 < 0x10。
+// 功能：实现 CRYPTO_cbc128_decrypt：处理相关业务逻辑；操作全局量 LAB_0022b752、LAB_0022b2ae，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CRYPTO_cbc128_decrypt
 // 地址：0x22b12c
 // 组件：libECSDK.so

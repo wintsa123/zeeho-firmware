@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0x18 处的函数指针间接调用。
+// 功能：实现 rowsRemoved：处理相关业务逻辑；调用 QTreeView::rowsRemoved、FUN_41942d68、FUN_41924a50，返回处理结果，反编译提示：通过 *piVar1 + 0x18 处的函数指针间接调用。
 // 名称：rowsRemoved
 // 地址：0x4193d6ac
 // 组件：libQt5Widgets.so.5.3.2

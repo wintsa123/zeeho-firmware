@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 < 0。
+// 功能：实现 alphaPenBlt：处理相关业务逻辑；调用 QRasterPaintEngine::alphaPenBlt、FUN_41b7defe、FUN_41b7df06、FUN_41b7ef8a，操作全局量 LAB_41b7f282、LAB_41b7f226，根据条件分支处理，包含循环遍历。
 // 名称：alphaPenBlt
 // 地址：0x41b7f158
 // 组件：libQt5Gui.so.5.3.2

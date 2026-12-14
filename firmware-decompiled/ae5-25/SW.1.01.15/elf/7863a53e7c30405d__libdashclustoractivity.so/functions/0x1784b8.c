@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectWidget::jumpToDownload：输出跳转日志后调用 refreshEasyConnectView(this,3) 切换到下载页。
 // 名称：jumpToDownload
 // 地址：0x1784b8
 // 组件：libdashclustoractivity.so

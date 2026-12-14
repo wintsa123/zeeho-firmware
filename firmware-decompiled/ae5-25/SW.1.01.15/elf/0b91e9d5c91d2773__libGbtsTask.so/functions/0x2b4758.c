@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：实现 CsrUtf16StrNICmp：处理相关业务逻辑；调用 block，操作全局量 LAB_002b4798，根据条件分支处理，包含循环遍历。
 // 名称：CsrUtf16StrNICmp
 // 地址：0x2b4758
 // 组件：libGbtsTask.so

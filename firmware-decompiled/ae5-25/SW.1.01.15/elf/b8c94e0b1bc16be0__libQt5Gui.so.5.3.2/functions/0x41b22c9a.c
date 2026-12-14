@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、QGlyphRun::QGlyphRun 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::detach_grow、QGlyphRun::QGlyphRun、FUN_41ad6ab4、FUN_41b1e70e，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_41b22c9a
 // 地址：0x41b22c9a
 // 组件：libQt5Gui.so.5.3.2

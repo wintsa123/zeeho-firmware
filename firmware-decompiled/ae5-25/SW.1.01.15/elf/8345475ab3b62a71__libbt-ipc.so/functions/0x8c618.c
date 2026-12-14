@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：按定点增益缩放 16 位向量并在结果越界时饱和。
 // 名称：WebRtcSpl_ScaleVectorWithSat
 // 地址：0x8c618
 // 组件：libbt-ipc.so

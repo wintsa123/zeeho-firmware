@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gst_tag_list_get_tag_size、gst_tag_get_type 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 gst_tag_list_get_tag_size、gst_tag_get_type、gst_tag_list_get_string_index、g_log、g_assertion_message_expr，使用字符串 "Couldn\'t fetch string for %s tag"，并访问全局量 LAB_0000adfc，根据条件分支处理。
 // 名称：FUN_0000ad58
 // 地址：0xad58
 // 组件：gst-launch-1.0

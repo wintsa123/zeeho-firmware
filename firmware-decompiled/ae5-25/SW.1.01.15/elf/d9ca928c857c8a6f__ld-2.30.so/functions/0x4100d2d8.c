@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4100ce58、FUN_41010b3c。
+// 功能：实现 _dl_allocate_tls_init：初始化、分配或创建对象并建立所需关联；调用 FUN_4100ce58、FUN_41010b3c、GL、FUN_4101324c、FUN_410131d0，使用字符串 "listp->slotinfo[cnt].gen <= GL(dl_tls_generat…"，并访问全局量 LAB_4100d3b0，根据条件分支处理。
 // 名称：_dl_allocate_tls_init
 // 地址：0x4100d2d8
 // 组件：ld-2.30.so

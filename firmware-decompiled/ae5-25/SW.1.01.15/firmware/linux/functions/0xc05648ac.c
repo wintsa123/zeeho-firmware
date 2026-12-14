@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的写入路径（uart_write_room），调用 __wake_up。
+// 功能：查询串口写空间：返回 xmit 环形缓冲当前剩余字节数。
 // 名称：uart_write_room
 // 地址：0xc05648ac
 // 组件：Linux

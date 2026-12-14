@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 driver_set_patch_done：设置、写入或发送数据；根据条件分支处理。
 // 名称：driver_set_patch_done
 // 地址：0x17ff4
 // 组件：libGbtsDriver.so

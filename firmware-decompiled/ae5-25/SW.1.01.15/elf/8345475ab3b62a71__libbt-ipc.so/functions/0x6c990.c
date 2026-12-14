@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_can_send_packet_now 的调用。
+// 功能：查询指定 L2CAP CID 的 RFCOMM 信道当前是否可发送：要求通道打开、流控未暂停且 L2CAP 可立即发送。
 // 名称：rfcomm_can_send_packet_now
 // 地址：0x6c990
 // 组件：libbt-ipc.so

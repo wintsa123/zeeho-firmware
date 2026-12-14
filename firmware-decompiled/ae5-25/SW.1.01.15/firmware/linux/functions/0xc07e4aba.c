@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：初始化当前任务的 mems_allowed 内存节点掩码为系统允许的节点集合，供后续 cpuset 约束生效。
 // 名称：cpuset_init_current_mems_allowed
 // 地址：0xc07e4aba
 // 组件：Linux

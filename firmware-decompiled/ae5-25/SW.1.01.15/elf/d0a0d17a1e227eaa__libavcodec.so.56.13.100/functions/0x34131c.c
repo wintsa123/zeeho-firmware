@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_init_packet 的调用。
+// 功能：实现 avcodec_encode_video：转换、编码或序列化数据；调用 av_log、av_init_packet、avcodec_encode_video2、av_free、av_freep，使用字符串 "buffer smaller than minimum size "，根据条件分支处理，包含循环遍历。
 // 名称：avcodec_encode_video
 // 地址：0x34131c
 // 组件：libavcodec.so.56.13.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、mutex_lock 的调用。
+// 功能：unix 流套接字接收主逻辑：持锁遍历接收队列拷贝数据、处理 SCM/peek/非阻塞与等待。
 // 名称：unix_stream_read_generic
 // 地址：0xc069546c
 // 组件：Linux

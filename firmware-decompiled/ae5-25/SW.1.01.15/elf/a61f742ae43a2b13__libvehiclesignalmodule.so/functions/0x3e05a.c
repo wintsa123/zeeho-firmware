@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、std::ostream::flush 的调用。
+// 功能：加锁清理传输句柄的下载输出流：若 +0x21c 流对象非空则 flush、按虚表析构并用 Aws::Free 回收，随后置空。
 // 名称：CleanupDownloadStream
 // 地址：0x3e05a
 // 组件：libvehiclesignalmodule.so

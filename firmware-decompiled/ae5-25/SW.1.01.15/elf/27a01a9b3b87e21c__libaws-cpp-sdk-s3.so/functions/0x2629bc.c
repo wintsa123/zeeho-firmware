@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter 的调用。
+// 功能：实现 ListBucketInventoryConfigurations：处理相关业务逻辑；调用 Aws::S3::S3Client::ListBucketInventoryConfigurations、std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter、Aws::Utils::RAIICounter::~RAIICounter、Aws::Utils::Logging::GetLogSystem，使用字符串 "Unex…
 // 名称：ListBucketInventoryConfigurations
 // 地址：0x2629bc
 // 组件：libaws-cpp-sdk-s3.so

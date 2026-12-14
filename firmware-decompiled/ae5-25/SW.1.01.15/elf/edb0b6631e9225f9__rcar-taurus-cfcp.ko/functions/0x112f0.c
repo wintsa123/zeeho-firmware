@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、printk 的调用。
+// 功能：实现 dispatch_one_frame：解析输入并执行相应处理流程；调用 memcpy、printk、get_field_is_response、builtin_strncpy、sprintf，使用字符串 "dispatch_one_frame"，并访问全局量 DAT_000196d0，根据条件分支处理。
 // 名称：dispatch_one_frame
 // 地址：0x112f0
 // 组件：rcar-taurus-cfcp.ko

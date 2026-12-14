@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_S_copy_chars 的调用。
+// 功能：构造一个空的 std::__cxx11::string：把首字指向对象内的 SSO 缓冲区（this+8），长度清 0 并写入终止符。
 // 名称：FUN_00039090
 // 地址：0x39090
 // 组件：libdashclustormodule.so

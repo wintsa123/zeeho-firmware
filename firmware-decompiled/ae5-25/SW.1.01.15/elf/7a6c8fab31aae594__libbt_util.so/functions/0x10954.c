@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logsystem_get_level 的调用。
+// 功能：实现 cpybd_t：处理相关业务逻辑；调用 logsystem_get_level、puts，使用字符串 "[Bt_Stack][BT_UTIL_BTADDR]src or tgt NULL"，根据条件分支处理，读写参数对象字段。
 // 名称：cpybd_t
 // 地址：0x10954
 // 组件：libbt_util.so

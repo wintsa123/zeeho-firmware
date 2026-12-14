@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、clockevents_switch_state 的调用。
+// 功能：请求把 tick 切换到单次模式：检查设备存在性、运行状态和 oneshot 能力，保存新处理函数并初始化相关状态；失败时打印对应原因。
 // 名称：tick_switch_to_oneshot
 // 地址：0xc044ef94
 // 组件：Linux

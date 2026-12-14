@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_addr、Outcome 的调用。
+// 功能：实现 _M_set：设置、写入或发送数据；调用 Aws::Utils::Outcome<Aws::S3::Model::PutObjectResult,Aws::S3::S3Error>&>、_M_addr、operator_new、Outcome。
 // 名称：_M_set
 // 地址：0x30e04a
 // 组件：libaws-cpp-sdk-s3.so

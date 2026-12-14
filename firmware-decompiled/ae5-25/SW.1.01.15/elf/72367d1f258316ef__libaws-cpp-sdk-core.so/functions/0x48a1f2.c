@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：读取配置的 ALPN 协议列表，按长度前缀逐个写入扩展输出
 // 名称：FUN_0048a1f2
 // 地址：0x48a1f2
 // 组件：libaws-cpp-sdk-core.so

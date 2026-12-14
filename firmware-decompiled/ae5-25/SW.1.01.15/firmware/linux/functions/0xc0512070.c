@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jent_zalloc、jent_zfree 的调用。
+// 功能：Jitterentropy 熵收集器分配：分配 0x48 字节收集器结构，若不使用 OSR 模式则再分配 0x800 字节混洗内存并设置默认内存大小/延迟参数，失败释放并返回 NULL。
 // 名称：jent_entropy_collector_alloc
 // 地址：0xc0512070
 // 组件：Linux

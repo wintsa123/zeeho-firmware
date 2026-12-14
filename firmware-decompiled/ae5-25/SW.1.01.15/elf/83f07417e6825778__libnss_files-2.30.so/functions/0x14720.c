@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ctype_b_loc、memcpy 的调用。
+// 功能：实现 _nss_netgroup_parseline：处理相关业务逻辑；调用 __ctype_b_loc、memcpy、FUN_000144b8，操作全局量 LAB_000147a0、LAB_00014776，根据条件分支处理，包含循环遍历。
 // 名称：_nss_netgroup_parseline
 // 地址：0x14720
 // 组件：libnss_files-2.30.so

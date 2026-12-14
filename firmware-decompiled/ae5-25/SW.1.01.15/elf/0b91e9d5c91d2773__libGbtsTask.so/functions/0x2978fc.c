@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrHqRegisterReqHandler 的调用。
+// 功能：实现 CsrHqHandler：处理相关业务逻辑；调用 CsrSchedMessageGet、CsrHqRegisterReqHandler、CsrHqDeregisterReqHandler、CsrHqMsgResHandler、CsrHqRemoveSubscriber，根据条件分支处理。
 // 名称：CsrHqHandler
 // 地址：0x2978fc
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：初始化二元延迟估计远端历史：将两套数组全部清零并断言句柄非空。
 // 名称：WebRtc_InitBinaryDelayEstimatorFarend
 // 地址：0x8b29c
 // 组件：libbt-ipc.so

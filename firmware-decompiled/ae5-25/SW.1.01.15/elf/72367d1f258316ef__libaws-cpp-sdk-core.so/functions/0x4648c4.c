@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_secure_strlen、aws_socket_validate_port_for_bind 的调用。
+// 功能：绑定 socket 到指定本地主机和端口
 // 名称：aws_socket_bind
 // 地址：0x4648c4
 // 组件：libaws-cpp-sdk-core.so

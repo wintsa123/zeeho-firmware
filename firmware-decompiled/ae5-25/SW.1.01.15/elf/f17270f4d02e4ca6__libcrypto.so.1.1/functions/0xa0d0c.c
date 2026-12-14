@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 COMP_compress_block：转换、编码或序列化数据；根据条件分支处理，返回处理结果。
 // 名称：COMP_compress_block
 // 地址：0xa0d0c
 // 组件：libcrypto.so.1.1

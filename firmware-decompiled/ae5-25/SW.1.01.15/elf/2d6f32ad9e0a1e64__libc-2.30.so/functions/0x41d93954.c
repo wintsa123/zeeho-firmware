@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、tfind 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 coprocessor_movefromRt、FUN_41d92640、tfind、FUN_41d9308c、strcmp，使用字符串 "/usr/share/locale"，并访问全局量 DAT_41e6467c，根据条件分支处理。
 // 名称：FUN_41d93954
 // 地址：0x41d93954
 // 组件：libc-2.30.so

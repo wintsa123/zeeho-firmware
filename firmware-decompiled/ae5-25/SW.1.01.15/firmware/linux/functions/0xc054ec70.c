@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的释放路径（__clk_free_clk），调用 clk_prepare_lock、clk_prepare_unlock。
+// 功能：释放 clk 句柄：持 clk_prepare_lock 从 core 的 clk 链表摘除，清空哨兵字段，解锁后 kfree 释放句柄
 // 名称：__clk_free_clk
 // 地址：0xc054ec70
 // 组件：Linux

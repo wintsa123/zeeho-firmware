@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MFiLogDbg、InotifyDetectorCreate 的调用。
+// 功能：实现 TransferDetectorStart：初始化、分配或创建对象并建立所需关联；调用 MFiLogDbg、InotifyDetectorCreate、InotifyDetectorAddMonitorPath、InotifyDetectorAddFilter、InotifyDetectorStartMonitor，使用字符串 "TransferDetector"，并访问全局量 LAB_0001527c_1，根据条件分支处理。
 // 名称：TransferDetectorStart
 // 地址：0x1539c
 // 组件：libdevice_detector_1_0.so.0.0.0

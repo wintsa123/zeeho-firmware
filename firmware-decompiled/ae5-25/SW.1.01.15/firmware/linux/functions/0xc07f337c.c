@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_pernet_subsys、register_netdevice_notifier 的调用。
+// 功能：初始化无线网络事件通知：注册 pernet 子系统和网络设备通知器，失败时注销 pernet。
 // 名称：wireless_nlevent_init
 // 地址：0xc07f337c
 // 组件：Linux

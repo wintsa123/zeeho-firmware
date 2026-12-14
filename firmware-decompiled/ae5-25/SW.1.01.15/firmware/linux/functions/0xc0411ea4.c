@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 addr_in_gen_pool、gen_pool_free 的调用。
+// 功能：一致性 DMA 池释放：确认虚拟地址属于全局 gen_pool 后调用 gen_pool_free 归还
 // 名称：pool_allocator_free
 // 地址：0xc0411ea4
 // 组件：Linux

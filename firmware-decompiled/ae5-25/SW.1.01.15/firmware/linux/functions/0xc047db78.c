@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、HintPreloadData 的调用。
+// 功能：SHM 锁页额度检查与记账：页数=(len+0xfff)>>12，若超 RLIMIT_MEMLOCK 且无 CAP_IPC_LOCK 返回 0；否则递增 user->locked_shm 并累加 locked_vm，返回 1。
 // 名称：user_shm_lock
 // 地址：0xc047db78
 // 组件：Linux

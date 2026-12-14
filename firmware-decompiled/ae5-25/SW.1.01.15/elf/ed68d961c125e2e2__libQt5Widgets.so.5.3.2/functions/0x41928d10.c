@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 currentIndex、QWidget::update 的调用。
+// 功能：实现 viewportEvent：处理相关业务逻辑；调用 QAbstractItemView::viewportEvent、FUN_41924586、currentIndex、FUN_418cd874、FUN_419299d2，使用字符串 "2stateChanged(QScroller::State)"，按多分支选择处理路径，读写参数对象字段。
 // 名称：viewportEvent
 // 地址：0x41928d10
 // 组件：libQt5Widgets.so.5.3.2

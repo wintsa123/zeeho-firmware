@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextLayout::cursorMoveStyle、QTextLayout::leftCursorPosition 的调用。
+// 功能：实现 cursorForward：处理相关业务逻辑；调用 QLineEdit::cursorForward、QTextLayout::cursorMoveStyle、QTextLayout::leftCursorPosition、QTextLayout::previousCursorPosition、QTextLayout::rightCursorPosition，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：cursorForward
 // 地址：0x418e1dca
 // 组件：libQt5Widgets.so.5.3.2

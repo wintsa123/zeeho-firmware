@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 o2i_SCT_LIST、SCT_LIST_free 的调用。
+// 功能：实现 SSL_get0_peer_scts：查询、读取或获取所需数据；调用 o2i_SCT_LIST、FUN_00032ee4、SCT_LIST_free、d2i_OCSP_RESPONSE、OCSP_response_get1_basic，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：SSL_get0_peer_scts
 // 地址：0x366d0
 // 组件：libssl.so.1.1

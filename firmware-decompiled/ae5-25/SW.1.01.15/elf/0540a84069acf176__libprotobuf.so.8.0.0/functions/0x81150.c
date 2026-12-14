@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_insert_unique_pos 的调用。
+// 功能：实现 _M_insert_unique<std::pair<std::__cxx11::string_const,std::pair<void_const*,int>>>：设置、写入或发送数据；调用 std::pair<void const*, int> > >、std::pair<std::__cxx11::string_const,std::pair<void_const*,int>>>、_M_get_insert_unique_pos、std::pair<void_const*,int>>>>::_Al…
 // 名称：_M_insert_unique<std::pair<std::__cxx11::string_const,std::pair<void_const*,int>>>
 // 地址：0x81150
 // 组件：libprotobuf.so.8.0.0

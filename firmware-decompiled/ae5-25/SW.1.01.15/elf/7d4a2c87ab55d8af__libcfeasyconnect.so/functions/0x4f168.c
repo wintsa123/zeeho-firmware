@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach_helper、NewBtItem 的调用。
+// 功能：DashTheme01::CallNewList：遍历 this+0x224 回调列表执行控件创建回调，随后调用 NewBtItem 并内联创建音量条底框、线条与上箭头图标。
 // 名称：CallNewList
 // 地址：0x4f168
 // 组件：libcfeasyconnect.so

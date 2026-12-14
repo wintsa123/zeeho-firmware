@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 call_rcu_bh 的调用。
+// 功能：释放 qdisc 尺寸表引用：递减 stab 引用计数，为 0 时从全局尺寸表链表摘除并通过 call_rcu_bh 延迟释放。
 // 名称：qdisc_put_stab
 // 地址：0xc063e8b0
 // 组件：Linux

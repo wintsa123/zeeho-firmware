@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：CRT HttpRequest 回调捕获清理：取出指针，非空时 operator delete。
 // 名称：FUN_003a14fe
 // 地址：0x3a14fe
 // 组件：libaws-cpp-sdk-core.so

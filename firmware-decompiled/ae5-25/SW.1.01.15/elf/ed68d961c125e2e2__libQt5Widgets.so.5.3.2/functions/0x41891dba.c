@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWindow::isTopLevel、QWindow::parent 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QWindow::isTopLevel、QWindow::parent、QWindow::type、QApplication::topLevelWidgets、FUN_41892100，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_41891dba
 // 地址：0x41891dba
 // 组件：libQt5Widgets.so.5.3.2

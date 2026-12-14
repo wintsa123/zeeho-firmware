@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 DAT_00047908 + 8 处的函数指针间接调用。
+// 功能：实现 userial_send_cmd_to_controller：设置、写入或发送数据；调用 FUN_00019304、FUN_00018e44，操作全局量 DAT_00047908，根据条件分支处理，读写参数对象字段。
 // 名称：userial_send_cmd_to_controller
 // 地址：0x1a3c8
 // 组件：librtkvnd.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_reset、EVP_EncryptInit_ex 的调用。
+// 功能：实现 EVP_SealInit：初始化、分配或创建对象并建立所需关联；调用 EVP_CIPHER_CTX_reset、EVP_EncryptInit_ex、EVP_CIPHER_CTX_rand_key、EVP_CIPHER_CTX_iv_length、EVP_CIPHER_CTX_key_length，操作全局量 LAB_0010ef10、LAB_0010ef58，根据条件分支处理，包含循环遍历。
 // 名称：EVP_SealInit
 // 地址：0x10eea8
 // 组件：libcrypto.so.1.1

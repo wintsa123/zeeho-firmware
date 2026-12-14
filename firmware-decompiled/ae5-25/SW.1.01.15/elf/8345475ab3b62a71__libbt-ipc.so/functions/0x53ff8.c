@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：从链表中移除迭代器当前指向的节点。
 // 名称：linked_list_iterator_remove
 // 地址：0x53ff8
 // 组件：libbt-ipc.so

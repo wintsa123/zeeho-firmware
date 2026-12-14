@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、open64 的调用。
+// 功能：实现 android_openEventTagMap：初始化、分配或创建对象并建立所需关联；调用 calloc、open64、__errno_location、strerror、lseek64，使用字符串 "%s: unable to open map \'%s\': %s "，并访问全局量 LAB_421a2402，根据条件分支处理。
 // 名称：android_openEventTagMap
 // 地址：0x421a2378
 // 组件：liblog.so

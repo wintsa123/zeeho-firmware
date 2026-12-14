@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：实现 rtw_rfctl_is_current_txpwr_lmt：检查条件或比较数据并返回判断结果；调用 strcmp，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtw_rfctl_is_current_txpwr_lmt
 // 地址：0x2c050
 // 组件：8821cs.ko

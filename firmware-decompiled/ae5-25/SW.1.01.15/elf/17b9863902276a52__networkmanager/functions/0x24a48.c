@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wpa_cli_get_network、strchr 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00017c9c、memset、wpa_cli_get_network、strchr、__android_log_print，使用字符串 "SupplicantController"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00024a48
 // 地址：0x24a48
 // 组件：networkmanager

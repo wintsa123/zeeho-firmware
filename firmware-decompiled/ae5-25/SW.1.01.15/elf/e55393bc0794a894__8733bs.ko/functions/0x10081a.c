@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ODM_sleep_ms、phy_store_tx_power_by_rate 的调用。
+// 功能：实现 odm_config_bb_phy_reg_pg_8733b：处理相关业务逻辑；调用 ODM_sleep_ms、phy_store_tx_power_by_rate、printk，使用字符串 "%s%sRTW: [PHYDM] ===> config_bb: [PHY_REG] %0…"，根据条件分支处理。
 // 名称：odm_config_bb_phy_reg_pg_8733b
 // 地址：0x10081a
 // 组件：8733bs.ko

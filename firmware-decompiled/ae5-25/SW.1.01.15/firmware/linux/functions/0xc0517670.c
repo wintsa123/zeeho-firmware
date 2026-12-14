@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、mutex_lock 的调用。
+// 功能：创建 bio 对象集：共享或新建按前端填充量命名的 bio slab 缓存，创建主/备用及 bvec mempool，初始化 bioset 的救援工作队列，任何步骤失败则清理已分配资源。
 // 名称：__bioset_create
 // 地址：0xc0517670
 // 组件：Linux

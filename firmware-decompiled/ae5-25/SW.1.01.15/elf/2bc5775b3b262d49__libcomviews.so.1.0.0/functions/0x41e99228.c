@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、QMetaObject::tr 的调用。
+// 功能：显示蓝牙配对数量超限提示：取翻译文案重建对话框并连接对应按钮槽。
 // 名称：showbtpairedmaxdialogSlot
 // 地址：0x41e99228
 // 组件：libcomviews.so.1.0.0

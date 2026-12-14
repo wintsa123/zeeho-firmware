@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_read8、_rtw_write8 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 _rtw_read8、_rtw_write8、_rtw_read32、printk，使用字符串 "%s%sRTW: %s: [HW_VAR_SEC_DK_CFG] 0x%x=0x%08x "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000b1c22
 // 地址：0xb1c22
 // 组件：8821cs.ko

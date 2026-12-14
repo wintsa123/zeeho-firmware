@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning 的调用。
+// 功能：实现 init：初始化、分配或创建对象并建立所需关联；调用 QRasterPaintEngine::init、operator_new、operator_delete、FUN_41b71bd4、FUN_41b9a92c，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，按多分支选择处理路径，读写参数对象字段。
 // 名称：init
 // 地址：0x41b820f8
 // 组件：libQt5Gui.so.5.3.2

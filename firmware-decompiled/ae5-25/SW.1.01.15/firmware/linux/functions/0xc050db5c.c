@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 des_ekey、mmiocpy 的调用。
+// 功能：DES setkey：调用 des_ekey 展开密钥，若为弱密钥且 tfm 启用了弱密钥检测（flags 0x100000）则返回 -EINVAL 并置弱密钥标志；否则拷贝 0x80 字节扩展轮密钥表并返回 0。
 // 名称：des_setkey
 // 地址：0xc050db5c
 // 组件：Linux

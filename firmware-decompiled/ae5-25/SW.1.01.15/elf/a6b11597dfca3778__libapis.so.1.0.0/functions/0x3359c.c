@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调整已分配内存的大小、复制指定字节数的内存的操作。
+// 功能：libcurl 写内存回调：按 size*nmemb realloc 扩展调用方上下文中的缓冲区，追加数据并补 NUL，返回本次字节数。
 // 名称：WriteMemoryCallback
 // 地址：0x3359c
 // 组件：libapis.so.1.0.0

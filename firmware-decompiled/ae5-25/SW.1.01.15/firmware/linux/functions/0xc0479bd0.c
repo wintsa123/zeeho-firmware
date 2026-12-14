@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在不触发缺页的前提下取 VMA 内某地址的 PFN：遍历页表确认 PTE 有效且非换页/特殊，输出 pfn 与可选 pte 指针，失败返回 -EFAULT/-EINVAL。
 // 名称：follow_pfn
 // 地址：0xc0479bd0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_000855e0、FUN_0008310c，使用字符串 "EAPOL: External notification - EAP success=%d"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00083b24
 // 地址：0x83b24
 // 组件：wpa_supplicant

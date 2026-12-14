@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ParameterizedTestSuiteRegistry::RegisterTests 的调用。
+// 功能：在尚未注册时调用参数化测试注册表触发参数化与类型参数化测试的注册，并标记为已注册以防重复。
 // 名称：RegisterParameterizedTests
 // 地址：0xab918
 // 组件：libtesting-resources.so

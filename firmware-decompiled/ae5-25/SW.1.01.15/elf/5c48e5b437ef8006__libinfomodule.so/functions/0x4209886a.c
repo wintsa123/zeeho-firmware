@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString、QListData::dispose 的调用。
+// 功能：销毁另一处 QStringList 底层数据：析构元素并调用 QListData::dispose。
 // 名称：FUN_4209886a
 // 地址：0x4209886a
 // 组件：libinfomodule.so

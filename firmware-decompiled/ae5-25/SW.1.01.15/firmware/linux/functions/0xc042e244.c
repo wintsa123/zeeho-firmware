@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 pid 引用：原子递减 pid->count，归零时调用 kmem_cache_free 归还 pid 缓存并唤醒等待者。
 // 名称：put_pid
 // 地址：0xc042e244
 // 组件：Linux

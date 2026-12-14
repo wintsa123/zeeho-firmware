@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cap_capable 的调用。
+// 功能：cap_mmap_addr 回调：低地址 mmap 权限检查：addr>mmap_min_addr(0xfff) 直接放行，否则调用 cap_capable(CAP_SYS_RAWIO)；成功时在 task->flags 设置 PF_RANDOMIZE 位（0x100）后返回 0，失败返回 -EPERM。
 // 名称：cap_mmap_addr
 // 地址：0xc050453c
 // 组件：Linux

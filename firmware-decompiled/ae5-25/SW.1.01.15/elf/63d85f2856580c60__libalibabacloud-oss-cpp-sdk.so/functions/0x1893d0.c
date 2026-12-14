@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AlibabaCloud::OSS::ListBucketsResult::ListBucketsResult、AlibabaCloud::OSS::OssResult::ParseDone 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00189188、FUN_0019334c、FUN_001934f2、FUN_0019350a、FUN_00193364，使用字符串 "ParseXMLError"，根据条件分支处理，返回处理结果。
 // 名称：FUN_001893d0
 // 地址：0x1893d0
 // 组件：libalibabacloud-oss-cpp-sdk.so

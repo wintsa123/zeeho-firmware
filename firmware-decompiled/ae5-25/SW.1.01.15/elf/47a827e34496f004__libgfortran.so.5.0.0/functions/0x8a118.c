@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_generate_error、remove 的调用。
+// 功能：实现 _gfortran_st_close：清理、释放相关资源或注销对象；调用 FUN_00091a8c、FUN_00022afc、FUN_0009792c、FUN_0009d3e8、FUN_000994f0，使用字符串 "Bad STATUS parameter in CLOSE statement"，并访问全局量 DAT_000c3b18，根据条件分支处理。
 // 名称：_gfortran_st_close
 // 地址：0x8a118
 // 组件：libgfortran.so.5.0.0

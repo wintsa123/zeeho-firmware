@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_release、free_percpu 的调用。
+// 功能：释放 per-net TCP 控制套接字：取 net+0x164 的 per-cpu 套接字数组，若首元素非空则 sock_release 其 sk_socket(偏移 0x184)；随后 free_percpu 释放整个数组。
 // 名称：tcp_sk_exit
 // 地址：0xc06cc564
 // 组件：Linux

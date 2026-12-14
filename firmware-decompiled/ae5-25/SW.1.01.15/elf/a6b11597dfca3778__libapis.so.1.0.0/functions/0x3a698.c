@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rectFromDisplayToQt 的调用。
+// 功能：DisplayControlPrivate::displayRect()：通过底层对象虚函数（vtable+0xb8，参数 1,0）读取主显示区域，成功时转换为 Qt 矩形，失败返回无效矩形 (0,0,-1,-1)。
 // 名称：displayRect
 // 地址：0x3a698
 // 组件：libapis.so.1.0.0

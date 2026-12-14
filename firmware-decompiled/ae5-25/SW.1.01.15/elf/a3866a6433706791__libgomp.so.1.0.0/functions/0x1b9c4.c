@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、abort 的调用。
+// 功能：实现 GOMP_loop_maybe_nonmonotonic_runtime_next：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、FUN_0001a374、FUN_0001a580、abort、FUN_0002fc08，操作全局量 LAB_0001a72e，按多分支选择处理路径，包含循环遍历。
 // 名称：GOMP_loop_maybe_nonmonotonic_runtime_next
 // 地址：0x1b9c4
 // 组件：libgomp.so.1.0.0

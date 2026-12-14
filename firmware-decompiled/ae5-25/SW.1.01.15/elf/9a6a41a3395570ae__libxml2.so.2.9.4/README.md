@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 2,633 · 未确认 2,158 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 24 · 已解释 0 · 剩余疑点 24
+正文 2,633 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 24 · 已解释 0 · 剩余疑点 24
 
 原件路径 `filesystems/spsdk/lib/libxml2.so.2.9.4`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · xmlCreateEntitiesTable、xmlFreeEntitiesTable、xmlCopyEntitiesTable。以下功能依据静态注释推断。
+共享库 · initxmlDefaultSAXHandler、inithtmlDefaultSAXHandler、initdocbDefaultSAXHandler。以下功能依据静态注释推断。
 
-- [0x30460](functions/0x30460.c) 将调用转交给 xmlHashCreate。
-- [0x30468](functions/0x30468.c) 将调用转交给 xmlHashFree。
-- [0x30474](functions/0x30474.c) 将调用转交给 xmlHashCopy。
+- [0x2f390](functions/0x2f390.c) 实现 initxmlDefaultSAXHandler：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xb84c5、0xb8529、0xb68ed。
+- [0x2f49c](functions/0x2f49c.c) 实现 inithtmlDefaultSAXHandler：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xb84c5、0xb8c31、0xb6921。
+- [0x2f558](functions/0x2f558.c) 实现 initdocbDefaultSAXHandler：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xb84c5、0xb68ed、0xb6901。
 
 ## 调用线索
 
-[0x30460](functions/0x30460.c) → [0x4f19c](functions/0x4f19c.c) · [0x30468](functions/0x30468.c) → [0x4f21c](functions/0x4f21c.c) · [0x30474](functions/0x30474.c) → [0x4fb90](functions/0x4fb90.c) · [0x2e9f4](functions/0x2e9f4.c) → [0x2f2c8](functions/0x2f2c8.c) · [0x2f34c](functions/0x2f34c.c) → [0x2f2ec](functions/0x2f2ec.c)
+[0x2e9f4](functions/0x2e9f4.c) → [0x2f2c8](functions/0x2f2c8.c) · [0x2f34c](functions/0x2f34c.c) → [0x2f2ec](functions/0x2f2ec.c) · [0x2f6c4](functions/0x2f6c4.c) → [0x81600](functions/0x81600.c) · [0x2f6c4](functions/0x2f6c4.c) → [0x818ec](functions/0x818ec.c) · [0x2f6c4](functions/0x2f6c4.c) → [0xb610c](functions/0xb610c.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

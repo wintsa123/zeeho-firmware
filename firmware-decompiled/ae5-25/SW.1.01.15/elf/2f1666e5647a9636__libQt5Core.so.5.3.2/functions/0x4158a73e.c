@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_4157fc0e、FUN_4157fc50、FUN_41588aba、QSortFilterProxyModelPrivate::source_to_proxy、QMessageLogger::warning，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，并访问全局量 LAB_4158a75a，根据条件分支处理。
 // 名称：FUN_4158a73e
 // 地址：0x4158a73e
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、GOMP_loop_ordered_static_next 的调用。
+// 功能：实现 GOMP_loop_ordered_runtime_next：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、GOMP_loop_ordered_static_next、GOMP_loop_ordered_dynamic_next、GOMP_loop_ordered_guided_next、abort，按多分支选择处理路径。
 // 名称：GOMP_loop_ordered_runtime_next
 // 地址：0x1bf20
 // 组件：libgomp.so.1.0.0

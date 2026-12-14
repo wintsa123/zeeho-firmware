@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、ERR_put_error 的调用。
+// 功能：实现 OPENSSL_atexit：处理相关业务逻辑；调用 CRYPTO_malloc、ERR_put_error，使用字符串 "crypto/init.c"，并访问全局量 DAT_001de0e8，根据条件分支处理。
 // 名称：OPENSSL_atexit
 // 地址：0x113994
 // 组件：libcrypto.so.1.1

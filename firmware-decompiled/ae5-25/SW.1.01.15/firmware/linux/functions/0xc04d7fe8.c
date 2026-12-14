@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：计算 FAT12 项所在磁盘块号：按 entry 序号换算字节偏移并除以块大小，带 WARN 边界检查。
 // 名称：fat12_ent_blocknr
 // 地址：0xc04d7fe8
 // 组件：Linux

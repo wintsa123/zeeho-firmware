@@ -9,7 +9,7 @@
     "external": 96,
     "entries": 342,
     "functions": 246,
-    "unconfirmed": 36,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1506,9 +1506,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<SvcControl::ExeStage,true>::Construct",
       "relative_path": "functions/0x421e4f42.c",
-      "sha256": "175ffcb3968f42bd37cf9f3b0eb846f51929fab88bcc9261dc5ff84348791b3b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c548819b0602be39e10bbcb322bd781cc16ba8f2e90a8364d3f9e4c8b9618154",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QtMetaTypePrivate::QMetaTypeFunctionHelper<SvcControl::ExeStage,true>::Construct(void* param_1,void const* param_2)；if (param_2!=0) *(undefined4*)param_1=*(undefined4*)param_2。"
     },
     {
       "address": "0x421e4f4a",
@@ -1527,9 +1528,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Construct",
       "relative_path": "functions/0x421e4f4c.c",
-      "sha256": "18e1d3fb42fe2ec6882acaf8acec53894b10574bdc8d749039219c6238a43e2e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3010c0f8cc6b381f7c44604a0acaf396fd5b71d4499037c6c05c5dddb310c127",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Construct；if (param_2!=0) *(undefined4*)param_1=*(undefined4*)param_2。"
     },
     {
       "address": "0x421e4f54",
@@ -1538,9 +1540,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<SvcControl::ExeStage,true>::Delete",
       "relative_path": "functions/0x421e4f54.c",
-      "sha256": "aa224007e8e40c4efbf3f3adaa054d259228b1f8540a8ab9884c91e1755b90ab",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "16238cad42a703ad97564bdc0db64e646e07b91c2c6c912d8b9b7ea182784db3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMetaTypeFunctionHelper<SvcControl::ExeStage,true>::Delete(void*)；param_1==0 直接返回，否则 operator_delete(param_1,4)。"
     },
     {
       "address": "0x421e4f5e",
@@ -1549,9 +1552,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Delete",
       "relative_path": "functions/0x421e4f5e.c",
-      "sha256": "20a069a07c3da96a1aabbc0b5fc1639761ef41b15c29a5f649ace27304eaf297",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7ac6ba7ad059d4d23e293f1db8c09894f0d56a1ca7b139cc1941ef501a9b83b9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Delete；param_1 判空后 operator_delete(param_1,4)。"
     },
     {
       "address": "0x421e4f68",
@@ -1560,9 +1564,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<SvcControl::ExeStage,true>::Create",
       "relative_path": "functions/0x421e4f68.c",
-      "sha256": "d9dd027f43a6ccb8ce1fef4b9e8d65f1929f049cff1944bf6d5e8b3fe7bc15db",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f70b7eaa47e12f231e7888631e50502cbfc05d7bbd7df713b26445ccbc387d66",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMetaTypeFunctionHelper<SvcControl::ExeStage,true>::Create(void const*)；param_1==0 时 new 4 字节写 0，否则 new 4 字节写 *(undefined4*)param_1。"
     },
     {
       "address": "0x421e4f82",
@@ -1571,9 +1576,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Create",
       "relative_path": "functions/0x421e4f82.c",
-      "sha256": "220402f5041aaf233bee4bfeb1a58d19e5628625f62617ce9217a47369fd4a88",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d92b892446297a7c3a09594b53482d9295d78f409adc8195db554bd79ae462a8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Create；两分支分别为 new 4 字节写 0 或复制 *(undefined4*)param_1。"
     },
     {
       "address": "0x421e4f9c",
@@ -1651,9 +1657,10 @@
       "mode": "Thumb",
       "qualified_name": "QByteArray::detach",
       "relative_path": "functions/0x421e5144.c",
-      "sha256": "49eff7bcc8fc84114e53445c276ec834bf61f02a628b2c6e456943e50cbd287f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e82f7bab486fad06bc9bdd2038d7cad20873c25f46ffbbdff072551fda52da1a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QByteArray::detach(QByteArray*)；puVar2=*(uint**)this；if ((*puVar2<2)&&(puVar2[3]==0x10)) return；uVar1=(*puVar2==0)?2:0；if (*(char*)((int)puVar2+0xb)<0) uVar1|=1；QByteArray::reallocData(this,puVar2[1]+1,uVar1)。"
     },
     {
       "address": "0x421e5172",
@@ -1662,9 +1669,10 @@
       "mode": "Thumb",
       "qualified_name": "QString::toLocal8Bit",
       "relative_path": "functions/0x421e5172.c",
-      "sha256": "dcdf22146de35e602a7563f0dff4f396252c9311c3db1e400889afe6be813f2b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cf3b7af9ba6a01fb69af101d71707640c1fd1dd712b935b5318279df90fcaf35",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QString::toLocal8Bit() &&；函数体 ::QString::toLocal8Bit_helper(in_r0,*(int*)(*in_r1+0xc)+*in_r1)；in_r1 指向 QString 的 d 指针，+0xc 为长度。"
     },
     {
       "address": "0x421e5186",
@@ -1703,9 +1711,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x421e51c8.c",
-      "sha256": "112fdeabbdd36edda410173f63081d230dcedad1b4f4319d31c4601df482bfa0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a14561cf72daf378bf7be86156410805041095fd60a5059e4bfff5390fce912e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QDebug::operator<<(QDebug*,char)；QTextStream::operator<<(*(QTextStream**)this,param_1)；maybeSpace(this)。"
     },
     {
       "address": "0x421e51dc",
@@ -1714,9 +1723,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x421e51dc.c",
-      "sha256": "f5d7fca09467b7c5ec32315170dd1fb1ca03dce5a29aee59eeeb656eb890e6f8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c4760f2cdb5fa9281bb32d401a7db77b4545b211329a626370729adf8945b31a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QDebug::operator<<(QDebug*,int)；QTextStream::operator<<(*(QTextStream**)this,param_1)；maybeSpace(this)。"
     },
     {
       "address": "0x421e51f0",
@@ -1725,9 +1735,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x421e51f0.c",
-      "sha256": "f3fba29999498713c70014cb5c7b07b81521cf12090a7a3ab14f265e2c875642",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a703a6998a5f0875e575e51e5e448d78cbf66ee0cc99b701aa7a0c343d4b246f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QDebug::operator<<(QDebug*,QString*)；QTextStream::operator<<(this,ASCII 双引号字符)、再输出 param_1、再输出 ASCII 双引号字符；maybeSpace(this)。"
     },
     {
       "address": "0x421e5214",
@@ -1736,9 +1747,10 @@
       "mode": "Thumb",
       "qualified_name": "ExeSvcControl::stop",
       "relative_path": "functions/0x421e5214.c",
-      "sha256": "624923831e7ed11f8087e8172cd2850a2e4b68ea3016da2abc8940b278296685",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c5ff2d0d489e7096211ecdf792fb9a5c6291ad91f2d61b8b5ee49f6cc62f5a6d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ExeSvcControl::stop()；this[8]=(ExeSvcControl)((byte)this[8]|1)。"
     },
     {
       "address": "0x421e521e",
@@ -1799,9 +1811,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QString>::indexOf",
       "relative_path": "functions/0x421e527c.c",
-      "sha256": "5f7ea8e3387989f9aaf4e95a88b5a176c8296767f058074a729f8c516a327cde",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "899447aee62eb371f3ced5e641345e6682b19e1dad098309f49e4161613a3da7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QList<QString>::indexOf(this,param_1,param_2)；iVar5=*(int*)(data+0xc)；iVar1=iVar5-*(int*)(data+8)；param_2<0 时 param_2=(param_2+iVar1)&~((int)(... )>>31)；循环 operator==(pQVar4,param_1)，命中返回 (pQVar4-(data+0x10+begin*4))>>2，否则 LAB_421e529a 返回 -1。"
     },
     {
       "address": "0x421e52d2",
@@ -1810,9 +1823,10 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::ref<int>",
       "relative_path": "functions/0x421e52d2.c",
-      "sha256": "f18df0679fa17e5ef6ef2adfda1296b3284ed0ba901b91b45ba46c44f98f10b1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4b8b6d743500439b33e75aa592613053f7e97e58f538963c1b237857f6658bf0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QBasicAtomicOps<4>::ref<int>(int*)；do{ExclusiveAccess(param_1);iVar2=*param_1;bVar1=hasExclusiveAccess(param_1);}while(!bVar1)；*param_1=iVar2+1；return iVar2+1!=0。"
     },
     {
       "address": "0x421e52ec",
@@ -1830,9 +1844,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x421e5302.c",
-      "sha256": "e2de079b4eacff1d070880e0d78b6dfa829c487ac1e80b8642b468d318d44b69",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "997fde15e0d56e830dd7127fc3372e4d9cdc014098ea16fe125d9fc927c1def2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_421e5302(undefined4* param_1,undefined4* param_2,int param_3)；puVar1=(undefined4*)(param_3-4)；for(;param_1!=param_2;param_1+=1){puVar1+=1;this=(RefCount*)*puVar1;*param_1=this;QtPrivate::RefCount::ref(this);}。"
     },
     {
       "address": "0x421e531e",
@@ -1861,9 +1876,10 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::deref<int>",
       "relative_path": "functions/0x421e537c.c",
-      "sha256": "b2fcaafcfb9467d67842630a6924c5f5c70098e8460b1ebc3d90525300631a02",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "08e740d1393e38e2c6d07f82494a86453eff8ec2aa16e343548540e06a202142",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QBasicAtomicOps<4>::deref<int>(int*)；ExclusiveAccess/hasExclusiveAccess 循环后 *param_1=iVar2-1，return iVar2-1!=0。"
     },
     {
       "address": "0x421e5396",
@@ -1892,9 +1908,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x421e53c4.c",
-      "sha256": "f89c79da4b70462058879f63746ae5f796f5547319da01c1c5585bb62be9805b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3ff81c45217c67a2d9353ebcc3937dee5978f507b6d57aef94379b26ad41fbc2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QDebug::operator<<(QDebug*,char*)；param_1 非空时 strlen(param_1)；QString::fromUtf8_helper(apcStack_1c,param_1)；QTextStream::operator<<(this_00,(QString*)apcStack_1c)；QString::~QString；maybeSpace(this)。"
     },
     {
       "address": "0x421e540c",
@@ -1902,9 +1919,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x421e540c.c",
-      "sha256": "d7a0785934aa498ce528a998c1dca31265d9c832ef5e6423ddbedea91167c24f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fd78123ab834969a3047e564a3c5161300bfb328a73de5c4e29e4590978f1c96",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "operator<<(QDebug*,QDebug*,QList<QString>*)；uVar1=*(undefined1*)(*(int*)param_2+0x14) 保存自动空格标志并清零；输出 “(”；循环 iVar4<size(param_3)，非首个时输出 “, ”，QList<QString>::at(param_3,iVar4) 后 QDebug::operator<<；输出 “)”；恢复标志；QDebug::maybeSpace；QDebug::QDebug(param_1,pQVar3)。"
     },
     {
       "address": "0x421e5480",
@@ -1912,9 +1930,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x421e5480.c",
-      "sha256": "5efc4246fd60718a7496741b4ee29c784aed5b9066232b249db14a39f2edf502",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a14efeeabdf9d48e8ae2c3131a2a4db1b4fbf80aafa1484c64294d1dfb2cb40c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "operator<<(QDebug*,QDebug*,QMap<QString,QSharedPointer<_DependModuleInfo>> const&)；保存 *(byte*)(*(int*)param_2+0x14) 并清零；输出 “QMap(”；*param_3+0xc 计数非 0 时节点指针 iVar4=*(param_3+0x14)，循环 iVar4!=*param_3+8，节点输出 “(”+(QString*)(iVar4+0xc)+“, ”+(*(int*)(iVar4+0x10)!=0?“true”:“false”)+“)”，QMapNodeBase::nextNode()；输出 “)” 恢复标志并 QDebug::maybeSpace。"
     },
     {
       "address": "0x421e5540",
@@ -1923,9 +1942,10 @@
       "mode": "Thumb",
       "qualified_name": "ExeSvcControl::resumeFileClear",
       "relative_path": "functions/0x421e5540.c",
-      "sha256": "7409621999886f9bb0d19ca721a1ba3c4ea7b5ac5199452e63f4538308eac381",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "32325527ddd18e2406b33f4903f89d249c3b80427be2f99760478adcd116bd6d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ExeSvcControl::resumeFileClear()；local_28=ResumeStrIdConst::activityGroup 并 ref，local_24=ResumeStrIdConst::activityName 并 ref，local_20[0]=0、local_18=0x80000000；DataSaveControl::saveResumeData(&local_28,(QString*)&local_24,(QVariant*)local_20)；随后 ~QVariant/~QString。"
     },
     {
       "address": "0x421e55b4",
@@ -1953,9 +1973,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x421e5674.c",
-      "sha256": "d97f7a34fcbcdee6950bf757a0dc947210f210bdf3a6d72cfb2c9d03c8ddeb1a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "600cae869d4835a9c92b6b2e18989f1b4aa17d3fc3db50a9f2c7b37dda86b6ac",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_421e5674(Data*)；iVar1=*(param_1+8)，this=param_1+*(param_1+0xc)*4+0x10；while (param_1+iVar1*4+0x10 != this){this-=4;QString::~QString(this);} QListData::dispose(param_1)。"
     },
     {
       "address": "0x421e56a0",
@@ -1994,9 +2015,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<_DependModuleInfo,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x421e56ea.c",
-      "sha256": "f5f3427aba517846e535481915bcaca7e3872ca25f8128c0290347564100ca6a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "936d1b62955503a22eeb021e6557514fd33980277aeda174788f133e6bb9faaf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QtSharedPointer::ExternalRefCountWithCustomDeleter<_DependModuleInfo,QtSharedPointer::NormalDeleter>::deleter；this=*(QString**)(param_1+0xc)，非空则 QList<QString>::~QList((QList<QString>*)(this+4))、QString::~QString(this)、operator_delete(this,8)。"
     },
     {
       "address": "0x421e570a",
@@ -2024,9 +2046,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x421e57b0.c",
-      "sha256": "6ae84e454ac0a8719f07c1ce727e4061f74a04b5ef288497d0a91c9e95983474",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "12a7bd30cd015bdd2532ecd5078d85b899d6e3a007912391817490e5f7f19230",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_421e57b0(int*)；bVar1=QBasicAtomicOps<4>::deref<int>(param_1+1)，若为 0 则 (*(code*)param_1[2])(param_1)；再 deref(param_1)，为 0 时 operator_delete(param_1)。"
     },
     {
       "address": "0x421e57d6",
@@ -2125,9 +2148,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QString>::detach_helper_grow",
       "relative_path": "functions/0x421e5a90.c",
-      "sha256": "530062fca65e7eeff7ab7dbdcbd0811b5c1e82731f7fa3dcd36ad13a29a22d95",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2853f229784604f6778c44e319c15e1b0db490cec598333c08a7b76f10f8d802",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QList<QString>::detach_helper_grow(this,param_1,param_2)；iVar3=*(int*)this+0x10+begin*4；local_1c=param_1,iStack_18=param_2；QListData::detach_grow；两次 FUN_421e5302(...)；QtPrivate::RefCount::deref(this_00) 为 0 时 FUN_421e5674(this_00)；返回 *(int*)this+0x10+(local_1c+begin)*4。"
     },
     {
       "address": "0x421e5b08",
@@ -2156,9 +2180,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QString>::detach",
       "relative_path": "functions/0x421e5ba8.c",
-      "sha256": "49381407446118ee49edd75afdb5eb9746dc0f038a27116703e0935fd81e87b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "943421c0d4bff89ecf4b2e201111a43a8b440134633696f0925fb8db547c59dd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QList<QString>::detach(QList*)；puVar2=*(uint**)this；if (1<*puVar2) { uVar1=puVar2[2]; this_00=(RefCount*)QListData::detach((int)this); FUN_421e5302(*(int*)this+0x10+begin*4, *(int*)this+0x10+end*4, puVar2+uVar1+4); QtPrivate::RefCount::deref(this_00)，为0时 FUN_421e5674(this_00)；}。"
     },
     {
       "address": "0x421e5bf2",
@@ -2187,9 +2212,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapData<QString,QSharedPointer<_DependModuleInfo>>::destroy",
       "relative_path": "functions/0x421e5c52.c",
-      "sha256": "1be1a8f6dc9e709323a9eefc15a13102a7e82dd2f2ff8ba723b609ba2aea18fe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "da6c50ab21f5c178fcfb26a2f24be19484a806c81912c7613d83ffb322befb47",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMapData<QString,QSharedPointer<_DependModuleInfo>>::destroy；*(this+0xc)!=0 时 QMapNode<...>::destroySubTree 与 QMapDataBase::freeTree，随后 QMapDataBase::freeData。"
     },
     {
       "address": "0x421e5c72",
@@ -2198,9 +2224,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<_ResumeActivityInfo,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x421e5c72.c",
-      "sha256": "c4179d5cec07d8954fa0f17eeb9cf68a4ad0664923d49d6cb74bc3e9d8263eb3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e2e0d9e1a44de6a79a4626b0b6f533f63b3bb5d04a22b5bf4652af88f45ca86f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ExternalRefCountWithCustomDeleter<_ResumeActivityInfo,QtSharedPointer::NormalDeleter>::deleter；this=*(QString**)(param_1+0xc) 非空时 iVar1=QtPrivate::RefCount::deref(*(RefCount**)(this+0xc))，iVar1==0 时 QMapData<...>::destroy(*(...*)(this+0xc))；QList<QString>::~QList((QList<QString>*)(this+8))；QString::~QString(this+4)；QString::~QString(this)；operator_delete(this,0x10)。"
     },
     {
       "address": "0x421e5ca8",
@@ -2209,9 +2236,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapNode<QString,QSharedPointer<_DependModuleInfo>>::copy",
       "relative_path": "functions/0x421e5ca8.c",
-      "sha256": "78e52920481cc09c547404e78bb7c05bd799d12edac24e15f89e9ea625c5012b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "752a9f1f5d3f8bab9688a93bef0bac2d37687b7fa1cf4f71133393844de30a6e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMapNode<...>::copy；QMapDataBase::createNode((int)param_1,0x18,(QMapNodeBase*)0x4,false)；this_00=*(RefCount**)(this+0xc)，puVar1[3]=(uint)this_00，RefCount::ref；QSharedPointer<_DependModuleInfo>::QSharedPointer((...)(puVar1+4),(...)(this+0x10))；颜色位按 *(uint*)this&1 设置；对 left/right 递归 copy 并写 p[1]/p[2] 与父指针。"
     },
     {
       "address": "0x421e5d20",
@@ -2300,9 +2328,10 @@
       "mode": "Thumb",
       "qualified_name": "ExeSvcControl::prepare4ActivityResume",
       "relative_path": "functions/0x421e6e84.c",
-      "sha256": "60dcf9c6ac596e5117186cf53aba301262bb7fac718b31f428dcf78046054bc2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bc42521f7e8d920596c7240cc4e2be0dc11e81e4bb6cfa1dc7725bef5f35f5eb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ExeSvcControl::prepare4ActivityResume()；AutoPrint(“[exeSVC]”,“prepare4ActivityResume”)；readResumeActivity(this,(QString*)&local_3c)；QMessageLogger::debug 行 0xb9、文件 src/exesvc_svc.cpp、函数 “int ExeSvcControl::prepare4ActivityResume()”，QDebug 输出 “[QT]”,“[exeSVC]”,“resume ”,(QString*)&local_3c；uVar2=checkActivityInfo(this,(QString*)&local_3c,(QSharedPointer*)(this+0xc))；析构后返回 uVar2。"
     },
     {
       "address": "0x421e6f5c",
@@ -2321,9 +2350,10 @@
       "mode": "Thumb",
       "qualified_name": "ExeSvcControl::highPriorityStageRun",
       "relative_path": "functions/0x421e7110.c",
-      "sha256": "89ff316394a4349b17173cd016b9d1545f38c23e7fb73003b853b8d426d6f415",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d7a1666d99d66280c6672785907922d02c8c29030730dd46a6ea3a0d3d1c830e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ExeSvcControl::highPriorityStageRun()；if (*(int*)(this+0x14)==0) 输出 “no high priority activity.”；否则 spappframework::ModuleManager::self()/ActivityManager::self() 判空；property_set(“ro.sdkstep0.start”,“1”)；循环 iVar2<QList<QString>::size((QList*)(this+0x14)+8)，QList::at 取名称并 ref，QMapData<QString,QSharedPointer<_DependModuleInfo>>::findNode 查映射，非空时 startDependService(this,&sp) 并调 (*moduleMgr vtable+0x34)(moduleMgr, module, 1)；循环后 (*activityMgr vtable+0x18)(activityMgr, *(int*)(this+0x14)+4) 与 (*moduleMgr vtable+0x3c)(moduleMgr,0)。"
     },
     {
       "address": "0x421e7470",
@@ -2332,9 +2362,10 @@
       "mode": "Thumb",
       "qualified_name": "ExeSvcControl::resumeStageRun",
       "relative_path": "functions/0x421e7470.c",
-      "sha256": "b12b53a87916ee2768cd5106f251c404501b8df815783f118fc3f57a0100f698",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2afb475a9f8dbca0da8e31e3ec33268213037dfc2f4a84908705e5d575180648",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ExeSvcControl::resumeStageRun()；if ((*(int*)(this+0xc)==0)||(-1<(int)((uint)(byte)this[8]<<0x1e))) 输出 “not in resume mode”；否则 ModuleManager::self()/ActivityManager::self() 判空；property_set(“ro.sdkstep0.start”,“1”)；循环 QList<QString> 取 *(int*)(this+0xc)+8 列表项，findNode 查 *(int*)(this+0xc)+0xc 映射，startDependService 后 (*moduleMgr+0x34)(module,1)；循环后 (*activityMgr+0x18)(activityMgr,iVar6+4)、(*moduleMgr+0x3c)(moduleMgr,0)、(*activityMgr+0x24)(activityMgr,1)。"
     },
     {
       "address": "0x421e77e0",
@@ -2343,9 +2374,10 @@
       "mode": "Thumb",
       "qualified_name": "ExeSvcControl::_checkServiceState",
       "relative_path": "functions/0x421e77e0.c",
-      "sha256": "e4b77bf52c4d0cf8cf1d11b851d0940ce797e024046b47af7ce7f7e994ab1300",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8978afa6a049ff28162a3ed94a4ff74d3f6b2cd9d28320cec4b6b05d5e85b2e8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ExeSvcControl::_checkServiceState(QStringList*)；QByteArray(“running”,-1)；构造局部 QList aQStack_50 并循环到 QList<QString>::size((QList*)aQStack_50)；对 at 得到的 QString 调 QString::toUtf8_helper、QByteArray::detach 后 property_get(...,local_48,“stopped”)；qstrcmp(aQStack_54,local_48)==0 时 debug 输出 <name> “is running”，在 param_1 上 indexOf 命中则 detach、~QString、QListData::remove；最后 return QList<QString>::size((QList*)param_1) < 1。"
     },
     {
       "address": "0x421e795c",
@@ -2354,9 +2386,10 @@
       "mode": "Thumb",
       "qualified_name": "ExeSvcControl::directStageRun",
       "relative_path": "functions/0x421e795c.c",
-      "sha256": "8234b632da33bbb39753e5e35ca589391a11b171e48d066cd193c3f7ddb72936",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f44b670404839d0c64bdbfe74f76d6e7dc4a518f2e675e0e0fbf027c31dcb7bf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ExeSvcControl::directStageRun()；QMessageLogger 行 0x18a 输出线程 id/QTime，调用 pfc_server_start(this)；property_set 依次为 (“ctl.start”,“logserver”) sleep 600、(“ctl.start”,“nwserver”) sleep 0x4b0、(“ctl.start”,“startAp_p2pl”) sleep 800、(“ctl.start”,“bluetooth_server”) sleep 0x4b0、(“ro.sdkstep0.start”,“1”) sleep 0x4b0、(“ctl.start”,“asserver”) sleep 500；do 循环 open64(“/media/flash/nvm/btlib.ini”,0)、read 0x32 字节、strstr “/usr/local/lib/BW2231” 或 “/usr/local/lib/RG450”(后者 property_set(“ctl.start”,“gocsdk_server”))；QProcessEnvironment::value(“SDK_STEP1_START”) 后 QString::split(...,“;”)，iVar5=0x3e9 循环 _checkServiceState 与 msleep(10)；通过后 loadActivityPlugins(this,“/application/lib/activity/directstage”,true)、loadModulePlugins(“/application/lib/module/directstage”,true)、moduleMgr vtable+0x3c(0)、stageReady(this,1)；停止标志位(byte this[8]<<0x1f 符号位)置位时调 stopped(this)。"
     },
     {
       "address": "0x421e83e0",
@@ -2365,9 +2398,10 @@
       "mode": "Thumb",
       "qualified_name": "ExeSvcControl::normalStageRun",
       "relative_path": "functions/0x421e83e0.c",
-      "sha256": "fba17e18490213abce6ed83f4d3f977d95462bad09de7f783c6e89eea7c81c85",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1f0cddf4f437d16a73685f37b7943075e0adb0dfa60dd9d492f5d013c8a6cd47",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ExeSvcControl::normalStageRun()；QMessageLogger 行 0x26c 记录线程 id/QTime；QProcessEnvironment::value(“SDK_LATE_START”)、QString::split(...,“;”)；iVar4=0x3e9 的 do-while 调 _checkServiceState(this,aQStack_58)、QThread::msleep(10)，超时输出 “Normal Stage is still waiting for server running.plz check.”；byte this[8]<<0x1f 为负时 stopped(this)，否则 loadModulePlugins(“/application/lib/module”,true)、loadActivityPlugins(“/application/lib/activity”,true)、ModuleManager vtable+0x3c(0)、stageReady(this,2)、property_set(“ro.systemstartup.done”,“1”)。"
     },
     {
       "address": "0x421e8788",
@@ -2376,9 +2410,10 @@
       "mode": "Thumb",
       "qualified_name": "ExeSvcControl::runStage",
       "relative_path": "functions/0x421e8788.c",
-      "sha256": "71fd61e40fc29c0951d2a3c3128b24222952bde2f03211d3cc67093163d76a03",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2fcea38e20ecadbc79b78d11f54372546eb372469d943064bf75214d43589776",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ExeSvcControl::runStage(ExeSvcControl*,undefined4 param_2)；switch(param_2) case 0 为 AutoPrint(“[exeSVC]”,“resumeStageRun”) 起始的恢复模式检查、依赖映射遍历、startDependService、ActivityManager+0x24(1)；case 1 为 directStageRun 的 pfc_server_start、ctl.start 系列与 btlib.ini 探测、stageReady(this,1)；case 2 为 normalStageRun 的 SDK_LATE_START 与 stageReady(this,2)、ro.systemstartup.done；case 3 为 highPriorityStageRun 的 no high priority activity 检查与依赖服务启动；各分支与 0x421e7470/0x421e795c/0x421e83e0/0x421e7110 对应。"
     },
     {
       "address": "0x421e87a6",
@@ -2476,9 +2511,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x421e897c.c",
-      "sha256": "cbffbe35f27aad901efbb2dc5d6d2ce0495478b54a54cde98838d5497a897b56",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "56eda7cfefdb395910887d4587cbf4ab6245145020455e348f4ac2f21571c8b4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_421e897c(ExeSvcControl* param_1,int param_2,undefined4 param_3,undefined4* param_4)；if (param_2==0) switch(param_3) case0 stageReady(param_1,*(undefined4*)param_4[1])、case1 stopped(param_1)、case2 pfc_server_start(param_1)、case3 switch(*(undefined4*)param_4[1]) 内联 resumeStageRun/directStageRun/normalStageRun/highPriorityStageRun；else if (param_2==10) 比较 *puVar8==ExeSvcControl::stageReady/stopped/pfc_server_start 且 puVar8[1]==0 时分别写 *puVar7=0/1/2。"
     },
     {
       "address": "0x421e8a0c",

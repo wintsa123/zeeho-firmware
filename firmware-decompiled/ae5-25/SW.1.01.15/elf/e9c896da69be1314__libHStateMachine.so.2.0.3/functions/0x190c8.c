@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、__dynamic_cast 的调用。
+// 功能：实现 getCurrentState：查询、读取或获取所需数据；调用 HierarchicalStateMachine::StateMachine::getCurrentState、AutoTrace::AutoTrace、__dynamic_cast、SmHandler::getCurrentState、AutoTrace::~AutoTrace，使用字符串 "StateMachine"，并访问全局量 LAB_00019112，根据条件分支处理。
 // 名称：getCurrentState
 // 地址：0x190c8
 // 组件：libHStateMachine.so.2.0.3

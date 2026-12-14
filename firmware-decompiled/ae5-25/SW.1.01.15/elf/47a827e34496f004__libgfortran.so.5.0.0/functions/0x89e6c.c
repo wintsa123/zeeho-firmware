@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向文件流写入数据的操作。
+// 功能：实现 CFI_select_part：查询、读取或获取所需数据；调用 fwrite、fprintf、object、rank、array，使用字符串 "CFI_select_part: Source must not be NULL. "，并访问全局量 DAT_000c49cc，根据条件分支处理。
 // 名称：CFI_select_part
 // 地址：0x89e6c
 // 组件：libgfortran.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc 的调用。
+// 功能：初始化 list_lru：按 nid 分配并清零 list_lru_one（链表头与锁），设置 lru->node，并按传入 shrinker 注册回收器。
 // 名称：__list_lru_init
 // 地址：0xc0478d10
 // 组件：Linux

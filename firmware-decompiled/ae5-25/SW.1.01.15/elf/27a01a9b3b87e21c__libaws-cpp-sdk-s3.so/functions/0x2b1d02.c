@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 SetBucket：设置、写入或发送数据；调用 Aws::S3::Model::CreateSessionRequest::SetBucket，返回处理结果。
 // 名称：SetBucket
 // 地址：0x2b1d02
 // 组件：libaws-cpp-sdk-s3.so

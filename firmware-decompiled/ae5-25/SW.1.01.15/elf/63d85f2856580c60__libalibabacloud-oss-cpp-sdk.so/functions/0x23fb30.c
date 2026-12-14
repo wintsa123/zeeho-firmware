@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __destroy<std::__detail::_State<char>*>：清理、释放相关资源或注销对象；调用 std::_Destroy_aux<false>::__destroy<std::__detail::_State<char>*>、__addressof<std::__detail::_State<char>>、_Destroy<std::__detail::_State<char>>，包含循环遍历，返回处理结果。
 // 名称：__destroy<std::__detail::_State<char>*>
 // 地址：0x23fb30
 // 组件：libalibabacloud-oss-cpp-sdk.so

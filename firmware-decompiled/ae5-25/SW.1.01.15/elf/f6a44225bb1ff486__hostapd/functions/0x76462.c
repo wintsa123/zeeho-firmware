@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_get0_EC_KEY、EC_KEY_get0_private_key 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_PKEY_get0_EC_KEY、EC_KEY_get0_private_key，根据条件分支处理。
 // 名称：FUN_00076462
 // 地址：0x76462
 // 组件：hostapd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DES_decrypt3、DES_encrypt3 的调用。
+// 功能：实现 DES_ede3_cbc_encrypt：转换、编码或序列化数据；调用 DES_decrypt3、DES_encrypt3，操作全局量 LAB_000a875a、LAB_000a874a，按多分支选择处理路径，包含循环遍历。
 // 名称：DES_ede3_cbc_encrypt
 // 地址：0xa854c
 // 组件：libcrypto.so.1.1

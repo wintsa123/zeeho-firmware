@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DeathTestImpl::spawned、DeathTestImpl::ReadAndInterpretStatusByte 的调用。
+// 功能：ForkingDeathTest::Wait：读取子进程回传字节后 waitpid 等待其结束，失败时记录 CHECK 错误。
 // 名称：Wait
 // 地址：0xa15f0
 // 组件：libtesting-resources.so

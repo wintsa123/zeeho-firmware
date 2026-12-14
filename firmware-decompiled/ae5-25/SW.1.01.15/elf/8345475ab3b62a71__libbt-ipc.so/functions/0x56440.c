@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：查找处于连接中状态的 LE 连接记录。
 // 名称：hci_le_connecting_connection
 // 地址：0x56440
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：分配 shared_ptr 控制块并就地构造 Aws::Client::DefaultRetryQuotaContainer 对象，返回默认重试配额容器共享指针。
 // 名称：allocate_shared<Aws::Client::DefaultRetryQuotaContainer,std::allocator<Aws::Client::DefaultRetryQuotaContainer>>
 // 地址：0x3bd610
 // 组件：libaws-cpp-sdk-core.so

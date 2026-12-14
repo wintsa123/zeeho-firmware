@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00054846、FUN_00053c78、strlen、FUN_000252ba、memcpy，使用字符串 "Config methods not supported svc: 0x%x dev: 0…"，并访问全局量 LAB_0005692e，根据条件分支处理。
 // 名称：FUN_000567f0
 // 地址：0x567f0
 // 组件：wpa_supplicant

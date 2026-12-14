@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_frame_alloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_log、FUN_0009f8a8、av_frame_alloc、av_image_check_size、FUN_00030044，使用字符串 "Extradata missing or too short "，并访问全局量 DAT_0068db14，根据条件分支处理。
 // 名称：FUN_0002f2cc
 // 地址：0x2f2cc
 // 组件：libavcodec.so.56.13.100

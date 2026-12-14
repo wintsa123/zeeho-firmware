@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_CreateBool、cJSON_AS4CPP_Delete 的调用。
+// 功能：在对象中创建并插入指定布尔值的成员节点
 // 名称：cJSON_AS4CPP_AddBoolToObject
 // 地址：0x31c74c
 // 组件：libaws-cpp-sdk-core.so

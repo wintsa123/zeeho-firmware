@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、__aeabi_uidiv 的调用。
+// 功能：实现 halrf_psd_log2base：输出日志或调试信息；调用 memcpy、__aeabi_uidiv，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：halrf_psd_log2base
 // 地址：0xea000
 // 组件：8821cs.ko

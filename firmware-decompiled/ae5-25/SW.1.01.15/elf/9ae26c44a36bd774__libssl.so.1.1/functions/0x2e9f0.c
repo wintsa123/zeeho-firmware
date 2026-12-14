@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_s_file、BIO_new 的调用。
+// 功能：实现 SSL_load_client_CA_file：查询、读取或获取所需数据；调用 BIO_s_file、BIO_new、OPENSSL_LH_new、ERR_put_error、BIO_ctrl，使用字符串 "ssl/ssl_cert.c"，并访问全局量 LAB_0002de48_1，根据条件分支处理。
 // 名称：SSL_load_client_CA_file
 // 地址：0x2e9f0
 // 组件：libssl.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 6。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_00022a58、FUN_00022a60、FUN_00021624、FUN_00021638、FUN_00023d34，使用字符串 "RemoveDieCallback(TracerThreadDieCallback)"，并访问全局量 DAT_004c2ff8，根据条件分支处理。
 // 名称：FUN_00026eac
 // 地址：0x26eac
 // 组件：libubsan.so.1.0.0

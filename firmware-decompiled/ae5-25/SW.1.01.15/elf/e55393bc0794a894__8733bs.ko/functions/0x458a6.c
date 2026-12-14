@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_center_ch、rtw_ch2freq 的调用。
+// 功能：实现 rtw_chbw_to_freq_range：处理相关业务逻辑；调用 rtw_get_center_ch、rtw_ch2freq、warn_slowpath_null，使用字符串 "../sdk/wifi/drivers/rtl8733bs/core/rtw_rf.c"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_chbw_to_freq_range
 // 地址：0x458a6
 // 组件：8733bs.ko

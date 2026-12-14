@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x398 处的操作。
+// 功能：实现 phydm_dfs_segment_flag_reset：清理、释放相关资源或注销对象；根据条件分支处理，读写参数对象字段，使用常量 0x2004000、0x398。
 // 名称：phydm_dfs_segment_flag_reset
 // 地址：0xdca56
 // 组件：8821cs.ko

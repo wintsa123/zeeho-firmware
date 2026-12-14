@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmScoFreePacketTypeArray、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtCmScoCreatePacketTypeArray：初始化、分配或创建对象并建立所需关联；调用 CsrBtCmScoFreePacketTypeArray、CsrPmemAlloc、memset、CsrBtCmDmIsEdrEsco、FUN_001a20e8，使用字符串 "CsrBtCmMapScoPcmResHandler"，并访问全局量 DAT_00316d44，根据条件分支处理。
 // 名称：CsrBtCmScoCreatePacketTypeArray
 // 地址：0x1a25c0
 // 组件：libGbtsTask.so

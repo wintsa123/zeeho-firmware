@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpt、grantpt 的调用。
+// 功能：实现 openpty：处理相关业务逻辑；调用 getpt、grantpt、unlockpt、ioctl、FUN_00010d84，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：openpty
 // 地址：0x10e08
 // 组件：libutil-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、hid_kbd_set_state 的调用。
+// 功能：处理 HID 设备事件：连接/断开/更多空间事件触发状态切换、字符队列发送与报告拼接。
 // 名称：hid_kbd_evt_callback
 // 地址：0x52a48
 // 组件：libbt-ipc.so

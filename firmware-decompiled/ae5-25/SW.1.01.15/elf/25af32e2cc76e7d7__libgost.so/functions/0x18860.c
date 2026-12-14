@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mac_block、memcpy 的调用。
+// 功能：实现 gost_mac_iv：处理相关业务逻辑；调用 mac_block、memcpy、get_mac，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：gost_mac_iv
 // 地址：0x18860
 // 组件：libgost.so

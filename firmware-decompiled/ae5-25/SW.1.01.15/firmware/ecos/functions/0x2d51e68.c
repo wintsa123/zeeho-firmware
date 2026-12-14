@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d4f778、FUN_ram_02d4dc40。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d4f778、FUN_ram_02d4dc40、FUN_ram_02d4cb3e、FUN_ram_02d4fa4e、FUN_ram_02e6869e，使用字符串 "[PGC] Start Playback. PG[%d] Cell[%d]. "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02d51e68
 // 地址：0x2d51e68
 // 组件：eCos

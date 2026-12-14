@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 css_next_descendant_pre、radix_tree_lookup 的调用。
+// 功能：递归汇总 blkcg 子树的统计值：遍历 css 后代，查找对应 blkg 并累加指定 stat 字段（可带 policy pd 偏移），返回 64 位总和。
 // 名称：blkg_stat_recursive_sum
 // 地址：0xc0529f64
 // 组件：Linux

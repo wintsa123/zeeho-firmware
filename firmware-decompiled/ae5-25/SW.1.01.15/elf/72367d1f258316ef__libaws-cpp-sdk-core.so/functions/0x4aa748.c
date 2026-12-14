@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：把客户端 early data 上下文复制给调用方缓冲
 // 名称：s2n_offered_early_data_get_context
 // 地址：0x4aa748
 // 组件：libaws-cpp-sdk-core.so

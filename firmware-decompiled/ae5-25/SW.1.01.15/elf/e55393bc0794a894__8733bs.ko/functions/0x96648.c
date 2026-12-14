@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_end_of_queue_search、_rtw_memcmp 的调用。
+// 功能：实现 rtw_dump_rx_dframe_info：输出日志或调试信息；调用 d、rtw_end_of_queue_search、_rtw_memcmp、printk、seq_printf，使用字符串 "RF_PATH_%d RSSI:%d(dBm) "，并访问全局量 LAB_00096752，根据条件分支处理。
 // 名称：rtw_dump_rx_dframe_info
 // 地址：0x96648
 // 组件：8733bs.ko

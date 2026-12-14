@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、memchr 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 WARNING、block、FUN_41dfa350、FUN_41df9720、FUN_41df98ec，使用字符串 "': if (iVar15 == 0) { i…"，并访问全局量 LAB_41dfa748，按多分支选择处理路径。
 // 名称：FUN_41dfa618
 // 地址：0x41dfa618
 // 组件：libc-2.30.so

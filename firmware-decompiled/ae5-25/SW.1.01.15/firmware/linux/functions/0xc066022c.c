@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_match_skb_to_sack、disableIRQinterrupts 的调用。
+// 功能：遍历重传队列并对照 SACK 块标记已交付数据：处理跨块 skb 拆分、合并与重传状态。
 // 名称：tcp_sacktag_walk
 // 地址：0xc066022c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：Aws::MakeShared 为 DefaultAES_KeyWrapFactory 分配对象存储并默认构造实例，返回 shared_ptr<DefaultAES_KeyWrapFactory>。
 // 名称：MakeShared<DefaultAES_KeyWrapFactory>
 // 地址：0x357392
 // 组件：libaws-cpp-sdk-core.so

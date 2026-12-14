@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse 的调用。
+// 功能：校验 RTM_SETLINK 传入的 IFLA_INET6 嵌套属性：用 nla_parse 按策略表解析并检查属性长度与内容，返回校验结果。
 // 名称：inet6_validate_link_af
 // 地址：0xc069d994
 // 组件：Linux

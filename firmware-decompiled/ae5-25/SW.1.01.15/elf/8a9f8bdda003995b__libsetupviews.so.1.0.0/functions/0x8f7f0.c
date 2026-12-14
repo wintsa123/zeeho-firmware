@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QColor::setRgb、SpMaskBackground::setPainterColor 的调用。
+// 功能：SetupBongiovi::pressProfile：将 Profile 选项遮罩背景的画笔颜色设为 (100,100,100) 以表示按下。
 // 名称：pressProfile
 // 地址：0x8f7f0
 // 组件：libsetupviews.so.1.0.0

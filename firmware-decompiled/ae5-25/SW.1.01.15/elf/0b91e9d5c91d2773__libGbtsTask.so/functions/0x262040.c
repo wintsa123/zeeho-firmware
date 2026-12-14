@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、send_to_hci 的调用。
+// 功能：实现 LYM_ULP_Read_Local_Supported_Features：查询、读取或获取所需数据；调用 CsrPmemAlloc、__stack_chk_fail、send_to_hci，根据条件分支处理，读写参数对象字段。
 // 名称：LYM_ULP_Read_Local_Supported_Features
 // 地址：0x262040
 // 组件：libGbtsTask.so

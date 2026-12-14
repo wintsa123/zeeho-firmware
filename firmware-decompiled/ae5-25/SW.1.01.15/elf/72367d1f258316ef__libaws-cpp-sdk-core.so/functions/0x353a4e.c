@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0x10 处的函数指针间接调用。
+// 功能：Sha1::Update：通过内部 Hash 实现虚表偏移 0x10 的 Update 接口把数据块加入 SHA-1 状态。
 // 名称：Update
 // 地址：0x353a4e
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_alg_extsize 的调用。
+// 功能：计算 skcipher 算法扩展结构大小：三种模板类型返回 4，其余调用 crypto_alg_extsize。
 // 名称：crypto_skcipher_extsize
 // 地址：0xc05083a0
 // 组件：Linux

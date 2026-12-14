@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2nCRL 校验有效；入参 param_1，主要调用 X509_CRL_get_lastUpdate、X509_cmp_time，返回状态码（0 成功、-1 失败等）。
 // 名称：s2n_crl_validate_active
 // 地址：0x535174
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见使用数据同步屏障的操作。
+// 功能：调整 sdev 的队列深度：限制在 can_queue 与默认深度内并更新 device queue_depth。
 // 名称：scsi_change_queue_depth
 // 地址：0xc059513c
 // 组件：Linux

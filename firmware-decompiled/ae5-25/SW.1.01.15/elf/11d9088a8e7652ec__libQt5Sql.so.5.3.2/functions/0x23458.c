@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlResultPrivate::holderAt 的调用。
+// 功能：实现 boundValueName：处理相关业务逻辑；调用 QSqlResult::boundValueName、QSqlResultPrivate::holderAt，返回处理结果。
 // 名称：boundValueName
 // 地址：0x23458
 // 组件：libQt5Sql.so.5.3.2

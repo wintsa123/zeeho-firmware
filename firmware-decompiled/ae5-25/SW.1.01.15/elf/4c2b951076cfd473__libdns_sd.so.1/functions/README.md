@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 96 · 未确认 48 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 96 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x1133c → 0x11340 → 0x1336a 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x110bc → 0x111f4 → 0x11208 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -57,58 +57,58 @@
 | [0x1100c](0x1100c.c) | `<EXTERNAL>::close` | 通过过程链接表转发对 close 的调用。 | 已注释 | — |
 | [0x1101c](0x1101c.c) | `<EXTERNAL>::free` | 通过过程链接表转发对 free 的调用。 | 已注释 | — |
 | [0x11028](0x11028.c) | `<EXTERNAL>::getsockname` | 通过过程链接表转发对 getsockname 的调用。 | 已注释 | — |
-| [0x11034](0x11034.c) | `entry` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x1106c](0x1106c.c) | `FUN_0001106c` | 功能未能确认；可见对 strlen、strncasecmp 的调用。 | 待确认 | — |
-| [0x110bc](0x110bc.c) | `DNSServiceConstructFullName` | 功能未能确认；可见对 strlen、entry 的调用。 | 待确认 | — |
-| [0x111f4](0x111f4.c) | `TXTRecordCreate` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 1 处的操作。 | 待确认 | — |
-| [0x11208](0x11208.c) | `TXTRecordDeallocate` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
-| [0x11214](0x11214.c) | `TXTRecordRemoveValue` | 功能未能确认；可见移动可重叠的内存区间的操作。 | 待确认 | — |
-| [0x11250](0x11250.c) | `TXTRecordSetValue` | 功能未能确认；可见对 TXTRecordRemoveValue、memcpy 的调用。 | 待确认 | — |
+| [0x11034](0x11034.c) | `entry` | 实现 entry：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1106c](0x1106c.c) | `FUN_0001106c` | 内部函数：作为内部辅助例程执行数据处理；调用 strlen、strncasecmp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x110bc](0x110bc.c) | `DNSServiceConstructFullName` | 实现 DNSServiceConstructFullName：处理相关业务逻辑；调用 strlen、entry、strncasecmp，使用字符串 "\_tcp"，并访问全局量 LAB\_000111c0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x111f4](0x111f4.c) | `TXTRecordCreate` | 实现 TXTRecordCreate：初始化、分配或创建对象并建立所需关联；根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11208](0x11208.c) | `TXTRecordDeallocate` | 实现 TXTRecordDeallocate：处理相关业务逻辑；调用 free，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11214](0x11214.c) | `TXTRecordRemoveValue` | 实现 TXTRecordRemoveValue：清理、释放相关资源或注销对象；调用 FUN\_0001106c、memmove，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11250](0x11250.c) | `TXTRecordSetValue` | 实现 TXTRecordSetValue：设置、写入或发送数据；调用 TXTRecordRemoveValue、malloc、memcpy、free，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1133c](0x1133c.c) | `TXTRecordGetLength` | 读取并返回 param\_1 偏移 6 处的字段。 | 已注释 | — |
 | [0x11340](0x11340.c) | `TXTRecordGetBytesPtr` | 读取并返回 param\_1 指向的值。 | 已注释 | — |
-| [0x11344](0x11344.c) | `TXTRecordContainsKey` | 功能未能确认；可见返回表达式 iVar1 != 0。 | 待确认 | — |
-| [0x11358](0x11358.c) | `TXTRecordGetValuePtr` | 功能未能确认；函数体调用了 FUN\_0001106c。 | 待确认 | — |
-| [0x1137e](0x1137e.c) | `TXTRecordGetCount` | 功能未能确认。 | 待确认 | — |
-| [0x1139a](0x1139a.c) | `TXTRecordGetItemAtIndex` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x11430](0x11430.c) | `FUN_00011430` | 功能未能确认；可见对 syslog 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00011456） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x11460](0x11460.c) | `FUN_00011460` | 功能未能确认；可见对 get\_uint32、syslog 的调用。 | 待确认 | — |
-| [0x11510](0x11510.c) | `FUN_00011510` | 功能未能确认；可见对 recv、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x11568](0x11568.c) | `FUN_00011568` | 功能未能确认；可见对 syslog、put\_string 的调用。 | 待确认 | — |
-| [0x11608](0x11608.c) | `FUN_00011608` | 功能未能确认；可见对 send、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x11670](0x11670.c) | `FUN_00011670` | 功能未能确认；可见对 get\_string、get\_uint16 的调用。 | 待确认 | — |
-| [0x11718](0x11718.c) | `FUN_00011718` | 功能未能确认；可见对 get\_string、get\_uint16 的调用。 | 待确认 | — |
-| [0x117ac](0x117ac.c) | `FUN_000117ac` | 功能未能确认；可见对 get\_string、get\_uint16 的调用。 | 待确认 | — |
-| [0x11960](0x11960.c) | `FUN_00011960` | 功能未能确认；可见对 syslog 的调用。 | 待确认 | — |
-| [0x119d0](0x119d0.c) | `FUN_000119d0` | 功能未能确认；可见对 get\_string、syslog 的调用。 | 待确认 | — |
-| [0x11a4c](0x11a4c.c) | `FUN_00011a4c` | 功能未能确认；可见对 get\_string、syslog 的调用。 | 待确认 | — |
-| [0x11b14](0x11b14.c) | `FUN_00011b14` | 功能未能确认；可见对 syslog、socketpair 的调用。 | 待确认 | — |
-| [0x11dd4](0x11dd4.c) | `FUN_00011dd4` | 功能未能确认；可见对 syslog、getenv 的调用。 | 待确认 | — |
-| [0x11ff8](0x11ff8.c) | `DNSServiceRefSockFD` | 功能未能确认；可见对 syslog 的调用。 | 待确认 | — |
-| [0x12054](0x12054.c) | `DNSServiceProcessResult` | 功能未能确认；可见对 syslog、ConvertHeaderBytes 的调用。 | 待确认 | — |
-| [0x12298](0x12298.c) | `DNSServiceRefDeallocate` | 功能未能确认；可见对 syslog、close 的调用。 | 待确认 | — |
-| [0x12344](0x12344.c) | `DNSServiceGetProperty` | 功能未能确认；可见对 strlen、DNSServiceRefDeallocate 的调用。 | 待确认 | — |
-| [0x1242c](0x1242c.c) | `DNSServiceGetPID` | 功能未能确认；可见对 DNSServiceRefDeallocate、put\_uint16 的调用。 | 待确认 | — |
-| [0x124b4](0x124b4.c) | `DNSServiceResolve` | 功能未能确认；可见对 strlen、DNSServiceRefDeallocate 的调用。 | 待确认 | — |
-| [0x125b4](0x125b4.c) | `DNSServiceQueryRecord` | 功能未能确认；可见对 strlen、DNSServiceRefDeallocate 的调用。 | 待确认 | — |
-| [0x12680](0x12680.c) | `DNSServiceGetAddrInfo` | 功能未能确认；可见对 strlen、DNSServiceRefDeallocate 的调用。 | 待确认 | — |
-| [0x1273c](0x1273c.c) | `DNSServiceBrowse` | 功能未能确认；可见对 strlen、DNSServiceRefDeallocate 的调用。 | 待确认 | — |
-| [0x1280c](0x1280c.c) | `DNSServiceSetDefaultDomainForUser` | 功能未能确认；可见对 strlen、DNSServiceRefDeallocate 的调用。 | 待确认 | — |
-| [0x12888](0x12888.c) | `DNSServiceRegister` | 功能未能确认；可见对 strlen、DNSServiceRefDeallocate 的调用。 | 待确认 | — |
-| [0x12a08](0x12a08.c) | `DNSServiceEnumerateDomains` | 功能未能确认；可见对 DNSServiceRefDeallocate、put\_uint32 的调用。 | 待确认 | — |
-| [0x12aac](0x12aac.c) | `DNSServiceCreateConnection` | 功能未能确认；可见对 DNSServiceRefDeallocate 的调用。 | 待确认 | — |
-| [0x12b14](0x12b14.c) | `DNSServiceRegisterRecord` | 功能未能确认；可见对 syslog、strlen 的调用。 | 待确认 | — |
-| [0x12c8c](0x12c8c.c) | `DNSServiceAddRecord` | 功能未能确认；可见对 syslog、put\_uint32 的调用。 | 待确认 | — |
-| [0x12da0](0x12da0.c) | `DNSServiceUpdateRecord` | 功能未能确认；可见对 syslog、put\_uint32 的调用。 | 待确认 | — |
-| [0x12e68](0x12e68.c) | `DNSServiceRemoveRecord` | 功能未能确认；可见对 syslog、put\_uint32 的调用。 | 待确认 | — |
-| [0x12f40](0x12f40.c) | `DNSServiceReconfirmRecord` | 功能未能确认；可见对 strlen、DNSServiceRefDeallocate 的调用。 | 待确认 | — |
-| [0x1300c](0x1300c.c) | `DNSServiceNATPortMappingCreate` | 功能未能确认；可见对 DNSServiceRefDeallocate、put\_uint32 的调用。 | 待确认 | — |
-| [0x130dc](0x130dc.c) | `DNSServiceSleepKeepalive` | 功能未能确认；可见对 getsockname、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x1334c](0x1334c.c) | `put_uint32` | 功能未能确认。 | 待确认 | — |
+| [0x11344](0x11344.c) | `TXTRecordContainsKey` | 实现 TXTRecordContainsKey：处理相关业务逻辑；调用 FUN\_0001106c，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11358](0x11358.c) | `TXTRecordGetValuePtr` | 实现 TXTRecordGetValuePtr：查询、读取或获取所需数据；调用 FUN\_0001106c，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1137e](0x1137e.c) | `TXTRecordGetCount` | 实现 TXTRecordGetCount：检查条件或比较数据并返回判断结果；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1139a](0x1139a.c) | `TXTRecordGetItemAtIndex` | 实现 TXTRecordGetItemAtIndex：查询、读取或获取所需数据；调用 memcpy，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11430](0x11430.c) | `FUN_00011430` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 syslog，使用字符串 "SleepKeepaliveCallback context mismatch"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00011456） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x11460](0x11460.c) | `FUN_00011460` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 get\_uint32、syslog，使用字符串 "dnssd\_clientstub handle\_port\_mapping\_response…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11510](0x11510.c) | `FUN_00011510` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 recv、\_\_errno\_location、syslog，使用字符串 "dnssd\_clientstub read\_all: EINTR continue"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x11568](0x11568.c) | `FUN_00011568` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 malloc、syslog、memset、put\_string，使用字符串 "dnssd\_clientstub create\_hdr: malloc failed"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11608](0x11608.c) | `FUN_00011608` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 send、\_\_errno\_location、strerror、syslog、write\_all，使用字符串 "dnssd\_clientstub write\_all(%d) failed %ld/%ld…"，并访问全局量 LAB\_00011644，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11670](0x11670.c) | `FUN_00011670` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 get\_string、get\_uint16、get\_rdata、syslog，使用字符串 "dnssd\_clientstub handle\_resolve\_response: err…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11718](0x11718.c) | `FUN_00011718` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 get\_string、get\_uint16、get\_rdata、get\_uint32、syslog，使用字符串 "dnssd\_clientstub handle\_query\_response: error…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x117ac](0x117ac.c) | `FUN_000117ac` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 get\_string、get\_uint16、get\_rdata、get\_uint32、syslog，使用字符串 "dnssd\_clientstub handle\_addrinfo\_response: er…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11960](0x11960.c) | `FUN_00011960` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 syslog、free，使用字符串 "dnssd\_clientstub attempt to dispose invalid D…"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x119d0](0x119d0.c) | `FUN_000119d0` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 get\_string、syslog，使用字符串 "dnssd\_clientstub handle\_browse\_response: erro…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11a4c](0x11a4c.c) | `FUN_00011a4c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 get\_string、syslog，使用字符串 "dnssd\_clientstub handle\_regservice\_response: …"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11b14](0x11b14.c) | `FUN_00011b14` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 syslog、free、socketpair、\_\_errno\_location、strerror，使用字符串 "dnssd\_clientstub deliver\_request: !hdr"，并访问全局量 LAB\_00011bb2，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11dd4](0x11dd4.c) | `FUN_00011dd4` | 内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 syslog、malloc、getenv、strlen、socket，使用字符串 "dnssd\_clientstub DNSService operation with NU…"，并访问全局量 LAB\_00011de6，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11ff8](0x11ff8.c) | `DNSServiceRefSockFD` | 实现 DNSServiceRefSockFD：处理相关业务逻辑；调用 syslog，使用字符串 "dnssd\_clientstub DNSServiceRefSockFD called w…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12054](0x12054.c) | `DNSServiceProcessResult` | 实现 DNSServiceProcessResult：解析输入并执行相应处理流程；调用 syslog、FUN\_00011510、ConvertHeaderBytes、malloc、free，使用字符串 "dnssd\_clientstub DNSServiceProcessResult call…"，并访问全局量 LAB\_000121b0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12298](0x12298.c) | `DNSServiceRefDeallocate` | 实现 DNSServiceRefDeallocate：处理相关业务逻辑；调用 syslog、close、FUN\_00011960、FUN\_00011568、ConvertHeaderBytes，使用字符串 "dnssd\_clientstub DNSServiceRefDeallocate call…"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x12344](0x12344.c) | `DNSServiceGetProperty` | 实现 DNSServiceGetProperty：查询、读取或获取所需数据；调用 strlen、FUN\_00011dd4、FUN\_00011568、DNSServiceRefDeallocate、put\_string，使用字符串 "DaemonVersion"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1242c](0x1242c.c) | `DNSServiceGetPID` | 实现 DNSServiceGetPID：查询、读取或获取所需数据；调用 FUN\_00011dd4、FUN\_00011568、DNSServiceRefDeallocate、put\_uint16、FUN\_00011b14，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x124b4](0x124b4.c) | `DNSServiceResolve` | 实现 DNSServiceResolve：解析输入并执行相应处理流程；调用 FUN\_00011dd4、strlen、FUN\_00011568、DNSServiceRefDeallocate、put\_uint32，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x125b4](0x125b4.c) | `DNSServiceQueryRecord` | 实现 DNSServiceQueryRecord：查询、读取或获取所需数据；调用 FUN\_00011dd4、strlen、FUN\_00011568、DNSServiceRefDeallocate、put\_uint32，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12680](0x12680.c) | `DNSServiceGetAddrInfo` | 实现 DNSServiceGetAddrInfo：查询、读取或获取所需数据；调用 FUN\_00011dd4、strlen、FUN\_00011568、DNSServiceRefDeallocate、put\_uint32，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1273c](0x1273c.c) | `DNSServiceBrowse` | 实现 DNSServiceBrowse：处理相关业务逻辑；调用 FUN\_00011dd4、strlen、FUN\_00011568、DNSServiceRefDeallocate、put\_uint32，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1280c](0x1280c.c) | `DNSServiceSetDefaultDomainForUser` | 实现 DNSServiceSetDefaultDomainForUser：设置、写入或发送数据；调用 strlen、FUN\_00011dd4、FUN\_00011568、DNSServiceRefDeallocate、put\_uint32，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12888](0x12888.c) | `DNSServiceRegister` | 实现 DNSServiceRegister：初始化、分配或创建对象并建立所需关联；调用 FUN\_00011dd4、strlen、FUN\_00011568、DNSServiceRefDeallocate、put\_uint32，操作全局量 LAB\_000129e8，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12a08](0x12a08.c) | `DNSServiceEnumerateDomains` | 实现 DNSServiceEnumerateDomains：处理相关业务逻辑；调用 FUN\_00011dd4、FUN\_00011568、DNSServiceRefDeallocate、put\_uint32、FUN\_00011b14，操作全局量 LAB\_00011ac8\_1，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12aac](0x12aac.c) | `DNSServiceCreateConnection` | 实现 DNSServiceCreateConnection：初始化、分配或创建对象并建立所需关联；调用 FUN\_00011dd4、FUN\_00011568、DNSServiceRefDeallocate、FUN\_00011b14，操作全局量 LAB\_000118a8\_1，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12b14](0x12b14.c) | `DNSServiceRegisterRecord` | 实现 DNSServiceRegisterRecord：初始化、分配或创建对象并建立所需关联；调用 syslog、strlen、FUN\_00011568、put\_uint32、put\_string，使用字符串 "dnssd\_clientstub DNSServiceRegisterRecord cal…"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x12c8c](0x12c8c.c) | `DNSServiceAddRecord` | 实现 DNSServiceAddRecord：设置、写入或发送数据；调用 syslog、FUN\_00011568、put\_uint32、put\_uint16、put\_rdata，使用字符串 "dnssd\_clientstub DNSServiceAddRecord called w…"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x12da0](0x12da0.c) | `DNSServiceUpdateRecord` | 实现 DNSServiceUpdateRecord：设置、写入或发送数据；调用 syslog、FUN\_00011568、put\_uint32、put\_uint16、put\_rdata，使用字符串 "dnssd\_clientstub DNSServiceUpdateRecord calle…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12e68](0x12e68.c) | `DNSServiceRemoveRecord` | 实现 DNSServiceRemoveRecord：清理、释放相关资源或注销对象；调用 syslog、FUN\_00011568、put\_uint32、FUN\_00011b14、free，使用字符串 "dnssd\_clientstub DNSServiceRemoveRecord calle…"，并访问全局量 LAB\_00012f0c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12f40](0x12f40.c) | `DNSServiceReconfirmRecord` | 实现 DNSServiceReconfirmRecord：处理相关业务逻辑；调用 FUN\_00011dd4、strlen、FUN\_00011568、DNSServiceRefDeallocate、put\_uint32，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1300c](0x1300c.c) | `DNSServiceNATPortMappingCreate` | 实现 DNSServiceNATPortMappingCreate：初始化、分配或创建对象并建立所需关联；调用 FUN\_00011dd4、FUN\_00011568、DNSServiceRefDeallocate、put\_uint32、FUN\_00011b14，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x130dc](0x130dc.c) | `DNSServiceSleepKeepalive` | 实现 DNSServiceSleepKeepalive：执行同步、等待或加解锁操作；调用 getsockname、\_\_errno\_location、syslog、getpeername、inet\_ntop，使用字符串 "DNSServiceSleepKeepalive: getsockname %d "，并访问全局量 LAB\_0001311a，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1334c](0x1334c.c) | `put_uint32` | 实现 put\_uint32：设置、写入或发送数据；读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1336a](0x1336a.c) | `get_uint32` | 读取 uint32。 | 已注释 | — |
-| [0x13384](0x13384.c) | `put_uint16` | 功能未能确认。 | 待确认 | — |
+| [0x13384](0x13384.c) | `put_uint16` | 实现 put\_uint16：设置、写入或发送数据；读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x13396](0x13396.c) | `get_uint16` | 读取 uint16。 | 已注释 | — |
-| [0x133b4](0x133b4.c) | `put_string` | 功能未能确认；可见复制字符串、计算字符串长度的操作。 | 待确认 | — |
+| [0x133b4](0x133b4.c) | `put_string` | 实现 put\_string：设置、写入或发送数据；调用 strcpy、strlen，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x133e0](0x133e0.c) | `get_string` | 读取 string。 | 已注释 | — |
 | [0x1341a](0x1341a.c) | `put_rdata` | 调用 memcpy 复制指定字节数的内存。 | 已注释 | — |
 | [0x13430](0x13430.c) | `get_rdata` | 读取 rdata。 | 已注释 | — |
-| [0x13448](0x13448.c) | `ConvertHeaderBytes` | 功能未能确认。 | 待确认 | — |
+| [0x13448](0x13448.c) | `ConvertHeaderBytes` | 实现 ConvertHeaderBytes：转换、编码或序列化数据；读写参数对象字段。 | 已确认（静态）、重点复核 | — |

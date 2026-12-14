@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBuildQName、xmlGetDtdAttrDesc 的调用。
+// 功能：实现 xmlValidCtxtNormalizeAttributeValue：处理相关业务逻辑；调用 xmlBuildQName、xmlGetDtdAttrDesc、xmlStrdup、xmlStrEqual、FUN_0004bf50，使用字符串 "standalone: %s on %s value had to be normaliz…"，并访问全局量 LAB_0004ecc8，根据条件分支处理。
 // 名称：xmlValidCtxtNormalizeAttributeValue
 // 地址：0x4eb7a
 // 组件：libxml2.so.2.7.8

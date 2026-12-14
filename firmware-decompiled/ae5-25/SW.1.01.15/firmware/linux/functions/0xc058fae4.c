@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：从 flat 缓存数组读取寄存器值：按 cache_reg_shift 右移寄存器索引后取 32 位字，始终返回 0。
 // 名称：regcache_flat_read
 // 地址：0xc058fae4
 // 组件：Linux

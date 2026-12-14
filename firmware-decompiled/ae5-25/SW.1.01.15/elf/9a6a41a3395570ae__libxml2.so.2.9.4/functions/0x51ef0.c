@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlOutputBufferFlush、xmlBufFree 的调用。
+// 功能：实现 xmlOutputBufferClose：清理、释放相关资源或注销对象；调用 xmlOutputBufferFlush、xmlBufFree、xmlCharEncCloseFunc，根据条件分支处理，返回处理结果。
 // 名称：xmlOutputBufferClose
 // 地址：0x51ef0
 // 组件：libxml2.so.2.9.4

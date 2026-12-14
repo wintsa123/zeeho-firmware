@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：保存skb的路由信息到nf_info（saveroute回调），供后续重路由比较。
 // 名称：nf_ip_saveroute
 // 地址：0xc06871e4
 // 组件：Linux

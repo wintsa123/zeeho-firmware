@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrdup、mutex_lock 的调用。
+// 功能：configfs 写 UDC 属性：复制写入字符串并去换行；值为空时注销 Gadget，否则保存 UDC 名称并调用 usb_gadget_probe_driver 将 gadget 绑定到该 UDC 注册驱动。
 // 名称：gadget_dev_desc_UDC_store
 // 地址：0xc05d2464
 // 组件：Linux

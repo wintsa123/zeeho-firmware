@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：获取入站请求 URI：请求字段未设置时记录日志并报 0x80e，否则返回保存的 URI 字节游标
 // 名称：aws_http_stream_get_incoming_request_uri
 // 地址：0x4506c8
 // 组件：libaws-cpp-sdk-core.so

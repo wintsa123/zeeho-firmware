@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainter::translate 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QPainter::translate。
 // 名称：FUN_41b8ee02
 // 地址：0x41b8ee02
 // 组件：libQt5Gui.so.5.3.2

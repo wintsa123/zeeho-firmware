@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见使用数据同步屏障的操作。
+// 功能：标记 I2CM 模块 0 的 SG DMA 描述符为链表末尾。
 // 名称：hal_i2cm_sg_dma_last_lli_set
 // 地址：0xc05ef1a0
 // 组件：Linux

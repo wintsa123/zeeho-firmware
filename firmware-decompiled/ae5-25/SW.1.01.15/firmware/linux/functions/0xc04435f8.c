@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_1 < 0xa3d70a。
+// 功能：把秒+微秒的 timeval 换算为 jiffies
 // 名称：timeval_to_jiffies
 // 地址：0xc04435f8
 // 组件：Linux

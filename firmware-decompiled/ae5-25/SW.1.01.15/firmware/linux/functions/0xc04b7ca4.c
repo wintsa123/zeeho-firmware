@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_start_plug、generic_writepages 的调用。
+// 功能：mpage 多页写回：在 blk plug 内执行；未提供 writepage 回调时退回 generic_writepages，否则用 write_cache_pages 以 __mpage_writepage 收集脏页并组装 bio，遍历结束后 mpage_bio_submit 提交剩余 bio，最后 blk_finish_plug 返回 write_cache_pages 结果
 // 名称：mpage_writepages
 // 地址：0xc04b7ca4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：获取链表尾哨兵地址：两次校验链表有效后返回 param_1+8，即链表内嵌尾节点指针。
 // 名称：FUN_0056efcc
 // 地址：0x56efcc
 // 组件：libaws-cpp-sdk-core.so

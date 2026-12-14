@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Mutex::lock、ioctl 的调用。
+// 功能：实现 becomeContextManager：处理相关业务逻辑；调用 android::ProcessState::becomeContextManager、Mutex::lock、ioctl、__errno_location、strerror，使用字符串 "ProcessState"，根据条件分支处理，读写参数对象字段。
 // 名称：becomeContextManager
 // 地址：0x2c42c
 // 组件：libbinder.so

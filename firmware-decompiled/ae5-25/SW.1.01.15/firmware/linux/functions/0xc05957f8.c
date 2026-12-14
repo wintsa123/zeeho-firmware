@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的归还路径（scsi_put_command），调用 scsi_host_free_command、software_udf。
+// 功能：归还 SCSI 命令到 host 空闲池，清理 timer 和相关引用。
 // 名称：scsi_put_command
 // 地址：0xc05957f8
 // 组件：Linux

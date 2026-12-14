@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ioctl、__errno_location、direct_messages_perror，使用字符串 "DirectFB/FBDev/vt: FBIOGET_CON2FBMAP failed! "，根据条件分支处理，返回处理结果。
 // 名称：FUN_00016e5c
 // 地址：0x16e5c
 // 组件：libdirectfb_fbdev.so

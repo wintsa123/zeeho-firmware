@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach 的调用。
+// 功能：替换 QList<LeakageInfo> 中指定下标元素：先 detach 确保独占，再把 8 字节的 LeakageInfo（两字段）写入该槽位。
 // 名称：replace
 // 地址：0x3be92
 // 组件：libdashclustormodule.so

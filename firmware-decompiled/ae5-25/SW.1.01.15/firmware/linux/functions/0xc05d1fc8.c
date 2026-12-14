@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、utf8s_to_utf16s 的调用。
+// 功能：configfs 写 os_desc qw_sign：截断至 7 字节、去换行后持锁用 utf8s_to_utf16s 将 UTF-8 转为 UTF-16LE 写入 gadget 的 qw_sign 字段。
 // 名称：os_desc_qw_sign_store
 // 地址：0xc05d1fc8
 // 组件：Linux

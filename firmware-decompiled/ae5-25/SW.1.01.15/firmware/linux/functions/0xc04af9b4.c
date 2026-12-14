@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：检查带缓冲页的脏与回写状态：先清零 *dirty 和 *writeback，断定页已锁定；从页标志取回写状态位置，再遍历页上所有 buffer_head，遇到带脏标志(位 1)的 buffer 置 *dirty=1，遇到带锁/回写标志的置 *writeback=1，结果供写回前检查阈值使用。
 // 名称：buffer_check_dirty_writeback
 // 地址：0xc04af9b4
 // 组件：Linux

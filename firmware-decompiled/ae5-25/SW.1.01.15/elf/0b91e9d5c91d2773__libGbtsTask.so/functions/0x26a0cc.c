@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sm_acl_from_pairing、dm_acl_find_physical_transport_by_flags 的调用。
+// 功能：实现 sm_transport_from_pairing：处理相关业务逻辑；调用 sm_acl_from_pairing、__stack_chk_fail、dm_acl_find_physical_transport_by_flags，根据条件分支处理。
 // 名称：sm_transport_from_pairing
 // 地址：0x26a0cc
 // 组件：libGbtsTask.so

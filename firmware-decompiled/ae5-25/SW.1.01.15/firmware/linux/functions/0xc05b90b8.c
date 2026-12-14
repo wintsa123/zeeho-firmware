@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的分配路径（usb_alloc_coherent），调用 hcd_buffer_alloc。
+// 功能：通过 HCD 为 USB 传输分配一致性 DMA 内存。
 // 名称：usb_alloc_coherent
 // 地址：0xc05b90b8
 // 组件：Linux

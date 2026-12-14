@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：mem_release：/proc/pid/mem 文件释放；取 file->private_data 指向的 mm，原子递减 mm+0x2c 引用计数，归零调用 __mmdrop 释放 mm_struct。
 // 名称：mem_release
 // 地址：0xc04c4674
 // 组件：Linux

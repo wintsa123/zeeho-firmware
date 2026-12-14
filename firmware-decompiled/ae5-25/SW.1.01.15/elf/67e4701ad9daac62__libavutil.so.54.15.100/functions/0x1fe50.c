@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_fifo_size 的调用。
+// 功能：实现 av_fifo_space：处理相关业务逻辑；调用 av_fifo_size，返回处理结果。
 // 名称：av_fifo_space
 // 地址：0x1fe50
 // 组件：libavutil.so.54.15.100

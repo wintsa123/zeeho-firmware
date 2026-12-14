@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：实现 _findDumpInfo：查询、读取或获取所需数据；调用 AudioAutoDump::_findDumpInfo、strcmp，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：_findDumpInfo
 // 地址：0x2af60
 // 组件：libadriver.so.2.14.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_gatt_by_gattId、__android_log_print 的调用。
+// 功能：实现 gattClientRegisterNotification：初始化、分配或创建对象并建立所需关联；调用 get_gatt_by_gattId、ap_is_log_enable、get_log_level、__android_log_print、CsrBtGattSubscriptionReq_struct，使用字符串 "gatt not found inst"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：gattClientRegisterNotification
 // 地址：0x2cb160
 // 组件：libGbtsTask.so

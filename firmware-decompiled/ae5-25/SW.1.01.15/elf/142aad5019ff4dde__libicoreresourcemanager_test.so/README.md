@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 20 · 未确认 4 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 20 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/ICoreResourceManager/libicoreresourcemanager_test.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库。以下功能依据静态注释推断。
+共享库 · ICoreResourceManager\_test\_dtor、ICoreResourceManager\_test\_ctor、ICoreResourceClient\_test\_Construct。以下功能依据静态注释推断。
 
-- [0x10814](functions/0x10814.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x10838](functions/0x10838.c) 直接返回，伪代码中未见其他操作。
-- [0x10864](functions/0x10864.c) 直接返回，伪代码中未见其他操作。
+- [0x107fc](functions/0x107fc.c) 实现 ICoreResourceManager\_test\_dtor：检查条件或比较数据并返回判断结果；操作全局量 LAB\_0001078c、PTR\_s\_HxDpG\_00022058。
+- [0x10808](functions/0x10808.c) 实现 ICoreResourceManager\_test\_ctor：检查条件或比较数据并返回判断结果；操作全局量 LAB\_000107cc、PTR\_s\_HxDpG\_00022058。
+- [0x10d40](functions/0x10d40.c) 实现 ICoreResourceClient\_test\_Construct：检查条件或比较数据并返回判断结果；调用 memset、direct\_calloc、fusion\_get\_fusionee\_path、direct\_messages\_info，使用字符串 "ICoreResourceClient/test: Adding ID %lu - \\'%…"，并访问全局量 LAB\_00010a60\_1，根据条件分支处理。
 
 ## 调用线索
 

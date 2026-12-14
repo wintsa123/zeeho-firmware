@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_mq_start_request、kthread_queue_work 的调用。
+// 功能：loop 的 MQ 入队回调：启动请求并根据设备状态把请求工作投递到 kthread worker，设备未就绪时返回重排状态。
 // 名称：loop_queue_rq
 // 地址：0xc0592278
 // 组件：Linux

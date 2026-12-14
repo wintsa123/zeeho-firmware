@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nss_database_lookup2、__nss_lookup_function 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __nss_database_lookup2、__nss_lookup_function，使用字符串 "passwd_compat"，并访问全局量 DAT_00013bdc，根据条件分支处理。
 // 名称：FUN_0001183c
 // 地址：0x1183c
 // 组件：libnss_compat-2.30.so

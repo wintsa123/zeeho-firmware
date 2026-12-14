@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_mqtt_setopt、aiot_mqtt_setopt 的调用。
+// 功能：实现 aiot_ota_deinit：清理、释放相关资源或注销对象；调用 core_mqtt_setopt、aiot_mqtt_setopt、core_global_deinit，操作全局量 LAB_0001c090_1、DAT_00053708，根据条件分支处理，包含循环遍历。
 // 名称：aiot_ota_deinit
 // 地址：0x1c340
 // 组件：libaiot.so

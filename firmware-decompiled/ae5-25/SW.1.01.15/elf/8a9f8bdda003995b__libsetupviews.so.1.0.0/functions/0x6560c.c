@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString、QListData::dispose 的调用。
+// 功能：析构 QList<QString> 各元素并释放其共享数据。
 // 名称：FUN_0006560c
 // 地址：0x6560c
 // 组件：libsetupviews.so.1.0.0

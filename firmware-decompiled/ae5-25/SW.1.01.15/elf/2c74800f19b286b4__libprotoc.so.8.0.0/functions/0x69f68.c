@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PrintMessage、google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 PrintMessages：输出日志或调试信息；调用 google::protobuf::compiler::python::Generator::PrintMessages、PrintMessage、google::protobuf::io::Printer::Print，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：PrintMessages
 // 地址：0x69f68
 // 组件：libprotoc.so.8.0.0

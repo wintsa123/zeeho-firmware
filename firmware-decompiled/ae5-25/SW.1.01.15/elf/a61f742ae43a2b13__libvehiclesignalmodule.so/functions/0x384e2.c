@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、lock_guard 的调用。
+// 功能：TransferHandle::SetMetadata：在互斥锁保护下用给定 map 替换句柄的元数据表。
 // 名称：SetMetadata
 // 地址：0x384e2
 // 组件：libvehiclesignalmodule.so

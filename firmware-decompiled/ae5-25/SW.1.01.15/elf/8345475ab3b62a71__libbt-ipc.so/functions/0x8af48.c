@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、memmove 的调用。
+// 功能：处理定点近/远频谱的延迟估计：量化二元谱、维护延迟直方图并做鲁棒验证后返回延迟值。
 // 名称：WebRtc_DelayEstimatorProcessFix
 // 地址：0x8af48
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fseek 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0019ec80、FUN_001a9238、fseek、FUN_0019a704、FUN_001a9198，使用字符串 "Cannot rewind mime/post data"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001adba0
 // 地址：0x1adba0
 // 组件：libECSDK.so

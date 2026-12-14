@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtUtilSdrGetServiceUuid32AndResult、CsrBtBdAddrEq 的调用。
+// 功能：实现 CsrBtHfRfcSdcConResultHandler：处理相关业务逻辑；调用 CsrBtUtilSdrGetServiceUuid32AndResult、CsrBtBdAddrEq、ap_is_log_enable、get_log_level、__android_log_print，使用字符串 "::hfp after sdc set Activate_s %d"，并访问全局量 LAB_0017f282，根据条件分支处理。
 // 名称：CsrBtHfRfcSdcConResultHandler
 // 地址：0x17f1f0
 // 组件：libGbtsTask.so

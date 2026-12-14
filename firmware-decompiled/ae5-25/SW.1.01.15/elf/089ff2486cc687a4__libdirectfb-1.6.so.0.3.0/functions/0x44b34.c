@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectFB::IWindowStack_Real::BackgroundSetColor、DirectFB::IWindowStack_Requestor::BackgroundSetColor 的调用。
+// 功能：实现 CoreWindowStack_BackgroundSetColor：设置、写入或发送数据；调用 DirectFB::IWindowStack_Real::BackgroundSetColor、DirectFB::IWindowStack_Requestor::BackgroundSetColor，操作全局量 PTR_RepaintAll_000bdd64、PTR_RepaintAll_000bdd24，根据条件分支处理，读写参数对象字段。
 // 名称：CoreWindowStack_BackgroundSetColor
 // 地址：0x44b34
 // 组件：libdirectfb-1.6.so.0.3.0

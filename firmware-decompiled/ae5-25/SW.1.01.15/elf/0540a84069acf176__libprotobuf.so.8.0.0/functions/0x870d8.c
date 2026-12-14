@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 RemoveLast：清理、释放相关资源或注销对象；调用 google::protobuf::internal::GeneratedMessageReflection::RemoveLast、FUN_00083f14、LogMessage::LogMessage、end、bounds，使用字符串 "RemoveLast"，并访问全局量 LAB_00056a9e，按多分支选择处理路径。
 // 名称：RemoveLast
 // 地址：0x870d8
 // 组件：libprotobuf.so.8.0.0

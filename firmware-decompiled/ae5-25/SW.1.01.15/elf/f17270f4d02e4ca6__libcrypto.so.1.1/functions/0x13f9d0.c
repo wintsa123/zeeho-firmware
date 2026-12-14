@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 SEED_decrypt：处理相关业务逻辑；操作全局量 DAT_001aa020，使用常量 0x300、0xffff、0x100。
 // 名称：SEED_decrypt
 // 地址：0x13f9d0
 // 组件：libcrypto.so.1.1

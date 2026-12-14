@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将 shared_ptr<AWSBearerTokenProviderBase> 区间以移动（必要时拷贝）方式构造到未初始化内存并返回末尾指针。
 // 名称：__uninitialized_move_if_noexcept_a<std::shared_ptr<Aws::Auth::AWSBearerTokenProviderBase>*,std::shared_ptr<Aws::Auth::AWSBearerTokenProviderBase>*,std::allocator<std::shared_ptr<Aws::Auth::AWSBearerTokenProviderBase>>>
 // 地址：0x3c3de8
 // 组件：libaws-cpp-sdk-core.so

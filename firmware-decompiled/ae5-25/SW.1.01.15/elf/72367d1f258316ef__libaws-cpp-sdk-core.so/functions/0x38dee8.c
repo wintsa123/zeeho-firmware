@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetLength、Logging::GetLogSystem 的调用。
+// 功能：校验密钥长度与 IV 长度是否符合所选 EVP_CIPHER 要求，不符合时记录错误并返回失败。
 // 名称：CheckKeyAndIVLength
 // 地址：0x38dee8
 // 组件：libaws-cpp-sdk-core.so

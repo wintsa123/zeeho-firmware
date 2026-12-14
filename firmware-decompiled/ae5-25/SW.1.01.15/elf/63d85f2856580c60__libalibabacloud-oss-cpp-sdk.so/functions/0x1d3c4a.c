@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：内部函数：作为内部辅助例程执行数据处理；读写参数对象字段，使用常量 0x3fffffff。
 // 名称：FUN_001d3c4a
 // 地址：0x1d3c4a
 // 组件：libalibabacloud-oss-cpp-sdk.so

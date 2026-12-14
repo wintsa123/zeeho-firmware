@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_copy_bits、__ipv6_select_ident 的调用。
+// 功能：为代理/转发报文选择IPv6分片ID：用skb_copy_bits取地址后调用__ipv6_select_ident。
 // 名称：ipv6_proxy_select_ident
 // 地址：0xc06bee10
 // 组件：Linux

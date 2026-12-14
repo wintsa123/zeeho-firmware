@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree_skb 的调用。
+// 功能：ARP 发送失败通知：检查 skb 关联 dst 的 ops 回调，存在错误上报函数时调用它，随后释放 skb。
 // 名称：arp_error_report
 // 地址：0xc067583c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socket、__errno_location 的调用。
+// 功能：实现 ping：处理相关业务逻辑；调用 socket、__errno_location、strerror、ecLog、setsockopt，使用字符串 "ERROR"，根据条件分支处理，返回处理结果。
 // 名称：ping
 // 地址：0x1927b8
 // 组件：libECSDK.so

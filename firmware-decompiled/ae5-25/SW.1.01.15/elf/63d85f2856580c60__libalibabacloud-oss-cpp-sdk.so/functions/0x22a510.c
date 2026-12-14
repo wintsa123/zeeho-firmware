@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 allocator、std::__cxx11::string::string、std::__cxx11::string::begin、__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>::__normal_iterator<char*>、std::__cxx11::string::end，返回处理结果。
 // 名称：FUN_0022a510
 // 地址：0x22a510
 // 组件：libalibabacloud-oss-cpp-sdk.so

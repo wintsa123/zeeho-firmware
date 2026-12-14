@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::ostringstream::ostringstream、std::__cxx11::stringbuf::str 的调用。
+// 功能：convert2String(double)：用 std::ostringstream 将 double 格式化（设置精度字段）后取 stringbuf::str() 转为 std::string 返回。
 // 名称：convert2String[abi:cxx11]
 // 地址：0x33dc0
 // 组件：libapis.so.1.0.0

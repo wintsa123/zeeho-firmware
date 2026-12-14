@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_clean_up 的调用。
+// 功能：状态 1：把已序列化的头块刷入输出缓冲，全部写完时回收该缓冲；随后根据是否存在 body 流及 Content-Length/Transfer-Encoding 标志选择下一状态（2 发定长体、3 等 chunk、8 完成）
 // 名称：FUN_00431354
 // 地址：0x431354
 // 组件：libaws-cpp-sdk-core.so

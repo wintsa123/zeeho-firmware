@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_strtoul、strcmp 的调用。
+// 功能：解析 SWIOTLB 配置参数：simple_strtoul 读取槽位页数并按 128 槽位向上对齐，逗号后识别 force/noforce 设置强制 bounce buffer 标志。
 // 名称：setup_io_tlb_npages
 // 地址：0xc07e9ac0
 // 组件：Linux

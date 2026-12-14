@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_sm_init_req_le_enc 的调用。
+// 功能：实现 CsrBtCmSmSecModeConfigReqHandler：处理相关业务逻辑；调用 dm_sm_init_req_le_enc、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmSmSecModeConfigReqHandler
 // 地址：0x1a2f74
 // 组件：libGbtsTask.so

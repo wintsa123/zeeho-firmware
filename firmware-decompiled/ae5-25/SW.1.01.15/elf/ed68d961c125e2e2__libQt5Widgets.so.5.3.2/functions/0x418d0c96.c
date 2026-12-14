@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QLineEdit::cursorPosition 的调用。
+// 功能：实现 dateTimeFromText：处理相关业务逻辑；调用 QDateTimeEdit::dateTimeFromText、FUN_4186dff2、QLineEdit::cursorPosition、FUN_418d0a26、FUN_4186e0ca，返回处理结果。
 // 名称：dateTimeFromText
 // 地址：0x418d0c96
 // 组件：libQt5Widgets.so.5.3.2

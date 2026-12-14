@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ovl_create_object 的调用。
+// 功能：overlay mknod：拦截字符设备且 rdev 为 0 的非法请求（-EPERM），其余转入 ovl_create_object 创建对应类型节点。
 // 名称：ovl_mknod
 // 地址：0xc04eb6a8
 // 组件：Linux

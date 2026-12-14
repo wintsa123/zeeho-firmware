@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 ex_halbtc8821c2ant_media_status_notify：处理相关业务逻辑；调用 printk、FUN_0010b7aa、FUN_0010ca70、FUN_0010dd3c、FUN_0010bbb8，使用字符串 "%s%sRTW: %s"，根据条件分支处理，包含循环遍历。
 // 名称：ex_halbtc8821c2ant_media_status_notify
 // 地址：0x112808
 // 组件：8821cs.ko

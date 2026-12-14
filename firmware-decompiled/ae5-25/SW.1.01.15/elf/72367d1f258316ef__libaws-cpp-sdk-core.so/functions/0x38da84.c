@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CryptoBuffer::CryptoBuffer、GetUnderlyingData 的调用。
+// 功能：FinalizeEncryption：调用 EVP_EncryptFinal_ex 输出末块/填充密文并返回结果字节数组。
 // 名称：FinalizeEncryption
 // 地址：0x38da84
 // 组件：libaws-cpp-sdk-core.so

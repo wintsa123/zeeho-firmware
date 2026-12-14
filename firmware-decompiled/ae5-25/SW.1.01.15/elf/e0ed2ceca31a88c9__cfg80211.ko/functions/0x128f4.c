@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __netdev_alloc_skb、skb_put 的调用。
+// 功能：实现 cfg80211_send_layer2_update：设置、写入或发送数据；调用 __netdev_alloc_skb、skb_put、eth_type_trans、__memzero、netif_rx_ni，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_send_layer2_update
 // 地址：0x128f4
 // 组件：cfg80211.ko

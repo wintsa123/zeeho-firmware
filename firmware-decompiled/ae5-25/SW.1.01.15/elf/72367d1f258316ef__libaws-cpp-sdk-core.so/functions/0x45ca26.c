@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_destroy 的调用。
+// 功能：释放主机地址对象持有的主机名与地址字符串
 // 名称：aws_host_address_clean_up
 // 地址：0x45ca26
 // 组件：libaws-cpp-sdk-core.so

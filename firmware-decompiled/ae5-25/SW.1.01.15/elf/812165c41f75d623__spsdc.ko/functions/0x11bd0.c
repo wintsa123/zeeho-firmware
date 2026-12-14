@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、platform_device_unregister 的调用。
+// 功能：实现 cleanup_module：清理、释放相关资源或注销对象；调用 printk、platform_device_unregister、platform_driver_unregister，使用字符串 "SPSDC [INFO] %s "，并访问全局量 DAT_00013b8c，根据条件分支处理。
 // 名称：cleanup_module
 // 地址：0x11bd0
 // 组件：spsdc.ko

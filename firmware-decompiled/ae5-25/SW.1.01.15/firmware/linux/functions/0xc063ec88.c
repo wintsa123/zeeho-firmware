@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、memcmp 的调用。
+// 功能：获取或创建 qdisc 尺寸表 stab：解析 TCA_STAB 属性，校验 sizeindex 与 size 表长度后，在全局尺寸表链表中按配置和表内容查找已有项并增引用计数，未命中则分配新表（引用计数 1）并插入全局链表。
 // 名称：qdisc_get_stab
 // 地址：0xc063ec88
 // 组件：Linux

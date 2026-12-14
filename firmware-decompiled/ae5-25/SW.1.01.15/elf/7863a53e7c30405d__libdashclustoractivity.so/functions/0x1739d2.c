@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::get_ipc_setItem4、IpcModule::ipc_set_setItem4 的调用。
+// 功能：边缘感应长按关闭槽：读取 IpcModule 的 setItem4 配置项，再用 ipc_set_setItem4 经 this+8 写回关闭值。
 // 名称：CloseEdgeSEnsingLong
 // 地址：0x1739d2
 // 组件：libdashclustoractivity.so

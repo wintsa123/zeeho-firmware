@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、__static_key_slow_dec 的调用。
+// 功能：延迟递减 static key：检查已初始化后，用 key 内嵌的延迟时长与 delayed_work 调用 __static_key_slow_dec。
 // 名称：static_key_slow_dec_deferred
 // 地址：0xc04603e8
 // 组件：Linux

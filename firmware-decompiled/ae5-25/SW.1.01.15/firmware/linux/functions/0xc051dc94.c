@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：设置段边界掩码：把参数限幅为不小于 4095，记录告警后写入 limits seg_boundary_mask。
 // 名称：blk_queue_segment_boundary
 // 地址：0xc051dc94
 // 组件：Linux

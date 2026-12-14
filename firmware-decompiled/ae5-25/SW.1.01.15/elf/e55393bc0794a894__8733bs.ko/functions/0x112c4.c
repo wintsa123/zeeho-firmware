@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_zmalloc、_rtw_memcpy 的调用。
+// 功能：实现 rtw_setstakey_cmd：处理相关业务逻辑；调用 _rtw_zmalloc、_rtw_memcpy、set_stakey_hdl、_rtw_mfree、_rtw_init_listhead，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：rtw_setstakey_cmd
 // 地址：0x112c4
 // 组件：8733bs.ko

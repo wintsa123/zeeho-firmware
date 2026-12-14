@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_register_alg 的调用。
+// 功能：注册 ahash 算法：校验 blocksize/digestsize 上限，设置类型指针与 0xf flags 后调用 crypto_register_alg。
 // 名称：crypto_register_ahash
 // 地址：0xc0508d24
 // 组件：Linux

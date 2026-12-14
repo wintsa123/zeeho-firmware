@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BitStream_new、BitStream_append 的调用。
+// 功能：BitStream_appendNum：把 param_3 的低 param_2 个比特按高位在前展开成临时位流并追加到目标位流，释放临时流。
 // 名称：BitStream_appendNum
 // 地址：0x179524
 // 组件：libdashclustoractivity.so

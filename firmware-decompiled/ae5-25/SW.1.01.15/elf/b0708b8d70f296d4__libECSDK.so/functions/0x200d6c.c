@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_free 的调用。
+// 功能：实现 ec_GF2m_simple_group_finish：处理相关业务逻辑；调用 BN_free，读写参数对象字段。
 // 名称：ec_GF2m_simple_group_finish
 // 地址：0x200d6c
 // 组件：libECSDK.so

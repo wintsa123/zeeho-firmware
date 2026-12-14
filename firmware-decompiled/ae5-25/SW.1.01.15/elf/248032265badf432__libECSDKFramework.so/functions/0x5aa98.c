@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_bad_alloc、memmove 的调用。
+// 功能：ECVariant::Content<ECGpsSatelliteStatus>::clone 克隆函数，深拷贝 GPS 卫星状态对象的多组内部数据。
 // 名称：clone
 // 地址：0x5aa98
 // 组件：libECSDKFramework.so

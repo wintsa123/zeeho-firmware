@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_local_error 的调用。
+// 功能：把IPv6本地错误上报给套接字：调用ipv6_local_error传xfrm错误信息。
 // 名称：xfrm6_local_error
 // 地址：0xc06bbad8
 // 组件：Linux

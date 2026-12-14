@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、dbg_rtw_mfree 的调用。
+// 功能：实现 nat25_db_cleanup：清理、释放相关资源或注销对象；调用 __memzero、dbg_rtw_mfree、__local_bh_enable_ip，使用字符串 "nat25_db_cleanup"，根据条件分支处理，包含循环遍历。
 // 名称：nat25_db_cleanup
 // 地址：0x5f3d0
 // 组件：8821cs.ko

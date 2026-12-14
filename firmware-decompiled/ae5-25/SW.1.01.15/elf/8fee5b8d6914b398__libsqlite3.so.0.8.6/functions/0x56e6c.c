@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_mutex_enter、CARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_00031f9c、sqlite3_mutex_enter、FUN_000277f0、CARRY4、SBORROW4，操作全局量 LAB_00056f10、LAB_00056f24，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00056e6c
 // 地址：0x56e6c
 // 组件：libsqlite3.so.0.8.6

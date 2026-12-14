@@ -9,7 +9,7 @@
     "external": 95,
     "entries": 304,
     "functions": 209,
-    "unconfirmed": 50,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1129,9 +1129,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13888.c",
-      "sha256": "48cc9e09fb870798b8753ed0d8fdeff60edb1118434baccd8ee75d274124c714",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8147d90b08b4b12b71ccbebd6d9fb224e2de44fce2249ddb8f066d35db94f00f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Mutex::Mutex、__aeabi_atexit；操作全局量 DAT_0002a4dc、DAT_0002a204"
     },
     {
       "address": "0x138bc",
@@ -1227,9 +1228,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Condition::wait",
       "relative_path": "functions/0x13a10.c",
-      "sha256": "4dd3dfc4d7a166a26d5518a05115f2bd51ad7b4cb5b5c760611fb46fc199550f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "31d1e7e3671f2962989e5ff53e5d4c0f6f05e141655b26679de5234537484e0d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Condition::wait、clock_gettime、__errno_location、LogPrint、failed；使用字符串 \"<3>[   xosal  ][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x13ae8",
@@ -1238,9 +1240,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Condition::wait",
       "relative_path": "functions/0x13ae8.c",
-      "sha256": "b856bbae46664f4ddc784fea1d888842fa8748d36e56d9cf69c5d955594c17e0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "35da0080e4335b036dbede0cb724743034616d6d777caa9d3a02c16b6f3542ce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Condition::wait、clock_gettime、__errno_location、LogPrint、failed；使用字符串 \"<3>[   xosal  ][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x13bbc",
@@ -1249,9 +1252,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Condition::signal",
       "relative_path": "functions/0x13bbc.c",
-      "sha256": "2a3125b1ede43e3c50a6b4e425f41d4a885baaaa456ceed59887865d019a9afb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e178ac456d2949bab8c620c92bbead450ed046daf39ab49e055de46b89128934",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Condition::signal；操作全局量 LAB_000135dc；返回处理结果"
     },
     {
       "address": "0x13bc4",
@@ -1260,9 +1264,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Condition::broadcast",
       "relative_path": "functions/0x13bc4.c",
-      "sha256": "0608f33720d6daa2b868fd9a8f514aabc7c7396d23d664e05955374d7cf04c5e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d76474f283b1e7e647d3f06ec59181b7f1cd09078556808e0a8e6bc79958d6d4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Condition::broadcast；操作全局量 LAB_0001349c；返回处理结果"
     },
     {
       "address": "0x13bcc",
@@ -1271,9 +1276,10 @@
       "mode": "Thumb",
       "qualified_name": "ConnectionSktWorker::threadLoop",
       "relative_path": "functions/0x13bcc.c",
-      "sha256": "1a79a996fa5155d12e93de364feb2d00fa4d92959c1f59d178259e21406de7dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0339793784971c8d339bbdf0934b377e2a96c15dbeb6af689cb276d81e21cbd2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ConnectionSktWorker::threadLoop、LogPrint、XOSAL::Thread::exitPending、recv、__errno_location；使用字符串 \"<3>[   xosal  ][%s %s %s %d] ERR:\"；并访问全局量 LAB_00013bf4"
     },
     {
       "address": "0x13f68",
@@ -1302,9 +1308,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Connection::connect",
       "relative_path": "functions/0x13fb0.c",
-      "sha256": "30602d6cbd68599792b70122c0e2c691374f3ac6f0f6438aa3915fea4e4ff52b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f81abbb5818ef03c64b42a85d5fe9f6cccf3c377d66bd1480a00366c1fdd761c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Connection::connect、malloc、LogPrint、operator_new、Semaphore::Semaphore；使用字符串 \"<3>[   xosal  ][%s %s %s %d] ERR:\"；并访问全局量 PTR__ConnectionSktWorker_00029e74"
     },
     {
       "address": "0x143a8",
@@ -1323,9 +1330,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Connection::send",
       "relative_path": "functions/0x143c0.c",
-      "sha256": "0df87a730b31598a61de0dc03fe97bf08962773367d92ae7e64d936b84f77228",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b5efc39ef514112d73a5af114eceec7c06ec91bb268ad8177cd360f38fade3da",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Connection::send、LogPrint、__errno_location、strerror、failed；使用字符串 \"<3>[   xosal  ][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x144b0",
@@ -1334,9 +1342,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Connection::recv",
       "relative_path": "functions/0x144b0.c",
-      "sha256": "3d5d2fb606546f73a13e8b8ead243585618c8a9e725b4c7251044fca63029a77",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c7afb096d682257b492d81dd7113b7290cd40110df33c2cbe3bb83180a183d81",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Connection::recv、LogPrint、__errno_location、strerror、failed；使用字符串 \"<3>[   xosal  ][%s %s %s %d] ERR:\"；并访问全局量 LAB_000146a4"
     },
     {
       "address": "0x147f4",
@@ -1345,9 +1354,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Connection::disconnect",
       "relative_path": "functions/0x147f4.c",
-      "sha256": "76994de412c993f182608842c1bfa398733482fa2a0f1c40fcc448e0f846b7ac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cd4958d5aa8603e6208b0d661f8d8d0733fa6bd0e3853bddcffe98e77e8111a2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Connection::disconnect、LogPrint、exit、shutdown、close；使用字符串 \"<3>[   xosal  ][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x1493c",
@@ -1376,9 +1386,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::LibraryLoader::getSymbol",
       "relative_path": "functions/0x1495c.c",
-      "sha256": "bdd1bf6f507bd9c55cd93f7ef045b5e1500d0ced5f73c2f2a32e990e0a753d88",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1c1d265bd84edf9ee313f15805c07bd5b1e1de43b7e17c4770f49c225dc104ba",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::LibraryLoader::getSymbol、dlsym；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14968",
@@ -1407,9 +1418,10 @@
       "mode": "Thumb",
       "qualified_name": "ListenerSktWorker::threadLoop",
       "relative_path": "functions/0x14a9c.c",
-      "sha256": "54ca2b5f5c2be88a794d7faa857aece964efece06e82208c67e11c0f79c02f49",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "abe1fe374729b8c50abf518126894c449edfa3e2e667d3d2e7c220fc301c19ab",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ListenerSktWorker::threadLoop、LogPrint、epoll_wait、calloc、fd；使用字符串 \"<3>[   xosal  ][%s %s %s %d] ERR:\"；并访问全局量 LAB_00014ada"
     },
     {
       "address": "0x14fc0",
@@ -1428,9 +1440,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Listener::msgName",
       "relative_path": "functions/0x150ec.c",
-      "sha256": "bb031f915937a96c7dcd6a70b2d2e11e4716b961b3bc4fe8c961e22ba06624ed",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ca4b6ec89b1812650c20840873420b8eecf309d5e4010e323057b5b6cdc7a1a3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Listener::msgName；使用字符串 \"connected\"；按多分支选择处理路径"
     },
     {
       "address": "0x1512c",
@@ -1469,9 +1482,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Listener::run",
       "relative_path": "functions/0x151d4.c",
-      "sha256": "bf728fc7bfa8714d0aa6c07cb276eae23a4d7155bea9b9e9c53c6baaa2ea3c21",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fe2a83ae731cb54a709022650c0aa3ddd879226d18cfefc92bbf5e62f54a8353",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Listener::run、malloc、LogPrint、memset、operator_new；使用字符串 \"<3>[   xosal  ][%s %s %s %d] ERR:\"；并访问全局量 PTR__ListenerSktWorker_00029ea0"
     },
     {
       "address": "0x15590",
@@ -1480,9 +1494,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Listener::stall",
       "relative_path": "functions/0x15590.c",
-      "sha256": "d14f0b579bf6c7b2b17ede19110d193b88ac0a7d7dd38dad0b0ce6889e88e9cc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bd78fa792bfcf4c073f4d0d6ac9aae9934ed3a0cde587baae12c6164a9bdd4dc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Listener::stall、LogPrint、exit、shutdown、close；使用字符串 \"<3>[   xosal  ][%s %s %s %d] ERR:\"；并访问全局量 PTR__ListenerSktWorker_00029ea0"
     },
     {
       "address": "0x157f4",
@@ -1491,9 +1506,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Listener::response",
       "relative_path": "functions/0x157f4.c",
-      "sha256": "d4528dc6e66125ed600f8c8c2b5b30afa9b2742145958d01c6979b5ea8f56f7c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ce42cb411d4b60eeccb6cec39566d17664a8caee775ec7afea366b0381f64c72",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Listener::response、LogPrint、SystemTime::getUs、Mutex::lock、send；使用字符串 \"<3>[   xosal  ][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x15980",
@@ -1502,9 +1518,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Listener::notify",
       "relative_path": "functions/0x15980.c",
-      "sha256": "923e50e6414ce250d56b6f5b31b2444f14de1882312cd6af107390aa28439dd0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3cb5b3ef090dfa4055e31dc3daa8559e1bf5770cebdef64e4cb463c773c592fe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Listener::notify、LogPrint、SystemTime::getUs、Mutex::lock、send；使用字符串 \"<3>[   xosal  ][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x15aa8",
@@ -1513,9 +1530,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Listener::notify",
       "relative_path": "functions/0x15aa8.c",
-      "sha256": "c84544e01c84a28d8ac8c7127695f9f9237ef669b87f96e2867d2a8aa857bd77",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f5caa5b52936b39118b82561cc1655fd644f9b240dc6bf03c9f11f0f4e22c8a5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Listener::notify、LogPrint、SystemTime::getUs、Mutex::lock、send；使用字符串 \"<3>[   xosal  ][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x15c78",
@@ -1533,9 +1551,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15ee8.c",
-      "sha256": "f821952eb7be9598d4afd0fe43e7da7748bf55fe3d73874362c92c09d9c15388",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c7d6007f04cc342f4b7ff519fe2533a12b4af09f1500713f60851e616a22d413",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 vsnprintf；操作全局量 DAT_0002a38c"
     },
     {
       "address": "0x15f10",
@@ -1543,9 +1562,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15f10.c",
-      "sha256": "952bff086d3e27186f3cb1ee1ac1b5909ea7eef402d0cbb8f9db4562b7a81ed5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d622ffb2ed72e8f26c902678ade611c6e446ef835e5b18c360b4648e0ff09342",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、fopen64、pthread_mutex_unlock、pthread_create、puts；使用字符串 \"wb+\"；并访问全局量 DAT_0002a4cc"
     },
     {
       "address": "0x15f74",
@@ -1553,9 +1573,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15f74.c",
-      "sha256": "7678ee6ce016e2e56d6e506c0ad7cd7e5c8bc7e9da44eb443805b85f2205a04a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c338057f25e8a2a65e548295e64dc4df3f156eb64329ac31b543fd92ffa200c0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、vsnprintf、FUN_00015ee8、printf、fseek；使用字符串 \"%s%s\"；并访问全局量 DAT_0002a21c"
     },
     {
       "address": "0x16064",
@@ -1614,9 +1635,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Mutex::tryLock",
       "relative_path": "functions/0x16140.c",
-      "sha256": "e6758e11439b367c20e70a5e3f9de14b6e052e212ce48f29ae13e59ffbbf872f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3dc452fa013f34b7736841ee63761dc9ae21c7489ebc66cc70ed74a3073ff88b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Mutex::tryLock、pthread_mutex_trylock；返回处理结果"
     },
     {
       "address": "0x1614c",
@@ -1645,9 +1667,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Semaphore::wait",
       "relative_path": "functions/0x161f8.c",
-      "sha256": "011adfe748b65694868b74b41a03d7ac81b8adea21de558cc63a9ebbb68685f5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "21cccf8ed4c455ac59570b5281aedea515af461db9eec1d0c0fd114f16afe3a6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Semaphore::wait、sem_wait；返回处理结果"
     },
     {
       "address": "0x16208",
@@ -1656,9 +1679,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Semaphore::wait",
       "relative_path": "functions/0x16208.c",
-      "sha256": "0558e669f6fd0fb1612e9ba4a4a27be2e761aab79958f317de03a489e5deee39",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "86bded0139e47e02647c7c689b508430a65ef9f18f8450a5a86b06f60b990218",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Semaphore::wait、clock_gettime、__errno_location、LogPrint、failed；使用字符串 \"<3>[   xosal  ][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x16320",
@@ -1667,9 +1691,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Semaphore::signal",
       "relative_path": "functions/0x16320.c",
-      "sha256": "6a9e2de0f12099a0d0c75e40f4f9a7f1dfb57c91ffa7b7a12b73611fbf5779b1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eaf293b4cc9204329428b160fd1d9eff0952389dacc87aeafcc2287f613120f6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Semaphore::signal、sem_getvalue、sem_post、__errno_location、LogPrint；使用字符串 \"<3>[   xosal  ][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x16384",
@@ -1678,9 +1703,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Semaphore::post",
       "relative_path": "functions/0x16384.c",
-      "sha256": "66c2882dbe5495da5260d93394d8b92890288b6eee28edcdeaf0b777d7f815d4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3aa0f4aeb338ca0d560805e230bc250020d498a8bbc6f2e95da671446a21a4fb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Semaphore::post、sem_post、__errno_location、LogPrint；使用字符串 \"<3>[   xosal  ][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x163d8",
@@ -1798,9 +1824,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16e18.c",
-      "sha256": "27cdade8b9c6118b983e6cd8e8cab7be9c0b726ca7dcb537e4fe329f0a3c5b7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9fdb398b79e7c0d5311ac97bdedd6cf65289cfc63fd29d3c5e14153e607892b1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、sigaction、perror、signal；使用字符串 \"SIGSEGV\"；并访问全局量 LAB_00016d40_1"
     },
     {
       "address": "0x16ee4",
@@ -1809,9 +1836,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Sleep::sleepSecond",
       "relative_path": "functions/0x16ee4.c",
-      "sha256": "a8ba4ff92258e79ea45db78f48a76f275568af6e893924707f34b65132f24237",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5a39f6b10d22cf30f18a0c3f55b464a69625b939667b9aaff034a92e67201c33",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Sleep::sleepSecond、sleep；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x16ef0",
@@ -1820,9 +1848,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Sleep::sleepUs",
       "relative_path": "functions/0x16ef0.c",
-      "sha256": "669b219040bc102b46c1bbfc0d13b8132d03a407a33ead36443e20db36dee4c4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b5599236347978f68aa80c3e46470d60c4131ea04c6ea8a342330af63293c096",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Sleep::sleepUs、usleep；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x16efc",
@@ -1831,9 +1860,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Sleep::sleep",
       "relative_path": "functions/0x16efc.c",
-      "sha256": "24ec1b6e9084ad2820e18504d213e705c657a08bbf4ed0536d3b58521bae64f3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c1ec22c72521e3d7401b0e1789fcbe9135137041233801d2892abc3b9a234b31",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Sleep::sleep、usleep；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x16f38",
@@ -1862,9 +1892,10 @@
       "mode": "Thumb",
       "qualified_name": "SystemTime::get",
       "relative_path": "functions/0x17014.c",
-      "sha256": "dbd1e2bee9b496d6d41e14854a843bdf7ba3bbb8687b4fa00fdcdde8447aa9ca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a713f98e7c7428ffbbe52d3c60dc7ee8de8daa90d604120bb3dc3506c93663f6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SystemTime::get、gettimeofday、LogPrint、exit；使用字符串 \"<4>[   xosal  ][%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x1707c",
@@ -1883,9 +1914,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Thread::requestExit",
       "relative_path": "functions/0x17088.c",
-      "sha256": "6c3427e8059de48d126db6376e8755365a0377e8d2bca1406f61a366ce439355",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3aa15b407408ca236c02e82b381024443f9e13300681a1b265bb85786bfa88ea",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Thread::requestExit、Mutex::lock、LogPrint、Mutex::unlock；使用字符串 \"<2>[   xosal  ][%s %s %s %d] WRN:\"；根据条件分支处理"
     },
     {
       "address": "0x170f4",
@@ -1894,9 +1926,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Thread::run",
       "relative_path": "functions/0x170f4.c",
-      "sha256": "8fcc4229b21a559caf8ede70e9b94b6ec18eb4642de9505e169ee481ce48f0d6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3383ad155e2652ff7027da26eeca50c952b09cf5bd4e2e7ec9e76e4d42e88f3e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Thread::run、Mutex::lock、LogPrint、priority、range；使用字符串 \"<3>[   xosal  ][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x172d0",
@@ -1935,9 +1968,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Thread::requestExitAndWait",
       "relative_path": "functions/0x173a0.c",
-      "sha256": "172abc57a2c41a1ccdffccc9c15ee3633f434074fef2e10fdfa423f3f669801b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e70b2463e88c5b04010da5314984433b6142d0285e708a8b175106252780cf50",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Thread::requestExitAndWait、Mutex::lock、pthread_self、LogPrint、Thread；使用字符串 \"<3>[   xosal  ][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x17428",
@@ -1946,9 +1980,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Thread::exitPending",
       "relative_path": "functions/0x17428.c",
-      "sha256": "d86dc44faa306e5ab5f0b295826104a114f1473b07cdaa229602bf1ff1fd3759",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a26029066a8272229a881aa05bf7a2d9e3c23d438eb231b9a8b1e88b227b0ac5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Thread::exitPending、Mutex::lock、Mutex::unlock；返回处理结果"
     },
     {
       "address": "0x1744c",
@@ -1957,9 +1992,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Thread::_threadLoop",
       "relative_path": "functions/0x1744c.c",
-      "sha256": "ce6ffb5c6f2459a0a4bfb5441201bbb5d24d401e047e13690ed78f2a75af9e05",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e53d3beefbbb5906a0a5cb5030b65a34c9d97cbb0032d47ae1bb3db89d24ac67",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Thread::_threadLoop、pthread_self、LogPrint、pthread_equal、PV；使用字符串 \"<4>[   xosal  ][%s %s %s %d] BUG:\"；并访问全局量 LAB_0001752e"
     },
     {
       "address": "0x1759c",
@@ -1968,9 +2004,10 @@
       "mode": "Thumb",
       "qualified_name": "XOSAL::Thread::join",
       "relative_path": "functions/0x1759c.c",
-      "sha256": "2c304da97409f78d5f06c6c2c52cb5eec07f911ccd44337ae8255fd06c70b435",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f8dd2c285824cee193af641b24ca5b4d846b310e4b063ab70ec468c82a769ed6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Thread::join、Mutex::lock、pthread_self、LogPrint、Thread；使用字符串 \"<3>[   xosal  ][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x1765c",
@@ -1999,9 +2036,10 @@
       "mode": "Thumb",
       "qualified_name": "VsnPrinter::printf",
       "relative_path": "functions/0x176d0.c",
-      "sha256": "5a16d4f068421292c9e52526a604f750119f4ea25c03b1910b40e9ff557bcdcb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1e51762ae852f4fcfb800ecbe8e5981fe77f406670f36d500d00840d4718fe7d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VsnPrinter::printf、vsnprintf；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x176f0",
@@ -2009,9 +2047,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x176f0.c",
-      "sha256": "8b82c93372d566306718417dbcbc3c871badd65fab67d2084a9f2326f9bca591",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bad74f8c5776edae6965e33b63c38b6e18a46e1b37097a6a2e9dab3b8f5382c2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 calloc、puts、ioctl、printf、mem；使用字符串 \"alloc info structure failed\"；并访问全局量 DAT_0002a210"
     },
     {
       "address": "0x17770",
@@ -2019,9 +2058,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17770.c",
-      "sha256": "2ae0cc53ef1e3f5ea8b614d50f48516b23baaab6612e5057cbef799511bc03ac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "68012492a8804b45db22895751731ceb8ea4c5ae1a05d81c3e61825013612e7b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 calloc、puts、ioctl、printf、mem；使用字符串 \"alloc info structure failed\"；并访问全局量 DAT_0002a210"
     },
     {
       "address": "0x177f0",
@@ -2029,9 +2069,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x177f0.c",
-      "sha256": "1f30658954bd9a1972f62cf46ebde91f9639bf2f30a0cf185f5b8d55ff161858",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1f2d5fcef01d98280465b73fef7131011e87c9dadb696f027c7cf3c2a4605325",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ioctl、printf、mem、free；使用字符串 \"free mem(0x%x) failed \"；并访问全局量 DAT_0002a210"
     },
     {
       "address": "0x17840",
@@ -2039,9 +2080,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17840.c",
-      "sha256": "0f7a8eed63fb55f0d341932e6b0364e4d80601583865803093fe30d569238ee0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8da8a2045931caf31e64b5b0037275d60e177953fea908d2610062dc56112ee5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Mutex::lock、open64、printf、close、puts；使用字符串 \"/dev/chunkmem\"；并访问全局量 DAT_0002a4dc"
     },
     {
       "address": "0x17a14",
@@ -2049,9 +2091,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17a14.c",
-      "sha256": "5b5081d9b8f21fecc9c701aa63c78ae899a503a0e88807f9c66497075065b19a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "344c6e10efd607728335d6fe12ec35cb9da1625c2f144ac782f24f5649c5cec3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 XOSAL::Mutex::lock、puts、close、XOSAL::Mutex::unlock；使用字符串 \"should not be here, please check.\"；并访问全局量 DAT_0002a4dc"
     },
     {
       "address": "0x17b04",
@@ -2059,9 +2102,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17b04.c",
-      "sha256": "ab5c2c318b7ba940ae70dc32b32349285a7bd5ae9b5bd0e2c18a522c633c2e79",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4af92f4e110cc66fa0dbb482ed3fc0ae1ae3a7464372c15f697d216b7e23d2d5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 getpagesize、mmap64；操作全局量 DAT_0002a20c；根据条件分支处理"
     },
     {
       "address": "0x17b4c",
@@ -2069,9 +2113,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17b4c.c",
-      "sha256": "d907ed57b3d178f5223f66be5fc1c4c9105295aba2ab448da389c1177578db79",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "382b4894ab12be0d77edfd05c0764de25ab27964ed324b002c58fb50fe01e346",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 getpagesize、munmap、printf、x、d；使用字符串 \"munmap failed virt=0x%x(0x%x), size=%d(%d) \"；根据条件分支处理"
     },
     {
       "address": "0x17b90",
@@ -2079,9 +2124,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17b90.c",
-      "sha256": "4eb9dd893c9c4b5f887b5bcbfdc914e5a3d2270143a1564ab94c4154a0440ee4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8bfa342aa7874d6d7f60d22be503b7b8a74e541bdf063bb02d3cebd98dc23ec0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 puts、ioctl、__errno_location、printf；使用字符串 \"invalid gCachefd\"；并访问全局量 DAT_0002a208"
     },
     {
       "address": "0x17be8",
@@ -2089,9 +2135,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17be8.c",
-      "sha256": "f5c28e056206b5639b232fed2ea344f358daacec00f291ee6ad6210ce5fff772",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e8715850972d4ba1ce62f49c9546c77834fd3a163b377ebb3edd9a716ecd4432",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 puts、ioctl、__errno_location、printf；使用字符串 \"invalid gCachefd\"；并访问全局量 DAT_0002a208"
     },
     {
       "address": "0x17c40",
@@ -2099,9 +2146,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17c40.c",
-      "sha256": "06813bd642a8ba52dc270275618938d07a0d1c2262237870a8a7cb74ab185b91",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b8bf678921295480059cc908cc67c62d8e8caba282b4414c2246d097ad2f787d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 open64、printf；使用字符串 \"/dev/chunkmem\"；根据条件分支处理"
     },
     {
       "address": "0x17c6c",
@@ -2109,9 +2157,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17c6c.c",
-      "sha256": "30859db157555e30e97655fbe8fb562667f23e3c114d3b25d645216b16abef59",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f4cf56010648fa32a02b9ec01e7f593824acc5e5d571998cedb3a8d5f044d167",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、ioctl、mem；使用字符串 \"invalid fd:%d. \"；根据条件分支处理"
     },
     {
       "address": "0x17ccc",
@@ -2119,9 +2168,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17ccc.c",
-      "sha256": "7caef0f41918c7d21fe48bfe7383bfc94d17232c1cb39c74bb5e75840678a79a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "185c28f9e71a997a06c587849818175f4e6abc6a034cad4a99fb25c2cba16c99",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、ioctl、mem、close；使用字符串 \"invalid fd:%d. \"；根据条件分支处理"
     },
     {
       "address": "0x17d14",

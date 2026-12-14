@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_d2lz、SUB84 的调用。
+// 功能：实现 __gnu_satfractdfda：处理相关业务逻辑；调用 __aeabi_d2lz，根据条件分支处理。
 // 名称：__gnu_satfractdfda
 // 地址：0x420d7a50
 // 组件：libgcc_s.so.1

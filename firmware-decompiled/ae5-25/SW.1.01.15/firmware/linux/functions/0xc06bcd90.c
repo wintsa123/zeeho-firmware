@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_netdevice_queue 的调用。
+// 功能：删除SIT隧道设备：调用unregister_netdevice_queue注销网络设备。
 // 名称：ipip6_dellink
 // 地址：0xc06bcd90
 // 组件：Linux

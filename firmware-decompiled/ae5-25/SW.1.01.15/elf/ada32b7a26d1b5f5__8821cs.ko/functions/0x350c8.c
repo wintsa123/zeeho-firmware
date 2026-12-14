@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_rx_ampdu_is_accept、rtw_rx_ampdu_size 的调用。
+// 功能：实现 rtw_rx_ampdu_apply：处理相关业务逻辑；调用 rtw_rx_ampdu_is_accept、rtw_rx_ampdu_size、rtw_end_of_queue_search、rtw_stainfo_offset、__local_bh_enable_ip，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：rtw_rx_ampdu_apply
 // 地址：0x350c8
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：析构 reference_wrapper<const vector<EndpointParameter>> 数组区间元素（引用包装器析构为空操作，用于标准容器清理流程）。
 // 名称：_Destroy<std::reference_wrapper<std::vector<Aws::Endpoint::EndpointParameter,std::allocator<Aws::Endpoint::EndpointParameter>>const>*>
 // 地址：0x3c7b4e
 // 组件：libaws-cpp-sdk-core.so

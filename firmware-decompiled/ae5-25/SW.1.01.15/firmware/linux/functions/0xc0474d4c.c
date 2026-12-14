@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fragmentation_index 的调用。
+// 功能：按 zone 与阶计算碎片指数供 extfrag 调试接口使用。
 // 名称：fragmentation_index
 // 地址：0xc0474d4c
 // 组件：Linux

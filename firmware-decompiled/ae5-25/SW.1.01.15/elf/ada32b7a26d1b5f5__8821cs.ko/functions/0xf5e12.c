@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_efuse_one_byte_read、printk 的调用。
+// 功能：实现 phydm_get_set_pa_bias_offset_8723f：查询、读取或获取所需数据；调用 odm_efuse_one_byte_read、printk、odm_set_rf_reg，使用字符串 "%s%sRTW: [RF] [kfree] 8723f 2g PA Bias K no P…"，并访问全局量 LAB_000f5f26，根据条件分支处理。
 // 名称：phydm_get_set_pa_bias_offset_8723f
 // 地址：0xf5e12
 // 组件：8821cs.ko

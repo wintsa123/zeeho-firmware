@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：四轮车速显示换算：低于0x15f时乘1.1取整，否则加4。
 // 名称：speedFourWheel
 // 地址：0x80528
 // 组件：libcfeasyconnect.so

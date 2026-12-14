@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hpack_get_header、aws_logger_get 的调用。
+// 功能：按 HPACK 头索引取值：索引未溢出时调用 aws_hpack_get_header 返回对应头，索引过大时记录 absurdly large 日志并抛出错误 10
 // 名称：FUN_00443e2e
 // 地址：0x443e2e
 // 组件：libaws-cpp-sdk-core.so

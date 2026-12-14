@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_new、BN_CTX_start 的调用。
+// 功能：实现 RSA_X931_derive_ex：处理相关业务逻辑；调用 BN_CTX_new、BN_CTX_start、BN_CTX_get、BN_dup、BN_new，操作全局量 LAB_0013de04、LAB_0013ddf2，根据条件分支处理，返回处理结果。
 // 名称：RSA_X931_derive_ex
 // 地址：0x13dd64
 // 组件：libcrypto.so.1.1

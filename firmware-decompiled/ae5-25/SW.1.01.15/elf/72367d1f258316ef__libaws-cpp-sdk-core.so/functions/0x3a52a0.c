@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将传入 DateTime 拷贝到 Bearer 令牌对象的过期时间字段（偏移 0x18）。
 // 名称：SetExpiration
 // 地址：0x3a52a0
 // 组件：libaws-cpp-sdk-core.so

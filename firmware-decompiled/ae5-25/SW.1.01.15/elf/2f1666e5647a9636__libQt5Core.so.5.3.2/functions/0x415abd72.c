@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、QMetaObject::static_metacall 的调用。
+// 功能：实现 disconnectImpl：清理、释放相关资源或注销对象；调用 QObject::disconnectImpl、QMessageLogger::warning、FUN_415ab5d4、QMetaObject::static_metacall、QMetaObjectPrivate::signalOffset，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，并访问全局量 LAB_415abe3a，根据条件分支处理。
 // 名称：disconnectImpl
 // 地址：0x415abd72
 // 组件：libQt5Core.so.5.3.2

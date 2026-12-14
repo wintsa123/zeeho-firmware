@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NAN、VectorSignedToFloat 的调用。
+// 功能：实现 xmlXPathCastNumberToString：处理相关业务逻辑；调用 FUN_00059130、NAN、FUN_000595a8、VectorSignedToFloat、snprintf，使用字符串 "-Infinity"，根据条件分支处理，包含循环遍历。
 // 名称：xmlXPathCastNumberToString
 // 地址：0x5d328
 // 组件：libxml2.so.2.7.8

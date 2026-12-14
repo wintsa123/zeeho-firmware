@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netlink_skb_set_owner_r、netlink_overrun 的调用。
+// 功能：把待发送 skb 挂到目标 netlink socket 前的配额处理：配额足够则 netlink_skb_set_owner_r 记账并返回 0；超限时非阻塞调用 netlink_overrun 返回 -EAGAIN，阻塞模式加入等待队列 schedule_timeout 等待内存释放，返回 0/1/-ERESTARTSYS。
 // 名称：netlink_attachskb
 // 地址：0xc0647e98
 // 组件：Linux

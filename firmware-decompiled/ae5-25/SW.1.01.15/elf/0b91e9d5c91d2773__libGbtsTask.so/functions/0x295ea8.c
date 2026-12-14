@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见分配内存的操作。
+// 功能：实现 CsrHciRegisterScoHandle：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc，操作全局量 DAT_00485c18，根据条件分支处理，包含循环遍历。
 // 名称：CsrHciRegisterScoHandle
 // 地址：0x295ea8
 // 组件：libGbtsTask.so

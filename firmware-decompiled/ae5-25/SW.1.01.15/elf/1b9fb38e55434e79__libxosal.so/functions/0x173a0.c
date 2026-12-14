@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Mutex::lock、pthread_self 的调用。
+// 功能：实现 requestExitAndWait：执行同步、等待或加解锁操作；调用 XOSAL::Thread::requestExitAndWait、Mutex::lock、pthread_self、LogPrint、Thread，使用字符串 "<3>[ xosal ][%s %s %s %d] ERR:"，根据条件分支处理，包含循环遍历。
 // 名称：requestExitAndWait
 // 地址：0x173a0
 // 组件：libxosal.so

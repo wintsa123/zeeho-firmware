@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogPrint、PE_FILE_SetPlaybackMode 的调用。
+// 功能：实现 prepare：处理相关业务逻辑；调用 playback::PePlayer::prepare、LogPrint、printf、PE_FILE_SetPlaybackMode、openMediaFile，使用字符串 "<0>[xxxxxxxxxx][%s %s %s %d]"，根据条件分支处理，读写参数对象字段。
 // 名称：prepare
 // 地址：0x16990
 // 组件：libplaybackfunction.so

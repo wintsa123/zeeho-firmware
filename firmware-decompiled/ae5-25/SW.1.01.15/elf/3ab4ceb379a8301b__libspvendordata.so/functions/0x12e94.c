@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、sp_vendor_data_release 的调用。
+// 功能：实现 sp_vendor_data_finalize：清理、释放相关资源或注销对象；调用 __android_log_print、sp_vendor_data_release，使用字符串 "VENDORDATA"，返回处理结果。
 // 名称：sp_vendor_data_finalize
 // 地址：0x12e94
 // 组件：libspvendordata.so

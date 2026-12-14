@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：I2C client 命令回调：从 device 还原 i2c_client，若其 driver 实现 command 回调则调用该回调。
 // 名称：i2c_cmd
 // 地址：0xc05eb584
 // 组件：Linux

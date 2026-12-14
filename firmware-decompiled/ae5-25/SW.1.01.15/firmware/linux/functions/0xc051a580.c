@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的检查路径（blk_check_plugged），调用 software_udf、__kmalloc。
+// 功能：在当前任务的 plug 中查找指定属主与回调对应的 plugged 回调项；不存在时按请求大小分配并初始化为 plug 回调链上的私有结构。
 // 名称：blk_check_plugged
 // 地址：0xc051a580
 // 组件：Linux

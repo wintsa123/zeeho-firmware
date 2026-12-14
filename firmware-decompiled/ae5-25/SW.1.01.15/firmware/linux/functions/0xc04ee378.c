@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的解锁路径（yaffs_gross_unlock），调用 mutex_unlock。
+// 功能：释放 YAFFS 全局互斥锁：解锁 dev 的 gross_lock(+0x18)，调试日志开启时打印解锁信息。
 // 名称：yaffs_gross_unlock
 // 地址：0xc04ee378
 // 组件：Linux

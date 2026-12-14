@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：按远端地址关闭处于配置阶段的 L2CAP 信道：先把状态 2/3 的信道置为 0x18，再统一上报关闭并释放资源。
 // 名称：FUN_0005e238
 // 地址：0x5e238
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Print 的调用。
+// 功能：UniversalPrint<unsigned int>：经 UniversalPrinter<unsigned int>::Print 输出值。
 // 名称：UniversalPrint<unsigned_int>
 // 地址：0x9f25c
 // 组件：libtesting-resources.so

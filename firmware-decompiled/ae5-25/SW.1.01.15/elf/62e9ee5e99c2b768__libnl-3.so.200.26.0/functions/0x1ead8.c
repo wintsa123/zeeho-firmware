@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、strtol 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 pthread_mutex_lock、getenv、strtol、sysconf、strncpy，使用字符串 "HZ"，并访问全局量 DAT_000354b4，根据条件分支处理。
 // 名称：FUN_0001ead8
 // 地址：0x1ead8
 // 组件：libnl-3.so.200.26.0

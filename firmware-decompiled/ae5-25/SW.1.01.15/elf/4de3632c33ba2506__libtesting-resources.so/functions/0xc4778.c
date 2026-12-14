@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Tp_allocator、_S_check_init_len 的调用。
+// 功能：vector<string>::_M_range_initialize：按迭代器区间距离检查容量并分配内存，再未初始化拷贝构造各元素。
 // 名称：_M_range_initialize<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>
 // 地址：0xc4778
 // 组件：libtesting-resources.so

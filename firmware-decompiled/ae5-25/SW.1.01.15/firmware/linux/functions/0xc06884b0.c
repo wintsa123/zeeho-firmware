@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x328 处的操作。
+// 功能：CUBIC拥塞窗口减小：按beta(约0.7)缩减cwnd并设置ssthresh，记录last_max_cwnd并更新epoch。
 // 名称：bictcp_recalc_ssthresh
 // 地址：0xc06884b0
 // 组件：Linux

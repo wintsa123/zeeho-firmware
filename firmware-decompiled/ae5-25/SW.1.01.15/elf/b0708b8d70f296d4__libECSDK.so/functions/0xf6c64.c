@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、DataMemoryBarrier 的调用。
+// 功能：实现 pause：处理相关业务逻辑；调用 CarbitECSDK::Mirror::pause、ecLog、DataMemoryBarrier、DataService::notifySendNext，使用字符串 "ERROR"，根据条件分支处理，返回处理结果。
 // 名称：pause
 // 地址：0xf6c64
 // 组件：libECSDK.so

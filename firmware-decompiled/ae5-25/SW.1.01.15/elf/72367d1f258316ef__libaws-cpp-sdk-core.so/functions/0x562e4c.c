@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr 的调用。
+// 功能：恢复当前线程的错误码：把给定错误码写入 TLS 存储。
 // 名称：aws_restore_error
 // 地址：0x562e4c
 // 组件：libaws-cpp-sdk-core.so

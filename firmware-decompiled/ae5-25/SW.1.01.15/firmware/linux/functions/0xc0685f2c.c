@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、skb_cow_data 的调用。
+// 功能：ESP输入主流程：解析ESP头与序列号，检查状态方向，skb_cow_data、分配tmp、构建sg并调用crypto_aead解密认证，完成调done。
 // 名称：esp_input
 // 地址：0xc0685f2c
 // 组件：Linux

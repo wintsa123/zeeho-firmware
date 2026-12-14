@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sbc_decoder_extract_sbc_header、sbc_calculate_frame_length 的调用。
+// 功能：实现 mindtree_decode_sbc_frames：解析输入并执行相应处理流程；调用 sbc_decoder_extract_sbc_header、sbc_calculate_frame_length、sbc_decoder、gbts_a2dp_player_write、ap_is_log_enable，使用字符串 "not sbc head[0x%02x]"，并访问全局量 DAT_004892f8，根据条件分支处理。
 // 名称：mindtree_decode_sbc_frames
 // 地址：0x2f5ecc
 // 组件：libGbtsTask.so

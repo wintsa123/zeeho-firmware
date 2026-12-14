@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：实现 CsrBtAvrcpCtUtilConvertAVCRspType：转换、编码或序列化数据；调用 __stack_chk_fail，按多分支选择处理路径，读写参数对象字段。
 // 名称：CsrBtAvrcpCtUtilConvertAVCRspType
 // 地址：0x171d84
 // 组件：libGbtsTask.so

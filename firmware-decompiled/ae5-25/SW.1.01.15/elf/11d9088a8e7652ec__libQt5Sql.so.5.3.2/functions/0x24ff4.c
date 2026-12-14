@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlResult::isForwardOnly、QSqlResult::at 的调用。
+// 功能：实现 cacheNext：处理相关业务逻辑；调用 QSqlCachedResult::cacheNext、QSqlResult::isForwardOnly、FUN_000247d8、FUN_000247a8、FUN_00024f46，根据条件分支处理，返回处理结果。
 // 名称：cacheNext
 // 地址：0x24ff4
 // 组件：libQt5Sql.so.5.3.2

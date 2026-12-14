@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、kmem_cache_alloc 的调用。
+// 功能：注册 rtnetlink 消息处理器：按协议号与消息类型在 rtnl_msg_handlers 表中登记 doit/dumpit/calcit 回调，首次使用时分配处理器数组，参数越界或分配失败返回错误。
 // 名称：__rtnl_register
 // 地址：0xc06329f4
 // 组件：Linux

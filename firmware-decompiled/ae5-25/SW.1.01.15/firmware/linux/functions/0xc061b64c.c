@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 socket 分散/聚集缓存中第 param_2 个页片段：减少该页的引用计数，计数归零时把页归还页分配器。
 // 名称：sock_spd_release
 // 地址：0xc061b64c
 // 组件：Linux

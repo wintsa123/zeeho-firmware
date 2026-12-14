@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509at_add1_attr_by_txt 的调用。
+// 功能：实现 CMS_unsigned_add1_attr_by_txt：设置、写入或发送数据；调用 X509at_add1_attr_by_txt，返回处理结果。
 // 名称：CMS_unsigned_add1_attr_by_txt
 // 地址：0x9b514
 // 组件：libcrypto.so.1.1

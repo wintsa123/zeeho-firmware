@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 add_device_randomness、cleanup_timers 的调用。
+// 功能：进程退出时的 CPU timer 清理：清理挂起 timer 并把相关数据加入设备随机数池
 // 名称：posix_cpu_timers_exit
 // 地址：0xc0447804
 // 组件：Linux

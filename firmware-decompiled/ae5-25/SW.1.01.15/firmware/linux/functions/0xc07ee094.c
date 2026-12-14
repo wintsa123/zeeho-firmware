@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_register 的调用。
+// 功能：注册邻居子系统 rtnetlink 消息处理器，处理 RTM_NEWNEIGH/RTM_DELNEIGH/RTM_GETNEIGH 等请求。
 // 名称：neigh_init
 // 地址：0xc07ee094
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Json::Value::Value、Base64::Base64 的调用。
+// 功能：实现 getXDevice[abi:cxx11]：查询、读取或获取所需数据；调用 CarbitECSDK::NetworkOTA::getXDevice_abi_cxx11_、Json::Value::Value、Base64::Base64、Json::Value::~Value、ECContext::getCarUUID_abi_cxx11_，使用字符串 "longitude"，根据条件分支处理，返回处理结果。
 // 名称：getXDevice[abi:cxx11]
 // 地址：0x1341d8
 // 组件：libECSDK.so

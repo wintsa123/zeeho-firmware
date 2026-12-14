@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、std::condition_variable::notify_all 的调用。
+// 功能：递增播放缓冲的通知计数并唤醒所有等待线程。
 // 名称：notify
 // 地址：0x40550
 // 组件：libECSDKFramework.so

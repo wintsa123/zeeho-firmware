@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：实现 Configure：中止执行流程或报告断言失败；调用 webrtc::ProcessingComponent::Configure、__assert_fail、static_cast<int>、size，使用字符串 "static_cast<int>(handles_.size()) >= num_hand…"，根据条件分支处理，包含循环遍历。
 // 名称：Configure
 // 地址：0x3aa4e
 // 组件：libwapm.so

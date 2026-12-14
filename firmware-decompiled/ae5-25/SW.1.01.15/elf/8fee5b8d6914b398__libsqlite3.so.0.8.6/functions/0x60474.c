@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000357e8、FUN_000355e4、FUN_0001dacc、FUN_0001d7d8、FUN_000358f4，使用字符串 "temporary table name must be unqualified"，并访问全局量 UNK_00085a90，根据条件分支处理。
 // 名称：FUN_00060474
 // 地址：0x60474
 // 组件：libsqlite3.so.0.8.6

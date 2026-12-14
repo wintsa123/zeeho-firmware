@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_do_create_link_sd 的调用。
+// 功能：创建 sysfs 符号链接的静默版本，同样调用 sysfs_do_create_link_sd，但关闭重名告警。
 // 名称：sysfs_create_link_nowarn
 // 地址：0xc04ced70
 // 组件：Linux

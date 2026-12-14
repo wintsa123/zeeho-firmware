@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::length、CARRY4 的调用。
+// 功能：把传入的 pair<string,string> 的键和值长度依次累加到 *param_1 的 64 位计数器，实现请求头大小统计。
 // 名称：FUN_0038a6e8
 // 地址：0x38a6e8
 // 组件：libaws-cpp-sdk-core.so

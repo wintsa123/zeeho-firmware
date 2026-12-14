@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose、QMessageLogger::debug 的调用。
+// 功能：ECIntegration::configSEParam：把两个参数字符串转为 std::string 后经 *(this+8) 虚表 +0x20 的接口下发 SE 参数配置，并输出成功/失败日志。
 // 名称：configSEParam
 // 地址：0x29d80
 // 组件：libeasyconnectmodule.so

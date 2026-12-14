@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4150c068。
+// 功能：实现 sentenceBreakClass：处理相关业务逻辑；调用 QUnicodeTables::sentenceBreakClass、FUN_4150c068，返回处理结果。
 // 名称：sentenceBreakClass
 // 地址：0x4150ca2c
 // 组件：libQt5Core.so.5.3.2

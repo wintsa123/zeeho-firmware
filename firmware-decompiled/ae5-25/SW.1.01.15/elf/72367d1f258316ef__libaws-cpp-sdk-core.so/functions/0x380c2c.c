@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetErrorType 的调用。
+// 功能：DefaultRetryQuotaContainer 的 ReleaseRetryQuota 实现：按错误类型计算应归还的重试配额并在写锁内加回容器。（参数：Aws::Client::AWSError<Aws::Client::CoreErrors> const&）
 // 名称：ReleaseRetryQuota
 // 地址：0x380c2c
 // 组件：libaws-cpp-sdk-core.so

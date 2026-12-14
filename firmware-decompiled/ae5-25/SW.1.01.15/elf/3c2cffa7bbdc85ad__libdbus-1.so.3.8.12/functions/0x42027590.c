@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_watch_get_socket、dbus_server_unref 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_42029b3c、dbus_watch_get_socket、FUN_4202f1cc、FUN_42025668、FUN_4203009c，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_42027590
 // 地址：0x42027590
 // 组件：libdbus-1.so.3.8.12

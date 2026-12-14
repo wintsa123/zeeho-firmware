@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：SpHorStrButton 的 moc 静态元调用分发器：action 0 的分支 0 复制 QString 后调用 clicked 信号，action 10 将 clicked 映射为索引 0。
 // 名称：FUN_41fed2e4
 // 地址：0x41fed2e4
 // 组件：libcomwidgets.so.1.0.0

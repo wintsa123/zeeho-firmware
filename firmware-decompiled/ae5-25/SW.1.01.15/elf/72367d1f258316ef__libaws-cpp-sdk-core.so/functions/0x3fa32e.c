@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire、shared_ptr 的调用。
+// 功能：构造 StdIOStreamInputStream 的 shared_ptr：aws_mem_acquire 申请对象，placement 构造包装 std::shared_ptr<istream> 与 allocator，配 lambda 删除器返回。
 // 名称：MakeShared<Aws::Crt::Io::StdIOStreamInputStream,std::shared_ptr<std::istream>const&,aws_allocator*&>
 // 地址：0x3fa32e
 // 组件：libaws-cpp-sdk-core.so

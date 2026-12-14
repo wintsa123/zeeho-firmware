@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_get_fstab_path、__xstat64 的调用。
+// 功能：实现 mnt_table_parse_fstab：解析输入并执行相应处理流程；调用 mnt_get_fstab_path、__xstat64、__errno_location、mnt_table_parse_file、mnt_table_parse_dir，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mnt_table_parse_fstab
 // 地址：0x22630
 // 组件：libmount.so.1.1.0

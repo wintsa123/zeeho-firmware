@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _lambda、__tls_get_addr 的调用。
+// 功能：std::call_once 包装：调用底层 pthread_once/平台实现执行一次性初始化函数，返回是否成功。
 // 名称：call_once<void(std::__future_base::_State_baseV2::*)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*>
 // 地址：0x3fbc40
 // 组件：libaws-cpp-sdk-core.so

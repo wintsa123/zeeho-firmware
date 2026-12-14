@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_policy_hash_rebuild 的调用。
+// 功能：设置 SPD 信息：解析用户下发参数并触发策略哈希重建。
 // 名称：xfrm_set_spdinfo
 // 地址：0xc06919c8
 // 组件：Linux

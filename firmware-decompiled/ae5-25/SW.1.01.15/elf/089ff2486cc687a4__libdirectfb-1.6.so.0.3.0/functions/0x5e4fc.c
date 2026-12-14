@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_window_post_event 的调用。
+// 功能：实现 dfb_window_send_configuration：设置、写入或发送数据；调用 dfb_window_post_event，读写参数对象字段，返回处理结果。
 // 名称：dfb_window_send_configuration
 // 地址：0x5e4fc
 // 组件：libdirectfb-1.6.so.0.3.0

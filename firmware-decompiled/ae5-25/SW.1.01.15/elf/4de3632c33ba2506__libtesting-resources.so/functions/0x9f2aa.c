@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：PrintTo<unsigned long long>：调用 PrintWithFallback<unsigned long long> 输出无符号长整型。
 // 名称：PrintTo<unsigned_long_long>
 // 地址：0x9f2aa
 // 组件：libtesting-resources.so

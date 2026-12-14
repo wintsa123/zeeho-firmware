@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、_Rb_tree 的调用。
+// 功能：加锁后将 completed 分片映射（句柄 +0x20）拷贝构造到输出参数。
 // 名称：GetCompletedParts
 // 地址：0x3f0c6
 // 组件：libvehiclesignalmodule.so

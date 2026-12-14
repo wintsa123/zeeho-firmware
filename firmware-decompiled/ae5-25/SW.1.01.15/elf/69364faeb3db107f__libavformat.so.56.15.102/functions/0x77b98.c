@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_vorbis_parse_reset、av_vorbis_parse_frame_flags 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_vorbis_parse_reset、av_vorbis_parse_frame_flags、FUN_00077b20，操作全局量 LAB_00077d6a、LAB_00077bf6，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00077b98
 // 地址：0x77b98
 // 组件：libavformat.so.56.15.102

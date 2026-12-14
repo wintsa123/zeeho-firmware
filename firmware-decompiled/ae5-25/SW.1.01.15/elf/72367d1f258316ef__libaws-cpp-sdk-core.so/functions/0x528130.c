@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2ncryptodisable 初始化；入参 无显式参数，返回状态码（0 成功、-1 失败等）。
 // 名称：s2n_crypto_disable_init
 // 地址：0x528130
 // 组件：libaws-cpp-sdk-core.so

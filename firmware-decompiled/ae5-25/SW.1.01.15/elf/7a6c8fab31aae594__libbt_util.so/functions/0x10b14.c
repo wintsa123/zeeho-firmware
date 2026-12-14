@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bdcmp 的调用。
+// 功能：实现 bdcmpany：处理相关业务逻辑；调用 bdcmp。
 // 名称：bdcmpany
 // 地址：0x10b14
 // 组件：libbt_util.so

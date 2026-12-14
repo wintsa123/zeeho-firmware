@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_node_allocator、allocate 的调用。
+// 功能：实现 _M_allocate_node<std::thread::id_const&,std::thread>：初始化、分配或创建对象并建立所需关联；调用 _M_allocate_node<std::thread::id const&, std::thread>、_M_node_allocator、allocate、std::__detail::_Hash_node<std::pair<std::thread::id_const,std::thread>,false>>、operator_new。
 // 名称：_M_allocate_node<std::thread::id_const&,std::thread>
 // 地址：0x2288cc
 // 组件：libalibabacloud-oss-cpp-sdk.so

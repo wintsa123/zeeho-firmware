@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_bundle_ok 的调用。
+// 功能：检查 xfrm dst 是否可复用：dst 未失效且 xfrm_bundle_ok 返回真时返回该 dst，否则返回 NULL。
 // 名称：xfrm_dst_check
 // 地址：0xc068b594
 // 组件：Linux

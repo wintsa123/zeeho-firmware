@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Message::Message、getpid 的调用。
+// 功能：读取 /proc/<pid>/stat 并解析第 19 个字段得到当前进程线程数。
 // 名称：GetThreadCount
 // 地址：0xa41e4
 // 组件：libtesting-resources.so

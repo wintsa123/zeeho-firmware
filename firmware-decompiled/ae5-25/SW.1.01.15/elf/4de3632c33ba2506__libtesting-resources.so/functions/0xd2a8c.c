@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：从 unique_ptr<ThreadLocal<TestPartResultReporterInterface*>::ValueHolderFactory> 的内部元组第 1 项取出 default_delete<ThreadLocal<TestPartResultReporterInterface*>::ValueHolderFactory> 删除器并返回其引用。
 // 名称：__get_helper<1u,std::default_delete<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory>>
 // 地址：0xd2a8c
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：仅在 QUIC 连接解析 server_cookie 扩展，读取长度并复制到连接 cookie 缓冲
 // 名称：FUN_0048a6fe
 // 地址：0x48a6fe
 // 组件：libaws-cpp-sdk-core.so

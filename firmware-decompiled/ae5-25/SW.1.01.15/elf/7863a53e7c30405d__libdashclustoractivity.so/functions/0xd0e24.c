@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、node_copy 的调用。
+// 功能：QList<QSharedPointer<ClipQGraphicsTextItem>>::detach_helper_grow：调用 detach_grow 分配新数据块，两次 node_copy 搬移元素，旧块引用计数归零时调用 FUN_000d039a 释放，返回插入位置指针。
 // 名称：detach_helper_grow
 // 地址：0xd0e24
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__memzero 的调用。
+// 功能：实现 rtw_cfg80211_indicate_sta_assoc：处理相关业务逻辑；调用 printk、s、__memzero、cfg80211_new_sta，使用字符串 "%s%sRTW: %s(%s) "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_cfg80211_indicate_sta_assoc
 // 地址：0x80928
 // 组件：8733bs.ko

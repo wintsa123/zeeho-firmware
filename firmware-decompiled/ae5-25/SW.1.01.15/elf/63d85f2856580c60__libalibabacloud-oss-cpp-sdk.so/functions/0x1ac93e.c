@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr、AlibabaCloud::OSS::UploadObjectRequest::MetaData 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 AlibabaCloud::OSS::UploadObjectRequest::FilePath_abi_cxx11_、std::make_shared<std::fstream,std::__cxx11::string_const&,std::_Ios_Openmode>、std::shared_ptr<std::iostream>::shared_ptr<std::fstream,void>、shared_ptr、AlibabaCloud::OSS::OssR…
 // 名称：FUN_001ac93e
 // 地址：0x1ac93e
 // 组件：libalibabacloud-oss-cpp-sdk.so

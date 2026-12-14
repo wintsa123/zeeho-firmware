@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：初始化空链表：断言非空后将头节点 next 指向尾哨兵、尾节点 prev 指向头哨兵，并清零头 prev 与尾 next；随后断言链表有效且为空。
 // 名称：FUN_0056ee94
 // 地址：0x56ee94
 // 组件：libaws-cpp-sdk-core.so

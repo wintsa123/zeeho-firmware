@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00548b98。
+// 功能：向 DER 编码器写入 bit string TLV 与未使用位数信息；入参 param_1、param_2、param_3，主要调用 FUN_00548b98，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_der_encoder_write_bit_string
 // 地址：0x54900c
 // 组件：libaws-cpp-sdk-core.so

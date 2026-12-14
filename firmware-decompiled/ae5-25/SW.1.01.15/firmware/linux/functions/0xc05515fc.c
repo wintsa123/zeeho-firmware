@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的初始化路径（tty_init_termios），调用 tty_termios_input_baud_rate、tty_termios_baud_rate。
+// 功能：初始化 tty 的 termios 结构：优先从 driver->termios 表按 index 复制，否则复制 driver 默认 termios 及 winsize 等初始值
 // 名称：tty_init_termios
 // 地址：0xc05515fc
 // 组件：Linux

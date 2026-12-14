@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、CARRY4 的调用。
+// 功能：内部函数：设置、写入或发送数据；调用 FUN_0019af08、FUN_001a9238、FUN_001a1ea8、FUN_001a1ef0、SBORROW4，使用字符串 "select/poll returned error"，并访问全局量 LAB_001adf0e，根据条件分支处理。
 // 名称：FUN_001add38
 // 地址：0x1add38
 // 组件：libECSDK.so

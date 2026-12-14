@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcpy、printk 的调用。
+// 功能：实现 rtw_indicate_sta_assoc_event：处理相关业务逻辑；调用 _rtw_memcpy、printk，使用字符串 "%s%sRTW: +rtw_indicate_sta_assoc_event "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_indicate_sta_assoc_event
 // 地址：0x78848
 // 组件：8733bs.ko

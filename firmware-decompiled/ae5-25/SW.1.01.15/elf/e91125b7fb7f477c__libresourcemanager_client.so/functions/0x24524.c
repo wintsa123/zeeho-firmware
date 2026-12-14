@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::RefBase、resourcemanager::ClientPort::ClientPort 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 android::RefBase::RefBase、resourcemanager::ClientPort::ClientPort、android::String16::String16、pthread_mutex_init、resourcemanager::AutoTrace::AutoTrace，使用字符串 "ClientPort"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00024524
 // 地址：0x24524
 // 组件：libresourcemanager_client.so

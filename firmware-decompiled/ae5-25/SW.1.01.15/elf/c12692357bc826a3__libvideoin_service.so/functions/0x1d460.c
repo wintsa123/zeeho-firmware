@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、_M_erase 的调用。
+// 功能：实现 IPC_REQ_ReverseGearCallBackFunc：处理相关业务逻辑；调用 __android_log_print、_M_erase、videoin::VideoIn::findCallbackHandlers、std::_Rb_tree_increment、FUN_0001ca6e，使用字符串 "VideoInImpl"，并访问全局量 DAT_0003121c，根据条件分支处理。
 // 名称：IPC_REQ_ReverseGearCallBackFunc
 // 地址：0x1d460
 // 组件：libvideoin_service.so

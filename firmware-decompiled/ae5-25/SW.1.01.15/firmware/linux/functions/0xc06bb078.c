@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 param_1 偏移 0xd8 处的操作。
+// 功能：初始化IPv6 xfrm_dst路径：设置afinfo、路径MTU与错误/过时标志。
 // 名称：xfrm6_init_path
 // 地址：0xc06bb078
 // 组件：Linux

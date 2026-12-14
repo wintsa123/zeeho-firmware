@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 findNode 的调用。
+// 功能：QHash<SPhoneType,SmartPhoneDisp_t>::contains：调用 findNode 查找键，命中时返回 true。
 // 名称：contains
 // 地址：0xa04e4
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_path_exists 的调用。
+// 功能：查找并返回默认 PKI 证书目录路径
 // 名称：aws_determine_default_pki_dir
 // 地址：0x468510
 // 组件：libaws-cpp-sdk-core.so

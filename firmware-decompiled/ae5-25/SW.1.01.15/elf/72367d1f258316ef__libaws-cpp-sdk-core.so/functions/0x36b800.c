@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Environment::GetEnv_abi_cxx11_、std::__cxx11::string::empty 的调用。
+// 功能：ProfileConfigFileAWSCredentialsProvider 的 GetCredentialsProfileFilename 实现：读取 AWS_SHARED_CREDENTIALS_FILE 环境变量作为凭据文件路径，未设置时返回默认的 ~/.aws/credentials。
 // 名称：GetCredentialsProfileFilename[abi:cxx11]
 // 地址：0x36b800
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：Wi-Fi 设备页返回：记录日志、清理本页并切回 "Connection" 页面。
 // 名称：LeftOperator
 // 地址：0x156124
 // 组件：libdashclustoractivity.so

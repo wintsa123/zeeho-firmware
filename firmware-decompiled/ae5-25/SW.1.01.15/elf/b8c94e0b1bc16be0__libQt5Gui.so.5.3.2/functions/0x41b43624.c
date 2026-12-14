@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextObject::docHandle、firstPosition 的调用。
+// 功能：实现 begin：处理相关业务逻辑；调用 QTextTableCell::begin、QTextObject::docHandle、firstPosition、FUN_41b2742e、lastPosition，返回处理结果。
 // 名称：begin
 // 地址：0x41b43624
 // 组件：libQt5Gui.so.5.3.2

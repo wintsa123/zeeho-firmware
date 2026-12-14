@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data、proc_set_user 的调用。
+// 功能：为网络命名空间创建 nfnetlink_log 的 proc 条目并设置属主。
 // 名称：nfnl_log_net_init
 // 地址：0xc07eec20
 // 组件：Linux

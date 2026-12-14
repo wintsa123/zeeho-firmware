@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000dc644、FUN_000204c8、FUN_000dab7c、FUN_000db670、FUN_000dd4ac，使用字符串 "nl80211: Skip disabling of Probe Request repo…"，并访问全局量 DAT_00157a3e，根据条件分支处理。
 // 名称：FUN_000dd68c
 // 地址：0xdd68c
 // 组件：wpa_supplicant

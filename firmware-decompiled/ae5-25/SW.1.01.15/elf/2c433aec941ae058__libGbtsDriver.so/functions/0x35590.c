@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_log_level、exit 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver_get_log_level、fprintf、exit、driver_change_baudrate_by_bandrate_parity、send_next_cmd，使用字符串 "[GOC-E] patch:cmd timemout,send cmd again:%d%…"，并访问全局量 DAT_0013143c，根据条件分支处理。
 // 名称：FUN_00035590
 // 地址：0x35590
 // 组件：libGbtsDriver.so

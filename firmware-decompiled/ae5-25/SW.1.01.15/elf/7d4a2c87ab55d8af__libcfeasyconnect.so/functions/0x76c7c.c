@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::get_ipc_setItem4、CustomKeyFunctionSet 的调用。
+// 功能：右侧自定义键点击：读取自定义功能码并执行自定义按键功能。
 // 名称：button_click_CustomR
 // 地址：0x76c7c
 // 组件：libcfeasyconnect.so

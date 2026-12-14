@@ -1,4 +1,4 @@
-// 功能：功能未能确认；蓝牙模块接口 btRegSpHidDescriptor 通过 LAB_0002a0f0 间接转交，实际处理方法待核。
+// 功能：蓝牙接口 btRegSpHidDescriptor 转发：以模块实现指针 this+0x5c 与参数 4 间接调用 LAB_0002a0f0。
 // 名称：btRegSpHidDescriptor
 // 地址：0x2b7cc
 // 组件：libbluetoothmodule.so

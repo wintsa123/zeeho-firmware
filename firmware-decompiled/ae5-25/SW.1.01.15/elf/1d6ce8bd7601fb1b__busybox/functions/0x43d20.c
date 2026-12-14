@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_000987be、FUN_0008a950、message、queue、FUN_00043c9c，使用字符串 "kernel not configured for %s "，并访问全局量 LAB_00043d72，按多分支选择处理路径。
 // 名称：FUN_00043d20
 // 地址：0x43d20
 // 组件：busybox

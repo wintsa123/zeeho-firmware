@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_seek、avio_read 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avio_seek、avio_read、avformat_new_stream、av_reduce、avpriv_set_pts_info，使用字符串 "_56"，并访问全局量 LAB_00093f94，根据条件分支处理。
 // 名称：FUN_00093ecc
 // 地址：0x93ecc
 // 组件：libavformat.so.56.15.102

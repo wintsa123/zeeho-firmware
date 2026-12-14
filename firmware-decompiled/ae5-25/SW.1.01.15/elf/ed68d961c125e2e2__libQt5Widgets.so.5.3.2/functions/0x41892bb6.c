@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scrollChildren、scrollRect 的调用。
+// 功能：实现 scroll_sys：处理相关业务逻辑；调用 QWidgetPrivate::scroll_sys、scrollChildren、scrollRect，返回处理结果。
 // 名称：scroll_sys
 // 地址：0x41892bb6
 // 组件：libQt5Widgets.so.5.3.2

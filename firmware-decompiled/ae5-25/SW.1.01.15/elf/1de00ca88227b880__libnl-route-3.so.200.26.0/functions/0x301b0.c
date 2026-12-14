@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_link_is_bridge、rtnl_link_af_data 的调用。
+// 功能：实现 rtnl_link_bridge_has_ext_info：检查条件或比较数据并返回判断结果；调用 rtnl_link_is_bridge、rtnl_link_af_data，操作全局量 DAT_000712f4，根据条件分支处理，返回处理结果。
 // 名称：rtnl_link_bridge_has_ext_info
 // 地址：0x301b0
 // 组件：libnl-route-3.so.200.26.0

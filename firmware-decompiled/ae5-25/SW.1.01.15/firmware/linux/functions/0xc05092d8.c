@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shash_prepare_alg、crypto_register_alg 的调用。
+// 功能：注册 shash 算法：先调用 shash_prepare_alg 校验并填充参数，成功后通过 crypto_register_alg 注册。
 // 名称：crypto_register_shash
 // 地址：0xc05092d8
 // 组件：Linux

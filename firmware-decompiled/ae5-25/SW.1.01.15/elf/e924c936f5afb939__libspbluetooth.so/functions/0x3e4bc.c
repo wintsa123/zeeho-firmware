@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor 的调用。
+// 功能：实现 bleGattMgr_addCharacService：设置、写入或发送数据；调用 spbt::BpBlueToothImpl::bleGattMgr_addCharacService、android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "IBlueTooth"，并访问全局量 LAB_0003e4f…
 // 名称：bleGattMgr_addCharacService
 // 地址：0x3e4bc
 // 组件：libspbluetooth.so

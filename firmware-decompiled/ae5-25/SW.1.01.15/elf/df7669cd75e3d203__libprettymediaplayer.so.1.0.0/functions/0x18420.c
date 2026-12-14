@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFunnyPlayerSession::getID3Pic、QImage::operator_cast_to_QVariant 的调用。
+// 功能：实现 metaData：处理相关业务逻辑；调用 QFunnyMetaDataProvider::metaData、QFunnyPlayerSession::getID3Pic、QImage::operator_cast_to_QVariant、QImage::~QImage、QFunnyPlayerSession::getCurrentAudioStream，操作全局量 LAB_0001848e，根据条件分支处理，包含循环遍历。
 // 名称：metaData
 // 地址：0x18420
 // 组件：libprettymediaplayer.so.1.0.0

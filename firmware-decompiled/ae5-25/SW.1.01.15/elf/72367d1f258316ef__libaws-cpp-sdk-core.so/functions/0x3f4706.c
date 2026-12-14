@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 select_on_container_copy_construction 的调用。
+// 功能：获取节点分配器的容器拷贝选择结果：__alloc_traits<StlAllocator<_Hash_node>>::_S_select_on_copy 返回 allocator 副本。
 // 名称：_S_select_on_copy
 // 地址：0x3f4706
 // 组件：libaws-cpp-sdk-core.so

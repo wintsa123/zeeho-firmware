@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gotoxy、set_translate 的调用。
+// 功能：恢复控制台光标：按当前光标位置 gotoxy、设置翻译表并刷新属性。
 // 名称：restore_cur
 // 地址：0xc055fec8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regmap_volatile、regmap_writeable 的调用。
+// 功能：按寄存器逐个同步缓存：跳过 volatile 与不可写项，检查 needs_sync 后用 _regmap_write 回写。
 // 名称：regcache_default_sync
 // 地址：0xc058ed14
 // 组件：Linux

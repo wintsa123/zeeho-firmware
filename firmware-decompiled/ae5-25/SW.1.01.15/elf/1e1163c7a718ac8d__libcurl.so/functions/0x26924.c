@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getsockname、inet_ntop 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 getsockname、inet_ntop、__errno_location、FUN_00046d4c、FUN_00020dc4，使用字符串 "getsockname() failed: %s"，并访问全局量 LAB_00026bc8，根据条件分支处理。
 // 名称：FUN_00026924
 // 地址：0x26924
 // 组件：libcurl.so

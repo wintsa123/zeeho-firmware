@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spappframework::ModuleManager::self、QString::QString 的调用。
+// 功能：ClusterView::connectECmodule：向 ModuleManager 请求名为 "easyconnect" 的模块，取到后调用其 +0x40 处虚函数（建立连接/初始化）并输出 [clusterview] 调试日志。
 // 名称：connectECmodule
 // 地址：0x4a3a0
 // 组件：libcfeasyconnect.so

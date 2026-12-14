@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：计算 alarm 相对当前时间的剩余纳秒：读取底层 hrtimer 到期时间并与当前单调时间比较，返回 ktime 差值。
 // 名称：alarm_expires_remaining
 // 地址：0xc044d7b8
 // 组件：Linux

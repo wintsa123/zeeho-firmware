@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Mutex::lock、android::VectorImpl::VectorImpl 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_000145a8、android::Mutex::lock、FUN_0001ec20、FUN_0001f2d0、operator_new，使用字符串 "untake"，并访问全局量 PTR_FUN_00014304_1_0003d780，根据条件分支处理。
 // 名称：FUN_0001f6e8
 // 地址：0x1f6e8
 // 组件：resourcemanager

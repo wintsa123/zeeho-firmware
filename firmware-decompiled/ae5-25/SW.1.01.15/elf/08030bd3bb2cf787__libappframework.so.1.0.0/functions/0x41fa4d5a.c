@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UIManagerIpml::self、UIManagerIpml::getSystemBarRect 的调用。
+// 功能：获取系统栏区域：取 UI 管理器单例，为空时返回 (0,0,-1,-1)，否则转发到 UIManagerIpml::getSystemBarRect。
 // 名称：getSystemBarRect
 // 地址：0x41fa4d5a
 // 组件：libappframework.so.1.0.0

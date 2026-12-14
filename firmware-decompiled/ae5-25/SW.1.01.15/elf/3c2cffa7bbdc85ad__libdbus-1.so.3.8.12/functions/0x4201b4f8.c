@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_connection_get_dispatch_status 的调用。
+// 功能：实现 dbus_connection_pop_message：输出日志或调试信息；调用 dbus_connection_get_dispatch_status、FUN_42029b3c、FUN_4201a76c、FUN_42019128、thunk_FUN_4202c48c，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：dbus_connection_pop_message
 // 地址：0x4201b4f8
 // 组件：libdbus-1.so.3.8.12

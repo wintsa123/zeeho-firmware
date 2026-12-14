@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、SSL_ctrl 的调用。
+// 功能：实现 SSL_dane_enable：初始化、分配或创建对象并建立所需关联；调用 ERR_put_error、SSL_ctrl、X509_VERIFY_PARAM_set1_host、OPENSSL_sk_new_null，使用字符串 "ssl/ssl_lib.c"，根据条件分支处理，返回处理结果。
 // 名称：SSL_dane_enable
 // 地址：0x34598
 // 组件：libssl.so.1.1

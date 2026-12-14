@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_message_destroy 的调用。
+// 功能：重置 IMDS 请求上下文的 HTTP 消息指针与状态字段（销毁旧消息）。
 // 名称：FUN_00408a0a
 // 地址：0x408a0a
 // 组件：libaws-cpp-sdk-core.so

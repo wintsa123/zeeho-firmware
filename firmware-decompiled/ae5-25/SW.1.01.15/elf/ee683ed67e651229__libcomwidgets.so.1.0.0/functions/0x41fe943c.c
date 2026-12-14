@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::mouseMoveEvent、QPointF::toPoint 的调用。
+// 功能：SpTableList::mouseMoveEvent：调用基类后按拖动距离阈值设置拖动标志，并根据偏移 0x34 的记录值调整垂直滚动条数值后保存最新坐标。
 // 名称：mouseMoveEvent
 // 地址：0x41fe943c
 // 组件：libcomwidgets.so.1.0.0

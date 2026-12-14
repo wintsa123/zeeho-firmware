@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGesture::setGestureCancelPolicy 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4188fcb4、QGesture::setGestureCancelPolicy、FUN_4189077e、FUN_4188dee6，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_4188dfe8
 // 地址：0x4188dfe8
 // 组件：libQt5Widgets.so.5.3.2

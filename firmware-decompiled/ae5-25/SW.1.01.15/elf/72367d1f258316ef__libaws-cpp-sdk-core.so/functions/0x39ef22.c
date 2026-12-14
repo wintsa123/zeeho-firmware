@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::condition_variable::wait 的调用。
+// 功能：条件变量等待循环：在 unique_lock 保护下反复 wait，直到谓词 38fcb8 返回真（日志队列停止或为空等条件）。
 // 名称：FUN_0039ef22
 // 地址：0x39ef22
 // 组件：libaws-cpp-sdk-core.so

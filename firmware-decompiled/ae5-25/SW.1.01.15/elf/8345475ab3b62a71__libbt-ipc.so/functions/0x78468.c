@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btstack_hid_parse_descriptor_item 的调用。
+// 功能：判断 HID 报告描述符是否声明了 Report ID 项。
 // 名称：btstack_hid_report_id_declared
 // 地址：0x78468
 // 组件：libbt-ipc.so

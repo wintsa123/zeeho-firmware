@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Parcel::writeInt32、waitForResponse 的调用。
+// 功能：实现 attemptIncStrongHandle：解析输入并执行相应处理流程；调用 android::IPCThreadState::attemptIncStrongHandle、Parcel::writeInt32、waitForResponse，返回处理结果。
 // 名称：attemptIncStrongHandle
 // 地址：0x2d880
 // 组件：libbinder.so

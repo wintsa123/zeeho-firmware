@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_free、snprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000204c8、EVP_PKEY_free、FUN_00033350、FUN_0002c61c、FUN_0002bf9c，使用字符串 "DPP: Update own bootstrapping key to match pe…"，并访问全局量 LAB_0002fd06，根据条件分支处理。
 // 名称：FUN_0002fcce
 // 地址：0x2fcce
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：忽略大小写比较两段内存：长度不同返回0，长度相同则逐字节经小写映射表比较，全部一致返回1。
 // 名称：aws_array_eq_ignore_case
 // 地址：0x55c64c
 // 组件：libaws-cpp-sdk-core.so

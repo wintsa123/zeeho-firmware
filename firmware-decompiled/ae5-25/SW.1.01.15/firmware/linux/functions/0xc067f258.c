@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 8 处的操作。
+// 功能：按序遍历fib_trie并返回下一个fib_alias：处理当前叶子的下一个alias及下一个叶子，维护seq游标。
 // 名称：fib_trie_get_next
 // 地址：0xc067f258
 // 组件：Linux

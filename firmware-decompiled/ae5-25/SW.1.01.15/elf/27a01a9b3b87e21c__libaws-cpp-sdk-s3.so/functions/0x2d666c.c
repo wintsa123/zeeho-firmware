@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_key、_M_get_insert_unique_pos 的调用。
+// 功能：实现 _M_emplace_unique<std::pair<std::__cxx11::string,std::__cxx11::string>>：处理相关业务逻辑；调用 _M_emplace_unique<std::pair<std::__cxx11::string, std::__cxx11::string > >、_M_create_node<std::pair<std::__cxx11::string,std::__cxx11::string>>、_S_key、_M_get_insert_uniqu…
 // 名称：_M_emplace_unique<std::pair<std::__cxx11::string,std::__cxx11::string>>
 // 地址：0x2d666c
 // 组件：libaws-cpp-sdk-s3.so

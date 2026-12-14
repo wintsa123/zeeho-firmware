@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__libc_alloc_buffer_create_failure 的调用。
+// 功能：实现 __libc_alloc_buffer_allocate：初始化、分配或创建对象并建立所需关联；调用 malloc、CARRY4、__libc_alloc_buffer_create_failure，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：__libc_alloc_buffer_allocate
 // 地址：0x41dc9724
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrUint8Ser、CsrUint16Ser 的调用。
+// 功能：实现 CsrBtConverterSerialiseBtTypedAddr：处理相关业务逻辑；调用 CsrUint8Ser、CsrUint16Ser、__stack_chk_fail、CsrUint32Ser，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtConverterSerialiseBtTypedAddr
 // 地址：0x1ee84c
 // 组件：libGbtsTask.so

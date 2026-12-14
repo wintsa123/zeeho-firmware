@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs_verify_file 的调用。
+// 功能：校验单个 YAFFS 对象的核心流程：检查 chunk id 是否落在设备有效范围及删除位，读取对象头并调用 yaffs_verify_oh 核对，再按对象类型分派 yaffs_verify_file/yaffs_verify_dir，并校验父对象归属。
 // 名称：yaffs_verify_obj.part.0
 // 地址：0xc04fa840
 // 组件：Linux

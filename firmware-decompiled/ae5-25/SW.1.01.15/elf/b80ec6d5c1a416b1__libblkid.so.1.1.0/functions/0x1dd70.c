@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkid_probe_get_sectorsize、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 blkid_probe_get_sectorsize、FUN_0001a554、__errno_location、blkid_probe_get_size、FUN_0001a6ac，使用字符串 "atari"，并访问全局量 DAT_00039180，根据条件分支处理。
 // 名称：FUN_0001dd70
 // 地址：0x1dd70
 // 组件：libblkid.so.1.1.0

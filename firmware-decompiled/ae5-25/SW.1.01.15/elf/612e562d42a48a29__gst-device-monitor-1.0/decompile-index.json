@@ -9,7 +9,7 @@
     "external": 64,
     "entries": 139,
     "functions": 75,
-    "unconfirmed": 6,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -696,9 +696,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x9778.c",
-      "sha256": "897a7202a3afd0964f98919f5445f1853b7d656ddbf38206dbd1522f4b7c50b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e9a2d5c3f38b31b770f9b9e02a086ae1eb58110d422f1a169c98f9f6088f171c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 g_type_check_value_holds、gst_value_serialize、g_value_get_uint、g_strdup_printf、u；使用字符串 \"%u (0x%08x)\"；根据条件分支处理"
     },
     {
       "address": "0x98b8",
@@ -706,9 +707,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x98b8.c",
-      "sha256": "1da6a43e161e65272509852dce0bfddfeea9adbb183ad8ec0cca32218ed51a0f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eb867ae8343982ed654b6102529b0ab225244a3cbe5a678c2697b054a9d092d2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 gst_device_get_caps、gst_caps_get_size、gst_device_get_display_name、gst_device_get_device_class、gst_device_get_properties；使用字符串 \" Device found:  \"；并访问全局量 DAT_0000a178"
     },
     {
       "address": "0x9a3c",
@@ -716,9 +718,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x9a3c.c",
-      "sha256": "1dfa094335cbebc28a78743f0acb053993c045fe013a64fdd4259a1f91280c43",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1c71876bb038f5f3280ee9243a7fb5ba6594885b0ba0baeef02542c44b2a669d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 gst_device_get_display_name、g_print、g_free；使用字符串 \"Device removed: \""
     },
     {
       "address": "0x9a84",
@@ -726,9 +729,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x9a84.c",
-      "sha256": "80954f542f5fdcf82f2820467c85b7e9a1ac628db2f058cfdc72c35525ab038d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "425f2ad4639c4fda8878ad4ea1f5e1ee081fcd8e1f29724cad14f20823cb6268",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 gst_message_parse_device_added、FUN_000098b8、gst_message_parse_device_removed、FUN_00009a3c、gst_message_type_get_name；使用字符串 \"%s message \"；根据条件分支处理"
     },
     {
       "address": "0x9b30",
@@ -736,9 +740,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x9b30.c",
-      "sha256": "b5e68f10e2a87821681d6ad09012ea9222816b6142e9fa1853d90ecadfdddb6f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ede1014e2e86afcb37f5d3986edadd4414c9890c221f9014745855b2c620cabc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、setlocale、bindtextdomain、bind_textdomain_codeset、textdomain；使用字符串 \"version\"；并访问全局量 DAT_0000a22c"
     },
     {
       "address": "0xa060",
@@ -746,9 +751,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0xa060.c",
-      "sha256": "378ec13cdd4bf99f6d916f94a51121e57c8aa2a2f1efc4b7e517234a9ebfe18f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "71599f757a735227f8514ad38c2bd89645a41c821ebda478a266d451b6d6b37f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、_init；包含循环遍历"
     },
     {
       "address": "0xa0c8",

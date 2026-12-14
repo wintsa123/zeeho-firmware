@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、_S_get 的调用。
+// 功能：返回 CredentialsProvider MakeShared lambda 的 EBO 子对象：_Sp_ebo_helper<0,lambda,false>::_S_get 直接返回 this，用于取得删除器引用。
 // 名称：_S_get
 // 地址：0x3f16c4
 // 组件：libaws-cpp-sdk-core.so

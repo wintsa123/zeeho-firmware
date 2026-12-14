@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、strcmp 的调用。
+// 功能：读取 CFmoto Ride 系统开关：系统属性 persist.sys.CFmoto_Ride 为 "exist" 或非 "yes" 时启用（this[0x18]=1），否则关闭。
 // 名称：get_sys_CFmoto_Ride
 // 地址：0x7bc94
 // 组件：libcfeasyconnect.so

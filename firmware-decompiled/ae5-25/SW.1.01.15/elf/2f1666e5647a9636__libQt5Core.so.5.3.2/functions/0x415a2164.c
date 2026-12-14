@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDateTime、QUrl 的调用。
+// 功能：实现 destruct：处理相关业务逻辑；调用 QMetaType::destruct、FUN_4156fcfc、FUN_4156f1da、FUN_414d7bdc、FUN_414dac86，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：destruct
 // 地址：0x415a2164
 // 组件：libQt5Core.so.5.3.2

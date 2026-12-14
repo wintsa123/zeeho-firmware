@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 功能：实现 preboard_create_stashbag：初始化、分配或创建对象并建立所需关联；调用 plist_new_dict、plist_new_string、plist_dict_set_item、plist_copy、preboard_send，使用字符串 "CreateStashbag"，根据条件分支处理，读写参数对象字段。
 // 名称：preboard_create_stashbag
 // 地址：0x215c0
 // 组件：libimobiledevice-1.0.so.6.0.0

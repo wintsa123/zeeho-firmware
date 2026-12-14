@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar12 偏移 0x84 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00019fd8、FUN_0001ee10、FUN_0001eef0、FUN_00019dbc、FUN_00019d80，使用字符串 "unknown omp_depend_t dependence type %d"，并访问全局量 LAB_0001f240，根据条件分支处理。
 // 名称：FUN_0001f058
 // 地址：0x1f058
 // 组件：libgomp.so.1.0.0

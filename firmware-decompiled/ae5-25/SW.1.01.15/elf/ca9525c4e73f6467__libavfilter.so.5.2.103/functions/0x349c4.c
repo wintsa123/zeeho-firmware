@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_frame_get_channels、av_frame_get_channel_layout 的调用。
+// 功能：实现 avfilter_get_audio_buffer_ref_from_frame：查询、读取或获取所需数据；调用 av_frame_get_channels、av_frame_get_channel_layout、av_get_channel_layout_nb_channels、av_log、avfilter_get_audio_buffer_ref_from_arrays_channels，使用字符串 "Layout indicates a different number of channe…"，…
 // 名称：avfilter_get_audio_buffer_ref_from_frame
 // 地址：0x349c4
 // 组件：libavfilter.so.5.2.103

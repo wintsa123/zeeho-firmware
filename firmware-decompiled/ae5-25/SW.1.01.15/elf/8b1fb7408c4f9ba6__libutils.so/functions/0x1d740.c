@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、__aeabi_uldivmod 的调用。
+// 功能：实现 toMillisecondTimeoutDelay：执行同步、等待或加解锁操作；调用 SBORROW4、__aeabi_uldivmod，根据条件分支处理，返回处理结果。
 // 名称：toMillisecondTimeoutDelay
 // 地址：0x1d740
 // 组件：libutils.so

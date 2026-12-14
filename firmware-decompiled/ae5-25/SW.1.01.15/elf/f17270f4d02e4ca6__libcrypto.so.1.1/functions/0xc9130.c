@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_KEY_priv2oct、CRYPTO_malloc 的调用。
+// 功能：实现 EC_KEY_priv2buf：处理相关业务逻辑；调用 EC_KEY_priv2oct、CRYPTO_malloc、ERR_put_error、CRYPTO_free，使用字符串 "crypto/ec/ec_key.c"，根据条件分支处理，读写参数对象字段。
 // 名称：EC_KEY_priv2buf
 // 地址：0xc9130
 // 组件：libcrypto.so.1.1

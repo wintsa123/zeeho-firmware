@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettimeofday、RtbAllocate 的调用。
+// 功能：实现 h5_snoop_capture：处理相关业务逻辑；调用 gettimeofday、RtbAllocate、bw_debug、memcpy、RtbQueueTail，使用字符串 "%s RtbAllocate fail."，并访问全局量 DAT_00048edc，根据条件分支处理。
 // 名称：h5_snoop_capture
 // 地址：0x1f340
 // 组件：librtkvnd.so

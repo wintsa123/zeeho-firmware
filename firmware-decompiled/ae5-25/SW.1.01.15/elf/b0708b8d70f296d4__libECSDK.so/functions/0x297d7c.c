@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __uselocale、__ctype_get_mb_cur_max 的调用。
+// 功能：实现 do_max_length：检查条件或比较数据并返回判断结果；调用 __uselocale、__ctype_get_mb_cur_max，返回处理结果。
 // 名称：do_max_length
 // 地址：0x297d7c
 // 组件：libECSDK.so

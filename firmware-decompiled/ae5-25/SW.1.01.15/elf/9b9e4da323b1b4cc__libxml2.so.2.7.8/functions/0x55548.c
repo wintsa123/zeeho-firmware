@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar1 偏移 0x58 处的操作。
+// 功能：实现 htmlCtxtUseOptions：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xffffffff、0x100、0x9aecb，返回处理结果。
 // 名称：htmlCtxtUseOptions
 // 地址：0x55548
 // 组件：libxml2.so.2.7.8

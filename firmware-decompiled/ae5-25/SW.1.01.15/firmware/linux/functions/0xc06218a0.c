@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __gnet_stats_copy_basic、__memzero 的调用。
+// 功能：拷贝基础流量统计到 netlink：清零临时统计结构，调用 __gnet_stats_copy_basic 汇总，再用 nla_put_64bit 写入 TCA_STATS_BASIC 属性，失败 kfree 并返回 -1。
 // 名称：gnet_stats_copy_basic
 // 地址：0xc06218a0
 // 组件：Linux

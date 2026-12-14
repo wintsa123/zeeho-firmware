@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、__isoc99_sscanf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_0001f2b4、getenv、__isoc99_sscanf、__ctype_toupper_loc、FUN_0001f048，使用字符串 "TJ_OPTIMIZE"，并访问全局量 DAT_00051918，按多分支选择处理路径。
 // 名称：FUN_0003f168
 // 地址：0x3f168
 // 组件：libturbojpeg.so.0.1.0

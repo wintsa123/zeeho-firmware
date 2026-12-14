@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fputc、fwrite 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fputc、fwrite、is、fprintf、operator_delete，使用字符串 "NAME "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00015e14
 // 地址：0x15e14
 // 组件：as_spaudiosetting

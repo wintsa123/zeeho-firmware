@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_bad_alloc、__aeabi_uidivmod 的调用。
+// 功能：实现 _M_assign<std::_Hashtable<int,std::pair<int_const,int>,std::allocator<std::pair<int_const,int>>,s…：查询、读取或获取所需数据；调用 _M_assign、lambda、_lambda、__throw_bad_alloc、operator_new，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：_M_assign<std::_Hashtable<int,std::pair<int_const,int>,std::allocator<std::pair<int_const,int>>,std::__detail::_Select1st,std::equal_to<int>,std::hash<int>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,false,true>>::_M_assign(std::_Hashtable<int,std::pair<int_const,int>,std::allocator<std::pair<int_const,int>>,std::__detail::_Select1st,std::equal_to<int>,std::hash<int>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,false,true>>const&)::{lambda(std::__detail::_Hash_node<std::pair<int_const,int>,false>const*)#1}>
 // 地址：0x109aa8
 // 组件：libECSDK.so

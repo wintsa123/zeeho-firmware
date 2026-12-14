@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head、_M_tail 的调用。
+// 功能：tuple 赋值：把另一个 tuple 的结果指针与删除器复制/移动到当前 __uniq_ptr_impl 中。
 // 名称：_M_assign<std::__future_base::_Result_base*,std::__future_base::_Result_base::_Deleter>
 // 地址：0x3fcfbe
 // 组件：libaws-cpp-sdk-core.so

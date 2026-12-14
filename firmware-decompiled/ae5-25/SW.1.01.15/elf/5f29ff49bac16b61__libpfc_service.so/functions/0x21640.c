@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、__android_log_print 的调用。
+// 功能：实现 NET_TCP_Client：处理相关业务逻辑；调用 spplfctrl::PlatformControl::NET_TCP_Client、FUN_0002156c、sprintf、__android_log_print、system，使用字符串 "iperf -V -c %s -t10 -i1 -w128k -p5001> /var/i…"，根据条件分支处理，返回处理结果。
 // 名称：NET_TCP_Client
 // 地址：0x21640
 // 组件：libpfc_service.so

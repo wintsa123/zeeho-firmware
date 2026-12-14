@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：循环对 [first,last) 内每个 string 调用 __relocate_object_a<string> 搬到目标位置，返回尾指针。
 // 名称：__relocate_a_1<std::__cxx11::string*,std::__cxx11::string*,std::allocator<std::__cxx11::string>>
 // 地址：0xd0418
 // 组件：libtesting-resources.so

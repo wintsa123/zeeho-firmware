@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bn_expand2、CRYPTO_malloc 的调用。
+// 功能：实现 bn_mod_add_fixed_top：设置、写入或发送数据；调用 bn_expand2、CRYPTO_malloc、bn_sub_words、CARRY4、HintPreloadData，使用字符串 "bn_mod.c"，根据条件分支处理，包含循环遍历。
 // 名称：bn_mod_add_fixed_top
 // 地址：0x1fc330
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_rs_char 的调用。
+// 功能：释放 RS 缓存链：逐个 free_rs_char 并清空全局头指针。
 // 名称：free_rs_cache
 // 地址：0x41eaa120
 // 组件：libcomviews.so.1.0.0

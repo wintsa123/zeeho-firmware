@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1 + 0x280 处的函数指针间接调用。
+// 功能：配置 NAND 数据接口时序：调用芯片 setup_data_interface 回调设置目标时序模式，无回调时按成功处理。
 // 名称：nand_setup_data_interface
 // 地址：0xc05ad26c
 // 组件：Linux

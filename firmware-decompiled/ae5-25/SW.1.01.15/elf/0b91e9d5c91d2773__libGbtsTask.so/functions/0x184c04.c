@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtScRejectDmSmPinRequestInd、CsrBtScStartUi 的调用。
+// 功能：实现 CsrBtScDmSmPinRequestIndIdleS：处理相关业务逻辑；调用 CsrBtScRejectDmSmPinRequestInd、__stack_chk_fail、CsrBtScStartUi，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScDmSmPinRequestIndIdleS
 // 地址：0x184c04
 // 组件：libGbtsTask.so

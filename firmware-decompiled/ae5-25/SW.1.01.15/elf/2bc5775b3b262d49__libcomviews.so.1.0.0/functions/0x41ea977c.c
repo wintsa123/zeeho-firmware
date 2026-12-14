@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRinput_Struct_setParity、SUB41 的调用。
+// 功能：为结构化各段插入 Structured Append 头（模式 4、3 字节含段序号/总段数/奇偶校验），超过 16 段报错。
 // 名称：QRinput_Struct_insertStructuredAppendHeaders
 // 地址：0x41ea977c
 // 组件：libcomviews.so.1.0.0

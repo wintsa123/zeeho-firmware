@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_register_instance 的调用。
+// 功能：校验 AEAD 实例的认证相关长度并补默认值，设置实例类型指针与 flags 后调用 crypto_register_instance 注册。
 // 名称：aead_register_instance
 // 地址：0xc0506e98
 // 组件：Linux

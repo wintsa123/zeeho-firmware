@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_core_get_part、dfb_gfxcard_calc_buffer_size 的调用。
+// 功能：实现 dfb_surfacemanager_allocate：初始化、分配或创建对象并建立所需关联；调用 dfb_core_get_part、dfb_gfxcard_calc_buffer_size、dfb_gfxcard_memory_length、direct_messages_warn、fusion_shcalloc，使用字符串 "dfb_surfacemanager_allocate"，并访问全局量 LAB_000117b2，根据条件分支处理。
 // 名称：dfb_surfacemanager_allocate
 // 地址：0x1174c
 // 组件：libdirectfb_devmem.so

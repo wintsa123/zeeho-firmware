@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_THREAD_get_local、OPENSSL_sk_pop 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_THREAD_get_local、OPENSSL_sk_pop、CRYPTO_free、FUN_00076e30、OPENSSL_sk_free，使用字符串 "crypto/async/async.c"，并访问全局量 DAT_001dc934，根据条件分支处理。
 // 名称：FUN_000774a8
 // 地址：0x774a8
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_2 < 0x21。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02db24ee、FUN_ram_02db2476、FUN_ram_02db9712、FUN_ram_02e6869e、FUN_ram_02db240e，使用字符串 "FBFF_timer_started:%d "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02db9ed0
 // 地址：0x2db9ed0
 // 组件：eCos

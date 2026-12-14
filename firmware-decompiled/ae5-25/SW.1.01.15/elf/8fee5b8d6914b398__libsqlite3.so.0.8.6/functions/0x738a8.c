@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_result_error、sqlite3_value_int 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 sqlite3_result_error、snippet、FUN_0003f390、sqlite3_value_int、sqlite3_value_text，使用字符串 "wrong number of arguments to function snippet…"，并访问全局量 DAT_0008272c，按多分支选择处理路径。
 // 名称：FUN_000738a8
 // 地址：0x738a8
 // 组件：libsqlite3.so.0.8.6

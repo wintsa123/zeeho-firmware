@@ -1,4 +1,4 @@
-// 功能：功能未能确认；PkwhDataInfo slot_MCUCOM_SIGNAL_ODO_AVERAGE_POWER_CONSUM 中可见请求重绘。
+// 功能：PkwhDataInfo::slot_MCUCOM_SIGNAL_ODO_AVERAGE_POWER_CONSUM：打印日志；把平均电耗参数存入 this+0xd4，状态 this+0xb8 按参数<1 置 2 否则 1；刷新界面。
 // 名称：slot_MCUCOM_SIGNAL_ODO_AVERAGE_POWER_CONSUM
 // 地址：0x13290c
 // 组件：libdashclustoractivity.so

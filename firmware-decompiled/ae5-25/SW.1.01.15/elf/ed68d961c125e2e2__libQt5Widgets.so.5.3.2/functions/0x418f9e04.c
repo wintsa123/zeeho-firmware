@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIcon::QIcon、insertTab 的调用。
+// 功能：实现 insertTab：设置、写入或发送数据；调用 QTabBar::insertTab、QIcon::QIcon、QIcon::~QIcon，返回处理结果。
 // 名称：insertTab
 // 地址：0x418f9e04
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：取动态数组当前元素个数：校验缓冲区为空但容量非零等不变量，断言结构合法后返回 offset 8 的 length 字段
 // 名称：FUN_00433db4
 // 地址：0x433db4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_etherdev_mqs 的调用。
+// 功能：实现 rtw_alloc_etherdev_with_old_priv：初始化、分配或创建对象并建立所需关联；调用 alloc_etherdev_mqs，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_alloc_etherdev_with_old_priv
 // 地址：0x67e74
 // 组件：8733bs.ko

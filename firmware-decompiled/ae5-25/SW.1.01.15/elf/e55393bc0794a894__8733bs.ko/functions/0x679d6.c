@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 schedule_timeout 的调用。
+// 功能：实现 rtw_sleep_schedulable：执行同步、等待或加解锁操作；调用 schedule_timeout，根据条件分支处理。
 // 名称：rtw_sleep_schedulable
 // 地址：0x679d6
 // 组件：8733bs.ko

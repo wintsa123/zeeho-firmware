@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Http::HttpClient::DisableRequestProcessing 的调用。
+// 功能：关闭 AWSClient 的请求处理开关（写禁用标志），使后续请求直接返回失败或跳过处理。
 // 名称：DisableRequestProcessing
 // 地址：0x3943e4
 // 组件：libaws-cpp-sdk-core.so

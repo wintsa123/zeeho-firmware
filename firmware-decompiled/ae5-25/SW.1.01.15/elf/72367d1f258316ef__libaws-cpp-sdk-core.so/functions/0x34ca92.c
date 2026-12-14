@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0034ccba、FUN_0034ccd0。
+// 功能：字符变换对象构造辅助：用 FUN_0034ccba/FUN_0034ccd0 拷贝谓词对象，供 std::transform 逆序或普通区间使用。
 // 名称：FUN_0034ca92
 // 地址：0x34ca92
 // 组件：libaws-cpp-sdk-core.so

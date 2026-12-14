@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：保存服务特定参数 shared_ptr<ServiceSpecificParameters> 到成员 +0x7c
 // 名称：SetServiceSpecificParameters
 // 地址：0x31306c
 // 组件：libaws-cpp-sdk-core.so

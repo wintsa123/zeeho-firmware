@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_new_line 的调用。
+// 功能：实现 nl_dump_line：输出日志或调试信息；调用 nl_new_line、FUN_0001ecc0。
 // 名称：nl_dump_line
 // 地址：0x1f778
 // 组件：libnl-3.so.200.26.0

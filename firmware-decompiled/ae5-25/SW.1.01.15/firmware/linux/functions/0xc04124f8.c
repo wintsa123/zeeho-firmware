@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dma_page_dev_to_cpu 的调用。
+// 功能：DMA 单页解除映射：非 SKIP_CPU_SYNC 时对相应页做设备到 CPU 的 cache 维护
 // 名称：arm_dma_unmap_page
 // 地址：0xc04124f8
 // 组件：Linux

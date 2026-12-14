@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __put_user_4 的调用。
+// 功能：保存备用栈信息到用户结构：将当前任务的 sas_ss_sp、sas_ss_flags、sas_ss_size 通过 __put_user_4 逐字段写回用户地址。
 // 名称：__save_altstack
 // 地址：0xc0427864
 // 组件：Linux

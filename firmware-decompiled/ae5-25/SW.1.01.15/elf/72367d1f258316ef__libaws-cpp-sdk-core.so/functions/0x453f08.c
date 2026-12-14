@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：沿指定方向启动槽位处理程序的关闭流程
 // 名称：aws_channel_slot_shutdown
 // 地址：0x453f08
 // 组件：libaws-cpp-sdk-core.so

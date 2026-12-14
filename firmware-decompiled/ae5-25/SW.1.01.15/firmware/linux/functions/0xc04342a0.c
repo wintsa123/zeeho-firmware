@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 200 处的操作。
+// 功能：清零任务中 DEADLINE 调度相关字段：把偏移 200 及 0xcc-0x10c 的 dl_runtime、dl_deadline、dl_period、dl_yielded 与 dl_timer 等参数全部置 0，使任务处于未配置 DL 参数的状态。
 // 名称：__dl_clear_params
 // 地址：0xc04342a0
 // 组件：Linux

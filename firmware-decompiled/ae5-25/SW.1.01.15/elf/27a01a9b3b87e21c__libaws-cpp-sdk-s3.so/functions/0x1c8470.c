@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：实现 SetForcePathStyle：设置、写入或发送数据；调用 Aws::S3::Endpoint::S3ClientContextParameters::SetForcePathStyle、allocator、std::__cxx11::string::string、Aws::Endpoint::ClientContextParameters::SetBooleanParameter、std::__cxx11::string::~string，使用字符串 "ForcePathStyle"，返回处理结果。
 // 名称：SetForcePathStyle
 // 地址：0x1c8470
 // 组件：libaws-cpp-sdk-s3.so

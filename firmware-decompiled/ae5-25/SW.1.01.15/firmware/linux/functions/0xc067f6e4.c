@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、fib_table_print 的调用。
+// 功能：/proc/net/fib_triestat输出：遍历trie统计平均/最大深度、叶子数、前缀数、节点数与内存占用并seq_printf打印。
 // 名称：fib_triestat_seq_show
 // 地址：0xc067f6e4
 // 组件：Linux

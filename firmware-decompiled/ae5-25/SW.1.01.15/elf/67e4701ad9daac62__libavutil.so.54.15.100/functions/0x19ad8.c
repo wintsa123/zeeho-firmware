@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、vsnprintf 的调用。
+// 功能：实现 av_strlcatf：处理相关业务逻辑；调用 strlen、vsnprintf，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：av_strlcatf
 // 地址：0x19ad8
 // 组件：libavutil.so.54.15.100

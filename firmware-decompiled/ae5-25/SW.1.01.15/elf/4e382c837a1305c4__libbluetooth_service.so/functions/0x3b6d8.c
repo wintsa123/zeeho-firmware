@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BtScanTimeout::getInstance 的调用。
+// 功能：实现 btSrv_setDiscoverableTimeout：执行同步、等待或加解锁操作；调用 spbt::BlueTooth::btSrv_setDiscoverableTimeout、__android_log_print、BtScanTimeout::getInstance、BtScanTimeout::btSrv_setDiscoverableTimeout，使用字符串 "BlueToothImpl"，并访问全局量 PTR_BTServiceCbk_00068558，返回处理结果。
 // 名称：btSrv_setDiscoverableTimeout
 // 地址：0x3b6d8
 // 组件：libbluetooth_service.so

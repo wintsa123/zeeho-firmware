@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 == 0。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00020a34、FUN_000d0640、FUN_0001fc60，使用字符串 "Scan results matching the currently selected …"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000d1100
 // 地址：0xd1100
 // 组件：wpa_supplicant

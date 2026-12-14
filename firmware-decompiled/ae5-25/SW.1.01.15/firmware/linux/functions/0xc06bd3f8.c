@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：从SIT隧道代理路由列表删除节点：RTNL锁断言，匹配项摘链后call_rcu_sched释放。
 // 名称：ipip6_tunnel_del_prl
 // 地址：0xc06bd3f8
 // 组件：Linux

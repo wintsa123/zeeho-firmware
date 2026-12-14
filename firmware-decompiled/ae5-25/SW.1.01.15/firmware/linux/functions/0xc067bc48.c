@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、seq_printf 的调用。
+// 功能：/proc/net/igmp行输出：打印设备名、组播组数量与组地址、引用计数、定时器(jiffies_to_clock_t)及标志。
 // 名称：igmp_mc_seq_show
 // 地址：0xc067bc48
 // 组件：Linux

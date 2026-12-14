@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGridLayoutEngine::spacing 的调用。
+// 功能：实现 verticalSpacing：处理相关业务逻辑；调用 QGraphicsGridLayout::verticalSpacing、FUN_41953486、QGridLayoutEngine::spacing，返回处理结果。
 // 名称：verticalSpacing
 // 地址：0x4195373e
 // 组件：libQt5Widgets.so.5.3.2

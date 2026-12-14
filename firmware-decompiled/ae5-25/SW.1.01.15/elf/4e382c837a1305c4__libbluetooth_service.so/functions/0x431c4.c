@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、abort 的调用。
+// 功能：实现 btSrv_getDiscoverableTimeout：中止执行流程或报告断言失败；调用 spbt::BtScanTimeout::btSrv_getDiscoverableTimeout、__android_log_print、abort，使用字符串 "BtScanTimeout"，并访问全局量 DAT_0006ba7c，根据条件分支处理。
 // 名称：btSrv_getDiscoverableTimeout
 // 地址：0x431c4
 // 组件：libbluetooth_service.so

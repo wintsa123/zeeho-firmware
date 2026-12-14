@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 goc_socket_control_write 的调用。
+// 功能：实现 goc_socket_ring_stop：清理、释放相关资源或注销对象；调用 goc_socket_control_write、__stack_chk_fail，使用字符串 "ring stop "，根据条件分支处理。
 // 名称：goc_socket_ring_stop
 // 地址：0x2b9adc
 // 组件：libGbtsTask.so

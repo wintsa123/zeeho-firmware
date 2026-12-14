@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：记录无线接口 up 请求的调试日志，无实际状态变更。
 // 名称：up
 // 地址：0x5268c
 // 组件：libapis.so.1.0.0

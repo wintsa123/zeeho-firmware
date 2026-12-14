@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509V3_parse_list、OPENSSL_sk_num 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 X509V3_parse_list、OPENSSL_sk_num、OPENSSL_sk_value、ASN1_BIT_STRING_new、strcmp，操作全局量 LAB_0016b3c6、DAT_001d5a1c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0016b3a8
 // 地址：0x16b3a8
 // 组件：libcrypto.so.1.1

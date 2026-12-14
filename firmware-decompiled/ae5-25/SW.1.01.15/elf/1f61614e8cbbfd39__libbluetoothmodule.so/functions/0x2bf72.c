@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSharedPointer::~QSharedPointer。
+// 功能：QSharedPointer 引用计数释放：deref 对象计数到 0 时调用 deleter，deref 控制块计数到 0 时释放控制块。
 // 名称：FUN_0002bf72
 // 地址：0x2bf72
 // 组件：libbluetoothmodule.so

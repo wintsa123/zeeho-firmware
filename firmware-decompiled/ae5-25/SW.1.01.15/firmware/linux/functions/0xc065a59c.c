@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _cond_resched、HintPreloadData 的调用。
+// 功能：网络命名空间退出时清理 TIME_WAIT 套接字：遍历各协议的 timewait 哈希桶，调度删除并递减引用，必要时让出 CPU。
 // 名称：inet_twsk_purge
 // 地址：0xc065a59c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTransform::translate、setTransform 的调用。
+// 功能：实现 translate：转换、编码或序列化数据；调用 QGraphicsView::translate、FUN_4188a994、QTransform::translate、setTransform，返回处理结果。
 // 名称：translate
 // 地址：0x4197b0a0
 // 组件：libQt5Widgets.so.5.3.2

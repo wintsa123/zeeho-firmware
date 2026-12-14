@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：取出端点参数的默认字符串值；入参 param_1、param_2，主要调用 FUN_0054f090，并更新 p1+0xc、p1+0x20、p1+0x1c 指针对应字段，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_endpoints_parameter_get_default_string
 // 地址：0x54f868
 // 组件：libaws-cpp-sdk-core.so

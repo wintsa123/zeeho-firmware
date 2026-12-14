@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 klist_node_init 的调用。
+// 功能：把节点插入 klist 头部：先 klist_node_init 初始化节点，再把节点链接到链表头之后、原首节点之前，更新哨兵与相邻节点的双向指针。
 // 名称：klist_add_head
 // 地址：0xc06c912c
 // 组件：Linux

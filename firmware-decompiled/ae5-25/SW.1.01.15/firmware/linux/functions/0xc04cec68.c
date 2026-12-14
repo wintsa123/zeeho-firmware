@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_remove_by_name_ns 的调用。
+// 功能：从 kobject 的 sysfs 目录中按名称删除符号链接，调用 kernfs_remove_by_name_ns。
 // 名称：sysfs_remove_link
 // 地址：0xc04cec68
 // 组件：Linux

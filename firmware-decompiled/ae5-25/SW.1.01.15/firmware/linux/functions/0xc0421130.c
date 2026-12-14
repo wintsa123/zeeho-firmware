@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hrtimer_init 的调用。
+// 功能：初始化 tasklet_hrtimer：初始化 hrtimer 并把 expiry 回调指向 hrtimer 包装函数、tasklet func 指向 __tasklet_hrtimer_trampoline，清空状态。
 // 名称：tasklet_hrtimer_init
 // 地址：0xc0421130
 // 组件：Linux

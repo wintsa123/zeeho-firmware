@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：实现 CS_GuessCodePage：处理相关业务逻辑；调用 strcmp、puts，使用字符串 "We can\'t match any character set"，并访问全局量 DAT_000391d4，根据条件分支处理。
 // 名称：CS_GuessCodePage
 // 地址：0x114f0
 // 组件：libspchardet.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_THREAD_run_once、ERR_put_error 的调用。
+// 功能：实现 OSSL_STORE_unregister_loader：清理、释放相关资源或注销对象；调用 FUN_0014ff1c、CRYPTO_THREAD_run_once、ERR_put_error、CRYPTO_THREAD_write_lock、OPENSSL_LH_delete，使用字符串 "crypto/store/store_register.c"，并访问全局量 DAT_001de340，根据条件分支处理。
 // 名称：OSSL_STORE_unregister_loader
 // 地址：0x150c48
 // 组件：libcrypto.so.1.1

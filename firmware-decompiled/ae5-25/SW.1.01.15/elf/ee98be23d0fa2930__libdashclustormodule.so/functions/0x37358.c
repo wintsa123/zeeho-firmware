@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：get_btphone_PairReqInfoTouch，打印配对请求触摸参数；模块存在且蓝牙服务启用时发出 m_signal_btphone_touch_BtPairingReq 配对请求信号。
 // 名称：get_btphone_PairReqInfoTouch
 // 地址：0x37358
 // 组件：libdashclustormodule.so

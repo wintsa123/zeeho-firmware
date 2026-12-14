@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_CreateObject、cJSON_AS4CPP_CreateArray 的调用。
+// 功能：Document::WithArray(char const*, Array<string> const&)：保证根对象，创建 cJSON 数组并把字符串数组各元素转成 cJSON 字符串后 AddItemToArray，再写入键。
 // 名称：WithArray
 // 地址：0x346846
 // 组件：libaws-cpp-sdk-core.so

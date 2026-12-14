@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 returnAclConnectionElement、dm_hci_create_connection_cancel 的调用。
+// 功能：实现 CsrBtCmDmCancelPageOrDetach：清理、释放相关资源或注销对象；调用 dm_hci_create_connection_cancel、CsrBtCmReturnNumOfConnectionsToPeerDevice、CsrBtCmCheckSavedIncomingConnectMessages、ap_is_log_enable、get_log_level，使用字符串 "BtCmReturnNumOfConnectionsToPeerDevice:%d"，并访问全局量 DAT_0…
 // 名称：CsrBtCmDmCancelPageOrDetach
 // 地址：0x197868
 // 组件：libGbtsTask.so

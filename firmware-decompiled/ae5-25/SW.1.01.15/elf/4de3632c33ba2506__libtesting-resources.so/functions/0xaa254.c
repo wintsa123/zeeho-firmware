@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 posix::StrCaseCmp 的调用。
+// 功能：String::CaseInsensitiveCStringEquals：忽略大小写比较两个 C 字符串。
 // 名称：CaseInsensitiveCStringEquals
 // 地址：0xaa254
 // 组件：libtesting-resources.so

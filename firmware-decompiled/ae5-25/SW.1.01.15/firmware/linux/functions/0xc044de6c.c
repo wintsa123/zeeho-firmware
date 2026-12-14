@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、timerqueue_del 的调用。
+// 功能：alarmtimer 到期插入/重排：关中断从 timerqueue 删除节点，根据定时器状态重新入队，返回是否需要重新编程的布尔值。
 // 名称：alarmtimer_fired
 // 地址：0xc044de6c
 // 组件：Linux

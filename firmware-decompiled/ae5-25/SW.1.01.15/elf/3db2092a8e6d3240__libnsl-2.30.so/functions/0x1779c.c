@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xdr_enum、xdr_array 的调用。
+// 功能：实现 _xdr_nis_result：处理相关业务逻辑；调用 xdr_enum、xdr_array、xdr_netobj、xdr_uint32_t，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_xdr_nis_result
 // 地址：0x1779c
 // 组件：libnsl-2.30.so

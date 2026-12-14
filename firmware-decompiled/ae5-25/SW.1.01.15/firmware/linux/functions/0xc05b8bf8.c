@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在 USB 配置接口数组中按 interface number 查找并返回对应 usb_interface。
 // 名称：usb_ifnum_to_if
 // 地址：0xc05b8bf8
 // 组件：Linux

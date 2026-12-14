@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_ecc_calc_other、yaffs_ecc_correct_other 的调用。
+// 功能：解包 YAFFS2 完整标签并校验 ECC：若带 ECC 标志则计算并纠错标签 ECC，结果映射为 0/1/2/3 错误状态写入输出结构，再调用 tags_only 解包并转储调试。
 // 名称：yaffs_unpack_tags2
 // 地址：0xc04f620c
 // 组件：Linux

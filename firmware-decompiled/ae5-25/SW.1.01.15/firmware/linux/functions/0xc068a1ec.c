@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_state_mtu、software_udf 的调用。
+// 功能：检查xfrm bundle路径是否仍有效：验证每段dst/xfrm_state的MTU、过期与设备一致性，若变化则更新路径MTU并返回0/1。
 // 名称：xfrm_bundle_ok
 // 地址：0xc068a1ec
 // 组件：Linux

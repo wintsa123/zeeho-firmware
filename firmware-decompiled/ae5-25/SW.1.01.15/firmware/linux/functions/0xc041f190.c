@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_oops_enter_exit_part_0、print_oops_end_marker 的调用。
+// 功能：oops 退出流程：释放 die_lock（若存在 die_chain），调用 print_oops_end_marker 打印结束标记并触发 kmsg_dump 转储内核日志。
 // 名称：oops_exit
 // 地址：0xc041f190
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：接收 connector netlink skb：校验长度与消息头，按 cn_msg 的 id/type 查回调并回调处理。
 // 名称：cn_rx_skb
 // 地址：0xc0582390
 // 组件：Linux

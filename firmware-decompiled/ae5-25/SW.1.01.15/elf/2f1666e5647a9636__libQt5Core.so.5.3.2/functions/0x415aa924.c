@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、QByteArray::endsWith 的调用。
+// 功能：内部函数：构造异常对象并抛出异常；调用 __cxa_throw_bad_array_new_length、operator_new__、FUN_414d5462、QByteArray::endsWith、QMetaType::type，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，并访问全局量 LAB_415aa976，根据条件分支处理。
 // 名称：FUN_415aa924
 // 地址：0x415aa924
 // 组件：libQt5Core.so.5.3.2

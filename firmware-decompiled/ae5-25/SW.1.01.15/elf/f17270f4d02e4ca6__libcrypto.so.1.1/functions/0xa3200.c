@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：实现 conf_ssl_name_find：查询、读取或获取所需数据；调用 strcmp，操作全局量 DAT_001dc980、DAT_001dc984，根据条件分支处理，包含循环遍历。
 // 名称：conf_ssl_name_find
 // 地址：0xa3200
 // 组件：libcrypto.so.1.1

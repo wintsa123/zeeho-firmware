@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninit_copy<std::move_iterator<unsigned_char*>,unsigned_char*>：清理、释放相关资源或注销对象；调用 __uninit_copy<std::move_iterator<unsigned char*>, unsigned char*>、copy<std::move_iterator<unsigned_char*>,unsigned_char*>。
 // 名称：__uninit_copy<std::move_iterator<unsigned_char*>,unsigned_char*>
 // 地址：0x2fac1a
 // 组件：libaws-cpp-sdk-s3.so

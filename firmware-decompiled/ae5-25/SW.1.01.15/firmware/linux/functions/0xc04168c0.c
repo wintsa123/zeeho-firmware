@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、v7_dma_flush_range 的调用。
+// 功能：刷新/失效 chunk 映射区间：按池定位后对内核虚拟地址做 D-cache flush，并将对应物理区段设为 unmap
 // 名称：chunkmem_flush
 // 地址：0xc04168c0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_headers_get、aws_byte_cursor_utf8_parse_u64 的调用。
+// 功能：读取 HTTP/2 响应头中的 :status 伪首部并解析为整数状态码，解析失败返回 -1
 // 名称：aws_http2_headers_get_response_status
 // 地址：0x44e914
 // 组件：libaws-cpp-sdk-core.so

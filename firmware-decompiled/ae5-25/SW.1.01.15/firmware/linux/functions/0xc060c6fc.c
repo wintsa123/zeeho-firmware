@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、mutex_lock 的调用。
+// 功能：打开 hidraw 设备：分配 hidraw_list、确认设备在线，首次打开时调用 HID 驱动的 open，加入打开链表并初始化读取互斥锁。
 // 名称：hidraw_open
 // 地址：0xc060c6fc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_credentials_release 的调用。
+// 功能：STS Web Identity 完成回调：仅当 HTTP 状态为 200 时调用 0x41acfc 解析响应生成凭证，失败记录日志并补 0x1810；随后把凭证与错误码交给用户回调，销毁上下文并释放凭证。
 // 名称：FUN_0041af44
 // 地址：0x41af44
 // 组件：libaws-cpp-sdk-core.so

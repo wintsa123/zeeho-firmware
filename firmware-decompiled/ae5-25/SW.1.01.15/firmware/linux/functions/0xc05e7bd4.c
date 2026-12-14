@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_to_timeval、kill_fasync 的调用。
+// 功能：向 evdev 客户端传递事件批次：写入客户端环形缓冲并唤醒读者，按需发送 SIGIO 异步通知。
 // 名称：evdev_pass_values
 // 地址：0xc05e7bd4
 // 组件：Linux

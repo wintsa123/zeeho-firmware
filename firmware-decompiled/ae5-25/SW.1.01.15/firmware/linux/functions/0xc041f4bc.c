@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、warn_slowpath_fmt 的调用。
+// 功能：注册 CPU hotplug 状态：动态分配保留状态（0x74–0x92），填写名称与 startup/teardown 回调，需要时立即执行 startup，返回状态号或错误码。
 // 名称：__cpuhp_setup_state
 // 地址：0xc041f4bc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、std::__cxx11::string::_M_replace 的调用。
+// 功能：实现 encodeUrl：转换、编码或序列化数据；调用 CarbitECSDK::NetworkOTA::encodeUrl、FUN_001968e0、FUN_001953dc、strlen、std::__cxx11::string::_M_replace，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：encodeUrl
 // 地址：0x1337c0
 // 组件：libECSDK.so

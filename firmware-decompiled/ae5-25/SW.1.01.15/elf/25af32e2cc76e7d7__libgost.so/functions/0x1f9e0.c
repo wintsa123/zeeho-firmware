@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getbnfrombuf 的调用。
+// 功能：实现 hashsum2bn：处理相关业务逻辑；调用 getbnfrombuf，包含循环遍历，读写参数对象字段。
 // 名称：hashsum2bn
 // 地址：0x1f9e0
 // 组件：libgost.so

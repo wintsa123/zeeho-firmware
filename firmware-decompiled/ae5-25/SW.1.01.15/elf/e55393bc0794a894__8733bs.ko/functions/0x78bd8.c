@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_rtw_skb_queue_purge 的调用。
+// 功能：实现 rtw_os_recv_resource_free：清理、释放相关资源或注销对象；调用 printk、_rtw_skb_queue_purge、rtw_os_free_recvframe，使用字符串 "%s%sRTW: WARN rx_napi_skb_queue not empty "，根据条件分支处理，包含循环遍历。
 // 名称：rtw_os_recv_resource_free
 // 地址：0x78bd8
 // 组件：8733bs.ko

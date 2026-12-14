@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QThread::currentThread、QObject::thread 的调用。
+// 功能：实现 create：初始化、分配或创建对象并建立所需关联；调用 QOffscreenSurface::create、QThread::currentThread、QObject::thread、QMessageLogger::warning、operator_new，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，读写参数对象字段。
 // 名称：create
 // 地址：0x41ae69dc
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、fwrite 的调用。
+// 功能：通用内存申请：断言分配器与大小有效后调用分配器的 mem_acquire 回调，返回空指针时输出 OOM 并 abort。
 // 名称：aws_mem_acquire
 // 地址：0x559a8c
 // 组件：libaws-cpp-sdk-core.so

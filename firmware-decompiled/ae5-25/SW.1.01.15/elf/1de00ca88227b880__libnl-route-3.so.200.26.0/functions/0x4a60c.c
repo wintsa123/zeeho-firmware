@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 rtnl_route_str2table：处理相关业务逻辑；操作全局量 LAB_00024ee0、DAT_00072998。
 // 名称：rtnl_route_str2table
 // 地址：0x4a60c
 // 组件：libnl-route-3.so.200.26.0

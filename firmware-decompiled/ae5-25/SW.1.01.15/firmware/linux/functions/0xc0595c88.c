@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的移除路径（scsi_remove_host），调用 mutex_lock、mutex_unlock、scsi_autopm_get_host。
+// 功能：移除 SCSI host：置删除态、flush 工作队列、移除所有子设备、清理 procfs/transport/device 并释放引用。
 // 名称：scsi_remove_host
 // 地址：0xc0595c88
 // 组件：Linux

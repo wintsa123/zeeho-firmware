@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、direct_messages_warn 的调用。
+// 功能：实现 direct_stream_create：初始化、分配或创建对象并建立所需关联；调用 direct_calloc、direct_messages_warn、strncmp、FUN_0001bdfc、strtol，使用字符串 "direct_stream_create"，并访问全局量 LAB_0001e096，根据条件分支处理。
 // 名称：direct_stream_create
 // 地址：0x1e038
 // 组件：libdirect-1.6.so.0.3.0

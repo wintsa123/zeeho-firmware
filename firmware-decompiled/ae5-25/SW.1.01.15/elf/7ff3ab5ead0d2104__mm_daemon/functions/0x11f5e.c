@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new、printf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 operator_new、FUN_000121de、FUN_00012266、FUN_0001284c、printf，使用字符串 "\x1b[36m[MMT][%s][%s:%d]\x1b[0m DONE "，并访问全局量 DAT_0002812c，根据条件分支处理。
 // 名称：FUN_00011f5e
 // 地址：0x11f5e
 // 组件：mm_daemon

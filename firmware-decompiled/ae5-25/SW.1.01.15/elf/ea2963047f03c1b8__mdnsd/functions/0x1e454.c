@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0003cd9c、FUN_00033476。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0003cd9c、FUN_00033476、s、FUN_000336f0、FUN_0001db40，使用字符串 "No cache space: Delivering non-cached result …"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001e454
 // 地址：0x1e454
 // 组件：mdnsd

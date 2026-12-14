@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_new、BN_free 的调用。
+// 功能：实现 BN_lebin2bn：处理相关业务逻辑；调用 BN_new、FUN_00090cb4、BN_free、FUN_00090da4，操作全局量 LAB_00090faa、LAB_00090f44，根据条件分支处理，包含循环遍历。
 // 名称：BN_lebin2bn
 // 地址：0x90f20
 // 组件：libcrypto.so.1.1

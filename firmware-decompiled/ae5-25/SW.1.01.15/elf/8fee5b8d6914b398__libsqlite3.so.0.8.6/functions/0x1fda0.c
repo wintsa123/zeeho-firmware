@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、NAN 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0007dcb4、SBORROW4、FUN_0007db7c、NAN，根据条件分支处理。
 // 名称：FUN_0001fda0
 // 地址：0x1fda0
 // 组件：libsqlite3.so.0.8.6

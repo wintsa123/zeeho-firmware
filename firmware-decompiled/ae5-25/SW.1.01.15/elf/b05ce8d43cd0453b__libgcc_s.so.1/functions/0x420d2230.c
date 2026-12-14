@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorUnsignedToFloat 的调用。
+// 功能：实现 __fixunsdfdi：处理相关业务逻辑；调用 VectorUnsignedToFloat，返回处理结果。
 // 名称：__fixunsdfdi
 // 地址：0x420d2230
 // 组件：libgcc_s.so.1

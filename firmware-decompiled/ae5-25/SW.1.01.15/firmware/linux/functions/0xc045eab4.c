@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、vfree 的调用。
+// 功能：真正释放 BPF 程序：kfree 释放 aux 元数据后 vfree 程序映像内存。
 // 名称：__bpf_prog_free
 // 地址：0xc045eab4
 // 组件：Linux

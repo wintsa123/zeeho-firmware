@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1[0x16] + 0xc 处的函数指针间接调用。
+// 功能：加锁 dcache 查找：在父目录 d_lock 下遍历 d_hash 链，按名字 hash/长度/内容比较，命中后用 lockref_get_not_dead 尝试取引用，失败则重试；返回 dentry 或 NULL。
 // 名称：__d_lookup
 // 地址：0xc04a1c60
 // 组件：Linux

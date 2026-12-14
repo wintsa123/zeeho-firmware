@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_sha1、X509_digest 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_sha1、X509_digest、X509_check_purpose、OPENSSL_sk_num、OPENSSL_sk_value，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_00153ed4
 // 地址：0x153ed4
 // 组件：libcrypto.so.1.1

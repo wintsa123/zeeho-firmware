@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 GOMP_target_update_ext：设置、写入或发送数据；调用 FUN_0002a118、coprocessor_movefromRt、FUN_0001ff24、FUN_00020ff4、FUN_00027ee0，操作全局量 LAB_0002aa9e、LAB_0002aa84，根据条件分支处理，读写参数对象字段。
 // 名称：GOMP_target_update_ext
 // 地址：0x2aa40
 // 组件：libgomp.so.1.0.0

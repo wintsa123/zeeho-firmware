@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：写 cpuset.cpus/cpuset.mems 等掩码文件：解析并校验新掩码，在 cpuset_mutex 下检查层级约束、更新 cpuset 字段，再刷新任务 CPU/内存掩码；失败恢复原值。
 // 名称：cpuset_write_resmask
 // 地址：0xc045c974
 // 组件：Linux

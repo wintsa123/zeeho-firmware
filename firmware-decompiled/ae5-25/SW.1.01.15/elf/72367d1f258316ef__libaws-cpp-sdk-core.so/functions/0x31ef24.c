@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 URI::URI、URI 的调用。
+// 功能：把字符串 URI 构造为 URI 对象后转调到 URI 版 CreateHttpRequest
 // 名称：CreateHttpRequest
 // 地址：0x31ef24
 // 组件：libaws-cpp-sdk-core.so

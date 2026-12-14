@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 BLE 外设当前连接状态字节。
 // 名称：le_peripheral_get_state
 // 地址：0x4c15c
 // 组件：libbt-ipc.so

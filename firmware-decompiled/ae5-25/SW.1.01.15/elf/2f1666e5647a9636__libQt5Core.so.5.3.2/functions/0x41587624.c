@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar2 + 0x94 处的函数指针间接调用。
+// 功能：实现 canFetchMore：查询、读取或获取所需数据；调用 QSortFilterProxyModel::canFetchMore、FUN_4158af3c，根据条件分支处理，返回处理结果，反编译提示：通过 *piVar2 + 0x94 处的函数指针间接调用。
 // 名称：canFetchMore
 // 地址：0x41587624
 // 组件：libQt5Core.so.5.3.2

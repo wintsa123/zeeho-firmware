@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 TimeSetting::LeftOperator。
+// 功能：QSharedPointer 控制块释放辅助：对两个引用计数做 deref，计数归零时调用自定义删除函数或 operator_delete。
 // 名称：FUN_00143df8
 // 地址：0x143df8
 // 组件：libdashclustoractivity.so

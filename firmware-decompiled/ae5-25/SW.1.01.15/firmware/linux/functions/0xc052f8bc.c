@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_2 + 0xc 处的函数指针间接调用。
+// 功能：sysfs 属性写入包装：调用 kobj_attribute 的 store 回调
 // 名称：kobj_attr_store
 // 地址：0xc052f8bc
 // 组件：Linux

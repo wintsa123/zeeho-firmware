@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create、register_filesystem 的调用。
+// 功能：初始化块设备缓存：创建 bdev_cache、注册 bdev 伪文件系统并挂载其超级块，注册或挂载失败时 panic。
 // 名称：bdev_cache_init
 // 地址：0xc07e8030
 // 组件：Linux

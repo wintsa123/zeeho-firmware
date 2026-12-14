@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fpos、std::streambuf::gptr 的调用。
+// 功能：PreallocatedStreamBuf seekoff：在固定预分配缓冲范围内按 beg/cur/end 重新计算 get/put 指针，越界时置 failbit 并返回无效位置。
 // 名称：seekoff
 // 地址：0x3918a0
 // 组件：libaws-cpp-sdk-core.so

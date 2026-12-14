@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、_Get_UI_Res 的调用。
+// 功能：初始化厂商 fbdss 显示驱动：调用 _Get_UI_Res 获取最多 3 组显示配置，逐组申请 framebuffer、映射寄存器及类型 2 所需的 4KB 缓冲，填充分辨率、像素格式与 fix 信息并 register_framebuffer，最后 IPC 唤醒显示子系统，失败时释放资源。
 // 名称：fbdss_init
 // 地址：0xc07eb108
 // 组件：Linux

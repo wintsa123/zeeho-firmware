@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、EVP_CIPHER_type 的调用。
+// 功能：实现 PKCS7_set_cipher：设置、写入或发送数据；调用 OBJ_obj2nid、EVP_CIPHER_type、ERR_put_error，使用字符串 "crypto/pkcs7/pk7_lib.c"，根据条件分支处理，返回处理结果。
 // 名称：PKCS7_set_cipher
 // 地址：0x12e614
 // 组件：libcrypto.so.1.1

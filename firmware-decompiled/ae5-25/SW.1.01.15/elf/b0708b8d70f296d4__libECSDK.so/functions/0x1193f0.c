@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、Util::sleep 的调用。
+// 功能：实现 detectLoop：处理相关业务逻辑；调用 block、CarbitECSDK::DeviceManager::detectLoop、ecLog、Util::sleep、std::__throw_system_error，使用字符串 "DEBUG"，并访问全局量 PTR___Sp_counted_ptr_00322108，按多分支选择处理路径。
 // 名称：detectLoop
 // 地址：0x1193f0
 // 组件：libECSDK.so

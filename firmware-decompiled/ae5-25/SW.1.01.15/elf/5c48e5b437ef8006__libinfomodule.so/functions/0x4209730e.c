@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer、QString 的调用。
+// 功能：Qt 共享指针 spappframework::ModuleProperty 的自定义删除器。
 // 名称：deleter
 // 地址：0x4209730e
 // 组件：libinfomodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainter::layoutDirection 的调用。
+// 功能：实现 paint：处理相关业务逻辑；调用 QIcon::paint、FUN_41ae35bc、QPainter::layoutDirection，操作全局量 LAB_41b0021c、LAB_41b00234，根据条件分支处理，返回处理结果。
 // 名称：paint
 // 地址：0x41b00196
 // 组件：libQt5Gui.so.5.3.2

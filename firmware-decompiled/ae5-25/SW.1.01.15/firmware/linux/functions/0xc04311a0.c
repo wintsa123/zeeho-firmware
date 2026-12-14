@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmsg_dump、machine_restart 的调用。
+// 功能：紧急重启系统：调用 kmsg_dump 导出日志，再直接 machine_restart 重启，跳过有序关机流程。
 // 名称：emergency_restart
 // 地址：0xc04311a0
 // 组件：Linux

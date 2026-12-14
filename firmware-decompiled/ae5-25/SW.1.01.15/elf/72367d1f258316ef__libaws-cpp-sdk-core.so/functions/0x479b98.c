@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：释放 *param_1 保存的 ASN.1 时间字符串并清空该指针，空指针时记录源位置错误
 // 名称：FUN_00479b98
 // 地址：0x479b98
 // 组件：libaws-cpp-sdk-core.so

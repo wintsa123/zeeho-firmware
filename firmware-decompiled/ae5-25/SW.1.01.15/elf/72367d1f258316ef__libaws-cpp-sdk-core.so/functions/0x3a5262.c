@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：复制返回 Bearer 令牌的过期 DateTime 对象。
 // 名称：GetExpiration
 // 地址：0x3a5262
 // 组件：libaws-cpp-sdk-core.so

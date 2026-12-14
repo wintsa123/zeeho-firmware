@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractSlider::value、QHeaderView::setOffset 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QAbstractSlider::value、QHeaderView::setOffset、QAbstractSlider::maximum、QAbstractScrollArea::viewport、QHeaderView::length，操作全局量 LAB_41867758，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_4192bfd4
 // 地址：0x4192bfd4
 // 组件：libQt5Widgets.so.5.3.2

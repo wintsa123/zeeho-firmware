@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPen::setWidthF 的调用。
+// 功能：实现 adjustUnderlines：处理相关业务逻辑；调用 QTextEngine::adjustUnderlines、QPen::setWidthF，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：adjustUnderlines
 // 地址：0x41b18b0e
 // 组件：libQt5Gui.so.5.3.2

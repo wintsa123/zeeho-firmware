@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_INTEGER_new、ASN1_get_object 的调用。
+// 功能：实现 d2i_ASN1_UINTEGER：处理相关业务逻辑；调用 ASN1_INTEGER_new、ASN1_get_object、CRYPTO_malloc、ERR_put_error、memcpy，使用字符串 "crypto/asn1/a_int.c"，并访问全局量 LAB_00066f1c，根据条件分支处理。
 // 名称：d2i_ASN1_UINTEGER
 // 地址：0x66e44
 // 组件：libcrypto.so.1.1

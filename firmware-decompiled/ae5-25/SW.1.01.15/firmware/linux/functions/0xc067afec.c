@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable、warn_slowpath_null 的调用。
+// 功能：创建IPv4套接字核心：校验type/protocol组合，sk_alloc分配sock并sock_init_data初始化，再按SOCK_STREAM/DGRAM/RAW等协议选择proto ops并填充inet字段，协议未注册时以net-pf-2-proto-*请求模块。
 // 名称：inet_create
 // 地址：0xc067afec
 // 组件：Linux

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 33 · 未确认 3 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 33 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
 原件路径 `filesystems/spsdk/lib/libspaccessory_manager.so.2.20.4`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · getFeature、\~sp。以下功能依据静态注释推断。
+共享库 · getDeviceCount、ReleaseInstance、GetInstance。以下功能依据静态注释推断。
 
-- [0x11030](functions/0x11030.c) 通过表中偏移 4 处的函数指针转发调用。
-- [0x110f8](functions/0x110f8.c) 析构 sp 对象。
-- [0x11112](functions/0x11112.c) 析构 sp 对象。
+- [0x11028](functions/0x11028.c) 实现 getDeviceCount：检查条件或比较数据并返回判断结果；调用 spaccessorymanager::SPAccessoryManagerImpl::getDeviceCount，返回处理结果。
+- [0x11038](functions/0x11038.c) 实现 ReleaseInstance：中止执行流程或报告断言失败；调用 spaccessorymanager::SPAccessoryManager::ReleaseInstance、\_\_dynamic\_cast、\_\_android\_log\_print、\_\_assert\_fail，使用字符串 "instance"，并访问全局量 DAT\_0001134f，根据条件分支处理。
+- [0x111a4](functions/0x111a4.c) 实现 GetInstance：查询、读取或获取所需数据；调用 spaccessorymanager::SPAccessoryManager::GetInstance、operator\_new、SPAccessoryManagerImpl::SPAccessoryManagerImpl、android::ProcessState::self、android::ProcessState::startThreadPool，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 

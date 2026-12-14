@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 __do_find_public_src：查询、读取或获取所需数据；调用 __cxxabiv1::__si_class_type_info::__do_find_public_src，根据条件分支处理，返回处理结果。
 // 名称：__do_find_public_src
 // 地址：0x235d60
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrPmemFree 的调用。
+// 功能：实现 CsrBtHidParse：解析输入并执行相应处理流程；调用 CsrPmemAlloc、memset、FUN_0014d978、CsrPmemFree、CsrBtHidFree，操作全局量 LAB_0014e860、LAB_0014e89c，按多分支选择处理路径，包含循环遍历。
 // 名称：CsrBtHidParse
 // 地址：0x14dacc
 // 组件：libGbtsTask.so

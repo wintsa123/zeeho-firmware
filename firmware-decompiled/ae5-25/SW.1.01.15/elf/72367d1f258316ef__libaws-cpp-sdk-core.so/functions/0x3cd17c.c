@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Config::ProfilePropertyAccessFunctions_const、lambda 的调用。
+// 功能：在线性静态数组 ProfilePropertyAccessFunctions[10] 中按属性名查找元素：对区间套用谓词（比较元素的属性名与目标字符串），返回命中元素指针或 end。
 // 名称：__find_if<Aws::Config::ProfilePropertyAccessFunctions_const*,__gnu_cxx::__ops::_Iter_pred<Aws::Config::FindInStaticArray<Aws::Config::ProfilePropertyAccessFunctions,10u>(Aws::Config::ProfilePropertyAccessFunctions_const(&)[10u],std::__cxx11::string_const&)::{lambda(Aws::Config::ProfilePropertyAccessFunctions_const&)#1}>>
 // 地址：0x3cd17c
 // 组件：libaws-cpp-sdk-core.so

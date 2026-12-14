@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedInputStream::ReadVarint32Fallback、io::CodedInputStream::ReadStringFallback 的调用。
+// 功能：实现 ReadBytes：查询、读取或获取所需数据；调用 google::protobuf::internal::WireFormatLite::ReadBytes、io::CodedInputStream::ReadVarint32Fallback、io::CodedInputStream::ReadStringFallback、std::__cxx11::string::resize、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：ReadBytes
 // 地址：0x5b4e8
 // 组件：libprotobuf.so.8.0.0

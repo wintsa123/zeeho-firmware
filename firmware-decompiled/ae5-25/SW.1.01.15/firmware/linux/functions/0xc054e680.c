@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的注销路径（devm_clk_unregister），调用 devres_release、warn_slowpath_null。
+// 功能：devm 托管 clk 注销接口：调用 devres_release，以匹配回调 0xc054d7f5（devm_clk_match）和释放函数 0xc054ebdd 从设备资源链表释放指定 clk；若未找到对应资源（返回值非 0）则调用 warn_slowpath_null 输出 clk.c 0xb2c 告警。
 // 名称：devm_clk_unregister
 // 地址：0xc054e680
 // 组件：Linux

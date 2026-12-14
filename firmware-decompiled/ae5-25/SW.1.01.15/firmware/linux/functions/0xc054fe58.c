@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见使用数据同步屏障的操作。
+// 功能：查询 gate 时钟使能状态：读寄存器 bit_idx 位，结合 flags 的 SET_TO_DISABLE/INVERT 反转判断
 // 名称：clk_gate_is_enabled
 // 地址：0xc054fe58
 // 组件：Linux

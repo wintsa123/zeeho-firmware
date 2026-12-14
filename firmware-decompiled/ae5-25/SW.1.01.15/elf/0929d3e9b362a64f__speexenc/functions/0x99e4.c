@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 putchar 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 puts、putchar、file、Narrowband、Wideband，使用字符串 "Usage: speexenc [options] input_file output_f…"。
 // 名称：FUN_000099e4
 // 地址：0x99e4
 // 组件：speexenc

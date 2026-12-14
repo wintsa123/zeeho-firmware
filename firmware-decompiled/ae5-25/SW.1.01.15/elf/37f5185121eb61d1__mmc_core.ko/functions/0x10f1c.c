@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 mmc_can_secure_erase_trim：清理、释放相关资源或注销对象；根据条件分支处理，读写参数对象字段，使用常量 0x21a、0x150、0x400，返回处理结果。
 // 名称：mmc_can_secure_erase_trim
 // 地址：0x10f1c
 // 组件：mmc_core.ko

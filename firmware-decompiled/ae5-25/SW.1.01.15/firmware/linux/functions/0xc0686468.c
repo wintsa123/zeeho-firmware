@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、crypto_alloc_aead 的调用。
+// 功能：初始化ESP xfrm_state：解析ealg/aalg/aead名称，crypto_alloc_aead、setkey与setauthsize，设置ICV/块大小与状态参数，失败清理。
 // 名称：esp_init_state
 // 地址：0xc0686468
 // 组件：Linux

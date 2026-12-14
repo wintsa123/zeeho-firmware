@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextDocument::rootFrame、QTextFrame::lastCursorPosition 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41b34418、FUN_41b313c8、FUN_41b424dc、FUN_41b4216c、FUN_41b4233c，操作全局量 LAB_41b402d0、LAB_41b40266，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_41b4013c
 // 地址：0x41b4013c
 // 组件：libQt5Gui.so.5.3.2

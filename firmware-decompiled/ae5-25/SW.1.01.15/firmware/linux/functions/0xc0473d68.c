@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shmem_file_setup_part_0、fput 的调用。
+// 功能：为 /dev/zero 共享映射创建 shmem 后备文件并把 file 挂到 vma。
 // 名称：shmem_zero_setup
 // 地址：0xc0473d68
 // 组件：Linux

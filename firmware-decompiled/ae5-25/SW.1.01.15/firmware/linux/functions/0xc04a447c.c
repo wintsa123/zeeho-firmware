@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__init_waitqueue_head 的调用。
+// 功能：fork 时复制 files_struct 与 fdtable：分配新 files，若 fd 表可共享则共享（CLONE_FILES 语义），否则 alloc_fdtable 分配、copy_fd_bitmaps 复制 open/close-on-exec 位图，失败回滚释放。
 // 名称：dup_fd
 // 地址：0xc04a447c
 // 组件：Linux

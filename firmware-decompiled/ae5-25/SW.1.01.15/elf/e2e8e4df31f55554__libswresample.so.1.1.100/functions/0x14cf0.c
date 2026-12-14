@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_malloc、VectorUnsignedToFloat 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 av_malloc、VectorUnsignedToFloat、av_log、abort、av_free，使用字符串 "Assertion %s failed at %s:%d "，并访问全局量 DAT_00019f8c，按多分支选择处理路径。
 // 名称：FUN_00014cf0
 // 地址：0x14cf0
 // 组件：libswresample.so.1.1.100

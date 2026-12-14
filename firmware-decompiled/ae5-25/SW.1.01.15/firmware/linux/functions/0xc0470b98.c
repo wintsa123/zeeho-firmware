@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 default_wake_function 的调用。
+// 功能：同步等待队列唤醒回调：调用 default_wake_function 唤醒任务，随后把 wait 项从链表摘除并重新初始化。
 // 名称：synchronous_wake_function
 // 地址：0xc0470b98
 // 组件：Linux

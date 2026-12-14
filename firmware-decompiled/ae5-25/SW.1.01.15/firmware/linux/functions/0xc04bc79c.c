@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：写入 eventfd：写入长度小于 8 返回 -EINVAL；从用户空间复制 8 字节值，值为全 1（UINT64_MAX）返回 -EINVAL；关中断检查 count + value 是否溢出，溢出时非阻塞返回 -EAGAIN、否则加入 ctx->wqh 等待睡眠直到可写（遇信号返回 -ERESTARTSYS）；成功后累加计数并唤醒等待者，返回 8
 // 名称：eventfd_write
 // 地址：0xc04bc79c
 // 组件：Linux

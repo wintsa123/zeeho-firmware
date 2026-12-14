@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_calloc 的调用。
+// 功能：创建指数退避重试策略对象，初始化退避参数与策略虚表
 // 名称：aws_retry_strategy_new_exponential_backoff
 // 地址：0x459f7e
 // 组件：libaws-cpp-sdk-core.so

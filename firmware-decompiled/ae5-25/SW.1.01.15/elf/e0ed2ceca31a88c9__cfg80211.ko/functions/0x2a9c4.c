@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：实现 cfg80211_chandef_compatible：处理相关业务逻辑；调用 FUN_0002a928、warn_slowpath_null，使用字符串 "net/wireless/chan.c"，根据条件分支处理，返回处理结果。
 // 名称：cfg80211_chandef_compatible
 // 地址：0x2a9c4
 // 组件：cfg80211.ko

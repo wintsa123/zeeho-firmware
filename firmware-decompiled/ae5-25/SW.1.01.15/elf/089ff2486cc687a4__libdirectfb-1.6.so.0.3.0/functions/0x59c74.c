@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_rectangle_intersect、CoreSurface_PreReadBuffer 的调用。
+// 功能：实现 dfb_surface_buffer_read：查询、读取或获取所需数据；调用 dfb_rectangle_intersect、memset、CoreSurface_PreReadBuffer、dfb_surface_pool_read、dfb_surface_pool_lock，使用字符串 "Core/SurfBuffer: Locking allocation failed! […"，根据条件分支处理，包含循环遍历。
 // 名称：dfb_surface_buffer_read
 // 地址：0x59c74
 // 组件：libdirectfb-1.6.so.0.3.0

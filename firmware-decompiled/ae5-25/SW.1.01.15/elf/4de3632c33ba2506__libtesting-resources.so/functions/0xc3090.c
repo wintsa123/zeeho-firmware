@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __normal_iterator 的调用。
+// 功能：TestSuite* 向量迭代器的 operator+(int)：返回地址加 param_1*4 的偏移迭代器。
 // 名称：operator+
 // 地址：0xc3090
 // 组件：libtesting-resources.so

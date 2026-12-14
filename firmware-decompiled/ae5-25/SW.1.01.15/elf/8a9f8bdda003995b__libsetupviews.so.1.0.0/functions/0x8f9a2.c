@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：SetupTouchArea::reset：把调节按钮重置到触摸区域中心附近位置。
 // 名称：reset
 // 地址：0x8f9a2
 // 组件：libsetupviews.so.1.0.0

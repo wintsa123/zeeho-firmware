@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：从资源池获取可用 curl 句柄，池空时触发扩容/新建，等待可用句柄并记录获取日志
 // 名称：AcquireCurlHandle
 // 地址：0x326be8
 // 组件：libaws-cpp-sdk-core.so

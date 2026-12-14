@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectModule::getGetQRCodeUrlSig：记录入口日志，并在 mImpl 非空时调用 EasyConnectModuleImpl::SendQRCodeUrl 触发二维码地址信号发送。
 // 名称：getGetQRCodeUrlSig
 // 地址：0x26150
 // 组件：libeasyconnectmodule.so

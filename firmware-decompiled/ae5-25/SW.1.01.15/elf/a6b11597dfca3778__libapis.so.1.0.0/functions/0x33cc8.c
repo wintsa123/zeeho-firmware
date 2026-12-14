@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：由 C 字符串构造 std::__cxx11::string 的辅助函数：空指针时长度取 -1 交由 _M_construct 抛错，否则以 strlen 计算尾指针调用 _M_construct<char const*>。
 // 名称：FUN_00033cc8
 // 地址：0x33cc8
 // 组件：libapis.so.1.0.0

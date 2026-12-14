@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 first_online_pgdat、next_online_pgdat 的调用。
+// 功能：碎片统计序列起始：定位首个在线节点并处理起始偏移。
 // 名称：frag_start
 // 地址：0xc04748bc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_addr_type、__ipv6_addr_type 的调用。
+// 功能：绑定ping socket：检查地址类型/设备/端口，调用ping_get_port分配端口，设置本地地址与路由并释放dst。
 // 名称：ping_bind
 // 地址：0xc0681f14
 // 组件：Linux

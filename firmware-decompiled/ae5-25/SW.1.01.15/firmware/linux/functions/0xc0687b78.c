@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__nlmsg_put 的调用。
+// 功能：填充inet套接字diag详情：公共字段、地址/端口、协议、backlog、timer、内存、拥塞控制与TCP信息等属性。
 // 名称：inet_sk_diag_fill
 // 地址：0xc0687b78
 // 组件：Linux

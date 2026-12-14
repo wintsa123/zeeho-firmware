@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__memzero 的调用。
+// 功能：poll(2) 系统调用实现：从用户复制 pollfd 数组，按页大小分批（stack 小缓冲/大数组 kmalloc 分页）调用 do_poll 等待，超时或事件到达后把 revents 写回并返回就绪数；处理 EFAULT 与信号。
 // 名称：do_sys_poll
 // 地址：0xc049f468
 // 组件：Linux

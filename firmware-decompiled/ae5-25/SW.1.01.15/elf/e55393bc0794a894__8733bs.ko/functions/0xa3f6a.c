@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dump_txpwr_total_dbm_title、dump_txpwr_total_dbm_by_rs 的调用。
+// 功能：实现 dump_txpwr_total_dbm：输出日志或调试信息；调用 dump_txpwr_total_dbm_title、dump_txpwr_total_dbm_by_rs，包含循环遍历。
 // 名称：dump_txpwr_total_dbm
 // 地址：0xa3f6a
 // 组件：8733bs.ko

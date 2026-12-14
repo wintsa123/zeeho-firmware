@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar4 偏移 0xac 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d6c330、FUN_ram_02d63f24、FUN_ram_02d10b6c、FUN_ram_02d10ba6、FUN_ram_02db4538，使用字符串 "[VCD] This is a CDDA Item in VCD Disc Resume "，并访问全局量 LAB_ram_02d6493e，根据条件分支处理。
 // 名称：FUN_ram_02d647e0
 // 地址：0x2d647e0
 // 组件：eCos

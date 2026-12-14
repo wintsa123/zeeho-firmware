@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MFiLogDbg、listDestroy 的调用。
+// 功能：实现 InotifyDetectorDestroy：中止执行流程或报告断言失败；调用 MFiLogDbg、listDestroy、free、__assert_fail，使用字符串 "InotifyDetector"，根据条件分支处理，读写参数对象字段。
 // 名称：InotifyDetectorDestroy
 // 地址：0x14b6c
 // 组件：libdevice_detector_1_0.so.0.0.0

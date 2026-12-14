@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard、size 的调用。
+// 功能：从任务队列前端取出一个待执行 std::function 并返回，无任务时返回空任务。
 // 名称：PopTask
 // 地址：0x393004
 // 组件：libaws-cpp-sdk-core.so

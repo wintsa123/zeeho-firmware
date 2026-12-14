@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 first_online_pgdat、next_zone 的调用。
+// 功能：在指定 zone（或所有 zone）上触发 per-cpu 页排空：设置 per-cpu 位并 on_each_cpu_mask 执行 drain，将本地页缓存归还 buddy。
 // 名称：drain_all_pages
 // 地址：0xc046674c
 // 组件：Linux

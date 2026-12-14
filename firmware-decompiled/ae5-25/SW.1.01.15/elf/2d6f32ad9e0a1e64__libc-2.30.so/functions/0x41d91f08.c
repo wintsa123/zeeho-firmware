@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、getenv 的调用。
+// 功能：实现 newlocale：处理相关业务逻辑；调用 memcpy、malloc、getenv、argz_create_sep、argz_add_sep，使用字符串 "LOCPATH"，并访问全局量 LAB_41d91fa6，根据条件分支处理。
 // 名称：newlocale
 // 地址：0x41d91f08
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 state、QElapsedTimer::elapsed 的调用。
+// 功能：实现 velocity：处理相关业务逻辑；调用 QScroller::velocity、state、QElapsedTimer::elapsed、FUN_4198bcce、__aeabi_l2f，根据条件分支处理，返回处理结果。
 // 名称：velocity
 // 地址：0x419899a4
 // 组件：libQt5Widgets.so.5.3.2

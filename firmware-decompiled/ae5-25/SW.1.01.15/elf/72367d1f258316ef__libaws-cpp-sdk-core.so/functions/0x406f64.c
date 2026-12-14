@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_s3_get_ec2_instance_type 的调用。
+// 功能：确保当前环境的实例类型已被解析，然后返回加载器中对应的平台信息结构。
 // 名称：aws_s3_get_platform_info_for_current_environment
 // 地址：0x406f64
 // 组件：libaws-cpp-sdk-core.so

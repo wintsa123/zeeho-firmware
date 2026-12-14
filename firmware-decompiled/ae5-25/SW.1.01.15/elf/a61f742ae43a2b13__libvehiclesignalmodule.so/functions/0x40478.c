@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：Qt 插件实例入口：使用全局 guard 延迟初始化 QWeakPointer，在实例尚不存在时创建 VehicleSignalPlugin 并绑定到弱指针，返回插件 QObject 实例指针。
 // 名称：qt_plugin_instance
 // 地址：0x40478
 // 组件：libvehiclesignalmodule.so

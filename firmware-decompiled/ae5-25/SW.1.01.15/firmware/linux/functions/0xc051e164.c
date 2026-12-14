@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、ioc_destroy_icq 的调用。
+// 功能：io_context 延迟释放工作：关中断遍历并销毁 ioc 上所有遗留 icq，随后释放 ioc 的 kmem_cache 对象。
 // 名称：ioc_release_fn
 // 地址：0xc051e164
 // 组件：Linux

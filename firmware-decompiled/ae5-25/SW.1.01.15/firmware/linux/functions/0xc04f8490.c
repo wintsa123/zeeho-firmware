@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_calc_oldest_dirty_seq_part_0 的调用。
+// 功能：计算最旧脏序列入口：YAFFS2 设备（dev+0x34 非 0）时调用 yaffs_calc_oldest_dirty_seq_part_0 更新最旧脏块信息。
 // 名称：yaffs_calc_oldest_dirty_seq
 // 地址：0xc04f8490
 // 组件：Linux

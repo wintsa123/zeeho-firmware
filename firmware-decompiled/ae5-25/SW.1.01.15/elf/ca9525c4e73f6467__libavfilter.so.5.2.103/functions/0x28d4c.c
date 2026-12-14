@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、CARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 VectorSignedToFloat、FUN_0007d5ac、CARRY4、sin、pow，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00028d4c
 // 地址：0x28d4c
 // 组件：libavfilter.so.5.2.103

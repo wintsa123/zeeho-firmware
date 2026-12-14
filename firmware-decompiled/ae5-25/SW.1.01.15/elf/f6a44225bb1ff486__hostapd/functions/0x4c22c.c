@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put、nla_put_u16 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000337a0、FUN_0004c084、nla_put、nla_put_u16、nlmsg_free，使用字符串 "nl80211: Updating DH IE peer: %02x:%02x:%02x:…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_0004c22c
 // 地址：0x4c22c
 // 组件：hostapd

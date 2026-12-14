@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：添加字符串类型 header：检查 name/value 长度为非负，在栈上构造 type=7 的 header 描述，调用内部 add 函数复制 name 与 value。
 // 名称：aws_event_stream_add_string_header
 // 地址：0x404038
 // 组件：libaws-cpp-sdk-core.so

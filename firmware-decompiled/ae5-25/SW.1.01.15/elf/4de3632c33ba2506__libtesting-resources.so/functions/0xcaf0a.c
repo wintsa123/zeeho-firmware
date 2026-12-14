@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_const_cast、_M_end 的调用。
+// 功能：为 map<string,unsigned int> 的带提示插入定位唯一插入位置，处理提示正确、重复键和边界修正后返回可插入结点与父结点。
 // 名称：_M_get_insert_hint_unique_pos
 // 地址：0xcaf0a
 // 组件：libtesting-resources.so

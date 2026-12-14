@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lookup_processor_type、printk 的调用。
+// 功能：查找当前处理器描述：调用 lookup_processor_type，未找到时打印并停机
 // 名称：lookup_processor
 // 地址：0xc040f394
 // 组件：Linux

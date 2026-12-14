@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 关闭流程：关闭 TLS 连接并执行 close_notify 双向交互；先检查 param_1、param_2 是否为空；把结果写入输出参数 *param_2；主要调用 s2n_shutdown_send；通过循环遍历或分批处理数据；失败返回 -1，成功返回 0。
 // 名称：s2n_shutdown
 // 地址：0x4e0fec
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find、end 的调用。
+// 功能：按 key 在 Profile 的配置项 map（+0x160）中查找，命中返回对应 value，否则返回空字符串。
 // 名称：GetValue
 // 地址：0x3a4c62
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hal_mpt_TriggerRFThermalMeter、rtw_msleep_os 的调用。
+// 功能：实现 hal_mpt_GetThermalMeter：查询、读取或获取所需数据；调用 hal_mpt_TriggerRFThermalMeter、rtw_msleep_os、hal_mpt_ReadRFThermalMeter，读写参数对象字段。
 // 名称：hal_mpt_GetThermalMeter
 // 地址：0xab636
 // 组件：8733bs.ko

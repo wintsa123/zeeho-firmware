@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的设置路径（irq_set_chip_data），调用 __irq_get_desc_lock、__irq_put_desc_unlock。
+// 功能：持描述符锁把 chip_data 指针保存到 irq_data 中，供芯片回调取用
 // 名称：irq_set_chip_data
 // 地址：0xc0440640
 // 组件：Linux

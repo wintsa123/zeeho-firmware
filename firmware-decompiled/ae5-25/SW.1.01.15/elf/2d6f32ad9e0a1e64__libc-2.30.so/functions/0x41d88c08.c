@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write、_Exit 的调用。
+// 功能：实现 entry：处理相关业务逻辑；调用 write、Library、nCopyright、_Exit、FUN_41e02a7c，使用字符串 "GNU C Library (GNU Toolchain for the A-profil…"，根据条件分支处理。
 // 名称：entry
 // 地址：0x41d88c08
 // 组件：libc-2.30.so

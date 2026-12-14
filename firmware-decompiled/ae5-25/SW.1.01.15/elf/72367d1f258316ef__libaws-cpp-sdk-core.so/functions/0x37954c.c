@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetJsonPayload 的调用。
+// 功能：JsonErrorMarshaller 的 GetJsonPayloadFromError 实现：从错误响应体解析 JSON 错误对象并提取 message、code 等字段。
 // 名称：GetJsonPayloadFromError
 // 地址：0x37954c
 // 组件：libaws-cpp-sdk-core.so

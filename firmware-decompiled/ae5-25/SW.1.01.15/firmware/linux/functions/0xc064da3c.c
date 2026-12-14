@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlcpy、strlcat 的调用。
+// 功能：销毁协议族 xtables 的 procfs 接口：依次根据协议族名拼接并 remove_proc_entry 删除 <pf>_tables_names/_targets/_matches。
 // 名称：xt_proto_fini
 // 地址：0xc064da3c
 // 组件：Linux

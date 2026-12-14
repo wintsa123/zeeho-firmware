@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 testing::internal::posix::Stat。
+// 功能：__xstat 的 Thumb 跳板包装：把参数重排为 r0=3、r1=原 r0、r2=原 r1 后跳到 0x86d60 的 PLT 项。
 // 名称：FUN_000d6004
 // 地址：0xd6004
 // 组件：libtesting-resources.so

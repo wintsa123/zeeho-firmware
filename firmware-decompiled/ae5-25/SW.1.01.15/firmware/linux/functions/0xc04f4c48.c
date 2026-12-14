@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的获取路径（yaffs_get_obj_length），调用 yaffs_check_obj_details_loaded。
+// 功能：获取对象长度：若为硬链接先转等价对象并加载详情；文件返回 64 位大小，符号链接返回别名长度，目录/特殊文件返回 chunk 大小。
 // 名称：yaffs_get_obj_length
 // 地址：0xc04f4c48
 // 组件：Linux

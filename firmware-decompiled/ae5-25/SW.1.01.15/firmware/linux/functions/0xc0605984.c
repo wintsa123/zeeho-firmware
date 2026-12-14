@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hid_dump_input、dev_err 的调用。
+// 功能：分发 HID 输入事件：调用 hid_dump_input 记录调试信息，根据 report 类型交给 hidinput_hid_event 上报或驱动事件回调。
 // 名称：hid_process_event
 // 地址：0xc0605984
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 c_str、GetString_abi_cxx11_ 的调用。
+// 功能：按 CrtString 键从 JsonView 读取字符串值：先取 c_str() 后转发到 char const* 重载，返回 CrtString（缺失或非字符串时为空串）。
 // 名称：GetString
 // 地址：0x3e95dc
 // 组件：libaws-cpp-sdk-core.so

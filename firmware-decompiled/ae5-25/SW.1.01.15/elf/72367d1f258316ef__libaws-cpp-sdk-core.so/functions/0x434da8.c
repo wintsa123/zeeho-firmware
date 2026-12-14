@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire_many、memcpy 的调用。
+// 功能：分配并复制 H2 设置项数组：申请 0x18 字节描述结构加 count*8 字节缓冲区，复制 param_2 的若干 (id,value) 对，记录数量及两个回调/上下文参数
 // 名称：FUN_00434da8
 // 地址：0x434da8
 // 组件：libaws-cpp-sdk-core.so

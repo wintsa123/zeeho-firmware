@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、HintPreloadData 的调用。
+// 功能：丢弃请求套接字并释放其引用：从队列摘除、回收 request_sock 内存与路由等资源。
 // 名称：inet_csk_reqsk_queue_drop_and_put.part.0
 // 地址：0xc065b68c
 // 组件：Linux

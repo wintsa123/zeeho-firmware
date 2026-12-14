@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrcmp 的调用。
+// 功能：实现 htmlElementAllowedHere：处理相关业务逻辑；调用 xmlStrcmp，操作全局量 LAB_000552a2，根据条件分支处理，包含循环遍历。
 // 名称：htmlElementAllowedHere
 // 地址：0x5529c
 // 组件：libxml2.so.2.7.8

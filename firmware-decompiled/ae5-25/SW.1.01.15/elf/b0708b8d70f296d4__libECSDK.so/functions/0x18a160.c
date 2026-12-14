@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、std::__cxx11::string::reserve 的调用。
+// 功能：实现 EscapeText[abi:cxx11]：处理相关业务逻辑；调用 ECSDK_MARKUP::CMarkup::EscapeText_abi_cxx11_、strlen、std::__cxx11::string::reserve、std::__throw_length_error、std::__cxx11::string::_M_append，使用字符串 "basic_string::append"，并访问全局量 LAB_0018a1ae，根据条件分支处理。
 // 名称：EscapeText[abi:cxx11]
 // 地址：0x18a160
 // 组件：libECSDK.so

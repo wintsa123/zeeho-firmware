@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_CTX_get_data、EVP_MD_type 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_PKEY_CTX_get_data、EVP_MD_type、ERR_GOST_error、EVP_PKEY_CTX_get0_pkey、EVP_PKEY_get0，使用字符串 "gost_pmeth.c"，按多分支选择处理路径，返回处理结果。
 // 名称：FUN_0001e610
 // 地址：0x1e610
 // 组件：libgost.so

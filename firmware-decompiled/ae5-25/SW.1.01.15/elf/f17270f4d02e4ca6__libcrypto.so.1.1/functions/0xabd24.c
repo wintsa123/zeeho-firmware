@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_indent、BN_num_bits 的调用。
+// 功能：实现 DHparams_print：输出日志或调试信息；调用 BIO_indent、BN_num_bits、BIO_printf、ASN1_bn_print、BIO_puts，使用字符串 "%s: (%d bit) "，并访问全局量 LAB_000abe7a，根据条件分支处理。
 // 名称：DHparams_print
 // 地址：0xabd24
 // 组件：libcrypto.so.1.1

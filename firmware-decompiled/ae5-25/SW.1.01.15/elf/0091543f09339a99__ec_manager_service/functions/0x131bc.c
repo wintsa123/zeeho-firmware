@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HierarchicalStateMachine::StateMachine::StateMachine、std::__cxx11::string::_M_dispose 的调用。
+// 功能：构造 ECManagerStateMachine：创建 DefaultState/StartupState/ShutdownState/ActivatingState/WiredActivatingState 五个状态对象，按父子关系挂接并把 ShutdownState 设为初始状态。
 // 名称：FUN_000131bc
 // 地址：0x131bc
 // 组件：ec_manager_service

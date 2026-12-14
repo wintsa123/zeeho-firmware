@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettimeofday、localtime 的调用。
+// 功能：实现 getTimeStamp：查询、读取或获取所需数据；调用 gettimeofday、localtime、FUN_00012b60、sprintf，使用字符串 "%04d-%02d-%02d %02d:%02d:%02d.%03d"。
 // 名称：getTimeStamp
 // 地址：0x129dc
 // 组件：libgocdfu.so

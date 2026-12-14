@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 unique_ptr<string> 的删除器引用。
 // 名称：_M_deleter
 // 地址：0x9ec88
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlResult::numericalPrecisionPolicy 的调用。
+// 功能：实现 numericalPrecisionPolicy：处理相关业务逻辑；调用 QSqlQuery::numericalPrecisionPolicy、QSqlResult::numericalPrecisionPolicy，返回处理结果。
 // 名称：numericalPrecisionPolicy
 // 地址：0x1e812
 // 组件：libQt5Sql.so.5.3.2

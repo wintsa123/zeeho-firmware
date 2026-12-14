@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NegatedDesc 的调用。
+// 功能：向 ostream 输出否定描述：先写 "isn't equal to "，再通用打印期望 string 值。
 // 名称：DescribeNegationTo
 // 地址：0xd197c
 // 组件：libtesting-resources.so

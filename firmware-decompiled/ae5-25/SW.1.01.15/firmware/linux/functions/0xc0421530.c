@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tick_irq_enter、_local_bh_enable 的调用。
+// 功能：进入硬中断上下文：增加 hardirq/softirq 计数，调用 tick_irq_enter 与 _local_bh_enable，更新 preempt_count。
 // 名称：irq_enter
 // 地址：0xc0421530
 // 组件：Linux

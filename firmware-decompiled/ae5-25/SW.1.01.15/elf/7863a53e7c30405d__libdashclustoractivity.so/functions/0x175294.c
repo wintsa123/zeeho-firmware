@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::prepend、detach_helper_grow 的调用。
+// 功能：QList<configListItem>::prepend：引用计数小于 2 时用 QListData::prepend 分配新节点，否则 detach_helper_grow 扩容，再调用 FUN_00174d48 复制元素。
 // 名称：prepend
 // 地址：0x175294
 // 组件：libdashclustoractivity.so

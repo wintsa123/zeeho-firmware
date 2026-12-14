@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、DeviceListItemData::DeviceListItemData 的调用。
+// 功能：在指定行插入 Wi-Fi 网络项：构造 DeviceListItemData 后 beginInsertRows/insert/endInsertRows。
 // 名称：AddDevice
 // 地址：0x15a12c
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStandardItemModel::indexFromItem、QAbstractItemModel::beginInsertRows 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QStandardItemModel::indexFromItem、QAbstractItemModel::beginInsertRows，读写参数对象字段。
 // 名称：FUN_41bbb1c4
 // 地址：0x41bbb1c4
 // 组件：libQt5Gui.so.5.3.2

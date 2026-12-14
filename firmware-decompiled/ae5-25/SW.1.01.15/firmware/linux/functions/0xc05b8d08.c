@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bus_for_each_dev 的调用。
+// 功能：遍历 USB 总线上的所有 usb_device 并调用用户提供的回调。
 // 名称：usb_for_each_dev
 // 地址：0xc05b8d08
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、v7_flush_kern_cache_all 的调用。
+// 功能：解除 vm_map_ram 建立的映射：按地址找到对应 vmap_block/vmap_area，清除对应 PTE 并归还页/块，必要时 free_vmap_block；用于驱动/总线临时映射回收。
 // 名称：vm_unmap_ram
 // 地址：0xc04830b4
 // 组件：Linux

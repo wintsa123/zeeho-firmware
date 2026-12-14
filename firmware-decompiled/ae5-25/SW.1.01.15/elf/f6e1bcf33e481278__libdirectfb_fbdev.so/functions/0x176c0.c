@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_vt_detach 的调用。
+// 功能：实现 dfb_vt_join：处理相关业务逻辑；调用 dfb_vt_detach，返回处理结果。
 // 名称：dfb_vt_join
 // 地址：0x176c0
 // 组件：libdirectfb_fbdev.so

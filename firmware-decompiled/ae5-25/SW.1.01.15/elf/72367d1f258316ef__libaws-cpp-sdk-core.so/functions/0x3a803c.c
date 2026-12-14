@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、map 的调用。
+// 功能：解析 AWS 共享配置流：逐行去空白和注释、识别节与键值对、驱动 FSM 冲刷配置；非法行或 SSO 配置冲突时输出错误日志并中止。
 // 名称：ParseStream
 // 地址：0x3a803c
 // 组件：libaws-cpp-sdk-core.so

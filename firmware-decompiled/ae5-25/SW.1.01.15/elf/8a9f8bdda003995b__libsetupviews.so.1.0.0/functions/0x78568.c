@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 createNode、copy 的调用。
+// 功能：QMapNode<SetupEqMode,QList<int>>::copy：创建节点复制键值（枚举 key 与 QList<int> 值）并递归复制左右子树。
 // 名称：copy
 // 地址：0x78568
 // 组件：libsetupviews.so.1.0.0

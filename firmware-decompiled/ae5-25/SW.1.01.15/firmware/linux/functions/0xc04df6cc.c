@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的申请路径（fuse_request_send），调用 __fuse_request_send。
+// 功能：带等待计数引用的同步发送：置 FR_SENT 与 FR_FORCE 标志，请求未带强制位时递增 num_waiting，然后调用 __fuse_request_send 等待应答。
 // 名称：fuse_request_send
 // 地址：0xc04df6cc
 // 组件：Linux

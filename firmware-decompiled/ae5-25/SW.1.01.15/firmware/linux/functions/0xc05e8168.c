@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 input_get_new_minor、printk 的调用。
+// 功能：创建 evdev 设备：申请次设备号、分配 evdev 客户端、初始化锁与等待队列，注册 input handle 并添加字符设备。
 // 名称：evdev_connect
 // 地址：0xc05e8168
 // 组件：Linux

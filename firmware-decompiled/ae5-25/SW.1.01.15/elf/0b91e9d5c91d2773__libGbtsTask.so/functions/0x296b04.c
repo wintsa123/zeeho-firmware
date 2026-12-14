@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkGetLength、CsrMblkMap 的调用。
+// 功能：实现 CsrBccmdHciVendorSpecificEventIndHandler：处理相关业务逻辑；调用 CsrMblkGetLength、CsrMblkMap、CsrBccmdCfmSend、FUN_00296744、FUN_00296708，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBccmdHciVendorSpecificEventIndHandler
 // 地址：0x296b04
 // 组件：libGbtsTask.so

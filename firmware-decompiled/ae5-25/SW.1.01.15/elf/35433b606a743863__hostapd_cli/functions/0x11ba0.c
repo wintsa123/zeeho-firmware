@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 puts、strlen、FUN_00013204、printf，使用字符串 "Not connected to hostapd - command dropped."，并访问全局量 DAT_0002a194，根据条件分支处理。
 // 名称：FUN_00011ba0
 // 地址：0x11ba0
 // 组件：hostapd_cli

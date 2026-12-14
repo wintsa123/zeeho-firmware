@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_buffer_size 的调用。
+// 功能：std::operator-(deque_iterator, deque_iterator)：结合节点缓冲区大小与节点指针差，计算两迭代器之间的元素个数。
 // 名称：operator-
 // 地址：0x344b48
 // 组件：libaws-cpp-sdk-core.so

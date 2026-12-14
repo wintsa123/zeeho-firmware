@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、software_udf 的调用。
+// 功能：写结束 write_end 实现：若实际写入字节数小于应写长度，则把页内未覆盖的剩余区域清零；若页仍未 uptodate 则置位；比较 inode 的 i_size(0x30/0x34 64 位)与写入结束偏移，必要时扩大文件大小；随后 set_page_dirty、unlock_page、递减页引用计数并返回已写字节数。
 // 名称：simple_write_end
 // 地址：0xc04aa19c
 // 组件：Linux

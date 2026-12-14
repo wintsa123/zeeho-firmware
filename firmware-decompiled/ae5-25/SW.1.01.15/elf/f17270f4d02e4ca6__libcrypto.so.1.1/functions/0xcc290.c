@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、EC_KEY_get0_group 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000cbfac、ERR_put_error、EC_KEY_get0_group、EC_GROUP_get_degree、CRYPTO_malloc，使用字符串 "crypto/ec/ec_pmeth.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000cc290
 // 地址：0xcc290
 // 组件：libcrypto.so.1.1

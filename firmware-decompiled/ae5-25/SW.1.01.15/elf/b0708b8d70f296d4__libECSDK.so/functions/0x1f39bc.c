@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、CMAC_Init 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 strlen、CMAC_Init、strcmp、EVP_get_cipherbyname、string_to_hex，使用字符串 "cipher"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001f39bc
 // 地址：0x1f39bc
 // 组件：libECSDK.so

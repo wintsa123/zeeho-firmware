@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idiv 的调用。
+// 功能：swap::Lkm_to_MPG()：升/百公里转 MPG，param_1<10 时返回固定上限 0xb1c（2844），否则返回 0x6e5a/param_1（28250/L）。
 // 名称：Lkm_to_MPG
 // 地址：0x3f138
 // 组件：libapis.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put、nlmsg_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000d9df8、FUN_000204c8、set_supp_port、FUN_000df4b4、nla_put，使用字符串 "nl80211: Skip set_supp_port(unauthorized) whi…"，并访问全局量 LAB_000dfc68，根据条件分支处理。
 // 名称：FUN_000dfc32
 // 地址：0xdfc32
 // 组件：wpa_supplicant

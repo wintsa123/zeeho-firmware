@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存、逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 memcpy、memcmp、FUN_000204c8、FUN_000c3ec8、FUN_000c47a8，使用字符串 "IBSS already found in scan results, adjust co…"，并访问全局量 DAT_0014fb7b，根据条件分支处理。
 // 名称：FUN_000c9d30
 // 地址：0xc9d30
 // 组件：wpa_supplicant

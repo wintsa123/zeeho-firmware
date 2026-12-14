@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 != 0。
+// 功能：实现 CsrAbcspCrcUpdate：设置、写入或发送数据；操作全局量 DAT_0011e64c，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CsrAbcspCrcUpdate
 // 地址：0x30704
 // 组件：libGbtsDriver.so

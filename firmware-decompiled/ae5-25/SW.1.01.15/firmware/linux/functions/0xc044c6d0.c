@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SEQ_printf、print_name_offset 的调用。
+// 功能：输出 clockevent 设备信息：通过 SEQ_printf 与 print_name_offset 展示设备名称、当前状态、特性位、rating、event_handler、set_next_event 等字段。
 // 名称：print_tickdevice
 // 地址：0xc044c6d0
 // 组件：Linux

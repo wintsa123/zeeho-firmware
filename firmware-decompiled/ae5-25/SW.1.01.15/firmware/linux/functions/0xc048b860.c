@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：统计并输出 /proc/slabinfo 的缓存信息：汇总 node partial/full 列表的 slabs 数与空闲对象数，核对计数一致后填充输出行
 // 名称：get_slabinfo
 // 地址：0xc048b860
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_current_time、_rtw_get_passing_time_ms 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 _rtw_get_current_time、_rtw_get_passing_time_ms、ATOMIC_READ、printk、s，使用字符串 "%s%sRTW: %s(%s) "，并访问全局量 LAB_000265ce，根据条件分支处理。
 // 名称：FUN_000265b0
 // 地址：0x265b0
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_reset_phy_rx_counters、rtw_reset_mac_rx_counters 的调用。
+// 功能：实现 rtw_mp_reset_stats：清理、释放相关资源或注销对象；调用 rtw_reset_phy_rx_counters、rtw_reset_mac_rx_counters、_rtw_memset、builtin_strncpy、strlen，使用字符串 "mp_reset_stats ok "，读写参数对象字段，返回处理结果。
 // 名称：rtw_mp_reset_stats
 // 地址：0x8c0ee
 // 组件：8733bs.ko

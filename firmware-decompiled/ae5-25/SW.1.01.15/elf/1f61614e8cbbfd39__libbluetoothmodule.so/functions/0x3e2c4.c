@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：激活语音识别功能。
 // 名称：BTPhoneIMPL_activateVoiceRecognition
 // 地址：0x3e2c4
 // 组件：libbluetoothmodule.so

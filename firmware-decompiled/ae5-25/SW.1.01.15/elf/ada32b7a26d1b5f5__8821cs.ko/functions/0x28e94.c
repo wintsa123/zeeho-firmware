@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_rsne_info_parse、printk 的调用。
+// 功能：实现 rtw_pmkid_sync_rsn：执行同步、等待或加解锁操作；调用 rtw_rsne_info_parse、printk、s、_rtw_memcmp、_rtw_memset，使用字符串 "%s%sRTW: WARN %s(%s) rtw_rsne_info_parse erro…"，并访问全局量 LAB_00028ec6，根据条件分支处理。
 // 名称：rtw_pmkid_sync_rsn
 // 地址：0x28e94
 // 组件：8821cs.ko

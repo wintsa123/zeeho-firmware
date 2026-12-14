@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0018ea7c、FUN_0018eadc。
+// 功能：实现 CsrBtSdIsServicePresent：检查条件或比较数据并返回判断结果；调用 __stack_chk_fail、FUN_0018ea7c、FUN_0018eadc，操作全局量 LAB_0018ec3a、LAB_0018ecb8，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtSdIsServicePresent
 // 地址：0x18ec14
 // 组件：libGbtsTask.so

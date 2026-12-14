@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、fusion_reactor_attach 的调用。
+// 功能：实现 IDirectFBWindow_Construct：处理相关业务逻辑；调用 direct_calloc、fusion_reactor_attach，操作全局量 LAB_000692f8_1、LAB_00067e58_1，根据条件分支处理，读写参数对象字段。
 // 名称：IDirectFBWindow_Construct
 // 地址：0x69330
 // 组件：libdirectfb-1.6.so.0.3.0

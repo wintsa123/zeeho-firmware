@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_advance、aws_byte_cursor_next_split 的调用。
+// 功能：判断字符串是否为合法 IPv6 地址；入参 param_1、param_2、param_3，主要调用 FUN_00554a38、FUN_00554a72、aws_byte_cursor_advance、aws_byte_cursor_next_split，返回布尔判断结果。
 // 名称：aws_is_ipv6
 // 地址：0x554ae4
 // 组件：libaws-cpp-sdk-core.so

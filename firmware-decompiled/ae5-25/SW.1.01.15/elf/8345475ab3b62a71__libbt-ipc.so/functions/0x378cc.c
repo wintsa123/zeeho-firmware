@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、send_at_cmd 的调用。
+// 功能：获取 AVRCP 音乐信息：发送 AT+TRACKINFO 并返回失败标志。
 // 名称：BTAudioMgr_SendCmd_getAvrcpMusicInfo
 // 地址：0x378cc
 // 组件：libbt-ipc.so

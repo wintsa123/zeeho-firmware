@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的处理路径（yaffs_handle_defered_free），调用 yaffs_free_obj。
+// 功能：处理延迟释放：若对象带有“等待延迟释放”标志则调用 yaffs_free_obj 回收对象。
 // 名称：yaffs_handle_defered_free
 // 地址：0xc04f1b18
 // 组件：Linux

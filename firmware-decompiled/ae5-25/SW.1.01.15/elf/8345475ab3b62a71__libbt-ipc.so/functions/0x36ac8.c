@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、hfp_sink_get_clcc_info 的调用。
+// 功能：获取来电呼叫：遍历 HFP CLCC 列表查找状态为 incoming 的呼叫并填充呼叫信息输出结构。
 // 名称：BTPhoneMgr_BTPhone_getIncomingCall
 // 地址：0x36ac8
 // 组件：libbt-ipc.so

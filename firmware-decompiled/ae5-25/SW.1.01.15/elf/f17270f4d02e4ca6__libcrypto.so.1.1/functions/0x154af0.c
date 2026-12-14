@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_die、TS_VERIFY_CTX_new 的调用。
+// 功能：实现 TS_REQ_to_TS_VERIFY_CTX：检查条件或比较数据并返回判断结果；调用 OPENSSL_die、TS_VERIFY_CTX_new、TS_VERIFY_CTX_cleanup、OBJ_dup、X509_ALGOR_dup，使用字符串 "assertion failed: req != NULL"，并访问全局量 LAB_00154b5c，根据条件分支处理。
 // 名称：TS_REQ_to_TS_VERIFY_CTX
 // 地址：0x154af0
 // 组件：libcrypto.so.1.1

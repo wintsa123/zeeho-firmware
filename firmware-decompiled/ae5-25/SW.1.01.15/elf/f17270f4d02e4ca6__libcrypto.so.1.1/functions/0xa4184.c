@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 param_1 偏移 0x10 处的操作。
+// 功能：实现 CT_POLICY_EVAL_CTX_set_time：设置、写入或发送数据；读写参数对象字段。
 // 名称：CT_POLICY_EVAL_CTX_set_time
 // 地址：0xa4184
 // 组件：libcrypto.so.1.1

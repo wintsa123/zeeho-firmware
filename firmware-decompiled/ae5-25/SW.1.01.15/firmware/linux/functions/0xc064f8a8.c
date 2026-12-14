@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：xt time match 的 checkentry：校验配置的时间上下界（<=0x1517f，约一天秒数）与 flags 保留位，若 secs 单位下 min>=max 且启用上下界标志则判非法，printk 并返回 -EINVAL/-ENOTSUPP。
 // 名称：time_mt_check
 // 地址：0xc064f8a8
 // 组件：Linux

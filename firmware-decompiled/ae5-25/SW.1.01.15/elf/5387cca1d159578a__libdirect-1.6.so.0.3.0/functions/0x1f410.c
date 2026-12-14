@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_settime、__errno_location 的调用。
+// 功能：实现 direct_clock_set_time：设置、写入或发送数据；调用 FUN_000209a0、clock_settime、__errno_location、errno2result、direct_messages_perror，使用字符串 "Direct/Clock: Could not set clock with id %d!…"，并访问全局量 DAT_000366d8，按多分支选择处理路径。
 // 名称：direct_clock_set_time
 // 地址：0x1f410
 // 组件：libdirect-1.6.so.0.3.0

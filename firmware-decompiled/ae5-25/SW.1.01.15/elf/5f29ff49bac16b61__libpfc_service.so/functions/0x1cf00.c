@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spplfctrl::IPlfCtrlCallback::getInterfaceDescriptor 的调用。
+// 功能：实现 DataCallback：处理相关业务逻辑；调用 BpPlfCtrlCallback::DataCallback、android::Parcel::Parcel、spplfctrl::IPlfCtrlCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。
 // 名称：DataCallback
 // 地址：0x1cf00
 // 组件：libpfc_service.so

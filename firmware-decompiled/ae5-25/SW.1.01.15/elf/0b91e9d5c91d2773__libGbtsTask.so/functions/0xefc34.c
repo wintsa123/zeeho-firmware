@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedTimerSet 的调用。
+// 功能：实现 GocAppInit：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、__stack_chk_fail、CsrSchedTimerSet、ap_is_log_enable、get_log_level，使用字符串 "--------------->pmalloc used:%d count:%zd siz…"，并访问全局量 DAT_004833c8，根据条件分支处理。
 // 名称：GocAppInit
 // 地址：0xefc34
 // 组件：libGbtsTask.so

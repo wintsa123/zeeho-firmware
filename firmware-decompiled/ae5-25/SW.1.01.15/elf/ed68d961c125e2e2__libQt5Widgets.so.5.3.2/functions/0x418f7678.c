@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIcon::QIcon 的调用。
+// 功能：实现 tabIcon：处理相关业务逻辑；调用 QTabBar::tabIcon、FUN_418f75ee、QIcon::QIcon，根据条件分支处理，返回处理结果。
 // 名称：tabIcon
 // 地址：0x418f7678
 // 组件：libQt5Widgets.so.5.3.2

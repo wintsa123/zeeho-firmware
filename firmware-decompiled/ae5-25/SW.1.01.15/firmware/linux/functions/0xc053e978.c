@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_alloc_node、ioremap 的调用。
+// 功能：设备管理版本的 ioremap_nocache：把物理地址映射为不可缓存 I/O 内存，并通过 devres 在设备卸载时自动释放。
 // 名称：devm_ioremap_nocache
 // 地址：0xc053e978
 // 组件：Linux

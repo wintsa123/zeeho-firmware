@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 feraiseexcept、coprocessor_movefromRt 的调用。
+// 功能：实现 fromfpxf32x：处理相关业务逻辑；调用 feraiseexcept、coprocessor_movefromRt、CARRY4，操作全局量 LAB_41f2eba0、LAB_41f2eb54，按多分支选择处理路径，读写参数对象字段。
 // 名称：fromfpxf32x
 // 地址：0x41f2eacc
 // 组件：libm-2.30.so

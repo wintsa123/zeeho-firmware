@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、queue_work_on 的调用。
+// 功能：紧急解冻所有文件系统：分配冻结工作项，初始化为空链表并设置处理函数 0xc04af321，通过 queue_work_on 投递到 CPU1 执行解冻
 // 名称：emergency_thaw_all
 // 地址：0xc04b098c
 // 组件：Linux

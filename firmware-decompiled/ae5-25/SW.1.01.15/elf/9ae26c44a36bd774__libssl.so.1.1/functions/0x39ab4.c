@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_malloc、memcpy、DataMemoryBarrier、CRYPTO_THREAD_lock_new、CRYPTO_new_ex_data，使用字符串 "ssl/ssl_sess.c"，并访问全局量 LAB_00039c2a，根据条件分支处理。
 // 名称：FUN_00039ab4
 // 地址：0x39ab4
 // 组件：libssl.so.1.1

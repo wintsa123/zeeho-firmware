@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_interruptible、software_udf 的调用。
+// 功能：从 TRB ring 获取一个空闲描述符：down_interruptible 信号量加锁，取 ring 的 next 指针并推进（处理 LINK 跳转），无可用项时触发异常。
 // 名称：trb_get
 // 地址：0xc05f47fa
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memmove、operator_new__ 的调用。
+// 功能：实现 pendEventBTServiceCbk：中止执行流程或报告断言失败；调用 spbt::BlueToothCallbackQueue::pendEventBTServiceCbk、memmove、operator_new__、memcpy、operator_delete__，使用字符串 "BluetoothCallbackQueue"，根据条件分支处理，读写参数对象字段。
 // 名称：pendEventBTServiceCbk
 // 地址：0x45a74
 // 组件：libbluetooth_service.so

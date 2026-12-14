@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_module、rtl_get_local_addr 的调用。
+// 功能：实现 driver_getLocalAddr：查询、读取或获取所需数据；调用 driver_get_module、rtl_get_local_addr，操作全局量 LAB_00018114、LAB_000180de，根据条件分支处理，读写参数对象字段。
 // 名称：driver_getLocalAddr
 // 地址：0x18018
 // 组件：libGbtsDriver.so

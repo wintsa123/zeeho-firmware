@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414de02c、FUN_415c79ae。
+// 功能：实现 postExternalEvent：设置、写入或发送数据；调用 QStateMachinePrivate::postExternalEvent、FUN_414de02c、FUN_415c79ae、FUN_415c12e4，返回处理结果。
 // 名称：postExternalEvent
 // 地址：0x415c294e
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000198e0。
+// 功能：实现 blkid_probe_reset_partitions_filter：清理、释放相关资源或注销对象；调用 FUN_000198e0。
 // 名称：blkid_probe_reset_partitions_filter
 // 地址：0x1f89c
 // 组件：libblkid.so.1.1.0

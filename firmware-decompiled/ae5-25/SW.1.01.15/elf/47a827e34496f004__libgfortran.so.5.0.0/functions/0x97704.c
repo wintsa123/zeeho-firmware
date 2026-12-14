@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_lock 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_000229f8、pthread_mutex_lock、FUN_000976b0，操作全局量 DAT_000c4a18、DAT_000c46d4。
 // 名称：FUN_00097704
 // 地址：0x97704
 // 组件：libgfortran.so.5.0.0

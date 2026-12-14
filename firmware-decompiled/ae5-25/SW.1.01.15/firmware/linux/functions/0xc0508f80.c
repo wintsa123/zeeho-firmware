@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy 的调用。
+// 功能：默认 shash import：按 descsize 把输入缓冲复制到算法状态中。
 // 名称：shash_default_import
 // 地址：0xc0508f80
 // 组件：Linux

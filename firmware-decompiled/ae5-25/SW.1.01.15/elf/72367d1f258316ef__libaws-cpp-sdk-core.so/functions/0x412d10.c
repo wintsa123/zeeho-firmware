@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire、aws_credentials_provider_acquire 的调用。
+// 功能：凭证链提供者的获取入口：读取首个成员提供者，分配回调上下文保存用户回调/上下文与分配器，并异步发起首成员请求。
 // 名称：FUN_00412d10
 // 地址：0x412d10
 // 组件：libaws-cpp-sdk-core.so

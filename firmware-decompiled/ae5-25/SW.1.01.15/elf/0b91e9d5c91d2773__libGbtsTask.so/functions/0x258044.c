@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fsm_16bit_run、CsrGeneralWarningWithInfo 的调用。
+// 功能：实现 SDS_Datawrite_Confirm：处理相关业务逻辑；调用 fsm_16bit_run、CsrGeneralWarningWithInfo、__stack_chk_fail，使用字符串 "BLUESTACK_WARNING"，根据条件分支处理，读写参数对象字段。
 // 名称：SDS_Datawrite_Confirm
 // 地址：0x258044
 // 组件：libGbtsTask.so

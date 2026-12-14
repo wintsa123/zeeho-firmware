@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 splice 的调用。
+// 功能：list<pair<char,char const*>>::splice：把参数列表 move 后转调三参数 splice 拼接链表片段。
 // 名称：splice
 // 地址：0xc1286
 // 组件：libtesting-resources.so

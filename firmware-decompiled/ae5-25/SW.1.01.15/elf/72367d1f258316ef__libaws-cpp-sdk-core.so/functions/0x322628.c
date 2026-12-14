@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：红黑树内部操作（键 std::string_const，值 long_long）
 // 名称：_M_extract
 // 地址：0x322628
 // 组件：libaws-cpp-sdk-core.so

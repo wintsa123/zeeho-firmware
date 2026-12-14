@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 putQuestion、LogMsgWithLevel 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 putQuestion、LogMsgWithLevel、mDNS_SetupResourceRecord、PutResourceRecordTTLWithLimit，使用字符串 "ERROR: putLLQ - putQuestion"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00148a78
 // 地址：0x148a78
 // 组件：libECSDK.so

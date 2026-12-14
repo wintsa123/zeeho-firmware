@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、ipc_rcu_alloc 的调用。
+// 功能：创建共享内存段：分配 shmid_kernel 与 shm_file_data，用 sprintf 生成 /SYSV%08x 文件名并调用 shmem_kernel_file_setup 创建 shmem 文件，初始化权限/大小/时间字段后 ipc_addid 注册。
 // 名称：newseg
 // 地址：0xc04fe3f4
 // 组件：Linux

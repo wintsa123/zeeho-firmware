@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_gro_complete 的调用。
+// 功能：IPIP 隧道 GRO 完成包装：设置封装 offload 标志位，调用 inet_gro_complete 完成内层 IPv4 聚合。
 // 名称：ipip_gro_complete
 // 地址：0xc067a248
 // 组件：Linux

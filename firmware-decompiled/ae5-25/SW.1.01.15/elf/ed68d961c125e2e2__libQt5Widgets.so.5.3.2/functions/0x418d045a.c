@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::QWidget、QWidget::setAttribute 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QWidget::QWidget、QWidget::setAttribute、FUN_418d0370、FUN_418d0248，操作全局量 PTR_LAB_419940fc_1_41a31570、PTR_LAB_419942ac_1_41a31640，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_418d045a
 // 地址：0x418d045a
 // 组件：libQt5Widgets.so.5.3.2

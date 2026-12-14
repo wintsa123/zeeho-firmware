@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_set_state、inet_csk_listen_stop 的调用。
+// 功能：断开已连接 TCP 套接字以便重用：根据状态停止监听、发送 RST、取消定时器、清空发送/接收队列与重传信息，重置窗口并释放路由。
 // 名称：tcp_disconnect
 // 地址：0xc065c70c
 // 组件：Linux

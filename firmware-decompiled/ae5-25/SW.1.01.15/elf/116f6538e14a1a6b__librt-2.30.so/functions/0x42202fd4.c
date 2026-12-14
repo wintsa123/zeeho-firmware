@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 timer_gettime：处理相关业务逻辑；调用 FUN_42203790、coprocessor_movefromRt，根据条件分支处理，返回处理结果。
 // 名称：timer_gettime
 // 地址：0x42202fd4
 // 组件：librt-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 记录写入：计算单条记录允许写入的最小负载长度；先检查 param_1、param_2 是否为空；把结果写入输出参数 *param_2；主要调用 __aeabi_idivmod、FUN_004c8efc、FUN_004fbab4；失败返回 -1。
 // 名称：FUN_004c9704
 // 地址：0x4c9704
 // 组件：libaws-cpp-sdk-core.so

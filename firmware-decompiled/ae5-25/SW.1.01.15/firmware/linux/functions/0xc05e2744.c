@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_ep_alloc_request、kmem_cache_alloc 的调用。
+// 功能：为 EAN 端点分配 USB 请求：usb_ep_alloc_request 后对 OUT 方向端点按 0x800 长度再分配缓冲，分配失败时释放请求并返回空。
 // 名称：iap_ean_alloc_ep_req
 // 地址：0xc05e2744
 // 组件：Linux

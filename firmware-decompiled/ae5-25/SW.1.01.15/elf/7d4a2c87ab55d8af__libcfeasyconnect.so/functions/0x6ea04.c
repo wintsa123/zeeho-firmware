@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：电量百分比显示：0xffff 显示 "--"，否则格式化为 "整数部分.十分位" 后送到 UI 槽 +0x1a4。
 // 名称：slots_power_num
 // 地址：0x6ea04
 // 组件：libcfeasyconnect.so

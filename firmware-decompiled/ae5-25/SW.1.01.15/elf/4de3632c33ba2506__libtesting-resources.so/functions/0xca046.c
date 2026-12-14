@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_uses_single_bucket、_M_deallocate_buckets 的调用。
+// 功能：_Hashtable<string,...>::_M_deallocate_buckets：非 single_bucket 模式时转调 _Hashtable_alloc::_M_deallocate_buckets 释放桶数组。
 // 名称：_M_deallocate_buckets
 // 地址：0xca046
 // 组件：libtesting-resources.so

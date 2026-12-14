@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDateTime::currentDateTime、QString::QString 的调用。
+// 功能：时间编辑页刷新：取当前时间按 hh:mm 拆分，解析后设置时/分字段并刷新显示。
 // 名称：ReInit
 // 地址：0x143d10
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_assertion_message_expr、g_print 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g_assertion_message_expr、FUN_0000c394、g_print、g_variant_print、g_free，使用字符串 "readonly"，并访问全局量 DAT_0000f654，根据条件分支处理。
 // 名称：FUN_0000ca34
 // 地址：0xca34
 // 组件：gdbus

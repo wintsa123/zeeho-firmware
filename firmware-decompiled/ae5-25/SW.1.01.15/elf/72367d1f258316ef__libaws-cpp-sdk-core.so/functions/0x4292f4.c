@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：校验链表结构：要求 list、head.next 非空、head.prev 为空、tail.prev 非空、tail.next 为空，全部满足返回 1
 // 名称：FUN_004292f4
 // 地址：0x4292f4
 // 组件：libaws-cpp-sdk-core.so

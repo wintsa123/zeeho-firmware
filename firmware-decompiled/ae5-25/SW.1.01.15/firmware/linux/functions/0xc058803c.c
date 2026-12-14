@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：按名称查找 property_set 中的属性项：遍历 property_entry 数组，用 strcmp 比较名称并返回条目指针。
 // 名称：pset_prop_get
 // 地址：0xc058803c
 // 组件：Linux

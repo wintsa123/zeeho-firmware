@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 updateEqDefault、getEqDataList 的调用。
+// 功能：SetupEqView::nextEqModeSlot：EQ 模式序号加 1（超过 7 回绕为 0），刷新默认 EQ 曲线、读取当前 EQ 值并下发保存，最后保存 EQ 模式。
 // 名称：nextEqModeSlot
 // 地址：0x79a36
 // 组件：libsetupviews.so.1.0.0

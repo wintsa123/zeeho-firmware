@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::get_ipc_setItem2、IpcModule::get_ipc_setItem3 的调用。
+// 功能：ACC 配置写入结果定时回调：读取 setItem2/setItem3，若与 this+0x24/+0x28/+0x2c 的目标字节一致则打印成功日志，否则按 this 保存的值重写两项配置并打印失败日志。
 // 名称：slot_SETtimeout
 // 地址：0x174448
 // 组件：libdashclustoractivity.so

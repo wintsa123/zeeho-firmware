@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：递减 IPv4 分片队列引用计数，计数归零时调用 inet_frag_destroy 释放队列及其匹配的 peer 资源。
 // 名称：ipq_put
 // 地址：0xc0653854
 // 组件：Linux

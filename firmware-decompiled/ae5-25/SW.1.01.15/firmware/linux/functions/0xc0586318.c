@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_remove_link 的调用。
+// 功能：删除 class_compat 创建的兼容链接：先删 companion 的 device 链接，再删类目录下的设备链接。
 // 名称：class_compat_remove_link
 // 地址：0xc0586318
 // 组件：Linux

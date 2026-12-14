@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_destroy 的调用。
+// 功能：清理拥有所有权的端点游标并释放其缓冲；入参 param_1，主要调用 aws_string_destroy，返回无返回值。
 // 名称：aws_owning_cursor_clean_up
 // 地址：0x555c16
 // 组件：libaws-cpp-sdk-core.so

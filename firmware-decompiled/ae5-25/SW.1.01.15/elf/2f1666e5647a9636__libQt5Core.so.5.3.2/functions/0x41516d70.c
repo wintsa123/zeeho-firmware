@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::split、QByteArray::QByteArray 的调用。
+// 功能：实现 ianaIdToWindowsId：处理相关业务逻辑；调用 QTimeZonePrivate::ianaIdToWindowsId、FUN_415160fc、QByteArray::split、FUN_41515450、FUN_415155e0，使用字符串 "Afghanistan Standard Time"，并访问全局量 DAT_4164b6f4，根据条件分支处理。
 // 名称：ianaIdToWindowsId
 // 地址：0x41516d70
 // 组件：libQt5Core.so.5.3.2

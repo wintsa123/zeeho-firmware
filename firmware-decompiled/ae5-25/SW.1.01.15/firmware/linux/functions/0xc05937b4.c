@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、down_read 的调用。
+// 功能：输出 zram 内存统计汇总，包括原始/压缩/占用字节、mem_limit、页数和对象数等 7 列数据。
 // 名称：mm_stat_show
 // 地址：0xc05937b4
 // 组件：Linux

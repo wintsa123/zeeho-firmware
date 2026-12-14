@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2c_smbus_xfer 的调用。
+// 功能：mux 通道 SMBus 传输：先 select 通道，再调用父适配器 i2c_smbus_xfer 执行事务，最后 deselect。
 // 名称：i2c_mux_smbus_xfer
 // 地址：0xc05ede4c
 // 组件：Linux

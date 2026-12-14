@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、google::protobuf::SimpleItoa_abi_cxx11_ 的调用。
+// 功能：实现 GenerateGetPrototype：查询、读取或获取所需数据；调用 google::protobuf::compiler::cpp::ServiceGenerator::GenerateGetPrototype、google::protobuf::io::Printer::Print、std::tuple<std::__cxx11::string&&>,std::tuple<>>、google::protobuf::SimpleItoa_abi_cxx11_、memcpy，操作全局量 DAT_00…
 // 名称：GenerateGetPrototype
 // 地址：0x4ff2c
 // 组件：libprotoc.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_STORE_CTX_get_current_cert、X509_STORE_CTX_get_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 X509_STORE_CTX_get_current_cert、X509_STORE_CTX_get_error、X509_STORE_CTX_get_error_depth、SSL_get_ex_data_X509_STORE_CTX_idx、X509_STORE_CTX_get_ex_data，使用字符串 "Peer certificate - depth %d"，并访问全局量 DAT_001718ec，按多分支选择处理路径。
 // 名称：FUN_000adba0
 // 地址：0xadba0
 // 组件：wpa_supplicant

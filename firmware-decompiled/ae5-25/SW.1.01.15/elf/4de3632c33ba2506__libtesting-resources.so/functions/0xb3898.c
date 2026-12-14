@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、strlen 的调用。
+// 功能：对输入字符串执行 URL 编码，对 =、换行、%、&、+ 等需要转义的字节使用 FormatByte 转义。
 // 名称：UrlEncode[abi:cxx11]
 // 地址：0xb3898
 // 组件：libtesting-resources.so

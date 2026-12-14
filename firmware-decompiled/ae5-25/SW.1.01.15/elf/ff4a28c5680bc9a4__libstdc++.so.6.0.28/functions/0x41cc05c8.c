@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __cxx11::string::_M_replace、strlen 的调用。
+// 功能：实现 failure：处理相关业务逻辑；调用 __cxx11::string::_M_replace、strlen、runtime_error::runtime_error、operator_delete，使用字符串 "iostream error"，并访问全局量 LAB_41cc01ec_1，根据条件分支处理。
 // 名称：failure
 // 地址：0x41cc05c8
 // 组件：libstdc++.so.6.0.28

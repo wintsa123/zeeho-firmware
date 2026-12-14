@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 != 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000974ac、FUN_000974c8，使用字符串 "warning: adapter does not support PEC"，根据条件分支处理。
 // 名称：FUN_00076b08
 // 地址：0x76b08
 // 组件：busybox

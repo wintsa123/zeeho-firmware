@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ExclusiveAccess 的调用。
+// 功能：实现 GOMP_loop_ull_nonmonotonic_dynamic_next：处理相关业务逻辑；调用 coprocessor_movefromRt、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_000258e4，操作全局量 LAB_0001d19c，根据条件分支处理，包含循环遍历。
 // 名称：GOMP_loop_ull_nonmonotonic_dynamic_next
 // 地址：0x1d170
 // 组件：libgomp.so.1.0.0

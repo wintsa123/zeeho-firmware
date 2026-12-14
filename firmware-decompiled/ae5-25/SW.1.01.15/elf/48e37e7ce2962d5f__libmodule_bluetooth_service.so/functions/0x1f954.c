@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BTSrv_isA2dpOutOn 的调用。
+// 功能：实现 btSrv_isA2dpOutOn：检查条件或比较数据并返回判断结果；调用 spbt::RG440_BlueTooth::btSrv_isA2dpOutOn、__android_log_print、BTSrv_isA2dpOutOn，使用字符串 "RG440_BlueTooth"，返回处理结果。
 // 名称：btSrv_isA2dpOutOn
 // 地址：0x1f954
 // 组件：libmodule_bluetooth_service.so

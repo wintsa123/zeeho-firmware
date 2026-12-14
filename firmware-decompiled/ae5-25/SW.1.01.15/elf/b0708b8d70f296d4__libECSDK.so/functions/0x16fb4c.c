@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 ecMap_iter：处理相关业务逻辑；读写参数对象字段，使用常量 0xffffffff。
 // 名称：ecMap_iter
 // 地址：0x16fb4c
 // 组件：libECSDK.so

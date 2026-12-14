@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 count、__aeabi_d2lz 的调用。
+// 功能：double 秒到毫秒 duration 的转换体：读取 double 秒计数乘以 1000.0 并转为 long long 毫秒。
 // 名称：__cast<double,std::ratio<1ll,1ll>>
 // 地址：0x341780
 // 组件：libaws-cpp-sdk-core.so

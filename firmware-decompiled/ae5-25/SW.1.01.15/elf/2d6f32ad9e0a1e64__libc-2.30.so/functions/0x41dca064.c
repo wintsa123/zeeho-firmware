@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dcgettext、strlen 的调用。
+// 功能：实现 strerror_r：处理相关业务逻辑；调用 dcgettext、strlen、FUN_41da320c、mempcpy、memcpy，使用字符串 "Unknown error"，并访问全局量 LAB_41dca0f6，根据条件分支处理。
 // 名称：strerror_r
 // 地址：0x41dca064
 // 组件：libc-2.30.so

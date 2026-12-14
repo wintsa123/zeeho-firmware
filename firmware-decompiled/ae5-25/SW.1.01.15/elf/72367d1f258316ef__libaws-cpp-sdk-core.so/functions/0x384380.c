@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Endpoint::EndpointParameter::GetName_abi_cxx11_ 的调用。
+// 功能：ClientContextParameters 查询辅助：按名称比较参数表条目并返回匹配项编号/长度编码，用于 GetParameter。
 // 名称：FUN_00384380
 // 地址：0x384380
 // 组件：libaws-cpp-sdk-core.so

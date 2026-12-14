@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、Util::getTickCount 的调用。
+// 功能：实现 generatePairId：处理相关业务逻辑；调用 block、CarbitECSDK::ECContext::generatePairId、FUN_0011a0e8、pthread_mutex_lock、std::__throw_system_error，使用字符串 "0123456789abcdefghigklmnopqrstuvwxyzABCDEFGHI…"，根据条件分支处理，包含循环遍历。
 // 名称：generatePairId
 // 地址：0x11be78
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_fatal_assert 的调用。
+// 功能：锁定指定流对象的互斥锁（流偏移 0x138 处），锁失败时触发断言
 // 名称：FUN_00440a10
 // 地址：0x440a10
 // 组件：libaws-cpp-sdk-core.so

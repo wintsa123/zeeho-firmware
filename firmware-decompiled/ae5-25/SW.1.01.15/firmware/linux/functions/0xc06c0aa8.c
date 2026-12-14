@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prb_open_block 的调用。
+// 功能：切换到TPACKET环形缓冲下一个可发送块：调用prb_open_block并更新当前块指针。
 // 名称：prb_dispatch_next_block
 // 地址：0xc06c0aa8
 // 组件：Linux

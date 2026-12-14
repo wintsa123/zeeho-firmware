@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 equal_range 的调用。
+// 功能：在 std::multimap<std::string,std::string> 中返回与给定键等价的所有元素区间 [lower_bound, upper_bound)
 // 名称：equal_range
 // 地址：0x325258
 // 组件：libaws-cpp-sdk-core.so

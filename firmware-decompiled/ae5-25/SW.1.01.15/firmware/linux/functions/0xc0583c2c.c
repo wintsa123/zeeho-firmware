@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_trylock、msleep 的调用。
+// 功能：尝试获取 device hotplug 锁供 sysfs 使用，锁忙时短暂等待并返回 -ERESTARTSYS。
 // 名称：lock_device_hotplug_sysfs
 // 地址：0xc0583c2c
 // 组件：Linux

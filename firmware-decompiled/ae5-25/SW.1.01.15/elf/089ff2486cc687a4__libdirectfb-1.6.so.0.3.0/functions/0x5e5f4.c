@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_layer_at、direct_messages_warn 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dfb_layer_at、direct_messages_warn、dfb_surface_create_simple、direct_messages_error、fusion_ref_up，使用字符串 "create_cursor_surface"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0005e5f4
 // 地址：0x5e5f4
 // 组件：libdirectfb-1.6.so.0.3.0

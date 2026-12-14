@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、fseek 的调用。
+// 功能：把单个联系人写入电话本数据库文件：构造路径、计算校验和并追加写入。
 // 名称：phonebook_db_save_contact
 // 地址：0x52cd4
 // 组件：libbt-ipc.so

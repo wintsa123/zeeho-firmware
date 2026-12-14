@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire_many、aws_credentials_provider_init_base 的调用。
+// 功能：创建静态凭证提供者：分配 provider 与上下文，克隆配置文件路径/凭证文件路径/配置名等字符串，acquire 传入的 profile collection 并保存，返回 provider。
 // 名称：FUN_00417c38
 // 地址：0x417c38
 // 组件：libaws-cpp-sdk-core.so

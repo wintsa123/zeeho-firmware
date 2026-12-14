@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nlmsg_put、nla_put 的调用。
+// 功能：填充地址标签规则的 netlink 属性（前缀、标签、设备与策略）并构造响应报文。
 // 名称：ip6addrlbl_fill.constprop.0
 // 地址：0xc06a31ec
 // 组件：Linux

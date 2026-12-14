@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_trylock、speed_show_part_0 的调用。
+// 功能：sysfs 读取链路速率 speed：rtnl 锁保护且 netif_running 时调用 __ethtool_get_link_ksettings，成功后以 %d 输出 speed 字段，否则返回 -EINVAL。
 // 名称：speed_show
 // 地址：0xc063b538
 // 组件：Linux

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 75 · 未确认 52 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 75 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/rootfs/lib/libthread_db-1.0.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库。以下功能依据静态注释推断。
+共享库 · td\_init、td\_log、td\_ta\_new。以下功能依据静态注释推断。
 
-- [0x10f8c](functions/0x10f8c.c) 直接返回，伪代码中未见其他操作。
-- [0x10fb8](functions/0x10fb8.c) 直接返回，伪代码中未见其他操作。
-- [0x1102c](functions/0x1102c.c) 直接返回，伪代码中未见其他操作。
+- [0x11030](functions/0x11030.c) 实现 td\_init：初始化、分配或创建对象并建立所需关联；调用 write，使用字符串 "td\_init "，并访问全局量 DAT\_00025190，根据条件分支处理。
+- [0x11058](functions/0x11058.c) 实现 td\_log：输出日志或调试信息；调用 write，使用字符串 "td\_log "，并访问全局量 DAT\_00025190，根据条件分支处理。
+- [0x11080](functions/0x11080.c) 实现 td\_ta\_new：初始化、分配或创建对象并建立所需关联；调用 write、FUN\_00012d4c、ps\_pdread、calloc、DataMemoryBarrier，使用字符串 "td\_ta\_new "，并访问全局量 DAT\_00025190，根据条件分支处理。
 
 ## 调用线索
 
-[0x10e6c](functions/0x10e6c.c) → [0x10f68](functions/0x10f68.c) · [0x10fec](functions/0x10fec.c) → [0x10f8c](functions/0x10f8c.c) · [0x11080](functions/0x11080.c) → [0x12d4c](functions/0x12d4c.c) · [0x11178](functions/0x11178.c) → [0x12d4c](functions/0x12d4c.c) · [0x11178](functions/0x11178.c) → [0x13178](functions/0x13178.c)
+[0x11080](functions/0x11080.c) → [0x12d4c](functions/0x12d4c.c) · [0x10e6c](functions/0x10e6c.c) → [0x10f68](functions/0x10f68.c) · [0x10fec](functions/0x10fec.c) → [0x10f8c](functions/0x10f8c.c) · [0x11178](functions/0x11178.c) → [0x12d4c](functions/0x12d4c.c) · [0x11178](functions/0x11178.c) → [0x13178](functions/0x13178.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

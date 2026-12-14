@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：为请求生成全局唯一 tag：非 mq 队列直接返回 rq->tag，mq 队列则把 hctx 的 queue_num 放在高 16 位、tag 放在低 16 位组合返回。
 // 名称：blk_mq_unique_tag
 // 地址：0xc052286c
 // 组件：Linux

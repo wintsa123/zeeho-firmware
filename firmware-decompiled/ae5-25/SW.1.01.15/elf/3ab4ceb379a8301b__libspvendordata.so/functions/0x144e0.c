@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rwflow_align2page、lseek64 的调用。
+// 功能：实现 rwflow_find_last_update_page：设置、写入或发送数据；调用 malloc、rwflow_align2page、FUN_00014bbc、FUN_00014960、memset，使用字符串 "%s [%s %d] Error: lseek failed errno = %d"，并访问全局量 LAB_000145ca，根据条件分支处理。
 // 名称：rwflow_find_last_update_page
 // 地址：0x144e0
 // 组件：libspvendordata.so

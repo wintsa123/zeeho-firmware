@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_open、fdopen 的调用。
+// 功能：实现 sys_open：初始化、分配或创建对象并建立所需关联；调用 FUN_0029a908、is_open、fdopen、setvbuf，根据条件分支处理，返回处理结果。
 // 名称：sys_open
 // 地址：0x29aa60
 // 组件：libECSDK.so

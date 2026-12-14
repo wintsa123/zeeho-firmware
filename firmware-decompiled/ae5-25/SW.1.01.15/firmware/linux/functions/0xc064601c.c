@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_put、__memzero 的调用。
+// 功能：在 skb 尾部分配并初始化 netlink 消息头：按 4 字节对齐 skb_put，写入 nlmsg_len、nlmsg_type、nlmsg_flags、nlmsg_seq、nlmsg_pid，并清零填充区。
 // 名称：__nlmsg_put
 // 地址：0xc064601c
 // 组件：Linux

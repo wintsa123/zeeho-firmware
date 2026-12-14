@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 move_iterator 的调用。
+// 功能：把 string* 包装为 move_iterator<string*>，供移动语义拷贝使用。
 // 名称：__make_move_if_noexcept_iterator<std::__cxx11::string,std::move_iterator<std::__cxx11::string*>>
 // 地址：0xc5188
 // 组件：libtesting-resources.so

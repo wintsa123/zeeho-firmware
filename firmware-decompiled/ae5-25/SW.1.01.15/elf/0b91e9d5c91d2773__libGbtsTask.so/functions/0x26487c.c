@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 dm_acl_find_with_connectable_advertising：查询、读取或获取所需数据；调用 block，包含循环遍历，读写参数对象字段。
 // 名称：dm_acl_find_with_connectable_advertising
 // 地址：0x26487c
 // 组件：libGbtsTask.so

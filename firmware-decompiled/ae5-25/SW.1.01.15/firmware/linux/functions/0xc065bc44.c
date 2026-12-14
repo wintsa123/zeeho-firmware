@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：计算 MSG_PEEK 场景下可从接收队列直接查看的字节数，供 tcp_read_sock 使用。
 // 名称：tcp_peek_len
 // 地址：0xc065bc44
 // 组件：Linux

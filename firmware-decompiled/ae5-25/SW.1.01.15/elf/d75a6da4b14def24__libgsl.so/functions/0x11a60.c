@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_gettime、sem_wait 的调用。
+// 功能：实现 GL_QueueReceive：查询、读取或获取所需数据；调用 clock_gettime、sem_wait、sem_trywait、sem_timedwait、__errno_location，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：GL_QueueReceive
 // 地址：0x11a60
 // 组件：libgsl.so

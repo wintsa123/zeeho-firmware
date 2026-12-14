@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、disableIRQinterrupts 的调用。
+// 功能：释放信号队列节点：关中断后调用 __sigqueue_free_part_0 将 sigqueue 项归还缓存，异常路径由 software_udf 陷阱兜底。
 // 名称：sigqueue_free
 // 地址：0xc04263fc
 // 组件：Linux

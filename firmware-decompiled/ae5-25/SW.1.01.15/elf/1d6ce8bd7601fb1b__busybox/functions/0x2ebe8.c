@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、FUN_0002ebc4、FUN_000911d4、FUN_00097610、FUN_0008a2ac，使用字符串 "^fc:n:qs:+vF"，并访问全局量 DAT_000d91f4，根据条件分支处理。
 // 名称：FUN_0002ebe8
 // 地址：0x2ebe8
 // 组件：busybox

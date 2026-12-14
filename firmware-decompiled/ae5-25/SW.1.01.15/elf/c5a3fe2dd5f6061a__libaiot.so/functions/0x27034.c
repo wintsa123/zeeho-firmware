@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_sha256_starts_ret、mbedtls_sha512_starts_ret 的调用。
+// 功能：实现 mbedtls_ssl_reset_checksum：清理、释放相关资源或注销对象；调用 mbedtls_sha256_starts_ret、mbedtls_sha512_starts_ret，读写参数对象字段。
 // 名称：mbedtls_ssl_reset_checksum
 // 地址：0x27034
 // 组件：libaiot.so

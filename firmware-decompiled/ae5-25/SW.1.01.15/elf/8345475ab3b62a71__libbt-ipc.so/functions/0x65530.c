@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 DAT_0015b06c 的操作。
+// 功能：初始化 AVCTP 控制器：置启用标志、保存事件回调并注册 AVCTP 数据包处理函数。
 // 名称：lib_avctp_controller_init
 // 地址：0x65530
 // 组件：libbt-ipc.so

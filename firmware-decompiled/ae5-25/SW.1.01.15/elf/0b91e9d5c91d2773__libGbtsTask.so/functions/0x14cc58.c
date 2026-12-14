@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmLogicalChannelTypeReq_struct、CsrBtCmMsgTransport 的调用。
+// 功能：实现 CsrBtHiddCmConnectConnectingHandler：初始化、分配或创建对象并建立所需关联；调用 CsrBtCmLogicalChannelTypeReq_struct、CsrBtCmMsgTransport、FUN_0014bb60、CsrBtCml2caDisconnectReq_struct、CsrBtCmPutMessageDownstream，使用字符串 "Only interrupt channel connected"，并访问全局量 LAB_0014ccfc，根据条件分支处理。
 // 名称：CsrBtHiddCmConnectConnectingHandler
 // 地址：0x14cc58
 // 组件：libGbtsTask.so

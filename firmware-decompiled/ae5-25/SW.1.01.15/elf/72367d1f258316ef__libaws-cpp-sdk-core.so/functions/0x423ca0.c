@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_alpn_map_init、aws_hash_table_foreach 的调用。
+// 功能：复制 ALPN 协议映射哈希表：源为空时输出空表，否则初始化目标表并遍历源表逐条复制，失败清理目标表并返回 -1。
 // 名称：aws_http_alpn_map_init_copy
 // 地址：0x423ca0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：实现 rtk_get_fw_project_id：查询、读取或获取所需数据；调用 bw_debug，使用字符串 "bt_hw_parse_project_id: opcode %d, len %d, da…"，根据条件分支处理，包含循环遍历。
 // 名称：rtk_get_fw_project_id
 // 地址：0x18620
 // 组件：librtkvnd.so

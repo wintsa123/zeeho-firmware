@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：销毁指定 socket（netlink diag 请求路径）：检查调用者 netns CAP_NET_ADMIN，调用 sock->ops->diag_destroy 回调，无回调返回 -EOPNOTSUPP。
 // 名称：sock_diag_destroy
 // 地址：0xc0639384
 // 组件：Linux

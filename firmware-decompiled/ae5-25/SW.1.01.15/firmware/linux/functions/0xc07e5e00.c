@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kcompactd_run 的调用。
+// 功能：启动内存压缩守护线程：对每个可压缩节点调用 kcompactd_run 创建并唤醒 kcompactd。
 // 名称：kcompactd_init
 // 地址：0xc07e5e00
 // 组件：Linux

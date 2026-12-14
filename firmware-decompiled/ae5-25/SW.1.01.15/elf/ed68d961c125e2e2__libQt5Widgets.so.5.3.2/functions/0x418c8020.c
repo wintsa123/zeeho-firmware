@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBrush、QIcon 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QBrush::~QBrush、FUN_4186e0ca、QIcon::~QIcon、QLocale::~QLocale、QFont::~QFont，操作全局量 PTR_LAB_418c3aa4_1_41a295e8，读写参数对象字段，返回处理结果。
 // 名称：FUN_418c8020
 // 地址：0x418c8020
 // 组件：libQt5Widgets.so.5.3.2

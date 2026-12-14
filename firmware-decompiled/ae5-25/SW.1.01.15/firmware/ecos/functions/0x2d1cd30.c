@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d1b1be、FUN_ram_02e6869e。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_ram_02d1b1be、FUN_ram_02e6869e、FUN_ram_02e6bdf8、FUN_ram_02d1cc46、FUN_ram_02d1b06c，使用字符串 "Start %s [%08x] ... "，并访问全局量 DAT_ram_02e79ff8，根据条件分支处理。
 // 名称：FUN_ram_02d1cd30
 // 地址：0x2d1cd30
 // 组件：eCos

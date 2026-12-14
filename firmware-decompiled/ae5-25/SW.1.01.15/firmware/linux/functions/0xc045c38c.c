@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __next_node_in 的调用。
+// 功能：为当前任务选择 mems 分散节点：读取 task->memspread_node，若未初始化则置 0，并用 __next_node_in 在 mems_allowed 掩码中轮转取节点写回任务字段。
 // 名称：cpuset_mem_spread_node
 // 地址：0xc045c38c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、_Rb_tree_const_iterator 的调用。
+// 功能：实现 _M_erase_aux：清理、释放相关资源或注销对象；调用 begin、_Rb_tree_const_iterator、end、clear，操作全局量 LAB_002e9dc2，根据条件分支处理，包含循环遍历。
 // 名称：_M_erase_aux
 // 地址：0x2e9d52
 // 组件：libaws-cpp-sdk-s3.so

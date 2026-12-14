@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pollOnce、systemTime 的调用。
+// 功能：实现 pollAll：执行同步、等待或加解锁操作；调用 android::Looper::pollAll、pollOnce、systemTime、toMillisecondTimeoutDelay，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：pollAll
 // 地址：0x1f588
 // 组件：libutils.so

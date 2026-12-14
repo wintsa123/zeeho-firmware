@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_md_init、mbedtls_md_setup 的调用。
+// 功能：实现 mbedtls_md_hmac：处理相关业务逻辑；调用 mbedtls_md_init、mbedtls_md_setup、mbedtls_md_hmac_starts、mbedtls_md_hmac_update、mbedtls_md_hmac_finish，根据条件分支处理，返回处理结果。
 // 名称：mbedtls_md_hmac
 // 地址：0x2b89c
 // 组件：libaiot.so

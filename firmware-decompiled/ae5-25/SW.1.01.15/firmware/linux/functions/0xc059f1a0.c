@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、sdev_format_header_constprop_0 的调用。
+// 功能：打印 SCSI 命令日志：分配缓冲拼出设备头，调用 scsi_format_opcode_name 写操作码名，再按 CDB 长度格式化十六进制字节并分词输出，最后经 dev_printk 打印。
 // 名称：scsi_print_command
 // 地址：0xc059f1a0
 // 组件：Linux

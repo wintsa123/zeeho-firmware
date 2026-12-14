@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_thread_increment_unjoined_count 的调用。
+// 功能：启动 epoll 事件循环线程并记录未 join 线程计数
 // 名称：FUN_00460348
 // 地址：0x460348
 // 组件：libaws-cpp-sdk-core.so

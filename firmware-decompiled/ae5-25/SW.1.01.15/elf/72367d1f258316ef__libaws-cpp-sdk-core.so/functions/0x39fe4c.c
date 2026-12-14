@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0039fe2c、FUN_003a1980。
+// 功能：EndpointParameter 可变查找：构造临时参数后调用 3a1980 遍历 vector 并应用谓词 3a2ab6。
 // 名称：FUN_0039fe4c
 // 地址：0x39fe4c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sk_dst_check、ip_route_output_flow 的调用。
+// 功能：重建已失效的IPv4套接字目标路由缓存：先用__sk_dst_check检查现有dst，失效时按套接字目的地址经ip_route_output_flow重新查路，成功后sk_setup_caps写入新dst并返回错误码。
 // 名称：inet_sk_rebuild_header
 // 地址：0xc067ade0
 // 组件：Linux

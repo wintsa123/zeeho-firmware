@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dio_bio_complete、disableIRQinterrupts 的调用。
+// 功能：DIO bio 的 AIO 完成回调：先 dio_bio_complete 处理 bio 页，再在关中断下递减未完成 bio 计数，计数为 1 且存在等待者时唤醒；计数归零时根据延迟完成标志选择直接 dio_complete 或初始化工作项并 queue_work_on 投递到工作队列（工作函数 0xc04b448d）
 // 名称：dio_bio_end_aio
 // 地址：0xc04b440c
 // 组件：Linux

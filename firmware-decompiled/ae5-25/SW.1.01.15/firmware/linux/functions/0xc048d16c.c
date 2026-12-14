@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cleancache_get_key 的调用。
+// 功能：cleancache 写页：检查后端与池号，按文件键+页偏移调用 ops->put_page 将页放入缓存
 // 名称：__cleancache_put_page
 // 地址：0xc048d16c
 // 组件：Linux

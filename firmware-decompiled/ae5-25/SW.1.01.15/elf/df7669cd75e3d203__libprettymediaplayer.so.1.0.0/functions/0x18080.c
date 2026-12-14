@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::realloc、QListData::detach 的调用。
+// 功能：实现 keys：处理相关业务逻辑；调用 QListData::realloc、QListData::detach、FUN_00017f5a、QtPrivate::RefCount::deref、FUN_00017f76，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：keys
 // 地址：0x18080
 // 组件：libprettymediaplayer.so.1.0.0

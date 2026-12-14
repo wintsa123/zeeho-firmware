@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _M_hook：处理相关业务逻辑；调用 std::__detail::_List_node_base::_M_hook，读写参数对象字段，返回处理结果。
 // 名称：_M_hook
 // 地址：0x237ea4
 // 组件：libECSDK.so

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 176 · 未确认 104 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 176 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/liblzo2.so`、`filesystems/spsdk/lib/liblzo2.so.2`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · lzo1b\_1\_compress、lzo1b\_2\_compress、lzo1b\_3\_compress。以下功能依据静态注释推断。
+共享库 · lzo1\_info、lzo1\_decompress、lzo1\_compress。以下功能依据静态注释推断。
 
-- [0x131bc](functions/0x131bc.c) 将调用转交给 \_lzo1b\_do\_compress，不传入参数。
-- [0x1349c](functions/0x1349c.c) 将调用转交给 \_lzo1b\_do\_compress，不传入参数。
-- [0x137a0](functions/0x137a0.c) 将调用转交给 \_lzo1b\_do\_compress，不传入参数。
+- [0x11f64](functions/0x11f64.c) 实现 lzo1\_info：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x8000，返回处理结果。
+- [0x11f78](functions/0x11f78.c) 实现 lzo1\_decompress：处理相关业务逻辑；调用 memcpy，操作全局量 LAB\_00012002、LAB\_00012006，根据条件分支处理，包含循环遍历。
+- [0x12048](functions/0x12048.c) 实现 lzo1\_compress：转换、编码或序列化数据；调用 FUN\_00011e9c、memset，操作全局量 LAB\_00012152、LAB\_000121a4，根据条件分支处理，包含循环遍历。
 
 ## 调用线索
 
-[0x11c90](functions/0x11c90.c) → [0x11dd4](functions/0x11dd4.c) · [0x11e58](functions/0x11e58.c) → [0x11df8](functions/0x11df8.c) · [0x12048](functions/0x12048.c) → [0x11e9c](functions/0x11e9c.c) · [0x128c4](functions/0x128c4.c) → [0x12630](functions/0x12630.c) · [0x159e4](functions/0x159e4.c) → [0x155a0](functions/0x155a0.c)
+[0x12048](functions/0x12048.c) → [0x11e9c](functions/0x11e9c.c) · [0x11c90](functions/0x11c90.c) → [0x11dd4](functions/0x11dd4.c) · [0x11e58](functions/0x11e58.c) → [0x11df8](functions/0x11df8.c) · [0x128c4](functions/0x128c4.c) → [0x12630](functions/0x12630.c) · [0x159e4](functions/0x159e4.c) → [0x155a0](functions/0x155a0.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_calloc 的调用。
+// 功能：新建分区信息对象并置零字段；入参 param_1、param_2、param_3，主要调用 aws_mem_calloc，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_partition_info_new
 // 地址：0x553d6a
 // 组件：libaws-cpp-sdk-core.so

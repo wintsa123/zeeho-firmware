@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cap_capable、warn_slowpath_null 的调用。
+// 功能：检查文件所属命名空间中是否具备指定 capability：通过 file->f_cred 调用 cap_capable，能力号越界时告警并返回 false。
 // 名称：file_ns_capable
 // 地址：0xc0423720
 // 组件：Linux

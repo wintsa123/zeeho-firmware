@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QUrl::QUrl、QListData::append 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QUrl::QUrl、QListData::append、FUN_00011d6a，根据条件分支处理。
 // 名称：FUN_00011e08
 // 地址：0x11e08
 // 组件：libqtmultimedia_m3u.so

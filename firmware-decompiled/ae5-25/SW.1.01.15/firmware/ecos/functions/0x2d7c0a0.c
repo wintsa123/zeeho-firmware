@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 2 写入 iVar1 偏移 0x14 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e48498、FUN_ram_02e6869e、FUN_ram_02d7bffc、FUN_ram_02e4818a、FUN_ram_02e482ac，使用字符串 "[CDDA_RIP]No data in encode buffer!! "，并访问全局量 LAB_ram_02d7c314，根据条件分支处理。
 // 名称：FUN_ram_02d7c0a0
 // 地址：0x2d7c0a0
 // 组件：eCos

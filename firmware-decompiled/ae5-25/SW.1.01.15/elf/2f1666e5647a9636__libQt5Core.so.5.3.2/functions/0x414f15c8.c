@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_ldivmod 的调用。
+// 功能：实现 dayOfWeek：处理相关业务逻辑；调用 QDate::dayOfWeek、FUN_414f5570、__aeabi_ldivmod，根据条件分支处理，返回处理结果。
 // 名称：dayOfWeek
 // 地址：0x414f15c8
 // 组件：libQt5Core.so.5.3.2

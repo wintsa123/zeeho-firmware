@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrFileTell 的调用。
+// 功能：实现 CsrBtFtell：处理相关业务逻辑；调用 CsrFileTell、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtFtell
 // 地址：0x13d98c
 // 组件：libGbtsTask.so

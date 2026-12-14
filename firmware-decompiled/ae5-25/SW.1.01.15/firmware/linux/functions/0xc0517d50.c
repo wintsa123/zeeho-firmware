@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_io_context、disableIRQinterrupts 的调用。
+// 功能：解除 bio 与任务/块 cgroup 的关联：存在 io_context 时调用 put_io_context 并清空，存在 blkcg 时递减其 css 引用计数并在释放回调达到零时执行释放，最后清空字段。
 // 名称：bio_disassociate_task
 // 地址：0xc0517d50
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、sock_alloc 的调用。
+// 功能：创建 socket 核心流程：校验 family/type，分配 socket inode，按 family 触发 net-pf-%d 模块自动加载、try_module_get 取协议 ops，调用协议 create 并执行安全钩子，失败时释放 socket 和模块。
 // 名称：__sock_create
 // 地址：0xc0616954
 // 组件：Linux

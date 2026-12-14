@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41dc1cf4、FUN_41dc2a48。
+// 功能：实现 vsscanf：处理相关业务逻辑；调用 FUN_41dc1cf4、FUN_41dc2a48、FUN_41da7cac，操作全局量 DAT_41e6019c，返回处理结果。
 // 名称：vsscanf
 // 地址：0x41db9ebc
 // 组件：libc-2.30.so

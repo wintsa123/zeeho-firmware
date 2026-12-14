@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 246 · 未确认 36 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 246 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spapp/lib/libexesvc.so.1.0.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · entry、isResumeMode、Destruct。以下功能依据静态注释推断。
+共享库 · entry、Construct。以下功能依据静态注释推断。
 
 - [0x421e4e78](functions/0x421e4e78.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x421e5226](functions/0x421e5226.c) 从首参数 +0xc 取出转发对象，保留 r1 至 r3，经 0x421e4ba4 尾跳到 ExeSvcControl::isResumeMode()，本件目标 0x421e521e。伪代码可能省略透传参数。
-- [0x421e4f40](functions/0x421e4f40.c) 原样返回传入的 param\_1。
+- [0x421e4f42](functions/0x421e4f42.c) Qt 元类型 SvcControl::ExeStage 的拷贝构造回调：源指针非空时把 4 字节枚举值复制到目标地址。
+- [0x421e4f4c](functions/0x421e4f4c.c) Qt 元类型 spappframework::ModuleManager::ModuleState 的拷贝构造回调：源非空时复制 4 字节枚举值。
 
 ## 调用线索
 

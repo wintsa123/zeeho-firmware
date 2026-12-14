@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 功能：QList<CCallbacllAdapter<BoardBottomBar,void>> 分离：QListData::detach + node_copy + deref，引用归零调 0x169e80。
 // 名称：detach_helper
 // 地址：0x16a85c
 // 组件：libdashclustoractivity.so

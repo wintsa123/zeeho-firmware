@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00054846、FUN_00054886、FUN_000548e4，使用字符串 "Invitation Request TX callback: success=%d"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000605d4
 // 地址：0x605d4
 // 组件：wpa_supplicant

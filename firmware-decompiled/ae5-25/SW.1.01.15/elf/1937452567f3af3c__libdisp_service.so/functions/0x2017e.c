@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_SetSrcWin_and_SetDispWin 的调用。
+// 功能：实现 SetSrcWin_and_SetDispWin：设置、写入或发送数据；调用 dispctrl::DispControl::SetSrcWin_and_SetDispWin、MID_DISP_SetSrcWin_and_SetDispWin，读写参数对象字段，返回处理结果。
 // 名称：SetSrcWin_and_SetDispWin
 // 地址：0x2017e
 // 组件：libdisp_service.so

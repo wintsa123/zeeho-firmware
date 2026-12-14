@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_bd_addr_and_type 的调用。
+// 功能：执行指定连接的角色发现：设置连接待处理位 0x01 后由状态机发送角色查询命令。
 // 名称：lib_gap_discovery_role
 // 地址：0x59640
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __srcu_read_lock 的调用。
+// 功能：debugfs 文件操作起始保护：获取 SRCU 读锁并记录 cookie，检查 dentry 仍绑定 inode 且未被删除，节点正在删除时返回 -EBUSY。
 // 名称：debugfs_use_file_start
 // 地址：0xc04ed154
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_btcoex_IsBtControlLps、rtw_btcoex_IsLpsOn 的调用。
+// 功能：实现 rtw_set_ps_mode：设置、写入或发送数据；调用 rtw_btcoex_IsBtControlLps、rtw_btcoex_IsLpsOn、printk、s、rtw_set_rpwm，使用字符串 "%s%sRTW: %s(%s) Leave 802.11 power save - %s "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_set_ps_mode
 // 地址：0x43f74
 // 组件：8821cs.ko

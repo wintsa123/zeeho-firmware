@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对 fmtflags 位掩码执行取反/按位或赋值/按位与赋值操作
 // 名称：operator~
 // 地址：0x324bb6
 // 组件：libaws-cpp-sdk-core.so

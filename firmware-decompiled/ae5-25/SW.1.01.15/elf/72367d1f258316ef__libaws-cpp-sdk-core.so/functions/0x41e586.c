@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_is_valid、aws_byte_buf_reset 的调用。
+// 功能：构造 SigV4a 密钥派生材料：校验缓冲有效且终止符合法，重置缓冲后依次追加算法前缀、sigv4a 签名类型、NUL、access key id、指定终止字符与后缀，失败返回 -1。
 // 名称：FUN_0041e586
 // 地址：0x41e586
 // 组件：libaws-cpp-sdk-core.so

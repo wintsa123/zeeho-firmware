@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XML_GetFeatureList、XML_ExpatVersion 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 XML_GetFeatureList、XML_ExpatVersion、fprintf、fputs、fputc，使用字符串 "%s using %s "，并访问全局量 LAB_000114ea，按多分支选择处理路径。
 // 名称：FUN_000114b8
 // 地址：0x114b8
 // 组件：xmlwf

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNS_Lock_、GetAuthInfoForName_internal 的调用。
+// 功能：实现 GetAuthInfoForName：查询、读取或获取所需数据；调用 mDNS_Lock_、GetAuthInfoForName_internal、mDNS_Unlock_，使用字符串 "GetAuthInfoForName"，返回处理结果。
 // 名称：GetAuthInfoForName
 // 地址：0x14a0d0
 // 组件：libECSDK.so

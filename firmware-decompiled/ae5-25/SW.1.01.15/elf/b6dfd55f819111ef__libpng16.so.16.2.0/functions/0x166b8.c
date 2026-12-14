@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_error、png_benign_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000162f0、FUN_00016148、FUN_0001496c、png_error、png_benign_error，使用字符串 "internal error checking chromaticities"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000166b8
 // 地址：0x166b8
 // 组件：libpng16.so.16.2.0

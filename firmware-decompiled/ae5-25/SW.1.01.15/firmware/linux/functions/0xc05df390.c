@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf 的调用。
+// 功能：设备描述符 bDeviceProtocol sysfs 写入：用 sscanf %d 解析用户输入的十进制协议号，成功写入全局 DAT_c082ab4a，解析失败返回 -EINVAL。
 // 名称：bDeviceProtocol_store
 // 地址：0xc05df390
 // 组件：Linux

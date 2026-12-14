@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fsnotify_get_group 的调用。
+// 功能：从已有 mark 复制关键字段到新 mark：复制掩码、group（带引用）、ignored_mask 与掩码标志等字段
 // 名称：fsnotify_duplicate_mark
 // 地址：0xc04b9534
 // 组件：Linux

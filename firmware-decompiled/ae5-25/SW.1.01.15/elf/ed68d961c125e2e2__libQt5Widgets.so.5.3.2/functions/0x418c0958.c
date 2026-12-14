@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setSliderPosition、actionTriggered 的调用。
+// 功能：实现 triggerAction：处理相关业务逻辑；调用 QAbstractSlider::triggerAction、FUN_418c0cf6、setSliderPosition、actionTriggered、setValue，操作全局量 LAB_418c09b4、LAB_418c0988，按多分支选择处理路径，读写参数对象字段。
 // 名称：triggerAction
 // 地址：0x418c0958
 // 组件：libQt5Widgets.so.5.3.2

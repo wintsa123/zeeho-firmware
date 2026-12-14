@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00f496fc、FUN_00f4668c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f496fc、FUN_00f4668c、FUN_00f19ce4，使用字符串 "yaffs_mkdir returning error: %d, %s "，根据条件分支处理。
 // 名称：FUN_00f46db8
 // 地址：0xf46db8
 // 组件：U-Boot

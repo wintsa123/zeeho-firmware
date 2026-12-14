@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardTopBar::NewTurnRightLight：若右转向灯图形项存在，将其加入场景并定位到 (969,0)。
 // 名称：NewTurnRightLight
 // 地址：0x4e828
 // 组件：libcfeasyconnect.so

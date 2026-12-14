@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_tim_map_is_set、rtw_tim_map_clear 的调用。
+// 功能：实现 bss_cap_update_on_sta_leave：设置、写入或发送数据；调用 rtw_tim_map_is_set、rtw_tim_map_clear、_update_beacon、warn_slowpath_null、rtw_ht_operation_update，使用字符串 "bss_cap_update_on_sta_leave"，根据条件分支处理，读写参数对象字段。
 // 名称：bss_cap_update_on_sta_leave
 // 地址：0x51eb0
 // 组件：8821cs.ko

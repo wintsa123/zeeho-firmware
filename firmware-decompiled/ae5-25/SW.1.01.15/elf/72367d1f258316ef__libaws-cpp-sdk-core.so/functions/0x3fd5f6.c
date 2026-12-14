@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：取 tuple<_Result<void>*, _Deleter> 第 0 个元素：返回结果指针引用。
 // 名称：__get_helper<0u,std::__future_base::_Result<void>*,std::__future_base::_Result_base::_Deleter>
 // 地址：0x3fd5f6
 // 组件：libaws-cpp-sdk-core.so

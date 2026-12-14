@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkcipher_walk_first 的调用。
+// 功能：以调用者指定的块大小启动虚拟地址 blkcipher walk，设置块大小、IV 长度并与算法 blocksize 分别保存后遍历。
 // 名称：blkcipher_walk_virt_block
 // 地址：0xc0507dd4
 // 组件：Linux

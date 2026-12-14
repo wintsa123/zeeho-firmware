@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getcwd、__errno_location 的调用。
+// 功能：实现 _gfortran_getcwd_i4_sub：处理相关业务逻辑；调用 getcwd、__errno_location、FUN_0002298c、memcpy、free，操作全局量 LAB_000a42a6，根据条件分支处理，读写参数对象字段。
 // 名称：_gfortran_getcwd_i4_sub
 // 地址：0xa4280
 // 组件：libgfortran.so.5.0.0

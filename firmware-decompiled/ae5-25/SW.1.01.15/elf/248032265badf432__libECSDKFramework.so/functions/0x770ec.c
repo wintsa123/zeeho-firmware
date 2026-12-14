@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 type、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：Json::Value::insert(uint, Value const&)：在数组指定位置插入元素，把插入点及之后元素依次后移；越界返回 0，非数组抛 LogicError。
 // 名称：insert
 // 地址：0x770ec
 // 组件：libECSDKFramework.so

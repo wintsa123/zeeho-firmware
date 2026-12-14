@@ -9,7 +9,7 @@
     "external": 117,
     "entries": 317,
     "functions": 200,
-    "unconfirmed": 34,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1346,9 +1346,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::FFmpegMetaData::bitrate",
       "relative_path": "functions/0x13f08.c",
-      "sha256": "7221845e75311f2ae8c906d9525b778429c3bb2c4f4a2ea81d3f498dfbcbb87b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ecb17ce15b93b1f98f6a2958a46cc920a4849b168696d74c555b4e08a84424f0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::FFmpegMetaData::bitrate；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13f18",
@@ -1357,9 +1358,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::FFmpegMetaData::duration",
       "relative_path": "functions/0x13f18.c",
-      "sha256": "d5041c6fb1b30fd4ce4c6f01103c85c7659f7bdd1084d0646337cc75c9973c96",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "075bf061621d2c072ddbc73d26dfc2bf2bfb586f0c8f927ed08d64bbc464848a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::FFmpegMetaData::duration、__aeabi_ldivmod；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13f44",
@@ -1388,9 +1390,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::FFmpegMetaData::audioTrackNum",
       "relative_path": "functions/0x13f5c.c",
-      "sha256": "32de0f8c3a80bff92931215aca83bb01092b4bc519270fbde1d3edcad1518239",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f5cd545efb2aa0deda6f84cee25d52af6f378e5ae9073b9e0d0b31b212ca98f0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::FFmpegMetaData::audioTrackNum；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13f78",
@@ -1399,9 +1402,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::FFmpegMetaData::videoTrackNum",
       "relative_path": "functions/0x13f78.c",
-      "sha256": "399f2ac0aa40753e019d89da52adfbaaa109d88777fae203b6f5631e27fc4ca2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5813c24682afb1e0cee483426abce282713b2b0cedf56222ce46283b46cede84",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::FFmpegMetaData::videoTrackNum；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13f94",
@@ -1410,9 +1414,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::FFmpegMetaData::subtitleTrackNum",
       "relative_path": "functions/0x13f94.c",
-      "sha256": "b040264feb5c40275c6138ba240732f2e2b12ab4eb27377b19a54d9678d3c1b5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4e709fb6ef0c833f440f1973a38a577108ca92c1ee09282514b896cd85043e53",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::FFmpegMetaData::subtitleTrackNum；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13fb0",
@@ -1421,9 +1426,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::FFmpegMetaData::travmeta",
       "relative_path": "functions/0x13fb0.c",
-      "sha256": "a508dc89decba766b6a551d9124f1982af64c893d359c75c413fe1b7fb58b80f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e53a0b5753e0081e1ed4e2dda7ba8928d622dec0a30bb466d66a1b2fa8a4b915",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::FFmpegMetaData::travmeta、av_dict_get、strdup；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14000",
@@ -1432,9 +1438,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::FFmpegMetaData::audioAttr",
       "relative_path": "functions/0x14000.c",
-      "sha256": "cb5019ec80ead1cc93a05082056c33e045f0e9792482d7421d8c40aeeb9e1d67",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "39f1166c317513a3798d97d035d9003d9a4ecf46f6bb9b91e1616421f648455d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::FFmpegMetaData::audioAttr、LogPrint、av_dict_get、avcodec_get_name、VsnPrinter::printf；使用字符串 \"<3>[ playback ][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x14194",
@@ -1443,9 +1450,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::FFmpegMetaData::videoAttr",
       "relative_path": "functions/0x14194.c",
-      "sha256": "e52bffcdb33e4296e0b2e005030d1d382a268b8212fa5348ed9b89ab5d67b552",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dab22fd93f0bfc8f7d0dd99aad9ddf005b198208b98319f8824d1a93c6e003ec",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::FFmpegMetaData::videoAttr、LogPrint、av_dict_get、avcodec_get_name、VsnPrinter::printf；使用字符串 \"<3>[ playback ][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x142f4",
@@ -1454,9 +1462,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::FFmpegMetaData::subtitleAttr",
       "relative_path": "functions/0x142f4.c",
-      "sha256": "ea18cf5d77170298b4ab5a959da000a2abe29c370f020a6638456ce5338a5b44",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f6287e12b02bdbff2276fc577c049d7e37ba21e2316b351b0cb09ebdc7ce9543",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::FFmpegMetaData::subtitleAttr、LogPrint、av_dict_get、avcodec_get_name、VsnPrinter::printf；使用字符串 \"<3>[ playback ][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x14468",
@@ -1465,9 +1474,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::FFmpegMetaData::metadata",
       "relative_path": "functions/0x14468.c",
-      "sha256": "4549c5ad7ef502109446e5201040c240dbee3c03aa83461b8fb20ee4a68634ee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f87e4c1662f4383b003b1a3f7488a51ee52352dc8c2d6767bff9efbe2feb0fb2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::FFmpegMetaData::metadata、av_dict_get、LogPrint、strdup；使用字符串 \"<2>[ playback ][%s %s %s %d] WRN:\"；根据条件分支处理"
     },
     {
       "address": "0x144cc",
@@ -1476,9 +1486,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::FFmpegMetaData::freeCurrentResources",
       "relative_path": "functions/0x144cc.c",
-      "sha256": "54c396ee522b85be7c6de8739be199b447604a4888ae7bf31b607ba19ba6c78c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "77cc385a9a0c68e3271cfeeb71f0e1e50dea3852c491019dcd0e4cf20b22504a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::FFmpegMetaData::freeCurrentResources、free、XOSAL::ShareMemory::~ShareMemory、operator_delete、av_frame_free；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x14588",
@@ -1507,9 +1518,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::FFmpegMetaData::analyseStream",
       "relative_path": "functions/0x145bc.c",
-      "sha256": "94942e524ed9c82e6d6c77601133909fe0e9ee4d6b66b4957753493de8a414af",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "af946fed83cd49c9750274150112a77d453f6abfec2aae5faf79140612702987",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::FFmpegMetaData::analyseStream、LogPrint、type；使用字符串 \"<2>[ playback ][%s %s %s %d] WRN:\"；根据条件分支处理"
     },
     {
       "address": "0x146b8",
@@ -1518,9 +1530,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::FFmpegMetaData::analyseType",
       "relative_path": "functions/0x146b8.c",
-      "sha256": "fd760f550a7061ea82bc92a9b0ed148fd5b1055b24cdfb0523c7798c35d67f99",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "694a90a16c121318adf2e5ca24c4256d495ce0ab3326b3e712815430ce65c3d6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::FFmpegMetaData::analyseType、strcmp、LogPrint；使用字符串 \"mov,mp4,m4a,3gp,3g2,mj2\"；根据条件分支处理"
     },
     {
       "address": "0x14994",
@@ -1539,9 +1552,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::FFmpegMetaData::decodeThumbnail",
       "relative_path": "functions/0x14af8.c",
-      "sha256": "227e863236c9bb0d56bfaf4f4c87bd45f5b08e3ef8d4bfe0d20bf7956c9e1b6a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aa23ba1f5a996e877ca8824001798a16dc22b194ab611956cae804d3dbffddb9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::FFmpegMetaData::decodeThumbnail、avcodec_decode_video2、LogPrint、frame；使用字符串 \"<3>[ playback ][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x14b78",
@@ -1550,9 +1564,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::FFmpegMetaData::scale",
       "relative_path": "functions/0x14b78.c",
-      "sha256": "50316f232a588c26c91abbd52be50fa0f8c37158925d963fd65161e5ef23b466",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f20350e5cb0b9e2c97db707b7197df992b84a81ca14c54ab749bd3ed7a5d7b11",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::FFmpegMetaData::scale、LogPrint、width、height、sws_freeContext；使用字符串 \"<3>[ playback ][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x14e50",
@@ -1561,9 +1576,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::FFmpegMetaData::analyse",
       "relative_path": "functions/0x14e50.c",
-      "sha256": "138470ac2c202de7085ea5a1a16fa6d1ba43f0edec5f2b2d9bb4b2ff27235126",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4878f2fd06003298d3ef772a4b11d4d07d5e4e5e811c2a31037a0fb6698f2b1c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::FFmpegMetaData::analyse、avformat_find_stream_info、av_strerror、LogPrint、d；使用字符串 \"<3>[ playback ][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x15048",
@@ -1592,9 +1608,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::FFmpegMetaData::prasePacket",
       "relative_path": "functions/0x152a4.c",
-      "sha256": "18f432f93908734d8f87d25657eaa7d60ae7a5bd766357b69f2950d0558ac325",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "48c8fba25ced1ed258425860c8956d9bc5d7a69fc2df53150ef6703e48418e2d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::FFmpegMetaData::prasePacket、decodeThumbnail、LogPrint、width、height；使用字符串 \"<3>[ playback ][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x15350",
@@ -1603,9 +1620,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::FFmpegMetaData::thumbnail",
       "relative_path": "functions/0x15350.c",
-      "sha256": "245915b0c510da9a4972c0ca23073bdb1b652a781f5b17c631a7de2f7c012175",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b3258b049bf6b1dd9f3a86ceac441954fdbbfd713f7c52e5e1af3efe8090ec8e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::FFmpegMetaData::thumbnail、openThumbnailDecoderContext、LogPrint、decodeThumbnail、width；使用字符串 \"<2>[ playback ][%s %s %s %d] WRN:\"；并访问全局量 LAB_00013a00"
     },
     {
       "address": "0x15558",
@@ -1663,9 +1681,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15570.c",
-      "sha256": "51ba33901b5a0cd43f4a3362ae0751475f5b014ff461bc41d884d1f0e778d908",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8b08b997da0a7286d8b64bd36d462095c93aba38f2f02ebb88a2772bc22b15e1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_Init；返回处理结果"
     },
     {
       "address": "0x1557c",
@@ -1694,9 +1713,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::PePlayer::SubtitleCbk",
       "relative_path": "functions/0x156d4.c",
-      "sha256": "3f35a61e893c480796ea6cb73c1290fb9a63dae0bc9e146944722c2fd58d2353",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "066e1c1265ff433c0fa9f41ce5fcdda617bc85dbebfd5e62fe25adbec434727e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::PePlayer::SubtitleCbk、LogPrint、s；使用字符串 \"<0>[xxxxxxxxxx][%s %s %s %d]\"；根据条件分支处理"
     },
     {
       "address": "0x15740",
@@ -1705,9 +1725,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::PePlayer::reset",
       "relative_path": "functions/0x15740.c",
-      "sha256": "784bcc3882e5a38a9dec834a2277985d88e86dea5e87be42701f7114431a6936",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c3a0012c355a9a4116ca0368c5b56a25626a4610290ab6728038e3cfe37f1f20",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::PePlayer::reset、LogPrint；使用字符串 \"<0>[xxxxxxxxxx][%s %s %s %d]\"；根据条件分支处理"
     },
     {
       "address": "0x1580c",
@@ -1756,9 +1777,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::PePlayer::play",
       "relative_path": "functions/0x15b50.c",
-      "sha256": "7a1e3f2efb1b294135e2e13fc73bee4c7d0fbff1ade9772904f5f90dc9da2a35",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "961a92e1df69d1ed6b0668bfb9863edc5a95108f98f2e888b4bed7a6c56122e1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::PePlayer::play、LogPrint、PE_GetState、PE_Play；使用字符串 \"<0>[xxxxxxxxxx][%s %s %s %d]\"；根据条件分支处理"
     },
     {
       "address": "0x15c88",
@@ -1767,9 +1789,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::PePlayer::seek",
       "relative_path": "functions/0x15c88.c",
-      "sha256": "66d7d821082711b99f74b48a941c9fd15a3cc4ddfdf9a5b1f8c01f255275f300",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1973c0d3a0a86cd0abce280da62434fd3b4a71d9c67bcbf07705aa8ec0c7bfa4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::PePlayer::seek、LogPrint、PE_GetState、PE_FILE_SetPlaybackMode、memcpy；使用字符串 \"<0>[xxxxxxxxxx][%s %s %s %d]\"；并访问全局量 LAB_00015d44"
     },
     {
       "address": "0x15e34",
@@ -1778,9 +1801,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::PePlayer::pause",
       "relative_path": "functions/0x15e34.c",
-      "sha256": "a537fcff35f2de10b25ff7af21e4b88622ef687d698099a0eed5757ff027ccde",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "936ed67eeb210943535a70040c15218aeb2abfd03352394f0eba4ceadc49535f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::PePlayer::pause、LogPrint、PE_GetState、PE_Pause；使用字符串 \"<0>[xxxxxxxxxx][%s %s %s %d]\"；根据条件分支处理"
     },
     {
       "address": "0x15f54",
@@ -1789,9 +1813,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::PePlayer::stop",
       "relative_path": "functions/0x15f54.c",
-      "sha256": "ee9f75f79f8a5822e602a92de7039f00a951d6f5d093e214c4e0b776ebc08f1c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "92eabcfb80451bde29f48bdf4cec53051af175eaf0982176c69dc01d8d4a5118",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::PePlayer::stop、LogPrint、PE_Stop、PE_WaitPEAVDIdle、PE_FILE_CloseFile；使用字符串 \"<0>[xxxxxxxxxx][%s %s %s %d]\"；并访问全局量 LAB_00015fc6"
     },
     {
       "address": "0x16074",
@@ -1800,9 +1825,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::PePlayer::duration",
       "relative_path": "functions/0x16074.c",
-      "sha256": "dfd14b1337340153b51d568bd0a5737a4a4fcd51604309572b6b8cfcc2f9d597",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f9918e177c000a6beae9df61c943626636b404db8d5c74f2b62c8a33b7ec297e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::PePlayer::duration、LogPrint、PE_FILE_GetFileTotalTime；使用字符串 \"<0>[xxxxxxxxxx][%s %s %s %d]\"；根据条件分支处理"
     },
     {
       "address": "0x16130",
@@ -1811,9 +1837,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::PePlayer::position",
       "relative_path": "functions/0x16130.c",
-      "sha256": "0fcee2951dfb20596bc7765eec217e1f757ed2929b7c0b74031085442c6ac702",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f4ef4b517942d0ffecb5531a580dc4f2b2c44333371b19a2a6835047b2166ad2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::PePlayer::position、CARRY4、PE_Get_PlaybackTime；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x161a4",
@@ -1852,13 +1879,14 @@
       "mode": "Thumb",
       "qualified_name": "playback::PePlayer::ProgressQueueCbk",
       "relative_path": "functions/0x16634.c",
-      "sha256": "1928507f56152dab3bc7fdb6bc0a08902f386a120c9e76abbe8c93f2142c01c8",
-      "unconfirmed": true,
+      "sha256": "a54c7701fce0a3ed61c2ee8273d92e29607414a745412696e50f46f35a4d9fa9",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00016680）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldrh r3, [r0]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldrh r3, [r0]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::PePlayer::ProgressQueueCbk、LogPrint；使用字符串 \"<0>[xxxxxxxxxx][%s %s %s %d]\"；根据条件分支处理"
     },
     {
       "address": "0x166a0",
@@ -1876,9 +1904,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x166e8.c",
-      "sha256": "f89aa8726086f6bb1d3a2db36a5ce58c3c1ab0d7a0edbb9755139c9d730d0dbc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "18558cea6a0922df924d7ef67e8e49628803e6e5ec398bfba425352e791e31ea",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_RegFunc、SOBJ_Initialize、pthread_create、LogPrint；使用字符串 \"<3>[xxxxxxxxxx][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x16770",
@@ -1886,9 +1915,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16770.c",
-      "sha256": "54adadd9e7fe6638288b8c8093fdab44f45c687162ad5a58b7c9bfa529d43a08",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ed478c9873a5854576c4e96502468ea2c47c6cfe6ffac602e2022a140b5100c9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall、LogPrint；使用字符串 \"<3>[xxxxxxxxxx][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x167c8",
@@ -1917,9 +1947,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::PePlayer::prepare",
       "relative_path": "functions/0x16990.c",
-      "sha256": "8525c298807f77bab99c08ae6c8c0b837e7c3ba2cea5987adef71e58a6dce38b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf201a3541e8840fc6b6e30b8f6aba92272f417d755775af96b4d86448377a61",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::PePlayer::prepare、LogPrint、printf、PE_FILE_SetPlaybackMode、openMediaFile；使用字符串 \"<0>[xxxxxxxxxx][%s %s %s %d]\"；根据条件分支处理"
     },
     {
       "address": "0x16b98",
@@ -1938,9 +1969,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::PePlayer::NavQueueCbk",
       "relative_path": "functions/0x16c8c.c",
-      "sha256": "d09c4743769368566f0edd7fa78a9f33a091b0af1f81d21cca6e3084ff830def",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2080667be4e36188aaa808c4b7fba02959a87f635f80e55e3d8d16e2356b7c22",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::PePlayer::NavQueueCbk、setResume；按多分支选择处理路径；读写参数对象字段"
     },
     {
       "address": "0x16d94",
@@ -2019,9 +2051,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::SPMetaData::create",
       "relative_path": "functions/0x17d30.c",
-      "sha256": "b0437a601b18230621226fc52020ab97c01f8debbea716144b399cbc225d170d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5d62457ed7732be4ba0d860734e2bd4128753089174247397b1c25c23078f6a8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::SPMetaData::create、LogPrint、name、type、operator_new；使用字符串 \"<3>[playerfunc][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x17dcc",
@@ -2030,13 +2063,14 @@
       "mode": "Thumb",
       "qualified_name": "playback::SPMetaData::destroy",
       "relative_path": "functions/0x17dcc.c",
-      "sha256": "aa938d34d1ba2ed84d0729ec287d3e3ed83924db09fc9bd727a63e55df68ac4c",
-      "unconfirmed": true,
+      "sha256": "249c5a1a7ddb78d799e664854c28702e4ff5e212bdf99a18fbc9af26ea6b273c",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00017e08）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::SPMetaData::destroy、LogPrint；使用字符串 \"<1>[playerfunc][%s %s %s %d] INF:\"；根据条件分支处理"
     },
     {
       "address": "0x17e44",

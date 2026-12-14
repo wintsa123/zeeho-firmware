@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、kstrtobool 的调用。
+// 功能：sysfs allow_restart 写回调：需 CAP_SYS_ADMIN，设备非只读时解析布尔值并按位更新磁盘的 allow_restart 标志。
 // 名称：allow_restart_store
 // 地址：0xc059fe24
 // 组件：Linux

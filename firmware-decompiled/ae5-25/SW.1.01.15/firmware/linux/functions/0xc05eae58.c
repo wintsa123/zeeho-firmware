@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cdev_del 的调用。
+// 功能：从内核移除 RTC 字符设备：调用 cdev_del 注销 rtc 的 cdev。
 // 名称：rtc_dev_del_device
 // 地址：0xc05eae58
 // 组件：Linux

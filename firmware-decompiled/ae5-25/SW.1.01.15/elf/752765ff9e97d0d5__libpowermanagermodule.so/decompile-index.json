@@ -9,7 +9,7 @@
     "external": 82,
     "entries": 278,
     "functions": 196,
-    "unconfirmed": 37,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1172,8 +1172,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000142b0）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x142b0，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x142b2；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x142b0，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x142b2；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x142b0，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x142b2；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x000142b0. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x142b4",
@@ -1181,9 +1189,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x142b4.c",
-      "sha256": "994c0f0e0bd94cee26ac0ed5ca11aa3317dcdd86e6e6c53dba01b7eb8d0dc90b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb8dbf8224cd740a794d812d5b96206a3c6927e45ae1f2d790e12b126ce87ba1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_000142b4(int* param_1)；*param_1=(int)(param_1+2)；std::__cxx11::string::_S_copy_chars((char*)(param_1+2),“wlan0”,“”)；param_1[1]=5；*(undefined1*)(*param_1+5)=0。"
     },
     {
       "address": "0x142d8",
@@ -1202,9 +1211,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x142ec.c",
-      "sha256": "c4ed3c18d2806ca98e9df772a8cb882e88c6695ce9a0d50ed1581ba0765dccd5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8bb98d1af27ce280bc1100b37ec36a8eb205e780a12a158ba9ad905d07d057e6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QDebug::operator<<(QDebug*,int)；QTextStream::operator<<(*(QTextStream**)this,param_1)；maybeSpace(this)。"
     },
     {
       "address": "0x14300",
@@ -1293,9 +1303,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x143ce.c",
-      "sha256": "48fa9158e58b8ba5298deaa04bfe578ff3fa62313fc2bafd76fbf7eae3e46c8c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ae2770e6295da645f6ea96a8f6dd1a1baaa2302aab1d6bcb86acb1622b394e85",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QDebug::operator<<(QDebug*,char*)；param_1 非空时 strlen(param_1)；QString::fromUtf8_helper((char*)apcStack_1c,(int)param_1)；QTextStream::operator<<(this_00,(QString*)apcStack_1c)；QString::~QString；maybeSpace(this)。"
     },
     {
       "address": "0x14414",
@@ -1304,9 +1315,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x14414.c",
-      "sha256": "15b55bcaff09a69f5a5725762e45d2f066c887db2b18fa0cdb5932486e787c1f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2212e69918734d9bce82282df10f46b29cf2d64104c5d560c51251cf4fc1aca8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter(ExternalRefCountData*)；puVar2=*(undefined4**)(param_1+0xc)；iVar1=QtPrivate::RefCount::deref((RefCount*)*puVar2)，为 0 时 pDVar3=(Data*)*puVar2，循环 QString::~QString 后 QListData::dispose(pDVar3)；operator_delete(puVar2,4)。"
     },
     {
       "address": "0x14456",
@@ -1314,9 +1326,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14456.c",
-      "sha256": "04a6c5a947a52072060af029e4103b2aed937355ce8e9eba0848f1b3d88c2563",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "96a164575668d56c61a6ea04b336fc85e0c7b53a6630a465802fe8019a1354a4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_00014456(int*)；deref<int>(param_1+1)，假时 (*(code*)param_1[2])(param_1)；deref<int>(param_1)，假时 operator_delete(param_1)。"
     },
     {
       "address": "0x1447c",
@@ -1385,9 +1398,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleProperty,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x14510.c",
-      "sha256": "a8de0254a78fd82ce5ac1ee2e1d5d319dc7879c7868bbb590cd3f9ba8387da5e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "26c72ae2eea508709c6bf8e9df094699b3b224b9e760dd695a40c59814bd5f4b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ExternalRefCountWithCustomDeleter<spappframework::ModuleProperty,QtSharedPointer::NormalDeleter>::deleter；this=*(QString**)(param_1+0xc)；QSharedPointer<QStringList>::~QSharedPointer((...)(this+0xc))、(...)(this+4)；QString::~QString(this)；operator_delete(this,0x18)。"
     },
     {
       "address": "0x14538",
@@ -1426,9 +1440,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModulePlugin::initial",
       "relative_path": "functions/0x14ab8.c",
-      "sha256": "3490a5b7c524e47a0780d28c771b991edaaeab1ace71a82c72537493ad4fa0e3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8cda6ab6c6040fbd0ba5da69e6b7c331f8aaaa76d4674b247d5e78b8e7c77a6c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModulePlugin::initial()；if (*(int*)(this+0x10)==0) { this_00=operator_new(0x50); PowerManagerModule::PowerManagerModule(this_00)；pQVar1=operator_new(0x10); *(PowerManagerModule**)(pQVar1+0xc)=this_00; *(int*)pQVar1=1; *(int*)(pQVar1+4)=1; *(code**)(pQVar1+8)=ExternalRefCountWithCustomDeleter<PowerManagerModule,NormalDeleter>::deleter; QtSharedPointer::ExternalRefCountData::setQObjectShared(pQVar1,...); 保存到 this+0x10/0x14；旧 this+0x14 非空时 FUN_00014456(); } return 0。"
     },
     {
       "address": "0x14b10",
@@ -1497,9 +1512,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::processVehicleSignal",
       "relative_path": "functions/0x14da0.c",
-      "sha256": "43b1510a505c5739c6caca3c2d3cc75bcf3fa3fe2b136120c1b11c720fc8698d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e6953db182542edcbe22623583d6c029c8794c1390d2e285ed5bc9acc5036921",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::processVehicleSignal(this,param_1,param_2,param_3)；分支 param_1==0x2140100e 打印 “CFMOTO_IHU_MCU_POWER_STS:”；==0x21400030 时 param_3==0 写 *(this+0x34)=0，*(this+0x38)!=0 时打印 “Vehicle Prop: ACC OFF....”、写 *(this+0x4c)=2、打印 “will shutdown device in 10s.....”、QTimer::start(*(this+0x30))，param_3-1U<2 时写 *(this+0x34)=1、打印 ACC ON 并在 *(this+0x3c)==0 时 accOn_batteryVoltageLevelNormal(this)，最后 *(this+0x38)=*(this+0x34)；==0x21400031 时更新 *(this+0x3c)/*(this+0x40)，0 分支在 *(this+0x4c)==2 && *(this+0x34)==1 时 accOn_batteryVoltageLevelNormal，非 0 分支打印 BATTERY_VOLTAGE_LEVEL_UNNORMAL 并 batteryVoltageLevelUnnormal(this)；==0x21407180 时 cond param_3==0 && *(this+0x4c)==2 && *(this+0x48)==1 打印 “MCU notify OPC Mode exited,will shutdown....” 并 shutDown(this)，否则打印 CFMOTO_OPC_ACTIVESTS/value/currentMachineState/lastMachineState。"
     },
     {
       "address": "0x15194",
@@ -1508,9 +1524,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::btModuleInit",
       "relative_path": "functions/0x15194.c",
-      "sha256": "7ae1fa685b84f4cbed5a8a6a4abba7b3069a665d12b4025604b83e963dcc9f85",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "14c9a8ea7be47dfe6766ecc7f679f85b1a94fd4612074bedbc07a67cfeb452b6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::btModuleInit()；日志 “btModuleInit”/“line:”/“run”；spappframework::ModuleManager::self() 后调用 vtable+0x30(self,&QString(“bluetooth”))；__dynamic_cast(...,&spappframework::Module::typeinfo,&BlueToothModulePlugin::typeinfo,0)；对插件返回的 QSharedPointer 调 QBasicAtomicOps<4>::ref<int> 后把结果通过 BlueToothModulePlugin::getBtModule() 写入 this+0x18/+0x1c，QSharedPointer<BlueToothModule>::~QSharedPointer 释放旧值；this+0x18==0 打印 “Get BT Module Failed”，否则 “Get BT Module Success”。"
     },
     {
       "address": "0x15474",
@@ -1559,9 +1576,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::doneChargingTask",
       "relative_path": "functions/0x15774.c",
-      "sha256": "add3b536aa4682ac89e249106be69bcae3991c50bbb82f774f70082620b34c5d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4ec10e2256d6deea6c734c23218150a3e8b8c257fa244d3ca0a23fdfeb18c07f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::doneChargingTask()；QMessageLogger 行 0x149 输出 doneChargingTask/line:/run；if (*(int*)(this+0x4c)==2) shutDown(this)。"
     },
     {
       "address": "0x15814",
@@ -1570,9 +1588,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::doneWelcomeTask",
       "relative_path": "functions/0x15814.c",
-      "sha256": "a5ec4a13272623813cc97aff0f8e4853daadd1c7bb4d489bf9d5c3457e2e2089",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b88a9d2d69fefc578b7831d6f1994ead549580aad49f37c16536412f7cdffef4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::doneWelcomeTask()；日志行 0x151；if (*(int*)(this+0x4c)==2) shutDown(this)。"
     },
     {
       "address": "0x158b4",
@@ -1581,9 +1600,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::doneMEMSWakeupTask",
       "relative_path": "functions/0x158b4.c",
-      "sha256": "9d1d0b6cc453afc536c8012eca60393e5be4895ad97df1625770ee290ac9a0e5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "843ad4bc0e20b703f681f99853326e845c2e503bde778cc7447447c81c5b6098",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::doneMEMSWakeupTask()；日志行 0x15a；if (*(int*)(this+0x4c)==2) shutDown(this)。"
     },
     {
       "address": "0x15954",
@@ -1592,9 +1612,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::doneRTCWakeupTask",
       "relative_path": "functions/0x15954.c",
-      "sha256": "c46f04259411c6876fcefa5599a63e4d80c7bf42ba28f2533975d2dcffa72eb6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ac4ae7ffae6125d2ed2330cc100d391b61e425bcf47088585ccfbfaec193bc43",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::doneRTCWakeupTask()；日志行 0x162；if (*(int*)(this+0x4c)==2) shutDown(this)。"
     },
     {
       "address": "0x159f4",
@@ -1603,9 +1624,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::doneLTEWakeupTask",
       "relative_path": "functions/0x159f4.c",
-      "sha256": "9b5a00b823fe2359b2d12139c95b666cbe075d8e6e18d06598a9e6aa53d31c5f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f8765a02c48a4b4823abb805219cea8e88500f31df0a1b9e5311cd2ca4fd8175",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::doneLTEWakeupTask()；日志行 0x16a；if (*(int*)(this+0x4c)==2) shutDown(this)。"
     },
     {
       "address": "0x15a94",
@@ -1634,9 +1656,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::defaultStateEnter",
       "relative_path": "functions/0x15efc.c",
-      "sha256": "3a0bc52d21a20cdf076e95a326342c431c1b3b31f6dae731a492149aa8b3bd4c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "07e3aa422bcdde24ccf51da111c6b78c81823401f0658d3dc1ec9684bfbc0555",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::defaultStateEnter()；日志 “---defaultStateEnter---”；*(undefined4*)(this+0x4c)=0；switch(getWakeupSrcCode()) case1 写 *(undefined2*)(this+0x44)=0x101、property_get(“persist.battery.state”,local_90,“normal”)、strcmp==0 时 goto LAB_00015f92(normalBoot(this))；case2 写 0x101 后 dochargingTask(this)；case3 写 0x101 后 doWelcomeTask(this)；case4/5/6 写 *(undefined2*)(this+0x44)=1 后分别 doMEMSWakeupTask/doRTCWakeupTask/doLTEWakeupTask；default 写 0x100 并 normalBoot；switch 后 wakeupBoot(this)。"
     },
     {
       "address": "0x16020",
@@ -1645,9 +1668,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::defaultStateExit",
       "relative_path": "functions/0x16020.c",
-      "sha256": "24af12bd2ae96dabb577ce6eeee793bd4c2302c17150727697f60cc9366c7df1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d4b2c00494a6316f18d05653b05f66139b5e07d68dcfa46cc310859ca07f95d2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::defaultStateExit()；日志 “---defaultStateExit---”；*(undefined4*)(this+0x48)=0。"
     },
     {
       "address": "0x16098",
@@ -1656,9 +1680,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::runOnStateEnter",
       "relative_path": "functions/0x16098.c",
-      "sha256": "de990bdd4f05176c205e4d952433c1d7d8c88bcf271fff7163c61068d395601f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "801bf855b44b947e62f9ace95c295c62515e5076a724b112da2e13dcceaa91a4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::runOnStateEnter()；日志 “---runOnStateEnter---”；*(undefined4*)(this+0x4c)=1；openScreen()；openBT()。"
     },
     {
       "address": "0x1611c",
@@ -1667,9 +1692,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::runOnStateExit",
       "relative_path": "functions/0x1611c.c",
-      "sha256": "781927d45323bfd9bb28967e469bcbcb6fff4dc66abbc55cfbabb602778cb8db",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4f597d71966063ff7dfbff1b523664e93a49df0683f7b23bf66c90f66b6aeeb0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::runOnStateExit()；日志 “---runOnStateExit---”；*(undefined4*)(this+0x48)=1。"
     },
     {
       "address": "0x16194",
@@ -1678,9 +1704,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::offStateEnter",
       "relative_path": "functions/0x16194.c",
-      "sha256": "150510d88e23dba92585477f28cd8554b8f935c3f5f6fb236af9025ce145643d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "97d359d36cae9c841b71acb810a44daa4db5cac9abe57384cc22d30541c4ee23",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::offStateEnter()；日志 “---offStateEnter---”；*(undefined4*)(this+0x4c)=2；if (*(int*)(this+0x48)==0) { if (this[0x45]!=0) openScreen(); } else if (*(int*)(this+0x48)==1) closeScreen(); closeBT(); closeWiFi(this)；iVar3=*(int*)(this+0x48)；iVar3==1 时 iVar2=getVehicleOPCConfig()、this[0x46]=SUB41(iVar2,0)，非 0 打印 “Enter OPC Mode, waiting MCU notify OPC exit ...” 返回，否则打印 “Not in OPC Mode...”，*(int*)(this+0x34)!=0 返回，打印 “will shutdown device in 10s.....”；iVar3==0 时 *(int*)(this+0x34)!=0 返回并打印同句；最后 QTimer::start(*(int*)(this+0x30))。"
     },
     {
       "address": "0x163d4",
@@ -1689,9 +1716,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::offStateExit",
       "relative_path": "functions/0x163d4.c",
-      "sha256": "82ce67eed9a2cdfa6951ad5ce4a1ba472c5b68c52fbcde49e9b4285bc50fbfbd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5d43ef267762b24861155c719cc1913d16964df3a60713c71847ab47dd0b9108",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::offStateExit()；日志 “---offStateExit---”；QTimer::stop()；*(undefined4*)(this+0x48)=2。"
     },
     {
       "address": "0x16450",
@@ -1700,9 +1728,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::connectSlots",
       "relative_path": "functions/0x16450.c",
-      "sha256": "288f5b0e247bd5aa12448b1c853ca4ea76547f64f26ffe54a640355e5b5fc507",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e1d85c79757572f8d2d2e0bb1df51390ec6961023661e8a35ec6f55d4a465a6d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::connectSlots()；QObject::connect(...,*(this+0x24),“2entered()”,this,“1defaultStateEnter()”,0) 及 2exited→defaultStateExit、*(this+0x28) 的 entered/exited→runOnStateEnter/Exit、*(this+0x2c) 的 entered/exited→offStateEnter/Exit、*(this+0x30) “2timeout()”→“1shutDownTask()”；*(uint*)(this+0xc)==0 时打印 “cfcpctl null---”，否则 CfcpControl::startCFCP(*(uint*)(this+0xc)) 并 connect 该对象 “2sendIntVehiclePropValue(int, int, int)”→“1processVehicleSignal(int, int, int)”；return 0。"
     },
     {
       "address": "0x16688",
@@ -1711,9 +1740,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::initial",
       "relative_path": "functions/0x16688.c",
-      "sha256": "400e925532a5feba5d3cb2f56432d099718794c77104d136899563b22b5f7371",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "43b519b4d2a4887d7dfb9e0f08fb6c8e7daf42b8a392c25629ad0ba5b4b46295",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::initial()；日志行 0x8e；*(int*)(this+0x34/0x38/0x3c/0x40)=0xffffffff；this[0x46]=0；*(undefined2*)(this+0x44)=0x100；*(int*)(this+0x48)=0；*(int*)(this+0x4c)=0；connectSlots(this)；QStateMachine::start()；btModuleInit(this)；return 0。"
     },
     {
       "address": "0x1674c",
@@ -1722,9 +1752,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModulePlugin::startup",
       "relative_path": "functions/0x1674c.c",
-      "sha256": "3fd336be65ef5c842b455891f7e09440548c77dff8556857e38d2636dd2423dd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4200de243939e25045ab3a29d0a54c06530d05e45fc9c5bd11ec75b260f093ec",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModulePlugin::startup()；this_00=*(PowerManagerModule**)(this+0x10)；if (this_00==0) return 0xffffffff；随后与 0x16688 相同：写 this_00+0x34/0x38/0x3c/0x40=-1、+0x46=0、+0x44=0x100、+0x48=0、+0x4c=0；PowerManagerModule::connectSlots(this_00)；QStateMachine::start()；PowerManagerModule::btModuleInit(this_00)；return 0。"
     },
     {
       "address": "0x1675c",
@@ -1743,9 +1774,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::final",
       "relative_path": "functions/0x16818.c",
-      "sha256": "6ac0efa4bdb47c670661f7889feeefc6d81078c47ae9742ec40c8e37127f6c02",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1d58799b56ce218bb06aea23cd4133c8731c6e56adc32ca15b6be378796945ed",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::final()；日志行 0xa8 输出 final/line:/run；disconnectSlots(this)；return 0。"
     },
     {
       "address": "0x168b0",
@@ -1754,9 +1786,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModulePlugin::final",
       "relative_path": "functions/0x168b0.c",
-      "sha256": "06c4c08233ec2403b2c97a1b210d58bdbdadbfabc78813cd387c706d39835aeb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "86ef0e39a527b6fe5c6a1e8a6c69f6b21a4c6b3fb737b2a0863341f788a0ff81",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModulePlugin::final()；if (*(PowerManagerModule**)(this+0x10)!=0) PowerManagerModule::final(*(PowerManagerModule**)(this+0x10))；return 0。"
     },
     {
       "address": "0x168c0",
@@ -1795,9 +1828,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::normalBoot",
       "relative_path": "functions/0x16ac4.c",
-      "sha256": "01a50174e830f25c20c1fabfd46469e389cc67ea4554d4b3cfe37f028ba66df2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a8e5358569ad17df6e6fb0ced20c87fef2ed141f54efdfe298101fc6cd6db3e4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::normalBoot()；函数体 (*(code*)&LAB_00013bc8)(this,&staticMetaObject,0)；参数组合与 Qt moc 生成的 QMetaObject::activate(this,&staticMetaObject,0,...) 一致，函数名即对应信号。"
     },
     {
       "address": "0x16ae4",
@@ -1806,9 +1840,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::wakeupBoot",
       "relative_path": "functions/0x16ae4.c",
-      "sha256": "e6f745efb6fde7a7c57560aed6a3e256a0476084037bb36083982a2d509e9e1c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d1e3da04fc92099bae32b025d18c8f16c39a76ec5f8b3d05906bcc358a55a884",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::wakeupBoot()；函数体 (*(code*)&LAB_00013bc8)(this,&staticMetaObject,1,0)；参数组合与 Qt moc 生成的 QMetaObject::activate(this,&staticMetaObject,1,...) 一致，函数名即对应信号。"
     },
     {
       "address": "0x16b04",
@@ -1817,9 +1852,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::accOff",
       "relative_path": "functions/0x16b04.c",
-      "sha256": "a43a02ddb511296abd294f05bb2de1d3c80b7cc0da3dca4ae393341fc418514d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "55a2a75ada1463b6bc05397971570d9d8abf51372be97b04ddea46e5cb00d709",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::accOff()；函数体 (*(code*)&LAB_00013bc8)(this,&staticMetaObject,2)；参数组合与 Qt moc 生成的 QMetaObject::activate(this,&staticMetaObject,2,...) 一致，函数名即对应信号。"
     },
     {
       "address": "0x16b24",
@@ -1828,9 +1864,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::batteryVoltageLevelUnnormal",
       "relative_path": "functions/0x16b24.c",
-      "sha256": "8e6d691ca6aa8530aa369dde3504576543dcc562ea1861fe15cfb8f858539568",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "27a3a00ee4c79bedf255ae5206f25a5eaf3d171bd227efd958c778ef1744b113",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::batteryVoltageLevelUnnormal()；函数体 (*(code*)&LAB_00013bc8)(this,&staticMetaObject,3)；参数组合与 Qt moc 生成的 QMetaObject::activate(this,&staticMetaObject,3,...) 一致，函数名即对应信号。"
     },
     {
       "address": "0x16b44",
@@ -1839,9 +1876,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::accOn_batteryVoltageLevelNormal",
       "relative_path": "functions/0x16b44.c",
-      "sha256": "5b07bdaa3cc489aaddec4f4114fc5372bfafef1ed7dd5d6ea1fd3e43c7590160",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b02efbd17e7070d1cd0bcba6386274b161a9be16f367b91fbcf2ac06b3a553fe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::accOn_batteryVoltageLevelNormal()；函数体 (*(code*)&LAB_00013bc8)(this,&staticMetaObject,4)；参数组合与 Qt moc 生成的 QMetaObject::activate(this,&staticMetaObject,4,...) 一致，函数名即对应信号。"
     },
     {
       "address": "0x16b64",
@@ -1850,9 +1888,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::doLTEWakeupTask",
       "relative_path": "functions/0x16b64.c",
-      "sha256": "06f1a828375170a33ad6804c0e0b5563e4acd3116c0b15dabac47e3a84ec83f1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "20a2d58ed286fcf03f8296fd9a52fc1ae502fbc847a4789247cb22435ca8e2d8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::doLTEWakeupTask()；函数体 (*(code*)&LAB_00013bc8)(this,&staticMetaObject,5)；参数组合与 Qt moc 生成的 QMetaObject::activate(this,&staticMetaObject,5,...) 一致，函数名即对应信号。"
     },
     {
       "address": "0x16b84",
@@ -1861,9 +1900,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::dochargingTask",
       "relative_path": "functions/0x16b84.c",
-      "sha256": "3a94821785b4c2f7a5768193d9cb5b022421eae56cd5ce85ba28435c0eed8942",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c8fb61860e4eae635c8bd915bcb5c153e9b84a9f2fd648a2d6f59bf504934169",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::dochargingTask()；函数体 (*(code*)&LAB_00013bc8)(this,&staticMetaObject,6)；参数组合与 Qt moc 生成的 QMetaObject::activate(this,&staticMetaObject,6,...) 一致，函数名即对应信号。"
     },
     {
       "address": "0x16ba4",
@@ -1872,9 +1912,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::doWelcomeTask",
       "relative_path": "functions/0x16ba4.c",
-      "sha256": "857517b5e5cfa7a6283cba53134df3d457bb2633b3f7bec6980b7a30306fd2f9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fc50026010f705e8ef0f8774238604eab000d285559ac05ede3face971b0f18f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::doWelcomeTask()；函数体 (*(code*)&LAB_00013bc8)(this,&staticMetaObject,7)；参数组合与 Qt moc 生成的 QMetaObject::activate(this,&staticMetaObject,7,...) 一致，函数名即对应信号。"
     },
     {
       "address": "0x16bc4",
@@ -1883,9 +1924,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::doRTCWakeupTask",
       "relative_path": "functions/0x16bc4.c",
-      "sha256": "247acbbfe877cb531a2cbeaa51dd57d7e3994c44fef1c833d1e21c251692d912",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8cf9fc8ad307eda2fb0b1c8b9ea6b028c9f236f04d50e0eb6c7bc999c91cd585",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::doRTCWakeupTask()；函数体 (*(code*)&LAB_00013bc8)(this,&staticMetaObject,8)；参数组合与 Qt moc 生成的 QMetaObject::activate(this,&staticMetaObject,8,...) 一致，函数名即对应信号。"
     },
     {
       "address": "0x16be4",
@@ -1894,9 +1936,10 @@
       "mode": "Thumb",
       "qualified_name": "PowerManagerModule::doMEMSWakeupTask",
       "relative_path": "functions/0x16be4.c",
-      "sha256": "537b9a10db94f6ea12040fa54388a5f54ac9d0813e2001a0dfe635da0b497266",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f13a6d1bd80459db3f00d121cc022b3d0d9d8ba24a7b4dde1e10f3dc6c31cc2c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "PowerManagerModule::doMEMSWakeupTask()；函数体 (*(code*)&LAB_00013bc8)(this,&staticMetaObject,9)；参数组合与 Qt moc 生成的 QMetaObject::activate(this,&staticMetaObject,9,...) 一致，函数名即对应信号。"
     },
     {
       "address": "0x16c04",
@@ -1943,9 +1986,10 @@
       "mode": "Thumb",
       "qualified_name": "QWeakPointer<QObject>::assign<QObject>",
       "relative_path": "functions/0x16e2e.c",
-      "sha256": "3dd19297818a097c8a18387f56d2f6b173acb54a492caebc022c5756ba1bc6b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2e8134451cbd0fa32c9ab6ca942a197b0186279c40a6399d2953eb22f5c3d3b0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QWeakPointer<QObject>::assign<QObject>(QWeakPointer*,QObject*)；param_1==0 时 piVar2=0，否则 QtSharedPointer::ExternalRefCountData::getAndRef(param_1)；piVar2!=*(int**)this 时对 piVar2 执行 ExclusiveAccess/hasExclusiveAccess 循环后 *piVar2+=1，对旧 *(int**)this 调 QBasicAtomicOps<4>::deref<int> 并在归零时 operator_delete；写 *(int**)this=piVar2、*(QObject**)(this+4)=param_1；~QWeakPointer((QWeakPointer*)&local_18)；return this。"
     },
     {
       "address": "0x16e84",
@@ -1953,9 +1997,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16e84.c",
-      "sha256": "5f9428a757b96ca4f5872c2a45c7c4f6750da3c33f583a55a1fbec599dbe9d29",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0cf27993cdffd0e97ca6abac9275aaaac55470d103136b9463e17c63d0a60794",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "qt_plugin_instance()；DataMemoryBarrier(0x1b)；检查 DAT_00029278 的 guard 位，未初始化则 __cxa_guard_acquire/__cxa_guard_release(&DAT_00029278) 并以 QPointer<QObject>::~QPointer 注册析构；若 DAT_0002927c==0 或 *(int*)(DAT_0002927c+4)==0 或 DAT_00029280==0 则 this=operator_new(0x18)、PowerManagerModulePlugin::PowerManagerModulePlugin(this)、QWeakPointer<QObject>::assign<QObject>(&DAT_0002927c,(QObject*)this)；最后当控制块非空且对象存在时返回 DAT_00029280，否则返回0。"
     },
     {
       "address": "0x16f28",

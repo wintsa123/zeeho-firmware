@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_xmit_retransmit_queue_part_0 的调用。
+// 功能：重传队列发送入口：调用 tcp_xmit_retransmit_queue_part_0 执行实际重传。
 // 名称：tcp_xmit_retransmit_queue
 // 地址：0xc0669e3c
 // 组件：Linux

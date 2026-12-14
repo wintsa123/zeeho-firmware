@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CMS_ContentInfo_new、ASN1_item_new 的调用。
+// 功能：实现 cms_DigestedData_create：初始化、分配或创建对象并建立所需关联；调用 CMS_ContentInfo_new、ASN1_item_new、CMS_ContentInfo_free、OBJ_nid2obj、cms_DigestAlgorithm_set，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：cms_DigestedData_create
 // 地址：0x226ea8
 // 组件：libECSDK.so

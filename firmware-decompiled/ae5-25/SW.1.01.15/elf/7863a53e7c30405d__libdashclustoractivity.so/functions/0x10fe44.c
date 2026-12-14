@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spappframework::ModuleManager::self、QString::fromAscii_helper 的调用。
+// 功能：ConfigWord::GetConfigWord：从 ModuleManager 取出 ipc 插件，调用 IPC 配置字接口读取配置字；轮询最多 10 次、每次 100ms，字节非零时输出十六进制调试警告后返回。
 // 名称：GetConfigWord
 // 地址：0x10fe44
 // 组件：libdashclustoractivity.so

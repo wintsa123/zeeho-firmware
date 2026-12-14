@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：实现 __cfg80211_stop_sched_scan：清理、释放相关资源或注销对象；调用 rtnl_is_locked、printk、dump_stack、nl80211_send_sched_scan、call_rcu_sched，使用字符串 "net/wireless/scan.c"，根据条件分支处理，读写参数对象字段。
 // 名称：__cfg80211_stop_sched_scan
 // 地址：0x16ef8
 // 组件：cfg80211.ko

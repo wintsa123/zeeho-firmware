@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 UI_get_string_type、UI_get0_user_data、UI_get_input_flags、UI_set_result、UI_OpenSSL，根据条件分支处理，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。
 // 名称：FUN_000522ac
 // 地址：0x522ac
 // 组件：libcurl.so

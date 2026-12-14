@@ -1,4 +1,4 @@
-// 功能：功能未能确认；KeyDelegate pre_button_click 中可见停止定时器。
+// 功能：KeyDelegate::pre_button_click(int)：按键预处理；按 Linux 键码 0x1100225(Fn)/0x1100226(Right)/0x1100227(Up)/0x110022b(Down)/0x110022e(Left) 停止对应长按计时器与连发计时器，调用 GetBootTime 取当前时间，与该键保存的上次时间(如 this+0x28/0x2c)经 BaseTimeLongerThanValue 比较后返回；未知键返回 0。
 // 名称：pre_button_click
 // 地址：0xdfaea
 // 组件：libdashclustoractivity.so

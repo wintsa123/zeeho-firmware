@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台设备的创建路径（__platform_create_bundle），调用 platform_device_alloc、platform_device_add_resources、platform_device_add_data。
+// 功能：创建并探测单设备平台驱动包：分配设备、附加资源与平台数据后添加设备，再注册平台驱动探测；失败清理设备。
 // 名称：__platform_create_bundle
 // 地址：0xc0586c90
 // 组件：Linux

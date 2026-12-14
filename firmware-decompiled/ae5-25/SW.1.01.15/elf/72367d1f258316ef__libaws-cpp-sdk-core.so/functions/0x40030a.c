@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：设置 PKCS#11 私钥对象标签：保存 private key object label 字符串。
 // 名称：SetPrivateKeyObjectLabel
 // 地址：0x40030a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的初始化路径（i2c_dev_init），调用 register_chrdev_region、__class_create、bus_register_notifier。
+// 功能：初始化 i2c-dev 用户态接口：注册字符设备号、创建 i2c-dev 类、注册总线通知器并遍历现有 I2C 适配器补建设备节点，失败时回滚。
 // 名称：i2c_dev_init
 // 地址：0xc07ecf3c
 // 组件：Linux

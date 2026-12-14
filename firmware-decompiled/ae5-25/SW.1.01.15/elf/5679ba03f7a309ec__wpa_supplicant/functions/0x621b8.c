@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 chmod、lchown 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000ec41c、chmod、lchown、FUN_000204c8，使用字符串 "Cannot stat the OSU directory %s"，根据条件分支处理。
 // 名称：FUN_000621b8
 // 地址：0x621b8
 // 组件：wpa_supplicant

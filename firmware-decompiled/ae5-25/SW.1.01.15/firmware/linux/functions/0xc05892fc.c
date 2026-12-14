@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：导出 runtime PM 挂起累计时间：关中断刷新统计并换算为毫秒输出。
 // 名称：rtpm_suspended_time_show
 // 地址：0xc05892fc
 // 组件：Linux

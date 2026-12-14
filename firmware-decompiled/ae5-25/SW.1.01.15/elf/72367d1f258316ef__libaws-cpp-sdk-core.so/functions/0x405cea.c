@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：驱动流式解码器处理输入字节：调用 aws_event_stream_streaming_decoder_pump 按当前状态机消费数据，完成 prelude/header/payload/CRC 分派。
 // 名称：aws_event_stream_streaming_decoder_pump
 // 地址：0x405cea
 // 组件：libaws-cpp-sdk-core.so

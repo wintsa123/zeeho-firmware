@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__kmalloc 的调用。
+// 功能：替换 xt 表当前生效的 entries 数据：分配新的表信息描述结构与 entries 指针数组（<0x1001 用 __kmalloc，否则 vmalloc_node），禁用 BH 后原子替换 table 私有表指针并返回旧表，失败写入错误码 -ENOMEM/-EAGAIN。
 // 名称：xt_replace_table
 // 地址：0xc064dd98
 // 组件：Linux

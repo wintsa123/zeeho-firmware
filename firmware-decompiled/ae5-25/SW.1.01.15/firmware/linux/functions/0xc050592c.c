@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[3] == 0。
+// 功能：crypto_dequeue_request 出队：qlen 为 0 时返回 NULL；否则递减 qlen、按 round-robin 更新 next 指针，从队列链表摘下首个请求并恢复链表项标记后返回。
 // 名称：crypto_dequeue_request
 // 地址：0xc050592c
 // 组件：Linux

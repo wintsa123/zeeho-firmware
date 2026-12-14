@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：向 OpenSSL RAND_bytes 填充指定长度的随机字节缓冲区；参数为空或随机源失败时记录错误日志。
 // 名称：GetBytes
 // 地址：0x38c60e
 // 组件：libaws-cpp-sdk-core.so

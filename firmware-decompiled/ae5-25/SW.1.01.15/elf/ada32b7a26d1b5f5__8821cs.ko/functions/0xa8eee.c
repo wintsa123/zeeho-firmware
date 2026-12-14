@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ex_hal8821c_wifi_only_switchbandnotify 的调用。
+// 功能：实现 hal_btcoex_wifionly_switchband_notify：处理相关业务逻辑；调用 ex_hal8821c_wifi_only_switchbandnotify，根据条件分支处理，读写参数对象字段。
 // 名称：hal_btcoex_wifionly_switchband_notify
 // 地址：0xa8eee
 // 组件：8821cs.ko

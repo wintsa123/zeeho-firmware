@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_get_attr_type、ahash_attr_alg 的调用。
+// 功能：创建 authencesn 模板实例：解析属性并获取认证/加密算法名，分配实例并初始化 ahash spawn 与 skcipher spawn，以 authencesn(%s,%s) 命名后注册 AEAD 实例。
 // 名称：crypto_authenc_esn_create
 // 地址：0xc0510724
 // 组件：Linux

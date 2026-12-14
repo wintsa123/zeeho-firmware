@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSystemError::toString、QAbstractFileEngine::setError 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41570f20、FUN_41573570、FUN_4157742c、FUN_4154ead6、QSystemError::toString，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_41560940
 // 地址：0x41560940
 // 组件：libQt5Core.so.5.3.2

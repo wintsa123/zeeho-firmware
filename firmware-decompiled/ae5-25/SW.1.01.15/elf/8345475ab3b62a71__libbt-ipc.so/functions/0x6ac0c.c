@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、btMalloc 的调用。
+// 功能：按远端地址创建或查找 RFCOMM 会话/信道：初始化 0x44 字节会话结构、加入会话链表、调用 DLC 创建并在需要时发起 L2CAP PSM 3 连接。
 // 名称：FUN_0006ac0c
 // 地址：0x6ac0c
 // 组件：libbt-ipc.so

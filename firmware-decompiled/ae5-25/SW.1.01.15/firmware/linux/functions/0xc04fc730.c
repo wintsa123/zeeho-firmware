@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wake_const_ops 的调用。
+// 功能：smart wakeup 的归零检查：遍历 pending 队列或全部信号量，对 semval 变为 0 的信号量调用 wake_const_ops 尝试唤醒满足零值条件的等待进程。
 // 名称：do_smart_wakeup_zero
 // 地址：0xc04fc730
 // 组件：Linux

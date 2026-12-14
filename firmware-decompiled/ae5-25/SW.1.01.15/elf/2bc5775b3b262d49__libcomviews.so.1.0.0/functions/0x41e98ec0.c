@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：系统状态变化槽：日志后把模块名转 std::string 与常量比较，匹配则用 ActivityManager 传递开关状态。
 // 名称：sysStateChangedSlot
 // 地址：0x41e98ec0
 // 组件：libcomviews.so.1.0.0

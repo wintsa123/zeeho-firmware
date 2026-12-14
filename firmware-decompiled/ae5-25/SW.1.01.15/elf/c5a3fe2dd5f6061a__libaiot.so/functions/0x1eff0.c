@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 1。
+// 功能：实现 mbedtls_pk_info_from_type：处理相关业务逻辑；根据条件分支处理，返回处理结果。
 // 名称：mbedtls_pk_info_from_type
 // 地址：0x1eff0
 // 组件：libaiot.so

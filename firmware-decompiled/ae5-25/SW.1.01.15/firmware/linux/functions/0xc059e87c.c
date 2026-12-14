@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_free_pages、CARRY4 的调用。
+// 功能：/proc/scsi/device_info 写处理：限制长度 4KB，申请一页缓冲并从用户态拷贝，保证字符串以 NUL 结束，再交给 scsi_dev_info_list_add_str 解析添加。
 // 名称：proc_scsi_devinfo_write
 // 地址：0xc059e87c
 // 组件：Linux

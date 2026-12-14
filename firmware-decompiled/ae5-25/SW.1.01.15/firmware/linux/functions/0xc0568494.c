@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__wake_up 的调用。
+// 功能：CRNG 快速装载：在 CRNG 未就绪时把输入字节异或混入 64 字节密钥区，凑满后置就绪、唤醒等待者并打印通知。
 // 名称：crng_fast_load
 // 地址：0xc0568494
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：重置 pfifo_fast 调度器：要求 RTNL 加锁（否则 WARN），对三个 band 调用 rtnl_kfree_skbs 释放队列并清零计数，最后清零活动位、backlog 和 qlen。
 // 名称：pfifo_fast_reset
 // 地址：0xc063d550
 // 组件：Linux

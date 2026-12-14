@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::cast 的调用。
+// 功能：实现 bspTreeDepth：处理相关业务逻辑；调用 QGraphicsScene::bspTreeDepth、QMetaObject::cast，操作全局量 PTR_PTR_41a2f46c，根据条件分支处理，返回处理结果。
 // 名称：bspTreeDepth
 // 地址：0x41966d0c
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 common_timer_get、hrtimer_try_to_cancel 的调用。
+// 功能：设置 POSIX timer：校验 it_value/it_interval、停止旧定时器、计算首次到期并启动 hrtimer，处理溢出
 // 名称：common_timer_set
 // 地址：0xc0445fe0
 // 组件：Linux

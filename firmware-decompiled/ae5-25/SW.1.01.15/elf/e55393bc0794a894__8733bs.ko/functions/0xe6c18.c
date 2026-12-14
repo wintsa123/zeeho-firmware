@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_set_bb_reg 的调用。
+// 功能：实现 phydm_ifs_clm_set：设置、写入或发送数据；调用 printk、odm_set_bb_reg、unit、period、phydm_ifs_clm_th_update_chk，使用字符串 "%s%sRTW: [PHYDM] [%s]===> "，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_ifs_clm_set
 // 地址：0xe6c18
 // 组件：8733bs.ko

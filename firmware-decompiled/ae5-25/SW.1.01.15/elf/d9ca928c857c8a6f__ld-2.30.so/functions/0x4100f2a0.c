@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 pcVar5[1] 分派处理分支。
+// 功能：实现 _dl_exception_create_format：初始化、分配或创建对象并建立所需关联；调用 FUN_41012980、malloc、FUN_4100bef4、FUN_41012038、FUN_41010c18，使用字符串 "Fatal error: invalid format in exception stri…"，并访问全局量 DAT_4101654c，按多分支选择处理路径。
 // 名称：_dl_exception_create_format
 // 地址：0x4100f2a0
 // 组件：ld-2.30.so

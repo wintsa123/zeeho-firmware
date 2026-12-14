@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_cck_gi_bound_8733b 的调用。
+// 功能：实现 config_phydm_parameter_init_8733b：初始化、分配或创建对象并建立所需关联；调用 printk、phydm_cck_gi_bound_8733b、odm_set_bb_reg、phydm_bb_reset_8733b，使用字符串 "%s%sRTW: [PHYDM] %s ======> "，根据条件分支处理，读写参数对象字段。
 // 名称：config_phydm_parameter_init_8733b
 // 地址：0x100434
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::mouseMoveEvent、QPointF::toPoint 的调用。
+// 功能：SpHomeIcon::mouseMoveEvent：调用基类后把拖动点换算为全局坐标，按下状态下位移达到或超过 6 像素则置移动标志并更新锚点，最后按 itemIndex 调 itemMove。
 // 名称：mouseMoveEvent
 // 地址：0x41fe7054
 // 组件：libcomwidgets.so.1.0.0

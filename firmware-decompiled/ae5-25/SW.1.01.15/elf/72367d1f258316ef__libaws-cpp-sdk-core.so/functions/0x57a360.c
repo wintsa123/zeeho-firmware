@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_priority_queue_is_valid、aws_fatal_assert 的调用。
+// 功能：按节点句柄从优先队列移除元素：要求节点 index 在容器范围内且存在 backpointers，否则返回 0x1f，委托内部按下标移除
 // 名称：aws_priority_queue_remove
 // 地址：0x57a360
 // 组件：libaws-cpp-sdk-core.so

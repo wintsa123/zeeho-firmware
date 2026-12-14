@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_object_a<Aws::S3::Model::Error,Aws::S3::Model::Error,std::allocator<Aws::S3::Model::Er…：处理相关业务逻辑；调用 std::allocator<Aws::S3::Model::Error> >、std::allocator<Aws::S3::Model::Error>>、move<Aws::S3::Model::Error&>、construct<Aws::S3::Model::Error,Aws…
 // 名称：__relocate_object_a<Aws::S3::Model::Error,Aws::S3::Model::Error,std::allocator<Aws::S3::Model::Error>>
 // 地址：0x3015b6
 // 组件：libaws-cpp-sdk-s3.so

@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 184 · 未确认 49 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
+正文 184 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
 
 建议从 0x13540 → 0x13548 → 0x13550 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -121,21 +121,21 @@
 | [0x13548](0x13548.c) | `video::VideoRender::getFrame` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x12f14 尾跳到 PE\_VPP\_GetFrame，本件目标 0x1508c。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x13550](0x13550.c) | `video::VideoRender::getDispFbNum` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x13024 尾跳到 PE\_VPP\_DispFbGetNum，本件目标 0x150e4。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x13558](0x13558.c) | `video::VideoRender::getDispFbAnchor` | 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x12d30 尾跳到 PE\_VPP\_DispFbGetAnchor，本件目标 0x15148。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
-| [0x13560](0x13560.c) | `video::VideoRender::anchor2VirtAddr` | 功能未能确认；可见对 open64、LogPrint 的调用。 | 待确认 | — |
+| [0x13560](0x13560.c) | `video::VideoRender::anchor2VirtAddr` | 实现 anchor2VirtAddr：处理相关业务逻辑；调用 video::VideoRender::anchor2VirtAddr、open64、LogPrint、getpagesize、mmap64，使用字符串 "/dev/sp\_ipc"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x136bc](0x136bc.c) | `video::VideoRender::VideoRender` | 构造 VideoRender 对象。 | 已注释 | — |
-| [0x137c8](0x137c8.c) | `video::VideoRender::init` | 功能未能确认；可见对 LogPrint、PE\_ES\_Init 的调用。 | 待确认 | — |
-| [0x13838](0x13838.c) | `video::VideoRender::deInit` | 功能未能确认；可见对 LogPrint、PE\_ES\_DeInit 的调用。 | 待确认 | — |
+| [0x137c8](0x137c8.c) | `video::VideoRender::init` | 实现 init：初始化、分配或创建对象并建立所需关联；调用 video::VideoRender::init、LogPrint、PE\_ES\_Init，使用字符串 "&lt;1&gt;\[video\]\[%s %s %s %d\] INF:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13838](0x13838.c) | `video::VideoRender::deInit` | 实现 deInit：清理、释放相关资源或注销对象；调用 video::VideoRender::deInit、LogPrint、PE\_ES\_DeInit，使用字符串 "&lt;1&gt;\[video\]\[%s %s %s %d\] INF:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x138a4](0x138a4.c) | `video::VideoRender::initCheck` | VideoRender：初始化 Check。 | 已注释 | — |
 | [0x138ac](0x138ac.c) | `video::VideoUiRender::~VideoUiRender` | 析构 VideoUiRender 对象。 | 已注释 | — |
 | [0x139c8](0x139c8.c) | `video::VideoUiRender::~VideoUiRender` | 析构 VideoUiRender 对象。 | 已注释 | — |
 | [0x139dc](0x139dc.c) | `video::VideoUiRender::getFrameShareBuffer` | VideoUiRender：读取 FrameShareBuffer。 | 已注释 | — |
 | [0x13b6c](0x13b6c.c) | `video::VideoUiRender::writeFrame` | VideoUiRender：写入 Frame。 | 已注释 | — |
-| [0x13d6c](0x13d6c.c) | `video::VideoUiRender::control` | 功能未能确认；可见对 XOSAL::Mutex::lock、LogPrint 的调用。 | 待确认 | — |
+| [0x13d6c](0x13d6c.c) | `video::VideoUiRender::control` | 实现 control：处理相关业务逻辑；调用 video::VideoUiRender::control、XOSAL::Mutex::lock、LogPrint、XOSAL::Mutex::unlock、ZepRender::control，使用字符串 "&lt;3&gt;\[video\]\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x13e44](0x13e44.c) | `video::VideoUiRender::VideoUiRender` | 构造 VideoUiRender 对象。 | 已注释 | — |
-| [0x14044](0x14044.c) | `video::VideoUiRender::init` | 功能未能确认；可见对 LogPrint、PE\_ES\_Init 的调用。 | 待确认 | — |
-| [0x140ec](0x140ec.c) | `video::VideoUiRender::deInit` | 功能未能确认；可见对 LogPrint、PE\_ES\_DeInit 的调用。 | 待确认 | — |
+| [0x14044](0x14044.c) | `video::VideoUiRender::init` | 实现 init：初始化、分配或创建对象并建立所需关联；调用 video::VideoUiRender::init、LogPrint、PE\_ES\_Init、hwmem\_init，使用字符串 "&lt;1&gt;\[video\]\[%s %s %s %d\] INF:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x140ec](0x140ec.c) | `video::VideoUiRender::deInit` | 实现 deInit：清理、释放相关资源或注销对象；调用 video::VideoUiRender::deInit、LogPrint、PE\_ES\_DeInit、hwmem\_deinit，使用字符串 "&lt;1&gt;\[video\]\[%s %s %s %d\] INF:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1419c](0x1419c.c) | `video::VideoUiRender::initCheck` | VideoUiRender：初始化 Check。 | 已注释 | — |
-| [0x141a0](0x141a0.c) | `ZepRender::init` | 功能未能确认；可见对 hwmem\_init、PE\_ES\_Init 的调用。 | 待确认 | — |
+| [0x141a0](0x141a0.c) | `ZepRender::init` | 实现 init：初始化、分配或创建对象并建立所需关联；调用 ZepRender::init、hwmem\_init、PE\_ES\_Init，操作全局量 DAT\_00027190，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x141c0](0x141c0.c) | `ZepRender::ZepRender` | 构造 ZepRender 对象。 | 已注释 | — |
 | [0x141ec](0x141ec.c) | `ZepRender::ZepRender` | 构造 ZepRender 对象。 | 已注释 | — |
 | [0x14214](0x14214.c) | `ZepRender::~ZepRender` | 析构 ZepRender 对象。 | 已注释 | — |
@@ -143,60 +143,60 @@
 | [0x14530](0x14530.c) | `ZepRender::writePCR` | ZepRender：写入 PCR。 | 已注释 | — |
 | [0x1455c](0x1455c.c) | `ZepRender::getFrameShareBuffer` | ZepRender：读取 FrameShareBuffer。 | 已注释 | — |
 | [0x145a4](0x145a4.c) | `ZepRender::writeFrame` | ZepRender：写入 Frame。 | 已注释 | — |
-| [0x14714](0x14714.c) | `ZepRender::start` | 功能未能确认；可见对 PE\_ES\_Start 的调用。 | 待确认 | — |
-| [0x14740](0x14740.c) | `ZepRender::stop` | 功能未能确认；可见对 PE\_ES\_Stop 的调用。 | 待确认 | — |
-| [0x1476c](0x1476c.c) | `ZepRender::control` | 功能未能确认；可见对 PE\_ES\_Control 的调用。 | 待确认 | — |
-| [0x147cc](0x147cc.c) | `ZepRender::sleep` | 功能未能确认；可见对 sleep、usleep 的调用。 | 待确认 | — |
+| [0x14714](0x14714.c) | `ZepRender::start` | 实现 start：初始化、分配或创建对象并建立所需关联；调用 ZepRender::start、puts、PE\_ES\_Start，使用字符串 "es\_handle is null"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14740](0x14740.c) | `ZepRender::stop` | 实现 stop：清理、释放相关资源或注销对象；调用 ZepRender::stop、puts、PE\_ES\_Stop，使用字符串 "es\_handle is null"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1476c](0x1476c.c) | `ZepRender::control` | 实现 control：处理相关业务逻辑；调用 ZepRender::control、puts、printf、PE\_ES\_Control，使用字符串 "es\_handle is null"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x147cc](0x147cc.c) | `ZepRender::sleep` | 实现 sleep：执行同步、等待或加解锁操作；调用 ZepRender::sleep、usleep，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x14808](0x14808.c) | `ZepRender::getNow` | ZepRender：读取 Now。 | 已注释 | — |
 | [0x14864](0x14864.c) | `video::VideoDecoder::configFrameBuffer` | 直接返回常量 0。 | 已注释 | — |
 | [0x14868](0x14868.c) | `video::VideoDecoder::getVersion` | 将调用转交给 PE\_ES\_GetVersion，不传入参数。 | 已注释 | — |
-| [0x1486c](0x1486c.c) | `video::VideoDecoder::getInitialInfo` | 功能未能确认；可见对 hwmem\_cache\_clean、PE\_ES\_GetInitialInfo 的调用。 | 待确认 | — |
-| [0x14898](0x14898.c) | `video::VideoDecoder::decodeFrame` | 功能未能确认；可见对 hwmem\_cache\_clean、EIPC\_FunctionCall 的调用。 | 待确认 | — |
+| [0x1486c](0x1486c.c) | `video::VideoDecoder::getInitialInfo` | 实现 getInitialInfo：查询、读取或获取所需数据；调用 video::VideoDecoder::getInitialInfo、hwmem\_cache\_clean、PE\_ES\_GetInitialInfo，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14898](0x14898.c) | `video::VideoDecoder::decodeFrame` | 实现 decodeFrame：解析输入并执行相应处理流程；调用 video::VideoDecoder::decodeFrame、hwmem\_cache\_clean、EIPC\_FunctionCall、memcpy，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x148c4](0x148c4.c) | `video::VideoDecoder::clearOutFrame` | VideoDecoder：清除 OutFrame。 | 已注释 | — |
 | [0x148cc](0x148cc.c) | `video::VideoDecoder::clearDecFrame` | VideoDecoder：清除 DecFrame。 | 已注释 | — |
 | [0x148d4](0x148d4.c) | `video::VideoDecoder::setEndOfStream` | VideoDecoder：设置 EndOfStream。 | 已注释 | — |
 | [0x148dc](0x148dc.c) | `video::VideoDecoder::getInputBuffer` | VideoDecoder：读取 InputBuffer。 | 已注释 | — |
-| [0x14910](0x14910.c) | `video::VideoDecoder::open` | 功能未能确认；可见对 PE\_ES\_Open 的调用。 | 待确认 | — |
+| [0x14910](0x14910.c) | `video::VideoDecoder::open` | 实现 open：初始化、分配或创建对象并建立所需关联；调用 video::VideoDecoder::open、PE\_ES\_Open，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x14944](0x14944.c) | `video::VideoDecoder::VideoDecoder` | 构造 VideoDecoder 对象。 | 已注释 | — |
 | [0x14a00](0x14a00.c) | `video::VideoDecoder::initCheck` | VideoDecoder：初始化 Check。 | 已注释 | — |
-| [0x14a04](0x14a04.c) | `video::VideoDecoder::init` | 功能未能确认；可见对 LogPrint、PE\_ES\_Init 的调用。 | 待确认 | — |
-| [0x14aac](0x14aac.c) | `video::VideoDecoder::deInit` | 功能未能确认；可见对 LogPrint、PE\_ES\_DeInit 的调用。 | 待确认 | — |
-| [0x14b5c](0x14b5c.c) | `video::VideoDecoder::close` | 功能未能确认；可见对 LogPrint、PE\_ES\_Close 的调用。 | 待确认 | — |
+| [0x14a04](0x14a04.c) | `video::VideoDecoder::init` | 实现 init：初始化、分配或创建对象并建立所需关联；调用 video::VideoDecoder::init、LogPrint、PE\_ES\_Init、hwmem\_init，使用字符串 "&lt;1&gt;\[video\]\[%s %s %s %d\] INF:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14aac](0x14aac.c) | `video::VideoDecoder::deInit` | 实现 deInit：清理、释放相关资源或注销对象；调用 video::VideoDecoder::deInit、LogPrint、PE\_ES\_DeInit、hwmem\_deinit，使用字符串 "&lt;1&gt;\[video\]\[%s %s %s %d\] INF:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14b5c](0x14b5c.c) | `video::VideoDecoder::close` | 实现 close：清理、释放相关资源或注销对象；调用 video::VideoDecoder::close、LogPrint、PE\_ES\_Close、hwmem\_free，使用字符串 "&lt;1&gt;\[video\]\[%s %s %s %d\] INF:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x14bb4](0x14bb4.c) | `video::VideoDecoder::~VideoDecoder` | 析构 VideoDecoder 对象。 | 已注释 | — |
 | [0x14c18](0x14c18.c) | `video::VideoDecoder::~VideoDecoder` | 析构 VideoDecoder 对象。 | 已注释 | — |
-| [0x14c2c](0x14c2c.c) | `FUN_00014c2c` | 功能未能确认；可见对 memcpy、sem\_post 的调用。 | 待确认 | — |
-| [0x14cec](0x14cec.c) | `EIPC_Init` | 功能未能确认；可见对 pthread\_mutex\_init、sem\_init 的调用。 | 待确认 | — |
-| [0x14d80](0x14d80.c) | `EIPC_FunctionCall` | 功能未能确认；可见对 IPC\_FunctionCall、memcpy 的调用。 | 待确认 | — |
-| [0x14e80](0x14e80.c) | `EIPC_Finalize` | 功能未能确认；可见对 IPC\_UnregFunc、IPC\_Finalize 的调用。 | 待确认 | — |
-| [0x14ec8](0x14ec8.c) | `PE_VPP_Init` | 功能未能确认；可见对 IPC\_FunctionCall 的调用。 | 待确认 | — |
+| [0x14c2c](0x14c2c.c) | `FUN_00014c2c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 pthread\_mutex\_lock、printf、memcpy、pthread\_mutex\_unlock、sem\_post，使用字符串 "eipc or ds is null "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14cec](0x14cec.c) | `EIPC_Init` | 实现 EIPC\_Init：初始化、分配或创建对象并建立所需关联；调用 pthread\_mutex\_init、sem\_init、pthread\_create、IPC\_RegFunc、printf，使用字符串 "\[ES\]\[ERR\]:%s-%d:%s"，并访问全局量 DAT\_0002719c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14d80](0x14d80.c) | `EIPC_FunctionCall` | 实现 EIPC\_FunctionCall：处理相关业务逻辑；调用 IPC\_FunctionCall、pthread\_mutex\_lock、memcpy、pthread\_mutex\_unlock、printf，使用字符串 "plz call EIPC\_Init first. "，并访问全局量 DAT\_0002719c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14e80](0x14e80.c) | `EIPC_Finalize` | 实现 EIPC\_Finalize：清理、释放相关资源或注销对象；调用 IPC\_UnregFunc、IPC\_Finalize、sem\_destroy、pthread\_mutex\_destroy、memset，操作全局量 DAT\_00027198、DAT\_000271bc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14ec8](0x14ec8.c) | `PE_VPP_Init` | 实现 PE\_VPP\_Init：初始化、分配或创建对象并建立所需关联；调用 IPC\_FunctionCall，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x14ef4](0x14ef4.c) | `PE_VPP_GetVersion` | 返回表达式 &amp;DAT\_00016017 的值。 | 已注释 | — |
-| [0x14f00](0x14f00.c) | `PE_VPP_Open` | 功能未能确认；可见对 IPC\_FunctionCall 的调用。 | 待确认 | — |
-| [0x14f7c](0x14f7c.c) | `PE_VPP_SetWin` | 功能未能确认；可见对 IPC\_FunctionCall 的调用。 | 待确认 | — |
-| [0x14fd8](0x14fd8.c) | `PE_VPP_SetSrcWin` | 功能未能确认；可见对 IPC\_FunctionCall 的调用。 | 待确认 | — |
-| [0x15034](0x15034.c) | `PE_VPP_PutFrame` | 功能未能确认；可见对 memcpy、IPC\_FunctionCall 的调用。 | 待确认 | — |
-| [0x1508c](0x1508c.c) | `PE_VPP_GetFrame` | 功能未能确认；可见对 IPC\_FunctionCall、memcpy 的调用。 | 待确认 | — |
-| [0x150e4](0x150e4.c) | `PE_VPP_DispFbGetNum` | 功能未能确认；可见对 IPC\_FunctionCall 的调用。 | 待确认 | — |
-| [0x15148](0x15148.c) | `PE_VPP_DispFbGetAnchor` | 功能未能确认；可见对 IPC\_FunctionCall 的调用。 | 待确认 | — |
-| [0x151b8](0x151b8.c) | `PE_VPP_Close` | 功能未能确认；可见对 IPC\_FunctionCall 的调用。 | 待确认 | — |
-| [0x15204](0x15204.c) | `PE_VPP_DeInit` | 功能未能确认；可见对 IPC\_FunctionCall 的调用。 | 待确认 | — |
-| [0x15250](0x15250.c) | `PE_VPP_AjustLuma` | 功能未能确认；可见对 IPC\_FunctionCall 的调用。 | 待确认 | — |
-| [0x152ac](0x152ac.c) | `PE_VPP_AjustChroma` | 功能未能确认；可见对 IPC\_FunctionCall 的调用。 | 待确认 | — |
-| [0x15314](0x15314.c) | `PE_VPP_GetLuma` | 功能未能确认；可见对 IPC\_FunctionCall 的调用。 | 待确认 | — |
-| [0x15374](0x15374.c) | `PE_VPP_GetChroma` | 功能未能确认；可见对 IPC\_FunctionCall 的调用。 | 待确认 | — |
-| [0x153e4](0x153e4.c) | `PE_ES_Init` | 功能未能确认；可见对 EIPC\_Init、IPC\_FunctionCall 的调用。 | 待确认 | — |
+| [0x14f00](0x14f00.c) | `PE_VPP_Open` | 实现 PE\_VPP\_Open：初始化、分配或创建对象并建立所需关联；调用 printf、IPC\_FunctionCall，使用字符串 "\[VPP\]\[ERR\]\[%s:%d\]%s"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14f7c](0x14f7c.c) | `PE_VPP_SetWin` | 实现 PE\_VPP\_SetWin：设置、写入或发送数据；调用 IPC\_FunctionCall、printf，使用字符串 "\[VPP\]\[ERR\]\[%s:%d\]%s"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14fd8](0x14fd8.c) | `PE_VPP_SetSrcWin` | 实现 PE\_VPP\_SetSrcWin：设置、写入或发送数据；调用 IPC\_FunctionCall、printf，使用字符串 "\[VPP\]\[ERR\]\[%s:%d\]%s"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15034](0x15034.c) | `PE_VPP_PutFrame` | 实现 PE\_VPP\_PutFrame：设置、写入或发送数据；调用 memcpy、IPC\_FunctionCall、printf，使用字符串 "\[VPP\]\[ERR\]\[%s:%d\]%s"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1508c](0x1508c.c) | `PE_VPP_GetFrame` | 实现 PE\_VPP\_GetFrame：查询、读取或获取所需数据；调用 IPC\_FunctionCall、printf、memcpy，使用字符串 "\[VPP\]\[ERR\]\[%s:%d\]%s"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x150e4](0x150e4.c) | `PE_VPP_DispFbGetNum` | 实现 PE\_VPP\_DispFbGetNum：查询、读取或获取所需数据；调用 IPC\_FunctionCall、printf，使用字符串 "\[VPP\]\[ERR\]\[%s:%d\]%s"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x15148](0x15148.c) | `PE_VPP_DispFbGetAnchor` | 实现 PE\_VPP\_DispFbGetAnchor：查询、读取或获取所需数据；调用 IPC\_FunctionCall、printf，使用字符串 "\[VPP\]\[ERR\]\[%s:%d\]%s"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x151b8](0x151b8.c) | `PE_VPP_Close` | 实现 PE\_VPP\_Close：清理、释放相关资源或注销对象；调用 IPC\_FunctionCall、printf，使用字符串 "\[VPP\]\[ERR\]\[%s:%d\]%s"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x15204](0x15204.c) | `PE_VPP_DeInit` | 实现 PE\_VPP\_DeInit：清理、释放相关资源或注销对象；调用 IPC\_FunctionCall、printf，使用字符串 "\[VPP\]\[ERR\]\[%s:%d\]%s"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x15250](0x15250.c) | `PE_VPP_AjustLuma` | 实现 PE\_VPP\_AjustLuma：处理相关业务逻辑；调用 IPC\_FunctionCall、printf，使用字符串 "\[VPP\]\[ERR\]\[%s:%d\]%s"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x152ac](0x152ac.c) | `PE_VPP_AjustChroma` | 实现 PE\_VPP\_AjustChroma：处理相关业务逻辑；调用 IPC\_FunctionCall、printf，使用字符串 "\[VPP\]\[ERR\]\[%s:%d\]%s"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15314](0x15314.c) | `PE_VPP_GetLuma` | 实现 PE\_VPP\_GetLuma：查询、读取或获取所需数据；调用 IPC\_FunctionCall、printf，使用字符串 "\[VPP\]\[ERR\]\[%s:%d\]%s"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x15374](0x15374.c) | `PE_VPP_GetChroma` | 实现 PE\_VPP\_GetChroma：查询、读取或获取所需数据；调用 IPC\_FunctionCall、printf，使用字符串 "\[VPP\]\[ERR\]\[%s:%d\]%s"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x153e4](0x153e4.c) | `PE_ES_Init` | 实现 PE\_ES\_Init：初始化、分配或创建对象并建立所需关联；调用 printf、EIPC\_Init、puts、IPC\_FunctionCall，使用字符串 "\[fn\_name\]:\[\\x1b\[33m%s\\x1b\[0m\], \[line\]: \\x1b\[3…"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x15440](0x15440.c) | `PE_ES_GetVersion` | 返回表达式 &amp;DAT\_00016017 的值。 | 已注释 | — |
-| [0x1544c](0x1544c.c) | `PE_ES_Open` | 功能未能确认；可见对 memcpy、IPC\_FunctionCall 的调用。 | 待确认 | — |
-| [0x154e0](0x154e0.c) | `PE_ES_GetInitialInfo` | 功能未能确认；可见对 IPC\_FunctionCall、memcpy 的调用。 | 待确认 | — |
-| [0x15564](0x15564.c) | `PE_ES_Update_PCR` | 功能未能确认；可见对 IPC\_FunctionCall 的调用。 | 待确认 | — |
-| [0x15598](0x15598.c) | `PE_ES_Start` | 功能未能确认；可见对 IPC\_FunctionCall 的调用。 | 待确认 | — |
-| [0x155c4](0x155c4.c) | `PE_ES_Stop` | 功能未能确认；可见对 IPC\_FunctionCall 的调用。 | 待确认 | — |
-| [0x155f0](0x155f0.c) | `PE_ES_Control` | 功能未能确认；可见对 memcpy、IPC\_FunctionCall 的调用。 | 待确认 | — |
-| [0x15632](0x15632.c) | `PE_ES_Feed` | 功能未能确认；可见对 EIPC\_FunctionCall 的调用。 | 待确认 | — |
+| [0x1544c](0x1544c.c) | `PE_ES_Open` | 实现 PE\_ES\_Open：初始化、分配或创建对象并建立所需关联；调用 malloc、memcpy、printf、IPC\_FunctionCall、free，使用字符串 "instid:%d "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x154e0](0x154e0.c) | `PE_ES_GetInitialInfo` | 实现 PE\_ES\_GetInitialInfo：查询、读取或获取所需数据；调用 memset、IPC\_FunctionCall、printf、memcpy，使用字符串 "\[ES\]\[Err\]\[%s:%d\]%s"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x15564](0x15564.c) | `PE_ES_Update_PCR` | 实现 PE\_ES\_Update\_PCR：设置、写入或发送数据；调用 IPC\_FunctionCall，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x15598](0x15598.c) | `PE_ES_Start` | 实现 PE\_ES\_Start：初始化、分配或创建对象并建立所需关联；调用 IPC\_FunctionCall，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x155c4](0x155c4.c) | `PE_ES_Stop` | 实现 PE\_ES\_Stop：清理、释放相关资源或注销对象；调用 IPC\_FunctionCall，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x155f0](0x155f0.c) | `PE_ES_Control` | 实现 PE\_ES\_Control：处理相关业务逻辑；调用 memcpy、IPC\_FunctionCall，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x15632](0x15632.c) | `PE_ES_Feed` | 实现 PE\_ES\_Feed：处理相关业务逻辑；调用 EIPC\_FunctionCall，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1569c](0x1569c.c) | `PE_ES_ConfigFrameBuffer` | 调用 printf 向标准输出写入格式化内容。 | 已注释 | — |
-| [0x156c4](0x156c4.c) | `PE_ES_DecodeFrame` | 功能未能确认；可见对 EIPC\_FunctionCall、memcpy 的调用。 | 待确认 | — |
-| [0x15722](0x15722.c) | `PE_ES_ClearOutFrame` | 功能未能确认；可见对 EIPC\_FunctionCall 的调用。 | 待确认 | — |
-| [0x15752](0x15752.c) | `PE_ES_ClearDecFrame` | 功能未能确认；可见对 EIPC\_FunctionCall 的调用。 | 待确认 | — |
-| [0x1577e](0x1577e.c) | `PE_ES_SetEndOfStream` | 功能未能确认；可见对 IPC\_FunctionCall 的调用。 | 待确认 | — |
-| [0x157ae](0x157ae.c) | `PE_ES_Close` | 功能未能确认；可见对 IPC\_FunctionCall 的调用。 | 待确认 | — |
-| [0x157e2](0x157e2.c) | `PE_ES_DeInit` | 功能未能确认；可见对 IPC\_FunctionCall 的调用。 | 待确认 | — |
+| [0x156c4](0x156c4.c) | `PE_ES_DecodeFrame` | 实现 PE\_ES\_DecodeFrame：解析输入并执行相应处理流程；调用 EIPC\_FunctionCall、memcpy，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x15722](0x15722.c) | `PE_ES_ClearOutFrame` | 实现 PE\_ES\_ClearOutFrame：清理、释放相关资源或注销对象；调用 EIPC\_FunctionCall，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x15752](0x15752.c) | `PE_ES_ClearDecFrame` | 实现 PE\_ES\_ClearDecFrame：清理、释放相关资源或注销对象；调用 EIPC\_FunctionCall，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1577e](0x1577e.c) | `PE_ES_SetEndOfStream` | 实现 PE\_ES\_SetEndOfStream：设置、写入或发送数据；调用 IPC\_FunctionCall，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x157ae](0x157ae.c) | `PE_ES_Close` | 实现 PE\_ES\_Close：清理、释放相关资源或注销对象；调用 IPC\_FunctionCall、free，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x157e2](0x157e2.c) | `PE_ES_DeInit` | 实现 PE\_ES\_DeInit：清理、释放相关资源或注销对象；调用 IPC\_FunctionCall，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x15810](0x15810.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

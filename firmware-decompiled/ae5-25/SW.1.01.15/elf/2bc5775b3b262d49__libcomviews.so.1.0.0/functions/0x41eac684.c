@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：Qt 信号槽分发器（GridWidget）：把 itemSelect 信号参数（QString）经原子引用计数转发给 GridWidget::itemSelect。
 // 名称：FUN_41eac684
 // 地址：0x41eac684
 // 组件：libcomviews.so.1.0.0

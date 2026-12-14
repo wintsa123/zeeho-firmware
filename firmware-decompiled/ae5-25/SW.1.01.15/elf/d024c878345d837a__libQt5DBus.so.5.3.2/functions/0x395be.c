@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_message_iter_get_arg_type、dbus_message_iter_get_element_type 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 dbus_message_iter_get_arg_type、dbus_message_iter_get_element_type、FUN_000394a8、QVariant::QVariant、FUN_00022f88，操作全局量 LAB_00039782、LAB_00039732，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_000395be
 // 地址：0x395be
 // 组件：libQt5DBus.so.5.3.2

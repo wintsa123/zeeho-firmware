@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dma_alloc_from_contiguous、LZCOUNT 的调用。
+// 功能：从 CMA 连续区域分配 DMA 缓冲：按页对齐请求长度分配、清零并按需重映射，返回可用的内核虚拟地址
 // 名称：__alloc_from_contiguous.constprop.0
 // 地址：0xc041273c
 // 组件：Linux

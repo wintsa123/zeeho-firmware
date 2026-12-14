@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：速度单位换算：公里/小时转英里/小时，整数转 double 乘以 0.621 后截断为整数。
 // 名称：conversion_kmh_to_mph
 // 地址：0x113e38
 // 组件：libdashclustoractivity.so

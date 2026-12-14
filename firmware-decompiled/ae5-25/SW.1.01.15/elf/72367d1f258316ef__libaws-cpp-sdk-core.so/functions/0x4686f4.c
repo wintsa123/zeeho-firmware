@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、s2n_disable_atexit 的调用。
+// 功能：初始化 s2n TLS 静态状态并导入默认 CA 信任库
 // 名称：aws_tls_init_static_state
 // 地址：0x4686f4
 // 组件：libaws-cpp-sdk-core.so

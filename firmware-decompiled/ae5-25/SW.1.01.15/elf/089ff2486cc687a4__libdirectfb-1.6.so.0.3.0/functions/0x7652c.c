@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idiv 的调用。
+// 功能：实现 dfb_clip_line：处理相关业务逻辑；调用 __aeabi_idiv，操作全局量 LAB_0007659e、LAB_0007669e，根据条件分支处理，包含循环遍历。
 // 名称：dfb_clip_line
 // 地址：0x7652c
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 string 的调用。
+// 功能：调用 std::string 的析构函数销毁单个对象。
 // 名称：_Destroy<std::__cxx11::string>
 // 地址：0xcfcf6
 // 组件：libtesting-resources.so

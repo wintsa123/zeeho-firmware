@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_get 的调用。
+// 功能：实现 _M_alloc：初始化、分配或创建对象并建立所需关联；调用 _Impl::_M_alloc、_S_get。
 // 名称：_M_alloc
 // 地址：0x30da1e
 // 组件：libaws-cpp-sdk-s3.so

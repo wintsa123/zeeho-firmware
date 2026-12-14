@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、node_copy 的调用。
+// 功能：QList<CCallbacllAdapter<DashTheme04,void>> 扩容分离：QListData::detach_grow 后在插入点两侧深拷贝节点并返回新元素地址，旧引用归零时调 0x169e4e。
 // 名称：detach_helper_grow
 // 地址：0x16a3ee
 // 组件：libdashclustoractivity.so

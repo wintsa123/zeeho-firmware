@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRcode_encodeInput、QRcode_List_free 的调用。
+// 功能：把结构化 QRinput 链表逐段编码为 QRcode 链表，失败时释放已建节点返回 NULL。
 // 名称：QRcode_encodeInputStructured
 // 地址：0x41ea89f2
 // 组件：libcomviews.so.1.0.0

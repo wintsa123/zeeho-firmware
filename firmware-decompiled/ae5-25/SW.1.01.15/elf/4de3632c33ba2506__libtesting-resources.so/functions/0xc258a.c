@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size 的调用。
+// 功能：以 vector<int> 的大小作为范围 [0,size) 调用 ShuffleRange 随机打乱整个数组。
 // 名称：Shuffle<int>
 // 地址：0xc258a
 // 组件：libtesting-resources.so

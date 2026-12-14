@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XmlInitUnknownEncoding 的调用。
+// 功能：实现 XmlInitUnknownEncodingNS：初始化、分配或创建对象并建立所需关联；调用 XmlInitUnknownEncoding，根据条件分支处理，读写参数对象字段。
 // 名称：XmlInitUnknownEncodingNS
 // 地址：0x22ccc
 // 组件：libexpat.so.1.6.0

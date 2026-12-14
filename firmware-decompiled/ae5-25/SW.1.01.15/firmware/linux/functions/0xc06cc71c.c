@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 remove_proc_entry 的调用。
+// 功能：删除 IPv4 协议 proc 条目：在 /proc/net 下删除由全局名称指针 DAT_c0788600 指定的条目(arp)以及 "netstat"、"sockstat"。
 // 名称：ip_proc_exit_net
 // 地址：0xc06cc71c
 // 组件：Linux

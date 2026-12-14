@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QByteArray::toHex 的调用。
+// 功能：connectedSuc，首次连接成功时记录 QByteArray 形式的设备地址、置连接状态 this[0x501]=1、this+0x5c=2，并依次发出双连接、连接状态和电量信号。
 // 名称：connectedSuc
 // 地址：0x32b58
 // 组件：libdashclustormodule.so

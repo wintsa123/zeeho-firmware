@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：处理 do_wait 对单个子进程的检查：根据 exit_state、ptrace 关系、线程组停止或继续状态生成 wait 状态与 siginfo，通知父进程或释放任务，返回收集到的状态。
 // 名称：wait_consider_task
 // 地址：0xc0420320
 // 组件：Linux

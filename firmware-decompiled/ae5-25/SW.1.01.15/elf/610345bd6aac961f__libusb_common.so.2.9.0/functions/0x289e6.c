@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 configAppleFunction：处理相关业务逻辑；调用 usb::BnUsbManager::configAppleFunction，读写参数对象字段，返回处理结果。
 // 名称：configAppleFunction
 // 地址：0x289e6
 // 组件：libusb_common.so.2.9.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、builtin_strncpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000c5680、FUN_000c5784、FUN_000208cc、memcmp、FUN_000204c8，使用字符串 "EAP-GTC: Request message"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0006a654
 // 地址：0x6a654
 // 组件：wpa_supplicant

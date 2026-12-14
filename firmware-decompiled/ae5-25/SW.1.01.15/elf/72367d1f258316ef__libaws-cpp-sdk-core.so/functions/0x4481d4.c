@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、memcpy 的调用。
+// 功能：从连接选项创建 HTTP 代理用户数据：分配 0x98 字节结构和 ALPN 条目，复制连接/TLS 选项、创建代理配置与协商器、复制目标字符串并获取 bootstrap，失败时记录错误并清理已建对象
 // 名称：aws_http_proxy_user_data_new
 // 地址：0x4481d4
 // 组件：libaws-cpp-sdk-core.so

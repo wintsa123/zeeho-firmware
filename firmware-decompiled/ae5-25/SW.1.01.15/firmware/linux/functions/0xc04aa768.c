@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、CARRY4 的调用。
+// 功能：写入 simple_attr 文件：若无 set 回调返回 -EACCES；mutex_lock_interruptible 加锁后从用户拷贝最多 23 字节到 attr 缓冲并补 '\0'，用 simple_strtoll 解析为 64 位数，调用 set(inode->i_private, val)；set 返回非 0 错误则返回该错误，否则返回写入字节数；拷贝失败清残余并返回 -EFAULT。
 // 名称：simple_attr_write
 // 地址：0xc04aa768
 // 组件：Linux

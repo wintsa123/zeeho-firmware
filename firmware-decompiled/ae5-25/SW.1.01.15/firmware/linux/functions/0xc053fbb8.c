@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod 的调用。
+// 功能：计算给定分数的最佳有理逼近：按欧几里得/连分数展开迭代，在不超过 max_den/max_num 的限制下得到最接近的分子分母并写回输出。
 // 名称：rational_best_approximation
 // 地址：0xc053fbb8
 // 组件：Linux

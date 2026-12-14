@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 malloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 malloc、FUN_0004c9a0、ematch__scan_buffer、FUN_0004ccc4，使用字符串 "out of dynamic memory in ematch__scan_buffer(…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004cd24
 // 地址：0x4cd24
 // 组件：libnl-route-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __jump_label_update、__module_address 的调用。
+// 功能：更新 static key 的全部跳转点：遍历 key 的 entries 链表（含模块），分别对模块/内核的跳转表区间调用 __jump_label_update。
 // 名称：jump_label_update
 // 地址：0xc04600a4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 force_sig_info 的调用。
+// 功能：用户态缺页/异常处理：地址位于 vmalloc 区时通知 fault handler，然后填充 fault 信息并 force_sig_info
 // 名称：__do_user_fault.constprop.0
 // 地址：0xc04129bc
 // 组件：Linux

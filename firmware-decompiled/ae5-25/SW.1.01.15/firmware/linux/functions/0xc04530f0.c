@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、each_symbol_section 的调用。
+// 功能：解析模块外部符号并建立依赖：查找符号、校验 CRC 版本、调用 ref_module，再把来源模块名写入输出缓冲区。
 // 名称：resolve_symbol
 // 地址：0xc04530f0
 // 组件：Linux

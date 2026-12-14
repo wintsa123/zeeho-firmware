@@ -1,4 +1,4 @@
-// 功能：功能未能确认；ChecksumVerifyThread run 中可见建立信号连接，间接调用目标待核。
+// 功能：ChecksumVerifyThread::run()：校验线程主体，将目标路径 QString 转为 Latin1，经内部对象虚函数（vtable+0x44）执行校验；返回值 0 映射为成功、-9 映射为无校验和、其他映射为失败；连接 finished 信号到 deleteLater，并通过 PlatformControlPrivate::ChecksumVerified 回传结果。
 // 名称：run
 // 地址：0x3f998
 // 组件：libapis.so.1.0.0

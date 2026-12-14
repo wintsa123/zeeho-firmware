@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 mbedtls_mpi_swap：复制、移动或整理数据；读写参数对象字段。
 // 名称：mbedtls_mpi_swap
 // 地址：0x2f7ba
 // 组件：libaiot.so

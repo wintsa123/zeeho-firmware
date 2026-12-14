@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_destroy、__dst_free 的调用。
+// 功能：dst 的 RCU 回收回调：先调用 dst_destroy，若仍被引用返回非 0，则调用 __dst_free 重新挂回延迟回收队列。
 // 名称：dst_destroy_rcu
 // 地址：0xc062e84c
 // 组件：Linux

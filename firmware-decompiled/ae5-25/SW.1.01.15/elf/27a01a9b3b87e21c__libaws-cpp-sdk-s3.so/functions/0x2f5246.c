@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_a<unsigned_char*,unsigned_char*,std::allocator<unsigned_char>>：处理相关业务逻辑；调用 std::allocator<unsigned char> >、std::__relocate_a<unsigned_char*,unsigned_char*,std::allocator<unsigned_char>>、__niter_base<unsigned_char*>、__relocate_a_1<unsigned_char…
 // 名称：__relocate_a<unsigned_char*,unsigned_char*,std::allocator<unsigned_char>>
 // 地址：0x2f5246
 // 组件：libaws-cpp-sdk-s3.so

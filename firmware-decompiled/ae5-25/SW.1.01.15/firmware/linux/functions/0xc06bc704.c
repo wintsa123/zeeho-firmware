@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_1 == 0。
+// 功能：为网络设备注册SNMP6统计：检查已有注册后分配ipv6_devstat并挂载。
 // 名称：snmp6_register_dev
 // 地址：0xc06bc704
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x3c0 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00020a34，使用字符串 "RSN: Cancelling PMKSA caching attempt"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00041c14
 // 地址：0x41c14
 // 组件：wpa_supplicant

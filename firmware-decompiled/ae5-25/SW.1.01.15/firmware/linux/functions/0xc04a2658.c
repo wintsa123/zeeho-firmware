@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 list_lru_add、disableIRQinterrupts 的调用。
+// 功能：把 inode 加入超级块的 LRU 链表：关中断下检查 i_state 是否允许（非 FREEING/WILL_FREE 且未在 LRU）后 list_lru_add，用于未使用 inode 的回收。
 // 名称：inode_lru_list_add
 // 地址：0xc04a2658
 // 组件：Linux

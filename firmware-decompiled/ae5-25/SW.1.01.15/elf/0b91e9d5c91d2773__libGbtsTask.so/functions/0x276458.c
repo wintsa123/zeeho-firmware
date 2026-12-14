@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CH_FlushCidcbData、CIDME_FreeCidcb 的调用。
+// 功能：实现 dm_acl_client_deinit_l2cap：清理、释放相关资源或注销对象；调用 CH_FlushCidcbData、CIDME_FreeCidcb、__stack_chk_fail、CH_FlushChcb，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：dm_acl_client_deinit_l2cap
 // 地址：0x276458
 // 组件：libGbtsTask.so

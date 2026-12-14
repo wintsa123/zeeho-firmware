@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_connection_tls_exporter。
+// 功能：在临时加密上下文中处理数据并回填元数据：初始化 0x490 字节上下文后调用 FUN_0051427c，执行前把 FUN_004e6c04(param_1) 的结果写入 param_5+4，失败返回 -1，最后释放上下文。
 // 名称：FUN_004e701c
 // 地址：0x4e701c
 // 组件：libaws-cpp-sdk-core.so

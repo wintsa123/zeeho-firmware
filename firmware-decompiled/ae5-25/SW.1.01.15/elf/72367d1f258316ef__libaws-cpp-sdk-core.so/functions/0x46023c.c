@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_event_loop_stop 的调用。
+// 功能：销毁 epoll 事件循环：停止线程、清理调度器与队列并关闭 fd
 // 名称：FUN_0046023c
 // 地址：0x46023c
 // 组件：libaws-cpp-sdk-core.so

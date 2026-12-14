@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_append_byte_dynamic、aws_byte_cursor_from_buf 的调用。
+// 功能：将已生成的规范头列表用换行包裹后追加到规范请求缓冲（前换行、正文、尾换行）。
 // 名称：FUN_0040e87c
 // 地址：0x40e87c
 // 组件：libaws-cpp-sdk-core.so

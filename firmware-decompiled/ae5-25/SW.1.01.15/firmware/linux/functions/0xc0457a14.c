@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：cgroup 迁移目标准备：遍历源 css_set 列表，按 7 个控制器槽位与候选目标 css_set 逐项 memcmp 匹配，复用或分配 cgrp_cset_link 建立 src/dst 关联，失败时释放已分配链接并调用 cgroup_migrate_finish 清理。
 // 名称：cgroup_migrate_prepare_dst
 // 地址：0xc0457a14
 // 组件：Linux

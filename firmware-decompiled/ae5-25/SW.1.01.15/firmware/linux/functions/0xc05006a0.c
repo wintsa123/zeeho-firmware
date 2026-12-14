@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 key_task_permission 的调用。
+// 功能：keyring 搜索迭代器：在 assoc_array 中找到满足类型/描述匹配的 key 后检查权限与有效性，返回命中 key 或继续遍历。
 // 名称：keyring_search_iterator
 // 地址：0xc05006a0
 // 组件：Linux

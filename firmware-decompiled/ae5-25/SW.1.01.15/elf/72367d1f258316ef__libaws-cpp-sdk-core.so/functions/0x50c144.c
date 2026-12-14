@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_get1_EC_KEY、__tls_get_addr 的调用。
+// 功能：ECDSA 签名与密钥处理：把 EVP_PKEY 包装为内部 ECDSA 公钥结构；把结果写入输出参数 *param_1；主要调用 EVP_PKEY_get1_EC_KEY；返回计算结果或状态码。
 // 名称：FUN_0050c144
 // 地址：0x50c144
 // 组件：libaws-cpp-sdk-core.so

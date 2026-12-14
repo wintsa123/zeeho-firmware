@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Tp_allocator 的调用。
+// 功能：析构区间元素并把 std::vector<std::string> 的结束指针收缩到指定位置
 // 名称：_M_erase_at_end
 // 地址：0x325570
 // 组件：libaws-cpp-sdk-core.so

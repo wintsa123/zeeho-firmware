@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_c_str 的调用。
+// 功能：异步获取 IMDS AMI ID（/ami-id 元数据）。
 // 名称：aws_imds_client_get_ami_id
 // 地址：0x40b5ee
 // 组件：libaws-cpp-sdk-core.so

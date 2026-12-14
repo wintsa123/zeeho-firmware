@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、AutoPrint::point 的调用。
+// 功能：BtAudioTransferProgram::action：仅用 AutoPrint 记录 bluetoothmodule.cpp/action 并在行号 0xaa 打点。
 // 名称：action
 // 地址：0x2e1e4
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取日期的年份：按参数选择 UTC 或本地 tm，取 tm_year 加1900 并截断为16位。
 // 名称：aws_date_time_year
 // 地址：0x561904
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 csum_partial、__csum_ipv6_magic 的调用。
+// 功能：设置IPv6数据报校验和：按参数用csum_partial加伪首部计算并写入UDP或ICMPv6首部校验和。
 // 名称：udp6_set_csum
 // 地址：0xc06bebe0
 // 组件：Linux

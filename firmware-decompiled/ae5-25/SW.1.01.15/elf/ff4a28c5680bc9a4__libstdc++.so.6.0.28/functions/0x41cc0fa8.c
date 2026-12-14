@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_logic_error、wmemcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 std::__facet_shims::__money_get<wchar_t>、std::__throw_logic_error、std::__cxx11::wstring::_M_construct<wchar_t_const*>、wmemcpy、operator_delete，使用字符串 "uninitialized __any_string"，并访问全局量 LAB_41cc100c，根据条件分支处理。
 // 名称：FUN_41cc0fa8
 // 地址：0x41cc0fa8
 // 组件：libstdc++.so.6.0.28

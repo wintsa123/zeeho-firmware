@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 atoi 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 atoi、FUN_00020a34、FUN_000d58fc、FUN_0004b308、FUN_000257a0，使用字符串 "P2P: Cannot start P2P listen, it is offloaded"，并访问全局量 LAB_00143400_1，根据条件分支处理。
 // 名称：FUN_000b6d38
 // 地址：0xb6d38
 // 组件：wpa_supplicant

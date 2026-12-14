@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 call_rcu_sched、synchronize_sched 的调用。
+// 功能：释放tnode：若其子节点仍在使用或处于RCU读者中，则安排call_rcu_sched延迟释放，否则synchronize_sched后直接释放。
 // 名称：tnode_free
 // 地址：0xc067fc18
 // 组件：Linux

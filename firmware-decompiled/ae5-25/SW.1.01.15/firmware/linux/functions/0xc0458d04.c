@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cgroup_update_populated、warn_slowpath_null 的调用。
+// 功能：在源/目标 css_set 之间移动任务：更新源 css_set 的 populated 计数、摘除旧任务链、逐级调整 cgroup populated，并修正 task->cgroups 与并发中的 css_task_iter 链表。
 // 名称：css_set_move_task
 // 地址：0xc0458d04
 // 组件：Linux

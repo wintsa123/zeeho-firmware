@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：取 __get_helper 模板中第 0 个元素（Aws::FileSystem::PosixDirectory*）的引用；该元组保存对象指针与删除器 Aws::Deleter<Aws::FileSystem::PosixDirectory>，用于 unique_ptr 的底层访问。
 // 名称：__get_helper<0u,Aws::FileSystem::PosixDirectory*,Aws::Deleter<Aws::FileSystem::PosixDirectory>>
 // 地址：0x3da220
 // 组件：libaws-cpp-sdk-core.so

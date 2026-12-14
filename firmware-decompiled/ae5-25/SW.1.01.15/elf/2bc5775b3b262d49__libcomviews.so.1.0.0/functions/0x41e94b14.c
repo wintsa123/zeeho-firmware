@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：QDebug 输出 bool：按取值写入 true/false 字符串并补空格。
 // 名称：operator<<
 // 地址：0x41e94b14
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 param_1 偏移 0xb0 处的操作。
+// 功能：实现 rtnl_link_set_stat：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，使用常量 0xfffffff9，返回处理结果。
 // 名称：rtnl_link_set_stat
 // 地址：0x2e5bc
 // 组件：libnl-route-3.so.200.26.0

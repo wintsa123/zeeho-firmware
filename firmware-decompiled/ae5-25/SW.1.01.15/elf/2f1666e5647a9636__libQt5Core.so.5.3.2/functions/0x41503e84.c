@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 feholdexcept、SUB84 的调用。
+// 功能：实现 qdtoa：处理相关业务逻辑；调用 feholdexcept、FUN_41502778、FUN_41502784、FUN_41502788、FUN_4150288c，使用字符串 "Infinity"，并访问全局量 LAB_41503f08，按多分支选择处理路径。
 // 名称：qdtoa
 // 地址：0x41503e84
 // 组件：libQt5Core.so.5.3.2

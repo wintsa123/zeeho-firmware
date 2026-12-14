@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::getInstance、QMessageLogger::debug 的调用。
+// 功能：Music::GetCurrentVolume：Api_BtPhone 为空返回 -1，否则打印调试日志并返回 getCurrentVolume() 的当前系统音量。
 // 名称：GetCurrentVolume
 // 地址：0x120b38
 // 组件：libdashclustoractivity.so

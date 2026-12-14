@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 6 写入 DAT_000d9bf4 的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0008760c、FUN_0008b908、FUN_000974ac、FUN_00061f80、FUN_00060d44，使用字符串 "unicasting a release of %s to %s"，并访问全局量 DAT_000d9bf4，根据条件分支处理。
 // 名称：FUN_00061fcc
 // 地址：0x61fcc
 // 组件：busybox

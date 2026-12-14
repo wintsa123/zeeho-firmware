@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、pthread_mutex_trylock 的调用。
+// 功能：尝试加锁互斥量：断言对象已初始化，调用 pthread_mutex_trylock 并映射错误码。
 // 名称：aws_mutex_try_lock
 // 地址：0x56bb08
 // 组件：libaws-cpp-sdk-core.so

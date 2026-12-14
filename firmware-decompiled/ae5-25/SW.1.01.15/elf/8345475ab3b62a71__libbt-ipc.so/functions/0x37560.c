@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bd_addr_to_str、bw_debug 的调用。
+// 功能：查询音频播放状态：把地址转字符串写日志并读取 AVRCP 播放状态写入输出参数。
 // 名称：BTAudioMgr_getAudioStatus
 // 地址：0x37560
 // 组件：libbt-ipc.so

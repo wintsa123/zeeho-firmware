@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SPWifiEventListenerImpl::unregistStaEventListener 的调用。
+// 功能：实现 unregistStaEventListener：处理相关业务逻辑；调用 spnetwork::SPWifiManagerImpl::unregistStaEventListener、FUN_00015e20、SPWifiEventListenerImpl::unregistStaEventListener、FUN_00015f04，使用字符串 "SPWifiManagerImpl"，返回处理结果。
 // 名称：unregistStaEventListener
 // 地址：0x16e44
 // 组件：libspwifi_manager.so.1.11.3

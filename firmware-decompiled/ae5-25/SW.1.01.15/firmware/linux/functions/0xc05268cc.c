@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 drop_partitions、check_disk_size_change 的调用。
+// 功能：使分区失效：删除旧分区、检查磁盘容量变化并向用户态发送 uevent。
 // 名称：invalidate_partitions
 // 地址：0xc05268cc
 // 组件：Linux

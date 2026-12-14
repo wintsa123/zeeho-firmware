@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_current_time、_rtw_time_after 的调用。
+// 功能：实现 rtw_pwr_unassociated_idle：处理相关业务逻辑；调用 _rtw_get_current_time、_rtw_time_after、rtw_is_adapter_up、rtw_cfg80211_get_is_roch、rtw_cfg80211_is_ro_ch_once，使用字符串 "%s%sRTW: There are some pkts to transmit "，根据条件分支处理，包含循环遍历。
 // 名称：rtw_pwr_unassociated_idle
 // 地址：0x4298e
 // 组件：8733bs.ko

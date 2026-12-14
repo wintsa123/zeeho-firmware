@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x20 写入 this 偏移 0xa0 处的操作。
+// 功能：初始化 WiFi 查找页尺寸：由父对象 +0x14 的几何宽度差计算 +0xa8，并写入 0xa0–0xbc 的列表/图标坐标常量。
 // 名称：InitWidget
 // 地址：0x1695a0
 // 组件：libdashclustoractivity.so

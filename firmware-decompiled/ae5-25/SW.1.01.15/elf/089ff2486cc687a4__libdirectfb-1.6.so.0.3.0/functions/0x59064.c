@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_surface_pool_notify、fusion_vector_remove 的调用。
+// 功能：实现 dfb_surface_allocation_decouple：处理相关业务逻辑；调用 dfb_surface_pool_notify、fusion_vector_remove、fusion_ref_stat、dfb_surface_pool_deallocate、fusion_ref_down，操作全局量 LAB_000590a6，根据条件分支处理，包含循环遍历。
 // 名称：dfb_surface_allocation_decouple
 // 地址：0x59064
 // 组件：libdirectfb-1.6.so.0.3.0

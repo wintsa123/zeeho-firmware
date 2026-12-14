@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _find_next_bit_le 的调用。
+// 功能：遍历 tags 位图中置位的忙碌标签：用 _find_next_bit_le 扫描位图并对每个置位 tag 调用回调，支持跳过项与重试标志。
 // 名称：bt_tags_for_each.part.0
 // 地址：0xc05228e0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_hfp_call_by_addr、set_clcc_numberlist_status 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 is_hfp_call_by_addr、set_clcc_numberlist_status、CsrPmemAlloc、CsrSchedMessagePut、ap_is_log_enable，使用字符串 "clcc ok not answer,must wait 1 sec"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：FUN_0012ba2c
 // 地址：0x12ba2c
 // 组件：libGbtsTask.so

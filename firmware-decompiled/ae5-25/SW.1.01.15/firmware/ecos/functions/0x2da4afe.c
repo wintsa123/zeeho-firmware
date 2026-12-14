@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 4。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02da4f2a、FUN_ram_02da410e、FUN_ram_02da4296、FUN_ram_02da52cc、FUN_ram_02e6869e，使用字符串 "instance id (%d) exceed PIP_INSTANCE_NUM "，根据条件分支处理，返回处理结果。
 // 名称：FUN_ram_02da4afe
 // 地址：0x2da4afe
 // 组件：eCos

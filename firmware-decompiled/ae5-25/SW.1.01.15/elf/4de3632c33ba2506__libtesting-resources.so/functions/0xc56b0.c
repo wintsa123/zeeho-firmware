@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：string 分配器的 _S_on_swap：转调 __alloc_on_swap<string> 交换两分配器状态。
 // 名称：_S_on_swap
 // 地址：0xc56b0
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：读取当前 WiFi 状态：创建 SPWifiManager，分别查询 wlan0/wlan1 的状态并用 ecSendWifiStateSigal 发出信号。
 // 名称：getWifiState
 // 地址：0x2622c
 // 组件：libeasyconnectmodule.so

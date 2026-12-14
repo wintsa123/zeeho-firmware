@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle、gap_security_level_for_link_key_type 的调用。
+// 功能：按连接句柄查询当前 GAP 安全等级：无连接或未保存认证 link key 时返回 0，否则按连接中的 link key 类型映射。
 // 名称：gap_security_level_for_handle
 // 地址：0x579d8
 // 组件：libbt-ipc.so

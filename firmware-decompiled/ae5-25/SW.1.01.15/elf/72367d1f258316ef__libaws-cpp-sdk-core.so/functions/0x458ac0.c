@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_init 的调用。
+// 功能：初始化事件循环基类，设置时钟、任务调度器与本地对象表
 // 名称：aws_event_loop_init_base
 // 地址：0x458ac0
 // 组件：libaws-cpp-sdk-core.so

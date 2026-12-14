@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：设置 ELF 进程 personality：根据 e_flags 的 EABI/浮点约定调整 personality 的 READ_IMPLIES_EXEC 位，并按 CPU 特性设置或清除地址限制相关标志
 // 名称：elf_set_personality
 // 地址：0xc040d840
 // 组件：Linux

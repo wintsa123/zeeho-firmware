@@ -1,4 +1,4 @@
-// 功能：功能未能确认；投屏服务 startup 中可见建立信号连接。
+// 功能：EasyConnectModuleImpl::startup：读取蓝牙地址，把全局 ecKeyHashTable 的 0x2013 个键值对插入 this+0x94 状态对象的红黑树映射（偏移 +0x20），调用 initECUserSetting，并把 sigWifiStateChanged(int,int) 连接到本对象的 receiveWifiStatusChanged(int,int)，返回 0。
 // 名称：startup
 // 地址：0x2fcb4
 // 组件：libeasyconnectmodule.so

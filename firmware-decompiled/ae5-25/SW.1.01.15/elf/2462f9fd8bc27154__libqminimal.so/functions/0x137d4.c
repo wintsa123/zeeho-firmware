@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPlatformBackingStore::QPlatformBackingStore、QImage::QImage 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QPlatformBackingStore::QPlatformBackingStore、QImage::QImage、FUN_00013510、QMinimalBackingStore::QMinimalBackingStore、QMessageLogger::debug，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，并访问全局量 PTR_FUN_00013998_1_00024e1…
 // 名称：FUN_000137d4
 // 地址：0x137d4
 // 组件：libqminimal.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、EVP_MD_CTX_init 的调用。
+// 功能：实现 ssleay_rand_bytes：处理相关业务逻辑；调用 getpid、EVP_MD_CTX_init、CRYPTO_lock、CRYPTO_THREADID_current、RAND_poll，使用字符串 "md_rand.c"，并访问全局量 DAT_003727c4，根据条件分支处理。
 // 名称：ssleay_rand_bytes
 // 地址：0x1d1070
 // 组件：libECSDK.so

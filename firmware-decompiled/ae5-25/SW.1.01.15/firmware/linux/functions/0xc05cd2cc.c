@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、usb_stor_ctrl_transfer 的调用。
+// 功能：Control/Bulk 协议传输：通过控制端点发送命令、用批量端点收发数据、必要时读中断端点，处理失败并清除 halt。
 // 名称：usb_stor_CB_transport
 // 地址：0xc05cd2cc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 generic_permission、__devcgroup_inode_permission 的调用。
+// 功能：内层 inode 权限检查：只读挂载下拒绝写；调用 sb_permission/inode->i_op->permission，未实现则走 generic_permission；含 IMA/security 与 devcgroup 的 inode 访问检查。
 // 名称：__inode_permission
 // 地址：0xc0499920
 // 组件：Linux

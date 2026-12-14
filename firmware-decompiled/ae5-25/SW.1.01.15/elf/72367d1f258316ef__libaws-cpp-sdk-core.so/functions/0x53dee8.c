@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_once、pthread_rwlock_rdlock 的调用。
+// 功能：读取 fork 检测状态：通过 pthread_once/rwlock 初始化后返回页内代际值；入参 param_1，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0053dee8
 // 地址：0x53dee8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wcscmp、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 wcscmp、__assert_fail、__alignof__、FUN_41d92658，使用字符串 "((uintptr_t) table) % __alignof__ (table[0]) …"，并访问全局量 LAB_41dd6002，根据条件分支处理。
 // 名称：FUN_41dd5f98
 // 地址：0x41dd5f98
 // 组件：libc-2.30.so

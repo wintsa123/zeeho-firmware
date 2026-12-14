@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_eq、aws_byte_cursor_from_string 的调用。
+// 功能：规范化请求 signable 的 get_property 实现：仅识别 canonical_request 属性名，返回保存的规范化请求字符串游标，未知属性报错 0x22。
 // 名称：FUN_0041ecd8
 // 地址：0x41ecd8
 // 组件：libaws-cpp-sdk-core.so

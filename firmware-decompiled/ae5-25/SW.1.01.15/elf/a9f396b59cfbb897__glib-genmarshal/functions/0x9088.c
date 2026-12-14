@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fputc、fwrite 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 fputc、fwrite、g_marshal_value_peek_boolean、g_value_get_boolean、g_marshal_value_peek_char，使用字符串 "#ifdef G_ENABLE_DEBUG "，并访问全局量 DAT_00016ee8。
 // 名称：FUN_00009088
 // 地址：0x9088
 // 组件：glib-genmarshal

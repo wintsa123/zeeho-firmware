@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ECAudioDataArray::clear 的调用。
+// 功能：清空音频缓存、停止播放器、发送 0x500 播放结束事件并置停止标记。
 // 名称：release
 // 地址：0x409c4
 // 组件：libECSDKFramework.so

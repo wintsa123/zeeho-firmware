@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmWriteDmLinkSuperVisionTimeoutHandler、CsrBtBdAddrEq 的调用。
+// 功能：实现 CsrBtCmDmHciSwitchRoleCompleteHandler：处理相关业务逻辑；调用 CsrBtCmWriteDmLinkSuperVisionTimeoutHandler、CsrBtBdAddrEq、FUN_001a434c、FUN_001a43ac、CsrBtCmDmGetAclRoleVars，使用字符串 "%s %d CsrBtCmServiceManagerLocalQueueHandler"，并访问全局量 LAB_001a54aa，根据条件分支处理。
 // 名称：CsrBtCmDmHciSwitchRoleCompleteHandler
 // 地址：0x1a5428
 // 组件：libGbtsTask.so

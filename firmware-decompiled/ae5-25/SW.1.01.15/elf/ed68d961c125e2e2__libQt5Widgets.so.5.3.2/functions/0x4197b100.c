@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractScrollArea::horizontalScrollBar、QAbstractScrollArea::verticalScrollBar 的调用。
+// 功能：实现 mouseMoveEvent：复制、移动或整理数据；调用 QGraphicsView::mouseMoveEvent、QAbstractScrollArea::horizontalScrollBar、QAbstractScrollArea::verticalScrollBar、FUN_4187399e、QAbstractSlider::value，操作全局量 LAB_4197ab5e，根据条件分支处理，包含循环遍历。
 // 名称：mouseMoveEvent
 // 地址：0x4197b100
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00343224、FUN_0034323c。
+// 功能：全局 iostream 初始化桩：在 (param_1==1 && param_2==0xffff) 条件下构造对应 std::ios_base::Init 并注册 __aeabi_atexit 析构。
 // 名称：FUN_00342f2c
 // 地址：0x342f2c
 // 组件：libaws-cpp-sdk-core.so

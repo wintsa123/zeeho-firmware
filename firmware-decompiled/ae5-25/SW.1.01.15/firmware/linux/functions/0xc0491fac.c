@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、CARRY4 的调用。
+// 功能：文件区间去重 vfs_dedupe_file_range：校验 fd 权限与文件类型，解析各 dedupe 请求并对同 fs 文件调用 f_op->dedupe_file_range，返回已处理请求数
 // 名称：vfs_dedupe_file_range
 // 地址：0xc0491fac
 // 组件：Linux

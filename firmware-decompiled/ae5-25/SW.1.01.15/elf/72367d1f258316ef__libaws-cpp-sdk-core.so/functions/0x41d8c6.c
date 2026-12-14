@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、__aeabi_uldivmod 的调用。
+// 功能：时间戳频率换算（与 0x41c6d4 同逻辑）：把旧频率 tick 折算为新频率，128 位中间运算避免溢出并可按需输出余数，断言两频率非零。
 // 名称：FUN_0041d8c6
 // 地址：0x41d8c6
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：返回端点参数是否已弃用；入参 param_1，返回单字节标志/状态。
 // 名称：aws_endpoints_parameters_get_is_deprecated
 // 地址：0x54f9e0
 // 组件：libaws-cpp-sdk-core.so

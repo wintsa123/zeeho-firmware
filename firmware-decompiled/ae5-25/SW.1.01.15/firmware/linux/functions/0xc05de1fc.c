@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_netdev、flush_work 的调用。
+// 功能：清理全局 g_ether 网卡：全局设备指针非空时调用 unregister_netdev 注销网卡、flush_work 等待私有 work 完成、free_netdev 释放 netdev 内存，并把全局指针清零。
 // 名称：gether_cleanup
 // 地址：0xc05de1fc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_json_value_new_from_string、aws_logger_get 的调用。
+// 功能：内部辅助逻辑：调用 aws_json_value_new_from_string、aws_logger_get、FUN_00555c44、aws_byte_cursor_from_c_str，写入 p2+0x10；入参 param_1、param_2、param_3、param_4，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00556244
 // 地址：0x556244
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_const_cast、_M_end 的调用。
+// 功能：根据提示节点定位允许重复键的插入位置
 // 名称：_M_get_insert_hint_equal_pos
 // 地址：0x325cb2
 // 组件：libaws-cpp-sdk-core.so

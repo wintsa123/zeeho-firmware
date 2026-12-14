@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_allocate、_M_get_Tp_allocator 的调用。
+// 功能：实现 _M_allocate_and_copy<__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::InventoryOptionalField_const…：初始化、分配或创建对象并建立所需关联；调用 std::allocator<AlibabaCloud::OSS::InventoryOptionalField> > > >、std::allocator<AlibabaCloud::OSS::InventoryOptionalField>>>>、_M_alloc…
 // 名称：_M_allocate_and_copy<__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::InventoryOptionalField_const*,std::vector<AlibabaCloud::OSS::InventoryOptionalField,std::allocator<AlibabaCloud::OSS::InventoryOptionalField>>>>
 // 地址：0x1e997e
 // 组件：libalibabacloud-oss-cpp-sdk.so

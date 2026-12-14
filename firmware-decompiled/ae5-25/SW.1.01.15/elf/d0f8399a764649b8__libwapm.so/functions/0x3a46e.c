@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ProcessingComponent::is_component_enabled、ProcessingComponent::handle 的调用。
+// 功能：实现 RMS：处理相关业务逻辑；调用 webrtc::LevelEstimatorImpl::RMS、ProcessingComponent::is_component_enabled、ProcessingComponent::handle、VectorSignedToFloat、log10，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：RMS
 // 地址：0x3a46e
 // 组件：libwapm.so

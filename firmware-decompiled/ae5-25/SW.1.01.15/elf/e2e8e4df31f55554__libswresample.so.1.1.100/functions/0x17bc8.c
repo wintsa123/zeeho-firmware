@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x4c 处的操作。
+// 功能：实现 swr_set_channel_mapping：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，使用常量 0x1b34、0xffffffea，返回处理结果。
 // 名称：swr_set_channel_mapping
 // 地址：0x17bc8
 // 组件：libswresample.so.1.1.100

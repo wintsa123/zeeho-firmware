@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：注册 /proc/consoles 表项，列出已注册的控制台设备及其特性。
 // 名称：proc_consoles_init
 // 地址：0xc07e846c
 // 组件：Linux

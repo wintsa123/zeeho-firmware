@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 socket 引用：原子递减 sk_refcnt，计数归零时调用 __sk_free 做最终释放。
 // 名称：sk_free
 // 地址：0xc0619fa8
 // 组件：Linux

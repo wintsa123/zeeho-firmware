@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、__kmalloc 的调用。
+// 功能：迭代式 splice 写入文件：按 pipe->buffers 分配 bio_vec 数组(每项 12 字节)，加锁 pipe 后循环取 pipe 数据，对每个 buffer 调 confirm 并拼成 iov_iter_bvec，再用 vfs_iter_write 写入目标文件；写入后更新 sd->pos 与各 buffer 的 offset/len，消费完的 buffer 调 release 并推进 pipe 队列；缓冲数增加时重新分配数组，返回累计写入字节数或错误码(分配失败 -ENOMEM)。
 // 名称：iter_file_splice_write
 // 地址：0xc04ad3d4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QApplication::style、QWidget::style 的调用。
+// 功能：实现 doLayout：处理相关业务逻辑；调用 QItemDelegate::doLayout、QApplication::style、QWidget::style、FUN_4188a94c、QFontMetrics::height，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，并访问全局量 LAB_41944492，按多分支选择处理路径。
 // 名称：doLayout
 // 地址：0x419442de
 // 组件：libQt5Widgets.so.5.3.2

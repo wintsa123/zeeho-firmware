@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jinit_huff_decoder、jinit_phuff_decoder 的调用。
+// 功能：实现 jpeg_read_coefficients：查询、读取或获取所需数据；调用 jinit_huff_decoder、jinit_phuff_decoder、jinit_arith_decoder、jinit_d_coef_controller，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：jpeg_read_coefficients
 // 地址：0x31878
 // 组件：libjpeg.so.62.2.0

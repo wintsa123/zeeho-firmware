@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DashTheme01::getInstance 的调用。
+// 功能：Widget::enter_Esayconnect：取得 DashTheme01 单例，并通过其虚表偏移 0x4f4 调用主题切换接口进入 EasyConnect 样式（跳转表不可恢复，为间接调用）。
 // 名称：enter_Esayconnect
 // 地址：0xba5b4
 // 组件：libdashclustoractivity.so

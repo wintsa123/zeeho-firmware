@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memchr、aws_byte_cursor_advance 的调用。
+// 功能：URI scheme 解析阶段：查找冒号，提取 scheme 游标并校验后跟 //，缺失或格式错误设置阶段状态 5 和错误码 0x24
 // 名称：FUN_00571366
 // 地址：0x571366
 // 组件：libaws-cpp-sdk-core.so

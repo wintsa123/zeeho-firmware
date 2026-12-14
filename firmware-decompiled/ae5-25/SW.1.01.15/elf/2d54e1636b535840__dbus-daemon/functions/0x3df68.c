@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 epoll_create1、epoll_create 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0003059c、epoll_create1、epoll_create、fcntl、FUN_0003dd40，操作全局量 PTR_FUN_0003dd40_1_00059388，根据条件分支处理，返回处理结果。
 // 名称：FUN_0003df68
 // 地址：0x3df68
 // 组件：dbus-daemon

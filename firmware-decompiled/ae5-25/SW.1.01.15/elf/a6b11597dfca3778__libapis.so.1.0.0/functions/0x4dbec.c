@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理 OTA 传输准备请求：根据 this[0xb0] 接收标志生成 code（1 或 2），回复请求并据此更新或停止自动关机定时器。
 // 名称：otaPrepareTransferMessage
 // 地址：0x4dbec
 // 组件：libapis.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、avio_seek 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 av_log、read_timestamp、avio_seek、avio_feof、avio_r8，使用字符串 "read_timestamp(X,%d,%lld,%lld) "，并访问全局量 LAB_00071ab8，根据条件分支处理。
 // 名称：FUN_00071a80
 // 地址：0x71a80
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：填充 shmem 的 statfs：设置块大小 4096、最大文件名长度，读取 sb_info 的容量与 inode 数。
 // 名称：shmem_statfs
 // 地址：0xc047049c
 // 组件：Linux

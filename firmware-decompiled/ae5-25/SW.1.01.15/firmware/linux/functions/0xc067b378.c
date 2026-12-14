@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 1。
+// 功能：/proc/net/igmp遍历推进：在当前设备mc_list上取下一个ip_mc_list，链表耗尽则切换下一个网络设备。
 // 名称：igmp_mc_seq_next
 // 地址：0xc067b378
 // 组件：Linux

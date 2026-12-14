@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sched_get_priority_min、__sched_get_priority_max 的调用。
+// 功能：实现 pthread_setattr_default_np：处理相关业务逻辑；调用 __sched_get_priority_min、__sched_get_priority_max、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier，操作全局量 DAT_421142d8、LAB_420ff7ea，根据条件分支处理，包含循环遍历。
 // 名称：pthread_setattr_default_np
 // 地址：0x420ff77c
 // 组件：libpthread-2.30.so

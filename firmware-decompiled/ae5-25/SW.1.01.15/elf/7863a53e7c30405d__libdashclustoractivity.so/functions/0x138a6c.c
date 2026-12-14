@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString 的调用。
+// 功能：MotoSet::Init：设置标题 this+0x68=DAT_0018dba6、this+0x90=5，并构造功能项列表 this+0x8c：依次添加 DAT_0019ede2（type 2）、配置字节 0xe & 0x18 非 0 时的 "eTCS"、DAT_0019edf8、DAT_0019ee5c、DAT_0019ee69、配置字节 0x11 bit1 置位时的 DAT_0019ee05、DAT_0019ee3b、配置字节 0x10 bit3 置位时的 DAT_0019ee9b（名称 "AmbientLight"，type 3）、DAT_0019ee25、配置字节 0xe bit7 置位时的 DAT_0019ee12；随后 InitListView、关联 Menu::signal_clearSelect→slot_ClearSelect；IpcModule 存在时注册 _tStrInfo_SetIt2/3/4 元类型并连接其 setItem2/3/4 信号到对应槽。
 // 名称：Init
 // 地址：0x138a6c
 // 组件：libdashclustoractivity.so

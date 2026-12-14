@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的分配路径（blk_alloc_queue_node），调用 kmem_cache_alloc、ida_simple_get、bioset_create。
+// 功能：分配并初始化 legacy 请求队列：从 slab 取 queue、分配唯一 id，创建 bioset/bdi，初始化锁、等待队列、定时器、kobject、percpu_ref 与 blkcg，失败时逐项释放。
 // 名称：blk_alloc_queue_node
 // 地址：0xc0519eb0
 // 组件：Linux

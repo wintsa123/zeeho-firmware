@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock_unregistering、unregister_netdevice_many_part_0 的调用。
+// 功能：批量注销待销毁 net 命名空间中的设备：先用 rtnl_lock_unregistering 获取锁，逐个 net 遍历其设备链表，对带 rtnl_link_ops 的设备调用其 dellink 回调，否则用 unregister_netdevice_queue 把设备加入本地注销链表；若链表非空则 unregister_netdevice_many_part_0 批量注销，最后 rtnl_unlock。
 // 名称：default_device_exit_batch
 // 地址：0xc06cc2b4
 // 组件：Linux

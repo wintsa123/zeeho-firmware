@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 call_netdevice_notifiers、netdev_err 的调用。
+// 功能：修改设备发送队列长度：新旧值不同则写入并发送 NETDEV_CHANGE_TX_QUEUE_LEN(0x1e) 通知，通知被拒绝时打印拒绝日志、恢复旧值并返回 -EFAULT。
 // 名称：change_tx_queue_len
 // 地址：0xc063b0ec
 // 组件：Linux

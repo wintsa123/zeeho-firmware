@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、__android_log_print 的调用。
+// 功能：实现 CsrBtMapcAppHandler：处理相关业务逻辑；调用 CsrSchedMessageGet、ap_is_log_enable、get_log_level、__android_log_print、CsrPmemAlloc，使用字符串 "Unhandled event in default handler: 0x%04X "，并访问全局量 LAB_000fd774，按多分支选择处理路径。
 // 名称：CsrBtMapcAppHandler
 // 地址：0xfd730
 // 组件：libGbtsTask.so

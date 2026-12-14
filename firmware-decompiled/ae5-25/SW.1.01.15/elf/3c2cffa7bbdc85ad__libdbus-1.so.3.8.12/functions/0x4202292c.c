@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_type_is_fixed 的调用。
+// 功能：实现 dbus_message_iter_get_fixed_array：输出日志或调试信息；调用 FUN_4201f734、FUN_42021628、FUN_4202c04c、_dbus_message_iter_check、dbus_type_is_fixed，使用字符串 "dbus_message_iter_get_fixed_array"，并访问全局量 DAT_42049414，根据条件分支处理。
 // 名称：dbus_message_iter_get_fixed_array
 // 地址：0x4202292c
 // 组件：libdbus-1.so.3.8.12

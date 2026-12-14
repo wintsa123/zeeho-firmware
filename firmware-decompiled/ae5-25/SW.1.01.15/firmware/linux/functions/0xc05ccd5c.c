@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_stor_clear_halt 的调用。
+// 功能：把 usb-storage URB 结果转换为 USB_STOR_TRANSPORT 状态：成功、短包、错误、超时与无效参数分别映射，遇到 stall 先尝试清除 halt。
 // 名称：interpret_urb_result
 // 地址：0xc05ccd5c
 // 组件：Linux

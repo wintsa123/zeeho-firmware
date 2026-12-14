@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 sm_af_encrypt_req：转换、编码或序列化数据；调用 ap_is_log_enable、get_log_level、__android_log_print、FUN_00264c10、__stack_chk_fail，使用字符串 "sm_af_encrypt_req"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：sm_af_encrypt_req
 // 地址：0x265b5c
 // 组件：libGbtsTask.so

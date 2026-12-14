@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ifstream::ifstream、MD5_Init 的调用。
+// 功能：计算文件 MD5：流式读文件并做 MD5_Init/Update/Final，将 16 字节摘要格式化为两位十六进制小写字符串返回；打开失败返回空串并记录日志。
 // 名称：md5_file
 // 地址：0x4b9c0
 // 组件：libapis.so.1.0.0

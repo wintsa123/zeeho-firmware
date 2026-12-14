@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_logic_error、strlen 的调用。
+// 功能：从 const char* 构造 std::string 的辅助函数：strlen 取长度，不足 16 字节走 SSO 内联缓冲，否则 _M_create 分配后 memcpy，并写入长度与终止符；空指针抛 logic_error。
 // 名称：FUN_000734e4
 // 地址：0x734e4
 // 组件：libECSDKFramework.so

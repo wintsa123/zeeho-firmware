@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrndup、xmlCharInRange 的调用。
+// 功能：实现 xmlXPathParseNCName：解析输入并执行相应处理流程；调用 block、xmlStrndup、FUN_0005a5cc、xmlCharInRange、xmlCopyChar，操作全局量 LAB_0005a9ea、LAB_0005a7b6，根据条件分支处理，包含循环遍历。
 // 名称：xmlXPathParseNCName
 // 地址：0x5e49a
 // 组件：libxml2.so.2.7.8

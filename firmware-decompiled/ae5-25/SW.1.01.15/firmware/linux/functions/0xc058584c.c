@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_sysfs_add、driver_bound 的调用。
+// 功能：不经过 probe 直接把设备绑定到驱动：建立 sysfs 链接并登记绑定，失败时发送总线 notifier。
 // 名称：device_bind_driver
 // 地址：0xc058584c
 // 组件：Linux

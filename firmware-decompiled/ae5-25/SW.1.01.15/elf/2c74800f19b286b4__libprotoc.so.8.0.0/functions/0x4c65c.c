@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、std::__cxx11::string::_M_assign 的调用。
+// 功能：实现 GenerateDescriptorInitializer：处理相关业务逻辑；调用 google::protobuf::compiler::cpp::MessageGenerator::GenerateDescriptorInitializer、std::__cxx11::string::_M_construct<char_const*>、std::tuple<std::__cxx11::string&&>,std::tuple<>>、memcmp、std::__cxx11::string::_M_as…
 // 名称：GenerateDescriptorInitializer
 // 地址：0x4c65c
 // 组件：libprotoc.so.8.0.0

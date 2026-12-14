@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EscapeText_abi_cxx11_、TokenPos::FindAttrib 的调用。
+// 功能：实现 x_SetAttrib：设置、写入或发送数据；调用 ECSDK_MARKUP::CMarkup::x_SetAttrib、EscapeText_abi_cxx11_、TokenPos::FindAttrib、strlen、std::__cxx11::string::reserve，使用字符串 "basic_string::append"，并访问全局量 LAB_001916b4，根据条件分支处理。
 // 名称：x_SetAttrib
 // 地址：0x191694
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fflush、plist_free 的调用。
+// 功能：实现 usbmuxd_get_device_list：查询、读取或获取所需数据；调用 FUN_00011ce0、fprintf、fflush、FUN_00011f94、FUN_00012134，使用字符串 "[libusbmuxd] %s: error opening socket! "，并访问全局量 DAT_000271a0，根据条件分支处理。
 // 名称：usbmuxd_get_device_list
 // 地址：0x134bc
 // 组件：libusbmuxd-2.0.so.6.0.0

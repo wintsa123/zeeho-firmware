@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_warning、png_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 png_warning、png_error，使用字符串 "Image width is zero in IHDR"，并访问全局量 LAB_0001588a，根据条件分支处理。
 // 名称：FUN_00015864
 // 地址：0x15864
 // 组件：libpng16.so.16.2.0

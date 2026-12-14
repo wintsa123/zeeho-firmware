@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：校验 futex 锁当前 owner 是否为本任务，尝试 rt_mutex_trylock 或读取 next_owner，不一致时调用 fixup_pi_state_owner 修正 PI state。
 // 名称：fixup_owner
 // 地址：0xc04503b8
 // 组件：Linux

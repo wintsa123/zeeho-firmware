@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_fatal_assert 的调用。
+// 功能：加锁判断 future 是否完成并取出回调，按需执行或调度
 // 名称：FUN_0045a974
 // 地址：0x45a974
 // 组件：libaws-cpp-sdk-core.so

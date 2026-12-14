@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：BaseTheme::SetAutoLight：设置自动背光；先以 yes 调 GetSYSPRO_NAME_AUTOLIGHT 读回当前值，拼出 echo %1 > /sys/devices/platform/sp_i2cm/i2c-0/0-0053/als308/enable 并 system 执行；若读回不是 yes 再取 GetBlackLightFromProperty 拼出 echo \"%1 1\" > .../als308/backlight_duty 并 system 执行；否则调 DisplayControl::getInstance→getBlackLightLv 取亮度并打 GetBlackLight 日志。
 // 名称：SetAutoLight
 // 地址：0xf3e74
 // 组件：libdashclustoractivity.so

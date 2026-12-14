@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bit_waitqueue、__wait_on_bit 的调用。
+// 功能：不可中断等待页上的指定位清除：若位已置位则取 bit_waitqueue 并调用 __wait_on_bit 睡眠等待。
 // 名称：wait_on_page_bit
 // 地址：0xc04615b8
 // 组件：Linux

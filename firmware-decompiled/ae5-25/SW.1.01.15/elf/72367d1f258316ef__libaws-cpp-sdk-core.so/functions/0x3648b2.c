@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对 [first,last) 的 unsigned char 元素执行原地搬移（memmove 优化路径）并返回搬移后末指针。
 // 名称：_S_do_relocate
 // 地址：0x3648b2
 // 组件：libaws-cpp-sdk-core.so

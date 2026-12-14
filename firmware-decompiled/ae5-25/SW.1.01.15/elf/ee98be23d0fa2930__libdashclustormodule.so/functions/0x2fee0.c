@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、QtPrivate::RefCount::deref 的调用。
+// 功能：QList<QString>::detach_helper_grow：写时分离并把插入区间搬移元素，释放旧数据块后返回新元素首地址。
 // 名称：detach_helper_grow
 // 地址：0x2fee0
 // 组件：libdashclustormodule.so

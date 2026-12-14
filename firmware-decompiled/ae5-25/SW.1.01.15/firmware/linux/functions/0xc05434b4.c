@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_pages、LZCOUNT 的调用。
+// 功能：释放 SWIOTLB 一致 DMA 内存：地址落在 SWIOTLB 区间内时调用 swiotlb_tbl_unmap_single 归还反弹槽并由 free_pages 释放页，否则直接 free_pages 释放。
 // 名称：swiotlb_free_coherent
 // 地址：0xc05434b4
 // 组件：Linux

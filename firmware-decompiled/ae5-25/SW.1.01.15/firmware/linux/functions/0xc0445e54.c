@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get_with_offset、ns_to_timespec 的调用。
+// 功能：读取 CLOCK_TAI 当前时间并转换为 timespec 输出
 // 名称：posix_get_tai
 // 地址：0xc0445e54
 // 组件：Linux

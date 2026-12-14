@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_last_error 的调用。
+// 功能：向新数组列表追加元素：校验列表与元素指针，取当前 length，调用 FUN_0041f424 按索引写入；若因空列表且无分配器报错 10 则以错误码 0x1b 返回。
 // 名称：FUN_0041f260
 // 地址：0x41f260
 // 组件：libaws-cpp-sdk-core.so

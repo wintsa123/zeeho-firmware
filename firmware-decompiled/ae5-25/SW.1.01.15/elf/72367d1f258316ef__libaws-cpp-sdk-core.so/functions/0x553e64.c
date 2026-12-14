@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_release 的调用。
+// 功能：释放端点参数对象；入参 param_1，主要调用 aws_mem_release，返回无返回值。
 // 名称：aws_endpoints_parameter_destroy
 // 地址：0x553e64
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_clean_up_secure、aws_mem_release 的调用。
+// 功能：DER 编码器收尾/写入序列：取出子 TLV 内容按顺序编码为完整序列并清理临时缓冲；入参 param_1，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0054912c
 // 地址：0x54912c
 // 组件：libaws-cpp-sdk-core.so

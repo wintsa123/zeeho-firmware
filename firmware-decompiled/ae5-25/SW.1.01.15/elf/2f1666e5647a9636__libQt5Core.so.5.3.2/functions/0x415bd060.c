@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::QByteArray 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QByteArray::QByteArray、FUN_414e5194、FUN_415bd84c，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_415bd060
 // 地址：0x415bd060
 // 组件：libQt5Core.so.5.3.2

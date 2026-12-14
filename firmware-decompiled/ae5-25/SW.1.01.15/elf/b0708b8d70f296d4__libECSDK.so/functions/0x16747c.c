@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMsgWithLevel、IsLocalDomain 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 LogMsgWithLevel、d、IsLocalDomain、mDNSPlatformMemSame、mDNS_NewMessageID，使用字符串 "SendSPSRegistration: %s SPS %d (%d) %##s not …"，并访问全局量 LAB_00167512，根据条件分支处理。
 // 名称：FUN_0016747c
 // 地址：0x16747c
 // 组件：libECSDK.so

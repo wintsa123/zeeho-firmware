@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：蓝牙电话页返回：记录日志，删除/清理本页，并切回 "Connection" 页面。
 // 名称：LeftOperator
 // 地址：0x152028
 // 组件：libdashclustoractivity.so

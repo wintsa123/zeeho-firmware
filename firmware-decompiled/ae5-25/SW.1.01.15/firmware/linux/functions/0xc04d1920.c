@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：递减 config_item 引用计数，归零时调用 release 回调，释放名称并回收 item 内存。
 // 名称：config_item_put
 // 地址：0xc04d1920
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSharedPointer::~QSharedPointer。
+// 功能：共享指针控制块析构辅助：递增强引用计数归零时调用 deleter，随后弱引用计数归零时释放控制块。
 // 名称：FUN_000a0432
 // 地址：0xa0432
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sr_read_tochdr、sr_read_tocentry 的调用。
+// 功能：模拟播放指定的曲目/索引范围：调用 sr_read_tochdr 与 sr_read_tocentry 解析曲目起止地址，构造并下发 PLAY AUDIO MSF 命令。
 // 名称：sr_fake_playtrkind
 // 地址：0xc05a4490
 // 组件：Linux

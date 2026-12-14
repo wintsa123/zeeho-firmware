@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_endpoints_scope_value_new 的调用。
+// 功能：向端点请求上下文添加字符串变量；入参 param_1、param_2、param_3、param_4、param_5、param_6，主要调用 aws_endpoints_scope_value_new、aws_endpoints_owning_cursor_from_cursor、aws_hash_table_put、aws_endpoints_scope_value_destroy，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_endpoints_request_context_add_string
 // 地址：0x54e216
 // 组件：libaws-cpp-sdk-core.so

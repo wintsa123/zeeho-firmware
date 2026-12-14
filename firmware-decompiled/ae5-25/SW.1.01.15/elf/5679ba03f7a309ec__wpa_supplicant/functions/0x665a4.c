@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001ea3c、FUN_000204c8、FUN_0001e4f0、FUN_00020a34、id，使用字符串 "ANQP: Cannot send query without BSS freq info"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000665a4
 // 地址：0x665a4
 // 组件：wpa_supplicant

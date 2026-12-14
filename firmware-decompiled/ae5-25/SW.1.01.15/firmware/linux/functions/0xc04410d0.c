@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：沿 irq_data 父链查找实现 irq_compose_msi_msg 的芯片，并构造 MSI 消息写入 msi_msg
 // 名称：irq_chip_compose_msi_msg
 // 地址：0xc04410d0
 // 组件：Linux

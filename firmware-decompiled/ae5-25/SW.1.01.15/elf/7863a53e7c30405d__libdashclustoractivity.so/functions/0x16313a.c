@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QModelIndex::isValid、qt_metatype_id 的调用。
+// 功能：设备列表模型 data 访问：校验 index 有效后返回封装 DeviceListItemData* 的 QVariant（注册元类型），无效时返回无效 QVariant。
 // 名称：data
 // 地址：0x16313a
 // 组件：libdashclustoractivity.so

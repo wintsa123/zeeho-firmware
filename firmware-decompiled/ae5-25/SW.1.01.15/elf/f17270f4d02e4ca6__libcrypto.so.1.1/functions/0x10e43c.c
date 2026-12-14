@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 EVP_PKEY_copy_parameters：复制、移动或整理数据；调用 EVP_PKEY_set_type、EVP_PKEY_missing_parameters、ERR_put_error、EVP_PKEY_cmp_parameters，使用字符串 "crypto/evp/p_lib.c"，根据条件分支处理，返回处理结果。
 // 名称：EVP_PKEY_copy_parameters
 // 地址：0x10e43c
 // 组件：libcrypto.so.1.1

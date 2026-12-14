@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、abort 的调用。
+// 功能：实现 btSrv_getAutoConnConfig：中止执行流程或报告断言失败；调用 spbt::AutoConnectDevice::btSrv_getAutoConnConfig、__android_log_print、abort，使用字符串 "AutoConnectDevice"，根据条件分支处理，读写参数对象字段。
 // 名称：btSrv_getAutoConnConfig
 // 地址：0x4337c
 // 组件：libbluetooth_service.so

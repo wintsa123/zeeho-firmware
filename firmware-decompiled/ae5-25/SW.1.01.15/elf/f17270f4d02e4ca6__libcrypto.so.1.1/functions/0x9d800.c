@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CMS_get0_content、BIO_find_type 的调用。
+// 功能：实现 CMS_dataFinal：处理相关业务逻辑；调用 CMS_get0_content、BIO_find_type、ERR_put_error、BIO_ctrl、BIO_set_flags，使用字符串 "crypto/cms/cms_lib.c"，并访问全局量 LAB_0009d83c，按多分支选择处理路径。
 // 名称：CMS_dataFinal
 // 地址：0x9d800
 // 组件：libcrypto.so.1.1

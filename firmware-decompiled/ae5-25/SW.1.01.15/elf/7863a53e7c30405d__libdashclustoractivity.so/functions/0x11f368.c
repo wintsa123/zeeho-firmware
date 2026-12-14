@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::getInstance、QMessageLogger::debug 的调用。
+// 功能：Music::PlayPauseSig：Api_BtPhone 单例存在时打印 6 字节蓝牙地址 HEX，并调用 playPauseSig(地址) 下发播放/暂停控制。
 // 名称：PlayPauseSig
 // 地址：0x11f368
 // 组件：libdashclustoractivity.so

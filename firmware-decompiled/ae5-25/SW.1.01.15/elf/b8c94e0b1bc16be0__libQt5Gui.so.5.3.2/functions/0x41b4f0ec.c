@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStaticTextItem、operator_delete__ 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 QStaticTextItem::~QStaticTextItem、operator_delete__、QPaintDevice::QPaintDevice、operator_new、QPaintEngine::QPaintEngine，操作全局量 PTR_FUN_41b4eade_1_41bf23b0、PTR_FUN_41b4ea94_1_41bf2350，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41b4f0ec
 // 地址：0x41b4f0ec
 // 组件：libQt5Gui.so.5.3.2

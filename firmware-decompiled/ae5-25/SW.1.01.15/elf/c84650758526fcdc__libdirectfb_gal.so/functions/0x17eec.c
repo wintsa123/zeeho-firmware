@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoHAL_GetHardwareType、gcoHAL_SetHardwareType 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 gcoHAL_GetHardwareType、gcoHAL_SetHardwareType、_FlushPendingPrimitives、gco2D_Flush、gco2D_Commit，操作全局量 LAB_00017f2a，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00017eec
 // 地址：0x17eec
 // 组件：libdirectfb_gal.so

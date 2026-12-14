@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 acc_update_device 的调用。
+// 功能：实现 acc_update_device_array_h_：设置、写入或发送数据；调用 acc_update_device，包含循环遍历，读写参数对象字段。
 // 名称：acc_update_device_array_h_
 // 地址：0x2f3d2
 // 组件：libgomp.so.1.0.0

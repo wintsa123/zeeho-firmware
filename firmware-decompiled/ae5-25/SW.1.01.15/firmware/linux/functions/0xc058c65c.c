@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：锁定 regmap 的 mutex（map->lock 回调实现）。
 // 名称：regmap_lock_mutex
 // 地址：0xc058c65c
 // 组件：Linux

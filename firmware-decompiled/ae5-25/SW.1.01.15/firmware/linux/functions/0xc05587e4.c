@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的设置路径（tty_port_tty_set），调用 tty_kref_put、warn_slowpath_null。
+// 功能：设置 tty_port 关联的 tty：先 tty_kref_put 旧 tty，再递增新 tty 引用并写入 port->tty
 // 名称：tty_port_tty_set
 // 地址：0xc05587e4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_41e62ed4 是否为空。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_41dc8914、FUN_41dc895c、fprintf、DataMemoryBarrier、ExclusiveAccess，使用字符串 "- %p "，并访问全局量 DAT_41e62ecc，根据条件分支处理。
 // 名称：FUN_41dc8de4
 // 地址：0x41dc8de4
 // 组件：libc-2.30.so

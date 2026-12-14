@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_get、kobject_get_path 的调用。
+// 功能：重命名 kobject 的 sysfs 目录并广播带旧路径的 uevent
 // 名称：kobject_rename
 // 地址：0xc052fddc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 0。
+// 功能：返回块设备的只读标志（bdev->bd_read_only）。
 // 名称：bdev_read_only
 // 地址：0xc05242ac
 // 组件：Linux

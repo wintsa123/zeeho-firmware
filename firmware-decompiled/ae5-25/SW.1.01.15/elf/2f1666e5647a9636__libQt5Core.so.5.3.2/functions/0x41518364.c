@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 secsTo：处理相关业务逻辑；调用 QElapsedTimer::secsTo，读写参数对象字段，返回处理结果。
 // 名称：secsTo
 // 地址：0x41518364
 // 组件：libQt5Core.so.5.3.2

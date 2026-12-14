@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、scnprintf 的调用。
+// 功能：读取 simple_attr 文件：若 attr->get 回调为空返回 -EACCES；mutex_lock_interruptible 加锁后，当文件偏移为 0 时调用 get 回调从 inode 私有数据取值，并用 scnprintf 按 attr->fmt 格式化到 24 字节缓冲；否则直接复用已缓冲的字符串；最后经 simple_read_from_buffer 拷贝给用户并解锁返回。
 // 名称：simple_attr_read
 // 地址：0xc04aa6ec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_check_paired_device_of_addr、app_get_paired_device 的调用。
+// 功能：按地址查找下一个可用配对设备：以给定地址为起点在 3 个槽位中轮转，找到支持指定 profile 的下一个配对项并更新地址。
 // 名称：app_next_paired_device_after_addr
 // 地址：0x40974
 // 组件：libbt-ipc.so

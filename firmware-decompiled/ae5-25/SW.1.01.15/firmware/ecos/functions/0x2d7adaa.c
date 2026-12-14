@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02d1b476。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02d1b476、s、FUN_ram_02d1b5be、FUN_ram_02d73c02，使用字符串 "Params for _CDDA_Text_ParseData error "，并访问全局量 LAB_ram_02d7af30，根据条件分支处理。
 // 名称：FUN_ram_02d7adaa
 // 地址：0x2d7adaa
 // 组件：eCos

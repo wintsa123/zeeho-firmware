@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存、复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00096a7a、memcmp、FUN_000204c8、FUN_000252ba、malloc，使用字符串 "WFA-SimpleConfig-Enrollee-1-0"，并访问全局量 LAB_0008d38e，根据条件分支处理。
 // 名称：FUN_0008d344
 // 地址：0x8d344
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ida_remove、kfree 的调用。
+// 功能：实现 mmc_host_classdev_release：清理、释放相关资源或注销对象；调用 ida_remove、kfree，读写参数对象字段。
 // 名称：mmc_host_classdev_release
 // 地址：0x12704
 // 组件：mmc_core.ko

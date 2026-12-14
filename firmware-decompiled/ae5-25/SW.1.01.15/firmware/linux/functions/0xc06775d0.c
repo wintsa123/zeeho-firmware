@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xfrm_policy_check、__pskb_pull_tail 的调用。
+// 功能：ICMP 接收入口：执行 xfrm 策略检查并按需跳过 IP 选项/调整偏移，设置 skb 校验和状态，拉取 8 字节 ICMP 头并校验，按 ICMP 类型查表分发处理（0–18），失败释放 skb。
 // 名称：icmp_rcv
 // 地址：0xc06775d0
 // 组件：Linux

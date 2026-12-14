@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：BaseTheme::viewHideBluetoothKey：输出带时间戳的 "===|viewHideBluetoothKey" 调试日志（基类默认空实现）。
 // 名称：viewHideBluetoothKey
 // 地址：0x5ef38
 // 组件：libcfeasyconnect.so

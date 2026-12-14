@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_CTX_get_cert_store、X509_STORE_set_flags 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 SSL_CTX_get_cert_store、FUN_00070f1c、X509_STORE_set_flags、FUN_00033fae，使用字符串 "tls_global_set_verify"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00072e0c
 // 地址：0x72e0c
 // 组件：hostapd

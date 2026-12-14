@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Tp_allocator、_M_deallocate_node 的调用。
+// 功能：从 deque<function<void()>*> 前端弹出一个元素：析构并释放当前前端节点，推进 start 迭代器并调整 map 指针。
 // 名称：_M_pop_front_aux
 // 地址：0x3c96da
 // 组件：libaws-cpp-sdk-core.so

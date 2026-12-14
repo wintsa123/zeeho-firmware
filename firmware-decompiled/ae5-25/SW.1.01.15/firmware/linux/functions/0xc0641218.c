@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、try_module_get 的调用。
+// 功能：按名称字符串查找动作操作集：遍历全局 tcf_action_ops 链表用 strcmp 比较名称，命中后 try_module_get 增加模块引用并返回 ops，未命中或取引用失败返回 NULL。
 // 名称：tc_lookup_action_n
 // 地址：0xc0641218
 // 组件：Linux

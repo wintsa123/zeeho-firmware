@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ctype_b_loc、__ctype_tolower_loc 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __ctype_b_loc、__ctype_tolower_loc，操作全局量 LAB_0002ab56、LAB_0002ac02，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0002ab34
 // 地址：0x2ab34
 // 组件：libblkid.so.1.1.0

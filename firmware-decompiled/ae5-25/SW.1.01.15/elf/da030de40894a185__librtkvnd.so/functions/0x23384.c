@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、ListAddToTail 的调用。
+// 功能：实现 Rtk_Service_Vendorcmd_Hook：处理相关业务逻辑；调用 pthread_mutex_lock、bw_debug、malloc、ListAddToTail、pthread_mutex_unlock，使用字符串 "rtkbt service is null or cmdqueue stop"，并访问全局量 DAT_00049314，根据条件分支处理。
 // 名称：Rtk_Service_Vendorcmd_Hook
 // 地址：0x23384
 // 组件：librtkvnd.so

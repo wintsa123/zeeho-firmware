@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shmem_getpage_gfp_constprop_0、up_read 的调用。
+// 功能：shmem 缺页处理：根据 vma 与 fault 标志调用 shmem_getpage_gfp 取页，必要时等待分配中的页。
 // 名称：shmem_fault
 // 地址：0xc04735b0
 // 组件：Linux

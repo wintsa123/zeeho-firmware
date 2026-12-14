@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、down_read_trylock 的调用。
+// 功能：尝试回收 OOM 任务的地址空间：持 oom_lock 并 trylock mmap_sem，遍历 VMA 构造 mmu_gather，unmap_page_range 释放用户页，最后 up_read 并 mmput_async。
 // 名称：__oom_reap_task_mm
 // 地址：0xc04644d0
 // 组件：Linux

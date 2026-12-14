@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00342a4e、FUN_00342efa。
+// 功能：std::function 管理器的类型擦除操作：复制/移动/销毁 DeepDeleteDirectory 回调对象。
 // 名称：FUN_00342a64
 // 地址：0x342a64
 // 组件：libaws-cpp-sdk-core.so

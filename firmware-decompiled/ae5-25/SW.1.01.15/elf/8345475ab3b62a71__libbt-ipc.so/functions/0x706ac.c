@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdp_client_query 的调用。
+// 功能：PBAP 客户端发起 SDP 服务查询：空闲时查询目标地址的 PBAP 服务记录，记录对方地址并进入 SDP 状态。
 // 名称：lib_pbap_client_sdp_search
 // 地址：0x706ac
 // 组件：libbt-ipc.so

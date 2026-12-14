@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement、sp 的调用。
+// 功能：实现 _M_insert_unique<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>：设置、写入或发送数据；调用 android::sp<spbt::BTApplicationDeathRecipient> > >、android::sp<spbt::BTApplicationDeathRecipient>>>、std::_Rb_tree_decrement、operator_new、sp，操作全局量…
 // 名称：_M_insert_unique<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>
 // 地址：0x4aeb4
 // 组件：libbluetooth_service.so

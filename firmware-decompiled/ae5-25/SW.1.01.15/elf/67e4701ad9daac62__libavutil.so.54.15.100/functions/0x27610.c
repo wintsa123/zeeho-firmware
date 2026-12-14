@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_dict_get、av_opt_set 的调用。
+// 功能：实现 av_opt_set_dict2：设置、写入或发送数据；调用 av_dict_get、av_opt_set、av_dict_set、av_log、av_dict_free，使用字符串 "Error setting option %s to value %s. "，并访问全局量 LAB_0002766a，根据条件分支处理。
 // 名称：av_opt_set_dict2
 // 地址：0x27610
 // 组件：libavutil.so.54.15.100

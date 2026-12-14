@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：HalfSipHash 通用实现(32位字对齐数据)：用32位 key 与常量初始化 v0..v3，按4字节字循环做 HalfSipRound(32位加法/循环移位)，尾部按 (len & 3) 取剩余字节拼出 last word，再做终结轮，返回32位哈希。
 // 名称：__hsiphash_aligned
 // 地址：0xc06cb608
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_free、CRYPTO_realloc 的调用。
+// 功能：实现 OPENSSL_LH_delete：清理、释放相关资源或注销对象；调用 FUN_00114ef8、CRYPTO_free、FUN_00171260、CRYPTO_realloc，使用字符串 "crypto/lhash/lhash.c"，根据条件分支处理，包含循环遍历。
 // 名称：OPENSSL_LH_delete
 // 地址：0x1151e4
 // 组件：libcrypto.so.1.1

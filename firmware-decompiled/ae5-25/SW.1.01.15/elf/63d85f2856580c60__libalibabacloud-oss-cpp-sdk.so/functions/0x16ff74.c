@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetBucketLifecycleRequest::GetBucketLifecycleRequest、GetBucketLifecycleRequest 的调用。
+// 功能：实现 GetBucketLifecycle：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::OssClient::GetBucketLifecycle、FUN_0017cf3a、GetBucketLifecycleRequest::GetBucketLifecycleRequest、FUN_0018ae84、GetBucketLifecycleRequest::~GetBucketLifecycleRequest，返回处理结果。
 // 名称：GetBucketLifecycle
 // 地址：0x16ff74
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：读取 A2DP 协议连接状态并交给 BtConnStateSwitchToAP 归一化。
 // 名称：BTIMPL_GetA2dpConnectionState
 // 地址：0x3b4e8
 // 组件：libbluetoothmodule.so

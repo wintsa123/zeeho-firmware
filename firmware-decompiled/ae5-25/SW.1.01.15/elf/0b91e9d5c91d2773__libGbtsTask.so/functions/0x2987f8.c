@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 CsrAmGetBcValue32bit：查询、读取或获取所需数据；读写参数对象字段，返回处理结果。
 // 名称：CsrAmGetBcValue32bit
 // 地址：0x2987f8
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、cancel_delayed_work_sync 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 printk、cancel_delayed_work_sync、__msecs_to_jiffies、queue_delayed_work_on，使用字符串 "qmi8658%s "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00010938
 // 地址：0x10938
 // 组件：qmi8658.ko

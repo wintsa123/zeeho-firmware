@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：通过 vtable 调用凭证提供者的 get_credentials 获取凭证，断言该槽非空。
 // 名称：aws_credentials_provider_get_credentials
 // 地址：0x411038
 // 组件：libaws-cpp-sdk-core.so

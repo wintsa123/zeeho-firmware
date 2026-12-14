@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::ios_base、std::ios::init 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::ios_base::ios_base、std::ios::init、std::filebuf::filebuf、std::filebuf::open、std::ios::clear，使用字符串 "<3>[%s %s %s %d] ERR:"，并访问全局量 DAT_0003e11c，根据条件分支处理。
 // 名称：FUN_000251bc
 // 地址：0x251bc
 // 组件：as_server

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halbtcoutsrc_DisplayCoexStatistics、halbtcoutsrc_DisplayWifiStatus 的调用。
+// 功能：实现 halbtcoutsrc_DisplayDbgMsg：处理相关业务逻辑；调用 halbtcoutsrc_DisplayCoexStatistics、halbtcoutsrc_DisplayWifiStatus，根据条件分支处理。
 // 名称：halbtcoutsrc_DisplayDbgMsg
 // 地址：0xa833c
 // 组件：8733bs.ko

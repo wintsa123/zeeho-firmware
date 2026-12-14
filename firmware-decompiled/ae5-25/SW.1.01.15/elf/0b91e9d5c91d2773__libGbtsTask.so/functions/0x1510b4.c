@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemFree、__android_log_print 的调用。
+// 功能：实现 CsrBtPacFreeDownstreamMessageContents：输出日志或调试信息；调用 CsrPmemFree、ap_is_log_enable、get_log_level、__android_log_print、__stack_chk_fail，使用字符串 "free ucs2name"，并访问全局量 DAT_002fd634，按多分支选择处理路径。
 // 名称：CsrBtPacFreeDownstreamMessageContents
 // 地址：0x1510b4
 // 组件：libGbtsTask.so

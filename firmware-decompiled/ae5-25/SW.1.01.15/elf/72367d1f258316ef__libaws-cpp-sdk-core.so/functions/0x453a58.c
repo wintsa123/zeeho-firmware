@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：沿槽位链向下游或上游发送读/写消息并处理处理器返回状态
 // 名称：aws_channel_slot_send_message
 // 地址：0x453a58
 // 组件：libaws-cpp-sdk-core.so

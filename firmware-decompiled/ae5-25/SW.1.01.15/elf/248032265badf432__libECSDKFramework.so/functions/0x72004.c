@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memmove、std::__throw_bad_alloc 的调用。
+// 功能：std::deque<Json::Reader::ErrorInfo>::_M_push_back_aux：错误队列当前块已满时分配新节点/chunk，把要追加的 ErrorInfo 构造拷贝到队列末尾，分配失败时回滚释放。
 // 名称：_M_push_back_aux<Json::Reader::ErrorInfo_const&>
 // 地址：0x72004
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：实现 ortho：处理相关业务逻辑；调用 QMatrix4x4::ortho、VectorSignedToFloat、FUN_41bb8a8e，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：ortho
 // 地址：0x41bb769e
 // 组件：libQt5Gui.so.5.3.2

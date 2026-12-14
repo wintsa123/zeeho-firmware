@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_c0822e50 的操作。
+// 功能：注册 MTD 分区解析器：设置 parser 的 owner 并将解析器结构加入全局解析器链表。
 // 名称：__register_mtd_parser
 // 地址：0xc05a9ca0
 // 组件：Linux

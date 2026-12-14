@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、s_resolve_hmac_102 的调用。
+// 功能：解析 libcrypto HMAC 符号：按编译版本分派到 1.0.2/1.1.1/libressl/boringssl 解析函数，版本非法时报错；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0054630c
 // 地址：0x54630c
 // 组件：libaws-cpp-sdk-core.so

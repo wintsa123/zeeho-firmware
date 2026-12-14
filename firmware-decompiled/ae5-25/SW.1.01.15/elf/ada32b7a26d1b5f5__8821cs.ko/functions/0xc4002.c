@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ltecoex_reg_read_88xx、ltecoex_reg_write_88xx 的调用。
+// 功能：实现 download_firmware_88xx：处理相关业务逻辑；调用 FUN_000c39f4、ltecoex_reg_read_88xx、FUN_000c3a64、FUN_000c3ad4、FUN_000c3e2a，使用字符串 "[TRACE]%s ===> "，根据条件分支处理，包含循环遍历。
 // 名称：download_firmware_88xx
 // 地址：0xc4002
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41982f10。
+// 功能：实现 horizontalSpacing：处理相关业务逻辑；调用 QGraphicsAnchorLayout::horizontalSpacing、FUN_41982f10，返回处理结果。
 // 名称：horizontalSpacing
 // 地址：0x41988a9c
 // 组件：libQt5Widgets.so.5.3.2

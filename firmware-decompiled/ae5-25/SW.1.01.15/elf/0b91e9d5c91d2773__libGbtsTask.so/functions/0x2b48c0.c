@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrUtf16StrNICmp、CsrPmemAlloc 的调用。
+// 功能：实现 CsrXML2Utf16String：处理相关业务逻辑；调用 CsrUtf16StrNICmp、CsrPmemAlloc、CsrPmemFree、__stack_chk_fail，操作全局量 LAB_002b4906、LAB_002b495c，根据条件分支处理，包含循环遍历。
 // 名称：CsrXML2Utf16String
 // 地址：0x2b48c0
 // 组件：libGbtsTask.so

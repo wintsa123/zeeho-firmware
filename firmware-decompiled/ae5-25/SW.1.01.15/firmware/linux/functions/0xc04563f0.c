@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 queue_work_on 的调用。
+// 功能：css 引用归零后的 release 回调：初始化工作项并调度 css_release_work_fn 到 cgroup 工作队列执行。
 // 名称：css_release
 // 地址：0xc04563f0
 // 组件：Linux

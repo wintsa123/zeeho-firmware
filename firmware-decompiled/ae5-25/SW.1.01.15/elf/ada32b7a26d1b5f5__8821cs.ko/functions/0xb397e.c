@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtl8821c_bw_mapping、rtl8821c_sc_mapping 的调用。
+// 功能：实现 rtl8821c_fill_txdesc_phy：处理相关业务逻辑；调用 rtl8821c_bw_mapping、rtl8821c_sc_mapping，根据条件分支处理，读写参数对象字段。
 // 名称：rtl8821c_fill_txdesc_phy
 // 地址：0xb397e
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_h1_connection_try_write_outgoing_stream 的调用。
+// 功能：执行 H1 流跨线程工作任务：持锁取当前流状态后，把本线程排队的 chunk 链表、trailer 指针和待处理窗口/字节数并入流对象，清除已调度标志；按需触发连接写出发送与读取消息处理，并调用 FUN_00431996 累加流窗口/进度
 // 名称：FUN_00431fac
 // 地址：0x431fac
 // 组件：libaws-cpp-sdk-core.so

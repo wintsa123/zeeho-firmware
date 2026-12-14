@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、coprocessor_movefromRt 的调用。
+// 功能：显示 /proc/cpuinfo 处理器信息：输出 model name、BogoMIPS、Features、implementer/architecture/part/revision 及 Hardware/Revision/Serial
 // 名称：c_show
 // 地址：0xc040f120
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x2d598 写入 puVar2 偏移 0x360 处的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_ram_02d7f4ee、FUN_ram_02d1b476、FUN_ram_02dcecd0、FUN_ram_02d8d9e0、FUN_ram_02d10b6c，使用字符串 "CMA Malloc Fail !!!!!! "，并访问全局量 LAB_ram_02d8c666，根据条件分支处理。
 // 名称：FUN_ram_02d8dab0
 // 地址：0x2d8dab0
 // 组件：eCos

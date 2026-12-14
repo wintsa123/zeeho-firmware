@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 match_xfrm_state 的调用。
+// 功能：xt policy match：解析配置的 mode/tunnel/dir/reqid 及 IPsec 策略参数，按 skb 的 dst 取 xfrm 策略链，逐条匹配 policy 的 index、selector、proto 等并处理 invert，返回匹配结果。
 // 名称：policy_mt
 // 地址：0xc064f448
 // 组件：Linux

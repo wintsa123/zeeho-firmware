@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、HintPreloadData 的调用。
+// 功能：关闭套接字时清理其加入的组播组：加rtnl锁后遍历socket组播链表，调用ip_mc_leave_src与ip_mc_dec_group逐个退出。
 // 名称：ip_mc_drop_socket
 // 地址：0xc067c9e8
 // 组件：Linux

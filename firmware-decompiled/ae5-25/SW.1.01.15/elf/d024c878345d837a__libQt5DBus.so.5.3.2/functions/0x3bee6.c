@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusArgument::beginArray、QDBusArgument::endArray 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QDBusArgument::beginArray、QDBusArgument::endArray，包含循环遍历。
 // 名称：FUN_0003bee6
 // 地址：0x3bee6
 // 组件：libQt5DBus.so.5.3.2

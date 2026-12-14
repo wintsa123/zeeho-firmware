@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 memset、fopen、__errno_location、FUN_0003cd9c、FUN_0003d0ec，使用字符串 "ERROR: Config file exists, but cannot be open…"，并访问全局量 LAB_0003d36a，根据条件分支处理。
 // 名称：FUN_0003d258
 // 地址：0x3d258
 // 组件：mdnsd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、WebRtc_MeanEstimatorFix 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、WebRtc_MeanEstimatorFix，使用字符串 "q_domain < 16"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00037778
 // 地址：0x37778
 // 组件：libwapm.so

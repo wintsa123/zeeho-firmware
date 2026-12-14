@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_clear_user 的调用。
+// 功能：把用户地址补零到页边界：若 addr 已页对齐返回 0；计算 pad=0x1000-(addr&0xfff)，用 CARRY4 与 TASK_SIZE（thread_info+8 限制）检查 addr+pad 不越界；调用 arm_clear_user(addr, pad) 清零最后一页剩余部分；成功返回 0，访问失败返回 -EFAULT(0xfffffff2)
 // 名称：padzero
 // 地址：0xc04c0b74
 // 组件：Linux

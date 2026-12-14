@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 config_find 的调用。
+// 功能：实现 config_str：处理相关业务逻辑；调用 config_find，根据条件分支处理，返回处理结果。
 // 名称：config_str
 // 地址：0x42185180
 // 组件：libcutils.so

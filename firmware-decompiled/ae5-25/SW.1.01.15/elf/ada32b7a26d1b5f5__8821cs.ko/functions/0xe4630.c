@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_nhm_mntr_set 的调用。
+// 功能：实现 phydm_env_mntr_trigger：处理相关业务逻辑；调用 printk、phydm_nhm_mntr_set、phydm_clm_mntr_set、phydm_clm_h2c、phydm_nhm_trigger，使用字符串 "%s%sRTW: [PHYDM] [%s] ======> "，并访问全局量 LAB_000e46fe，根据条件分支处理。
 // 名称：phydm_env_mntr_trigger
 // 地址：0xe4630
 // 组件：8821cs.ko

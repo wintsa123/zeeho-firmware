@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2nAEADChaCha20Poly1305 加密；入参 param_1、param_2、param_3、param_4、param_5，主要调用 EVP_EncryptInit_ex、EVP_EncryptUpdate、EVP_EncryptFinal_ex、EVP_CIPHER_CTX_ctrl，返回处理结果。
 // 名称：FUN_0053ea18
 // 地址：0x53ea18
 // 组件：libaws-cpp-sdk-core.so

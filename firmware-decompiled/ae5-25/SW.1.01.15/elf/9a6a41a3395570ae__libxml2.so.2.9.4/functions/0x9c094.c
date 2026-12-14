@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0008a0a0、FUN_0008aa18、FUN_0009138c、FUN_0009bfc0、FUN_0008cb0c，使用字符串 "Neither a matching attribute use, nor a match…"，并访问全局量 LAB_0009c22c，根据条件分支处理。
 // 名称：FUN_0009c094
 // 地址：0x9c094
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：上线 css：调用子系统的 online 回调，成功后置 CSS_ONLINE、在 cgroup 的子系统槽登记 css、递增引用并持有父 css。
 // 名称：online_css
 // 地址：0xc04562ac
 // 组件：Linux

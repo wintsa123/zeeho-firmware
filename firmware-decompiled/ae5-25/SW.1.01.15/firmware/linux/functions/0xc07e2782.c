@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见查找子串的操作。
+// 功能：解析 iomem=relaxed/strict 启动参数：出现 relaxed 清 strict_iomem 开关，出现 strict 置 1。
 // 名称：strict_iomem
 // 地址：0xc07e2782
 // 组件：Linux

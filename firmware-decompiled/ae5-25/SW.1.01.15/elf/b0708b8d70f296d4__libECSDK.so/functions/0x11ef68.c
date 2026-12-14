@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、ecLog 的调用。
+// 功能：实现 configTransportInfo：处理相关业务逻辑；调用 CarbitECSDK::ECContext::configTransportInfo、pthread_mutex_lock、std::__throw_system_error、ecLog、pthread_mutex_unlock，使用字符串 "ERROR"，根据条件分支处理，返回处理结果。
 // 名称：configTransportInfo
 // 地址：0x11ef68
 // 组件：libECSDK.so

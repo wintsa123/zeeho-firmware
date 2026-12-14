@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__memzero 的调用。
+// 功能：仅分配 skb 头结构（skbuff_head_cache）并清零初始化各字段，不分配线性数据缓冲；返回新 skb 或 NULL。
 // 名称：__alloc_skb_head
 // 地址：0xc061fa30
 // 组件：Linux

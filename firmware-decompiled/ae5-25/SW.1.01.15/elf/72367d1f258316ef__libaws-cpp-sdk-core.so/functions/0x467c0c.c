@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：以原子方式把指定增量加到 32 位计数器并返回旧值
 // 名称：FUN_00467c0c
 // 地址：0x467c0c
 // 组件：libaws-cpp-sdk-core.so

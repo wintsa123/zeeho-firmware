@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_hash_iter_begin 的调用。
+// 功能：对默认主机解析器缓存中的各主机条目发起异步清理通知
 // 名称：FUN_0045ced8
 // 地址：0x45ced8
 // 组件：libaws-cpp-sdk-core.so

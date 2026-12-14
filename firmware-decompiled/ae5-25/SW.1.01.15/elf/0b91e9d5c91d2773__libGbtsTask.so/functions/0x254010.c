@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、rdpdu_struct 的调用。
+// 功能：实现 hcievt_array_deserialise_got_count：检查条件或比较数据并返回判断结果；调用 __stack_chk_fail、CsrPmemAlloc、memset、rdpdu_struct，操作全局量 LAB_0025406c，根据条件分支处理，包含循环遍历。
 // 名称：hcievt_array_deserialise_got_count
 // 地址：0x254010
 // 组件：libGbtsTask.so

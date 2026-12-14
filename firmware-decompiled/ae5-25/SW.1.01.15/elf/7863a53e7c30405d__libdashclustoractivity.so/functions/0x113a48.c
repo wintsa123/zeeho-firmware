@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::reallocData、SUB41 的调用。
+// 功能：QString::operator+=(QChar)：必要时扩容后追加一个 UTF-16 字符并写入结尾 NUL。
 // 名称：operator+=
 // 地址：0x113a48
 // 组件：libdashclustoractivity.so

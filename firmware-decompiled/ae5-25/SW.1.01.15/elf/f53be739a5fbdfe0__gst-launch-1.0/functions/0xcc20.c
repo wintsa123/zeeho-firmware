@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setlocale、bindtextdomain 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、tags、TOC、enabled、malloc，使用字符串 "Output tags (also known as metadata)"，并访问全局量 DAT_0000ed60，按多分支选择处理路径。
 // 名称：FUN_0000cc20
 // 地址：0xcc20
 // 组件：gst-launch-1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strdup、strcpy 的调用。
+// 功能：实现 debugserver_client_receive_response：查询、读取或获取所需数据；调用 strdup、FUN_00020660、malloc、strcpy、realloc，操作全局量 LAB_000208ac、LAB_000208ec，根据条件分支处理，包含循环遍历。
 // 名称：debugserver_client_receive_response
 // 地址：0x20874
 // 组件：libimobiledevice-1.0.so.6.0.1

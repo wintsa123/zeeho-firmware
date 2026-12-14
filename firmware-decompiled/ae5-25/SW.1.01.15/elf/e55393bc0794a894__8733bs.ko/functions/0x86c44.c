@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_btcoex_get_reduce_wl_txpwr、printk 的调用。
+// 功能：实现 proc_get_btc_reduce_wl_txpwr：查询、读取或获取所需数据；调用 rtw_btcoex_get_reduce_wl_txpwr、printk、seq_printf，使用字符串 "%s%sRTW: BTC reduce WL TxPwr = %d dB "，根据条件分支处理，读写参数对象字段。
 // 名称：proc_get_btc_reduce_wl_txpwr
 // 地址：0x86c44
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList 的调用。
+// 功能：SpSetupSliderContainer::getPointList() const：以 QList 拷贝构造返回偏移 0x1c 的 QList<QPointF> 点坐标列表。
 // 名称：getPointList
 // 地址：0x41feb386
 // 组件：libcomwidgets.so.1.0.0

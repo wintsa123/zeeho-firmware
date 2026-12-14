@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 may_delete、inode_permission 的调用。
+// 功能：vfs_rename 实现：检查旧/新目录写权限与 may_delete，锁两目录 i_rwsem，拒绝挂载点/目录环路，处理 RENAME_EXCHANGE 的 d_exchange、同目录 d_move、跨目录 i_op->rename/rename2，做 lease break、__detach_mounts、fsnotify_move 与锁释放。
 // 名称：vfs_rename
 // 地址：0xc049a744
 // 组件：Linux

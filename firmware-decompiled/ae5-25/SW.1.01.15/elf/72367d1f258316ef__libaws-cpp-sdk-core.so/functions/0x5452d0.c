@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 2。
+// 功能：根据 ECC 曲线名称返回对应 OID 游标；入参 param_1、param_2，主要调用 FUN_00545158，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_ecc_oid_from_curve_name
 // 地址：0x5452d0
 // 组件：libaws-cpp-sdk-core.so

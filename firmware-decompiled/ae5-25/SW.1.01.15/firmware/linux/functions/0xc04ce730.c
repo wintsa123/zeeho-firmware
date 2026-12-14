@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、SBORROW4 的调用。
+// 功能：sysfs 属性读取包装（旧式单缓冲接口）：校验 of 的工作 buf 与传入用户缓冲一致，不一致时 warn_slowpath_null("fs/sysfs/file.c",0x75) 并返回 0；调用 attr->show(kobj,attr,buf) 得到长度，按 offset 做 memmove 丢弃前 offset 字节，并把结果截断到请求 count；回调返回负值直接透传。
 // 名称：sysfs_kf_read
 // 地址：0xc04ce730
 // 组件：Linux

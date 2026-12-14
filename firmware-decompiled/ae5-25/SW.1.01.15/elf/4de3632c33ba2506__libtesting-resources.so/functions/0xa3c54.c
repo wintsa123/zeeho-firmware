@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FilePath、MakeFileName 的调用。
+// 功能：生成当前尚不存在的唯一文件名：从编号 0 起递增，直到 FileOrDirectoryExists 返回假。
 // 名称：GenerateUniqueFileName
 // 地址：0xa3c54
 // 组件：libtesting-resources.so

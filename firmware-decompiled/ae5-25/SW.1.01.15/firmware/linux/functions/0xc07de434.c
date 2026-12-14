@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、software_udf 的调用。
+// 功能：修复 env 启动参数被拆分的字符串(repair_env_string)：若 val 为空返回0；val 正好位于 param+strlen(param)+1 时把前一字节改为 '='；位于 param+strlen(param)+2(带引号)时把前两字节处改为 '=' 并用 memmove 把值整体前移一位（连同结尾0）；其他布局触发 software_udf 断言；返回0。
 // 名称：repair_env_string
 // 地址：0xc07de434
 // 组件：Linux

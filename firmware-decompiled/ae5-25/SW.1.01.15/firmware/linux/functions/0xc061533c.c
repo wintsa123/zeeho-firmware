@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、disableIRQinterrupts 的调用。
+// 功能：tty write 回调：把用户数据放入串口环形缓冲（gs_buf_put），若 USB 已连接则启动发送，返回已接收字节数。
 // 名称：gs_write
 // 地址：0xc061533c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 8 处的函数指针间接调用。
+// 功能：Sha256HMAC::Calculate(key,data)：取内部 HMAC 实现的 shared_ptr，通过虚表偏移 8 的 Calculate 接口传入密钥与数据，返回 32 字节 HMAC-SHA256 结果数组。
 // 名称：Calculate
 // 地址：0x353d5a
 // 组件：libaws-cpp-sdk-core.so

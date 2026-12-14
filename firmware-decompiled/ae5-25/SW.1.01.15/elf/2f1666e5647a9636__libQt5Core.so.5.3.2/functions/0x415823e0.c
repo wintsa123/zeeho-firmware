@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41585576、FUN_41585586。
+// 功能：实现 contains：处理相关业务逻辑；调用 QItemSelection::contains、FUN_41585576、FUN_41585586，操作全局量 LAB_4158241e，根据条件分支处理，包含循环遍历。
 // 名称：contains
 // 地址：0x415823e0
 // 组件：libQt5Core.so.5.3.2

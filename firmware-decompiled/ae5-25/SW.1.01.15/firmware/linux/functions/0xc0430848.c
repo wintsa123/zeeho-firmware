@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、up_write 的调用。
+// 功能：注销阻塞型通知链回调：写锁保护下查找并摘除 notifier_block，解锁后返回 0 或 -ENOENT。
 // 名称：blocking_notifier_chain_unregister
 // 地址：0xc0430848
 // 组件：Linux

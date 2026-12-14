@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kd_mksound、atomic_notifier_call_chain 的调用。
+// 功能：控制台转义序列解析器：处理 ESC 引导的 CSI/OSC/字符集切换序列，执行光标移动、清屏、颜色 SGR、模式设置、设备状态应答等终端控制操作。
 // 名称：do_con_trol
 // 地址：0xc0562158
 // 组件：Linux

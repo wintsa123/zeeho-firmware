@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLNode::Value、XMLDocument::NewComment 的调用。
+// 功能：XMLComment::ShallowClone 通过 XMLDocument::NewComment 创建同类节点，再把当前节点的 Value 文本复制到新节点并返回，供浅复制树结构使用。
 // 名称：ShallowClone
 // 地址：0x387948
 // 组件：libaws-cpp-sdk-core.so

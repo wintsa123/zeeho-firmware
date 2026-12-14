@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、seq_printf 的调用。
+// 功能：输出字符设备注册表条目（/proc/devices）：按主设备号遍历哈希桶，seq_printf "%3d %s\n" 打印 minor 与名称
 // 名称：chrdev_show
 // 地址：0xc049540c
 // 组件：Linux

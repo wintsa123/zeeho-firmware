@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：等待传输句柄结束，若最终状态为 CANCELED 则发起 AbortMultipartUpload 中止远端分片上传，成功更新为 ABORTED，失败记录错误并触发错误回调。
 // 名称：WaitForCancellationAndAbortUpload
 // 地址：0x3d8fc
 // 组件：libvehiclesignalmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、SBORROW4 的调用。
+// 功能：判断 skb 是否仍滞留在主机发送队列（被 qdisc 持有）中，用于重传前避免重复发送。
 // 名称：skb_still_in_host_queue
 // 地址：0xc0666ba8
 // 组件：Linux

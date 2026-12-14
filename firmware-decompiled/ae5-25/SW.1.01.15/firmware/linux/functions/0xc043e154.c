@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_trylock、console_unlock 的调用。
+// 功能：irq_work 回调：尝试 console_trylock 并 console_unlock 输出日志，随后唤醒 klogd 的等待队列。
 // 名称：wake_up_klogd_work_func
 // 地址：0xc043e154
 // 组件：Linux

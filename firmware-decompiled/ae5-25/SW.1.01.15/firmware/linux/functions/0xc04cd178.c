@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 kernfs 节点活动引用：对 node+4 做原子减一；若递减结果等于 KERNFS_REMOVED(-0x7fffffff)，唤醒节点所属 root 的 deactivate_waitq，通知等待移除完成的线程；空指针直接返回。
 // 名称：kernfs_put_active
 // 地址：0xc04cd178
 // 组件：Linux

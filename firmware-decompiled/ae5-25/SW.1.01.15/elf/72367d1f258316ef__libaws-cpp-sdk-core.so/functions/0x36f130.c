@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RefreshIfExpired、Utils::Threading::ReaderLockGuard::ReaderLockGuard 的调用。
+// 功能：在共享锁下检查 SSO 凭据缓存并按需刷新，返回通过 SSO GetRoleCredentials 获取的临时 AWSCredentials。
 // 名称：GetAWSCredentials
 // 地址：0x36f130
 // 组件：libaws-cpp-sdk-core.so

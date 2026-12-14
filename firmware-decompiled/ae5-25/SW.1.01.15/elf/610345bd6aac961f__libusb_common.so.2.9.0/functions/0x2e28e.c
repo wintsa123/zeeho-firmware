@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IUsbHostNotifier::getInterfaceDescriptor 的调用。
+// 功能：实现 attach：处理相关业务逻辑；调用 usb::BpUsbHostNotifier::attach、android::Parcel::Parcel、IUsbHostNotifier::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、serializeUsbDevice，返回处理结果。
 // 名称：attach
 // 地址：0x2e28e
 // 组件：libusb_common.so.2.9.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_mapped、down_read_trylock 的调用。
+// 功能：为匿名页的 anon_vma 加读锁：page_get_anon_vma 取引用后 down_read(anon_vma->rwsem)，加锁后复核页仍映射，否则释放重试；供 rmap_walk_anon 使用。
 // 名称：page_lock_anon_vma_read
 // 地址：0xc048247c
 // 组件：Linux

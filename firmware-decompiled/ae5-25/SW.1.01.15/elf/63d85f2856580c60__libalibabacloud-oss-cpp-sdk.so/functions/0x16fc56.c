@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018a25a。
+// 功能：实现 DeleteBucketTagging：清理、释放相关资源或注销对象；调用 AlibabaCloud::OSS::OssClient::DeleteBucketTagging、FUN_0017cf3a、FUN_0018a25a，返回处理结果。
 // 名称：DeleteBucketTagging
 // 地址：0x16fc56
 // 组件：libalibabacloud-oss-cpp-sdk.so

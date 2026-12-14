@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：实现 MakeShared<Aws::Client::S3ErrorMarshaller>：处理相关业务逻辑；调用 Aws::MakeShared<Aws::Client::S3ErrorMarshaller>、allocator、std::allocator<Aws::Client::S3ErrorMarshaller>>。
 // 名称：MakeShared<Aws::Client::S3ErrorMarshaller>
 // 地址：0x2c1774
 // 组件：libaws-cpp-sdk-s3.so

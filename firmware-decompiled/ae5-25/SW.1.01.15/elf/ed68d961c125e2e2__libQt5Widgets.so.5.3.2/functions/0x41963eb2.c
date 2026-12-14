@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGridLayoutEngine::insertOrRemoveRows、QGridLayoutItem::QGridLayoutItem 的调用。
+// 功能：实现 insertItem：设置、写入或发送数据；调用 QGraphicsLinearLayout::insertItem、FUN_41963196、FUN_41963d1a、QGridLayoutEngine::insertOrRemoveRows、FUN_41963d32，使用字符串 "QGraphicsLinearLayout::insertItem: cannot ins…"，并访问全局量 PTR_LAB_41980e4a_1_41a28180，根据条件分支处理。
 // 名称：insertItem
 // 地址：0x41963eb2
 // 组件：libQt5Widgets.so.5.3.2

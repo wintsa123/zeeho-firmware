@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_DebugStatus2Name 的调用。
+// 功能：实现 gcoBRUSH_ConstructColor：处理相关业务逻辑；调用 FUN_00018ccc、gcoOS_DebugStatus2Name，操作全局量 DAT_000554f4，根据条件分支处理。
 // 名称：gcoBRUSH_ConstructColor
 // 地址：0x18fb8
 // 组件：libGAL.so

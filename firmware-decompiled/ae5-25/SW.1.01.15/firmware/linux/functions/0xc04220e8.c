@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_next_iomem_res 的调用。
+// 功能：遍历系统 RAM 资源并调用回调，用于查询物理内存区间。
 // 名称：walk_system_ram_res
 // 地址：0xc04220e8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 select_on_container_copy_construction 的调用。
+// 功能：为 string→string 哈希节点分配器获取拷贝容器时的选择结果（select_on_container_copy_construction）。
 // 名称：_S_select_on_copy
 // 地址：0x3c7816
 // 组件：libaws-cpp-sdk-core.so

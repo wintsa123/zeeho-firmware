@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_release 的调用。
+// 功能：销毁 aws_string：对象非空时先校验结构有效性（无效触发断言），再以对象保存的分配器释放内存；空对象直接忽略。
 // 名称：aws_string_destroy
 // 地址：0x56e03c
 // 组件：libaws-cpp-sdk-core.so

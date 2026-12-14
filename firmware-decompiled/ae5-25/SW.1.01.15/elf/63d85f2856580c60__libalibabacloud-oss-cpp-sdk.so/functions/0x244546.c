@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _M_match_range：检查条件或比较数据并返回判断结果；根据条件分支处理。
 // 名称：_M_match_range
 // 地址：0x244546
 // 组件：libalibabacloud-oss-cpp-sdk.so

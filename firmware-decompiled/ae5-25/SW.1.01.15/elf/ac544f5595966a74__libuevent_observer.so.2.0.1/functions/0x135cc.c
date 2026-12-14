@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp、android::SortedVectorImpl::add 的调用。
+// 功能：实现 add：设置、写入或发送数据；调用 service_utils::UeventObserver::add、pthread_mutex_lock、sp、android::SortedVectorImpl::add、android::Mutex::Autolock::~Autolock，返回处理结果。
 // 名称：add
 // 地址：0x135cc
 // 组件：libuevent_observer.so.2.0.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：cpuset 的 read_s64 文件回调：仅支持文件类型 9，读取 sched_load_balance 当前值，其他类型触发 UDF。
 // 名称：cpuset_read_s64
 // 地址：0xc045ceac
 // 组件：Linux

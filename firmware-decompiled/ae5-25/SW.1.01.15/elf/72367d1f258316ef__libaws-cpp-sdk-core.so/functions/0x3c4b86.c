@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_destroy_node、_M_put_node 的调用。
+// 功能：释放 set<string> 红黑树节点：析构节点内字符串（_M_destroy_node）并把节点内存归还分配器（_M_put_node）。
 // 名称：_M_drop_node
 // 地址：0x3c4b86
 // 组件：libaws-cpp-sdk-core.so

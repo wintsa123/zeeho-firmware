@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：确定性随机位生成器（DRBG）：读取 DRBG 已生成字节计数器；先检查 param_1、param_2 是否为空；把结果写入输出参数 *param_2；返回计算结果或状态码。
 // 名称：FUN_00506d3c
 // 地址：0x506d3c
 // 组件：libaws-cpp-sdk-core.so

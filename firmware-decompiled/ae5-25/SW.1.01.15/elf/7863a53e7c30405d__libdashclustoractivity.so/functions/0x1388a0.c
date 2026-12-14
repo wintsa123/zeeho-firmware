@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、FirstBaseWidget::GetTitleRow 的调用。
+// 功能：MotoSet::slot_setItem4_updata：接收 _tStrInfo_SetIt4 参数并刷新五条状态行——DAT_0019ede2 行取 param_2>>16 低字节、DAT_0019ee05 行取 param_2>>24、DAT_0019ee3b 行取 param_3>>16 低字节、DAT_0019ee5c 行取 param_5>>16 低字节、DAT_0019ee69 行取 param_5>>8 低字节，最后 UpdateSelectRow。
 // 名称：slot_setItem4_updata
 // 地址：0x1388a0
 // 组件：libdashclustoractivity.so

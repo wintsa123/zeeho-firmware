@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：释放连接托管的读写缓冲与动态缓冲
 // 名称：s2n_connection_release_buffers
 // 地址：0x49d6c8
 // 组件：libaws-cpp-sdk-core.so

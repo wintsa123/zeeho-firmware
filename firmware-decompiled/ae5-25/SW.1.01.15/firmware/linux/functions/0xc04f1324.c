@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的检查路径（yaffs_check_alloc_available），调用 yaffs_calc_checkpt_blocks_required。
+// 功能：检查是否仍有可分配 chunk：空闲 chunk 数 > (保留块数 + checkpoint 所需块数)*chunksPerBlock + 本次请求数。
 // 名称：yaffs_check_alloc_available
 // 地址：0xc04f1324
 // 组件：Linux

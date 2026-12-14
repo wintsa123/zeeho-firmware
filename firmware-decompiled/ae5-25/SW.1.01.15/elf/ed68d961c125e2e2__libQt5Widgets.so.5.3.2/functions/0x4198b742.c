@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qIsNaN、velocity 的调用。
+// 功能：实现 scrollTo：处理相关业务逻辑；调用 QScroller::scrollTo、FUN_4198abf2、FUN_4198bb84、FUN_41989bcc、qIsNaN，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：scrollTo
 // 地址：0x4198b742
 // 组件：libQt5Widgets.so.5.3.2

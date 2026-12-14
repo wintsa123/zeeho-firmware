@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __next_node_in 的调用。
+// 功能：为当前任务选择 slab 分配的分散节点：读取 task->slab_spread_node，未初始化时置 0，用 __next_node_in 在 mems_allowed 掩码中轮转并写回。
 // 名称：cpuset_slab_spread_node
 // 地址：0xc045d468
 // 组件：Linux

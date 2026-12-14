@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib6_clean_all 的调用。
+// 功能：设备 MTU 变更时遍历 FIB 并更新匹配路由的 MTU 指标。
 // 名称：rt6_mtu_change
 // 地址：0xc06a6dcc
 // 组件：Linux

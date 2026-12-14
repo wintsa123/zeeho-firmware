@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ECDSA_sign 的调用。
+// 功能：ECDSA 签名：调用 ECDSA_sign 将摘要签名写入输出缓冲，记录签名长度并返回状态；入参 param_1、param_2、param_3，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00547090
 // 地址：0x547090
 // 组件：libaws-cpp-sdk-core.so

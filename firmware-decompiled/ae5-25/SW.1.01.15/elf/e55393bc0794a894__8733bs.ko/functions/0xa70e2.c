@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halbtcoutsrc_NormalLowPower、halbtcoutsrc_LeaveLowPower 的调用。
+// 功能：实现 halbtcoutsrc_DisableLowPower：清理、释放相关资源或注销对象；调用 halbtcoutsrc_NormalLowPower、halbtcoutsrc_LeaveLowPower，根据条件分支处理，读写参数对象字段。
 // 名称：halbtcoutsrc_DisableLowPower
 // 地址：0xa70e2
 // 组件：8733bs.ko

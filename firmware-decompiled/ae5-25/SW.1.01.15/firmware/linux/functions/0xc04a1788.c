@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__kmalloc 的调用。
+// 功能：分配伪 dentry（无父目录、不参与 dcache 哈希，供 sockfs/pipefs 等内部使用）：此处内联展开了 __d_alloc，执行 kmem_cache_alloc、复制 qstr、初始化 d_op 等全部初始化。
 // 名称：d_alloc_pseudo
 // 地址：0xc04a1788
 // 组件：Linux

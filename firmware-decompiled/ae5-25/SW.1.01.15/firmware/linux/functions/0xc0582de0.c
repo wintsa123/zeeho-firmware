@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_remove_file_self 的调用。
+// 功能：从 sysfs 自删除设备属性文件（允许在属性回调内部安全移除）。
 // 名称：device_remove_file_self
 // 地址：0xc0582de0
 // 组件：Linux

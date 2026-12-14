@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlParseURI、xmlFreeURI 的调用。
+// 功能：实现 xmlNormalizeWindowsPath：处理相关业务逻辑；调用 xmlParseURI、xmlFreeURI、xmlStrdup、xmlStrstr、xmlURIEscapeStr，使用字符串 ":/?_.#&;="，并访问全局量 DAT_000c7258，根据条件分支处理。
 // 名称：xmlNormalizeWindowsPath
 // 地址：0x51124
 // 组件：libxml2.so.2.9.4

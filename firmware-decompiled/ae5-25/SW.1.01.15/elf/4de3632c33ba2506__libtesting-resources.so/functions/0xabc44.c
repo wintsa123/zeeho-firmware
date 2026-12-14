@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：遍历测试套件内 TestInfo，统计被禁用测试的总数。
 // 名称：disabled_test_count
 // 地址：0xabc44
 // 组件：libtesting-resources.so

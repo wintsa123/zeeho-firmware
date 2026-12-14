@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ComLoading::setAutoLoading、SUB41 的调用。
+// 功能：SetupWifiPage::setupSetFunc：显示加载遮罩并置自动加载，创建局部 QEventLoop 等待 exeFinished 信号退出，执行 setupFunc 后隐藏遮罩；返回 key 是否非 SetupWifiPassword。
 // 名称：setupSetFunc
 // 地址：0x76218
 // 组件：libsetupviews.so.1.0.0

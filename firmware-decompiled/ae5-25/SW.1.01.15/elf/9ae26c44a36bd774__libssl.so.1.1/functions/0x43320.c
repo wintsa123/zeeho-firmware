@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_get0_pubkey、EVP_PKEY_CTX_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_00042048、X509_get0_pubkey、EVP_PKEY_CTX_new、CRYPTO_malloc、EVP_PKEY_encrypt_init，使用字符串 "ssl/statem/statem_clnt.c"，并访问全局量 LAB_0004348c，根据条件分支处理。
 // 名称：FUN_00043320
 // 地址：0x43320
 // 组件：libssl.so.1.1

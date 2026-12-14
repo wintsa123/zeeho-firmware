@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ClassName_abi_cxx11_、google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 GenerateStub：处理相关业务逻辑；调用 google::protobuf::compiler::java::ServiceGenerator::GenerateStub、ClassName_abi_cxx11_、google::protobuf::io::Printer::Print、newStub、Stub，使用字符串 "public static Stub newStub( com.google.pr…"，并访问全局量 DAT_000880e8，根据条件分支处理。
 // 名称：GenerateStub
 // 地址：0x655fc
 // 组件：libprotoc.so.8.0.0

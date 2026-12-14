@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0x1e。
+// 功能：实现 definitionSize：检查条件或比较数据并返回判断结果；调用 QPageSize::definitionSize，操作全局量 DAT_41bef36c、DAT_41bef378，根据条件分支处理，读写参数对象字段。
 // 名称：definitionSize
 // 地址：0x41b77f12
 // 组件：libQt5Gui.so.5.3.2

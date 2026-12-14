@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_obtain_object_idr 的调用。
+// 功能：ipc_obtain_object_check：按 id 获取 IPC 对象并核对 seq 字段，序列号不匹配返回 -EINVAL，用于 IPC 操作前的对象校验。
 // 名称：ipc_obtain_object_check
 // 地址：0xc04fb4fc
 // 组件：Linux

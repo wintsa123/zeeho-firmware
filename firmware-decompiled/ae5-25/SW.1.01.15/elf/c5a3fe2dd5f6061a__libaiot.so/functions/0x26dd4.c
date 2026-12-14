@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_debug_print_msg、mbedtls_debug_print_ret 的调用。
+// 功能：实现 mbedtls_ssl_flush_output：复制、移动或整理数据；调用 mbedtls_debug_print_msg、mbedtls_ssl_set_bio、FUN_000264ec、mbedtls_debug_print_ret、FUN_000264fc，使用字符串 "external/mbedtls/library/ssl_tls.c"，根据条件分支处理，包含循环遍历。
 // 名称：mbedtls_ssl_flush_output
 // 地址：0x26dd4
 // 组件：libaiot.so

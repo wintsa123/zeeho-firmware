@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::isVisible、QAbstractSlider::value 的调用。
+// 功能：实现 contentsOffset：处理相关业务逻辑；调用 QAbstractScrollAreaPrivate::contentsOffset、QWidget::isVisible、QAbstractSlider::value、QWidget::layoutDirection、QAbstractSlider::maximum，根据条件分支处理，返回处理结果。
 // 名称：contentsOffset
 // 地址：0x419053de
 // 组件：libQt5Widgets.so.5.3.2

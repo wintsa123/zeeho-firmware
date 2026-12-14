@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr 的调用。
+// 功能：返回 Aws SDK Crt 命名空间中 string_view→vector<string_view,StlAllocator> 哈希节点值对（pair<const basic_string_view, vector>）的地址。
 // 名称：_M_valptr
 // 地址：0x3c7c30
 // 组件：libaws-cpp-sdk-core.so

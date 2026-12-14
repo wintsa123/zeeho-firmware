@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 can_vma_merge_before、__vma_adjust 的调用。
+// 功能：尝试合并 VMA：检查与前、后 VMA 的兼容性（can_vma_merge_before/after，含 flags/file/anon_vma/policy），满足时用 __vma_adjust 合并并删除多余 VMA，返回合并后的 VMA 或 NULL。
 // 名称：vma_merge
 // 地址：0xc047e838
 // 组件：Linux

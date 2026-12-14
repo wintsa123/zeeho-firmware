@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_KEY_get0_private_key、EC_KEY_get0_group 的调用。
+// 功能：实现 EC_KEY_print：输出日志或调试信息；调用 EC_KEY_get0_private_key、EC_KEY_get0_group、ERR_put_error、EC_KEY_get0_public_key、EC_KEY_priv2buf，使用字符串 "crypto/ec/ec_ameth.c"，并访问全局量 LAB_000c67a0，根据条件分支处理。
 // 名称：EC_KEY_print
 // 地址：0xc6750
 // 组件：libcrypto.so.1.1

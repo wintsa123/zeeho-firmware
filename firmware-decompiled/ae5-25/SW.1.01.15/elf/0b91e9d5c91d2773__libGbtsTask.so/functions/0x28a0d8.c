@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、tbdaddr_copy_from_public_bd_addr 的调用。
+// 功能：实现 dm_sm_unregister_outgoing_req：清理、释放相关资源或注销对象；调用 CsrPmemAlloc、tbdaddr_copy_from_public_bd_addr、CsrSchedMessagePut、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：dm_sm_unregister_outgoing_req
 // 地址：0x28a0d8
 // 组件：libGbtsTask.so

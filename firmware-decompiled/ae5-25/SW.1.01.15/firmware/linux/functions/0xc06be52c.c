@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、disableIRQinterrupts 的调用。
+// 功能：完成inet6_dev销毁：检查引用计数并清理地址相关资源，安排RCU延迟释放。
 // 名称：in6_dev_finish_destroy
 // 地址：0xc06be52c
 // 组件：Linux

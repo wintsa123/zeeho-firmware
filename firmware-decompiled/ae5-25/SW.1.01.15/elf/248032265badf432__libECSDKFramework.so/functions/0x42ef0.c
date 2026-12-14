@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement、std::_Rb_tree_increment 的调用。
+// 功能：按插入提示查找 ECAudioType 到 std::atomic<bool> 映射的唯一插入位置。
 // 名称：_M_get_insert_hint_unique_pos
 // 地址：0x42ef0
 // 组件：libECSDKFramework.so

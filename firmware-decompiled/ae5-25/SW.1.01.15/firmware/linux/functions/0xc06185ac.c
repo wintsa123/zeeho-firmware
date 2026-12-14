@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、strcpy 的调用。
+// 功能：对过时的 BSD 兼容 socket 选项发出一次性告警：按进程名记录最多 5 次，打印使用 SO_BSDCOMPAT 的提示。
 // 名称：sock_warn_obsolete_bsdism
 // 地址：0xc06185ac
 // 组件：Linux

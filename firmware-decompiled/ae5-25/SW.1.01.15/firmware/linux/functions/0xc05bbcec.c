@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的移除路径（usb_remove_device），调用 usb_autopm_get_interface、_set_bit、hub_port_logical_disconnect。
+// 功能：从 hub 移除指定 USB 设备：取得接口引用并调用逻辑断开端口。
 // 名称：usb_remove_device
 // 地址：0xc05bbcec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_sock_nested、release_sock 的调用。
+// 功能：TCP splice 读实现：加锁后循环调用 tcp_read_sock 向管道传递数据，无数据时等待并处理超时与非阻塞。
 // 名称：tcp_splice_read
 // 地址：0xc065c430
 // 组件：Linux

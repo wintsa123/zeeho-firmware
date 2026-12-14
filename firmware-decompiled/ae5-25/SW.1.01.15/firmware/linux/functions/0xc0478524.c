@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：更新当前任务的 VMA 缓存：递增 mm 的 vmacache_seqnum，按 vm_start 哈希取槽位写入 VMA 指针与其起止地址，便于后续缺页/查找直接命中。
 // 名称：vmacache_update
 // 地址：0xc0478524
 // 组件：Linux

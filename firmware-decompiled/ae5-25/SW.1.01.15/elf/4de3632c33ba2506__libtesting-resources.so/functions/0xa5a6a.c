@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::internal::IsSpace 的调用。
+// 功能：跳过字符串前导空白：循环 testing::internal::IsSpace 直到非空白并返回指针。
 // 名称：FUN_000a5a6a
 // 地址：0xa5a6a
 // 组件：libtesting-resources.so

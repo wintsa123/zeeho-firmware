@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：控制 idle poll 计数：参数非 0 时递增；为 0 时递减，计数值下溢且已告警标志未置位时打印 kernel/sched/idle.c:39 告警。
 // 名称：cpu_idle_poll_ctrl
 // 地址：0xc043a524
 // 组件：Linux

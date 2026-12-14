@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、deallocate 的调用。
+// 功能：归还一个 red-black tree 节点：把节点指针和数量 1 传给 StlAllocator 的 deallocate，由 aws_mem_release 释放。
 // 名称：_M_put_node
 // 地址：0x3ebc4a
 // 组件：libaws-cpp-sdk-core.so

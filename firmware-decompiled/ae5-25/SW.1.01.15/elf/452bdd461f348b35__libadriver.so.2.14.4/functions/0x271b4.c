@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open、audioPrint 的调用。
+// 功能：实现 plf_mem_init：初始化、分配或创建对象并建立所需关联；调用 open、audioPrint、close，使用字符串 "/dev/chunkmem"，并访问全局量 DAT_00043430，根据条件分支处理。
 // 名称：plf_mem_init
 // 地址：0x271b4
 // 组件：libadriver.so.2.14.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::QByteArray、QByteArray::data 的调用。
+// 功能：实现 toRfc4122：处理相关业务逻辑；调用 QUuid::toRfc4122、QByteArray::QByteArray、QByteArray::data、FUN_41596224，包含循环遍历，返回处理结果。
 // 名称：toRfc4122
 // 地址：0x41595c18
 // 组件：libQt5Core.so.5.3.2

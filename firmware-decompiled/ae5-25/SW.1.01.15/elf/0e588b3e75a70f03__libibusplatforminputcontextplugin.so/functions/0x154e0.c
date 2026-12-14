@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusArgument::beginStructure、QDBusArgument::endStructure 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QDBusArgument::beginStructure、FUN_000153b0、QDBusArgument::endStructure，读写参数对象字段。
 // 名称：FUN_000154e0
 // 地址：0x154e0
 // 组件：libibusplatforminputcontextplugin.so

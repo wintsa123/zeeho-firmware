@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locale::locale、locale::facet::_S_get_c_locale 的调用。
+// 功能：实现 do_put：设置、写入或发送数据；调用 locale::locale、use_facet<std::ctype<char>>、locale::facet::_S_get_c_locale、__convert_from_v、__cxx11::string::_M_construct，使用字符串 "%.*Lf"，并访问全局量 LAB_41cd35d4，根据条件分支处理。
 // 名称：do_put
 // 地址：0x41cd34e8
 // 组件：libstdc++.so.6.0.28

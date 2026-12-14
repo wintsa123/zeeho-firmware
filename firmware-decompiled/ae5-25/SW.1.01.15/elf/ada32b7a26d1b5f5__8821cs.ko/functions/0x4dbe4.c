@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_zvmalloc、_rtw_init_queue 的调用。
+// 功能：实现 _rtw_init_sta_priv：初始化、分配或创建对象并建立所需关联；调用 dbg_rtw_zvmalloc、_rtw_init_queue、_rtw_spinlock_init、_rtw_init_stainfo、_rtw_init_listhead，使用字符串 "_rtw_init_sta_priv"，并访问全局量 LAB_0004dd7c，根据条件分支处理。
 // 名称：_rtw_init_sta_priv
 // 地址：0x4dbe4
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、ip6_route_redirect 的调用。
+// 功能：处理 IPv6 重定向请求：构造 flowi6 查当前路由，再调用 rt6_do_redirect 更新路由缓存。
 // 名称：ip6_redirect
 // 地址：0xc06a6344
 // 组件：Linux

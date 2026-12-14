@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：执行带重试与退避等待的凭据/资源请求，处理异常、记录失败日志并返回 AmazonWebServiceResult 共享指针
 // 名称：GetResourceWithAWSWebServiceResult[abi:cxx11]
 // 地址：0x32db78
 // 组件：libaws-cpp-sdk-core.so

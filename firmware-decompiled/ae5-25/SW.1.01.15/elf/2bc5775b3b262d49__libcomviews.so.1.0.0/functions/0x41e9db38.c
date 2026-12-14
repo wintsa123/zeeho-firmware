@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idiv、QMessageLogger::debug 的调用。
+// 功能：IconGrid 刷新图标网格：按可见入口数计算页数、调整背景尺寸、钳制当前页并重排图标。
 // 名称：refreshIconGrid
 // 地址：0x41e9db38
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach_helper 的调用。
+// 功能：QList<QPoint>::detach：若共享数据引用计数大于 1 则调用 detach_helper 完成写时复制分离，否则直接返回。
 // 名称：detach
 // 地址：0xbab6c
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、vector 的调用。
+// 功能：实现 GenerateKey：处理相关业务逻辑；调用 AlibabaCloud::OSS::SymmetricCipher::GenerateKey、allocator、vector、data、RAND_bytes，返回处理结果。
 // 名称：GenerateKey
 // 地址：0x1a278c
 // 组件：libalibabacloud-oss-cpp-sdk.so

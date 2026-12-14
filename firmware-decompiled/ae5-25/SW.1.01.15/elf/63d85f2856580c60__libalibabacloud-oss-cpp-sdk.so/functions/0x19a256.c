@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0019aa54。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 std::allocator<AlibabaCloud::OSS::HmacSha1Signer>>、FUN_0019aa54，读写参数对象字段，返回处理结果。
 // 名称：FUN_0019a256
 // 地址：0x19a256
 // 组件：libalibabacloud-oss-cpp-sdk.so

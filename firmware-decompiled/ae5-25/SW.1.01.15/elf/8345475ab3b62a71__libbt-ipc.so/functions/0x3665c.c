@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、hfp_sink_get_state 的调用。
+// 功能：获取来电号码：仅当 HFP 状态为 5 时读取当前连接设备信息并填充输出，否则返回 1。
 // 名称：BTPhoneMgr_getIncomingCallPhone
 // 地址：0x3665c
 // 组件：libbt-ipc.so

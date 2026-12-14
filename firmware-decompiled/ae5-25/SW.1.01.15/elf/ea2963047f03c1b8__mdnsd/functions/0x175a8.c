@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x2c 处的操作。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_0003cd9c、mDNS_busy、mDNS_reentrancy、FUN_000174d6、FUN_000157fc，使用字符串 "GetFreeCacheRR ERROR! Cache already locked!"，并访问全局量 DAT_0007ad18，根据条件分支处理。
 // 名称：FUN_000175a8
 // 地址：0x175a8
 // 组件：mdnsd

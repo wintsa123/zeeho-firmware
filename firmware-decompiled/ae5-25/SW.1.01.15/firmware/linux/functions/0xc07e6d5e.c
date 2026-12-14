@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 create_boot_cache、create_kmalloc_cache 的调用。
+// 功能：初始化内核 slab 分配器基础：设置各全局链表头，创建 kmem_cache 引导缓存与 kmalloc-node 缓存，初始化尺寸索引表与节点元数据，最后创建各 kmalloc 缓存。
 // 名称：kmem_cache_init
 // 地址：0xc07e6d5e
 // 组件：Linux

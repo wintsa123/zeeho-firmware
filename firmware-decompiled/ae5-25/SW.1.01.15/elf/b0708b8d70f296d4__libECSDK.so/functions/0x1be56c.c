@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_0037272c 是否为空。
+// 功能：实现 CRYPTO_free_locked：清理、释放相关资源或注销对象；操作全局量 DAT_0037272c、DAT_0036281c，根据条件分支处理，使用常量 0x001be596。
 // 名称：CRYPTO_free_locked
 // 地址：0x1be56c
 // 组件：libECSDK.so

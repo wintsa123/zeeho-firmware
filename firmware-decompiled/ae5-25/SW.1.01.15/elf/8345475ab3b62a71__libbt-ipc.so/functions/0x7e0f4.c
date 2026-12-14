@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：计算标准 SBC 帧 CRC：从帧偏移 1 开始对帧头/scale factor 区域逐字节查表计算 CRC-8，跳过部分特殊位置。
 // 名称：OI_SBC_CalculateChecksum
 // 地址：0x7e0f4
 // 组件：libbt-ipc.so

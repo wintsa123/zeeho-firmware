@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shmem_add_seals 的调用。
+// 功能：shmem 文件 fcntl：F_ADD_SEALS 调用 shmem_add_seals，F_GET_SEALS 返回当前 seals。
 // 名称：shmem_fcntl
 // 地址：0xc0473bb8
 // 组件：Linux

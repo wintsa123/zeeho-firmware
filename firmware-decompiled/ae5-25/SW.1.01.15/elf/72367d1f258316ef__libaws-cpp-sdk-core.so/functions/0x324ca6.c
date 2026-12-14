@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ios_base::setf 的调用。
+// 功能：返回 ios_base 的 hex 格式标志掩码
 // 名称：hex
 // 地址：0x324ca6
 // 组件：libaws-cpp-sdk-core.so

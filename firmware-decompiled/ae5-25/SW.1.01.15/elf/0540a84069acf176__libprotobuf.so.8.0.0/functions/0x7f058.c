@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FileDescriptorProto::CopyFrom 的调用。
+// 功能：实现 MaybeCopy：复制、移动或整理数据；调用 google::protobuf::SimpleDescriptorDatabase::MaybeCopy、FileDescriptorProto::CopyFrom，根据条件分支处理，返回处理结果。
 // 名称：MaybeCopy
 // 地址：0x7f058
 // 组件：libprotobuf.so.8.0.0

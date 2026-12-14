@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：以拷贝赋值方式把请求重试回调（const AmazonWebServiceRequest&）设置到成员 +0x6c
 // 名称：SetRequestRetryHandler
 // 地址：0x312f24
 // 组件：libaws-cpp-sdk-core.so

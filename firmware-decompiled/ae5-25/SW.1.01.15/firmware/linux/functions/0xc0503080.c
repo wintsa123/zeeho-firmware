@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、request_key_and_link 的调用。
+// 功能：request_key 系统调用实现：用 strlen 校验/测量类型与描述长度，转调 request_key_and_link（不带 aux 数据），随后 wait_for_key_construction 等待构造完成，返回 key 序列号或错误。
 // 名称：request_key
 // 地址：0xc0503080
 // 组件：Linux

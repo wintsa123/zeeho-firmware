@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__sync_icache_dcache 的调用。
+// 功能：设置 fixmap 页表项：计算槽位对应 PTE 地址，写入映射并在必要时同步 I-cache，最后刷新 TLB
 // 名称：__set_fixmap
 // 地址：0xc0413930
 // 组件：Linux

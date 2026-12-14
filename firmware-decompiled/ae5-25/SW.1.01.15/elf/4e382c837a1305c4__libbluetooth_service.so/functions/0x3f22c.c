@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、bt_phone_send_mgr_msg 的调用。
+// 功能：实现 BTPhone_updateClccFinished：设置、写入或发送数据；调用 __android_log_print、FUN_0003eb14、bt_phone_send_mgr_msg，使用字符串 "%s "，根据条件分支处理，读写参数对象字段。
 // 名称：BTPhone_updateClccFinished
 // 地址：0x3f22c
 // 组件：libbluetooth_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_new、RSA_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000232e0、BN_new、RSA_new、BN_set_word、RSA_generate_key_ex，使用字符串 "critical,CA:TRUE"，并访问全局量 DAT_00027fa4，根据条件分支处理。
 // 名称：FUN_00023670
 // 地址：0x23670
 // 组件：libimobiledevice-1.0.so.6.0.1

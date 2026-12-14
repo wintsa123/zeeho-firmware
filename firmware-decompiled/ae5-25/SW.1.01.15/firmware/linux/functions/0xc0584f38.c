@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_unregister、sysfs_remove_groups 的调用。
+// 功能：注销总线：移除 sysfs 属性组与各属性文件，注销 devices/drivers 子 kset 及总线 kset。
 // 名称：bus_unregister
 // 地址：0xc0584f38
 // 组件：Linux

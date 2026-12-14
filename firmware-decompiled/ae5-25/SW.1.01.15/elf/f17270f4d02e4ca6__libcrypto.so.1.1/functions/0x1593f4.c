@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_s_file、BIO_new 的调用。
+// 功能：实现 X509_load_crl_file：查询、读取或获取所需数据；调用 BIO_s_file、BIO_new、BIO_ctrl、ERR_put_error、PEM_read_bio_X509_CRL，使用字符串 "crypto/x509/by_file.c"，并访问全局量 DAT_00197ee4，根据条件分支处理。
 // 名称：X509_load_crl_file
 // 地址：0x1593f4
 // 组件：libcrypto.so.1.1

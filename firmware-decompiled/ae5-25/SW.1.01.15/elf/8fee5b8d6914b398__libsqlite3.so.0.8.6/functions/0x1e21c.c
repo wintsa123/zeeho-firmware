@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_strnicmp、strlen 的调用。
+// 功能：实现 sqlite3_compileoption_used：处理相关业务逻辑；调用 sqlite3_strnicmp、strlen，使用字符串 "SQLITE_"，并访问全局量 LAB_0001e23a，根据条件分支处理。
 // 名称：sqlite3_compileoption_used
 // 地址：0x1e21c
 // 组件：libsqlite3.so.0.8.6

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_register 的调用。
+// 功能：注册流量控制过滤器相关的 rtnetlink 消息处理器（消息号 0x2c、0x2d、0x2e）。
 // 名称：tc_filter_init
 // 地址：0xc07ee608
 // 组件：Linux

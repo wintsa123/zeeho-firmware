@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_num、sk_value 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 sk_num、sk_value、X509_STORE_CTX_init、X509_STORE_CTX_set0_param、X509_verify_cert，操作全局量 LAB_001e5f66、LAB_001e5f3a，根据条件分支处理，返回处理结果。
 // 名称：FUN_001e5e2c
 // 地址：0x1e5e2c
 // 组件：libECSDK.so

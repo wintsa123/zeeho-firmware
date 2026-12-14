@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 mq_close：清理、释放相关资源或注销对象；调用 FUN_42203790、coprocessor_movefromRt，根据条件分支处理，返回处理结果。
 // 名称：mq_close
 // 地址：0x42203288
 // 组件：librt-2.30.so

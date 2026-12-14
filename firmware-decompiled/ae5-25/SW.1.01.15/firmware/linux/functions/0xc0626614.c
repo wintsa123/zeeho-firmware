@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、strchr 的调用。
+// 功能：输出 netdevice 日志：根据设备注册状态、驱动名与设备名拼接消息前缀，处理匿名或未注册设备的特殊格式，再交给 dev_printk_emit 输出。
 // 名称：__netdev_printk
 // 地址：0xc0626614
 // 组件：Linux

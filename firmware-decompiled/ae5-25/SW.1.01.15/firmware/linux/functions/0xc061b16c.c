@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 iVar1 偏移 0x28 处的操作。
+// 功能：向 skb 的接收分片数组第 param_2 项填入页、偏移和长度并增加页引用，同时更新分片计数、len、data_len 和 truesize。
 // 名称：skb_add_rx_frag
 // 地址：0xc061b16c
 // 组件：Linux

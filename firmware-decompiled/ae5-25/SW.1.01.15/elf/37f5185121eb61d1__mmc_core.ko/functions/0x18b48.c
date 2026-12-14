@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、strcpy 的调用。
+// 功能：实现 cistpl_vers_1：处理相关业务逻辑；调用 __kmalloc、strcpy、strlen，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：cistpl_vers_1
 // 地址：0x18b48
 // 组件：mmc_core.ko

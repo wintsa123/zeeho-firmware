@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：等待并取出一个已完成的 bsg 命令：关中断检查 done_list，为空时 prepare_to_wait/schedule 睡眠直到有命令或信号。
 // 名称：bsg_get_done_cmd
 // 地址：0xc0528e30
 // 组件：Linux

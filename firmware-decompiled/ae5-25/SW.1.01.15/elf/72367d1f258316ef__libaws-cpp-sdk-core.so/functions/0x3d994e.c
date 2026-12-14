@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 功能：在已分配的 _Rb_tree_node 上以实参（std::pair<std::string const, Aws::Config::Profile> const&）就地构造节点值 std::pair<std::string const, Aws::Config::Profile>（键类型 std::string），随即 forward 参数给 allocator_traits::construct，不在此处释放节点。
 // 名称：_M_construct_node<std::pair<std::__cxx11::string_const,Aws::Config::Profile>const&>
 // 地址：0x3d994e
 // 组件：libaws-cpp-sdk-core.so

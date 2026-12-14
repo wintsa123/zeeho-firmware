@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mi_update_iface_status、rtw_btcoex_ScanNotify 的调用。
+// 功能：实现 rtw_mgnt_tx_handler：处理相关业务逻辑；调用 rtw_mi_update_iface_status、rtw_btcoex_ScanNotify、rtw_mi_check_status、rtw_leave_opch、rtw_get_oper_ch，操作全局量 LAB_00083c58，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_mgnt_tx_handler
 // 地址：0x83b0a
 // 组件：8821cs.ko

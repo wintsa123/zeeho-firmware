@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、External::tinyxml2::XMLElement::SetAttribute 的调用。
+// 功能：转为 XMLElement 并调用 tinyxml2::XMLElement::SetAttribute(name,value) 设置/覆盖属性。
 // 名称：SetAttributeValue
 // 地址：0x3938b0
 // 组件：libaws-cpp-sdk-core.so

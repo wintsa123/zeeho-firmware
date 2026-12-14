@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemModel::beginResetModel、at 的调用。
+// 功能：ComDeviceModel 刷新模型：重置模型前后对设备列表按某字段做冒泡排序，共享数据时先 detach_helper。
 // 名称：refreshModel
 // 地址：0x41ea0418
 // 组件：libcomviews.so.1.0.0

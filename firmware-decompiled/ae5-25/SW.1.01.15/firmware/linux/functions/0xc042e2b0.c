@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _find_next_bit_le 的调用。
+// 功能：查找下一个可用 PID：在 namespace 的 pidmap 中调用 _find_next_bit_le 搜索空闲位，返回不超过上限的编号。
 // 名称：next_pidmap
 // 地址：0xc042e2b0
 // 组件：Linux

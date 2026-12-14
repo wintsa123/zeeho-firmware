@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、strcmp 的调用。
+// 功能：实现 phydm_nbi_debug：输出日志或调试信息；调用 memset、sscanf、strcmp、snprintf、f_intf，使用字符串 "%d"，并访问全局量 LAB_000edc5c，根据条件分支处理。
 // 名称：phydm_nbi_debug
 // 地址：0xedacc
 // 组件：8733bs.ko

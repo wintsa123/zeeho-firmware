@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 klist_iter_init_node、klist_next 的调用。
+// 功能：遍历某个驱动所绑定的设备：初始化驱动设备链表迭代器并对每个设备调用回调，返回首个非 0 结果。
 // 名称：driver_for_each_device
 // 地址：0xc0585d34
 // 组件：Linux

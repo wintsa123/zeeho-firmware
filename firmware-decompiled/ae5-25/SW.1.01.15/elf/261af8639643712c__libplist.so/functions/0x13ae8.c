@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调整已分配内存的大小的操作。
+// 功能：实现 byte_array_grow：处理相关业务逻辑；调用 realloc，根据条件分支处理，读写参数对象字段。
 // 名称：byte_array_grow
 // 地址：0x13ae8
 // 组件：libplist.so

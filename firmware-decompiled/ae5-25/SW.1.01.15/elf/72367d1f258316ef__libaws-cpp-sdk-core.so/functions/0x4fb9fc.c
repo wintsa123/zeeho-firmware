@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：固定失败的占位/错误桩函数：不执行实际操作，直接通过错误返回路径报告失败。
 // 名称：FUN_004fb9fc
 // 地址：0x4fb9fc
 // 组件：libaws-cpp-sdk-core.so

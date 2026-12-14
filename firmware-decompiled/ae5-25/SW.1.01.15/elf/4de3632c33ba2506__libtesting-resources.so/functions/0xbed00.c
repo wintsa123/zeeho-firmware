@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::append、std::__cxx11::string::string 的调用。
+// 功能：std::string 左值与 const char* 拼接的移动重载：append 后移动构造返回。
 // 名称：operator+
 // 地址：0xbed00
 // 组件：libtesting-resources.so

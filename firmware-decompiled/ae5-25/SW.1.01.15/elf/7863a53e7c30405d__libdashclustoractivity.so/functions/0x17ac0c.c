@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：QRinput_check：校验输入段的数据与模式是否匹配：数字仅 0-9、字母数字查表、Kanji 双字节范围 0x8140–0x9FFC/0xE040–0xEBBF、8bit 长度为正、FNC1 长度为 1 等，合法返回0否则 -1。
 // 名称：QRinput_check
 // 地址：0x17ac0c
 // 组件：libdashclustoractivity.so

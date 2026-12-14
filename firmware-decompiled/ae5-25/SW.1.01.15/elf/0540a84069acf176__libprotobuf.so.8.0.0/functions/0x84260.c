@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DescriptorPool::FindExtensionByName、DescriptorPool::FindMessageTypeByName 的调用。
+// 功能：实现 FindKnownExtensionByName：查询、读取或获取所需数据；调用 google::protobuf::internal::GeneratedMessageReflection::FindKnownExtensionByName、DescriptorPool::FindExtensionByName、DescriptorPool::FindMessageTypeByName，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FindKnownExtensionByName
 // 地址：0x84260
 // 组件：libprotobuf.so.8.0.0

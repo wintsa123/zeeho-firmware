@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00022ea8。
+// 功能：实现 path：处理相关业务逻辑；调用 QDBusMessage::path、FUN_00022ea8，返回处理结果。
 // 名称：path
 // 地址：0x2c586
 // 组件：libQt5DBus.so.5.3.2

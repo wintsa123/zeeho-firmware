@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__dn_skipname 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 coprocessor_movefromRt、__dn_skipname、__ns_name_unpack、__ns_name_ntop、__res_dnok，使用字符串 "in-addr.arpa"，并访问全局量 LAB_0001218a，根据条件分支处理。
 // 名称：FUN_00011ebc
 // 地址：0x11ebc
 // 组件：libnss_dns-2.30.so

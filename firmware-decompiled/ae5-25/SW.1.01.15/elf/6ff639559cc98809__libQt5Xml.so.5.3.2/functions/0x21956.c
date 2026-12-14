@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QXmlSimpleReader::QXmlSimpleReader、QXmlSimpleReader 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QXmlSimpleReader::QXmlSimpleReader、FUN_00021876、FUN_0001f4c2、QXmlSimpleReader::~QXmlSimpleReader。
 // 名称：FUN_00021956
 // 地址：0x21956
 // 组件：libQt5Xml.so.5.3.2

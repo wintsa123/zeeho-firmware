@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、CARRY4 的调用。
+// 功能：实现 proc_set_btreg_read：查询、读取或获取所需数据；调用 memset、printk、s、CARRY4、arm_copy_from_user，使用字符串 "%s%sRTW: %s(%s): input buffer is NULL! "，并访问全局量 DAT_001c9d62，根据条件分支处理。
 // 名称：proc_set_btreg_read
 // 地址：0x868e8
 // 组件：8733bs.ko

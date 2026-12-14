@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netlink_walk_start、__netlink_seq_next 的调用。
+// 功能：netlink socket 顺序文件起始：重置遍历器的协议索引并启动哈希遍历，按 *pos 跳过前 N 个 socket 后返回下一个条目。
 // 名称：netlink_seq_start
 // 地址：0xc0646538
 // 组件：Linux

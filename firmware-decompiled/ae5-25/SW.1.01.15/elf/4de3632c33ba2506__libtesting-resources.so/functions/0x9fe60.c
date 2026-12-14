@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：以 move_if_noexcept 方式把 pair<char const*,string> 区间未初始化搬移到新存储。
 // 名称：__uninitialized_move_if_noexcept_a<std::pair<char_const*,std::__cxx11::string>*,std::pair<char_const*,std::__cxx11::string>*,std::allocator<std::pair<char_const*,std::__cxx11::string>>>
 // 地址：0x9fe60
 // 组件：libtesting-resources.so

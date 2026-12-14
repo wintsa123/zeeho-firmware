@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、ping_lookup_constprop_0 的调用。
+// 功能：处理ping相关的ICMP错误：按内层报文查找ping socket，更新PMTU/重定向并ip_icmp_error通知错误队列。
 // 名称：ping_err
 // 地址：0xc0682a84
 // 组件：Linux

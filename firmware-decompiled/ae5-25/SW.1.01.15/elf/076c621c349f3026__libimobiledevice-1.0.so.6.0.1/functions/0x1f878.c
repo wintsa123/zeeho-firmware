@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_list_service_send_xml_plist 的调用。
+// 功能：实现 restored_send：设置、写入或发送数据；调用 property_list_service_send_xml_plist，操作全局量 DAT_000261a4，根据条件分支处理，返回处理结果。
 // 名称：restored_send
 // 地址：0x1f878
 // 组件：libimobiledevice-1.0.so.6.0.1

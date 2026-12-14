@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 full_name_hash、inode_permission 的调用。
+// 功能：在指定目录下按名字查找子项（不假定持目录锁）：校验名字长度与合法性、full_name_hash 计算哈希、inode_permission 检查目录、lookup_dcache 快查后回退 lookup_slow。
 // 名称：lookup_one_len_unlocked
 // 地址：0xc049a6b8
 // 组件：Linux

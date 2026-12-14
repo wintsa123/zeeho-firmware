@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_initialize、dev_set_name 的调用。
+// 功能：初始化 SCSI 设备的 device 结构：device_initialize、按“host:channel:id:lun”生成设备名、setup transport 设备并取父子设备引用。
 // 名称：scsi_sysfs_device_initialize
 // 地址：0xc059e204
 // 组件：Linux

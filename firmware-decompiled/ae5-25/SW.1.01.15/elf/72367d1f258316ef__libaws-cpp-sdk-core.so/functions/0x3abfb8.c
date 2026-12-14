@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、DirectoryEntry::DirectoryEntry 的调用。
+// 功能：取得目录中的下一个目录项：跳过 . 与 ..，调用 readdir 构造 DirectoryEntry，目录句柄为空时断言失败。
 // 名称：Next
 // 地址：0x3abfb8
 // 组件：libaws-cpp-sdk-core.so

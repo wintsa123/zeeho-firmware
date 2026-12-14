@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max 的调用。
+// 功能：执行 std::chrono 时间/时长运算
 // 名称：max
 // 地址：0x332c5c
 // 组件：libaws-cpp-sdk-core.so

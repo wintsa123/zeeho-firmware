@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::number、QString::toStdString_abi_cxx11_ 的调用。
+// 功能：StateStop::RightOpt：密码错误停止状态下的右键操作；若 this[0x10] 标志非 0，把父控件的错误计数与计时字段 +500、+0x1f8 清 0，将 -1 和 0 写入属性 persist.settings.pswd.errortime / persist.settings.pswd.errortimes，然后创建 StateInputFirst 状态对象替换父控件 this+0x1e0 并对当前状态 deleteLater。
 // 名称：RightOpt
 // 地址：0xdc830
 // 组件：libdashclustoractivity.so

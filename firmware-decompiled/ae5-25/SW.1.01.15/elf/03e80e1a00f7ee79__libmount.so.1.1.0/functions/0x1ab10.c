@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_new_fs、strdup 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 mnt_new_fs、strdup、free、mnt_get_builtin_optmap、mnt_optstr_get_options，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_0001ab10
 // 地址：0x1ab10
 // 组件：libmount.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetCapturedStderr_abi_cxx11_ 的调用。
+// 功能：返回死亡测试捕获的 stderr 文本。
 // 名称：GetErrorLogs[abi:cxx11]
 // 地址：0xa0f90
 // 组件：libtesting-resources.so

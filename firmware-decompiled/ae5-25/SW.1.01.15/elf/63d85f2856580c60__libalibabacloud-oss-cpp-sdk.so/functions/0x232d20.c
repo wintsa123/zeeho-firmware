@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __normal_iterator、_M_get_sol_pos 的调用。
+// 功能：实现 _M_main_dispatch：解析输入并执行相应处理流程；调用 __normal_iterator、_M_get_sol_pos、_M_dfs。
 // 名称：_M_main_dispatch
 // 地址：0x232d20
 // 组件：libalibabacloud-oss-cpp-sdk.so

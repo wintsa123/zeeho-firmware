@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocate、__allocated_ptr 的调用。
+// 功能：为 aws_tls_ctx* 的 shared_ptr 控制块（自定义函数删除器）执行 allocate_guarded：std::allocator 分配一个 _Sp_counted_deleter 并交给 __allocated_ptr。
 // 名称：__allocate_guarded<std::allocator<std::_Sp_counted_deleter<aws_tls_ctx*,void(*)(aws_tls_ctx*),std::allocator<void>,(__gnu_cxx::_Lock_policy)2>>>
 // 地址：0x40121a
 // 组件：libaws-cpp-sdk-core.so

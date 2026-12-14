@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlGenericError、__xmlGenericErrorContext 的调用。
+// 功能：实现 xmlCatalogGetSystem：查询、读取或获取所需数据；调用 FUN_0007cc40、__xmlGenericError、__xmlGenericErrorContext、FUN_0007d568、snprintf，使用字符串 "Use of deprecated xmlCatalogGetSystem() call "，并访问全局量 DAT_000f72e4，根据条件分支处理。
 // 名称：xmlCatalogGetSystem
 // 地址：0x7e9cc
 // 组件：libxml2.so.2.9.4

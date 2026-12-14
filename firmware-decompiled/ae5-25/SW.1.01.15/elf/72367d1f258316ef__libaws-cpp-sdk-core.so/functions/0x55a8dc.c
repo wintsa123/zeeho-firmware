@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_array_list_calc_necessary_size 的调用。
+// 功能：确保数组列表容量足够：计算目标长度所需字节数，容量不足时分配更大的内存块、拷贝旧元素并更新容量。
 // 名称：aws_array_list_ensure_capacity
 // 地址：0x55a8dc
 // 组件：libaws-cpp-sdk-core.so

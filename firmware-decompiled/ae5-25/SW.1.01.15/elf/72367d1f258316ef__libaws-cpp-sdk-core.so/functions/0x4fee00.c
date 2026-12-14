@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_aes_128_gcm 的调用。
+// 功能：查询 AES-128-GCM 算法可用性：调用 EVP_aes_128_gcm 并返回其指针是否非空。
 // 名称：FUN_004fee00
 // 地址：0x4fee00
 // 组件：libaws-cpp-sdk-core.so

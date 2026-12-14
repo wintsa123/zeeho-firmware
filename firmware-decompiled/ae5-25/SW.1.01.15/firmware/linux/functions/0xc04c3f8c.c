@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sync_filesystem、proc_parse_options 的调用。
+// 功能：proc_remount：proc 重新挂载处理；sync_filesystem 刷新文件系统，再调用 proc_parse_options 用新选项串更新 pid_namespace 的 gid/hidepid，返回解析结果是否失败。
 // 名称：proc_remount
 // 地址：0xc04c3f8c
 // 组件：Linux

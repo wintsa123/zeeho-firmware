@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_004a8bc4、FUN_004fbab4。
+// 功能：处理 early data 扩展时读取服务端最大 early data 大小并写入扩展
 // 名称：FUN_00489700
 // 地址：0x489700
 // 组件：libaws-cpp-sdk-core.so

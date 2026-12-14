@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::Tokenizer::Tokenizer、io::Tokenizer::Next 的调用。
+// 功能：实现 Merge：复制、移动或整理数据；调用 google::protobuf::TextFormat::Parser::Merge、io::Tokenizer::Tokenizer、io::Tokenizer::Next、MergeUsingImpl、io::Tokenizer::~Tokenizer，操作全局量 PTR__ParserErrorCollector_000bfbd0，读写参数对象字段，返回处理结果。
 // 名称：Merge
 // 地址：0x8d960
 // 组件：libprotobuf.so.8.0.0

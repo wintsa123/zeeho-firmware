@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sm_send_keys_to_peer、sm_send_keys_to_host 的调用。
+// 功能：实现 sm_pdu_from_air_p3：处理相关业务逻辑；调用 sm_send_keys_to_peer、sm_send_keys_to_host、sm_drop_link、sm_pairing_complete、__stack_chk_fail，按多分支选择处理路径，读写参数对象字段。
 // 名称：sm_pdu_from_air_p3
 // 地址：0x26987c
 // 组件：libGbtsTask.so

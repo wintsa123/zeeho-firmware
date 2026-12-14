@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_STRING_free、ASN1_STRING_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ASN1_STRING_free、ASN1_STRING_new、ASN1_STRING_set、BIO_snprintf，使用字符串 "%04d%02d%02d%02d%02d%02dZ"，并访问全局量 LAB_0006b228，根据条件分支处理。
 // 名称：FUN_0006b1a8
 // 地址：0x6b1a8
 // 组件：libcrypto.so.1.1

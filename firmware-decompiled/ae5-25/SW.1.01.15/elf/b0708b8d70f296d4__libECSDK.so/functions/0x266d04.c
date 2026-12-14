@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sentry::sentry、__throw_bad_cast 的调用。
+// 功能：实现 _M_extract<long_double>：查询、读取或获取所需数据；调用 std::istream::_M_extract<long double>、std::istream::_M_extract<long_double>、sentry::sentry、__throw_bad_cast、ios::clear，根据条件分支处理，返回处理结果。
 // 名称：_M_extract<long_double>
 // 地址：0x266d04
 // 组件：libECSDK.so

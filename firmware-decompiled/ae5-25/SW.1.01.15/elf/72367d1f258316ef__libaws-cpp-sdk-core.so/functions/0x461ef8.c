@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_memory_pool_release 的调用。
+// 功能：把使用完毕的消息缓冲区归还消息池并释放相关资源
 // 名称：aws_message_pool_release
 // 地址：0x461ef8
 // 组件：libaws-cpp-sdk-core.so

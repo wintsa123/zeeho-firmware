@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_list_service_client_free、pthread_mutex_destroy 的调用。
+// 功能：实现 instproxy_client_free：清理、释放相关资源或注销对象；调用 FUN_00022bbc、FUN_00022bb8、property_list_service_client_free、pthread_mutex_destroy、free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：instproxy_client_free
 // 地址：0x1bb78
 // 组件：libimobiledevice-1.0.so.6.0.0

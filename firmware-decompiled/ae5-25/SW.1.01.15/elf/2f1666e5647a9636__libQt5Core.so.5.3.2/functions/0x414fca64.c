@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qBadAlloc 的调用。
+// 功能：实现 detach：清理、释放相关资源或注销对象；调用 QListData::detach、malloc、qBadAlloc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：detach
 // 地址：0x414fca64
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：实现 _M_assign_dispatch<std::_List_const_iterator<std::__cxx11::string>>：解析输入并执行相应处理流程；调用 _M_assign_dispatch<std::_List_const_iterator<std::__cxx11::string > >、begin、end、_List_const_iterator、insert<std::_List_const_iterator<std::__cxx11::string>,void>，根据条件分支处…
 // 名称：_M_assign_dispatch<std::_List_const_iterator<std::__cxx11::string>>
 // 地址：0x1e50e4
 // 组件：libalibabacloud-oss-cpp-sdk.so

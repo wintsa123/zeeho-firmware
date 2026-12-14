@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlTextWriterWriteRaw 的调用。
+// 功能：实现 xmlTextWriterWriteVFormatRaw：转换、编码或序列化数据；调用 FUN_0009d1c0、xmlTextWriterWriteRaw，根据条件分支处理，返回处理结果。
 // 名称：xmlTextWriterWriteVFormatRaw
 // 地址：0x9e120
 // 组件：libxml2.so.2.7.8

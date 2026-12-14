@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_connection_by_handle、find_profile_by_handle_scid 的调用。
+// 功能：实现 packets_count：检查条件或比较数据并返回判断结果；调用 find_connection_by_handle、find_profile_by_handle_scid、find_profile_by_handle_dcid、update_profile_state、update_profile_connection，使用字符串 "rtp: v %u, cc %u, pt %u"，根据条件分支处理，读写参数对象字段。
 // 名称：packets_count
 // 地址：0x1c474
 // 组件：libbt-vendor.so

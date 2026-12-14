@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、SUB84 的调用。
+// 功能：实现 _gfortran_f2c_specific__sign_r4：转换、编码或序列化数据；调用 ABS，根据条件分支处理，返回处理结果。
 // 名称：_gfortran_f2c_specific__sign_r4
 // 地址：0xa5a74
 // 组件：libgfortran.so.5.0.0

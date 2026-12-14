@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的检查路径（yaffs_check_chunk_erased），调用 yaffs_get_temp_buffer、yaffs_rd_chunk_tags_nand、yaffs_release_temp_buffer。
+// 功能：检查 chunk 是否处于擦除态：读取数据与 OOB 标签，数据全 0xFF 且标签页为空时返回 1，否则返回 0；调试开启时打印非空 chunk 号。
 // 名称：yaffs_check_chunk_erased
 // 地址：0xc04f1224
 // 组件：Linux

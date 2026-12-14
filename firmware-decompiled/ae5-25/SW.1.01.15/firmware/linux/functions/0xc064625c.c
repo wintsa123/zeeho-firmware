@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rhashtable_walk_enter、rhashtable_walk_start 的调用。
+// 功能：开始遍历指定 netlink 协议的 socket 哈希：按协议号选 nl_table，调用 rhashtable_walk_enter/start，把 -EAGAIN 归一化为 0。
 // 名称：netlink_walk_start
 // 地址：0xc064625c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getnstimeofday64、mod_timer 的调用。
+// 功能：打开新的RX环形块：取当前时间初始化块状态并用mod_timer设置块超时。
 // 名称：prb_open_block
 // 地址：0xc06c0a28
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_meth_new、EVP_MD_meth_set_result_size 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_MD_meth_new、EVP_MD_meth_set_result_size、EVP_MD_meth_set_input_blocksize、EVP_MD_meth_set_app_datasize、EVP_MD_meth_set_flags，操作全局量 DAT_001dca44、LAB_000fe22c_1，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000fe4e8
 // 地址：0xfe4e8
 // 组件：libcrypto.so.1.1

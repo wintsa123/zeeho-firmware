@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：判断设备是否拥有指定上层设备：检查 rtnl 锁，遍历 upper 邻接链表比较 dev 指针，命中返回 true，否则 false。
 // 名称：netdev_has_upper_dev
 // 地址：0xc0624290
 // 组件：Linux

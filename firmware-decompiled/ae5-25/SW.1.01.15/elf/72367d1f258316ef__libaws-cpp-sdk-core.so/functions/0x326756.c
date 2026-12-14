@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：未初始化区间拷贝的分发实现：对可平凡拷贝类型直接搬移，否则逐个构造
 // 名称：__uninit_copy<std::move_iterator<std::__cxx11::string*>,std::__cxx11::string*>
 // 地址：0x326756
 // 组件：libaws-cpp-sdk-core.so

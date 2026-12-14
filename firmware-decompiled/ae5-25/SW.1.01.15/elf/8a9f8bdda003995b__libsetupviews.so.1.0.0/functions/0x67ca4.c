@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB41、NAN 的调用。
+// 功能：qRound(float)：将浮点数四舍五入取整为 int（处理负数与 NaN 情形）。
 // 名称：qRound
 // 地址：0x67ca4
 // 组件：libsetupviews.so.1.0.0

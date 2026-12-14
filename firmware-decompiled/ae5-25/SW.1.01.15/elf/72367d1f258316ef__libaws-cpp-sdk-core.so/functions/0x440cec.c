@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_calloc 的调用。
+// 功能：创建 HTTP/2 请求流对象：分配 400 字节并设置虚表、连接与消息字段、哨兵链表、引用计数，把 HTTP/1.1 消息转换为 HTTP/2 消息并读取请求方法/消息体流，初始化互斥锁和跨线程任务；转换或初始化失败时记录日志并清理
 // 名称：aws_h2_stream_new_request
 // 地址：0x440cec
 // 组件：libaws-cpp-sdk-core.so

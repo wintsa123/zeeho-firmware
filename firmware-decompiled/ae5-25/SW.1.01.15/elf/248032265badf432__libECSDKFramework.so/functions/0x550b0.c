@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：停止回调事件线程，清空并销毁待处理事件与队列，等待线程退出。
 // 名称：stop
 // 地址：0x550b0
 // 组件：libECSDKFramework.so

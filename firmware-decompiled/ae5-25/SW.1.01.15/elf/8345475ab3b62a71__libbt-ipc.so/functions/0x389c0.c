@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_get_profile_indicate_id、AT_INDICATE_STAT 的调用。
+// 功能：更新配置文件状态并按当前 APP 位与消息队列情况联动启停状态（调用 app_set_state(0x8002/4) 或 app_reset_state(0x8002/4)），同时用 AT_INDICATE_STAT 上报。
 // 名称：app_update_profile_state
 // 地址：0x389c0
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：解码 YAFFS1 tnode 的页地址字段：按 chunkId 低 4 位与每字段位数计算位偏移和跨字掩码，把对象的 32 位 chunk 地址写入 tnode 数组对应位段。
 // 名称：yaffs_load_tnode_0
 // 地址：0xc04f0af8
 // 组件：Linux

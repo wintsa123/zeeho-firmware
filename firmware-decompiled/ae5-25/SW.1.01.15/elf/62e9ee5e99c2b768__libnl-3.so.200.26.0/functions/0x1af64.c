@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_object_keygen、__errno_location 的调用。
+// 功能：实现 nl_hash_table_add：设置、写入或发送数据；调用 nl_object_keygen、__errno_location、fprintf、malloc、nl_object_get，使用字符串 "DBG<5>%20s:%-4u %s: adding cache entry of obj…"，根据条件分支处理，包含循环遍历。
 // 名称：nl_hash_table_add
 // 地址：0x1af64
 // 组件：libnl-3.so.200.26.0

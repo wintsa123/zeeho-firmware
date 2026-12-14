@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：设置 URI 路径是否规范化的开关：把布尔值写入签名配置的 should_normalize_uri_path 字段。
 // 名称：SetShouldNormalizeUriPath
 // 地址：0x3f1b08
 // 组件：libaws-cpp-sdk-core.so

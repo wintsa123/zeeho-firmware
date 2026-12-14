@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qt_qFindChildren_helper 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 qt_qFindChildren_helper、FUN_4186e0ca、FUN_418b6af2、FUN_418b61bc、FUN_418ae710，操作全局量 DAT_41a3a5f8。
 // 名称：FUN_418ae88c
 // 地址：0x418ae88c
 // 组件：libQt5Widgets.so.5.3.2

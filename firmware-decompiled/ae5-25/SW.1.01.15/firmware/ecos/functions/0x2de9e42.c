@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d1b476。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1b476、FUN_ram_02d1b5be、FUN_ram_02de9d50、FUN_ram_02de9e02、FUN_ram_02de9dcc，使用字符串 "Error,invalid codec param,width:%d,height:%d "，并访问全局量 DAT_ram_02ea7738，根据条件分支处理。
 // 名称：FUN_ram_02de9e42
 // 地址：0x2de9e42
 // 组件：eCos

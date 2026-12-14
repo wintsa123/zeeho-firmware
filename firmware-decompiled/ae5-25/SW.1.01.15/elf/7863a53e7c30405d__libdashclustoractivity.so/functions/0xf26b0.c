@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：BaseTheme::changeTemperatureUintToF：将温度单位切换为华氏度；置单位字段 this+0x1c0=1，输出带时间戳的 [BaseTheme] ... ===|changeTemperatureUintToF 调试日志。
 // 名称：changeTemperatureUintToF
 // 地址：0xf26b0
 // 组件：libdashclustoractivity.so

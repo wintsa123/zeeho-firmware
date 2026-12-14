@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_S_copy_chars、publish_priv 的调用。
+// 功能：实现 publish：设置、写入或发送数据；调用 splus_pps::PublisherImpl::publish、std::__cxx11::string::_S_copy_chars、publish_priv、std::__cxx11::string::_M_dispose，使用字符串 "/dev/pps/root"，返回处理结果。
 // 名称：publish
 // 地址：0x133ac
 // 组件：libspluspps.so.2.0.2

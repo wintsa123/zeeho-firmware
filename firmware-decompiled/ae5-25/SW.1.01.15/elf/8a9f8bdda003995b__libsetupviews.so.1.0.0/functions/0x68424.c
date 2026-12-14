@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QVariant::toInt 的调用。
+// 功能：SetupListView::listItemClicked：列表项单击处理；索引无效或禁用时打印 "disable or other"，data(0x103) 为 4/5/10 的滑块/开关类特殊项不转发，其余项发出 itemClicked。
 // 名称：listItemClicked
 // 地址：0x68424
 // 组件：libsetupviews.so.1.0.0

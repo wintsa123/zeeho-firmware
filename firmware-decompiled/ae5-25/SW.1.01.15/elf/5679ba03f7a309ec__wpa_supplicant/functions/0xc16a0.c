@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存、复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 memcmp、memcpy、FUN_00020a34、FUN_0001eb52、FUN_00044ac8，使用字符串 "SME: No scan result available for the network"，并访问全局量 LAB_000c1820，根据条件分支处理。
 // 名称：FUN_000c16a0
 // 地址：0xc16a0
 // 组件：wpa_supplicant

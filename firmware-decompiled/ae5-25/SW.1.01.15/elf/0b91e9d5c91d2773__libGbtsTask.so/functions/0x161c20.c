@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemFree、ObexUtilPfreeDigestChallengePointer 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 CsrPmemFree、ObexUtilPfreeDigestChallengePointer、FUN_00161678、FUN_00160aec、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00161c20
 // 地址：0x161c20
 // 组件：libGbtsTask.so

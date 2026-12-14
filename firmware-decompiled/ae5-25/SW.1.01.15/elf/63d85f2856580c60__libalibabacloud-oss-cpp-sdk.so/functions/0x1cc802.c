@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001c54b2、FUN_001c512e。
+// 功能：实现 equal<std::_Rb_tree_const_iterator<std::pair<AlibabaCloud::OSS::Json::Value::CZString_const,Aliba…：检查条件或比较数据并返回判断结果；调用 FUN_001c54b2、FUN_001c512e、FUN_001cd672、FUN_001c54da，根据条件分支处理，包含循环遍历。
 // 名称：equal<std::_Rb_tree_const_iterator<std::pair<AlibabaCloud::OSS::Json::Value::CZString_const,AlibabaCloud::OSS::Json::Value>>,std::_Rb_tree_const_iterator<std::pair<AlibabaCloud::OSS::Json::Value::CZString_const,AlibabaCloud::OSS::Json::Value>>>
 // 地址：0x1cc802
 // 组件：libalibabacloud-oss-cpp-sdk.so

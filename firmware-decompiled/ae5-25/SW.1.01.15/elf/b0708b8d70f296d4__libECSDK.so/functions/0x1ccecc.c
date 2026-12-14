@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、CRYPTO_lock 的调用。
+// 功能：实现 ENGINE_get_prev：查询、读取或获取所需数据；调用 ERR_put_error、CRYPTO_lock、ENGINE_free，使用字符串 "eng_list.c"，根据条件分支处理，读写参数对象字段。
 // 名称：ENGINE_get_prev
 // 地址：0x1ccecc
 // 组件：libECSDK.so

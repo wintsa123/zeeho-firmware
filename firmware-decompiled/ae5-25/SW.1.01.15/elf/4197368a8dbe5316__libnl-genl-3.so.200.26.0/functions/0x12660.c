@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_send_simple 的调用。
+// 功能：实现 genl_send_simple：设置、写入或发送数据；调用 nl_send_simple。
 // 名称：genl_send_simple
 // 地址：0x12660
 // 组件：libnl-genl-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 absolutePath、QDir::QDir 的调用。
+// 功能：实现 absoluteDir：处理相关业务逻辑；调用 QFileInfo::absoluteDir、absolutePath、QDir::QDir、FUN_414d7bdc，返回处理结果。
 // 名称：absoluteDir
 // 地址：0x415574c8
 // 组件：libQt5Core.so.5.3.2

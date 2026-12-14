@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement、_Vector_base 的调用。
+// 功能：实现 _M_emplace_unique<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>,unsigned_int>>：处理相关业务逻辑；调用 std::allocator<unsigned char> >, unsigned int> >、std::vector<unsigned_char,std::allocator<unsigned_char>>,unsigned_int>>、operator_new、std::_Rb…
 // 名称：_M_emplace_unique<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>,unsigned_int>>
 // 地址：0x42894
 // 组件：libbluetooth_service.so

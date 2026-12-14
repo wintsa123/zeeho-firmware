@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clear、QMetaType::type 的调用。
+// 功能：实现 load：查询、读取或获取所需数据；调用 QVariant::load、clear、QMetaType::type、QDataStream::setStatus、FUN_414d7bbc，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，并访问全局量 DAT_4168be20，根据条件分支处理。
 // 名称：load
 // 地址：0x415b3df8
 // 组件：libQt5Core.so.5.3.2

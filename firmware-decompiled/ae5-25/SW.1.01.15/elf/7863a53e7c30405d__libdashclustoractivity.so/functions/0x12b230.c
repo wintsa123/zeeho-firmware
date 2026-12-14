@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 功能：QList<RideInfo_t>::detach_helper：分离共享数据块并对所有记录执行 node_copy 复制，旧块引用归零时用 FUN_0012add6 释放。
 // 名称：detach_helper
 // 地址：0x12b230
 // 组件：libdashclustoractivity.so

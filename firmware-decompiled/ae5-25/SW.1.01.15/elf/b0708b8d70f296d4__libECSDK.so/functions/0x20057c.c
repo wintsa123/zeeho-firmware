@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_new、ERR_put_error 的调用。
+// 功能：实现 EC_GROUP_new_by_curve_name：初始化、分配或创建对象并建立所需关联；调用 BN_CTX_new、ERR_put_error、BN_bin2bn、EC_GROUP_free、EC_GROUP_new，使用字符串 "ec_curve.c"，并访问全局量 DAT_0031f360，根据条件分支处理。
 // 名称：EC_GROUP_new_by_curve_name
 // 地址：0x20057c
 // 组件：libECSDK.so

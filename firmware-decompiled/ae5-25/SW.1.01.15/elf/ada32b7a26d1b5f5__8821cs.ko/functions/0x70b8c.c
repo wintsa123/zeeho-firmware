@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_zmalloc、CARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 memset、dbg_rtw_zmalloc、CARRY4、arm_copy_from_user、rtw_pm_set_lps，使用字符串 "rtw_mp_efuse_get"，并访问全局量 LAB_00070e2e，根据条件分支处理。
 // 名称：FUN_00070b8c
 // 地址：0x70b8c
 // 组件：8821cs.ko

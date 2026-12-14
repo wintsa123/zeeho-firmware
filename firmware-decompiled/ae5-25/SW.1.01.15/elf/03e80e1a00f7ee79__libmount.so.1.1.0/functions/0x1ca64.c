@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：实现 mnt_optstr_append_option：设置、写入或发送数据；调用 strlen、FUN_0001c7b0，根据条件分支处理，返回处理结果。
 // 名称：mnt_optstr_append_option
 // 地址：0x1ca64
 // 组件：libmount.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_stainfo 的调用。
+// 功能：实现 rtw_get_bcmc_stainfo：查询、读取或获取所需数据；调用 rtw_get_stainfo，读写参数对象字段。
 // 名称：rtw_get_bcmc_stainfo
 // 地址：0x4e532
 // 组件：8733bs.ko

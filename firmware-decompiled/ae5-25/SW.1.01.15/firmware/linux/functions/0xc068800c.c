@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netlink_net_capable、inet_diag_bc_sk 的调用。
+// 功能：遍历协议哈希表并dump匹配socket：按字节码过滤，spinlock保护下取桶中socket，调用inet_sk_diag_fill/sk_diag_fill写入消息。
 // 名称：inet_diag_dump_icsk
 // 地址：0xc068800c
 // 组件：Linux

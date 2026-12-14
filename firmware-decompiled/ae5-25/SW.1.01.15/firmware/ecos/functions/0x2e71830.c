@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e687b2、FUN_ram_02e715e8。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_ram_02e687b2、FUN_ram_02e715e8、FUN_ram_02e687c4、FUN_ram_02e7194e，使用字符串 "/home/robert/work/sphe8388/grr/non-release/ec…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_ram_02e71830
 // 地址：0x2e71830
 // 组件：eCos

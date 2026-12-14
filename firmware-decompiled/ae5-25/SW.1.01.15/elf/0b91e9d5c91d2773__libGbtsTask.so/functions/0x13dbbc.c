@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrDirRemove 的调用。
+// 功能：实现 CsrBtRmDir：处理相关业务逻辑；调用 CsrDirRemove、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtRmDir
 // 地址：0x13dbbc
 // 组件：libGbtsTask.so

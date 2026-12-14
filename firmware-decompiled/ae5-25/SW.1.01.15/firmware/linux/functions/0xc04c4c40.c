@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、path_get 的调用。
+// 功能：proc_root_link：读取 /proc/pid/root 对应的路径；get_pid_task 取任务，从 task->fs（偏移 0x32c）取 root path（fs+0x10），path_get 增加引用后写回 path 参数，失败返回 -ENOENT。
 // 名称：proc_root_link
 // 地址：0xc04c4c40
 // 组件：Linux

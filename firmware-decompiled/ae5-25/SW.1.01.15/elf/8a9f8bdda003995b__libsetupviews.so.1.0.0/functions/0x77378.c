@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 count、at 的调用。
+// 功能：SetupEqView::balancdFadeValueChange：列表至少含两个值时取前两个元素作为平衡/前后声场当前值，更新 BalanceAdjustArea 显示。
 // 名称：balancdFadeValueChange
 // 地址：0x77378
 // 组件：libsetupviews.so.1.0.0

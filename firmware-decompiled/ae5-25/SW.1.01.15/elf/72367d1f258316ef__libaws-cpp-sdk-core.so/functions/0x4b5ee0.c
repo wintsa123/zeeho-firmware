@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：密钥交换框架：密钥交换 PRF 未实现时的失败占位回调；失败返回 -1。
 // 名称：FUN_004b5ee0
 // 地址：0x4b5ee0
 // 组件：libaws-cpp-sdk-core.so

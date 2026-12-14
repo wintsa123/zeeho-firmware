@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_client_bootstrap_acquire 的调用。
+// 功能：创建代理套接字通道选项快照：分配 0x18 字节，记录分配器，复制原通道选项中的远端地址、端口和 TLS 选项字段，并获取 bootstrap 引用
 // 名称：FUN_0044a706
 // 地址：0x44a706
 // 组件：libaws-cpp-sdk-core.so

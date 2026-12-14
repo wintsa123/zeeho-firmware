@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 del_timer、HintPreloadData 的调用。
+// 功能：删除邻居定时器并释放其引用：无挂起定时器直接返回，否则 del_timer 成功后递减引用计数，计数归零时调用 neigh_destroy 释放邻居。
 // 名称：neigh_del_timer
 // 地址：0xc0630080
 // 组件：Linux

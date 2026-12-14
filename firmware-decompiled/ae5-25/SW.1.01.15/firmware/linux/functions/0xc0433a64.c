@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、SBORROW4 的调用。
+// 功能：关中断并关闭抢占后锁定任务运行队列，保存 rq 锁标志并返回 rq 指针，供调度参数更新使用。
 // 名称：task_rq_lock
 // 地址：0xc0433a64
 // 组件：Linux

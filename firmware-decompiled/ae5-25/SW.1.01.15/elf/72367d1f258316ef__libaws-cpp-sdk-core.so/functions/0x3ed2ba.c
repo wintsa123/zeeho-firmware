@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr 的调用。
+// 功能：凭证解析完成回调：用 param_3 取回 CredentialsProvider 包装器，把 aws_credentials* 包装为 shared_ptr<Credentials>，再调用用户注册的回调 (credentials, error_code)。
 // 名称：s_onCredentialsResolved
 // 地址：0x3ed2ba
 // 组件：libaws-cpp-sdk-core.so

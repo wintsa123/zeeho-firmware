@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidiv 的调用。
+// 功能：执行无符号 32 位除以无符号 16 位，除数为零返回 0xffffffff。
 // 名称：WebRtcSpl_DivU32U16
 // 地址：0x8eb28
 // 组件：libbt-ipc.so

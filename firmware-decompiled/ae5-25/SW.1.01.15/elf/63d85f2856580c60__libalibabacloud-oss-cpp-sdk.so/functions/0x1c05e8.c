@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 allocator、std::__cxx11::string::string、FUN_001c0350、std::__cxx11::string::reserve、FUN_001c03d4，使用字符串 """，并访问全局量 LAB_001c08f8，按多分支选择处理路径。
 // 名称：FUN_001c05e8
 // 地址：0x1c05e8
 // 组件：libalibabacloud-oss-cpp-sdk.so

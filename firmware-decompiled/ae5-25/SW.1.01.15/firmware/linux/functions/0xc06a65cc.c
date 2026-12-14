@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、ip6_route_redirect 的调用。
+// 功能：处理不携带完整头部信息的 IPv6 重定向：查路后调用 rt6_do_redirect 更新缓存。
 // 名称：ip6_redirect_no_header
 // 地址：0xc06a65cc
 // 组件：Linux

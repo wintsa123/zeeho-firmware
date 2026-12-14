@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListElementGetFirst、gattGetDbCount 的调用。
+// 功能：实现 ancs_gattGetGattDb：查询、读取或获取所需数据；调用 CsrCmnListElementGetFirst、gattGetDbCount、ap_send_le_service_db、ap_send_le_charac_db、ap_send_le_descriptor_db，根据条件分支处理，包含循环遍历。
 // 名称：ancs_gattGetGattDb
 // 地址：0x2c79fc
 // 组件：libGbtsTask.so

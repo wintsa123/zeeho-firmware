@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的准备路径（tty_prepare_flip_string），调用 __tty_buffer_request_room、__memzero。
+// 功能：为接收路径准备可写 flip 缓冲：申请 room，返回数据区指针，未使用 flags 时清零标志区，并推进 used
 // 名称：tty_prepare_flip_string
 // 地址：0xc05581f0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAccessible::queryAccessibleInterface 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QAccessible::queryAccessibleInterface，根据条件分支处理，返回处理结果。
 // 名称：FUN_41899b9c
 // 地址：0x41899b9c
 // 组件：libQt5Widgets.so.5.3.2

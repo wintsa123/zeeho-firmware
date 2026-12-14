@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_get_metrics 的调用。
+// 功能：读取 Fast Open 缓存：通过 tcp_get_metrics 取条目，用 seqlock 读取 cookie 长度/内容、SYN 数据与成功失败计数，返回给建链路径。
 // 名称：tcp_fastopen_cache_get
 // 地址：0xc066f9a4
 // 组件：Linux

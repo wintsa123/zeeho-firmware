@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNS_Init、debugf_ 的调用。
+// 功能：实现 mDNSInterface_PublishService：设置、写入或发送数据；调用 mDNS_Init、debugf_、memset、mDNS_snprintf、mDNSInterface_addtxt_item，使用字符串 "There is no valid IP address, didn\'t publish…"，并访问全局量 DAT_003635dc，根据条件分支处理。
 // 名称：mDNSInterface_PublishService
 // 地址：0x146ab0
 // 组件：libECSDK.so

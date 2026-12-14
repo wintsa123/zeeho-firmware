@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：销毁拼接 MTD 设备：释放 mtd_concat 结构体占用的内存。
 // 名称：mtd_concat_destroy
 // 地址：0xc05a8ef4
 // 组件：Linux

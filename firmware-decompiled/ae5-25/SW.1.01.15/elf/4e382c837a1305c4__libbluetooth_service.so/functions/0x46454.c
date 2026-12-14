@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp、std::_Rb_tree_decrement 的调用。
+// 功能：实现 _M_emplace_unique<std::pair<int,android::sp<spbt::IBlueToothCallback>>>：处理相关业务逻辑；调用 _M_emplace_unique<std::pair<int, android::sp<spbt::IBlueToothCallback> > >、operator_new、sp、std::_Rb_tree_decrement、operator_delete，操作全局量 LAB_000464c0、LAB_000464dc，根据条件分支处…
 // 名称：_M_emplace_unique<std::pair<int,android::sp<spbt::IBlueToothCallback>>>
 // 地址：0x46454
 // 组件：libbluetooth_service.so

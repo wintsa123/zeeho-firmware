@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的释放路径（scsi_free_host_dev），调用 scsi_target_reap_part_0、__scsi_remove_device。
+// 功能：释放 host 专用 well-known LUN 设备。
 // 名称：scsi_free_host_dev
 // 地址：0xc059bc1c
 // 组件：Linux

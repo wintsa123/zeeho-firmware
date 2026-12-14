@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_get、kernfs_find_and_get_ns 的调用。
+// 功能：兼容旧内核的 sysfs 链接接口：取 kobject 的 sd，查找目标目录节点，调用 kernfs_create_link 建立链接，重名时 sysfs_warn_dup，最后释放节点引用。
 // 名称：__compat_only_sysfs_link_entry_to_kobj
 // 地址：0xc04cf184
 // 组件：Linux

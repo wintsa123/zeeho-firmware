@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_join、pthread_mutex_destroy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0009d158、pthread_join、FUN_00023b80、pthread_mutex_destroy、pthread_cond_destroy，使用字符串 "Trying to free nonempty asynchronous unit"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0009d4fc
 // 地址：0x9d4fc
 // 组件：libgfortran.so.5.0.0

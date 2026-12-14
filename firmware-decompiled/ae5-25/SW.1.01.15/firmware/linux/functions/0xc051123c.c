@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_random_bytes、mutex_lock 的调用。
+// 功能：DRBG 异步重播种工作：按安全强度取种子长度，用 get_random_bytes 生成随机熵，加锁销毁旧 tfm/重置状态后调用重新播种函数并把结果标记到上下文，最后清零临时熵缓冲。
 // 名称：drbg_async_seed
 // 地址：0xc051123c
 // 组件：Linux

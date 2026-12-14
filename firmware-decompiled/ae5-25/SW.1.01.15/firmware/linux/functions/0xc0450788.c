@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_futex_key、hash_futex 的调用。
+// 功能：按 futex 地址和匹配掩码定位哈希等待队列，遍历匹配的等待者，跳过 PI 等待项并按 nr_wake 标记唤醒，最后用 wake_up_q 批量唤醒。
 // 名称：futex_wake
 // 地址：0xc0450788
 // 组件：Linux

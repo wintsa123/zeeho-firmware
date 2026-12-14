@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x1c 处的操作。
+// 功能：设置 USB 端点的最大包长限制：同时写入 maxpacket_limit 与 maxpacket 两个 16 位字段。
 // 名称：usb_ep_set_maxpacket_limit
 // 地址：0xc05d269c
 // 组件：Linux

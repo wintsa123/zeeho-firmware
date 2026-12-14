@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocate、qBadAlloc 的调用。
+// 功能：QVector<LineElement>::reallocData：按 0x10 字节元素重分配并搬移线段元素，新增元素清零并置端点 -1，最后释放旧数据块。
 // 名称：reallocData
 // 地址：0x111ecc
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pair 的调用。
+// 功能：实现 _Destroy<std::pair<long,std::vector<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_con…：清理、释放相关资源或注销对象；调用 __gnu_cxx::__normal_iterator<char const*, std::__cxx11::string > > > > > >、__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>…
 // 名称：_Destroy<std::pair<long,std::vector<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>,std::allocator<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>>>>>
 // 地址：0x23583a
 // 组件：libalibabacloud-oss-cpp-sdk.so

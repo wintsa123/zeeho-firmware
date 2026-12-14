@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：唤醒等待队列上的任务：遍历 wait_queue 链表，对满足 key 的节点调用 wake_function；exclusive 模式下限制唤醒数量并跳过已带 WOKEN 标记的节点。
 // 名称：__wake_up_common
 // 地址：0xc0439f60
 // 组件：Linux

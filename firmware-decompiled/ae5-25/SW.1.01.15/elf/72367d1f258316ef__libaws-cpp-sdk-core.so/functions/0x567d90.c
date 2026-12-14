@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_string_destroy 的调用。
+// 功能：aws_string 销毁回调：校验字符串有效后调用 aws_string_destroy 释放。
 // 名称：aws_hash_callback_string_destroy
 // 地址：0x567d90
 // 组件：libaws-cpp-sdk-core.so

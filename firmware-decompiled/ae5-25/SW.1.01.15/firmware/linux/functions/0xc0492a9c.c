@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fdget、vfs_readv 的调用。
+// 功能：preadv 系统调用：按 fd 取 file 并校验 FMODE_PREAD，构造显式 offset 调用 vfs_readv，更新 io 统计后 fput
 // 名称：do_preadv
 // 地址：0xc0492a9c
 // 组件：Linux

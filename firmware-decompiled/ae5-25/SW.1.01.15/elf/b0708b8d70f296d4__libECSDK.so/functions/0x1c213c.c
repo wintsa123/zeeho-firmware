@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bn_add_words、CARRY4 的调用。
+// 功能：实现 bn_add_part_words：设置、写入或发送数据；调用 bn_add_words、CARRY4，操作全局量 LAB_001c22ca、LAB_001c227c，根据条件分支处理，包含循环遍历。
 // 名称：bn_add_part_words
 // 地址：0x1c213c
 // 组件：libECSDK.so

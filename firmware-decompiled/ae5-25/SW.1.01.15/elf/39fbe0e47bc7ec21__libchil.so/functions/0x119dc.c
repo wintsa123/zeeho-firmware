@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RSA_get_ex_data、CRYPTO_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 RSA_get_ex_data、CRYPTO_free、RSA_set_ex_data，操作全局量 DAT_0001c4a0、DAT_0001c658，根据条件分支处理，返回处理结果。
 // 名称：FUN_000119dc
 // 地址：0x119dc
 // 组件：libchil.so

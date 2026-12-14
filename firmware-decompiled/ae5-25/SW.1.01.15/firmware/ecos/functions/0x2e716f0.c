@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 iVar1 偏移 0x90 处的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_ram_02e687b2、FUN_ram_02e715e8、FUN_ram_02e7194e、FUN_ram_02e68e96、FUN_ram_02e696e4，使用字符串 "/home/robert/work/sphe8388/grr/non-release/ec…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02e716f0
 // 地址：0x2e716f0
 // 组件：eCos

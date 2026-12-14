@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmSmUnlockQueue、CsrMessageQueuePop 的调用。
+// 功能：实现 CsrBtCmRestoreServiceManagerQueue：处理相关业务逻辑；调用 CsrBtCmSmUnlockQueue、CsrMessageQueuePop、CsrBtCmStartInquiry、CsrPmemFree、ap_is_log_enable，使用字符串 "%s eventClass:0x%x id:0x%x"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrBtCmRestoreServiceManagerQueue
 // 地址：0x1b6b8c
 // 组件：libGbtsTask.so

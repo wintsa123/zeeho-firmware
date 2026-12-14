@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IPC_FunctionCall 的调用。
+// 功能：实现 PE_VPP_AjustChroma：处理相关业务逻辑；调用 IPC_FunctionCall、printf，使用字符串 "[VPP][ERR][%s:%d]%s"，根据条件分支处理。
 // 名称：PE_VPP_AjustChroma
 // 地址：0x152ac
 // 组件：libvideofunction.so

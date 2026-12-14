@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PDE_DATA、seq_open 的调用。
+// 功能：实现 rtw_drv_proc_open：初始化、分配或创建对象并建立所需关联；调用 PDE_DATA、seq_open、single_open、single_open_size，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtw_drv_proc_open
 // 地址：0x8811e
 // 组件：8821cs.ko

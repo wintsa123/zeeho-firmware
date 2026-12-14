@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_sysctl_table 的调用。
+// 功能：注册 sysctl 根表，初始化 /proc/sys 的控制接口。
 // 名称：sysctl_init
 // 地址：0xc07e28e4
 // 组件：Linux

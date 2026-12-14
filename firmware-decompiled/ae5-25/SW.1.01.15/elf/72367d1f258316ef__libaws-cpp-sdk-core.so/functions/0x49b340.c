@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：设置连接发送缓冲区建议大小
 // 名称：s2n_config_set_send_buffer_size
 // 地址：0x49b340
 // 组件：libaws-cpp-sdk-core.so

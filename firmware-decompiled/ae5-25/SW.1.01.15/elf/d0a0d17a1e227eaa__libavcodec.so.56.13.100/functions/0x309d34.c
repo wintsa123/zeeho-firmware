@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_003e7f94、av_log、vector、FUN_003095d8、FUN_00309c30，使用字符串 "Ignoring invalid motion vector (%i, %i)->(%u,…"，并访问全局量 LAB_00309ee4，按多分支选择处理路径。
 // 名称：FUN_00309d34
 // 地址：0x309d34
 // 组件：libavcodec.so.56.13.100

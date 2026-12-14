@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sbitmap_init_node、__alloc_percpu_gfp 的调用。
+// 功能：初始化 sbitmap_queue：调用 sbitmap_init_node 初始化位图，为每 CPU 用 __alloc_percpu_gfp 分配批量缓存、初始化等待队列并按 depth 计算 batch 大小，失败逐项回滚释放。
 // 名称：sbitmap_queue_init_node
 // 地址：0xc05450a8
 // 组件：Linux

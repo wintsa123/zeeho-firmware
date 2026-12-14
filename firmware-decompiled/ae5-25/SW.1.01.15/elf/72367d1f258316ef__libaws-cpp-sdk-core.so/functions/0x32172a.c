@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、const 的调用。
+// 功能：以空字符串参数构造 std::stringstream 并返回共享指针
 // 名称：MakeShared<std::__cxx11::stringstream,char_const(&)[1]>
 // 地址：0x32172a
 // 组件：libaws-cpp-sdk-core.so

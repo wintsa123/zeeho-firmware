@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：后端注册后为单个超级块补建 cleancache 池：共享 fs 走 init_shared_fs，私有 fs 走 init_fs，并把返回池号写入 sb
 // 名称：cleancache_register_ops_sb
 // 地址：0xc048d310
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RAND_priv_bytes、DES_is_weak_key 的调用。
+// 功能：实现 DES_random_key：处理相关业务逻辑；调用 RAND_priv_bytes、DES_is_weak_key、DES_set_odd_parity，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：DES_random_key
 // 地址：0xa9f58
 // 组件：libcrypto.so.1.1

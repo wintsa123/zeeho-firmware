@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::tr、setLayoutDirection 的调用。
+// 功能：实现 event：处理相关业务逻辑；调用 QGuiApplication::event、QMetaObject::tr、FUN_41ad6ade、setLayoutDirection、QCoreApplication::event，操作全局量 DAT_41bc517b、DAT_41bfa8a0，根据条件分支处理，读写参数对象字段。
 // 名称：event
 // 地址：0x41ae12fe
 // 组件：libQt5Gui.so.5.3.2

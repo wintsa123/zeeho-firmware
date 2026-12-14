@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_flush_pending_frames 的调用。
+// 功能：冲刷 UDP cork 帧：仅当 cork pending 标志非零时清零 pending 与长度字段，并调用 ip_flush_pending_frames 释放待发送分片。
 // 名称：udp_flush_pending_frames
 // 地址：0xc0674104
 // 组件：Linux

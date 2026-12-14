@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getloc、locale 的调用。
+// 功能：实现 _M_in_range_icase：处理相关业务逻辑；调用 getloc、std::use_facet<std::ctype<char>>、std::locale::~locale、tolower、toupper，根据条件分支处理。
 // 名称：_M_in_range_icase
 // 地址：0x245cd6
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、direct_messages_bug 的调用。
+// 功能：实现 dfb_state_set_rop_pattern：设置、写入或发送数据；调用 memcmp、direct_messages_bug，使用字符串 "dfb_state_set_rop_pattern"，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_state_set_rop_pattern
 // 地址：0x56f70
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nisbind_create、__nisbind_connect 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __nisbind_create、__nisbind_connect、__nisbind_next、FUN_00015eb0、__nisbind_destroy，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_00015ff4
 // 地址：0x15ff4
 // 组件：libnsl-2.30.so

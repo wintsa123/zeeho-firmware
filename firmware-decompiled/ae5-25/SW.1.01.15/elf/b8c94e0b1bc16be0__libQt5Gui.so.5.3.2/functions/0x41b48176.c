@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::QStringList_contains 的调用。
+// 功能：实现 nodeNameEquals：处理相关业务逻辑；调用 QCss::StyleSelector::nodeNameEquals、QtPrivate::QStringList_contains、FUN_41ada9e8，返回处理结果。
 // 名称：nodeNameEquals
 // 地址：0x41b48176
 // 组件：libQt5Gui.so.5.3.2

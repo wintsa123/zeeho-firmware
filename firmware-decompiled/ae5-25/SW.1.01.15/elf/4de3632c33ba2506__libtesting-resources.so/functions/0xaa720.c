@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 push_back 的调用。
+// 功能：TestResult::AddTestPartResult：把测试结果追加到结果数组。
 // 名称：AddTestPartResult
 // 地址：0xaa720
 // 组件：libtesting-resources.so

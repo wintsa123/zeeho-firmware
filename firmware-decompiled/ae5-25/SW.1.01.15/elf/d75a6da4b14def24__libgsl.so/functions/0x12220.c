@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_exit 的调用。
+// 功能：实现 GL_TaskSelfDelete：清理、释放相关资源或注销对象；调用 pthread_exit。
 // 名称：GL_TaskSelfDelete
 // 地址：0x12220
 // 组件：libgsl.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见通知条件变量的等待者的操作。
+// 功能：实现 cnd_signal：执行同步、等待或加解锁操作；调用 pthread_cond_signal，根据条件分支处理，返回处理结果。
 // 名称：cnd_signal
 // 地址：0x420ffb2c
 // 组件：libpthread-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning 的调用。
+// 功能：实现 authority：处理相关业务逻辑；调用 QUrl::authority、FUN_4156744c、FUN_414d7bdc、QMessageLogger::warning，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，根据条件分支处理，读写参数对象字段。
 // 名称：authority
 // 地址：0x41564bc8
 // 组件：libQt5Core.so.5.3.2

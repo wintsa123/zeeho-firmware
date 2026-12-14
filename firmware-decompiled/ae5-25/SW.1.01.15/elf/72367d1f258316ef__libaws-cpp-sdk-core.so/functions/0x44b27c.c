@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_ref_count_acquire 的调用。
+// 功能：获取 HTTP 代理策略引用：非空时调用 aws_ref_count_acquire 并返回原指针
 // 名称：aws_http_proxy_strategy_acquire
 // 地址：0x44b27c
 // 组件：libaws-cpp-sdk-core.so

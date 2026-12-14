@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 fVar11 + fVar5。
+// 功能：实现 mapRect：处理相关业务逻辑；调用 QMatrix::mapRect，操作全局量 LAB_41b739f2、LAB_41b7392e，根据条件分支处理，读写参数对象字段。
 // 名称：mapRect
 // 地址：0x41b73844
 // 组件：libQt5Gui.so.5.3.2

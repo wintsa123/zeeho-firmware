@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：将 A2DP 流状态回调给上层。
 // 名称：responseA2dpStreamStatus
 // 地址：0x18d54
 // 组件：libbt936module.so

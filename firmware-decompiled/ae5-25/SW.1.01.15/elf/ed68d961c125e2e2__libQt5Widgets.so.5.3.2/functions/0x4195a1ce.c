@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTransform::mapRect、QTransform::QTransform 的调用。
+// 功能：实现 childrenBoundingRectHelper：处理相关业务逻辑；调用 QGraphicsItemPrivate::childrenBoundingRectHelper、FUN_4195fee0、QTransform::mapRect、FUN_4195f71a、FUN_4190e1fc，操作全局量 LAB_4195a28a，根据条件分支处理，包含循环遍历。
 // 名称：childrenBoundingRectHelper
 // 地址：0x4195a1ce
 // 组件：libQt5Widgets.so.5.3.2

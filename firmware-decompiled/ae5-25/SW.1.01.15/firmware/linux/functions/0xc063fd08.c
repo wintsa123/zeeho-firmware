@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netlink_ns_capable、nla_parse 的调用。
+// 功能：处理 RTM_GETQDISC/DELQDISC：权限检查、解析属性、按 ifindex 找设备，根据 tcm_parent/tcm_handle 定位根/ingress/指定 qdisc 或类叶子，校验类型与句柄；GET 发送 qdisc 通知，DEL 通过 qdisc_graft 删除并返回结果。
 // 名称：tc_get_qdisc
 // 地址：0xc063fd08
 // 组件：Linux

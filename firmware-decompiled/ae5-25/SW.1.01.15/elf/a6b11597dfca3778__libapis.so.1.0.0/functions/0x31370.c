@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BT936Control::str2dec()：把 param_2 个字符的十进制数字串逐位累加为整数并打印结果。
 // 名称：str2dec
 // 地址：0x31370
 // 组件：libapis.so.1.0.0

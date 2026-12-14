@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：Qt 信号槽分发器（ComDialog）：信号调用转发到 FUN_41eaccf0，连接回写模式比较 ComDialog 槽函数。
 // 名称：FUN_41eacd20
 // 地址：0x41eacd20
 // 组件：libcomviews.so.1.0.0

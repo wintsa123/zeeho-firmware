@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __csum_ipv6_magic、udp_gro_complete 的调用。
+// 功能：完成IPv6 UDP GRO合并：累加UDP长度、用IPv6伪首部重算校验和并调用udp_gro_complete。
 // 名称：udp6_gro_complete
 // 地址：0xc06ba8ec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nlmsg_put、nla_put 的调用。
+// 功能：填充 IPv6 接口地址的 netlink 消息：写入地址、前缀长度、scope、flags、index 及缓存时间。
 // 名称：inet6_fill_ifaddr
 // 地址：0xc069cc8c
 // 组件：Linux

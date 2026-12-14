@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netlink_kernel_release 的调用。
+// 功能：退出 inet 诊断(diag)net 命名空间：释放 net+0x8a0 的 netlink 内核套接字并清零，配套 SOCK_DIAG 套接字销毁。
 // 名称：diag_net_exit
 // 地址：0xc06cc344
 // 组件：Linux

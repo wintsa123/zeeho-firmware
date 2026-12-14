@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 __destroy_ios_failure：清理、释放相关资源或注销对象；调用 std::__destroy_ios_failure，返回处理结果。
 // 名称：__destroy_ios_failure
 // 地址：0x41ca9880
 // 组件：libstdc++.so.6.0.28

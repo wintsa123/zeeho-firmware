@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::maybeSpace 的调用。
+// 功能：Music::RightLongOperator：右键长按处理目前仅输出调试日志，打印对象 +0x44 状态与 +0x98 字段，无其它动作。
 // 名称：RightLongOperator
 // 地址：0x11f5b4
 // 组件：libdashclustoractivity.so

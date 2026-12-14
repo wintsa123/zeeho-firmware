@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：发起 A2DP-sink 协议连接：按 profile 编号调用底层连接接口，非零返回值记错误日志并作为布尔结果返回。
 // 名称：BTIMPL_Connect_Profile_A2dpsnk
 // 地址：0x39898
 // 组件：libbluetoothmodule.so

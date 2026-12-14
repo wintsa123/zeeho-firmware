@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_jiffies_64、is_bad_inode 的调用。
+// 功能：目录项重验证：处理负 dentry 与 entry_timeout 是否过期，必要时向父目录重新 LOOKUP；比对 inode 号和属性，更新 inode 属性与 dentry 超时，发现失效则 d_invalidate/dput 并排队 forget。
 // 名称：fuse_dentry_revalidate
 // 地址：0xc04e16a0
 // 组件：Linux

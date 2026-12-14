@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取 shmem 文件的 seals：校验 inode 类型后从 shmem inode 信息返回 F_SEAL 标志。
 // 名称：shmem_get_seals
 // 地址：0xc0470480
 // 组件：Linux

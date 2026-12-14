@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Mutex::lock、android::SortedVectorImpl::indexOf 的调用。
+// 功能：实现 unregistNetDevMsgListener：处理相关业务逻辑；调用 spnetwork::SPNetworkMsgListenerImpl::unregistNetDevMsgListener、FUN_000131f4、android::Mutex::lock、android::SortedVectorImpl::indexOf、android::VectorImpl::removeItemsAt，使用字符串 "SPNetworkManagerImpl"，根据条件分支处理，返回处理结果。
 // 名称：unregistNetDevMsgListener
 // 地址：0x13e20
 // 组件：libspnetwork_manager.so.1.1.2

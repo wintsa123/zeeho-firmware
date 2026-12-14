@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __type___ 的调用。
+// 功能：调用 Aws::Config::Profile 的“写入字符串属性”成员函数：对给定 Profile 对象执行 *(member_ptr)(profile, value)，供属性设置回调使用。
 // 名称：__invoke<void(Aws::Config::Profile::*&)(std::__cxx11::string_const&),Aws::Config::Profile&,std::__cxx11::string_const&>
 // 地址：0x3c5fda
 // 组件：libaws-cpp-sdk-core.so

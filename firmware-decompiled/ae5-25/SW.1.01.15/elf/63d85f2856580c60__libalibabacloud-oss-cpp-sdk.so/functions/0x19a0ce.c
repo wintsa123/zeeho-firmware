@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __destroy<AlibabaCloud::OSS::LifeCycleTransition*>：清理、释放相关资源或注销对象；调用 std::_Destroy_aux<false>::__destroy<AlibabaCloud::OSS::LifeCycleTransition*>、__addressof<AlibabaCloud::OSS::LifeCycleTransition>、_Destroy<AlibabaCloud::OSS::LifeCycleTransition>，包含循环遍历，…
 // 名称：__destroy<AlibabaCloud::OSS::LifeCycleTransition*>
 // 地址：0x19a0ce
 // 组件：libalibabacloud-oss-cpp-sdk.so

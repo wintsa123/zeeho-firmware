@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get、internal::StringStreamToString 的调用。
+// 功能：testing::Message::GetString：取内部 stringstream 内容转成 std::string。
 // 名称：GetString[abi:cxx11]
 // 地址：0xa82ce
 // 组件：libtesting-resources.so

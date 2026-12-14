@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_remove、nl80211_exit 的调用。
+// 功能：实现 cleanup_module：清理、释放相关资源或注销对象；调用 debugfs_remove、nl80211_exit、unregister_netdevice_notifier、wiphy_sysfs_exit、regulatory_exit，操作全局量 DAT_00038900、DAT_00035224。
 // 名称：cleanup_module
 // 地址：0x2d0fe
 // 组件：cfg80211.ko

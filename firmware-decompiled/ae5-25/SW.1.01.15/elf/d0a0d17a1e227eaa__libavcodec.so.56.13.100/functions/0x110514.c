@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、av_frame_ref 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_pix_fmt_desc_get、av_frame_ref、FUN_001400b0、av_dict_set，使用字符串 "stereo_mode"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00110514
 // 地址：0x110514
 // 组件：libavcodec.so.56.13.100

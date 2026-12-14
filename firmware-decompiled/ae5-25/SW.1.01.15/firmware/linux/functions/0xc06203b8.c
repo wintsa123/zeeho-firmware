@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：在 socket 已锁定情况下释放数据报：释放 skb 数据（必要时延迟到软中断并恢复 BH），回收发送/接收内存，并在需要时释放 socket 锁。
 // 名称：__skb_free_datagram_locked
 // 地址：0xc06203b8
 // 组件：Linux

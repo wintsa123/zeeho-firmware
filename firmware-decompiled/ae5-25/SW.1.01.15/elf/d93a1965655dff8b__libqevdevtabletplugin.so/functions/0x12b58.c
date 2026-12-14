@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QArrayData::deallocate 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001219c、QArrayData::deallocate，根据条件分支处理，返回处理结果。
 // 名称：FUN_00012b58
 // 地址：0x12b58
 // 组件：libqevdevtabletplugin.so

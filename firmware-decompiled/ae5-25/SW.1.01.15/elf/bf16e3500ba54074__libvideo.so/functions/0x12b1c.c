@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XOSAL::RemoteCall::allocParameter、LogPrint 的调用。
+// 功能：实现 decodeFrame：解析输入并执行相应处理流程；调用 video::ClientDecoder::decodeFrame、XOSAL::RemoteCall::allocParameter、LogPrint、exit、Parameter::writeInt，使用字符串 "<4>[xxxxxxxxxx][%s %s %s %d] BUG:"，根据条件分支处理，返回处理结果。
 // 名称：decodeFrame
 // 地址：0x12b1c
 // 组件：libvideo.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SIGH_SignalMtuExceeded、CsrMblkMap 的调用。
+// 功能：实现 SIGH_LeSignalReceive：查询、读取或获取所需数据；调用 SIGH_SignalMtuExceeded、CsrMblkMap、read_uints、FUN_00274230、FUN_00273cfc，操作全局量 LAB_00274e78、LAB_00274ef4，根据条件分支处理，包含循环遍历。
 // 名称：SIGH_LeSignalReceive
 // 地址：0x274e58
 // 组件：libGbtsTask.so

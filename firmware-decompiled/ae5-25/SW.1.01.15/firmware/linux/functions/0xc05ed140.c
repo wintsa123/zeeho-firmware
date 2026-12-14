@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的添加路径（i2c_add_numbered_adapter），调用 i2c_add_adapter、mutex_lock、idr_alloc。
+// 功能：以指定编号注册 I2C 适配器：检查编号占用情况后填充 IDR 并调用 i2c_register_adapter 完成注册。
 // 名称：i2c_add_numbered_adapter
 // 地址：0xc05ed140
 // 组件：Linux

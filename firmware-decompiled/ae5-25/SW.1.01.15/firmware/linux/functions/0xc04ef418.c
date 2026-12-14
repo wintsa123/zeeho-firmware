@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的刷新路径（yaffs_file_flush），调用 yaffs_gross_lock、yaffs_flush_file、yaffs_gross_unlock。
+// 功能：文件 flush 回调：持全局锁调用 yaffs_flush_file 将 inode 对应的 yaffs_obj 脏数据写回 NAND，并打印 clean/dirty 状态。
 // 名称：yaffs_file_flush
 // 地址：0xc04ef418
 // 组件：Linux

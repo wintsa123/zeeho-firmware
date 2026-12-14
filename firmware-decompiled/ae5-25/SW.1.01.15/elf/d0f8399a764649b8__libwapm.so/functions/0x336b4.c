@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_Energy、WebRtcSpl_MaxAbsValueW16 的调用。
+// 功能：实现 WebRtcNsx_DataAnalysis：处理相关业务逻辑；调用 WebRtcSpl_Energy、WebRtcSpl_MaxAbsValueW16、FUN_000324be、WebRtcSpl_ComplexBitReverse、WebRtcSpl_ComplexFFT，操作全局量 DAT_00045f66，根据条件分支处理，包含循环遍历。
 // 名称：WebRtcNsx_DataAnalysis
 // 地址：0x336b4
 // 组件：libwapm.so

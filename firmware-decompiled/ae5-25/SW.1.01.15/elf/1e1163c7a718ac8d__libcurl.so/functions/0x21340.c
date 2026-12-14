@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 close、waitpid 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 close、waitpid、__errno_location、FUN_0003fe04、kill，操作全局量 LAB_000213aa、DAT_00075874，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00021340
 // 地址：0x21340
 // 组件：libcurl.so

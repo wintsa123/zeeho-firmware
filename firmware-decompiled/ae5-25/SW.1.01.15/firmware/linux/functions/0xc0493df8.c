@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 list_lru_count_one 的调用。
+// 功能：super shrinker 计数回调：s_op->nr_cached_objects + dentry/inode lru 计数，作为可回收对象总数返回
 // 名称：super_cache_count
 // 地址：0xc0493df8
 // 组件：Linux

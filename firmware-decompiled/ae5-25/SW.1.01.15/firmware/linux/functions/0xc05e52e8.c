@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_alloc_node、input_allocate_device 的调用。
+// 功能：以 devres 方式分配输入设备：分配 devres 节点、调用 input_allocate_device 并注册自动释放回调。
 // 名称：devm_input_allocate_device
 // 地址：0xc05e52e8
 // 组件：Linux

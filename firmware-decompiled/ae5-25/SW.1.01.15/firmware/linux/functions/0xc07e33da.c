@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_workqueue_key、kobject_create_and_add 的调用。
+// 功能：初始化电源管理子系统：分配名为 power 的工作队列，创建 /sys/power kobject 并注册电源属性组，失败返回 -ENOMEM。
 // 名称：pm_init
 // 地址：0xc07e33da
 // 组件：Linux

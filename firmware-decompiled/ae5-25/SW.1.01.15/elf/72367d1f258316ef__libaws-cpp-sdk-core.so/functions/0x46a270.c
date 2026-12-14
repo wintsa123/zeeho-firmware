@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取 TLS 处理器协商得到的服务器名称
 // 名称：aws_tls_handler_server_name
 // 地址：0x46a270
 // 组件：libaws-cpp-sdk-core.so

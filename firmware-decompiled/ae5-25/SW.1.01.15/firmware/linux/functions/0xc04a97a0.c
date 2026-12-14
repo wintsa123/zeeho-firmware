@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、mmiocpy 的调用。
+// 功能：在 simple_xattr 链表中按名称查找 xattr：遍历以 param_1 为头的链表并用 strcmp 匹配键名；调用者缓冲区为空时返回属性长度，容量不足返回 -ERANGE，否则用 mmiocpy 拷贝属性值并返回长度；未找到返回 -ENODATA。
 // 名称：simple_xattr_get
 // 地址：0xc04a97a0
 // 组件：Linux

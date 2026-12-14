@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AbstractSocketWriter::SendLn 的调用。
+// 功能：流式监听器发送单行协议消息的封装，转调抽象 socket writer 的 SendLn。
 // 名称：SendLn
 // 地址：0xbc9b0
 // 组件：libtesting-resources.so

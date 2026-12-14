@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ImplicitRuleManagerImpl 的调用。
+// 功能：QSharedPointer<ImplicitRuleManagerImpl> 自定义删除器：调用 ~ImplicitRuleManagerImpl 并以 0x7c 字节释放对象。
 // 名称：deleter
 // 地址：0x41fa3498
 // 组件：libappframework.so.1.0.0

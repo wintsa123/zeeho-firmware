@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Function_base::_Function_base 的调用。
+// 功能：为 DirectoryTree 差异第一遍写入 map 的回调构造 std::function 包装并登记管理函数。
 // 名称：FUN_0034282c
 // 地址：0x34282c
 // 组件：libaws-cpp-sdk-core.so

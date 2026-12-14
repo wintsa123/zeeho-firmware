@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_move_if_noexcept_a<std::__cxx11::regex_traits<char>::_RegexMask*,std::__cxx11::re…：复制、移动或整理数据；调用 std::allocator<std::__cxx11::regex_traits<char>::_RegexMask> >、std::allocator<std::__cxx11::regex_traits<char>::_RegexMask>>、std::move_iterat…
 // 名称：__uninitialized_move_if_noexcept_a<std::__cxx11::regex_traits<char>::_RegexMask*,std::__cxx11::regex_traits<char>::_RegexMask*,std::allocator<std::__cxx11::regex_traits<char>::_RegexMask>>
 // 地址：0x243ae4
 // 组件：libalibabacloud-oss-cpp-sdk.so

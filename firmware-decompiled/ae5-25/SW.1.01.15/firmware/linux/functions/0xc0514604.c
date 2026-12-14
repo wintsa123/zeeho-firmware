@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_alloc_skcipher、__init_waitqueue_head 的调用。
+// 功能：初始化会话的对称密码或 AEAD 算法：分配 skcipher/aead、校验密钥长度区间、设置密钥、初始化等待队列与异步完成上下文，并申请请求缓冲保存 tfm 与回调信息。
 // 名称：cryptodev_cipher_init
 // 地址：0xc0514604
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、rx_fill 的调用。
+// 功能：USB Ethernet 工作队列回调：关中断清除事件标志 +0x10 bit0，若该位原本置位且网卡处于 running 状态则调用 rx_fill 补充接收请求；若清位后事件标志仍有其他位则打印错误日志。
 // 名称：eth_work
 // 地址：0xc05e0b4c
 // 组件：Linux

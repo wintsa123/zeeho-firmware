@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::maybeSpace 的调用。
+// 功能：SetupAudioPage::setupSetFunc：分派音频设置：系统音量调 setVolume、麦克风调 setMicroPhoneVolume、背耳机调 setBackEarphone、各类流音量调 setVolumeByStreamType，未知 key 只打日志不处理。
 // 名称：setupSetFunc
 // 地址：0x71590
 // 组件：libsetupviews.so.1.0.0

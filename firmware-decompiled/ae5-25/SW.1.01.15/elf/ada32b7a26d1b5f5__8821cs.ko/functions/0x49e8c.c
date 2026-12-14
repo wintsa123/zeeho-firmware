@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_alloc_recvframe、rtw_free_recvframe 的调用。
+// 功能：实现 rtw_free_uc_swdec_pending_queue：清理、释放相关资源或注销对象；调用 rtw_alloc_recvframe、rtw_free_recvframe、printk、s，使用字符串 "%s%sRTW: %s(%s) dequeue %d "，根据条件分支处理，包含循环遍历。
 // 名称：rtw_free_uc_swdec_pending_queue
 // 地址：0x49e8c
 // 组件：8821cs.ko

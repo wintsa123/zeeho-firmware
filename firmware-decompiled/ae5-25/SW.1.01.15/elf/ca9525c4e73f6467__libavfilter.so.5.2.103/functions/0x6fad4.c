@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_pix_fmt_desc_get、av_log、d、av_image_fill_max_pixsteps、av_div_q，使用字符串 "dir values greater than 3 are deprecated, use…"，并访问全局量 LAB_0006fba8，根据条件分支处理。
 // 名称：FUN_0006fad4
 // 地址：0x6fad4
 // 组件：libavfilter.so.5.2.103

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SPUsbDeviceImpl::SPUsbDeviceImpl、android::Mutex::lock 的调用。
+// 功能：实现 attach：处理相关业务逻辑；调用 sp_usb::SPUsbHostCallbackWapper::attach、SPUsbDeviceImpl::SPUsbDeviceImpl、android::Mutex::lock、android::Mutex::Autolock::~Autolock、SPUsbDeviceImpl::~SPUsbDeviceImpl，根据条件分支处理，返回处理结果。
 // 名称：attach
 // 地址：0x17da0
 // 组件：libusb_manager.so.2.9.0

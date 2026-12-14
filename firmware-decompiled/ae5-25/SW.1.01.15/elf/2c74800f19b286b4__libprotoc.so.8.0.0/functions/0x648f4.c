@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnderscoresToCamelCase_abi_cxx11_、memcpy 的调用。
+// 功能：实现 GenerateBlockingMethodSignature：处理相关业务逻辑；调用 google::protobuf::compiler::java::ServiceGenerator::GenerateBlockingMethodSignature、std::tuple<std::__cxx11::string&&>,std::tuple<>>、UnderscoresToCamelCase_abi_cxx11_、memcpy、operator_delete，操作全局量 DAT_000880e8、L…
 // 名称：GenerateBlockingMethodSignature
 // 地址：0x648f4
 // 组件：libprotoc.so.8.0.0

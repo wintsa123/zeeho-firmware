@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_sysctl、setup_userns_sysctls 的调用。
+// 功能：注册 user namespace 的 sysctl 表，并为初始用户命名空间安装 sysctl 控制项。
 // 名称：user_namespace_sysctl_init
 // 地址：0xc07e3060
 // 组件：Linux

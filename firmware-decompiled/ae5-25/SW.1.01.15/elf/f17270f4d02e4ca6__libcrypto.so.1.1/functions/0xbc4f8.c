@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorAdd、VectorTableLookup 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 undefined1、VectorAdd、VectorTableLookup、VectorMultiply、SUB168，操作全局量 LAB_000bc67a、LAB_000bc856，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000bc4f8
 // 地址：0xbc4f8
 // 组件：libcrypto.so.1.1

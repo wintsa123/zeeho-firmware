@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtScBondReqCancelHandlerAllowReset 的调用。
+// 功能：实现 CsrBtScDmSimplePairingCompleteIndRemoteIoCapsRecvS：查询、读取或获取所需数据；调用 block、CsrBtScBondReqCancelHandlerAllowReset，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScDmSimplePairingCompleteIndRemoteIoCapsRecvS
 // 地址：0x1852a0
 // 组件：libGbtsTask.so

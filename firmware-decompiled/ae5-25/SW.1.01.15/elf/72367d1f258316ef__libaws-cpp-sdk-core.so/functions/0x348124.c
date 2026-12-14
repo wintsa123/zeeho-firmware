@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：MakeUniqueArray<DocumentView>：调用 NewArray<DocumentView> 分配指定数量数组并以 unique_ptr<DocumentView, ArrayDeleter> 封装返回。
 // 名称：MakeUniqueArray<Aws::Utils::DocumentView>
 // 地址：0x348124
 // 组件：libaws-cpp-sdk-core.so

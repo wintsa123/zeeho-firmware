@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __d_alloc 的调用。
+// 功能：分配指定名字的子 dentry：调用 __d_alloc 分配并初始化，然后设置父链接：d_parent 指向父、增加父的 d_count/subdirs 锁计数并把新 dentry 挂入父的 d_subdirs 链表，返回 dentry 或 NULL。
 // 名称：d_alloc
 // 地址：0xc04a1738
 // 组件：Linux

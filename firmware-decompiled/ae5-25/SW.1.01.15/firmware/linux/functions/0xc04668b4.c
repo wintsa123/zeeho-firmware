@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放页通用入口：原子递减 page 引用计数，归零后根据 order 选择 free_hot_cold_page（冷热页）或 __free_pages_ok（buddy）。
 // 名称：__free_pages
 // 地址：0xc04668b4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dev_get_by_index、HintPreloadData 的调用。
+// 功能：按设备与地址删除 IPv6 地址：查找 inet6_ifaddr，处理临时地址与组播配置后调用 ipv6_del_addr 并触发地址校验。
 // 名称：inet6_addr_del
 // 地址：0xc06a05f8
 // 组件：Linux

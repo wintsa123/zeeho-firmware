@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_set_cck_pd_lv_type5 的调用。
+// 功能：实现 phydm_cckpd_type5：处理相关业务逻辑；调用 printk、phydm_set_cck_pd_lv_type5、phydm_read_cckpd_para_type5，使用字符串 "%s%sRTW: [PHYDM] Linked!!! "，并访问全局量 LAB_000ea260，根据条件分支处理。
 // 名称：phydm_cckpd_type5
 // 地址：0xe9ebc
 // 组件：8733bs.ko

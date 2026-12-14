@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_parse_options、SBORROW4 的调用。
+// 功能：TIME_WAIT 状态收包处理：解析选项并检查时间戳，按 SYN/ACK/FIN 及序号决定重开连接、重置 TIME_WAIT 定时器、丢弃或快速回收，返回处置动作。
 // 名称：tcp_timewait_state_process
 // 地址：0xc066df7c
 // 组件：Linux

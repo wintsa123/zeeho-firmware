@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::pword、std::ios_base::register_callback 的调用。
+// 功能：将 ResponseStream 自身登记到流的 ios_base::pword(xindex) 槽位，注册 xalloc 索引以便回调获知。
 // 名称：RegisterStream
 // 地址：0x391d6a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dget_parent、take_dentry_name_snapshot 的调用。
+// 功能：向父目录分发 fsnotify 事件：若 dentry 带 DCACHE_FSNOTIFY_PARENT_WATCHED 标志，取父 dentry/inode，在父 inode 掩码匹配时做 dentry 名称快照并调用 fsnotify（带 FS_EVENT_ON_CHILD 位），事件类型为 inode 事件时传文件路径/inode，否则传父目录；也负责刷新父目录的子 dentry 监视标志
 // 名称：__fsnotify_parent
 // 地址：0xc04b8b68
 // 组件：Linux

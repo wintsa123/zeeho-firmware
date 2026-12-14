@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bus_find_device、bus_rescan_devices_helper 的调用。
+// 功能：sysfs drivers_probe 属性：按名称找设备并触发重扫探测，找不到返回 -ENODEV。
 // 名称：store_drivers_probe
 // 地址：0xc0584d58
 // 组件：Linux

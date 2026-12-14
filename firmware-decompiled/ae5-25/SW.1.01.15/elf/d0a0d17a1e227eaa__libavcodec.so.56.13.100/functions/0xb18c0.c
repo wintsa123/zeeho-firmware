@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 block、FUN_00340694、av_log、memset、FUN_000b11ac，使用字符串 "subpacket[%i] size %i js %i %i block_align %i…"，并访问全局量 LAB_000b221c，根据条件分支处理。
 // 名称：FUN_000b18c0
 // 地址：0xb18c0
 // 组件：libavcodec.so.56.13.100

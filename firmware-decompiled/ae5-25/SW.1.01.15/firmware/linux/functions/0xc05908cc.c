@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2c_master_send 的调用。
+// 功能：通过 i2c_master_send 直接发送寄存器地址加数据，校验发送字节数。
 // 名称：regmap_i2c_write
 // 地址：0xc05908cc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：ABS 关闭灯：参数0或配置字位允许时调用 +0x2ac，否则把参数传给 +0x2a8。
 // 名称：slots_lamp_abs_off
 // 地址：0x71ba4
 // 组件：libcfeasyconnect.so

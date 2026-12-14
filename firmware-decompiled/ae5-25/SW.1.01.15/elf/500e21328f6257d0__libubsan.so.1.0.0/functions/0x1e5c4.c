@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_00055388 的操作。
+// 功能：实现 __sanitizer_set_report_fd：设置、写入或发送数据；调用 FUN_00020938，操作全局量 DAT_00055388、DAT_0005738c。
 // 名称：__sanitizer_set_report_fd
 // 地址：0x1e5c4
 // 组件：libubsan.so.1.0.0

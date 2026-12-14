@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、csum_partial 的调用。
+// 功能：计算 IPv4 TCP 校验和：先对伪首部与 TCP 段调用 csum_partial，未完成时补算并写入 th->check 字段。
 // 名称：__tcp_v4_send_check
 // 地址：0xc066ccb4
 // 组件：Linux

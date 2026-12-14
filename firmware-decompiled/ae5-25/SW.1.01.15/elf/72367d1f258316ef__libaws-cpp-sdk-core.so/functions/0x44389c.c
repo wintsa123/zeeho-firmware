@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：处理解码 RST_STREAM：校验帧可接收，记录对端错误码，把流状态置为 CLOSED 并通知连接流已关闭；按收到重置而非正常关闭的场景选择错误码 0x81d
 // 名称：aws_h2_stream_on_decoder_rst_stream
 // 地址：0x44389c
 // 组件：libaws-cpp-sdk-core.so

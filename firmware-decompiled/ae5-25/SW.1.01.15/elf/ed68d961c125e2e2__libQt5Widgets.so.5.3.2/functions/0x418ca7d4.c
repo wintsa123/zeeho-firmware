@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QComboBox::count、QComboBox::iconSize 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QComboBox::count、QComboBox::iconSize、QFontMetrics::QFontMetrics、QFontMetrics::width、QComboBox::itemIcon，操作全局量 LAB_418ca8f0、LAB_418ca9de，根据条件分支处理，包含循环遍历。
 // 名称：FUN_418ca7d4
 // 地址：0x418ca7d4
 // 组件：libQt5Widgets.so.5.3.2

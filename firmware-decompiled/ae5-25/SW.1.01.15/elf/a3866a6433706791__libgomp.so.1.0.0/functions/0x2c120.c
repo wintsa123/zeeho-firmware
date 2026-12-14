@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GOACC_enter_exit_data、acc_is_present 的调用。
+// 功能：实现 GOACC_declare：中止执行流程或报告断言失败；调用 GOACC_enter_exit_data、acc_is_present、__assert_fail、FUN_00019fd8，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，按多分支选择处理路径，包含循环遍历。
 // 名称：GOACC_declare
 // 地址：0x2c120
 // 组件：libgomp.so.1.0.0

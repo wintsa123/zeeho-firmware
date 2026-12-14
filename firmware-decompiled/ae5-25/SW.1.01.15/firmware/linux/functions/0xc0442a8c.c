@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、disableIRQinterrupts 的调用。
+// 功能：RCU 宽限期结束回调：清除 rcu_sync 的 GP 状态、唤醒等待者并推进状态机
 // 名称：rcu_sync_func
 // 地址：0xc0442a8c
 // 组件：Linux

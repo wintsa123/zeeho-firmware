@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_unlock、mutex_lock 的调用。
+// 功能：xt match/target 列表的公共 next 回调：按当前遍历状态在表链/entries 数组间前进，跨表或跨协议族时切换并加锁/解锁全局 xt 锁，返回下一个表项或 NULL。
 // 名称：xt_mttg_seq_next.constprop.0
 // 地址：0xc064df5c
 // 组件：Linux

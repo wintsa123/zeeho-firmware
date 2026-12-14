@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、_Rb_tree_const_iterator 的调用。
+// 功能：按迭代器范围擦除 string→string 红黑树元素：循环从 first 到 last 逐个 erase，并处理清空到 end 的优化路径。
 // 名称：_M_erase_aux
 // 地址：0x3c828c
 // 组件：libaws-cpp-sdk-core.so

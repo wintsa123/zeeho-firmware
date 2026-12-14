@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_new_null、CRYPTO_malloc 的调用。
+// 功能：实现 CONF_module_add：设置、写入或发送数据；调用 sk_new_null、CRYPTO_malloc、BUF_strdup、sk_push、CRYPTO_free，使用字符串 "conf_mod.c"，并访问全局量 DAT_00372c4c，根据条件分支处理。
 // 名称：CONF_module_add
 // 地址：0x1f1e94
 // 组件：libECSDK.so

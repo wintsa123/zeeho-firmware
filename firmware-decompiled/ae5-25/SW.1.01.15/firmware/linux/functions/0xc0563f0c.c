@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的更新路径（uart_update_timeout），调用 __udivsi3。
+// 功能：根据波特率与字长/停止位计算每字符超时并更新 uart_port->timeout。
 // 名称：uart_update_timeout
 // 地址：0xc0563f0c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：数据传输进度转换：进度超过 99 时截为 100，按 0.1 缩放并加 10（10-20 区间）后调用 upgradeProgress。
 // 名称：transferProgress
 // 地址：0x160db8
 // 组件：libdashclustoractivity.so

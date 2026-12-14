@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、msleep 的调用。
+// 功能：禁用 NAPI 实例：循环置位 NAPI_STATE_DISABLE 并等待 SCHED 位清除，期间取消 hrtimer 并 msleep 休眠等待驱动 poll 退出，防止软中断再次调度该 NAPI。
 // 名称：napi_disable
 // 地址：0xc0625d34
 // 组件：Linux

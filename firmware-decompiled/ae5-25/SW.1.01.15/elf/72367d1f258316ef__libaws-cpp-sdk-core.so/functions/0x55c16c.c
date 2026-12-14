@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_is_valid、aws_fatal_assert 的调用。
+// 功能：按分隔字符将输入游标切分到数组列表（最多 n 段）：校验输入、输出列表及元素宽度不小于8，循环调用分段函数并追加片段。
 // 名称：aws_byte_cursor_split_on_char_n
 // 地址：0x55c16c
 // 组件：libaws-cpp-sdk-core.so

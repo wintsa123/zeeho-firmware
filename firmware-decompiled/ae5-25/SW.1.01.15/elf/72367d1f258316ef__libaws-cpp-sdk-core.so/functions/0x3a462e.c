@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string 的调用。
+// 功能：返回已解析的远端主机名/地址字符串拷贝（+0xb4）。
 // 名称：GetResolvedRemoteHost[abi:cxx11]
 // 地址：0x3a462e
 // 组件：libaws-cpp-sdk-core.so

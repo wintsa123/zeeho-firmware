@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmL2caDataRes_struct、CsrBtCmPutMessageDownstream 的调用。
+// 功能：实现 CsrBtHidhCmL2caDataInd：处理相关业务逻辑；调用 CsrBtCmL2caDataRes_struct、CsrBtCmPutMessageDownstream、getDeviceIdFromCid、memcpy、CsrPmemAlloc，操作全局量 LAB_00149060、LAB_000dd3c0，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHidhCmL2caDataInd
 // 地址：0x148f60
 // 组件：libGbtsTask.so

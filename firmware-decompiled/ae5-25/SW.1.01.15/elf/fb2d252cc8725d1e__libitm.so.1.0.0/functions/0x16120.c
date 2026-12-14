@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 _ITM_cxa_free_exception：清理、释放相关资源或注销对象；调用 coprocessor_movefromRt、FUN_00016fac、FUN_00013f38，操作全局量 LAB_000160e8_1、DAT_00030100，读写参数对象字段。
 // 名称：_ITM_cxa_free_exception
 // 地址：0x16120
 // 组件：libitm.so.1.0.0

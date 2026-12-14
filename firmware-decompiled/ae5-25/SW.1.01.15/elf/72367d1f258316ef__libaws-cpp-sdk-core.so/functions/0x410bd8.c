@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_string 的调用。
+// 功能：获取 secret access key：仅 AWS 类型（0）返回 +0x18 字符串游标，其他返回空游标。
 // 名称：aws_credentials_get_secret_access_key
 // 地址：0x410bd8
 // 组件：libaws-cpp-sdk-core.so

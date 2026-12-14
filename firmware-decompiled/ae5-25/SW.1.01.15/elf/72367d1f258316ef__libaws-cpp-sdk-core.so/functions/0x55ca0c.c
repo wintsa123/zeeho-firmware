@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_is_valid、aws_fatal_assert 的调用。
+// 功能：对字节游标内容计算忽略大小写哈希：校验游标有效后调用 aws_hash_array_ignore_case。
 // 名称：aws_hash_byte_cursor_ptr_ignore_case
 // 地址：0x55ca0c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_1 != 0xc。
+// 功能：实现 native_handle_delete：清理、释放相关资源或注销对象；调用 free，根据条件分支处理，返回处理结果。
 // 名称：native_handle_delete
 // 地址：0x42183784
 // 组件：libcutils.so

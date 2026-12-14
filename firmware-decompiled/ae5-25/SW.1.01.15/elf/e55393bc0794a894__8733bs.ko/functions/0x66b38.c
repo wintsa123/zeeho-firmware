@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hmac_sha256_vector 的调用。
+// 功能：实现 hmac_sha256：处理相关业务逻辑；调用 hmac_sha256_vector。
 // 名称：hmac_sha256
 // 地址：0x66b38
 // 组件：8733bs.ko

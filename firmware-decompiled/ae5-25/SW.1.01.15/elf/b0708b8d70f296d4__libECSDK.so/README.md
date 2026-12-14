@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 13,188 · 未确认 5,704 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 281 · 已解释 0 · 剩余疑点 281
+正文 13,188 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 281 · 已解释 0 · 剩余疑点 281
 
 原件路径 `filesystems/spsdk/lib/libECSDK.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · \~IECCallback、\~IECAccessDevice。以下功能依据静态注释推断。
+共享库 · operator()、ping、generateQrCodeBmp。以下功能依据静态注释推断。
 
-- [0xebd3c](functions/0xebd3c.c) 析构 IECCallback 对象。
-- [0xebd40](functions/0xebd40.c) 析构 IECCallback 对象。
-- [0xebd54](functions/0xebd54.c) 析构 IECAccessDevice 对象。
+- [0xebf10](functions/0xebf10.c) 实现 operator()：处理相关业务逻辑；调用 lambda、TEMPNAMEPLACEHOLDERVALUE、operator、\_\_tls\_get\_addr，操作全局量 PTR\_0032d308。
+- [0xebf70](functions/0xebf70.c) 实现 ping：处理相关业务逻辑；调用 CarbitECSDK::ECSDKImp::ping，根据条件分支处理，返回处理结果。
+- [0xec018](functions/0xec018.c) 实现 generateQrCodeBmp：处理相关业务逻辑；调用 CarbitECSDK::ECSDKImp::generateQrCodeBmp、ecLog、genQrCodeBmp、genQrCodeEnd，使用字符串 "DEBUG"，返回处理结果。
 
 ## 调用线索
 

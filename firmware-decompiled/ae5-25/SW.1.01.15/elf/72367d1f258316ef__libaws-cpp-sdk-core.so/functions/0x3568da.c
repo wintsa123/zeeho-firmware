@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：Aws::MakeShared 为 Aws::Utils::Crypto::MD5OpenSSLImpl 分配对象存储并默认构造实例，返回 shared_ptr<Aws::Utils::Crypto::MD5OpenSSLImpl>。
 // 名称：MakeShared<Aws::Utils::Crypto::MD5OpenSSLImpl>
 // 地址：0x3568da
 // 组件：libaws-cpp-sdk-core.so

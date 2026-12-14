@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_err、ehci_poll_PSS 的调用。
+// 功能：实现 ehci_handle_intr_unlinks：解析输入并执行相应处理流程；调用 FUN_0001462c、FUN_00014e1c、FUN_00010750、FUN_00013558、dev_err，使用字符串 "can\'t reschedule qh %p, err %d "，根据条件分支处理，包含循环遍历。
 // 名称：ehci_handle_intr_unlinks
 // 地址：0x14f30
 // 组件：ehci-hcd.ko

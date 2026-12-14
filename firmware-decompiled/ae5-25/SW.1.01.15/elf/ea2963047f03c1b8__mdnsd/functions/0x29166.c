@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x20 写入 iVar2 偏移 0x150 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0003cd9c、FUN_00030da4、FUN_0001b950、FUN_0001bb38，使用字符串 "RegisterHostnameRecord: registration cancelle…"，并访问全局量 DAT_0007ad18，根据条件分支处理。
 // 名称：FUN_00029166
 // 地址：0x29166
 // 组件：mdnsd

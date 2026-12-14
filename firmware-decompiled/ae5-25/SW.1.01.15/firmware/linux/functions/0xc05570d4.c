@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的刷新路径（__tty_perform_flush），调用 tty_unthrottle。
+// 功能：执行 tty 缓冲清理：按 arg 0/1/2 选择清输入、清输出或双向，调用 ldisc flush_buffer、tty_unthrottle 与驱动 flush_buffer
 // 名称：__tty_perform_flush
 // 地址：0xc05570d4
 // 组件：Linux

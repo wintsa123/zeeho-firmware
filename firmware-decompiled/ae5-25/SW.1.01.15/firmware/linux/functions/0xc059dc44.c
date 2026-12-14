@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、check_set 的调用。
+// 功能：sysfs scan 写回调：解析“主机 通道 目标 LUN”四元组（宽度受限），校验后调用主机模板的 scan 回调或 scsi_scan_host_selected 扫描指定设备。
 // 名称：store_scan
 // 地址：0xc059dc44
 // 组件：Linux

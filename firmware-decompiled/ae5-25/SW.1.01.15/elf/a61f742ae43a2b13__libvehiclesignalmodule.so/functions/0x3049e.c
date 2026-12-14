@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 this 偏移 4 处的操作。
+// 功能：返回空的校验和算法名字符串（构造 SSO 空 std::string）。
 // 名称：GetChecksumAlgorithmName[abi:cxx11]
 // 地址：0x3049e
 // 组件：libvehiclesignalmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybePrintStart、processBuffer 的调用。
+// 功能：实现 printNextEntry：输出日志或调试信息；调用 splog::LogService::printNextEntry、maybePrintStart、processBuffer、printBinary、skipNextEntry，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：printNextEntry
 // 地址：0x1a122
 // 组件：libsplog.so

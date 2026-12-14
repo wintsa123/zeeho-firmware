@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 signal、android::defaultServiceManager 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 signal、android::defaultServiceManager、fflush、__android_log_print、FUN_0001164c，使用字符串 "dumpsys"，并访问全局量 LAB_00011406，根据条件分支处理。
 // 名称：FUN_000111a4
 // 地址：0x111a4
 // 组件：dumpsys

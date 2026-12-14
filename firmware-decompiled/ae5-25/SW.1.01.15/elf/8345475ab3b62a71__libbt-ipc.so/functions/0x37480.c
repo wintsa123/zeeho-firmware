@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：注销蓝牙音频回调：打印日志并把 mBTAudioCbk 置空。
 // 名称：BTAudioMgr_unregAudioCallback
 // 地址：0x37480
 // 组件：libbt-ipc.so

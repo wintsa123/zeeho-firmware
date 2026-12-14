@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_bug、dfb_windowstack_lock 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 direct_messages_bug、dfb_windowstack_lock、dfb_wm_resize_stack、dfb_windowstack_unlock，使用字符串 "update_stack_geometry"，并访问全局量 LAB_00051072，根据条件分支处理。
 // 名称：FUN_00051018
 // 地址：0x51018
 // 组件：libdirectfb-1.6.so.0.3.0

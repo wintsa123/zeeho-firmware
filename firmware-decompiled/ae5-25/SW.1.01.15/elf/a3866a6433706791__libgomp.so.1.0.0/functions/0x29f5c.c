@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 GOMP_offload_unregister_ver：清理、释放相关资源或注销对象；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_000258e4、FUN_00029aec，操作全局量 DAT_000423d4、LAB_00029f86，根据条件分支处理，包含循环遍历。
 // 名称：GOMP_offload_unregister_ver
 // 地址：0x29f5c
 // 组件：libgomp.so.1.0.0

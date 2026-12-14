@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 0x28 处的操作。
+// 功能：实现 avpriv_tak_parse_streaminfo：解析输入并执行相应处理流程；操作全局量 LAB_0032c980、LAB_0032c95c，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：avpriv_tak_parse_streaminfo
 // 地址：0x32c758
 // 组件：libavcodec.so.56.13.100

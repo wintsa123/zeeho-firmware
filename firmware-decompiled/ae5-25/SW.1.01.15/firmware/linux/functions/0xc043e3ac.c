@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：NMI 上下文 printk：先用 vsnprintf 把消息格式化到 per-CPU NMI 缓冲；若无法直接 log_store 则写环形 NMI 缓冲并 irq_work_queue 触发后续 flush。
 // 名称：vprintk_nmi
 // 地址：0xc043e3ac
 // 组件：Linux

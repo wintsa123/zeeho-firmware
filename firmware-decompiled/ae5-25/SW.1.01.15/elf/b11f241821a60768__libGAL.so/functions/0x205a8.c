@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x50 处的操作。
+// 功能：实现 gcoBUFFER_StartTEMPCMDBUF：初始化、分配或创建对象并建立所需关联；操作全局量 DAT_00055530，根据条件分支处理，读写参数对象字段，使用常量 0xffffffff。
 // 名称：gcoBUFFER_StartTEMPCMDBUF
 // 地址：0x205a8
 // 组件：libGAL.so

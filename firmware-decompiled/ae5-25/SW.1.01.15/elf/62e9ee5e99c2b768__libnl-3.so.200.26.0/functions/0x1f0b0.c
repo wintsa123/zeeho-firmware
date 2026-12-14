@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorUnsignedToFloat、SUB84 的调用。
+// 功能：实现 nl_cancel_down_us：处理相关业务逻辑；调用 VectorUnsignedToFloat、VectorSignedToFloat，操作全局量 DAT_00023248、DAT_00023030，根据条件分支处理，读写参数对象字段。
 // 名称：nl_cancel_down_us
 // 地址：0x1f0b0
 // 组件：libnl-3.so.200.26.0

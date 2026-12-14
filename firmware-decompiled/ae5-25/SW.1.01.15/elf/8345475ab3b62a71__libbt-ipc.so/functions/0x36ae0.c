@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、send_at_cmd 的调用。
+// 功能：发送 AT+MICMUTE=<0/1> 控制麦克风静音并返回失败标志。
 // 名称：BTPhoneMgr_muteMic
 // 地址：0x36ae0
 // 组件：libbt-ipc.so

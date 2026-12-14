@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、_lzo1c_store_run 的调用。
+// 功能：实现 lzo1c_999_compress_callback：转换、编码或序列化数据；调用 memset、memcpy、FUN_00018d5c、_lzo1c_store_run，操作全局量 LAB_000193d6、LAB_000192ea，根据条件分支处理，包含循环遍历。
 // 名称：lzo1c_999_compress_callback
 // 地址：0x191e8
 // 组件：liblzo2.so

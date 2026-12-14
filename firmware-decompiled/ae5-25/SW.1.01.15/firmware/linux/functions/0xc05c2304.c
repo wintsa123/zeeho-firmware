@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的获取路径（usb_get_descriptor），调用 __memzero、usb_control_msg。
+// 功能：清零缓冲区后发送 GET_DESCRIPTOR 控制请求读取指定类型描述符，校验描述符类型字节并最多重试 3 次，返回实际长度。
 // 名称：usb_get_descriptor
 // 地址：0xc05c2304
 // 组件：Linux

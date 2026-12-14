@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 FILE_OpenMetaDataFile：初始化、分配或创建对象并建立所需关联；调用 spfileplayer::FilePlayer::FILE_OpenMetaDataFile，操作全局量 LAB_00023224，返回处理结果。
 // 名称：FILE_OpenMetaDataFile
 // 地址：0x2d254
 // 组件：libfileplayer_service.so

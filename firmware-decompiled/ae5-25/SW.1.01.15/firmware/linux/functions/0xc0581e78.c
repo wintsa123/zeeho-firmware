@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strim、_mon_readint_part_0 的调用。
+// 功能：处理 /proc 监控命令写入：去除首尾空白、解析设备索引并转发给 _debug_cmd。
 // 名称：_set_mon_cmd
 // 地址：0xc0581e78
 // 组件：Linux

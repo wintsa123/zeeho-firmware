@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 write、fprintf、__errno_location、__stack_chk_fail，使用字符串 "Cannot write to uhid: %m "，根据条件分支处理。
 // 名称：FUN_00101cf8
 // 地址：0x101cf8
 // 组件：libGbtsTask.so

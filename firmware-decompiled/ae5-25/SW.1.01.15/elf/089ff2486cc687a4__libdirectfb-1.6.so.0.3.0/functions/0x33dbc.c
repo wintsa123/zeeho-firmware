@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CoreDFB_GetSurface、direct_calloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 CoreDFB_GetSurface、direct_calloc、direct_messages_warn、IDirectFBSurface_Construct、fusion_ref_down，使用字符串 "IDirectFB_GetSurface"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00033dbc
 // 地址：0x33dbc
 // 组件：libdirectfb-1.6.so.0.3.0

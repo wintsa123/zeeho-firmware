@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、QtPrivate::RefCount::deref 的调用。
+// 功能：DataDefault::getDefault：把输出 QHash 指向全局默认配置 gDefSetting；若原哈希不同则先 ref 默认数据、deref 并可能释放原数据，赋值后若默认数据仍被共享(标志位未置独占)则用 duplicateNode/deleteNode2 调 detach_helper 复制一份独立副本。
 // 名称：getDefault
 // 地址：0x4212c2d8
 // 组件：libsysset.so.1.0.0

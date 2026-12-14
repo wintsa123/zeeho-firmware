@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_release_head_state、skb_release_data 的调用。
+// 功能：释放 skb 的全部资源：先调用 skb_release_head_state 释放头部状态，若存在数据区再调用 skb_release_data。
 // 名称：skb_release_all
 // 地址：0xc061b740
 // 组件：Linux

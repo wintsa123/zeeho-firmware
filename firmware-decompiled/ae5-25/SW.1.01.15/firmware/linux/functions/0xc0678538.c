@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、software_udf 的调用。
+// 功能：设置接口 IPv4 link 属性：解析嵌套 IFLA_INET 属性，逐个写入 in_dev 的 sysctl 配置值并置位变更位图，设备无 IPv4 配置返回 -ENODEV。
 // 名称：inet_set_link_af
 // 地址：0xc0678538
 // 组件：Linux

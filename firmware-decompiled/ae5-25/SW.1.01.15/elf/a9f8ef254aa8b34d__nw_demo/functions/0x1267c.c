@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fputs、std::__cxx11::string::_M_dispose 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_00012498、operator_new、fputs、FUN_000122c0、std::__cxx11::string::_M_dispose，使用字符串 "nm"，并访问全局量 DAT_00024e24，根据条件分支处理。
 // 名称：FUN_0001267c
 // 地址：0x1267c
 // 组件：nw_demo

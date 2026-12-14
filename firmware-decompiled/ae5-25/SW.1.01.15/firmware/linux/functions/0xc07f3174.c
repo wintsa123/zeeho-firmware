@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcpv6_offload_init、printk 的调用。
+// 功能：初始化 IPv6 offload：注册 TCPv6 offload 与 IPv6 扩展头 offload，登记通用协议 offload，失败时打印错误但不中断。
 // 名称：ipv6_offload_init
 // 地址：0xc07f3174
 // 组件：Linux

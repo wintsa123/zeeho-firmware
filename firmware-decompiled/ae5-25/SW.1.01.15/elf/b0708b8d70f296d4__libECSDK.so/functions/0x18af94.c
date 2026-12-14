@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DecodeCharUTF16、EncodeCharUTF8 的调用。
+// 功能：实现 UTF16To8：处理相关业务逻辑；调用 ECSDK_MARKUP::CMarkup::UTF16To8、DecodeCharUTF16、EncodeCharUTF8，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：UTF16To8
 // 地址：0x18af94
 // 组件：libECSDK.so

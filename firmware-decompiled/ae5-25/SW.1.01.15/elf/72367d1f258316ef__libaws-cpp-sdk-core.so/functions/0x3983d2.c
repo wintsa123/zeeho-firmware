@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetSignerByName、allocator 的调用。
+// 功能：AttemptOneRequest 另一重载：对给定请求执行发送/签名并调用响应处理回调，将异常转换为 AWSError 返回。
 // 名称：AttemptOneRequest
 // 地址：0x3983d2
 // 组件：libaws-cpp-sdk-core.so

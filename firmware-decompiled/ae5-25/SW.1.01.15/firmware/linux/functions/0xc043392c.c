@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、__sched_setscheduler 的调用。
+// 功能：加锁设置调度策略：持 task sighand 锁调用 __sched_setscheduler，task 为空时操作当前任务，返回错误码。
 // 名称：_sched_setscheduler
 // 地址：0xc043392c
 // 组件：Linux

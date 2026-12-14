@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__udivsi3 的调用。
+// 功能：收到重复数据时发送重复 ACK：必要时设置 DSACK 扩展，然后调用 tcp_send_ack。
 // 名称：tcp_send_dupack
 // 地址：0xc0660e8c
 // 组件：Linux

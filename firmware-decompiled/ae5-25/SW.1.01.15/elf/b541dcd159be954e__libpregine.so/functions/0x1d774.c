@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 STRM_BUF_GetStreamSize、__aeabi_uidiv 的调用。
+// 功能：实现 SOBJ_GetBufUsage：查询、读取或获取所需数据；调用 STRM_BUF_GetStreamSize、__aeabi_uidiv，读写参数对象字段。
 // 名称：SOBJ_GetBufUsage
 // 地址：0x1d774
 // 组件：libpregine.so

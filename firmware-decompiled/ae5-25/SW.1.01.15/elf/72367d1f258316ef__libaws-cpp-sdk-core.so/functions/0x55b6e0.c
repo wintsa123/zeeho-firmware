@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire 的调用。
+// 功能：初始化字节缓冲区：校验参数，按容量申请内存并设置 data、长度0、容量与分配器；容量0视为空缓冲区，分配失败清零结构并返回 -1。
 // 名称：aws_byte_buf_init
 // 地址：0x55b6e0
 // 组件：libaws-cpp-sdk-core.so

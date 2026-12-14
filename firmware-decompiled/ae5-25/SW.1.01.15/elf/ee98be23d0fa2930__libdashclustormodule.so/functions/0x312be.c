@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 append、QString::fromUtf8 的调用。
+// 功能：Api_BtPhone::sortHistoryBook，在 this+0x4c0 的通话历史列表中按字符串去重插入一条通话记录（已存在则不追加，否则追加到末尾）。
 // 名称：sortHistoryBook
 // 地址：0x312be
 // 组件：libdashclustormodule.so

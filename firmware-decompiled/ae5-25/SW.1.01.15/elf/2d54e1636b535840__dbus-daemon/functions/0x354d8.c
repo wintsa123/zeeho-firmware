@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0002e974、FUN_0002f034。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002e974、FUN_0002f034、FUN_0002fb48、FUN_0002fae8、FUN_0002eaa4，使用字符串 "could not find watch %p to remove "，并访问全局量 LAB_00035520，根据条件分支处理。
 // 名称：FUN_000354d8
 // 地址：0x354d8
 // 组件：dbus-daemon

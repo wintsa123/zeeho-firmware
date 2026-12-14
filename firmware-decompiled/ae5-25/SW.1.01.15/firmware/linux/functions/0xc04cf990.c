@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 configfs_release、down_read 的调用。
+// 功能：关闭 configfs 二进制属性文件：若文件被写过则读锁下调用 release 回调、vfree 数据缓冲，清除标志后调用 configfs_release。
 // 名称：configfs_release_bin_file
 // 地址：0xc04cf990
 // 组件：Linux

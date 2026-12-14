@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、SUB84 的调用。
+// 功能：实现 nmea_ndeg2degree：处理相关业务逻辑；调用 VectorSignedToFloat，返回处理结果。
 // 名称：nmea_ndeg2degree
 // 地址：0x12f78
 // 组件：libnmea.so.0.5.3

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：QList<_BtBondedDeviceInfo> 释放辅助：倒序对每个元素调用 operator_delete(…,0x28) 后 QListData::dispose。
 // 名称：FUN_001503f2
 // 地址：0x1503f2
 // 组件：libdashclustoractivity.so

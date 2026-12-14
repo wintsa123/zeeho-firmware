@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_common_library_init、aws_register_error_info 的调用。
+// 功能：SDK utils 库引用计数初始化：计数从0变1时初始化 common 库、注册错误信息和日志主题、初始化 endpoints 规则引擎。
 // 名称：aws_sdkutils_library_init
 // 地址：0x5570e8
 // 组件：libaws-cpp-sdk-core.so

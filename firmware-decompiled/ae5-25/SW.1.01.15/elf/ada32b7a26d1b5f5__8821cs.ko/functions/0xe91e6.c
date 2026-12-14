@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、odm_set_bb_reg 的调用。
+// 功能：实现 phydm_set_nbi_reg：设置、写入或发送数据；调用 memcpy、odm_set_bb_reg、printk，使用字符串 "%s%sRTW: [PHYDM] Set tone idx: Reg0xC40[28:2…"，并访问全局量 DAT_00123b40，根据条件分支处理。
 // 名称：phydm_set_nbi_reg
 // 地址：0xe91e6
 // 组件：8821cs.ko

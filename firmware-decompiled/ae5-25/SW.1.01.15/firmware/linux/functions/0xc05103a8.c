@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：ESN 版本 setauthsize：拒绝 1 到 3 字节的认证标签长度并返回 -EINVAL，其余长度接受并返回 0。
 // 名称：crypto_authenc_esn_setauthsize
 // 地址：0xc05103a8
 // 组件：Linux

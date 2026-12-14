@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar1 与掩码 0xfffe 按位与的结果是否为零。
+// 功能：xt NFLOG target 的 checkentry：检查 flags 仅使用最低位（其余位为 0），且 prefix 字段末尾处字符为 0，不合法返回 -EINVAL。
 // 名称：nflog_tg_check
 // 地址：0xc064e5c4
 // 组件：Linux

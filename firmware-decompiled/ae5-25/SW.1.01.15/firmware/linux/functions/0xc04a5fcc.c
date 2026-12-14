@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：获取挂载写许可：先递增写者计数并自旋等待 MNT_WRITE_HOLD 位释放；若超级块正在只读重挂载、挂载点带 MNT_READONLY 或超级块 SB_RDONLY，则回退计数并返回 -EROFS，否则返回 0
 // 名称：__mnt_want_write
 // 地址：0xc04a5fcc
 // 组件：Linux

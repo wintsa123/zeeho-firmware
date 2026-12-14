@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 audioPrint、exit 的调用。
+// 功能：实现 read：查询、读取或获取所需数据；调用 SpHandsfree::read、audioPrint、exit、plf_cache_invalidate、memcpy，使用字符串 "<4>[%s %s %s %d] BUG:"，根据条件分支处理，读写参数对象字段。
 // 名称：read
 // 地址：0x23fc0
 // 组件：libadriver.so.2.14.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::slots_power_100：电量偏离 100 的显示槽；计算 param-100，正偏离（上限 100）经 vtable+0x1a8 传出，负偏离的绝对值（上限 100）经 vtable+0x1ac 传出，0xff 按 0 处理。
 // 名称：slots_power_100
 // 地址：0x10263c
 // 组件：libdashclustoractivity.so

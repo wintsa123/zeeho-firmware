@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Config::SsoSessionPropertyAccessFunctions_const、_lambda 的调用。
+// 功能：把 SsoSessionPropertyAccessFunctions 的 lambda 谓词包装成 _Iter_pred，用于匹配2项属性表。
 // 名称：__pred_iter<Aws::Config::FindInStaticArray<Aws::Config::SsoSessionPropertyAccessFunctions,2u>(Aws::Config::SsoSessionPropertyAccessFunctions_const(&)[2u],std::__cxx11::string_const&)::{lambda(Aws::Config::SsoSessionPropertyAccessFunctions_const&)#1}>
 // 地址：0x3c6fa0
 // 组件：libaws-cpp-sdk-core.so

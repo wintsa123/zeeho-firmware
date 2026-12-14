@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：处理 RTM_DELNEIGH 请求：解析 ndmsg/属性，查找目标邻居，按状态与权限规则删除邻居项、发送通知并释放引用。
 // 名称：neigh_delete
 // 地址：0xc063253c
 // 组件：Linux

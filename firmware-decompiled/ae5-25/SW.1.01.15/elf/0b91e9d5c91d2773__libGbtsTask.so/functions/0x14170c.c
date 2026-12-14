@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、get_file_szie 的调用。
+// 功能：实现 get_file_handle：解析输入并执行相应处理流程；调用 memset、sprintf、get_file_szie、rename、fopen，使用字符串 "%s/goclog%d.log"，并访问全局量 DAT_0047f048，根据条件分支处理。
 // 名称：get_file_handle
 // 地址：0x14170c
 // 组件：libGbtsTask.so

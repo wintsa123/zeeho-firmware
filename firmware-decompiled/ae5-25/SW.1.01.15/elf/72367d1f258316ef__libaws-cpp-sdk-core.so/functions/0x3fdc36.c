@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_cast_to_bool 的调用。
+// 功能：获取 EventLoopGroup 底层 aws_event_loop_group*：有效时返回内部句柄，否则返回空。
 // 名称：GetUnderlyingHandle
 // 地址：0x3fdc36
 // 组件：libaws-cpp-sdk-core.so

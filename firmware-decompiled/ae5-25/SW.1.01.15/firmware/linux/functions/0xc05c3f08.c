@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的恢复路径（usb_resume_both），调用 usb_resume_interface_constprop_0。
+// 功能：恢复设备及其全部接口：按状态调用设备驱动的 resume/reset_resume，再逐个恢复接口，复位状态并清除恢复中标志。
 // 名称：usb_resume_both
 // 地址：0xc05c3f08
 // 组件：Linux

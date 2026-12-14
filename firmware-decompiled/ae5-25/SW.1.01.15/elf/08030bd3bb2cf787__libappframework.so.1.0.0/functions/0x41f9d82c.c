@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：ModuleProperty::getName：返回模块属性名 QString，并递增底层数据引用计数。
 // 名称：getName
 // 地址：0x41f9d82c
 // 组件：libappframework.so.1.0.0

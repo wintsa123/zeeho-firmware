@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：QList<QString>::contains：从尾向前逐项比较是否包含给定字符串。
 // 名称：contains
 // 地址：0x41e9ce94
 // 组件：libcomviews.so.1.0.0

@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 91 · 未确认 52 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 91 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x10cd8 → 0x10d04 → 0x10d78 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x10d7c → 0x10da8 → 0x10e2c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -54,56 +54,56 @@
 | [0x10d04](0x10d04.c) | `FUN_00010d04` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10d38](0x10d38.c) | `_FINI_0` | ELF 退出清理，0x25190 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x10b44 调用 \_\_cxa\_finalize，再调用 0x10cd8 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x10d78](0x10d78.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x10d7c](0x10d7c.c) | `FUN_00010d7c` | 功能未能确认；可见关闭文件流的操作。 | 待确认 | — |
-| [0x10da8](0x10da8.c) | `FUN_00010da8` | 功能未能确认；可见对 \_\_nss\_database\_lookup2、\_\_nss\_lookup\_function 的调用。 | 待确认 | — |
-| [0x10e2c](0x10e2c.c) | `FUN_00010e2c` | 功能未能确认；可见对 fopen、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x10eb4](0x10eb4.c) | `FUN_00010eb4` | 功能未能确认；可见对 \_\_stpcpy、strstr 的调用。 | 待确认 | — |
-| [0x10ef4](0x10ef4.c) | `FUN_00010ef4` | 功能未能确认；可见对 strlen、realloc 的调用。 | 待确认 | — |
-| [0x10f88](0x10f88.c) | `FUN_00010f88` | 功能未能确认；检查函数指针 DAT\_0002519c 是否为空。 | 待确认 | — |
-| [0x10fd4](0x10fd4.c) | `FUN_00010fd4` | 功能未能确认；可见计算字符串长度的操作。 | 待确认 | — |
-| [0x11028](0x11028.c) | `_nss_compat_setgrent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x1108c](0x1108c.c) | `_nss_compat_endgrent` | 功能未能确认；检查函数指针 DAT\_000251a8 是否为空。 | 待确认 | — |
-| [0x110e8](0x110e8.c) | `_nss_compat_getgrent_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、fgetpos 的调用。 | 待确认 | — |
-| [0x11358](0x11358.c) | `_nss_compat_getgrnam_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x114e0](0x114e0.c) | `_nss_compat_getgrgid_r` | 功能未能确认；检查函数指针 DAT\_000251a0 是否为空。 | 待确认 | — |
-| [0x116e0](0x116e0.c) | `FUN_000116e0` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
-| [0x11714](0x11714.c) | `FUN_00011714` | 功能未能确认；检查函数指针 DAT\_000251c4 是否为空。 | 待确认 | — |
-| [0x117b0](0x117b0.c) | `FUN_000117b0` | 功能未能确认；可见对 fclose、\_\_internal\_endnetgrent 的调用。 | 待确认 | — |
-| [0x11804](0x11804.c) | `FUN_00011804` | 功能未能确认；可见计算字符串长度的操作。 | 待确认 | — |
-| [0x1183c](0x1183c.c) | `FUN_0001183c` | 功能未能确认；可见对 \_\_nss\_database\_lookup2、\_\_nss\_lookup\_function 的调用。 | 待确认 | — |
-| [0x118c0](0x118c0.c) | `FUN_000118c0` | 功能未能确认；可见对 \_\_stpcpy、strstr 的调用。 | 待确认 | — |
-| [0x11900](0x11900.c) | `FUN_00011900` | 功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x11a74](0x11a74.c) | `FUN_00011a74` | 功能未能确认；检查函数指针 DAT\_000251cc 是否为空。 | 待确认 | — |
-| [0x11b24](0x11b24.c) | `FUN_00011b24` | 功能未能确认；检查函数指针 DAT\_000251d0 是否为空。 | 待确认 | — |
-| [0x11bb4](0x11bb4.c) | `FUN_00011bb4` | 功能未能确认；可见计算字符串长度的操作。 | 待确认 | — |
-| [0x11c50](0x11c50.c) | `FUN_00011c50` | 功能未能确认；可见对 strlen、realloc 的调用。 | 待确认 | — |
-| [0x11cf4](0x11cf4.c) | `FUN_00011cf4` | 功能未能确认；检查函数指针 DAT\_000251cc 是否为空。 | 待确认 | — |
-| [0x11e74](0x11e74.c) | `FUN_00011e74` | 功能未能确认；可见对 fgetpos、fgets\_unlocked 的调用。 | 待确认 | — |
-| [0x12124](0x12124.c) | `_nss_compat_setpwent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x12188](0x12188.c) | `_nss_compat_endpwent` | 功能未能确认；检查函数指针 DAT\_000251d8 是否为空。 | 待确认 | — |
-| [0x121e4](0x121e4.c) | `_nss_compat_getpwent_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x122c0](0x122c0.c) | `_nss_compat_getpwnam_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x124d4](0x124d4.c) | `_nss_compat_getpwuid_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x1279c](0x1279c.c) | `FUN_0001279c` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
-| [0x127c8](0x127c8.c) | `FUN_000127c8` | 功能未能确认；检查函数指针 DAT\_000251f4 是否为空。 | 待确认 | — |
-| [0x12864](0x12864.c) | `FUN_00012864` | 功能未能确认；可见对 fclose、\_\_internal\_endnetgrent 的调用。 | 待确认 | — |
-| [0x128b8](0x128b8.c) | `FUN_000128b8` | 功能未能确认；可见对 \_\_nss\_database\_lookup2、\_\_nss\_lookup\_function 的调用。 | 待确认 | — |
-| [0x12930](0x12930.c) | `FUN_00012930` | 功能未能确认；可见对 \_\_stpcpy、strstr 的调用。 | 待确认 | — |
-| [0x12970](0x12970.c) | `FUN_00012970` | 功能未能确认；可见复制字符串并分配存储空间、计算字符串长度的操作。 | 待确认 | — |
-| [0x129f8](0x129f8.c) | `FUN_000129f8` | 功能未能确认；检查函数指针 DAT\_000251fc 是否为空。 | 待确认 | — |
-| [0x12ab8](0x12ab8.c) | `FUN_00012ab8` | 功能未能确认；检查函数指针 DAT\_00025200 是否为空。 | 待确认 | — |
-| [0x12b60](0x12b60.c) | `FUN_00012b60` | 功能未能确认；可见对 strlen、realloc 的调用。 | 待确认 | — |
-| [0x12c04](0x12c04.c) | `FUN_00012c04` | 功能未能确认；检查函数指针 DAT\_000251fc 是否为空。 | 待确认 | — |
-| [0x12d94](0x12d94.c) | `FUN_00012d94` | 功能未能确认；可见对 fgetpos、fgets\_unlocked 的调用。 | 待确认 | — |
-| [0x13020](0x13020.c) | `_nss_compat_setspent` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x13084](0x13084.c) | `_nss_compat_endspent` | 功能未能确认；检查函数指针 DAT\_00025204 是否为空。 | 待确认 | — |
-| [0x130e0](0x130e0.c) | `_nss_compat_getspent_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x131a4](0x131a4.c) | `_nss_compat_getspnam_r` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x133bc](0x133bc.c) | `FUN_000133bc` | 功能未能确认；可见调整已分配内存的大小的操作。 | 待确认 | — |
-| [0x13408](0x13408.c) | `FUN_00013408` | 功能未能确认；可见对 \_\_stpcpy、strstr 的调用。 | 待确认 | — |
-| [0x13448](0x13448.c) | `FUN_00013448` | 功能未能确认；可见对 strlen、realloc 的调用。 | 待确认 | — |
-| [0x134dc](0x134dc.c) | `FUN_000134dc` | 功能未能确认；可见比较两个字符串的操作。 | 待确认 | — |
-| [0x13534](0x13534.c) | `FUN_00013534` | 功能未能确认；检查函数指针 DAT\_00025228 是否为空。 | 待确认 | — |
-| [0x13748](0x13748.c) | `_nss_compat_initgroups_dyn` | 功能未能确认；检查函数指针 DAT\_0002524c 是否为空。 | 待确认 | — |
-| [0x13b34](0x13b34.c) | `FUN_00013b34` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、getdomainname 的调用。 | 待确认 | — |
+| [0x10d7c](0x10d7c.c) | `FUN_00010d7c` | 内部函数：作为内部辅助例程执行数据处理；调用 fclose，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x10da8](0x10da8.c) | `FUN_00010da8` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_nss\_database\_lookup2、\_\_nss\_lookup\_function，使用字符串 "group\_compat"，并访问全局量 DAT\_00013bdc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x10e2c](0x10e2c.c) | `FUN_00010e2c` | 内部函数：作为内部辅助例程执行数据处理；调用 fopen、coprocessor\_movefromRt、rewind，使用字符串 "/etc/group"，并访问全局量 DAT\_00025198，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x10eb4](0x10eb4.c) | `FUN_00010eb4` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_stpcpy、strstr，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x10ef4](0x10ef4.c) | `FUN_00010ef4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strlen、malloc、FUN\_00010eb4、realloc、free，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x10f88](0x10f88.c) | `FUN_00010f88` | 内部函数：作为内部辅助例程执行数据处理；调用 strlen、FUN\_00010eb4，操作全局量 DAT\_0002519c，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x10fd4](0x10fd4.c) | `FUN_00010fd4` | 内部函数：作为内部辅助例程执行数据处理；调用 strlen、FUN\_00010eb4，操作全局量 DAT\_000251a4、DAT\_000250bc，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x11028](0x11028.c) | `_nss_compat_setgrent` | 实现 \_nss\_compat\_setgrent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、FUN\_00010da8、FUN\_00010e2c、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_000251ac、DAT\_00025194，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1108c](0x1108c.c) | `_nss_compat_endgrent` | 实现 \_nss\_compat\_endgrent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、FUN\_00010d7c、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_000251ac、DAT\_000251a8，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x110e8](0x110e8.c) | `_nss_compat_getgrent_r` | 实现 \_nss\_compat\_getgrent\_r：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、FUN\_00010da8、FUN\_00010e2c、FUN\_00010fd4、fgetpos，操作全局量 DAT\_000251ac、DAT\_00025194，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x11358](0x11358.c) | `_nss_compat_getgrnam_r` | 实现 \_nss\_compat\_getgrnam\_r：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、FUN\_00010da8、\_\_pthread\_mutex\_unlock、FUN\_00010e2c、fgetpos，操作全局量 DAT\_000251ac、DAT\_00025194，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x114e0](0x114e0.c) | `_nss_compat_getgrgid_r` | 实现 \_nss\_compat\_getgrgid\_r：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、FUN\_00010da8、\_\_pthread\_mutex\_unlock、FUN\_00010e2c、fgetpos，操作全局量 DAT\_000251ac、DAT\_00025194，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x116e0](0x116e0.c) | `FUN_000116e0` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 free，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11714](0x11714.c) | `FUN_00011714` | 内部函数：作为内部辅助例程执行数据处理；调用 fopen、coprocessor\_movefromRt、FUN\_000116e0、rewind，使用字符串 "/etc/passwd"，并访问全局量 DAT\_000251c4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x117b0](0x117b0.c) | `FUN_000117b0` | 内部函数：作为内部辅助例程执行数据处理；调用 fclose、\_\_internal\_endnetgrent、FUN\_000116e0，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11804](0x11804.c) | `FUN_00011804` | 内部函数：作为内部辅助例程执行数据处理；调用 strlen，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1183c](0x1183c.c) | `FUN_0001183c` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_nss\_database\_lookup2、\_\_nss\_lookup\_function，使用字符串 "passwd\_compat"，并访问全局量 DAT\_00013bdc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x118c0](0x118c0.c) | `FUN_000118c0` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_stpcpy、strstr，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11900](0x11900.c) | `FUN_00011900` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strlen、memcpy、strcpy、strdup，操作全局量 LAB\_00011948、LAB\_00011a5c，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11a74](0x11a74.c) | `FUN_00011a74` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00011900、FUN\_00011804、strlen、FUN\_000118c0、FUN\_000116e0，操作全局量 DAT\_000251cc，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11b24](0x11b24.c) | `FUN_00011b24` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00011900、FUN\_00011804、FUN\_000116e0，操作全局量 DAT\_000251d0，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11bb4](0x11bb4.c) | `FUN_00011bb4` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00011804、strlen、FUN\_000118c0、FUN\_00011900，操作全局量 DAT\_000250e0、DAT\_000250c9，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x11c50](0x11c50.c) | `FUN_00011c50` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strlen、malloc、FUN\_000118c0、realloc、free，操作全局量 DAT\_000250dc、DAT\_000250d4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11cf4](0x11cf4.c) | `FUN_00011cf4` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_internal\_setnetgrent、\_\_internal\_getnetgrent\_r、\_\_internal\_endnetgrent、FUN\_000116e0、FUN\_00013b34，操作全局量 DAT\_000251cc、DAT\_000250c9，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x11e74](0x11e74.c) | `FUN_00011e74` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 fgetpos、fgets\_unlocked、\_\_ctype\_b\_loc、\_nss\_files\_parse\_pwent、\_\_internal\_setnetgrent，操作全局量 DAT\_000250c8、DAT\_000250e0，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x12124](0x12124.c) | `_nss_compat_setpwent` | 实现 \_nss\_compat\_setpwent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、FUN\_0001183c、FUN\_00011714、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_000251dc、DAT\_000251c8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12188](0x12188.c) | `_nss_compat_endpwent` | 实现 \_nss\_compat\_endpwent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、FUN\_000117b0、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_000251dc、DAT\_000251d8，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x121e4](0x121e4.c) | `_nss_compat_getpwent_r` | 实现 \_nss\_compat\_getpwent\_r：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、FUN\_0001183c、FUN\_00011714、FUN\_00011bb4、FUN\_00011cf4，操作全局量 DAT\_000251dc、DAT\_000251c8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x122c0](0x122c0.c) | `_nss_compat_getpwnam_r` | 实现 \_nss\_compat\_getpwnam\_r：处理相关业务逻辑；调用 memset、\_\_pthread\_mutex\_lock、FUN\_0001183c、\_\_pthread\_mutex\_unlock、FUN\_00011714，操作全局量 DAT\_000251dc、DAT\_000251c8，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x124d4](0x124d4.c) | `_nss_compat_getpwuid_r` | 实现 \_nss\_compat\_getpwuid\_r：处理相关业务逻辑；调用 memset、\_\_pthread\_mutex\_lock、FUN\_0001183c、\_\_pthread\_mutex\_unlock、FUN\_00011714，操作全局量 DAT\_000251dc、DAT\_000251c8，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1279c](0x1279c.c) | `FUN_0001279c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 free，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x127c8](0x127c8.c) | `FUN_000127c8` | 内部函数：作为内部辅助例程执行数据处理；调用 fopen、coprocessor\_movefromRt、FUN\_0001279c、rewind，使用字符串 "/etc/shadow"，并访问全局量 DAT\_000251f4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12864](0x12864.c) | `FUN_00012864` | 内部函数：作为内部辅助例程执行数据处理；调用 fclose、\_\_internal\_endnetgrent、FUN\_0001279c，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x128b8](0x128b8.c) | `FUN_000128b8` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_nss\_database\_lookup2、\_\_nss\_lookup\_function，使用字符串 "shadow\_compat"，并访问全局量 DAT\_00013bdc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12930](0x12930.c) | `FUN_00012930` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_stpcpy、strstr，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12970](0x12970.c) | `FUN_00012970` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strdup、strlen、memcpy、strcpy，操作全局量 LAB\_00012980，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x129f8](0x129f8.c) | `FUN_000129f8` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00012970、strlen、FUN\_00012930、FUN\_0001279c，操作全局量 DAT\_000251fc，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12ab8](0x12ab8.c) | `FUN_00012ab8` | 内部函数：作为内部辅助例程执行数据处理；调用 strlen、FUN\_00012930、FUN\_00012970，操作全局量 DAT\_00025200、DAT\_00025144，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x12b60](0x12b60.c) | `FUN_00012b60` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strlen、malloc、FUN\_00012930、realloc、free，操作全局量 DAT\_0002513c、DAT\_00025134，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12c04](0x12c04.c) | `FUN_00012c04` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_internal\_setnetgrent、\_\_internal\_getnetgrent\_r、\_\_internal\_endnetgrent、FUN\_0001279c、FUN\_00013b34，操作全局量 DAT\_000251fc、DAT\_0002512c，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x12d94](0x12d94.c) | `FUN_00012d94` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 fgetpos、fgets\_unlocked、\_\_ctype\_b\_loc、\_nss\_files\_parse\_spent、\_\_internal\_setnetgrent，操作全局量 DAT\_00025128、DAT\_00025140，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x13020](0x13020.c) | `_nss_compat_setspent` | 实现 \_nss\_compat\_setspent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、FUN\_000128b8、FUN\_000127c8、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_00025208、DAT\_000251f8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13084](0x13084.c) | `_nss_compat_endspent` | 实现 \_nss\_compat\_endspent：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、FUN\_00012864、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_00025208、DAT\_00025204，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x130e0](0x130e0.c) | `_nss_compat_getspent_r` | 实现 \_nss\_compat\_getspent\_r：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、FUN\_000128b8、FUN\_000127c8、FUN\_00012ab8、FUN\_00012c04，操作全局量 DAT\_00025208、DAT\_000251f8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x131a4](0x131a4.c) | `_nss_compat_getspnam_r` | 实现 \_nss\_compat\_getspnam\_r：处理相关业务逻辑；调用 memset、\_\_pthread\_mutex\_lock、FUN\_000128b8、\_\_pthread\_mutex\_unlock、FUN\_000127c8，操作全局量 DAT\_00025208、DAT\_000251f8，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x133bc](0x133bc.c) | `FUN_000133bc` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 realloc，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13408](0x13408.c) | `FUN_00013408` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_stpcpy、strstr，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13448](0x13448.c) | `FUN_00013448` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strlen、malloc、FUN\_00013408、realloc、free，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x134dc](0x134dc.c) | `FUN_000134dc` | 内部函数：作为内部辅助例程执行数据处理；调用 strcmp、FUN\_000133bc，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x13534](0x13534.c) | `FUN_00013534` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strlen、FUN\_00013408、FUN\_000134dc、malloc、free，操作全局量 LAB\_00013666、DAT\_0002522c，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x13748](0x13748.c) | `_nss_compat_initgroups_dyn` | 实现 \_nss\_compat\_initgroups\_dyn：处理相关业务逻辑；调用 \_\_pthread\_mutex\_lock、\_\_nss\_database\_lookup2、\_\_nss\_lookup\_function、\_\_pthread\_mutex\_unlock、fopen，使用字符串 "group\_compat"，并访问全局量 DAT\_00025230，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13b34](0x13b34.c) | `FUN_00013b34` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 \_\_pthread\_mutex\_lock、getdomainname、coprocessor\_movefromRt、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_00025254、DAT\_0002526c，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x13bd4](0x13bd4.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorFloatToSignedFixed 的调用。
+// 功能：实现 ensureLayouted：处理相关业务逻辑；调用 QTextDocumentLayout::ensureLayouted、VectorFloatToSignedFixed、FUN_41b3ae20，返回处理结果。
 // 名称：ensureLayouted
 // 地址：0x41b3af16
 // 组件：libQt5Gui.so.5.3.2

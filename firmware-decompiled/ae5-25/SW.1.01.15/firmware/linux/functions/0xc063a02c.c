@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：给 reuseport 组挂载或替换 BPF 程序：在禁用本地 BH 的区间内读取并更新组结构 +0xc 的程序指针，返回旧程序指针供调用方释放。
 // 名称：reuseport_attach_prog
 // 地址：0xc063a02c
 // 组件：Linux

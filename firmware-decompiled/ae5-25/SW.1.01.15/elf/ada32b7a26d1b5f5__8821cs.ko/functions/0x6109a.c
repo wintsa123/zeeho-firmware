@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 rtw_odm_adaptivity_en_msg：处理相关业务逻辑；调用 printk、seq_printf，使用字符串 "%s%sRTW: RTW_ADAPTIVITY_EN_"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_odm_adaptivity_en_msg
 // 地址：0x6109a
 // 组件：8821cs.ko

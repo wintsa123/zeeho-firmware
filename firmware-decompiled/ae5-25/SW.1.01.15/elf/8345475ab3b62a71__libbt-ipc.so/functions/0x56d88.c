@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取 LE 连接建立时使用的本地地址与地址类型，按随机地址标志在 +0x36 与 +0x30 之间选择。
 // 名称：lib_gap_le_get_own_connection_address
 // 地址：0x56d88
 // 组件：libbt-ipc.so

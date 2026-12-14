@@ -9,7 +9,7 @@
     "external": 40,
     "entries": 171,
     "functions": 131,
-    "unconfirmed": 46,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -498,9 +498,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientMetaData::type",
       "relative_path": "functions/0x132fc.c",
-      "sha256": "ff4bdaac921a8b2f94027b492c3b0845cfbbbbe8e97dcf2797ef3d44c0eb0b8d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "38f433a472107a8f1c41ee0a90dd22e85b8db298740e52bb6f7a0987ccc8fea3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientMetaData::type、XOSAL::RemoteCall::allocParameter、LogPrint、exit、Parameter::writeInt；使用字符串 \"<4>[-lplayback][%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x133c0",
@@ -509,9 +510,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientMetaData::bitrate",
       "relative_path": "functions/0x133c0.c",
-      "sha256": "115a1a96509f3e83bb86ab902f9b66048b36cdf8977435b9dd2f3accc6683701",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d8e63c23caaf3a464611d50874ef7272341684134313cb2e30ad21982ec32706",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientMetaData::bitrate、XOSAL::RemoteCall::allocParameter、LogPrint、exit、Parameter::writeInt；使用字符串 \"<4>[-lplayback][%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x13484",
@@ -520,9 +522,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientMetaData::programNum",
       "relative_path": "functions/0x13484.c",
-      "sha256": "1e93c0bc1e62282d913b122d361d5940716c4168a787ac2439f9ae6eb6b3a156",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8db450fde54fa8c7d7f2bf1a090a1a967dc063c4a1cd75d72ba55090d77b60b9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientMetaData::programNum、XOSAL::RemoteCall::allocParameter、LogPrint、exit、Parameter::writeInt；使用字符串 \"<4>[-lplayback][%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x13548",
@@ -531,9 +534,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientMetaData::audioTrackNum",
       "relative_path": "functions/0x13548.c",
-      "sha256": "246f2689e8dbc3a06b42d38cd326efbf58a9ff75957bf84554598598e9216ca8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "697c62028c66ca73e560172b131dae92531fbef30568e477551254fb4f9bbe1f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientMetaData::audioTrackNum、XOSAL::RemoteCall::allocParameter、LogPrint、exit、Parameter::writeInt；使用字符串 \"<4>[-lplayback][%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x1361c",
@@ -542,9 +546,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientMetaData::videoTrackNum",
       "relative_path": "functions/0x1361c.c",
-      "sha256": "7798f54eeff75c9a063f8b5cce085907b3e2b5c7fb1094174d171ba6bb8207f6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b4fe602cef0e2444f475e808d69af4038011e738e27c490c02787e0ff4ed850f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientMetaData::videoTrackNum、XOSAL::RemoteCall::allocParameter、LogPrint、exit、Parameter::writeInt；使用字符串 \"<4>[-lplayback][%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x136ec",
@@ -553,9 +558,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientMetaData::subtitleTrackNum",
       "relative_path": "functions/0x136ec.c",
-      "sha256": "4f2b7215d67f99c46898a57e15fcbeda4d4c1d2cd66ce5b5ae148b219aaa521a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ee70e1e4b4a00c93671da6e306b3a223e1a32f970968078437040985ba65700e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientMetaData::subtitleTrackNum、XOSAL::RemoteCall::allocParameter、LogPrint、exit、Parameter::writeInt；使用字符串 \"<4>[-lplayback][%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x137bc",
@@ -564,9 +570,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientMetaData::duration",
       "relative_path": "functions/0x137bc.c",
-      "sha256": "4ad6b031693fac7f4af34e8105d22c955540f870a479617284fd6a0cf8caaddc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "14b5a0632e6063e981d0e4f40f796c859b9ce07de90a959bb4d7b11d5802f906",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientMetaData::duration、XOSAL::RemoteCall::allocParameter、LogPrint、exit、Parameter::writeInt；使用字符串 \"<4>[-lplayback][%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x13894",
@@ -585,9 +592,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientMetaData::audioAttr",
       "relative_path": "functions/0x13960.c",
-      "sha256": "ebfdf6201a311eb11d3970c287f772961054dae2c7671b29aed393d86ec8a6db",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "666efc7bd759bee739d0ae02e0b8c9332aadf9fa84155684c4e47f8662e36846",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientMetaData::audioAttr、XOSAL::RemoteCall::allocParameter、LogPrint、exit、Parameter::writeInt；使用字符串 \"<4>[-lplayback][%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x13a50",
@@ -596,9 +604,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientMetaData::videoAttr",
       "relative_path": "functions/0x13a50.c",
-      "sha256": "197abffd2d10e2e6500743a071c658514b76ad6ad5c7d98812b70edaa1836ea9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1749f319f757d1292f9b364d1c05f79ee8f56c9e9552809ce511a135a22a01db",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientMetaData::videoAttr、XOSAL::RemoteCall::allocParameter、LogPrint、exit、Parameter::writeInt；使用字符串 \"<4>[-lplayback][%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x13b40",
@@ -607,9 +616,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientMetaData::subtitleAttr",
       "relative_path": "functions/0x13b40.c",
-      "sha256": "300501e352c72ed9a75c867477d936d82d1dde6bbcdd8bd4353c470b46867562",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0af382edd9030bd9692c4f15de8d3e57dd1aff08d343248767333d2c7e8447de",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientMetaData::subtitleAttr、XOSAL::RemoteCall::allocParameter、LogPrint、exit、Parameter::writeInt；使用字符串 \"<4>[-lplayback][%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x13c30",
@@ -618,9 +628,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientMetaData::metadata",
       "relative_path": "functions/0x13c30.c",
-      "sha256": "4248131d9e0e24987938fd1157ca481a3cdf7fb01cfcc409a76d4d4b637a0727",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d1f672192b28eb7c8b7653231b1a532b267495104d74aec700f62cc29e90f936",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、playback::ClientMetaData::metadata、LogPrint、exit、strlen；使用字符串 \"<4>[-lplayback][%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x13da8",
@@ -629,9 +640,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientMetaData::travmeta",
       "relative_path": "functions/0x13da8.c",
-      "sha256": "92f29a0f25ab08ada22c09bb700938775092fe69402194dda9b548f1d6518ad9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4d13328677e63c87e4419b9897032e92e0c429acc2da6ff01cdf492a812da401",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、playback::ClientMetaData::travmeta、LogPrint、exit、XOSAL::RemoteCall::allocParameter；使用字符串 \"<4>[-lplayback][%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x13fc4",
@@ -640,9 +652,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientMetaData::thumbnail",
       "relative_path": "functions/0x13fc4.c",
-      "sha256": "8ec4ee78b1e9baaa0c94a2551c5a23e9f537533ecf9d19a0a8e83260bc0d0c65",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ab2d783a0b2f6191ac1c8bbaa3c94bc7822e46b832a32dee679cf70556e1f224",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientMetaData::thumbnail、XOSAL::ShareMemory::~ShareMemory、operator_delete、LogPrint、exit；使用字符串 \"<4>[-lplayback][%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x141f8",
@@ -691,13 +704,14 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::playbackFinish",
       "relative_path": "functions/0x14298.c",
-      "sha256": "4c5a5d157bf19f18c3216157b9770686eb5ce3ea4bf6160eefae2a3576b182fa",
-      "unconfirmed": true,
+      "sha256": "049c1a6b4e1649249deec82bc444d511fce1336b1c9addd8c47659da0df234b5",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000142a0）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::playbackFinish；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x142a4",
@@ -716,13 +730,14 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::aboutToFinish",
       "relative_path": "functions/0x142ac.c",
-      "sha256": "22f58d83198779cc9d6efd2d6ba1b0081a7775944b110eeabacf89acdd945a67",
-      "unconfirmed": true,
+      "sha256": "bb06e806f8b8a1965f17fc390c355145f97d617c1ecd4713587b9c43a3d83ca6",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000142b4）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::aboutToFinish；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x142b8",
@@ -771,9 +786,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::notify",
       "relative_path": "functions/0x142e4.c",
-      "sha256": "18ad8c320f669f849623ae006443f97d1ab49f9ea19bfb70e4278e05dc99de8d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ae024242b8a303b0271e1025a832a2c17a00c9174a4ffdffc3c9f273058da4ec",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::notify、operator_new、Parameter::Parameter、Parameter::readLongLong、Parameter::readInt；使用字符串 \"<3>[-lplayback][%s %s %s %d] ERR:\"；并访问全局量 LAB_0001440e"
     },
     {
       "address": "0x14810",
@@ -802,9 +818,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::play",
       "relative_path": "functions/0x14878.c",
-      "sha256": "2e04ab17f2cbf0fb31705678da43a14a49902caa415f520b7b5d843df6b9d738",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5c2494bb8cad36c9f27e45106b469dd50ac5ff1c9caeda2c37b94349bcf00acc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::play、XOSAL::RemoteCall::allocParameter、Parameter::writeInt、XOSAL::RemoteCall::trigger、Parameter::readInt；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x148c8",
@@ -813,9 +830,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::stop",
       "relative_path": "functions/0x148c8.c",
-      "sha256": "40c8089ba5066f196ae6d45e4a8db4ff412153e529a074742f4e4961c34dc126",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6b1770904061a290d50568fcc9ea040868fa18bfd56bbb1c1cdbb9be3d815831",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::stop、XOSAL::RemoteCall::allocParameter、Parameter::writeInt、XOSAL::RemoteCall::trigger、Parameter::readInt；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14918",
@@ -844,9 +862,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::pause",
       "relative_path": "functions/0x149b8.c",
-      "sha256": "5ff7d0d3fcaf3076a3b348d5397b3f49f0659cc879558ad08b031116534b546d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "19b18fd0712545211a6296460fc774990d3928f943e1a25057e1fad43ffdc9d1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::pause、XOSAL::RemoteCall::allocParameter、Parameter::writeInt、XOSAL::RemoteCall::trigger、Parameter::readInt；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14a08",
@@ -855,9 +874,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::reset",
       "relative_path": "functions/0x14a08.c",
-      "sha256": "b5a48c6eb89db0c0bbf7664d6e8c70b203824bc329197a3bb698bc49f3c8898d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3e03965917e8890577f906a4f04879fc35b5edf844700b3fd369f25646764063",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::reset、XOSAL::RemoteCall::allocParameter、Parameter::writeInt、XOSAL::RemoteCall::trigger、Parameter::readInt；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14a54",
@@ -866,9 +886,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::state",
       "relative_path": "functions/0x14a54.c",
-      "sha256": "b23ea5eeda56f5b478614d831bfc240e041f8de9d4a64bb04ba2be87f3baa048",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "34dfd5d89dd5ae403ec3418d0366e7792a869db02d6e28d01ba3d379ee3d468f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::state、XOSAL::RemoteCall::allocParameter、Parameter::writeInt、XOSAL::RemoteCall::trigger、Parameter::readInt；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14aa0",
@@ -877,9 +898,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::duration",
       "relative_path": "functions/0x14aa0.c",
-      "sha256": "a23bf007beba5a30eedee44acd3132e64c3e8ca399fa9ff49484cd4666cc7d52",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f0133f030df95f5b598dee0247e4525841630fdefc675704142ea539b7d17e49",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::duration、XOSAL::RemoteCall::allocParameter、Parameter::writeInt、XOSAL::RemoteCall::trigger、Parameter::readLongLong；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14af4",
@@ -888,9 +910,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::position",
       "relative_path": "functions/0x14af4.c",
-      "sha256": "224395a7c3d436e66b2281d03bd4d9d49a704cfbef55c629f14ae7b2e0889536",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bafcc11bd37b86a1d372f6e71fd4880f5b693554ca103571091fc553b775d652",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::position、XOSAL::RemoteCall::allocParameter、Parameter::writeInt、XOSAL::RemoteCall::trigger、Parameter::readLongLong；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14b48",
@@ -949,9 +972,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::getLastFrame",
       "relative_path": "functions/0x14cfc.c",
-      "sha256": "ddbe220baad82758ed7872aacb78028c369d972a8123ef684933354684065610",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d95fb5ffae35b76975ac1c2bb2125f2a9e1525fd1f594d75062edf66e3507f36",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::getLastFrame、XOSAL::RemoteCall::allocParameter、Parameter::writeInt、XOSAL::RemoteCall::trigger、XOSAL::RemoteCall::freeParameter；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14d44",
@@ -970,9 +994,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::prepare",
       "relative_path": "functions/0x14de4.c",
-      "sha256": "44aed6b94dd14e45709c9641ab652f8ab51a27175576d7021edce64ff90ac123",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "49dec31b42711396b56dbc25852609e78f42c845701efa011418091ad4b0cbd6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::prepare、XOSAL::RemoteCall::allocParameter、Parameter::writeInt、Parameter::writeBool、XOSAL::RemoteCall::trigger；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14e48",
@@ -981,9 +1006,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::seek",
       "relative_path": "functions/0x14e48.c",
-      "sha256": "7919e448db3eb0580a3153dbe06effef5518936f2689e5bba7939c7beb07ad42",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9756a2b4a48cb8349d9e0152ad4667cf88da52ded310ddbaeac46aa35352edb3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::seek、XOSAL::RemoteCall::allocParameter、Parameter::writeInt、Parameter::writeLongLong、XOSAL::RemoteCall::trigger；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14ea8",
@@ -1012,13 +1038,14 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::prepared",
       "relative_path": "functions/0x15034.c",
-      "sha256": "0048d63010949191c1d20a695f6b830e077dea72904e6355be7ced21b4ba3583",
-      "unconfirmed": true,
+      "sha256": "9343accc189b9f79ed02ccb099369a85727b02405d7fa1436ff8f17ec5cfd3a9",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015040）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldrb r3, [r0, #0x14]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldrb r3, [r0, #0x14]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::prepared；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15044",
@@ -1037,9 +1064,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::notify",
       "relative_path": "functions/0x1504c.c",
-      "sha256": "78660c2bf04c11818bf368cef39fd4762c51976fabaa843f82af82034a951144",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8588b5dc8921794e0c202638e57198788594b2309f3ef3856fcc46b971083f67",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::notify；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15084",
@@ -1068,13 +1096,14 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::subtitleChanged",
       "relative_path": "functions/0x150f0.c",
-      "sha256": "db678acdf6b3510144c1595d8ec8091abefda6628b17600237055d7531997284",
-      "unconfirmed": true,
+      "sha256": "fd668b74ef7c94d3b09b2533c9fec9e954003f87e0af0ef13cc8c060927fc70b",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015110）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::subtitleChanged；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x15118",
@@ -1093,13 +1122,14 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::resumeDataChanged",
       "relative_path": "functions/0x15120.c",
-      "sha256": "e52e3ce17f70a7ef73e8f903f0b393e9a7f5e36c4f8a975edcdd419c9dc25d27",
-      "unconfirmed": true,
+      "sha256": "7957f863c487e5d71ea042e41c28aa7282f33660e473f436e70e0a16b0f07dae",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015142）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::resumeDataChanged；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1514c",
@@ -1118,13 +1148,14 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::durationChanged",
       "relative_path": "functions/0x15154.c",
-      "sha256": "f0f5b4410d063a19037a93a04b36d307b7d4348e52fb3e05f79942b62fb27e5d",
-      "unconfirmed": true,
+      "sha256": "d11098a681e76f5e79b96c84c219ca821e82ef2d3414272fae4860ba19cb1a2d",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015176）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::durationChanged；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x15180",
@@ -1133,9 +1164,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::durationChanged",
       "relative_path": "functions/0x15180.c",
-      "sha256": "febe33ea5f882fc4d56e39075a58dc7a09e0ca93da2219db573a0cfc43a82f85",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f5a41961dfa6a679469de56f0841586591fd5901ca625eece5fb161352ed5765",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::durationChanged；返回处理结果"
     },
     {
       "address": "0x15188",
@@ -1144,13 +1176,14 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::positionChanged",
       "relative_path": "functions/0x15188.c",
-      "sha256": "c328224d26f65a5d26339bead80a364983ed0fd44cf8c9bf6168d68104361f01",
-      "unconfirmed": true,
+      "sha256": "a5c629f169707a97ff7453529f60771861bc4fd366ca5750978ff3fdedbeb9f0",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000151aa）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::positionChanged；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x151b4",
@@ -1159,9 +1192,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::positionChanged",
       "relative_path": "functions/0x151b4.c",
-      "sha256": "ef60396949a1cc2c467b3465519726b4ced2255470ed8e17ee8247126bdb3f56",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "834da750d4d7d4204e2e9a25a68d90843ff12b8f497b57cf6bc083e7ef84a45b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::positionChanged；返回处理结果"
     },
     {
       "address": "0x151bc",
@@ -1170,13 +1204,14 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::streamChanged",
       "relative_path": "functions/0x151bc.c",
-      "sha256": "f7e134f478cdecc769e8179c9c6a9c174a74f71657b07fce02bd56d7b6428396",
-      "unconfirmed": true,
+      "sha256": "b2a698d6ea4e09f55edb69619bc6d9a5a2102586593a8b87a70b7ae1a7f8c714",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000151de）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::streamChanged；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x151e8",
@@ -1195,13 +1230,14 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::speedChanged",
       "relative_path": "functions/0x151f0.c",
-      "sha256": "a147f2a71f4f646acfa102b6a74f2e661011d62aae267ffe28af5df2af3afe47",
-      "unconfirmed": true,
+      "sha256": "7e9425d0ed62da6a053f92743d006fce7b57500762df96e072fd6fad19364def",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001520a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::speedChanged；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x15210",
@@ -1220,13 +1256,14 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::mediaAvailableChanged",
       "relative_path": "functions/0x15218.c",
-      "sha256": "4d81e11a7e840dfe44a549459ceb66920eb3e5b928b6c79e7d32828d97ed17f2",
-      "unconfirmed": true,
+      "sha256": "3a4083869d5a19ad5852fe5772f67ead6a2ee15e58989b695d9462451d552bec",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001523a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::mediaAvailableChanged；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x15244",
@@ -1245,13 +1282,14 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::seekableChanged",
       "relative_path": "functions/0x1524c.c",
-      "sha256": "7d83aaeb08dc6ba5204791d2c5a814a50d82c237020a423aa694145d631a42c8",
-      "unconfirmed": true,
+      "sha256": "f57111d7430ec86198e6296fb9b1ab55b13b4ceb7592746009a95b60a0759e4b",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015266）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::seekableChanged；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1526c",
@@ -1270,13 +1308,14 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::error",
       "relative_path": "functions/0x15274.c",
-      "sha256": "fd18f2338ede4758b2b65599dab9efa72bb5bb6db6d98352a7313ff51976155a",
-      "unconfirmed": true,
+      "sha256": "926bd3e7ded157710a68584ced1e66b0d933562a45e51ce72a795381a4f32d7a",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015292）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::error；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x152a4",
@@ -1295,13 +1334,14 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::bufferingProgessChanged",
       "relative_path": "functions/0x152ac.c",
-      "sha256": "e00159ece2d5c34b06d9df5b34aa433941bdef8b4bb1c194418a059a930f1665",
-      "unconfirmed": true,
+      "sha256": "2a077958d912a16a9d9647ec1ec5d3c3330c004c2aec91666145746697076756",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000152c6）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::bufferingProgessChanged；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x152cc",
@@ -1320,13 +1360,14 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::stateChanged",
       "relative_path": "functions/0x152d4.c",
-      "sha256": "fe6c26c8439e2bd443608fd9fe5df7f955090bfdb14205b5bc87b4770bd12ec0",
-      "unconfirmed": true,
+      "sha256": "32471d5968790dd833449d670861dc568d2524ade953c7b5479e9ffd03294de9",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000152ee）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::stateChanged；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x152f4",
@@ -1345,13 +1386,14 @@
       "mode": "Thumb",
       "qualified_name": "playback::ClientPlayer::volumeChanged",
       "relative_path": "functions/0x152fc.c",
-      "sha256": "b70b8ebf6d75e9db39a64248c40457be9ecbbca6f85fe0cf8448f129144ae4bb",
-      "unconfirmed": true,
+      "sha256": "f8371f32fae5dd49947848b4fd12cdf48bf38be68c0b351712b264bcf442d050",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015316）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::ClientPlayer::volumeChanged；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1531c",
@@ -1380,9 +1422,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::SPMetaData::create",
       "relative_path": "functions/0x15398.c",
-      "sha256": "49984c153c14ee064f7593dc4824c2fc17557d40b35bd934b3d6eb5251111d41",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "722451d7a15e14a3368beb0ecefbc0a32dc5461d3a7c12e212852839c50c4d56",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::SPMetaData::create、LogPrint、name、type、operator_new；使用字符串 \"<3>[-lplayback][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x15438",
@@ -1391,13 +1434,14 @@
       "mode": "Thumb",
       "qualified_name": "playback::SPMetaData::destroy",
       "relative_path": "functions/0x15438.c",
-      "sha256": "4af5df09279b89dbe1cff699183103c53863ced799090bc82527c14338b985e0",
-      "unconfirmed": true,
+      "sha256": "9bc4f0c13dc566f815a3ff6b4d38b5990eebac714e53526a97be9d9ff6baab80",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015474）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::SPMetaData::destroy、LogPrint；使用字符串 \"<1>[-lplayback][%s %s %s %d] INF:\"；根据条件分支处理"
     },
     {
       "address": "0x154b0",
@@ -1406,9 +1450,10 @@
       "mode": "Thumb",
       "qualified_name": "playback::SPPlayer::create",
       "relative_path": "functions/0x154b0.c",
-      "sha256": "5e078114c9c779c55fc355ae1a5d3853ce2c9c4c1321474df4ceff316d3997b8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "255ea864611633fc6b6abcd143c709173319a4ac6e01945e6964d3e4fe0d9801",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::SPPlayer::create、LogPrint、operator_new、ClientPlayer::ClientPlayer；使用字符串 \"<3>[-lplayback][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x15544",
@@ -1417,13 +1462,14 @@
       "mode": "Thumb",
       "qualified_name": "playback::SPPlayer::destroy",
       "relative_path": "functions/0x15544.c",
-      "sha256": "4bac2681dcc49d33ffc4e05843124c6f112f339d48ba6f2b35bb029e3c2f8f29",
-      "unconfirmed": true,
+      "sha256": "8dc41a353ae83057515e55b0325561177321c610657fb705aa0bbdb1d86db9d9",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015580）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 playback::SPPlayer::destroy、LogPrint；使用字符串 \"<1>[-lplayback][%s %s %s %d] INF:\"；根据条件分支处理"
     },
     {
       "address": "0x155bc",

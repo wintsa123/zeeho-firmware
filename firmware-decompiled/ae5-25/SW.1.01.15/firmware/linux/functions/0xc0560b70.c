@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 try_module_get、is_console_locked 的调用。
+// 功能：绑定 console 驱动到指定 VC：尝试模块引用，保存当前屏幕、初始化显示、设置原点、刷新属性并重绘，按需切换显示模式。
 // 名称：do_bind_con_driver
 // 地址：0xc0560b70
 // 组件：Linux

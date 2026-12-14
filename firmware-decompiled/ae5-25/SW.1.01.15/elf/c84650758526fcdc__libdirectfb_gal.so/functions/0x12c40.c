@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoHAL_GetHardwareType、gcoHAL_SetHardwareType 的调用。
+// 功能：实现 galBlit：处理相关业务逻辑；调用 gcoHAL_GetHardwareType、gcoHAL_SetHardwareType、checkConvert_valid_rectangle、_Blit、gco2D_SetColorSourceAdvanced，使用字符串 "_BlitROPBlend"，并访问全局量 LAB_00012d40，根据条件分支处理。
 // 名称：galBlit
 // 地址：0x12c40
 // 组件：libdirectfb_gal.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：Logo 按钮点击处理：输出带时间戳的调试日志，再通过 UI 对象虚表槽 +0xdc 触发对应处理。
 // 名称：button_click_logo
 // 地址：0x6aafc
 // 组件：libcfeasyconnect.so

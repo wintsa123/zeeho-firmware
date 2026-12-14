@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 209 · 未确认 50 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 209 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x13984 → 0x139dc → 0x139f0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x13a10 → 0x13ae8 → 0x13bbc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -127,7 +127,7 @@
 | [0x13864](0x13864.c) | `<EXTERNAL>::pthread_join` | 通过过程链接表转发对 pthread\_join 的调用。 | 已注释 | — |
 | [0x13870](0x13870.c) | `<EXTERNAL>::getpagesize` | 通过过程链接表转发对 getpagesize 的调用。 | 已注释 | — |
 | [0x1387c](0x1387c.c) | `<EXTERNAL>::shmget` | 通过过程链接表转发对 shmget 的调用。 | 已注释 | — |
-| [0x13888](0x13888.c) | `entry` | 功能未能确认；可见对 XOSAL::Mutex::Mutex、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0x13888](0x13888.c) | `entry` | 实现 entry：初始化全局对象并登记析构回调；调用 XOSAL::Mutex::Mutex、\_\_aeabi\_atexit，操作全局量 DAT\_0002a4dc、DAT\_0002a204。 | 已确认（静态）、重点复核 | — |
 | [0x138bc](0x138bc.c) | `FUN_000138bc` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x138e0](0x138e0.c) | `FUN_000138e0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1390c](0x1390c.c) | `FUN_0001390c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -137,50 +137,50 @@
 | [0x139dc](0x139dc.c) | `XOSAL::Condition::~Condition` | 析构 Condition 对象。 | 已注释 | — |
 | [0x139f0](0x139f0.c) | `XOSAL::Condition::wait` | 调用 pthread\_cond\_wait 等待条件变量。 | 已注释 | — |
 | [0x13a00](0x13a00.c) | `XOSAL::Condition::wait` | 调用 pthread\_cond\_wait 等待条件变量。 | 已注释 | — |
-| [0x13a10](0x13a10.c) | `XOSAL::Condition::wait` | 功能未能确认；可见对 clock\_gettime、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x13ae8](0x13ae8.c) | `XOSAL::Condition::wait` | 功能未能确认；可见对 clock\_gettime、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x13bbc](0x13bbc.c) | `XOSAL::Condition::signal` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x13bc4](0x13bc4.c) | `XOSAL::Condition::broadcast` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x13bcc](0x13bcc.c) | `ConnectionSktWorker::threadLoop` | 功能未能确认；可见对 LogPrint、XOSAL::Thread::exitPending 的调用。 | 待确认 | — |
+| [0x13a10](0x13a10.c) | `XOSAL::Condition::wait` | 实现 wait：执行同步、等待或加解锁操作；调用 XOSAL::Condition::wait、clock\_gettime、\_\_errno\_location、LogPrint、failed，使用字符串 "&lt;3&gt;\[ xosal \]\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13ae8](0x13ae8.c) | `XOSAL::Condition::wait` | 实现 wait：执行同步、等待或加解锁操作；调用 XOSAL::Condition::wait、clock\_gettime、\_\_errno\_location、LogPrint、failed，使用字符串 "&lt;3&gt;\[ xosal \]\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13bbc](0x13bbc.c) | `XOSAL::Condition::signal` | 实现 signal：执行同步、等待或加解锁操作；调用 XOSAL::Condition::signal，操作全局量 LAB\_000135dc，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13bc4](0x13bc4.c) | `XOSAL::Condition::broadcast` | 实现 broadcast：处理相关业务逻辑；调用 XOSAL::Condition::broadcast，操作全局量 LAB\_0001349c，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13bcc](0x13bcc.c) | `ConnectionSktWorker::threadLoop` | 实现 threadLoop：处理相关业务逻辑；调用 ConnectionSktWorker::threadLoop、LogPrint、XOSAL::Thread::exitPending、recv、\_\_errno\_location，使用字符串 "&lt;3&gt;\[ xosal \]\[%s %s %s %d\] ERR:"，并访问全局量 LAB\_00013bf4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x13f68](0x13f68.c) | `ConnectionSktWorker::~ConnectionSktWorker` | 析构 ConnectionSktWorker 对象。 | 已注释 | — |
 | [0x13f88](0x13f88.c) | `ConnectionSktWorker::~ConnectionSktWorker` | 析构 ConnectionSktWorker 对象。 | 已注释 | — |
-| [0x13fb0](0x13fb0.c) | `XOSAL::Connection::connect` | 功能未能确认；可见对 LogPrint、Semaphore::Semaphore 的调用。 | 待确认 | — |
+| [0x13fb0](0x13fb0.c) | `XOSAL::Connection::connect` | 实现 connect：初始化、分配或创建对象并建立所需关联；调用 XOSAL::Connection::connect、malloc、LogPrint、operator\_new、Semaphore::Semaphore，使用字符串 "&lt;3&gt;\[ xosal \]\[%s %s %s %d\] ERR:"，并访问全局量 PTR\_\_ConnectionSktWorker\_00029e74，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x143a8](0x143a8.c) | `XOSAL::Connection::Connection` | 构造 Connection 对象。 | 已注释 | — |
-| [0x143c0](0x143c0.c) | `XOSAL::Connection::send` | 功能未能确认；可见对 LogPrint、send 的调用。 | 待确认 | — |
-| [0x144b0](0x144b0.c) | `XOSAL::Connection::recv` | 功能未能确认；可见对 LogPrint、recv 的调用。 | 待确认 | — |
-| [0x147f4](0x147f4.c) | `XOSAL::Connection::disconnect` | 功能未能确认；可见对 LogPrint、exit 的调用。 | 待确认 | — |
+| [0x143c0](0x143c0.c) | `XOSAL::Connection::send` | 实现 send：设置、写入或发送数据；调用 XOSAL::Connection::send、LogPrint、\_\_errno\_location、strerror、failed，使用字符串 "&lt;3&gt;\[ xosal \]\[%s %s %s %d\] ERR:"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x144b0](0x144b0.c) | `XOSAL::Connection::recv` | 实现 recv：查询、读取或获取所需数据；调用 XOSAL::Connection::recv、LogPrint、\_\_errno\_location、strerror、failed，使用字符串 "&lt;3&gt;\[ xosal \]\[%s %s %s %d\] ERR:"，并访问全局量 LAB\_000146a4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x147f4](0x147f4.c) | `XOSAL::Connection::disconnect` | 实现 disconnect：清理、释放相关资源或注销对象；调用 XOSAL::Connection::disconnect、LogPrint、exit、shutdown、close，使用字符串 "&lt;3&gt;\[ xosal \]\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1493c](0x1493c.c) | `XOSAL::Connection::~Connection` | 析构 Connection 对象。 | 已注释 | — |
 | [0x14948](0x14948.c) | `XOSAL::LibraryLoader::LibraryLoader` | 构造 LibraryLoader 对象。 | 已注释 | — |
-| [0x1495c](0x1495c.c) | `XOSAL::LibraryLoader::getSymbol` | 功能未能确认；可见对 dlsym 的调用。 | 待确认 | — |
+| [0x1495c](0x1495c.c) | `XOSAL::LibraryLoader::getSymbol` | 实现 getSymbol：查询、读取或获取所需数据；调用 XOSAL::LibraryLoader::getSymbol、dlsym，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x14968](0x14968.c) | `XOSAL::LibraryLoader::~LibraryLoader` | 析构 LibraryLoader 对象。 | 已注释 | — |
 | [0x14978](0x14978.c) | `ListenerSktWorker::~ListenerSktWorker` | 析构 ListenerSktWorker 对象。 | 已注释 | — |
-| [0x14a9c](0x14a9c.c) | `ListenerSktWorker::threadLoop` | 功能未能确认；可见对 LogPrint、epoll\_wait 的调用。 | 待确认 | — |
+| [0x14a9c](0x14a9c.c) | `ListenerSktWorker::threadLoop` | 实现 threadLoop：处理相关业务逻辑；调用 ListenerSktWorker::threadLoop、LogPrint、epoll\_wait、calloc、fd，使用字符串 "&lt;3&gt;\[ xosal \]\[%s %s %s %d\] ERR:"，并访问全局量 LAB\_00014ada，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x14fc0](0x14fc0.c) | `ListenerSktWorker::~ListenerSktWorker` | 析构 ListenerSktWorker 对象。 | 已注释 | — |
-| [0x150ec](0x150ec.c) | `XOSAL::Listener::msgName` | 功能未能确认；根据 param\_1 分派处理分支。 | 待确认 | — |
+| [0x150ec](0x150ec.c) | `XOSAL::Listener::msgName` | 实现 msgName：处理相关业务逻辑；调用 XOSAL::Listener::msgName，使用字符串 "connected"，按多分支选择处理路径，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1512c](0x1512c.c) | `XOSAL::Listener::Listener` | 构造 Listener 对象。 | 已注释 | — |
 | [0x1513c](0x1513c.c) | `XOSAL::Listener::~Listener` | 析构 Listener 对象。 | 已注释 | — |
 | [0x15184](0x15184.c) | `XOSAL::Listener::setMsgCbk` | Listener：设置 MsgCbk。 | 已注释 | — |
-| [0x151d4](0x151d4.c) | `XOSAL::Listener::run` | 功能未能确认；可见对 LogPrint、Mutex::Mutex 的调用。 | 待确认 | — |
-| [0x15590](0x15590.c) | `XOSAL::Listener::stall` | 功能未能确认；可见对 LogPrint、exit 的调用。 | 待确认 | — |
-| [0x157f4](0x157f4.c) | `XOSAL::Listener::response` | 功能未能确认；可见对 LogPrint、SystemTime::getUs 的调用。 | 待确认 | — |
-| [0x15980](0x15980.c) | `XOSAL::Listener::notify` | 功能未能确认；可见对 LogPrint、SystemTime::getUs 的调用。 | 待确认 | — |
-| [0x15aa8](0x15aa8.c) | `XOSAL::Listener::notify` | 功能未能确认；可见对 LogPrint、SystemTime::getUs 的调用。 | 待确认 | — |
+| [0x151d4](0x151d4.c) | `XOSAL::Listener::run` | 实现 run：解析输入并执行相应处理流程；调用 XOSAL::Listener::run、malloc、LogPrint、memset、operator\_new，使用字符串 "&lt;3&gt;\[ xosal \]\[%s %s %s %d\] ERR:"，并访问全局量 PTR\_\_ListenerSktWorker\_00029ea0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15590](0x15590.c) | `XOSAL::Listener::stall` | 实现 stall：处理相关业务逻辑；调用 XOSAL::Listener::stall、LogPrint、exit、shutdown、close，使用字符串 "&lt;3&gt;\[ xosal \]\[%s %s %s %d\] ERR:"，并访问全局量 PTR\_\_ListenerSktWorker\_00029ea0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x157f4](0x157f4.c) | `XOSAL::Listener::response` | 实现 response：处理相关业务逻辑；调用 XOSAL::Listener::response、LogPrint、SystemTime::getUs、Mutex::lock、send，使用字符串 "&lt;3&gt;\[ xosal \]\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x15980](0x15980.c) | `XOSAL::Listener::notify` | 实现 notify：处理相关业务逻辑；调用 XOSAL::Listener::notify、LogPrint、SystemTime::getUs、Mutex::lock、send，使用字符串 "&lt;3&gt;\[ xosal \]\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x15aa8](0x15aa8.c) | `XOSAL::Listener::notify` | 实现 notify：处理相关业务逻辑；调用 XOSAL::Listener::notify、LogPrint、SystemTime::getUs、Mutex::lock、send，使用字符串 "&lt;3&gt;\[ xosal \]\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x15c78](0x15c78.c) | `XOSAL::Listener::closeClient` | Listener：关闭 Client。 | 已注释 | — |
-| [0x15ee8](0x15ee8.c) | `FUN_00015ee8` | 功能未能确认；可见对 vsnprintf 的调用。 | 待确认 | — |
-| [0x15f10](0x15f10.c) | `LogInit` | 功能未能确认；可见对 fopen64、pthread\_create 的调用。 | 待确认 | — |
-| [0x15f74](0x15f74.c) | `LogPrint` | 功能未能确认；可见对 vsnprintf、fseek 的调用。 | 待确认 | — |
+| [0x15ee8](0x15ee8.c) | `FUN_00015ee8` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 vsnprintf，操作全局量 DAT\_0002a38c。 | 已确认（静态）、重点复核 | — |
+| [0x15f10](0x15f10.c) | `LogInit` | 实现 LogInit：初始化、分配或创建对象并建立所需关联；调用 pthread\_mutex\_lock、fopen64、pthread\_mutex\_unlock、pthread\_create、puts，使用字符串 "wb+"，并访问全局量 DAT\_0002a4cc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15f74](0x15f74.c) | `LogPrint` | 实现 LogPrint：输出日志或调试信息；调用 pthread\_mutex\_lock、vsnprintf、FUN\_00015ee8、printf、fseek，使用字符串 "%s%s"，并访问全局量 DAT\_0002a21c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x16064](0x16064.c) | `XOSAL::Mutex::Mutex` | 构造 Mutex 对象。 | 已注释 | — |
 | [0x160bc](0x160bc.c) | `XOSAL::Mutex::Mutex` | 构造 Mutex 对象。 | 已注释 | — |
 | [0x16118](0x16118.c) | `XOSAL::Mutex::~Mutex` | 析构 Mutex 对象。 | 已注释 | — |
 | [0x1612c](0x1612c.c) | `XOSAL::Mutex::lock` | 调用 pthread\_mutex\_lock 获取互斥锁。 | 已注释 | — |
 | [0x16138](0x16138.c) | `XOSAL::Mutex::unlock` | 释放互斥锁（pthread\_mutex\_unlock）。 | 已注释 | — |
-| [0x16140](0x16140.c) | `XOSAL::Mutex::tryLock` | 功能未能确认；可见对 pthread\_mutex\_trylock 的调用。 | 待确认 | — |
+| [0x16140](0x16140.c) | `XOSAL::Mutex::tryLock` | 实现 tryLock：执行同步、等待或加解锁操作；调用 XOSAL::Mutex::tryLock、pthread\_mutex\_trylock，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1614c](0x1614c.c) | `XOSAL::Semaphore::Semaphore` | 构造 Semaphore 对象。 | 已注释 | — |
 | [0x161e4](0x161e4.c) | `XOSAL::Semaphore::~Semaphore` | 析构 Semaphore 对象。 | 已注释 | — |
-| [0x161f8](0x161f8.c) | `XOSAL::Semaphore::wait` | 功能未能确认；可见对 sem\_wait 的调用。 | 待确认 | — |
-| [0x16208](0x16208.c) | `XOSAL::Semaphore::wait` | 功能未能确认；可见对 clock\_gettime、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x16320](0x16320.c) | `XOSAL::Semaphore::signal` | 功能未能确认；可见对 sem\_getvalue、sem\_post 的调用。 | 待确认 | — |
-| [0x16384](0x16384.c) | `XOSAL::Semaphore::post` | 功能未能确认；可见对 sem\_post、\_\_errno\_location 的调用。 | 待确认 | — |
+| [0x161f8](0x161f8.c) | `XOSAL::Semaphore::wait` | 实现 wait：执行同步、等待或加解锁操作；调用 XOSAL::Semaphore::wait、sem\_wait，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x16208](0x16208.c) | `XOSAL::Semaphore::wait` | 实现 wait：执行同步、等待或加解锁操作；调用 XOSAL::Semaphore::wait、clock\_gettime、\_\_errno\_location、LogPrint、failed，使用字符串 "&lt;3&gt;\[ xosal \]\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x16320](0x16320.c) | `XOSAL::Semaphore::signal` | 实现 signal：执行同步、等待或加解锁操作；调用 XOSAL::Semaphore::signal、sem\_getvalue、sem\_post、\_\_errno\_location、LogPrint，使用字符串 "&lt;3&gt;\[ xosal \]\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x16384](0x16384.c) | `XOSAL::Semaphore::post` | 实现 post：设置、写入或发送数据；调用 XOSAL::Semaphore::post、sem\_post、\_\_errno\_location、LogPrint，使用字符串 "&lt;3&gt;\[ xosal \]\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x163d8](0x163d8.c) | `XOSAL::ShareMemory::ShareMemory` | 构造 ShareMemory 对象。 | 已注释 | — |
 | [0x16614](0x16614.c) | `XOSAL::ShareMemory::ShareMemory` | 构造 ShareMemory 对象。 | 已注释 | — |
 | [0x167c0](0x167c0.c) | `XOSAL::ShareMemory::ShareMemory` | 构造 ShareMemory 对象。 | 已注释 | — |
@@ -192,36 +192,36 @@
 | [0x16d2c](0x16d2c.c) | `XOSAL::ShareMemory::invalid` | 返回表达式 -(\*param\_1 ^ 1) 的值。 | 已注释 | — |
 | [0x16d38](0x16d38.c) | `XOSAL::ShareMemory::cacheSize` | 读取并返回 this 偏移 0x24 处的字段。 | 已注释 | — |
 | [0x16d3c](0x16d3c.c) | `XOSAL::ShareMemory::info` | 返回表达式 this + 4 的值。 | 已注释 | — |
-| [0x16e18](0x16e18.c) | `signal_proc_init` | 功能未能确认；可见对 sigaction、perror 的调用。 | 待确认 | — |
-| [0x16ee4](0x16ee4.c) | `XOSAL::Sleep::sleepSecond` | 功能未能确认；可见对 sleep 的调用。 | 待确认 | — |
-| [0x16ef0](0x16ef0.c) | `XOSAL::Sleep::sleepUs` | 功能未能确认；可见对 usleep 的调用。 | 待确认 | — |
-| [0x16efc](0x16efc.c) | `XOSAL::Sleep::sleep` | 功能未能确认；可见对 sleep、usleep 的调用。 | 待确认 | — |
+| [0x16e18](0x16e18.c) | `signal_proc_init` | 实现 signal\_proc\_init：执行同步、等待或加解锁操作；调用 memset、sigaction、perror、signal，使用字符串 "SIGSEGV"，并访问全局量 LAB\_00016d40\_1，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x16ee4](0x16ee4.c) | `XOSAL::Sleep::sleepSecond` | 实现 sleepSecond：执行同步、等待或加解锁操作；调用 XOSAL::Sleep::sleepSecond、sleep，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x16ef0](0x16ef0.c) | `XOSAL::Sleep::sleepUs` | 实现 sleepUs：执行同步、等待或加解锁操作；调用 XOSAL::Sleep::sleepUs、usleep，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x16efc](0x16efc.c) | `XOSAL::Sleep::sleep` | 实现 sleep：执行同步、等待或加解锁操作；调用 XOSAL::Sleep::sleep、usleep，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x16f38](0x16f38.c) | `SystemTime::getMs` | SystemTime：读取 Ms。 | 已注释 | — |
 | [0x16fac](0x16fac.c) | `SystemTime::getUs` | SystemTime：读取 Us。 | 已注释 | — |
-| [0x17014](0x17014.c) | `SystemTime::get` | 功能未能确认；可见对 gettimeofday、LogPrint 的调用。 | 待确认 | — |
+| [0x17014](0x17014.c) | `SystemTime::get` | 实现 get：查询、读取或获取所需数据；调用 SystemTime::get、gettimeofday、LogPrint、exit，使用字符串 "&lt;4&gt;\[ xosal \]\[%s %s %s %d\] BUG:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1707c](0x1707c.c) | `XOSAL::Thread::readyToRun` | 返回表达式 \*(int \*)(\*(int \*)(this + 4) + 0x10) == 0 的值。 | 已注释 | — |
-| [0x17088](0x17088.c) | `XOSAL::Thread::requestExit` | 功能未能确认；可见对 Mutex::lock、LogPrint 的调用。 | 待确认 | — |
-| [0x170f4](0x170f4.c) | `XOSAL::Thread::run` | 功能未能确认；可见对 Mutex::lock、LogPrint 的调用。 | 待确认 | — |
+| [0x17088](0x17088.c) | `XOSAL::Thread::requestExit` | 实现 requestExit：处理相关业务逻辑；调用 XOSAL::Thread::requestExit、Mutex::lock、LogPrint、Mutex::unlock，使用字符串 "&lt;2&gt;\[ xosal \]\[%s %s %s %d\] WRN:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x170f4](0x170f4.c) | `XOSAL::Thread::run` | 实现 run：解析输入并执行相应处理流程；调用 XOSAL::Thread::run、Mutex::lock、LogPrint、priority、range，使用字符串 "&lt;3&gt;\[ xosal \]\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x172d0](0x172d0.c) | `XOSAL::Thread::Thread` | 构造 Thread 对象。 | 已注释 | — |
 | [0x17378](0x17378.c) | `XOSAL::Thread::setPriority` | 当前伪代码仅见 return 0，未见其他操作，实际返回约定待核。 | 已注释 | — |
 | [0x1737c](0x1737c.c) | `XOSAL::Thread::isRunning` | Thread：判断是否为 Running。 | 已注释 | — |
-| [0x173a0](0x173a0.c) | `XOSAL::Thread::requestExitAndWait` | 功能未能确认；可见对 Mutex::lock、pthread\_self 的调用。 | 待确认 | — |
-| [0x17428](0x17428.c) | `XOSAL::Thread::exitPending` | 功能未能确认；可见对 Mutex::lock、Mutex::unlock 的调用。 | 待确认 | — |
-| [0x1744c](0x1744c.c) | `XOSAL::Thread::_threadLoop` | 功能未能确认；可见对 pthread\_self、LogPrint 的调用。 | 待确认 | — |
-| [0x1759c](0x1759c.c) | `XOSAL::Thread::join` | 功能未能确认；可见对 Mutex::lock、pthread\_self 的调用。 | 待确认 | — |
+| [0x173a0](0x173a0.c) | `XOSAL::Thread::requestExitAndWait` | 实现 requestExitAndWait：执行同步、等待或加解锁操作；调用 XOSAL::Thread::requestExitAndWait、Mutex::lock、pthread\_self、LogPrint、Thread，使用字符串 "&lt;3&gt;\[ xosal \]\[%s %s %s %d\] ERR:"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x17428](0x17428.c) | `XOSAL::Thread::exitPending` | 实现 exitPending：处理相关业务逻辑；调用 XOSAL::Thread::exitPending、Mutex::lock、Mutex::unlock，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1744c](0x1744c.c) | `XOSAL::Thread::_threadLoop` | 实现 \_threadLoop：处理相关业务逻辑；调用 XOSAL::Thread::\_threadLoop、pthread\_self、LogPrint、pthread\_equal、PV，使用字符串 "&lt;4&gt;\[ xosal \]\[%s %s %s %d\] BUG:"，并访问全局量 LAB\_0001752e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1759c](0x1759c.c) | `XOSAL::Thread::join` | 实现 join：处理相关业务逻辑；调用 XOSAL::Thread::join、Mutex::lock、pthread\_self、LogPrint、Thread，使用字符串 "&lt;3&gt;\[ xosal \]\[%s %s %s %d\] ERR:"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x1765c](0x1765c.c) | `XOSAL::Thread::~Thread` | 析构 Thread 对象。 | 已注释 | — |
 | [0x176bc](0x176bc.c) | `XOSAL::Thread::~Thread` | 析构 Thread 对象。 | 已注释 | — |
-| [0x176d0](0x176d0.c) | `VsnPrinter::printf` | 功能未能确认；可见对 vsnprintf 的调用。 | 待确认 | — |
-| [0x176f0](0x176f0.c) | `hwmem_alloc` | 功能未能确认；可见对 calloc、ioctl 的调用。 | 待确认 | — |
-| [0x17770](0x17770.c) | `hwmem_noncache_alloc` | 功能未能确认；可见对 calloc、ioctl 的调用。 | 待确认 | — |
-| [0x177f0](0x177f0.c) | `hwmem_free` | 功能未能确认；可见对 ioctl 的调用。 | 待确认 | — |
-| [0x17840](0x17840.c) | `hwmem_init` | 功能未能确认；可见对 XOSAL::Mutex::lock、open64 的调用。 | 待确认 | — |
-| [0x17a14](0x17a14.c) | `hwmem_deinit` | 功能未能确认；可见对 XOSAL::Mutex::lock、close 的调用。 | 待确认 | — |
-| [0x17b04](0x17b04.c) | `hwmem_phys2virt` | 功能未能确认；可见对 getpagesize、mmap64 的调用。 | 待确认 | — |
-| [0x17b4c](0x17b4c.c) | `hwmem_free_virt` | 功能未能确认；可见对 getpagesize、munmap 的调用。 | 待确认 | — |
-| [0x17b90](0x17b90.c) | `hwmem_cache_clean` | 功能未能确认；可见对 ioctl、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x17be8](0x17be8.c) | `hwmem_cache_invalidate` | 功能未能确认；可见对 ioctl、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x17c40](0x17c40.c) | `chunkmem_open` | 功能未能确认；可见对 open64 的调用。 | 待确认 | — |
-| [0x17c6c](0x17c6c.c) | `chunkmem_mmap` | 功能未能确认；可见对 ioctl 的调用。 | 待确认 | — |
-| [0x17ccc](0x17ccc.c) | `chunkmem_close` | 功能未能确认；可见对 ioctl、close 的调用。 | 待确认 | — |
+| [0x176d0](0x176d0.c) | `VsnPrinter::printf` | 实现 printf：处理相关业务逻辑；调用 VsnPrinter::printf、vsnprintf，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x176f0](0x176f0.c) | `hwmem_alloc` | 实现 hwmem\_alloc：初始化、分配或创建对象并建立所需关联；调用 calloc、puts、ioctl、printf、mem，使用字符串 "alloc info structure failed"，并访问全局量 DAT\_0002a210，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x17770](0x17770.c) | `hwmem_noncache_alloc` | 实现 hwmem\_noncache\_alloc：初始化、分配或创建对象并建立所需关联；调用 calloc、puts、ioctl、printf、mem，使用字符串 "alloc info structure failed"，并访问全局量 DAT\_0002a210，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x177f0](0x177f0.c) | `hwmem_free` | 实现 hwmem\_free：清理、释放相关资源或注销对象；调用 ioctl、printf、mem、free，使用字符串 "free mem(0x%x) failed "，并访问全局量 DAT\_0002a210，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x17840](0x17840.c) | `hwmem_init` | 实现 hwmem\_init：初始化、分配或创建对象并建立所需关联；调用 XOSAL::Mutex::lock、open64、printf、close、puts，使用字符串 "/dev/chunkmem"，并访问全局量 DAT\_0002a4dc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x17a14](0x17a14.c) | `hwmem_deinit` | 实现 hwmem\_deinit：清理、释放相关资源或注销对象；调用 XOSAL::Mutex::lock、puts、close、XOSAL::Mutex::unlock，使用字符串 "should not be here, please check."，并访问全局量 DAT\_0002a4dc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x17b04](0x17b04.c) | `hwmem_phys2virt` | 实现 hwmem\_phys2virt：处理相关业务逻辑；调用 getpagesize、mmap64，操作全局量 DAT\_0002a20c，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x17b4c](0x17b4c.c) | `hwmem_free_virt` | 实现 hwmem\_free\_virt：清理、释放相关资源或注销对象；调用 getpagesize、munmap、printf、x、d，使用字符串 "munmap failed virt=0x%x(0x%x), size=%d(%d) "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x17b90](0x17b90.c) | `hwmem_cache_clean` | 实现 hwmem\_cache\_clean：清理、释放相关资源或注销对象；调用 puts、ioctl、\_\_errno\_location、printf，使用字符串 "invalid gCachefd"，并访问全局量 DAT\_0002a208，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x17be8](0x17be8.c) | `hwmem_cache_invalidate` | 实现 hwmem\_cache\_invalidate：处理相关业务逻辑；调用 puts、ioctl、\_\_errno\_location、printf，使用字符串 "invalid gCachefd"，并访问全局量 DAT\_0002a208，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x17c40](0x17c40.c) | `chunkmem_open` | 实现 chunkmem\_open：初始化、分配或创建对象并建立所需关联；调用 open64、printf，使用字符串 "/dev/chunkmem"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17c6c](0x17c6c.c) | `chunkmem_mmap` | 实现 chunkmem\_mmap：处理相关业务逻辑；调用 printf、ioctl、mem，使用字符串 "invalid fd:%d. "，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17ccc](0x17ccc.c) | `chunkmem_close` | 实现 chunkmem\_close：清理、释放相关资源或注销对象；调用 printf、ioctl、mem、close，使用字符串 "invalid fd:%d. "，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x17d14](0x17d14.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

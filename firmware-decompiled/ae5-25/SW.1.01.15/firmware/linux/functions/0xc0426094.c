@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 task_clear_jobctl_pending、signal_wake_up_state 的调用。
+// 功能：终止线程组内其他线程：清 jobctl pending，给每个线程置 SIGKILL pending 位并唤醒（对已退出或停止线程区别处理），返回被处理的线程数。
 // 名称：zap_other_threads
 // 地址：0xc0426094
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlFreeDtd、xmlFreeNs 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlFreeDtd、xmlFreeNs、FUN_000a80f0、FUN_000a7ee4、__xmlDeregisterNodeDefaultValue，操作全局量 LAB_000a8330、LAB_000a8342，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000a81fc
 // 地址：0xa81fc
 // 组件：libxml2.so.2.9.4

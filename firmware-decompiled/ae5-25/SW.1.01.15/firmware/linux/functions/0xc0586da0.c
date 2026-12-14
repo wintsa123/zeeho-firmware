@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、device_initialize 的调用。
+// 功能：创建 CPU 设备：分配 device 结构、设置父设备/class/名称/release 回调并 device_add，失败时 put_device。
 // 名称：cpu_device_create
 // 地址：0xc0586da0
 // 组件：Linux

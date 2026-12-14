@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：将 socket 类型枚举映射为 SOCK_STREAM 或 SOCK_DGRAM
 // 名称：FUN_00463328
 // 地址：0x463328
 // 组件：libaws-cpp-sdk-core.so

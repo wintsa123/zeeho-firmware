@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 0x3c00。
+// 功能：实现 BN_security_bits：处理相关业务逻辑；根据条件分支处理，使用常量 0x3c00、0x1e00、0xc00，返回处理结果。
 // 名称：BN_security_bits
 // 地址：0x907f8
 // 组件：libcrypto.so.1.1

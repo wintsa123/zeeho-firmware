@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 uVar1 + _DAT_c084320c。
+// 功能：计算可提交内存上限：按 overcommit_ratio/overcommit_kbytes 与物理内存换算。
 // 名称：vm_commit_limit
 // 地址：0xc0474234
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNS_Lock_、mDNS_Deregister_internal 的调用。
+// 功能：实现 mDNS_Deregister：处理相关业务逻辑；调用 mDNS_Lock_、mDNS_Deregister_internal、mDNS_Unlock_，使用字符串 "mDNS_Deregister"，返回处理结果。
 // 名称：mDNS_Deregister
 // 地址：0x160248
 // 组件：libECSDK.so

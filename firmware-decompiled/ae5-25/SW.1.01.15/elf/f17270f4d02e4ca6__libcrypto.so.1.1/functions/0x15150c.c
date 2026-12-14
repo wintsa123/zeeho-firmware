@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_new_file、PEM_read_bio_X509_AUX 的调用。
+// 功能：实现 TS_CONF_load_cert：查询、读取或获取所需数据；调用 BIO_new_file、PEM_read_bio_X509_AUX、ERR_put_error、BIO_free，使用字符串 "crypto/ts/ts_conf.c"，根据条件分支处理，返回处理结果。
 // 名称：TS_CONF_load_cert
 // 地址：0x15150c
 // 组件：libcrypto.so.1.1

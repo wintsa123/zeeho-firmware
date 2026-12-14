@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qsort、coprocessor_movefromRt 的调用。
+// 功能：实现 _ITM_registerTMCloneTable：初始化、分配或创建对象并建立所需关联；调用 FUN_00016fac、qsort、coprocessor_movefromRt、FUN_00016dbc、FUN_00016c6c，操作全局量 LAB_00015f84_1、DAT_000301c0，根据条件分支处理。
 // 名称：_ITM_registerTMCloneTable
 // 地址：0x15fd0
 // 组件：libitm.so.1.0.0

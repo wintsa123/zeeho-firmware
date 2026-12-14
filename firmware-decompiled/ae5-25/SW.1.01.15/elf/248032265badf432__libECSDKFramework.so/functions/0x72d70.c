@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：OurReader 版 deque<ErrorInfo>::_M_destroy_data_aux：分段遍历销毁错误队列指定区间内的 ErrorInfo 并释放其字符串缓冲。
 // 名称：_M_destroy_data_aux
 // 地址：0x72d70
 // 组件：libECSDKFramework.so

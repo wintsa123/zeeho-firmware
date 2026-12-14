@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_zalloc、BUF_MEM_new_ex 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_zalloc、BUF_MEM_new_ex、CRYPTO_free、BUF_MEM_free，使用字符串 "crypto/bio/bss_mem.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00080450
 // 地址：0x80450
 // 组件：libcrypto.so.1.1

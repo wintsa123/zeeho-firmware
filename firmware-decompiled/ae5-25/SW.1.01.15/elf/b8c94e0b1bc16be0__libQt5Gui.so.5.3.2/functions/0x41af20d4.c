@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41af56b4、FUN_41ada9fe。
+// 功能：实现 textKeys：处理相关业务逻辑；调用 QImage::textKeys、FUN_41af56b4、FUN_41ada9fe、FUN_41ada9e8，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：textKeys
 // 地址：0x41af20d4
 // 组件：libQt5Gui.so.5.3.2

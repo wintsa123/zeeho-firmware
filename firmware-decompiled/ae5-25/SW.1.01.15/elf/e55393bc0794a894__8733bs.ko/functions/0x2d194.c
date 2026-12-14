@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_chplan_cmd、printk 的调用。
+// 功能：实现 dump_cur_chset：输出日志或调试信息；调用 rtw_get_chplan_cmd、printk、s、rtw_get_txpwr_lmt_names_str、rtw_get_edcca_modes_str，使用字符串 "%s%sRTW: regd_src:%s(%d) "，并访问全局量 LAB_0002d3d4，根据条件分支处理。
 // 名称：dump_cur_chset
 // 地址：0x2d194
 // 组件：8733bs.ko

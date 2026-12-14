@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrPmemAlloc 的调用。
+// 功能：实现 att_read_by_group_type_cfm：查询、读取或获取所需数据；调用 block、ap_is_log_enable、get_log_level、__android_log_print、CsrPmemAlloc，操作全局量 DAT_002fd634，根据条件分支处理，读写参数对象字段。
 // 名称：att_read_by_group_type_cfm
 // 地址：0x27c1b8
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：缓存查找入口：断言缓存非空，调用虚函数表偏移4的 find 回调按键查找值。
 // 名称：aws_cache_find
 // 地址：0x55f9bc
 // 组件：libaws-cpp-sdk-core.so

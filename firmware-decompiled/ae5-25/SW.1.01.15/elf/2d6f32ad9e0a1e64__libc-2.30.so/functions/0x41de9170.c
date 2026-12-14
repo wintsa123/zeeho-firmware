@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wcslen、__libc_alloca_cutoff 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 wcslen、__libc_alloca_cutoff、malloc、wmempcpy、__assert_fail，使用字符串 "list != NULL"，并访问全局量 LAB_41de91b6，按多分支选择处理路径。
 // 名称：FUN_41de9170
 // 地址：0x41de9170
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMutex::lock、dbus_timeout_handle 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 QMutex::lock、FUN_0002b4fc、dbus_timeout_handle、FUN_0002ab4c、FUN_00024d24，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000257a8
 // 地址：0x257a8
 // 组件：libQt5DBus.so.5.3.2

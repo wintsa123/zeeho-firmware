@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：析构 QList 共享数据：逆序析构各对象后 QListData::dispose 释放列表。
 // 名称：FUN_000800a0
 // 地址：0x800a0
 // 组件：libsetupviews.so.1.0.0

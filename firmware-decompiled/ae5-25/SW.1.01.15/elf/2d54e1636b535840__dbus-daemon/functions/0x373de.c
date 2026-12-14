@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 waitpid、kill 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00036f38、FUN_00036f6c、waitpid、kill、__errno_location，使用字符串 "Babysitter process not available to be reaped…"，并访问全局量 LAB_0003741c，根据条件分支处理。
 // 名称：FUN_000373de
 // 地址：0x373de
 // 组件：dbus-daemon

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathNodeSetAddUnique、valuePush 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0006ada4、xmlXPathNodeSetAddUnique、valuePush、FUN_00070100、FUN_00069c7c，操作全局量 LAB_00070392、LAB_00070250，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000701e8
 // 地址：0x701e8
 // 组件：libxml2.so.2.9.4

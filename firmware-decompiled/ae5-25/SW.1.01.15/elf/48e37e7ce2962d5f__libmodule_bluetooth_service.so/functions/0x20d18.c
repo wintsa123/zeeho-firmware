@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BTAudioMgr_SendCmd_getFolderInfo 的调用。
+// 功能：实现 btAudioMgr_SendCmd_getFolderInfo：设置、写入或发送数据；调用 spbt::RG440_BlueTooth::btAudioMgr_SendCmd_getFolderInfo、__android_log_print、pstBtAddr、BTAudioMgr_SendCmd_getFolderInfo，使用字符串 "RG440_BlueTooth"，返回处理结果。
 // 名称：btAudioMgr_SendCmd_getFolderInfo
 // 地址：0x20d18
 // 组件：libmodule_bluetooth_service.so

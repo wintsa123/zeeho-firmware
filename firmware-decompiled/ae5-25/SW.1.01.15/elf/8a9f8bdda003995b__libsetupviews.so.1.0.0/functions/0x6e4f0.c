@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spappframework::UIManager::getSystemViewRect、spappframework::UIManager::getUIHerarchy 的调用。
+// 功能：creatGPLVersion：以 UIManager 系统视图矩形和 UI 层级(1) 构造并返回 SetupGPLVer 页面对象。
 // 名称：creatGPLVersion
 // 地址：0x6e4f0
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：从模板复制 IPv6 路由目的项并初始化其 dst 操作、metrics、nexthop 与缓存相关字段。
 // 名称：ip6_rt_copy_init
 // 地址：0xc06a3f84
 // 组件：Linux

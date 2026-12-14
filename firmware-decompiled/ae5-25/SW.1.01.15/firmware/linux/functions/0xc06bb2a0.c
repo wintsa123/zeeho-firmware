@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm6_dst_lookup、ipv6_dev_get_saddr 的调用。
+// 功能：为IPv6 XFRM选择源地址：先xfrm6_dst_lookup取路由，再ipv6_dev_get_saddr选源地址并释放dst。
 // 名称：xfrm6_get_saddr
 // 地址：0xc06bb2a0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Message::WriteEventPayload：把给定字节缓冲区/字符串追加到事件消息负载存储，供事件流编码使用。（参数：unsigned char const*, unsigned int）
 // 名称：WriteEventPayload
 // 地址：0x364296
 // 组件：libaws-cpp-sdk-core.so

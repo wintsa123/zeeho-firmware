@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DoUploadFile 的调用。
+// 功能：TransferManager::UploadFile（流重载）：直接转调 DoUploadFile 后返回 this。
 // 名称：UploadFile
 // 地址：0x39754
 // 组件：libvehiclesignalmodule.so

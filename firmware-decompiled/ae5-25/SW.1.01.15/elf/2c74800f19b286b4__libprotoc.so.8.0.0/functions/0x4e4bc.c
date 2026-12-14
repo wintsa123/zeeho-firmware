@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memmove、std::__throw_length_error 的调用。
+// 功能：实现 _M_range_insert<__gnu_cxx::__normal_iterator<google::protobuf::FieldDescriptor_const*const*,std::…：设置、写入或发送数据；调用 std::allocator<google::protobuf::FieldDescriptor const*> > > >、std::allocator<google::protobuf::FieldDescriptor_const*>>>>、memmove、std::__thr…
 // 名称：_M_range_insert<__gnu_cxx::__normal_iterator<google::protobuf::FieldDescriptor_const*const*,std::vector<google::protobuf::FieldDescriptor_const*,std::allocator<google::protobuf::FieldDescriptor_const*>>>>
 // 地址：0x4e4bc
 // 组件：libprotoc.so.8.0.0

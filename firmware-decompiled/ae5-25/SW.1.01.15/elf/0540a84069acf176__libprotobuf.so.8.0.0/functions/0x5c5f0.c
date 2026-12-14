@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 Skip：处理相关业务逻辑；调用 google::protobuf::io::ArrayInputStream::Skip、internal::LogMessage::LogMessage、internal::LogMessage::~LogMessage，使用字符串 "google/protobuf/io/zero_copy_stream_impl_lite…"，根据条件分支处理，读写参数对象字段。
 // 名称：Skip
 // 地址：0x5c5f0
 // 组件：libprotobuf.so.8.0.0

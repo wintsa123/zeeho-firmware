@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memblock_virt_alloc_try_nid_nopanic、memblock_virt_alloc_try_nid 的调用。
+// 功能：在静态日志缓冲基础上按 log_buf_len 重新分配日志区：用 memblock 申请内存、关中断拷贝 8KB 早期日志并更新 log_buf 指针，失败则打印分配失败信息。
 // 名称：setup_log_buf
 // 地址：0xc07e35fe
 // 组件：Linux

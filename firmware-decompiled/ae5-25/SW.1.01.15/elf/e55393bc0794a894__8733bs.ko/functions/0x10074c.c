@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_write_1byte、phydm_set_reg_by_fw 的调用。
+// 功能：实现 odm_config_mac_8733b：处理相关业务逻辑；调用 odm_write_1byte、phydm_set_reg_by_fw、printk，使用字符串 "%s%sRTW: [PHYDM] ===> config_mac: [MAC_REG] %…"，根据条件分支处理，读写参数对象字段。
 // 名称：odm_config_mac_8733b
 // 地址：0x10074c
 // 组件：8733bs.ko

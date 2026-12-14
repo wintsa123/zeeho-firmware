@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：为 PSK 配置 TLS1.3 early data：编码版本/套件字节并写入 PSK 配置字段
 // 名称：s2n_psk_configure_early_data
 // 地址：0x4a90c0
 // 组件：libaws-cpp-sdk-core.so

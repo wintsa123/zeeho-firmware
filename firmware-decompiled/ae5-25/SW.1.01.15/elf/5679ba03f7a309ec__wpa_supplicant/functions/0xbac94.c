@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar1 偏移 0x90 处的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00020a34、FUN_000d7ca0、FUN_000ccbc0、FUN_0004f114、FUN_0004ef0c，使用字符串 "Flush all wpa_supplicant state"，并访问全局量 LAB_000d21cc_1，根据条件分支处理。
 // 名称：FUN_000bac94
 // 地址：0xbac94
 // 组件：wpa_supplicant

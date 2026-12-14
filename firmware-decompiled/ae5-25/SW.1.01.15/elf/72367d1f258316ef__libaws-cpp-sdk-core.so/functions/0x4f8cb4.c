@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：按大小释放字节块：参数非空时调用 FUN_004f3dc8 重置；若长度字段 +8 非零再调用 FUN_004f8a20 释放缓冲，失败返回 -1。
 // 名称：FUN_004f8cb4
 // 地址：0x4f8cb4
 // 组件：libaws-cpp-sdk-core.so

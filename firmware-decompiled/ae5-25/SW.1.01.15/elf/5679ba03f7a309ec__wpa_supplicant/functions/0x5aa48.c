@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 != 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00059194、FUN_0005a5d0、FUN_00020f7a、FUN_000204c8，使用字符串 "Unsupported frequency %u MHz"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0005aa48
 // 地址：0x5aa48
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __invalidate_device、printk 的调用。
+// 功能：磁盘介质变更时的刷新处理：调用 __invalidate_device 使缓存失效，仍有未清理 inode 时打印告警；若磁盘容量变化或分区数超过 1 且磁盘仍在线，则在设备上设置需要重新验证分区的标志
 // 名称：flush_disk
 // 地址：0xc04b3a28
 // 组件：Linux

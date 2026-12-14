@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wake_q_add、HintPreloadData 的调用。
+// 功能：标记并准备唤醒 rwsem 等待者：按当前 count 的读写者状态调整 count/owner，从等待队列摘出兼容的 waiter 并用 wake_q_add 收集待唤醒任务。
 // 名称：__rwsem_mark_wake
 // 地址：0xc043b62c
 // 组件：Linux

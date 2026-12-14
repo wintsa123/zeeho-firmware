@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：统计设备的 IPv6 地址数量：关 BH 遍历 inet6_dev 地址链表计数。
 // 名称：ipv6_count_addresses
 // 地址：0xc069cf1c
 // 组件：Linux

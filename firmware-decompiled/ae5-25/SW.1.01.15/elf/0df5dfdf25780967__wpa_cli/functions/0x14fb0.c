@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socket、getpid 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_0001702a、socket、getpid、snprintf、fchmod，使用字符串 "/tmp/wpa_ctrl_%d-%d"，并访问全局量 DAT_0003221c，根据条件分支处理。
 // 名称：FUN_00014fb0
 // 地址：0x14fb0
 // 组件：wpa_cli

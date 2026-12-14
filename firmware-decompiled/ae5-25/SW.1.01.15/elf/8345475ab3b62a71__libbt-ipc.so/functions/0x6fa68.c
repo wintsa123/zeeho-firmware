@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 goep_client_request_can_send_now 的调用。
+// 功能：PBAP 请求拉取电话簿大小：在已连接空闲状态保存目标电话簿对象与回调，置状态 7 并触发 GOEP 发送流程。
 // 名称：lib_pbap_pull_phonebook_size
 // 地址：0x6fa68
 // 组件：libbt-ipc.so

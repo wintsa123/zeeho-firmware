@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的添加路径（irq_domain_add_simple），调用 __irq_domain_add、irq_domain_associate。
+// 功能：创建简单的线性 irq_domain，并在 first_irq 有效时为前 size 个硬件中断分配和关联 virq
 // 名称：irq_domain_add_simple
 // 地址：0xc0441b7c
 // 组件：Linux

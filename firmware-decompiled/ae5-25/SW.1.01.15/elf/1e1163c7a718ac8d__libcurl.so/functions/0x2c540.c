@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、curl_multi_remove_handle 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 pthread_mutex_lock、pthread_mutex_unlock、FUN_00049440、FUN_00049488、SBORROW4，使用字符串 "Could not DoH-resolve: %s"，并访问全局量 LAB_0002321e，根据条件分支处理。
 // 名称：FUN_0002c540
 // 地址：0x2c540
 // 组件：libcurl.so

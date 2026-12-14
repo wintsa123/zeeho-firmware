@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4187399e、FUN_418ee1da。
+// 功能：实现 mouseMoveEvent：复制、移动或整理数据；调用 QMenuBar::mouseMoveEvent、FUN_4187399e、FUN_418ee1da、FUN_418ed176、FUN_418ee438，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mouseMoveEvent
 // 地址：0x418ee654
 // 组件：libQt5Widgets.so.5.3.2

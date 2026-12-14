@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ToInt、StringEqual 的调用。
+// 功能：XMLUtil 的 ToBool 实现：解析 XML 布尔文本（true/false、1/0）为 bool，失败时返回错误。
 // 名称：ToBool
 // 地址：0x386b40
 // 组件：libaws-cpp-sdk-core.so

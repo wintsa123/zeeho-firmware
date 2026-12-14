@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_REQ_get_pubkey、EVP_PKEY_cmp 的调用。
+// 功能：实现 X509_REQ_check_private_key：检查条件或比较数据并返回判断结果；调用 X509_REQ_get_pubkey、EVP_PKEY_cmp、ERR_put_error、EVP_PKEY_free、EVP_PKEY_id，使用字符串 "crypto/x509/x509_req.c"，按多分支选择处理路径，返回处理结果。
 // 名称：X509_REQ_check_private_key
 // 地址：0x15c574
 // 组件：libcrypto.so.1.1

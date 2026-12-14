@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_next、_M_deallocate_node 的调用。
+// 功能：释放 Aws::Crt::basic_string_view<char >→std::vector<Aws::Crt::basic_string_view<char >, Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char > > > 的全部节点链：从 first 节点沿 _M_next 遍历，对每个节点调 _M_deallocate_node，直到空指针。
 // 名称：_M_deallocate_nodes
 // 地址：0x3ce0b4
 // 组件：libaws-cpp-sdk-core.so

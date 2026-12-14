@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_policy_alloc、validate_tmpl_part_0 的调用。
+// 功能：根据用户态策略构造内核 xfrm_policy：分配对象、校验/复制模板并处理失败清理。
 // 名称：xfrm_policy_construct.constprop.0
 // 地址：0xc06945c8
 // 组件：Linux

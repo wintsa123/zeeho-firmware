@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mtd_ooblayout_free 的调用。
+// 功能：统计 OOB 中空闲字节总数：循环调用 mtd_ooblayout_free 遍历空闲区域并累加长度。
 // 名称：mtd_ooblayout_count_freebytes
 // 地址：0xc05a831c
 // 组件：Linux

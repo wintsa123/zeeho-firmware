@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_etherdev_mqs、match_mstat_sniff_rules 的调用。
+// 功能：实现 rtw_alloc_etherdev：初始化、分配或创建对象并建立所需关联；调用 alloc_etherdev_mqs、match_mstat_sniff_rules、printk、s、vmalloc，使用字符串 "%s%sRTW: DBG_MEM_ALLOC %s:%d %s(%d) "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_alloc_etherdev
 // 地址：0x693a4
 // 组件：8821cs.ko

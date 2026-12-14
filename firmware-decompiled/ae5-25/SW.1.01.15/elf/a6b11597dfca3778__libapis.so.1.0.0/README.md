@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 1,725 · 未确认 221 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 25 · 已解释 0 · 剩余疑点 25
+正文 1,725 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 25 · 已解释 0 · 剩余疑点 25
 
 原件路径 `filesystems/spapp/lib/libapis.so.1.0.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · aspectRatioMode、softWareReset、getDimmerLevel。以下功能依据静态注释推断。
+共享库 · bt\_serial\_close、count\_substr、bt\_serial\_open。以下功能依据静态注释推断。
 
-- [0x3b19c](functions/0x3b19c.c) 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2f2b0 尾跳到 DisplayControlPrivate::aspectRatioMode() const，本件目标 0x3b0e8。伪代码可能省略透传参数。
-- [0x3fbbc](functions/0x3fbbc.c) 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2f650 尾跳到 PlatformControlPrivate::softWareReset()，本件目标 0x3fb24。伪代码可能省略透传参数。
-- [0x3fc70](functions/0x3fc70.c) 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x2eb90 尾跳到 PlatformControlPrivate::getDimmerLevel()，本件目标 0x3fbc4。伪代码可能省略透传参数。
+- [0x30b84](functions/0x30b84.c) BT936Control::bt\_serial\_close()：若串口 fd 有效则 close 并把 fd 置 -1，返回 0。
+- [0x30c00](functions/0x30c00.c) 统计子串在字符串中出现的次数（不重叠计数）。
+- [0x30cb8](functions/0x30cb8.c) BT936Control::bt\_serial\_open()：打开 /dev/ttyS4 串口并配置为 raw 模式、8N1、115200bps，失败打印日志返回 -1，成功返回 0。
 
 ## 调用线索
 

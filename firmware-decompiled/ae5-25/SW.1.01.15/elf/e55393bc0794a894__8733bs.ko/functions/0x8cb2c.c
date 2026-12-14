@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：实现 rtw_mp_dpk：处理相关业务逻辑；调用 CARRY4、arm_copy_from_user、strncmp、strlen、halrf_dpk_enable_disable，使用字符串 "off"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_mp_dpk
 // 地址：0x8cb2c
 // 组件：8733bs.ko

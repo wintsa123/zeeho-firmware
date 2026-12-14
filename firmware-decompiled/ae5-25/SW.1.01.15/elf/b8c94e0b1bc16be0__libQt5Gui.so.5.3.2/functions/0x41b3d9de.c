@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextBlock::blockNumber 的调用。
+// 功能：实现 blockNumber：处理相关业务逻辑；调用 QTextCursor::blockNumber、FUN_41b3f9e2、QTextBlock::blockNumber，根据条件分支处理，返回处理结果。
 // 名称：blockNumber
 // 地址：0x41b3d9de
 // 组件：libQt5Gui.so.5.3.2

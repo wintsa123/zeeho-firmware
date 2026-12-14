@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_REQ_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000b27cc、FUN_000204c8、FUN_000b288a、FUN_000c076c、FUN_000208a8，使用字符串 "DPP: CSR invalid or invalid signature"，并访问全局量 LAB_00034cfa，根据条件分支处理。
 // 名称：FUN_00034cd8
 // 地址：0x34cd8
 // 组件：wpa_supplicant

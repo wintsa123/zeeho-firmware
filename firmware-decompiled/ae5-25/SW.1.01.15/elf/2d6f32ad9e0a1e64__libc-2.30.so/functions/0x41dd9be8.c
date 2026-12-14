@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、strdup 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 getenv、free、strdup、FUN_41dd9f68、strcmp，使用字符串 "TZ"，并访问全局量 DAT_41e630c8，根据条件分支处理。
 // 名称：FUN_41dd9be8
 // 地址：0x41dd9be8
 // 组件：libc-2.30.so

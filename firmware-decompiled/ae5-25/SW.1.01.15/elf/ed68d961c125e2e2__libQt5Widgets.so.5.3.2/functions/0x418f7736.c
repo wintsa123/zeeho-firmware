@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：实现 tabButton：处理相关业务逻辑；调用 QTabBar::tabButton、FUN_418fa8f6、FUN_418fa91c，根据条件分支处理，返回处理结果。
 // 名称：tabButton
 // 地址：0x418f7736
 // 组件：libQt5Widgets.so.5.3.2

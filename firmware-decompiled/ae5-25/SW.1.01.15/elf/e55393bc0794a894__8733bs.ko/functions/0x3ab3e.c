@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_add_bcn_ie、rtw_set_supported_rate 的调用。
+// 功能：实现 change_band_update_ie：设置、写入或发送数据；调用 rtw_add_bcn_ie、rtw_set_supported_rate、UpdateBrateTbl、rtw_remove_bcn_ie，操作全局量 LAB_0003abb6，根据条件分支处理，读写参数对象字段。
 // 名称：change_band_update_ie
 // 地址：0x3ab3e
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、strlen 的调用。
+// 功能：BaseTheme::GetBlackLightFromProperty：从系统属性读背光等级；property_get 读 persist.sys.blacklight_level 后用 atoi 转 int 并打印调试日志，值超过 0xff 时返回 0xfffffffe，否则返回该值。
 // 名称：GetBlackLightFromProperty
 // 地址：0xf3db4
 // 组件：libdashclustoractivity.so

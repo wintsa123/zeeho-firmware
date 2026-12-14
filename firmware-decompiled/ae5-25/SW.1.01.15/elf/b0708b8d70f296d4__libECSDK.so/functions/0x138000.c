@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Json::Value::Value、Value 的调用。
+// 功能：实现 recordOTAResultFile：处理相关业务逻辑；调用 CarbitECSDK::OTAManager::recordOTAResultFile、Json::Value::Value、Json::Value::~Value、Json::Value::toStyledString_abi_cxx11_、FUN_00135ad8，使用字符串 "sid"，并访问全局量 DAT_002d0464，根据条件分支处理。
 // 名称：recordOTAResultFile
 // 地址：0x138000
 // 组件：libECSDK.so

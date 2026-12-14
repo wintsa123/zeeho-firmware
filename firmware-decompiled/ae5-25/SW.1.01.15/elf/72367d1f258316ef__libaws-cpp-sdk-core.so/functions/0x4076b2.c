@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_secure_zero 的调用。
+// 功能：清空并销毁 aws_array_list：安全清零数据区、释放内存，然后把列表结构清零。
 // 名称：FUN_004076b2
 // 地址：0x4076b2
 // 组件：libaws-cpp-sdk-core.so

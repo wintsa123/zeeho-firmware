@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：注册数据异常处理钩子(hook_fault_code)：若异常编号 param_1>0x1f 则 software_udf(2,...) 断言；否则把处理函数、信号/错误码参数与名字写入全局 fault 钩子表(&DAT_c08050b4 + 编号*0x10)的四个字段，供异常入口按 DFSR 状态查表调用。
 // 名称：hook_fault_code
 // 地址：0xc07e038a
 // 组件：Linux

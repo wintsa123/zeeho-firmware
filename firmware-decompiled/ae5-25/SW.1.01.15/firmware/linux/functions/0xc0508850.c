@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、_cond_resched 的调用。
+// 功能：hash walk 完成一段处理：根据返回值决定把数据拷贝或清零回用户缓冲，推进游标或返回剩余长度，必要时让出 CPU。
 // 名称：crypto_hash_walk_done
 // 地址：0xc0508850
 // 组件：Linux

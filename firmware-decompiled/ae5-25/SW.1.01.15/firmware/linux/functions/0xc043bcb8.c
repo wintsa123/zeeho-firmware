@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、__memzero 的调用。
+// 功能：从用户空间写入 PM QoS 值：kstrtoint_from_user 解析后更新请求（或带超时请求），失败清理缓冲返回错误。
 // 名称：pm_qos_power_write
 // 地址：0xc043bcb8
 // 组件：Linux

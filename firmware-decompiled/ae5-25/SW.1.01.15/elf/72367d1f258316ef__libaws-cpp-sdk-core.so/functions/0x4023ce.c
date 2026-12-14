@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidiv 的调用。
+// 功能：带溢出检查的 size_t 乘法：用 __aeabi_uidiv(0xffffffff,param_2) 验证 param_1 不超上界，成功写乘积返回 0，否则设置错误 5。
 // 名称：FUN_004023ce
 // 地址：0x4023ce
 // 组件：libaws-cpp-sdk-core.so

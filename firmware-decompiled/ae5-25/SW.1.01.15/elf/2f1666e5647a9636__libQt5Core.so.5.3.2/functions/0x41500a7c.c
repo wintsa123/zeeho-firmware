@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、QVariant 的调用。
+// 功能：实现 toCurrencyString：处理相关业务逻辑；调用 QLocale::toCurrencyString、FUN_414ff458、QVariant::QVariant、FUN_414d5462、QVariant::~QVariant，操作全局量 UNK_415e74a0，根据条件分支处理，读写参数对象字段。
 // 名称：toCurrencyString
 // 地址：0x41500a7c
 // 组件：libQt5Core.so.5.3.2

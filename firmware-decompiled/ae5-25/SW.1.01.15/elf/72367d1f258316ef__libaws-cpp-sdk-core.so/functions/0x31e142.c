@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回该时间点自时钟纪元以来的 duration 值
 // 名称：time_since_epoch
 // 地址：0x31e142
 // 组件：libaws-cpp-sdk-core.so

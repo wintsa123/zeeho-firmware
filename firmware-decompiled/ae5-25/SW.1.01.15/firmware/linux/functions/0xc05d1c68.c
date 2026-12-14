@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 composite_dev_prepare、printk 的调用。
+// 功能：configfs 复合设备绑定：初始化 composite_dev 并准备 ep0 资源，检查配置/函数列表合法性，逐个 usb_add_function 绑定函数、附加字符串并注册配置，失败时清理回滚。
 // 名称：configfs_composite_bind
 // 地址：0xc05d1c68
 // 组件：Linux

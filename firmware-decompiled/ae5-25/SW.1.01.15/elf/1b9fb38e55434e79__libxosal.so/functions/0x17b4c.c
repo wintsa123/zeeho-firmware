@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpagesize、munmap 的调用。
+// 功能：实现 hwmem_free_virt：清理、释放相关资源或注销对象；调用 getpagesize、munmap、printf、x、d，使用字符串 "munmap failed virt=0x%x(0x%x), size=%d(%d) "，根据条件分支处理，读写参数对象字段。
 // 名称：hwmem_free_virt
 // 地址：0x17b4c
 // 组件：libxosal.so

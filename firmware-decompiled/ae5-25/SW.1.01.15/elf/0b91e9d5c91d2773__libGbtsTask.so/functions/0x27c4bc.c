@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 att_exchange_mtu_cfm、att_find_info_cfm 的调用。
+// 功能：实现 att_error_cfm：输出日志或调试信息；调用 att_exchange_mtu_cfm、att_find_info_cfm、att_find_by_type_value_cfm、att_read_by_type_cfm、att_read_cfm，操作全局量 LAB_0027c536、LAB_0027c614，按多分支选择处理路径，读写参数对象字段。
 // 名称：att_error_cfm
 // 地址：0x27c4bc
 // 组件：libGbtsTask.so

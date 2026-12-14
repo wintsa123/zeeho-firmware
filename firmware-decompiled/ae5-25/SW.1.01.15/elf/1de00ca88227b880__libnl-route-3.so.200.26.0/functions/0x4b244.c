@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_rule_alloc、nlmsg_data 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rtnl_rule_alloc、nlmsg_data、nlmsg_parse、nla_get_u32、nla_strlcpy，操作全局量 LAB_0004b452、DAT_000729a8，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004b244
 // 地址：0x4b244
 // 组件：libnl-route-3.so.200.26.0

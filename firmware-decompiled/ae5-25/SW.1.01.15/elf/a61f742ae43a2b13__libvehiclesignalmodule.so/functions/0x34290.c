@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_logic_error、strlen 的调用。
+// 功能：从 C 字符串构造 std::__cxx11::string（长度大于 14 走堆分配，否则 SSO），空指针抛 std::__throw_logic_error。
 // 名称：FUN_00034290
 // 地址：0x34290
 // 组件：libvehiclesignalmodule.so

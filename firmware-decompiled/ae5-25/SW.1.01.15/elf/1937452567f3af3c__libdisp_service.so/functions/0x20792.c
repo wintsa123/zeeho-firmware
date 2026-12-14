@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_Panel_Tool_WRITE 的调用。
+// 功能：实现 Panel_Tool_WRITE：设置、写入或发送数据；调用 dispctrl::DispControl::Panel_Tool_WRITE、MID_DISP_Panel_Tool_WRITE，返回处理结果。
 // 名称：Panel_Tool_WRITE
 // 地址：0x20792
 // 组件：libdisp_service.so

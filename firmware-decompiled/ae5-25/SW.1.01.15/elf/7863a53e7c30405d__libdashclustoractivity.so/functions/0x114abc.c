@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：Menu::GetInstance 单例入口：实例为空或已标记销毁时新建 0x90 字节 Menu 对象并重置销毁标志，否则直接返回已有实例。
 // 名称：GetInstance
 // 地址：0x114abc
 // 组件：libdashclustoractivity.so

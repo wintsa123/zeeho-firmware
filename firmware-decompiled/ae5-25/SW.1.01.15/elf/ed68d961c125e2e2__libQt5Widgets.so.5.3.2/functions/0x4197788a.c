@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::sceneBoundingRect、centerOn 的调用。
+// 功能：实现 centerOn：处理相关业务逻辑；调用 QGraphicsView::centerOn、QGraphicsItem::sceneBoundingRect、FUN_4189add8，返回处理结果。
 // 名称：centerOn
 // 地址：0x4197788a
 // 组件：libQt5Widgets.so.5.3.2

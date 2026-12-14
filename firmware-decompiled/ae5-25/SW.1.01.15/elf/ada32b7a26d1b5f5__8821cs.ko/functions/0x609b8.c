@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、netif_tx_stop_all_queues 的调用。
+// 功能：实现 sreset_stop_adapter：清理、释放相关资源或注销对象；调用 printk、s、netif_tx_stop_all_queues、rtw_cancel_all_timer、rtw_scan_abort，使用字符串 "%s%sRTW: %s(%s) "，根据条件分支处理，读写参数对象字段。
 // 名称：sreset_stop_adapter
 // 地址：0x609b8
 // 组件：8821cs.ko

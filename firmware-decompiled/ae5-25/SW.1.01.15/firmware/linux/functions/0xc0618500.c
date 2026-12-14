@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_release 的调用。
+// 功能：检查缓存 dst 是否过期：若 dst 存在、有 input_redirect 标记且 dst->ops->check 返回 0，则清空缓存并释放旧 dst，返回空。
 // 名称：__sk_dst_check
 // 地址：0xc0618500
 // 组件：Linux

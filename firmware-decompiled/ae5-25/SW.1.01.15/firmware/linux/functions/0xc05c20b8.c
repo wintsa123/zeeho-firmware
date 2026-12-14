@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_block_urb、usb_unlink_urb 的调用。
+// 功能：usb_sg_request 的 URB 完成回调：累计各 URB 状态与实际长度，首个出错时取消其余未完成 URB 并记录 dev_err，全部完成后 complete 唤醒等待者。
 // 名称：sg_complete
 // 地址：0xc05c20b8
 // 组件：Linux

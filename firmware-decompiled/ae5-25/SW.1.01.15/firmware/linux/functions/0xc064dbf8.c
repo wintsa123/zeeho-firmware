@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_unlock 的调用。
+// 功能：xt match/target/table 列表的 seq stop 回调：根据私有区状态码释放对应锁（1 释放全局表锁，2 释放指定协议族的 xt 锁）。
 // 名称：xt_mttg_seq_stop
 // 地址：0xc064dbf8
 // 组件：Linux

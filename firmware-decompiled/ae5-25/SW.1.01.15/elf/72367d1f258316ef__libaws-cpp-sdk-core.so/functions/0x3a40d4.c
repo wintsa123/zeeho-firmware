@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::DateTime::Now 的调用。
+// 功能：取当前 UTC 时间并与凭据过期时间比较，过期时间不晚于当前时间时返回真。
 // 名称：IsExpired
 // 地址：0x3a40d4
 // 组件：libaws-cpp-sdk-core.so

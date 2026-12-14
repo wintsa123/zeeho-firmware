@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：SPI NAND 设备信息 sysfs 读取：未就绪时返回提示，否则输出芯片名、ID、chip 数量、块/页/OOB 大小及 ECC 尺寸/强度/步长。
 // 名称：devinfo_get
 // 地址：0xc05b31cc
 // 组件：Linux

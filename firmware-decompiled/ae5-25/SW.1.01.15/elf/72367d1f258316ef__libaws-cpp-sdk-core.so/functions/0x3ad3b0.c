@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 store 的调用。
+// 功能：以原子存储方式设置格式化日志系统的日志级别。
 // 名称：SetLogLevel
 // 地址：0x3ad3b0
 // 组件：libaws-cpp-sdk-core.so

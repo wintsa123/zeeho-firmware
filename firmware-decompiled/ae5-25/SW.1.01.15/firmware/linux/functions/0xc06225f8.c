@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __do_once_start、get_random_bytes 的调用。
+// 功能：生成 IPv6 临时端口：首次用 get_random_bytes 初始化 MD5 密钥（__do_once），再将源/目的 IPv6 地址与端口输入 md5_transform，输出结果按范围取模得到临时端口。
 // 名称：secure_ipv6_port_ephemeral
 // 地址：0xc06225f8
 // 组件：Linux

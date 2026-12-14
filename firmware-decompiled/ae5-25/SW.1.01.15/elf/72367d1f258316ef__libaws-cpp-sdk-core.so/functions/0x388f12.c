@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Clear、XMLNode::FirstChild 的调用。
+// 功能：清空目标文档后遍历当前文档子节点，逐个 DeepClone 并插入目标，完成整棵文档树复制（源目标相同时跳过）。
 // 名称：DeepCopy
 // 地址：0x388f12
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_stereo3d_create_side_data、av_frame_copy_props 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000391b0、av_stereo3d_create_side_data、FUN_000399b0、FUN_0007a260、FUN_00051680，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：FUN_000518c0
 // 地址：0x518c0
 // 组件：libavfilter.so.5.2.103

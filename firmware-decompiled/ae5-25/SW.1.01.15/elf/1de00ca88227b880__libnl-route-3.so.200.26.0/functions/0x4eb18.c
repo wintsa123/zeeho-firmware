@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 iVar1 偏移 0x20 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0004ea14，使用字符串 "pktloc_set_lineno called with no buffer"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004eb18
 // 地址：0x4eb18
 // 组件：libnl-route-3.so.200.26.0

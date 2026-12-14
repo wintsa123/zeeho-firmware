@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer、QString 的调用。
+// 功能：释放 Qt 共享指针托管的 spappframework::ModuleProperty：析构其两个 QSharedPointer<QStringList> 成员与内部 QString，并删除对象内存。
 // 名称：deleter
 // 地址：0x2ce56
 // 组件：libvehiclesignalmodule.so

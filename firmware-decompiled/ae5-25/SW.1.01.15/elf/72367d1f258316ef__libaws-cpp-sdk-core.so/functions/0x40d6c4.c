@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_append_dynamic、aws_byte_buf_init 的调用。
+// 功能：对签名的 URI 路径按配置进行规范化或省略/双编码处理，追加签名结果。
 // 名称：FUN_0040d6c4
 // 地址：0x40d6c4
 // 组件：libaws-cpp-sdk-core.so

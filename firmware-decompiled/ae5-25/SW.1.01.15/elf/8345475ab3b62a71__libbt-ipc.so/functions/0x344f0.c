@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：注销蓝牙服务回调（置空 mBTSrv_ServiceCBK）。
 // 名称：BTSrv_unregBTServiceCallback
 // 地址：0x344f0
 // 组件：libbt-ipc.so

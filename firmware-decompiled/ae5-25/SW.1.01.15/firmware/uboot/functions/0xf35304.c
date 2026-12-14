@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00f054f0、FUN_00f19ce4。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f054f0、FUN_00f19ce4、failed、FUN_00f05544，使用字符串 "Warning: TSET lock failed (sdRet=%d). Retry. "，包含循环遍历，返回处理结果。
 // 名称：FUN_00f35304
 // 地址：0xf35304
 // 组件：U-Boot

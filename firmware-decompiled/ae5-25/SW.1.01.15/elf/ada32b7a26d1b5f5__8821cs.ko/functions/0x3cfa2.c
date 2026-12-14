@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0003c092。
+// 功能：实现 rtw_mi_buddy_set_scan_deny：解析输入并执行相应处理流程；调用 FUN_0003c092。
 // 名称：rtw_mi_buddy_set_scan_deny
 // 地址：0x3cfa2
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的写入路径（yaffs_summary_write），调用 software_udf、yaffs_get_temp_buffer、__memzero。
+// 功能：写出块 summary：把 dev+0xe30 中的 12 字节/条 summary 条目按每 chunk 容量打包，写入块末端的 summary 专用 chunk，逐条设置 chunk 位、更新块已用计数和空闲 chunk 数，成功时置块 summary 有效位并返回 1，失败释放临时缓冲并返回错误码。
 // 名称：yaffs_summary_write
 // 地址：0xc04f9d98
 // 组件：Linux

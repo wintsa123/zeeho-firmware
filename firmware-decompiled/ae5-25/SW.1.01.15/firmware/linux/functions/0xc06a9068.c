@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_sock_nested、skb_queue_purge 的调用。
+// 功能：实现 IPv6 setsockopt 主逻辑：处理组播成员、单播跳数、流量标签、接收控制消息、组播源过滤与 PMTU 等选项并更新 socket 状态。
 // 名称：do_ipv6_setsockopt.constprop.0
 // 地址：0xc06a9068
 // 组件：Linux

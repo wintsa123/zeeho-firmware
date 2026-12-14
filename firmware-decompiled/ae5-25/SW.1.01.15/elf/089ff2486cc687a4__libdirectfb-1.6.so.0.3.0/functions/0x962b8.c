@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy 的调用。
+// 功能：实现 gGetDeviceInfo：查询、读取或获取所需数据；调用 builtin_strncpy，使用字符串 "Software Rasterizer"，读写参数对象字段。
 // 名称：gGetDeviceInfo
 // 地址：0x962b8
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、skb_gro_receive 的调用。
+// 功能：TCP GRO 接收合并：遍历同一流等待聚合的 skb 列表，比较序号连续性、窗口、MSS、时间戳与标志位，满足条件时调用 skb_gro_receive 合并，否则标记 flush。
 // 名称：tcp_gro_receive
 // 地址：0xc0670968
 // 组件：Linux

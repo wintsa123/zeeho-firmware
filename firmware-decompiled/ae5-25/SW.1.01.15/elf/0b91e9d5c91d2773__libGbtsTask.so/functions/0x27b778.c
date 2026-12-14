@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 att_attr_add、CsrPmemAlloc 的调用。
+// 功能：实现 att_add_req：设置、写入或发送数据；调用 block、att_attr_add、__stack_chk_fail、CsrPmemAlloc、CsrSchedMessagePut，根据条件分支处理，读写参数对象字段。
 // 名称：att_add_req
 // 地址：0x27b778
 // 组件：libGbtsTask.so

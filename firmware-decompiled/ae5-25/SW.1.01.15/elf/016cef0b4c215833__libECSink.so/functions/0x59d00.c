@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AudioSessionECReport::AudioSessionECReport、OALEventCenter::sendEvent 的调用。
+// 功能：实现 run：解析输入并执行相应处理流程；调用 AudioSessionStartWorkItem::run、operator_new、AudioSessionECReport::AudioSessionECReport、std::shared_ptr<ECReportEvent>::shared_ptr<AudioSessionECReport,void>、OALEventCenter::sendEvent，使用字符串 "create audio player fail"，根据条件分支处理，返回处理结果。
 // 名称：run
 // 地址：0x59d00
 // 组件：libECSink.so

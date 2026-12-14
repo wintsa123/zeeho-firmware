@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的移除路径（scsi_remove_target），调用 scsi_is_host_device、warn_slowpath_null、scsi_device_get。
+// 功能：遍历目标下的 SCSI 设备并逐个移除：在 target 设备链表中查找状态允许且属于该 target 的设备，取引用后调用 scsi_remove_device，再释放引用并回收 target。
 // 名称：scsi_remove_target
 // 地址：0xc059e074
 // 组件：Linux

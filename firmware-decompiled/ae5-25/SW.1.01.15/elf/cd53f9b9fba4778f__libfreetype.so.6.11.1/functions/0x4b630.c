@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 FTC_Manager_LookupFace：查询、读取或获取所需数据；调用 FUN_0004a9c0，操作全局量 LAB_0004b66a，根据条件分支处理，包含循环遍历。
 // 名称：FTC_Manager_LookupFace
 // 地址：0x4b630
 // 组件：libfreetype.so.6.11.1

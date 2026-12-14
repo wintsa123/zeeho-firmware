@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。
+// 功能：实现 GetExtScanInfo：解析输入并执行相应处理流程；调用 BpDispControl::GetExtScanInfo、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，返回处理结果。
 // 名称：GetExtScanInfo
 // 地址：0x1dcc8
 // 组件：libdisp_service.so

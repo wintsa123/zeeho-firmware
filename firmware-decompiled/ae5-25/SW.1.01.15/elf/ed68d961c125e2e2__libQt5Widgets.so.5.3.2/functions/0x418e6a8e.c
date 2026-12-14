@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QLayout::parentWidget、QWidget::isVisible 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QLayout::parentWidget、QWidget::isVisible、QWidget::isMinimized、QWidget::mapFromGlobal、FUN_4188a94c，操作全局量 LAB_418e6aae、DAT_419a81a8，根据条件分支处理，包含循环遍历。
 // 名称：FUN_418e6a8e
 // 地址：0x418e6a8e
 // 组件：libQt5Widgets.so.5.3.2

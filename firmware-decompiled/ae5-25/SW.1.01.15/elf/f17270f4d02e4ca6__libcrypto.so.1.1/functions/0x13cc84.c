@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_new、EVP_MD_size 的调用。
+// 功能：实现 RSA_verify_PKCS1_PSS_mgf1：检查条件或比较数据并返回判断结果；调用 EVP_MD_CTX_new、EVP_MD_size、BN_num_bits、RSA_size、ERR_put_error，使用字符串 "crypto/rsa/rsa_pss.c"，并访问全局量 LAB_0013ccc0，根据条件分支处理。
 // 名称：RSA_verify_PKCS1_PSS_mgf1
 // 地址：0x13cc84
 // 组件：libcrypto.so.1.1

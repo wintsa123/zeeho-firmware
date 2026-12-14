@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Core_Resource_DisposeCleanup、ImageProviderDispatch_Destroy 的调用。
+// 功能：实现 Dispose：处理相关业务逻辑；调用 DirectFB::IImageProvider_Real::Dispose、Core_Resource_DisposeCleanup、ImageProviderDispatch_Destroy，返回处理结果。
 // 名称：Dispose
 // 地址：0x6c69c
 // 组件：libdirectfb-1.6.so.0.3.0

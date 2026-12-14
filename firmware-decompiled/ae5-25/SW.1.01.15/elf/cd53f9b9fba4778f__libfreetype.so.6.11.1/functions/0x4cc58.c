@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ft_mem_realloc、memmove 的调用。
+// 功能：实现 ft_lzwstate_io：处理相关业务逻辑；调用 FUN_0004c984、FUN_0004ca7c、ft_mem_realloc、memmove、FT_Stream_Seek，操作全局量 LAB_0004cc7a、LAB_0004cd74，根据条件分支处理，包含循环遍历。
 // 名称：ft_lzwstate_io
 // 地址：0x4cc58
 // 组件：libfreetype.so.6.11.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ovl_override_creds、ovl_dentry_real 的调用。
+// 功能：读取符号链接目标：dentry 非空时在覆盖凭证下对真实 dentry 调用 vfs_get_link 并把链接内容返回，否则返回错误码。
 // 名称：ovl_get_link
 // 地址：0xc04ea3c4
 // 组件：Linux

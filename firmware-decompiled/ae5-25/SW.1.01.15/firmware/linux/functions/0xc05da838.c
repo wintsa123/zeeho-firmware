@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、warn_slowpath_null 的调用。
+// 功能：释放 gserial 线路：加锁取出该 line 对应的端口并将槽位置空，解锁后释放端口并注销对应 tty 设备。
 // 名称：gserial_free_line
 // 地址：0xc05da838
 // 组件：Linux

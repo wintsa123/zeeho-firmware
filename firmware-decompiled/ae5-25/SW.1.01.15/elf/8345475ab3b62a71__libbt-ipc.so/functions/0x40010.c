@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：HFP 信号强度指示：经 mBTPhoneCBK 以 0x6000 事件上报信号强度值。
 // 名称：AT_INDICATE_HFP_SIG
 // 地址：0x40010
 // 组件：libbt-ipc.so

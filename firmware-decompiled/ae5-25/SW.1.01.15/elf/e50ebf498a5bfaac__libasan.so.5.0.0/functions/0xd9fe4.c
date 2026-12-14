@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 entry。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 thunk_FUN_000e44b8、FUN_000e5904、FUN_000d94f8、FUN_000e6f10、FUN_000e59e0，使用字符串 "Shadow memory range interleaves with an exist…"，并访问全局量 DAT_0015e9fc，根据条件分支处理。
 // 名称：FUN_000d9fe4
 // 地址：0xd9fe4
 // 组件：libasan.so.5.0.0

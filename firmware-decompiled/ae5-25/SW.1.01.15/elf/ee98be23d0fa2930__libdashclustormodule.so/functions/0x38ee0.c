@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 api_btphone_AcceptCall、api_btphone_RejectCall 的调用。
+// 功能：bt936CallBackCallingProcess，蓝牙 936 通话回调：param_1==1 时接听来电 api_btphone_AcceptCall，==0 时拒接 api_btphone_RejectCall，其他值打印 unknown call status 日志。
 // 名称：bt936CallBackCallingProcess
 // 地址：0x38ee0
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_zalloc、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_zalloc、ERR_put_error、EVP_MD_CTX_new、CRYPTO_free、BIO_set_init，使用字符串 "crypto/evp/bio_ok.c"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00102938
 // 地址：0x102938
 // 组件：libcrypto.so.1.1

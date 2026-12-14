@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、std::__cxx11::string::empty 的调用。
+// 功能：读取 ECS 凭据相关环境变量（相对 URI、令牌、容器主机）并委托父类请求 ECS 凭据资源
 // 名称：GetECSCredentials[abi:cxx11]
 // 地址：0x331dec
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 little_endian_read_16、bw_debug 的调用。
+// 功能：处理 CSR BCCMD/PSKey 响应：解析返回码和长度，记录警告，更新 PSKey 结果并在完成时上报 BLUEWARE_CSR_PSKEY_OPERATION_RESULT_IND_STRUCT。
 // 名称：FUN_000786d4
 // 地址：0x786d4
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::getInstance、IpcModule::get_ipc_setItem3 的调用。
+// 功能：DrivingAssistanceSet::ReInit：IpcModule 存在时读取 setItem3 与 setItem4 当前报文，分别调用 slot_setItem3_updata、slot_setItem4_updata 刷新显示（setItem4 带入 setItem3 高字节）；最后 SetSelectRow(param_1,0) 选中首行。
 // 名称：ReInit
 // 地址：0x13d00c
 // 组件：libdashclustoractivity.so

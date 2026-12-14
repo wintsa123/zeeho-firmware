@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：testing::Message::operator<<(std::string const&)：把 C++ 字符串写入内部字符串流。
 // 名称：operator<<
 // 地址：0x9ef84
 // 组件：libtesting-resources.so

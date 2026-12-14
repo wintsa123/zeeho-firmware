@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrAbcspCancelTconfTimer、driver_get_module 的调用。
+// 功能：实现 CsrAbcspStartTconfTimer：初始化、分配或创建对象并建立所需关联；调用 CsrAbcspCancelTconfTimer、driver_get_module，操作全局量 LAB_000323f0、LAB_00032418，根据条件分支处理。
 // 名称：CsrAbcspStartTconfTimer
 // 地址：0x322fc
 // 组件：libGbtsDriver.so

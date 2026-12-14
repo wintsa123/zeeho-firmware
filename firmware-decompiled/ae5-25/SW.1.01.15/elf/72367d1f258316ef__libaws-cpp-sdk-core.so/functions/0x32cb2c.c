@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：交换两个迭代器指向的字符值，供反转与排序算法使用
 // 名称：iter_swap<__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>,__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>>
 // 地址：0x32cb2c
 // 组件：libaws-cpp-sdk-core.so

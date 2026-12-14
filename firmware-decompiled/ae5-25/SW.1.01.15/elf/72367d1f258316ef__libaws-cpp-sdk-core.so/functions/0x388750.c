@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QueryUnsignedText 的调用。
+// 功能：读取元素首文本节点并转换为 Unsigned 值，文本缺失或解析失败时返回调用方给出的默认值。
 // 名称：UnsignedText
 // 地址：0x388750
 // 组件：libaws-cpp-sdk-core.so

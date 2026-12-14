@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_mpi_free、mbedtls_mpi_init 的调用。
+// 功能：实现 mbedtls_mpi_read_binary：查询、读取或获取所需数据；调用 mbedtls_mpi_free、mbedtls_mpi_init、mbedtls_mpi_grow、mbedtls_mpi_lset，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：mbedtls_mpi_read_binary
 // 地址：0x2f9ec
 // 组件：libaiot.so

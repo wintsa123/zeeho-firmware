@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：升级基类视图上键回调：仅打印调试日志并返回基类默认值（不做处理）。
 // 名称：clickUp
 // 地址：0x15e710
 // 组件：libdashclustoractivity.so

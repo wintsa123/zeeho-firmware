@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlGetEncodingAlias、__ctype_toupper_loc 的调用。
+// 功能：实现 xmlNewCharEncodingHandler：初始化、分配或创建对象并建立所需关联；调用 xmlGetEncodingAlias、FUN_0002ece0、__ctype_toupper_loc、FUN_0002ed14、xmlRegisterCharEncodingHandler，使用字符串 "xmlNewCharEncodingHandler : no name ! "，根据条件分支处理，包含循环遍历。
 // 名称：xmlNewCharEncodingHandler
 // 地址：0x2f55c
 // 组件：libxml2.so.2.7.8

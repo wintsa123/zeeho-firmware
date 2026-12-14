@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 trie_state_clone、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 malloc、trie_state_clone、memcpy、trie_state_copy、realloc，操作全局量 DAT_00026918、DAT_00026914，根据条件分支处理。
 // 名称：FUN_00012b74
 // 地址：0x12b74
 // 组件：libthai.so.0.1.4

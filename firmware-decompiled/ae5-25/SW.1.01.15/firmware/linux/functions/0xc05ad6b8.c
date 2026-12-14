@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_2 + 0x524 处的函数指针间接调用。
+// 功能：带 syndrome 的写页回调：写入主区数据，按 oob 布局计算并填充 ECC 字节，再调用芯片 write_page 完成编程。
 // 名称：nand_write_page_syndrome
 // 地址：0xc05ad6b8
 // 组件：Linux

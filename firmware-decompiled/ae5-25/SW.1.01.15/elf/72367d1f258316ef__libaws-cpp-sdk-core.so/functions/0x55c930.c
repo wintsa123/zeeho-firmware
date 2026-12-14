@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：计算忽略大小写的内存哈希：逐字节经小写映射表转换，以常量初值按乘数 0x1b3 迭代混合，返回64位哈希。
 // 名称：aws_hash_array_ignore_case
 // 地址：0x55c930
 // 组件：libaws-cpp-sdk-core.so

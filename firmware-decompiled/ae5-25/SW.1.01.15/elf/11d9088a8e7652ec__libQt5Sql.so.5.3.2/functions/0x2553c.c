@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlRecord::QSqlRecord、QSqlRecord::count 的调用。
+// 功能：实现 record：处理相关业务逻辑；调用 QSqlQueryModel::record、QSqlRecord::QSqlRecord、QSqlRecord::count、QSqlRecord::setValue、QVariant::~QVariant，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：record
 // 地址：0x2553c
 // 组件：libQt5Sql.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar5 与掩码 1 按位与的结果是否为零。
+// 功能：遍历 assoc_array 子树中的叶对象并调用迭代回调：按节点 shortcut 长度向下，遇叶子调用 fn(obj,index,data)，回调返回非 0 时提前结束。
 // 名称：assoc_array_subtree_iterate
 // 地址：0xc053ec18
 // 组件：Linux

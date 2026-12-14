@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_TYPE_free、ASN1_TYPE_new 的调用。
+// 功能：实现 X509_ALGOR_set0：设置、写入或发送数据；调用 ASN1_TYPE_free、ASN1_TYPE_new、ASN1_OBJECT_free、ASN1_TYPE_set，操作全局量 LAB_001d76a8、LAB_001d76be，根据条件分支处理，返回处理结果。
 // 名称：X509_ALGOR_set0
 // 地址：0x1d7690
 // 组件：libECSDK.so

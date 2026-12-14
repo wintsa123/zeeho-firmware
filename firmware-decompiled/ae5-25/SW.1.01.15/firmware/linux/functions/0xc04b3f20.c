@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bdget、blkdev_get 的调用。
+// 功能：按设备号打开块设备：bdget 查找/创建 bdev inode，成功则调用 blkdev_get 打开；bdget 失败返回 -ENOMEM，打开失败传播其错误码，成功返回 bdev 指针
 // 名称：blkdev_get_by_dev
 // 地址：0xc04b3f20
 // 组件：Linux

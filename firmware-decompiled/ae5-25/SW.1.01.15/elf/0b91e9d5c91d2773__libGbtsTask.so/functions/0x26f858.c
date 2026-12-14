@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCB_GetPhandleFromFixedCid、MCB_FindProtocol 的调用。
+// 功能：实现 MCB_MapFixedCidInd：处理相关业务逻辑；调用 MCB_GetPhandleFromFixedCid、MCB_FindProtocol、CIDME_NewCidcb、CIDME_InitCidcb、CID_MapFixedCidInd，操作全局量 LAB_0026f8be，根据条件分支处理，读写参数对象字段。
 // 名称：MCB_MapFixedCidInd
 // 地址：0x26f858
 // 组件：libGbtsTask.so

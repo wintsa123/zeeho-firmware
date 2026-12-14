@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、mmiocpy 的调用。
+// 功能：根 hub 状态轮询定时器回调：内联执行状态读取、完成根 hub 状态 urb 并重新调度定时器。
 // 名称：rh_timer_func
 // 地址：0xc05bf22c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 posix_cpu_clock_get_task、find_task_by_vpid 的调用。
+// 功能：处理 CPU clock 的 clock_gettime：按 pid 查找目标任务并调用 posix_cpu_clock_get_task
 // 名称：posix_cpu_clock_get
 // 地址：0xc0447544
 // 组件：Linux

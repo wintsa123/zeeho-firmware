@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、pbapc_save_photo 的调用。
+// 功能：解码 QUOTED-PRINTABLE/Base64 编码的 vCard 数据并累计写入照片文件，处理非法字符。
 // 名称：FUN_000500a0
 // 地址：0x500a0
 // 组件：libbt-ipc.so

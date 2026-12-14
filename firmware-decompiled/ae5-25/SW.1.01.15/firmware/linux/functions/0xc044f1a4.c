@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get、tick_do_update_jiffies64 的调用。
+// 功能：tick 调度高精度定时器回调：更新 jiffies，处理进程时间统计，向前推进调度定时器；当 tick 被停止时返回 0 不再重启，否则返回 1。
 // 名称：tick_sched_timer
 // 地址：0xc044f1a4
 // 组件：Linux

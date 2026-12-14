@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_malloc、CARRY4 的调用。
+// 功能：实现 rtw_wx_read32：查询、读取或获取所需数据；调用 dbg_rtw_malloc、CARRY4、arm_copy_from_user、sscanf、_rtw_read8，使用字符串 "rtw_wx_read32"，并访问全局量 LAB_00075408，按多分支选择处理路径。
 // 名称：rtw_wx_read32
 // 地址：0x75352
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_rl16、avio_rl32 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avio_rl16、avio_rl32、avio_get_str16le、avio_skip、avio_rl64，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00027e44
 // 地址：0x27e44
 // 组件：libavformat.so.56.15.102

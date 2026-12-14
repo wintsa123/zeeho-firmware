@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sleep 的调用。
+// 功能：实现 _gfortran_sleep_i8_sub：执行同步、等待或加解锁操作；调用 sleep，根据条件分支处理。
 // 名称：_gfortran_sleep_i8_sub
 // 地址：0xa45f8
 // 组件：libgfortran.so.5.0.0

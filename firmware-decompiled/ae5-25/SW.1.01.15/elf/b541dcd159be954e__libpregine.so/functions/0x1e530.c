@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl、__android_log_print 的调用。
+// 功能：实现 _SOBJ_FILE_Finalization：处理相关业务逻辑；调用 ioctl、__android_log_print、close，使用字符串 "StreamObject"，根据条件分支处理。
 // 名称：_SOBJ_FILE_Finalization
 // 地址：0x1e530
 // 组件：libpregine.so

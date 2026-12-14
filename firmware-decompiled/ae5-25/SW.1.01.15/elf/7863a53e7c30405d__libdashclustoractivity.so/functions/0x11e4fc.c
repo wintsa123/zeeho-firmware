@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：MusicThread::slot_btGetMusicInfo：接收蓝牙音乐信息并抽取标题/艺人；两者皆空时把播放状态置 3、清空标题与时间并发 signal_update(1)；状态 1/2 时在标题、艺人或格式化时间变化时更新界面字段；其他状态调用 GetMusicInitState，返回 1 时置状态 1 并同步信息。
 // 名称：slot_btGetMusicInfo
 // 地址：0x11e4fc
 // 组件：libdashclustoractivity.so

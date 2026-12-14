@@ -9,7 +9,7 @@
     "external": 25,
     "entries": 77,
     "functions": 52,
-    "unconfirmed": 5,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -417,9 +417,10 @@
       "mode": "Thumb",
       "qualified_name": "audio_converter::AudioStreamResampler::resample",
       "relative_path": "functions/0x116a0.c",
-      "sha256": "da0ede0ebd24bfdec0ebcf7f1d9f9ecbbfbdf1353e6070746a25e6d64e1cf487",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ea8a1fe350b74b0d3ad83b8f3e6bd0f0c23c01707c34b4175e19ec2a177b1141",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 audio_converter::AudioStreamResampler::resample、__android_log_print、__aeabi_uidiv、av_rescale_rnd、buffer；使用字符串 \"ASResampler\"；根据条件分支处理"
     },
     {
       "address": "0x1176c",
@@ -468,9 +469,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<audio_converter::SampleChannel,std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>,std::_Select1st<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::_M_erase",
       "relative_path": "functions/0x11a44.c",
-      "sha256": "d425762632ef9753ca3d5cc7053d4b1767f65aa3bbf56c08687d388e6c5f1c48",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "44cf63ce6d5d81ac68cc78381855247b33c71ea7b4f92668db052774b9c339f7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x11a62",
@@ -489,9 +491,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<audio_converter::SampleFormat,std::pair<audio_converter::SampleFormat_const,AVSampleFormat>,std::_Select1st<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::_M_erase",
       "relative_path": "functions/0x11a70.c",
-      "sha256": "c99b270fbc1a3575f2976b4545d5867cd65d4c12b05f62835d2546940cdd6ad8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c3179eb01a69a064d3ce52d3f1f7878f95892779bbed35ceb45d20d45b03dcb8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x11a8e",
@@ -510,9 +513,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<audio_converter::SampleChannel,std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>,std::_Select1st<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::_M_get_insert_unique_pos",
       "relative_path": "functions/0x11a9c.c",
-      "sha256": "38d3243683ca5343d2e150815d9f717786a44a41db8bc2143982be0406efbc34",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3c005b685fc98a3f7776c30625f39c94eb0006e63a1a30e9fdcaaa13a21c340c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::_Rb_tree_decrement；操作全局量 LAB_00011ac8；根据条件分支处理"
     },
     {
       "address": "0x11aec",
@@ -531,9 +535,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<audio_converter::SampleFormat,std::pair<audio_converter::SampleFormat_const,AVSampleFormat>,std::_Select1st<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::_M_get_insert_unique_pos",
       "relative_path": "functions/0x11ba6.c",
-      "sha256": "12b7cce45e953308fa7474ee87e980f7d9e8f364aefe0723694db847de8579e8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "91b529946d6e0d3c1ee276ca7ac6e01622e1fffeae13fbac66a5d1d11d2a0870",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::_Rb_tree_decrement；操作全局量 LAB_00011bd2；根据条件分支处理"
     },
     {
       "address": "0x11bf6",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bitmap_print_to_pagebuf 的调用。
+// 功能：导出 CPU core_siblings_list 列表，展示同封装核心的 CPU 编号集合。
 // 名称：core_siblings_list_show
 // 地址：0xc0587fdc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::slots_phone_call_progress：通话进行中槽；置 this+0x23c=1、this[0x21f]=1 后经宿主 vtable+0x444 刷新通话界面。
 // 名称：slots_phone_call_progress
 // 地址：0x1069d4
 // 组件：libdashclustoractivity.so

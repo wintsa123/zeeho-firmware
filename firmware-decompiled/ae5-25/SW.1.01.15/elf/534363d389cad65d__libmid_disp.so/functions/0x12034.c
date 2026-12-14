@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 MID_DISP_GetSrcMemInfo：查询、读取或获取所需数据；操作全局量 LAB_00011bc4。
 // 名称：MID_DISP_GetSrcMemInfo
 // 地址：0x12034
 // 组件：libmid_disp.so

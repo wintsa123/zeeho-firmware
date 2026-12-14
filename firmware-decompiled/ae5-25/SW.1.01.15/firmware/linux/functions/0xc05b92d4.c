@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_port_owner 的调用。
+// 功能：为 USB 接口声明 hub 端口：查找端口所有者并记录占用。
 // 名称：usb_hub_claim_port
 // 地址：0xc05b92d4
 // 组件：Linux

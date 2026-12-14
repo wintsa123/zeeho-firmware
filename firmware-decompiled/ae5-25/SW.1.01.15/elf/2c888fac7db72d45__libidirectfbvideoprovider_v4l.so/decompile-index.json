@@ -9,7 +9,7 @@
     "external": 47,
     "entries": 103,
     "functions": 56,
-    "unconfirmed": 10,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -420,9 +420,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10fb0.c",
-      "sha256": "c5322392ca56b80b05fdb77fe08c20af53ef9840816827bb1f7214315bead8f1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "910c117179efc3f2c3e70dfd21d60f756ed95f3f0e4811f451bb2be832298229",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00010e54、PTR_s_HxDpG_000230d4"
     },
     {
       "address": "0x10fbc",
@@ -430,9 +431,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10fbc.c",
-      "sha256": "8c8f45ea7ae6bfb2be75efdc38d8cd4983034c4af656a29b49cab979af5c6738",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d1d2d430bbc1d3c5838b98749e028a44e7cca8bd61c05e2b4507f740bae67d69",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00010f58、PTR_s_HxDpG_000230d4"
     },
     {
       "address": "0x10fc8",
@@ -487,9 +489,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11214.c",
-      "sha256": "6bd802107bf49eb31ebf8c8e1d5e9cb623e0b34c8ab8f02cd1a66488cdaa4a02",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "95548ca606e2ef3a64b3ba1ce45b5cfe0e533263fba426c2abb3c7e8e237a5c6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_free；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11230",
@@ -497,9 +500,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11230.c",
-      "sha256": "6098091455ffbb1ef6ffbf0f4687c56fa4c7daf708ca3bb593a4486d24951688",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e4ce90e06bd2efc06a62b0eb692a9a681e54128b7ca8638e3fe4670f35342923",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ioctl、__errno_location、errno2result、direct_messages_perror；使用字符串 \"DirectFB/Video4Linux: VIDIOCGPICT failed! \"；根据条件分支处理"
     },
     {
       "address": "0x11540",
@@ -507,9 +511,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11540.c",
-      "sha256": "aa1cc896d8c904469cbbf5475bf4e26658e57842dd8c0758ec17032a3ed8f732",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "049da039589fa511186179117b2b149b0f7ba39bfaa9b37020b55f0bb7c1aa30",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、pthread_mutex_unlock、direct_thread_join、direct_thread_destroy、ioctl；使用字符串 \"DirectFB/Video4Linux: Could not stop capturin…\"；并访问全局量 LAB_000115ac"
     },
     {
       "address": "0x11648",
@@ -517,9 +522,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11648.c",
-      "sha256": "6fb1066e14540595460e7d5c9f67ed54ee63aa7cd475f8aa29110d17f6a8d9bc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "077cddafea714ea743a470490fc87518448fe00bd610bc5958de2e3f0bd144e7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ioctl、fusion_ref_up、dfb_surface_lock_buffer、dfb_surface_unlock_buffer、dfb_surface_set_field；使用字符串 \"DirectFB/Video4Linux: dfb_surface_ref() faile…\"；并访问全局量 LAB_000117b4"
     },
     {
       "address": "0x119f8",
@@ -527,9 +533,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x119f8.c",
-      "sha256": "58862b768bf8c152ec334b3d04eca205b6511ae974112fa3f7846b0a7d061acb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2f1f4296fe9297b8da16fcc6c961d021a92e46cc2713a9e1d57366d1d4c87bdf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strncmp；使用字符串 \"/dev/video\"；根据条件分支处理"
     },
     {
       "address": "0x11a3c",
@@ -537,9 +544,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11a3c.c",
-      "sha256": "6295b0cdd950b803525145907e2bc9ceb2c3a0fd4f4a3bcffab66d59f0a5ecc4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a5576cd740b5cce12bb4c6c325f5a665d6e3eec6b237d329479bf74cfc88a802",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011540、munmap、close、direct_messages_bug；使用字符串 \"v4l_deinit\"；根据条件分支处理"
     },
     {
       "address": "0x11b08",
@@ -547,9 +555,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11b08.c",
-      "sha256": "95d360443526e3e828ae7f141bfe6dab41fc12cbf229f4dab5b96886fe23fe9a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8a9444c2a9d05be3d01af8d4ec7897b29860d2b88168c7359cd81c6ecd13b5d5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dfb_rectangle_intersect、FUN_00011540、pthread_mutex_lock、getenv、dfb_surface_lock_buffer；使用字符串 \"DFB_V4L_GRAB\"；并访问全局量 LAB_00011cca"
     },
     {
       "address": "0x12160",
@@ -557,13 +566,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12160.c",
-      "sha256": "8d8b925cc9d92e0d303f9e904fbdab5bfef9d88e72e1a396c46c9c5362083588",
-      "unconfirmed": true,
+      "sha256": "8d9808a03f09d5fdc227dc887ba9136ae40c0f12b89e551a0322dd8c3f5c26e8",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00012190）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 raise、LZCOUNT；操作全局量 UNK_00012198；根据条件分支处理"
     },
     {
       "address": "0x123e4",

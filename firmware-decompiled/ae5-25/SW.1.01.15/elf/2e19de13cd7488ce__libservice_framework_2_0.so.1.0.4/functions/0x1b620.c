@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::decStrong、std::__cxx11::string::_M_dispose 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001631c、FUN_000163f4、FUN_000170c2、android::RefBase::decStrong、FUN_00018060，使用字符串 "[ServiceFramework]"，并访问全局量 PTR_FUN_0001b620_1_0002e14c，根据条件分支处理。
 // 名称：FUN_0001b620
 // 地址：0x1b620
 // 组件：libservice_framework_2_0.so.1.0.4

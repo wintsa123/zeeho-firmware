@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_state_lookup、km_state_expired 的调用。
+// 功能：处理用户态 SA 过期请求：查找 SA、通知 KM 过期并删除状态。
 // 名称：xfrm_add_sa_expire
 // 地址：0xc06920e8
 // 组件：Linux

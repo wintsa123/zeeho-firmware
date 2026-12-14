@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrUtf82Ucs2ByteString 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 ap_is_log_enable、get_log_level、__android_log_print、CsrUtf82Ucs2ByteString、ap_get_max_phonebook，使用字符串 "%s type:%d"，并访问全局量 DAT_002fd634，按多分支选择处理路径。
 // 名称：FUN_001383bc
 // 地址：0x1383bc
 // 组件：libGbtsTask.so

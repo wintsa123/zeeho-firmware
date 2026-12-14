@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QDBusServiceWatcher::removeWatchedService。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00022ea8，包含循环遍历，读写参数对象字段。
 // 名称：FUN_000402cc
 // 地址：0x402cc
 // 组件：libQt5DBus.so.5.3.2

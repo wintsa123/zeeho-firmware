@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、printk 的调用。
+// 功能：实现 rtw_ieee802_11_parse_elems：解析输入并执行相应处理流程；调用 _rtw_memset、printk、failed、ignored、element，使用字符串 "%s%sRTW: IEEE 802.11 element parse failed (id…"，并访问全局量 LAB_0002488c，按多分支选择处理路径。
 // 名称：rtw_ieee802_11_parse_elems
 // 地址：0x247ae
 // 组件：8733bs.ko

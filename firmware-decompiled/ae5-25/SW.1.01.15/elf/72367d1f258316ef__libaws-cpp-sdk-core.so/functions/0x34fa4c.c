@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GenerateXRandomBytes、GetLength 的调用。
+// 功能：GenerateIV：调用 GenerateXRandomBytes 生成指定长度 IV；长度为 0 时按日志级别输出 'Unable to generate iv of length N'；param_2 为真时将后 1/4 区间清零并把末字节置为 1（测试 IV）。
 // 名称：GenerateIV
 // 地址：0x34fa4c
 // 组件：libaws-cpp-sdk-core.so

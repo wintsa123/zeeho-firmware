@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CriticalSectionScoped::CriticalSectionScoped、CriticalSectionScoped 的调用。
+// 功能：实现 TraceFileImpl：输出日志或调试信息；调用 webrtc::TraceImpl::TraceFileImpl、CriticalSectionScoped::CriticalSectionScoped、CriticalSectionScoped::~CriticalSectionScoped，返回处理结果。
 // 名称：TraceFileImpl
 // 地址：0x42224
 // 组件：libwapm.so

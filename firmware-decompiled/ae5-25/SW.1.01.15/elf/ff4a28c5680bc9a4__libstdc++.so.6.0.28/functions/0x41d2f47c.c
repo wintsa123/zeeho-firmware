@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _V2::generic_category、fchmodat 的调用。
+// 功能：实现 permissions：处理相关业务逻辑；调用 std::filesystem::permissions、_V2::generic_category、fchmodat、symlink_status、status，操作全局量 LAB_41d2f544，根据条件分支处理，读写参数对象字段。
 // 名称：permissions
 // 地址：0x41d2f47c
 // 组件：libstdc++.so.6.0.28

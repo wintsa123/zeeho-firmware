@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen64、__isoc99_fscanf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000302c4、fopen64、__isoc99_fscanf、fclose，使用字符串 "/sys/module/loop/parameters/max_part"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00031ab0
 // 地址：0x31ab0
 // 组件：libblkid.so.1.1.0

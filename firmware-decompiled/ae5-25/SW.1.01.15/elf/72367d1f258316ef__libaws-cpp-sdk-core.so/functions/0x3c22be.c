@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Free 的调用。
+// 功能：销毁并 Free 一个 smithy::components::tracing::NoopGaugeHandle 对象。
 // 名称：Delete<smithy::components::tracing::NoopGaugeHandle>
 // 地址：0x3c22be
 // 组件：libaws-cpp-sdk-core.so

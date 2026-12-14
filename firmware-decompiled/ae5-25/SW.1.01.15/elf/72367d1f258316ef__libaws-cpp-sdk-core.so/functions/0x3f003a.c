@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：以 const token_pair 参数在原始存储上拷贝构造 aws_cognito_identity_provider_token_pair 元素。
 // 名称：_S_construct<aws_cognito_identity_provider_token_pair,aws_cognito_identity_provider_token_pair_const&>
 // 地址：0x3f003a
 // 组件：libaws-cpp-sdk-core.so

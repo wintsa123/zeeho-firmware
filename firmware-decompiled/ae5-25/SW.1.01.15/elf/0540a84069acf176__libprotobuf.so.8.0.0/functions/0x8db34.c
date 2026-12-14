@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::ArrayInputStream::ArrayInputStream、io::Tokenizer::Tokenizer 的调用。
+// 功能：实现 ParseFieldValueFromString：解析输入并执行相应处理流程；调用 google::protobuf::TextFormat::Parser::ParseFieldValueFromString、io::ArrayInputStream::ArrayInputStream、io::Tokenizer::Tokenizer、io::Tokenizer::Next、ParserImpl::ConsumeFieldMessage，操作全局量 PTR__ParserErrorCollector…
 // 名称：ParseFieldValueFromString
 // 地址：0x8db34
 // 组件：libprotobuf.so.8.0.0

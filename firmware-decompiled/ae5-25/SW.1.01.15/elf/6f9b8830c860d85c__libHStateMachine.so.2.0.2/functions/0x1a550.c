@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、Handler::obtainMessage 的调用。
+// 功能：实现 quitNow：处理相关业务逻辑；调用 HierarchicalStateMachine::SmHandler::quitNow、AutoTrace::AutoTrace、FUN_00018b0e、Handler::obtainMessage、Handler::sendMessageAtFrontOfQueue，使用字符串 "SmHandler"，返回处理结果。
 // 名称：quitNow
 // 地址：0x1a550
 // 组件：libHStateMachine.so.2.0.2

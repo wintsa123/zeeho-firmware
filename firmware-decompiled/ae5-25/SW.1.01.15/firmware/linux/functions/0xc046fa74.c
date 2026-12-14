@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、__next_zones_zonelist 的调用。
+// 功能：直接回收入口：设置 scan_control、等待 kswapd 进度、按优先级循环调用 shrink_node 直到满足水位或达到重试上限。
 // 名称：try_to_free_pages
 // 地址：0xc046fa74
 // 组件：Linux

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 41 · 未确认 10 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 6 · 已解释 0 · 剩余疑点 6
+正文 41 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 6 · 已解释 0 · 剩余疑点 6
 
 原件路径 `filesystems/spsdk/lib/libaudio.so.2.14.4`
 
@@ -16,9 +16,9 @@
 
 音频服务。以下功能依据静态注释推断。
 
-- [0x11384](functions/0x11384.c) SPAudioSetting：创建 Mixer。
-- [0x113a4](functions/0x113a4.c) SPAudioSetting：创建 音量。
-- [0x113c4](functions/0x113c4.c) SPAudioSetting：创建 来源。
+- [0x10df0](functions/0x10df0.c) 实现 create：初始化、分配或创建对象并建立所需关联；调用 audio::SPAudioRecord::create、audioPrint、name、tag、strcmp，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。
+- [0x11074](functions/0x11074.c) 实现 destroy：清理、释放相关资源或注销对象；调用 audio::SPAudioRecord::destroy，根据条件分支处理，读写参数对象字段，返回处理结果。
+- [0x11080](functions/0x11080.c) 实现 create：初始化、分配或创建对象并建立所需关联；调用 audio::SPAudioRecord::create、audioPrint、name、tag、AUDIO\_FMT\_S16，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。
 
 ## 调用线索
 

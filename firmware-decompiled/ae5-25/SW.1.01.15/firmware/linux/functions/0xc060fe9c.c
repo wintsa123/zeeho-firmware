@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 binder_dec_node_part_0 的调用。
+// 功能：按弱/强引用类型递减 binder_node 计数，某个计数降为零时检查其余计数并调用 binder_dec_node_part_0 完成节点回收。
 // 名称：binder_dec_node
 // 地址：0xc060fe9c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、disableIRQinterrupts 的调用。
+// 功能：从 IOMMU 池分配 DMA 地址范围：关中断保护下用 iommu_area_alloc 按对齐约束在位图中查找区间，更新空闲统计/链表并返回页号，失败告警并返回 -1。
 // 名称：iommu_tbl_range_alloc
 // 地址：0xc0543f14
 // 组件：Linux

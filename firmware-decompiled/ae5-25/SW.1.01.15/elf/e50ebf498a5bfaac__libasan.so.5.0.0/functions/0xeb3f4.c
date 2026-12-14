@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算前导零位数的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000ed6e4、capacity、LZCOUNT、FUN_000e44b8、FUN_000e0fd4，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 DAT_00187970，根据条件分支处理。
 // 名称：FUN_000eb3f4
 // 地址：0xeb3f4
 // 组件：libasan.so.5.0.0

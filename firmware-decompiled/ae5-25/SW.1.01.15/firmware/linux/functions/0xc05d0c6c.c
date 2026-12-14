@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的归还路径（usb_put_function_instance），调用 module_put。
+// 功能：释放 usb_function_instance：空指针直接返回，否则调用其 free 回调并 module_put 释放符号所属模块引用。
 // 名称：usb_put_function_instance
 // 地址：0xc05d0c6c
 // 组件：Linux

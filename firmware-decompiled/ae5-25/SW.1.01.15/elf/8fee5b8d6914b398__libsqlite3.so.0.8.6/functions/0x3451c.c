@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 sqlite3_log、FUN_0001e8cc，使用字符串 "cannot fstat db file %s"，并访问全局量 DAT_00099580，根据条件分支处理。
 // 名称：FUN_0003451c
 // 地址：0x3451c
 // 组件：libsqlite3.so.0.8.6

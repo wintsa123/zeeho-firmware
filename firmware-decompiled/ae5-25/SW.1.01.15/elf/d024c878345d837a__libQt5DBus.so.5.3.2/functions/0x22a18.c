@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_error_init、QString::toUtf8_helper 的调用。
+// 功能：实现 connectToBus：初始化、分配或创建对象并建立所需关联；调用 QDBusConnection::connectToBus、FUN_00021e0e、FUN_00022e74、FUN_000225d4、operator_new，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：connectToBus
 // 地址：0x22a18
 // 组件：libQt5DBus.so.5.3.2

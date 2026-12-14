@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lzo1x_decompress_safe 的调用。
+// 功能：LZO 解压：以调用者传入的输出长度上限调用 lzo1x_decompress_safe 安全解压，成功则回写实际输出长度并返回 0，失败返回 -EINVAL。
 // 名称：lzo_decompress
 // 地址：0xc0510bb4
 // 组件：Linux

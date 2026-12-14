@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete__、String8 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、operator_delete__、android::String8::~String8、android::RefBase::~RefBase，操作全局量 PTR_FUN_000157b8_1_0003d90c、PTR_LAB_000157c0_1_0003d930，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000157b8
 // 地址：0x157b8
 // 组件：resourcemanager

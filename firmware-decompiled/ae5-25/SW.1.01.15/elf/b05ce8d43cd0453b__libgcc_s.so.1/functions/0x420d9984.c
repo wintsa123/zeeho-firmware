@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Unwind_GetLanguageSpecificData、__gnu_unwind_frame 的调用。
+// 功能：实现 __gcc_personality_v0：处理相关业务逻辑；调用 FUN_420d994c、_Unwind_GetLanguageSpecificData、FUN_420d98ec、FUN_420d9968、FUN_420d98cc，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：__gcc_personality_v0
 // 地址：0x420d9984
 // 组件：libgcc_s.so.1

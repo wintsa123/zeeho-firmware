@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_mapping、down_read 的调用。
+// 功能：文件页反向映射遍历：page_mapping 取 address_space，可选获取 i_mmap_rwsem 读锁，按 page->index 遍历 vma_interval_tree，调用 rmap 回调处理每个 VMA 并返回结果。
 // 名称：rmap_walk_file
 // 地址：0xc048163c
 // 组件：Linux

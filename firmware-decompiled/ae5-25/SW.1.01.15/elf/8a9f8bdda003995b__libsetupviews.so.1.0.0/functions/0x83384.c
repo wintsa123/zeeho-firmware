@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDebug::maybeSpace、at 的调用。
+// 功能：QDebug 输出 QList<SetupDisplayData*>：以 (a, b, ...) 格式打印指针列表。
 // 名称：operator<<
 // 地址：0x83384
 // 组件：libsetupviews.so.1.0.0

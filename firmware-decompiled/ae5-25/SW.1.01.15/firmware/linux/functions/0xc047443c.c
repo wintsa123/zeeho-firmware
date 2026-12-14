@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：遍历 zonelist：按 nodemask 与 zone_idx 找到下一个可用 zone。
 // 名称：__next_zones_zonelist
 // 地址：0xc047443c
 // 组件：Linux

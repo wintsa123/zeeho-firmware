@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__memzero 的调用。
+// 功能：执行网卡自检：通过 get_sset_count 获取测试数，拷贝 ethtool_test 请求，分配并清零数据缓冲，调用驱动 self_test，成功后回写 flags 与数据。
 // 名称：ethtool_self_test
 // 地址：0xc062b1ec
 // 组件：Linux

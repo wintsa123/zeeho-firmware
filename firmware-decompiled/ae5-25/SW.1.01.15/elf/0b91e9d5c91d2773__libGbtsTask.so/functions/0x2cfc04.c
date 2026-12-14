@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrCmnListElementAddLast 的调用。
+// 功能：实现 CsrBtGattDiscoverService：处理相关业务逻辑；调用 CsrCmnListSearch、CsrCmnListElementAddLast、CsrCmnListElementGetFirst、memset、CsrBtGattDiscoverCharacReq_struct，操作全局量 DAT_002e0000、DAT_002d0008，按多分支选择处理路径，读写参数对象字段。
 // 名称：CsrBtGattDiscoverService
 // 地址：0x2cfc04
 // 组件：libGbtsTask.so

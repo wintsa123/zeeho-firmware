@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtol、mktime 的调用。
+// 功能：从字符串游标解析日期时间并初始化对象：长度须小于101且格式为允许的具体格式，解析得到 tm 后按格式以 mktime/timegm 转为时间戳，扣除时区偏移并保存毫秒0，再生成 UTC 与本地分解时间。
 // 名称：aws_date_time_init_from_str_cursor
 // 地址：0x561304
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、tbdaddr_copy 的调用。
+// 功能：实现 DM_SendTBDADDR_PhysicalTransport_CommandComplete：设置、写入或发送数据；调用 CsrPmemAlloc、memset、tbdaddr_copy、__stack_chk_fail、DM_SendMessageAMphandle，根据条件分支处理，读写参数对象字段。
 // 名称：DM_SendTBDADDR_PhysicalTransport_CommandComplete
 // 地址：0x260384
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OCSP_RESPONSE_free 的调用。
+// 功能：释放 OCSP 响应对象：当指针槽及其中的 OCSP_RESPONSE 非空时调用 OCSP_RESPONSE_free 释放内存。
 // 名称：FUN_004ebb70
 // 地址：0x4ebb70
 // 组件：libaws-cpp-sdk-core.so

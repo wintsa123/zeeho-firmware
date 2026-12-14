@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 queue_work_on 的调用。
+// 功能：css 的 RCU 释放回调：把内嵌工作项绑定到 css_free_work_fn，并排入 cgroup 释放工作队列。
 // 名称：css_free_rcu_fn
 // 地址：0xc04563c4
 // 组件：Linux

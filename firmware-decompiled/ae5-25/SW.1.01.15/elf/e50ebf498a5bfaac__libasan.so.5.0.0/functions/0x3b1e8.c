@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined4 *)(param_1 + 0x414) 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000e8f74、FUN_000e6ef0、FUN_000e6f10、FUN_000dbd74、FUN_000e88fc，使用字符串 "ERROR: AddressSanitizer: %s: %p %p "，并访问全局量 DAT_00115a58，按多分支选择处理路径。
 // 名称：FUN_0003b1e8
 // 地址：0x3b1e8
 // 组件：libasan.so.5.0.0

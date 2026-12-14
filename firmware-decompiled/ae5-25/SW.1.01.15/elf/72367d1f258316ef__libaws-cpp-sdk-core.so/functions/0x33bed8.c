@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：vector<unique_ptr<MonitoringInterface>> 的 _S_do_relocate：按分配器 relocate 语义移动区间元素，返回搬移后的区间尾。
 // 名称：_S_do_relocate
 // 地址：0x33bed8
 // 组件：libaws-cpp-sdk-core.so

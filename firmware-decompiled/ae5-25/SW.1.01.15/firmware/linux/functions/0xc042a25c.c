@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernel_thread、umh_complete 的调用。
+// 功能：系统工作队列中的 umh 执行入口：用 kernel_thread 启动执行线程，安装 SIGCHLD 处理并 sys_wait4 回收子线程，最后 umh_complete 通知调用者。
 // 名称：call_usermodehelper_exec_work
 // 地址：0xc042a25c
 // 组件：Linux

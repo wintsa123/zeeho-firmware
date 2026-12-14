@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的通知路径（__clk_notify），调用 srcu_notifier_call_chain。
+// 功能：向全局 clk notifier 监听链广播时钟事件：遍历链表节点，仅当节点绑定的 clk 指针等于 param_1 时调用 srcu_notifier_call_chain 传播事件，返回最后一次通知的返回值；无匹配监听者返回 0。
 // 名称：__clk_notify
 // 地址：0xc054d83c
 // 组件：Linux

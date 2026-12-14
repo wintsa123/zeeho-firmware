@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、ConfigAndCredentialsCacheManager::ReloadCredentialsFile 的调用。
+// 功能：Config 的 ReloadCachedCredentialsFile 实现：重新加载全局凭据缓存中的共享凭据文件。
 // 名称：ReloadCachedCredentialsFile
 // 地址：0x382150
 // 组件：libaws-cpp-sdk-core.so

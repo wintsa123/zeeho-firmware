@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、range_del 的调用。
+// 功能：释放 ashmem_area：删除其全部区间记录，关闭可能建立的 shmem 文件并把 area 对象归还缓存。
 // 名称：ashmem_release
 // 地址：0xc060cf68
 // 组件：Linux

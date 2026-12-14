@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、direct_strdup 的调用。
+// 功能：实现 IDirectFBDataBuffer_Construct：处理相关业务逻辑；调用 direct_calloc、direct_strdup、DataBuffer_Init_Dispatch，操作全局量 LAB_0006c6b4_1、LAB_0006c864_1，根据条件分支处理，读写参数对象字段。
 // 名称：IDirectFBDataBuffer_Construct
 // 地址：0x6c894
 // 组件：libdirectfb-1.6.so.0.3.0

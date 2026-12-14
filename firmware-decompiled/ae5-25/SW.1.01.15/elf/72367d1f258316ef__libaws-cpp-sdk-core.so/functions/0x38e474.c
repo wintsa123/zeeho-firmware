@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 AES-CTR 分组大小 16 字节（流式计数块大小）。
 // 名称：GetBlockSizeBytes
 // 地址：0x38e474
 // 组件：libaws-cpp-sdk-core.so

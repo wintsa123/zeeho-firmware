@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromUtf8、QString::append 的调用。
+// 功能：字符串拼接 operator+：用 C 字符串构造 QString 后追加另一 QString 并返回结果缓冲。
 // 名称：operator+
 // 地址：0x2fa28
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcfDumpApi、strlen 的调用。
+// 功能：实现 gcfDumpApiData：输出日志或调试信息；调用 gcfDumpApi、strlen，使用字符串 "$$ <nil>"，并访问全局量 DAT_00055500，按多分支选择处理路径。
 // 名称：gcfDumpApiData
 // 地址：0x19e48
 // 组件：libGAL.so

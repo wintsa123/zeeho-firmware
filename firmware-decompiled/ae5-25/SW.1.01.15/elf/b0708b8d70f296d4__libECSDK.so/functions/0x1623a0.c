@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetRRDisplayString_rdb、verbosedebugf_ 的调用。
+// 功能：实现 AnswerCurrentQuestionWithResourceRecord：处理相关业务逻辑；调用 GetRRDisplayString_rdb、verbosedebugf_、DNSTypeName、LogMsgWithLevel、s，使用字符串 "AnswerCurrentQuestionWithResourceRecord:%4lu …"，并访问全局量 DAT_002b7ec0，根据条件分支处理。
 // 名称：AnswerCurrentQuestionWithResourceRecord
 // 地址：0x1623a0
 // 组件：libECSDK.so

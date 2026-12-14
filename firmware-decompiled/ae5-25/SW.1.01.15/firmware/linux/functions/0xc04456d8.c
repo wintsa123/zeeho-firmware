@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __hrtimer_get_remaining、hrtimer_active 的调用。
+// 功能：计算 interval timer 的剩余时间：若 hrtimer 活动则取剩余值并通过 ns_to_timeval 转换
 // 名称：itimer_get_remtime
 // 地址：0xc04456d8
 // 组件：Linux

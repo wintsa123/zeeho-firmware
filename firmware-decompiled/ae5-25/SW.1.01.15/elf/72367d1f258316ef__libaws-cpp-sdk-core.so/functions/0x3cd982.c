@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __detail::_Prime_rehash_policy::_M_state、std::__detail::_Prime_rehash_policy::_M_need_rehash 的调用。
+// 功能：向 std::string→std::reference_wrapper<Aws::Config::Profile::SsoSession const> 插入已分配的唯一键节点：按哈希码查找并挂接，必要时触发 rehash，返回 iterator。
 // 名称：_M_insert_unique_node
 // 地址：0x3cd982
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：延迟释放 vmap_area：把区域加入 vmap_purge_list（llist）并更新 purge 计数/最旧地址，超过阈值时触发 __purge_vmap_area_lazy 批量刷新。
 // 名称：free_vmap_area_noflush
 // 地址：0xc0482fec
 // 组件：Linux

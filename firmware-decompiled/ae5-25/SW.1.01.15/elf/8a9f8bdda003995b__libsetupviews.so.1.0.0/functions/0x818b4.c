@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、QMessageLogger::debug 的调用。
+// 功能：TcCalibrationCalc::SetOldCal：拷贝 24 字节旧标定数据到内部缓存，按大端字节序解析为 6 个 32 位定点数并打印 OldCal 调试日志。
 // 名称：SetOldCal
 // 地址：0x818b4
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_byte_buf_init 的调用。
+// 功能：创建 H1 trailer 编码对象：先用 FUN_0042fe80 校验 trailer 头并计算所需空间，分配 0x14 字节对象、初始化字节缓冲、序列化头块并追加 CRLF，校验失败返回 NULL
 // 名称：aws_h1_trailer_new
 // 地址：0x430d40
 // 组件：libaws-cpp-sdk-core.so

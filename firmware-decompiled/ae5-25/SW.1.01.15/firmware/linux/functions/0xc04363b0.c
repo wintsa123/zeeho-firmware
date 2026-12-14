@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_vtime_delta、account_user_time 的调用。
+// 功能：用户态 vtime 结算：把 vtime_snap_whence 切到内核态基准(2)，若有未结算增量则用 get_vtime_delta 取增量并调用 account_user_time 记入用户态时间。
 // 名称：vtime_account_user
 // 地址：0xc04363b0
 // 组件：Linux

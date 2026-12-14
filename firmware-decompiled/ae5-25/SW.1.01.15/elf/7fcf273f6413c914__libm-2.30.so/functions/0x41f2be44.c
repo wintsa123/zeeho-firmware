@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB84、__fmod_finite 的调用。
+// 功能：实现 remquof32x：处理相关业务逻辑；调用 __fmod_finite、ABS，操作全局量 LAB_41f2bef8、LAB_41f2bf4a，根据条件分支处理，返回处理结果。
 // 名称：remquof32x
 // 地址：0x41f2be44
 // 组件：libm-2.30.so

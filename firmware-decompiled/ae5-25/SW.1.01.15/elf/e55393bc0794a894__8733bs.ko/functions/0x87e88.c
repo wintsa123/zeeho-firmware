@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 proc_get_tx_info_msg：查询、读取或获取所需数据；调用 printk、seq_printf、rtw_end_of_queue_search、_rtw_memcmp、rtw_get_current_tx_rate，使用字符串 "mesh mode"，按多分支选择处理路径，包含循环遍历。
 // 名称：proc_get_tx_info_msg
 // 地址：0x87e88
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：vector<string>::_S_do_relocate：调用 __relocate_a 把 string 区间搬迁到新内存并返回目标尾指针。
 // 名称：_S_do_relocate
 // 地址：0xca1a2
 // 组件：libtesting-resources.so

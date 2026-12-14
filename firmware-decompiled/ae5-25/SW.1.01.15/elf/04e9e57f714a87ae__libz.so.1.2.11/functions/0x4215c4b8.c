@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 read、__errno_location、strerror、FUN_4215c068、FUN_4215c2bc，操作全局量 LAB_4215c4f2，根据条件分支处理，包含循环遍历。
 // 名称：FUN_4215c4b8
 // 地址：0x4215c4b8
 // 组件：libz.so.1.2.11

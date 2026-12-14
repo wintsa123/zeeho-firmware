@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：Json::Value::isMember(char const* begin, char const* end)：以区间键调用同库内部成员查找函数，判断对象是否包含该成员。
 // 名称：isMember
 // 地址：0x7453c
 // 组件：libECSDKFramework.so

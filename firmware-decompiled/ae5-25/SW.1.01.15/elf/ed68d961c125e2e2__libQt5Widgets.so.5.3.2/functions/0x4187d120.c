@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QLayout::parentWidget、QWidget::contentsRect 的调用。
+// 功能：实现 doResize：处理相关业务逻辑；调用 QLayoutPrivate::doResize、FUN_4187cb82、QLayout::parentWidget、FUN_418739be、QWidget::contentsRect，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：doResize
 // 地址：0x4187d120
 // 组件：libQt5Widgets.so.5.3.2

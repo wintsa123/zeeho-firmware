@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __d_lookup_rcu、unlazy_walk 的调用。
+// 功能：快速查找路径组件：RCU 下用 __d_lookup_rcu 做无锁查找并处理 mount；普通模式下用 __d_lookup；若 dentry 需要重新验证或失效则回退慢路径，未命中返回 0 让调用者走 lookup_slow。
 // 名称：lookup_fast
 // 地址：0xc04990b8
 // 组件：Linux

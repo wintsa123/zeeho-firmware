@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、resched_cpu 的调用。
+// 功能：向 RCU 提交回调的底层入口：把 callback 挂入当前 CPU 的回调队列并触发软中断/重调度
 // 名称：__call_rcu
 // 地址：0xc0443008
 // 组件：Linux

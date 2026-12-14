@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_ok、nla_type 的调用。
+// 功能：实现 nla_find：查询、读取或获取所需数据；调用 nla_ok、nla_type、nla_next，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：nla_find
 // 地址：0x175b0
 // 组件：libnl-3.so.200.26.0

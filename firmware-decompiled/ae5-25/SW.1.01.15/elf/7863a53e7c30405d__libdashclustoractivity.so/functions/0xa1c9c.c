@@ -1,4 +1,4 @@
-// 功能：功能未能确认；位于过程链接表，负责转发调用。
+// 功能：PLT/空析构桩：__gnu_cxx::__stoa 内部 _Save_errno 的析构函数，体内只递归调用自身后返回，编译为无操作占位。
 // 名称：~_Save_errno
 // 地址：0xa1c9c
 // 组件：libdashclustoractivity.so

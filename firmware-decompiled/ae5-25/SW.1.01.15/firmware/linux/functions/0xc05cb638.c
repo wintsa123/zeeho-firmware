@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_hub_to_struct_hub、link_peers 的调用。
+// 功能：按设备物理位置查找同一 hub 下的 peer 端口并调用 link_peers 建立关联，失败时记录告警。
 // 名称：match_location
 // 地址：0xc05cb638
 // 组件：Linux

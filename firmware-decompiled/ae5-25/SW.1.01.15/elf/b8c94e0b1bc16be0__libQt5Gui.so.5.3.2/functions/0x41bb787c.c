@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVector3D::normalized、QVector3D::crossProduct 的调用。
+// 功能：实现 lookAt：处理相关业务逻辑；调用 QMatrix4x4::lookAt、QVector3D::normalized、QVector3D::crossProduct、FUN_41bb8a8e、translate，读写参数对象字段，返回处理结果。
 // 名称：lookAt
 // 地址：0x41bb787c
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 end、base 的调用。
+// 功能：实现 _M_erase：清理、释放相关资源或注销对象；调用 end、__gnu_cxx::__normal_iterator<char*,std::vector<char,std::allocator<char>>>>、base、_M_erase_at_end，根据条件分支处理，返回处理结果。
 // 名称：_M_erase
 // 地址：0x240d8a
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tunable_get_val、_dl_signal_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 __tunable_get_val、FUN_41012980、FUN_4100fbcc、FUN_41010b3c、malloc，使用字符串 "m == cnt"，并访问全局量 DAT_41028940，根据条件分支处理。
 // 名称：FUN_4100aa54
 // 地址：0x4100aa54
 // 组件：ld-2.30.so

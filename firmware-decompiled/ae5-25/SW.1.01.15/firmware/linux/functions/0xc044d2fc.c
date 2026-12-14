@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_posix_clock、up_read 的调用。
+// 功能：posix_clock 字符设备的 mmap 入口：通过 get_posix_clock 取时钟，检查驱动是否实现 mmap 后转发调用并释放读锁。
 // 名称：posix_clock_mmap
 // 地址：0xc044d2fc
 // 组件：Linux

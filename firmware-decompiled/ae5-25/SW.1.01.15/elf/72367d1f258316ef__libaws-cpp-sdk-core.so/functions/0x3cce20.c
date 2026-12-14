@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、deallocate 的调用。
+// 功能：把节点指针归还 std::string→std::pair<std::string const, Aws::Config::Profile> 的重绑节点分配器（deallocate(ptr,1)），仅释放内存不调用析构。
 // 名称：_M_put_node
 // 地址：0x3cce20
 // 组件：libaws-cpp-sdk-core.so

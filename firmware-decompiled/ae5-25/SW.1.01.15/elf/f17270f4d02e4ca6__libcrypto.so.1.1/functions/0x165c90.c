@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_item_new 的调用。
+// 功能：实现 IPAddressFamily_new：初始化、分配或创建对象并建立所需关联；调用 ASN1_item_new，返回处理结果。
 // 名称：IPAddressFamily_new
 // 地址：0x165c90
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrGetThreadIndex、CsrPanic 的调用。
+// 功能：实现 CsrSchedMessageGet：输出日志或调试信息；调用 CsrGetThreadIndex、CsrPanic、CsrPmemFree、__stack_chk_fail，使用字符串 "CsrSchedMessageGet not called from scheduler …"，并访问全局量 DAT_00485c24，根据条件分支处理。
 // 名称：CsrSchedMessageGet
 // 地址：0x29ae84
 // 组件：libGbtsTask.so

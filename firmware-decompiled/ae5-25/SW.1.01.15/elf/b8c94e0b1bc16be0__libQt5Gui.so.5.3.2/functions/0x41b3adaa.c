@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b3c360、FUN_41b3cd18。
+// 功能：实现 frameBoundingRect：处理相关业务逻辑；调用 QTextDocumentLayout::frameBoundingRect、FUN_41b3c360、FUN_41b3cd18、FUN_41b36910，根据条件分支处理，返回处理结果。
 // 名称：frameBoundingRect
 // 地址：0x41b3adaa
 // 组件：libQt5Gui.so.5.3.2

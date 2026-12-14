@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、X509_get_ext_d2i 的调用。
+// 功能：实现 X509_check_ip：检查条件或比较数据并返回判断结果；调用 strlen、X509_get_ext_d2i、sk_num、sk_value、memcmp，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：X509_check_ip
 // 地址：0x1ead7c
 // 组件：libECSDK.so

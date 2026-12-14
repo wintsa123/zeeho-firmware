@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 /dev/fuse poll：设备未绑定连接时返回 POLLERR，检查连接状态及 pending/interrupts 队列是否有请求，返回对应的 POLLIN/POLLOUT 事件掩码。
 // 名称：fuse_dev_poll
 // 地址：0xc04df704
 // 组件：Linux

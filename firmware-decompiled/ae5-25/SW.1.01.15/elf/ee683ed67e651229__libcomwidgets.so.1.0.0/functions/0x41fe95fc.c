@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：QList<QPixmap> 数据释放：按 begin=*(Data+8)、end=*(Data+0xc) 调 FUN_41fe95e0 释放元素，再 QListData::dispose 释放 QListData。
 // 名称：FUN_41fe95fc
 // 地址：0x41fe95fc
 // 组件：libcomwidgets.so.1.0.0

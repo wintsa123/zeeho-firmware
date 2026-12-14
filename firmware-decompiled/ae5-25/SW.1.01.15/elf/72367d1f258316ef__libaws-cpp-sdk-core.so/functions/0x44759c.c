@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00446d20。
+// 功能：按名称查 HTTP 头枚举：在大小写敏感的全局头名哈希表中查找，未命中返回 0
 // 名称：aws_http_str_to_header_name
 // 地址：0x44759c
 // 组件：libaws-cpp-sdk-core.so

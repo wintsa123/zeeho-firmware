@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock、vc_do_resize 的调用。
+// 功能：VT 尺寸调整入口：console_lock 下调用 vc_do_resize 并解锁。
 // 名称：vt_resize
 // 地址：0xc0560b4c
 // 组件：Linux

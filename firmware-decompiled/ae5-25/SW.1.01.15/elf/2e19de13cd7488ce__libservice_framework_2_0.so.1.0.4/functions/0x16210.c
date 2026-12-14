@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_S_copy_chars、std::__cxx11::string::_M_dispose 的调用。
+// 功能：实现 entry：处理相关业务逻辑；调用 FUN_000170f4、std::__cxx11::string::_S_copy_chars、FUN_00017262、std::__cxx11::string::_M_dispose，使用字符串 "Binder"，并访问全局量 PTR_FUN_0001740c_1_0002f214。
 // 名称：entry
 // 地址：0x16210
 // 组件：libservice_framework_2_0.so.1.0.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的检查路径（yaffs_check_gc），调用 yaffs_calc_checkpt_blocks_required、yaffs2_find_refresh_block、yaffs_block_ok_for_gc。
+// 功能：YAFFS 垃圾回收主流程：根据空闲 chunk 与 checkpoint 预留决定是否回收，挑选最差块/刷新块，逐 chunk 迁移有效数据（重写对象头或数据 chunk）并删除旧 chunk，空块转为 collecting/full 后回收，返回是否找到可回收块。
 // 名称：yaffs_check_gc
 // 地址：0xc04f2a38
 // 组件：Linux

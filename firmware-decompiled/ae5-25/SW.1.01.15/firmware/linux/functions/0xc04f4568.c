@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_free_raw_tnode、printk 的调用。
+// 功能：软删除文件：仅对带删除标志、类型为文件且未完成删除的对象，若仍有 chunk 则用 yaffs_soft_del_worker 递归清空 tnode 映射并置软删完成标志，否则释放 tnode 并调用 yaffs_generic_obj_del 删除对象。
 // 名称：yaffs_soft_del_file
 // 地址：0xc04f4568
 // 组件：Linux

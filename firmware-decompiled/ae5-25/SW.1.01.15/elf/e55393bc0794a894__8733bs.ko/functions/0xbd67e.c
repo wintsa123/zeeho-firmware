@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cnv_efuse_state_87xx 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 cnv_efuse_state_87xx、FUN_000bd246、FUN_000bd344，使用字符串 "[ERR]dump efsue drv/fw "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000bd67e
 // 地址：0xbd67e
 // 组件：8733bs.ko

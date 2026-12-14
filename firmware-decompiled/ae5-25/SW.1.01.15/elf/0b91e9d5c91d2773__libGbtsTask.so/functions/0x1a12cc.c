@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isCacheParamsKnown、dm_acl_open_req 的调用。
+// 功能：实现 CsrBtCmSmAclOpenReqHandler：初始化、分配或创建对象并建立所需关联；调用 isCacheParamsKnown、dm_acl_open_req、CsrBtCmDmLocalQueueHandler、CsrBtCmDmWriteCacheParamsDirect、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmSmAclOpenReqHandler
 // 地址：0x1a12cc
 // 组件：libGbtsTask.so

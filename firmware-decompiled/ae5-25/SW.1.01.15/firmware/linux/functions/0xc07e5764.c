@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、printk 的调用。
+// 功能：建立每 CPU 第一块存储区：校验 pcpu_alloc_info 的组数/单元尺寸/dyn_size 与 unit_map 合法性，计算槽位和页占用，初始化首个 chunk 并插入空闲槽链表，最后打印分配信息。
 // 名称：pcpu_setup_first_chunk
 // 地址：0xc07e5764
 // 组件：Linux

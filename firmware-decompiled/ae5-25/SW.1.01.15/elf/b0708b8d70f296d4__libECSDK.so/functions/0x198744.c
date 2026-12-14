@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 puVar1 偏移 0x1e 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001a26f0、FUN_001af6b0、FUN_0019d4e0、FUN_001af540、FUN_001af854，使用字符串 "IwESaIwEE7replaceEN9__gnu_cxx17__normal_itera…"，并访问全局量 DAT_003624ec，根据条件分支处理。
 // 名称：FUN_00198744
 // 地址：0x198744
 // 组件：libECSDK.so

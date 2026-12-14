@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、fopen64 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 memset、snprintf、fopen64、malloc、__assert_fail，使用字符串 "/media/flash/nvm/wpa_supplicant_%s.conf"，并访问全局量 LAB_00011eee，根据条件分支处理。
 // 名称：FUN_00011dd0
 // 地址：0x11dd0
 // 组件：nw_demo

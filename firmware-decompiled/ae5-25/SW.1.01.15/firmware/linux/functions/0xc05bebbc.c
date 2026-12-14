@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 param_2 偏移 0x10 处的操作。
+// 功能：检查 urb 是否正在被取消或已完成，为 HCD unlink 路径提供状态判断。
 // 名称：usb_hcd_check_unlink_urb
 // 地址：0xc05bebbc
 // 组件：Linux

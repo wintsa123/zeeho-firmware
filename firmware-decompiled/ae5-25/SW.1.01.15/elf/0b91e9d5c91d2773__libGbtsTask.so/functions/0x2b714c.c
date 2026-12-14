@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 CsrVoidPtrSer：处理相关业务逻辑；调用 block、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrVoidPtrSer
 // 地址：0x2b714c
 // 组件：libGbtsTask.so

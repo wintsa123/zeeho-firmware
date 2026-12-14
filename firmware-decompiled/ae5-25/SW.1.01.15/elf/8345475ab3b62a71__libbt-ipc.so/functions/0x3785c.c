@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avrcp_ct_get_playback_state、bw_debug 的调用。
+// 功能：查询 AVRCP 播放状态并打印日志，固定返回 0。
 // 名称：BTAudioMgr_SendCmd_getAvrcpPlayStatus
 // 地址：0x3785c
 // 组件：libbt-ipc.so

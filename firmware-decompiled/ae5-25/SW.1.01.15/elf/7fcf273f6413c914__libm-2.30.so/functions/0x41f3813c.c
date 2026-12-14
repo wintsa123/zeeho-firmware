@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、feraiseexcept 的调用。
+// 功能：实现 llroundf：处理相关业务逻辑；调用 ABS、feraiseexcept，操作全局量 LAB_41f381aa，根据条件分支处理，返回处理结果。
 // 名称：llroundf
 // 地址：0x41f3813c
 // 组件：libm-2.30.so

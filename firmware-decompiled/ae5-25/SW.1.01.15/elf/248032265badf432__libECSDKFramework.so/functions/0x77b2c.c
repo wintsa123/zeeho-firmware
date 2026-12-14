@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Json::Value::CZString::CZString、Json::Value::Value 的调用。
+// 功能：std::_Rb_tree<CZString,pair<CZString const,Value>,...>::_M_emplace_hint_unique(piecewise_construct_t, tuple<CZString const&>, tuple<>)：就地构造新索引键节点并用 Value 默认构造值，维护红黑树平衡。
 // 名称：_M_emplace_hint_unique<std::piecewise_construct_t_const&,std::tuple<Json::Value::CZString_const&>,std::tuple<>>
 // 地址：0x77b2c
 // 组件：libECSDKFramework.so

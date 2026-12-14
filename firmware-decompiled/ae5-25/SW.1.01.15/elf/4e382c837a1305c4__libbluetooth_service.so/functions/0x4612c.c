@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、abort 的调用。
+// 功能：实现 BTServiceCbk：中止执行流程或报告断言失败；调用 spbt::AutoConnectDroppedDevice::BTServiceCbk、__android_log_print、abort、BlueTooth::AddTimer、_M_realloc_insert<spbt::_BTAddr_const&>，使用字符串 "[%s %s:%d] AssertNotNull is not successfully.…"，并访问全局量 LAB_00046168，根据条件分支处理。
 // 名称：BTServiceCbk
 // 地址：0x4612c
 // 组件：libbluetooth_service.so

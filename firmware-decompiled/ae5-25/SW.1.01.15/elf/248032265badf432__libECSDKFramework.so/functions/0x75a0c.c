@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Json::Value::Comments::has：判断注释数组指定槽位（0–2，对应 before/after 等）是否存在非空注释字符串。
 // 名称：has
 // 地址：0x75a0c
 // 组件：libECSDKFramework.so

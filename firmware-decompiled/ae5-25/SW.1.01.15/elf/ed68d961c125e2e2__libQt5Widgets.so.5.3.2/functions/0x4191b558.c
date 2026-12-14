@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reset 的调用。
+// 功能：实现 cancel：处理相关业务逻辑；调用 QProgressDialog::cancel、reset，读写参数对象字段，返回处理结果。
 // 名称：cancel
 // 地址：0x4191b558
 // 组件：libQt5Widgets.so.5.3.2

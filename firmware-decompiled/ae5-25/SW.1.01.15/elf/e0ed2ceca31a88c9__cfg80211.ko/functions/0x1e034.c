@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__ieee80211_get_channel 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 __memzero、__ieee80211_get_channel、cfg80211_chandef_create、cfg80211_chandef_valid、cfg80211_chandef_usable，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_0001e034
 // 地址：0x1e034
 // 组件：cfg80211.ko

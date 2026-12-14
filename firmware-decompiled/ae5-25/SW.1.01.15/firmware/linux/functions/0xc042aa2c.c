@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：把 worker 从 worker_pool 摘下：加池锁清理 worker 的 pool 指针、idle 状态与链表节点，并从池的 nr_workers 计数中移除，必要时 complete 唤醒池销毁等待者。
 // 名称：worker_detach_from_pool
 // 地址：0xc042aa2c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ap_is_log_enable、get_log_level、__android_log_print、__stack_chk_fail，操作全局量 DAT_002fd634、DAT_0031399c，根据条件分支处理。
 // 名称：FUN_000fc0b4
 // 地址：0xfc0b4
 // 组件：libGbtsTask.so

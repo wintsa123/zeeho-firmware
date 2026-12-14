@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、blocking_notifier_call_chain 的调用。
+// 功能：写锁下把模板从全局模板链表摘除，清理其 larval 实例并通知等待者，最后移除仍引用该模板的算法。
 // 名称：crypto_unregister_template
 // 地址：0xc0506178
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fork、execl 的调用。
+// 功能：启动子服务进程：pid 非正时 fork，子进程 execl 启动 /usr/local/bin/ec_accessory_service，父进程保存子 pid，fork 失败则把 pid 清零。
 // 名称：FUN_000147cc
 // 地址：0x147cc
 // 组件：ec_manager_service

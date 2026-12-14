@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_h2_frame_new_window_update、aws_logger_get 的调用。
+// 功能：发送流级 WINDOW_UPDATE 并更新出站窗口：创建帧入队连接，把增量累加到流偏移 0x100/0x104 的 64 位窗口计数，失败记录错误并返回 -1
 // 名称：FUN_00442efc
 // 地址：0x442efc
 // 组件：libaws-cpp-sdk-core.so

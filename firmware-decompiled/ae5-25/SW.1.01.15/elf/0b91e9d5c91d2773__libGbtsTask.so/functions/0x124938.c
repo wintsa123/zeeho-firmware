@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_time_s、__aeabi_idiv 的调用。
+// 功能：实现 handler_msbc_encoder：处理相关业务逻辑；调用 memset、get_time_s、ap_is_log_enable、get_log_level、__aeabi_idiv，使用字符串 "%s %ld B/s len:%d"，并访问全局量 DAT_0047da40，根据条件分支处理。
 // 名称：handler_msbc_encoder
 // 地址：0x124938
 // 组件：libGbtsTask.so

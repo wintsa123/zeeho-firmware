@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、CARRY4 的调用。
+// 功能：shmem fallocate：校验模式与范围，按 PUNCH_HOLE/COLLAPSE/INSERT 等模式分配或截断页。
 // 名称：shmem_fallocate
 // 地址：0xc0473250
 // 组件：Linux

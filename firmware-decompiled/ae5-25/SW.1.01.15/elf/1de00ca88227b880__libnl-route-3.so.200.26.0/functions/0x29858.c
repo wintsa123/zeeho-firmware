@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcasecmp、strtoul 的调用。
+// 功能：实现 rtnl_tc_str2handle：解析输入并执行相应处理流程；调用 strcasecmp、strtoul、strchr、FUN_00029690、memcpy，使用字符串 "root"，并访问全局量 LAB_000298c0，根据条件分支处理。
 // 名称：rtnl_tc_str2handle
 // 地址：0x29858
 // 组件：libnl-route-3.so.200.26.0

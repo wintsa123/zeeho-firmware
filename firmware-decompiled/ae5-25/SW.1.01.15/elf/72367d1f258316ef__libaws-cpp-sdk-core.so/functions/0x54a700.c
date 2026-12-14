@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_profile_property_new、aws_hash_table_put 的调用。
+// 功能：向 profile 插入属性：新建属性对象并放入哈希表，失败时清理已建对象；入参 param_1、param_2、param_3，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0054a700
 // 地址：0x54a700
 // 组件：libaws-cpp-sdk-core.so

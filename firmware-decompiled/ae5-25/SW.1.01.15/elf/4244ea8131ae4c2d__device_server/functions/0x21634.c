@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、android::Mutex::lock 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、usb::UsbDetector::query、android::Mutex::lock、FUN_00020d18、__android_log_print，使用字符串 "detector"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00021634
 // 地址：0x21634
 // 组件：device_server

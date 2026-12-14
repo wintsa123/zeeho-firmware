@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_list_service_send_xml_plist、plist_copy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 pthread_mutex_lock、property_list_service_send_xml_plist、pthread_mutex_unlock、FUN_0001c520、malloc，操作全局量 LAB_0001c6ce、LAB_0001cd08_1，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001c648
 // 地址：0x1c648
 // 组件：libimobiledevice-1.0.so.6.0.1

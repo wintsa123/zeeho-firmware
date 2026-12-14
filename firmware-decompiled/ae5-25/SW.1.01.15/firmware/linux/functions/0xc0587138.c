@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：按设备号查找已注册的 kobject 探测项：遍历对应桶的 probe，校验区间、尝试持有模块引用并执行 get/check 回调，成功后返回驱动提供的 kobject 或错误。
 // 名称：kobj_lookup
 // 地址：0xc0587138
 // 组件：Linux

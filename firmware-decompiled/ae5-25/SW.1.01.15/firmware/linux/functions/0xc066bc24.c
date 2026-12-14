@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_csk_route_req 的调用。
+// 功能：为连接请求查路由：调用 inet_csk_route_req 基于监听 sock 与 request_sock 解析输出路由并返回结果。
 // 名称：tcp_v4_route_req
 // 地址：0xc066bc24
 // 组件：Linux

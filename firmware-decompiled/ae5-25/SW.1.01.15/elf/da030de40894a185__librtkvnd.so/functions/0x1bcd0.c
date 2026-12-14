@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 DAT_00047900 + 0x20 处的函数指针间接调用。
+// 功能：实现 userial_set_bt_interface_state：设置、写入或发送数据；操作全局量 DAT_00047900，根据条件分支处理，使用常量 0x0001bcde，反编译提示：通过 DAT_00047900 + 0x20 处的函数指针间接调用。
 // 名称：userial_set_bt_interface_state
 // 地址：0x1bcd0
 // 组件：librtkvnd.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、queue_work_on 的调用。
+// 功能：USB Ethernet 延迟事件调度：关中断置位事件标志 +0x4c 的 bit0，若之前已置位则直接返回；否则调用 queue_work_on 把 work 调度到工作队列（+0x3c），并根据调度结果打印相应日志。
 // 名称：defer_kevent.constprop.0
 // 地址：0xc05e0820
 // 组件：Linux

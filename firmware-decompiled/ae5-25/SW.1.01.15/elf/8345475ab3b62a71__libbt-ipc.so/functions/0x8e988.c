@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorTableLookup、VectorMultiply 的调用。
+// 功能：把反射系数转换为线性预测系数：递推更新 LPC 多项式的各阶系数并写输出。
 // 名称：WebRtcSpl_ReflCoefToLpc
 // 地址：0x8e988
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 convertsf、findpitch 的调用。
+// 功能：实现 dofe：处理相关业务逻辑；调用 convertsf、findpitch、copyf、Foverlapadd、convertfs，根据条件分支处理，包含循环遍历。
 // 名称：dofe
 // 地址：0x12fbd4
 // 组件：libGbtsTask.so

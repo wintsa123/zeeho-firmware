@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 27 · 未确认 2 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 27 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/bin/dbus-uuidgen`
 
@@ -17,12 +17,12 @@
 用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x108f8](functions/0x108f8.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x10928](functions/0x10928.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x1094c](functions/0x1094c.c) 直接返回，伪代码中未见其他操作。
+- [0x109b8](functions/0x109b8.c) 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、exit，使用字符串 "dbus-uuidgen"，根据条件分支处理。
+- [0x109e8](functions/0x109e8.c) 内部函数：作为内部辅助例程执行数据处理；调用 strlen、FUN\_000109b8、\_DT\_INIT，根据条件分支处理，包含循环遍历，读写参数对象字段。
 
 ## 调用线索
 
-[0x10688](functions/0x10688.c) → [0x10928](functions/0x10928.c) · [0x1099c](functions/0x1099c.c) → [0x1094c](functions/0x1094c.c) · [0x109e8](functions/0x109e8.c) → [0x109b8](functions/0x109b8.c) · [0x109e8](functions/0x109e8.c) → [0x10688](functions/0x10688.c)
+[0x109e8](functions/0x109e8.c) → [0x109b8](functions/0x109b8.c) · [0x109e8](functions/0x109e8.c) → [0x10688](functions/0x10688.c) · [0x10688](functions/0x10688.c) → [0x10928](functions/0x10928.c) · [0x1099c](functions/0x1099c.c) → [0x1094c](functions/0x1094c.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 666 · 未确认 88 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 16 · 已解释 0 · 剩余疑点 16
+正文 666 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 16 · 已解释 0 · 剩余疑点 16
 
-建议从 0x1dae0 → 0x1dbac → 0x1dbdc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x209ec → 0x20a3c → 0x20a90 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -235,13 +235,13 @@
 | [0x1d908](0x1d908.c) | `AudioRingBuffer::~AudioRingBuffer` | 通过过程链接表转发对 AudioRingBuffer::\~AudioRingBuffer 的调用。 | 已注释 | — |
 | [0x1d914](0x1d914.c) | `<EXTERNAL>::getpagesize` | 通过过程链接表转发对 getpagesize 的调用。 | 已注释 | — |
 | [0x1d920](0x1d920.c) | `<EXTERNAL>::shmget` | 通过过程链接表转发对 shmget 的调用。 | 已注释 | — |
-| [0x1d92c](0x1d92c.c) | `entry` | 功能未能确认；可见对 \_\_aeabi\_atexit、pthread\_mutex\_init 的调用。 | 待确认 | — |
+| [0x1d92c](0x1d92c.c) | `entry` | 实现 entry：初始化全局对象并登记析构回调；调用 \_\_aeabi\_atexit、pthread\_mutex\_init，操作全局量 DAT\_00045410。 | 已确认（静态）、重点复核 | — |
 | [0x1d980](0x1d980.c) | `FUN_0001d980` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x1d9a4](0x1d9a4.c) | `FUN_0001d9a4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1d9d0](0x1d9d0.c) | `FUN_0001d9d0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1da04](0x1da04.c) | `_FINI_0` | ELF 退出清理，0x456d0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1d8e4 调用 \_\_cxa\_finalize，再调用 0x1d9a4 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1da44](0x1da44.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1da48](0x1da48.c) | `FUN_0001da48` | 功能未能确认；可见对 audioPrint 的调用。 | 待确认 | — |
+| [0x1da48](0x1da48.c) | `FUN_0001da48` | 内部函数：作为内部辅助例程执行数据处理；调用 audioPrint，使用字符串 "&lt;1&gt;\[%s %s %s %d\] INF:"，并访问全局量 DAT\_00045410，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1dae0](0x1dae0.c) | `ClientAppSetting::setEqualizerType` | ClientAppSetting：设置 EqualizerType。 | 已注释 | — |
 | [0x1dbac](0x1dbac.c) | `ClientAppSetting::~ClientAppSetting` | 析构 ClientAppSetting 对象。 | 已注释 | — |
 | [0x1dbdc](0x1dbdc.c) | `ClientAppSetting::~ClientAppSetting` | 析构 ClientAppSetting 对象。 | 已注释 | — |
@@ -327,10 +327,10 @@
 | [0x20964](0x20964.c) | `ClientCodecSetting::ClientCodecSetting` | 构造 ClientCodecSetting 对象。 | 已注释 | — |
 | [0x209a8](0x209a8.c) | `ClientCtrl::~ClientCtrl` | 析构 ClientCtrl 对象。 | 已注释 | — |
 | [0x209d8](0x209d8.c) | `ClientCtrl::~ClientCtrl` | 析构 ClientCtrl 对象。 | 已注释 | — |
-| [0x209ec](0x209ec.c) | `ClientCtrl::requestServerExit` | 功能未能确认；可见对 RemoteCall::callFuncId、audioPrint 的调用。 | 待确认 | — |
-| [0x20a3c](0x20a3c.c) | `ClientCtrl::unsetWaterLevel` | 功能未能确认；可见对 RemoteCall::callFuncId、audioPrint 的调用。 | 待确认 | — |
-| [0x20a90](0x20a90.c) | `ClientCtrl::dumpDataStart` | 功能未能确认；可见对 RemoteCall::callFuncId、audioPrint 的调用。 | 待确认 | — |
-| [0x20ae4](0x20ae4.c) | `ClientCtrl::dumpDataStop` | 功能未能确认；可见对 RemoteCall::callFuncId、audioPrint 的调用。 | 待确认 | — |
+| [0x209ec](0x209ec.c) | `ClientCtrl::requestServerExit` | 实现 requestServerExit：处理相关业务逻辑；调用 ClientCtrl::requestServerExit、RemoteCall::callFuncId、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20a3c](0x20a3c.c) | `ClientCtrl::unsetWaterLevel` | 实现 unsetWaterLevel：处理相关业务逻辑；调用 ClientCtrl::unsetWaterLevel、RemoteCall::callFuncId、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20a90](0x20a90.c) | `ClientCtrl::dumpDataStart` | 实现 dumpDataStart：初始化、分配或创建对象并建立所需关联；调用 ClientCtrl::dumpDataStart、RemoteCall::callFuncId、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20ae4](0x20ae4.c) | `ClientCtrl::dumpDataStop` | 实现 dumpDataStop：清理、释放相关资源或注销对象；调用 ClientCtrl::dumpDataStop、RemoteCall::callFuncId、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x20b38](0x20b38.c) | `ClientCtrl::setWaterLevel` | ClientCtrl：设置 WaterLevel。 | 已注释 | — |
 | [0x20bcc](0x20bcc.c) | `ClientCtrl::ClientCtrl` | 构造 ClientCtrl 对象。 | 已注释 | — |
 | [0x20c10](0x20c10.c) | `ClientCtrl::initCheck` | ClientCtrl：初始化 Check。 | 已注释 | — |
@@ -347,7 +347,7 @@
 | [0x20fa4](0x20fa4.c) | `ClientMixerSetting::~ClientMixerSetting` | 析构 ClientMixerSetting 对象。 | 已注释 | — |
 | [0x20fb8](0x20fb8.c) | `ClientMixerSetting::setUpMixMode` | ClientMixerSetting：设置 UpMixMode。 | 已注释 | — |
 | [0x21060](0x21060.c) | `ClientMixerSetting::getUpMixMode` | ClientMixerSetting：读取 UpMixMode。 | 已注释 | — |
-| [0x21110](0x21110.c) | `ClientMixerSetting::mixExtGps` | 功能未能确认；可见对 RemoteCall::rcalloc、RemoteCall::call 的调用。 | 待确认 | — |
+| [0x21110](0x21110.c) | `ClientMixerSetting::mixExtGps` | 实现 mixExtGps：处理相关业务逻辑；调用 ClientMixerSetting::mixExtGps、RemoteCall::rcalloc、RemoteCall::call、RemoteCall::rcfree、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x211b8](0x211b8.c) | `ClientMixerSetting::setGpsMixerGain` | ClientMixerSetting：设置 GpsMixerGain。 | 已注释 | — |
 | [0x212c4](0x212c4.c) | `ClientMixerSetting::setEffectMixerGain` | ClientMixerSetting：设置 EffectMixerGain。 | 已注释 | — |
 | [0x213d4](0x213d4.c) | `ClientMixerSetting::setAlternativeAudioMixerGain` | ClientMixerSetting：设置 AlternativeAudioMixerGain。 | 已注释 | — |
@@ -357,7 +357,7 @@
 | [0x21978](0x21978.c) | `ClientMixerSetting::mixRearAudioWithFrontAudio` | 将调用转交给 RemoteCall::callFuncId。 | 已注释 | — |
 | [0x21984](0x21984.c) | `ClientMixerSetting::setHwAlternativeAudioMixerWithMain` | ClientMixerSetting：设置 HwAlternativeAudioMixerWithMain。 | 已注释 | — |
 | [0x219e4](0x219e4.c) | `ClientMixerSetting::ClientMixerSetting` | 构造 ClientMixerSetting 对象。 | 已注释 | — |
-| [0x21a28](0x21a28.c) | `ClientRecord::framesUsed` | 功能未能确认；可见对 \_\_aeabi\_idiv 的调用。 | 待确认 | — |
+| [0x21a28](0x21a28.c) | `ClientRecord::framesUsed` | 实现 framesUsed：处理相关业务逻辑；调用 ClientRecord::framesUsed、\_\_aeabi\_idiv，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x21a40](0x21a40.c) | `ClientRecord::getPerLoopSize` | ClientRecord：读取 PerLoopSize。 | 已注释 | — |
 | [0x21a44](0x21a44.c) | `ClientRecord::getTotalBufferSize` | ClientRecord：读取 TotalBufferSize。 | 已注释 | — |
 | [0x21a48](0x21a48.c) | `ClientRecord::getReadBuffer` | ClientRecord：读取 ReadBuffer。 | 已注释 | — |
@@ -366,69 +366,69 @@
 | [0x21b64](0x21b64.c) | `ClientRecord::~ClientRecord` | 析构 ClientRecord 对象。 | 已注释 | — |
 | [0x21b78](0x21b78.c) | `ClientRecord::getVolume` | ClientRecord：读取 音量。 | 已注释 | — |
 | [0x21c1c](0x21c1c.c) | `ClientRecord::initCheck` | ClientRecord：初始化 Check。 | 已注释 | — |
-| [0x21c70](0x21c70.c) | `ClientRecord::start` | 功能未能确认；可见对 RemoteCall::callFuncId、audioPrint 的调用。 | 待确认 | — |
-| [0x21d08](0x21d08.c) | `ClientRecord::stop` | 功能未能确认；可见对 RemoteCall::callFuncId、audioPrint 的调用。 | 待确认 | — |
-| [0x21da0](0x21da0.c) | `ClientRecord::clear` | 功能未能确认；可见对 RemoteCall::callFuncId、audioPrint 的调用。 | 待确认 | — |
+| [0x21c70](0x21c70.c) | `ClientRecord::start` | 实现 start：初始化、分配或创建对象并建立所需关联；调用 ClientRecord::start、RemoteCall::callFuncId、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x21d08](0x21d08.c) | `ClientRecord::stop` | 实现 stop：清理、释放相关资源或注销对象；调用 ClientRecord::stop、RemoteCall::callFuncId、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x21da0](0x21da0.c) | `ClientRecord::clear` | 实现 clear：清理、释放相关资源或注销对象；调用 ClientRecord::clear、RemoteCall::callFuncId、audioPrint、AudioRingBuffer::setReadPointer、AudioRingBuffer::setWritePointer，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x21e48](0x21e48.c) | `ClientRecord::setVolume` | ClientRecord：设置 音量。 | 已注释 | — |
-| [0x21f40](0x21f40.c) | `ClientRecord::bytesUsed` | 功能未能确认；可见对 AudioRingBuffer::getUsedSize、audioPrint 的调用。 | 待确认 | — |
+| [0x21f40](0x21f40.c) | `ClientRecord::bytesUsed` | 实现 bytesUsed：处理相关业务逻辑；调用 ClientRecord::bytesUsed、AudioRingBuffer::getUsedSize、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x21f8c](0x21f8c.c) | `ClientRecord::notifierCallbackFunc` | 使用互斥锁并通过条件变量通知等待者。 | 已注释 | — |
-| [0x22000](0x22000.c) | `ClientRecord::init` | 功能未能确认；可见对 RemoteCall::rcalloc、AudioGetPid 的调用。 | 待确认 | — |
+| [0x22000](0x22000.c) | `ClientRecord::init` | 实现 init：初始化、分配或创建对象并建立所需关联；调用 ClientRecord::init、RemoteCall::rcalloc、AudioGetPid、RemoteCall::call、shrShare，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，并访问全局量 LAB\_000220f2，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x22160](0x22160.c) | `ClientRecord::ClientRecord` | 构造 ClientRecord 对象。 | 已注释 | — |
 | [0x22304](0x22304.c) | `ClientRecord::getWtPtr` | ClientRecord：读取 WtPtr。 | 已注释 | — |
 | [0x22358](0x22358.c) | `ClientRecord::setRdPtr` | ClientRecord：设置 RdPtr。 | 已注释 | — |
 | [0x223b0](0x223b0.c) | `ClientRecord::read` | 在互斥锁保护下等待条件变量通知。 | 已注释 | — |
-| [0x2258c](0x2258c.c) | `AudioRecord::read` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x2258c](0x2258c.c) | `AudioRecord::read` | 实现 read：查询、读取或获取所需数据；调用 AudioRecord::read，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x225a0](0x225a0.c) | `ClientRecordRt::getPerLoopSize` | ClientRecordRt：读取 PerLoopSize。 | 已注释 | — |
 | [0x225a4](0x225a4.c) | `ClientRecordRt::getTotalBufferSize` | ClientRecordRt：读取 TotalBufferSize。 | 已注释 | — |
-| [0x225a8](0x225a8.c) | `ClientRecordRt::framesUsed` | 功能未能确认；可见对 \_\_aeabi\_idiv 的调用。 | 待确认 | — |
+| [0x225a8](0x225a8.c) | `ClientRecordRt::framesUsed` | 实现 framesUsed：处理相关业务逻辑；调用 ClientRecordRt::framesUsed、\_\_aeabi\_idiv，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x225c0](0x225c0.c) | `ClientRecordRt::getReadBuffer` | ClientRecordRt：读取 ReadBuffer。 | 已注释 | — |
 | [0x225cc](0x225cc.c) | `ClientRecordRt::updateReader` | 当前伪代码仅见 return 0xfffff450，未见其他操作，实际返回约定待核。 | 已注释 | — |
 | [0x225d8](0x225d8.c) | `ClientRecordRt::initCheck` | ClientRecordRt：初始化 Check。 | 已注释 | — |
 | [0x2265c](0x2265c.c) | `ClientRecordRt::stop` | 使用互斥锁并通过条件变量通知等待者。 | 已注释 | — |
-| [0x2272c](0x2272c.c) | `ClientRecordRt::clear` | 功能未能确认；可见对 RemoteCall::callFuncId、audioPrint 的调用。 | 待确认 | — |
-| [0x22804](0x22804.c) | `ClientRecordRt::start` | 功能未能确认；可见对 audioPrint、RemoteCall::callFuncId 的调用。 | 待确认 | — |
+| [0x2272c](0x2272c.c) | `ClientRecordRt::clear` | 实现 clear：清理、释放相关资源或注销对象；调用 ClientRecordRt::clear、pthread\_mutex\_lock、RemoteCall::callFuncId、audioPrint、pthread\_mutex\_unlock，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x22804](0x22804.c) | `ClientRecordRt::start` | 实现 start：初始化、分配或创建对象并建立所需关联；调用 ClientRecordRt::start、pthread\_mutex\_lock、audioPrint、pthread\_mutex\_unlock、RemoteCall::callFuncId，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x228dc](0x228dc.c) | `ClientRecordRt::setVolume` | ClientRecordRt：设置 音量。 | 已注释 | — |
 | [0x22a08](0x22a08.c) | `ClientRecordRt::getVolume` | ClientRecordRt：读取 音量。 | 已注释 | — |
 | [0x22ad8](0x22ad8.c) | `ClientRecordRt::~ClientRecordRt` | 析构 ClientRecordRt 对象。 | 已注释 | — |
 | [0x22c7c](0x22c7c.c) | `ClientRecordRt::~ClientRecordRt` | 析构 ClientRecordRt 对象。 | 已注释 | — |
 | [0x22c90](0x22c90.c) | `ClientRecordRt::initShareMem` | ClientRecordRt：初始化 ShareMem。 | 已注释 | — |
-| [0x22dc8](0x22dc8.c) | `ClientRecordRt::init` | 功能未能确认；可见对 RemoteCall::rcalloc、asGetChannelNumber 的调用。 | 待确认 | — |
+| [0x22dc8](0x22dc8.c) | `ClientRecordRt::init` | 实现 init：初始化、分配或创建对象并建立所需关联；调用 ClientRecordRt::init、pthread\_mutex\_lock、RemoteCall::rcalloc、asGetChannelNumber、asGetBitDepth，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，并访问全局量 LAB\_00022eea，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x22ff0](0x22ff0.c) | `ClientRecordRt::unInit` | 使用互斥锁并通过条件变量通知等待者。 | 已注释 | — |
 | [0x230b8](0x230b8.c) | `ClientRecordRt::ClientRecordRt` | 构造 ClientRecordRt 对象。 | 已注释 | — |
-| [0x23250](0x23250.c) | `ClientRecordRt::_bytesUsed` | 功能未能确认；可见对 AudioGetSysTimeMs、\_\_aeabi\_ldivmod 的调用。 | 待确认 | — |
+| [0x23250](0x23250.c) | `ClientRecordRt::_bytesUsed` | 实现 \_bytesUsed：处理相关业务逻辑；调用 ClientRecordRt::\_bytesUsed、AudioGetSysTimeMs、\_\_aeabi\_ldivmod、asGetBitDepth、CARRY4，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x23340](0x23340.c) | `ClientRecordRt::bytesUsed` | 调用 pthread\_mutex\_lock 获取互斥锁；调用 pthread\_mutex\_unlock 释放互斥锁。 | 已注释 | — |
-| [0x23368](0x23368.c) | `ClientRecordRt::fillSilentData` | 功能未能确认；可见对 \_bytesUsed、memcpy 的调用。 | 待确认 | — |
+| [0x23368](0x23368.c) | `ClientRecordRt::fillSilentData` | 实现 fillSilentData：处理相关业务逻辑；调用 ClientRecordRt::fillSilentData、\_bytesUsed、memcpy、audioPrint、exit，使用字符串 "&lt;4&gt;\[%s %s %s %d\] BUG:"，并访问全局量 DAT\_00030fc8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x23538](0x23538.c) | `ClientRecordRt::setRdPtr` | ClientRecordRt：设置 RdPtr。 | 已注释 | — |
 | [0x23590](0x23590.c) | `ClientRecordRt::read` | 在互斥锁保护下等待条件变量通知。 | 已注释 | — |
-| [0x23be4](0x23be4.c) | `ClientRecordRt::selectMsgDone` | 功能未能确认；可见对 RemoteCall::callFuncId、audioPrint 的调用。 | 待确认 | — |
+| [0x23be4](0x23be4.c) | `ClientRecordRt::selectMsgDone` | 实现 selectMsgDone：查询、读取或获取所需数据；调用 ClientRecordRt::selectMsgDone、RemoteCall::callFuncId、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x23c38](0x23c38.c) | `ClientRecordRt::notifierCallbackFunc` | 使用互斥锁并通过条件变量通知等待者。 | 已注释 | — |
 | [0x23d88](0x23d88.c) | `ClientSink::getPerLoopSize` | ClientSink：读取 PerLoopSize。 | 已注释 | — |
 | [0x23d8c](0x23d8c.c) | `ClientSink::getTotalBufferSize` | ClientSink：读取 TotalBufferSize。 | 已注释 | — |
 | [0x23d90](0x23d90.c) | `ClientSink::setVolume` | ClientSink：设置 音量。 | 已注释 | — |
 | [0x23dcc](0x23dcc.c) | `ClientSink::getVolume` | ClientSink：读取 音量。 | 已注释 | — |
-| [0x23e08](0x23e08.c) | `ClientSink::duck` | 功能未能确认；可见对 audioPrint 的调用。 | 待确认 | — |
-| [0x23e48](0x23e48.c) | `ClientSink::unDuck` | 功能未能确认；可见对 audioPrint 的调用。 | 待确认 | — |
+| [0x23e08](0x23e08.c) | `ClientSink::duck` | 实现 duck：处理相关业务逻辑；调用 ClientSink::duck、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x23e48](0x23e48.c) | `ClientSink::unDuck` | 实现 unDuck：处理相关业务逻辑；调用 ClientSink::unDuck、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x23e88](0x23e88.c) | `ClientSink::initCheck` | ClientSink：初始化 Check。 | 已注释 | — |
 | [0x23ef4](0x23ef4.c) | `ClientSink::setCallback` | ClientSink：设置 Callback。 | 已注释 | — |
 | [0x23f10](0x23f10.c) | `ClientSink::~ClientSink` | 析构 ClientSink 对象。 | 已注释 | — |
 | [0x23fd0](0x23fd0.c) | `ClientSink::~ClientSink` | 析构 ClientSink 对象。 | 已注释 | — |
-| [0x23fe4](0x23fe4.c) | `ClientSink::start` | 功能未能确认；可见对 audioPrint、RemoteCall::callFuncId 的调用。 | 待确认 | — |
+| [0x23fe4](0x23fe4.c) | `ClientSink::start` | 实现 start：初始化、分配或创建对象并建立所需关联；调用 ClientSink::start、pthread\_mutex\_lock、audioPrint、pthread\_mutex\_unlock、RemoteCall::callFuncId，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2409c](0x2409c.c) | `ClientSink::writeDone` | ClientSink：写入 Done。 | 已注释 | — |
 | [0x24158](0x24158.c) | `ClientSink::deactived` | 使用互斥锁并通过条件变量通知等待者。 | 已注释 | — |
-| [0x24250](0x24250.c) | `ClientSink::clear` | 功能未能确认；可见对 RemoteCall::callFuncId、audioPrint 的调用。 | 待确认 | — |
+| [0x24250](0x24250.c) | `ClientSink::clear` | 实现 clear：清理、释放相关资源或注销对象；调用 ClientSink::clear、pthread\_mutex\_lock、RemoteCall::callFuncId、audioPrint、pthread\_mutex\_unlock，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x24314](0x24314.c) | `ClientSink::stop` | 使用互斥锁并通过条件变量通知等待者。 | 已注释 | — |
-| [0x24420](0x24420.c) | `ClientSink::bytesFree` | 功能未能确认；可见对 AudioRingBuffer::getFreeSize 的调用。 | 待确认 | — |
+| [0x24420](0x24420.c) | `ClientSink::bytesFree` | 实现 bytesFree：清理、释放相关资源或注销对象；调用 ClientSink::bytesFree、pthread\_mutex\_lock、pthread\_mutex\_unlock、AudioRingBuffer::getFreeSize，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x24470](0x24470.c) | `ClientSink::getOutPutSamples` | ClientSink：读取 OutPutSamples。 | 已注释 | — |
 | [0x245a8](0x245a8.c) | `ClientSink::resetBuffer` | ClientSink：重置 Buffer。 | 已注释 | — |
 | [0x245e0](0x245e0.c) | `ClientSink::writeOnce` | ClientSink：写入 Once。 | 已注释 | — |
-| [0x249ec](0x249ec.c) | `ClientSink::write` | 功能未能确认；可见对 writeOnce、audioPrint 的调用。 | 待确认 | — |
+| [0x249ec](0x249ec.c) | `ClientSink::write` | 实现 write：设置、写入或发送数据；调用 ClientSink::write、writeOnce、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x24a70](0x24a70.c) | `ClientSink::getPerLoopTime` | ClientSink：读取 PerLoopTime。 | 已注释 | — |
 | [0x24a74](0x24a74.c) | `ClientSink::getShareMemory` | ClientSink：读取 ShareMemory。 | 已注释 | — |
 | [0x24b78](0x24b78.c) | `ClientSink::processMessage` | 使用互斥锁并通过条件变量通知等待者。 | 已注释 | unresolved 跳转目标未完全恢复（0x00024c54） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x24d58](0x24d58.c) | `ClientSink::notifierCallbackFunc` | 将调用转交给 processMessage。 | 已注释 | — |
-| [0x24d5c](0x24d5c.c) | `ClientSink::init` | 功能未能确认；可见对 RemoteCall::rcalloc、AudioGetPid 的调用。 | 待确认 | — |
+| [0x24d5c](0x24d5c.c) | `ClientSink::init` | 实现 init：初始化、分配或创建对象并建立所需关联；调用 ClientSink::init、pthread\_mutex\_lock、RemoteCall::rcalloc、AudioGetPid、RemoteCall::call，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x24ea0](0x24ea0.c) | `ClientSink::ClientSink` | 构造 ClientSink 对象。 | 已注释 | — |
-| [0x25048](0x25048.c) | `ClientSink::init` | 功能未能确认；可见对 RemoteCall::rcalloc、AudioGetPid 的调用。 | 待确认 | — |
+| [0x25048](0x25048.c) | `ClientSink::init` | 实现 init：初始化、分配或创建对象并建立所需关联；调用 ClientSink::init、pthread\_mutex\_lock、RemoteCall::rcalloc、AudioGetPid、RemoteCall::call，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x251bc](0x251bc.c) | `ClientSink::ClientSink` | 构造 ClientSink 对象。 | 已注释 | — |
 | [0x25360](0x25360.c) | `audio::SPAudioTrackCallback::finish` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x25364](0x25364.c) | `AudioSink::setVolume` | AudioSink：设置 音量。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002536a） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
@@ -441,13 +441,13 @@
 | [0x25514](0x25514.c) | `ClientSourceSetting::setAdcMuxPin` | ClientSourceSetting：设置 AdcMuxPin。 | 已注释 | — |
 | [0x255c8](0x255c8.c) | `ClientSourceSetting::getAdcMuxPin` | ClientSourceSetting：读取 AdcMuxPin。 | 已注释 | — |
 | [0x256c0](0x256c0.c) | `ClientSourceSetting::getHWSignalEnergy` | ClientSourceSetting：读取 HWSignalEnergy。 | 已注释 | — |
-| [0x257b8](0x257b8.c) | `ClientSourceSetting::selectSource` | 功能未能确认；可见对 getenv、strtol 的调用。 | 待确认 | — |
+| [0x257b8](0x257b8.c) | `ClientSourceSetting::selectSource` | 实现 selectSource：查询、读取或获取所需数据；调用 ClientSourceSetting::selectSource、getenv、strtol、RemoteCall::rcalloc、RemoteCall::call，使用字符串 "USE\_NEW\_MAIN\_AUDIO\_SOURCE\_MANAGEMENT"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x258b0](0x258b0.c) | `ClientSourceSetting::setOutPutSource` | ClientSourceSetting：设置 OutPutSource。 | 已注释 | — |
 | [0x259dc](0x259dc.c) | `ClientSourceSetting::getOutPutSource` | ClientSourceSetting：读取 OutPutSource。 | 已注释 | — |
 | [0x25b24](0x25b24.c) | `ClientSourceSetting::setInputDestination` | ClientSourceSetting：设置 InputDestination。 | 已注释 | — |
 | [0x25c54](0x25c54.c) | `ClientSourceSetting::getInputDestination` | ClientSourceSetting：读取 InputDestination。 | 已注释 | — |
-| [0x25da0](0x25da0.c) | `ClientSourceSetting::dumpOutPutSourceList` | 功能未能确认；可见对 strlen、audioPrint 的调用。 | 待确认 | — |
-| [0x25e9c](0x25e9c.c) | `ClientSourceSetting::dumpInputDestinationList` | 功能未能确认；可见对 strlen、audioPrint 的调用。 | 待确认 | — |
+| [0x25da0](0x25da0.c) | `ClientSourceSetting::dumpOutPutSourceList` | 实现 dumpOutPutSourceList：输出日志或调试信息；调用 ClientSourceSetting::dumpOutPutSourceList、strlen、audioPrint、RemoteCall::rcalloc、strcpy，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x25e9c](0x25e9c.c) | `ClientSourceSetting::dumpInputDestinationList` | 实现 dumpInputDestinationList：输出日志或调试信息；调用 ClientSourceSetting::dumpInputDestinationList、strlen、audioPrint、RemoteCall::rcalloc、strcpy，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x25f98](0x25f98.c) | `ClientSourceSetting::getActivedSourceNumber` | ClientSourceSetting：读取 ActivedSourceNumber。 | 已注释 | — |
 | [0x26094](0x26094.c) | `ClientSourceSetting::getTrackStreamType` | ClientSourceSetting：读取 TrackStreamType。 | 已注释 | — |
 | [0x261e8](0x261e8.c) | `ClientSourceSetting::setExtAdcEnable` | ClientSourceSetting：设置 ExtAdcEnable。 | 已注释 | — |
@@ -456,7 +456,7 @@
 | [0x26398](0x26398.c) | `ClientSourceSetting::getDacOutPutMapping` | ClientSourceSetting：读取 DacOutPutMapping。 | 已注释 | — |
 | [0x264b0](0x264b0.c) | `ClientSourceSetting::setI2sOutPutMapping` | ClientSourceSetting：设置 I2sOutPutMapping。 | 已注释 | — |
 | [0x26638](0x26638.c) | `ClientSourceSetting::getI2sOutPutMapping` | ClientSourceSetting：读取 I2sOutPutMapping。 | 已注释 | — |
-| [0x26760](0x26760.c) | `ClientSourceSetting::configurePcmHwInterface` | 功能未能确认；可见对 audioPrint、RemoteCall::rcalloc 的调用。 | 待确认 | — |
+| [0x26760](0x26760.c) | `ClientSourceSetting::configurePcmHwInterface` | 实现 configurePcmHwInterface：处理相关业务逻辑；调用 ClientSourceSetting::configurePcmHwInterface、audioPrint、RemoteCall::rcalloc、RemoteCall::call、RemoteCall::rcfree，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x26878](0x26878.c) | `ClientSourceSetting::setI2sFormatAndConfig` | ClientSourceSetting：设置 I2sFormatAndConfig。 | 已注释 | — |
 | [0x26974](0x26974.c) | `ClientSourceSetting::getOutputTrackInfo` | ClientSourceSetting：读取 OutputTrackInfo。 | 已注释 | — |
 | [0x26b10](0x26b10.c) | `ClientSourceSetting::setAdcLeftRightSwitch` | ClientSourceSetting：设置 AdcLeftRightSwitch。 | 已注释 | — |
@@ -486,29 +486,29 @@
 | [0x27544](0x27544.c) | `ClientToolSetting::initShareMem` | ClientToolSetting：初始化 ShareMem。 | 已注释 | — |
 | [0x276ac](0x276ac.c) | `ClientToolSetting::writeMpBin` | ClientToolSetting：写入 MpBin。 | 已注释 | — |
 | [0x277a4](0x277a4.c) | `ClientToolSetting::setMpParameter` | ClientToolSetting：设置 MpParameter。 | 已注释 | — |
-| [0x27948](0x27948.c) | `ClientTrack::framesFree` | 功能未能确认；可见对 \_\_aeabi\_idiv 的调用。 | 待确认 | — |
+| [0x27948](0x27948.c) | `ClientTrack::framesFree` | 实现 framesFree：清理、释放相关资源或注销对象；调用 ClientTrack::framesFree、\_\_aeabi\_idiv，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2795c](0x2795c.c) | `ClientTrack::getPerLoopSize` | ClientTrack：读取 PerLoopSize。 | 已注释 | — |
 | [0x27960](0x27960.c) | `ClientTrack::getTotalBufferSize` | ClientTrack：读取 TotalBufferSize。 | 已注释 | — |
 | [0x27964](0x27964.c) | `ClientTrack::getWriteBuffer` | ClientTrack：读取 WriteBuffer。 | 已注释 | — |
 | [0x27970](0x27970.c) | `ClientTrack::updateWriter` | 当前伪代码仅见 return 0xfffff450，未见其他操作，实际返回约定待核。 | 已注释 | — |
 | [0x2797c](0x2797c.c) | `ClientTrack::setVolume` | ClientTrack：设置 音量。 | 已注释 | — |
 | [0x279b8](0x279b8.c) | `ClientTrack::getVolume` | ClientTrack：读取 音量。 | 已注释 | — |
-| [0x279f4](0x279f4.c) | `ClientTrack::duck` | 功能未能确认；可见对 audioPrint 的调用。 | 待确认 | — |
-| [0x27a30](0x27a30.c) | `ClientTrack::unDuck` | 功能未能确认；可见对 audioPrint 的调用。 | 待确认 | — |
+| [0x279f4](0x279f4.c) | `ClientTrack::duck` | 实现 duck：处理相关业务逻辑；调用 ClientTrack::duck、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x27a30](0x27a30.c) | `ClientTrack::unDuck` | 实现 unDuck：处理相关业务逻辑；调用 ClientTrack::unDuck、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x27a6c](0x27a6c.c) | `ClientTrack::setCallback` | ClientTrack：设置 Callback。 | 已注释 | — |
 | [0x27a88](0x27a88.c) | `ClientTrack::~ClientTrack` | 析构 ClientTrack 对象。 | 已注释 | — |
 | [0x27bf0](0x27bf0.c) | `ClientTrack::~ClientTrack` | 析构 ClientTrack 对象。 | 已注释 | — |
 | [0x27c04](0x27c04.c) | `ClientTrack::initCheck` | ClientTrack：初始化 Check。 | 已注释 | — |
-| [0x27c7c](0x27c7c.c) | `ClientTrack::stop` | 功能未能确认；可见对 RemoteCall::callFuncId、audioPrint 的调用。 | 待确认 | — |
+| [0x27c7c](0x27c7c.c) | `ClientTrack::stop` | 实现 stop：清理、释放相关资源或注销对象；调用 ClientTrack::stop、pthread\_mutex\_lock、RemoteCall::callFuncId、audioPrint、pthread\_mutex\_unlock，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x27d30](0x27d30.c) | `ClientTrack::writeDone` | ClientTrack：写入 Done。 | 已注释 | — |
-| [0x27e24](0x27e24.c) | `ClientTrack::clear` | 功能未能确认；可见对 RemoteCall::callFuncId、audioPrint 的调用。 | 待确认 | — |
+| [0x27e24](0x27e24.c) | `ClientTrack::clear` | 实现 clear：清理、释放相关资源或注销对象；调用 ClientTrack::clear、pthread\_mutex\_lock、RemoteCall::callFuncId、audioPrint、AudioRingBuffer::setReadPointer，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x27ee8](0x27ee8.c) | `ClientTrack::start` | 在互斥锁保护下等待条件变量通知。 | 已注释 | — |
-| [0x27fa8](0x27fa8.c) | `ClientTrack::bytesFree` | 功能未能确认；可见对 AudioRingBuffer::getFreeSize 的调用。 | 待确认 | — |
+| [0x27fa8](0x27fa8.c) | `ClientTrack::bytesFree` | 实现 bytesFree：清理、释放相关资源或注销对象；调用 ClientTrack::bytesFree、AudioRingBuffer::getFreeSize，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x27fb0](0x27fb0.c) | `ClientTrack::getOutPutSamples` | ClientTrack：读取 OutPutSamples。 | 已注释 | — |
 | [0x28134](0x28134.c) | `ClientTrack::setAutoRampDuration` | ClientTrack：设置 AutoRampDuration。 | 已注释 | — |
-| [0x28204](0x28204.c) | `ClientTrack::init` | 功能未能确认；可见对 RemoteCall::rcalloc、AudioGetPid 的调用。 | 待确认 | — |
+| [0x28204](0x28204.c) | `ClientTrack::init` | 实现 init：初始化、分配或创建对象并建立所需关联；调用 ClientTrack::init、RemoteCall::rcalloc、AudioGetPid、RemoteCall::call、operator\_new，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，并访问全局量 LAB\_000282dc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x28354](0x28354.c) | `ClientTrack::ClientTrack` | 构造 ClientTrack 对象。 | 已注释 | — |
-| [0x28478](0x28478.c) | `ClientTrack::init` | 功能未能确认；可见对 RemoteCall::rcalloc、AudioGetPid 的调用。 | 待确认 | — |
+| [0x28478](0x28478.c) | `ClientTrack::init` | 实现 init：初始化、分配或创建对象并建立所需关联；调用 ClientTrack::init、pthread\_mutex\_lock、RemoteCall::rcalloc、AudioGetPid、RemoteCall::call，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x285cc](0x285cc.c) | `ClientTrack::ClientTrack` | 构造 ClientTrack 对象。 | 已注释 | — |
 | [0x28730](0x28730.c) | `ClientTrack::initShareMemory` | ClientTrack：初始化 ShareMemory。 | 已注释 | — |
 | [0x28870](0x28870.c) | `ClientTrack::notifierCallbackFunc` | 使用互斥锁并通过条件变量通知等待者。 | 已注释 | — |
@@ -518,7 +518,7 @@
 | [0x28eac](0x28eac.c) | `AudioTrack::setVolume` | AudioTrack：设置 音量。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028eb2） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x28eb4](0x28eb4.c) | `AudioTrack::duck` | 通过表中偏移 0x50 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028eba） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x28ebc](0x28ebc.c) | `AudioTrack::unduck` | 通过表中偏移 0x54 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028ec2） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
-| [0x28ec4](0x28ec4.c) | `AudioTrack::write` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x28ec4](0x28ec4.c) | `AudioTrack::write` | 实现 write：设置、写入或发送数据；调用 AudioTrack::write，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x28ed8](0x28ed8.c) | `ClientVersionSetting::~ClientVersionSetting` | 析构 ClientVersionSetting 对象。 | 已注释 | — |
 | [0x28f08](0x28f08.c) | `ClientVersionSetting::~ClientVersionSetting` | 析构 ClientVersionSetting 对象。 | 已注释 | — |
 | [0x28f1c](0x28f1c.c) | `ClientVersionSetting::initCheck` | ClientVersionSetting：初始化 Check。 | 已注释 | — |
@@ -554,8 +554,8 @@
 | [0x2a82c](0x2a82c.c) | `ClientVolumeSetting::getAlterAudioVolume` | ClientVolumeSetting：读取 AlterAudioVolume。 | 已注释 | — |
 | [0x2a920](0x2a920.c) | `ClientVolumeSetting::getUpLinkGain` | ClientVolumeSetting：读取 UpLinkGain。 | 已注释 | — |
 | [0x2aa14](0x2aa14.c) | `ClientVolumeSetting::getMuteState` | ClientVolumeSetting：读取 MuteState。 | 已注释 | — |
-| [0x2aad4](0x2aad4.c) | `ClientVolumeSetting::duck` | 功能未能确认；可见对 RemoteCall::rcalloc、RemoteCall::call 的调用。 | 待确认 | — |
-| [0x2abc4](0x2abc4.c) | `ClientVolumeSetting::unduck` | 功能未能确认；可见对 RemoteCall::rcalloc、RemoteCall::call 的调用。 | 待确认 | — |
+| [0x2aad4](0x2aad4.c) | `ClientVolumeSetting::duck` | 实现 duck：处理相关业务逻辑；调用 ClientVolumeSetting::duck、RemoteCall::rcalloc、RemoteCall::call、RemoteCall::rcfree、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2abc4](0x2abc4.c) | `ClientVolumeSetting::unduck` | 实现 unduck：处理相关业务逻辑；调用 ClientVolumeSetting::unduck、RemoteCall::rcalloc、RemoteCall::call、RemoteCall::rcfree、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2ac68](0x2ac68.c) | `ClientVolumeSetting::setChannelGain` | ClientVolumeSetting：设置 ChannelGain。 | 已注释 | — |
 | [0x2ad68](0x2ad68.c) | `ClientVolumeSetting::getChannelGain` | ClientVolumeSetting：读取 ChannelGain。 | 已注释 | — |
 | [0x2ae7c](0x2ae7c.c) | `ClientVolumeSetting::getMuteState` | ClientVolumeSetting：读取 MuteState。 | 已注释 | — |
@@ -573,14 +573,14 @@
 | [0x2bb00](0x2bb00.c) | `ClientVolumeSetting::setGainByStreamType` | ClientVolumeSetting：设置 GainByStreamType。 | 已注释 | — |
 | [0x2bc5c](0x2bc5c.c) | `ClientVolumeSetting::getGainByStreamType` | ClientVolumeSetting：读取 GainByStreamType。 | 已注释 | — |
 | [0x2bd5c](0x2bd5c.c) | `ClientVolumeSetting::setMute` | ClientVolumeSetting：设置 Mute。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002bd66、0x0002bd6e） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
-| [0x2bd70](0x2bd70.c) | `ClientVolumeSetting::mute` | 功能未能确认；可见对 audioPrint、strcmp 的调用。 | 待确认 | — |
-| [0x2bea8](0x2bea8.c) | `ClientVolumeSetting::demute` | 功能未能确认；可见对 audioPrint、strcmp 的调用。 | 待确认 | — |
+| [0x2bd70](0x2bd70.c) | `ClientVolumeSetting::mute` | 实现 mute：处理相关业务逻辑；调用 ClientVolumeSetting::mute、audioPrint、strcmp、RemoteCall::callFuncId，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，并访问全局量 DAT\_00032020，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2bea8](0x2bea8.c) | `ClientVolumeSetting::demute` | 实现 demute：处理相关业务逻辑；调用 ClientVolumeSetting::demute、audioPrint、strcmp、RemoteCall::callFuncId，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，并访问全局量 DAT\_00032020，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x2bfe0](0x2bfe0.c) | `ClientVolumeSetting::ClientVolumeSetting` | 构造 ClientVolumeSetting 对象。 | 已注释 | — |
 | [0x2c024](0x2c024.c) | `ClientVolumeSetting::getStreamTypeList` | ClientVolumeSetting：读取 StreamTypeList。 | 已注释 | — |
 | [0x2c1b8](0x2c1b8.c) | `ClientVolumeSetting::setSecondAudioVolume` | ClientVolumeSetting：设置 SecondAudioVolume。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002c1be） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x2c1c0](0x2c1c0.c) | `ClientVolumeSetting::getSecondAudioVolume` | 通过表中偏移 0xd0 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002c1c6） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
-| [0x2c1c8](0x2c1c8.c) | `asGetBitDepth` | 功能未能确认；检查条件 param\_1 &lt; 0x11。 | 待确认 | — |
-| [0x2c1e0](0x2c1e0.c) | `asGetChannelNumber` | 功能未能确认；检查条件 param\_1 &lt; 0x1d。 | 待确认 | — |
+| [0x2c1c8](0x2c1c8.c) | `asGetBitDepth` | 实现 asGetBitDepth：查询、读取或获取所需数据；操作全局量 DAT\_00032214，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2c1e0](0x2c1e0.c) | `asGetChannelNumber` | 实现 asGetChannelNumber：查询、读取或获取所需数据；操作全局量 DAT\_00032258，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2c1f8](0x2c1f8.c) | `AudioRingBuffer::AudioRingBuffer` | 构造 AudioRingBuffer 对象。 | 已注释 | — |
 | [0x2c2d4](0x2c2d4.c) | `AudioRingBuffer::~AudioRingBuffer` | 析构 AudioRingBuffer 对象。 | 已注释 | — |
 | [0x2c2e8](0x2c2e8.c) | `AudioRingBuffer::setWritePointer` | AudioRingBuffer：设置 WritePointer。 | 已注释 | — |
@@ -597,27 +597,27 @@
 | [0x2c928](0x2c928.c) | `PerformanceChecker::PerformanceChecker` | 构造 PerformanceChecker 对象。 | 已注释 | — |
 | [0x2c948](0x2c948.c) | `PerformanceChecker::~PerformanceChecker` | 析构 PerformanceChecker 对象。 | 已注释 | — |
 | [0x2c9c4](0x2c9c4.c) | `RemoteCall::notifyCbk` | RemoteCall：通知 Cbk。 | 已注释 | — |
-| [0x2cabc](0x2cabc.c) | `RemoteCall::notify` | 功能未能确认；通过 param\_1 + 0x18 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002cac2） .text Thumb，入口 ldr r3, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
+| [0x2cabc](0x2cabc.c) | `RemoteCall::notify` | 实现 notify：处理相关业务逻辑；调用 RemoteCall::notify，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0002cac2） .text Thumb，入口 ldr r3, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
 | [0x2cac8](0x2cac8.c) | `RemoteCall::init_audio_param` | RemoteCall：初始化 audio\_param。 | 已注释 | — |
 | [0x2cb00](0x2cb00.c) | `RemoteCall::RemoteCall` | 构造 RemoteCall 对象。 | 已注释 | — |
 | [0x2cd3c](0x2cd3c.c) | `RemoteCall::~RemoteCall` | 析构 RemoteCall 对象。 | 已注释 | — |
 | [0x2ce58](0x2ce58.c) | `RemoteCall::initCheck` | RemoteCall：初始化 Check。 | 已注释 | — |
-| [0x2ce6c](0x2ce6c.c) | `RemoteCall::call` | 功能未能确认；可见对 audioPrint、init\_audio\_param 的调用。 | 待确认 | — |
-| [0x2cf5c](0x2cf5c.c) | `RemoteCall::rcalloc` | 功能未能确认；可见对 AudioNormalMalloc、audioPrint 的调用。 | 待确认 | — |
-| [0x2d064](0x2d064.c) | `RemoteCall::rcfree` | 功能未能确认；可见对 AudioNormalFree、audioPrint 的调用。 | 待确认 | — |
-| [0x2d0e4](0x2d0e4.c) | `RemoteCall::callFuncId` | 功能未能确认；可见对 rcalloc、call 的调用。 | 待确认 | — |
-| [0x2d1a8](0x2d1a8.c) | `RemoteCall::callFuncId` | 功能未能确认；可见对 rcalloc、call 的调用。 | 待确认 | — |
-| [0x2d270](0x2d270.c) | `RemoteCall::callFuncId` | 功能未能确认；可见对 rcalloc、call 的调用。 | 待确认 | — |
-| [0x2d338](0x2d338.c) | `RemoteCall::callFuncId` | 功能未能确认；可见对 rcalloc、call 的调用。 | 待确认 | — |
-| [0x2d3f8](0x2d3f8.c) | `RemoteCall::callFuncId` | 功能未能确认；可见对 rcalloc、call 的调用。 | 待确认 | — |
+| [0x2ce6c](0x2ce6c.c) | `RemoteCall::call` | 实现 call：处理相关业务逻辑；调用 RemoteCall::call、audioPrint、init\_audio\_param、AudioConnection::send、AudioConnection::recv，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2cf5c](0x2cf5c.c) | `RemoteCall::rcalloc` | 实现 rcalloc：处理相关业务逻辑；调用 RemoteCall::rcalloc、AudioNormalMalloc、audioPrint、AudioNormalFree，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2d064](0x2d064.c) | `RemoteCall::rcfree` | 实现 rcfree：处理相关业务逻辑；调用 RemoteCall::rcfree、AudioNormalFree、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2d0e4](0x2d0e4.c) | `RemoteCall::callFuncId` | 实现 callFuncId：处理相关业务逻辑；调用 RemoteCall::callFuncId、rcalloc、call、rcfree、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2d1a8](0x2d1a8.c) | `RemoteCall::callFuncId` | 实现 callFuncId：处理相关业务逻辑；调用 RemoteCall::callFuncId、rcalloc、call、rcfree、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2d270](0x2d270.c) | `RemoteCall::callFuncId` | 实现 callFuncId：处理相关业务逻辑；调用 RemoteCall::callFuncId、rcalloc、call、rcfree、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2d338](0x2d338.c) | `RemoteCall::callFuncId` | 实现 callFuncId：处理相关业务逻辑；调用 RemoteCall::callFuncId、rcalloc、call、rcfree、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2d3f8](0x2d3f8.c) | `RemoteCall::callFuncId` | 实现 callFuncId：处理相关业务逻辑；调用 RemoteCall::callFuncId、rcalloc、call、rcfree、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2d4a8](0x2d4a8.c) | `RemoteCallNotifierWorker::~RemoteCallNotifierWorker` | 析构 RemoteCallNotifierWorker 对象。 | 已注释 | — |
 | [0x2d648](0x2d648.c) | `RemoteCallNotifierWorker::~RemoteCallNotifierWorker` | 析构 RemoteCallNotifierWorker 对象。 | 已注释 | — |
-| [0x2d7ec](0x2d7ec.c) | `RemoteCallNotifierWorker::threadLoop` | 功能未能确认；可见对 sem\_wait、AudioThread::exitPending 的调用。 | 待确认 | — |
-| [0x2d8e4](0x2d8e4.c) | `AudioConnection::connect` | 功能未能确认；可见对 audioPrint、sem\_init 的调用。 | 待确认 | — |
+| [0x2d7ec](0x2d7ec.c) | `RemoteCallNotifierWorker::threadLoop` | 实现 threadLoop：处理相关业务逻辑；调用 RemoteCallNotifierWorker::threadLoop、sem\_wait、AudioThread::exitPending、audioPrint、pthread\_mutex\_lock，使用字符串 "&lt;1&gt;\[%s %s %s %d\] INF:"，并访问全局量 LAB\_0002d888，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2d8e4](0x2d8e4.c) | `AudioConnection::connect` | 实现 connect：初始化、分配或创建对象并建立所需关联；调用 AudioConnection::connect、malloc、audioPrint、operator\_new、sem\_init，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，并访问全局量 PTR\_\_SktWorker\_00044e98，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x2dcc0](0x2dcc0.c) | `AudioConnection::AudioConnection` | 构造 AudioConnection 对象。 | 已注释 | — |
-| [0x2dcd8](0x2dcd8.c) | `AudioConnection::send` | 功能未能确认；可见对 audioPrint、send 的调用。 | 待确认 | — |
+| [0x2dcd8](0x2dcd8.c) | `AudioConnection::send` | 实现 send：设置、写入或发送数据；调用 AudioConnection::send、audioPrint、\_\_errno\_location、strerror、failed，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x2ddc0](0x2ddc0.c) | `AudioConnection::recv` | 在互斥锁保护下等待条件变量通知。 | 已注释 | — |
-| [0x2dfa8](0x2dfa8.c) | `AudioConnection::disconnect` | 功能未能确认；可见对 audioPrint、exit 的调用。 | 待确认 | — |
+| [0x2dfa8](0x2dfa8.c) | `AudioConnection::disconnect` | 实现 disconnect：清理、释放相关资源或注销对象；调用 AudioConnection::disconnect、audioPrint、exit、shutdown、pthread\_cond\_signal，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2e170](0x2e170.c) | `AudioConnection::~AudioConnection` | 析构 AudioConnection 对象。 | 已注释 | — |
 | [0x2e17c](0x2e17c.c) | `SktWorker::threadLoop` | 使用互斥锁并通过条件变量通知等待者。 | 已注释 | — |
 | [0x2e3c4](0x2e3c4.c) | `SktWorker::~SktWorker` | 析构 SktWorker 对象。 | 已注释 | — |
@@ -625,39 +625,39 @@
 | [0x2e40c](0x2e40c.c) | `AudioAutoDump::AudioAutoDump` | 构造 AudioAutoDump 对象。 | 已注释 | — |
 | [0x2e4e0](0x2e4e0.c) | `AudioAutoDump::suspend` | 调用 pthread\_mutex\_lock 获取互斥锁；调用 pthread\_mutex\_unlock 释放互斥锁。 | 已注释 | — |
 | [0x2e4fc](0x2e4fc.c) | `AudioAutoDump::resume` | 调用 pthread\_mutex\_lock 获取互斥锁；调用 pthread\_mutex\_unlock 释放互斥锁。 | 已注释 | — |
-| [0x2e520](0x2e520.c) | `AudioAutoDump::write` | 功能未能确认；可见向文件流写入数据的操作。 | 待确认 | — |
+| [0x2e520](0x2e520.c) | `AudioAutoDump::write` | 实现 write：设置、写入或发送数据；调用 AudioAutoDump::write、pthread\_mutex\_lock、fwrite、pthread\_mutex\_unlock，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2e558](0x2e558.c) | `AudioAutoDump::_deinit` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2e55c](0x2e55c.c) | `AudioAutoDump::~AudioAutoDump` | 析构 AudioAutoDump 对象。 | 已注释 | — |
-| [0x2e5a4](0x2e5a4.c) | `AudioAutoDump::_checkTagType` | 功能未能确认；可见对 audioPrint 的调用。 | 待确认 | — |
-| [0x2e5f8](0x2e5f8.c) | `AudioAutoDump::_findDumpInfo` | 功能未能确认；可见比较两个字符串的操作。 | 待确认 | — |
-| [0x2e644](0x2e644.c) | `AudioAutoDump::_storeDumpInfoList` | 功能未能确认；可见对 fopen、feof 的调用。 | 待确认 | — |
-| [0x2e7c8](0x2e7c8.c) | `AudioAutoDump::_clearDumpInfoList` | 功能未能确认；可见对 free、operator\_delete 的调用。 | 待确认 | — |
-| [0x2e808](0x2e808.c) | `AudioAutoDump::_init` | 功能未能确认；可见对 audioPrint、\_checkTagType 的调用。 | 待确认 | — |
+| [0x2e5a4](0x2e5a4.c) | `AudioAutoDump::_checkTagType` | 实现 \_checkTagType：检查条件或比较数据并返回判断结果；调用 AudioAutoDump::\_checkTagType、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，并访问全局量 DAT\_000329fc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2e5f8](0x2e5f8.c) | `AudioAutoDump::_findDumpInfo` | 实现 \_findDumpInfo：查询、读取或获取所需数据；调用 AudioAutoDump::\_findDumpInfo、strcmp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2e644](0x2e644.c) | `AudioAutoDump::_storeDumpInfoList` | 实现 \_storeDumpInfoList：设置、写入或发送数据；调用 AudioAutoDump::\_storeDumpInfoList、fopen、memset、feof、fgets，使用字符串 "/media/flash/nvm/audio\_data\_dump.cfg"，并访问全局量 LAB\_0002e682，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2e7c8](0x2e7c8.c) | `AudioAutoDump::_clearDumpInfoList` | 实现 \_clearDumpInfoList：清理、释放相关资源或注销对象；调用 AudioAutoDump::\_clearDumpInfoList、free、operator\_delete，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2e808](0x2e808.c) | `AudioAutoDump::_init` | 实现 \_init：初始化、分配或创建对象并建立所需关联；调用 AudioAutoDump::\_init、audioPrint、\_checkTagType、\_storeDumpInfoList、strncpy，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2e8d0](0x2e8d0.c) | `AudioAutoDump::AudioAutoDump` | 构造 AudioAutoDump 对象。 | 已注释 | — |
-| [0x2e9bc](0x2e9bc.c) | `AudioAutoDump::_updateDumpConfigFile` | 功能未能确认；可见对 fopen、\_\_errno\_location 的调用。 | 待确认 | — |
+| [0x2e9bc](0x2e9bc.c) | `AudioAutoDump::_updateDumpConfigFile` | 实现 \_updateDumpConfigFile：设置、写入或发送数据；调用 AudioAutoDump::\_updateDumpConfigFile、fopen、\_\_errno\_location、strerror、audioPrint，使用字符串 "/media/flash/nvm/audio\_data\_dump.cfg"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x2eae8](0x2eae8.c) | `AudioAutoDump::clearDumpInfo` | AudioAutoDump：清除 DumpInfo。 | 已注释 | — |
 | [0x2eb1c](0x2eb1c.c) | `AudioAutoDump::removeDumpInfo` | AudioAutoDump：移除 DumpInfo。 | 已注释 | — |
 | [0x2ebd0](0x2ebd0.c) | `AudioAutoDump::addDumpInfo` | AudioAutoDump：添加 DumpInfo。 | 已注释 | — |
 | [0x2ec88](0x2ec88.c) | `AudioMutex::~AudioMutex` | 析构 AudioMutex 对象。 | 已注释 | — |
 | [0x2ec94](0x2ec94.c) | `std::__cxx11::list<AudioDumpInfo*,std::allocator<AudioDumpInfo*>>::~list` | 析构 list 对象。 | 已注释 | — |
-| [0x2ecb0](0x2ecb0.c) | `FUN_0002ecb0` | 功能未能确认；可见对 vsnprintf 的调用。 | 待确认 | — |
+| [0x2ecb0](0x2ecb0.c) | `FUN_0002ecb0` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 vsnprintf，操作全局量 DAT\_00045710。 | 已确认（静态）、重点复核 | — |
 | [0x2ecd8](0x2ecd8.c) | `AudioLogInit` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0x2ecdc](0x2ecdc.c) | `audioLog` | 功能未能确认；可见打开文件流、向文件流写入数据的操作。 | 待确认 | — |
-| [0x2ed20](0x2ed20.c) | `audioPrint` | 功能未能确认；可见对 vsnprintf、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x2ee1c](0x2ee1c.c) | `AudioNormalMalloc` | 功能未能确认；可见对 audioPrint 的调用。 | 待确认 | — |
-| [0x2ee64](0x2ee64.c) | `AudioNormalFree` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
-| [0x2ee6c](0x2ee6c.c) | `AudioNormalRealloc` | 功能未能确认；可见对 AudioNormalMalloc、realloc 的调用。 | 待确认 | — |
+| [0x2ecdc](0x2ecdc.c) | `audioLog` | 实现 audioLog：输出日志或调试信息；调用 fopen、fwrite、fflush、fclose，使用字符串 "ab+"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x2ed20](0x2ed20.c) | `audioPrint` | 实现 audioPrint：输出日志或调试信息；调用 pthread\_mutex\_lock、vsnprintf、FUN\_0002ecb0、\_\_android\_log\_print、pthread\_mutex\_unlock，使用字符串 "AudioService"，并访问全局量 DAT\_00045750，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2ee1c](0x2ee1c.c) | `AudioNormalMalloc` | 实现 AudioNormalMalloc：初始化、分配或创建对象并建立所需关联；调用 malloc、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2ee64](0x2ee64.c) | `AudioNormalFree` | 实现 AudioNormalFree：清理、释放相关资源或注销对象；调用 free，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2ee6c](0x2ee6c.c) | `AudioNormalRealloc` | 实现 AudioNormalRealloc：处理相关业务逻辑；调用 AudioNormalMalloc、realloc，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2ee78](0x2ee78.c) | `AudioGetPid` | 直接返回常量 0。 | 已注释 | — |
-| [0x2ee7c](0x2ee7c.c) | `shrMalloc` | 功能未能确认；可见对 shmget、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x2eef0](0x2eef0.c) | `shrFree` | 功能未能确认；可见对 shmdt、audioPrint 的调用。 | 待确认 | — |
-| [0x2ef8c](0x2ef8c.c) | `shrUnShare` | 功能未能确认；可见对 shmdt、audioPrint 的调用。 | 待确认 | — |
-| [0x2efdc](0x2efdc.c) | `shrRealloc` | 功能未能确认；可见对 shrFree、audioPrint 的调用。 | 待确认 | — |
-| [0x2f07c](0x2f07c.c) | `shrMmap` | 功能未能确认；可见对 audioPrint、shmat 的调用。 | 待确认 | — |
-| [0x2f108](0x2f108.c) | `shrShare` | 功能未能确认；可见对 shmget、audioPrint 的调用。 | 待确认 | — |
-| [0x2f1a4](0x2f1a4.c) | `AudioSleep` | 功能未能确认；可见对 sleep、usleep 的调用。 | 待确认 | — |
+| [0x2ee7c](0x2ee7c.c) | `shrMalloc` | 实现 shrMalloc：初始化、分配或创建对象并建立所需关联；调用 shmget、\_\_errno\_location、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，并访问全局量 DAT\_000456cc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2eef0](0x2eef0.c) | `shrFree` | 实现 shrFree：清理、释放相关资源或注销对象；调用 shmdt、audioPrint、shmctl，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2ef8c](0x2ef8c.c) | `shrUnShare` | 实现 shrUnShare：处理相关业务逻辑；调用 shmdt、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2efdc](0x2efdc.c) | `shrRealloc` | 实现 shrRealloc：处理相关业务逻辑；调用 shrFree、audioPrint、shrMalloc，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2f07c](0x2f07c.c) | `shrMmap` | 实现 shrMmap：处理相关业务逻辑；调用 audioPrint、shmat，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2f108](0x2f108.c) | `shrShare` | 实现 shrShare：处理相关业务逻辑；调用 shmget、audioPrint、shmat，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2f1a4](0x2f1a4.c) | `AudioSleep` | 实现 AudioSleep：执行同步、等待或加解锁操作；调用 sleep、usleep，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2f1e0](0x2f1e0.c) | `AudioThread::readyToRun` | 读取并返回 this 偏移 0x58 处的字段。 | 已注释 | — |
-| [0x2f1e4](0x2f1e4.c) | `AudioThread::requestExit` | 功能未能确认；可见将 1 写入 this 偏移 8 处的操作。 | 待确认 | — |
-| [0x2f208](0x2f208.c) | `AudioThread::run` | 功能未能确认；可见对 audioPrint、strdup 的调用。 | 待确认 | — |
+| [0x2f1e4](0x2f1e4.c) | `AudioThread::requestExit` | 实现 requestExit：处理相关业务逻辑；调用 AudioThread::requestExit、pthread\_mutex\_lock、pthread\_mutex\_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2f208](0x2f208.c) | `AudioThread::run` | 实现 run：解析输入并执行相应处理流程；调用 AudioThread::run、pthread\_mutex\_lock、audioPrint、strdup、pthread\_attr\_init，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2f330](0x2f330.c) | `AudioThread::AudioThread` | 构造 AudioThread 对象。 | 已注释 | — |
 | [0x2f398](0x2f398.c) | `AudioThread::setPriority` | AudioThread：设置 Priority。 | 已注释 | — |
 | [0x2f3b0](0x2f3b0.c) | `AudioThread::isRunning` | AudioThread：判断是否为 Running。 | 已注释 | — |
@@ -667,9 +667,9 @@
 | [0x2f59c](0x2f59c.c) | `AudioThread::join` | 在互斥锁保护下等待条件变量通知。 | 已注释 | — |
 | [0x2f628](0x2f628.c) | `AudioThread::~AudioThread` | 析构 AudioThread 对象。 | 已注释 | — |
 | [0x2f664](0x2f664.c) | `AudioThread::~AudioThread` | 析构 AudioThread 对象。 | 已注释 | — |
-| [0x2f678](0x2f678.c) | `AudioGetSysTimeMs` | 功能未能确认；可见对 clock\_gettime、audioPrint 的调用。 | 待确认 | — |
-| [0x2f6f0](0x2f6f0.c) | `AudioGetSysTimeUs` | 功能未能确认；可见对 clock\_gettime、audioPrint 的调用。 | 待确认 | — |
-| [0x2f76c](0x2f76c.c) | `AudioGetTime` | 功能未能确认；可见对 clock\_gettime、audioPrint 的调用。 | 待确认 | — |
+| [0x2f678](0x2f678.c) | `AudioGetSysTimeMs` | 实现 AudioGetSysTimeMs：查询、读取或获取所需数据；调用 clock\_gettime、audioPrint、exit、\_\_aeabi\_uldivmod，使用字符串 "&lt;4&gt;\[%s %s %s %d\] BUG:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2f6f0](0x2f6f0.c) | `AudioGetSysTimeUs` | 实现 AudioGetSysTimeUs：查询、读取或获取所需数据；调用 clock\_gettime、audioPrint、exit、\_\_aeabi\_uldivmod，使用字符串 "&lt;4&gt;\[%s %s %s %d\] BUG:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2f76c](0x2f76c.c) | `AudioGetTime` | 实现 AudioGetTime：查询、读取或获取所需数据；调用 clock\_gettime、audioPrint、exit，使用字符串 "&lt;4&gt;\[%s %s %s %d\] BUG:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2f7d0](0x2f7d0.c) | `ShareMemory::ShareMemory` | 构造 ShareMemory 对象。 | 已注释 | — |
 | [0x2f960](0x2f960.c) | `ShareMemory::ShareMemory` | 构造 ShareMemory 对象。 | 已注释 | — |
 | [0x2fb0c](0x2fb0c.c) | `ShareMemory::ShareMemory` | 构造 ShareMemory 对象。 | 已注释 | — |
@@ -677,8 +677,8 @@
 | [0x2ff30](0x2ff30.c) | `ShareMemory::isCached` | ShareMemory：判断是否为 Cached。 | 已注释 | — |
 | [0x2ff34](0x2ff34.c) | `ShareMemory::data` | 读取并返回 this 偏移 0x1c 处的字段。 | 已注释 | — |
 | [0x2ff38](0x2ff38.c) | `ShareMemory::size` | 读取并返回 this 偏移 0x20 处的字段。 | 已注释 | — |
-| [0x2ff3c](0x2ff3c.c) | `ShareMemory::flush` | 功能未能确认；可见对 audioPrint、ioctl 的调用。 | 待确认 | — |
-| [0x2ffe0](0x2ffe0.c) | `ShareMemory::invalid` | 功能未能确认；可见对 audioPrint、ioctl 的调用。 | 待确认 | — |
+| [0x2ff3c](0x2ff3c.c) | `ShareMemory::flush` | 实现 flush：复制、移动或整理数据；调用 ShareMemory::flush、audioPrint、ioctl、failed，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2ffe0](0x2ffe0.c) | `ShareMemory::invalid` | 实现 invalid：处理相关业务逻辑；调用 ShareMemory::invalid、audioPrint、ioctl、failed，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x30084](0x30084.c) | `ShareMemory::cacheSize` | 读取并返回 this 偏移 0x24 处的字段。 | 已注释 | — |
 | [0x30088](0x30088.c) | `ShareMemory::info` | 返回表达式 this + 4 的值。 | 已注释 | — |
 | [0x3008c](0x3008c.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

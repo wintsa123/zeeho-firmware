@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、realloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strlen、malloc、FUN_00012930、realloc、free，操作全局量 DAT_0002513c、DAT_00025134，根据条件分支处理。
 // 名称：FUN_00012b60
 // 地址：0x12b60
 // 组件：libnss_compat-2.30.so

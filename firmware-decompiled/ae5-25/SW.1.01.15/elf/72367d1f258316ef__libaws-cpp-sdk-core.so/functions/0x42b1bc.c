@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_h1_encoder_is_message_in_progress、aws_logger_get 的调用。
+// 功能：选择并启动下一个出站 H1 流：编码器不在消息中时结算当前流，若当前为最终流则标记连接不再发送并关闭；否则从待发送链表找状态为空闲的流设为当前出站流并清理已完成流
 // 名称：FUN_0042b1bc
 // 地址：0x42b1bc
 // 组件：libaws-cpp-sdk-core.so

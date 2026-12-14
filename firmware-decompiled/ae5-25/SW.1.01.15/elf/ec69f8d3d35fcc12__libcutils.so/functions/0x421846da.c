@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 socket_network_client：处理相关业务逻辑；操作全局量 LAB_42183314。
 // 名称：socket_network_client
 // 地址：0x421846da
 // 组件：libcutils.so

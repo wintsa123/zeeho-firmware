@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_2 与掩码 0x40 按位与的结果是否为零。
+// 功能：实现 phydm_rate_order_compute：处理相关业务逻辑；根据条件分支处理，返回处理结果。
 // 名称：phydm_rate_order_compute
 // 地址：0xd7ccc
 // 组件：8733bs.ko

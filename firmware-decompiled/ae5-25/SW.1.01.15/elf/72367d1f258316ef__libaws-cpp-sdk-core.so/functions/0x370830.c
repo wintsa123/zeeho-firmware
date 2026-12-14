@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RefreshIfExpired、Utils::Threading::ReaderLockGuard::ReaderLockGuard 的调用。
+// 功能：在共享锁下检查 AssumeRoleWithWebIdentity 凭据缓存并按需刷新，返回 STS Web Identity 交换得到的临时 AWSCredentials。
 // 名称：GetAWSCredentials
 // 地址：0x370830
 // 组件：libaws-cpp-sdk-core.so

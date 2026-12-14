@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回当前 OBEX 头字段数据负载指针（Var 跳 3 字节、单字节头跳 1 字节）。
 // 名称：obex_iterator_get_data
 // 地址：0x6f520
 // 组件：libbt-ipc.so

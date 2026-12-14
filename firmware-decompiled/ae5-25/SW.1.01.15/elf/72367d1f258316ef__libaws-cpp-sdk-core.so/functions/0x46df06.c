@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fread、ferror 的调用。
+// 功能：文件输入流 read：fread 写入缓冲区并处理读取错误
 // 名称：FUN_0046df06
 // 地址：0x46df06
 // 组件：libaws-cpp-sdk-core.so

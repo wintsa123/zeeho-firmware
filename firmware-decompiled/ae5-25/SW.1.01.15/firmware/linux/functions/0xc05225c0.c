@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、blk_mq_insert_request 的调用。
+// 功能：mq 重新排队工作：关中断摘下队列 requeue_list 链表，对请求逐个调用 blk_mq_insert_request 插入对应 hctx，最后调用 blk_mq_start_hw_queues 触发派发。
 // 名称：blk_mq_requeue_work
 // 地址：0xc05225c0
 // 组件：Linux

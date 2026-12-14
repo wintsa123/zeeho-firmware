@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、node_copy 的调用。
+// 功能：QList<WifiStaInfo>::detach_helper_grow：detach_grow 后 node_copy 复制前后节点区间，释放旧共享数据。
 // 名称：detach_helper_grow
 // 地址：0x1559d4
 // 组件：libdashclustoractivity.so

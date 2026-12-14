@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 epoll_ctl、__errno_location 的调用。
+// 功能：实现 h5_snoop_cleanup：清理、释放相关资源或注销对象；调用 epoll_ctl、__errno_location、strerror、bw_debug、close，使用字符串 "%s unable to unregister fd %d from epoll set:…"，并访问全局量 DAT_00048ee0，根据条件分支处理。
 // 名称：h5_snoop_cleanup
 // 地址：0x1f4b8
 // 组件：librtkvnd.so

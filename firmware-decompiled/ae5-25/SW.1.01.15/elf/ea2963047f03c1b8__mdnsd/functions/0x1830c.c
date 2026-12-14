@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xf0 写入 param_2 偏移 4 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00034170、FUN_0003cd9c，使用字符串 "MakeNegativeCacheRecord: m->rec appears to be…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001830c
 // 地址：0x1830c
 // 组件：mdnsd

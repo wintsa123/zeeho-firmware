@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual、xmlGetIntSubset 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlStrEqual、xmlGetIntSubset、xmlStrcasecmp、xmlGetLastChild、xmlNodeIsText，使用字符串 "html"，并访问全局量 DAT_000c724c，根据条件分支处理。
 // 名称：FUN_0005b8a4
 // 地址：0x5b8a4
 // 组件：libxml2.so.2.9.4

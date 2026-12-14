@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_erase、pair 的调用。
+// 功能：实现 _M_erase：清理、释放相关资源或注销对象；调用 pair、operator_delete，包含循环遍历，读写参数对象字段。
 // 名称：_M_erase
 // 地址：0x19fc4
 // 组件：libHStateMachine.so.2.0.3

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的创建路径（yaffs_create_initial_dir），调用 yaffs_create_fake_dir、yaffs_add_obj_to_dir。
+// 功能：初始化 YAFFS 四个初始目录：deleted(3)、unlinked(4)、root(1, 0x41ed) 与 lost+found(2, 0x41c0)，建立父子链表；返回是否全部创建成功。
 // 名称：yaffs_create_initial_dir
 // 地址：0xc04f1a88
 // 组件：Linux

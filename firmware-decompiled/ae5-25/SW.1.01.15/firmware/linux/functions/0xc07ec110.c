@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的初始化路径（scsi_init_procfs），调用 proc_mkdir、proc_create_data、remove_proc_entry。
+// 功能：创建 /proc/scsi 目录及其 scsi 汇总文件，创建失败时逐级删除已创建项并返回 -ENOMEM。
 // 名称：scsi_init_procfs
 // 地址：0xc07ec110
 // 组件：Linux

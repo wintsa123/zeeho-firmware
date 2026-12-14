@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的打开路径（usb_open），调用 down_read、try_module_get、module_put。
+// 功能：打开 USB 设备节点：按次设备号从 usb_minors 表找到 usb_driver 并 try_module_get，调用其 open 回调，替换 file->private_data 中的归属模块。
 // 名称：usb_open
 // 地址：0xc05c5c24
 // 组件：Linux

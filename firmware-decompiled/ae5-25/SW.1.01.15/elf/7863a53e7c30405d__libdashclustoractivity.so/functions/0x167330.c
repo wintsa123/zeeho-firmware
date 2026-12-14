@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QList 的调用。
+// 功能：设置标题状态样式：把选中/未选中两张状态图对应到 +0x94、+0x98 两个五元素 QString 列表，写入 0x9c/0xa0/0xa4/0xa8 字段后调用 SetFirstBaseStyle，最后把 +0x8c 置 0x13。
 // 名称：SetTitleStateStyle
 // 地址：0x167330
 // 组件：libdashclustoractivity.so

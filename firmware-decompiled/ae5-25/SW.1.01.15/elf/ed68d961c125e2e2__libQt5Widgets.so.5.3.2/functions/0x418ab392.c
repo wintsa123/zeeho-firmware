@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainter::renderHints、QPainter::setRenderHint 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_418ab340、QPainter::renderHints、QPainter::setRenderHint、QPixmap::size、qDrawBorderPixmap，操作全局量 DAT_419a1c34，读写参数对象字段。
 // 名称：FUN_418ab392
 // 地址：0x418ab392
 // 组件：libQt5Widgets.so.5.3.2

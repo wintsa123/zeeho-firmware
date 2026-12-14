@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、printk 的调用。
+// 功能：挂载 SquashFS 主流程：读超级块并校验魔数/版本/块大小，分配 msblk，初始化缓存与解压器、读 id/fragment/xattr 表、建立根 inode 并设置导出操作，失败逐项清理。
 // 名称：squashfs_fill_super
 // 地址：0xc04d4370
 // 组件：Linux

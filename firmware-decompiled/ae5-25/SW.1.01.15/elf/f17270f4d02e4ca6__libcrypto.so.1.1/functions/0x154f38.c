@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BUF_MEM_new、BUF_MEM_free 的调用。
+// 功能：实现 TXT_DB_write：设置、写入或发送数据；调用 BUF_MEM_new、BUF_MEM_free、OPENSSL_sk_num、OPENSSL_sk_value、BUF_MEM_grow_clean，操作全局量 LAB_00155030、LAB_00154fb4，根据条件分支处理，包含循环遍历。
 // 名称：TXT_DB_write
 // 地址：0x154f38
 // 组件：libcrypto.so.1.1

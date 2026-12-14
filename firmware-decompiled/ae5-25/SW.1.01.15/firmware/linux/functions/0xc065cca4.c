@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sock_tx_timestamp 的调用。
+// 功能：若套接字启用了发送时间戳选项，则调用 __sock_tx_timestamp 把时间戳写入 skb 控制块。
 // 名称：tcp_tx_timestamp.part.0
 // 地址：0xc065cca4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、av_log 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 LZCOUNT、FUN_0013a774、FUN_002c2348、av_log、memcpy，使用字符串 "slice type %d too large at %d %d "，并访问全局量 DAT_0008963c，根据条件分支处理。
 // 名称：FUN_001439b4
 // 地址：0x1439b4
 // 组件：libavcodec.so.56.13.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vm_mmap、down_write 的调用。
+// 功能：把 GPU 物理页映射到用户进程地址空间，创建 VMA、设置缓存属性并逐页 remap_pfn_range。
 // 名称：_DefaultMapUser
 // 地址：0xc056f7d4
 // 组件：Linux

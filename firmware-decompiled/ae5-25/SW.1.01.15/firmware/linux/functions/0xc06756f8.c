@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_udp_tunnel_segment、__pskb_pull_tail 的调用。
+// 功能：UDP UFO 分段：带 GSO 标志的报文转交 skb_udp_tunnel_segment；否则校验 UDP 长度与分段条件，必要时用 skb_checksum 计算校验和、设置 CHECKSUM_PARTIAL 并调用 skb_segment 切分，异常返回 -EINVAL。
 // 名称：udp4_ufo_fragment
 // 地址：0xc06756f8
 // 组件：Linux

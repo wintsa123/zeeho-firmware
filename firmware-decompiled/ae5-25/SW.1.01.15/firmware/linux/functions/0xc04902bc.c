@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、cpuset_print_current_mems_allowed 的调用。
+// 功能：OOM 现场打印内存头部信息：输出任务名/pid、内存 cpuset 与 show_mem 摘要、各 zone 与 buddy 统计信息
 // 名称：dump_header.constprop.0
 // 地址：0xc04902bc
 // 组件：Linux

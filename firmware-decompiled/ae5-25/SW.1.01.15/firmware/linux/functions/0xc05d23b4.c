@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、unregister_gadget 的调用。
+// 功能：configfs 取消函数与配置的链接：持锁若 gadget 已注册则先 unregister_gadget，在配置函数链表中按函数指针定位并摘除，最后 usb_put_function 释放引用。
 // 名称：config_usb_cfg_unlink
 // 地址：0xc05d23b4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00080ea0、av_log、packet、FUN_000805c8、FUN_000803a8，使用字符串 "Unknown packet type received 0x%02X "，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_000833d8
 // 地址：0x833d8
 // 组件：libavformat.so.56.15.102

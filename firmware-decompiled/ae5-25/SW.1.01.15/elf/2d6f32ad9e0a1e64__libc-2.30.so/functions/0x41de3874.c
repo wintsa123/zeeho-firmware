@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、memcpy 的调用。
+// 功能：实现 __merge_grp：复制、移动或整理数据；调用 strcmp、malloc、memcpy、strlen、free，操作全局量 LAB_41de3912，根据条件分支处理，包含循环遍历。
 // 名称：__merge_grp
 // 地址：0x41de3874
 // 组件：libc-2.30.so

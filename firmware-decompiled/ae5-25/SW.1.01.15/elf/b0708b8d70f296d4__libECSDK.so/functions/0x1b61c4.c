@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_add_lock、CRYPTO_free_ex_data 的调用。
+// 功能：实现 BIO_free：清理、释放相关资源或注销对象；调用 CRYPTO_add_lock、CRYPTO_free_ex_data、CRYPTO_free，使用字符串 "bio_lib.c"，根据条件分支处理，返回处理结果。
 // 名称：BIO_free
 // 地址：0x1b61c4
 // 组件：libECSDK.so

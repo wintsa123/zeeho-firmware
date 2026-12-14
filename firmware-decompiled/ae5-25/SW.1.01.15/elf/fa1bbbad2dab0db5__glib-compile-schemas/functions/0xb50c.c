@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_string_new、g_string_append_len 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g_string_new、g_string_append_len、g_queue_is_empty、g_queue_pop_head、g_assertion_message_expr，使用字符串 "GLib-GIO"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0000b50c
 // 地址：0xb50c
 // 组件：glib-compile-schemas

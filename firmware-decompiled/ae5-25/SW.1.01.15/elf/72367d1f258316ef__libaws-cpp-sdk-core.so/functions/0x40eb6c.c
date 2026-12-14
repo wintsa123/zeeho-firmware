@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_string、aws_byte_buf_append_dynamic 的调用。
+// 功能：按签名算法校验并追加作用域终止串：算法编号小于 3 时追加 “aws4_request” 固定串，否则报错误码 0x1800。
 // 名称：FUN_0040eb6c
 // 地址：0x40eb6c
 // 组件：libaws-cpp-sdk-core.so

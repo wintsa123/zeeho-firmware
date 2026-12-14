@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetUnderlyingSocket、connect 的调用。
+// 功能：SimpleUDP::Connect：取出底层套接字 fd，直接调用 connect 连接给定 sockaddr 与长度并返回其结果。
 // 名称：Connect
 // 地址：0x33d274
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Core_PushIdentity、ILayerContext_Real::GetPrimaryRegion 的调用。
+// 功能：实现 CoreLayerContextDispatch__Dispatch：解析输入并执行相应处理流程；调用 DirectFB::CoreLayerContextDispatch__Dispatch、Core_PushIdentity、ILayerContext_Real::GetPrimaryRegion、fusion_reactor_add_permissions、fusion_ref_add_permissions，操作全局量 PTR_GetPrimaryRegion_000bd958、LAB_0003…
 // 名称：CoreLayerContextDispatch__Dispatch
 // 地址：0x3e8ac
 // 组件：libdirectfb-1.6.so.0.3.0

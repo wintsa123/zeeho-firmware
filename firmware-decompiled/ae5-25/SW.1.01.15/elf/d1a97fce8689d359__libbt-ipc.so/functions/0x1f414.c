@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_log_enable、__android_log_print 的调用。
+// 功能：实现 BleGattMgr_Connect：初始化、分配或创建对象并建立所需关联；调用 is_log_enable、get_log_level、__android_log_print、BTAddr_t_to_str、snprintf，使用字符串 "goc-ipc"，根据条件分支处理。
 // 名称：BleGattMgr_Connect
 // 地址：0x1f414
 // 组件：libbt-ipc.so

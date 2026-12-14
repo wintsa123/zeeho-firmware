@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DescriptorPool::Tables::AllocateString、std::__cxx11::string::_M_replace_aux 的调用。
+// 功能：实现 BuildMessage：输出日志或调试信息；调用 google::protobuf::DescriptorBuilder::BuildMessage、DescriptorPool::Tables::AllocateString、std::__cxx11::string::_M_replace_aux、std::__cxx11::string::_M_append、ValidateSymbolName，使用字符串 "Extension range $0 to $1 includes field "$2"…
 // 名称：BuildMessage
 // 地址：0x66b70
 // 组件：libprotobuf.so.8.0.0

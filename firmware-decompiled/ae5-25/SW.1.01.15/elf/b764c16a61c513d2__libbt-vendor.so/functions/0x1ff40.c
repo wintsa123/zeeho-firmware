@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtk_get_bt_firmware、SUB42 的调用。
+// 功能：实现 hw_usb_config_cback：处理相关业务逻辑；调用 free、FUN_0001f960、rtk_get_bt_firmware、userial_vendor_usb_ioctl、FUN_0001fafc，操作全局量 LAB_0001ffd0、LAB_0001ff92，按多分支选择处理路径，包含循环遍历。
 // 名称：hw_usb_config_cback
 // 地址：0x1ff40
 // 组件：libbt-vendor.so

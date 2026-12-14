@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BLE GATT 事件总回调：按事件类型处理 UUID 注册/注销日志、连接与断开日志、服务/特征/描述符发现（匹配特征 UUID 时记录声明句柄）、数据接收（累积帧、校验和、写 MP3 文件并通知上层）以及远端设备信息上报。
 // 名称：BTGattCBK
 // 地址：0x413e4
 // 组件：libbluetoothmodule.so

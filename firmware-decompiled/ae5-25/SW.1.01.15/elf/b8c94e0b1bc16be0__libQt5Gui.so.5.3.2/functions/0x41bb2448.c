@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QGridLayoutEngine::fillRowData。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41bb50a2，操作全局量 LAB_41bb24a4，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41bb2448
 // 地址：0x41bb2448
 // 组件：libQt5Gui.so.5.3.2

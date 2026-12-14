@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete__ 的调用。
+// 功能：实现 releaseBTPhoneHistoryRecordBuffer：清理、释放相关资源或注销对象；调用 spbt::BnBlueTooth::releaseBTPhoneHistoryRecordBuffer、operator_delete__，根据条件分支处理，返回处理结果。
 // 名称：releaseBTPhoneHistoryRecordBuffer
 // 地址：0x4a8c4
 // 组件：libbluetooth_service.so

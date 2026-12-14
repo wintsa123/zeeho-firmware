@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 String8 的调用。
+// 功能：实现 getVersion：查询、读取或获取所需数据；调用 sp_volume::SPVolumeManagerImpl::getVersion、android::String8::~String8，使用字符串 "2.4"，返回处理结果。
 // 名称：getVersion
 // 地址：0x13078
 // 组件：libvolume_manager.so.2.4.1

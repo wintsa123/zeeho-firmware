@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的设置路径（clk_set_parent），调用 clk_core_set_parent_part_0。
+// 功能：clk_set_parent 公共接口：取 clk 的 core 与父 clk 的 core，调用 clk_core_set_parent_part_0 完成父时钟切换并返回结果
 // 名称：clk_set_parent
 // 地址：0xc054eaa4
 // 组件：Linux

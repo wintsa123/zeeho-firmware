@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fseeko64、__errno_location 的调用。
+// 功能：移动文件位置：将 64 位偏移量（两参数拼接）和 whence 传给 fseeko64，失败时读取 errno 翻译为 AWS 错误（缺省 0x2a），成功返回 0。
 // 名称：aws_fseek
 // 地址：0x56b824
 // 组件：libaws-cpp-sdk-core.so

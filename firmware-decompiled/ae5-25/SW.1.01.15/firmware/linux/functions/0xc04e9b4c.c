@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：读取 overlay dentry 的 64 位版本号：直接返回 ovl_entry+8 处的计数器值。
 // 名称：ovl_dentry_version_get
 // 地址：0xc04e9b4c
 // 组件：Linux

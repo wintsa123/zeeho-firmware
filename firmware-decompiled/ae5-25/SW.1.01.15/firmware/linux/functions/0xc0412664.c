@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dma_mmap_from_coherent、remap_pfn_range 的调用。
+// 功能：DMA 缓冲内存映射核心：先尝试 dma_mmap_from_coherent，否则校验长度并 remap_pfn_range 映射物理页
 // 名称：__arm_dma_mmap.constprop.0
 // 地址：0xc0412664
 // 组件：Linux

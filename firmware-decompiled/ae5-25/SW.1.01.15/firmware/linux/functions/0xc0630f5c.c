@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 neigh_del_timer、neigh_invalidate 的调用。
+// 功能：更新邻居状态与链路层地址：校验状态迁移与锁，比较/替换 lladdr，处理 NUD_NOARP/PERMANENT 限制，触发 NETEVENT_NEIGH_UPDATE 与 netlink 通知，管理定时器并释放被替换的 skb 队列。
 // 名称：neigh_update
 // 地址：0xc0630f5c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfifo_copy_out 的调用。
+// 功能：按记录方式从 kfifo 读出数据：读取记录长度、调用 kfifo_copy_out 复制内容，并把记录长度写到输出参数。
 // 名称：kfifo_out_copy_r
 // 地址：0xc053bb00
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::setQObjectShared、SUB41 的调用。
+// 功能：用裸指针构造 QSharedPointer<AnimationAction>：分配 0x10 控制块、写入对象指针与删除器并置引用计数为 1，调用 setQObjectShared 标记 QObject 共享；指针为空时结果置 0。
 // 名称：FUN_41fa58b0
 // 地址：0x41fa58b0
 // 组件：libappframework.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xd3c 处的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000204c8、progress、FUN_00020a34、FUN_00063708、FUN_00066518，使用字符串 "HS 2.0: Cannot start fetch_osu - interface di…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00063738
 // 地址：0x63738
 // 组件：wpa_supplicant

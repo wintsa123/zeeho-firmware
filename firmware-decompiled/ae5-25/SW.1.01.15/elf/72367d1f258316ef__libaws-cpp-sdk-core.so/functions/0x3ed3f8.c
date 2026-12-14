@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr 的调用。
+// 功能：把 aws_credentials_provider* 包装为 shared_ptr<ICredentialsProvider>：指针非空时 MakeShared<CredentialsProvider> 并 static_pointer_cast 到接口，空时返回空 shared_ptr。
 // 名称：FUN_003ed3f8
 // 地址：0x3ed3f8
 // 组件：libaws-cpp-sdk-core.so

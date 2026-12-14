@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios::operator_cast_to_bool、writeOutput 的调用。
+// 功能：SymmetricCryptoBufSink::sync：检查 cipher 与目标流可用后调用 writeOutput 把暂存明文加密写出，成功返回 0，失败返回 -1。
 // 名称：sync
 // 地址：0x351356
 // 组件：libaws-cpp-sdk-core.so

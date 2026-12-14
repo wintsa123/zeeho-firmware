@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 authunix_create_default、socket 的调用。
+// 功能：实现 clnt_broadcast：处理相关业务逻辑；调用 authunix_create_default、socket、dcgettext、perror、setsockopt，使用字符串 "Cannot create socket for broadcast rpc"，并访问全局量 LAB_41e1fc06，根据条件分支处理。
 // 名称：clnt_broadcast
 // 地址：0x41e1fa58
 // 组件：libc-2.30.so

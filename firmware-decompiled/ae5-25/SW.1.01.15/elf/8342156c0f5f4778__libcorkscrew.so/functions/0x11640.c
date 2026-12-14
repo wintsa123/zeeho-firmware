@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 acquire_my_map_info_list、init_memory 的调用。
+// 功能：实现 unwind_backtrace：处理相关业务逻辑；调用 acquire_my_map_info_list、init_memory、_Unwind_Backtrace、release_my_map_info_list，操作全局量 LAB_000115f8_1，根据条件分支处理，返回处理结果。
 // 名称：unwind_backtrace
 // 地址：0x11640
 // 组件：libcorkscrew.so

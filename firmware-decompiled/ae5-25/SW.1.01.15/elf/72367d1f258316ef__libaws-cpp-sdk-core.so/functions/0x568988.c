@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_IsInvalid、cJSON_Delete 的调用。
+// 功能：销毁 JSON 值：忽略空指针和无效类型节点，其余节点调用 cJSON_Delete 递归释放。
 // 名称：aws_json_value_destroy
 // 地址：0x568988
 // 组件：libaws-cpp-sdk-core.so

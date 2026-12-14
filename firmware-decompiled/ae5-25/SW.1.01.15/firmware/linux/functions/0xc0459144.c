@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：把任务迁移到所有已挂载 cgroup 层级中对应的 cgroup：持 cgroup_mutex 和 percpu_rwsem，遍历 cgroup 根列表逐层计算目标 cgroup 并调用 cgroup_attach_task。
 // 名称：cgroup_attach_task_all
 // 地址：0xc0459144
 // 组件：Linux

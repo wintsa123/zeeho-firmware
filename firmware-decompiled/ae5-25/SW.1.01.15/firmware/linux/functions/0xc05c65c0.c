@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：显示当前接口 altsetting 的 bInterfaceNumber 字段。
 // 名称：bInterfaceNumber_show
 // 地址：0xc05c65c0
 // 组件：Linux

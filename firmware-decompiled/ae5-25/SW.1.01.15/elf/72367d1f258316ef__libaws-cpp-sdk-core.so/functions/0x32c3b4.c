@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、get 的调用。
+// 功能：断言 index 小于数组长度后，返回 Array<string> 中第 index 个 string 元素的引用
 // 名称：GetItem
 // 地址：0x32c3b4
 // 组件：libaws-cpp-sdk-core.so

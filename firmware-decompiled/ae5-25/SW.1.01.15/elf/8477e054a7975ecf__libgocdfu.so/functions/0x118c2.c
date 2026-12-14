@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_vprint 的调用。
+// 功能：实现 __err_print：输出日志或调试信息；调用 __android_log_vprint。
 // 名称：__err_print
 // 地址：0x118c2
 // 组件：libgocdfu.so

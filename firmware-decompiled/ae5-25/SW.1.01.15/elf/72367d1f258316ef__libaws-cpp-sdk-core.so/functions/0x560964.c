@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_gmtime、aws_localtime 的调用。
+// 功能：把纪元时间转换为分解时间结构：按参数选择 gmtime 或 localtime，将得到的 tm 的各整数字段拷贝到输出结构。
 // 名称：s_get_time_struct
 // 地址：0x560964
 // 组件：libaws-cpp-sdk-core.so

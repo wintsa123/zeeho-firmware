@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、Aws::Utils::HashingUtils::HashString 的调用。
+// 功能：实现 GetBucketCannedACLForName：查询、读取或获取所需数据；调用 Aws::S3::Model::BucketCannedACLMapper::GetBucketCannedACLForName、std::__cxx11::string::c_str、Aws::Utils::HashingUtils::HashString、Aws::GetEnumOverflowContainer、Aws::Utils::EnumParseOverflowContainer::StoreOverflo…
 // 名称：GetBucketCannedACLForName
 // 地址：0x1ccf94
 // 组件：libaws-cpp-sdk-s3.so

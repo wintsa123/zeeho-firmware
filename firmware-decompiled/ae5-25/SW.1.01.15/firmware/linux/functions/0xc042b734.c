@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：计算节点级 unbound CPU 掩码：把输入属性中的 cpumask 字段复制到输出参数，为 NUMA 节点生成可用 CPU 集合。
 // 名称：wq_calc_node_cpumask.constprop.0
 // 地址：0xc042b734
 // 组件：Linux

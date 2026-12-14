@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_wchan、ptrace_may_access 的调用。
+// 功能：proc_pid_wchan：显示 /proc/pid/wchan 的内核等待函数；get_wchan 取任务阻塞位置，ptrace_may_access(task,9) 权限通过且 lookup_symbol_name 查符号成功时输出符号名，否则输出 0。
 // 名称：proc_pid_wchan
 // 地址：0xc04c4bf8
 // 组件：Linux

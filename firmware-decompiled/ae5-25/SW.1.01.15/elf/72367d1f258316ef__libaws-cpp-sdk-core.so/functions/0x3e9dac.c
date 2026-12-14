@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 map、aws_json_const_iterate_object 的调用。
+// 功能：枚举 JSON 对象的全部成员：构造 map<string,JsonView>，底层值非空时用 aws_json_const_iterate_object 逐项回调，将键值对写入该映射后返回。
 // 名称：GetAllObjects[abi:cxx11]
 // 地址：0x3e9dac
 // 组件：libaws-cpp-sdk-core.so

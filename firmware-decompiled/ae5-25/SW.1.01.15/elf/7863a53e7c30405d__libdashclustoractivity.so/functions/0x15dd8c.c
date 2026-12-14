@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spappframework::ModuleManager::self、QString::QString 的调用。
+// 功能：校验升级包：取 OTAModulePlugin 的 OTAModule 并调用 verify，返回校验结果。
 // 名称：Vertify
 // 地址：0x15dd8c
 // 组件：libdashclustoractivity.so

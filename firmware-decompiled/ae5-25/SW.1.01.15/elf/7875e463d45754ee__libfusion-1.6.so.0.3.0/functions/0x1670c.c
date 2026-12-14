@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、fusion_shcalloc 的调用。
+// 功能：实现 fusion_hash_insert：设置、写入或发送数据；调用 FUN_00016f9c、strcmp、fusion_shcalloc、direct_calloc、fusion_hash_should_resize，使用字符串 "fusion_hash_insert"，并访问全局量 LAB_00016746，根据条件分支处理。
 // 名称：fusion_hash_insert
 // 地址：0x1670c
 // 组件：libfusion-1.6.so.0.3.0

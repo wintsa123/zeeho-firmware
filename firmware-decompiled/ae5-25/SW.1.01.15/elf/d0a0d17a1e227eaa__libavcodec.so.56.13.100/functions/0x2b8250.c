@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_mallocz、av_freep 的调用。
+// 功能：实现 av_parser_init：初始化、分配或创建对象并建立所需关联；调用 av_mallocz、av_freep、av_free，操作全局量 DAT_0096e9d8，根据条件分支处理，包含循环遍历。
 // 名称：av_parser_init
 // 地址：0x2b8250
 // 组件：libavcodec.so.56.13.100

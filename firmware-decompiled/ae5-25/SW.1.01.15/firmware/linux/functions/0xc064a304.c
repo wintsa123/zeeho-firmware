@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：输出 /proc/net/netfilter/nf_log 单行：协议族未绑定 logger 时打印 NONE，已绑定时按 '%2lld %s (' 格式打印 logger 名称与模块名。
 // 名称：seq_show
 // 地址：0xc064a304
 // 组件：Linux

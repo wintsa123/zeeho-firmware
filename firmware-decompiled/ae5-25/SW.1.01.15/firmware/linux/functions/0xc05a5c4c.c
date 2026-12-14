@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、disableIRQinterrupts 的调用。
+// 功能：sg 设备 proc 序列起始：按 seq_pos 在 idr 中遍历 sg 设备，分配位置节点并返回对应 sg_device。
 // 名称：dev_seq_start
 // 地址：0xc05a5c4c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toUtf8_helper、QFontEngine::convertToPostscriptFontFamilyName 的调用。
+// 功能：实现 properties：处理相关业务逻辑；调用 QFontEngineFT::properties、FUN_0001e404、QString::toUtf8_helper、QFontEngine::convertToPostscriptFontFamilyName、FUN_0001c0f8，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：properties
 // 地址：0x1ed66
 // 组件：libqdirectfb.so

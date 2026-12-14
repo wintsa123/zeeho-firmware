@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_get_def_var、printk 的调用。
+// 功能：实现 rtw_dump_phy_cap_by_hal：输出日志或调试信息；调用 rtw_hal_get_def_var、printk、seq_printf，使用字符串 "Supported"，根据条件分支处理。
 // 名称：rtw_dump_phy_cap_by_hal
 // 地址：0x98b2c
 // 组件：8733bs.ko

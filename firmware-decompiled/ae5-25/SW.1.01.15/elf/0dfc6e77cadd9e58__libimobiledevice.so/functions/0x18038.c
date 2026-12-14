@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fputs、fputc 的调用。
+// 功能：实现 debug_buffer：输出日志或调试信息；调用 fprintf、fputs、fputc，使用字符串 "%04x:"，并访问全局量 DAT_0003ab08，根据条件分支处理。
 // 名称：debug_buffer
 // 地址：0x18038
 // 组件：libimobiledevice.so

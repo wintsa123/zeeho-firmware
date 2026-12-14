@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、ASN1_INTEGER_get 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 OBJ_obj2nid、ASN1_INTEGER_get、ERR_put_error，使用字符串 "crypto/asn1/tasn_utl.c"，并访问全局量 LAB_00076322，根据条件分支处理。
 // 名称：FUN_000762a8
 // 地址：0x762a8
 // 组件：libcrypto.so.1.1

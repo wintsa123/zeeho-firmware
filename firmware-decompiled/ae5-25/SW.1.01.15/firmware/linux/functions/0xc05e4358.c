@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、kmem_cache_alloc 的调用。
+// 功能：打开 serport 行规程：检查 CAP_SYS_ADMIN 权限，分配 serport 结构并初始化等待队列，记录打开标志。
 // 名称：serport_ldisc_open
 // 地址：0xc05e4358
 // 组件：Linux

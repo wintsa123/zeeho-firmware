@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、kmem_cache_alloc 的调用。
+// 功能：初始化 IP cork（发送暂存）结构：保存路由 dst、分片 MTU、getfrag 回调、标志与首部长度等，供后续 append 数据与组包使用。
 // 名称：ip_setup_cork
 // 地址：0xc0655b38
 // 组件：Linux

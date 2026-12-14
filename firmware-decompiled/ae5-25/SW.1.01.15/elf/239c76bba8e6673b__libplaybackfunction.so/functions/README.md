@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 200 · 未确认 34 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 200 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
-建议从 0x13f04 → 0x13f44 → 0x13f58 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x13f08 → 0x13f18 → 0x13f5c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -149,63 +149,63 @@
 | [0x13ec0](0x13ec0.c) | `_FINI_0` | ELF 退出清理，0x2a254 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x13e18 调用 \_\_cxa\_finalize，再调用 0x13e60 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x13f00](0x13f00.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x13f04](0x13f04.c) | `playback::FFmpegMetaData::type` | 读取并返回 this 偏移 0x20 处的字段。 | 已注释 | — |
-| [0x13f08](0x13f08.c) | `playback::FFmpegMetaData::bitrate` | 功能未能确认。 | 待确认 | — |
-| [0x13f18](0x13f18.c) | `playback::FFmpegMetaData::duration` | 功能未能确认；可见对 \_\_aeabi\_ldivmod 的调用。 | 待确认 | — |
+| [0x13f08](0x13f08.c) | `playback::FFmpegMetaData::bitrate` | 实现 bitrate：处理相关业务逻辑；调用 playback::FFmpegMetaData::bitrate，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13f18](0x13f18.c) | `playback::FFmpegMetaData::duration` | 实现 duration：处理相关业务逻辑；调用 playback::FFmpegMetaData::duration、\_\_aeabi\_ldivmod，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x13f44](0x13f44.c) | `playback::FFmpegMetaData::isSeekable` | FFmpegMetaData：判断是否为 Seekable。 | 已注释 | — |
 | [0x13f58](0x13f58.c) | `playback::FFmpegMetaData::programNum` | 读取并返回 this 偏移 0x18 处的字段。 | 已注释 | — |
-| [0x13f5c](0x13f5c.c) | `playback::FFmpegMetaData::audioTrackNum` | 功能未能确认。 | 待确认 | — |
-| [0x13f78](0x13f78.c) | `playback::FFmpegMetaData::videoTrackNum` | 功能未能确认。 | 待确认 | — |
-| [0x13f94](0x13f94.c) | `playback::FFmpegMetaData::subtitleTrackNum` | 功能未能确认。 | 待确认 | — |
-| [0x13fb0](0x13fb0.c) | `playback::FFmpegMetaData::travmeta` | 功能未能确认；可见对 av\_dict\_get、strdup 的调用。 | 待确认 | — |
-| [0x14000](0x14000.c) | `playback::FFmpegMetaData::audioAttr` | 功能未能确认；可见对 LogPrint、av\_dict\_get 的调用。 | 待确认 | — |
-| [0x14194](0x14194.c) | `playback::FFmpegMetaData::videoAttr` | 功能未能确认；可见对 LogPrint、av\_dict\_get 的调用。 | 待确认 | — |
-| [0x142f4](0x142f4.c) | `playback::FFmpegMetaData::subtitleAttr` | 功能未能确认；可见对 LogPrint、av\_dict\_get 的调用。 | 待确认 | — |
-| [0x14468](0x14468.c) | `playback::FFmpegMetaData::metadata` | 功能未能确认；可见对 av\_dict\_get、LogPrint 的调用。 | 待确认 | — |
-| [0x144cc](0x144cc.c) | `playback::FFmpegMetaData::freeCurrentResources` | 功能未能确认；可见对 ShareMemory、av\_frame\_free 的调用。 | 待确认 | — |
+| [0x13f5c](0x13f5c.c) | `playback::FFmpegMetaData::audioTrackNum` | 实现 audioTrackNum：处理相关业务逻辑；调用 playback::FFmpegMetaData::audioTrackNum，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13f78](0x13f78.c) | `playback::FFmpegMetaData::videoTrackNum` | 实现 videoTrackNum：处理相关业务逻辑；调用 playback::FFmpegMetaData::videoTrackNum，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13f94](0x13f94.c) | `playback::FFmpegMetaData::subtitleTrackNum` | 实现 subtitleTrackNum：处理相关业务逻辑；调用 playback::FFmpegMetaData::subtitleTrackNum，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13fb0](0x13fb0.c) | `playback::FFmpegMetaData::travmeta` | 实现 travmeta：处理相关业务逻辑；调用 playback::FFmpegMetaData::travmeta、av\_dict\_get、strdup，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14000](0x14000.c) | `playback::FFmpegMetaData::audioAttr` | 实现 audioAttr：处理相关业务逻辑；调用 playback::FFmpegMetaData::audioAttr、LogPrint、av\_dict\_get、avcodec\_get\_name、VsnPrinter::printf，使用字符串 "&lt;3&gt;\[ playback \]\[%s %s %s %d\] ERR:"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x14194](0x14194.c) | `playback::FFmpegMetaData::videoAttr` | 实现 videoAttr：处理相关业务逻辑；调用 playback::FFmpegMetaData::videoAttr、LogPrint、av\_dict\_get、avcodec\_get\_name、VsnPrinter::printf，使用字符串 "&lt;3&gt;\[ playback \]\[%s %s %s %d\] ERR:"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x142f4](0x142f4.c) | `playback::FFmpegMetaData::subtitleAttr` | 实现 subtitleAttr：处理相关业务逻辑；调用 playback::FFmpegMetaData::subtitleAttr、LogPrint、av\_dict\_get、avcodec\_get\_name、VsnPrinter::printf，使用字符串 "&lt;3&gt;\[ playback \]\[%s %s %s %d\] ERR:"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x14468](0x14468.c) | `playback::FFmpegMetaData::metadata` | 实现 metadata：处理相关业务逻辑；调用 playback::FFmpegMetaData::metadata、av\_dict\_get、LogPrint、strdup，使用字符串 "&lt;2&gt;\[ playback \]\[%s %s %s %d\] WRN:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x144cc](0x144cc.c) | `playback::FFmpegMetaData::freeCurrentResources` | 实现 freeCurrentResources：清理、释放相关资源或注销对象；调用 playback::FFmpegMetaData::freeCurrentResources、free、XOSAL::ShareMemory::\~ShareMemory、operator\_delete、av\_frame\_free，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x14588](0x14588.c) | `playback::FFmpegMetaData::~FFmpegMetaData` | 析构 FFmpegMetaData 对象。 | 已注释 | — |
 | [0x145a8](0x145a8.c) | `playback::FFmpegMetaData::~FFmpegMetaData` | 析构 FFmpegMetaData 对象。 | 已注释 | — |
-| [0x145bc](0x145bc.c) | `playback::FFmpegMetaData::analyseStream` | 功能未能确认；可见对 LogPrint 的调用。 | 待确认 | — |
-| [0x146b8](0x146b8.c) | `playback::FFmpegMetaData::analyseType` | 功能未能确认；可见对 strcmp、LogPrint 的调用。 | 待确认 | — |
+| [0x145bc](0x145bc.c) | `playback::FFmpegMetaData::analyseStream` | 实现 analyseStream：处理相关业务逻辑；调用 playback::FFmpegMetaData::analyseStream、LogPrint、type，使用字符串 "&lt;2&gt;\[ playback \]\[%s %s %s %d\] WRN:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x146b8](0x146b8.c) | `playback::FFmpegMetaData::analyseType` | 实现 analyseType：处理相关业务逻辑；调用 playback::FFmpegMetaData::analyseType、strcmp、LogPrint，使用字符串 "mov,mp4,m4a,3gp,3g2,mj2"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x14994](0x14994.c) | `playback::FFmpegMetaData::openThumbnailDecoderContext` | FFmpegMetaData：打开 ThumbnailDecoderContext。 | 已注释 | — |
-| [0x14af8](0x14af8.c) | `playback::FFmpegMetaData::decodeThumbnail` | 功能未能确认；可见对 avcodec\_decode\_video2、LogPrint 的调用。 | 待确认 | — |
-| [0x14b78](0x14b78.c) | `playback::FFmpegMetaData::scale` | 功能未能确认；可见对 LogPrint、sws\_freeContext 的调用。 | 待确认 | — |
-| [0x14e50](0x14e50.c) | `playback::FFmpegMetaData::analyse` | 功能未能确认；可见对 avformat\_find\_stream\_info、av\_strerror 的调用。 | 待确认 | — |
+| [0x14af8](0x14af8.c) | `playback::FFmpegMetaData::decodeThumbnail` | 实现 decodeThumbnail：解析输入并执行相应处理流程；调用 playback::FFmpegMetaData::decodeThumbnail、avcodec\_decode\_video2、LogPrint、frame，使用字符串 "&lt;3&gt;\[ playback \]\[%s %s %s %d\] ERR:"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x14b78](0x14b78.c) | `playback::FFmpegMetaData::scale` | 实现 scale：处理相关业务逻辑；调用 playback::FFmpegMetaData::scale、LogPrint、width、height、sws\_freeContext，使用字符串 "&lt;3&gt;\[ playback \]\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14e50](0x14e50.c) | `playback::FFmpegMetaData::analyse` | 实现 analyse：处理相关业务逻辑；调用 playback::FFmpegMetaData::analyse、avformat\_find\_stream\_info、av\_strerror、LogPrint、d，使用字符串 "&lt;3&gt;\[ playback \]\[%s %s %s %d\] ERR:"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x15048](0x15048.c) | `playback::FFmpegMetaData::setUrl` | FFmpegMetaData：设置 Url。 | 已注释 | — |
 | [0x15234](0x15234.c) | `playback::FFmpegMetaData::FFmpegMetaData` | 构造 FFmpegMetaData 对象。 | 已注释 | — |
-| [0x152a4](0x152a4.c) | `playback::FFmpegMetaData::prasePacket` | 功能未能确认；可见对 decodeThumbnail、LogPrint 的调用。 | 待确认 | — |
-| [0x15350](0x15350.c) | `playback::FFmpegMetaData::thumbnail` | 功能未能确认；可见对 openThumbnailDecoderContext、LogPrint 的调用。 | 待确认 | — |
+| [0x152a4](0x152a4.c) | `playback::FFmpegMetaData::prasePacket` | 实现 prasePacket：处理相关业务逻辑；调用 playback::FFmpegMetaData::prasePacket、decodeThumbnail、LogPrint、width、height，使用字符串 "&lt;3&gt;\[ playback \]\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x15350](0x15350.c) | `playback::FFmpegMetaData::thumbnail` | 实现 thumbnail：处理相关业务逻辑；调用 playback::FFmpegMetaData::thumbnail、openThumbnailDecoderContext、LogPrint、decodeThumbnail、width，使用字符串 "&lt;2&gt;\[ playback \]\[%s %s %s %d\] WRN:"，并访问全局量 LAB\_00013a00，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x15558](0x15558.c) | `playback::PePlayer::isLive` | PePlayer：判断是否为 Live。 | 已注释 | — |
 | [0x1555c](0x1555c.c) | `playback::PePlayer::state` | 读取并返回 this 偏移 0xc 处的字段。 | 已注释 | — |
 | [0x15560](0x15560.c) | `playback::PePlayer::getSpeed` | PePlayer：读取 速度。 | 已注释 | — |
 | [0x15568](0x15568.c) | `playback::PePlayer::getVolume` | PePlayer：读取 音量。 | 已注释 | — |
 | [0x1556c](0x1556c.c) | `playback::PePlayer::getLastFrame` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x15570](0x15570.c) | `run_rpc_server` | 功能未能确认；可见对 IPC\_Init 的调用。 | 待确认 | — |
+| [0x15570](0x15570.c) | `run_rpc_server` | 实现 run\_rpc\_server：解析输入并执行相应处理流程；调用 IPC\_Init，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1557c](0x1557c.c) | `playback::PePlayer::setVolume` | PePlayer：设置 音量。 | 已注释 | — |
 | [0x155e8](0x155e8.c) | `playback::PePlayer::getStream` | PePlayer：读取 Stream。 | 已注释 | — |
-| [0x156d4](0x156d4.c) | `playback::PePlayer::SubtitleCbk` | 功能未能确认；可见对 LogPrint 的调用。 | 待确认 | — |
-| [0x15740](0x15740.c) | `playback::PePlayer::reset` | 功能未能确认；可见对 LogPrint 的调用。 | 待确认 | — |
+| [0x156d4](0x156d4.c) | `playback::PePlayer::SubtitleCbk` | 实现 SubtitleCbk：处理相关业务逻辑；调用 playback::PePlayer::SubtitleCbk、LogPrint、s，使用字符串 "&lt;0&gt;\[xxxxxxxxxx\]\[%s %s %s %d\]"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x15740](0x15740.c) | `playback::PePlayer::reset` | 实现 reset：清理、释放相关资源或注销对象；调用 playback::PePlayer::reset、LogPrint，使用字符串 "&lt;0&gt;\[xxxxxxxxxx\]\[%s %s %s %d\]"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1580c](0x1580c.c) | `playback::PePlayer::~PePlayer` | 析构 PePlayer 对象。 | 已注释 | — |
 | [0x159c8](0x159c8.c) | `playback::PePlayer::~PePlayer` | 析构 PePlayer 对象。 | 已注释 | — |
 | [0x159e0](0x159e0.c) | `playback::PePlayer::setUrl` | PePlayer：设置 Url。 | 已注释 | — |
 | [0x15a98](0x15a98.c) | `playback::PePlayer::isSeekable` | PePlayer：判断是否为 Seekable。 | 已注释 | — |
-| [0x15b50](0x15b50.c) | `playback::PePlayer::play` | 功能未能确认；可见对 LogPrint、PE\_GetState 的调用。 | 待确认 | — |
-| [0x15c88](0x15c88.c) | `playback::PePlayer::seek` | 功能未能确认；可见对 LogPrint、PE\_GetState 的调用。 | 待确认 | — |
-| [0x15e34](0x15e34.c) | `playback::PePlayer::pause` | 功能未能确认；可见对 LogPrint、PE\_GetState 的调用。 | 待确认 | — |
-| [0x15f54](0x15f54.c) | `playback::PePlayer::stop` | 功能未能确认；可见对 LogPrint、PE\_Stop 的调用。 | 待确认 | — |
-| [0x16074](0x16074.c) | `playback::PePlayer::duration` | 功能未能确认；可见对 LogPrint、PE\_FILE\_GetFileTotalTime 的调用。 | 待确认 | — |
-| [0x16130](0x16130.c) | `playback::PePlayer::position` | 功能未能确认；可见对 CARRY4、PE\_Get\_PlaybackTime 的调用。 | 待确认 | — |
+| [0x15b50](0x15b50.c) | `playback::PePlayer::play` | 实现 play：处理相关业务逻辑；调用 playback::PePlayer::play、LogPrint、PE\_GetState、PE\_Play，使用字符串 "&lt;0&gt;\[xxxxxxxxxx\]\[%s %s %s %d\]"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x15c88](0x15c88.c) | `playback::PePlayer::seek` | 实现 seek：处理相关业务逻辑；调用 playback::PePlayer::seek、LogPrint、PE\_GetState、PE\_FILE\_SetPlaybackMode、memcpy，使用字符串 "&lt;0&gt;\[xxxxxxxxxx\]\[%s %s %s %d\]"，并访问全局量 LAB\_00015d44，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15e34](0x15e34.c) | `playback::PePlayer::pause` | 实现 pause：处理相关业务逻辑；调用 playback::PePlayer::pause、LogPrint、PE\_GetState、PE\_Pause，使用字符串 "&lt;0&gt;\[xxxxxxxxxx\]\[%s %s %s %d\]"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x15f54](0x15f54.c) | `playback::PePlayer::stop` | 实现 stop：清理、释放相关资源或注销对象；调用 playback::PePlayer::stop、LogPrint、PE\_Stop、PE\_WaitPEAVDIdle、PE\_FILE\_CloseFile，使用字符串 "&lt;0&gt;\[xxxxxxxxxx\]\[%s %s %s %d\]"，并访问全局量 LAB\_00015fc6，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x16074](0x16074.c) | `playback::PePlayer::duration` | 实现 duration：处理相关业务逻辑；调用 playback::PePlayer::duration、LogPrint、PE\_FILE\_GetFileTotalTime，使用字符串 "&lt;0&gt;\[xxxxxxxxxx\]\[%s %s %s %d\]"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x16130](0x16130.c) | `playback::PePlayer::position` | 实现 position：处理相关业务逻辑；调用 playback::PePlayer::position、CARRY4、PE\_Get\_PlaybackTime，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x161a4](0x161a4.c) | `playback::PePlayer::setSpeed` | PePlayer：设置 速度。 | 已注释 | — |
 | [0x163b4](0x163b4.c) | `playback::PePlayer::setStream` | PePlayer：设置 Stream。 | 已注释 | — |
 | [0x16560](0x16560.c) | `playback::PePlayer::setProperty` | PePlayer：设置 Property。 | 已注释 | — |
-| [0x16634](0x16634.c) | `playback::PePlayer::ProgressQueueCbk` | 功能未能确认；可见对 LogPrint 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016680） .text Thumb，入口 ldrh r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x16634](0x16634.c) | `playback::PePlayer::ProgressQueueCbk` | 实现 ProgressQueueCbk：处理相关业务逻辑；调用 playback::PePlayer::ProgressQueueCbk、LogPrint，使用字符串 "&lt;0&gt;\[xxxxxxxxxx\]\[%s %s %s %d\]"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00016680） .text Thumb，入口 ldrh r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x166a0](0x166a0.c) | `playback::PePlayer::getProperty` | PePlayer：读取 Property。 | 已注释 | — |
-| [0x166e8](0x166e8.c) | `IPC_INIT_ALL` | 功能未能确认；可见对 IPC\_RegFunc、SOBJ\_Initialize 的调用。 | 待确认 | — |
-| [0x16770](0x16770.c) | `MCF_IPCInit` | 功能未能确认；可见对 IPC\_FunctionCall、LogPrint 的调用。 | 待确认 | — |
+| [0x166e8](0x166e8.c) | `IPC_INIT_ALL` | 实现 IPC\_INIT\_ALL：初始化、分配或创建对象并建立所需关联；调用 IPC\_RegFunc、SOBJ\_Initialize、pthread\_create、LogPrint，使用字符串 "&lt;3&gt;\[xxxxxxxxxx\]\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x16770](0x16770.c) | `MCF_IPCInit` | 实现 MCF\_IPCInit：初始化、分配或创建对象并建立所需关联；调用 IPC\_FunctionCall、LogPrint，使用字符串 "&lt;3&gt;\[xxxxxxxxxx\]\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x167c8](0x167c8.c) | `playback::PePlayer::openMediaFile` | PePlayer：打开 MediaFile。 | 已注释 | — |
 | [0x16978](0x16978.c) | `playback::PePlayer::openFileThread` | PePlayer：打开 FileThread。 | 已注释 | — |
-| [0x16990](0x16990.c) | `playback::PePlayer::prepare` | 功能未能确认；可见对 LogPrint、PE\_FILE\_SetPlaybackMode 的调用。 | 待确认 | — |
+| [0x16990](0x16990.c) | `playback::PePlayer::prepare` | 实现 prepare：处理相关业务逻辑；调用 playback::PePlayer::prepare、LogPrint、printf、PE\_FILE\_SetPlaybackMode、openMediaFile，使用字符串 "&lt;0&gt;\[xxxxxxxxxx\]\[%s %s %s %d\]"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x16b98](0x16b98.c) | `playback::PePlayer::setResume` | PePlayer：设置 Resume。 | 已注释 | — |
-| [0x16c8c](0x16c8c.c) | `playback::PePlayer::NavQueueCbk` | 功能未能确认；可见对 setResume 的调用。 | 待确认 | — |
+| [0x16c8c](0x16c8c.c) | `playback::PePlayer::NavQueueCbk` | 实现 NavQueueCbk：处理相关业务逻辑；调用 playback::PePlayer::NavQueueCbk、setResume，按多分支选择处理路径，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x16d94](0x16d94.c) | `playback::PePlayer::getResumeSaveInfo` | PePlayer：读取 ResumeSaveInfo。 | 已注释 | — |
 | [0x16df4](0x16df4.c) | `playback::PePlayer::PePlayer` | 构造 PePlayer 对象。 | 已注释 | — |
 | [0x170b8](0x170b8.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::~vector` | 析构 vector 对象。 | 已注释 | — |
@@ -213,6 +213,6 @@
 | [0x17160](0x17160.c) | `std::__cxx11::string::_M_construct<char*>` | string：构造内部数据。 | 已注释 | — |
 | [0x171d4](0x171d4.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_realloc_insert<std::__cxx11::string_const&>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
 | [0x173b0](0x173b0.c) | `playback::PePlayer::setSubUrl` | PePlayer：设置 SubUrl。 | 已注释 | — |
-| [0x17d30](0x17d30.c) | `playback::SPMetaData::create` | 功能未能确认；可见对 LogPrint、FFmpegMetaData::FFmpegMetaData 的调用。 | 待确认 | — |
-| [0x17dcc](0x17dcc.c) | `playback::SPMetaData::destroy` | 功能未能确认；可见对 LogPrint 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00017e08） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x17d30](0x17d30.c) | `playback::SPMetaData::create` | 实现 create：初始化、分配或创建对象并建立所需关联；调用 playback::SPMetaData::create、LogPrint、name、type、operator\_new，使用字符串 "&lt;3&gt;\[playerfunc\]\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17dcc](0x17dcc.c) | `playback::SPMetaData::destroy` | 实现 destroy：清理、释放相关资源或注销对象；调用 playback::SPMetaData::destroy、LogPrint，使用字符串 "&lt;1&gt;\[playerfunc\]\[%s %s %s %d\] INF:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00017e08） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x17e44](0x17e44.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

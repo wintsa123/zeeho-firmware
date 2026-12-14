@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ovl_dentry_real、__check_sticky 的调用。
+// 功能：overlay 删除文件实现：检查 sticky 权限并获取写权限、copy_up 父目录；对仅存在于 lower 的对象创建 whiteout 屏蔽，删除 upper 对象并清理，最后 drop_write。
 // 名称：ovl_do_remove
 // 地址：0xc04eaf68
 // 组件：Linux

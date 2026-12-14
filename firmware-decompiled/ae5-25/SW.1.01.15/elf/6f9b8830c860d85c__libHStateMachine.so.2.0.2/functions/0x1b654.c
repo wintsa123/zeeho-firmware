@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、__dynamic_cast 的调用。
+// 功能：实现 start：初始化、分配或创建对象并建立所需关联；调用 HierarchicalStateMachine::StateMachine::start、AutoTrace::AutoTrace、__dynamic_cast、SmHandler::completeConstruction、AutoTrace::~AutoTrace，使用字符串 "StateMachine"，根据条件分支处理，返回处理结果。
 // 名称：start
 // 地址：0x1b654
 // 组件：libHStateMachine.so.2.0.2

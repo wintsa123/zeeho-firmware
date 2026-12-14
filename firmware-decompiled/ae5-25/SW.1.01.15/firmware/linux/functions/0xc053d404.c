@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、__do_div64 的调用。
+// 功能：计算除数 d 的定点倒数（Granlund-Montgomery 方法）供无除法快速除法/取模使用，返回 {乘数, 移位量} 结构。
 // 名称：reciprocal_value
 // 地址：0xc053d404
 // 组件：Linux

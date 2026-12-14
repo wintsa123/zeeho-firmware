@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、sock_queue_err_skb 的调用。
+// 功能：为 TX 时间戳上报构造错误队列报文：克隆原 skb、填写 scm_timestamping 时间戳并通过 sock_queue_err_skb 入队。
 // 名称：__skb_complete_tx_timestamp
 // 地址：0xc061c004
 // 组件：Linux

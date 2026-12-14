@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lockBuffer、tolower 的调用。
+// 功能：实现 toLower：处理相关业务逻辑；调用 android::String8::toLower、FUN_0001c214、lockBuffer、tolower、unlockBuffer，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：toLower
 // 地址：0x1c664
 // 组件：libutils.so

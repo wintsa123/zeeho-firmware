@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断给定 inode 的 uid/gid 是否均为有效映射值（非 -1）。
 // 名称：privileged_wrt_inode_uidgid
 // 地址：0xc0423aac
 // 组件：Linux

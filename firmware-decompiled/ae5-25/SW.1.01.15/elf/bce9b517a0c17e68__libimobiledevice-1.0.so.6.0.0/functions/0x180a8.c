@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 userpref_read_pair_record、plist_free 的调用。
+// 功能：实现 idevice_connection_enable_ssl：初始化、分配或创建对象并建立所需关联；调用 userpref_read_pair_record、thunk_FUN_00022fb8、FUN_00022fb8、plist_free、BIO_s_socket，使用字符串 "RootCertificate"，根据条件分支处理，包含循环遍历。
 // 名称：idevice_connection_enable_ssl
 // 地址：0x180a8
 // 组件：libimobiledevice-1.0.so.6.0.0

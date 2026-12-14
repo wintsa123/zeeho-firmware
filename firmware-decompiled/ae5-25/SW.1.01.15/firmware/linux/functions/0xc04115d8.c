@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernel_text_address、unwind_frame 的调用。
+// 功能：回溯调用栈并打印：初始化 unwind 状态（可从 regs 或当前栈开始），循环 unwind_frame 并调用 dump_backtrace_entry
 // 名称：unwind_backtrace
 // 地址：0xc04115d8
 // 组件：Linux

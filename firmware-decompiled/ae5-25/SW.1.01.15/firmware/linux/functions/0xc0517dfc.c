@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bvec_free_part_0、HintPreloadData 的调用。
+// 功能：递减 bio 引用计数并在最后一个引用时释放：带 BIO_REFFED 标志时原子递减 bi_remaining（或引用计数），未带标志直接释放，计数归零调用 bio_free。
 // 名称：bio_put
 // 地址：0xc0517dfc
 // 组件：Linux

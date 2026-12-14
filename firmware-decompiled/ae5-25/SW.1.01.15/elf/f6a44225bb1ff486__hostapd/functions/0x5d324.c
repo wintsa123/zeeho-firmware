@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strchr 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_0005c88c、FUN_000337a0、FUN_0005c8a0、FUN_00078d70、FUN_0005d0b8，使用字符串 "DPP: Legacy credential included in Connector …"，并访问全局量 LAB_0005d3ee，根据条件分支处理。
 // 名称：FUN_0005d324
 // 地址：0x5d324
 // 组件：hostapd

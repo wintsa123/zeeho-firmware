@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：usbfs 主要 ioctl 分发：处理 REAPURB、SUBMITURB、SETINTERFACE、CONTROL/BULK、CLAIM/DISCONNECT、RESET、streams 等命令，负责用户参数校验与拷贝。
 // 名称：usbdev_ioctl
 // 地址：0xc05c890c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_init_from_file、aws_fatal_assert 的调用。
+// 功能：读取文件内容后初始化 PEM 对象数组，失败时清理文件缓冲
 // 名称：aws_pem_objects_init_from_file_path
 // 地址：0x470bf4
 // 组件：libaws-cpp-sdk-core.so

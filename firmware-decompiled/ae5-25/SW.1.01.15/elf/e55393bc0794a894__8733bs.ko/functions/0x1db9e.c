@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_rx_ampdu_is_accept 的调用。
+// 功能：实现 proc_get_rx_ampdu：查询、读取或获取所需数据；调用 printk、rtw_rx_ampdu_is_accept、rtw_rx_ampdu_size、seq_printf、dump_regsty_rx_ampdu_size_limit，使用字符串 "%s%sRTW: %u%s "，并访问全局量 LAB_0001dd66，根据条件分支处理。
 // 名称：proc_get_rx_ampdu
 // 地址：0x1db9e
 // 组件：8733bs.ko

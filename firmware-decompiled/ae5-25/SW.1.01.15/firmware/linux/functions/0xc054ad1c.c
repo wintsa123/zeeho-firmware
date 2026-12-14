@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、do_unregister_framebuffer 的调用。
+// 功能：移除与新显示设备冲突的已注册帧缓冲：遍历 registered_fb[] 中带固件框架标志（flags bit20）的 fb_info，与传入的 aperture 区间表逐项比较（含 0xa0000 VGA 孔洞与 param_3 的位 0 判定），一旦区间重叠或属于 VGA 冲突则 printk 输出设备名并调用 do_unregister_framebuffer 注销；任意注销失败立即返回错误，全部处理完返回 0。
 // 名称：do_remove_conflicting_framebuffers
 // 地址：0xc054ad1c
 // 组件：Linux

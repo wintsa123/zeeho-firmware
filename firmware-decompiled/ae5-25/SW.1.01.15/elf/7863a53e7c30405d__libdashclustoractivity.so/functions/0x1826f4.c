@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：QList<指针> 节点销毁函数：逆序对每个元素执行 operator_delete(ptr,8) 释放 8 字节对象，最后 QListData::dispose。
 // 名称：FUN_001826f4
 // 地址：0x1826f4
 // 组件：libdashclustoractivity.so

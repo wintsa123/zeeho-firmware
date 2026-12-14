@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_allow_current_process、is_bad_inode 的调用。
+// 功能：ioctl 通用入口：校验当前进程是否允许访问 FUSE 连接（否则返回 EACCES），检查坏 inode 后调用 fuse_do_ioctl 执行具体命令。
 // 名称：fuse_ioctl_common
 // 地址：0xc04e6c9c
 // 组件：Linux

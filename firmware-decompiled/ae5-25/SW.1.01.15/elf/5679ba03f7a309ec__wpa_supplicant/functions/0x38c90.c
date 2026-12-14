@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strdup、socket 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000211c4、FUN_000204c8、FUN_0002d0bc、FUN_000252ba、strdup，使用字符串 "DPP: Initialize TCP connection to %s port %d"，并访问全局量 LAB_00038cc2，根据条件分支处理。
 // 名称：FUN_00038c90
 // 地址：0x38c90
 // 组件：wpa_supplicant

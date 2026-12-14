@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：读取 sched_clock 的时钟数据：用 seqcount 校验双缓冲 clock_read_data 的一致性，调用对应的读时钟回调，按 mult/shift 缩放并叠加 epoch 偏移，得到 64 位纳秒调度时钟。
 // 名称：running_clock
 // 地址：0xc0435c30
 // 组件：Linux

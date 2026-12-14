@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、sigaction 的调用。
+// 功能：实现 sysv_signal：执行同步、等待或加解锁操作；调用 coprocessor_movefromRt、sigaction，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：sysv_signal
 // 地址：0x41d97b04
 // 组件：libc-2.30.so

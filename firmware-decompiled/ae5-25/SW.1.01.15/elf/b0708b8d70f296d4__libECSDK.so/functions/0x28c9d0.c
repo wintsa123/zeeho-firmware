@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 rbegin：处理相关业务逻辑；调用 std::__cxx11::wstring::rbegin，返回处理结果。
 // 名称：rbegin
 // 地址：0x28c9d0
 // 组件：libECSDK.so

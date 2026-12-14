@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00578d9a、FUN_00578906。
+// 功能：清理优先队列：释放容器数组列表，并在 backpointers 非空结构时释放其数组
 // 名称：aws_priority_queue_clean_up
 // 地址：0x579f38
 // 组件：libaws-cpp-sdk-core.so

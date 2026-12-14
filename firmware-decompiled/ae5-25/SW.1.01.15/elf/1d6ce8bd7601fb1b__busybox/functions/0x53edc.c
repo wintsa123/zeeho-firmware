@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffffffff 写入 param_1 偏移 0x24 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000974ac、FUN_0009ea74、FUN_0008a560、FUN_0009ebda、FUN_00053ec0，使用字符串 "info: close: %s"，并访问全局量 DAT_000d9a80，根据条件分支处理。
 // 名称：FUN_00053edc
 // 地址：0x53edc
 // 组件：busybox

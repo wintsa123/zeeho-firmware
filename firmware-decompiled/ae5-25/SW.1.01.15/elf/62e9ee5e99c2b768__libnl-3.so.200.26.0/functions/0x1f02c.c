@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_cancel_down_bytes、__assert_fail 的调用。
+// 功能：实现 nl_rate2str：中止执行流程或报告断言失败；调用 nl_cancel_down_bytes、fprintf、__assert_fail、nl_cancel_down_bits、snprintf，使用字符串 "BUG at file position %s:%d:%s "，根据条件分支处理。
 // 名称：nl_rate2str
 // 地址：0x1f02c
 // 组件：libnl-3.so.200.26.0

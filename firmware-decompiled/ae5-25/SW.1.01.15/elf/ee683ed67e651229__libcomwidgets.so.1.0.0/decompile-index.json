@@ -9,7 +9,7 @@
     "external": 320,
     "entries": 1403,
     "functions": 1083,
-    "unconfirmed": 111,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -5169,9 +5169,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41fe6728.c",
-      "sha256": "d035612ddcc19903cb047d4a54bb26982a9db8d0ccfb07fb7465a5a960e15138",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e53ab903b3b61a2e04d697db103dae898c3e52c257fb0fb2ad5dd4da950632b9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "processEntry entry；调用 QFont::QFont((QFont*)&DAT_42005c58) 与 QFont::QFont((QFont*)&DAT_42005c50)，各自以 __aeabi_atexit(&对象,QFont::~QFont,&DAT_42005c48) 注册析构，末尾调用 QColor::invalidate()。"
     },
     {
       "address": "0x41fe6784",
@@ -5179,9 +5180,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41fe6784.c",
-      "sha256": "cd77ecfbbbe427a45e39cb1d6a9fbaa34f30bb3e9728534d41c8129d00853147",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4031b720693f3665955405506ffd69af54c42eaeac5e41f8fb4dd9d823cbf95c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号 _INIT_2；调用 std::ios_base::Init::Init((Init*)&DAT_42005c70) 并以 __aeabi_atexit(&DAT_42005c70,std::ios_base::Init::~Init,&DAT_42005c48) 注册析构。"
     },
     {
       "address": "0x41fe67bc",
@@ -5236,9 +5238,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41fe6884.c",
-      "sha256": "ba818f3c9aca9de6f0cdf50f303ddfc6e95a1dddb583aa0146ecee7abebf5a39",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9c54e9da7e5a61cecd57a886252b27ce805cf7623a14c81fb8294c2353c85792",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "符号 qRound(float)；用 in_fpscr 保存 param_1<0 的符号位，NaN 分支 return (int)(param_1+0.5)，否则由 VectorSignedToFloat((int)(param_1-1.0)) 得整数值并计算 (int)((param_1-fVar2)+0.5)+(int)(param_1-1.0)。"
     },
     {
       "address": "0x41fe68c8",
@@ -5297,9 +5300,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMaskBackground::painterColor",
       "relative_path": "functions/0x41fe6960.c",
-      "sha256": "353e05363151eebbd1b05ee240642c619f49b2dae0cfb39ed104b58357e202b5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "42cc96e219eaf9b935cd2faef89ccc52fe5aae0c1eec3da5b65ddae8a729d0dd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "方法符号 SpMaskBackground::painterColor；把 *(in_r1+0x18)、+0x1c、+0x20 和 16 位 *(in_r1+0x24) 写入返回缓冲 in_r0[0..3]；同组件 setPainterColor（0x41fe6978）对 (QColor*)(this+0x18) 执行 QColor::operator=。"
     },
     {
       "address": "0x41fe6978",
@@ -5398,9 +5402,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMaskBackground::mouseMoveEvent",
       "relative_path": "functions/0x41fe6aac.c",
-      "sha256": "a58b55c8c413372dd0a8e8e041ee5c472c8fb33aa3b04f8b18386a9ec9629f6e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "130df600d48c96c169ea8c353f5e474464df9a46d9db6123a8159eb5da84f4d4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "判断 param_1[0x34]==0 才调用 QWidget::mouseMoveEvent(param_1)；同一偏移由 SpMaskBackground::holdMouseEvent（0x41fe69a4）读取、setholdMouseEvent（0x41fe69aa）写入。"
     },
     {
       "address": "0x41fe6ab8",
@@ -5419,9 +5424,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::ref",
       "relative_path": "functions/0x41fe6af0.c",
-      "sha256": "18e92cb951b278ea5c82d84c1e6b9433630274496d165ca1a0afa7d0de5fe8b3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4878ae599953c0538ae5348815d6b24c86c2537bd5d0716cc074b335b1bbc53c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "先判断 *(int*)this==0 返回 0、==-1 跳过自增返回 1；其余在 do-while 中调用 ExclusiveAccess 与 hasExclusiveAccess，取得独占后执行 *(int*)this=*(int*)this+1。"
     },
     {
       "address": "0x41fe6b12",
@@ -5450,9 +5456,10 @@
       "mode": "Thumb",
       "qualified_name": "QPointF::toPoint",
       "relative_path": "functions/0x41fe6b68.c",
-      "sha256": "91dd3cb97e7907c960a9b7542ef4bebd3ffdeea2926b91999d4ed3671fed58b4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "558afefbc110e2d09b8c62021b6d2c2618a820a9a9ade6027d1860d3968c4f74",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "两次调用 qRound(*in_r1) 与 qRound(in_r1[1])，结果写入返回指针 in_r0[0]、in_r0[1]；符号 QPointF::toPoint。"
     },
     {
       "address": "0x41fe6b88",
@@ -5471,9 +5478,10 @@
       "mode": "Thumb",
       "qualified_name": "SpHomeIcon::normalImage",
       "relative_path": "functions/0x41fe6be2.c",
-      "sha256": "77a9d9cfb9a981756516e38cf6b1592f872c95da60852e7b3f3c0b1e8ff10d7a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dd60f2333df22d12072bce0bea627a3fb84bb27c8029e80437288f988e67bdb8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpHomeIcon::normalImage；调用 QPixmap::QPixmap(in_r0,(QPixmap*)(in_r1+0x28))，返回值直接复制 this 偏移 0x28 的 QPixmap，无分支。"
     },
     {
       "address": "0x41fe6bf0",
@@ -5492,9 +5500,10 @@
       "mode": "Thumb",
       "qualified_name": "SpHomeIcon::iconText",
       "relative_path": "functions/0x41fe6bf4.c",
-      "sha256": "375db77b1e5780ac6906ac1961f7f59eb3bd73e8c808141092ad431ff746dd74",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "59e1ba3092e30c595459a6f175e0053103b2df09d43e720cfa4e63e143f59598",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpHomeIcon::iconText；读取 *(RefCount**)(in_r1+0x58) 写入返回缓冲 in_r0，随后调用 QtPrivate::RefCount::ref(this)。"
     },
     {
       "address": "0x41fe6c04",
@@ -5513,9 +5522,10 @@
       "mode": "Thumb",
       "qualified_name": "SpHomeIcon::iconName",
       "relative_path": "functions/0x41fe6c18.c",
-      "sha256": "c1941da8a05abf95e454066df9aeaed04c71d16f22a455c817909f97ba7348c5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b21544a24efa66d32053631c0fa8f259cf8d7f980efb25eb5060bcea8f45de57",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpHomeIcon::iconName；读取 *(RefCount**)(in_r1+0x5c) 写入返回缓冲 in_r0，随后调用 QtPrivate::RefCount::ref(this)。"
     },
     {
       "address": "0x41fe6c28",
@@ -5534,9 +5544,10 @@
       "mode": "Thumb",
       "qualified_name": "SpHomeIcon::iconSize",
       "relative_path": "functions/0x41fe6c2e.c",
-      "sha256": "f73a12dc3d74cf03e17cc58d4a526b19e5eaef7faf3c8897de833981cd89c3bc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a9cfb023dcbe1a387c26925daf9401110f72432c6fd7486937d5dc364e807805",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "符号 SpHomeIcon::iconSize；uVar1=*(undefined4*)(in_r1+0x64)，*in_r0=*(undefined4*)(in_r1+0x60)，in_r0[1]=uVar1，对应 setIconSize（0x41fe6c3c）。"
     },
     {
       "address": "0x41fe6c3c",
@@ -5555,9 +5566,10 @@
       "mode": "Thumb",
       "qualified_name": "SpHomeIcon::fontColor",
       "relative_path": "functions/0x41fe6c4e.c",
-      "sha256": "b8c189f5b67bde9aba214a2327e293fbd7197488f6a779fced24f554e4bf0cc3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "358a7df7d88a4bf4c33df8612eca852af8d98567da55da23ea4ca6db1881cf7d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpHomeIcon::fontColor；依次拷贝 *(in_r1+0x68)、+4、+8 和 16 位 *(in_r1+0x74) 到返回缓冲 in_r0[0..3]，无分支。"
     },
     {
       "address": "0x41fe6c66",
@@ -5716,9 +5728,10 @@
       "mode": "Thumb",
       "qualified_name": "SpHomeIcon::mouseMoveEvent",
       "relative_path": "functions/0x41fe7054.c",
-      "sha256": "5de393a403539a9aea9ad8eefc5ac7e0db519ffc2e1afaa1b54db423ec4ff8b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2a2c34aac8dff9171f96d87ad0dd8d8ec6b085ad398388482f0da1f6da279765",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "先调 QWidget::mouseMoveEvent，再 QPointF::toPoint 与 QWidget::mapToGlobal；判断 param_1[0x18]（按下标志），计算 this+0x20/0x24 与全局坐标的差的绝对值，横纵差均 <6 时跳过，否则写 this[0x1a]=1 并重算 0x20/0x24；末尾调用 itemMove((SpHomeIcon*)this,*(int*)(this+0x1c))。"
     },
     {
       "address": "0x41fe70cc",
@@ -5757,13 +5770,20 @@
       "mode": "Thumb",
       "qualified_name": "SpIconButton::ReleaseInstance",
       "relative_path": "functions/0x41fe71b0.c",
-      "sha256": "521c26de0e539bd5c0a00e98401094cbf91f04964eecb8aa95c7a08bd6c4be7c",
-      "unconfirmed": true,
+      "sha256": "d1c466b12a28f281664bcc6be7e5db034530f102891218a92a6373fe35e8627f",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x41fe71b6）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 cbz r0, #0x41fe71b8。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41fe71b6，尾部为 cbz r0, #0x41fe71b8；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象虚表槽 +0x10间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x41fe71b6，尾部为 cbz r0, #0x41fe71b8；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象虚表槽 +0x10间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "参数为 0 直接 return；否则执行 (**(code**)(*(int*)param_1+0x10))()；同组件 GetInstance（0x41fe75a4）为获取入口。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x41fe71b6. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x41fe71ba",
@@ -5802,9 +5822,10 @@
       "mode": "Thumb",
       "qualified_name": "SpIconButton::normalImage",
       "relative_path": "functions/0x41fe71c8.c",
-      "sha256": "801d02d8abfd176fbf50867d757f6ad2e5e3600b037c7de1455cbd8033907e3f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "55a822293f1a07a48e1c842f2e829b24c0b607d66befe4e2139480d8ab3973bc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpIconButton::normalImage；调用 QPixmap::QPixmap(in_r0,(QPixmap*)(in_r1+0x18))，返回值直接复制 this 偏移 0x18 的 QPixmap，无分支。"
     },
     {
       "address": "0x41fe71d6",
@@ -5823,9 +5844,10 @@
       "mode": "Thumb",
       "qualified_name": "SpIconButton::pressImage",
       "relative_path": "functions/0x41fe721c.c",
-      "sha256": "1acf63575d67595c1f97dbcf1ca170b85d9a5fb376537d8530c803c05b00d49b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "77fc9624307a3567eeb70ae2787b4fb23642e6144284154e15806a61247941a1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpIconButton::pressImage；调用 QPixmap::QPixmap(in_r0,(QPixmap*)(in_r1+0x30))，返回值直接复制 this 偏移 0x30 的 QPixmap，无分支。"
     },
     {
       "address": "0x41fe722a",
@@ -5994,9 +6016,10 @@
       "mode": "Thumb",
       "qualified_name": "SpIconButton::timerInterval",
       "relative_path": "functions/0x41fe72b0.c",
-      "sha256": "365ad5330a0596e09ce5b27a1f74e382f9a5f3bdfcb65a91430e1a214e23c220",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "84d9e2d58e2773855fd4910037e7c1e17e8465fb2f77bfe0c878fc2123b24af0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "判断 this[0x7f]==0 返回 0xffffffff，否则返回 *(undefined4*)(this+0x78)；setTimerInterval（0x41fe72c0）与 setStartTimer（0x41fe72cc）均以 this[0x7f] 作为开关。"
     },
     {
       "address": "0x41fe72c0",
@@ -6025,9 +6048,10 @@
       "mode": "Thumb",
       "qualified_name": "SpIconButton::buttonID",
       "relative_path": "functions/0x41fe7348.c",
-      "sha256": "7688cad0add22b933433604efa8dfbcebceab05325f60686c499be0545bb80c5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "afd9b6a619dc5e20a6ef48f067793600d5b1fcbfb121e2ddeb429d099a5f45b6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpIconButton::buttonID；读取 *(RefCount**)(in_r1+0x84) 写入返回缓冲 in_r0，随后调用 QtPrivate::RefCount::ref(this)。"
     },
     {
       "address": "0x41fe735a",
@@ -6046,9 +6070,10 @@
       "mode": "Thumb",
       "qualified_name": "SpIconButton::displayText",
       "relative_path": "functions/0x41fe7360.c",
-      "sha256": "bf16e414867378e4a51e194cf088e1930d5f313e443bcd8952669f0a3e6d5ae8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "09e1fd850250bfb01a014a9a137b186bac81343f32742bcae80b9f5317be7d48",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpIconButton::displayText；读取 *(RefCount**)(in_r1+0x88) 写入返回缓冲 in_r0，随后调用 QtPrivate::RefCount::ref(this)。"
     },
     {
       "address": "0x41fe7372",
@@ -6067,9 +6092,10 @@
       "mode": "Thumb",
       "qualified_name": "SpIconButton::normalTextColor",
       "relative_path": "functions/0x41fe7378.c",
-      "sha256": "10b02a939ca71a98266a0d7d864ec7021ce2e72ab4b3ba48521be12b17366109",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3c42d05ba399d7f99a7d2ab179ffc1968b2df5e08c85de9d09a5124c42a5f38c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpIconButton::normalTextColor；依次拷贝 *(in_r1+0x8c)、+4、+8 和 16 位 *(in_r1+0x98) 到返回缓冲 in_r0[0..3]，无分支。"
     },
     {
       "address": "0x41fe7392",
@@ -6088,9 +6114,10 @@
       "mode": "Thumb",
       "qualified_name": "SpIconButton::pressTextColor",
       "relative_path": "functions/0x41fe7398.c",
-      "sha256": "99cf2bd7a0c2224ee1dc529d37b4b9b2889e3032caa6e158371d3830a85a95d4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "34b849b25f2cd6ba744b0ffed136c8855186a82de7e935c69bd930c28e89b4c6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpIconButton::pressTextColor；依次拷贝 *(in_r1+0x9c)、+4、+8 和 16 位 *(in_r1+0xa8) 到返回缓冲 in_r0[0..3]，无分支。"
     },
     {
       "address": "0x41fe73b2",
@@ -6129,9 +6156,10 @@
       "mode": "Thumb",
       "qualified_name": "SpIconButton::longPressSlot",
       "relative_path": "functions/0x41fe73d8.c",
-      "sha256": "0cbeca947ca4fd83702b117a141eac0fbbf29c0b5ad835c43bd82539c6fbd499",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "be7689f4a8ddc4107188f33def0ac057774af1fc995301197da1244c18359366",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "*(undefined1*)(in_r0+0x80)=1；local_14=*(RefCount**)(in_r0+0x84) 后调用 QtPrivate::RefCount::ref(local_14)；调用 btnLongPress()，最后 QString::~QString((QString*)local_14)。"
     },
     {
       "address": "0x41fe740c",
@@ -6270,13 +6298,20 @@
       "mode": "Thumb",
       "qualified_name": "SpDisLabel::ReleaseInstance",
       "relative_path": "functions/0x41fe7b22.c",
-      "sha256": "f5f459ed6d571fba607a0e570eb1599835deda466ce2810d881c65ffa3a9161d",
-      "unconfirmed": true,
+      "sha256": "9bc41ba2a28a666fc492d9f2bd377731e05ac4bbc7dc7e4a114c678bf21cb91b",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x41fe7b28）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 cbz r0, #0x41fe7b2a。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41fe7b28，尾部为 cbz r0, #0x41fe7b2a；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象虚表槽 +0x10间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x41fe7b28，尾部为 cbz r0, #0x41fe7b2a；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象虚表槽 +0x10间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "参数为 0 直接 return，否则执行 (**(code**)(*(int*)param_1+0x10))()；同组件 GetInstance（0x41fe7b00）为获取入口。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x41fe7b28. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x41fe7b2c",
@@ -6305,9 +6340,10 @@
       "mode": "Thumb",
       "qualified_name": "SpDisLabel::fontColor",
       "relative_path": "functions/0x41fe7b36.c",
-      "sha256": "a460d17911a03ac16da33179bcfe14a480f8654b9f78ad247d6940816458a408",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5be2cc6fa59786eb133bce928bffc3be9e77e0edde40b2b05bdc61a05db54fc9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpDisLabel::fontColor；依次拷贝 *(in_r1+0x1c)、+4、+8 和 16 位 *(in_r1+0x28) 到返回缓冲 in_r0[0..3]，无分支。"
     },
     {
       "address": "0x41fe7b4e",
@@ -6326,9 +6362,10 @@
       "mode": "Thumb",
       "qualified_name": "SpDisLabel::pressFontColor",
       "relative_path": "functions/0x41fe7b62.c",
-      "sha256": "c5437faa5e1e1cd089c474e41f946f9553e201e65d824361f13a36b03d69f091",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e51f70357afa28aabdce265fd3c67915ca3b8f8727d84f1a7eb3bebe0d8883e6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpDisLabel::pressFontColor；依次拷贝 *(in_r1+0x2c)、+4、+8 和 16 位 *(in_r1+0x38) 到返回缓冲 in_r0[0..3]，无分支。"
     },
     {
       "address": "0x41fe7b7a",
@@ -6347,9 +6384,10 @@
       "mode": "Thumb",
       "qualified_name": "SpDisLabel::normalBackgroundColor",
       "relative_path": "functions/0x41fe7b80.c",
-      "sha256": "d110ecf707debac8ad1411461bb791bf9e27f88a0990ebf3285cc11e7b6f8142",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "26920831fd13423bab74f8cc19d5b218a0499f13935cb5ba2b1a88823c1235ea",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpDisLabel::normalBackgroundColor；依次拷贝 *(in_r1+0x3c)、+4、+8 和 16 位 *(in_r1+0x48) 到返回缓冲 in_r0[0..3]，无分支。"
     },
     {
       "address": "0x41fe7b98",
@@ -6368,9 +6406,10 @@
       "mode": "Thumb",
       "qualified_name": "SpDisLabel::pressBackgroundColor",
       "relative_path": "functions/0x41fe7b9e.c",
-      "sha256": "111988d824b891b7db6be79407eb89a0ca869886820fd007df496101b49b93cb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ab8d195b798c804bcaa5ee1803189150fc42fb50175f5f44dc54ce1810ca6240",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpDisLabel::pressBackgroundColor；依次拷贝 *(in_r1+0x4c)、+4、+8 和 16 位 *(in_r1+0x58) 到返回缓冲 in_r0[0..3]，无分支。"
     },
     {
       "address": "0x41fe7bb6",
@@ -6389,9 +6428,10 @@
       "mode": "Thumb",
       "qualified_name": "SpDisLabel::text",
       "relative_path": "functions/0x41fe7bbc.c",
-      "sha256": "384e9b52f53ec8bfd536f25637df10d1a54dc017741bcdce0007ebc050f9aa0e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b1ff7dc2889377285ec72d21c8469d2467da4a838dc8f573380502a9bd342a3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 piVar3=*(int**)(in_r1+0x5c) 写入 in_r0；若 1 < *piVar3+1U 则 do-while 调 ExclusiveAccess 与 hasExclusiveAccess 后执行 *piVar3=*piVar3+1；即 QString 隐式共享引用增加。"
     },
     {
       "address": "0x41fe7bdc",
@@ -6410,9 +6450,10 @@
       "mode": "Thumb",
       "qualified_name": "SpDisLabel::icon",
       "relative_path": "functions/0x41fe7bf0.c",
-      "sha256": "4c4d51778433f3e5cea838fe5e1637d978648ffbcce9272cb8a068661649d3af",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c9a5738cb7dccb2c9d910fc30f327035a9a1fa69645b4e8b9b8ef1089df5d4f4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpDisLabel::icon；调用 QPixmap::QPixmap(in_r0,(QPixmap*)(in_r1+0x60))，返回值直接复制 this 偏移 0x60 的 QPixmap，无分支。"
     },
     {
       "address": "0x41fe7bfe",
@@ -6431,9 +6472,10 @@
       "mode": "Thumb",
       "qualified_name": "SpDisLabel::iconSize",
       "relative_path": "functions/0x41fe7c40.c",
-      "sha256": "d536e4011c5391935332116c80aa7bc684cd2ce65a43c17afcc1add4b7d602ad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2c6cdb77edaa8d4b55f582253f342219fc2095086f7b813362ce8c19bbe10253",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "符号 SpDisLabel::iconSize；uVar1=*(undefined4*)(in_r1+0x7c)，*in_r0=*(undefined4*)(in_r1+0x78)，in_r0[1]=uVar1；对应 setIconSize（0x41fe7c4e）。"
     },
     {
       "address": "0x41fe7c4e",
@@ -6572,9 +6614,10 @@
       "mode": "Thumb",
       "qualified_name": "SpDisLabel::mouseMoveEvent",
       "relative_path": "functions/0x41fe7e68.c",
-      "sha256": "956de7a835751f766bbdc11888c9d41612b95ecd0494cfc492909a3b2df009de",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6e08e42ed43bab42e9210df350ef269f3eaea3b8b41627539f5998eb57043c38",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "判断 param_1[0x82]==0 才调用 QWidget::mouseMoveEvent(param_1)；该偏移由 SpDisLabel::holdMouseEvent（0x41fe7c88）与 setholdMouseEvent（0x41fe7c8e）访问。"
     },
     {
       "address": "0x41fe7e74",
@@ -6593,9 +6636,10 @@
       "mode": "Thumb",
       "qualified_name": "SpHorStrButton::getButtonId",
       "relative_path": "functions/0x41fe7ea2.c",
-      "sha256": "7dca9d163b2bbd3429b95724bc126bb1c3743d1178c1172ca4202e167af6bb67",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf5f86e8461607cd250b8fe57473bbbb14658f1436de3f935865cd8a294bd749",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpHorStrButton::getButtonId；读取 *(RefCount**)(in_r1+0x1c) 写入返回缓冲 in_r0，随后调用 QtPrivate::RefCount::ref(this)。"
     },
     {
       "address": "0x41fe7eb2",
@@ -6634,9 +6678,10 @@
       "mode": "Thumb",
       "qualified_name": "SpHorStrButton::buttonId",
       "relative_path": "functions/0x41fe7ec4.c",
-      "sha256": "0bc10cba9f4c6a6077e2b5f8687e19adae7bd4cd176e57d1fdea72d04e59bac8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e38676d266fe597acf1172064d871e50a2b0a3fb5918009ca86d2a02b7fb859f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpHorStrButton::buttonId；读取 *(RefCount**)(in_r1+0x1c) 写入返回缓冲 in_r0，随后调用 QtPrivate::RefCount::ref(this)。"
     },
     {
       "address": "0x41fe7ed4",
@@ -6655,9 +6700,10 @@
       "mode": "Thumb",
       "qualified_name": "SpHorStrButton::displayString",
       "relative_path": "functions/0x41fe7eda.c",
-      "sha256": "d534e3e08257977b8ab71f91fbf033c842aadfb0292bdf8b35e57e72932b1c14",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "99991df4f77ded7a9c6e1bfef93a79f55ca24058d7288794193410cb6d39abeb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpHorStrButton::displayString；读取 *(RefCount**)(in_r1+0x20) 写入返回缓冲 in_r0，随后调用 QtPrivate::RefCount::ref(this)。"
     },
     {
       "address": "0x41fe7eea",
@@ -6676,9 +6722,10 @@
       "mode": "Thumb",
       "qualified_name": "SpHorStrButton::normalPixmap",
       "relative_path": "functions/0x41fe7efe.c",
-      "sha256": "23e84390140234f4b16ee1093a130c09a00aadaf38299d9f927d7e74ed441e43",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "83f74b931e6aa9c90d042de287df26fe4ef333bb7b1ec4dfd71218704672acbc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpHorStrButton::normalPixmap；调用 QPixmap::QPixmap(in_r0,(QPixmap*)(in_r1+0x24))，返回值直接复制 this 偏移 0x24 的 QPixmap，无分支。"
     },
     {
       "address": "0x41fe7f0c",
@@ -6697,9 +6744,10 @@
       "mode": "Thumb",
       "qualified_name": "SpHorStrButton::pressPixmap",
       "relative_path": "functions/0x41fe7f48.c",
-      "sha256": "ceabe6e82254d3b87a6706d2b805a680df5d67d751c889d69a8ff0582f0d2a01",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "58715d00bcff1c0409297ef12f14cf0b76613675627a4426a7bb3fb53ea3d915",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpHorStrButton::pressPixmap；调用 QPixmap::QPixmap(in_r0,(QPixmap*)(in_r1+0x3c))，返回值直接复制 this 偏移 0x3c 的 QPixmap，无分支。"
     },
     {
       "address": "0x41fe7f56",
@@ -6848,9 +6896,10 @@
       "mode": "Thumb",
       "qualified_name": "SpVerStrButton::normalPixmap",
       "relative_path": "functions/0x41fe845c.c",
-      "sha256": "8ecaa96798cc87e16520a8e35f50d8e6f8fac70cc064e021299b168446233da6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d1c22c2075960225cc74a67506cf32e2f99e8597f2e79620fb1571113b0d5f53",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpVerStrButton::normalPixmap；调用 QPixmap::QPixmap(in_r0,(QPixmap*)(in_r1+0x18))，返回值直接复制 this 偏移 0x18 的 QPixmap，无分支。"
     },
     {
       "address": "0x41fe846a",
@@ -6869,9 +6918,10 @@
       "mode": "Thumb",
       "qualified_name": "SpVerStrButton::pressPixmap",
       "relative_path": "functions/0x41fe84b2.c",
-      "sha256": "058f9c14153113fd97583dd6e3d8a598426cb7fde06cc9ebb627ad77d5d1b8b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a10975bf37783396ec099b4a589552f685040776b30ea6933f68d76a842fe8f3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpVerStrButton::pressPixmap；调用 QPixmap::QPixmap(in_r0,(QPixmap*)(in_r1+0x30))，返回值直接复制 this 偏移 0x30 的 QPixmap，无分支。"
     },
     {
       "address": "0x41fe84c0",
@@ -6910,9 +6960,10 @@
       "mode": "Thumb",
       "qualified_name": "SpVerStrButton::displayString",
       "relative_path": "functions/0x41fe84e8.c",
-      "sha256": "e9af4afa1b9bba56012abb2baa559c63395d9cb911a414de8b216742019c4d85",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "682dd5799d91d98138f314ece630bbf39224e5cc716925ee10ed96fad70d155f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 piVar3=*(int**)(in_r1+0x60) 写入 in_r0；若 1 < *piVar3+1U 则 do-while 调用 ExclusiveAccess 与 hasExclusiveAccess 后自增 *piVar3，即 QString 隐式共享引用增加。"
     },
     {
       "address": "0x41fe8508",
@@ -6931,9 +6982,10 @@
       "mode": "Thumb",
       "qualified_name": "SpVerStrButton::normalColor",
       "relative_path": "functions/0x41fe851c.c",
-      "sha256": "223725571ae43dd2277630f5d5b4d14a3fa89c6e17bb28d6a4e10ff66364e292",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2108011d1302f29dc23ba56619468d2b74e235e05204b5c39aadce2ce545ff48",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpVerStrButton::normalColor；依次拷贝 *(in_r1+0x64)、+4、+8 和 16 位 *(in_r1+0x70) 到返回缓冲 in_r0[0..3]，无分支。"
     },
     {
       "address": "0x41fe8534",
@@ -6952,9 +7004,10 @@
       "mode": "Thumb",
       "qualified_name": "SpVerStrButton::pressColor",
       "relative_path": "functions/0x41fe853a.c",
-      "sha256": "fdd3727a3d5360b03351b54b5370348fda10858e328d92c9ac8d04b59487bfa3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "834ad3dc2c6853aa5e8ee39efd5bc772642f7be642202452b47f02fd26551072",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpVerStrButton::pressColor；依次拷贝 *(in_r1+0x74)、+4、+8 和 16 位 *(in_r1+0x80) 到返回缓冲 in_r0[0..3]，无分支。"
     },
     {
       "address": "0x41fe8552",
@@ -7193,9 +7246,10 @@
       "mode": "Thumb",
       "qualified_name": "SpBackgroundImage::pixmap",
       "relative_path": "functions/0x41fe8918.c",
-      "sha256": "be3f53b974d161ab6cb9bf57a59f35822ca4da0ed01248fc3d0543c330aafa8f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "083bf84e6f10ff13f17cfd34d696ac77204abcfa8e5160c419f8f25fa38b4bb8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpBackgroundImage::pixmap；调用 QPixmap::QPixmap(in_r0,(QPixmap*)(in_r1+0x18))，返回值直接复制 this 偏移 0x18 的 QPixmap，无分支。"
     },
     {
       "address": "0x41fe8926",
@@ -7334,9 +7388,10 @@
       "mode": "Thumb",
       "qualified_name": "SpBackgroundImage::mouseMoveEvent",
       "relative_path": "functions/0x41fe8ae4.c",
-      "sha256": "8689af75b7ff1fe62b506b1a3f4d5f265de9012bfb4fa274c2ca6dcd5442c6b4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e7d3a8feeccc3c3c65c08c42bbcef5620c1f3c39f888077b6ce59632bef83ce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "判断 param_1[0x30]==0 才调用 QWidget::mouseMoveEvent(param_1)；该偏移由 setHoldMouseEvent 系列访问器维护。"
     },
     {
       "address": "0x41fe8af0",
@@ -7355,9 +7410,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::deref",
       "relative_path": "functions/0x41fe8afc.c",
-      "sha256": "e59bbd1a0c0653c625126140c780d19d47467a5210ba859af4f8617c50ce6e02",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0eda58f66f0fe8f0a2e719e9ef51c05d79b2d60c5c1b8fb9dd4267ac4a724ef4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "*(int*)this==0 返回 false，==-1 返回 true；否则 do-while 调 ExclusiveAccess 与 hasExclusiveAccess，执行 *(int*)this=iVar2-1 并 return iVar2-1!=0。"
     },
     {
       "address": "0x41fe8b26",
@@ -7556,9 +7612,10 @@
       "mode": "Thumb",
       "qualified_name": "SpTableList::hightColor",
       "relative_path": "functions/0x41fe8c74.c",
-      "sha256": "71124b860c12e47ec4431521929abf922f4cc4423a31013b3d414e7ac94be49f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "932399f9a2d9eaca2fd304a8d2ca3228f140f316bf8160408d203113a82c8457",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 DAT_42005c60、+4、+8 和 16 位 DAT_42005c6c 写入返回缓冲；setHightColor（0x41fe8c94）对 (QColor*)&DAT_42005c60 执行 QColor::operator=(param_1)，二者共享同一全局颜色。"
     },
     {
       "address": "0x41fe8c94",
@@ -7607,9 +7664,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::QVariantValueHelper<QPixmap>::metaType",
       "relative_path": "functions/0x41fe8d6c.c",
-      "sha256": "a989dd840626caf31de161e718d7f0d87e909302d485ea5b4a8bd35006ac9c90",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "186fc99fc17a297db760f1e0c64cc6d312f27efd32226f1e0e24405e15a4e1a8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "先调用 QVariant::userType() 并与 0x41（QPixmap 元类型）比较，命中则 QVariant::constData() 后 QPixmap 拷贝构造；否则构造空 QPixmap 并调用 QVariant::convert(param_1,0x41)，成功复制临时 QPixmap，失败返回空，最后 QPixmap::~QPixmap。"
     },
     {
       "address": "0x41fe8dc8",
@@ -7618,9 +7676,10 @@
       "mode": "Thumb",
       "qualified_name": "styleDelegate::paint",
       "relative_path": "functions/0x41fe8dc8.c",
-      "sha256": "e1d841cfe9a7df7de553e7a7630951a32e21374c2ecc80781292203acc0066fa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ad46cd12192b2afe8ebd22a038692a52f8618bf3496d8625a78c93dac8a106a7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "入口 this[9]!=0；通过 QModelIndex::data 取 role 0x102 后 QVariant::toInt 得位掩码，按 0xf、0xf0、0xf000、0xf0000、0xf00000 位段分支，用 role 0x103/0x107 的 QPixmap 调 QPainter::drawPixmap、role 0x104/0x106 的文本调 QPainter::drawText；中部用 role 0x105 文本、role 0x108 的 QVariant::toBool 重设画笔，并用 QAbstractItemDelegate::elidedText 省略；QStyleOptionViewItem state 位 0x8000（选中）时 QColor::setRgb(0x41,0xd4,0xeb) 设笔、QPen(0)+RGB(100,100,100) QBrush 调 QPainter::drawRects；末尾 RGB(100,100,100) 调 QPainter::drawLines。"
     },
     {
       "address": "0x41fe9280",
@@ -7649,9 +7708,10 @@
       "mode": "Thumb",
       "qualified_name": "SpTableList::mouseMoveEvent",
       "relative_path": "functions/0x41fe943c.c",
-      "sha256": "fae090e3b88caf108e8e7533b0af54dece0357882fd590033a5ccd3fca38b577",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "861d0a19855a301d59cda47b95ce586bd765e9d93ec40e9832fe75e7161485ed",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "先调 QAbstractItemView::mouseMoveEvent 与 QPointF::toPoint；计算与 this+0x2c 的差的绝对值并和 0x10 比较，设置 this[0x38] 拖动标志；调用 QAbstractScrollArea::verticalScrollBar、QAbstractSlider::value/minimum/maximum/setValue，用 this+0x34 与当前点差值并限幅后写回；末尾将当前对象与坐标写入 this+0x30、this+0x34。"
     },
     {
       "address": "0x41fe94d8",
@@ -7678,9 +7738,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41fe95e0.c",
-      "sha256": "f8a21b13ec5b282b448e8536729ef30b08533c610d97ecde480f5d282155833d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1bcdb76f1c247b49915b3cec400963cddcca4a049e4669e1bad6a255eea0a262",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "while(param_2!=param_1){ param_2--; if(*param_2!=0) (**(code**)(*(int*)*param_2+4))(); }；被 0x41fe95fc 调用以释放列表区间内的 QPixmap 对象指针。"
     },
     {
       "address": "0x41fe95fc",
@@ -7688,9 +7749,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41fe95fc.c",
-      "sha256": "bfae5882b7d728d2d2060f28ef5dd47f6236ce9f6b32c5bbe7528d590f73b491",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7a09ee0fae6f0caf2d6f48717dc0e6ceaea815cbb54b02c2c64ff132429b38a2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "参数为 Data*；调用 FUN_41fe95e0(param_1+*(param_1+8)*4+0x10, param_1+*(param_1+0xc)*4+0x10) 后调用 QListData::dispose(param_1)。"
     },
     {
       "address": "0x41fe961e",
@@ -7879,9 +7941,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QPixmap>::detach_helper_grow",
       "relative_path": "functions/0x41fe9924.c",
-      "sha256": "514d874f41851ad4e1b560369844892ab0065a94c90a4267e1dfa458704076d8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "84943504858bcd9ef34af45ac65a6d5620ad1c11cde2ea364b4fa95a2cabb549",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "符号 QList<QPixmap>::detach_helper_grow；调用 QListData::detach_grow((int*)this,&local_1c)，以 *(this+8)/*(this+0xc) 计算节点区间后两次 node_copy，再 QtPrivate::RefCount::deref(旧 Data*)，为 0 时调用 FUN_41fe95fc；返回 *(int*)this+0x10+(local_1c+*(int*)(*(int*)this+8))*4。"
     },
     {
       "address": "0x41fe99e6",
@@ -8008,9 +8071,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41fe9e18.c",
-      "sha256": "53b7711346d014acf853bf71a5f0c72ad1fa208e77f3b0757a770ecc7ba57ff9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "33959c03261636816450cffa098465356b99450908493d2ebe7f0fda3c9d0eee",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "循环 while(param_2!=param_1){ param_2--; if(*param_2) (**(code**)(*(int*)*param_2+4))(); }；由 QList<QPixmap>::detach_helper（0x41fea2c6）在旧数据引用归零时调用。"
     },
     {
       "address": "0x41fe9e56",
@@ -8079,9 +8143,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMultipleButton::backgroundImage",
       "relative_path": "functions/0x41fe9e88.c",
-      "sha256": "9aa9424db247fa17e46c55d27da26887483f7a9b94a371363df089719b64c726",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d119895be8d123e6f18d30be8f630733becfec6d7c1e93d9f3692961694e0c7d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpMultipleButton::backgroundImage；调用 QPixmap::QPixmap(in_r0,(QPixmap*)(in_r1+0x30))，返回值直接复制 this 偏移 0x30 的 QPixmap，无分支。"
     },
     {
       "address": "0x41fe9e96",
@@ -8140,9 +8205,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMultipleButton::normalImage0",
       "relative_path": "functions/0x41fe9f54.c",
-      "sha256": "0b60efd9e9320a3393cdd39505758abb82448cc35681fbd2548e4941f98b0c15",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a736a2329b92470c84f4f939946989d8a602f3862f3f1fd3e41d3adbcd2845b5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号 SpMultipleButton::normalImage0；调用 QList<QPixmap>::at((QList<QPixmap>*)(in_r1+0x28),0) 得到元素指针后调用 QPixmap::QPixmap(in_r0,pQVar1) 拷贝返回。"
     },
     {
       "address": "0x41fe9f6e",
@@ -8151,9 +8217,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMultipleButton::normalImage1",
       "relative_path": "functions/0x41fe9f6e.c",
-      "sha256": "786cf07c2aa845cc34d075231ddfa999f370bc735591912665b7458e06c4d4fe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ba85360abcf7831253244d25bac32a0db023539e5d42ff69a1d1965418ed000e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号 SpMultipleButton::normalImage1；调用 QList<QPixmap>::at((QList<QPixmap>*)(in_r1+0x28),1) 得到元素指针后调用 QPixmap::QPixmap(in_r0,pQVar1) 拷贝返回。"
     },
     {
       "address": "0x41fe9f88",
@@ -8162,9 +8229,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMultipleButton::normalImage2",
       "relative_path": "functions/0x41fe9f88.c",
-      "sha256": "0a39092b030c690500da6e05992cb6fba78c7d309e416acb825ae1bdbc5b854a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ae06ef7d3c8e163e83796664c87a1600bbb1e9ef787bba380cd06883df87e97e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号 SpMultipleButton::normalImage2；调用 QList<QPixmap>::at((QList<QPixmap>*)(in_r1+0x28),2) 得到元素指针后调用 QPixmap::QPixmap(in_r0,pQVar1) 拷贝返回。"
     },
     {
       "address": "0x41fe9fa2",
@@ -8173,9 +8241,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMultipleButton::normalImage3",
       "relative_path": "functions/0x41fe9fa2.c",
-      "sha256": "04cfecc06983d24e3b7e4ff162c9bf22d0a882dbeea01e79bad1632ce0a90bca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "13ceafa3d5d4ee01f3d6426e7155456aa80763570ce62ba998b75a2a124f0491",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号 SpMultipleButton::normalImage3；调用 QList<QPixmap>::at((QList<QPixmap>*)(in_r1+0x28),3) 得到元素指针后调用 QPixmap::QPixmap(in_r0,pQVar1) 拷贝返回。"
     },
     {
       "address": "0x41fe9fbc",
@@ -8184,9 +8253,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMultipleButton::normalImage4",
       "relative_path": "functions/0x41fe9fbc.c",
-      "sha256": "31f61a8a6295ff6f27eec32078f165461c7ecca025cb9e50ba618dcf071e9a26",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b1879de8498612edb0e6ae202b39091fe2eb80cd9918c18e84b5628d7eab731e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号 SpMultipleButton::normalImage4；调用 QList<QPixmap>::at((QList<QPixmap>*)(in_r1+0x28),4) 得到元素指针后调用 QPixmap::QPixmap(in_r0,pQVar1) 拷贝返回。"
     },
     {
       "address": "0x41fe9fd6",
@@ -8195,9 +8265,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMultipleButton::normalImage5",
       "relative_path": "functions/0x41fe9fd6.c",
-      "sha256": "867c5695b35d539af9f20b2c829b02fd4ff8661b62a36c1be6eb2406db098b59",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "af0868416153d661bb50f80205c57b236acc2f2d75b6283e0f5727601cb80d99",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号 SpMultipleButton::normalImage5；调用 QList<QPixmap>::at((QList<QPixmap>*)(in_r1+0x28),5) 得到元素指针后调用 QPixmap::QPixmap(in_r0,pQVar1) 拷贝返回。"
     },
     {
       "address": "0x41fe9ff0",
@@ -8206,9 +8277,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMultipleButton::normalImage6",
       "relative_path": "functions/0x41fe9ff0.c",
-      "sha256": "902c824c1af50fa83ace03ee53a440caac303a486563bd853bde9f6e1bea6972",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2aa6259d71fd361f28a92b1f07b32a82a0946162389415f27c27ec805fe0306b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号 SpMultipleButton::normalImage6；调用 QList<QPixmap>::at((QList<QPixmap>*)(in_r1+0x28),6) 得到元素指针后调用 QPixmap::QPixmap(in_r0,pQVar1) 拷贝返回。"
     },
     {
       "address": "0x41fea00a",
@@ -8217,9 +8289,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMultipleButton::normalImage7",
       "relative_path": "functions/0x41fea00a.c",
-      "sha256": "1b44517d1f238cd7306fcb3fad58dfbaa5a034e32e54bf28b0b8497c2c1f8b99",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "61aaa3f304a4d2e1bdfa219496130099d3eb5d0f5193ab192077bbed9a22905f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号 SpMultipleButton::normalImage7；调用 QList<QPixmap>::at((QList<QPixmap>*)(in_r1+0x28),7) 得到元素指针后调用 QPixmap::QPixmap(in_r0,pQVar1) 拷贝返回。"
     },
     {
       "address": "0x41fea024",
@@ -8228,9 +8301,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMultipleButton::pressImage0",
       "relative_path": "functions/0x41fea024.c",
-      "sha256": "29446d370f722d761f21db15b34ff84ed61a719919563f9af38ef41825d0c0b1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f0c37eaad906dc79748860a4666cde24cc831b885dca9a1612491d3d013beeb7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号 SpMultipleButton::pressImage0；调用 QList<QPixmap>::at((QList<QPixmap>*)(in_r1+0x2c),0) 得到元素指针后调用 QPixmap::QPixmap(in_r0,pQVar1) 拷贝返回。"
     },
     {
       "address": "0x41fea03e",
@@ -8239,9 +8313,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMultipleButton::pressImage1",
       "relative_path": "functions/0x41fea03e.c",
-      "sha256": "5a09d85b19ab8cf78c1c8c5cc01dbe61f285ea92352cc38b419119daa71a604c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "db261f10077fbe2d2edbac80bd52f0cb4cabefc8791a6cda41bfb5a44546de03",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号 SpMultipleButton::pressImage1；调用 QList<QPixmap>::at((QList<QPixmap>*)(in_r1+0x2c),1) 得到元素指针后调用 QPixmap::QPixmap(in_r0,pQVar1) 拷贝返回。"
     },
     {
       "address": "0x41fea058",
@@ -8250,9 +8325,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMultipleButton::pressImage2",
       "relative_path": "functions/0x41fea058.c",
-      "sha256": "8bd49fe68d7fec9bb261f90be7383b427a451da558a2b7a174000f75d0c25b96",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ee89ba11e21cd87f207816b2de1e3deb33baf96639d8dfd29e14454eefcc88e9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号 SpMultipleButton::pressImage2；调用 QList<QPixmap>::at((QList<QPixmap>*)(in_r1+0x2c),2) 得到元素指针后调用 QPixmap::QPixmap(in_r0,pQVar1) 拷贝返回。"
     },
     {
       "address": "0x41fea072",
@@ -8261,9 +8337,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMultipleButton::pressImage3",
       "relative_path": "functions/0x41fea072.c",
-      "sha256": "c0fcd6245b06919d07674568b7dbd4bc45989b933001199a78abd976127c9dee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "602a3e166869c77128522c3f2235ddeccc88d09d4897399d564fbce90785c952",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号 SpMultipleButton::pressImage3；调用 QList<QPixmap>::at((QList<QPixmap>*)(in_r1+0x2c),3) 得到元素指针后调用 QPixmap::QPixmap(in_r0,pQVar1) 拷贝返回。"
     },
     {
       "address": "0x41fea08c",
@@ -8272,9 +8349,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMultipleButton::pressImage4",
       "relative_path": "functions/0x41fea08c.c",
-      "sha256": "003915c30fb7ccdf28898b2188a619d81949da94a3b5ff03c12413c4f72ebf51",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "62ae8122da02d3a090c7f2592c499b9db046e8f61b39fe7bac1de3f5fa9e67f9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号 SpMultipleButton::pressImage4；调用 QList<QPixmap>::at((QList<QPixmap>*)(in_r1+0x2c),4) 得到元素指针后调用 QPixmap::QPixmap(in_r0,pQVar1) 拷贝返回。"
     },
     {
       "address": "0x41fea0a6",
@@ -8283,9 +8361,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMultipleButton::pressImage5",
       "relative_path": "functions/0x41fea0a6.c",
-      "sha256": "ee6a7226a0b848da8d94b9c59427b77626ca8ee1de8f1df91b7a44d314872b6e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "598c0b170c61b62350bf846c752f1492745f2444df12ba40601649679c2f3bc1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号 SpMultipleButton::pressImage5；调用 QList<QPixmap>::at((QList<QPixmap>*)(in_r1+0x2c),5) 得到元素指针后调用 QPixmap::QPixmap(in_r0,pQVar1) 拷贝返回。"
     },
     {
       "address": "0x41fea0c0",
@@ -8294,9 +8373,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMultipleButton::pressImage6",
       "relative_path": "functions/0x41fea0c0.c",
-      "sha256": "db7f003e84e1f538af09f2c2734a4eec10ea04b010a9ca601902124057361fbf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6074e52259b8b23a41668e9567ebc391b06763a63f888b3778b43dae5a9d0183",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号 SpMultipleButton::pressImage6；调用 QList<QPixmap>::at((QList<QPixmap>*)(in_r1+0x2c),6) 得到元素指针后调用 QPixmap::QPixmap(in_r0,pQVar1) 拷贝返回。"
     },
     {
       "address": "0x41fea0da",
@@ -8305,9 +8385,10 @@
       "mode": "Thumb",
       "qualified_name": "SpMultipleButton::pressImage7",
       "relative_path": "functions/0x41fea0da.c",
-      "sha256": "18471708b1a7897e0b5d20265725a94cf567fc5c2f2cc92c3e8316cabe6909a2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5840e2078e2f527d68475a3e43c59c70a5f10e62f2cf3cbd54f8ced6d73b354c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号 SpMultipleButton::pressImage7；调用 QList<QPixmap>::at((QList<QPixmap>*)(in_r1+0x2c),7) 得到元素指针后调用 QPixmap::QPixmap(in_r0,pQVar1) 拷贝返回。"
     },
     {
       "address": "0x41fea0f4",
@@ -8366,9 +8447,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QPixmap>::detach_helper",
       "relative_path": "functions/0x41fea2c6.c",
-      "sha256": "233447ffa1369048c02906e3ed6c19e9e0807e65175b75352c73050e58771b82",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ca7047aa9cade604219ab46653394e05867d7a37188304eecf3ade6ca9e5ed24",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "符号 QList<QPixmap>::detach_helper；保存旧 Data* 与 *(old+8)，调用 QListData::detach(param_1)，node_copy 以新 *(this+8)/*(this+0xc) 复制节点，再 QtPrivate::RefCount::deref(旧 Data*)；为 0 时调用 FUN_41fe9e18 并 QListData::dispose。"
     },
     {
       "address": "0x41fea322",
@@ -8607,9 +8689,10 @@
       "mode": "Thumb",
       "qualified_name": "SpSetupSlider::sliderNormalImage",
       "relative_path": "functions/0x41fea810.c",
-      "sha256": "545c8d30c17a8cd2219042126966e7486e808b2e0b6520cbbfdcafe848e274cd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6625893267e8ff74dc9c7a57fcbb7d70c1b5d25aac380ea03ba7802f824a054a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpSetupSlider::sliderNormalImage；调用 QPixmap::QPixmap(in_r0,(QPixmap*)(in_r1+0x6c))，返回值直接复制 this 偏移 0x6c 的 QPixmap，无分支。"
     },
     {
       "address": "0x41fea81e",
@@ -8628,9 +8711,10 @@
       "mode": "Thumb",
       "qualified_name": "SpSetupSlider::sliderPressImage",
       "relative_path": "functions/0x41fea824.c",
-      "sha256": "ff94424400dc5d8ce43007d1cdabebf27bfcf5db42741bcd3794e3212c4691f8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1ea97dadc467a5100149e2cbc8dc1fd7533f76c392578a6ca68495ad8a08dbf7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpSetupSlider::sliderPressImage；调用 QPixmap::QPixmap(in_r0,(QPixmap*)(in_r1+0x84))，返回值直接复制 this 偏移 0x84 的 QPixmap，无分支。"
     },
     {
       "address": "0x41fea832",
@@ -8649,9 +8733,10 @@
       "mode": "Thumb",
       "qualified_name": "SpSetupSlider::pointNormalImage",
       "relative_path": "functions/0x41fea838.c",
-      "sha256": "4606af0f08d0c15571c9b533d140f06a9af8238635b7f8fb732eac93917379f3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "142cfd26628d6a29f61c3be3f422077561ce0b51689d343b31243a3ba8d535ea",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpSetupSlider::pointNormalImage；调用 QPixmap::QPixmap(in_r0,(QPixmap*)(in_r1+0x9c))，返回值直接复制 this 偏移 0x9c 的 QPixmap，无分支。"
     },
     {
       "address": "0x41fea846",
@@ -8670,9 +8755,10 @@
       "mode": "Thumb",
       "qualified_name": "SpSetupSlider::pointPressImage",
       "relative_path": "functions/0x41fea84c.c",
-      "sha256": "d6ec420308eac0e59ed0842fe2196e56686a27703ad353252a4ec723eed4f05e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "982265d67828a5286538fb4267ba5a88140502e20c6a353ac1baf192d236d718",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpSetupSlider::pointPressImage；调用 QPixmap::QPixmap(in_r0,(QPixmap*)(in_r1+0xb4))，返回值直接复制 this 偏移 0xb4 的 QPixmap，无分支。"
     },
     {
       "address": "0x41fea85a",
@@ -8801,9 +8887,10 @@
       "mode": "Thumb",
       "qualified_name": "SpSetupSlider::changeColor",
       "relative_path": "functions/0x41fea930.c",
-      "sha256": "f8c39cde5ad8b85de644088bb44bb83b55040bb8a0d6a7c29fb1f7966369bcec",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ef3eff494900bfe8d4feb3a9401a87b858cc55b2a93b4c29adbd8dccd88dc57f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "this[0x24]=param_1；param_1==0 时对 *(this+0x34) 与 *(this+0x38) 的 QLabel 调 QWidget::setStyleSheet，样式串为 \"QLabel{font-size:24px;color:rgb(255,255,255);}\"；非 0 时两处均设为 \"QLabel{font-size:24px;color:rgb(235,179,79);}\"，每次构造/析构临时 QString。"
     },
     {
       "address": "0x41fea9c4",
@@ -9001,9 +9088,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41feb110.c",
-      "sha256": "e86dc06151e74353c1951b333560f1143134bd77adb0be31611c486d053cd685",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "55a1f7935d7774c037c0540d1e3607205b269ed45f30dcad835843e30d1310bd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "条件 (param_3==param_1)||(param_2-(int)param_1<1) 时早退，否则调用 memcpy(param_1,param_3,param_2-(int)param_1)；被 QList<int>::detach_helper_grow（0x41feb22c）与 valueChangeSlot（0x41feb950，搬移 QList<int> 数据）调用。"
     },
     {
       "address": "0x41feb12e",
@@ -9011,9 +9099,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41feb12e.c",
-      "sha256": "e974eec33ca0cb61054100d9d9f2026e817e0b4f44071e8280836c408a4d2f74",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b6bd4435bf71d4e6e6ff2ffe0984ecd3accf65b7158b825f405434e98b6ac4bc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "以 *(param_1+8)/*(param_1+0xc) 计算 begin/end 偏移，循环 pDVar2-=4，若 *(void**)pDVar2 非空则 operator_delete(*(void**)pDVar2,8)；最后 QListData::dispose(param_1)；被 0x41feb3e0、0x41feb6a8 调用。"
     },
     {
       "address": "0x41feb160",
@@ -9092,9 +9181,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<int>::detach_helper_grow",
       "relative_path": "functions/0x41feb22c.c",
-      "sha256": "4e182fb425e86358c53d2a0c9786acae11d145d5e994c0522742f8a95c5561f2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1a83e2decf0d7e7fb84f45dbb870370319d4f1ed3db1eb05a6bd445c2e474b61",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "符号 QList<int>::detach_helper_grow；调用 QListData::detach_grow((int*)this,&local_1c)，以 *(this+8)/*(this+0xc) 计算区间并两次 FUN_41feb110 搬移，QtPrivate::RefCount::deref(旧 Data*) 为 0 时 QListData::dispose；返回 *(int*)this+0x10+(local_1c+*(int*)(*(int*)this+8))*4。"
     },
     {
       "address": "0x41feb2a4",
@@ -9133,9 +9223,10 @@
       "mode": "Thumb",
       "qualified_name": "SpSetupSliderContainer::getPointList",
       "relative_path": "functions/0x41feb386.c",
-      "sha256": "1c02dbacb83c164938a94c7e1d35e1af41b1618a170935664f2a719dc9e05f10",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ec2473c914e8f5525f6480cd31eb06d733355f397aa7d16b9ac99376fa53b53a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "符号 SpSetupSliderContainer::getPointList；调用 QList<QPointF>::QList(in_r0,(QList*)(in_r1+0x1c))，即按隐藏返回指针拷贝构造 this+0x1c 的列表。"
     },
     {
       "address": "0x41feb394",
@@ -9154,9 +9245,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QPointF>::detach_helper_grow",
       "relative_path": "functions/0x41feb3e0.c",
-      "sha256": "c44d2f69f10b7ed4b33028cccafb38a56a98974f26f3d2855a268a25741fd14f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9c7c3f1213e893a4b18ad60149284675b3fd2d3e384f1db94d96f1f3070794ce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "符号 QList<QPointF>::detach_helper_grow；调用 QListData::detach_grow，保存旧节点 pNVar3 并两次 node_copy，然后 QtPrivate::RefCount::deref(旧 Data*)，为 0 时调用 FUN_41feb12e；返回 *(int*)this+0x10+(local_1c+begin)*4。"
     },
     {
       "address": "0x41feb4b2",
@@ -9195,9 +9287,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QPointF>::detach_helper",
       "relative_path": "functions/0x41feb6a8.c",
-      "sha256": "6e417d63c6afcf210ac06ece153292a40ba3e7444af8bc7e87091c7eeb0e2056",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a66a71d3f57015cc527aa9709feca18e11e85dae17fa80fda43ffb7db662c456",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "符号 QList<QPointF>::detach_helper；保存旧 Data* 与 *(old+8)，调用 QListData::detach(param_1)，node_copy 复制节点，QtPrivate::RefCount::deref(旧 Data*) 为 0 时调用 FUN_41feb12e。"
     },
     {
       "address": "0x41feb704",
@@ -9226,9 +9319,10 @@
       "mode": "Thumb",
       "qualified_name": "SpSetupSliderContainer::valueChangeSlot",
       "relative_path": "functions/0x41feb950.c",
-      "sha256": "0555ae882fe922ad500ce654f91fec45182de959e0d0f81126df2c224df88167",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "edacf81ad4d75bd8ec042673ce17677826f2c4ba019167560508436687688a8d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "先判 0<=param_2<(*QListData+0xc)-(*QListData+8)；调用 QObject::sender、__dynamic_cast 到 QWidget、QWidget::pos，VectorSignedToFloat 转换坐标后写 QList<QPointF>::operator[](this+0x1c) 第 param_2 项；对 this+0x20 的 QList<int> 执行 QListData::detach 并写 param_3，最后构造空 QList<int> 调 valueChangeSig(param_1,&local_38) 并 QWidget::update()。"
     },
     {
       "address": "0x41feba60",
@@ -9267,9 +9361,10 @@
       "mode": "Thumb",
       "qualified_name": "SpLockButton::normalImage",
       "relative_path": "functions/0x41feba6e.c",
-      "sha256": "a6b5981cf670d5ce3b022a89a76edd664f3e62ad1eb0f94fd90dca6b49522581",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "05a127fc6150842e9f66654ee99ee2380bdd8674e0fa9340dcb7af8667afe0d4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpLockButton::normalImage；调用 QPixmap::QPixmap(in_r0,(QPixmap*)(in_r1+0x18))，返回值直接复制 this 偏移 0x18 的 QPixmap，无分支。"
     },
     {
       "address": "0x41feba7c",
@@ -9278,9 +9373,10 @@
       "mode": "Thumb",
       "qualified_name": "SpLockButton::pressImage",
       "relative_path": "functions/0x41feba7c.c",
-      "sha256": "8958b216daa893b9683d258e9c5186786de0f254623b1957d6b0f160e7c6f7b8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "74a8dcd25587c14221a2abe2cb78b1a701cbf64d00921154497e92fc9a6dc473",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpLockButton::pressImage；调用 QPixmap::QPixmap(in_r0,(QPixmap*)(in_r1+0x30))，返回值直接复制 this 偏移 0x30 的 QPixmap，无分支。"
     },
     {
       "address": "0x41feba8a",
@@ -9369,9 +9465,10 @@
       "mode": "Thumb",
       "qualified_name": "SpLockButton::buttonID",
       "relative_path": "functions/0x41febacc.c",
-      "sha256": "555cbd4835703b8a818ef11131c39bd3c6fec00fe86d968c205bdc58f4710666",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b440c0e9e6fff0fd7ddcced161b73d4f3ac0f46cebde07e579ad621933a24196",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpLockButton::buttonID；读取 *(RefCount**)(in_r1+0x7c) 写入返回缓冲 in_r0，随后调用 QtPrivate::RefCount::ref(this)。"
     },
     {
       "address": "0x41febadc",
@@ -9390,9 +9487,10 @@
       "mode": "Thumb",
       "qualified_name": "SpLockButton::displayText",
       "relative_path": "functions/0x41febae2.c",
-      "sha256": "4e0ac450450267a378176a43da188802d218d0606779bf6fc93a8ebf4125d879",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "15f7c67658d56472a81f38a741a225cb0b32cf5ee09ff127c98988f745655695",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpLockButton::displayText；读取 *(RefCount**)(in_r1+0x80) 写入返回缓冲 in_r0，随后调用 QtPrivate::RefCount::ref(this)。"
     },
     {
       "address": "0x41febaf4",
@@ -9411,9 +9509,10 @@
       "mode": "Thumb",
       "qualified_name": "SpLockButton::normalTextColor",
       "relative_path": "functions/0x41febafa.c",
-      "sha256": "b50fff524c6ce5663221aa3b682492484911dc4c25bda1f86e9963ba95fad4a3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b3294fe83ae2d968bcfe9e810e9e586c11775e413da0dcf4735a9730466fe340",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpLockButton::normalTextColor；依次拷贝 *(in_r1+0x84)、+4、+8 和 16 位 *(in_r1+0x90) 到返回缓冲 in_r0[0..3]，无分支。"
     },
     {
       "address": "0x41febb14",
@@ -9432,9 +9531,10 @@
       "mode": "Thumb",
       "qualified_name": "SpLockButton::pressTextColor",
       "relative_path": "functions/0x41febb1a.c",
-      "sha256": "a1c932e7121d7bdff16c47861e6462a46c8d90585bf7ddbda4cfb6b1d9174249",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7abc75596e953cbf2df71de16573028068eb4de0a642207e07a97fa02a29839b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号为 SpLockButton::pressTextColor；依次拷贝 *(in_r1+0x94)、+4、+8 和 16 位 *(in_r1+0xa0) 到返回缓冲 in_r0[0..3]，无分支。"
     },
     {
       "address": "0x41febb34",
@@ -9693,9 +9793,10 @@
       "mode": "Thumb",
       "qualified_name": "SpRollingText::text",
       "relative_path": "functions/0x41fec3e8.c",
-      "sha256": "7a53aadc8b11d427959012074d9f4c987827adaf298d9ad459ed02f4d6279484",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "21ad434f28a03da8e65e9441dcbaf03c9512cfeae9f488edbd4071ffd969608e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 piVar3=*(int**)(in_r1+0x28) 写入 in_r0；若 1 < *piVar3+1U 则 do-while 调用 ExclusiveAccess 与 hasExclusiveAccess 后自增 *piVar3，即 QString 隐式共享引用增加。"
     },
     {
       "address": "0x41fec408",
@@ -9803,9 +9904,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41fec690.c",
-      "sha256": "6e0553ce91341cd24412aefea41635aa8c90101684572379e3377a191c3fcb47",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "69aa5f57c4848d273054f9edf99719c711c5d88467bc7af7782f36c518779c4e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_2==0 时 QMetaObject::activate(param_1,&SpMaskBackground::staticMetaObject,0/1,&pvStack_10)；param_2==10 时比较 *puVar2 是否为 SpMaskBackground::pressMask（写 0）或 releaseMask（写 1）且 puVar2[1]==0；由 SpMaskBackground::qt_metacall（0x41fec728）调用。"
     },
     {
       "address": "0x41fec6fc",
@@ -9883,9 +9985,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41fec8e8.c",
-      "sha256": "bd13034833bf87622b4d09ad09143fa3b8351e7c7d95b4a99aaa38dc950ad464",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "38367498c2090304cb6c6e694af601822519cf9478264b18b2144a81b86cc7f7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_2==0 时 switch(param_3)：0→itemPress、1→itemMove、2→itemRelease、3→对 *(param_4[1]) 做引用自增后 itemClick(QString) 并析构 QString；param_2==10 时逐一比较 SpHomeIcon::itemPress/itemMove/itemRelease/itemClick 并写 *puVar3=0..3；由 0x41fec9ec 调用。"
     },
     {
       "address": "0x41fec9c0",
@@ -9973,9 +10076,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41fecc64.c",
-      "sha256": "4441663ce7e97f94e3f5f3af8a06c73e427528fdb95bb79acd659a39d200e151",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b9f77241ff4dac9bca76cf7b1a51482d07ca325c3e72d150ab5e09a7d9200720",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_2==0 时 case 0..4 对 *(param_4[1]) 调 RefCount::ref 后依次调用五个 btn* 信号并析构 QString，case 5 调 SpIconButton::longPressSlot；param_2==10 比较各方法指针写 0..4；由 0x41fecdbc 调用。"
     },
     {
       "address": "0x41fecd8c",
@@ -10082,9 +10186,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41fed2e4.c",
-      "sha256": "e60e3b28523eac7e760edacb7be32fd5f45c88411445117f4674664f083425a6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8fab821ab00f1deb7c37df8b2384b4a91f1d81d0569c3253e86f332b6efacda8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_2==0 且 param_3==0 时对 *(param_4[1]) 做 ExclusiveAccess/hasExclusiveAccess 引用自增后调用 SpHorStrButton::clicked(QString) 并析构 QString；param_2==10 比较 SpHorStrButton::clicked 写 *puVar3=0；由 0x41fed37c 调用。"
     },
     {
       "address": "0x41fed350",
@@ -10241,9 +10346,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41fed978.c",
-      "sha256": "56674ff8fb4ec78ae077adc8b84fb86a0f08dac7d08519fd43064738d12442c6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7ecc9a88dd92a733fbac14f087d5aeaaa8faca7643562f96b8020edd93f54b48",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_2==0 时 param_3==0 以 *puVar1..puVar1[3] 及 0 调 SpTableList::itemClicked，param_3==1 以单参数调用；param_2==10 比较 SpTableList::itemClicked 写 *puVar1=0/1；由 0x41feda3c 调用。"
     },
     {
       "address": "0x41fed9e0",
@@ -10451,9 +10557,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41fee2c8.c",
-      "sha256": "6157b4ba9a9780f3330f76ac353fc54a70a5547d696db93ce841db43635c862b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "58efac28aebe8261354e0635493020f41845a548222165f6caa8af6aae11e6a9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_2==0 时 param_3 0→SpSetupSlider::valueChangeSig、1→saveDataSig、2→取 param_4[2] 整数与 param_4[1] 布尔后 QMetaObject::activate(this,&SpSetupSlider::staticMetaObject,2,&pvStack_14)；param_2==10 比较 valueChangeSig/saveDataSig/btnPressed 写 *puVar1=0/1/2；由 0x41fee390 调用。"
     },
     {
       "address": "0x41fee360",
@@ -10492,9 +10599,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Construct",
       "relative_path": "functions/0x41fee562.c",
-      "sha256": "4ef0a3574c60cedcb0a55bf0548833ab535d9b4841767c0bd8e9f66a21840bf5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "829edda768d4e7be6d3afa61945bc3f7af77bf1c8e387cf5da9f72ac0c612289",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号签名 QMetaTypeFunctionHelper<QSequentialIterableImpl,true>::Construct；param_2==0 分支写 14 个 dword 为 0，否则按偏移 0x0..0x34 逐 dword 复制 param_2 内容到 param_1。"
     },
     {
       "address": "0x41fee5a4",
@@ -10503,9 +10611,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::ConverterFunctor<QList<int>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<QList<int>>>::convert",
       "relative_path": "functions/0x41fee5a4.c",
-      "sha256": "2b081bf785914ea629b80924057e7c4ef8aa32a8a4390b05485f31b8a060c81c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "17353035b4529bcd11a897e8f96570e256b8208ba49f5503b4180159b4191129",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号 ConverterFunctor<QList<int>,QSequentialIterableImpl,QSequentialIterableConvertFunctor<QList<int>>>::convert；写 param_3 的 +0=param_2、+4=0、+8=2、+0xc=0、+0x10=7，+0x14..+0x34 依次写入 sizeImpl<QList<int>>、atImpl<QList<int>>、moveToBeginImpl/moveToEndImpl、IteratorOwner<QList<int>::const_iterator>::advance、getImpl<QList<int>>、destroy、equal、assign；固定 return 1。"
     },
     {
       "address": "0x41fee61c",
@@ -10524,9 +10633,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QSequentialIterableImpl::getImpl<QList<int>>",
       "relative_path": "functions/0x41fee62c.c",
-      "sha256": "98dd83db22143ba896a8fb4aa02dd783b135e3351f7369faf1e0da2276161976",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "09f59a6ecef31e59e9c36de3043bf1d7095114eb7868e9654854dadff16ffdb2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 uVar1=*(undefined4*)*param_1；写 *(uint*)(this+8)=param_3、*(int*)this=param_2、*(undefined4*)(this+4)=uVar1。"
     },
     {
       "address": "0x41fee63a",
@@ -10555,9 +10665,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Delete",
       "relative_path": "functions/0x41fee65a.c",
-      "sha256": "56f16503920136be7fb77aefa75ee1b41d809e00342db24b1f4dcc8dd726854e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "115d640562009a45ed73ca6dfe60b2197455828808d533650d0dd8ce93dcb5fc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1==0 直接 return，否则调用 operator_delete(param_1,0x38)。"
     },
     {
       "address": "0x41fee664",
@@ -10566,9 +10677,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::IteratorOwner<QList<int>::const_iterator>::destroy",
       "relative_path": "functions/0x41fee664.c",
-      "sha256": "1cadba35f416cd6da457ea8c32c22f992b3426a60fca292fb121ae55b7727dd0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0f307686c0a145e12a57da5ec3a37edb7aec1570c0c7b6f2d302bbd6843d2339",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if(*param_1==(void*)0) return；否则 operator_delete(*param_1,4)。"
     },
     {
       "address": "0x41fee670",
@@ -10636,9 +10748,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QSequentialIterableImpl::atImpl<QList<int>>",
       "relative_path": "functions/0x41fee70c.c",
-      "sha256": "552ee7250a80ae46ab0453895b00dc66ab0d36cad1625e47140e811503220cf9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1d34b17cd903dd777e8b0b66e825701587d6058cecff5f892258998e089982af",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "local_c=*(this)+0x10+*(*(this)+8)*4 后 iStack_8=param_2，调用 FUN_41fee6fc(&local_c)（*param_1=*param_1+param_2*4），返回 local_c。"
     },
     {
       "address": "0x41fee72a",
@@ -10657,9 +10770,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Create",
       "relative_path": "functions/0x41fee746.c",
-      "sha256": "1402eefc2874ea8aa8e69b06d41c0692aa653d20a502580c139f8bae0a788862",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f686144aa77d40b64e66d7c14b9f0edec9e278aa98c019d37f6d9785e4d5de41",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "两条分支均执行 operator_new(0x38)；param_1==0 写 14 个 dword 为 0，否则按偏移 0x0..0x34 逐 dword 复制源内容。"
     },
     {
       "address": "0x41fee794",
@@ -10668,9 +10782,10 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<QtMetaTypePrivate::QSequentialIterableImpl>::qt_metatype_id",
       "relative_path": "functions/0x41fee794.c",
-      "sha256": "5a02119fd62008c23f4f44c25ed75d4a6139fc072a8dab4ee2405ba090f7668a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ce5d8e73d28f203d8891d6e31d521858b777d47bf00a3538bd748cfaf45da7fd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "DataMemoryBarrier(0x1f) 后检查静态 metatype_id==0，调用 QMetaObject::normalizedType 与 QMetaType::registerNormalizedType(aQStack_1c,...Delete,Create,Destruct,Construct,0x38,0x103,0) 并写回 metatype_id。"
     },
     {
       "address": "0x41fee820",
@@ -10679,9 +10794,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QList<int>,true>::Construct",
       "relative_path": "functions/0x41fee820.c",
-      "sha256": "c2b4257818235306e21adafea1ce4d3cd2e9d3f0361fe513f869dd45fd4be4b1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dbde5f4b56d6df3141dfaf7c29f941b8d323d14b47e1414fb7a3f6d8100abbc1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_2==0 时 *(undefined4**)param_1=&QListData::shared_null；否则调用 QList<int>::QList(param_1)（隐式拷贝源）；返回 param_1。"
     },
     {
       "address": "0x41fee844",
@@ -10690,9 +10806,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QList<int>,true>::Create",
       "relative_path": "functions/0x41fee844.c",
-      "sha256": "028a5f9fc74efc9075f981452b71ceab2af57b587168141d5456f11405675b32",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a25071dbe971becba5e25774115dd7d95f3a0cad666818c7280f1f48d41a5c47",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "两分支均执行 operator_new(4)；param_1==0 时 *puVar1=&QListData::shared_null，否则调用 QList<int>::QList((QList*)puVar1)。"
     },
     {
       "address": "0x41fee884",
@@ -10701,9 +10818,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QList<int>,true>::Destruct",
       "relative_path": "functions/0x41fee884.c",
-      "sha256": "74e72586c5c2f5466df786193b0fc62aac2a02e80c8f8969a1b2475efbfebed2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7a38f4dca2b7b48823d424a24340b3cb86d169992c105cc9b8a4f6a995d0fb64",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数符号签名 QMetaTypeFunctionHelper<QList<int>,true>::Destruct；唯一语句 QList<int>::~QList(param_1)。"
     },
     {
       "address": "0x41fee888",
@@ -10712,9 +10830,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QMetaTypeFunctionHelper<QList<int>,true>::Delete",
       "relative_path": "functions/0x41fee888.c",
-      "sha256": "2cc170821be7e26aa411fc067135c6bbeea89dcb2426429348aea54175cea9c5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "872ee24aa7837e82fbfdc20ea15ed4a108ac16b2c2621b869f98a3b2ec334f6e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1==0 返回；依次调用 QList<int>::~QList(param_1) 与 operator_delete(param_1,4)。"
     },
     {
       "address": "0x41fee8a0",
@@ -10773,9 +10892,10 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<QList<int>>::qt_metatype_id",
       "relative_path": "functions/0x41fee9b4.c",
-      "sha256": "3a2329fad1d5a8dc6539ada5e80a342b7d3025a7fc5838b0a76bed2a7ef6b343",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "908c606229ae9b7822058b26c09ad9fcb843c9f20b4283df59ca3f6e3214cc3c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 QMetaType::typeName(2) 与 strlen；QByteArray::append 拼接 0x41ff124f 处常量、typeName 及后缀/判 endsWith；调用 QMetaType::registerNormalizedType(...,Delete,Create,Destruct,Construct,4,0x107,0)；id>0 时调用 QtPrivate::ValueTypeIsMetaType<QList<int>,true>::registerConverter；最后 DataMemoryBarrier(0x1f) 并缓存 metatype_id。"
     },
     {
       "address": "0x41feeadc",
@@ -10783,9 +10903,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41feeadc.c",
-      "sha256": "f3147404d9d37a0f24b83eedb72a47a8fa89b362db8611cb170cf56331fb5f50",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6eddd00e7f65d4c4a9a371f2ed34c55edfca68e49f77cac1122093cb9f893d22",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_2==0 时 switch(param_3)：0→QList<int>::QList 后调 valueChangeSig、1→saveDataSig、2→valueChangeSlot(param_4[1],param_4[2],param_4[3],param_4[3][1])、3→saveDataSlot；param_2==0xc 时用 QMetaTypeId<QList<int>>::qt_metatype_id() 写 *puVar3 否则写 0xffffffff；param_2==10 比较 valueChangeSig/saveDataSig 写 0/1；由 0x41feebe4 调用。"
     },
     {
       "address": "0x41feeb9c",
@@ -10853,9 +10974,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41feece0.c",
-      "sha256": "066414e8518bbc3a789730905d7eabd8072025079938d8db3ad5a45fa946c556",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f250bc8911a9f7ff5d22eb56f3b8d73c3ca42f4be30daa845ef5f5534454d4ce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_2==0 且 param_3==0/1 时对 *(param_4[1]) 调 RefCount::ref 后调用 SpLockButton::btnPressed/btnReleased 并析构 QString；param_2==10 比较这两个方法指针写 0/1；由 0x41feed9c 调用。"
     },
     {
       "address": "0x41feed6c",
@@ -10903,9 +11025,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41feeff0.c",
-      "sha256": "76caeb91930c47077e653f3dbbc49385d14ae9ac609aac2d30ba225be9aa3c33",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a699e1c5ff6e50921618a8ce096bb7eaeb10ac5377399cfd5fe855b351cd8bdc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_2==0 时 param_3==0 调 SpRollingText::paintFinish；param_3==1 比较 this+0x40 与 +0x44，相等则 QWidget::scroll((int)this,-1) 否则 (this+0x44)++；param_3==2 检查 this[0x3c] 与 this+0x30/+0x34，执行 QString::remove/append 与 QFontMetrics::width（字体取 *(this+0x14)+0x28）并更新 this+0x2c/+0x30/+0x34；param_2==10 比较 SpRollingText::paintFinish 写 *puVar4=0；由 0x41fef06c 调用。"
     },
     {
       "address": "0x41fef040",

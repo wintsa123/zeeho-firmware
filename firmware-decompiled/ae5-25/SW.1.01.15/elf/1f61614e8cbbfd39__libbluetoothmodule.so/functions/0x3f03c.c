@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：向指定设备自动发送音频透传命令：先后以第四参数 0 和 1 各调用一次底层接口。
 // 名称：btAudioSendCmdNormalAuto
 // 地址：0x3f03c
 // 组件：libbluetoothmodule.so

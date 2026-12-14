@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_context_get_fs、mnt_fs_set_target 的调用。
+// 功能：实现 mnt_context_set_target：设置、写入或发送数据；调用 mnt_context_get_fs、mnt_fs_set_target。
 // 名称：mnt_context_set_target
 // 地址：0x26b7c
 // 组件：libmount.so.1.1.0

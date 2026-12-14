@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xattr_full_name、kernfs_iattrs 的调用。
+// 功能：kernfs 通用 xattr 设置：用 xattr_full_name 拼出带前缀的完整属性名，确保节点 iattrs 存在，再调用 simple_xattr_set 把 value/size/flags 写入 iattrs 的 xattr 链表；分配失败返回 -ENOMEM。
 // 名称：kernfs_xattr_set
 // 地址：0xc04cc3ac
 // 组件：Linux

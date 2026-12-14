@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromLatin1_helper 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::fromLatin1_helper、FUN_414dc9cc、FUN_414e5ca0、FUN_414d7bdc、FUN_414dac86，使用字符串 "lib"，返回处理结果。
 // 名称：FUN_415983ac
 // 地址：0x415983ac
 // 组件：libQt5Core.so.5.3.2

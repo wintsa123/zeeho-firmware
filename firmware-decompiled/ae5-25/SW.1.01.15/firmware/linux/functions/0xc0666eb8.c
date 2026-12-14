@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_init_cwnd 的调用。
+// 功能：拥塞窗口重启：在重新开始发送或路由变化后按 ssthresh 与已用时间重新设定 cwnd。
 // 名称：tcp_cwnd_restart
 // 地址：0xc0666eb8
 // 组件：Linux

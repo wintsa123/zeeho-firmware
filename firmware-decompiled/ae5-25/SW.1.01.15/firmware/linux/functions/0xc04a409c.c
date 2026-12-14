@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、kmem_cache_alloc 的调用。
+// 功能：分配/初始化 fdtable：按目标 fd 数计算 open_fds 位图大小，kmem_cache_alloc 取 fdtable 结构，alloc_fdmem 分配位图数组并清零；失败释放已分配部分返回错误指针。
 // 名称：alloc_fdtable
 // 地址：0xc04a409c
 // 组件：Linux

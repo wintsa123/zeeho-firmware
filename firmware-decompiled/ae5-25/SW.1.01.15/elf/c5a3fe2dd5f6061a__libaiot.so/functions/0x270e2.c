@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 mbedtls_ssl_conf_ciphersuites_for_version：处理相关业务逻辑；根据条件分支处理，读写参数对象字段。
 // 名称：mbedtls_ssl_conf_ciphersuites_for_version
 // 地址：0x270e2
 // 组件：libaiot.so

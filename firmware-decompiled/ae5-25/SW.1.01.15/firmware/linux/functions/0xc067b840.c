@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arp_mc_map、dev_mc_add 的调用。
+// 功能：把IPv4组播地址映射为以太网多播MAC并调用dev_mc_add加入设备硬件多播过滤表。
 // 名称：ip_mc_filter_add
 // 地址：0xc067b840
 // 组件：Linux

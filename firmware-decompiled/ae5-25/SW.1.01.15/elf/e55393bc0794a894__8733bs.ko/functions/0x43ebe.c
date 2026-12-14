@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_down_sema、rtw_set_rpwm 的调用。
+// 功能：实现 rtw_register_task_alive：初始化、分配或创建对象并建立所需关联；调用 _rtw_down_sema、rtw_set_rpwm、_rtw_up_sema，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtw_register_task_alive
 // 地址：0x43ebe
 // 组件：8733bs.ko

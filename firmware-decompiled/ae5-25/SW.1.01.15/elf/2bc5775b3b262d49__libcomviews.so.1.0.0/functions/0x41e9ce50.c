@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SpIconButton::setIsDown、SUB41 的调用。
+// 功能：GridWidget 翻页按钮状态更新：将旧页与新页对应图标按钮设为按下/抬起。
 // 名称：changePagePoint
 // 地址：0x41e9ce50
 // 组件：libcomviews.so.1.0.0

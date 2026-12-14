@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlParserHandlePEReference、xmlParserInputGrow 的调用。
+// 功能：实现 xmlParseEntityDecl：解析输入并执行相应处理流程；调用 FUN_00037b98、xmlParserHandlePEReference、xmlParserInputGrow、xmlPopInput、xmlSkipBlankChars，使用字符串 "Space required after \'<!ENTITY\' "，并访问全局量 LAB_0003e432，根据条件分支处理。
 // 名称：xmlParseEntityDecl
 // 地址：0x3e02c
 // 组件：libxml2.so.2.9.4

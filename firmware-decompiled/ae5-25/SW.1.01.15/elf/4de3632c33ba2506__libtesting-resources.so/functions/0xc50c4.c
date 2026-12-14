@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：随机访问迭代器版 std::__distance：返回两 string 迭代器之差。
 // 名称：__distance<__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>
 // 地址：0xc50c4
 // 组件：libtesting-resources.so

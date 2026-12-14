@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、ieee80211_hdrlen 的调用。
+// 功能：实现 cfg80211_rx_mgmt：处理相关业务逻辑；调用 software_udf、ieee80211_hdrlen、memcmp、nl80211_send_mgmt、__local_bh_enable_ip，操作全局量 LAB_00027d98，根据条件分支处理，包含循环遍历。
 // 名称：cfg80211_rx_mgmt
 // 地址：0x27cf0
 // 组件：cfg80211.ko

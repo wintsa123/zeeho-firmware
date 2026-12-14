@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_date_time_to_local_time_str 的调用。
+// 功能：按指定日期格式把 DateTime 转为本地时间字符串：调用 aws_date_time_to_local_time_str 写入字节缓冲，返回是否成功（0 表示成功）。
 // 名称：ToLocalTimeString
 // 地址：0x3e888a
 // 组件：libaws-cpp-sdk-core.so

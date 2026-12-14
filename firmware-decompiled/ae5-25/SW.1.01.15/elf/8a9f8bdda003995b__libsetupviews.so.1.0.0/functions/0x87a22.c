@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、node_copy 的调用。
+// 功能：QList<QPoint> 写时复制扩容：detach 数据块后用 node_copy 搬移前后两段 QPoint，旧块引用归零时由 FUN_00087080 释放，返回新插入区首地址。
 // 名称：detach_helper_grow
 // 地址：0x87a22
 // 组件：libsetupviews.so.1.0.0

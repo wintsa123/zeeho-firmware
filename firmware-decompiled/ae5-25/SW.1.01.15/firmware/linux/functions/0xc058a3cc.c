@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pm_runtime_autosuspend_expiration_part_0 的调用。
+// 功能：查询设备自动挂起到期时间：未启用 autosuspend 返回 0，否则调用 part.0 计算。
 // 名称：pm_runtime_autosuspend_expiration
 // 地址：0xc058a3cc
 // 组件：Linux

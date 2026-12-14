@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 future_error::future_error、std::__exception_ptr::exception_ptr::exception_ptr 的调用。
+// 功能：把 future_error 包装为 exception_ptr：分配异常副本并构造 exception_ptr 返回。
 // 名称：make_exception_ptr<std::future_error>
 // 地址：0x3fbd08
 // 组件：libaws-cpp-sdk-core.so

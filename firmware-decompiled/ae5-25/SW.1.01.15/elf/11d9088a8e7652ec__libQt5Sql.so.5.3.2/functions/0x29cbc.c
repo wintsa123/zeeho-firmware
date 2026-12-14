@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlRecord::QSqlRecord、QSqlRecord::count 的调用。
+// 功能：实现 data：处理相关业务逻辑；调用 QSqlRelationalTableModel::data、FUN_00028ffa、FUN_00028cf8、FUN_0002a350、FUN_0002a910，操作全局量 LAB_00029e84、LAB_00029d92，根据条件分支处理，包含循环遍历。
 // 名称：data
 // 地址：0x29cbc
 // 组件：libQt5Sql.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、bio_alloc_bioset 的调用。
+// 功能：为 buffer_head 构造单页 bio 并提交块 IO：校验 BH_Uptodate/BH_Mapped/BH_Dirty 与未锁定状态，设置 bio 结束回调 0xc04af8cd 和操作标志，经 guard_bio_eod 后 submit_bio
 // 名称：submit_bh_wbc.constprop.0
 // 地址：0xc04b0b14
 // 组件：Linux

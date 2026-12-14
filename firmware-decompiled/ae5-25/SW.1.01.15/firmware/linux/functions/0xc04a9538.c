@@ -1,4 +1,4 @@
-// 功能：功能未能确认；虚拟文件系统的分配路径（vfs_getxattr_alloc），调用 xattr_permission、xattr_resolve_name、__memzero。
+// 功能：分配式读取 xattr：权限检查与名称解析后先查询值长度，若未提供缓冲区或容量不足则 krealloc 分配 len+1 字节并清零，再调用 handler->get 读入，返回实际长度或错误
 // 名称：vfs_getxattr_alloc
 // 地址：0xc04a9538
 // 组件：Linux

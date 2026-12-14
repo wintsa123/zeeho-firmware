@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_cache_per_cpu_dst_set 的调用。
+// 功能：设置 IPv6 目的缓存：缓存对象已分配时从 IPv6 dst 的 rt6_info 结构取源地址，更新每 CPU dst 条目并保存 16 字节 IPv6 源地址。
 // 名称：dst_cache_set_ip6
 // 地址：0xc063cddc
 // 组件：Linux

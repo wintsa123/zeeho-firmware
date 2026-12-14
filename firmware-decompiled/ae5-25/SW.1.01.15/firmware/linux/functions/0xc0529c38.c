@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：遍历 blkcg 下所有 blkg 输出统计：关中断遍历队列链表，对每个 blkg 调用 prfill 回调累加总量，最后输出 "Total %llu\n"。
 // 名称：blkcg_print_blkgs
 // 地址：0xc0529c38
 // 组件：Linux

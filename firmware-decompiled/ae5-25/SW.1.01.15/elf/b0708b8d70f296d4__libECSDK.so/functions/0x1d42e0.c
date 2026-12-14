@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_iv_length、OpenSSLDie 的调用。
+// 功能：实现 EVP_CIPHER_set_asn1_iv：设置、写入或发送数据；调用 EVP_CIPHER_CTX_iv_length、OpenSSLDie、ASN1_STRING_type_new、ASN1_STRING_set、ASN1_STRING_free，使用字符串 "evp_lib.c"，根据条件分支处理，返回处理结果。
 // 名称：EVP_CIPHER_set_asn1_iv
 // 地址：0x1d42e0
 // 组件：libECSDK.so

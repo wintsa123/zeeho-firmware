@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 klist_iter_init_node、klist_next 的调用。
+// 功能：按设备 ID 查找子系统设备：可先检查指定设备之后的一项，再从头遍历，匹配 dev_id 后取引用返回。
 // 名称：subsys_find_device_by_id
 // 地址：0xc0584998
 // 组件：Linux

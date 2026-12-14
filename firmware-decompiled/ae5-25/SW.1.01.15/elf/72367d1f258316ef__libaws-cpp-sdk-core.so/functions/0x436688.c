@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_array_eq、aws_high_res_clock_get_ticks 的调用。
+// 功能：处理入站 PING ACK：断言通道线程，从待处理 ping 链表取最旧项并比较 8 字节数据；匹配时用 aws_high_res_clock_get_ticks 取得当前时间、检查减出 RTT 并换算打印毫秒日志，触发用户 ping 回调，释放该项并返回；不匹配或不完整时处理错误
 // 名称：FUN_00436688
 // 地址：0x436688
 // 组件：libaws-cpp-sdk-core.so

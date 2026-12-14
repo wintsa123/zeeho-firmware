@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strdup、strcmp 的调用。
+// 功能：实现 instproxy_client_options_add：设置、写入或发送数据；调用 strdup、strcmp、plist_new_bool、plist_dict_set_item、plist_copy，使用字符串 "SkipUninstall"，并访问全局量 LAB_0001ccc4，根据条件分支处理。
 // 名称：instproxy_client_options_add
 // 地址：0x1cc08
 // 组件：libimobiledevice-1.0.so.6.0.0

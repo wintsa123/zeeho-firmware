@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：切换 tcf_exts 动作集合：在 RTNL 锁与关闭软中断/RCU 读保护下把新 exts 的内容复制到旧 exts，再恢复软中断并销毁保存在栈上的旧动作集合。
 // 名称：tcf_exts_change
 // 地址：0xc06405a4
 // 组件：Linux

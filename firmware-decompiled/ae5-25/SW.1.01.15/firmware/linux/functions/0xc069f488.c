@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_disable_lro、ipv6_dev_mc_inc 的调用。
+// 功能：接口 IPv6 转发开关变化时调整组播成员：加入或离开 all-nodes、all-routers、solicited 等组播组，并同步转发配置与通知。
 // 名称：dev_forward_change
 // 地址：0xc069f488
 // 组件：Linux

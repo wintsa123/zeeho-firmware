@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 ASN1_primitive_new：初始化、分配或创建对象并建立所需关联；调用 ASN1_STRING_type_new、OBJ_nid2obj、CRYPTO_malloc，使用字符串 "tasn_new.c"，按多分支选择处理路径，读写参数对象字段。
 // 名称：ASN1_primitive_new
 // 地址：0x1d9874
 // 组件：libECSDK.so

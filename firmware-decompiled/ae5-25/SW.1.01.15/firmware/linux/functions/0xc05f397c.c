@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sw_hweight32、get_cpu_idle_time 的调用。
+// 功能：dbs 调速器启动：根据在线 CPU 设置采样参数与 dbs_data 默认值，记录初始空闲时间并注册调度器利用率更新钩子。
 // 名称：cpufreq_dbs_governor_start
 // 地址：0xc05f397c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectWidget::returnToCon：记录日志后调用 refreshEasyConnectView(this,0) 返回连接/初始页面。
 // 名称：returnToCon
 // 地址：0x51944
 // 组件：libcfeasyconnect.so

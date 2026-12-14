@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_DecryptInit_ex、__tls_get_addr 的调用。
+// 功能：s2n 流密码 RC4 设置解密密钥；入参 param_1、param_2，主要调用 FUN_0054257c、EVP_DecryptInit_ex，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00542bf0
 // 地址：0x542bf0
 // 组件：libaws-cpp-sdk-core.so

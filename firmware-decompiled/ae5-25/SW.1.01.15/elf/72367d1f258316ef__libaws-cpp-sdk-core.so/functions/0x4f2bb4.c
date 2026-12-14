@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：动态数组：在数组指定位置插入元素副本；主要调用 FUN_004f2cc8、FUN_004fbab4、FUN_004f4544；返回计算结果或状态码。
 // 名称：FUN_004f2bb4
 // 地址：0x4f2bb4
 // 组件：libaws-cpp-sdk-core.so

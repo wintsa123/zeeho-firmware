@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::internal::LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 Communicate：处理相关业务逻辑；调用 google::protobuf::compiler::Subprocess::Communicate、google::protobuf::internal::LogMessage::LogMessage、Start、google::protobuf::internal::LogMessage::~LogMessage、signal，使用字符串 "google/protobuf/compiler/subprocess.cc"，并访问全局量 LAB_0003…
 // 名称：Communicate
 // 地址：0x3fb08
 // 组件：libprotoc.so.8.0.0

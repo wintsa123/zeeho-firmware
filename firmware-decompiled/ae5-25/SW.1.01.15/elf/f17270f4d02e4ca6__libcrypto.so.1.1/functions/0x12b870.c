@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PKCS12_item_i2d_encrypt、ERR_put_error 的调用。
+// 功能：实现 PKCS8_set0_pbe：设置、写入或发送数据；调用 PKCS12_item_i2d_encrypt、ERR_put_error、CRYPTO_zalloc、ASN1_OCTET_STRING_free，使用字符串 "crypto/pkcs12/p12_p8e.c"，根据条件分支处理，返回处理结果。
 // 名称：PKCS8_set0_pbe
 // 地址：0x12b870
 // 组件：libcrypto.so.1.1

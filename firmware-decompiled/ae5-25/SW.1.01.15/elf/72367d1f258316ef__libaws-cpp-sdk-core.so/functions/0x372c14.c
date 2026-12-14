@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Http::HttpRequest::GetUri、Http::URI::GetScheme 的调用。
+// 功能：AWSAuthBearerSigner::SignRequest 验证请求 URI scheme 为 HTTPS 且持有 bearer token provider，调用 provider 获取令牌；令牌为空或已过期时记录 "Invalid bearer token to use: expired or empty" 并返回 0，否则设置 authorization 头为 "Bearer " + token 并返回 1。
 // 名称：SignRequest
 // 地址：0x372c14
 // 组件：libaws-cpp-sdk-core.so

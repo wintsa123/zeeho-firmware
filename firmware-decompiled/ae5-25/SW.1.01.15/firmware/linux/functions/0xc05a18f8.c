@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_autopm_get_device、async_synchronize_full_domain 的调用。
+// 功能：移除 sd 磁盘：等待异步探测完成，自动 PM 取设备引用，执行 sd_shutdown、del_gendisk、注销磁盘区域与设备，最后释放磁盘/设备引用。
 // 名称：sd_remove
 // 地址：0xc05a18f8
 // 组件：Linux

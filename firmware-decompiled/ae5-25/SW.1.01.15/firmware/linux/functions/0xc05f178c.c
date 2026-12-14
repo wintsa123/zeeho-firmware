@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__cpufreq_notify_transition 的调用。
+// 功能：调频过渡结束：发送 POSTCHANGE 通知、更新 policy 当前频率并唤醒等待过渡结束的线程。
 // 名称：cpufreq_freq_transition_end
 // 地址：0xc05f178c
 // 组件：Linux

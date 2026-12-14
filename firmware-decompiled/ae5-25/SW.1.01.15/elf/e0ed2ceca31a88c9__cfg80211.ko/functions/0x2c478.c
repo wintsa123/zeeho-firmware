@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、cfg80211_mgd_wext_giwfreq 的调用。
+// 功能：实现 cfg80211_wext_giwfreq：处理相关业务逻辑；调用 software_udf、cfg80211_mgd_wext_giwfreq、cfg80211_ibss_wext_giwfreq，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：cfg80211_wext_giwfreq
 // 地址：0x2c478
 // 组件：cfg80211.ko

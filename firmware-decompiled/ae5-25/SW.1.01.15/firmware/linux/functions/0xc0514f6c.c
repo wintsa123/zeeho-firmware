@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cryptodev_cipher_encrypt、printk 的调用。
+// 功能：执行 SRTP 认证加解密：加密方向先原地加密负载，再对头部数据求摘要并把标签写入用户缓冲；解密方向先读取标签、计算并比对摘要，通过后再原地解密负载，认证不一致返回 -EBADMSG。
 // 名称：srtp_auth_n_crypt
 // 地址：0xc0514f6c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_strutil_is_http_pseudo_header_name、aws_http_headers_count 的调用。
+// 功能：添加 HTTP 头：判断该头是否为伪首部；若为伪首部且集合已有头且最后一个不是伪首部，则把该伪首部插到集合头部，否则追加到尾部
 // 名称：aws_http_headers_add_header
 // 地址：0x44df7c
 // 组件：libaws-cpp-sdk-core.so

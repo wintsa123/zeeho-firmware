@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lookup_user_key、down_write 的调用。
+// 功能：KEYCTL_SETPERM 实现：查找密钥，校验属主或 CAP_SYS_ADMIN 权限并验证新权限位是否合法，然后在写锁下更新 key->perm 权限字段。
 // 名称：keyctl_setperm_key
 // 地址：0xc0501968
 // 组件：Linux

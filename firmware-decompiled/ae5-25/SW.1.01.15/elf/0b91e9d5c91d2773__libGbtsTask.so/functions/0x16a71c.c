@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、memcmp 的调用。
+// 功能：实现 CsrBtAvSdcResultHandler：处理相关业务逻辑；调用 ap_is_log_enable、get_log_level、__android_log_print、memcmp、CsrBtAvConnectCfmSend，操作全局量 DAT_002fd634、LAB_0016a794，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtAvSdcResultHandler
 // 地址：0x16a71c
 // 组件：libGbtsTask.so

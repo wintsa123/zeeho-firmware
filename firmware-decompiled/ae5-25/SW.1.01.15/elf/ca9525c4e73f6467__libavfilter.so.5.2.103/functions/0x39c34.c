@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、av_find_best_pix_fmt_of_2 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_pix_fmt_desc_get、av_find_best_pix_fmt_of_2、av_get_pix_fmt_name、av_log、av_get_channel_layout_nb_channels，使用字符串 "picking %s out of %d ref:%s alpha:%d "，并访问全局量 LAB_00039c9c，根据条件分支处理。
 // 名称：FUN_00039c34
 // 地址：0x39c34
 // 组件：libavfilter.so.5.2.103

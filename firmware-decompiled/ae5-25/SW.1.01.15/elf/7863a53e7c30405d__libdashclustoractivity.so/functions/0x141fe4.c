@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::getInstance、IpcModule::get_ipc_setItem1 的调用。
+// 功能：单位设置页刷新：读取 IPC setItem1 数据刷新单位项并设选中行 0。
 // 名称：ReInit
 // 地址：0x141fe4
 // 组件：libdashclustoractivity.so

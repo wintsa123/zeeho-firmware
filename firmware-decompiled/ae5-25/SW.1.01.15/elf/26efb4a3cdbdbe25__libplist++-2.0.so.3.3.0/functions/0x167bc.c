@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_array_remove_item、_M_erase 的调用。
+// 功能：实现 Remove：清理、释放相关资源或注销对象；调用 PList::Array::Remove、plist_array_remove_item、_M_erase、std::__throw_out_of_range_fmt、__n，使用字符串 "vector::_M_range_check: __n (which is %zu) >=…"，并访问全局量 LAB_000168ce，根据条件分支处理。
 // 名称：Remove
 // 地址：0x167bc
 // 组件：libplist++-2.0.so.3.3.0

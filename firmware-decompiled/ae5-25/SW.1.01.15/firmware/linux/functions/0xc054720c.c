@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dev_warn 的调用。
+// 功能：可睡眠上下文读取 GPIO 原始电平：校验描述符与芯片后调用 chip->get 回调，把非零结果归一为 1，失败返回负错误码。
 // 名称：gpiod_get_raw_value_cansleep
 // 地址：0xc054720c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcpy、rtw_get_stainfo 的调用。
+// 功能：实现 sta2ap_data_frame：处理相关业务逻辑；调用 _rtw_memcpy、rtw_get_stainfo、_rtw_memcmp、printk、reason，使用字符串 "%s%sRTW: issue_deauth to sta=%02x:%02x:%02x:%…"，根据条件分支处理，读写参数对象字段。
 // 名称：sta2ap_data_frame
 // 地址：0x4ac2c
 // 组件：8733bs.ko

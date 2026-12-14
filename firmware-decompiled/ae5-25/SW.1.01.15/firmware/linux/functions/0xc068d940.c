@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：注册 SA 协议类型：按 protocol 写入 afinfo 的类型表，重复注册返回 -EEXIST。
 // 名称：xfrm_register_type
 // 地址：0xc068d940
 // 组件：Linux

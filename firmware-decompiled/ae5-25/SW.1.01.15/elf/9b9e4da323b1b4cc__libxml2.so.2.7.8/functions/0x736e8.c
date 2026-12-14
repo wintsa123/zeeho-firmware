@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStringCurrentChar、fputs 的调用。
+// 功能：实现 xmlRegexpExec：处理相关业务逻辑；调用 FUN_0006fe58、memset、xmlStringCurrentChar、FUN_0007243c、FUN_00070894，使用字符串 "running regexp"，并访问全局量 LAB_00073738，根据条件分支处理。
 // 名称：xmlRegexpExec
 // 地址：0x736e8
 // 组件：libxml2.so.2.7.8

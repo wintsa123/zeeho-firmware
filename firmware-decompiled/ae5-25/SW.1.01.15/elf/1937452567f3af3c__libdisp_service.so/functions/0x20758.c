@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_Set_System_NP_Format 的调用。
+// 功能：实现 Set_System_NP_Format：转换、编码或序列化数据；调用 dispctrl::DispControl::Set_System_NP_Format、MID_DISP_Set_System_NP_Format，返回处理结果。
 // 名称：Set_System_NP_Format
 // 地址：0x20758
 // 组件：libdisp_service.so

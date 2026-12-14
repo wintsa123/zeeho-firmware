@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlACatalogResolve 的调用。
+// 功能：实现 xmlCatalogResolve：解析输入并执行相应处理流程；调用 FUN_0007cc40、xmlACatalogResolve，操作全局量 DAT_000f72e4、DAT_000f72e8，根据条件分支处理。
 // 名称：xmlCatalogResolve
 // 地址：0x7e584
 // 组件：libxml2.so.2.9.4

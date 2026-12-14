@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dev_change_flags、__dev_notify_flags 的调用。
+// 功能：根据 ifinfomsg 配置新链路状态：合并请求的 ifi_flags/ifi_change 与设备 flags，调用 __dev_change_flags 应用 IFF_UP 等变化，并调用 __dev_notify_flags 或 rtmsg_ifinfo 通知。
 // 名称：rtnl_configure_link
 // 地址：0xc0632dd8
 // 组件：Linux

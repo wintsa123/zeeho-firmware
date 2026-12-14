@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：HTTP/2 修改连接 SETTINGS：断言对象、vtable 及 HTTP 版本为 2 后转发 vtable 槽 +0x4c。
 // 名称：aws_http2_connection_change_settings
 // 地址：0x422478
 // 组件：libaws-cpp-sdk-core.so

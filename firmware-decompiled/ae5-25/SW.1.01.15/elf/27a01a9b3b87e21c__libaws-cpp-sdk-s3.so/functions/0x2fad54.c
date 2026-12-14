@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 assign 的调用。
+// 功能：实现 _S_copy_chars<__gnu_cxx::__normal_iterator<unsigned_char*,std::vector<unsigned_char,std::allocato…：复制、移动或整理数据；调用 std::vector<unsigned char, std::allocator<unsigned char> > > >、std::vector<unsigned_char,std::allocator<unsigned_char>>>>、assign，包含循环遍历。
 // 名称：_S_copy_chars<__gnu_cxx::__normal_iterator<unsigned_char*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>
 // 地址：0x2fad54
 // 组件：libaws-cpp-sdk-s3.so

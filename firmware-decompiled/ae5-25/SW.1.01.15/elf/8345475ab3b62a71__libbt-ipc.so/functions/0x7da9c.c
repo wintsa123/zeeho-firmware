@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OI_SBC_ReadHeader、OI_SBC_CalculateFrameAndHeaderlen 的调用。
+// 功能：跳过输入缓冲中的一个 SBC/mSBC 帧：搜索同步字节、解析头部与帧长、校验校验和并推进指针/剩余长度。
 // 名称：OI_CODEC_SBC_SkipFrame
 // 地址：0x7da9c
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_os_ndevs_unregister、rtw_os_ndevs_free 的调用。
+// 功能：实现 rtw_os_ndevs_deinit：清理、释放相关资源或注销对象；调用 rtw_os_ndevs_unregister、rtw_os_ndevs_free。
 // 名称：rtw_os_ndevs_deinit
 // 地址：0x6bbc2
 // 组件：8821cs.ko

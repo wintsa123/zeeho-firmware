@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put 的调用。
+// 功能：导出 fifo 队列上限：通过 nla_put 写入类型 2、4 字节的 limit（取自 qdisc+0xc），成功返回 skb 长度，失败返回 -1。
 // 名称：fifo_dump
 // 地址：0xc0642224
 // 组件：Linux

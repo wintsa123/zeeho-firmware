@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 textWidth：处理相关业务逻辑；调用 QWidgetTextControl::textWidth，操作全局量 LAB_41864738，返回处理结果。
 // 名称：textWidth
 // 地址：0x41909e74
 // 组件：libQt5Widgets.so.5.3.2

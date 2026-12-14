@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、dma_pool_alloc 的调用。
+// 功能：实现 ohci_urb_enqueue：设置、写入或发送数据；调用 disableIRQinterrupts、dma_pool_alloc、__memzero、FUN_00010cdc、dma_pool_free，操作全局量 LAB_000110f4、LAB_00011120，按多分支选择处理路径，包含循环遍历。
 // 名称：ohci_urb_enqueue
 // 地址：0x11078
 // 组件：ohci-hcd.ko

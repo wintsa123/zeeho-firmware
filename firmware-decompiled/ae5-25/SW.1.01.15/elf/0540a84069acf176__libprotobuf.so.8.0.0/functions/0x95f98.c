@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NextChar、std::__throw_length_error 的调用。
+// 功能：实现 ConsumeLineComment：处理相关业务逻辑；调用 google::protobuf::io::Tokenizer::ConsumeLineComment、NextChar、std::__throw_length_error、std::__cxx11::string::_M_append，使用字符串 "basic_string::append"，根据条件分支处理，包含循环遍历。
 // 名称：ConsumeLineComment
 // 地址：0x95f98
 // 组件：libprotobuf.so.8.0.0

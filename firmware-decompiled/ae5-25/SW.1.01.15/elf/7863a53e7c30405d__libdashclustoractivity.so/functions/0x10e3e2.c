@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_create、std::__cxx11::string::_S_copy_chars 的调用。
+// 功能：__gnu_cxx::__to_xstring<std::__cxx11::string,char>：libstdc++ 字符串格式化辅助；调用 param_1 指向的 vsnprintf 类回调向栈缓冲区写入 param_2 字节，按返回长度构造 std::string（长度 >15 时经 _M_create 堆分配）并补 NUL 结尾。
 // 名称：__to_xstring<std::__cxx11::string,char>
 // 地址：0x10e3e2
 // 组件：libdashclustoractivity.so

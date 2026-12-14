@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GenerateSerializeOneField、GenerateSerializeOneExtensionRange 的调用。
+// 功能：实现 GenerateSerializeWithCachedSizesBody：转换、编码或序列化数据；调用 google::protobuf::compiler::cpp::MessageGenerator::GenerateSerializeWithCachedSizesBody、FUN_00048ff0、_M_realloc_insert<google::protobuf::Descriptor::ExtensionRange_const*>、GenerateSerializeOneField、Gene…
 // 名称：GenerateSerializeWithCachedSizesBody
 // 地址：0x4c330
 // 组件：libprotoc.so.8.0.0

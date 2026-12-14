@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_ehashfn、reuseport_select_sock 的调用。
+// 功能：在监听哈希表中查找匹配的监听套接字：按目的端口、地址和接收接口选取桶，遍历匹配项并考虑 SO_REUSEPORT、地址绑定优先级与接口绑定，返回得分最高者。
 // 名称：__inet_lookup_listener
 // 地址：0xc0659684
 // 组件：Linux

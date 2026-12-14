@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UIManagerIpml::self、UIManagerIpml::getDesktopRect 的调用。
+// 功能：获取桌面区域：取 UI 管理器单例，为空时返回 (0,0,-1,-1)，否则转发到 UIManagerIpml::getDesktopRect。
 // 名称：getDeskTopRect
 // 地址：0x41fa4d20
 // 组件：libappframework.so.1.0.0

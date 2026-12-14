@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 drop_nlink、inc_nlink 的调用。
+// 功能：极简 rename 实现：flags 只允许 RENAME_NOREPLACE(0/1)，否则返回 -EINVAL；内联检查新 dentry 是否有有效子项，非空返回 -ENOTEMPTY；新 dentry 已存在时调用 simple_unlink 并针对目录类型调整父目录链接数；目录重命名时按 S_IFDIR 判断 drop_nlink/inc_nlink 旧新父目录；最后用 current_time 刷新新旧 inode 与 dentry 时间。
 // 名称：simple_rename
 // 地址：0xc04a9f2c
 // 组件：Linux

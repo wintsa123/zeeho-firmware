@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_bb_reg 的调用。
+// 功能：实现 phydm_reset_bb_hw_cnt：清理、释放相关资源或注销对象；调用 odm_set_bb_reg，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_reset_bb_hw_cnt
 // 地址：0xe88ba
 // 组件：8821cs.ko

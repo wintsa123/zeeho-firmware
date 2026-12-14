@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：预共享密钥（PSK）管理：计算 PSK 绑定器所需的握手摘要；先检查 param_1、param_3、param_4 是否为空；主要调用 FUN_00514cf8、FUN_004ab692、FUN_004fbab4、FUN_00512778；返回计算结果或状态码。
 // 名称：FUN_004c2d44
 // 地址：0x4c2d44
 // 组件：libaws-cpp-sdk-core.so

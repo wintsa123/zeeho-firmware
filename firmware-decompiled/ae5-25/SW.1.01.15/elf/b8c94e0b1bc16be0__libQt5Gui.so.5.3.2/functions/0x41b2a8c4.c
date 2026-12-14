@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextBlock::begin、QTextBlock::position 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QTextBlock::begin、QTextBlock::position、QTextDocument::docHandle、FUN_41b1da8e、FUN_41ad6a76，使用字符串 "<ol type="I""，并访问全局量 DAT_41bcce1e，按多分支选择处理路径。
 // 名称：FUN_41b2a8c4
 // 地址：0x41b2a8c4
 // 组件：libQt5Gui.so.5.3.2

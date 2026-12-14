@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shared_ptr、__shared_count 的调用。
+// 功能：按操作类型对携带 vtable 0x5bbdc 的 PartState 共享指针包装对象执行初始化取表、浅拷贝、深拷贝或析构释放。
 // 名称：FUN_00035924
 // 地址：0x35924
 // 组件：libvehiclesignalmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_release 的调用。
+// 功能：StlAllocator<_Sp_counted_ptr_inplace<UnmanagedConnection>>::deallocate：断言 allocator 后调用 aws_mem_release 归还控制块内存。
 // 名称：deallocate
 // 地址：0x3f97ac
 // 组件：libaws-cpp-sdk-core.so

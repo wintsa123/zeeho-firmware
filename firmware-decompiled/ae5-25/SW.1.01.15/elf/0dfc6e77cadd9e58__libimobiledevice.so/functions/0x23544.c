@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_link_service_client_new、device_link_service_version_exchange 的调用。
+// 功能：实现 screenshotr_client_new：初始化、分配或创建对象并建立所需关联；调用 device_link_service_client_new、malloc、device_link_service_version_exchange、debug_info_real、screenshotr_client_free，使用字符串 "screenshotr_client_new"，根据条件分支处理，读写参数对象字段。
 // 名称：screenshotr_client_new
 // 地址：0x23544
 // 组件：libimobiledevice.so

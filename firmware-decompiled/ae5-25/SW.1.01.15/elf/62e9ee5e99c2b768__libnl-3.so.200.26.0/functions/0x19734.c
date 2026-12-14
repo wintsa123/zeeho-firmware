@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 realloc、__errno_location 的调用。
+// 功能：实现 nl_cache_mngr_add_cache：设置、写入或发送数据；调用 realloc、memset、__errno_location、fprintf、nl_socket_add_membership，使用字符串 "DBG<1>%20s:%-4u %s: Increased capacity of cac…"，并访问全局量 LAB_000197a4，根据条件分支处理。
 // 名称：nl_cache_mngr_add_cache
 // 地址：0x19734
 // 组件：libnl-3.so.200.26.0

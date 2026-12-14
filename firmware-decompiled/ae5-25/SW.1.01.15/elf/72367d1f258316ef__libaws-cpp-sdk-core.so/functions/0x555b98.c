@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_new_from_cursor、aws_byte_cursor_from_string 的调用。
+// 功能：复制字节游标并创建拥有所有权的端点游标；入参 param_1、param_2、param_3、param_4，主要调用 aws_string_new_from_cursor、aws_byte_cursor_from_string，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_endpoints_owning_cursor_from_cursor
 // 地址：0x555b98
 // 组件：libaws-cpp-sdk-core.so

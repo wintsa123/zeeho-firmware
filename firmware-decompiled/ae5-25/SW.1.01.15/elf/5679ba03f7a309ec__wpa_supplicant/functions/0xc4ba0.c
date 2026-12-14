@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000204c8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、driver，使用字符串 "Configured VHT capability [%s] exceeds max va…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_000c4ba0
 // 地址：0xc4ba0
 // 组件：wpa_supplicant

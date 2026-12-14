@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取日期的月份序号（tm_mon 原值，0 起始）：按参数选择 UTC 或本地 tm 返回对应字段。
 // 名称：aws_date_time_month
 // 地址：0x56193a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：由 HTTP/2 协议错误码构造 h2 错误结构：协议码置于首字段，AWS 错误统一设为 0x81a，并要求传入码在 1 到 13 范围内
 // 名称：aws_h2err_from_h2_code
 // 地址：0x43e3d8
 // 组件：libaws-cpp-sdk-core.so

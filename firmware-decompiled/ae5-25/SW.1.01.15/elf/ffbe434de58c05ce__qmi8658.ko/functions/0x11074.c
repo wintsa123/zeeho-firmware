@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、sscanf 的调用。
+// 功能：实现 qmi8658_enable_store：初始化、分配或创建对象并建立所需关联；调用 printk、sscanf、FUN_00010f9e，使用字符串 "qmi8658%s "，根据条件分支处理。
 // 名称：qmi8658_enable_store
 // 地址：0x11074
 // 组件：qmi8658.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_future_error、DataMemoryBarrier 的调用。
+// 功能：实现 _M_set_result：设置、写入或发送数据；调用 std::__future_base::_State_baseV2::_M_set_result、__addressof<bool>、std::__throw_future_error、DataMemoryBarrier、ExclusiveAccess，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：_M_set_result
 // 地址：0x17b6c0
 // 组件：libalibabacloud-oss-cpp-sdk.so

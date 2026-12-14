@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 iVar1 偏移 0xcd8 处的操作。
+// 功能：实现 dynamic_napi_th_chk：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x2fc2、0x2fc4、0xca8。
 // 名称：dynamic_napi_th_chk
 // 地址：0x7aa4c
 // 组件：8821cs.ko

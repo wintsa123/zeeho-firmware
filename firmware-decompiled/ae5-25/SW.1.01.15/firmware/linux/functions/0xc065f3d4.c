@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3 的调用。
+// 功能：根据接收数据包的 ECN 标记更新 TCP ECN 状态：ECE/CWR 时切换拥塞窗口与 ECN 标志，并安排相应处理。
 // 名称：__tcp_ecn_check_ce
 // 地址：0xc065f3d4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create、printk 的调用。
+// 功能：初始化块 SCSI 通用（bsg）驱动：创建 bsg_cmd 缓存、注册 bsg 设备类并分配字符设备区，初始化并添加 cdev，失败时逐项注销与销毁。
 // 名称：bsg_init
 // 地址：0xc07e9712
 // 组件：Linux

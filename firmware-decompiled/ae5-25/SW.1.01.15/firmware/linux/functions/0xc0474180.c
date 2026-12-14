@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、vm_mmap_pgoff 的调用。
+// 功能：按文件映射创建 vma：校验长度与偏移对齐后调用 vm_mmap_pgoff。
 // 名称：vm_mmap
 // 地址：0xc0474180
 // 组件：Linux

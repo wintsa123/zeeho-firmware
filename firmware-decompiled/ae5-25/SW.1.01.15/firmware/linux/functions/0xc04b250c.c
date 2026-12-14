@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 create_page_buffers、LZCOUNT 的调用。
+// 功能：块文件系统整页写回：为页建立 buffer_head，清掉越出 EOF 的块的 dirty 并置为 uptodate，设置页 writeback 后把脏块逐个提交写 IO，最后解锁页面
 // 名称：__block_write_full_page
 // 地址：0xc04b250c
 // 组件：Linux

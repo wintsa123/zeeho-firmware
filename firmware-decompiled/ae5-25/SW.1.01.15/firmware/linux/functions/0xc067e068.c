@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：从fib_info哈希中释放引用：自旋锁保护下递减fib_clntref，归零则从hash链表摘除并free_fib_info。
 // 名称：fib_release_info
 // 地址：0xc067e068
 // 组件：Linux

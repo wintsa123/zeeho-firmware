@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sanitizer_get_module_and_offset_for_pc 的调用。
+// 功能：实现 __sanitizer_dump_trace_pc_guard_coverage：输出日志或调试信息；调用 FUN_00019148、FUN_0001f840、FUN_0001bd44、__sanitizer_get_module_and_offset_for_pc、FUN_00023d34，使用字符串 "ERROR: unknown pc 0x%x (may happen if dlclose…"，并访问全局量 DAT_000c2aa0，根据条件分支处理。
 // 名称：__sanitizer_dump_trace_pc_guard_coverage
 // 地址：0x1bd14
 // 组件：libubsan.so.1.0.0

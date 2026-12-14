@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_anon_vma、down_read 的调用。
+// 功能：匿名页反向映射遍历：page_anon_vma 取 anon_vma，可选加读锁，以 page->index 在 anon_vma 区间树中迭代匹配 VMA，调用 invalid_vma/rmap_one/done 回调并返回结果，支持调用方已持锁模式。
 // 名称：rmap_walk_anon
 // 地址：0xc048157c
 // 组件：Linux

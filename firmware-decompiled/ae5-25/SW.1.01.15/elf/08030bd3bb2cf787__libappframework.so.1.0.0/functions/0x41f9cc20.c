@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prepareInitList、initAllModules 的调用。
+// 功能：ModuleManagerImpl::initialModule：准备初始化列表与模块实例，然后循环取初始化列表首项调用 moduleStartup 并移除，完成同步初始化。
 // 名称：initialModule
 // 地址：0x41f9cc20
 // 组件：libappframework.so.1.0.0

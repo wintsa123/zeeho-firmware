@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000ed6e4、FUN_000d9ddc。
+// 功能：实现 strtol：处理相关业务逻辑；调用 FUN_000ed6e4、FUN_000d9ddc、FUN_000541ac，使用字符串 "strtol"，并访问全局量 DAT_0015ea00，根据条件分支处理。
 // 名称：strtol
 // 地址：0x5483c
 // 组件：libasan.so.5.0.0

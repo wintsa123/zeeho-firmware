@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的获取路径（usb_get_function_instance），调用 try_get_usb_function_instance、__request_module。
+// 功能：获取函数实例入口：先按名称查找，返回 -ENOENT 时用 __request_module 请求加载 usbfunc:<name> 模块后再重试查找。
 // 名称：usb_get_function_instance
 // 地址：0xc05d0d90
 // 组件：Linux

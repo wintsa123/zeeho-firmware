@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__radix_tree_preload 的调用。
+// 功能：radix 树插入前预加载节点（单节点容量不足时告警）
 // 名称：radix_tree_preload
 // 地址：0xc05312f0
 // 组件：Linux

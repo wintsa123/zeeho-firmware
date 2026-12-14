@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、disableIRQinterrupts 的调用。
+// 功能：设置坏块：在有序坏块表中插入新区间并与相邻项合并或拆分，必要时关中断 memmove 调整表项，表满时返回错误并标记溢出。
 // 名称：badblocks_set
 // 地址：0xc0526e90
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：解析或上报配对列表：空结果时发送已缓存列表，否则逐条解析并追加到内部列表。
 // 名称：responsePairList
 // 地址：0x17ad8
 // 组件：libbt936module.so

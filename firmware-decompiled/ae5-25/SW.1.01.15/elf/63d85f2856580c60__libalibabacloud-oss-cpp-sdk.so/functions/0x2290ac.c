@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_allocate_buckets、_M_begin 的调用。
+// 功能：实现 _M_rehash_aux：处理相关业务逻辑；调用 _M_allocate_buckets、_M_begin、_M_next、_M_bucket_index、_M_deallocate_buckets，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：_M_rehash_aux
 // 地址：0x2290ac
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isValid、QLocale::system 的调用。
+// 功能：实现 toString：处理相关业务逻辑；调用 QTime::toString、isValid、QLocale::system、QLocale::toString、QLocale::QLocale，使用字符串 "%1:%2:%3"，按多分支选择处理路径，读写参数对象字段。
 // 名称：toString
 // 地址：0x414f2d56
 // 组件：libQt5Core.so.5.3.2

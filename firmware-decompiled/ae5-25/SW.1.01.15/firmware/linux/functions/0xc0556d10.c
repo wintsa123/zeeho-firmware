@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的等待路径（tty_wait_until_sent），调用 init_wait_entry、prepare_to_wait_event、schedule_timeout。
+// 功能：等待 tty 发送缓冲清空：循环读取 driver->chars_in_buffer，未清空时在 tty->write_wait 等待，支持超时与信号中断
 // 名称：tty_wait_until_sent
 // 地址：0xc0556d10
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 InfoModule::InfoModule、QtSharedPointer::ExternalRefCountData::setQObjectShared 的调用。
+// 功能：插件初始化：首次创建 InfoModule 实例并装入共享指针。
 // 名称：initial
 // 地址：0x42097254
 // 组件：libinfomodule.so

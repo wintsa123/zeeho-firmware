@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 gap_sc_get_local_oob_data：查询、读取或获取所需数据；调用 __stack_chk_fail，操作全局量 LAB_0013fa56，根据条件分支处理，读写参数对象字段。
 // 名称：gap_sc_get_local_oob_data
 // 地址：0x13f9c8
 // 组件：libGbtsTask.so

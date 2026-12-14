@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QVariant::QVariant 的调用。
+// 功能：实现 play：处理相关业务逻辑；调用 QFunnyPlayerControl::play、QMessageLogger::debug、s、QVariant::QVariant、QFunnyPlayerSession::manageActList，使用字符串 "qfunnyplayercontrol.cpp"，返回处理结果。
 // 名称：play
 // 地址：0x173f4
 // 组件：libprettymediaplayer.so.1.0.0

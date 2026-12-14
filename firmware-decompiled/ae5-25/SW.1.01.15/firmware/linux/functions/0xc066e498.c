@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Reno 慢启动阈值：返回 max(snd_cwnd/2, 2)，用于丢包后减半。
 // 名称：tcp_reno_ssthresh
 // 地址：0xc066e498
 // 组件：Linux

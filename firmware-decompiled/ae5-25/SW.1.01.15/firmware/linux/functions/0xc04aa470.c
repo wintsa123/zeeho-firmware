@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_to_user 的调用。
+// 功能：从内核缓冲区按 64 位文件偏移向用户空间读取：校验偏移非负且不超出缓冲区长度；按 min(count, 剩余) 限制长度，access_ok 校验用户地址后用 arm_copy_to_user 拷贝，更新 *param_3 偏移并返回实际拷贝字节数；偏移非法返回 -EINVAL，拷贝失败返回 -EFAULT。
 // 名称：simple_read_from_buffer
 // 地址：0xc04aa470
 // 组件：Linux

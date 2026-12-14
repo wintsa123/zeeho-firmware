@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、allocator 的调用。
+// 功能：实现 AddToNode：设置、写入或发送数据；调用 Aws::S3::Model::NoncurrentVersionExpiration::AddToNode、std::__cxx11::stringstream::stringstream、allocator、std::__cxx11::string::string、Aws::Utils::Xml::XmlNode::CreateChildElement，使用字符串 "NoncurrentDays"，根据条件分支处理，读写参数对象字段。
 // 名称：AddToNode
 // 地址：0x202f68
 // 组件：libaws-cpp-sdk-s3.so

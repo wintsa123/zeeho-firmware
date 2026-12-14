@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 blockSignals：处理相关业务逻辑；调用 QObject::blockSignals，返回处理结果。
 // 名称：blockSignals
 // 地址：0x415aa238
 // 组件：libQt5Core.so.5.3.2

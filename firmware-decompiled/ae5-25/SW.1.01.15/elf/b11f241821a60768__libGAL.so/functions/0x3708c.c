@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_getspecific、getpid 的调用。
+// 功能：实现 gcoOS_FreeThreadData：清理、释放相关资源或注销对象；调用 pthread_getspecific、getpid、pthread_setspecific、memset、gco2D_Destroy，操作全局量 DAT_000757a0、DAT_000554d4，根据条件分支处理。
 // 名称：gcoOS_FreeThreadData
 // 地址：0x3708c
 // 组件：libGAL.so

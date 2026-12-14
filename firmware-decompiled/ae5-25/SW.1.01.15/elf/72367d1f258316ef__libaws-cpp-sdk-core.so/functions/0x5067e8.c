@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：确定性随机位生成器（DRBG）：按 AES-CTR 风格生成请求长度的随机字节；先检查 param_1 是否为空；主要调用 EVP_CIPHER_CTX_key_length；返回计算结果或状态码。
 // 名称：FUN_005067e8
 // 地址：0x5067e8
 // 组件：libaws-cpp-sdk-core.so

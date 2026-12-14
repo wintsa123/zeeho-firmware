@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、down 的调用。
+// 功能：chunkmem 主 ioctl：支持查询状态、分配 cache/非 cache 内存、建立/共享 mmap、VAP 转换、释放等命令，并拷贝用户参数
 // 名称：chunkmem_ioctl
 // 地址：0xc0416904
 // 组件：Linux

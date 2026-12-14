@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：显示 USB2 硬件 LPM 启用状态（enabled/disabled）。
 // 名称：usb2_hardware_lpm_show
 // 地址：0xc05c63f8
 // 组件：Linux

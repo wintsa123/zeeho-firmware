@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算前导零位数的操作。
+// 功能：计算 per-cpu pageset 的 batch 值：依据 zone 的 managed 页数取对数、限制范围并返回适当的批量大小。
 // 名称：zone_batchsize
 // 地址：0xc0465478
 // 组件：Linux

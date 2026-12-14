@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_init、EVP_MD_CTX_copy_ex 的调用。
+// 功能：实现 EVP_VerifyFinal：检查条件或比较数据并返回判断结果；调用 EVP_MD_CTX_init、EVP_MD_CTX_copy_ex、EVP_DigestFinal_ex、EVP_MD_CTX_cleanup、ERR_put_error，使用字符串 "p_verify.c"，并访问全局量 LAB_001d34aa，根据条件分支处理。
 // 名称：EVP_VerifyFinal
 // 地址：0x1d3478
 // 组件：libECSDK.so

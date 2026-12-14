@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 8 处的函数指针间接调用。
+// 功能：根据输入 CryptoBuffer 的密钥、IV、认证数据与 MAC 参数构造 AES-GCM 实现并返回对称加密接口。（参数：Aws::Utils::CryptoBuffer const&）
 // 名称：CreateAES_GCMImplementation
 // 地址：0x35521c
 // 组件：libaws-cpp-sdk-core.so

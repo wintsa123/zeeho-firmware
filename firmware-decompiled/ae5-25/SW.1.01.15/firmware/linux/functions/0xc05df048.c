@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_gadget_disconnect、usb_ep_dequeue 的调用。
+// 功能：Android 配置禁用：配置禁用计数 +0x18 递增，若原计数为 0 则置 gadget 状态标志、usb_gadget_disconnect 断开 gadget、usb_ep_dequeue 取消端点请求并 usb_remove_config 移除 android 配置。
 // 名称：android_disable
 // 地址：0xc05df048
 // 组件：Linux

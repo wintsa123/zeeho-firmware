@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __rpm_get_callback、__pm_runtime_set_status 的调用。
+// 功能：强制恢复设备（系统唤醒路径）：若设备处于 suspended，则先将 runtime 状态设为 active 并调用 runtime_resume 回调，失败恢复 suspended，最后使能 runtime PM。
 // 名称：pm_runtime_force_resume
 // 地址：0xc058b090
 // 组件：Linux

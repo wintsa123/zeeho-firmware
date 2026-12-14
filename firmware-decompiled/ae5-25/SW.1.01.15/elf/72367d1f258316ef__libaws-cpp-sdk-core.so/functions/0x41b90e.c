@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_credentials_provider_invoke_shutdown_callback、aws_mem_release 的调用。
+// 功能：STS Web Identity 提供者销毁：调用关停回调并释放提供者内存。
 // 名称：FUN_0041b90e
 // 地址：0x41b90e
 // 组件：libaws-cpp-sdk-core.so

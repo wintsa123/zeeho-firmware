@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NextChar、TryConsumeCommentStart 的调用。
+// 功能：实现 NextWithComments：处理相关业务逻辑；调用 google::protobuf::io::Tokenizer::NextWithComments、operator_delete、NextChar、TryConsumeCommentStart、_M_realloc_insert<std::__cxx11::string_const&>，操作全局量 LAB_00097130、LAB_00096f10，按多分支选择处理路径，包含循环遍历。
 // 名称：NextWithComments
 // 地址：0x96e6c
 // 组件：libprotobuf.so.8.0.0

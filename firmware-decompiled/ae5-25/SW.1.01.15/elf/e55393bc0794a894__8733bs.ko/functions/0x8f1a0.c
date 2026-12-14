@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：实现 rtw_efuse_file_map：处理相关业务逻辑；调用 CARRY4、arm_copy_from_user、_rtw_memset、rtw_is_file_readable、printk，使用字符串 "%s%sRTW: %s do rtw_efuse_mask_file_read = %s!…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_efuse_file_map
 // 地址：0x8f1a0
 // 组件：8733bs.ko

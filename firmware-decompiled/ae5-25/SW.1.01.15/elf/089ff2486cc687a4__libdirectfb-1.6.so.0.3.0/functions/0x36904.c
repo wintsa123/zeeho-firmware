@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CoreLayer_GetPrimaryContext、direct_messages_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 CoreLayer_GetPrimaryContext、direct_messages_error、dfb_layer_context_windowstack、dfb_core_is_master、IDirectFB_InitLayers，使用字符串 "%s: Could not get default context of primary …"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00036904
 // 地址：0x36904
 // 组件：libdirectfb-1.6.so.0.3.0

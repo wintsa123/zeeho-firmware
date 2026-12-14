@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 snprintf，使用字符串 "aWhile=%d quietWhile=%d reAuthWhen=%d "，并访问全局量 PTR_s_ForceUnauthorized_00096b78，根据条件分支处理。
 // 名称：FUN_0003a218
 // 地址：0x3a218
 // 组件：hostapd

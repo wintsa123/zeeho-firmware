@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、DataSynchronizationBarrier 的调用。
+// 功能：GPIO 中断服务处理：调试开关开启时 printk 打印中断号，执行 DSB 后向 regs[0x115+param_1] 写入 regs[0x4d4] 的值并清除 (param_1-0x20) 对应的位（清中断状态）。
 // 名称：gpio_isr
 // 地址：0xc0548758
 // 组件：Linux

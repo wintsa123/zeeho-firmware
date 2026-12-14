@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io_schedule_timeout 的调用。
+// 功能：位等待的 IO 超时动作(bit_wait_io_timeout)：剩余超时不足时返回 -ETIME(-11)，否则 io_schedule_timeout(timeout+30000)，醒来按唤醒模式与任务标志判断，有信号返回 -EINTR(-4)，否则返回0。
 // 名称：bit_wait_io_timeout
 // 地址：0xc06cd56c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：向 GOEP/OBEX 当前请求添加可变长度头字段（Name/Type/Target 等通用形式）。
 // 名称：goep_client_header_add_variable
 // 地址：0x6eed8
 // 组件：libbt-ipc.so

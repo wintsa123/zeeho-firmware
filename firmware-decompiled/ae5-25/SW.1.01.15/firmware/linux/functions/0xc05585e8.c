@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：把 tty_port 绑定到 tty_driver 的 ports 表指定索引，越界时 WARN
 // 名称：tty_port_link_device
 // 地址：0xc05585e8
 // 组件：Linux

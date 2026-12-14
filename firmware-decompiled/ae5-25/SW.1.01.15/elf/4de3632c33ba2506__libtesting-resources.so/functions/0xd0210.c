@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_node 的调用。
+// 功能：为 std::set<string> 分配红黑树结点并移动构造 string 结点值。
 // 名称：_M_create_node<std::__cxx11::string>
 // 地址：0xd0210
 // 组件：libtesting-resources.so

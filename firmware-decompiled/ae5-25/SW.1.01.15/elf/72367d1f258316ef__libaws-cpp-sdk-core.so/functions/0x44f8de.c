@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_future_impl_get_result_by_move 的调用。
+// 功能：从 HTTP 消息 future 中按移动语义取出结果：调用通用 future 获取结果并返回其中的消息指针，原槽位被清空
 // 名称：aws_future_http_message_get_result_by_move
 // 地址：0x44f8de
 // 组件：libaws-cpp-sdk-core.so

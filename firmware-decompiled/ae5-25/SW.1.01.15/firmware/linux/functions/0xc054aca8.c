@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unbind_console、__unlink_framebuffer 的调用。
+// 功能：执行帧缓冲注销：先 unbind_console 解绑控制台，成功则 __unlink_framebuffer 注销设备节点；若 screen_base 存在且 fb_info 标志（+0x1bc bit0）表示由框架分配则 kfree；销毁 modelist、清空 registered_fb[minor]、递减注册计数 DAT_c0800c5c、调用 fb_cleanup_device；在 console_lock 下发通知链事件 6（FB_EVENT_FB_UNREGISTERED），最后 put_fb_info 释放引用并返回 0；解绑失败返回 -EINVAL。
 // 名称：do_unregister_framebuffer
 // 地址：0xc054aca8
 // 组件：Linux

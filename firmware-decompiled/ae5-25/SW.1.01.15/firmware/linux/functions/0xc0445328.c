@@ -1,4 +1,4 @@
-// 功能：功能未能确认；高精度定时器的获取路径（hrtimer_get_next_event），调用 __hrtimer_get_next_event。
+// 功能：读取当前 CPU 最早 hrtimer 到期事件（比较 active 与 multi 队列）
 // 名称：hrtimer_get_next_event
 // 地址：0xc0445328
 // 组件：Linux

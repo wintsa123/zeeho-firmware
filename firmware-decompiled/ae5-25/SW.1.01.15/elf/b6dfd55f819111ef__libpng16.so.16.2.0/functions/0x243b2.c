@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_destroy_info_struct、deflateEnd 的调用。
+// 功能：实现 png_destroy_write_struct：清理、释放相关资源或注销对象；调用 png_destroy_info_struct、deflateEnd、FUN_00025846、png_free、FUN_00023628，根据条件分支处理，读写参数对象字段。
 // 名称：png_destroy_write_struct
 // 地址：0x243b2
 // 组件：libpng16.so.16.2.0

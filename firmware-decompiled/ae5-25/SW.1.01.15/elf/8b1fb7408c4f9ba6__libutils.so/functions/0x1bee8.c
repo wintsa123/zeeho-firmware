@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android_atomic_dec、weakref_type::decWeak 的调用。
+// 功能：实现 decStrong：处理相关业务逻辑；调用 android::RefBase::decStrong、android_atomic_dec、weakref_type::decWeak，根据条件分支处理，返回处理结果。
 // 名称：decStrong
 // 地址：0x1bee8
 // 组件：libutils.so

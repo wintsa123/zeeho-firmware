@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_on_cur_ch_time、_rtw_get_passing_time_ms 的调用。
+// 功能：实现 rtw_signal_stat_timer_hdl：执行同步、等待或加解锁操作；调用 rtw_get_on_cur_ch_time、_rtw_get_passing_time_ms、__aeabi_uidivmod、__aeabi_uidiv、mod_timer，操作全局量 LAB_000498ca、LAB_00049970，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_signal_stat_timer_hdl
 // 地址：0x498a8
 // 组件：8821cs.ko

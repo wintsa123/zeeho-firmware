@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 queue_work_on 的调用。
+// 功能：free_ioctx 的 RCU 回调：把内嵌在回调对象 +8 处的 work_struct 初始化（data=0xffffffe0、func=0xc04bd0b5、链表自指）并 queue_work_on(1,0,...) 投递到工作队列执行上下文释放
 // 名称：free_ioctx_rcufn
 // 地址：0xc04bcec4
 // 组件：Linux

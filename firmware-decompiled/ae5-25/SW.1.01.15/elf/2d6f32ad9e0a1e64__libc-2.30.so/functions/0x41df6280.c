@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、builtin_strncpy 的调用。
+// 功能：实现 confstr：处理相关业务逻辑；调用 coprocessor_movefromRt、builtin_strncpy、memcpy，使用字符串 "-D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64"，并访问全局量 LAB_41df62ac，按多分支选择处理路径。
 // 名称：confstr
 // 地址：0x41df6280
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 subsys_virtual_register、device_create_file 的调用。
+// 功能：在 sysfs 中注册工作队列虚拟子系统，并创建其设备属性文件。
 // 名称：wq_sysfs_init
 // 地址：0xc07e29a8
 // 组件：Linux

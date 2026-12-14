@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_get_packed_sample_fmt、av_mallocz 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_get_packed_sample_fmt、av_mallocz、av_get_planar_sample_fmt、av_get_bytes_per_sample，操作全局量 PTR_LAB_00013398_1_0002ce50、DAT_00014221，按多分支选择处理路径，返回处理结果。
 // 名称：FUN_000149fc
 // 地址：0x149fc
 // 组件：libswresample.so.1.1.100

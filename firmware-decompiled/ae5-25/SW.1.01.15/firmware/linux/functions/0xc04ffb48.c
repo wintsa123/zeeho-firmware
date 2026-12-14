@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：减少密钥引用计数：计数归零时通过原子操作清除活动标志、把 key 加入待回收链表，并 queue_work_on 启动 GC 工作线程。
 // 名称：key_put
 // 地址：0xc04ffb48
 // 组件：Linux

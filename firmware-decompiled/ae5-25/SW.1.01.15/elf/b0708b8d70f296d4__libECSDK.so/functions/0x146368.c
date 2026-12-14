@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getLicenseSiteAvaliable、ecLog 的调用。
+// 功能：实现 licenseSiteHttpPost：设置、写入或发送数据；调用 CarbitECSDK::xHttp::licenseSiteHttpPost、getLicenseSiteAvaliable、ecLog、memset、FUN_0019bfc8，使用字符串 "DEBUG"，根据条件分支处理，读写参数对象字段。
 // 名称：licenseSiteHttpPost
 // 地址：0x146368
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；控制台的解锁路径（console_unlock），调用 print_time_part_0、call_console_drivers_constprop_0、console_trylock。
+// 功能：释放 console 锁并输出待打印日志：循环取出 ring 中待输出记录并格式化，调用 call_console_drivers 输出，唤醒 klogd，最后 up 释放信号量；消息丢弃时打印 dropped 告警。
 // 名称：console_unlock
 // 地址：0xc043d670
 // 组件：Linux

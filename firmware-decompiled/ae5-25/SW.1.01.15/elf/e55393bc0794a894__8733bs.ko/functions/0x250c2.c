@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 dump_ht_op_ie_content：输出日志或调试信息；调用 printk、seq_printf，使用字符串 "20MHz only"，根据条件分支处理。
 // 名称：dump_ht_op_ie_content
 // 地址：0x250c2
 // 组件：8733bs.ko

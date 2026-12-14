@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、remove_proc_entry 的调用。
+// 功能：删除指定主机的 proc 文件：以主机号拼出文件名，从该驱动 proc 目录中移除。
 // 名称：scsi_proc_host_rm
 // 地址：0xc059eed0
 // 组件：Linux

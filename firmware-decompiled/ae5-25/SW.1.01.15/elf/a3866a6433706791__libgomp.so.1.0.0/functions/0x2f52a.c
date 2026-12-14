@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 acc_is_present 的调用。
+// 功能：实现 acc_is_present_array_h_：检查条件或比较数据并返回判断结果；调用 acc_is_present，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：acc_is_present_array_h_
 // 地址：0x2f52a
 // 组件：libgomp.so.1.0.0

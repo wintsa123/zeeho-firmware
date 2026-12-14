@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __type___ 的调用。
+// 功能：把无参 ThreadTask 成员函数指针与 ThreadTask* 对象绑定成可调用包装，供队列任务执行。
 // 名称：bind<void(Aws::Utils::Threading::ThreadTask::*)(),Aws::Utils::Threading::ThreadTask*>
 // 地址：0x3b5c6a
 // 组件：libaws-cpp-sdk-core.so

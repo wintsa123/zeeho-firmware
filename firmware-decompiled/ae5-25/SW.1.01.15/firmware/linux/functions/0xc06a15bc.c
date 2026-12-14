@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：按设备与 IPv6 地址查找 inet6_ifaddr，匹配地址内容并遵守租约/标志过滤条件后返回带引用的地址对象。
 // 名称：ipv6_get_ifaddr
 // 地址：0xc06a15bc
 // 组件：Linux

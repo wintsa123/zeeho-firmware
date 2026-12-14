@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__future_base::_State_baseV2::_M_set_result、function 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0017872c、FUN_00178758、std::__future_base::_State_baseV2::_M_set_result、function，读写参数对象字段。
 // 名称：FUN_00177fc2
 // 地址：0x177fc2
 // 组件：libalibabacloud-oss-cpp-sdk.so

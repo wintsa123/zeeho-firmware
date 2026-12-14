@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::length、allocator 的调用。
+// 功能：返回 URI 查询字符串作为表单参数字符串，查询串为空时返回空串
 // 名称：GetFormParameters[abi:cxx11]
 // 地址：0x324a32
 // 组件：libaws-cpp-sdk-core.so

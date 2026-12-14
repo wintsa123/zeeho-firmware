@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、fib_compute_spec_dst 的调用。
+// 功能：解析并校验 IPv4 选项区：逐项检查类型/长度/指针边界，处理源路由、记录路由、时间戳与 router alert，补全统计信息，非法选项通过 ICMP 参数错误上报。
 // 名称：__ip_options_compile
 // 地址：0xc0654aa4
 // 组件：Linux

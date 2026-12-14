@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、halrf_init_debug_setting 的调用。
+// 功能：实现 halrf_init：初始化、分配或创建对象并建立所需关联；调用 printk、halrf_init_debug_setting、halrf_set_rfsupportability、halrf_dack_trigger、halrf_x2k_check，使用字符串 "%s%sRTW: [RF] HALRF_Init "，根据条件分支处理，读写参数对象字段。
 // 名称：halrf_init
 // 地址：0xf0ef0
 // 组件：8733bs.ko

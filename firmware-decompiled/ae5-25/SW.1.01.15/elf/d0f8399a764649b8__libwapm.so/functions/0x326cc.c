@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_MaxValueW16 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 WebRtcSpl_MaxValueW16，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_000326cc
 // 地址：0x326cc
 // 组件：libwapm.so

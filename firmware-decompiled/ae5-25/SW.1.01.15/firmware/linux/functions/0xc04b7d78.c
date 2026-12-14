@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mpage_bio_submit、software_udf 的调用。
+// 功能：mpage 单页写回核心：把脏页的块映射通过 get_block 回调检查，按 inode 块大小把连续的页内块合并进 mpage_alloc 分配的写 bio，对不支持的块走 block_write_full_page 回退；用 __test_set_page_writeback 标页写回中、clean_buffers 清理旧缓冲区、bio_add_page/mpage_bio_submit 提交写 IO，最后 unlock_page 并返回错误码
 // 名称：__mpage_writepage
 // 地址：0xc04b7d78
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 DashClustorModule::dashclustor_init_ipcmodule。
+// 功能：释放 QSharedPointer 外部引用计数控制块：递减弱/强计数，强引用归零时调用自定义 deleter。
 // 名称：FUN_0002821e
 // 地址：0x2821e
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__init_rwsem 的调用。
+// 功能：注册总线结构：分配 bus_private，建立 kset 与同名 kobject，创建 autoprobe/uevent/probe/drivers_probe 属性及 devices、drivers 子 kset，初始化互斥锁和设备/驱动链表。
 // 名称：bus_register
 // 地址：0xc0584db0
 // 组件：Linux

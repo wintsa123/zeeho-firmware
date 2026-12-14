@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：获取 fb_info 锁：mutex_lock(info+0xc)，若 fbops 指针(info+0x220) 为空则解锁并返回 0，否则返回 1 表示获取成功且持锁。
 // 名称：lock_fb_info
 // 地址：0xc0549fc0
 // 组件：Linux

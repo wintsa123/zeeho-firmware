@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogPrint、exit 的调用。
+// 功能：实现 error：输出日志或调试信息；调用 playback::ServerPlayer::error、LogPrint、exit、Parameter::Parameter、Parameter::writeInt，使用字符串 "<4>[xxxxxxxxxx][%s %s %s %d] BUG:"，根据条件分支处理，读写参数对象字段。
 // 名称：error
 // 地址：0x14bc8
 // 组件：libplaybackservice.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 erase 的调用。
+// 功能：实现 ReleaseMessage：清理、释放相关资源或注销对象；调用 google::protobuf::internal::ExtensionSet::ReleaseMessage、erase，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：ReleaseMessage
 // 地址：0x839c0
 // 组件：libprotobuf.so.8.0.0

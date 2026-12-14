@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_skirmish_prevail、fusion_skirmish_dismiss 的调用。
+// 功能：实现 PreLockBuffer：执行同步、等待或加解锁操作；调用 DirectFB::ISurface_Real::PreLockBuffer、fusion_skirmish_prevail、fusion_skirmish_dismiss、dfb_surface_buffer_find_allocation、dfb_surface_pools_allocate，使用字符串 "Core/SurfBuffer: Buffer allocation failed! "，并访问全局量 LAB_000417c6，根据…
 // 名称：PreLockBuffer
 // 地址：0x4177c
 // 组件：libdirectfb-1.6.so.0.3.0

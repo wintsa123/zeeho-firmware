@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_secure_zero 的调用。
+// 功能：重置字节缓冲区写位置：若要求安全清零则先擦除已写内容，再把已写长度置0，保留容量和分配器。
 // 名称：aws_byte_buf_reset
 // 地址：0x55b990
 // 组件：libaws-cpp-sdk-core.so

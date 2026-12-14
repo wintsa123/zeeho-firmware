@@ -1,4 +1,4 @@
-// 功能：功能未能确认；Upgrade slot_startVerifyDownloadMd5File 中可见请求重绘。
+// 功能：开始 MD5 校验槽：界面可见时调用 verifyDownloadMd5FileProgress(0) 重置校验进度并刷新界面。
 // 名称：slot_startVerifyDownloadMd5File
 // 地址：0x161054
 // 组件：libdashclustoractivity.so

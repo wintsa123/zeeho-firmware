@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lookup_dcache、d_alloc 的调用。
+// 功能：在已持父目录锁时按 qstr 查找或分配子 dentry：先 lookup_dcache，未命中则 d_alloc 新建负 dentry，命中 invalid 项则 dput 后重试或返回。
 // 名称：__lookup_hash
 // 地址：0xc049ad94
 // 组件：Linux

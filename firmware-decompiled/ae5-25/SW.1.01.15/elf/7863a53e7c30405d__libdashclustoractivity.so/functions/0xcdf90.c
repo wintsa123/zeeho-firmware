@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台主题 AnimationDASH_Init 中可见建立信号连接。
+// 功能：platformtheme::AnimationDASH_Init：为仪表 DASH 页面批量配置属性动画；对 this+0x418/0x410 的相对应控件设置 pos 平移与 opacity 0→1→0.85 的入场/退场动画，对 this+0xb4/0xbc/0xc4/0x74/0xcc/0x500/0x7c/0xd4 等多组控件设置 opacity 淡入淡出，时长 0x140/0x2a8/0x370/0x2f8 等，并连接 this+0x4e8 与 this+0x520 的 finished 到开始/结束收尾槽。
 // 名称：AnimationDASH_Init
 // 地址：0xcdf90
 // 组件：libdashclustoractivity.so

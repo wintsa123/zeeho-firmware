@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrdup、strlen 的调用。
+// 功能：实现 xmlAutomataNewCountTrans2：检查条件或比较数据并返回判断结果；调用 FUN_000832d4、xmlStrdup、strlen、FUN_0008435c、memcpy，操作全局量 LAB_000884d0，根据条件分支处理，读写参数对象字段。
 // 名称：xmlAutomataNewCountTrans2
 // 地址：0x883cc
 // 组件：libxml2.so.2.9.4

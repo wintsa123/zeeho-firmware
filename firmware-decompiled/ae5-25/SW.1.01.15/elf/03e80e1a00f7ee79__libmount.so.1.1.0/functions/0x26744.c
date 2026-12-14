@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x94 处的操作。
+// 功能：实现 mnt_context_reset_status：清理、释放相关资源或注销对象；根据条件分支处理，读写参数对象字段，使用常量 0xffffffea，返回处理结果。
 // 名称：mnt_context_reset_status
 // 地址：0x26744
 // 组件：libmount.so.1.1.0

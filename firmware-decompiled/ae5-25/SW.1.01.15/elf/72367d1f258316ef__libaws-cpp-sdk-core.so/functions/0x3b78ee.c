@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：用标准分配器构造 NoopTracerSpan 共享对象，转发字符串参数（操作名）给构造函数。
 // 名称：allocate_shared<smithy::components::tracing::NoopTracerSpan,std::allocator<smithy::components::tracing::NoopTracerSpan>,std::__cxx11::string&>
 // 地址：0x3b78ee
 // 组件：libaws-cpp-sdk-core.so

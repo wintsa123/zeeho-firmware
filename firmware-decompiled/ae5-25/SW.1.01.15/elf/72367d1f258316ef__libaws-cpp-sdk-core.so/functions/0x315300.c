@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector 的调用。
+// 功能：默认实现返回空的 EndpointParameter 向量，供端点解析使用
 // 名称：GetEndpointContextParams
 // 地址：0x315300
 // 组件：libaws-cpp-sdk-core.so

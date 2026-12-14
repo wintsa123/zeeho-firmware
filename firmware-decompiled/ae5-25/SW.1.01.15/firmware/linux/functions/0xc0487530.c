@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock 的调用。
+// 功能：/proc/swaps seq_file 的 start 回调：按 *pos 定位起始 swap_info_struct，从头或当前链表位置开始，返回对应项或 NULL。
 // 名称：swap_start
 // 地址：0xc0487530
 // 组件：Linux

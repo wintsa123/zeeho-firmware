@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、HintPreloadData 的调用。
+// 功能：posix_clock 字符设备的 open 入口：在 rwsem 读锁下检查已注销标志，调用驱动 open 回调并增加 kref，成功后把时钟对象挂到 file->private_data。
 // 名称：posix_clock_open
 // 地址：0xc044d418
 // 组件：Linux

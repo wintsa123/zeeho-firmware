@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、strlen 的调用。
+// 功能：读取自定义按键功能值：按索引从 persist.sys.custom_key2/1/0_set 属性取字符串并 atoi 返回。
 // 名称：PROread_CustomFun
 // 地址：0x144de4
 // 组件：libdashclustoractivity.so

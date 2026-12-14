@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的设置路径（yaffs_set_xattrib），调用 yaffs_update_oh。
+// 功能：设置对象扩展属性：把属性名、值指针、值和长度装进 nval 操作结构，调用 yaffs_update_oh 重写对象头写回 NAND，成功返回 0，否则返回错误码。
 // 名称：yaffs_set_xattrib
 // 地址：0xc04f38cc
 // 组件：Linux

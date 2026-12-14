@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_task_init 的调用。
+// 功能：在事件循环组上调度异步清空主机缓存任务
 // 名称：FUN_0045ce66
 // 地址：0x45ce66
 // 组件：libaws-cpp-sdk-core.so

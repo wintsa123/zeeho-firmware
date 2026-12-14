@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathNodeSetCreate、xmlStrEqual 的调用。
+// 功能：实现 xmlXPathNodeSetMerge：复制、移动或整理数据；调用 xmlXPathNodeSetCreate、xmlStrEqual、FUN_00059b1a、FUN_00059e30，使用字符串 "merging nodeset "，并访问全局量 LAB_0005bdb2，根据条件分支处理。
 // 名称：xmlXPathNodeSetMerge
 // 地址：0x5bd18
 // 组件：libxml2.so.2.7.8

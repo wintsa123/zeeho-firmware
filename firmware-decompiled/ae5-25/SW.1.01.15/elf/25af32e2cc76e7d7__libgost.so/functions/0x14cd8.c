@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_unload_strings 的调用。
+// 功能：实现 ERR_unload_GOST_strings：清理、释放相关资源或注销对象；调用 ERR_unload_strings，操作全局量 DAT_0002b63c、DAT_0002bf18，根据条件分支处理。
 // 名称：ERR_unload_GOST_strings
 // 地址：0x14cd8
 // 组件：libgost.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TraceImpl::GetTrace、TraceImpl::SetTraceFileImpl 的调用。
+// 功能：实现 SetTraceFile：输出日志或调试信息；调用 webrtc::Trace::SetTraceFile、TraceImpl::GetTrace、TraceImpl::SetTraceFileImpl、ReturnTrace，根据条件分支处理，返回处理结果。
 // 名称：SetTraceFile
 // 地址：0x42828
 // 组件：libwapm.so

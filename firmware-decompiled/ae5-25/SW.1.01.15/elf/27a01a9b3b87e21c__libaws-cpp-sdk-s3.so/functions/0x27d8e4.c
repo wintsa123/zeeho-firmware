@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter 的调用。
+// 功能：实现 PutObject：设置、写入或发送数据；调用 Aws::S3::S3Client::PutObject、Aws::Utils::Outcome<Aws::S3::Model::PutObjectResult,Aws::S3::S3Error>、std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter、Aws::Utils::RAIICounter::~RAIICounter，使用字符串 "Unexpected nul…
 // 名称：PutObject
 // 地址：0x27d8e4
 // 组件：libaws-cpp-sdk-s3.so

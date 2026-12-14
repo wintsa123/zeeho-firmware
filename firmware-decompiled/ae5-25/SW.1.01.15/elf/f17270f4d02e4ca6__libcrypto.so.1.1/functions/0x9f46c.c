@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_nid2sn、EVP_get_cipherbyname 的调用。
+// 功能：实现 CMS_add_standard_smimecap：设置、写入或发送数据；调用 OBJ_nid2sn、EVP_get_cipherbyname、CMS_add_simple_smimecap、EVP_get_digestbyname，根据条件分支处理，返回处理结果。
 // 名称：CMS_add_standard_smimecap
 // 地址：0x9f46c
 // 组件：libcrypto.so.1.1

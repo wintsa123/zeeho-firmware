@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 1。
+// 功能：实现 fastlz_compress_level：转换、编码或序列化数据；操作全局量 LAB_000177dc、LAB_00017882，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：fastlz_compress_level
 // 地址：0x180f0
 // 组件：libdirect-1.6.so.0.3.0

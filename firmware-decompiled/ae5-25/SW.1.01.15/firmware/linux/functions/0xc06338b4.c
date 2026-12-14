@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dev_mc_add_excl 的调用。
+// 功能：默认 FDB 添加回调：根据目的 MAC 首字节低位判断单播/多播，分别调用 dev_uc_add_excl 或 dev_mc_add_excl 把地址加入设备过滤列表，不支持多播的设备打印提示。
 // 名称：ndo_dflt_fdb_add
 // 地址：0xc06338b4
 // 组件：Linux

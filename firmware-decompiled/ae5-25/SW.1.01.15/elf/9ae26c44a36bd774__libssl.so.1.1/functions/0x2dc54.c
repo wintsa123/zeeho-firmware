@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_get_ex_new_index 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_get_ex_new_index，使用字符串 "SSL for verify callback"，并访问全局量 DAT_000752bc。
 // 名称：FUN_0002dc54
 // 地址：0x2dc54
 // 组件：libssl.so.1.1

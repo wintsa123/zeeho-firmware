@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_11 分派处理分支。
+// 功能：实现 __time_get<char>：查询、读取或获取所需数据；调用 std::char_traits<char> > std::__facet_shims::__time_get<char>、std::__facet_shims::__time_get<char>、FUN_0025d904、operator_delete，按多分支选择处理路径，读写参数对象字段。
 // 名称：__time_get<char>
 // 地址：0x25f7fc
 // 组件：libECSDK.so

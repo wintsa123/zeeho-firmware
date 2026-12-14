@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_length_error、_M_reallocate_map 的调用。
+// 功能：实现 _M_push_back_aux<std::filesystem::__cxx11::path_const&>：设置、写入或发送数据；调用 _M_push_back_aux<std::filesystem::__cxx11::path const&>、__throw_length_error、max_size、_M_reallocate_map、operator_new，使用字符串 "cannot create std::deque larger than max_size…"，并访问全局量 LAB_4…
 // 名称：_M_push_back_aux<std::filesystem::__cxx11::path_const&>
 // 地址：0x41d20500
 // 组件：libstdc++.so.6.0.28

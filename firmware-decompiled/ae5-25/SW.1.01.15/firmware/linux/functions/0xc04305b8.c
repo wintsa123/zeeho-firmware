@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：遍历并调用通知链：按 priority 顺序取 notifier_block，逐个执行 notifier_call，记录返回值并在遇到 NOTIFY_STOP 类状态时提前结束。
 // 名称：notifier_call_chain
 // 地址：0xc04305b8
 // 组件：Linux

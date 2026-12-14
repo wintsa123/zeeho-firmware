@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 try_module_get、kobject_get_unless_zero 的调用。
+// 功能：获取 cdev 引用：先 try_module_get 持有 owner 模块，再 kobject_get_unless_zero 增加引用；失败回滚模块引用并返回 0
 // 名称：cdev_get
 // 地址：0xc04951a4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value、append 的调用。
+// 功能：Json::Value::append(const Value&) 的转发包装：先构造 Value 临时副本，再调用数组 append 重载并析构临时对象。
 // 名称：append
 // 地址：0x76d24
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp 的调用。
+// 功能：实现 getDataReceiver：查询、读取或获取所需数据；调用 spbt::ChannelUnit::getDataReceiver、sp，返回处理结果。
 // 名称：getDataReceiver
 // 地址：0x4e3d0
 // 组件：libbluetooth_service.so

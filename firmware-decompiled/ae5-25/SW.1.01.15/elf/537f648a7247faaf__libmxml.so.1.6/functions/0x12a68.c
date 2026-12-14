@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ctype_b_loc、mxml_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __ctype_b_loc、mxml_error、strtol、mxmlEntityGetValue，使用字符串 "Entity name too long under parent <%s>!"，并访问全局量 LAB_00012ab8，根据条件分支处理。
 // 名称：FUN_00012a68
 // 地址：0x12a68
 // 组件：libmxml.so.1.6

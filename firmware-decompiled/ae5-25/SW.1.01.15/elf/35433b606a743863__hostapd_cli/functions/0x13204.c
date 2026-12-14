@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、send 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __errno_location、send、FUN_000134c6、FUN_00013494、select，使用字符串 "IFNAME="，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00013204
 // 地址：0x13204
 // 组件：hostapd_cli

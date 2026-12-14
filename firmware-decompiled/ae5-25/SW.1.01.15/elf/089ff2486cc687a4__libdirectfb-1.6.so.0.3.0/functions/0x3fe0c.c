@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectFB::IScreen_Real::WaitVSync、DirectFB::IScreen_Requestor::WaitVSync 的调用。
+// 功能：实现 CoreScreen_WaitVSync：执行同步、等待或加解锁操作；调用 DirectFB::IScreen_Real::WaitVSync、DirectFB::IScreen_Requestor::WaitVSync，操作全局量 PTR_SetPowerMode_000bdab4、PTR_SetPowerMode_000bda74，根据条件分支处理，读写参数对象字段。
 // 名称：CoreScreen_WaitVSync
 // 地址：0x3fe0c
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、get_futex_key 的调用。
+// 功能：PI requeue 等待：确认等待 futex 与目标 futex 不同，获取目标 key，初始化超时 sleeper，加入等待队列，被重排队后迁移等待项并修复 pi_state。
 // 名称：futex_wait_requeue_pi.constprop.0
 // 地址：0xc0451190
 // 组件：Linux

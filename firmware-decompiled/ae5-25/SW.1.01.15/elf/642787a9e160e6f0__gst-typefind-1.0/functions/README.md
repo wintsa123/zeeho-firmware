@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 61 · 未确认 5 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 61 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x9148 → 0x8ef4 → 0x9184 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x9148 → 0x92e4 → 0x936c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -71,9 +71,9 @@
 | [0x927c](0x927c.c) | `FUN_0000927c` | 将调用转交给 gst\_mini\_object\_unref。 | 已注释 | — |
 | [0x929c](0x929c.c) | `FUN_0000929c` | 调用 gst\_mini\_object\_copy 并返回其结果。 | 已注释 | — |
 | [0x92c4](0x92c4.c) | `FUN_000092c4` | 将调用转交给 gst\_mini\_object\_unref。 | 已注释 | — |
-| [0x92e4](0x92e4.c) | `FUN_000092e4` | 功能未能确认；可见对 gst\_version\_string、g\_get\_prgname 的调用。 | 待确认 | — |
-| [0x936c](0x936c.c) | `FUN_0000936c` | 功能未能确认；函数体调用了 FUN\_0000929c。 | 待确认 | — |
-| [0x93b0](0x93b0.c) | `FUN_000093b0` | 功能未能确认；可见对 g\_dir\_open、gst\_pipeline\_new 的调用。 | 待确认 | — |
-| [0x98bc](0x98bc.c) | `FUN_000098bc` | 功能未能确认；可见对 setlocale、bindtextdomain 的调用。 | 待确认 | — |
-| [0x9adc](0x9adc.c) | `FUN_00009adc` | 功能未能确认；可见对 \_init 的调用。 | 待确认 | — |
+| [0x92e4](0x92e4.c) | `FUN_000092e4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst\_version\_string、g\_get\_prgname、g\_print、g\_free、exit，使用字符串 "%s version %d.%d.%d "，并访问全局量 DAT\_00012220，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x936c](0x936c.c) | `FUN_0000936c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000929c，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x93b0](0x93b0.c) | `FUN_000093b0` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_dir\_open、gst\_pipeline\_new、gst\_element\_factory\_make、gst\_element\_get\_type、g\_type\_check\_instance\_is\_a，使用字符串 "pipeline"，并访问全局量 DAT\_00009b84，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x98bc](0x98bc.c) | `FUN_000098bc` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、setlocale、bindtextdomain、bind\_textdomain\_codeset、textdomain，使用字符串 "version"，并访问全局量 DAT\_00012220，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x9adc](0x9adc.c) | `FUN_00009adc` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 block、\_init，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x9b44](0x9b44.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

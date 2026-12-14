@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、skb_push 的调用。
+// 功能：构造并发送IPv6 TCP响应包（RST/ACK）：__alloc_skb分配skb，填充IPv6与TCP首部并计算校验和，查路由后ip6_xmit发出。
 // 名称：tcp_v6_send_response.constprop.0
 // 地址：0xc06b6570
 // 组件：Linux

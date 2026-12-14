@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GTestMutexLock::GTestMutexLock、GTestMutexLock 的调用。
+// 功能：UnitTestImpl::GetGlobalTestPartResultReporter：在互斥锁保护下返回当前全局报告器。
 // 名称：GetGlobalTestPartResultReporter
 // 地址：0xa7cae
 // 组件：libtesting-resources.so

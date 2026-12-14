@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：HTTP 客户端引导失败/关闭回调：若尚未交付连接，则对失败路径调用 setup 回调（空错误码替换为 3）或对关闭路径调用 shutdown 回调，最后销毁 bootstrap 对象。
 // 名称：FUN_00423858
 // 地址：0x423858
 // 组件：libaws-cpp-sdk-core.so

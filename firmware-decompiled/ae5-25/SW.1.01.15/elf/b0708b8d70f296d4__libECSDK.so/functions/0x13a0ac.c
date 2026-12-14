@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、DataMemoryBarrier 的调用。
+// 功能：实现 pxcNotifyLoop：处理相关业务逻辑；调用 block、CarbitECSDK::OTAManager::pxcNotifyLoop、ecLog、DataMemoryBarrier、std::__throw_system_error，使用字符串 "INFO"，并访问全局量 LAB_0013a732，根据条件分支处理。
 // 名称：pxcNotifyLoop
 // 地址：0x13a0ac
 // 组件：libECSDK.so

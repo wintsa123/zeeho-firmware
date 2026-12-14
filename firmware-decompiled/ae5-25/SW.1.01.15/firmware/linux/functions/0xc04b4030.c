@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bdev_direct_access、__vfs_msg 的调用。
+// 功能：探测块设备是否支持 DAX：仅允许 4K 块大小，调用 bdev_direct_access 探测；按结果用 __vfs_msg 打印不支持 DAX、分区未对齐、访问失败或块大小不支持等诊断信息并返回错误码
 // 名称：bdev_dax_supported
 // 地址：0xc04b4030
 // 组件：Linux

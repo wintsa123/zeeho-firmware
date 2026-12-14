@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、netdev_run_todo 的调用。
+// 功能：注册地址族操作：在 RTNL 地址族互斥锁保护下把 af_ops 加入全局 rtnl_af_ops 链表尾部，并执行 netdev_run_todo。
 // 名称：rtnl_af_register
 // 地址：0xc0632994
 // 组件：Linux

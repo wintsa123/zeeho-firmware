@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。
+// 功能：实现 BIO_ADDR_rawaddress：处理相关业务逻辑；调用 strlen、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：BIO_ADDR_rawaddress
 // 地址：0x78720
 // 组件：libcrypto.so.1.1

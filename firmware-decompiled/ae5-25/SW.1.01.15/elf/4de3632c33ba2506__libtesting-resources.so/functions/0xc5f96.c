@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lower_bound 的调用。
+// 功能：map<string,uint>::lower_bound：转调红黑树 lower_bound，返回第一个不小于给定字符串键的迭代器。
 // 名称：lower_bound
 // 地址：0xc5f96
 // 组件：libtesting-resources.so

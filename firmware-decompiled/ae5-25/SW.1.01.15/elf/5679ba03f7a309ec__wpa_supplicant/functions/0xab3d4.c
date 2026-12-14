@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、strncasecmp 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 getenv、strncasecmp，使用字符串 "HOSTAPD_OPTIMIZE_CONFIG_ACCELERATE_AP_STA_CON…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_000ab3d4
 // 地址：0xab3d4
 // 组件：wpa_supplicant

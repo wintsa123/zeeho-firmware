@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 2。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d10b6c、FUN_ram_02e36660、FUN_ram_02e3ea7a、FUN_ram_02e6869e，使用字符串 "[Disp][%s:%d] output_%d is in power-off state…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02e440e6
 // 地址：0x2e440e6
 // 组件：eCos

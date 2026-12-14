@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 complete 的调用。
+// 功能：同步 URB 的完成回调：把 URB 状态写入调用者栈上的完成变量，并调用 complete 唤醒等待线程。
 // 名称：usb_api_blocking_completion
 // 地址：0xc05c1a30
 // 组件：Linux

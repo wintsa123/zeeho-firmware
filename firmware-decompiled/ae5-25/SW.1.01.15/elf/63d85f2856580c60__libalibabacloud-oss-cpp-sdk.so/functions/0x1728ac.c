@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0019099c。
+// 功能：实现 DeleteLiveChannel：清理、释放相关资源或注销对象；调用 AlibabaCloud::OSS::OssClient::DeleteLiveChannel、FUN_0017cf3a、FUN_0019099c，返回处理结果。
 // 名称：DeleteLiveChannel
 // 地址：0x1728ac
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：减少组播组引用：在mc_list中找到组并递减ic_users，归零时移除硬件过滤、从链表摘除并ip_ma_put释放，通知路由组播事件。
 // 名称：ip_mc_dec_group
 // 地址：0xc067bd3c
 // 组件：Linux

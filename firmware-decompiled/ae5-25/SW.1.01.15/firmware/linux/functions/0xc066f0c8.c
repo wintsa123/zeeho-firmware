@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcpm_check_stamp、get_seconds 的调用。
+// 功能：判断对端是否已证实：按地址端口查找 metrics 条目，校验时间戳与 RTT 条件，结合 call 参数返回 0/1 或保留原值，供快速打开使用。
 // 名称：tcp_peer_is_proven
 // 地址：0xc066f0c8
 // 组件：Linux

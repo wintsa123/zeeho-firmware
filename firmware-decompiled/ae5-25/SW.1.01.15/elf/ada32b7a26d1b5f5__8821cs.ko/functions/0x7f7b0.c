@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、printk 的调用。
+// 功能：实现 cfg80211_rtw_set_monitor_channel：设置、写入或发送数据；调用 software_udf、printk、warn_slowpath_null、s、rtw_set_chbw_cmd，使用字符串 "%s%sRTW: unsupported cwidth:%u "，按多分支选择处理路径，读写参数对象字段。
 // 名称：cfg80211_rtw_set_monitor_channel
 // 地址：0x7f7b0
 // 组件：8821cs.ko

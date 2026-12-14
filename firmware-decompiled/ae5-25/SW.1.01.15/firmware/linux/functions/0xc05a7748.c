@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_block_when_processing_errors、CARRY4 的调用。
+// 功能：sg 写公共实现：检查访问与设备阻塞状态，读取写请求头，兼容 v3 与旧格式，构造 sg 请求并调用 sg_common_write 提交，处理错误与速率限制日志，失败释放请求。
 // 名称：sg_write.part.0
 // 地址：0xc05a7748
 // 组件：Linux

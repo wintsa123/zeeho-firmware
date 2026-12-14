@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d1aff2、FUN_ram_02e6869e。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1aff2、FUN_ram_02e6869e，使用字符串 "[revctrl][%s:%d] ERROR, Check IOP data0 clear…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_ram_02d27ac0
 // 地址：0x2d27ac0
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_translate、push_back 的调用。
+// 功能：实现 _M_add_char：设置、写入或发送数据；调用 _M_translate、push_back，返回处理结果。
 // 名称：_M_add_char
 // 地址：0x23e878
 // 组件：libalibabacloud-oss-cpp-sdk.so

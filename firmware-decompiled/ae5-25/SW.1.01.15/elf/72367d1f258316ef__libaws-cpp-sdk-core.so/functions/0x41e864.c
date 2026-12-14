@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_ecc_key_coordinate_byte_size_from_curve_name、aws_fatal_assert 的调用。
+// 功能：把 ECDSA P-256 私钥候选值规范到有效范围：断言候选长度等于 P-256 坐标字节数 0x20，与阶常数常量时间比较，比较结果小于 1 时复制进输出缓冲并常量时间加一返回 0，否则返回 1，比较出错返回 2。
 // 名称：FUN_0041e864
 // 地址：0x41e864
 // 组件：libaws-cpp-sdk-core.so

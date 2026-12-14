@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的创建路径（__clk_create_clk.part.0），调用 kmem_cache_alloc、clk_prepare_lock、clk_prepare_unlock。
+// 功能：创建 struct clk 句柄：从 kmem_cache 分配（失败返回错误指针 0xfffffff4/-ENOMEM），填写 core 指针、设备指针、consumer id/con_id 并将引用计数字段初始化为 -1；随后持 prepare 锁把新句柄的链表节点（+0x14）插入 core+0x60 的在册 clk 链表表头并记录归属，解锁后返回句柄。
 // 名称：__clk_create_clk.part.0
 // 地址：0xc054e6e0
 // 组件：Linux

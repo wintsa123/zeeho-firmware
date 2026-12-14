@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 os_get_reltime、select 的调用。
+// 功能：实现 eloop_run：解析输入并执行相应处理流程；调用 malloc、FUN_0001af98、os_get_reltime、FUN_0001adec、FUN_0001ae0c，使用字符串 "eloop: %s: %s"，并访问全局量 DAT_000343c8，根据条件分支处理。
 // 名称：eloop_run
 // 地址：0x1b498
 // 组件：libwpa_cli.so

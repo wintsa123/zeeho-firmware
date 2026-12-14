@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::firstNode、QHashData::nextNode 的调用。
+// 功能：QDebug operator<< 重载：按 "QHash((键, 值)...)" 格式遍历输出 QHash<int,float> 内容。
 // 名称：operator<<
 // 地址：0x9070c
 // 组件：libsetupviews.so.1.0.0

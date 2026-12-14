@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、Utils::StringUtils::ToLower_abi_cxx11_ 的调用。
+// 功能：按请求启用的校验和算法计算请求体校验，写入对应校验头（与 x-amz-checksum-* 配置一致）。
 // 名称：AddChecksumToRequest
 // 地址：0x399334
 // 组件：libaws-cpp-sdk-core.so

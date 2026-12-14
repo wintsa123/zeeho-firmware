@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ATOMIC_READ、printk 的调用。
+// 功能：实现 rtw_sdio_suspend：处理相关业务逻辑；调用 ATOMIC_READ、printk、rtw_suspend_common、sdio_get_host_pm_caps、sdio_set_host_pm_flags，使用字符串 "%s%sRTW: %s bDriverStopped == _TRUE "，并访问全局量 LAB_0006cb72，根据条件分支处理。
 // 名称：rtw_sdio_suspend
 // 地址：0x6ca40
 // 组件：8821cs.ko

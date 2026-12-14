@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QThread::currentThreadId 的调用。
+// 功能：ExeSvcControl::directStageRun：记录线程与时间后启动 pfc 服务，依次用 property_set(“ctl.start”, ...) 拉起 logserver、nwserver、startAp_p2pl、bluetooth_server，置 ro.sdkstep0.start=1、拉起 asserver；随后最多 10 次读取 /media/flash/nvm/btlib.ini 判断蓝牙库为 BW2231 或 RG450(RG450 时再启动 gocsdk_server)；读取环境变量 SDK_STEP1_START 按分号拆分并最多约 1001×10ms 等待各服务 running；最后检测停止标志，未停止则加载 directstage 的 activity/module 插件、调用模块管理器并发出 stageReady(1)，否则调用 stopped。
 // 名称：directStageRun
 // 地址：0x421e795c
 // 组件：libexesvc.so.1.0.0

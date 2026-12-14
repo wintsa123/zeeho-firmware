@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_uint16、L2CA_UnknownSignalInd 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 read_uint16、L2CA_UnknownSignalInd、read_uints、timer_cancel、CIDME_GetCidcbWithHandle，操作全局量 LAB_00274976、LAB_00274a4a，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00274934
 // 地址：0x274934
 // 组件：libGbtsTask.so

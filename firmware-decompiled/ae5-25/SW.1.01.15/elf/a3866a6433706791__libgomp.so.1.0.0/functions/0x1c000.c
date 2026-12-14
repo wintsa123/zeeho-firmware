@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GOMP_parallel_end 的调用。
+// 功能：实现 GOMP_parallel_loop_static：处理相关业务逻辑；调用 FUN_0001ac88、GOMP_parallel_end。
 // 名称：GOMP_parallel_loop_static
 // 地址：0x1c000
 // 组件：libgomp.so.1.0.0

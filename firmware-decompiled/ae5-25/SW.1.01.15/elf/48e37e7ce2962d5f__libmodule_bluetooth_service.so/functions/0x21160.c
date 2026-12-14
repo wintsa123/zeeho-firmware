@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BTRfcommMgr_sendData 的调用。
+// 功能：实现 btRfcommMgr_sendData：设置、写入或发送数据；调用 spbt::RG440_BlueTooth::btRfcommMgr_sendData、__android_log_print、pstBtAddr、BTRfcommMgr_sendData，使用字符串 "RG440_BlueTooth"，返回处理结果。
 // 名称：btRfcommMgr_sendData
 // 地址：0x21160
 // 组件：libmodule_bluetooth_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 thread_group_cputimer、CARRY4 的调用。
+// 功能：采样整个线程组的 CPU 累计时间用于进程级 CPU timer，返回采样值与任务引用
 // 名称：cpu_timer_sample_group
 // 地址：0xc04476e0
 // 组件：Linux

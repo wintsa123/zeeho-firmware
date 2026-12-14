@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::get_ipc_setItem2、autoLightOn 的调用。
+// 功能：切换自动灯光开关：读取 Ipc 设置项状态，更新按钮样式并把取反后的开关值写回。
 // 名称：changeAutoLight
 // 地址：0x7ae04
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr、char_const 的调用。
+// 功能：若服务请求提供非空 body stream 则返回它，否则返回一个空的 stringstream 作为请求体流。
 // 名称：GetBodyStream
 // 地址：0x39b2c6
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_object_a<Aws::S3::Model::Tag,Aws::S3::Model::Tag,std::allocator<Aws::S3::Model::Tag>>：处理相关业务逻辑；调用 std::allocator<Aws::S3::Model::Tag> >、std::allocator<Aws::S3::Model::Tag>>、move<Aws::S3::Model::Tag&>、construct<Aws::S3::Model::Tag,Aws::S3::Mode…
 // 名称：__relocate_object_a<Aws::S3::Model::Tag,Aws::S3::Model::Tag,std::allocator<Aws::S3::Model::Tag>>
 // 地址：0x301736
 // 组件：libaws-cpp-sdk-s3.so

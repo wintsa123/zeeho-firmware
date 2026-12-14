@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gatt_client_deserialize_service、uuid128_to_str 的调用。
+// 功能：处理 GATT 客户端事件：解析服务/特征/描述符查询结果与通知数据，按状态推进服务发现、写 CCC、收发数据或断开。
 // 名称：FUN_0004d5a4
 // 地址：0x4d5a4
 // 组件：libbt-ipc.so

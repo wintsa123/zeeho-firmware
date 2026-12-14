@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr、SetDefaultClientBootstrap 的调用。
+// 功能：将默认 ClientBootstrap/TlsConnectionOptions 共享指针置空，删除全局 ApiHandle 并清零指针
 // 名称：CleanupCrt
 // 地址：0x31963c
 // 组件：libaws-cpp-sdk-core.so

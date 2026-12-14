@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __bread_gfp、mark_buffer_dirty 的调用。
+// 功能：设置 FAT 卷状态标志：读 boot sector，修改 dirty/error 位后写回，读失败或校验失败打印 "Volume was not properly unmounted..." 类告警。
 // 名称：fat_set_state
 // 地址：0xc04d9d34
 // 组件：Linux

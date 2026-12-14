@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FirstBaseWidget SetSelectRow 中可见请求重绘。
+// 功能：FirstBaseWidget::SetSelectRow：记录选中行号到 this+0xa4，让 QTableView 选中该行并刷新界面。
 // 名称：SetSelectRow
 // 地址：0x119b4a
 // 组件：libdashclustoractivity.so

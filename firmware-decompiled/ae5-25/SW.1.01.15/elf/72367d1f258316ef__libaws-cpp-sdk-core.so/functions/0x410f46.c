@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_string_new_from_array 的调用。
+// 功能：创建令牌型凭证对象：校验令牌非空，分配结构、类型字段置 1、复制令牌串并写入过期时间。
 // 名称：aws_credentials_new_token
 // 地址：0x410f46
 // 组件：libaws-cpp-sdk-core.so

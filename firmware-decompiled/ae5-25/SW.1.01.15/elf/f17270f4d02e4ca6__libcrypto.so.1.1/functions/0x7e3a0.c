@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_s_accept、BIO_new 的调用。
+// 功能：实现 BIO_new_accept：初始化、分配或创建对象并建立所需关联；调用 BIO_s_accept、BIO_new、BIO_ctrl、BIO_free，根据条件分支处理，返回处理结果。
 // 名称：BIO_new_accept
 // 地址：0x7e3a0
 // 组件：libcrypto.so.1.1

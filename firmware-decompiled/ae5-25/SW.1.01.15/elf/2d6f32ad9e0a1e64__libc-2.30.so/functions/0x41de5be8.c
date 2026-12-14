@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 statfs、coprocessor_movefromRt 的调用。
+// 功能：实现 pathconf：处理相关业务逻辑；调用 statfs、FUN_41de5920、coprocessor_movefromRt、FUN_41de5a18、FUN_41de5b4c，操作全局量 LAB_41de5c34，按多分支选择处理路径，返回处理结果。
 // 名称：pathconf
 // 地址：0x41de5be8
 // 组件：libc-2.30.so

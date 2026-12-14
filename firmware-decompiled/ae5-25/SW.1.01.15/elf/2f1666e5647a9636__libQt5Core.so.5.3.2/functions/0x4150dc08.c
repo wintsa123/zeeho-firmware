@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lastIndexOf 的调用。
+// 功能：实现 lastIndexOf：处理相关业务逻辑；调用 QStringRef::lastIndexOf、FUN_4150c7a4、FUN_414fc2bc、FUN_4150c8c6，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：lastIndexOf
 // 地址：0x4150dc08
 // 组件：libQt5Core.so.5.3.2

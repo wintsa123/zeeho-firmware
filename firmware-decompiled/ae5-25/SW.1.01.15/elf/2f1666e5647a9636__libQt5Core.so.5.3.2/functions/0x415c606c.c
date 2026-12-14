@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、operator_new__ 的调用。
+// 功能：内部函数：构造异常对象并抛出异常；调用 DataMemoryBarrier、operator_new__、__cxa_throw_bad_array_new_length、ExclusiveAccess、hasExclusiveAccess，操作全局量 DAT_415e2620、LAB_415c60aa，根据条件分支处理，包含循环遍历。
 // 名称：FUN_415c606c
 // 地址：0x415c606c
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MPEG2_Write_Frame 的调用。
+// 功能：实现 MPEG2_Output_Last_Frame_of_Sequence：处理相关业务逻辑；调用 MPEG2_Write_Frame、puts，使用字符串 "last frame incomplete, not stored"，根据条件分支处理，读写参数对象字段。
 // 名称：MPEG2_Output_Last_Frame_of_Sequence
 // 地址：0x13990
 // 组件：libidirectfbimageprovider_mpeg2.so

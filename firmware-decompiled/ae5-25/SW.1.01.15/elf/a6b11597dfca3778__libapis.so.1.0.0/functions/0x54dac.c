@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、WifiControl::getWifiState 的调用。
+// 功能：STA 断开接口：仅状态为 4 时调用 STA 后端虚表 +0x18 断开指定 ifname，否则返回 -1。
 // 名称：staDisconnect
 // 地址：0x54dac
 // 组件：libapis.so.1.0.0

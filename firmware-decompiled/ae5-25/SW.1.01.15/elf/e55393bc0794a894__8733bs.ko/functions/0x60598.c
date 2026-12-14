@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、ATOMIC_READ 的调用。
+// 功能：实现 rtw_btcoex_HaltNotify：处理相关业务逻辑；调用 printk、s、ATOMIC_READ、hal_btcoex_HaltNotify，使用字符串 "%s%sRTW: %s(%s): bup=%d Skip! "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_btcoex_HaltNotify
 // 地址：0x60598
 // 组件：8733bs.ko

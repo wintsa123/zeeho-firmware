@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QModelIndex::isValid 的调用。
+// 功能：ListModel::flags：索引有效时返回 3（Qt::ItemIsSelectable|ItemIsEnabled），无效时返回 0。
 // 名称：flags
 // 地址：0x11b786
 // 组件：libdashclustoractivity.so

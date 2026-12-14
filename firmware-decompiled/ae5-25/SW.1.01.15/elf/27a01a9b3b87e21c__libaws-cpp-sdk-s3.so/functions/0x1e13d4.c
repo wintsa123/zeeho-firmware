@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、Aws::Utils::HashingUtils::HashString 的调用。
+// 功能：实现 GetFileHeaderInfoForName：查询、读取或获取所需数据；调用 Aws::S3::Model::FileHeaderInfoMapper::GetFileHeaderInfoForName、std::__cxx11::string::c_str、Aws::Utils::HashingUtils::HashString、Aws::GetEnumOverflowContainer、Aws::Utils::EnumParseOverflowContainer::StoreOverflow，操…
 // 名称：GetFileHeaderInfoForName
 // 地址：0x1e13d4
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 iVar1 偏移 0x14 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0004a074、FUN_00020a34、FUN_0004b370、FUN_0004b7e8、FUN_00020b58，使用字符串 "P2P: Use primary interface for group operatio…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004c070
 // 地址：0x4c070
 // 组件：wpa_supplicant

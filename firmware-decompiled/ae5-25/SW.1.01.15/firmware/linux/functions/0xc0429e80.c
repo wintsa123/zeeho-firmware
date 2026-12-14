@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、HintPreloadData 的调用。
+// 功能：执行用户态辅助程序请求：按 UMH_WAIT_EXEC/PROC 语义把工作排入系统工作队列，等待完成量并回收请求结构，返回执行状态。
 // 名称：call_usermodehelper_exec
 // 地址：0xc0429e80
 // 组件：Linux

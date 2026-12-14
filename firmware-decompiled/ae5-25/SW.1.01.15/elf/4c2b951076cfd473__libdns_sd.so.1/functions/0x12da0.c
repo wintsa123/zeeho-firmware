@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 syslog、put_uint32 的调用。
+// 功能：实现 DNSServiceUpdateRecord：设置、写入或发送数据；调用 syslog、FUN_00011568、put_uint32、put_uint16、put_rdata，使用字符串 "dnssd_clientstub DNSServiceUpdateRecord calle…"，根据条件分支处理，读写参数对象字段。
 // 名称：DNSServiceUpdateRecord
 // 地址：0x12da0
 // 组件：libdns_sd.so.1

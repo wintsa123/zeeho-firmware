@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shmem_zero_setup 的调用。
+// 功能：/dev/zero 的 mmap 实现：调用 shmem_zero_setup 建立零页共享映射。
 // 名称：mmap_zero
 // 地址：0xc0567fe8
 // 组件：Linux

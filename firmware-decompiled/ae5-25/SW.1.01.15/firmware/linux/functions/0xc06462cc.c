@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __netlink_seq_next 的调用。
+// 功能：seq_file 的 next 回调：递增 64 位位置计数 pos，然后调用 __netlink_seq_next 取下一个 socket 并写回位置。
 // 名称：netlink_seq_next
 // 地址：0xc06462cc
 // 组件：Linux

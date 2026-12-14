@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_percpu_gfp、__memzero 的调用。
+// 功能：按 CPU 分配 metadata_dst：调用 __alloc_percpu_gfp 分配 sizeof(dst)+0xa0，初始化 refcount=1、input/output 为 metadata 丢弃回调、空设备与过期标志 0x230。
 // 名称：metadata_dst_alloc_percpu
 // 地址：0xc062e860
 // 组件：Linux

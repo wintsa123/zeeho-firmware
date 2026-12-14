@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xf 写入 param_1 偏移 0xf 处的操作。
+// 功能：实现 ObexUtilGetContinueRequest：查询、读取或获取所需数据；调用 FUN_0015bf68、FUN_0015a2bc、FUN_0015c830、FUN_0015ed1c、FUN_0015eca0，操作全局量 LAB_00160f88，根据条件分支处理，读写参数对象字段。
 // 名称：ObexUtilGetContinueRequest
 // 地址：0x160f5c
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Semaphore::Release 的调用。
+// 功能：UnlockReader：释放读锁并唤醒等待的写线程。
 // 名称：UnlockReader
 // 地址：0x393142
 // 组件：libaws-cpp-sdk-core.so

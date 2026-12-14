@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_Energy 的调用。
+// 功能：实现 WebRtcVad_LogOfEnergy：输出日志或调试信息；调用 WebRtcSpl_Energy，操作全局量 LAB_0002aece、LAB_0002aeac，根据条件分支处理，读写参数对象字段。
 // 名称：WebRtcVad_LogOfEnergy
 // 地址：0x2adbc
 // 组件：libwapm.so

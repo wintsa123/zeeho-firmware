@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetTimeStruct 的调用。
+// 功能：DateTime::GetMonth：调用 GetTimeStruct 获取 tm 后返回月份字段。
 // 名称：GetMonth
 // 地址：0x340b58
 // 组件：libaws-cpp-sdk-core.so

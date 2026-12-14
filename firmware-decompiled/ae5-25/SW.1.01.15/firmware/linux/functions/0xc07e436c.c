@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：注册 /proc/kallsyms 表项，导出内核符号地址表。
 // 名称：kallsyms_init
 // 地址：0xc07e436c
 // 组件：Linux

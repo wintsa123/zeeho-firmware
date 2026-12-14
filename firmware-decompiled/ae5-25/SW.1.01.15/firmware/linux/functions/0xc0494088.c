@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：冻结文件系统：校验冻结状态，按 SB_FREEZE_WRITE/COMPLETE 阶段逐级 percpu_down_write 阻塞写者，同步文件系统并调用 freeze_fs，出错则回滚并有条件反激活
 // 名称：freeze_super
 // 地址：0xc0494088
 // 组件：Linux

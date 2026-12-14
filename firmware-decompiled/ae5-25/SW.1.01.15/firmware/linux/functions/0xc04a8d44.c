@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncmp、capable 的调用。
+// 功能：检查 xattr 操作权限：区分读/写；security./system. 前缀放行；trusted. 需 CAP_SYS_ADMIN；user. 前缀仅普通文件/目录可写，并对 user. ACL 额外做属主检查；其余回退 inode_permission
 // 名称：xattr_permission
 // 地址：0xc04a8d44
 // 组件：Linux

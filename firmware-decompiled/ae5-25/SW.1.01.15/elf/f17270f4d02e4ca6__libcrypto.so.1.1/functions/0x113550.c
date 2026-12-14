@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_THREAD_run_once、CRYPTO_THREAD_write_lock 的调用。
+// 功能：实现 OPENSSL_init_crypto：初始化、分配或创建对象并建立所需关联；调用 CRYPTO_THREAD_run_once、FUN_00150dd0、CRYPTO_THREAD_write_lock、CRYPTO_THREAD_unlock、ENGINE_register_all_complete，使用字符串 "crypto/init.c"，并访问全局量 DAT_001de0e4，根据条件分支处理。
 // 名称：OPENSSL_init_crypto
 // 地址：0x113550
 // 组件：libcrypto.so.1.1

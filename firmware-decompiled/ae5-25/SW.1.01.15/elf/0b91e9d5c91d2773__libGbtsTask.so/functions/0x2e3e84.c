@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见分配内存、复制指定字节数的内存的操作。
+// 功能：实现 CsrBtGattPrepareInstGetAttrList：查询、读取或获取所需数据；调用 CsrPmemAlloc、memcpy、CsrPmemFree、__stack_chk_fail，操作全局量 LAB_002e3ea4，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtGattPrepareInstGetAttrList
 // 地址：0x2e3e84
 // 组件：libGbtsTask.so

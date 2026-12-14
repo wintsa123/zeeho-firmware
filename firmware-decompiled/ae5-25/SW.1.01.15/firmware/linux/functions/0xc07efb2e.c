@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 udpv4_offload_init、printk 的调用。
+// 功能：初始化 IPv4 offload：注册 UDP 与 TCP 的 IPv4 offload 处理，并把以太网 offload 挂到协议栈，失败时打印错误并回滚。
 // 名称：ipv4_offload_init
 // 地址：0xc07efb2e
 // 组件：Linux

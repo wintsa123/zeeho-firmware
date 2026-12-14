@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：记录请求开始日志并创建 DefaultContext 保存请求上下文后返回，用于后续 CSM 指标收集
 // 名称：OnRequestStarted
 // 地址：0x335c1c
 // 组件：libaws-cpp-sdk-core.so

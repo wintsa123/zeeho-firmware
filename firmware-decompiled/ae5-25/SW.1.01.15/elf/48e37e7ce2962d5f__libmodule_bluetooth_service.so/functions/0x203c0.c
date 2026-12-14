@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BTPhoneMgr_BTPhone_activateVoiceRecognition 的调用。
+// 功能：实现 btPhoneMgr_BTPhone_activateVoiceRecognition：处理相关业务逻辑；调用 spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_activateVoiceRecognition、__android_log_print、pstBtAddr、BTPhoneMgr_BTPhone_activateVoiceRecognition，使用字符串 "RG440_BlueTooth"，返回处理结果。
 // 名称：btPhoneMgr_BTPhone_activateVoiceRecognition
 // 地址：0x203c0
 // 组件：libmodule_bluetooth_service.so

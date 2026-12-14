@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AudioProcessingImpl::crit、CriticalSectionScoped::CriticalSectionScoped 的调用。
+// 功能：实现 GetEchoPath：查询、读取或获取所需数据；调用 webrtc::EchoControlMobileImpl::GetEchoPath、AudioProcessingImpl::crit、CriticalSectionScoped::CriticalSectionScoped、EchoControlMobile::echo_path_size_bytes、ProcessingComponent::is_component_enabled，根据条件分支处理，返回处理结果。
 // 名称：GetEchoPath
 // 地址：0x395fe
 // 组件：libwapm.so

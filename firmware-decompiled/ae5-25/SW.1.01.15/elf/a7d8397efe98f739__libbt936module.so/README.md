@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 334 · 未确认 61 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 334 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spapp/lib/module/libbt936module.so`
 
@@ -16,9 +16,9 @@
 
 蓝牙服务。以下功能依据静态注释推断。
 
-- [0x1675c](functions/0x1675c.c) Module：读取 ModuleObj。
 - [0x16760](functions/0x16760.c) 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。
-- [0x1678c](functions/0x1678c.c) 构造 QString 对象。
+- [0x1676c](functions/0x1676c.c) 将 UTF-8 的 C 字符串按指定长度封装为 QString（长度为 -1 时先求 strlen）。
+- [0x167c2](functions/0x167c2.c) QDebug 输出有符号整数值并结束本次输出。
 
 ## 调用线索
 

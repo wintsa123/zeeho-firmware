@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire 的调用。
+// 功能：从内存池获取空闲块，池空时通过分配器申请新块
 // 名称：aws_memory_pool_acquire
 // 地址：0x461c44
 // 组件：libaws-cpp-sdk-core.so

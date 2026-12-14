@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_register_shash、crypto_unregister_alg 的调用。
+// 功能：批量注册步长 0x180 的 shash 算法数组，失败时逆序注销已注册项并返回错误码。
 // 名称：crypto_register_shashes
 // 地址：0xc05092f8
 // 组件：Linux

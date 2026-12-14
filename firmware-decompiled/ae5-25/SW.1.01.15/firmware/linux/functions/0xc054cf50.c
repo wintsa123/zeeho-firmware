@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的获取路径（clk_get_sys），调用 mutex_lock、__clk_create_clk、__clk_get。
+// 功能：在 clkdev 查找表中检索时钟：加锁遍历全局链表，按 dev_id 与 con_id 匹配每个 clk_lookup（dev_id 相等计 2 分、con_id 相等再计 1 分，优先取匹配得分最高的项）；找到后调用 __clk_create_clk 创建 clk 句柄并 __clk_get 增加硬件时钟引用，若引用失败则 __clk_free_clk 并返回 -ENOENT(-2)，成功返回新句柄；无匹配也返回 -ENOENT。
 // 名称：clk_get_sys
 // 地址：0xc054cf50
 // 组件：Linux

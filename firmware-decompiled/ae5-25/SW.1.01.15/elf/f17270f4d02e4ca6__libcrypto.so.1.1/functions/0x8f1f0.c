@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_set_word、BN_CTX_start 的调用。
+// 功能：实现 BN_GF2m_mod_sqrt_arr：处理相关业务逻辑；调用 BN_set_word、BN_CTX_start、BN_CTX_get、BN_set_bit、BN_GF2m_mod_exp_arr，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：BN_GF2m_mod_sqrt_arr
 // 地址：0x8f1f0
 // 组件：libcrypto.so.1.1

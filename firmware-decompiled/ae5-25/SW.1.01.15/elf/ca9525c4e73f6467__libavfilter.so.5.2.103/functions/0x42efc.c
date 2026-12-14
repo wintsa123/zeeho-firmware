@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_read_frame、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_read_frame、memcpy、av_init_packet、CARRY4、av_seek_frame，使用字符串 "Unable to loop: %s "，并访问全局量 LAB_00042f32，根据条件分支处理。
 // 名称：FUN_00042efc
 // 地址：0x42efc
 // 组件：libavfilter.so.5.2.103

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：把服务器 early data 上下文复制到连接并记录长度
 // 名称：s2n_connection_set_server_early_data_context
 // 地址：0x4a8e0c
 // 组件：libaws-cpp-sdk-core.so

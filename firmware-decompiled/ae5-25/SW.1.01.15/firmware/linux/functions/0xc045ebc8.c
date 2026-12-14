@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：检查 BPF 程序数组兼容性：program 尚未记录基准时写入数组的 type/expected_attach_type 等信息，之后判断是否与基准一致。
 // 名称：bpf_prog_array_compatible
 // 地址：0xc045ebc8
 // 组件：Linux

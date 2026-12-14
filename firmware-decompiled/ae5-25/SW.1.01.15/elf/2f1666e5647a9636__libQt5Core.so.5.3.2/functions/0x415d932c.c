@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractAnimationTimer::qt_metacall 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QAbstractAnimationTimer::qt_metacall、FUN_415d9224，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_415d932c
 // 地址：0x415d932c
 // 组件：libQt5Core.so.5.3.2

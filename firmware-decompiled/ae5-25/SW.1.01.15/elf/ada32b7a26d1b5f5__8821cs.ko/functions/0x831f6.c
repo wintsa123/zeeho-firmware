@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_oper_ch、rtw_ch2freq 的调用。
+// 功能：实现 rtw_cfg80211_rx_probe_request：处理相关业务逻辑；调用 rtw_get_oper_ch、rtw_ch2freq、cfg80211_rx_mgmt，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_cfg80211_rx_probe_request
 // 地址：0x831f6
 // 组件：8821cs.ko

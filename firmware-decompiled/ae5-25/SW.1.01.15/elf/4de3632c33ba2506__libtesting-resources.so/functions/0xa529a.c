@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：PrintTo(wchar_t,ostream*)：通过 PrintCharAndCodeTo<wchar_t> 输出宽字符及其码值。
 // 名称：PrintTo
 // 地址：0xa529a
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_node_type、plist_dict_new_iter 的调用。
+// 功能：实现 plist_dict_merge：复制、移动或整理数据；调用 plist_get_node_type、plist_dict_new_iter、plist_dict_next_item、plist_copy、plist_dict_set_item，根据条件分支处理，包含循环遍历。
 // 名称：plist_dict_merge
 // 地址：0x1783c
 // 组件：libplist-2.0.so.3.3.0

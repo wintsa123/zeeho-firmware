@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：填充 statfs 信息：从 param_1 所指 dentry 的 super_block 取 s_magic 写入 f_type，设置 f_bsize=0x1000(PAGE_SIZE)、f_namelen=0xff(NAME_MAX)，返回 0。
 // 名称：simple_statfs
 // 地址：0xc04a9960
 // 组件：Linux

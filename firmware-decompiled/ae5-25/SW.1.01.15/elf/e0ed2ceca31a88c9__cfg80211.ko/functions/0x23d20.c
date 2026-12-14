@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 genlmsg_put、reg_last_request_cell_base 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 genlmsg_put、FUN_00021444、reg_last_request_cell_base、nla_put、get_wiphy_idx，使用字符串 "include/net/netlink.h"，并访问全局量 DAT_000353cc，根据条件分支处理。
 // 名称：FUN_00023d20
 // 地址：0x23d20
 // 组件：cfg80211.ko

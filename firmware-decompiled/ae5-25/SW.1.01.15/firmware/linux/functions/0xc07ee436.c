@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_register、register_pernet_subsys 的调用。
+// 功能：初始化 FIB 规则子系统：注册 rtnetlink 处理器、pernet 子系统和网络设备通知器，失败时逐级回滚。
 // 名称：fib_rules_init
 // 地址：0xc07ee436
 // 组件：Linux

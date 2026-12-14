@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：转发到 _Destroy_aux<false>::__destroy<testing::TestProperty*>，逐个析构 vector<TestProperty> 区间内的元素。
 // 名称：_Destroy<testing::TestProperty*>
 // 地址：0xcb7d8
 // 组件：libtesting-resources.so

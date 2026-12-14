@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：ipc_get_update_cfgword_carsubtype：打印车型子类型，调用 api_logic_carsubtypefun 并置配置字更新标志。
 // 名称：ipc_get_update_cfgword_carsubtype
 // 地址：0x1a5bc
 // 组件：libnipcmodule.so

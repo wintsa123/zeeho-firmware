@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::ProcessState::self、android::ProcessState::setProcessName 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_0001631c、android::ProcessState::self、android::ProcessState::setProcessName、FUN_00017fbe、android::ProcessState::startThreadPool，使用字符串 "[ServiceFramework]"。
 // 名称：FUN_00017fd8
 // 地址：0x17fd8
 // 组件：libservice_framework_2_0.so.1.0.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00340694、av_log、memset、FUN_000af6ac，使用字符串 "Input buffer too small, truncated sample? "，并访问全局量 DAT_0040df14，根据条件分支处理。
 // 名称：FUN_003337c0
 // 地址：0x3337c0
 // 组件：libavcodec.so.56.13.100

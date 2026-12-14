@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swiotlb_sync_single、sg_next 的调用。
+// 功能：在设备使用前同步 scatterlist：遍历每个 sg 条目调用 swiotlb_sync_single 把 CPU 缓冲区数据同步给设备。
 // 名称：swiotlb_sync_sg_for_device
 // 地址：0xc0543a2c
 // 组件：Linux

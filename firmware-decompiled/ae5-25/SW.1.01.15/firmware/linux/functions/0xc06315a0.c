@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、proc_dointvec_jiffies 的调用。
+// 功能：base_reachable_time(_ms) 专用 sysctl 处理：按名称分别用 jiffies 或 ms_jiffies 处理函数读写，写成功后通知参数更新并按需重算 3/4 随机可达时间。
 // 名称：neigh_proc_base_reachable_time
 // 地址：0xc06315a0
 // 组件：Linux

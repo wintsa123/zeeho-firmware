@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer 的调用。
+// 功能：按移动轨迹参数由控件矩形计算滑入起点与终点：轨迹 0/1 沿水平方向、2/3 沿垂直方向偏移宽高加 1；对应 QSharedPointer<QPoint>（+0x34/+0x3c）为空时创建保存。
 // 名称：defaultStartEndValue
 // 地址：0x41fa5eb2
 // 组件：libappframework.so.1.0.0

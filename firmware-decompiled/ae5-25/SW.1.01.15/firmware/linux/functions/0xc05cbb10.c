@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtouint、printk 的调用。
+// 功能：通过 sysfs 设置 USB 端口电源状态：解析整数，按端口操作 GPIO 与电源寄存器并做互斥延迟。
 // 名称：store_usb_power
 // 地址：0xc05cbb10
 // 组件：Linux

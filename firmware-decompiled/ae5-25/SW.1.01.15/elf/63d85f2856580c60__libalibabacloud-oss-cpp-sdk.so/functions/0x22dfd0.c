@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 setf：处理相关业务逻辑；调用 std::ios_base::setf，返回处理结果。
 // 名称：setf
 // 地址：0x22dfd0
 // 组件：libalibabacloud-oss-cpp-sdk.so

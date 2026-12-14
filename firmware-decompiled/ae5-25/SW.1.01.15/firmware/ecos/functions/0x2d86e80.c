@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02e484da。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02e484da、FUN_ram_02d80a14、FUN_ram_02e472a8、FUN_ram_02e4831e，使用字符串 "[Aud_Timer] Null address, UpdateDecodeAnchor …"，并访问全局量 LAB_ram_02d86f34，根据条件分支处理。
 // 名称：FUN_ram_02d86e80
 // 地址：0x2d86e80
 // 组件：eCos

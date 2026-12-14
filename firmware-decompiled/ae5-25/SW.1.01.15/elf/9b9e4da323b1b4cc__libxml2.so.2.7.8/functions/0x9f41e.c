@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlTextWriterWriteDTDInternalEntity 的调用。
+// 功能：实现 xmlTextWriterWriteVFormatDTDInternalEntity：转换、编码或序列化数据；调用 FUN_0009d1c0、xmlTextWriterWriteDTDInternalEntity，根据条件分支处理。
 // 名称：xmlTextWriterWriteVFormatDTDInternalEntity
 // 地址：0x9f41e
 // 组件：libxml2.so.2.7.8

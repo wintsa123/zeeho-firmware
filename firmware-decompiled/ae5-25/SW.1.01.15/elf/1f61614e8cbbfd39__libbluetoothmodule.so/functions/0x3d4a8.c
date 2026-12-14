@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：读取来电号码：调用底层查询写入 this+0x60 结构，并把偏移 +0x18 的 128 字节号码拷贝到 param_2。
 // 名称：BTPhoneIMPL_getIncomingCallNum
 // 地址：0x3d4a8
 // 组件：libbluetoothmodule.so

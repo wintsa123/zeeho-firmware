@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 page_frag 缓存页：递减页的引用计数，若未释放完则直接返回，归零后按复合页 order 调用 __free_pages_ok。
 // 名称：__free_page_frag
 // 地址：0xc0466090
 // 组件：Linux

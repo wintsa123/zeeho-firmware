@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MessageCancel、avrcp_ct_set_busy 的调用。
+// 功能：AVRCP 暂停接口：取消0x36消息、设置忙标志并调用 avrcp_ct_perform_operation(2)，状态不匹配返回0x53。
 // 名称：btAPI_AVRCP_CT_Pause
 // 地址：0x47b50
 // 组件：libbt-ipc.so

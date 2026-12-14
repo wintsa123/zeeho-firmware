@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __rtnl_unlock、__wait_rcu_gp 的调用。
+// 功能：RTNL 解锁后处理待注销设备队列：等待 RCU 宽限期，逐个重新加锁发送 NETDEV_UNREGISTER 通知、调用释放回调、等待引用归零并唤醒等待者。
 // 名称：netdev_run_todo
 // 地址：0xc062a12c
 // 组件：Linux

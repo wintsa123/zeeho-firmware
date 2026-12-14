@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_mem_release 的调用。
+// 功能：创建 ALPN TLS 处理器并初始化其回调表，内存分配失败返回空
 // 名称：aws_tls_alpn_handler_new
 // 地址：0x46f6fc
 // 组件：libaws-cpp-sdk-core.so

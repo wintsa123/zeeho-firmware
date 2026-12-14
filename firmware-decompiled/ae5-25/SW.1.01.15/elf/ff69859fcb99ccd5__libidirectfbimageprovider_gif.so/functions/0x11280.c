@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fwrite、fputc 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 block、FUN_00010ccc、fwrite、fputc、direct_snputs，使用字符串 "(GIFLOADER) error reading magic number"，并访问全局量 LAB_00011380，根据条件分支处理。
 // 名称：FUN_00011280
 // 地址：0x11280
 // 组件：libidirectfbimageprovider_gif.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：移除并返回链表头节点
 // 名称：FUN_004630ac
 // 地址：0x4630ac
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vendor_data_check、__android_log_print 的调用。
+// 功能：实现 sp_vendor_data_init：初始化、分配或创建对象并建立所需关联；调用 vendor_data_check、__android_log_print、sp_vendor_data_release、FUN_00011928、rwflow_initialize_info，使用字符串 "%s [%s %d]!!! vendordata already finalized !!…"，并访问全局量 LAB_00013272，根据条件分支处理。
 // 名称：sp_vendor_data_init
 // 地址：0x13240
 // 组件：libspvendordata.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、warn_slowpath_null 的调用。
+// 功能：检查冻结期间是否仍忙碌：持锁遍历 pwq，判断是否有未冻结的在途工作或活跃计数未归零，返回是否仍有工作可运行。
 // 名称：freeze_workqueues_busy
 // 地址：0xc042d9cc
 // 组件：Linux

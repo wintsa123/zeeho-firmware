@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的初始化路径（blk_softirq_init），调用 open_softirq、__cpuhp_setup_state。
+// 功能：初始化块层软中断：用 open_softirq 注册 BLOCK_SOFTIRQ 完成处理回调，并登记 block/softirq:dead CPU 热插拔状态。
 // 名称：blk_softirq_init
 // 地址：0xc07e93bc
 // 组件：Linux

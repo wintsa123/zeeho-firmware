@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、usb_ep_free_request 的调用。
+// 功能：释放 EAN 请求资源：先 kfree 请求附带的数据缓冲区，再 usb_ep_free_request 归还 USB 请求。
 // 名称：iap_ean_free_ep_req
 // 地址：0xc05e28a4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fputs、fflush 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_000ac026、FUN_000ac06a、fputs、FUN_000ac08c、fflush，使用字符串 "Verifying - %s"，并访问全局量 DAT_000e6478，根据条件分支处理。
 // 名称：FUN_000ac3e8
 // 地址：0xac3e8
 // 组件：adbd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：get_btphone_MusicInfo，读取蓝牙模块音乐信息：无有效曲目信息时停止音乐状态；否则更新播放状态、识别曲目变化并发送音乐信息/播放时间信号后缓存整个 BtMusicInfo。
 // 名称：get_btphone_MusicInfo
 // 地址：0x3767c
 // 组件：libdashclustormodule.so

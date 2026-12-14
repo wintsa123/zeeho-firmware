@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrdup、xmlSchemaValPredefTypeNode 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlStrdup、xmlSchemaValPredefTypeNode，操作全局量 LAB_0008c36a、LAB_0008c3b2，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0008c2e6
 // 地址：0x8c2e6
 // 组件：libxml2.so.2.7.8

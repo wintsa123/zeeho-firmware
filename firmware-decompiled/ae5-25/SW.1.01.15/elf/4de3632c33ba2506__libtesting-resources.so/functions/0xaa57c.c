@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Message::GetString_abi_cxx11_、std::__cxx11::string::empty 的调用。
+// 功能：AppendUserMessage：把用户消息与 testing::Message 文本拼接成完整消息。
 // 名称：AppendUserMessage
 // 地址：0xaa57c
 // 组件：libtesting-resources.so

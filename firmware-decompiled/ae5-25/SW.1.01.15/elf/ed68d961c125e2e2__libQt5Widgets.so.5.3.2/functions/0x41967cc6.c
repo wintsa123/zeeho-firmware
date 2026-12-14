@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsView::isTransformed、QGraphicsView::viewportTransform 的调用。
+// 功能：实现 update：设置、写入或发送数据；调用 QGraphicsScene::update、FUN_419702c0、FUN_4195f6d2、FUN_419703b0、FUN_4197048c，使用字符串 "_q_emitUpdated"，根据条件分支处理，包含循环遍历。
 // 名称：update
 // 地址：0x41967cc6
 // 组件：libQt5Widgets.so.5.3.2

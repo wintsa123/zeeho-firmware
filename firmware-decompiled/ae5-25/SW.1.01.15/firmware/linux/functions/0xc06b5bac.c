@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet6_csk_route_req、tcp_make_synack 的调用。
+// 功能：回复IPv6 TCP SYN-ACK：inet6_csk_route_req查请求路由，tcp_make_synack构造报文，计算TCP校验和后经ip6_xmit发送。
 // 名称：tcp_v6_send_synack
 // 地址：0xc06b5bac
 // 组件：Linux

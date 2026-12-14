@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmPropgateEvent、__android_log_print 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 CsrBtCmPropgateEvent、ap_is_log_enable、get_log_level、__android_log_print、FUN_001b763c，使用字符串 "BtCmLeAdvertiseDisable mode:%d"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：FUN_001b7d44
 // 地址：0x1b7d44
 // 组件：libGbtsTask.so

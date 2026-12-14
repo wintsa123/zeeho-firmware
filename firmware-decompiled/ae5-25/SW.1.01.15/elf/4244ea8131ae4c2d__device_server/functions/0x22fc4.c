@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::RefBase、pthread_mutex_init 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 android::RefBase::RefBase、FUN_00022a30、pthread_mutex_init、FUN_00022f40、operator_new，使用字符串 "VolumeManagerQueue"，并访问全局量 DAT_000425c0，根据条件分支处理。
 // 名称：FUN_00022fc4
 // 地址：0x22fc4
 // 组件：device_server

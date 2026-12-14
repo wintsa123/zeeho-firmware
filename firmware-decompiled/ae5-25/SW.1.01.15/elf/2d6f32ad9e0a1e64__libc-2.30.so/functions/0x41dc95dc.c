@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 __libc_dynarray_finalize：清理、释放相关资源或注销对象；调用 free、malloc、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：__libc_dynarray_finalize
 // 地址：0x41dc95dc
 // 组件：libc-2.30.so

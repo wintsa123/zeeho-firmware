@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FindLastPathSeparator、std::__cxx11::string::string 的调用。
+// 功能：返回去掉文件名后的目录部分；路径无 '/' 时返回 "./"。
 // 名称：RemoveFileName
 // 地址：0xa38c6
 // 组件：libtesting-resources.so

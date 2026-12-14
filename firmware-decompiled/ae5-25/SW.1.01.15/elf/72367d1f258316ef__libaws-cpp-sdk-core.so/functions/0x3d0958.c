@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、_M_init_functor 的调用。
+// 功能：用 NoopTelemetryProvider::CreateProvider 的 lambda#2 的右值闭包初始化 std::function 的 _Any_data：先 std::move 源闭包，再取 _Any_data 槽地址并以 placement new（operator new(1,槽地址) 形式）就地构造闭包，不额外堆分配。
 // 名称：_M_init_functor
 // 地址：0x3d0958
 // 组件：libaws-cpp-sdk-core.so

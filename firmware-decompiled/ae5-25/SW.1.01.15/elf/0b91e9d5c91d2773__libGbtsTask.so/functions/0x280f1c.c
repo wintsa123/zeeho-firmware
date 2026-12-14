@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPanic、CsrPmemAlloc 的调用。
+// 功能：实现 rfc_timer_start：初始化、分配或创建对象并建立所需关联；调用 CsrPanic、CsrPmemAlloc、memset、timer_start、__stack_chk_fail，使用字符串 "BLUESTACK_PANIC"，按多分支选择处理路径，读写参数对象字段。
 // 名称：rfc_timer_start
 // 地址：0x280f1c
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_CreateRaw、cJSON_Delete 的调用。
+// 功能：向 cJSON 对象添加 raw JSON 成员：创建 raw 节点并加入，失败时释放新节点
 // 名称：cJSON_AddRawToObject
 // 地址：0x575efc
 // 组件：libaws-cpp-sdk-core.so

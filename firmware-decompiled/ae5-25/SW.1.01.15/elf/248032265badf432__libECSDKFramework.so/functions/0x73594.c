@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_increment 的调用。
+// 功能：ValueIteratorBase::computeDistance：检查两个迭代器的空标志后，从一侧节点沿 std::_Rb_tree_increment 逐个前进计数直到与另一节点相等，返回节点距离。
 // 名称：computeDistance
 // 地址：0x73594
 // 组件：libECSDKFramework.so

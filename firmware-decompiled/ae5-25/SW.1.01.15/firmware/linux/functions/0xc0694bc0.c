@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__skb_try_recv_datagram 的调用。
+// 功能：数据报 unix 接收：取队列 skb、拷贝数据与地址、分离 SCM 凭证/fds 并处理阻塞/peek。
 // 名称：unix_dgram_recvmsg
 // 地址：0xc0694bc0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s2n_connection_set_config、s2n_connection_wipe 的调用。
+// 功能：分配并清零 s2n_connection，初始化其子结构、配置默认值与状态机
 // 名称：s2n_connection_new
 // 地址：0x49c324
 // 组件：libaws-cpp-sdk-core.so

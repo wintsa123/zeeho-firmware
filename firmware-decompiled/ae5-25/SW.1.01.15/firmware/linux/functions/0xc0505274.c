@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_larval_lookup_part_0、crypto_probing_notify 的调用。
+// 功能：带模块加载等待的算法查找：类似 crypto_find_alg，但显式处理前端类型转换，调用 crypto_larval_lookup 后经 crypto_probing_notify/crypto_larval_wait 等待，失败释放引用并 kill larval。
 // 名称：crypto_alg_mod_lookup
 // 地址：0xc0505274
 // 组件：Linux

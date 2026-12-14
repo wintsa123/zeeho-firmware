@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：安装自定义内存回调：仅在 DAT_006928cd 尚未置位时调用 FUN_004f728c 注册分配/释放/重分配/清零四个回调，成功后返回 0，已初始化或注册失败返回 -1。
 // 名称：s2n_mem_set_callbacks
 // 地址：0x4f7198
 // 组件：libaws-cpp-sdk-core.so

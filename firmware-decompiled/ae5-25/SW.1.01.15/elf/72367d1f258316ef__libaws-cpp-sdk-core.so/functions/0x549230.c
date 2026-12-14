@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_buf 的调用。
+// 功能：返回 DER 编码器已编码内容的字节游标；入参 param_1、param_2，主要调用 FUN_00547e18、aws_byte_cursor_from_buf，并更新 p1+0x14 指针对应字段，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_der_encoder_get_contents
 // 地址：0x549230
 // 组件：libaws-cpp-sdk-core.so

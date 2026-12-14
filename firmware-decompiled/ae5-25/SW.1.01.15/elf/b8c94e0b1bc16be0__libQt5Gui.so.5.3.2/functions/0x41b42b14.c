@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b4287c。
+// 功能：实现 image：处理相关业务逻辑；调用 QTextImageHandler::image、FUN_41b4287c，返回处理结果。
 // 名称：image
 // 地址：0x41b42b14
 // 组件：libQt5Gui.so.5.3.2

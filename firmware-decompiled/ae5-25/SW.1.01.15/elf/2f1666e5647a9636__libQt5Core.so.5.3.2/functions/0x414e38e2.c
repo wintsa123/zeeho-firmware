@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nulTerminated、QLocaleData::bytearrayToUnsLongLong 的调用。
+// 功能：实现 toULong：处理相关业务逻辑；调用 QByteArray::toULong、nulTerminated、QLocaleData::bytearrayToUnsLongLong、FUN_414d7bbc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：toULong
 // 地址：0x414e38e2
 // 组件：libQt5Core.so.5.3.2

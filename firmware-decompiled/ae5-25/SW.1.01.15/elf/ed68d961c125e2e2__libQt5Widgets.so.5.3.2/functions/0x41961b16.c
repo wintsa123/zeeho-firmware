@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_419625f8。
+// 功能：实现 clear：清理、释放相关资源或注销对象；调用 QGraphicsItemAnimation::clear、FUN_419625f8，返回处理结果。
 // 名称：clear
 // 地址：0x41961b16
 // 组件：libQt5Widgets.so.5.3.2

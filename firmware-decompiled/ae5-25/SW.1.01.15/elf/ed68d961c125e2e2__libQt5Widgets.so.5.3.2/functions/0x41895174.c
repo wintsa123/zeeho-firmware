@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::childAt、QDragLeaveEvent::QDragLeaveEvent 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_4187399e、QWidget::childAt、FUN_4186e0fe、QDragLeaveEvent::QDragLeaveEvent、QCoreApplication::sendSpontaneousEvent，操作全局量 LAB_418951a2、LAB_418952ea，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41895174
 // 地址：0x41895174
 // 组件：libQt5Widgets.so.5.3.2

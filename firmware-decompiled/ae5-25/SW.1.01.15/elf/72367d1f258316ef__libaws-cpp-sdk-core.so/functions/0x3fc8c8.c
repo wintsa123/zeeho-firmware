@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_init_functor 的调用。
+// 功能：_Function_base::_Base_manager<_Setter<void,void>>::_M_init_functor：把 setter 可调用对象移动到 _Any_data 内联存储。
 // 名称：_M_init_functor
 // 地址：0x3fc8c8
 // 组件：libaws-cpp-sdk-core.so

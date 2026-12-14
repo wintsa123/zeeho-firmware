@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement、std::__cxx11::string::string 的调用。
+// 功能：实现 _M_insert_unique<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>：设置、写入或发送数据；调用 std::pair<std::__cxx11::string const, media_library::MediaLibDB*> >、std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>、std::_Rb_tree_decrement…
 // 名称：_M_insert_unique<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>
 // 地址：0x1aed4
 // 组件：libmedialibrary.so.2.20.4

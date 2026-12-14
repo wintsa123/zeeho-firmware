@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：通过蓝牙电话接口拨打指定号码。
 // 名称：BTPhoneIMPL_dial
 // 地址：0x3dba4
 // 组件：libbluetoothmodule.so

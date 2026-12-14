@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nlmsg_hdr、nl_socket_get_local_port 的调用。
+// 功能：实现 nl_complete_msg：处理相关业务逻辑；调用 nlmsg_hdr、nl_socket_get_local_port，根据条件分支处理，读写参数对象字段。
 // 名称：nl_complete_msg
 // 地址：0x1cd04
 // 组件：libnl-3.so.200.26.0

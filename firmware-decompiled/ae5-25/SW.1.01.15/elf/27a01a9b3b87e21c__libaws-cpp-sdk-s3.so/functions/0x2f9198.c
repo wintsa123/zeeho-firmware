@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 uninitialized_copy<std::move_iterator<Aws::S3::Model::DeleteMarkerEntry*>,Aws::S3::Model::DeleteM…：清理、释放相关资源或注销对象；使用常量 0x002f91ae。
 // 名称：uninitialized_copy<std::move_iterator<Aws::S3::Model::DeleteMarkerEntry*>,Aws::S3::Model::DeleteMarkerEntry*>
 // 地址：0x2f9198
 // 组件：libaws-cpp-sdk-s3.so

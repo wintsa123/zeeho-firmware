@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_log_level、driver_get_serial_port 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver_get_log_level、driver_get_serial_port、fprintf、open、tcgetattr，使用字符串 "[GOC-E] serial : %s %s"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00018148
 // 地址：0x18148
 // 组件：libGbtsDriver.so

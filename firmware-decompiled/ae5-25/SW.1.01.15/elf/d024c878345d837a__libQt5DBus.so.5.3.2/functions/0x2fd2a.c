@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QXmlStreamReader::attributes、QXmlStreamAttributes::value 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QXmlStreamReader::attributes、FUN_0002421c、QXmlStreamAttributes::value、QStringRef::toString、QDBusUtil::isValidInterfaceName，使用字符串 "name"，并访问全局量 DAT_000439a6，根据条件分支处理。
 // 名称：FUN_0002fd2a
 // 地址：0x2fd2a
 // 组件：libQt5DBus.so.5.3.2

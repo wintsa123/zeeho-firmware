@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sentry::sentry、memchr 的调用。
+// 功能：实现 getline：处理相关业务逻辑；调用 std::istream::getline、sentry::sentry、memchr、memcpy、ios::clear，操作全局量 LAB_41caec10、LAB_41caec2e，根据条件分支处理，包含循环遍历。
 // 名称：getline
 // 地址：0x41caebe8
 // 组件：libstdc++.so.6.0.28

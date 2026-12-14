@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_array 的调用。
+// 功能：实现 mobilebackup2_version_exchange：处理相关业务逻辑；调用 plist_new_dict、plist_new_array、plist_new_real、plist_array_append_item、plist_dict_set_item，使用字符串 "SupportedProtocolVersions"，并访问全局量 LAB_00024108，根据条件分支处理。
 // 名称：mobilebackup2_version_exchange
 // 地址：0x24040
 // 组件：libimobiledevice.so

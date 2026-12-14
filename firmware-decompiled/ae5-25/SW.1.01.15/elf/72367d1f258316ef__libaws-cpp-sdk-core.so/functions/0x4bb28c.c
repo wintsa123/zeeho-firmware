@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 伪随机函数与密钥派生：释放 TLS PRF 上下文及其内部材料；先检查 param_1 是否为空；主要调用 FUN_004bac74、FUN_004f7fdc；返回计算结果或状态码。
 // 名称：FUN_004bb28c
 // 地址：0x4bb28c
 // 组件：libaws-cpp-sdk-core.so

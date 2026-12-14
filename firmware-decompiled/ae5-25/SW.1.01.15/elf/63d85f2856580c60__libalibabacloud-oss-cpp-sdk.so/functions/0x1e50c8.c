@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __alloc_on_copy<std::allocator<std::_List_node<std::__cxx11::string>>>：初始化、分配或创建对象并建立所需关联；调用 std::__alloc_on_copy<std::allocator<std::_List_node<std::__cxx11::string > > >、std::__alloc_on_copy<std::allocator<std::_List_node<std::__cxx11::string>>>、__do_a…
 // 名称：__alloc_on_copy<std::allocator<std::_List_node<std::__cxx11::string>>>
 // 地址：0x1e50c8
 // 组件：libalibabacloud-oss-cpp-sdk.so

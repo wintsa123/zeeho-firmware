@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::toInt、QVariant 的调用。
+// 功能：SmartPhoneListView::changeDisableButtonState：当按钮 ID 为 0 且禁用帮助视图存在时，读取该帮助项的角色值并调用管理器虚方法处理，再以 true 调用 specialItemClicked 模拟点击，最后关闭禁用帮助视图。
 // 名称：changeDisableButtonState
 // 地址：0xa3b5c
 // 组件：libsetupviews.so.1.0.0

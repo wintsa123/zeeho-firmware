@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 att_conn_find、timer_cancel 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 att_conn_find、timer_cancel、att_error_cfm、att_disconnect_ind、att_conn_rm，根据条件分支处理。
 // 名称：FUN_002786d8
 // 地址：0x2786d8
 // 组件：libGbtsTask.so

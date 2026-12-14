@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timer_start、sm_privacy_set_random_address 的调用。
+// 功能：实现 sm_privacy_resolvable_random_address：处理相关业务逻辑；调用 FUN_0026b678、timer_start、__stack_chk_fail、sm_privacy_set_random_address，操作全局量 DAT_0047f3a0、DAT_0047f3a8，根据条件分支处理，读写参数对象字段。
 // 名称：sm_privacy_resolvable_random_address
 // 地址：0x26b780
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlDictLookup 的调用。
+// 功能：实现 xmlTextReaderConstNamespaceUri：处理相关业务逻辑；调用 xmlDictLookup，使用字符串 "http://www.w3.org/2000/xmlns/"，根据条件分支处理，读写参数对象字段。
 // 名称：xmlTextReaderConstNamespaceUri
 // 地址：0xa9d48
 // 组件：libxml2.so.2.9.4

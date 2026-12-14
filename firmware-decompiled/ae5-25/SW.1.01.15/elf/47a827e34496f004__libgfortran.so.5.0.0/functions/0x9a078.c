@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_generate_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00099960、FUN_000941a4、memset、FUN_000946f0、_gfortran_generate_error，使用字符串 " "，并访问全局量 LAB_0009a0b6，根据条件分支处理。
 // 名称：FUN_0009a078
 // 地址：0x9a078
 // 组件：libgfortran.so.5.0.0

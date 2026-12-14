@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 const、char_const 的调用。
+// 功能：以长度15的字符数组作为错误键向 CoreErrors 映射唯一插入，若键冲突则丢弃新分配节点。
 // 名称：_M_emplace_unique<char_const(&)[15],Aws::Client::AWSError<Aws::Client::CoreErrors>>
 // 地址：0x3bcf3c
 // 组件：libaws-cpp-sdk-core.so

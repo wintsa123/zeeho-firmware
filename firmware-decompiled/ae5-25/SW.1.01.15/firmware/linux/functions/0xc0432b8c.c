@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 update_rq_clock_part_0 的调用。
+// 功能：运行队列高精度 tick 处理：按需更新 rq 时钟并调用调度类 sched_class 的 hrtick 回调，安排下一次调度事件。
 // 名称：hrtick
 // 地址：0xc0432b8c
 // 组件：Linux

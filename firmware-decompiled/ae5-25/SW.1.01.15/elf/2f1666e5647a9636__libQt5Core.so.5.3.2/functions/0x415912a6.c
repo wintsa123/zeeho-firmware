@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QJsonObject::QJsonObject、toObject 的调用。
+// 功能：实现 toObject：处理相关业务逻辑；调用 QJsonValue::toObject、QJsonObject::QJsonObject、QJsonObject::~QJsonObject，返回处理结果。
 // 名称：toObject
 // 地址：0x415912a6
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：实现 _M_clear：清理、释放相关资源或注销对象；调用 block、operator_delete、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess，操作全局量 LAB_001406bc，根据条件分支处理，包含循环遍历。
 // 名称：_M_clear
 // 地址：0x14068c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MessageSendLater、lib_hfp_hf_general_operations 的调用。
+// 功能：HFP 接听来电接口：通话状态为5时调用 lib_hfp_hf_general_operations(5) 接听，否则返回0x53。
 // 名称：btAPI_HFP_SNK_Call_Answer
 // 地址：0x49660
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::setAttribute、QWidget::ensurePolished 的调用。
+// 功能：实现 popup：处理相关业务逻辑；调用 QMenu::popup、FUN_418e82c2、FUN_418e82a8、FUN_418ec838、QWidget::setAttribute，操作全局量 LAB_418e94be、LAB_418e95fa，根据条件分支处理，包含循环遍历。
 // 名称：popup
 // 地址：0x418e93cc
 // 组件：libQt5Widgets.so.5.3.2

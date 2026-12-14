@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、L2CA_DisconnectReq 的调用。
+// 功能：实现 rfc_af_local_disconnect_confirm：清理、释放相关资源或注销对象；调用 ap_is_log_enable、get_log_level、__android_log_print、L2CA_DisconnectReq、rfc_shutdown_session，操作全局量 DAT_002fd634，根据条件分支处理，读写参数对象字段。
 // 名称：rfc_af_local_disconnect_confirm
 // 地址：0x2807c4
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、libusb_free_transfer 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 FUN_00015d14、__errno_location、FUN_00013230、pthread_mutex_lock、pthread_mutex_unlock，使用字符串 "usbi_handle_transfer_completion"，并访问全局量 LAB_000166f0，根据条件分支处理。
 // 名称：FUN_000166a8
 // 地址：0x166a8
 // 组件：libusb-1.0.so.0.1.0

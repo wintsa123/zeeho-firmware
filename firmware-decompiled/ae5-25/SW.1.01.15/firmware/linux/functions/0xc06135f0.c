@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _kstrtoul、dev_err 的调用。
+// 功能：写入采样延迟：把毫秒值乘 1000 与 class 最小延迟比较，通过后调用 delay 回调并保存延迟到 class+0x44。
 // 名称：sensors_delay_store
 // 地址：0xc06135f0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined1 *)(iVar7 + 0x2d5ae) 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d84f4e、FUN_ram_02da3130、FUN_ram_02d8c8b2、FUN_ram_02d7f38e、FUN_ram_02d8fa26，操作全局量 LAB_ram_02d926aa、LAB_ram_02d925b2，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_ram_02d923e8
 // 地址：0x2d923e8
 // 组件：eCos

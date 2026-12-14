@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_malloc、fusion_shmalloc 的调用。
+// 功能：实现 fusion_vector_insert：设置、写入或发送数据；调用 direct_malloc、fusion_shmalloc、direct_messages_warn、direct_free、fusion_shfree，使用字符串 "fusion_vector_insert"，并访问全局量 LAB_00016ba6，根据条件分支处理。
 // 名称：fusion_vector_insert
 // 地址：0x16b10
 // 组件：libfusion-1.6.so.0.3.0

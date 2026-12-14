@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __type___、shared_ptr 的调用。
+// 功能：调用日志同步函数指针（返回 void，参数含 LogSynchronizationData*、shared_ptr<ostream>、字符串/char*、bool），完成日志回写。
 // 名称：__invoke_impl<void,void(*)(Aws::Utils::Logging::DefaultLogSystem::LogSynchronizationData*,std::shared_ptr<std::ostream>,std::__cxx11::string_const&,bool),Aws::Utils::Logging::DefaultLogSystem::LogSynchronizationData*,std::shared_ptr<std::ofstream>,std::__cxx11::string,bool>
 // 地址：0x3e7276
 // 组件：libaws-cpp-sdk-core.so

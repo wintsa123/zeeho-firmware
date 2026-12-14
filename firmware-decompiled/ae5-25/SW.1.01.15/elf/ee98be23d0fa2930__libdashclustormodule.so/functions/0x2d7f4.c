@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：请求二维码 URL：发出 m_signal_getQRCodeUrl 信号。
 // 名称：dashclutorModule_reqQRCodeUrl
 // 地址：0x2d7f4
 // 组件：libdashclustormodule.so

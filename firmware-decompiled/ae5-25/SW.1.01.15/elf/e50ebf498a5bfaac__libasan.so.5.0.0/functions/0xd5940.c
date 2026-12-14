@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：实现 __asan_unpoison_stack_memory：处理相关业务逻辑；调用 FUN_000e6f10、FUN_000d39f0、FUN_000ed6e4、AddrIsInMem，使用字符串 "unpoisoning: %p %zx "，并访问全局量 DAT_00189984，根据条件分支处理。
 // 名称：__asan_unpoison_stack_memory
 // 地址：0xd5940
 // 组件：libasan.so.5.0.0

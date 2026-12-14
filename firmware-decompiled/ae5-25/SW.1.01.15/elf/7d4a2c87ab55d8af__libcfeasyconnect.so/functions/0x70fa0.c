@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：低压警告灯：param_1==0 调用虚表 +0x338，非0调用 +0x334（低有效）。
 // 名称：slots_lamp_low_voltage
 // 地址：0x70fa0
 // 组件：libcfeasyconnect.so

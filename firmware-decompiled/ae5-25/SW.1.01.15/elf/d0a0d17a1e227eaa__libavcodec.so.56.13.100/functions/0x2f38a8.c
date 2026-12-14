@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、VectorSignedFixedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 VectorSignedToFloat、VectorSignedFixedToFloat、FUN_003e82cc、FUN_003e82bc、CARRY4，使用字符串 "Error evaluating rc_eq "%s" "，并访问全局量 LAB_002f3b88，根据条件分支处理。
 // 名称：FUN_002f38a8
 // 地址：0x2f38a8
 // 组件：libavcodec.so.56.13.100

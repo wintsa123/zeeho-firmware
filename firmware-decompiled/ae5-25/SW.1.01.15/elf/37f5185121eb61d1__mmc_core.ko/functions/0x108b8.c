@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 completion_done、wait_for_completion 的调用。
+// 功能：实现 mmc_wait_for_req：执行同步、等待或加解锁操作；调用 completion_done、wait_for_completion、__init_waitqueue_head、FUN_000104a8、complete_all，使用字符串 "&x->wait"，根据条件分支处理，读写参数对象字段。
 // 名称：mmc_wait_for_req
 // 地址：0x108b8
 // 组件：mmc_core.ko

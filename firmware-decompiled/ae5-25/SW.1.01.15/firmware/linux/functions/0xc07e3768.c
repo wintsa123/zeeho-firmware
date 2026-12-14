@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的初始化路径（irq_sysfs_init），调用 kset_find_obj、sysfs_create_file_ns。
+// 功能：在中断描述符 kset（irqdesc）中创建 sysfs 属性文件以导出中断描述信息，同时设置 irq sysfs 可用标志。
 // 名称：irq_sysfs_init
 // 地址：0xc07e3768
 // 组件：Linux

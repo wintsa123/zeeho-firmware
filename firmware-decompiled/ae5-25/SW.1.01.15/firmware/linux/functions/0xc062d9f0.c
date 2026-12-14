@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、mmiocpy 的调用。
+// 功能：创建并插入一条硬件地址项：从 slab 缓存分配 netdev_hw_addr，拷贝地址字节并设置类型/全局/同步标志，挂到列表尾部并递增计数，分配失败返回 -ENOMEM。
 // 名称：__hw_addr_create_ex
 // 地址：0xc062d9f0
 // 组件：Linux

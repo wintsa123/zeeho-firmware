@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusMetaType::signatureToType、QMetaType::typeName 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QDBusMetaType::signatureToType、QMetaType::typeName、qstrcmp、FUN_000365d4、FUN_00036104，使用字符串 "av"，并访问全局量 LAB_00034de0，根据条件分支处理。
 // 名称：FUN_00034b94
 // 地址：0x34b94
 // 组件：libQt5DBus.so.5.3.2

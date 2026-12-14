@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 utf32_to_utf8 的调用。
+// 功能：UTF-8 的 uni2char 回调：检查输出长度后调用 utf32_to_utf8 编码码点，失败时写入 '?' 并返回 -EINVAL。
 // 名称：uni2char
 // 地址：0xc04de7e8
 // 组件：Linux

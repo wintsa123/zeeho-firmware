@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 del_timer、HintPreloadData 的调用。
+// 功能：停止MLD接口状态变化定时器：del_timer删除idev的mc_ifc_timer。
 // 名称：mld_ifc_stop_timer
 // 地址：0xc06b2dfc
 // 组件：Linux

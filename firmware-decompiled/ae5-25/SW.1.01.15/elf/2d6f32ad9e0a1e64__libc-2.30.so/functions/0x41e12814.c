@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __resolv_context_get、coprocessor_movefromRt 的调用。
+// 功能：实现 gethostbyaddr_r：处理相关业务逻辑；调用 __resolv_context_get、coprocessor_movefromRt、bcmp、FUN_41e288d4、__resolv_context_put，使用字符串 "gethostbyaddr_r"，并访问全局量 DAT_41e64748，根据条件分支处理。
 // 名称：gethostbyaddr_r
 // 地址：0x41e12814
 // 组件：libc-2.30.so

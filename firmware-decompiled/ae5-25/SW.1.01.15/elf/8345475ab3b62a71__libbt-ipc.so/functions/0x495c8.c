@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MessageSendLater、AT_INDICATE_HFP_AT_ACK 的调用。
+// 功能：HFP 拨号接口：记录拨号状态并投递超时消息，按号码是否为空调用通话建立或重拨操作。
 // 名称：btAPI_HFP_SNK_Call_Dial
 // 地址：0x495c8
 // 组件：libbt-ipc.so

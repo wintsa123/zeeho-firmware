@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_local_rxpmtu、ipv6_local_error 的调用。
+// 功能：向 IPv6 cork 发送队列追加数据：分片/组装 skb、复制用户数据、设置校验与错误处理。
 // 名称：__ip6_append_data
 // 地址：0xc069989c
 // 组件：Linux

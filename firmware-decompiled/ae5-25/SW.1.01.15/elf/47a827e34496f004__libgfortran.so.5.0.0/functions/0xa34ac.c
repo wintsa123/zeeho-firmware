@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time 的调用。
+// 功能：实现 _gfortran_fdate：处理相关业务逻辑；调用 time、FUN_0002298c、FUN_000a3418，读写参数对象字段。
 // 名称：_gfortran_fdate
 // 地址：0xa34ac
 // 组件：libgfortran.so.5.0.0

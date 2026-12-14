@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 releaseRALHandle：清理、释放相关资源或注销对象；调用 videoin::VideoIn::releaseRALHandle、__android_log_print，使用字符串 "VideoInImpl"，返回处理结果。
 // 名称：releaseRALHandle
 // 地址：0x1bee4
 // 组件：libvideoin_service.so

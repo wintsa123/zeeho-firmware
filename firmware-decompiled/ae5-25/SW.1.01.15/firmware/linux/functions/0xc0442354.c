@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的创建路径（irq_create_fwspec_mapping），调用 irq_find_matching_fwspec、warn_slowpath_null、irq_find_mapping。
+// 功能：按 fwnode/中断说明符创建或复用 virq 映射：匹配 domain、解析 hwirq、已映射则递增引用，否则分配新 virq 并设置触发类型
 // 名称：irq_create_fwspec_mapping
 // 地址：0xc0442354
 // 组件：Linux

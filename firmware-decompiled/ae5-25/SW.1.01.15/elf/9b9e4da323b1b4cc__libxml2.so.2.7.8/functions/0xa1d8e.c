@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 xmlStreamWantsAnyNode：处理相关业务逻辑；根据条件分支处理，包含循环遍历，使用常量 0xffffffff、0x4000，返回处理结果。
 // 名称：xmlStreamWantsAnyNode
 // 地址：0xa1d8e
 // 组件：libxml2.so.2.7.8

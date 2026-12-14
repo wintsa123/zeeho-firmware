@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size、size 的调用。
+// 功能：计算 vector<string_view> 扩容长度：_M_check_len 比较 size 与新增 n 并做 max_size 上限检查。
 // 名称：_M_check_len
 // 地址：0x3f4a56
 // 组件：libaws-cpp-sdk-core.so

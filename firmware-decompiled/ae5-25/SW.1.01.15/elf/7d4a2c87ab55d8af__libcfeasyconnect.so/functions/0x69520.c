@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::app_key_fn：FN 键处理——仅打印带时间戳的 app_key_fn 调试日志（无其他业务动作）。
 // 名称：app_key_fn
 // 地址：0x69520
 // 组件：libcfeasyconnect.so

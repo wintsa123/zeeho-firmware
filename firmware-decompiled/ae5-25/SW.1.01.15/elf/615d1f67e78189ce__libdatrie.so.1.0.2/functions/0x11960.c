@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alpha_map_free 的调用。
+// 功能：实现 trie_free：清理、释放相关资源或注销对象；调用 alpha_map_free、FUN_00010dac、FUN_00011544、free。
 // 名称：trie_free
 // 地址：0x11960
 // 组件：libdatrie.so.1.0.2

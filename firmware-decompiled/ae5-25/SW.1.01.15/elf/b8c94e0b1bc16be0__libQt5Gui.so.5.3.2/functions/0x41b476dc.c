@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b4cab4。
+// 功能：实现 specificity：处理相关业务逻辑；调用 QCss::Selector::specificity、FUN_41b4cab4，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：specificity
 // 地址：0x41b476dc
 // 组件：libQt5Gui.so.5.3.2

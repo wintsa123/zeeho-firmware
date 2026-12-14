@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_down_sema、_rtw_up_sema 的调用。
+// 功能：实现 rtw_unregister_rx_alive：清理、释放相关资源或注销对象；调用 _rtw_down_sema、_rtw_up_sema，读写参数对象字段。
 // 名称：rtw_unregister_rx_alive
 // 地址：0x44434
 // 组件：8733bs.ko

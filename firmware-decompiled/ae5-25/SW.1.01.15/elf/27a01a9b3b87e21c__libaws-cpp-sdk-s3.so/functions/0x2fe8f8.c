@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：实现 __get_helper<1u,std::default_delete<std::thread::_State>>：查询、读取或获取所需数据；调用 std::__get_helper<1u, std::default_delete<std::thread::_State>>、std::__get_helper<1u,std::default_delete<std::thread::_State>>、_M_head。
 // 名称：__get_helper<1u,std::default_delete<std::thread::_State>>
 // 地址：0x2fe8f8
 // 组件：libaws-cpp-sdk-s3.so

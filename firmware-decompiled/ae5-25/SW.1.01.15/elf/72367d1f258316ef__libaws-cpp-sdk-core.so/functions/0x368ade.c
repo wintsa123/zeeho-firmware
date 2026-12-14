@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、WithDouble 的调用。
+// 功能：JsonValue::WithInteger：向 JSON 对象以指定键写入 int 值，返回当前 JsonValue。（参数：char const*, int）
 // 名称：WithInteger
 // 地址：0x368ade
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nlmsg_put、nla_put 的调用。
+// 功能：向 netlink skb 填充 RTM_NEWADDR 消息：检查空间，写入 ifaddrmsg（族、前缀长、标志、scope、索引），填本地/对端/广播地址、标签、IFA_ADDRESS 与地址寿命等属性，失败回滚 skb 长度。
 // 名称：inet_fill_ifaddr
 // 地址：0xc0677c00
 // 组件：Linux

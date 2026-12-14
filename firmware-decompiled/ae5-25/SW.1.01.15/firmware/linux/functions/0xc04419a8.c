@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的设置路径（irq_domain_set_hwirq_and_chip），调用 irq_get_irq_data。
+// 功能：为指定 virq 设置硬件中断号、irq_chip 和 chip_data，供 domain 关联中断
 // 名称：irq_domain_set_hwirq_and_chip
 // 地址：0xc04419a8
 // 组件：Linux

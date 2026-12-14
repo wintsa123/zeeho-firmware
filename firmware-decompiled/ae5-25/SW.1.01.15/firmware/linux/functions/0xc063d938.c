@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：设置网络设备载波断开：置位 __LINK_STATE_NOCARRIER 状态位，若此前载波为开且设备已注册则递增引用计数并触发 linkwatch 事件通知上层。
 // 名称：netif_carrier_off
 // 地址：0xc063d938
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、klist_iter_init_node 的调用。
+// 功能：注销类接口：摘除接口链表节点，对 class 下设备调用 remove_dev 回调并递减 class 引用。
 // 名称：class_interface_unregister
 // 地址：0xc0586210
 // 组件：Linux

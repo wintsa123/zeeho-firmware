@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strchr 的调用。
+// 功能：实现 av_match_name：检查条件或比较数据并返回判断结果；调用 strlen、strchr、av_strncasecmp、av_strcasecmp，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：av_match_name
 // 地址：0x19e10
 // 组件：libavutil.so.54.15.100

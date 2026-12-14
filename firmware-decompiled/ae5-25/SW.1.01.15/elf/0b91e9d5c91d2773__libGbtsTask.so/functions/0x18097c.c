@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmConnectAcceptReq_struct、CsrBtCmPutMessageDownstream 的调用。
+// 功能：实现 CsrBtSppInitStateSdsRegisterCfmHandler：初始化、分配或创建对象并建立所需关联；调用 FUN_001801f0、CsrBtCmConnectAcceptReq_struct、CsrBtCmPutMessageDownstream、CsrPmemFree、FUN_0018018c，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtSppInitStateSdsRegisterCfmHandler
 // 地址：0x18097c
 // 组件：libGbtsTask.so

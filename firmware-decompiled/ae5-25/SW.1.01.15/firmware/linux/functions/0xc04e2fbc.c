@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：为普通 inode 设置通用 inode_operations 指针（fuse_common_inode_operations）。
 // 名称：fuse_init_common
 // 地址：0xc04e2fbc
 // 组件：Linux

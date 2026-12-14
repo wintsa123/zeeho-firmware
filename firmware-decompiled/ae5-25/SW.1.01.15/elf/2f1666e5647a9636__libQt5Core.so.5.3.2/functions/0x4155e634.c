@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QLocale::decimalPoint、QLocale::exponential 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_4155d9ac、FUN_4155fb94、FUN_4155fbaa、FUN_4155d2a8、QLocale::decimalPoint，使用字符串 "nan"，并访问全局量 LAB_4155e7b0，根据条件分支处理。
 // 名称：FUN_4155e634
 // 地址：0x4155e634
 // 组件：libQt5Core.so.5.3.2

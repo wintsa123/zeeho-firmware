@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台设备的探测路径（__platform_driver_probe），调用 driver_register、driver_unregister。
+// 功能：注册并立即探测的单实例平台驱动：probe_type 已设置时返回 -EINVAL；填充总线类型与 probe/remove/shutdown 包装，注册后确认至少绑定一个设备并恢复 remove 回调。
 // 名称：__platform_driver_probe
 // 地址：0xc0586af8
 // 组件：Linux

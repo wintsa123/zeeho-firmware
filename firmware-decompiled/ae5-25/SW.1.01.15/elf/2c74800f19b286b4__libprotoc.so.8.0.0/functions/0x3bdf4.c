@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_bad_cast、_M_widen_init 的调用。
+// 功能：实现 AddError：输出日志或调试信息；调用 google::protobuf::compiler::CommandLineInterface::ErrorPrinter::AddError、std::__cxx11::string::_M_construct<char_const*>、google::protobuf::compiler::DiskSourceTree::VirtualFileToDiskFile、std::__ostream_insert<char,std::char_traits<c…
 // 名称：AddError
 // 地址：0x3bdf4
 // 组件：libprotoc.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、ASN1_item_d2i 的调用。
+// 功能：实现 PKCS12_certbag2x509crl：处理相关业务逻辑；调用 OBJ_obj2nid、ASN1_item_d2i、ERR_put_error，使用字符串 "asn_pack.c"，根据条件分支处理，返回处理结果。
 // 名称：PKCS12_certbag2x509crl
 // 地址：0x1f2c44
 // 组件：libECSDK.so

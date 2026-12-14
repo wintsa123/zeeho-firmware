@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 1。
+// 功能：std::function 存储函数指针 void(*)(Aws::Transfer::TransferManager const*,std::shared_ptr<Aws::Transfer::TransferHandle const> const&) 的管理器：按操作码提供类型信息、复制目标指针并返回 0。
 // 名称：_M_manager
 // 地址：0x30560
 // 组件：libvehiclesignalmodule.so

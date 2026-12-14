@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spdiscplayer::IDiscPlayer::getInterfaceDescriptor 的调用。
+// 功能：实现 DVD_SetTouchCoordinate：设置、写入或发送数据；调用 BpDiscPlayer::DVD_SetTouchCoordinate、android::Parcel::Parcel、spdiscplayer::IDiscPlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，使用字符串 "DiscPlayerServer"，根据条件分支处理，读写参数对象字段。
 // 名称：DVD_SetTouchCoordinate
 // 地址：0x32a28
 // 组件：libdiscplayer_service.so

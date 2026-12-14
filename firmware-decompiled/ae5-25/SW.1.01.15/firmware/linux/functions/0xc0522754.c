@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的释放路径（blk_mq_free_queue），调用 mutex_lock、mutex_unlock、blk_mq_update_tag_set_depth。
+// 功能：释放 mq 请求队列：加锁更新 tag set 共享深度，遍历全部 hctx 调用 blk_mq_exit_hctx 销毁，最后释放队列 hw_ctx 数组等资源。
 // 名称：blk_mq_free_queue
 // 地址：0xc0522754
 // 组件：Linux

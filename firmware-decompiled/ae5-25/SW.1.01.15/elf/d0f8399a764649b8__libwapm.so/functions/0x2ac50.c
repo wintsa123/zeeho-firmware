@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcVad_get_features、WebRtcVad_GmmProbability 的调用。
+// 功能：实现 WebRtcVad_CalcVad8khz：处理相关业务逻辑；调用 WebRtcVad_get_features、WebRtcVad_GmmProbability，读写参数对象字段。
 // 名称：WebRtcVad_CalcVad8khz
 // 地址：0x2ac50
 // 组件：libwapm.so

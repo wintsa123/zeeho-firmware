@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_write、BIO_printf 的调用。
+// 功能：实现 ASN1_TIME_print：输出日志或调试信息；调用 FUN_0006ace8、BIO_write、BIO_printf、FUN_000a5114，使用字符串 "Bad time value"，并访问全局量 LAB_0006b4de，根据条件分支处理。
 // 名称：ASN1_TIME_print
 // 地址：0x6b498
 // 组件：libcrypto.so.1.1

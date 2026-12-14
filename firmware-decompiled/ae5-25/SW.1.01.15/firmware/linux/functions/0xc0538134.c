@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、sg_init_table 的调用。
+// 功能：为 scatterlist 表分配并初始化 nents 个表项的内存
 // 名称：__sg_alloc_table
 // 地址：0xc0538134
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x80000000 写入 param_1 偏移 8 处的操作。
+// 功能：实现 extension：处理相关业务逻辑；调用 QGraphicsLineItem::extension，读写参数对象字段，返回处理结果。
 // 名称：extension
 // 地址：0x41953e36
 // 组件：libQt5Widgets.so.5.3.2

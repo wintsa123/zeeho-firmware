@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、SCARRY4 的调用。
+// 功能：调试显示 PM QoS 请求：遍历各 QoS 类的 plist，输出请求数量、数值与 Active/Default 标记，并显示聚合约束值和是否有请求。
 // 名称：pm_qos_dbg_show_requests
 // 地址：0xc043b844
 // 组件：Linux

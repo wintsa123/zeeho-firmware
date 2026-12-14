@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：shadow 节点 LRU 隔离回调：检查该 shadow 条目对应的 radix tree 槽是否仍有效，无效/可回收时从 list_lru 摘除并释放 shadow 节点与其 index，返回 LRU 处理结果。
 // 名称：shadow_lru_isolate
 // 地址：0xc0478dec
 // 组件：Linux

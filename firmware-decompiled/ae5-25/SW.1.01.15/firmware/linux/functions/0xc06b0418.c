@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、skb_clone 的调用。
+// 功能：收到 IPv4 ICMP 错误时生成对应的 ICMPv6 不可达报文并发送给原 IPv6 源地址。
 // 名称：ip6_err_gen_icmpv6_unreach
 // 地址：0xc06b0418
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_415bc7b0。
+// 功能：实现 toUnicode：处理相关业务逻辑；调用 QTextDecoder::toUnicode、FUN_415bc7b0，读写参数对象字段，返回处理结果。
 // 名称：toUnicode
 // 地址：0x415bbc18
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_get_data、SSL_shutdown 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BIO_get_data、SSL_shutdown、BIO_get_shutdown、BIO_get_init、SSL_free，根据条件分支处理，返回处理结果。
 // 名称：FUN_00022364
 // 地址：0x22364
 // 组件：libssl.so.1.1

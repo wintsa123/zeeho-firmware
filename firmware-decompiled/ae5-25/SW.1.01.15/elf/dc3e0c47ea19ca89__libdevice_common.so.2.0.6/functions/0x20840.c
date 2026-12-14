@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::String8::String8、android::SortedVectorImpl::indexOf 的调用。
+// 功能：实现 param：处理相关业务逻辑；调用 device::Device::param、android::String8::String8、android::SortedVectorImpl::indexOf、key_value_pair_t、__android_log_print，使用字符串 "Device"，根据条件分支处理，读写参数对象字段。
 // 名称：param
 // 地址：0x20840
 // 组件：libdevice_common.so.2.0.6

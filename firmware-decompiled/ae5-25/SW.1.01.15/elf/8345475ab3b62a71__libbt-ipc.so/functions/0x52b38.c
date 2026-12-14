@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_is_profile_enabled 的调用。
+// 功能：初始化 HID 键盘模块：使能 profile 后清零实例状态并登记为 HID 设备角色。
 // 名称：hid_kbd_init
 // 地址：0x52b38
 // 组件：libbt-ipc.so

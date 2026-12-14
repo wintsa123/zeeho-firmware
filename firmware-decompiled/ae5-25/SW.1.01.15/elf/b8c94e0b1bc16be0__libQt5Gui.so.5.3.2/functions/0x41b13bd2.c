@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toLower、QCoreApplication::translate 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::toLower、FUN_41ae827e、QCoreApplication::translate、QString::compare、FUN_41ad6ade，使用字符串 "medium"，并访问全局量 LAB_41b13c0a，根据条件分支处理。
 // 名称：FUN_41b13bd2
 // 地址：0x41b13bd2
 // 组件：libQt5Gui.so.5.3.2

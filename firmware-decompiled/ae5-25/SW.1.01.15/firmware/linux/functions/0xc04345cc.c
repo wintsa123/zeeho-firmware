@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：读取任务的累计运行时间：关中断，对 on_rq 的任务用 update_rq_clock 补齐当前运行段，再累加 sum_exec_runtime 返回 64 位运行时间。
 // 名称：task_sched_runtime
 // 地址：0xc04345cc
 // 组件：Linux

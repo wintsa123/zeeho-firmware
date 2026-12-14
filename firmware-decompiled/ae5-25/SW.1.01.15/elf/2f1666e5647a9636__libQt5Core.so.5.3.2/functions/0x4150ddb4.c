@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 1。
+// 功能：实现 startsWith：处理相关业务逻辑；调用 QStringRef::startsWith、FUN_414fc2bc、FUN_4150c218，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：startsWith
 // 地址：0x4150ddb4
 // 组件：libQt5Core.so.5.3.2

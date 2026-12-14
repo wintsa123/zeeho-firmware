@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：查询 GPIO 线是否为开源（open source）配置：offset<chip->ngpio 时返回 desc->flags 的位 8 值（(flags&0x1ff)>>8），越界返回 0。
 // 名称：gpiochip_line_is_open_source
 // 地址：0xc0546f7c
 // 组件：Linux

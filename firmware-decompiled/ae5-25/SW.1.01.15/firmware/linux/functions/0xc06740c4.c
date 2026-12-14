@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 udp4_portaddr_hash、udp_lib_get_port 的调用。
+// 功能：IPv4 UDP 取端口包装：分别计算基于端口和基于绑定地址的哈希，写入套接字哈希字段后调用 udp_lib_get_port 完成端口分配。
 // 名称：udp_v4_get_port
 // 地址：0xc06740c4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find、inotify_add_watch 的调用。
+// 功能：实现 inotifyAdd：设置、写入或发送数据；调用 splus_pps::SubscriberImpl::inotifyAdd、pthread_mutex_lock、find、inotify_add_watch、FUN_0001356c，根据条件分支处理，返回处理结果。
 // 名称：inotifyAdd
 // 地址：0x144fc
 // 组件：libspluspps.so.2.0.2

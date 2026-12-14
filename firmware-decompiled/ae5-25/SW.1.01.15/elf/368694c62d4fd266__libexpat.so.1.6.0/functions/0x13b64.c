@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XmlPrologStateInit、XmlInitEncoding 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 XmlPrologStateInit、FUN_00013b30、XmlInitEncoding，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00013b64
 // 地址：0x13b64
 // 组件：libexpat.so.1.6.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_key、_M_get_insert_unique_pos 的调用。
+// 功能：实现 _M_emplace_unique<std::pair<std::__cxx11::string,Aws::Utils::Event::EventHeaderValue>>：处理相关业务逻辑；调用 std::pair<std::__cxx11::string,Aws::Utils::Event::EventHeaderValue>>、_S_key、_M_get_insert_unique_pos、_M_drop_node、_Rb_tree_iterator，根据条件分支处理。
 // 名称：_M_emplace_unique<std::pair<std::__cxx11::string,Aws::Utils::Event::EventHeaderValue>>
 // 地址：0x2db62a
 // 组件：libaws-cpp-sdk-s3.so

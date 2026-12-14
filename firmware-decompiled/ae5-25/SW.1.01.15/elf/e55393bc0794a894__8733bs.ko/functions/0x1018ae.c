@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_bb_reg 的调用。
+// 功能：实现 phy_set_rf_path_switch_8733b：设置、写入或发送数据；调用 odm_set_bb_reg，根据条件分支处理。
 // 名称：phy_set_rf_path_switch_8733b
 // 地址：0x1018ae
 // 组件：8733bs.ko

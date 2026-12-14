@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、tv_sub 的调用。
+// 功能：实现 unpack：处理相关业务逻辑；调用 ecLog、tv_sub，使用字符串 "DEBUG"，根据条件分支处理，读写参数对象字段。
 // 名称：unpack
 // 地址：0x19265c
 // 组件：libECSDK.so

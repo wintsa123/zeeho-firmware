@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 ex_halbtc8821c2ant_pnp_notify：处理相关业务逻辑；调用 printk、FUN_0010b7aa、FUN_0010ca70、FUN_0010dd3c，使用字符串 "%s%sRTW: %s"，并访问全局量 DAT_001c9377，根据条件分支处理。
 // 名称：ex_halbtc8821c2ant_pnp_notify
 // 地址：0x114082
 // 组件：8821cs.ko

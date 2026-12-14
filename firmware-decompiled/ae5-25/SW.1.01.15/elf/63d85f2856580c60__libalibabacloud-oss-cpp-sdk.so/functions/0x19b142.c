@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 std::__shared_count::__shared_count。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0019b8fe，返回处理结果。
 // 名称：FUN_0019b142
 // 地址：0x19b142
 // 组件：libalibabacloud-oss-cpp-sdk.so

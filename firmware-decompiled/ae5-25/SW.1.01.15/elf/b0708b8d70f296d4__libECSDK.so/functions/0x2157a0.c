@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_num、sk_value 的调用。
+// 功能：实现 level_find_node：查询、读取或获取所需数据；调用 sk_num、sk_value、OBJ_cmp，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：level_find_node
 // 地址：0x2157a0
 // 组件：libECSDK.so

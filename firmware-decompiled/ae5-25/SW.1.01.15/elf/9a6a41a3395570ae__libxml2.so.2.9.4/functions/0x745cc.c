@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000740d8。
+// 功能：实现 xmlXPtrLocationSetMerge：复制、移动或整理数据；调用 FUN_000740d8，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：xmlXPtrLocationSetMerge
 // 地址：0x745cc
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、rtw_free_mlme_priv_ie_data 的调用。
+// 功能：实现 _rtw_free_mlme_priv：清理、释放相关资源或注销对象；调用 warn_slowpath_null、rtw_free_mlme_priv_ie_data、rtw_mfree_mlme_priv_lock、dbg_rtw_vmfree，使用字符串 "../sdk/wifi/drivers/rtl8821cs/core/rtw_mlme.c"，根据条件分支处理，读写参数对象字段。
 // 名称：_rtw_free_mlme_priv
 // 地址：0x26bec
 // 组件：8821cs.ko

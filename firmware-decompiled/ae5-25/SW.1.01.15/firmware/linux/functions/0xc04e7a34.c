@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iget5_locked、make_bad_inode 的调用。
+// 功能：根据 nodeid/generation 获取或创建 inode：用 iget5_locked 查找，已存在则校验类型或标记坏 inode；新 inode 从 attr 初始化并递增 nlookup，最后解锁返回。
 // 名称：fuse_iget
 // 地址：0xc04e7a34
 // 组件：Linux

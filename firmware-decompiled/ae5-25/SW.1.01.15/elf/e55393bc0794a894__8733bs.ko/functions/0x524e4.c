@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_end_of_queue_search 的调用。
+// 功能：实现 rtw_ap_inform_ch_switch：处理相关业务逻辑；调用 printk、s、rtw_end_of_queue_search、issue_action_spct_ch_switch、__local_bh_enable_ip，使用字符串 "%s%sRTW: %s(%s) with ch:%u, offset:%u "，根据条件分支处理，包含循环遍历。
 // 名称：rtw_ap_inform_ch_switch
 // 地址：0x524e4
 // 组件：8733bs.ko

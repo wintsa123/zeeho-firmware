@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shared_ptr、swap 的调用。
+// 功能：重置共享日志系统接口指针：用空 shared_ptr 与当前对象 swap，临时对象析构时释放原引用。
 // 名称：reset
 // 地址：0x3b4d20
 // 组件：libaws-cpp-sdk-core.so

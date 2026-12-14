@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：比较两段 char 字符序列（std::char_traits<char>::compare）。
 // 名称：compare
 // 地址：0xb9624
 // 组件：libtesting-resources.so

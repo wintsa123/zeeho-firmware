@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btMalloc、linked_list_empty 的调用。
+// 功能：注册 RFCOMM 服务（默认初始信用），供上层按服务器通道号接收连接。
 // 名称：rfcomm_register_service
 // 地址：0x6ce90
 // 组件：libbt-ipc.so

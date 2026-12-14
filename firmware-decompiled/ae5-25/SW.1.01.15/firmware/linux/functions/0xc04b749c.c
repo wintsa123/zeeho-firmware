@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bio_alloc_bioset 的调用。
+// 功能：为 mpage 批量 IO 分配 bio：以指定 gfp 和页数调用 bio_alloc_bioset，分配失败时在非 OOM 上下文将页数减半重试，成功后写入块设备与起始扇区并返回 bio；始终失败返回 NULL
 // 名称：mpage_alloc
 // 地址：0xc04b749c
 // 组件：Linux

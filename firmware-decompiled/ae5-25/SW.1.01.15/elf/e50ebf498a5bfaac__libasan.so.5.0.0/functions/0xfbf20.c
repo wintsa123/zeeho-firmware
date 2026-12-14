@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：实现 __asan_internal_strnlen：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：__asan_internal_strnlen
 // 地址：0xfbf20
 // 组件：libasan.so.5.0.0

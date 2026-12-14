@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_put、wait_for_completion 的调用。
+// 功能：在模块 kobject 上挂接临时完成量，调用 kobject_put 触发释放并等待完成量，确保模块对象释放流程结束。
 // 名称：mod_kobject_put
 // 地址：0xc0452700
 // 组件：Linux

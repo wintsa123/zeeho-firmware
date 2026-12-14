@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod 的调用。
+// 功能：ESN 模式推进窗口：处理跨 2^32 溢出更新 64 位序号和位图。
 // 名称：xfrm_replay_advance_esn
 // 地址：0xc069114c
 // 组件：Linux

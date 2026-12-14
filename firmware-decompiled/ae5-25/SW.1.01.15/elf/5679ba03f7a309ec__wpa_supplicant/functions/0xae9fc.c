@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_set_quiet_shutdown、SSL_shutdown 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 SSL_set_quiet_shutdown、SSL_shutdown、SSL_free、FUN_000204c8、EVP_PKEY_free，使用字符串 "ENGINE: engine deinit"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000ae9fc
 // 地址：0xae9fc
 // 组件：wpa_supplicant

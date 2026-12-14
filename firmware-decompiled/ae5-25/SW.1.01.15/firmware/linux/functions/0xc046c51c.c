@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：将文件页从活动链表降级为非活动：检查 PG_lru/PG_active 后经 pagevec_lru_move_fn 入队。
 // 名称：deactivate_file_page
 // 地址：0xc046c51c
 // 组件：Linux

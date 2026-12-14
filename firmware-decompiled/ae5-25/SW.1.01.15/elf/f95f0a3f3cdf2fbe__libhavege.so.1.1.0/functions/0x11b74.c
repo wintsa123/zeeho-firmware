@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、__isoc99_sscanf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 strchr、__isoc99_sscanf、strtol，操作全局量 DAT_00024c34，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00011b74
 // 地址：0x11b74
 // 组件：libhavege.so.1.1.0

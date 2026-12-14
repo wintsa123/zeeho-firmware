@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：创建 cJSON 对象类型节点并初始化子链表。
 // 名称：cJSON_CreateObject
 // 地址：0x43c80
 // 组件：libbt-ipc.so

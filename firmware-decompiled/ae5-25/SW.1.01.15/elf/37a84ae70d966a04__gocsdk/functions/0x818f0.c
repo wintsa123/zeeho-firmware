@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00087e1c、FUN_00075d30、operator_new__、FUN_00073080、FUN_00072600，使用字符串 "num_output_channels_ <= num_input_channels_"，并访问全局量 LAB_00081c1c，根据条件分支处理。
 // 名称：FUN_000818f0
 // 地址：0x818f0
 // 组件：gocsdk

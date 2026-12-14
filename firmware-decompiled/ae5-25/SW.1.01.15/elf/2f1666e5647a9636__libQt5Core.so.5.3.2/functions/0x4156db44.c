@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromLatin1_helper、value 的调用。
+// 功能：实现 beginReadArray：查询、读取或获取所需数据；调用 QSettings::beginReadArray、FUN_4156b390、FUN_414d5462、FUN_4156daac、FUN_414d7bdc，使用字符串 "size"，读写参数对象字段，返回处理结果。
 // 名称：beginReadArray
 // 地址：0x4156db44
 // 组件：libQt5Core.so.5.3.2

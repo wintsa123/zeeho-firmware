@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。
+// 功能：ZeehoSet::ModesubOperator：取当前行配置项中的 OperatorWidget，调用其虚函数 +0xd8(0) 执行模式减操作，随后输出 "mode-" 调试日志。
 // 名称：ModesubOperator
 // 地址：0x126568
 // 组件：libdashclustoractivity.so

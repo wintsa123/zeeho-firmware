@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、___ratelimit 的调用。
+// 功能：校验块设备 SCSI ioctl 的权限：无 CAP_SYS_RAWIO 时对受限命令打印限速告警并返回 -EPERM，对安全命令放行。
 // 名称：scsi_verify_blk_ioctl
 // 地址：0xc0525bdc
 // 组件：Linux

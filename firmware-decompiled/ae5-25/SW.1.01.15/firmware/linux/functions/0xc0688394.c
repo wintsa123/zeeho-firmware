@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_diag_cmd_exact、nla_find 的调用。
+// 功能：分发64位diag请求：GET走cmd_exact，DUMP校验字节码后启动netlink dump。
 // 名称：inet_diag_handler_cmd
 // 地址：0xc0688394
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_SESSION_is_resumable、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_00023cac、FUN_0004a01c、FUN_00042048、FUN_00049278、SSL_SESSION_is_resumable，使用字符串 "ssl/statem/statem_clnt.c"，并访问全局量 LAB_00042b56，根据条件分支处理。
 // 名称：FUN_00042a3c
 // 地址：0x42a3c
 // 组件：libssl.so.1.1

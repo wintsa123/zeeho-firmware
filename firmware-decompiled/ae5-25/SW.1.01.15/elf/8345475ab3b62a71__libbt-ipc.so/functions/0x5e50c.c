@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：判断指定 CID 的 L2CAP 通道当前是否可发送数据：按信道模式、MTU 和发送窗口/信用计算是否允许发送。
 // 名称：l2cap_can_send_packet_now
 // 地址：0x5e50c
 // 组件：libbt-ipc.so

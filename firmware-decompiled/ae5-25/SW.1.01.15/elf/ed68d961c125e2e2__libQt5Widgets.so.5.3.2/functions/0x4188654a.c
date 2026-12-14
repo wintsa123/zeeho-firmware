@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、removeAction 的调用。
+// 功能：实现 insertAction：设置、写入或发送数据；调用 QWidget::insertAction、QMessageLogger::warning、removeAction、FUN_4188ac96、QListData::insert，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，并访问全局量 LAB_418865ae，根据条件分支处理。
 // 名称：insertAction
 // 地址：0x4188654a
 // 组件：libQt5Widgets.so.5.3.2

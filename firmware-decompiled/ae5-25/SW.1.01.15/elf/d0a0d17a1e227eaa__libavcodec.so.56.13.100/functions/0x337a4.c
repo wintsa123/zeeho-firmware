@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB168、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、SUB168、FUN_000469ee、FUN_002f3100、FUN_000f615c，使用字符串 "Invalid version in global header "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000337a4
 // 地址：0x337a4
 // 组件：libavcodec.so.56.13.100

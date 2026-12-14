@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0003db24、FUN_00042614、FUN_000323ac、FUN_0003dab8、btreeInitPage，使用字符串 "btreeInitPage() returns error code %d"，并访问全局量 LAB_00042f5a，根据条件分支处理。
 // 名称：FUN_00042d14
 // 地址：0x42d14
 // 组件：libsqlite3.so.0.8.6

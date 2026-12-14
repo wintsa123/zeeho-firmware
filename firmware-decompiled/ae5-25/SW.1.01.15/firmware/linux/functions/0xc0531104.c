@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：对 radix 树指定索引范围按条件给条目打 tag，并向上层传播标记
 // 名称：radix_tree_range_tag_if_tagged
 // 地址：0xc0531104
 // 组件：Linux

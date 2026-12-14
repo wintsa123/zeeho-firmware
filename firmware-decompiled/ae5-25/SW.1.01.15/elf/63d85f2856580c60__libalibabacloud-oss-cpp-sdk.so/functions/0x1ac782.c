@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 AlibabaCloud::OSS::DownloadObjectRequest::FilePath_abi_cxx11_、std::make_shared<std::fstream,std::__cxx11::string_const&,std::_Ios_Openmode>，返回处理结果。
 // 名称：FUN_001ac782
 // 地址：0x1ac782
 // 组件：libalibabacloud-oss-cpp-sdk.so

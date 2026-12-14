@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的传输路径（usb_stor_ctrl_transfer），调用 usb_stor_msg_common、interpret_urb_result。
+// 功能：usb-storage 控制传输：填充 setup 包、设置控制 URB 管道与 timeout，调用 usb_stor_msg_common 并用 interpret_urb_result 翻译结果。
 // 名称：usb_stor_ctrl_transfer
 // 地址：0xc05ccda0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：引用计数非零时原子递增 kobject 引用并返回成功标志
 // 名称：kobject_get_unless_zero
 // 地址：0xc052f9b4
 // 组件：Linux

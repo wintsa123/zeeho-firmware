@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 try_module_get 的调用。
+// 功能：按地址族查找已注册的 fib 规则操作集：遍历全局规则操作集链表匹配 family，找到后调用 try_module_get 增加所属模块引用计数并返回操作集指针，未找到返回 NULL。
 // 名称：lookup_rules_ops.constprop.0
 // 地址：0xc063c738
 // 组件：Linux

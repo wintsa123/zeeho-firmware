@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::str、std::__cxx11::string::c_str 的调用。
+// 功能：StringStreamToString：把 stringstream 内容转成 std::string，并把 NUL 字节转义为两个字符 "\0"。
 // 名称：StringStreamToString
 // 地址：0xaa4e4
 // 组件：libtesting-resources.so

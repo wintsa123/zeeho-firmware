@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_malloc、sws_getIdentityVec 的调用。
+// 功能：实现 sws_getDefaultFilter：查询、读取或获取所需数据；调用 av_malloc、sws_getIdentityVec、sws_getGaussianVec、sws_scaleVec、sws_addVec，根据条件分支处理，返回处理结果。
 // 名称：sws_getDefaultFilter
 // 地址：0x409e0
 // 组件：libswscale.so.3.1.101

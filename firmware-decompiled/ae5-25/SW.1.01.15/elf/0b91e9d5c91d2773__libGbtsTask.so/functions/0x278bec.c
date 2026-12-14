@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 L2CA_DataReadRsp、att_conn_find 的调用。
+// 功能：实现 att_l2ca_dataread_ind：处理相关业务逻辑；调用 L2CA_DataReadRsp、att_conn_find、CsrPmemAlloc、CsrMblkGetLength、att_disconnect，操作全局量 LAB_00278c2c，根据条件分支处理，包含循环遍历。
 // 名称：att_l2ca_dataread_ind
 // 地址：0x278bec
 // 组件：libGbtsTask.so

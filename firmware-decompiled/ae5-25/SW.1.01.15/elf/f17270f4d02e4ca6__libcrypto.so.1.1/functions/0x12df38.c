@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_nid2obj、ASN1_OCTET_STRING_new 的调用。
+// 功能：实现 PKCS7_set_type：设置、写入或发送数据；调用 OBJ_nid2obj、ASN1_OCTET_STRING_new、PKCS7_SIGNED_new、ASN1_INTEGER_set、PKCS7_SIGNED_free，使用字符串 "crypto/pkcs7/pk7_lib.c"，按多分支选择处理路径，返回处理结果。
 // 名称：PKCS7_set_type
 // 地址：0x12df38
 // 组件：libcrypto.so.1.1

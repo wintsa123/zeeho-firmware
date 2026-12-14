@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 phydm_edcca_clm_mntr_racing_chk：处理相关业务逻辑；调用 printk，使用字符串 "%s%sRTW: [PHYDM] edcca_clm_app=%d, trigger_ti…"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_edcca_clm_mntr_racing_chk
 // 地址：0xe80d8
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xa2c2a 写入 param_1 偏移 0x30 处的操作。
+// 功能：api_data_test：复制源车辆数据，仅把模式标志[10]置1 并覆盖魔数0xA2C2A。
 // 名称：api_data_test
 // 地址：0x1f988
 // 组件：libnipcmodule.so

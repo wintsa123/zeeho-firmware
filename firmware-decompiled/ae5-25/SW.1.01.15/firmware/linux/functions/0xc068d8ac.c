@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：注册密钥管理模块：持锁把 km 对象插入全局 KM 链表。
 // 名称：xfrm_register_km
 // 地址：0xc068d8ac
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：向 GOEP/OBEX 当前请求添加 1 字节头字段（如 0x00/0x01）。
 // 名称：goep_client_header_add_byte
 // 地址：0x6ee08
 // 组件：libbt-ipc.so

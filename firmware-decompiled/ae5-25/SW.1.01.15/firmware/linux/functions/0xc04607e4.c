@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__context_tracking_enter 的调用。
+// 功能：context tracking 进入入口：若 CPU 已启用 context tracking，则关中断并调用 __context_tracking_enter 进入状态。
 // 名称：context_tracking_enter
 // 地址：0xc04607e4
 // 组件：Linux

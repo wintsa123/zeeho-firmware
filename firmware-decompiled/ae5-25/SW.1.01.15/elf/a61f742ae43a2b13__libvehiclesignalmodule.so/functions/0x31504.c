@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::compare、std::__cxx11::string::_M_dispose 的调用。
+// 功能：Aws::S3::S3Request::GetHeaders 先取基类请求头，缺失 Content-Type 时补 "application/xml"，并写入 API 版本头 "2006-03-01"。
 // 名称：GetHeaders[abi:cxx11]
 // 地址：0x31504
 // 组件：libvehiclesignalmodule.so

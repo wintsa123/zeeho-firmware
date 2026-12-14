@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、SUB41 的调用。
+// 功能：实现 __lc<unsigned_char,unsigned_char>：处理相关业务逻辑；调用 std::__lexicographical_compare<true>::__lc<unsigned char, unsigned char>、std::__lexicographical_compare<true>::__lc<unsigned_char,unsigned_char>、memcmp，根据条件分支处理。
 // 名称：__lc<unsigned_char,unsigned_char>
 // 地址：0x4544c
 // 组件：libbluetooth_service.so

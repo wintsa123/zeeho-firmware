@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、strcmp 的调用。
+// 功能：实现 phydm_ifs_clm_dbg：处理相关业务逻辑；调用 memset、sscanf、strcmp、snprintf、phydm_ifs_clm_get_result，使用字符串 "%d"，并访问全局量 LAB_000e7192，根据条件分支处理。
 // 名称：phydm_ifs_clm_dbg
 // 地址：0xe7114
 // 组件：8733bs.ko

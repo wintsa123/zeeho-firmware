@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：Qt 插件实例入口：用 __cxa_guard_acquire 线程安全地惰性构造 EasyConnectPlugin（0x18 字节），以 QPointer<QObject> 保存并通过 QWeakPointer::assign 登记；返回缓存实例指针（缓存失效则重建）。
 // 名称：qt_plugin_instance
 // 地址：0x303ec
 // 组件：libeasyconnectmodule.so

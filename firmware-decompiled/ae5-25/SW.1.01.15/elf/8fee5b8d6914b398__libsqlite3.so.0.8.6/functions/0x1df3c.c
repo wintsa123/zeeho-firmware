@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_strnicmp 的调用。
+// 功能：实现 sqlite3_complete：处理相关业务逻辑；调用 sqlite3_strnicmp，使用字符串 "create"，并访问全局量 LAB_0001df5a，按多分支选择处理路径。
 // 名称：sqlite3_complete
 // 地址：0x1df3c
 // 组件：libsqlite3.so.0.8.6

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、UnescapeCEscapeSequences 的调用。
+// 功能：实现 UnescapeCEscapeString：处理相关业务逻辑；调用 google::protobuf::UnescapeCEscapeString、operator_new__、UnescapeCEscapeSequences、internal::LogMessage::LogMessage、internal::LogMessage::~LogMessage，使用字符串 "google/protobuf/stubs/strutil.cc"，根据条件分支处理，读写参数对象字段。
 // 名称：UnescapeCEscapeString
 // 地址：0x5d380
 // 组件：libprotobuf.so.8.0.0

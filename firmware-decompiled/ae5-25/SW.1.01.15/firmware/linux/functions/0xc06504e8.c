@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、__local_bh_enable_ip 的调用。
+// 功能：输出 /proc/net/stat/rt_cache 的 per-CPU 路由统计行：遍历各 CPU 的 rt_cache_stat 计数器并用 seq_printf 汇总打印（in_hit/in_slow/out_hit/out_slow 等统计列）。
 // 名称：rt_cpu_seq_show
 // 地址：0xc06504e8
 // 组件：Linux

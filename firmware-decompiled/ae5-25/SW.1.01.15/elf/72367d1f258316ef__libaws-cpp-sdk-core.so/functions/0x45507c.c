@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：销毁 client_connection_args：释放引导引用、主机字符串并清理 TLS 选项
 // 名称：FUN_0045507c
 // 地址：0x45507c
 // 组件：libaws-cpp-sdk-core.so

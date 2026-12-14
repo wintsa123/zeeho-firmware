@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ECUtil::getTickCount、ecLog 的调用。
+// 功能：计算剩余帧延迟时长，并在未中断时 usleep 等待后清零累计延迟。
 // 名称：waitDelayTime
 // 地址：0x403e4
 // 组件：libECSDKFramework.so

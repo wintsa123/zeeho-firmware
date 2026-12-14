@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_from_array、aws_checksums_crc32 的调用。
+// 功能：派发 payload 数据块：按剩余 payload 长度取块，用 aws_byte_buf 包装后调用用户 on_payload 回调（参数含 chunk 标志），更新 CRC；到 payload 末尾切换读取 CRC 状态。
 // 名称：FUN_00405764
 // 地址：0x405764
 // 组件：libaws-cpp-sdk-core.so

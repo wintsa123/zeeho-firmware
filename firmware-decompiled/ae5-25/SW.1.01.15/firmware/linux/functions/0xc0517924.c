@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：bvec_free 的非法参数陷阱分支：调用 software_udf 触发未定义指令，使无效向量计数路径立即终止执行。
 // 名称：bvec_free.part.0
 // 地址：0xc0517924
 // 组件：Linux

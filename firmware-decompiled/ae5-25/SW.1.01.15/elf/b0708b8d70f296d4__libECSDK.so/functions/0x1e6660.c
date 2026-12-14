@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_NAME_ENTRY_create_by_NID、X509_NAME_add_entry 的调用。
+// 功能：实现 X509_NAME_add_entry_by_NID：设置、写入或发送数据；调用 X509_NAME_ENTRY_create_by_NID、X509_NAME_add_entry、X509_NAME_ENTRY_free，根据条件分支处理。
 // 名称：X509_NAME_add_entry_by_NID
 // 地址：0x1e6660
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 acc_set_cuda_stream：设置、写入或发送数据；调用 FUN_0002cf8c、coprocessor_movefromRt，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：acc_set_cuda_stream
 // 地址：0x2e27c
 // 组件：libgomp.so.1.0.0

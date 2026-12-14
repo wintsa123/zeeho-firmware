@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QUrlQuery::setQueryDelimiters。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 operator_new、FUN_4156a3a8、FUN_414d7bdc、FUN_4156a1c8、FUN_414f55b6，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41569c00
 // 地址：0x41569c00
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：TransferManager::RetryUpload（流重载）：按句柄状态记录重试日志；失败状态时依据原上传来源（流或磁盘文件）重新调用 UploadFile，否则重置状态、重启并 SubmitUpload。
 // 名称：RetryUpload
 // 地址：0x39828
 // 组件：libvehiclesignalmodule.so

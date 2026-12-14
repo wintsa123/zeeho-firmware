@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、software_udf 的调用。
+// 功能：GSO分段前拉取IPv6扩展头：按next header跳过逐跳、路由、目的等头，返回上层协议与网络头偏移。
 // 名称：ipv6_gso_pull_exthdrs
 // 地址：0xc06bf138
 // 组件：Linux

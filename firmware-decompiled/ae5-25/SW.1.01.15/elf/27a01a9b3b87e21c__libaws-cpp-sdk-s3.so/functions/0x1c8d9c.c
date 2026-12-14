@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetResponseHeaders_abi_cxx11_、allocator 的调用。
+// 功能：实现 ExtractEndpoint[abi:cxx11]：查询、读取或获取所需数据；调用 Aws::Client::S3ErrorMarshaller::ExtractEndpoint_abi_cxx11_、GetResponseHeaders_abi_cxx11_、allocator、std::__cxx11::string::string、find，使用字符串 "location"，根据条件分支处理，返回处理结果。
 // 名称：ExtractEndpoint[abi:cxx11]
 // 地址：0x1c8d9c
 // 组件：libaws-cpp-sdk-s3.so

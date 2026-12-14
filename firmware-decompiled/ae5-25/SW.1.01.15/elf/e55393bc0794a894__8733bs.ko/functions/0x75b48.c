@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_android_priv_cmd、printk 的调用。
+// 功能：实现 rtw_ioctl：处理相关业务逻辑；调用 rtw_android_priv_cmd、printk、__memzero、arm_copy_from_user、_rtw_memcpy，使用字符串 "%s%sRTW: %s:... "，并访问全局量 LAB_00077bae，按多分支选择处理路径。
 // 名称：rtw_ioctl
 // 地址：0x75b48
 // 组件：8733bs.ko

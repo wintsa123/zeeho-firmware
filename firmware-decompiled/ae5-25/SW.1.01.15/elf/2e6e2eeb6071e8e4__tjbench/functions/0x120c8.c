@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、tjInitDecompress 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 undefined1、FUN_000173b8、snprintf、tjInitDecompress、tjGetErrorStr，使用字符串 "_Q%d"，并访问全局量 DAT_0002a154，根据条件分支处理。
 // 名称：FUN_000120c8
 // 地址：0x120c8
 // 组件：tjbench

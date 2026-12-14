@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：可中断的 ww_mutex 慢路径：与不可中断版本相同的 wounded/wait 处理(同一 ctx 返回 -EALREADY、wounded 返回 -EDEADLK、成功取锁则登记并唤醒等待者)，额外检查 TIF_SIGPENDING，有信号待处理时返回 -EINTR(-4)，睡眠用 schedule_preempt_disabled。
 // 名称：__ww_mutex_lock_interruptible_slowpath
 // 地址：0xc06cda6c
 // 组件：Linux

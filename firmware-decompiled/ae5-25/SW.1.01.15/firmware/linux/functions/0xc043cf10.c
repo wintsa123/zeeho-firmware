@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlcpy、strcmp 的调用。
+// 功能：添加首选控制台：在最多 8 项的 console_cmdline 表中按名字与 index 查找，命中则复用，遇空槽则 strlcpy 保存名字并记录 index/选项，表满返回 -ENOSPC。
 // 名称：__add_preferred_console.constprop.0
 // 地址：0xc043cf10
 // 组件：Linux

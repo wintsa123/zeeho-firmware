@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：通知块转换驱动新增 MTD 设备：遍历已注册的 mtd_blktrans_ops 列表，对每个驱动调用 add_mtd 回调。
 // 名称：blktrans_notify_add
 // 地址：0xc05aca30
 // 组件：Linux

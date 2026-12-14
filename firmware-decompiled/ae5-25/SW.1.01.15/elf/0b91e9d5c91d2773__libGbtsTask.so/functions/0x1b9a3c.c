@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SdsRoleDeregister、CsrBtCmBnepCancelConnectAcceptReq_struct 的调用。
+// 功能：实现 CsrBtBslSdsRegisterStateCmSdsUnregisterCfmHandler：清理、释放相关资源或注销对象；调用 SdsRoleDeregister、CsrBtCmBnepCancelConnectAcceptReq_struct、CsrBtCmPutMessageDownstream、FUN_001b923c、FUN_001b9348，操作全局量 LAB_001b9b12，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtBslSdsRegisterStateCmSdsUnregisterCfmHandler
 // 地址：0x1b9a3c
 // 组件：libGbtsTask.so

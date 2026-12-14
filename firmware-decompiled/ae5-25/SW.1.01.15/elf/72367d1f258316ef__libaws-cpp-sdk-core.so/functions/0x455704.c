@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_channel_slot_new 的调用。
+// 功能：创建 socket 处理程序槽位并挂接到新建通道
 // 名称：FUN_00455704
 // 地址：0x455704
 // 组件：libaws-cpp-sdk-core.so

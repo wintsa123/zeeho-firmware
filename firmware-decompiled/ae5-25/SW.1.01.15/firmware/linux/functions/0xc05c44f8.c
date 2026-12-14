@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的恢复路径（usb_resume_complete），调用 rebind_marked_interfaces。
+// 功能：resume 完成阶段回调：若设备仍有驱动，则重新绑定挂起期间被标记的接口。
 // 名称：usb_resume_complete
 // 地址：0xc05c44f8
 // 组件：Linux

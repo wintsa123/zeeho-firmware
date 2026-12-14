@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regmap_readable、regmap_check_range_table 的调用。
+// 功能：判断寄存器是否 precious（读操作会触发副作用而不可缓存）。
 // 名称：regmap_precious
 // 地址：0xc058d5c0
 // 组件：Linux

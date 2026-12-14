@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00058010。
+// 功能：设置或清除可连接模式：更新 hci_stack+0x350 的 bit1 并在变化时置位待处理标志后运行 HCI 状态机。
 // 名称：lib_gap_connectable_control
 // 地址：0x592e8
 // 组件：libbt-ipc.so

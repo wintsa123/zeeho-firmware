@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、DNSServiceRefDeallocate 的调用。
+// 功能：实现 DNSServiceRegister：初始化、分配或创建对象并建立所需关联；调用 FUN_00011dd4、strlen、FUN_00011568、DNSServiceRefDeallocate、put_uint32，操作全局量 LAB_000129e8，根据条件分支处理，读写参数对象字段。
 // 名称：DNSServiceRegister
 // 地址：0x12888
 // 组件：libdns_sd.so.1

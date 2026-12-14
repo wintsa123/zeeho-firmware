@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：输出整个单元测试运行结果的 XML 文档（testsuites 根节点及属性）。
 // 名称：PrintXmlUnitTest
 // 地址：0xb0074
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：向 inet_offloads 数组注册指定协议号的报文分片卸载处理函数，已存在同协议项时记录告警。
 // 名称：inet_add_offload
 // 地址：0xc0652dc8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__memzero 的调用。
+// 功能：收集指定进程当前的系统调用信息：调用 syscall_get_arguments 读取系统调用参数并填入 syscall_info（号、参数、栈指针、PC 等），按需清零并拷贝数据返回。
 // 名称：collect_syscall
 // 地址：0xc0544194
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2d_ASN1_OCTET_STRING、RSA_size 的调用。
+// 功能：实现 RSA_sign_ASN1_OCTET_STRING：转换、编码或序列化数据；调用 i2d_ASN1_OCTET_STRING、RSA_size、ERR_put_error、CRYPTO_malloc、RSA_private_encrypt，使用字符串 "rsa_saos.c"，根据条件分支处理，返回处理结果。
 // 名称：RSA_sign_ASN1_OCTET_STRING
 // 地址：0x21fa94
 // 组件：libECSDK.so

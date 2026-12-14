@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_skb_alloc 的调用。
+// 功能：实现 rtw_os_recvbuf_resource_alloc：初始化、分配或创建对象并建立所需关联；调用 dbg_rtw_skb_alloc，使用字符串 "sdio_init_recvbuf_with_skb"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_os_recvbuf_resource_alloc
 // 地址：0x7a858
 // 组件：8821cs.ko

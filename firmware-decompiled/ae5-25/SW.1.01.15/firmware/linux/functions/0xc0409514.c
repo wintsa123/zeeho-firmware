@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncasecmp 的调用。
+// 功能：按 UUID 字符串匹配设备：设备 dev->uuid 非空时与给定字符串做不区分大小写的定长比较
 // 名称：match_dev_by_uuid
 // 地址：0xc0409514
 // 组件：Linux

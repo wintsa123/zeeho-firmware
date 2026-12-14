@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_num、sk_value 的调用。
+// 功能：实现 i2v_GENERAL_NAMES：处理相关业务逻辑；调用 sk_num、sk_value、i2v_GENERAL_NAME、sk_new_null，根据条件分支处理，包含循环遍历。
 // 名称：i2v_GENERAL_NAMES
 // 地址：0x1eb57c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 p2p_protocol_wk_cmd 的调用。
+// 功能：实现 restore_p2p_state_timer_process：解析输入并执行相应处理流程；调用 p2p_protocol_wk_cmd，根据条件分支处理，读写参数对象字段。
 // 名称：restore_p2p_state_timer_process
 // 地址：0x5a440
 // 组件：8733bs.ko

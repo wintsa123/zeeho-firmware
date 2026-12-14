@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001a0fa8、FUN_001af08c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001a0fa8、FUN_001af08c、FUN_001af97c、FUN_001af178，使用字符串 "identity"，并访问全局量 PTR_s_identity_00318278，根据条件分支处理。
 // 名称：FUN_001afaf0
 // 地址：0x1afaf0
 // 组件：libECSDK.so

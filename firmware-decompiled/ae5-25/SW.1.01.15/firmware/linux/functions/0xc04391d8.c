@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、hrtimer_cancel 的调用。
+// 功能：释放 RT 任务组：取消带宽 hrtimer 并 kfree 每个 CPU 的 rt_rq 数组。
 // 名称：free_rt_sched_group
 // 地址：0xc04391d8
 // 组件：Linux

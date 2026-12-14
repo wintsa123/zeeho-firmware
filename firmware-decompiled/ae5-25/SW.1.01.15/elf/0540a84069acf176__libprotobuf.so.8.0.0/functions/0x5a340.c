@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 ParsePartialFromCodedStream：解析输入并执行相应处理流程；调用 google::protobuf::MessageLite::ParsePartialFromCodedStream，返回处理结果。
 // 名称：ParsePartialFromCodedStream
 // 地址：0x5a340
 // 组件：libprotobuf.so.8.0.0

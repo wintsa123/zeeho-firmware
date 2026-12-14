@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、wpa_hexdump_key 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 _rtw_memset、FUN_00065668、wpa_hexdump_key、GHASH_H，使用字符串 "S = GHASH_H(...)"。
 // 名称：FUN_000656fc
 // 地址：0x656fc
 // 组件：8821cs.ko

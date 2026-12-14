@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNSRandom、LogMsgWithLevel 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 mDNSRandom、LogMsgWithLevel、FUN_0015861c，使用字符串 "InitializeLastAPTime ERROR m->SuppressProbes …"，并访问全局量 LAB_001587fe，根据条件分支处理。
 // 名称：FUN_001587e0
 // 地址：0x1587e0
 // 组件：libECSDK.so

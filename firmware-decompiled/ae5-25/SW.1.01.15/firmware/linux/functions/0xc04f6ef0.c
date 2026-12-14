@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__kmalloc 的调用。
+// 功能：端序配置：按挂载选项 dev+0x50 判断是否为反向端序（值 2），设置 dev+0xf0 标志，并在需要时分配转换用临时缓冲 dev+0xc8。
 // 名称：yaffs_endian_config
 // 地址：0xc04f6ef0
 // 组件：Linux

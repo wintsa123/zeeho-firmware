@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextCodec::codecForLocale、toLatin1_helper 的调用。
+// 功能：实现 toLocal8Bit_helper：处理相关业务逻辑；调用 QString::toLocal8Bit_helper、QTextCodec::codecForLocale、toLatin1_helper，根据条件分支处理，返回处理结果。
 // 名称：toLocal8Bit_helper
 // 地址：0x415113d4
 // 组件：libQt5Core.so.5.3.2

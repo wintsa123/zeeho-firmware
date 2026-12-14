@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的获取路径（irq_domain_get_irq_data），调用 irq_get_irq_data。
+// 功能：由 virq 与 domain 取得对应层级的 irq_data，必要时沿 domain 父级回溯
 // 名称：irq_domain_get_irq_data
 // 地址：0xc044198c
 // 组件：Linux

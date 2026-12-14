@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swap、__shared_ptr 的调用。
+// 功能：shared_ptr<aws_tls_ctx> 的 reset(ptr, deleter)：用新指针与自定义释放函数替换当前 shared_ptr 内容并交换旧控制块。
 // 名称：reset<aws_tls_ctx,void(*)(aws_tls_ctx*)>
 // 地址：0x400d76
 // 组件：libaws-cpp-sdk-core.so

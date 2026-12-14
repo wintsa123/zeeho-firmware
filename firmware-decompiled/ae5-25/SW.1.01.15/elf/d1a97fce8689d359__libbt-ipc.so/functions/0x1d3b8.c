@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_log_enable、__android_log_print 的调用。
+// 功能：实现 BTPhoneMgr_BTPhonebook_loadHistoryLogData：查询、读取或获取所需数据；调用 is_log_enable、get_log_level、__android_log_print、free、malloc，使用字符串 "goc-ipc"，按多分支选择处理路径，读写参数对象字段。
 // 名称：BTPhoneMgr_BTPhonebook_loadHistoryLogData
 // 地址：0x1d3b8
 // 组件：libbt-ipc.so

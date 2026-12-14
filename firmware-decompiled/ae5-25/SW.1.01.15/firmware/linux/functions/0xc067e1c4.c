@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_info_hash_alloc、fib_info_hash_free 的调用。
+// 功能：创建或复用fib_info核心：解析fib_config中的scope/type/protocol/nexthop(网关、oif、源地址)，校验并计算优先级，分配fib_info与nexthop缓存，最后插入fib_info哈希链表并返回。
 // 名称：fib_create_info
 // 地址：0xc067e1c4
 // 组件：Linux

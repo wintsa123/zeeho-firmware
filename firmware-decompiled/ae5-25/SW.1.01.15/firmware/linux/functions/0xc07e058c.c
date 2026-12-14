@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memblock_reserve、arm_mm_memblock_reserve 的调用。
+// 功能：初始化 ARM 的 memblock 保留区(arm_memblock_init)：memblock_reserve 保留内核镜像区域(0x41408200 起 0x4472ec)，arm_mm_memblock_reserve 保留页表/内存映射所用内存，若 machine_desc(+0x44)有 reserve 回调则调用保留板级内存，dma_contiguous_reserve(0xffffffff) 预留连续 DMA/CMA 区域；若 CONFIG 调试标志 _DAT_c0842558 非0则 __memblock_dump_all 打印全部保留区。
 // 名称：arm_memblock_init
 // 地址：0xc07e058c
 // 组件：Linux

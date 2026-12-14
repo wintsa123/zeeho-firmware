@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_array、plist_new_string 的调用。
+// 功能：实现 mobilebackup2_send_status_response：设置、写入或发送数据；调用 plist_new_array、plist_new_string、plist_array_append_item、plist_new_uint、plist_copy，使用字符串 "DLMessageStatusResponse"，根据条件分支处理，读写参数对象字段。
 // 名称：mobilebackup2_send_status_response
 // 地址：0x242e4
 // 组件：libimobiledevice.so

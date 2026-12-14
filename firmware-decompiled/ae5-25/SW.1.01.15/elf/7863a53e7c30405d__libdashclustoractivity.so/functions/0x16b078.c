@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Menu::GetInstance、Menu::slot_keyRight 的调用。
+// 功能：模式加：取 Menu 单例并调用 slot_keyRight，返回 1。
 // 名称：clickModeAdd
 // 地址：0x16b078
 // 组件：libdashclustoractivity.so

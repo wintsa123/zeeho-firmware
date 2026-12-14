@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtPacDisconnectIndSend、CsrBtPacResetLocalAppHeaderPar 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 CsrBtPacDisconnectIndSend、CsrBtPacResetLocalAppHeaderPar、__stack_chk_fail、CsrPmemFree，根据条件分支处理。
 // 名称：FUN_001515fc
 // 地址：0x1515fc
 // 组件：libGbtsTask.so

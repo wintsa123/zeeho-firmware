@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent 的调用。
+// 功能：实现 GenerateByteSize：检查条件或比较数据并返回判断结果；调用 google::protobuf::compiler::cpp::MessageGenerator::GenerateByteSize、google::protobuf::io::Printer::Print、$classname$::ByteSize、MessageSetByteSize、google::protobuf::io::Printer::Indent，使用字符串 "int $classname$::ByteSize(…
 // 名称：GenerateByteSize
 // 地址：0x4a7bc
 // 组件：libprotoc.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bus_register_notifier 的调用。
+// 功能：为指定 bus 注册 PM clock notifier，在设备 probe/remove 时自动管理时钟。
 // 名称：pm_clk_add_notifier
 // 地址：0xc058b9bc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scAppDeinitInstanceData、CsrSchedMessageGet 的调用。
+// 功能：实现 CsrBtHiddAppDeinit：清理、释放相关资源或注销对象；调用 scAppDeinitInstanceData、CsrSchedMessageGet、CsrBtSdFreeUpstreamMessageContents、CsrBtScFreeUpstreamMessageContents、CsrBtCmFreeUpstreamMessageContents，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtHiddAppDeinit
 // 地址：0x1050a0
 // 组件：libGbtsTask.so

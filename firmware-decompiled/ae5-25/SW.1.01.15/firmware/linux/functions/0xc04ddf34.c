@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、msdos_format_name 的调用。
+// 功能：MSDOS 创建文件：格式化短名并查重，msdos_add_entry 添加项，fat_build_inode 构建 inode、d_instantiate，失败清理目录项。
 // 名称：msdos_create
 // 地址：0xc04ddf34
 // 组件：Linux

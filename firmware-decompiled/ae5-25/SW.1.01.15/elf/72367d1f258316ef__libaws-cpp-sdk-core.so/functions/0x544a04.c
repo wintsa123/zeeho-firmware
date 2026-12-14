@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：AWS Huffman 解码器初始化；入参 param_1、param_2，返回无返回值（日志/常量 "decoder"）。
 // 名称：aws_huffman_decoder_init
 // 地址：0x544a04
 // 组件：libaws-cpp-sdk-core.so

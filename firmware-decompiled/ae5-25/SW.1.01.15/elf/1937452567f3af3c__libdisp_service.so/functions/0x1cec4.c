@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、__android_log_print 的调用。
+// 功能：实现 Get_Osd_Crop：查询、读取或获取所需数据；调用 BpDispControl::Get_Osd_Crop、android::Parcel::Parcel、__android_log_print、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IDispControl"，根据条件分支处理，返回处理结果。
 // 名称：Get_Osd_Crop
 // 地址：0x1cec4
 // 组件：libdisp_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_dev_mc_dec 的调用。
+// 功能：代理 NDISC 邻居项销毁时退出对应的代理组播组。
 // 名称：pndisc_destructor
 // 地址：0xc06aa308
 // 组件：Linux

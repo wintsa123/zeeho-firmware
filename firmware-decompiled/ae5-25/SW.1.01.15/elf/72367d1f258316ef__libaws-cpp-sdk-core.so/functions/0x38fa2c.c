@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_aws_allocator、aws_logger_set 的调用。
+// 功能：把 AWS 日志级别/回调重定向到 CRT 日志系统，设置 s_aws_logger_redirect_* 钩子。
 // 名称：SetUpCrtLogsRedirection
 // 地址：0x38fa2c
 // 组件：libaws-cpp-sdk-core.so

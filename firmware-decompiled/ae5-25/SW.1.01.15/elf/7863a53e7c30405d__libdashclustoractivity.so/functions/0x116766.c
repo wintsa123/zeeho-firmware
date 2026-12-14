@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::createNode、QtPrivate::RefCount::ref 的调用。
+// 功能：QMap 节点深拷贝：新建 0x18 字节节点，复制 QString 键（增引用）与 QSharedPointer 值，保留红黑标志位并递归复制左右子树、回填父指针。
 // 名称：copy
 // 地址：0x116766
 // 组件：libdashclustoractivity.so

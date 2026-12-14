@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：仅原子递增接口 PM 使用计数，不触发运行时恢复。
 // 名称：usb_autopm_get_interface_no_resume
 // 地址：0xc05c3b5c
 // 组件：Linux

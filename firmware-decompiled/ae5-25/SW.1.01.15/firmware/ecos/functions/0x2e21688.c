@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02e215de、FUN_ram_02e21462，使用字符串 "Error! %s failed due to NULL psi-monitor inst…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_ram_02e21688
 // 地址：0x2e21688
 // 组件：eCos

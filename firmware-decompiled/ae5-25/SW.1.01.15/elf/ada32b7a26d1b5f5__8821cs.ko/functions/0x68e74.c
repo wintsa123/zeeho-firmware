@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_sptime_get、rtw_sptime_to_ms 的调用。
+// 功能：实现 rtw_sptime_pass_ms：处理相关业务逻辑；调用 rtw_sptime_get、rtw_sptime_to_ms。
 // 名称：rtw_sptime_pass_ms
 // 地址：0x68e74
 // 组件：8821cs.ko

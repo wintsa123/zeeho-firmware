@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dmem_store_page、HintPreloadData 的调用。
+// 功能：frontswap store 回调：把 offset/page 打包后调用 dmem_store_page 写入存储，成功原子递增 store 统计
 // 名称：gcma_frontswap_store
 // 地址：0xc048fb18
 // 组件：Linux

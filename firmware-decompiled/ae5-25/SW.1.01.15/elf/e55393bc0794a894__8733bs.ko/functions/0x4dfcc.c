@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、rtw_mi_update_iface_status 的调用。
+// 功能：实现 rtw_free_stainfo：清理、释放相关资源或注销对象；调用 __local_bh_enable_ip、rtw_mi_update_iface_status、rtw_free_xmitframe_queue、_rtw_deinit_queue、rtw_free_mgmt_xmitframe_queue，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：rtw_free_stainfo
 // 地址：0x4dfcc
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CONF_set_nconf、NCONF_dump_bio 的调用。
+// 功能：实现 CONF_dump_bio：输出日志或调试信息；调用 CONF_set_nconf、NCONF_dump_bio，返回处理结果。
 // 名称：CONF_dump_bio
 // 地址：0xa25c0
 // 组件：libcrypto.so.1.1

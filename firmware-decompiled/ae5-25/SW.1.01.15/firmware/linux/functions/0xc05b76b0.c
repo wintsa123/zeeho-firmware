@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、__memzero 的调用。
+// 功能：处理 CDROMSUBCHNL：拷贝用户请求结构，读取并解析子通道数据后回传。
 // 名称：mmc_ioctl_cdrom_subchannel
 // 地址：0xc05b76b0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memblock_isolate_range、memblock_merge_regions 的调用。
+// 功能：设置/清除 memblock.memory 区域属性标志：memblock_isolate_range 拆出目标范围，遍历受影响 region 对 flags 做 set/clear，并在必要时合并相邻项，返回错误码。
 // 名称：memblock_setclr_flag
 // 地址：0xc0485e64
 // 组件：Linux

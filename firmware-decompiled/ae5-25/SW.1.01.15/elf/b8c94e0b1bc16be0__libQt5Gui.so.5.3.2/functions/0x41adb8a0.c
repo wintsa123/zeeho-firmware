@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::addLibraryPath、QFactoryLoader::keyMap 的调用。
+// 功能：实现 keys：处理相关业务逻辑；调用 QPlatformIntegrationFactory::keys、QCoreApplication::addLibraryPath、FUN_41adb738、QFactoryLoader::keyMap、FUN_41adaa80，操作全局量 DAT_41bfa7d8、DAT_41bc3d9c，根据条件分支处理，包含循环遍历。
 // 名称：keys
 // 地址：0x41adb8a0
 // 组件：libQt5Gui.so.5.3.2

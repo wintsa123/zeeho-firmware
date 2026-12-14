@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__wake_up 的调用。
+// 功能：向每个打开的 hidraw 实例复制一份报告到 64 槽环形缓冲，推进写指针、唤醒读者并发送异步 SIGIO。
 // 名称：hidraw_report_event
 // 地址：0xc060c554
 // 组件：Linux

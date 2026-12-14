@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：proc_sys 轮询唤醒：对传入的 poll_table_entry 计数做原子自增，再调用 __wake_up 唤醒其等待队列，用于通知 sysctl 轮询者重新检查。
 // 名称：proc_sys_poll_notify
 // 地址：0xc04cb240
 // 组件：Linux

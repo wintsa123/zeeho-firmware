@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 WebRtcSpl_UpsampleBy2：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0x400、0xcd4、0xffff。
 // 名称：WebRtcSpl_UpsampleBy2
 // 地址：0x29010
 // 组件：libwapm.so

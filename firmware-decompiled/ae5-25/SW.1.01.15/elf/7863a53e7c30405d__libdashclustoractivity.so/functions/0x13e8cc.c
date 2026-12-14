@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::normalizedType、QMetaType::registerNormalizedType 的调用。
+// 功能：元类型注册辅助：对 _tStrInfo_SetIt4 做 normalizedType 并调用 QMetaType::registerNormalizedType 注册（大小 0x13、flags 3），返回注册类型 id；用于 Qt 信号槽跨线程/队列传递该结构体。
 // 名称：FUN_0013e8cc
 // 地址：0x13e8cc
 // 组件：libdashclustoractivity.so

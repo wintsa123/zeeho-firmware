@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、skb_put 的调用。
+// 功能：发送 PF_KEY 消息：拒绝 MSG_OOB，校验长度不超过套接字发送缓冲(sk_sndbuf-32)，分配 skb 并 copy_from_iter 拷入用户数据；核对 sadb_msg 头部(skb长度≥16、版本、类型范围)合法后加锁调用 pfkey_process 分发处理，返回处理结果并释放 skb。
 // 名称：pfkey_sendmsg
 // 地址：0xc06c51e8
 // 组件：Linux

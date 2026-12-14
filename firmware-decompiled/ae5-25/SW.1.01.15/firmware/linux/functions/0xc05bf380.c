@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、DataSynchronizationBarrier 的调用。
+// 功能：USB PHY 中断处理：清除/置位控制器中断状态位、检查并清除端口中断标志、记录日志并在需要时释放设备资源，最后唤醒等待队列返回 1。
 // 名称：usb_uphy_irq
 // 地址：0xc05bf380
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 ex_halbtc8821c1ant_connect_notify：初始化、分配或创建对象并建立所需关联；调用 FUN_00102868、FUN_00103a12、notify、printk、FUN_0010493e，使用字符串 "[BTCoex], CONNECT START notify (5G) "，根据条件分支处理，包含循环遍历。
 // 名称：ex_halbtc8821c1ant_connect_notify
 // 地址：0x108a32
 // 组件：8821cs.ko

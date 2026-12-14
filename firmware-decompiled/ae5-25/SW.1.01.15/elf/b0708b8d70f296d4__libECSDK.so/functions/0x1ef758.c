@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 POLICY_CONSTRAINTS_new、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 POLICY_CONSTRAINTS_new、ERR_put_error、sk_num、sk_value、strcmp，使用字符串 "v3_pcons.c"，并访问全局量 LAB_001ef7b6，根据条件分支处理。
 // 名称：FUN_001ef758
 // 地址：0x1ef758
 // 组件：libECSDK.so

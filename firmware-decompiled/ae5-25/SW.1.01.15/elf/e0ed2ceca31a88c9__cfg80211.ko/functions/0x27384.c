@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、genlmsg_put 的调用。
+// 功能：实现 nl80211_send_beacon_hint_event：设置、写入或发送数据；调用 __alloc_skb、genlmsg_put、get_wiphy_idx、nla_put、FUN_00019e50，使用字符串 "include/net/netlink.h"，根据条件分支处理，读写参数对象字段。
 // 名称：nl80211_send_beacon_hint_event
 // 地址：0x27384
 // 组件：cfg80211.ko

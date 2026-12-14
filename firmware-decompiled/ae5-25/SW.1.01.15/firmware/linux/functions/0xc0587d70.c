@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_remove_group、device_remove_file 的调用。
+// 功能：移除 class device 上容器提供的 sysfs 属性，按配置走 sysfs_remove_group 或 device_remove_file。
 // 名称：attribute_container_remove_attrs
 // 地址：0xc0587d70
 // 组件：Linux

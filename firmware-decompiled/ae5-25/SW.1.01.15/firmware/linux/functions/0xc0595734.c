@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的获取路径（scsi_get_command），调用 scsi_host_alloc_command、__memzero、init_timer_key。
+// 功能：分配/取出 SCSI 命令结构：优先从 host 空闲表取，慢路径新建，清零并初始化 timer、序列号和设备字段。
 // 名称：scsi_get_command
 // 地址：0xc0595734
 // 组件：Linux

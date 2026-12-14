@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：遍历数组子节点链表统计元素个数，非数组节点返回 0
 // 名称：cJSON_AS4CPP_GetArraySize
 // 地址：0x31c20a
 // 组件：libaws-cpp-sdk-core.so

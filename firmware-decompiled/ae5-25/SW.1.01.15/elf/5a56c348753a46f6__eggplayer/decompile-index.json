@@ -9,7 +9,7 @@
     "external": 40,
     "entries": 93,
     "functions": 53,
-    "unconfirmed": 8,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -390,9 +390,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11234.c",
-      "sha256": "35f6edb1c08f87d65d019c348120cba5e91327286af9e506be40fa1595f61e94",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "08db03f0f388925f3fa1a9d4c27f849906d57cabd2313fc9f0a32856a7ec76b2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 open、dup2、setvbuf、close；使用字符串 \"/dev/log_main\"；根据条件分支处理"
     },
     {
       "address": "0x11278",
@@ -400,9 +401,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11278.c",
-      "sha256": "b7e98b27ea59fe0d83e67e3d6df5281dcbd49dd5ff23754a1f3e436af1199a21",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3dcfb47c762226cb34124e7710b1f1e94a36e2139cfc74e468e370472b2e4843",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、_INIT_1、puts、dispctrl::SPDispControl::GetInstance、fopen；使用字符串 \"please input play file.\"；并访问全局量 DAT_003230e4"
     },
     {
       "address": "0x117ac",
@@ -466,9 +468,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1186c.c",
-      "sha256": "68759c1ffb764da2d4fd4ca8912181f80affd1bc7ac61d04232045ce3e5b0b92",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "22b11de0ec97d46713e212579b157c233f0de4c4ea82c8e10b68be3cca58ee01",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 fopen、printf、fseek、ftell、rewind；使用字符串 \"rb\"；根据条件分支处理"
     },
     {
       "address": "0x118c4",
@@ -476,9 +479,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x118c4.c",
-      "sha256": "e2db53f82ae438ab0f061ab1319e04f61df462e914158a9d50a6b9a6facb4faf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a75f731893bd78005023f6c5d79e410c225af286fe2141af84f0f7abe4a4de8e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 msgget、printf；使用字符串 \"msgget failed with error:%d \"；并访问全局量 DAT_003230dc"
     },
     {
       "address": "0x11904",
@@ -486,9 +490,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11904.c",
-      "sha256": "877db9fd029739ab58a23bf0b29d23f7db295dd128620f77b68f107fb6342a0b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2c770d743a70eba60548a0c374ae027641aa5225637e9229d1c3f44f96e7e58b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 msgrcv、printf；使用字符串 \"data.text:%s \"；并访问全局量 DAT_003230dc"
     },
     {
       "address": "0x1198c",
@@ -496,9 +501,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1198c.c",
-      "sha256": "ba72c293d66802fbd877c407d0e6296d2c834129fdf32274802c397204d36b57",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "48f8f33216dc3d458bc5c912743b2516dff475420fdb707e3aa2c7bd35014818",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 builtin_strncpy、msgsnd、puts、printf；使用字符串 \"playfinished\"；并访问全局量 DAT_003230dc"
     },
     {
       "address": "0x119f0",
@@ -506,9 +512,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x119f0.c",
-      "sha256": "709c04ea5bb9e3bfb102830a11c73784881a5337a9f6d279ddf2dda9075c2bc4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2a0c19f83d107626815851277aa27d2ec44e3c4af6ea50e4bb21a61deb172dfe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、puts、builtin_strncpy、operator_new、DataMemoryBarrier；使用字符串 \"Error: mH264Playback is NULL\"；并访问全局量 PTR_LAB_00011cd8_1_00022e38"
     },
     {
       "address": "0x11d9c",
@@ -530,9 +537,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11e14.c",
-      "sha256": "ce2e15aaf8ed77a0140bb3375955caf57a51f029946b399b1a2bdb382a9c158d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ac7c277bd42188fdaef0a49fdc83da85936d8ca7649fa3819b035dfc4a15016c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x11e58",

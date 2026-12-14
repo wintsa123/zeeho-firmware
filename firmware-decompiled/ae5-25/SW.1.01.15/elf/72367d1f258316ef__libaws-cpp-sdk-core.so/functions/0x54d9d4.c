@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_json_value_new_from_string、aws_path_through_json 的调用。
+// 功能：沿对象属性路径求值端点 AST 的 JSON 值；入参 param_1、param_2、param_3、param_4、param_5，主要调用 aws_json_value_new_from_string、aws_path_through_json、aws_json_value_is_string、aws_json_value_is_array，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_endpoints_path_through_object
 // 地址：0x54d9d4
 // 组件：libaws-cpp-sdk-core.so

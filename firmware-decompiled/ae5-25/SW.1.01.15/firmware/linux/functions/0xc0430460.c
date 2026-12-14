@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_mnt_ns、HintPreloadData 的调用。
+// 功能：释放 nsproxy 结构：依次调用 put_mnt_ns、free_cgroup_ns 等放下各命名空间引用，最后从 nsproxy 缓存归还对象。
 // 名称：free_nsproxy
 // 地址：0xc0430460
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、BaseBar::btnClickedSig 的调用。
+// 功能：Qt 信号槽分发器（BaseBar）：按连接类型/信号索引把信号转发到 BaseBar 的对应槽函数。
 // 名称：FUN_41eabd40
 // 地址：0x41eabd40
 // 组件：libcomviews.so.1.0.0

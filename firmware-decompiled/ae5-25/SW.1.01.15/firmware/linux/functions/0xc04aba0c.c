@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、wb_wakeup 的调用。
+// 功能：分配并提交后台写回工作：kmem_cache_alloc(_DAT_c08424ac,0x2018200) 取 writeback_work，失败则直接 wb_wakeup(wb)；成功填入 nr_to_write=param_2、flags=(param_3&9)<<2|0x20、older_than_this=param_4、done=0，再 wb_queue_work 交给 wb 处理。
 // 名称：wb_start_writeback.part.0
 // 地址：0xc04aba0c
 // 组件：Linux

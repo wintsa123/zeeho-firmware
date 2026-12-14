@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_set_name_vargs、kobject_add_internal 的调用。
+// 功能：设置 kobject 名称后将其添加到内核对象层次
 // 名称：kobject_add
 // 地址：0xc053004c
 // 组件：Linux

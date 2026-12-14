@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000595e8。
+// 功能：实现 UnderscoresToCamelCase[abi:cxx11]：处理相关业务逻辑；调用 google::protobuf::compiler::java::UnderscoresToCamelCase_abi_cxx11_、FUN_000595e8，返回处理结果。
 // 名称：UnderscoresToCamelCase[abi:cxx11]
 // 地址：0x59710
 // 组件：libprotoc.so.8.0.0

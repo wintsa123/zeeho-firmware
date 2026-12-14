@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QColor::QColor 的调用。
+// 功能：实现 stops：处理相关业务逻辑；调用 QGradient::stops、QColor::QColor、FUN_41b4d040、FUN_41b4ce1a、FUN_41b5fb14，根据条件分支处理，返回处理结果。
 // 名称：stops
 // 地址：0x41b5e94c
 // 组件：libQt5Gui.so.5.3.2

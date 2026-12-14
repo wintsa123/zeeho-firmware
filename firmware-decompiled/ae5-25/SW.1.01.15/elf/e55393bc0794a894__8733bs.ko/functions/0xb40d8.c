@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtl8733bs_halmac_init_adapter、rtl8733b_set_hal_ops 的调用。
+// 功能：实现 rtl8733bs_set_hal_ops：设置、写入或发送数据；调用 rtl8733bs_halmac_init_adapter、rtl8733b_set_hal_ops、sdio_get_num_of_func、printk，使用字符串 "%s%sRTW: %s: [ERROR]HALMAC initialize FAIL! "，并访问全局量 DAT_00004544，根据条件分支处理。
 // 名称：rtl8733bs_set_hal_ops
 // 地址：0xb40d8
 // 组件：8733bs.ko

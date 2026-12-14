@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_hex2str、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 core_hex2str、strlen、builtin_strncpy、memcpy，使用字符串 "[LK-"，读写参数对象字段。
 // 名称：FUN_00032734
 // 地址：0x32734
 // 组件：libaiot.so

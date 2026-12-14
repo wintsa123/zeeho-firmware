@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemModel::mimeData、QString::fromLatin1_helper 的调用。
+// 功能：实现 mimeData：处理相关业务逻辑；调用 QStandardItemModel::mimeData、QAbstractItemModel::mimeData、QString::fromLatin1_helper、QtPrivate::QStringList_contains、FUN_41ada9e8，使用字符串 "application/x-qstandarditemmodeldatalist"，根据条件分支处理，包含循环遍历。
 // 名称：mimeData
 // 地址：0x41bbd11c
 // 组件：libQt5Gui.so.5.3.2

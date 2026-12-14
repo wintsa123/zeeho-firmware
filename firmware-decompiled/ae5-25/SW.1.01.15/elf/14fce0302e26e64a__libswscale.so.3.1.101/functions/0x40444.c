@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 sws_getColorspaceDetails：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，使用常量 0xffffffff、0x3c1c、0x3bfc。
 // 名称：sws_getColorspaceDetails
 // 地址：0x40444
 // 组件：libswscale.so.3.1.101

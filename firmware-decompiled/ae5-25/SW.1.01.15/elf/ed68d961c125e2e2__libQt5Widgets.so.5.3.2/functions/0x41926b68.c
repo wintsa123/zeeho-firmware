@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPersistentModelIndex::operator_cast_to_QModelIndex_、currentIndex 的调用。
+// 功能：实现 keyboardSearch：查询、读取或获取所需数据；调用 QAbstractItemView::keyboardSearch、QPersistentModelIndex::operator_cast_to_QModelIndex_、currentIndex、FUN_418cd85a、QElapsedTimer::isValid，操作全局量 LAB_41926c24、LAB_41926d5e，根据条件分支处理，包含循环遍历。
 // 名称：keyboardSearch
 // 地址：0x41926b68
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isValid、get 的调用。
+// 功能：由 TlsContext 创建 TlsConnectionOptions：上下文有效时以其 aws_tls_ctx 构造新连接选项；无效时记录日志并返回空连接选项。
 // 名称：NewConnectionOptions
 // 地址：0x40089c
 // 组件：libaws-cpp-sdk-core.so

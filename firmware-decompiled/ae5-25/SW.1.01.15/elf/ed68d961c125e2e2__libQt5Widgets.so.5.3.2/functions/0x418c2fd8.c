@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、QLineEdit::displayText 的调用。
+// 功能：实现 stepBy：处理相关业务逻辑；调用 QAbstractSpinBox::stepBy、QVariant::QVariant、QLineEdit::displayText、QLineEdit::cursorPosition、QVariant::cmp，操作全局量 LAB_418c30bc、LAB_418c305e，根据条件分支处理，读写参数对象字段。
 // 名称：stepBy
 // 地址：0x418c2fd8
 // 组件：libQt5Widgets.so.5.3.2

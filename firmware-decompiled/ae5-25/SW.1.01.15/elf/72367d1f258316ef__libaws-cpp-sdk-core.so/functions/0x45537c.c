@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_event_loop_thread_is_callers_thread、aws_event_loop_schedule_task_now 的调用。
+// 功能：在目标事件循环线程直接执行或调度连接设置完成回调
 // 名称：FUN_0045537c
 // 地址：0x45537c
 // 组件：libaws-cpp-sdk-core.so

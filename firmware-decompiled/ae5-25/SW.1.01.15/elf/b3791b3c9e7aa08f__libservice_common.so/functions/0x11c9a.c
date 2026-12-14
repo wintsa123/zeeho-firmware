@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp、std::_Rb_tree_decrement 的调用。
+// 功能：实现 _M_emplace_unique<std::pair<int,android::sp<android::IInterface>>>：处理相关业务逻辑；调用 _M_emplace_unique<std::pair<int, android::sp<android::IInterface> > >、operator_new、sp、std::_Rb_tree_decrement、operator_delete，操作全局量 LAB_00011d06、LAB_00011d22，根据条件分支处理，包含循环遍历。
 // 名称：_M_emplace_unique<std::pair<int,android::sp<android::IInterface>>>
 // 地址：0x11c9a
 // 组件：libservice_common.so

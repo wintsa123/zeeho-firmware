@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phy_is_tx_power_by_rate_needed、phy_get_target_txpwr 的调用。
+// 功能：实现 phy_get_txpwr_by_rate：查询、读取或获取所需数据；调用 phy_is_tx_power_by_rate_needed、phy_get_target_txpwr、FUN_0009d174，根据条件分支处理。
 // 名称：phy_get_txpwr_by_rate
 // 地址：0x9ef54
 // 组件：8733bs.ko

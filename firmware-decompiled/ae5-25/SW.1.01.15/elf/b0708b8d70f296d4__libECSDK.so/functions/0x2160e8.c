@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BUF_MEM_new、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BUF_MEM_new、strlen、BUF_MEM_grow、CRYPTO_free、_CONF_get_string，使用字符串 "conf_def.c"，并访问全局量 LAB_002163be，根据条件分支处理。
 // 名称：FUN_002160e8
 // 地址：0x2160e8
 // 组件：libECSDK.so

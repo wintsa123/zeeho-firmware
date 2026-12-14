@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::append、WifiControl::getInstance 的调用。
+// 功能：SetupWifiPassword::getItemStr：清空内部字符串后拼接 "wlan0" 与 WifiControl::getWifiPassword 得到的密码，再经 QMetaObject::tr 翻译作为显示文本返回。
 // 名称：getItemStr
 // 地址：0x75f44
 // 组件：libsetupviews.so.1.0.0

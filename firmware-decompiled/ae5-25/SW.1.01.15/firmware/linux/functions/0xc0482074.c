@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、up_write 的调用。
+// 功能：解除 VMA 的 anon_vma 链：遍历 vma->anon_vma_chain，逐个从 anon_vma 区间树删除并释放 chain，若为 vma->anon_vma 则 put_anon_vma 并清空指针，最后结束遍历。
 // 名称：unlink_anon_vmas
 // 地址：0xc0482074
 // 组件：Linux

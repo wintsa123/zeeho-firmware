@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、GenerateNotImplementedMethods 的调用。
+// 功能：实现 GenerateImplementation：处理相关业务逻辑；调用 google::protobuf::compiler::cpp::ServiceGenerator::GenerateImplementation、google::protobuf::io::Printer::Print、GenerateNotImplementedMethods、GenerateCallMethod、GenerateGetPrototype，使用字符串 "ut_t"，并访问全局量 DAT_0007b580，根据条件分…
 // 名称：GenerateImplementation
 // 地址：0x51770
 // 组件：libprotoc.so.8.0.0

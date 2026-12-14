@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __type___ 的调用。
+// 功能：实现 __invoke<void(Aws::S3::DefaultAsyncS3ExpressIdentityProvider::*)(std::chrono::duration<long_long,…：解析输入并执行相应处理流程；调用 std::chrono::duration<long long, std::ratio<60ll, 1ll> > >、std::chrono::duration<long_long,std::ratio<60ll,1ll>>>、__type___。
 // 名称：__invoke<void(Aws::S3::DefaultAsyncS3ExpressIdentityProvider::*)(std::chrono::duration<long_long,std::ratio<60ll,1ll>>),Aws::S3::DefaultAsyncS3ExpressIdentityProvider*,std::chrono::duration<long_long,std::ratio<60ll,1ll>>>
 // 地址：0x30dfbc
 // 组件：libaws-cpp-sdk-s3.so

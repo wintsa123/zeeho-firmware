@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 csum_partial、CARRY4 的调用。
+// 功能：UDP GRO 接收处理：检查 skb 校验和状态，调用上层回调确定协议并遍历现有 GRO 链表比较 UDP 头端口/长度，满足条件时调整 GRO 偏移、累加校验和并调用协议完成回调。
 // 名称：udp_gro_receive
 // 地址：0xc0674f6c
 // 组件：Linux

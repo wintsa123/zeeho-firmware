@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、hfp_get_pending_status 的调用。
+// 功能：实现 pbap_connected_callback：处理相关业务逻辑；调用 FUN_0001e62c、get_log_level、__android_log_print、hfp_get_pending_status、is_hfp_connected，使用字符串 "goc_app"，并访问全局量 LAB_00023906，根据条件分支处理。
 // 名称：pbap_connected_callback
 // 地址：0x238b0
 // 组件：gocsdk

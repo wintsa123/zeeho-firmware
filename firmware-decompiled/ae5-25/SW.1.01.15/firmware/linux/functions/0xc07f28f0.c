@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：在网络命名空间的 /proc/net 下创建 raw6 文件。
 // 名称：raw6_init_net
 // 地址：0xc07f28f0
 // 组件：Linux

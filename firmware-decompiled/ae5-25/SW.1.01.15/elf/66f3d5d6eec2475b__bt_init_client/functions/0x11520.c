@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 abort 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 printf、abort，使用字符串 "[BT-INIT-CLIENT] Error: [%s][line is %d] Asse…"，并访问全局量 DAT_000230f4，根据条件分支处理。
 // 名称：FUN_00011520
 // 地址：0x11520
 // 组件：bt_init_client

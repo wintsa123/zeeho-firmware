@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock、printk 的调用。
+// 功能：控制台写核心：逐字符处理普通 Unicode 文本与 ANSI 转义序列，调用 do_con_trol、conv_uni_to_pc、lf、insert_char 等更新屏幕缓冲和光标，最后刷新硬件。
 // 名称：do_con_write.part.0
 // 地址：0xc05633c8
 // 组件：Linux

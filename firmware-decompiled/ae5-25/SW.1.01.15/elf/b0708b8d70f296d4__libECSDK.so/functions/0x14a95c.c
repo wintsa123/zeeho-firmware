@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMsgWithLevel 的调用。
+// 功能：实现 mDNS_StopNATOperation_internal：清理、释放相关资源或注销对象；调用 LogMsgWithLevel、FUN_001496ac，使用字符串 "mDNS_StopNATOperation_internal %p %d %d %d %d"，并访问全局量 LAB_0014a9a6，根据条件分支处理。
 // 名称：mDNS_StopNATOperation_internal
 // 地址：0x14a95c
 // 组件：libECSDK.so

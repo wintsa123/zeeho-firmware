@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0002cf24、FUN_0002cf70。
+// 功能：实现 GOACC_parallel：处理相关业务逻辑；调用 FUN_0002cf24、FUN_0002cf70。
 // 名称：GOACC_parallel
 // 地址：0x2bc0c
 // 组件：libgomp.so.1.0.0

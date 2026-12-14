@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的同步路径（nand_sync），调用 nand_get_device、nand_release_device。
+// 功能：同步 NAND 操作：获取设备、等待芯片就绪、释放设备，串行化进行中的底层操作。
 // 名称：nand_sync
 // 地址：0xc05ad85c
 // 组件：Linux

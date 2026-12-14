@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtc_WriteBuffer、WebRtcAec_MoveFarReadPtr 的调用。
+// 功能：处理 AEC 帧队列：把近端/远端样本写入环形缓冲，按延迟调整读指针并循环消费 0x40 点块，再读出处理后的近端及 32k 参考输出。
 // 名称：WebRtcAec_ProcessFrame
 // 地址：0x84a78
 // 组件：libbt-ipc.so

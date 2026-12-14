@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 bVar1 与掩码 1 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d7d1e4、FUN_ram_02e472a8、FUN_ram_02d82f2c、FUN_ram_02e484da、FUN_ram_02e481f8，操作全局量 LAB_ram_02d7d44c、LAB_ram_02d7d4bc，根据条件分支处理，包含循环遍历。
 // 名称：FUN_ram_02d7d2ec
 // 地址：0x2d7d2ec
 // 组件：eCos

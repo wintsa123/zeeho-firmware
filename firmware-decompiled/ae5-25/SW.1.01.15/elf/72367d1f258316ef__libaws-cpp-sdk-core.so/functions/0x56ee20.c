@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：校验节点 next 关系有效：节点非空、next 非空且 next->prev 指回该节点时返回1。
 // 名称：FUN_0056ee20
 // 地址：0x56ee20
 // 组件：libaws-cpp-sdk-core.so

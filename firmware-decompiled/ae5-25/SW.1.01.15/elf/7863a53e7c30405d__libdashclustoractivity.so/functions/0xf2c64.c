@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：BaseTheme::viewShowBluetoothKey：显示蓝牙钥匙视图的基类虚函数；默认实现仅输出带时间戳的 [BaseTheme] ... ===|viewShowBluetoothKey 调试日志。
 // 名称：viewShowBluetoothKey
 // 地址：0xf2c64
 // 组件：libdashclustoractivity.so

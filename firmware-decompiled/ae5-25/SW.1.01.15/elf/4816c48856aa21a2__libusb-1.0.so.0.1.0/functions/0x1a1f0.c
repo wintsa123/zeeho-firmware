@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 opendir、readdir 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_0001826c、opendir、FUN_00013230、readdir、closedir，使用字符串 "/dev/bus/usb"，并访问全局量 LAB_0001a746，根据条件分支处理。
 // 名称：FUN_0001a1f0
 // 地址：0x1a1f0
 // 组件：libusb-1.0.so.0.1.0

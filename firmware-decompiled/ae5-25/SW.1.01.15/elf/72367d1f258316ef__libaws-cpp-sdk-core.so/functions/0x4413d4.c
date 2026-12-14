@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：销毁 HTTP/2 流对象：先取消所有待写数据（日志 Destroying stream），再清理互斥锁、释放关联 HTTP 消息并释放流结构
 // 名称：FUN_004413d4
 // 地址：0x4413d4
 // 组件：libaws-cpp-sdk-core.so

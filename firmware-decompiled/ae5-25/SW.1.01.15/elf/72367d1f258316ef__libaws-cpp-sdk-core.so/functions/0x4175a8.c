@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_profile_collection_acquire、aws_get_profile_name 的调用。
+// 功能：初始化进程凭证提供者时解析 profile 的 credentials_process 命令并拼接附加参数为字符串，其中处理配置路径加载、profile collection 获取、profile 查找与属性缺失日志。
 // 名称：FUN_004175a8
 // 地址：0x4175a8
 // 组件：libaws-cpp-sdk-core.so

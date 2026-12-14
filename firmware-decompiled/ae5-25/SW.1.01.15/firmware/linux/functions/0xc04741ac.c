@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回页的 rmap 指针（anon_vma 或 address_space）。
 // 名称：page_rmapping
 // 地址：0xc04741ac
 // 组件：Linux

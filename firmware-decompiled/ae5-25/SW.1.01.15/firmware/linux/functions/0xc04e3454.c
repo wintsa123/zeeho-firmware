@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的准备路径（fuse_prepare_release），调用 rb_erase、__wake_up。
+// 功能：准备 RELEASE 请求：把请求从文件请求链表和红黑树摘除，置 FR_RELEASED 标志，填充 fh、lock_owner、flags 及 release_flags，并唤醒等待者。
 // 名称：fuse_prepare_release
 // 地址：0xc04e3454
 // 组件：Linux

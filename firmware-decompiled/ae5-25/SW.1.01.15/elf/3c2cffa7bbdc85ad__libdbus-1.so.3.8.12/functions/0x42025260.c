@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4202d4dc、FUN_4202c400。
+// 功能：实现 dbus_get_local_machine_id：查询、读取或获取所需数据；调用 FUN_4202d4dc、FUN_4202c400、FUN_4202d5d8、FUN_4202d520，根据条件分支处理，返回处理结果。
 // 名称：dbus_get_local_machine_id
 // 地址：0x42025260
 // 组件：libdbus-1.so.3.8.12

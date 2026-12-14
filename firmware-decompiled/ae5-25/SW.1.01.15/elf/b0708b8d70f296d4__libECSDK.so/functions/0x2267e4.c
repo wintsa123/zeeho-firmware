@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_ALGOR_get0、OBJ_obj2nid 的调用。
+// 功能：实现 cms_DigestAlgorithm_find_ctx：查询、读取或获取所需数据；调用 X509_ALGOR_get0、OBJ_obj2nid、BIO_find_type、ERR_put_error、BIO_ctrl，使用字符串 "cms_lib.c"，根据条件分支处理，包含循环遍历。
 // 名称：cms_DigestAlgorithm_find_ctx
 // 地址：0x2267e4
 // 组件：libECSDK.so

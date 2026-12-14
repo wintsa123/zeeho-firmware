@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_chset_search_ch、rtw_rfctl_reg_allow_beacon_hint 的调用。
+// 功能：实现 rtw_process_beacon_hint：解析输入并执行相应处理流程；调用 rtw_chset_search_ch、rtw_rfctl_reg_allow_beacon_hint、rtw_chinfo_allow_beacon_hint、printk，使用字符串 "%s%sRTW: %s: change band:%s ch:%d to active "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_process_beacon_hint
 // 地址：0x488ba
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 ECDSA_OpenSSL：初始化、分配或创建对象并建立所需关联；操作全局量 PTR_s_OpenSSL_ECDSA_method_00362d44，返回处理结果。
 // 名称：ECDSA_OpenSSL
 // 地址：0x209580
 // 组件：libECSDK.so

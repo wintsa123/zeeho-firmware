@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_rate_type_2_num_ss、phydm_print_hist_2_buf 的调用。
+// 功能：实现 phydm_nss_hitogram_mp：处理相关业务逻辑；调用 memset、phydm_rate_type_2_num_ss、phydm_print_hist_2_buf、snprintf，使用字符串 "%-14s=%s "，根据条件分支处理，包含循环遍历。
 // 名称：phydm_nss_hitogram_mp
 // 地址：0xcc7b4
 // 组件：8733bs.ko

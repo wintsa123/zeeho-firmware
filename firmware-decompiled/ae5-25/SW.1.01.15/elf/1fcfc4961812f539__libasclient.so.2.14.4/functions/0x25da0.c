@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、audioPrint 的调用。
+// 功能：实现 dumpOutPutSourceList：输出日志或调试信息；调用 ClientSourceSetting::dumpOutPutSourceList、strlen、audioPrint、RemoteCall::rcalloc、strcpy，使用字符串 "<3>[%s %s %s %d] ERR:"，根据条件分支处理，返回处理结果。
 // 名称：dumpOutPutSourceList
 // 地址：0x25da0
 // 组件：libasclient.so.2.14.4

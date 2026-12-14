@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dev_alloc_name、strlcpy 的调用。
+// 功能：为设备分配名称：调用 __dev_alloc_name 解析含 %d 的名称模板并返回可用编号，成功时用 strlcpy 将生成的设备名写回调用者缓冲区。
 // 名称：dev_alloc_name
 // 地址：0xc0626df0
 // 组件：Linux

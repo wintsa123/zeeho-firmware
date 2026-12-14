@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、CARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 SBORROW4、FUN_0006b36c、CARRY4、av_log、avio_seek，使用字符串 "unable to compute the size of the last packet…"，并访问全局量 LAB_0006d194，根据条件分支处理。
 // 名称：FUN_0006c7c8
 // 地址：0x6c7c8
 // 组件：libavformat.so.56.15.102

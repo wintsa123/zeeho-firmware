@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hex、dec 的调用。
+// 功能：实现 operator<<：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、FUN_41ad6b32、QEvent、FUN_41ad6afe、QMouseEvent，使用字符串 "QEvent(this = 0x0)"，并访问全局量 LAB_41ae9bcc，按多分支选择处理路径。
 // 名称：operator<<
 // 地址：0x41ae9bb2
 // 组件：libQt5Gui.so.5.3.2

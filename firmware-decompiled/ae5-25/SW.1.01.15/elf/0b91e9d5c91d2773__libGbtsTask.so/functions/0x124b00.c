@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 hfp_regiter_subscriber_number_info：处理相关业务逻辑；调用 block。
 // 名称：hfp_regiter_subscriber_number_info
 // 地址：0x124b00
 // 组件：libGbtsTask.so

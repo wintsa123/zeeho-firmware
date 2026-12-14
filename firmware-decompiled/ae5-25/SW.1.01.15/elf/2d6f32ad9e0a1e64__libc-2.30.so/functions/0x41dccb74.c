@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、查找字符串中的字符的操作。
+// 功能：实现 envz_strip：处理相关业务逻辑；调用 strlen、strchr、memmove，操作全局量 LAB_41dccb9e，根据条件分支处理，包含循环遍历。
 // 名称：envz_strip
 // 地址：0x41dccb74
 // 组件：libc-2.30.so

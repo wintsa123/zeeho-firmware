@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_updates_stat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00014fe8、dfb_updates_stat、FUN_000168c0，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_000154f0
 // 地址：0x154f0
 // 组件：libdirectfbwm_default.so

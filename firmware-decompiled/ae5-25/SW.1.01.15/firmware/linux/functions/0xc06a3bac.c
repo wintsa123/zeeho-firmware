@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib6_lookup、ipv6_chk_addr 的调用。
+// 功能：在策略表中查找 IPv6 路由：用 fib6_lookup 匹配前缀，处理本地地址与多路径选择后返回或分配 rt6_info。
 // 名称：ip6_pol_route_lookup
 // 地址：0xc06a3bac
 // 组件：Linux

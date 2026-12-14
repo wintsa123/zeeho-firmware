@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、DataSynchronizationBarrier 的调用。
+// 功能：USB 主机/设备模式切换控制：参数非零时置模式寄存器并打印；参数为零时置软连接断开位、清理 pending 请求，并把 PHY 模式寄存器切回默认值。
 // 名称：usb_switch
 // 地址：0xc05d58d8
 // 组件：Linux

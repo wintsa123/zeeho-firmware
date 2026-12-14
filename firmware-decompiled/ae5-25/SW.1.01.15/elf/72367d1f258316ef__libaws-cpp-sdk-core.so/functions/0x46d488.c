@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_fatal_assert 的调用。
+// 功能：记录操作成功并将容量单位归还到对应分区桶
 // 名称：FUN_0046d488
 // 地址：0x46d488
 // 组件：libaws-cpp-sdk-core.so

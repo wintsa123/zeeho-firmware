@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AT_INDICATE、app_reset_state 的调用。
+// 功能：处理 inquiry 扫描完成：输出 0x1a 号 AT，复位状态 8，按配置延迟 0x14 消息，并在存在待连接 profile 时用最强设备地址发起连接或回退到配对设备/链路启动。
 // 名称：app_handle_inquiry_scan_complete
 // 地址：0x41314
 // 组件：libbt-ipc.so

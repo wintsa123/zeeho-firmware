@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、memcpy 的调用。
+// 功能：QList<QStandardItem*> 写时复制扩容：QListData::detach_grow 后用 memcpy 分两段搬移旧指针。
 // 名称：detach_helper_grow
 // 地址：0x6a09a
 // 组件：libsetupviews.so.1.0.0

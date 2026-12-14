@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：销毁 secpath：逐个释放其中 xfrm_state 引用，再用 kmem_cache_free 归还 secpath。
 // 名称：__secpath_destroy
 // 地址：0xc0690584
 // 组件：Linux

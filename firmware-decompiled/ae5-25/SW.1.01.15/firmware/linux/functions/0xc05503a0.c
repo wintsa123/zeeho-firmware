@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的注销路径（clk_hw_unregister_mux），调用 clk_hw_unregister。
+// 功能：注销 mux clk_hw：clk_hw_unregister 后 kfree
 // 名称：clk_hw_unregister_mux
 // 地址：0xc05503a0
 // 组件：Linux

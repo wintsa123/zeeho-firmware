@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 zone_watermark_ok、__zone_watermark_ok 的调用。
+// 功能：判断 zone 是否适合压缩：检查水印与 fragmentation 条件，必要时调 fragmentation_index。
 // 名称：__compaction_suitable
 // 地址：0xc0477058
 // 组件：Linux

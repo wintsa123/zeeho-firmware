@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sm_transport_from_pairing、sm_send_pairing_complete 的调用。
+// 功能：实现 sm_pairing_complete：处理相关业务逻辑；调用 sm_transport_from_pairing、sm_send_pairing_complete、sm_acl_from_pairing、sm_send_smp_over_bredr_complete、sm_unlock_acl，根据条件分支处理，读写参数对象字段。
 // 名称：sm_pairing_complete
 // 地址：0x268cec
 // 组件：libGbtsTask.so

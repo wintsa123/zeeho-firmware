@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 WebRtcVad_Allpass：处理相关业务逻辑；包含循环遍历，读写参数对象字段，使用常量 0x4000。
 // 名称：WebRtcVad_Allpass
 // 地址：0x2ad36
 // 组件：libwapm.so

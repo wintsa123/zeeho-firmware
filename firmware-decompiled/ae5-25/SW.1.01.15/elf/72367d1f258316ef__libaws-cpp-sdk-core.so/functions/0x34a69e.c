@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Crypto::MD5::MD5、Crypto::MD5::Calculate 的调用。
+// 功能：HashingUtils::CalculateMD5(std::iostream&)：构造 MD5 对象，从输入流读取数据计算 MD5 摘要并返回结果数组。
 // 名称：CalculateMD5
 // 地址：0x34a69e
 // 组件：libaws-cpp-sdk-core.so

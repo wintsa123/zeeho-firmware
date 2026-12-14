@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 filemap_flush、filemap_write_and_wait 的调用。
+// 功能：按模式同步块设备：bdev 为空直接返回；param_2 为 0 时用 filemap_flush 仅发起异步回写，非 0 时用 filemap_write_and_wait 写回并等待完成
 // 名称：__sync_blockdev
 // 地址：0xc04b40d4
 // 组件：Linux

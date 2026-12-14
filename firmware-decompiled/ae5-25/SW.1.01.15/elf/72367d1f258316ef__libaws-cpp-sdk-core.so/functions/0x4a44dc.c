@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：把输出 stuffer 交给发送回调发送，并按实际发送字节推进读游标
 // 名称：FUN_004a44dc
 // 地址：0x4a44dc
 // 组件：libaws-cpp-sdk-core.so

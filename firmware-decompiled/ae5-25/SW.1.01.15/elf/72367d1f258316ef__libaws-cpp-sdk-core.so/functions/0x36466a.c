@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 move_iterator 的调用。
+// 功能：根据元素类型的移动构造是否可安全抛异常，为 unsigned char 区间选择 move_iterator 或普通迭代器。
 // 名称：__make_move_if_noexcept_iterator<unsigned_char,std::move_iterator<unsigned_char*>>
 // 地址：0x36466a
 // 组件：libaws-cpp-sdk-core.so

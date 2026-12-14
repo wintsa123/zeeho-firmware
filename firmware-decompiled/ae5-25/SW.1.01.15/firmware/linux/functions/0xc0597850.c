@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_send_eh_cmnd 的调用。
+// 功能：为设备发 TEST UNIT READY 命令以判断是否已恢复就绪。
 // 名称：scsi_eh_tur
 // 地址：0xc0597850
 // 组件：Linux

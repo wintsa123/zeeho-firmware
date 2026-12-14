@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire_many、aws_credentials_provider_init_base 的调用。
+// 功能：创建 Cognito 凭证提供者：校验选项后分配 provider 与实现结构，设置 TLS server name、创建 HTTP 连接管理器、复制 endpoint/identity/可选角色 ARN、初始化登录列表与重试策略。
 // 名称：aws_credentials_provider_new_cognito
 // 地址：0x4149fc
 // 组件：libaws-cpp-sdk-core.so

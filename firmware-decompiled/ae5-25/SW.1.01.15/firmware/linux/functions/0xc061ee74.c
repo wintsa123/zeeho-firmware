@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、skb_put 的调用。
+// 功能：复制 skb 并按参数调整新 skb 的头尾空间：分配 newheadroom/newtailroom 的新缓冲区，复制全部数据并调用 skb_headers_offset_update 更新偏移。
 // 名称：skb_copy_expand
 // 地址：0xc061ee74
 // 组件：Linux

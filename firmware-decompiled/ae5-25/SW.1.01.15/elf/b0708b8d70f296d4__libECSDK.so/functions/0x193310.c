@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 _DAT_00000015 是否为空。
+// 功能：实现 select：查询、读取或获取所需数据；调用 CarbitECSDK::SockUtil::select、std::__throw_bad_function_call、__cxa_end_cleanup，操作全局量 LAB_0019356a、LAB_001934ca，根据条件分支处理，包含循环遍历。
 // 名称：select
 // 地址：0x193310
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GENERAL_NAMES_free 的调用。
+// 功能：释放 GENERAL_NAMES 结构：当指针槽和内部 GENERAL_NAMES 指针均非空时调用 GENERAL_NAMES_free。
 // 名称：FUN_004ebbe8
 // 地址：0x4ebbe8
 // 组件：libaws-cpp-sdk-core.so

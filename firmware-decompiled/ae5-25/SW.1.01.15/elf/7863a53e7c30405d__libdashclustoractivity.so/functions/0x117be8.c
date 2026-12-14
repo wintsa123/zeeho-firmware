@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 findNode、GetInstance 的调用。
+// 功能：Menu::GetWidget：按名称在菜单的 OperatorWidget 映射表（this+0x6c）中查找共享指针；未命中时取 "MainMenu" 控件调用 MainMenu::FirstNewWidget(name) 新建后重查，仍无则返回空指针。
 // 名称：GetWidget
 // 地址：0x117be8
 // 组件：libdashclustoractivity.so

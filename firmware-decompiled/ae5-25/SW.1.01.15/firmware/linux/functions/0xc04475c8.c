@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 check_clock 的调用。
+// 功能：进程 CPU clock 的分辨率查询封装
 // 名称：process_cpu_clock_getres
 // 地址：0xc04475c8
 // 组件：Linux

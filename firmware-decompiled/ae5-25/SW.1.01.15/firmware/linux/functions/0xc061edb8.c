@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_copy_fclone、skb_clone 的调用。
+// 功能：重新分配 skb 并保证至少 headroom 字节的头部空间：先复制 skb，若新 skb 头部空间不足则 pskb_expand_head 扩展，失败返回 NULL。
 // 名称：skb_realloc_headroom
 // 地址：0xc061edb8
 // 组件：Linux

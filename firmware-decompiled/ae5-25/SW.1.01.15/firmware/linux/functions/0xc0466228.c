@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pfn_valid 的调用。
+// 功能：校验并返回 pageblock 内页面对应的 struct page：pfn_valid 检查首尾 pfn，确认 pageblock 内 zone 类型一致，否则返回 NULL。
 // 名称：__pageblock_pfn_to_page
 // 地址：0xc0466228
 // 组件：Linux

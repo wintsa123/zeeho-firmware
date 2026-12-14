@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __page_cache_release、free_hot_cold_page 的调用。
+// 功能：释放页引用并分派：复合页取头页，按 PageAnon/PageSlab 等类型调用 __page_cache_release 或 free_hot_cold_page。
 // 名称：__put_page
 // 地址：0xc046bb24
 // 组件：Linux

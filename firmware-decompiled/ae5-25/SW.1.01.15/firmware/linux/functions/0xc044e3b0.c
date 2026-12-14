@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、tick_check_new_device 的调用。
+// 功能：初始化时钟事件设备状态和 features 指针，将其挂入全局时钟事件设备链表，再交给 tick_check_new_device 判断是否替换当前 tick 设备。
 // 名称：clockevents_register_device
 // 地址：0xc044e3b0
 // 组件：Linux

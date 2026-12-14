@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_get_empty_slot、disableIRQinterrupts 的调用。
+// 功能：在 IDA 中分配不小于 starting_id 的空闲 ID 并返回
 // 名称：ida_get_new_above
 // 地址：0xc052f418
 // 组件：Linux

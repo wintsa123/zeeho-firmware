@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 8。
+// 功能：在 descriptor 格式 sense 缓冲区中按描述符类型查找并返回其指针。
 // 名称：scsi_sense_desc_find
 // 地址：0xc059b3b0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 thunk_FUN_0000e658：处理相关业务逻辑；调用 coprocessor_movefromRt，返回处理结果。
 // 名称：thunk_FUN_0000e658
 // 地址：0x20c58
 // 组件：rtwpriv

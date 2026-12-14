@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_deallocate_node、_M_set_node 的调用。
+// 功能：实现 _M_pop_back_aux：处理相关业务逻辑；调用 _M_deallocate_node、_M_set_node、_M_get_Tp_allocator、allocator_traits<std::allocator<long>>::destroy<long>，读写参数对象字段，返回处理结果。
 // 名称：_M_pop_back_aux
 // 地址：0x23f1ac
 // 组件：libalibabacloud-oss-cpp-sdk.so

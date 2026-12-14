@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509v3_get_ext_by_critical 的调用。
+// 功能：实现 OCSP_BASICRESP_get_ext_by_critical：查询、读取或获取所需数据；调用 X509v3_get_ext_by_critical，返回处理结果。
 // 名称：OCSP_BASICRESP_get_ext_by_critical
 // 地址：0x122c20
 // 组件：libcrypto.so.1.1

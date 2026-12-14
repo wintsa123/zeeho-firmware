@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 signal、alarm 的调用。
+// 功能：实现 _gfortran_alarm_sub_int_i4：处理相关业务逻辑；调用 signal、alarm，根据条件分支处理，读写参数对象字段。
 // 名称：_gfortran_alarm_sub_int_i4
 // 地址：0xa457c
 // 组件：libgfortran.so.5.0.0

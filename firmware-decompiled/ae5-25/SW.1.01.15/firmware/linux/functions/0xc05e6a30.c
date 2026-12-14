@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、snprintf 的调用。
+// 功能：在 proc 输出中打印能力位图：加 "B: name=" 前缀后逐位输出十六进制值。
 // 名称：input_seq_print_bitmap
 // 地址：0xc05e6a30
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、rb_first 的调用。
+// 功能：epoll 环检测的递归过程：持 ep->mtx 把当前 ep 标记（+0x38=1）并加入全局检查链表（ep+0x3c），遍历其红黑树中每个 epitem；若被监视文件是 eventpoll 且尚未检查则递归 ep_call_nested 调本函数检测环路，若目标普通文件已加入全局链表（+0x84 链表）则跳过，返回错误或 0
 // 名称：ep_loop_check_proc
 // 地址：0xc04ba638
 // 组件：Linux

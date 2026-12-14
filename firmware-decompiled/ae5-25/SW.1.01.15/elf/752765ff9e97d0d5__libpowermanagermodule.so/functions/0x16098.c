@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：PowerManagerModule::runOnStateEnter 运行状态进入处理：打印日志、置电源状态 this+0x4c=1，打开屏幕并打开蓝牙。
 // 名称：runOnStateEnter
 // 地址：0x16098
 // 组件：libpowermanagermodule.so

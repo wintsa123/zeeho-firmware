@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGuiApplication::focusObject、QInputMethodQueryEvent::QInputMethodQueryEvent 的调用。
+// 功能：实现 cursorRectangle：处理相关业务逻辑；调用 QInputMethod::cursorRectangle、QGuiApplication::focusObject、QInputMethodQueryEvent::QInputMethodQueryEvent、QCoreApplication::sendEvent、QInputMethodQueryEvent::value，根据条件分支处理，返回处理结果。
 // 名称：cursorRectangle
 // 地址：0x41aeab96
 // 组件：libQt5Gui.so.5.3.2

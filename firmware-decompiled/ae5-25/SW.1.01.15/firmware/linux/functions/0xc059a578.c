@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_run_queue 的调用。
+// 功能：设备层 resume 回调：把设备恢复运行并运行请求队列。
 // 名称：device_resume_fn
 // 地址：0xc059a578
 // 组件：Linux

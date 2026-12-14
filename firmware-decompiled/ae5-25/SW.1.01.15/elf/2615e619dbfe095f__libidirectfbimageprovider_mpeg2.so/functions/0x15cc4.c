@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MPEG2_Show_Bits、MPEG2_Flush_Buffer32 的调用。
+// 功能：实现 MPEG2_Get_Bits32：查询、读取或获取所需数据；调用 MPEG2_Show_Bits、MPEG2_Flush_Buffer32。
 // 名称：MPEG2_Get_Bits32
 // 地址：0x15cc4
 // 组件：libidirectfbimageprovider_mpeg2.so

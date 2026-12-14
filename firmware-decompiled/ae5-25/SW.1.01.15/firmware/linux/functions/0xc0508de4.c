@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hash_walk_new_entry 的调用。
+// 功能：初始化 hash walk 首段：保存总长度、块大小与偏移，并调用 hash_walk_new_entry 建立首个 sg 遍历状态。
 // 名称：crypto_hash_walk_first
 // 地址：0xc0508de4
 // 组件：Linux

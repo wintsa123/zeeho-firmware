@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AT_INDICATE、hfp_sink_get_clcc_str 的调用。
+// 功能：HFP 获取设备信息接口：上报通话列表字符串、远端电量/信号、设备名等 AT 事件。
 // 名称：btAPI_HFP_SNK_Get_Info
 // 地址：0x49ac8
 // 组件：libbt-ipc.so

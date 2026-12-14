@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor 的调用。
+// 功能：实现 BTGattCbk：处理相关业务逻辑；调用 spbt::BpBlueToothCallbackImpl::BTGattCbk、android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "[%s:%d] write payload error "，并访问全局量 LAB_000404ba，按多…
 // 名称：BTGattCbk
 // 地址：0x40448
 // 组件：libbluetooth_service.so

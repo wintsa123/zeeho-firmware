@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_0015af24 是否为空。
+// 功能：实现 __cxa_rethrow_primary_exception：处理相关业务逻辑；调用 FUN_000ed6e4、__asan_handle_no_return，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 DAT_0015af24，根据条件分支处理。
 // 名称：__cxa_rethrow_primary_exception
 // 地址：0x41970
 // 组件：libasan.so.5.0.0

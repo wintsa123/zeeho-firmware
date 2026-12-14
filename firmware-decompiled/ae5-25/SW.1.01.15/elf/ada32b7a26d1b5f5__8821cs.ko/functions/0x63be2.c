@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、EFUSE_GetEfuseDefinition 的调用。
+// 功能：实现 EFUSE_ShadowMapUpdate：设置、写入或发送数据；调用 _rtw_memset、EFUSE_GetEfuseDefinition、printk、data、expected，使用字符串 "%s%sRTW: WARN %s: <ERROR> fail to get efuse s…"，根据条件分支处理，读写参数对象字段。
 // 名称：EFUSE_ShadowMapUpdate
 // 地址：0x63be2
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_error_str 的调用。
+// 功能：HTTP 层新连接回调：记录成功/失败日志，持锁断言 pending_connections>0 并递减，失败时释放内部引用；成功连接若为 HTTP/2 则递增 pending_settings_count 等待初始 SETTINGS，否则直接调用新连接处理，解锁后执行工作循环。
 // 名称：FUN_00427750
 // 地址：0x427750
 // 组件：libaws-cpp-sdk-core.so

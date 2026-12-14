@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、av_malloc 的调用。
+// 功能：实现 avpicture_deinterlace：处理相关业务逻辑；调用 memcpy、av_malloc、av_free，操作全局量 LAB_00217268、LAB_002170d8，按多分支选择处理路径，包含循环遍历。
 // 名称：avpicture_deinterlace
 // 地址：0x217090
 // 组件：libavcodec.so.56.13.100

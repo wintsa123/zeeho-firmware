@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ad_iterator_init、ad_iterator_has_more 的调用。
+// 功能：实现 advertisdatahandle：处理相关业务逻辑；调用 ad_iterator_init、ad_iterator_has_more、__stack_chk_fail、ad_iterator_get_data_type、ad_iterator_get_data_len，使用字符串 "gocgap"，并访问全局量 LAB_001363c0，根据条件分支处理。
 // 名称：advertisdatahandle
 // 地址：0x1362b0
 // 组件：libGbtsTask.so

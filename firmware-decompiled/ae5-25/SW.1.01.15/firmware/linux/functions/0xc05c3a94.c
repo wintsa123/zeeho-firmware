@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的获取路径（usb_autopm_get_interface），调用 __pm_runtime_resume、__pm_runtime_idle。
+// 功能：接口级自动恢复：调用 __pm_runtime_resume 同步恢复设备，失败时回退 idle 并返回错误。
 // 名称：usb_autopm_get_interface
 // 地址：0xc05c3a94
 // 组件：Linux

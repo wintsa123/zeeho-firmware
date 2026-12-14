@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_rf_set_tx_gain_offset 的调用。
+// 功能：实现 rtw_rf_apply_tx_gain_offset：处理相关业务逻辑；调用 rtw_rf_set_tx_gain_offset，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：rtw_rf_apply_tx_gain_offset
 // 地址：0x48038
 // 组件：8821cs.ko

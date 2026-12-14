@@ -9,7 +9,7 @@
     "external": 28,
     "entries": 83,
     "functions": 55,
-    "unconfirmed": 21,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -336,9 +336,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11098.c",
-      "sha256": "486c6b51b7af05b125a13777b0fc116a8afcc3afc9deb18c21808a29a00b60e3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c956108072cc49c2da04dcc20907eb3062fd9e04b2ba02bcc153b47b9449d73c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；使用常量 0xffffffc5"
     },
     {
       "address": "0x110b2",
@@ -346,9 +347,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x110b2.c",
-      "sha256": "c943f90822f4efe53104bab22040b99471c26d2363f5bc5681c9a7b0d8c70589",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0c929fd1a87b6b08177b673cf9dc84c08ed4af2f18846ca34e1485e368e328be",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；使用常量 0xffffffc5"
     },
     {
       "address": "0x110ce",
@@ -356,9 +358,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x110ce.c",
-      "sha256": "448527589a7ec6be1e627885320454f74a8b2f38b7cbfd99e8318eb6ee6d8a3d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "da09a5b2805f6f2ca5688318c454efde768096b2d74f36af179fec7e6b79e73c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；使用常量 0xffffffc5"
     },
     {
       "address": "0x110ea",
@@ -366,9 +369,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x110ea.c",
-      "sha256": "201dcdbd97539730809e736de954bf614d87568dac6fdb9763ce95398b2608ae",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "33731bd63cb5d91a5517168a604f99bca33d9408183a5ba6f040c63524ce0570",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；使用常量 0xffffffc5"
     },
     {
       "address": "0x11106",
@@ -376,9 +380,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11106.c",
-      "sha256": "9909ae3ff70c419b72976c78a915d3c95775e15fdb47a2d53a689d697458b88d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7f1643629a87e8838f50714ca1ed90c75b306a772bbd647d88a14720e95be353",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；使用常量 0xffffffc5"
     },
     {
       "address": "0x11122",
@@ -386,9 +391,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11122.c",
-      "sha256": "45edcea75ab095125acb669a64b7a015e229ceaa277b3c0b68a16b9b8306c4f1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "281765f4959ae761839111accb5320bdd6fb08b67f3cfa5591a7c3317657e5fa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；使用常量 0xffffffc5"
     },
     {
       "address": "0x1113c",
@@ -396,9 +402,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1113c.c",
-      "sha256": "c3b2e926f65d609cea828442eacb98b59f90a6e073c8f71aecd3a157e2e3b5a8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bd4fefe46459ae25d5b85557cba00ef6c446b833d3cae8d7307122daa7de1a9b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 atapiStartStopUnit、atapiRequestSense、__android_log_print、atapiPreventAllowMediumRemoval、closeODDdrv_fd；使用字符串 \"DiscPlayerIPC\"；根据条件分支处理"
     },
     {
       "address": "0x11230",
@@ -406,9 +413,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11230.c",
-      "sha256": "ce729be2bccb1a8dcb85be594c21dda65d8df304f2d99490051649590a58c712",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "29bd6fffc044a8a359ed74752cf87da1d78c652a273e488dd09ed8f1230c02be",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 atapiInquiryCommand、memcpy、atapiRequestSense；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11290",
@@ -416,9 +424,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11290.c",
-      "sha256": "8e26802eb78271d1976accdd0735882a07745a30bd4f53fc18a30c24a7ee36ab",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6e1d8002e7979e069e58e413ecdf729f6f1ad75081fff0b0885c32d597543457",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 atapiReadDiscStruct、memcpy、atapiRequestSense；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11300",
@@ -426,9 +435,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11300.c",
-      "sha256": "ab7e9a0b1d8b669631baf52aec953181a955fce203d9d52d949d3c01606afd38",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "db0e00f88742080c61ae06afdb3c4b12d251f9aeff8f2480d21014b6f6bccb41",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 atapiRead12、memcpy、atapiRequestSense；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11360",
@@ -436,9 +446,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11360.c",
-      "sha256": "48246cff0e1fad86a5840680d4bb1d5d7880556ff58973e95772c67c93fabcad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4de67fdcd5649f23caeb599e8ee7d1c55d37ac4a3ae4dd35ee8326ec043974ec",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、memset、atapiReadCd、atapiRequestSense、memcpy；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11418",
@@ -446,9 +457,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11418.c",
-      "sha256": "28b3305230d8edc6e7da9319202ed82c0c706f00679d9e67520a6558011e7951",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fe22b6f4b7be1c95246b4ca1f2d0d52ae93e105dd8e712735a224ed74cb071c0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 atapiReportKey、memcpy、atapiRequestSense；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1148c",
@@ -456,9 +468,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1148c.c",
-      "sha256": "3ca3a5e7463e7b8fac15cb4d352ac790a36a66f4cf5d260c615d03d30045c589",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "63537e2f07ce9cc6431d5819cf2407e3a4c52d568fcffb93df3c64ca34de9073",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 atapiCheckSrDeviceNodeExist；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x1149c",
@@ -466,9 +479,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1149c.c",
-      "sha256": "ef62416143b42068610dec6cf1caecdc0ebf4568e29fea172dcd0ae2a051dfb1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ce9ae4a8bae09d9f99df5dd1da06c3cd981910bcf9645352586b59202a2f6ede",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 atapiReportBusKey、memcpy、atapiRequestSense；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x114fc",
@@ -476,9 +490,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x114fc.c",
-      "sha256": "acd82abe12e60e94c72d4da4e68758346f7bce1007261d4c06b13544ecf5c24b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "424eacc770088091cc0a920dbd161e913ac85dbd110817436f3be40fe55b1896",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 atapiSendKey、atapiRequestSense；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11548",
@@ -486,9 +501,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11548.c",
-      "sha256": "a308e3bf09c8cb2fd145b3a0f2abd19af22c8f368a3a536b490ad1bdfab628f9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9705b4a5dca2fa776569acbc1c2302601f7ac807be52af9713f69553931add11",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 atapiTestUnitReady、atapiRequestSense；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11570",
@@ -496,9 +512,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11570.c",
-      "sha256": "a3f017842936d3cc0c960aaa76ad03fca9a4e88a7ce8a427ca55781b8c337b88",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "079a350013b5471a78c9f777cab81c89d0288fb2c8a1b3e673f12377bb95a94e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 open64、__android_log_print、ioctl、close；使用字符串 \"/dev/chunkmem\"；根据条件分支处理"
     },
     {
       "address": "0x1164c",
@@ -515,9 +532,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11650.c",
-      "sha256": "571d40bdfaab634b3bc5b5f36ad5770542551b942d6c203eff2e0a9b8958d21d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "040755a889c75ef38dcca354e1a4c338434afad598037c4b5e247afbf18aedd4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 atapiMechanismStatus、atapiRequestSense；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1168c",
@@ -525,9 +543,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1168c.c",
-      "sha256": "b33c45791845f9c1489cfbc1e02844a209fd1dd9e744f5590a98908893477041",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d89c094d80cc92dd69bedeff534a656fd3adc96586e1474080790325b1373703",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 atapiGetConfiguration、atapiRequestSense；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x116d0",
@@ -535,9 +554,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x116d0.c",
-      "sha256": "2396cc72204a7be99eabd3242339f1d9a2796babb799d617df6c312a44d67888",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4c55b9f924350b164a5b1e6d878405e78e6b71166b9968e0e32d61bd5013b9a2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 atapiReadToc、atapiRequestSense；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11718",
@@ -545,9 +565,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11718.c",
-      "sha256": "c039756ad72dc3d9ef3a65667ff795a64b009415dd23a3e9174e7e0f5c7bfe82",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a3bc2705ede4462df93d683d89754bc3b230a92dc22f158c90b55529ff62c87d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：返回处理结果"
     },
     {
       "address": "0x11738",

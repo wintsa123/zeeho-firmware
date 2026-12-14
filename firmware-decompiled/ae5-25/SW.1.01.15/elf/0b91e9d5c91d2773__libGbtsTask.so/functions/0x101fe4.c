@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、close 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ap_is_log_enable、get_log_level、__android_log_print、memset、FUN_00101cf8，使用字符串 "%s uhid_fd=%d"，并访问全局量 DAT_0046d2b4，根据条件分支处理。
 // 名称：FUN_00101fe4
 // 地址：0x101fe4
 // 组件：libGbtsTask.so

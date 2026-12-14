@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 de_get_header_size、de_get_data_size 的调用。
+// 功能：返回一个 SDP 数据元素的完整长度（头部加数据区）。
 // 名称：de_get_len
 // 地址：0x614cc
 // 组件：libbt-ipc.so

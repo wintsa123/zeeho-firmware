@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 load 的调用。
+// 功能：读取原子停止标志并返回其是否为零（处理启用）
 // 名称：IsRequestProcessingEnabled
 // 地址：0x31dcfe
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_object_size、CRYPTO_malloc 的调用。
+// 功能：实现 OCSP_request_add1_nonce：设置、写入或发送数据；调用 ASN1_object_size、CRYPTO_malloc、ASN1_put_object、RAND_bytes、memcpy，使用字符串 "crypto/ocsp/ocsp_ext.c"，并访问全局量 LAB_00122d14，根据条件分支处理。
 // 名称：OCSP_request_add1_nonce
 // 地址：0x122ca8
 // 组件：libcrypto.so.1.1

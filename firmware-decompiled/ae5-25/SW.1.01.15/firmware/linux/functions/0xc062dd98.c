@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __hw_addr_add_ex、__dev_set_rx_mode 的调用。
+// 功能：向设备多播列表添加地址的内部实现：带 exclusive 参数调用 __hw_addr_add_ex，成功后发送设备地址变化通知。
 // 名称：__dev_mc_add
 // 地址：0xc062dd98
 // 组件：Linux

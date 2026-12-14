@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、seq_printf 的调用。
+// 功能：打印FIB表标题：按table id输出Local:/Main:/Id N:标签供后续行使用。
 // 名称：fib_table_print
 // 地址：0xc067f6b4
 // 组件：Linux

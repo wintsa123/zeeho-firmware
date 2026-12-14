@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pfkey_xfrm_policy2msg_size、skb_put 的调用。
+// 功能：把 xfrm_policy 编码为 PF_KEY 的 SADB_X_SPD* 消息：按地址族确定地址扩展格式，写 sadb_msg 头与策略负载(选择子地址、前缀、端口、协议)，填策略动作/方向/索引与软硬生命周期，遍历 xfrm_tmpl 写入模板扩展(模式、reqid、算法)，并按需填 sec_ctx/user cookie 扩展。
 // 名称：pfkey_xfrm_policy2msg
 // 地址：0xc06c58f4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Stream::ConcurrentStreamBuf::WaitForDrain 的调用。
+// 功能：阻塞等待 EventStreamBuf 写缓冲排空，确保待发送事件字节已全部写出。
 // 名称：WaitForDrain
 // 地址：0x3636a0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_seek、avio_feof 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 avio_seek、avio_feof、av_log、avio_r8、FUN_0002e2b0，使用字符串 "No main startcode found. "，并访问全局量 LAB_000733c4，按多分支选择处理路径。
 // 名称：FUN_000733a0
 // 地址：0x733a0
 // 组件：libavformat.so.56.15.102

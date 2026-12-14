@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_ALGOR_new、ERR_put_error 的调用。
+// 功能：实现 PKCS7_simple_smimecap：处理相关业务逻辑；调用 X509_ALGOR_new、ERR_put_error、ASN1_OBJECT_free、OBJ_nid2obj、OPENSSL_sk_push，使用字符串 "crypto/pkcs7/pk7_attr.c"，并访问全局量 LAB_0012c550，根据条件分支处理。
 // 名称：PKCS7_simple_smimecap
 // 地址：0x12c50c
 // 组件：libcrypto.so.1.1

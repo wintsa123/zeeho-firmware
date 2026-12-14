@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 puts 的调用。
+// 功能：OTAControl::demo_bootstrap_event_handler()：bootstrap 事件回调，事件类型 0/1 分别打印 INVALID_RESPONSE / INVALID_CMD 字符串，其余直接返回。
 // 名称：demo_bootstrap_event_handler
 // 地址：0x335fc
 // 组件：libapis.so.1.0.0

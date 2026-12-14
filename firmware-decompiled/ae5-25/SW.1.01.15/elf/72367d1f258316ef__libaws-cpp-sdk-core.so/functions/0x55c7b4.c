@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：忽略大小写比较内存数组与 C 字符串：逐字节查表比较，并要求字符串恰在数组长度处结束。
 // 名称：aws_array_eq_c_str_ignore_case
 // 地址：0x55c7b4
 // 组件：libaws-cpp-sdk-core.so

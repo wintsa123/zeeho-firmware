@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、av_blowfish_crypt_ecb 的调用。
+// 功能：实现 av_blowfish_init：初始化、分配或创建对象并建立所需关联；调用 memcpy、av_blowfish_crypt_ecb，操作全局量 DAT_0003ee64、DAT_0003ee1c，根据条件分支处理，包含循环遍历。
 // 名称：av_blowfish_init
 // 地址：0x17ba0
 // 组件：libavutil.so.54.15.100

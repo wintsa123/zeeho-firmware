@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：读取 timerfd：count 小于 8 返回 -EINVAL；关中断读 64 位 ticks，为 0 时非阻塞返回 -EAGAIN，阻塞则挂入 ctx->wqh 等待队列并调度睡眠，遇信号返回 -ERESTARTSYS；对 alarm 时钟处理被取消状态，有计数后用 __put_user_8 写入用户空间，清零计数并按周期重设 hrtimer（hrtimer_forward_now/hrtimer_start_range_ns）或 alarm（alarm_forward_now/alarm_restart），返回 8 或 -EFAULT
 // 名称：timerfd_read
 // 地址：0xc04bbc38
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_seek、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avio_seek、SBORROW4、CARRY4、FUN_000adb1c、FUN_0003a3e8，使用字符串 "invalid stream index %d "，并访问全局量 LAB_0003b576，根据条件分支处理。
 // 名称：FUN_0003b3dc
 // 地址：0x3b3dc
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_get_environment_value、aws_string_new_from_string 的调用。
+// 功能：确定当前 profile 名称：优先 AWS_PROFILE 环境变量，否则使用默认值；入参 param_1、param_2，主要调用 aws_get_environment_value、aws_string_new_from_string、aws_string_new_from_array，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_get_profile_name
 // 地址：0x54c0b0
 // 组件：libaws-cpp-sdk-core.so

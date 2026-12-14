@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、DataMemoryBarrier 的调用。
+// 功能：保存音频类型、采样率和通道数，向全局音频播放器下发参数并复位延迟中断。
 // 名称：initialize
 // 地址：0x40650
 // 组件：libECSDKFramework.so

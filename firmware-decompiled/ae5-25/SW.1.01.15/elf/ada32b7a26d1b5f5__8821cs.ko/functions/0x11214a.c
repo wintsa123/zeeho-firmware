@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、snprintf 的调用。
+// 功能：实现 ex_halbtc8821c2ant_scan_notify：解析输入并执行相应处理流程；调用 printk、snprintf、notify、FUN_0010dd3c、FUN_0010b7aa，使用字符串 "%s%sRTW: %s"，根据条件分支处理，包含循环遍历。
 // 名称：ex_halbtc8821c2ant_scan_notify
 // 地址：0x11214a
 // 组件：8821cs.ko

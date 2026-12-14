@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_get_database 的调用。
+// 功能：获取指定配对设备支持的 profile 掩码：查槽位映射后返回记录 +0xb4 的 16 位掩码。
 // 名称：app_get_paired_device_supported_profile
 // 地址：0x408c4
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 count、CARRY4 的调用。
+// 功能：把以秒为单位的 duration<long long> 转换为毫秒 duration<long long,milli>：读取 count 后按 1000 倍换算并包含溢出处理。
 // 名称：__cast<long_long,std::ratio<1ll,1ll>>
 // 地址：0x3c3ee4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPixmap::QPixmap、QPainter::QPainter 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QPixmap::QPixmap、QPainter::QPainter、QRegion::boundingRect、QRegion::isEmpty、QRegion::rectCount，操作全局量 LAB_4196d1a8，根据条件分支处理。
 // 名称：FUN_4196d170
 // 地址：0x4196d170
 // 组件：libQt5Widgets.so.5.3.2

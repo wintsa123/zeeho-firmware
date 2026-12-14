@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 CsrUartDrvDeinitialise：处理相关业务逻辑；调用 ap_is_log_enable、get_log_level、__android_log_print、sleep、__stack_chk_fail，使用字符串 "CsrUartDrvDeinitialise"，并访问全局量 DAT_00485d34，根据条件分支处理。
 // 名称：CsrUartDrvDeinitialise
 // 地址：0x2b8384
 // 组件：libGbtsTask.so

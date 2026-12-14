@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 count 的调用。
+// 功能：把秒级 duration 的 count 乘以 1000000000，转成纳秒 duration。
 // 名称：__cast<long_long,std::ratio<1ll,1ll>>
 // 地址：0xc88ba
 // 组件：libtesting-resources.so

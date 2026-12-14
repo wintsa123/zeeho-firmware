@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 uVar1 分派处理分支。
+// 功能：实现 gcoSURF_GetPackedFormat：转换、编码或序列化数据；操作全局量 DAT_00055534，按多分支选择处理路径，读写参数对象字段，使用常量 0x630、0x4c8、0x25e。
 // 名称：gcoSURF_GetPackedFormat
 // 地址：0x20dc8
 // 组件：libGAL.so

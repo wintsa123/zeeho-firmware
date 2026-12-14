@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtUtilSdrGetNofAttributes、CsrBtUtilSdrGetAttributePointer 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 CsrBtUtilSdrGetNofAttributes、CsrBtUtilSdrGetAttributePointer、CsrBtUtilSdpExtractUint、__stack_chk_fail，操作全局量 LAB_0028d188，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0028d0d4
 // 地址：0x28d0d4
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、vsnprintf 的调用。
+// 功能：实现 gzvprintf：处理相关业务逻辑；调用 FUN_4215cba4、FUN_4215cda0、memset、CARRY4、vsnprintf，操作全局量 LAB_4215d226、LAB_4215d1c6，根据条件分支处理，包含循环遍历。
 // 名称：gzvprintf
 // 地址：0x4215d198
 // 组件：libz.so.1.2.11

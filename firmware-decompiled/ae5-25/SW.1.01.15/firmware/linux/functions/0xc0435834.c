@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：读取 cgroup CFS 带宽配额：从 task_group 的 cfs_bandwidth->quota 取有符号值并返回，负值表示不限额，按周期单位换算。
 // 名称：tg_get_cfs_quota
 // 地址：0xc0435834
 // 组件：Linux

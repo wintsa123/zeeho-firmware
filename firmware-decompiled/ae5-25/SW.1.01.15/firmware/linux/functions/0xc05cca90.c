@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的设置路径（usb_stor_set_xfer_buf），调用 usb_stor_access_xfer_buf。
+// 功能：把 usb-storage 内部缓冲区数据写回 scsi_cmnd 的传输缓冲区，并根据写入量更新 residual。
 // 名称：usb_stor_set_xfer_buf
 // 地址：0xc05cca90
 // 组件：Linux

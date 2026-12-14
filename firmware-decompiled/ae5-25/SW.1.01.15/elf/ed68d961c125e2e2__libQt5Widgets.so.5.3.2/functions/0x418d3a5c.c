@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::hide、QPlatformDialogHelper::buttonLayout 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QWidget::hide、QPlatformDialogHelper::buttonLayout、QBoxLayout::addStretch、FUN_418c0192、FUN_418d3790，操作全局量 DAT_419a5a74、LAB_418d3ac6，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_418d3a5c
 // 地址：0x418d3a5c
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _S_maximum：处理相关业务逻辑；调用 std::_Rb_tree_node_base::_S_maximum，包含循环遍历，返回处理结果。
 // 名称：_S_maximum
 // 地址：0x17a964
 // 组件：libalibabacloud-oss-cpp-sdk.so

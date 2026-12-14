@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OCSP_CRLID_new、OCSP_CRLID_free 的调用。
+// 功能：实现 OCSP_crlID_new：初始化、分配或创建对象并建立所需关联；调用 OCSP_CRLID_new、OCSP_CRLID_free、ASN1_IA5STRING_new、ASN1_STRING_set、ASN1_INTEGER_new，操作全局量 LAB_00122f02，根据条件分支处理，返回处理结果。
 // 名称：OCSP_crlID_new
 // 地址：0x122ea0
 // 组件：libcrypto.so.1.1

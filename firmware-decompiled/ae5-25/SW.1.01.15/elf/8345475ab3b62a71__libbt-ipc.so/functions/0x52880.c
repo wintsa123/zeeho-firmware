@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hid_kbd_get_state 的调用。
+// 功能：查询 HID 键盘设备是否已连接（状态==3）。
 // 名称：hid_kbd_get_connected_device
 // 地址：0x52880
 // 组件：libbt-ipc.so

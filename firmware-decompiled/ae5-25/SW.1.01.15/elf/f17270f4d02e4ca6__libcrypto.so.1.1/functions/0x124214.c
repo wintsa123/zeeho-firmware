@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_pkey_ctx、ERR_put_error 的调用。
+// 功能：实现 OCSP_basic_sign_ctx：转换、编码或序列化数据；调用 EVP_MD_CTX_pkey_ctx、ERR_put_error、EVP_PKEY_CTX_get0_pkey、X509_check_private_key、OCSP_basic_add1_cert，使用字符串 "crypto/ocsp/ocsp_srv.c"，并访问全局量 LAB_00124254，根据条件分支处理。
 // 名称：OCSP_basic_sign_ctx
 // 地址：0x124214
 // 组件：libcrypto.so.1.1

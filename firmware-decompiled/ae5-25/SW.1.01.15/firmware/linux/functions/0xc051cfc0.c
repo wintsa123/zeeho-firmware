@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：sysfs 设置合并策略：先清 NOMERGES/NOXBM 两位，写入 2 时置位禁止合并，写入非 0 且非 2 时置位 NOXBM，0 表示启用全部合并。
 // 名称：queue_nomerges_store
 // 地址：0xc051cfc0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_queue_purge、__wake_up 的调用。
+// 功能：处理 unix 数据报对端断开：清空发送队列并唤醒等待者。
 // 名称：unix_dgram_disconnected
 // 地址：0xc06965a8
 // 组件：Linux

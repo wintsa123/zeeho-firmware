@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000204c8、FUN_00020e90。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_00020e90、FUN_000218c0、FUN_00021a34、FUN_00020f40，使用字符串 "RRM: non-measurement report element in measur…"，并访问全局量 LAB_00021ad4，根据条件分支处理。
 // 名称：FUN_00021aaa
 // 地址：0x21aaa
 // 组件：wpa_supplicant

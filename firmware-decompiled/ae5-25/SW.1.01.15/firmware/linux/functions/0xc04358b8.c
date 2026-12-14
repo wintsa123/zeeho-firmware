@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：读取 cgroup CFS 带宽周期：从 task_group 的 cfs_bandwidth 中取 period 字段返回（微秒）。
 // 名称：tg_get_cfs_period
 // 地址：0xc04358b8
 // 组件：Linux

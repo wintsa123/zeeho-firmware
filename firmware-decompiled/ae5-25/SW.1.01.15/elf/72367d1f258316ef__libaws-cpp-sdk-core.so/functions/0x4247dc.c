@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：校验第五份数组列表有效性：重新计算容量，检查 current_size 与当前数据匹配、容量上界、item_size 非零、allocator 与 data 的组合约束。
 // 名称：FUN_004247dc
 // 地址：0x4247dc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_platform_zeroize 的调用。
+// 功能：实现 mbedtls_entropy_gather：处理相关业务逻辑；调用 FUN_00022c8c、mbedtls_platform_zeroize，操作全局量 LAB_00022d34，根据条件分支处理，包含循环遍历。
 // 名称：mbedtls_entropy_gather
 // 地址：0x22e12
 // 组件：libaiot.so

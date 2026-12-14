@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、assoc_array_delete 的调用。
+// 功能：从 keyring 删除指定 key：写锁下 assoc_array_delete 定位匹配项，assoc_array_apply_edit 提交删除并调用 key_payload_reserve 更新配额。
 // 名称：key_unlink
 // 地址：0xc05009fc
 // 组件：Linux

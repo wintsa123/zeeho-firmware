@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kick_khubd 的调用。
+// 功能：唤醒 hub 工作线程处理待处理事件。
 // 名称：usb_kick_hub_wq
 // 地址：0xc05bbc90
 // 组件：Linux

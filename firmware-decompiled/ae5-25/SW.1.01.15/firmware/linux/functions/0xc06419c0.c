@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、nla_put 的调用。
+// 功能：导出单个动作：写入 TCA_ACT_KIND 属性（动作名称）、拷贝统计信息、开始 TCA_ACT_OPTIONS 嵌套属性并调用动作 ops->dump 回调（+0x28）输出参数，成功后回填嵌套属性长度返回结果，失败裁剪 skb 返回 -1。
 // 名称：tcf_action_dump_1
 // 地址：0xc06419c0
 // 组件：Linux

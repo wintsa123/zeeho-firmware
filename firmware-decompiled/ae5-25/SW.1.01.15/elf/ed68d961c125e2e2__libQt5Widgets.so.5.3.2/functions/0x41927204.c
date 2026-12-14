@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRegion、QPersistentModelIndex 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_418ec728、FUN_4192985c、QRegion::~QRegion、FUN_4186e0ca、QPersistentModelIndex::~QPersistentModelIndex，操作全局量 PTR_FUN_41927204_1_41a2ce40、PTR_FUN_41906cb4_1_41a2c09c，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41927204
 // 地址：0x41927204
 // 组件：libQt5Widgets.so.5.3.2

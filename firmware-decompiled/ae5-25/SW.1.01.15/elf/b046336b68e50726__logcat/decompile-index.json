@@ -9,7 +9,7 @@
     "external": 49,
     "entries": 113,
     "functions": 64,
-    "unconfirmed": 9,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -480,9 +480,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10fa4.c",
-      "sha256": "8ddf24d4ed6baaa7203edc4add0175818e328365533625d16268744d49d5ab0f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f206660867bfca76f0adac24d868d773fe1968622edcd420c62ca0d2d7dd4193",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android_log_format_new、strcmp、logprint_run_tests、FUN_000119b8、getopt；使用字符串 \"--test\"；并访问全局量 DAT_000230ec"
     },
     {
       "address": "0x118cc",
@@ -546,9 +547,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1198c.c",
-      "sha256": "6c7690e24a5fb49ef890e624cd8978d9d2ca3a5e67bc34e07e5a135cd47c3382",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fdf9bb3bb424e9ff9bf9d76dda3fb1882740902642d6eaaeb2f66a1acc5bedbd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_000119b2；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x119b8",
@@ -565,9 +567,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x119fc.c",
-      "sha256": "01b5d221ce8e8d10fd3e08638241050e679ae611238638514cd5591b162324c9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0175fedb2fcf35178eb83164f71d50af0cc0c51ff8c863910cc4b6096a4354c7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android_log_formatFromString、android_log_setPrintFormat；操作全局量 DAT_000230ec；根据条件分支处理"
     },
     {
       "address": "0x11a20",
@@ -575,9 +578,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11a20.c",
-      "sha256": "657c97f05f183bc3cdb9e41e0e22ce8fef282b9938eae4af84600f20da0fe9ca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "98dca111116aa4d32f8318743188785fa3fcba6aff4445bbe63dca4a9df60f28",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 snprintf、strlen、write、perror、exit；使用字符串 \"--------- beginning of %s \"；并访问全局量 DAT_000230f4"
     },
     {
       "address": "0x11a94",
@@ -594,9 +598,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11ab4.c",
-      "sha256": "793b3f1e249855b21ae40bffad0a78d10f31f72e2a0e032dcb4d1b74c84d3d47",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "da61e831a447ff3f1e7b3d7b03057b473fee653466173a9d68a58931df46daa9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android_log_processLogBuffer、android_log_processBinaryLogBuffer、android_log_shouldPrintLine、android_log_printLogLine、perror；使用字符串 \"output error\"；并访问全局量 DAT_000230f8"
     },
     {
       "address": "0x11c4c",
@@ -604,9 +609,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11c4c.c",
-      "sha256": "6d7c3b6823e8d054a3888a9f0f8e43a7aaf34a78e06ff639f40496ad1cf029ba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e29c8e0e92373c680421b3f3b94fb9ae0909e5ed6d9877561f4dafdefa18d262",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 write、__errno_location；操作全局量 DAT_000230e4；根据条件分支处理"
     },
     {
       "address": "0x11c78",
@@ -614,9 +620,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11c78.c",
-      "sha256": "b943894b0f9d000adafb7caf874a6ec41dba2ef5803487ddd25f18dd55a3ac57",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eba1fc4cecf01dafdc7bd092fad7cc605a6f3a52874eeb8160c7345ad95ef813",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011a20、FUN_00011ab4、FUN_00011c4c、FUN_00011a94；操作全局量 DAT_000230fc；根据条件分支处理"
     },
     {
       "address": "0x11ca8",
@@ -624,9 +631,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11ca8.c",
-      "sha256": "fe952b1ef8e0fa43420ef796153ccc0cba8cd75f237493e79a904eea3389fa44",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ac7748f598145cf2f06b5f9beca8b712126ddb885f9fd698edcedb676c094e47",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x11cec",
@@ -634,9 +642,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11cec.c",
-      "sha256": "b961a1a4233bedc97bc48e3d76beb062b70485f3bf665a5e76342ef92b796030",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fa3f806dad7aa99942c5283412309255615075c9f0c3cf2bcbbe8b8b055cf4c3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00010e10"
     },
     {
       "address": "0x11cf8",

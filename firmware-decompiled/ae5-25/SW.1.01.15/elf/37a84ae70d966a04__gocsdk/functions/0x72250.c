@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_widen_init、std::ostream::put 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 _M_widen_init、std::ostream::put、std::ostream::flush、std::__ostream_insert<char,std::char_traits<char>>、std::ios::clear，使用字符串 "# Fatal error in"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00072250
 // 地址：0x72250
 // 组件：gocsdk

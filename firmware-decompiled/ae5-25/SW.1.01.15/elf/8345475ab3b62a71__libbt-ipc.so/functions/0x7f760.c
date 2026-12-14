@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcAec_SetConfigCore 的调用。
+// 功能：设置 AEC 运行参数：校验实例状态及模式/延迟校正/非线性处理参数范围后写入配置核心。
 // 名称：WebRtcAec_set_config
 // 地址：0x7f760
 // 组件：libbt-ipc.so

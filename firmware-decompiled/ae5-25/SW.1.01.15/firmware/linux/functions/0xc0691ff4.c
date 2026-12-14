@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_policy_bysel_ctx、xfrm_policy_byid 的调用。
+// 功能：处理用户态策略过期/失效请求：查找策略、删除并按需调用 km_policy_expired。
 // 名称：xfrm_add_pol_expire
 // 地址：0xc0691ff4
 // 组件：Linux

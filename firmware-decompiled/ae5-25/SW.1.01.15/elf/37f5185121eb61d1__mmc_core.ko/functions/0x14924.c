@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmc_flush_cache、mmc_set_clock 的调用。
+// 功能：实现 mmc_reset：清理、释放相关资源或注销对象；调用 mmc_flush_cache、mmc_set_clock、mmc_set_initial_state、FUN_000135f8、mmc_power_cycle，根据条件分支处理，读写参数对象字段。
 // 名称：mmc_reset
 // 地址：0x14924
 // 组件：mmc_core.ko

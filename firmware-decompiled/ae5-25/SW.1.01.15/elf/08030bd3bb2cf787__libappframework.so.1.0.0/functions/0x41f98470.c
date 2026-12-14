@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toLocal8Bit_helper 的调用。
+// 功能：QString::toLocal8Bit() &&：将 QString 内容按本地 8 位编码转换为 QByteArray 返回（右值重载）。
 // 名称：toLocal8Bit
 // 地址：0x41f98470
 // 组件：libappframework.so.1.0.0

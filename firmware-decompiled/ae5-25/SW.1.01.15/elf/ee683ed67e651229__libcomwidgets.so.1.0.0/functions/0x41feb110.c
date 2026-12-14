@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：QList<int> 节点搬移辅助：目标与源不同且区间长度为正时用 memcpy 把 param_3 起的 param_2-param_1 字节复制到 param_1。
 // 名称：FUN_41feb110
 // 地址：0x41feb110
 // 组件：libcomwidgets.so.1.0.0

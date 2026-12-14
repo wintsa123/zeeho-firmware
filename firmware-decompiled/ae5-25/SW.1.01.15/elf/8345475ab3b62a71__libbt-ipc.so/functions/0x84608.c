@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtc_MoveReadPtr 的调用。
+// 功能：移动远端参考缓冲读指针：同步移动已加窗/未加窗缓冲并更新系统延迟计数。
 // 名称：WebRtcAec_MoveFarReadPtr
 // 地址：0x84608
 // 组件：libbt-ipc.so

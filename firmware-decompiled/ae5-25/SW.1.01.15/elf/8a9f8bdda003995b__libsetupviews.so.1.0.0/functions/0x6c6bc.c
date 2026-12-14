@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：SetupView::exeFuncSet：调用 SetupControl::exeItemSetting 执行设置项，并以其返回码作为消息类型调用 refreshView 刷新界面，固定返回 0。
 // 名称：exeFuncSet
 // 地址：0x6c6bc
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：MakeUniqueArray<unsigned char>：调用 NewArray<unsigned char>(count, tag) 分配数组并封装为 unique_ptr<unsigned char, Aws::ArrayDeleter> 返回。
 // 名称：MakeUniqueArray<unsigned_char>
 // 地址：0x33dd44
 // 组件：libaws-cpp-sdk-core.so

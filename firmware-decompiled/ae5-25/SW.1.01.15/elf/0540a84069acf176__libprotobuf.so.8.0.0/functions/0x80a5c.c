@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、std::_Rb_tree_decrement 的调用。
+// 功能：实现 _M_insert_unique_<std::pair<std::__cxx11::string_const,google::protobuf::FileDescriptorProto_cons…：查询、读取或获取所需数据；调用 memcmp、std::_Rb_tree_decrement、_M_get_insert_unique_pos、std::_Rb_tree_increment，操作全局量 LAB_00080b40、LAB_00080afc，根据条件分支处理，读写参数对象字段。
 // 名称：_M_insert_unique_<std::pair<std::__cxx11::string_const,google::protobuf::FileDescriptorProto_const*>,std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,google::protobuf::FileDescriptorProto_const*>,std::_Select1st<std::pair<std::__cxx11::string_const,google::protobuf::FileDescriptorProto_const*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,google::protobuf::FileDescriptorProto_const*>>>::_Alloc_node>
 // 地址：0x80a5c
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::QByteArray 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QByteArray::QByteArray、FUN_414d7b48、FUN_414d7bbc，使用字符串 "Afghanistan Standard Time"，并访问全局量 DAT_4164a8e8，根据条件分支处理。
 // 名称：FUN_415161c2
 // 地址：0x415161c2
 // 组件：libQt5Core.so.5.3.2

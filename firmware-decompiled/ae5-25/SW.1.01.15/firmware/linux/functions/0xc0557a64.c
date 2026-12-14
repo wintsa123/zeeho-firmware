@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的刷新路径（tty_ldisc_flush），调用 tty_ldisc_ref、tty_buffer_flush、ldsem_up_read。
+// 功能：清空 tty 线路规程输入缓冲：取 ldisc 引用，调用 tty_buffer_flush，释放 ldsem 读锁
 // 名称：tty_ldisc_flush
 // 地址：0xc0557a64
 // 组件：Linux

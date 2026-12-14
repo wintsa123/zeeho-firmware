@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dma_cache_maint_page、disableIRQinterrupts 的调用。
+// 功能：DMA 页设备到 CPU 缓存维护：对跨页范围做 cache 失效，并把相关页标记为已缓存
 // 名称：__dma_page_dev_to_cpu
 // 地址：0xc0412438
 // 组件：Linux

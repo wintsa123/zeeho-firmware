@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、ATOMIC_READ 的调用。
+// 功能：实现 LeaveAllPowerSaveMode：设置、写入或发送数据；调用 printk、s、ATOMIC_READ、rtw_mi_get_assoc_if_num、p2p_ps_wk_cmd，使用字符串 "%s%sRTW: %s(%s): bup=%d Skip! "，根据条件分支处理，读写参数对象字段。
 // 名称：LeaveAllPowerSaveMode
 // 地址：0x437cc
 // 组件：8733bs.ko

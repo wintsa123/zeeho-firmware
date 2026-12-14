@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_clean_all_csi_mask、phydm_csi_mask_enable 的调用。
+// 功能：实现 phydm_csi_mask_setting：处理相关业务逻辑；调用 phydm_clean_all_csi_mask、phydm_csi_mask_enable、printk、phydm_find_fc、phydm_find_intf_distance，使用字符串 "Don\'t care"，并访问全局量 LAB_000e971c，根据条件分支处理。
 // 名称：phydm_csi_mask_setting
 // 地址：0xe96aa
 // 组件：8821cs.ko

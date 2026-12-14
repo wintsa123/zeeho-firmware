@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_NAME_ENTRY_new、X509_NAME_ENTRY_set_object 的调用。
+// 功能：实现 X509_NAME_ENTRY_create_by_OBJ：初始化、分配或创建对象并建立所需关联；调用 X509_NAME_ENTRY_new、X509_NAME_ENTRY_set_object、X509_NAME_ENTRY_set_data、X509_NAME_ENTRY_free，操作全局量 LAB_00160ea4，根据条件分支处理。
 // 名称：X509_NAME_ENTRY_create_by_OBJ
 // 地址：0x160e64
 // 组件：libcrypto.so.1.1

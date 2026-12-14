@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined1 *)(*(int *)(param_1 + 0xc) + 0x140) 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000337a0、FUN_0007fe6c、FUN_00034118、FUN_00084c0c、d，使用字符串 "DFS: Selecting random channel"，并访问全局量 LAB_000801e8，按多分支选择处理路径。
 // 名称：FUN_000800cc
 // 地址：0x800cc
 // 组件：hostapd

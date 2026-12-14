@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_DetachItemFromObject、cJSON_Delete 的调用。
+// 功能：实现 cJSON_DeleteItemFromObject：清理、释放相关资源或注销对象；调用 cJSON_DetachItemFromObject、__stack_chk_fail、cJSON_Delete，根据条件分支处理。
 // 名称：cJSON_DeleteItemFromObject
 // 地址：0x2bdd18
 // 组件：libGbtsTask.so

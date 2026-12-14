@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、nmea_parser_buff_clear 的调用。
+// 功能：实现 nmea_parser_real_push：中止执行流程或报告断言失败；调用 __assert_fail、nmea_parser_buff_clear、memcpy、nmea_find_tail、nmea_pack_type，使用字符串 "parser && parser->buffer"，并访问全局量 LAB_000145ec，按多分支选择处理路径。
 // 名称：nmea_parser_real_push
 // 地址：0x145a8
 // 组件：libnmea.so.0.5.3

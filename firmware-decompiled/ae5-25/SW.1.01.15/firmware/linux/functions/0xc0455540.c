@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 update_iter 的调用。
+// 功能：kallsyms 的 seq_file 起始回调：调用 update_iter 按传入位置加载迭代信息，成功返回私有迭代器。
 // 名称：s_start
 // 地址：0xc0455540
 // 组件：Linux

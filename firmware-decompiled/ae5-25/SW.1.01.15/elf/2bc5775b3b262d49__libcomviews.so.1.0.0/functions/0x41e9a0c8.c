@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QVariant::QVariant 的调用。
+// 功能：CarPlay 确认对话框超时槽：发送确认事件后清理对话框。
 // 名称：confirmCPDialogTimeSlot
 // 地址：0x41e9a0c8
 // 组件：libcomviews.so.1.0.0

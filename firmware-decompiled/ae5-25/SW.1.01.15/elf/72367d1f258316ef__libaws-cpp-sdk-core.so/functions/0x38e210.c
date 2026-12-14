@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回当前 AES-CBC 密钥长度（根据密钥大小返回 128/192/256 bit）。
 // 名称：GetKeyLengthBits
 // 地址：0x38e210
 // 组件：libaws-cpp-sdk-core.so

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 691 · 未确认 404 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 691 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libdiscplayer_service.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · getInterfaceDescriptor、onAsBinder。以下功能依据静态注释推断。
+共享库 · DVDCCBufCtrlCallbackFunc、DVDVRCallbackFunc、VCDCallbackFunc。以下功能依据静态注释推断。
 
-- [0x29c7c](functions/0x29c7c.c) IDiscPlayerCallback：读取 InterfaceDescriptor。
-- [0x29c98](functions/0x29c98.c) BpInterface：处理 AsBinder 事件。
-- [0x29c9c](functions/0x29c9c.c) BnInterface：处理 AsBinder 事件。
+- [0x29cac](functions/0x29cac.c) 实现 DVDCCBufCtrlCallbackFunc：处理相关业务逻辑；调用 BpDiscPlayerCallback::DVDCCBufCtrlCallbackFunc、android::Parcel::Parcel、spdiscplayer::IDiscPlayerCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "DiscPlayerServer…
+- [0x29d44](functions/0x29d44.c) 实现 DVDVRCallbackFunc：处理相关业务逻辑；调用 BpDiscPlayerCallback::DVDVRCallbackFunc、android::Parcel::Parcel、spdiscplayer::IDiscPlayerCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "DiscPlayerServer"，根据条件分支处理，读写参…
+- [0x29df4](functions/0x29df4.c) 实现 VCDCallbackFunc：处理相关业务逻辑；调用 BpDiscPlayerCallback::VCDCallbackFunc、android::Parcel::Parcel、spdiscplayer::IDiscPlayerCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "DiscPlayerServer"，根据条件分支处理，读写参数对象字段。
 
 ## 调用线索
 

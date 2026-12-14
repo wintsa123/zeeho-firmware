@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SetupBtView 信号分发器：index 1 的 LoadPlugIn 槽加载 libbtsettingctrl.so（版本 BtSettingControl/0.1），失败打印 [err]load libbtsettingctrl.so eror. / dynamic change err；成功调用插件虚方法初始化并 connect BtSettingControl::exit() 到 exitSlot；index 2 为 exitSlot（deleteLater）；index 0 为 paintFinished；并处理元方法清理。
 // 名称：FUN_000a56d8
 // 地址：0xa56d8
 // 组件：libsetupviews.so.1.0.0

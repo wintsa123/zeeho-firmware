@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 map、shared_ptr 的调用。
+// 功能：AWSUrlPresigner::GeneratePresignedUrl：组装请求并调用签名器的 PresignRequest，生成带查询签名参数的预签名 URL 字符串。（参数：Aws::Http::URI const&, Aws::Http::HttpMethod, char const*, char const*, char const*, long long, std::shared_ptr<Aws::Http::ServiceSpecificParameters> const）
 // 名称：GeneratePresignedUrl[abi:cxx11]
 // 地址：0x37a37c
 // 组件：libaws-cpp-sdk-core.so

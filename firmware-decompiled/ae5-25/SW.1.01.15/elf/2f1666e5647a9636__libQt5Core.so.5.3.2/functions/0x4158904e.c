@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4157fc0e、FUN_41588aba。
+// 功能：实现 rowCount：检查条件或比较数据并返回判断结果；调用 QSortFilterProxyModel::rowCount、FUN_4157fc0e、FUN_41588aba，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rowCount
 // 地址：0x4158904e
 // 组件：libQt5Core.so.5.3.2

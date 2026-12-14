@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的关闭路径（tty_ldisc_close），调用 warn_slowpath_null。
+// 功能：关闭线路规程：校验并清除 TTY_LDISC_OPEN 标志，调用 ldisc->ops->close 回调
 // 名称：tty_ldisc_close
 // 地址：0xc0557a88
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QStandardItemModel::mimeData。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41bbe080、FUN_41bba6a2，操作全局量 LAB_41bbe190，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41bbe174
 // 地址：0x41bbe174
 // 组件：libQt5Gui.so.5.3.2

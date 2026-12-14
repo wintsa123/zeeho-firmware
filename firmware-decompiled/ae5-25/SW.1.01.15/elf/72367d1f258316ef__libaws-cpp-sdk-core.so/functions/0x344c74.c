@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 功能：_Rb_tree 的 _M_destroy_node：用节点分配器对节点的 value 部分执行 allocator_traits::destroy。
 // 名称：_M_destroy_node
 // 地址：0x344c74
 // 组件：libaws-cpp-sdk-core.so

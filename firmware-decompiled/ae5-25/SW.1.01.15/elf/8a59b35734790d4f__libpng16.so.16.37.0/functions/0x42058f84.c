@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_error、png_malloc_warn 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 png_error、png_malloc_warn、png_free、memcpy，使用字符串 "Potential overflow of save_buffer"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_42058f84
 // 地址：0x42058f84
 // 组件：libpng16.so.16.37.0

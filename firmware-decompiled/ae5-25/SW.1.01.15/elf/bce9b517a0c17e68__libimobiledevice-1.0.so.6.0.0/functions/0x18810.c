@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_to_bin、service_send 的调用。
+// 功能：实现 property_list_service_send_binary_plist：设置、写入或发送数据；调用 block、plist_to_bin、service_send、free，操作全局量 LAB_0001857c，根据条件分支处理，读写参数对象字段。
 // 名称：property_list_service_send_binary_plist
 // 地址：0x18810
 // 组件：libimobiledevice-1.0.so.6.0.0

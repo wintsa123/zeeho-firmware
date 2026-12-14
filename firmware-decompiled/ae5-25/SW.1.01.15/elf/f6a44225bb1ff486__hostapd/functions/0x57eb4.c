@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 if_nametoindex、ioctl 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000342de、ioctl、__errno_location、strerror、FUN_000337a0，使用字符串 "Could not remove interface %s from bridge %s:…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00057eb4
 // 地址：0x57eb4
 // 组件：hostapd

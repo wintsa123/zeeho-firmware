@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tbdaddr_is_static、dm_sm_remove_device 的调用。
+// 功能：实现 dm_sm_ulp_update_pairing_info：设置、写入或发送数据；调用 FUN_0025dcec、tbdaddr_is_static、FUN_0025dd60、dm_sm_remove_device、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：dm_sm_ulp_update_pairing_info
 // 地址：0x25e640
 // 组件：libGbtsTask.so

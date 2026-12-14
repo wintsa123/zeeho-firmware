@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfc_find_chan_by_id、rfc_is_timer_running 的调用。
+// 功能：实现 rfc_handle_linestatus_req：解析输入并执行相应处理流程；调用 rfc_find_chan_by_id、rfc_is_timer_running、rfc_validate_line_status、__stack_chk_fail、rfc_create_linestatus_cmdrsp，操作全局量 LAB_002815da，根据条件分支处理，读写参数对象字段。
 // 名称：rfc_handle_linestatus_req
 // 地址：0x28150c
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kernfs_refresh_inode 的调用。
+// 功能：kernfs inode 的 permission 检查：若 requested_mask 含 MAY_NOT_BLOCK 标志则返回 -EAGAIN(-10) 让 VFS 重试；否则刷新节点属性后调用 generic_permission 判定权限。
 // 名称：kernfs_iop_permission
 // 地址：0xc04cc36c
 // 组件：Linux

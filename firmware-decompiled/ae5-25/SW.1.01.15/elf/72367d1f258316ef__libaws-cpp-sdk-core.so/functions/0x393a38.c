@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 External::tinyxml2::XMLNode::Parent、XmlNode 的调用。
+// 功能：取 tinyxml2 父节点，再经其虚函数转换为 XMLNode 后包装为 XmlNode。
 // 名称：Parent
 // 地址：0x393a38
 // 组件：libaws-cpp-sdk-core.so

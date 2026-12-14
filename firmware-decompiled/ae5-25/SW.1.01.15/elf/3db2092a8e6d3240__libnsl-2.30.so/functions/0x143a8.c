@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__mempcpy 的调用。
+// 功能：实现 nis_leaf_of_r：处理相关业务逻辑；调用 coprocessor_movefromRt、__mempcpy，操作全局量 LAB_000143f2，根据条件分支处理，包含循环遍历。
 // 名称：nis_leaf_of_r
 // 地址：0x143a8
 // 组件：libnsl-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memset 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000204c8、FUN_00020f7a、memset、FUN_00075350、FUN_000b3ec4，使用字符串 "WPS: * Encrypted Settings"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000759ec
 // 地址：0x759ec
 // 组件：wpa_supplicant

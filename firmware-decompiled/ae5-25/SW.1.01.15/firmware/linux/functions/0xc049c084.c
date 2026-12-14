@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getname_kernel、filename_mountpoint 的调用。
+// 功能：内核版挂载点路径解析：getname_kernel 包装内核路径，filename_mountpoint 解析到 mountpoint path。
 // 名称：kern_path_mountpoint
 // 地址：0xc049c084
 // 组件：Linux

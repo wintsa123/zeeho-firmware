@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 this 偏移 8 处的操作。
+// 功能：实现 _M_set_length_and_sharable：检查条件或比较数据并返回判断结果；调用 std::string::_Rep::_M_set_length_and_sharable，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_M_set_length_and_sharable
 // 地址：0x2880d0
 // 组件：libECSDK.so

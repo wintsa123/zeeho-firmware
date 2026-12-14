@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002a4d0、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_00015694，使用字符串 "non-virtual pointer to member function call"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000171a0
 // 地址：0x171a0
 // 组件：libubsan.so.1.0.0

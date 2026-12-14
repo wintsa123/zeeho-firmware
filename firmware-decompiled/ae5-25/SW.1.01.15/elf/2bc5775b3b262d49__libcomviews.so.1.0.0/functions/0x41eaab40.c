@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：接收并保存 EasyConnect 二维码 URL 到 mUrlStr 字符串成员并打印调试。
 // 名称：ecGetQRCodeUrl
 // 地址：0x41eaab40
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_sha1、EVP_sha256 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_sha1、EVP_sha256、EVP_md5、FUN_000252ba、HMAC_CTX_new，根据条件分支处理，返回处理结果。
 // 名称：FUN_000b111e
 // 地址：0xb111e
 // 组件：wpa_supplicant

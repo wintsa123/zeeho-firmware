@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Tp_allocator 的调用。
+// 功能：vector<vector<double>>::_M_fill_initialize：以 __uninitialized_fill_n_a 把给定 vector<double> 拷贝填充 n 个元素并设置 finish。
 // 名称：_M_fill_initialize
 // 地址：0xc591e
 // 组件：libtesting-resources.so

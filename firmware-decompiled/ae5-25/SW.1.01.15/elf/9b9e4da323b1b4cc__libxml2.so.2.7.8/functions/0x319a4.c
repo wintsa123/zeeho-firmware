@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 0x80。
+// 功能：实现 xmlCopyCharMultiByte：复制、移动或整理数据；调用 FUN_00031060，使用字符串 "Internal error, xmlCopyCharMultiByte 0x%X out…"，根据条件分支处理，包含循环遍历。
 // 名称：xmlCopyCharMultiByte
 // 地址：0x319a4
 // 组件：libxml2.so.2.7.8

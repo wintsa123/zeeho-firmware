@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理 OTA 下载进度消息：仅在 OTA 进行且需求检查通过时解析 JSON 的 progress 字段（stoi）并发出下载进度信号，同时刷新自动关机定时器。
 // 名称：otaDownloadProgressMessage
 // 地址：0x4d9e4
 // 组件：libapis.so.1.0.0

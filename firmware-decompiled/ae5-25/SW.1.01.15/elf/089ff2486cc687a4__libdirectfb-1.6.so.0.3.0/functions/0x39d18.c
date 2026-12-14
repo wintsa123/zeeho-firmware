@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_malloc、direct_messages_warn 的调用。
+// 功能：实现 Blit：处理相关业务逻辑；调用 block、DirectFB::IGraphicsState_Requestor::Blit、direct_malloc、direct_messages_warn、fusion_call_execute3，使用字符串 "Blit"，根据条件分支处理，返回处理结果。
 // 名称：Blit
 // 地址：0x39d18
 // 组件：libdirectfb-1.6.so.0.3.0

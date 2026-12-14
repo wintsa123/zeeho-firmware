@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、ipv6_push_frag_opts 的调用。
+// 功能：根据 cork 数据构造完整 IPv6 skb：分配头部、添加扩展选项、计算流标签/载荷长度并返回 skb。
 // 名称：__ip6_make_skb
 // 地址：0xc069ba60
 // 组件：Linux

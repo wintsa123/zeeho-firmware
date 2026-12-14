@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件 slot_delayCheckisLearn 中可见停止定时器。
+// 功能：延迟检查轮胎学习状态：仅在 MCU 胎压配置下读取轮胎信息与故障位，更新学习属性并在状态变化时重刷轮胎，最后停止定时器。
 // 名称：slot_delayCheckisLearn
 // 地址：0x7a6bc
 // 组件：libcfeasyconnect.so

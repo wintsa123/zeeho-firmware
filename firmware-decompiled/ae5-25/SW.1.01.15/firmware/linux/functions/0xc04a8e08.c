@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xattr_permission、__vfs_getxattr 的调用。
+// 功能：带权限检查的 vfs_getxattr 入口：先以 XATTR_PERM_READ(4) 调用 xattr_permission，通过后调用 __vfs_getxattr 读取 xattr 值
 // 名称：vfs_getxattr
 // 地址：0xc04a8e08
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogPrint 的调用。
+// 功能：实现 play：处理相关业务逻辑；调用 playback::SwapPlayer::play、LogPrint，使用字符串 "<3>[xxxxxxxxxx][%s %s %s %d] ERR:"，根据条件分支处理，读写参数对象字段。
 // 名称：play
 // 地址：0x14f60
 // 组件：libplaybackservice.so

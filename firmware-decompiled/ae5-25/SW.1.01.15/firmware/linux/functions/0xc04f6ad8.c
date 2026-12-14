@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的读取路径（yaffs_tags_marshall_read），调用 yaffs_get_temp_buffer、software_udf、yaffs_unpack_tags2。
+// 功能：YAFFS2 tags marshall 读取：按是否带 OOB 数据选择缓冲/临时缓冲，调用底层读回调，解包或解包+ECC 校验标签，汇总错误状态并更新统计，返回是否成功。
 // 名称：yaffs_tags_marshall_read
 // 地址：0xc04f6ad8
 // 组件：Linux

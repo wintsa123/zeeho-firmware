@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetUnitTestImpl、UnitTestImpl::catch_exceptions 的调用。
+// 功能：在 catch_exceptions 控制下调用测试对象的无参成员函数（void 返回），异常路径转交 SEH 版本。
 // 名称：HandleExceptionsInMethodIfSupported<testing::Test,void>
 // 地址：0xc20fa
 // 组件：libtesting-resources.so

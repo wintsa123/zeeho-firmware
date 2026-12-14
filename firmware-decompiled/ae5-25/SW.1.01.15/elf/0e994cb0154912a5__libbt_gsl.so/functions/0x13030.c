@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logsystem_get_level 的调用。
+// 功能：实现 GL_QueueGetUsedList：查询、读取或获取所需数据；调用 logsystem_get_level、puts，使用字符串 "[Bt_Stack][gsl_queue]The queueId is incorrect…"，根据条件分支处理，读写参数对象字段。
 // 名称：GL_QueueGetUsedList
 // 地址：0x13030
 // 组件：libbt_gsl.so

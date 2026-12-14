@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NextChar、std::__cxx11::string::_M_create 的调用。
+// 功能：实现 ConsumeNumber：处理相关业务逻辑；调用 google::protobuf::io::Tokenizer::ConsumeNumber、NextChar、std::__cxx11::string::_M_create、operator_delete，使用字符串 ""0x" must be followed by hex digits."，并访问全局量 LAB_00095b04，根据条件分支处理。
 // 名称：ConsumeNumber
 // 地址：0x95abc
 // 组件：libprotobuf.so.8.0.0

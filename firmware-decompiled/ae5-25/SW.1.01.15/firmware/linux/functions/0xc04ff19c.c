@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_doulongvec_minmax 的调用。
+// 功能：sysvipc proc ulong 参数处理：权限检查后调用 proc_doulongvec_minmax 读写 IPC 参数。
 // 名称：proc_ipc_doulongvec_minmax
 // 地址：0xc04ff19c
 // 组件：Linux

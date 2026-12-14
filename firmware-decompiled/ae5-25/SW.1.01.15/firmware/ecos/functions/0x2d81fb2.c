@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 2 写入 piVar4 偏移 0x38 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1adfc、FUN_ram_02e6869e、FUN_ram_02d7f3a0、FUN_ram_02d2cf62、FUN_ram_02e472a8，使用字符串 "[SYS]I:%x|"，并访问全局量 LAB_ram_02d8210e，根据条件分支处理。
 // 名称：FUN_ram_02d81fb2
 // 地址：0x2d81fb2
 // 组件：eCos

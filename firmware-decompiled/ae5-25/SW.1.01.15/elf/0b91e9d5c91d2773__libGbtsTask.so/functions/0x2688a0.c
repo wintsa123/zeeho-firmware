@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMemDup、DM_SendMessage 的调用。
+// 功能：实现 dm_sm_handle_unregister_req：清理、释放相关资源或注销对象；调用 FUN_00268850、CsrMemDup、__stack_chk_fail、DM_SendMessage，根据条件分支处理，读写参数对象字段。
 // 名称：dm_sm_handle_unregister_req
 // 地址：0x2688a0
 // 组件：libGbtsTask.so

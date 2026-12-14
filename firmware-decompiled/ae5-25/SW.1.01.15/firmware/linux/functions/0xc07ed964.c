@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vmalloc、kmem_cache_alloc 的调用。
+// 功能：初始化 Android logger 日志驱动：用 vmalloc 分配 256KB 日志缓冲区，分配并初始化 logger 结构、名称与等待队列，挂入设备链表并注册杂项设备。
 // 名称：logger_init
 // 地址：0xc07ed964
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_key、_M_get_insert_unique_pos 的调用。
+// 功能：执行红黑树节点插入/就地构造（键类型 std::string_const），维护平衡与父子链接
 // 名称：_M_emplace_unique<std::__cxx11::string_const&,long_long&>
 // 地址：0x321878
 // 组件：libaws-cpp-sdk-core.so

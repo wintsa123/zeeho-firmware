@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write、ps_getpid 的调用。
+// 功能：实现 td_thr_setfpregs：处理相关业务逻辑；调用 write、ps_getpid、ps_lsetfpregs、FUN_00013178，使用字符串 "td_thr_setfpregs "，并访问全局量 DAT_00025190，根据条件分支处理。
 // 名称：td_thr_setfpregs
 // 地址：0x11c88
 // 组件：libthread_db-1.0.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、VectorShiftRight 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_log、VectorShiftRight、FUN_003e7d00、FUN_00269e80，使用字符串 "dc<0 at %dx%d "，并访问全局量 LAB_0026ab30，根据条件分支处理。
 // 名称：FUN_0026a324
 // 地址：0x26a324
 // 组件：libavcodec.so.56.13.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_iface_dynamic_chk_wk_hdl 的调用。
+// 功能：实现 _rtw_mi_dynamic_chk_wk_hdl：处理相关业务逻辑；调用 rtw_iface_dynamic_chk_wk_hdl，返回处理结果。
 // 名称：_rtw_mi_dynamic_chk_wk_hdl
 // 地址：0x3c44c
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：HMAC 计算辅助：按给定密钥与输入字节范围更新 HMAC、输出摘要并返回结果；入参 param_1、param_2、param_3、param_4、param_5，返回处理结果。
 // 名称：FUN_00545d3c
 // 地址：0x545d3c
 // 组件：libaws-cpp-sdk-core.so

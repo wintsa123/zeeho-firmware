@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_unregister 的调用。
+// 功能：删除 I2C 适配器时清理其客户端：遍历适配器 client 链表，对指定总线上的 client 从链表摘除并调用 device_unregister 注销。
 // 名称：i2c_do_del_adapter
 // 地址：0xc05eb944
 // 组件：Linux

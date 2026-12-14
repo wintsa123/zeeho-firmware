@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_start、BN_CTX_get 的调用。
+// 功能：实现 BN_mod_inverse：处理相关业务逻辑；调用 BN_CTX_start、BN_CTX_get、BN_set_word、BN_copy、BN_ucmp，使用字符串 "bn_gcd.c"，并访问全局量 LAB_001c4d90，根据条件分支处理。
 // 名称：BN_mod_inverse
 // 地址：0x1c4ab8
 // 组件：libECSDK.so

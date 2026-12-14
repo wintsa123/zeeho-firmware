@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_credentials_provider_release、aws_credentials_provider_invoke_shutdown_callback 的调用。
+// 功能：销毁凭证链提供者：遍历释放全部成员提供者，调用关停回调，清理成员列表并释放自身内存。
 // 名称：FUN_00412de4
 // 地址：0x412de4
 // 组件：libaws-cpp-sdk-core.so

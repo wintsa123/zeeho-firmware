@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的更新路径（rtc_update_irq_enable），调用 mutex_lock_interruptible、mutex_unlock、rtc_timer_remove。
+// 功能：启用或禁用 RTC 更新中断（UIE）：持 ops 互斥锁，启用时用当前时间加更新周期构造定时器并入队，禁用时移除 uie_timer。
 // 名称：rtc_update_irq_enable
 // 地址：0xc05e9fb8
 // 组件：Linux

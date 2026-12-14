@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::FileOutputStream::FileOutputStream、MessageLite::SerializePartialToZeroCopyStream 的调用。
+// 功能：实现 SerializePartialToFileDescriptor：转换、编码或序列化数据；调用 google::protobuf::Message::SerializePartialToFileDescriptor、io::FileOutputStream::FileOutputStream、MessageLite::SerializePartialToZeroCopyStream、io::FileOutputStream::~FileOutputStream，返回处理结果。
 // 名称：SerializePartialToFileDescriptor
 // 地址：0x89384
 // 组件：libprotobuf.so.8.0.0

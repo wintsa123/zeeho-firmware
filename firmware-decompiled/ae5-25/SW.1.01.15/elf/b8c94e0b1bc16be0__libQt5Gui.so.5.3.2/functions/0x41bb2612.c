@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 firstColumn、columnSpan 的调用。
+// 功能：实现 lastColumn：处理相关业务逻辑；调用 QGridLayoutItem::lastColumn、firstColumn、columnSpan，返回处理结果。
 // 名称：lastColumn
 // 地址：0x41bb2612
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::killTimer、QGuiApplication::styleHints 的调用。
+// 功能：实现 internalInsert：设置、写入或发送数据；调用 QWidgetLineControl::internalInsert、QObject::killTimer、QGuiApplication::styleHints、QStyleHints::passwordMaskDelay、QObject::startTimer，操作全局量 PTR_FUN_4190e338_1_41a2c154、PTR_LAB_418fe61e_1_41a2b594，根据条件分支处理，包含循环遍历。
 // 名称：internalInsert
 // 地址：0x4190f810
 // 组件：libQt5Widgets.so.5.3.2

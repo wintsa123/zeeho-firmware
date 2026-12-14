@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：结束/等待一个 pin：若 pin 非空，关中断检查 killed 状态(pin[2])；为 0 时置 -1 并恢复中断后调用 pin->? 回调(pin[7])；小于 1 时把当前任务挂到 pin 的等待队列并置 TASK_INTERRUPTIBLE? (2)，循环 schedule 直到 killed 变为正数或等待队列被移除；已大于 0 时直接返回。
 // 名称：pin_kill
 // 地址：0xc04aee18
 // 组件：Linux

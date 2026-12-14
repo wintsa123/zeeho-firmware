@@ -9,7 +9,7 @@
     "external": 15,
     "entries": 42,
     "functions": 27,
-    "unconfirmed": 5,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -150,9 +150,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10644.c",
-      "sha256": "2f54542918232ebce1eac78040f54b157df92c65ae4785d00c430cfb6601c9da",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6c062f0cb247eb959b4fac2d551b89ad3cf25711d857ae942490a3f40b3f3d87",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __system_properties_init、property_list、FUN_00010864、puts、FUN_0001083e；操作全局量 DAT_000108fe；根据条件分支处理"
     },
     {
       "address": "0x106bc",
@@ -216,9 +217,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1078e.c",
-      "sha256": "85675d0b1cb76d931859b319d93a08ef0f0b855727956c6de801ab95be45b497",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5e21133178a12579dd05303a47d74f9cfc8083a6606ce46e0ba7235b0b285b1a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 realloc、abort；操作全局量 LAB_000107d0；根据条件分支处理"
     },
     {
       "address": "0x10824",
@@ -226,9 +228,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10824.c",
-      "sha256": "f09c68ee827f2f1614d30b3539bc5268d3d6025f8cc2493b112949bd4fd7c631",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "12c29797d9cb23525eed8b36d43beeb6f154e358822185205776ee771b4a00cd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、malloc、memcpy、FUN_0001078e"
     },
     {
       "address": "0x1083e",
@@ -245,9 +248,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10864.c",
-      "sha256": "9fe4422d513e227797f0de6b08d93c468bc992334d9357c0ac53949d47c1bffc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "18b80b700c38096c08361fda928836be11b142a075c8775d8ded8b931cc9e797",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 qsort；操作全局量 UNK_0001077d；根据条件分支处理"
     },
     {
       "address": "0x1087c",
@@ -264,9 +268,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x108a4.c",
-      "sha256": "fd5c2a08af04998fd6e79734186db073b1d1350e52adc9f31192637b4f6e1f71",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e6c2fe6612f1ff67f0520d80797ffbb8f22331aed884cfbc9fccca83b7db6048",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x108e8",

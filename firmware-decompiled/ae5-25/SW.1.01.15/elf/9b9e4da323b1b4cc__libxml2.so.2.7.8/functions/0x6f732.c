@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrndup 的调用。
+// 功能：实现 xmlStrsub：处理相关业务逻辑；调用 xmlStrndup，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：xmlStrsub
 // 地址：0x6f732
 // 组件：libxml2.so.2.7.8

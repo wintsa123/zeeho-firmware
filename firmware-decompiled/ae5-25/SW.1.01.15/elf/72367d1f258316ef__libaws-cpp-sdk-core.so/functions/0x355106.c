@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 8 处的函数指针间接调用。
+// 功能：CreateAES_CTRImplementation(key)：调用 FUN_0035426c 取 AES-CTR 工厂并调用虚表偏移 8 的单参数重载，以密钥缓冲区创建 CTR 加密实现。
 // 名称：CreateAES_CTRImplementation
 // 地址：0x355106
 // 组件：libaws-cpp-sdk-core.so

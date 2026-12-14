@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memblock_alloc、__memzero 的调用。
+// 功能：早期对齐分配并清零(early_alloc_aligned)：调用 memblock_alloc(大小, 对齐) 分配物理内存，若大小非0用 __memzero 在物理地址+PAGE_OFFSET(0x7f000000) 处清零，返回其内核虚拟地址(phys+0x7f000000)。
 // 名称：early_alloc_aligned
 // 地址：0xc07e0e6c
 // 组件：Linux

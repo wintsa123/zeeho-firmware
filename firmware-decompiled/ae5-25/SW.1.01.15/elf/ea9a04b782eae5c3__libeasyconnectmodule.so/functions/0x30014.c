@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、std::__cxx11::string::string 的调用。
+// 功能：ECCallBack::OnPhoneAppInfo：输出手机应用信息日志，拷贝 JSON 字符串并转发给 EasyConnectModuleImpl::OnPhoneAppInfoHandler。
 // 名称：OnPhoneAppInfo
 // 地址：0x30014
 // 组件：libeasyconnectmodule.so

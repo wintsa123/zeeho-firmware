@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sched_clock_cpu 的调用。
+// 功能：更新运行队列时钟：读取 sched_clock_cpu(0)，计算与 rq->clock 的差值，更新 rq clock 与 clock_task 以保持调度记账单调。
 // 名称：update_rq_clock.part.0
 // 地址：0xc0432b40
 // 组件：Linux

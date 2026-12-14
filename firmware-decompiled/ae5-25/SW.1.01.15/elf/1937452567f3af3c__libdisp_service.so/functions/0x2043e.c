@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_Set_DisplayModeBgc 的调用。
+// 功能：实现 Set_DisplayModeBgc：设置、写入或发送数据；调用 dispctrl::DispControl::Set_DisplayModeBgc、MID_DISP_Set_DisplayModeBgc，返回处理结果。
 // 名称：Set_DisplayModeBgc
 // 地址：0x2043e
 // 组件：libdisp_service.so

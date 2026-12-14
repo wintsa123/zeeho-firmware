@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：将 HttpMethod 枚举映射为 GET/POST/DELETE/PUT/HEAD/PATCH 字符串，非法枚举触发断言
 // 名称：GetNameForHttpMethod
 // 地址：0x322f34
 // 组件：libaws-cpp-sdk-core.so

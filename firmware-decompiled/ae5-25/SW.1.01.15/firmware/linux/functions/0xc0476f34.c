@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 post_alloc_hook、split_page 的调用。
+// 功能：把隔离出的页加入迁移列表：对每页调 post_alloc_hook 并处理高阶页拆分。
 // 名称：map_pages
 // 地址：0xc0476f34
 // 组件：Linux

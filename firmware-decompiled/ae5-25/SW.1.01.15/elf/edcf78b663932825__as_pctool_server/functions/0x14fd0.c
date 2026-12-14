@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtok、audioPrint 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strtok、audioPrint、FUN_00012780，使用字符串 "\t "，包含循环遍历。
 // 名称：FUN_00014fd0
 // 地址：0x14fd0
 // 组件：as_pctool_server

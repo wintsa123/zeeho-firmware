@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Profile::SetCredentials：用给定 AWSCredentials 拷贝赋值 credentials 成员（+0x30）。
 // 名称：SetCredentials
 // 地址：0x3a49c0
 // 组件：libaws-cpp-sdk-core.so

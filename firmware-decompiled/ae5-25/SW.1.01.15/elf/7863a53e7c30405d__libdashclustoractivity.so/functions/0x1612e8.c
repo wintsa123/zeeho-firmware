@@ -1,4 +1,4 @@
-// 功能：功能未能确认；Upgrade slot_progressUnZIP 中可见请求重绘。
+// 功能：解压进度槽：界面可见且处于升级状态时置状态 4，调用 unZIPProgress(参数) 并刷新界面。
 // 名称：slot_progressUnZIP
 // 地址：0x1612e8
 // 组件：libdashclustoractivity.so

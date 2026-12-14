@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_mi_netif_caroff_qstop 的调用。
+// 功能：实现 rtw_suspend_normal：处理相关业务逻辑；调用 printk、s、rtw_mi_netif_caroff_qstop、rtw_mi_suspend_free_assoc_resource、rtw_btcoex_SuspendNotify，使用字符串 "%s%sRTW: ==> %s(%s) entry.... "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_suspend_normal
 // 地址：0x6ad80
 // 组件：8733bs.ko

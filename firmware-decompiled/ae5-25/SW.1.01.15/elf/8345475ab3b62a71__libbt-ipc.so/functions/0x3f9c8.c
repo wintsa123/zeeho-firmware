@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、strlen 的调用。
+// 功能：AVRCP 曲目信息指示：格式化 +TRACKINFO=标题|艺术家|专辑 输出，并通过 mBTAudioCbk 上报 EVENT_AUDIO_MUSIC_INFO_IND。
 // 名称：AT_INDICATE_AVRC_TRACK_INFO
 // 地址：0x3f9c8
 // 组件：libbt-ipc.so

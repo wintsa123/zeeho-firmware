@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的刷新路径（usb_hcd_flush_endpoint），调用 usb_get_urb、usb_free_urb、usb_kill_urb。
+// 功能：冲刷 HCD 端点队列：关中断遍历端点 urb_list，逐个取引用并以 -0x6c 状态调用 unlink1，再循环 usb_kill_urb 等待队列清空并释放引用。
 // 名称：usb_hcd_flush_endpoint
 // 地址：0xc05c0ccc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、fuse_wait_on_page_writeback 的调用。
+// 功能：读取单个页：等待写回后申请请求，填入 FUSE_READ 的 opcode、文件句柄、页偏移与 4KB 长度并发送，用于 page cache 缺失页。
 // 名称：fuse_do_readpage
 // 地址：0xc04e3e10
 // 组件：Linux

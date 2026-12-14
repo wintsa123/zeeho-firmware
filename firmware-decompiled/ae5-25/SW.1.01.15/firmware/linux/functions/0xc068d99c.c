@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：注销 SA 协议类型：清空对应 protocol 槽位，匹配才成功。
 // 名称：xfrm_unregister_type
 // 地址：0xc068d99c
 // 组件：Linux

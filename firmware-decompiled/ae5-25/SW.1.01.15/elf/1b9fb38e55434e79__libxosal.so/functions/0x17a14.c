@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XOSAL::Mutex::lock、close 的调用。
+// 功能：实现 hwmem_deinit：清理、释放相关资源或注销对象；调用 XOSAL::Mutex::lock、puts、close、XOSAL::Mutex::unlock，使用字符串 "should not be here, please check."，并访问全局量 DAT_0002a4dc，根据条件分支处理。
 // 名称：hwmem_deinit
 // 地址：0x17a14
 // 组件：libxosal.so

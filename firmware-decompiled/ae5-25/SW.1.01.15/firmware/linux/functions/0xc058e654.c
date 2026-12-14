@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、krealloc 的调用。
+// 功能：注册并应用寄存器补丁：krealloc 扩展补丁数组并用 mmiocpy 追加寄存器序列，加锁后置补丁模式调用 _regmap_multi_reg_write 应用，必要时等待异步完成。
 // 名称：regmap_register_patch
 // 地址：0xc058e654
 // 组件：Linux

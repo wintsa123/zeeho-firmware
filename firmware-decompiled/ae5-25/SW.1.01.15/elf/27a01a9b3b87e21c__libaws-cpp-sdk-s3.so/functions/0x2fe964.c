@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 功能：实现 _M_construct_node<std::__cxx11::string_const&>：处理相关业务逻辑；调用 _M_construct_node<std::__cxx11::string const&>、operator_new、_M_get_Node_allocator、_M_valptr、construct<std::__cxx11::string,std::__cxx11::string_const&>。
 // 名称：_M_construct_node<std::__cxx11::string_const&>
 // 地址：0x2fe964
 // 组件：libaws-cpp-sdk-s3.so

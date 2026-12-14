@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的归还路径（tty_kref_put），调用 queue_work_on。
+// 功能：递减 tty 引用计数：归零时把 release_one_tty 工作加入系统工作队列异步释放 tty
 // 名称：tty_kref_put
 // 地址：0xc0551800
 // 组件：Linux

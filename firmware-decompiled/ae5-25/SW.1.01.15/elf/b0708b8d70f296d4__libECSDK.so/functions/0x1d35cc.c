@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 EVP_PKEY_missing_parameters：处理相关业务逻辑；根据条件分支处理，使用常量 0x001d35d4，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。
 // 名称：EVP_PKEY_missing_parameters
 // 地址：0x1d35cc
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_cond_wait、pthread_cond_timedwait 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread_cond_wait、FUN_414e1fa0、pthread_cond_timedwait、pthread_mutex_unlock、FUN_414e1ed8，使用字符串 "QWaitCondition::wait()"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_414e2280
 // 地址：0x414e2280
 // 组件：libQt5Core.so.5.3.2

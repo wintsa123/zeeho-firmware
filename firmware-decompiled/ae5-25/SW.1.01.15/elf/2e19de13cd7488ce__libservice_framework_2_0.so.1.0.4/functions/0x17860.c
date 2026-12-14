@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__cxx11::string::string、FUN_0001631c、FUN_000163f4，使用字符串 "[ServiceFramework]"，并访问全局量 PTR_LAB_0001792c_1_0002e028，读写参数对象字段。
 // 名称：FUN_00017860
 // 地址：0x17860
 // 组件：libservice_framework_2_0.so.1.0.4

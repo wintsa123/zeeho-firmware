@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 binder_dec_node_part_0、printk 的调用。
+// 功能：解析并释放 binder 事务缓冲区中的对象：遍历 flat_binder_object，按类型处理 binder 引用(0x73622a85)、文件描述符(0x66642a85)、fd 数组等，递减 node 引用并关闭 fd。
 // 名称：binder_transaction_buffer_release
 // 地址：0xc0610084
 // 组件：Linux

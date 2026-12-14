@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：以右值 token_pair 为参数在原始存储上移动构造元素，用于向量搬移/插入。
 // 名称：_S_construct<aws_cognito_identity_provider_token_pair,aws_cognito_identity_provider_token_pair>
 // 地址：0x3f0f7e
 // 组件：libaws-cpp-sdk-core.so

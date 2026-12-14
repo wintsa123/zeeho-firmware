@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EventStreamDecoder::operator_cast_to_bool、writeToDecoder 的调用。
+// 功能：同步事件流缓冲：把暂存字节刷新到底层 streambuf 并重置指针。
 // 名称：sync
 // 地址：0x365c18
 // 组件：libaws-cpp-sdk-core.so

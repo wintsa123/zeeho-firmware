@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：校验 HTTP 请求目标：长度非 0 且每个字节都大于 0x20（不含空格与控制字符）
 // 名称：aws_strutil_is_http_request_target
 // 地址：0x450d48
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_is_host_device 的调用。
+// 功能：usb-storage 目标分配：沿 SCSI 设备父链找到 scsi_host 并把 usb-storage 私有数据挂到 target，按设备类型设置标志位。
 // 名称：target_alloc
 // 地址：0xc05cc514
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 SystemUpgradeBaseView::clickEnter。
+// 功能：QSharedPointer 控制块释放辅助：对两个引用计数 deref，归零时调用删除回调或 operator_delete。
 // 名称：FUN_0015e646
 // 地址：0x15e646
 // 组件：libdashclustoractivity.so

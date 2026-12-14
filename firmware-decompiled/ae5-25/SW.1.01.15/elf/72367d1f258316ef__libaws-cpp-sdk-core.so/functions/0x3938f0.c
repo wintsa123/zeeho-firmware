@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 External::tinyxml2::XMLNode::NextSibling 的调用。
+// 功能：判断 tinyxml2 的 NextSibling 是否非空，以确定是否存在下一个兄弟节点。
 // 名称：HasNextNode
 // 地址：0x3938f0
 // 组件：libaws-cpp-sdk-core.so

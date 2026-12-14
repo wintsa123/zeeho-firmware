@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、ida_init 的调用。
+// 功能：创建 kernfs 根对象：从 _DAT_c08424ac slab 分配 kernfs_root，初始化 ida 用于 ino 分配和 deactivate_waitq 等待队列；__kernfs_new_node 创建名为 "/"、mode 0x416d 的根节点并绑定 root、sysfs_ops 和 priv；除非 flags 指示离线，调用 kernfs_activate 激活根；失败返回 ERR_PTR(-ENOMEM)。
 // 名称：kernfs_create_root
 // 地址：0xc04cd5a4
 // 组件：Linux

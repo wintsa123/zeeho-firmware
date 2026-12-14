@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTableView::selectRow 的调用。
+// 功能：清空设备列表选中：把 Connection 的选中索引字段 0x38 置 0，并调用 QTableView::selectRow 选中第 0 行。
 // 名称：slot_ClearSelect
 // 地址：0x14e400
 // 组件：libdashclustoractivity.so

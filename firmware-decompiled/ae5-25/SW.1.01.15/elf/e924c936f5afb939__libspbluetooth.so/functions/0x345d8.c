@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__android_log_print 的调用。
+// 功能：实现 BTPhoneMgr_BTPhonebook_loadHistoryLogData：查询、读取或获取所需数据；调用 spbt::SPBlueToothImpl::BTPhoneMgr_BTPhonebook_loadHistoryLogData、AutoCheckApiTime::AutoCheckApiTime、__android_log_print、AutoCheckApiTime::~AutoCheckApiTime，使用字符串 "BTPhoneMgr_BTPhonebook_loadHistor…
 // 名称：BTPhoneMgr_BTPhonebook_loadHistoryLogData
 // 地址：0x345d8
 // 组件：libspbluetooth.so

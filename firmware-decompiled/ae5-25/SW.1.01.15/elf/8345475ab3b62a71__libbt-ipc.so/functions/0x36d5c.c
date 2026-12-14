@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：AG 连接 HF 的接口占位实现，仅打印 [IF] 日志并返回 0。
 // 名称：BTPhoneMgr_BTPhone_AG_connectHF
 // 地址：0x36d5c
 // 组件：libbt-ipc.so

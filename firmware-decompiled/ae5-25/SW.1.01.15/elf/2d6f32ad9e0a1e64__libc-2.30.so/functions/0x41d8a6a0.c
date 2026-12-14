@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、mempcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 coprocessor_movefromRt、FUN_41d90168、FUN_41d8a0e8、mempcpy、fopen，使用字符串 "gconv-modules"，并访问全局量 DAT_41e644b0，根据条件分支处理。
 // 名称：FUN_41d8a6a0
 // 地址：0x41d8a6a0
 // 组件：libc-2.30.so

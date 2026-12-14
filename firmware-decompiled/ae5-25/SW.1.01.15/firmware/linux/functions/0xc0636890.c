@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_get_iflink 的调用。
+// 功能：判断设备链路事件是否紧急：结合设备 up 状态、iflink 与已排队的延迟工作决定是否立即处理。
 // 名称：linkwatch_urgent_event
 // 地址：0xc0636890
 // 组件：Linux

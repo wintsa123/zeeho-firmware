@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 copy_vma、move_page_tables 的调用。
+// 功能：mremap 移动 VMA：尝试合并或新建目标 VMA，调用 move_page_tables 搬移页表，触发 vm_ops->mremap，更新 VMA 地址/anon 链，失败则回滚，返回新地址或错误。
 // 名称：move_vma
 // 地址：0xc0480eb0
 // 组件：Linux

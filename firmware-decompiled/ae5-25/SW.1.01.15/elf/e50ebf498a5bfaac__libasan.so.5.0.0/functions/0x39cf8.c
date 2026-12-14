@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 iVar3 偏移 0x6d90 处的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000e8f74、FUN_000e6ef0、FUN_00038540、FUN_000e6f10、FUN_000e6d48，使用字符串 "ERROR: AddressSanitizer: %s on %p in thread %…"，并访问全局量 DAT_000fff88，根据条件分支处理。
 // 名称：FUN_00039cf8
 // 地址：0x39cf8
 // 组件：libasan.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetSlot、aws_channel_slot_increment_read_window 的调用。
+// 功能：增加上游读窗口：调用 aws_channel_slot_increment_read_window(slot, window)。
 // 名称：IncrementUpstreamReadWindow
 // 地址：0x401944
 // 组件：libaws-cpp-sdk-core.so

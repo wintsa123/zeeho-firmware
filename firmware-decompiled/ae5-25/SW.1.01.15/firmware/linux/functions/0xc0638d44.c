@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、__memzero 的调用。
+// 功能：读取 skb 隧道选项：仅当 metadata 带选项标志且选项长度不超过调用方缓冲时拷贝 option 数据并补零，否则返回 -ENODATA/-EINVAL。
 // 名称：bpf_skb_get_tunnel_opt
 // 地址：0xc0638d44
 // 组件：Linux

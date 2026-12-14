@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::toString、QVariant::QVariant 的调用。
+// 功能：实现 originValue：处理相关业务逻辑；调用 QCss::Declaration::originValue、QVariant::toString、FUN_41b46a60、FUN_41ad6ade、QVariant::QVariant，操作全局量 DAT_41bee9b8，根据条件分支处理，返回处理结果。
 // 名称：originValue
 // 地址：0x41b48bb4
 // 组件：libQt5Gui.so.5.3.2

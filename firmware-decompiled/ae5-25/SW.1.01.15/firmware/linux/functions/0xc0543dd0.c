@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bitmap_find_next_zero_area_off、iommu_is_span_boundary 的调用。
+// 功能：在 IOMMU 位图中分配连续空间：用 bitmap_find_next_zero_area_off 查找候选区间并调用 iommu_is_span_boundary 排除跨边界区间，找到则 bitmap_set 置位并返回起始位，否则返回 -1。
 // 名称：iommu_area_alloc
 // 地址：0xc0543dd0
 // 组件：Linux

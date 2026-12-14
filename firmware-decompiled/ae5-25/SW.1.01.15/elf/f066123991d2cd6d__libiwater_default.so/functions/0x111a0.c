@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 IWater_default_dtor：处理相关业务逻辑；操作全局量 LAB_0001105c、PTR_s_HxDpG_0002b138。
 // 名称：IWater_default_dtor
 // 地址：0x111a0
 // 组件：libiwater_default.so

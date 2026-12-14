@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ODM_delay_ms、_dpk_set_hwtx_8733b 的调用。
+// 功能：实现 _dpk_get_tssi_mode_txagc：查询、读取或获取所需数据；调用 ODM_delay_ms、_dpk_set_hwtx_8733b、odm_get_bb_reg、printk、odm_get_rf_reg，使用字符串 "%s%sRTW: [RF] [DPK] HWTX cnt = %d, poll cnt=%…"，并访问全局量 LAB_00108aa2，根据条件分支处理。
 // 名称：_dpk_get_tssi_mode_txagc
 // 地址：0x1089fc
 // 组件：8733bs.ko

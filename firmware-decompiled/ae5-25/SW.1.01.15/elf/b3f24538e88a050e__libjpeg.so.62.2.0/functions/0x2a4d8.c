@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jpeg_fill_bit_buffer 的调用。
+// 功能：实现 jpeg_huff_decode：解析输入并执行相应处理流程；调用 jpeg_fill_bit_buffer、uVar5 << 1 | param_2 >>，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：jpeg_huff_decode
 // 地址：0x2a4d8
 // 组件：libjpeg.so.62.2.0

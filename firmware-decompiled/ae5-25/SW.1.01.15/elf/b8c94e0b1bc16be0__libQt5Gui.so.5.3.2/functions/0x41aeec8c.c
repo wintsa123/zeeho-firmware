@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::toInt、QVariant 的调用。
+// 功能：实现 keyboardAutoRepeatRate：处理相关业务逻辑；调用 QStyleHints::keyboardAutoRepeatRate、FUN_41aeeab4、QVariant::toInt、QVariant::~QVariant，返回处理结果。
 // 名称：keyboardAutoRepeatRate
 // 地址：0x41aeec8c
 // 组件：libQt5Gui.so.5.3.2

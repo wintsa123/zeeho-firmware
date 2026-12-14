@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 cfmakeraw：处理相关业务逻辑；使用常量 0xfffffa14、0xfffffffe、0xfffffecf。
 // 名称：cfmakeraw
 // 地址：0x41e030f4
 // 组件：libc-2.30.so

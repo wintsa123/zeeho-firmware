@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrCmnListInit 的调用。
+// 功能：实现 CsrBtLeBrowserAppInitInstanceData：初始化、分配或创建对象并建立所需关联；调用 memset、CsrPmemAlloc、__stack_chk_fail、CsrCmnListInit，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtLeBrowserAppInitInstanceData
 // 地址：0x2c46e4
 // 组件：libGbtsTask.so

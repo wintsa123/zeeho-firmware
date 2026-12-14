@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 boundingRegionGranularity、QTransform::mapRect 的调用。
+// 功能：实现 boundingRegion：处理相关业务逻辑；调用 QGraphicsItem::boundingRegion、boundingRegionGranularity、QTransform::mapRect、FUN_418910dc、QRegion::QRegion，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：boundingRegion
 // 地址：0x4195eb48
 // 组件：libQt5Widgets.so.5.3.2

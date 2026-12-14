@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、fib6_walk_continue 的调用。
+// 功能：seq_file 下一项迭代：从 walker 当前节点前进到下一个 FIB6 路由并返回其位置。
 // 名称：ipv6_route_seq_next
 // 地址：0xc06a786c
 // 组件：Linux

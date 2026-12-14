@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 phydm_legacy_rate_2_spec_rate：处理相关业务逻辑；根据条件分支处理，使用常量 0xc080d09、0xe0a0f0b，返回处理结果。
 // 名称：phydm_legacy_rate_2_spec_rate
 // 地址：0xd525a
 // 组件：8733bs.ko

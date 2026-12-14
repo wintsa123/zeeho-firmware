@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_sdio_write_cmd52、printk 的调用。
+// 功能：实现 _halmac_sdio_cmd52_write：设置、写入或发送数据；调用 rtw_sdio_write_cmd52、printk，使用字符串 "%s%sRTW: ERROR %s: I/O FAIL! "，根据条件分支处理。
 // 名称：_halmac_sdio_cmd52_write
 // 地址：0xb7184
 // 组件：8821cs.ko

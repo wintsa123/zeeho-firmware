@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的获取路径（irq_chip_pm_get），调用 __pm_runtime_resume。
+// 功能：为 irq_chip 关联设备获取运行时电源管理引用，保证芯片寄存器可访问
 // 名称：irq_chip_pm_get
 // 地址：0xc0441104
 // 组件：Linux

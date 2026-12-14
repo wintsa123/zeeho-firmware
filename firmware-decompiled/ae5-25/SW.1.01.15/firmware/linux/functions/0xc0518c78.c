@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：调度器 sysfs 属性的写入口：属性缺少 store 回调返回 -EINVAL，持有 elevator queue 的 sysfs 互斥锁，确认调度器对象存在后调用属性 store 回调并解锁。
 // 名称：elv_attr_store
 // 地址：0xc0518c78
 // 组件：Linux

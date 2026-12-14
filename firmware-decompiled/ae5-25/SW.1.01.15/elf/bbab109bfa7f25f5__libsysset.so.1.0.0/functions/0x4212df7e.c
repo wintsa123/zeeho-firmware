@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：QBasicAtomicOps<4>::deref<int>：自旋等待独占访问后对 int 引用计数减 1，返回新计数是否非零。
 // 名称：deref<int>
 // 地址：0x4212df7e
 // 组件：libsysset.so.1.0.0

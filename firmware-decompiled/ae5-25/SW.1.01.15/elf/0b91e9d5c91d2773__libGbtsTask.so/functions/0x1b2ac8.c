@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrMblkDestroy 的调用。
+// 功能：实现 CsrBtCmRfcDataIndHandler：处理相关业务逻辑；调用 CsrCmnListSearch、CsrMblkDestroy、CsrMblkGetLength、CsrBtMblkConsumeToMemory、CsrPmemAlloc，操作全局量 LAB_001b2b32、LAB_001b2b24，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmRfcDataIndHandler
 // 地址：0x1b2ac8
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Free 的调用。
+// 功能：销毁并释放 Aws::Utils::Crypto::Sha256 对象（析构哈希上下文后 Free）。
 // 名称：Delete<Aws::Utils::Crypto::Sha256>
 // 地址：0x3c495a
 // 组件：libaws-cpp-sdk-core.so

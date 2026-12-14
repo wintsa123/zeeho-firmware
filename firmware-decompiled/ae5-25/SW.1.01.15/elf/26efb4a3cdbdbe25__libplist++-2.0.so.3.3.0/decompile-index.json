@@ -9,7 +9,7 @@
     "external": 75,
     "entries": 357,
     "functions": 282,
-    "unconfirmed": 39,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1428,9 +1428,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Node::GetType",
       "relative_path": "functions/0x15f1c.c",
-      "sha256": "c4eb594404f309ffe80f50afb08a533b6ce8e31b234f2f891b7392e2444a6d2e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "346c69f13d2f56d6e522492190b064d6cdd5ea99e54c72fbd30fe9805270d47b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Node::GetType、plist_get_node_type；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15f28",
@@ -1459,9 +1460,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Node::FromPlist",
       "relative_path": "functions/0x15f30.c",
-      "sha256": "5db264a68ffea91c1a5e0beeff23f7656ac5ca735da8ebf5842573249d94ee34",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "56d0ac292b64f2fcccb1330e942d2a6a14e60d201f6e2efcf926166e7bf22638",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Node::FromPlist、plist_get_node_type、operator_new、Boolean::Boolean、Integer::Integer；按多分支选择处理路径；返回处理结果"
     },
     {
       "address": "0x16040",
@@ -1469,9 +1471,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16040.c",
-      "sha256": "9df902e0218088c4bea72a7a12342d0096e4b81e1be4adcef746605275a0fcc8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4b4e192e4786f2a3d67ca9effaa677d60a2b5689e9f0da5fdeb02c9309ac28e2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 plist_get_node_type、PList::Node::FromPlist、plist_free；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x16064",
@@ -1520,9 +1523,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Structure::GetSize",
       "relative_path": "functions/0x160e0.c",
-      "sha256": "7824a49ab67129cb12290d0f4ab3f8f1f41991c1c6488f49677fb2a9e98f9e76",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "06173a1cdf725df8c6ee142f6e7c05a7a3b7e243c4bd2ee78214b63d19594e21",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Structure::GetSize、plist_get_node_type、plist_array_get_size、plist_dict_get_size；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1610c",
@@ -1531,9 +1535,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Structure::ToXml[abi:cxx11]",
       "relative_path": "functions/0x1610c.c",
-      "sha256": "f53ef1194dae8ca0f7b438c1b5a0def832c98c27ec5a596f09a07b1f441cae2b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "022d4b88bef1a24b30da1523f1d7b46a52569bec4509178094707d7be02096a2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Structure::ToXml_abi_cxx11_、plist_to_xml、std::__throw_logic_error、std::__cxx11::string::_M_create、memcpy；使用字符串 \"basic_string::_M_construct null not valid\"；并访问全局量 LAB_00016148"
     },
     {
       "address": "0x16188",
@@ -1542,9 +1547,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Structure::ToBin",
       "relative_path": "functions/0x16188.c",
-      "sha256": "f726b12c2ab9f537726312eeea87a016f12a24fc7188db05ac0104d4c5ab363c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "be480acad68fdc03cceab29ccb3b215cb0d7abf83fc0acc8470cc6925c5970b4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Structure::ToBin、plist_to_bin、std::__throw_length_error、max_size、operator_delete；使用字符串 \"cannot create std::vector larger than max_siz…\"；根据条件分支处理"
     },
     {
       "address": "0x161f0",
@@ -1553,9 +1559,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Structure::UpdateNodeParent",
       "relative_path": "functions/0x161f0.c",
-      "sha256": "fcff529106f92401105167802eb020f14ca0619dfb731ad2ca2198d006f31895",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "522b8cfdaa6feea7133a20cc0e2c64b0b942d660b1bb344870dc6aadc5ea8408",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Structure::UpdateNodeParent、plist_get_node_type；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x16218",
@@ -1564,9 +1571,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Structure::FromXml",
       "relative_path": "functions/0x16218.c",
-      "sha256": "690cdb0abb2d0d63ba11a11e078930cc01af0891c33a5a6823225f7d46c132d3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b126d559d4725066597e28ca50b8198eb92b983b1a03bbb58a2b76e3c58735f4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Structure::FromXml、plist_from_xml、FUN_00016040；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x16238",
@@ -1575,9 +1583,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Structure::FromBin",
       "relative_path": "functions/0x16238.c",
-      "sha256": "16b090a107f501c1eadf89b925ecc3171bb438a7ff6936ed5273764349a5de48",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "66433377516318c19a0eef8e5465df8d92f787bb9a6e271ed94587db0625067b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Structure::FromBin、plist_from_bin、FUN_00016040；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x16258",
@@ -1605,9 +1614,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x162c4.c",
-      "sha256": "5a181ce73d7c28119c27eaa2a8bbbcf17475a8f43415d77b6717ca9d7e7caa6d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "929dc4ee0c630801b01d66f76cdebfdd48db93ab75ecdf4c6a0e300e822c6c03",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 plist_array_new_iter、plist_array_next_item、PList::Node::FromPlist、std::__throw_length_error、PList::Structure::Structure；使用字符串 \"vector::_M_realloc_insert\"；并访问全局量 PTR__Array_00028dac"
     },
     {
       "address": "0x163bc",
@@ -1676,9 +1686,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Array::GetNodeIndex",
       "relative_path": "functions/0x1660c.c",
-      "sha256": "868f87fe685d1f1f8ab5988768f2cd9d96369f3a8ed0195454526f4a5d27c3d9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "915f2074257aebd3e2340ded7df5d336c7666f55916f7b7d4e90f330fdb9fcbb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Array::GetNodeIndex；操作全局量 LAB_00016642、LAB_0001668a；根据条件分支处理"
     },
     {
       "address": "0x1669c",
@@ -1687,9 +1698,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Array::Append",
       "relative_path": "functions/0x1669c.c",
-      "sha256": "9d7d1cda513b46878cb9699f23f494282b0912c3e3f0d41691dc425ad184ae15",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0c32fd7262d283b2d73701859c6ba091e1d6d1524ec7d73432db4469be2afd95",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Array::Append、Structure::UpdateNodeParent、Node::GetPlist、plist_array_append_item、std::allocator<PList::Node*>>::_M_realloc_insert<PList::Node*const&>；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x166ec",
@@ -1698,9 +1710,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Array::Insert",
       "relative_path": "functions/0x166ec.c",
-      "sha256": "86b82ecdea4cf45e7f014227cdacb0895880783b6e65fdcf392f79d52cc8fd4c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5e4e457742f00720e77409af8c1a8aed98f2c1cff1105feefa53bc6bcdb6db02",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Array::Insert、Structure::UpdateNodeParent、Node::GetPlist、plist_array_insert_item、std::allocator<PList::Node*>>::_M_realloc_insert<PList::Node*const&>；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1677c",
@@ -1709,13 +1722,14 @@
       "mode": "Thumb",
       "qualified_name": "PList::Array::Remove",
       "relative_path": "functions/0x1677c.c",
-      "sha256": "066de82a1d3903a6058253598049180bc683155a9366e27bdf09822012698ebb",
-      "unconfirmed": true,
+      "sha256": "1c3bfe79dc78147595acbbb22cf196d8a5777212f536074b586a762d1f6c1590",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000167b4）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 cbz r1, #0x167b8。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 cbz r1, #0x167b8。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Array::Remove、Node::GetPlist、plist_array_get_item_index、plist_array_remove_item、_M_erase；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x167bc",
@@ -1724,9 +1738,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Array::Remove",
       "relative_path": "functions/0x167bc.c",
-      "sha256": "a3bc6ecd41c330fcdad35bbcc8179b5d2f5cdf5712f04d890c7b098b47d997bb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "840f15297ef2fa598c0c36e85e5af707bc4dad90e342d4c7dea0a9bc302517b8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Array::Remove、plist_array_remove_item、_M_erase、std::__throw_out_of_range_fmt、__n；使用字符串 \"vector::_M_range_check: __n (which is %zu) >=…\"；并访问全局量 LAB_000168ce"
     },
     {
       "address": "0x16804",
@@ -1745,9 +1760,10 @@
       "mode": "Thumb",
       "qualified_name": "std::vector<PList::Node*,std::allocator<PList::Node*>>::_M_erase",
       "relative_path": "functions/0x168dc.c",
-      "sha256": "5e931ed2315862d7636ff213bdc72835903886a6a5b9eefb6d8b743ebe1cbf35",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5bebbc5d4f6475d4bdc6ebacaf992cb2b816dbeb7498527536bbc49f4733e0cb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memmove；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x168fc",
@@ -1826,9 +1842,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Boolean::GetValue",
       "relative_path": "functions/0x169dc.c",
-      "sha256": "1195f2a15358c28961844d233c9474d2a21f3fb9c96faf8e63bfa0158b86c775",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "20bca73a635c26acd15556c1a629fb1b455e4dcd6de0cb4d2bc2d7277f1d3144",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Boolean::GetValue、plist_get_bool_val；返回处理结果"
     },
     {
       "address": "0x16a00",
@@ -1927,9 +1944,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Data::GetValue",
       "relative_path": "functions/0x16b5c.c",
-      "sha256": "31a41e73bbd8654e8be30cb9a25efaa08454f7b1685413037e1561e2ffb13a64",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2f47ed9def9033f89b42ab95b1e202eecb2c4df978954c71be18a10c237380a7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Data::GetValue、plist_get_data_val、std::__throw_length_error、max_size、operator_delete；使用字符串 \"cannot create std::vector larger than max_siz…\"；根据条件分支处理"
     },
     {
       "address": "0x16bd4",
@@ -2028,9 +2046,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Date::GetValue",
       "relative_path": "functions/0x16d50.c",
-      "sha256": "1911a526fbac25ab94a5634a9dc8d333ed80d1d7026762b21ef6bb15c98fba65",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d4a11eec8f18808bc9eed41251f721275688e441adaaf7c5a2817ebe35aa0c46",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Date::GetValue、plist_get_date_val；返回处理结果"
     },
     {
       "address": "0x16d74",
@@ -2109,9 +2128,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Dictionary::Find",
       "relative_path": "functions/0x16e28.c",
-      "sha256": "40efbfcd36551a6efc894b8e9f582bccf8eb888af854a91e8c76445877eaaea8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a689e7339e9fe18dd85f509da6c68293b74be12d5aa46c952be1350e1402f822",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Dictionary::Find、memcmp；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x16e98",
@@ -2140,9 +2160,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Dictionary::Find",
       "relative_path": "functions/0x16f10.c",
-      "sha256": "b244ad4e74a5cf9949b941d3869f247281a33927805b0cdcf01936a706205ea4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0aacd5dab446f57a2316fd595a282028728df6d291d7ce67f7cfba21aedd5120",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Dictionary::Find、find；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x16f18",
@@ -2151,9 +2172,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Dictionary::Remove",
       "relative_path": "functions/0x16f18.c",
-      "sha256": "d410e3d1511bd1ab027256f3ca340314d3762089584047ad2eb6df6e088c942b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e4b9a740d7b9393dbd2a3aa1a50468f497fabb156d1345c83d780b798a88ab7f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Dictionary::Remove、Node::GetPlist、plist_dict_get_item_key、plist_dict_remove_item、std::__throw_logic_error；使用字符串 \"basic_string::_M_construct null not valid\"；并访问全局量 LAB_00016f70"
     },
     {
       "address": "0x16fd4",
@@ -2161,9 +2183,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16fd4.c",
-      "sha256": "ea9618e6b96b9d7c1de1a6fad5795e1527cb3b719a876abff06d14b13d573a51",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8107ab5901c66a08fddf0f6ea94aa9efb38d5e14d9a52d768954dafcb501e9cd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 plist_dict_new_iter、plist_dict_next_item、strlen、std::__cxx11::string::_M_create、memcpy；操作全局量 LAB_00017154、LAB_000170ec；根据条件分支处理"
     },
     {
       "address": "0x17194",
@@ -2212,9 +2235,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Dictionary::GetNodeKey[abi:cxx11]",
       "relative_path": "functions/0x172f8.c",
-      "sha256": "18f63f6c810aa8f75910e435d54cbf27c119ac6b62f02d8b40e8cc38cad46835",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d343cb71b8a3b83f0121cf22a4128473bd5e3d47e9d0bc121c902b416055992a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Dictionary::GetNodeKey_abi_cxx11_、std::_Rb_tree_increment、std::__cxx11::string::_M_construct<char*>；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x17344",
@@ -2233,9 +2257,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Dictionary::Remove",
       "relative_path": "functions/0x173dc.c",
-      "sha256": "95c6f047d6ca8f31d25011e5a2baa7ab732e86e95f0d636ba7841e320041bab8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "578204d6904ac523e2a6d6ab95776c21d85ebe339cc19d79757fbf9770d518c3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Dictionary::Remove、plist_dict_remove_item、memcmp、std::tuple<std::__cxx11::string_const&>,std::tuple<>>、erase；操作全局量 LAB_00017450、DAT_00018490；根据条件分支处理"
     },
     {
       "address": "0x17488",
@@ -2244,9 +2269,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Dictionary::Set",
       "relative_path": "functions/0x17488.c",
-      "sha256": "de3d00a937d0e4f06105e3893591a7d79a335936b2e701be900daba8d195ea55",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d040ffcb8136bca32b7824728ee1733825636cdd5714e2bcd2efab5b9386a1a6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Dictionary::Set、Structure::UpdateNodeParent、Node::GetPlist、plist_dict_set_item、std::tuple<std::__cxx11::string_const&>,std::tuple<>>；操作全局量 LAB_000175ca、DAT_00018490；根据条件分支处理"
     },
     {
       "address": "0x175f8",
@@ -2255,9 +2281,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Dictionary::Set",
       "relative_path": "functions/0x175f8.c",
-      "sha256": "cb927b3ac9539e5597cb7367d85497d43bbf36bf63595e87db638f4af3bd8d03",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a6ac8ee81603536a994e0ab274c6da788afe5306cd8cecb9a705a5210929b8e7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Dictionary::Set；返回处理结果"
     },
     {
       "address": "0x175fc",
@@ -2266,9 +2293,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Dictionary::Insert",
       "relative_path": "functions/0x175fc.c",
-      "sha256": "359b167920c44677f9d7cac8c7d00cb9d7104376238f9f4a6ff96fe21e4aaa9b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8ee91394eb89e091111896755a5cd7e6e09493f95ca4d6111d0f5e2d5171ce06",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Dictionary::Insert、Set；返回处理结果"
     },
     {
       "address": "0x17600",
@@ -2277,9 +2305,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,PList::Node*>,std::_Select1st<std::pair<std::__cxx11::string_const,PList::Node*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,PList::Node*>>>::_M_erase",
       "relative_path": "functions/0x17600.c",
-      "sha256": "176cbf35c59f9c21828de41c67a28b5bea0d7d0f3e9cf895ba20fc86bb3616fe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f4965df2bc92bed561cf4b01d466c9eb439f20d69bd975417bf14403a3d6a7df",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x17630",
@@ -2308,9 +2337,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,PList::Node*>,std::_Select1st<std::pair<std::__cxx11::string_const,PList::Node*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,PList::Node*>>>::_M_insert_node",
       "relative_path": "functions/0x17818.c",
-      "sha256": "d4241b0a055779bab1884d4ce9900bb1a962d52507619014d7e548d12ed28465",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c9f2121bbd26cdbcbf8692a532a8789dbcaf598e688ca1c7a2f6b04a68dfa3b3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memcmp、std::_Rb_tree_insert_and_rebalance；操作全局量 LAB_0001782a、LAB_00017862；根据条件分支处理"
     },
     {
       "address": "0x1786c",
@@ -2319,9 +2349,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,PList::Node*>,std::_Select1st<std::pair<std::__cxx11::string_const,PList::Node*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,PList::Node*>>>::_M_get_insert_unique_pos",
       "relative_path": "functions/0x1786c.c",
-      "sha256": "9f6381155d75d85ab6cd5c01188ca0a98d9f746342de9fd6e3633e1fa1275c67",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "20302423deb094063f5cd373210c77e9b8ac51c98847a54357cdd8a228ed448d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memcmp、std::_Rb_tree_decrement；操作全局量 LAB_000178c0；根据条件分支处理"
     },
     {
       "address": "0x17930",
@@ -2330,9 +2361,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,PList::Node*>,std::_Select1st<std::pair<std::__cxx11::string_const,PList::Node*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,PList::Node*>>>::_M_get_insert_hint_unique_pos",
       "relative_path": "functions/0x17930.c",
-      "sha256": "2b3ed11693461c2400cbd84d38416fb3a62a7a83d5485ea952e792808d11e92c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "df6494521a0053eab25d859081435d62c850a4bb7e18888a7a2191fc37c73ede",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memcmp、std::_Rb_tree_decrement、std::_Rb_tree_increment、_M_get_insert_unique_pos；操作全局量 LAB_00017a1c、LAB_00017a0e；根据条件分支处理"
     },
     {
       "address": "0x17a78",
@@ -2351,9 +2383,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,PList::Node*>,std::_Select1st<std::pair<std::__cxx11::string_const,PList::Node*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,PList::Node*>>>::_M_emplace_hint_unique<std::piecewise_construct_t_const&,std::tuple<std::__cxx11::string_const&>,std::tuple<>>",
       "relative_path": "functions/0x17aec.c",
-      "sha256": "08d508e7d564062fc5a060c6f8a1a0c5c90c45e9387c378fcf05e7af264e783f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "14c1c74e4597fdc2c8a482d73b13a17f3f9ecf67d72bde31e8a1dc06a8f31c09",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::tuple<std::__cxx11::string const&>, std::tuple<> >、std::tuple<std::__cxx11::string_const&>,std::tuple<>>、operator_new、__cxx11::string::_M_construct<char*>、_M_get_insert_hint_unique_pos；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x17b74",
@@ -2432,9 +2465,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Integer::GetValue",
       "relative_path": "functions/0x17c58.c",
-      "sha256": "2e22b5243ad69e293e19b21edcac49d367831903c01c1bc5cba38dd1745c7520",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b9378424d46b7609c267d851c4f72932c9f20fe4203a93dbc3e3638a87a97d00",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Integer::GetValue、plist_get_uint_val；返回处理结果"
     },
     {
       "address": "0x17c78",
@@ -2533,9 +2567,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Key::GetValue[abi:cxx11]",
       "relative_path": "functions/0x17dc0.c",
-      "sha256": "789174003df10d4eb753599810dd592210dd25bcec115f61460f849b2efd7273",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "79a5498963d5e588c5a2288c5f9a98e34b61ed4a4d9df956f9e7e06437099e24",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Key::GetValue_abi_cxx11_、plist_get_key_val、std::__cxx11::string::_M_replace、strlen、free；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x17e2c",
@@ -2624,9 +2659,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Real::SetValue",
       "relative_path": "functions/0x17f90.c",
-      "sha256": "78e051168eee7d17b89d2661218b3c85d6f8af9a9a399ecb1d292f8ed1218241",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bafbe26960d74e3bdb7943abeaadef55dc12865da6bd117e01381eaf2ad0bec7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Real::SetValue、plist_set_real_val；返回处理结果"
     },
     {
       "address": "0x17f98",
@@ -2635,9 +2671,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Real::GetValue",
       "relative_path": "functions/0x17f98.c",
-      "sha256": "6d44df97ad8104afe7acbc310583ee82dc6901fba8ae177245f03f8270738473",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d5e7f342b3cdbb5b828d06448b5499bb556337001484163eea29301ba2b76136",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Real::GetValue、plist_get_real_val；返回处理结果"
     },
     {
       "address": "0x17fb8",
@@ -2736,9 +2773,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::String::GetValue[abi:cxx11]",
       "relative_path": "functions/0x180fc.c",
-      "sha256": "cbf94f3efb31ba18af4dac1f5c98debcdb2cca1c2df73c733b544679ca92f3f8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "95cb5fb61db69e8b66e6d5304c8c334cc59265aa435c95742af99c8238be1eea",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::String::GetValue_abi_cxx11_、plist_get_string_val、std::__cxx11::string::_M_replace、strlen、free；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x18168",
@@ -2837,9 +2875,10 @@
       "mode": "Thumb",
       "qualified_name": "PList::Uid::GetValue",
       "relative_path": "functions/0x182d0.c",
-      "sha256": "04cfffd51f1d7f53ec39240dfc2991937a636243a4b8a125205e55a273e35a3b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a88f05e1ee287a1ef82dadb128fa33d0ebc0c72a8c7dadf67b96785596cb0b99",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Uid::GetValue、plist_get_uid_val；返回处理结果"
     },
     {
       "address": "0x182f0",

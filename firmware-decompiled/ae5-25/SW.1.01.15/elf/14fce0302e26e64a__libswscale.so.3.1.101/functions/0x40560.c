@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sws_scaleVec、SUB84 的调用。
+// 功能：实现 sws_normalizeVec：处理相关业务逻辑；调用 sws_scaleVec，根据条件分支处理，包含循环遍历。
 // 名称：sws_normalizeVec
 // 地址：0x40560
 // 组件：libswscale.so.3.1.101

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtSdcGetAttribute、CsrBtSdcGetTypeDescriptorInsideList 的调用。
+// 功能：实现 CsrBtSdcGetExtendedRfcommServerChannel：查询、读取或获取所需数据；调用 CsrBtSdcGetAttribute、__stack_chk_fail、CsrBtSdcGetTypeDescriptorInsideList、CsrBtSdcGetUint8Value、CsrBtSdcGetUint16Value，操作全局量 LAB_00290654、LAB_00290658，根据条件分支处理。
 // 名称：CsrBtSdcGetExtendedRfcommServerChannel
 // 地址：0x2905c0
 // 组件：libGbtsTask.so

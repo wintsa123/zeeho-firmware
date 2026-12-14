@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::SimpleItoa_abi_cxx11_、std::__cxx11::string::_M_append 的调用。
+// 功能：实现 GetBitFieldName[abi:cxx11]：查询、读取或获取所需数据；调用 google::protobuf::compiler::java::GetBitFieldName_abi_cxx11_、std::__cxx11::string::_M_construct<char_const*>、google::protobuf::SimpleItoa_abi_cxx11_、std::__cxx11::string::_M_append、operator_delete，使用字符串 "bitFiel…
 // 名称：GetBitFieldName[abi:cxx11]
 // 地址：0x599f8
 // 组件：libprotoc.so.8.0.0

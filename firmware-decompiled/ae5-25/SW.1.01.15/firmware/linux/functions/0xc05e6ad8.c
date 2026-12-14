@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的生成输出路径（input_devices_seq_show），调用 kobject_get_path、seq_printf、seq_putc。
+// 功能：proc input devices 输出：打印设备节点路径、名称、物理路径、唯一 ID、能力位图及 sysfs 信息。
 // 名称：input_devices_seq_show
 // 地址：0xc05e6ad8
 // 组件：Linux

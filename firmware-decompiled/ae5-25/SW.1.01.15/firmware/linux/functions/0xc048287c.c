@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：把 vmalloc 虚拟地址转换为 struct page：find_vm_area 找所属区域，沿 init_mm 页表查 PTE 并处理大页，返回对应 page；不在 vmalloc 区或查表失败时告警并返回 NULL。
 // 名称：vmalloc_to_page
 // 地址：0xc048287c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_set_bb_reg 的调用。
+// 功能：实现 _txgapk_enable_gapk_8733b：初始化、分配或创建对象并建立所需关联；调用 printk、odm_set_bb_reg、odm_get_rf_reg、odm_write_1byte、_txgapk_enablek_one_shot_8733b，使用字符串 "%s%sRTW: [RF] [TXGAPK] ======>%s "，根据条件分支处理，读写参数对象字段。
 // 名称：_txgapk_enable_gapk_8733b
 // 地址：0x10be48
 // 组件：8733bs.ko

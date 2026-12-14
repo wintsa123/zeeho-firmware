@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_symbol_table、free_ptrace_map_info_data_arch 的调用。
+// 功能：实现 free_ptrace_context：清理、释放相关资源或注销对象；调用 free_symbol_table、free_ptrace_map_info_data_arch、free、free_map_info_list，根据条件分支处理，包含循环遍历。
 // 名称：free_ptrace_context
 // 地址：0x11d90
 // 组件：libcorkscrew.so

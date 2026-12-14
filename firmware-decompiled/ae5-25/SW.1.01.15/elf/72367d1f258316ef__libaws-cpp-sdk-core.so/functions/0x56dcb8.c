@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：释放引用计数：对计数原子减 1，旧值为 0 触发断言；旧值为 1 时调用偏移 8 的销毁回调并传入对象指针，最后返回旧值减 1。
 // 名称：aws_ref_count_release
 // 地址：0x56dcb8
 // 组件：libaws-cpp-sdk-core.so

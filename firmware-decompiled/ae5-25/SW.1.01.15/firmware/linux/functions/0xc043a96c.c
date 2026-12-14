@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：注册 cpufreq 更新利用率回调：校验 cpu 编号与回调非空后，把 hook 写入 per-CPU 的 update_util_hook 结构。
 // 名称：cpufreq_add_update_util_hook
 // 地址：0xc043a96c
 // 组件：Linux

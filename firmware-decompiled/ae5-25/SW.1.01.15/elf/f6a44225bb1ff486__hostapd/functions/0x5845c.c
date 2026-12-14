@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socket、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00058300、socket、__errno_location、strerror、FUN_000337a0，使用字符串 "%s: socket(PF_PACKET-fd_br_rx): %s"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0005845c
 // 地址：0x5845c
 // 组件：hostapd

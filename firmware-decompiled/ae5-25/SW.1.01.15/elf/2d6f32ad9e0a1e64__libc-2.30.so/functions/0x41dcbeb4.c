@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time、getpid 的调用。
+// 功能：实现 strfry：处理相关业务逻辑；调用 time、getpid、initstate_r、strlen、random_r，操作全局量 DAT_41e62f60、DAT_41e62f6c，根据条件分支处理，包含循环遍历。
 // 名称：strfry
 // 地址：0x41dcbeb4
 // 组件：libc-2.30.so

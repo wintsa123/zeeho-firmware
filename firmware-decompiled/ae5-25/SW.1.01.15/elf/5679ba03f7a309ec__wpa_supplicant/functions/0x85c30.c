@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_3 偏移 0x40 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000c3c38、FUN_000204c8、capabilities、FUN_000c47a8、FUN_000ce238，使用字符串 "Unsupported AP mode frequency: %d MHz"，并访问全局量 LAB_00085dd4，根据条件分支处理。
 // 名称：FUN_00085c30
 // 地址：0x85c30
 // 组件：wpa_supplicant

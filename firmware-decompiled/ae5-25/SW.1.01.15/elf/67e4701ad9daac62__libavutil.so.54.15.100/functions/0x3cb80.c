@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_timecode_adjust_ntsc_framenum2、snprintf 的调用。
+// 功能：实现 av_timecode_make_string：处理相关业务逻辑；调用 av_timecode_adjust_ntsc_framenum2、FUN_0003e664、FUN_0003e3d0、snprintf，使用字符串 "%s%02d:%02d:%02d%c%02d"，并访问全局量 LAB_0003cc1e，根据条件分支处理。
 // 名称：av_timecode_make_string
 // 地址：0x3cb80
 // 组件：libavutil.so.54.15.100

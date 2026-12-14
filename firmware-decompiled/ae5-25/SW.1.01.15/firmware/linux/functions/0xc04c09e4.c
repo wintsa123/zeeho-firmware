@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locks_remove_posix、locks_remove_flock 的调用。
+// 功能：文件关闭时移除该文件关联的全部锁：取 inode 的 i_flc_ctx（+0xc0），非空时先 locks_remove_posix(file,file) 和 locks_remove_flock(file,ctx)；若租约链表（ctx+0x10）非空则递增 DAT_c0819ce8，遍历链表对 fl_file 等于 file 的租约调用 lease_modify(fl, F_UNLCK(2), &dispose_list) 解除，最后递减计数并 locks_dispose_list 释放待销毁锁
 // 名称：locks_remove_file
 // 地址：0xc04c09e4
 // 组件：Linux

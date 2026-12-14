@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、mnt_want_write_file 的调用。
+// 功能：克隆文件区间 vfs_clone_file_range：校验同 fs/同文件、普通文件类型与 O_RDONLY 限制，调用 f_op->clone_file_range 并触发 fsnotify 修改事件
 // 名称：vfs_clone_file_range
 // 地址：0xc0491e00
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 update_curr_dl、software_udf 的调用。
+// 功能：DL 类选择下一个任务：从 dl_rq 红黑树取 deadline 最早的 sched_dl_entity，调用 update_curr_dl 更新统计后返回对应任务。
 // 名称：pick_next_task_dl
 // 地址：0xc0439cb4
 // 组件：Linux

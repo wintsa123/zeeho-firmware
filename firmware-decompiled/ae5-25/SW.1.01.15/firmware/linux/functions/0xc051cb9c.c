@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 读取队列 poll 支持标志：把 QUEUE_FLAG_POLL 状态格式化为 0 或 1 加换行，返回 2 字节。
 // 名称：queue_poll_show
 // 地址：0xc051cb9c
 // 组件：Linux

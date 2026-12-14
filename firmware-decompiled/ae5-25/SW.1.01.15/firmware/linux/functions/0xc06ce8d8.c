@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 schedule_timeout 的调用。
+// 功能：不可中断超时睡眠(schedule_timeout_uninterruptible)：把当前任务状态置为 TASK_UNINTERRUPTIBLE(2)，再调用 schedule_timeout 等待指定超时。
 // 名称：schedule_timeout_uninterruptible
 // 地址：0xc06ce8d8
 // 组件：Linux

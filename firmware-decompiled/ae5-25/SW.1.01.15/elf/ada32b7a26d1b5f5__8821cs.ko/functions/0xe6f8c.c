@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_set_cckpd_lv_type2 的调用。
+// 功能：实现 phydm_cckpd_type2：处理相关业务逻辑；调用 printk、phydm_set_cckpd_lv_type2，使用字符串 "%s%sRTW: [PHYDM] %s ======> "，并访问全局量 LAB_000e703c，根据条件分支处理。
 // 名称：phydm_cckpd_type2
 // 地址：0xe6f8c
 // 组件：8821cs.ko

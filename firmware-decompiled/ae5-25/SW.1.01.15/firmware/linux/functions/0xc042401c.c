@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ptrace_access_vm、CARRY4 的调用。
+// 功能：通过 PTRACE_READDATA 从被追踪任务读取内存并拷贝给用户：每次最多 0x80 字节，使用 ptrace_access_vm 与 arm_copy_to_user，失败返回 -EIO 或 -EFAULT。
 // 名称：ptrace_readdata
 // 地址：0xc042401c
 // 组件：Linux

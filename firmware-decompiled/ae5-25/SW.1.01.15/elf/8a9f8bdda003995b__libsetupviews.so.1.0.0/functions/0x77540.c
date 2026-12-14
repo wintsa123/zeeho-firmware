@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 count、at 的调用。
+// 功能：QDebug 输出 QList<int>：以 (a, b, ...) 格式打印整型列表。
 // 名称：operator<<
 // 地址：0x77540
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put 的调用。
+// 功能：SIT隧道netlink dump填充：nla_put输出local/remote、ttl、tos、encaplimit、link与proto等属性。
 // 名称：ipip6_fill_info
 // 地址：0xc06bd1d4
 // 组件：Linux

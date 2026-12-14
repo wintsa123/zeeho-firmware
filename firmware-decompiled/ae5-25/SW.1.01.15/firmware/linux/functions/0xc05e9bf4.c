@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的关闭路径（rtc_class_close），调用 module_put、put_device。
+// 功能：关闭通过 rtc_class_open 打开的 RTC 设备：调用 module_put 释放模块引用并 put_device 释放设备引用。
 // 名称：rtc_class_close
 // 地址：0xc05e9bf4
 // 组件：Linux

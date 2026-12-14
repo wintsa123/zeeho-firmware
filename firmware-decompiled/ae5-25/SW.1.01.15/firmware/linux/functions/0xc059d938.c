@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_strtoul、disableIRQinterrupts 的调用。
+// 功能：sysfs 的 evt_media_change 属性写回调：解析写入的 0/1，0 清除 scsi_device 事件标志中的介质变更位，1 置位该位，其他数值返回 -EINVAL。
 // 名称：sdev_store_evt_media_change
 // 地址：0xc059d938
 // 组件：Linux

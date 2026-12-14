@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_connection_wipe。
+// 功能：调用 0x4ac76c 重置握手哈希并转为布尔返回值
 // 名称：FUN_004acce4
 // 地址：0x4acce4
 // 组件：libaws-cpp-sdk-core.so

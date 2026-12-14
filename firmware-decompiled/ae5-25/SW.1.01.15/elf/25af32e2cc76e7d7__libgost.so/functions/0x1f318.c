@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_CTX_get0_pkey、CRYPTO_malloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_PKEY_CTX_get0_pkey、CRYPTO_malloc、memset、EVP_PKEY_get0、EVP_PKEY_base_id，使用字符串 "gost_pmeth.c"，根据条件分支处理，返回处理结果。
 // 名称：FUN_0001f318
 // 地址：0x1f318
 // 组件：libgost.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：按播放控制命令枚举分发 AVRCP/音频透传指令。
 // 名称：BTAudioIMPL_PlayControl
 // 地址：0x3f174
 // 组件：libbluetoothmodule.so

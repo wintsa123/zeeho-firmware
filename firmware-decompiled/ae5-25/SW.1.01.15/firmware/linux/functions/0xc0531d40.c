@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _cond_resched 的调用。
+// 功能：在 radix 树中按指针反查条目索引，供释放前定位使用
 // 名称：radix_tree_locate_item
 // 地址：0xc0531d40
 // 组件：Linux

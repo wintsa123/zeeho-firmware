@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 autosuspend_check、__pm_runtime_suspend 的调用。
+// 功能：运行时 idle 回调：若 autosuspend_check 允许则异步触发 __pm_runtime_suspend，返回 -EAGAIN 让 PM 核心继续处理。
 // 名称：usb_runtime_idle
 // 地址：0xc05c481c
 // 组件：Linux

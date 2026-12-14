@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avpriv_request_sample、av_log 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 avpriv_request_sample、av_log、put_bits_left、abort、avpriv_copy_bits，使用字符串 "Too small input buffer"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_003d83f0
 // 地址：0x3d83f0
 // 组件：libavcodec.so.56.13.100

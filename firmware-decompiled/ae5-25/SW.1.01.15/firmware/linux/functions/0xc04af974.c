@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__lock_buffer 的调用。
+// 功能：检查 buffer 是否 uptodate，否则加锁后复核：先读 BH_Uptodate(位 0)，已置位返回 1；否则关中断置 BH_Lock(位 2，掩码 4)，若该锁已被占用则 __lock_buffer 等待；再次检查 uptodate，已置位则 unlock_buffer 并返回 1，未置位则返回 0 且保持 buffer 加锁，供调用者填充数据后解锁。
 // 名称：bh_uptodate_or_lock
 // 地址：0xc04af974
 // 组件：Linux

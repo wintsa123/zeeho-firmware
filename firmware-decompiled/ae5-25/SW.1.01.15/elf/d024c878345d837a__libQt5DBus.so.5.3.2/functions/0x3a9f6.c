@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QReadWriteLock::unlock 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QReadWriteLock::unlock，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0003a9f6
 // 地址：0x3a9f6
 // 组件：libQt5DBus.so.5.3.2

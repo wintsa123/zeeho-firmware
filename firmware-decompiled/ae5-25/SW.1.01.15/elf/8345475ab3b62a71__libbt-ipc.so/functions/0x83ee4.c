@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtc_FreeBuffer、WebRtc_FreeDelayEstimator 的调用。
+// 功能：释放 AEC 核心及其所有内部环形缓冲和延迟估计器。
 // 名称：WebRtcAec_FreeAec
 // 地址：0x83ee4
 // 组件：libbt-ipc.so

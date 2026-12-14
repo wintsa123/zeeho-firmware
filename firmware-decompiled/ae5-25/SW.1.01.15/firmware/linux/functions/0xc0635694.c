@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、__dev_get_by_index 的调用。
+// 功能：处理 FDB 条目转储（RTM_GETNEIGH+NLM_F_DUMP）：解析请求属性与过滤条件，遍历设备并调用驱动 ndo_fdb_dump（无则用 ndo_dflt_fdb_dump）输出地址，支持按 master/port 过滤。
 // 名称：rtnl_fdb_dump
 // 地址：0xc0635694
 // 组件：Linux

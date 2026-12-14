@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BUF_strlcat 的调用。
+// 功能：实现 PEM_proc_type：处理相关业务逻辑；调用 BUF_strlcat，使用字符串 "ENCRYPTED"，根据条件分支处理。
 // 名称：PEM_proc_type
 // 地址：0x1e1ebc
 // 组件：libECSDK.so

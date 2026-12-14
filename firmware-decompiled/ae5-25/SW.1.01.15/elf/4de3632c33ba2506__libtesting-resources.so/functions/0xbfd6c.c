@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 String::FormatHexInt_abi_cxx11_、string 的调用。
+// 功能：把 wchar_t 以转义字符加单引号形式输出到 ostream，非空值时附十进制码与（必要时）十六进制码。
 // 名称：PrintCharAndCodeTo<wchar_t>
 // 地址：0xbfd6c
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 sc_regiter_oob_cb：处理相关业务逻辑；调用 block。
 // 名称：sc_regiter_oob_cb
 // 地址：0x13eafc
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorMultiply、SUB168 的调用。
+// 功能：实现 jpeg_idct_12x12：处理相关业务逻辑；调用 undefined1、VectorMultiply、SUB168、VectorAdd、VectorSub，包含循环遍历，读写参数对象字段。
 // 名称：jpeg_idct_12x12
 // 地址：0x36600
 // 组件：libjpeg.so.62.2.0

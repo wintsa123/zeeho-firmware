@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_get_port、printk 的调用。
+// 功能：实现 rtl8821c_dl_rsvd_page：处理相关业务逻辑；调用 rtw_hal_get_port、printk、s、mstatus、_rtw_write16，使用字符串 "%s%sRTW: %s(%s):+ hw_port=%d mstatus(%x) "，并访问全局量 DAT_001219ec，根据条件分支处理。
 // 名称：rtl8821c_dl_rsvd_page
 // 地址：0xb228a
 // 组件：8821cs.ko

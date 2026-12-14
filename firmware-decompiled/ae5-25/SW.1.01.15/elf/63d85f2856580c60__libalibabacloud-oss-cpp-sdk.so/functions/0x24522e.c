@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：实现 equal<char>：检查条件或比较数据并返回判断结果；调用 std::__equal<true>::equal<char>、memcmp，根据条件分支处理，返回处理结果。
 // 名称：equal<char>
 // 地址：0x24522e
 // 组件：libalibabacloud-oss-cpp-sdk.so

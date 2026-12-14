@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、skb_clone 的调用。
+// 功能：裁剪 netlink skb 尾部冗余空间：对线性 skb 若尾部开销超过实际数据两倍，则必要时 clone 并 pskb_expand_head 收缩到实际长度并更新 truesize。
 // 名称：netlink_trim
 // 地址：0xc0645f84
 // 组件：Linux

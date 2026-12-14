@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtAvMessagePut 的调用。
+// 功能：实现 CsrBtAvSecurityOutCfmSend：设置、写入或发送数据；调用 CsrPmemAlloc、__stack_chk_fail、CsrBtAvMessagePut，根据条件分支处理。
 // 名称：CsrBtAvSecurityOutCfmSend
 // 地址：0x169d0c
 // 组件：libGbtsTask.so

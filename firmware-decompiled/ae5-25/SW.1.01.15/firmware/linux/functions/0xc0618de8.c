@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __lock_sock、__local_bh_enable_ip 的调用。
+// 功能：获取 socket 锁：快路径直接检查 owned 并加锁，若已被占用则进入 __lock_sock 睡眠等待，置 owned 并恢复 BH。
 // 名称：lock_sock_nested
 // 地址：0xc0618de8
 // 组件：Linux

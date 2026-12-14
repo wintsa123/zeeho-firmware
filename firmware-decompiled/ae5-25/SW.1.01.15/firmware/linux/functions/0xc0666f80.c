@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、disableIRQinterrupts 的调用。
+// 功能：拆分 TCP 发送 skb：为后半段分配新 skb、复制 TCP 控制块与时间戳、调整长度/序号/gso 计数并修正写队列。
 // 名称：tcp_fragment
 // 地址：0xc0666f80
 // 组件：Linux

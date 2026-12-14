@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：实现 __get_helper<0u,std::__future_base::_Result<AlibabaCloud::OSS::Outcome<AlibabaCloud::OSS::OssErro…：查询、读取或获取所需数据；调用 _M_head。
 // 名称：__get_helper<0u,std::__future_base::_Result<AlibabaCloud::OSS::Outcome<AlibabaCloud::OSS::OssError,AlibabaCloud::OSS::ListObjectsResult>>*,std::__future_base::_Result_base::_Deleter>
 // 地址：0x184406
 // 组件：libalibabacloud-oss-cpp-sdk.so

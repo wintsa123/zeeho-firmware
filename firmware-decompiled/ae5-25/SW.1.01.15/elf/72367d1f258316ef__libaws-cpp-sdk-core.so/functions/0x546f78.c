@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dlclose 的调用。
+// 功能：AWS 加密抽象层平台清理：关闭已加载的 libcrypto 动态库并释放平台状态；入参 无显式参数，主要调用 dlclose，返回无返回值。
 // 名称：aws_cal_platform_clean_up
 // 地址：0x546f78
 // 组件：libaws-cpp-sdk-core.so

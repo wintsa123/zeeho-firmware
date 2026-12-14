@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：销毁 IPv6 套接字附加资源：释放 IPv6 选项/流量标签/组播列表等并调用原 destroy。
 // 名称：inet6_destroy_sock
 // 地址：0xc0697ee0
 // 组件：Linux

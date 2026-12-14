@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、posix_timer_event 的调用。
+// 功能：处理 alarmtimer 到期事件：关中断读取到期时间，按 POSIX 定时器语义产生 signal 事件，并前推到下一个周期。
 // 名称：alarm_handle_timer
 // 地址：0xc044dd90
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBrush::QBrush、QPainter::setBrush 的调用。
+// 功能：GraphicsRoundRect::paint：构造 QBrush 并 setBrush，setPen(0) 取消描边，再用圆角半径 8.0 对 this+8 的矩形调用 QPainter::drawRoundedRect 自绘背景。
 // 名称：paint
 // 地址：0x16f236
 // 组件：libdashclustoractivity.so

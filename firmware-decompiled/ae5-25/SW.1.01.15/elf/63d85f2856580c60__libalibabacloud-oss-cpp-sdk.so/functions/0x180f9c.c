@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head、_M_tail 的调用。
+// 功能：实现 _M_assign<std::__future_base::_Result_base*,std::__future_base::_Result_base::_Deleter>：设置、写入或发送数据；调用 _M_head、_M_tail、std::_Tuple_impl<1u,std::__future_base::_Result_base::_Deleter>&>、_M_assign<std::__future_base::_Result_base::_Deleter>。
 // 名称：_M_assign<std::__future_base::_Result_base*,std::__future_base::_Result_base::_Deleter>
 // 地址：0x180f9c
 // 组件：libalibabacloud-oss-cpp-sdk.so

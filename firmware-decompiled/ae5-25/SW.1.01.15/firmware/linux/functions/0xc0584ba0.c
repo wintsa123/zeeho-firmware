@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bus_find_device、put_device 的调用。
+// 功能：sysfs bind 属性：按名称查找设备，确认未绑定且总线 match/probe 允许后锁定设备并调用 driver_probe_device。
 // 名称：bind_store
 // 地址：0xc0584ba0
 // 组件：Linux

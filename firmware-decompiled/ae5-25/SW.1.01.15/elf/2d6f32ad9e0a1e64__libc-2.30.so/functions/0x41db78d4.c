@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、__libc_alloca_cutoff 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_41db1478、strlen、__libc_alloca_cutoff、mbsrtowcs、FUN_41db4e70，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_41db78d4
 // 地址：0x41db78d4
 // 组件：libc-2.30.so

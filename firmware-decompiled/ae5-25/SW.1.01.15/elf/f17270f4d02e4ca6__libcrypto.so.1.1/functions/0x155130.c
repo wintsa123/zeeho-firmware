@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_LH_free、CRYPTO_free 的调用。
+// 功能：实现 TXT_DB_free：清理、释放相关资源或注销对象；调用 OPENSSL_LH_free、CRYPTO_free、OPENSSL_sk_num、OPENSSL_sk_value、OPENSSL_sk_free，操作全局量 LAB_001551d4，根据条件分支处理，包含循环遍历。
 // 名称：TXT_DB_free
 // 地址：0x155130
 // 组件：libcrypto.so.1.1

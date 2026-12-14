@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FixOptionsForMessage、FixOptionsForEnum 的调用。
+// 功能：实现 FixOptionsForMessage：输出日志或调试信息；调用 google::protobuf::compiler::python::Generator::FixOptionsForMessage、FixOptionsForEnum、FixOptionsForField、std::__cxx11::string::_M_construct<char_const*>、google::protobuf::MessageLite::SerializeAsString_abi_cxx11_，使用字符串 "…
 // 名称：FixOptionsForMessage
 // 地址：0x69644
 // 组件：libprotoc.so.8.0.0

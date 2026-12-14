@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的挂起路径（usb_port_suspend），调用 mutex_lock、usb_control_msg、usb_disable_usb2_hardware_lpm。
+// 功能：挂起 USB 端口：禁用设备远程唤醒与 LPM/LTM，发送 PORT_SUSPEND 请求并更新设备状态。
 // 名称：usb_port_suspend
 // 地址：0xc05bc620
 // 组件：Linux

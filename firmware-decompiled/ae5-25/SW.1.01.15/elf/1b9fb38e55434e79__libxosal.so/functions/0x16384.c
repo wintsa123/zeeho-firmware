@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sem_post、__errno_location 的调用。
+// 功能：实现 post：设置、写入或发送数据；调用 XOSAL::Semaphore::post、sem_post、__errno_location、LogPrint，使用字符串 "<3>[ xosal ][%s %s %s %d] ERR:"，根据条件分支处理，返回处理结果。
 // 名称：post
 // 地址：0x16384
 // 组件：libxosal.so

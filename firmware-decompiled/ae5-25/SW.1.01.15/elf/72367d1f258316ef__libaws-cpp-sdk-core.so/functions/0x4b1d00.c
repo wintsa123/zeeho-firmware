@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_connection_is_ocsp_stapled。
+// 功能：检查 TLS1.2 握手标志位是否已设置
 // 名称：FUN_004b1d00
 // 地址：0x4b1d00
 // 组件：libaws-cpp-sdk-core.so

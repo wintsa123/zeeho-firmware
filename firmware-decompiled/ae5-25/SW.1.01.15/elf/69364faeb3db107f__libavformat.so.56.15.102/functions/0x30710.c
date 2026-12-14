@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avformat_new_stream、avio_rl32 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avformat_new_stream、avio_rl32、av_log、avio_skip、fps，使用字符串 "invalid header: largest frame size greater th…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00030710
 // 地址：0x30710
 // 组件：libavformat.so.56.15.102

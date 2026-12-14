@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 remove_class_attrs、kset_unregister 的调用。
+// 功能：注销 transport class：移除其类属性并调用 kset_unregister 删除 kset。
 // 名称：transport_class_unregister
 // 地址：0xc0587e8c
 // 组件：Linux

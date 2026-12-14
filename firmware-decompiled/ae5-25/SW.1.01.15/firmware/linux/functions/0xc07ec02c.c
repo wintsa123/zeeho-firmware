@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的初始化路径（scsi_init_queue），调用 kmem_cache_create。
+// 功能：创建 SCSI 数据缓冲描述符的 slab 缓存 scsi_data_buffer，分配失败打印错误并返回 -ENOMEM。
 // 名称：scsi_init_queue
 // 地址：0xc07ec02c
 // 组件：Linux

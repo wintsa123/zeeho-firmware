@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 de_get_len、de_get_header_size 的调用。
+// 功能：返回 SDP 序列迭代器当前元素的元素数据长度。
 // 名称：des_iterator_get_size
 // 地址：0x617bc
 // 组件：libbt-ipc.so

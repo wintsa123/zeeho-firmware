@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avpriv_float_dsp_alloc、snprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 avpriv_float_dsp_alloc、snprintf、av_strdup、FUN_000387a8，使用字符串 "input%d"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001f9d0
 // 地址：0x1f9d0
 // 组件：libavfilter.so.5.2.103

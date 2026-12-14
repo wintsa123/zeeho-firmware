@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 files_struct 引用：计数归零时遍历 fd 表关闭所有剩余 file（filp_close）、释放 fdtable 与位图，最后 kmem_cache_free；期间 cond_resched。
 // 名称：put_files_struct
 // 地址：0xc04a4664
 // 组件：Linux

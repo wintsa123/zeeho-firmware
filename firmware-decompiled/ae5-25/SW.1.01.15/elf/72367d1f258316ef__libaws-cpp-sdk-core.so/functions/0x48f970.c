@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：把证书链保存的 SCT 列表写入 server_sct_list 扩展输出
 // 名称：FUN_0048f970
 // 地址：0x48f970
 // 组件：libaws-cpp-sdk-core.so

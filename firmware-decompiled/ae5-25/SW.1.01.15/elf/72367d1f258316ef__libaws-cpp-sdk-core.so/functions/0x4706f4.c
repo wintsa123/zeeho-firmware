@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_split_on_char、aws_fatal_assert 的调用。
+// 功能：将 PEM 文本按行切分并去除空白，循环查找 BEGIN/END 块并追加到 PEM 对象数组
 // 名称：FUN_004706f4
 // 地址：0x4706f4
 // 组件：libaws-cpp-sdk-core.so

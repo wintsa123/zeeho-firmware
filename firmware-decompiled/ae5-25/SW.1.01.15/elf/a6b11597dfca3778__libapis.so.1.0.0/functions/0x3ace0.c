@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 videoSourceFromDisplayToQt、QMessageLogger::debug 的调用。
+// 功能：DisplayControlPrivate::mainDisplayMode()：调用底层虚函数（vtable+200）查询主屏显示源，成功时经 videoSourceFromDisplayToQt 转换为 Qt 显示模式，失败打印日志返回 9。
 // 名称：mainDisplayMode
 // 地址：0x3ace0
 // 组件：libapis.so.1.0.0

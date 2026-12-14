@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的禁用路径（clk_disable），调用 clk_core_disable_lock。
+// 功能：clk 关闭接口：检查 clk 句柄为空或落在错误指针范围（-4095 以内）则直接返回，否则解引用 clk->core 并调用 clk_core_disable_lock 原子关闭该时钟。
 // 名称：clk_disable
 // 地址：0xc054d770
 // 组件：Linux

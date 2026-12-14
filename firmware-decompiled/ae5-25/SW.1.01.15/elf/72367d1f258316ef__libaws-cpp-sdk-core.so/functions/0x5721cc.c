@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：校验 XML 数组列表结构：检查 allocator、item_size、current_size 与 length 的一致性及容量乘法溢出
 // 名称：FUN_005721cc
 // 地址：0x5721cc
 // 组件：libaws-cpp-sdk-core.so

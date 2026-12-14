@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_global_config、AT_INDICATE 的调用。
+// 功能：查询软件版本命令：把全局配置中的版本字符串按 "<版本>,V6.2.8" 格式经 AT_INDICATE(3) 输出。
 // 名称：cmdQuerySWVer
 // 地址：0x3c97c
 // 组件：libbt-ipc.so

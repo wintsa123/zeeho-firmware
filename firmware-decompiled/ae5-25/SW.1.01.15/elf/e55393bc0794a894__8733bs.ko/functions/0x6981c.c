@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_os_ndev_free、printk 的调用。
+// 功能：实现 rtw_os_ndevs_free：清理、释放相关资源或注销对象；调用 rtw_os_ndev_free、printk、CONFIG_IFACE_NUMBER、warn_slowpath_null、rtw_cfg80211_dev_res_free，使用字符串 "%s%sRTW: ERROR %s %d >= CONFIG_IFACE_NUMBER(%…"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_os_ndevs_free
 // 地址：0x6981c
 // 组件：8733bs.ko

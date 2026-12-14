@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __msecs_to_jiffies 的调用。
+// 功能：计算磁盘事件轮询间隔：把 ev->poll_msecs 通过 __msecs_to_jiffies 转换并处理默认值。
 // 名称：disk_events_poll_jiffies
 // 地址：0xc0524590
 // 组件：Linux

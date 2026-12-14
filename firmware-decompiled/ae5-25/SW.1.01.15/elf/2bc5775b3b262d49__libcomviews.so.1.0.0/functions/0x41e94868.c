@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、QString::fromUtf8_helper 的调用。
+// 功能：QDebug 输出 C 字符串：把 const char* 按 UTF-8 转成 QString 写入文本流并补空格。
 // 名称：operator<<
 // 地址：0x41e94868
 // 组件：libcomviews.so.1.0.0

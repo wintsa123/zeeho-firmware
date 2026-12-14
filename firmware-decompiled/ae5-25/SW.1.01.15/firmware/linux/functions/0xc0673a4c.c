@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 udp4_portaddr_hash、udp4_lib_lookup2 的调用。
+// 功能：查找 IPv4 UDP 套接字：先用本地端口散列扫描主桶，候选较多时尝试本地地址/端口二级桶与通配桶，最后退化为完整桶链表；按分值选优并处理 reuseport 与随机同分。
 // 名称：__udp4_lib_lookup
 // 地址：0xc0673a4c
 // 组件：Linux

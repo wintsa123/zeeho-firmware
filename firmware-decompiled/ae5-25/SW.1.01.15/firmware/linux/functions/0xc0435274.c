@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：检查任务能否跨 cgroup 迁移：task_struct 的 PF_NO_SETAFFINITY（0x4000000）标志置位时返回 -EINVAL，否则返回 0 允许迁移。
 // 名称：task_can_attach
 // 地址：0xc0435274
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_r8、avio_rb24 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avio_r8、avio_rb24、avio_rb32、avcodec_is_open、FUN_0009f228，使用字符串 "IBAVCODEC_56"，并访问全局量 DAT_000b8760，根据条件分支处理。
 // 名称：FUN_0004cdd4
 // 地址：0x4cdd4
 // 组件：libavformat.so.56.15.102

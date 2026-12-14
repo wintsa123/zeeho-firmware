@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串、逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000c866a、FUN_00020a34、s、FUN_000cfb76、FUN_00043892，使用字符串 "Ignore event %s (%d) while interface is disab…"，并访问全局量 LAB_000d249c，按多分支选择处理路径。
 // 名称：FUN_000d2318
 // 地址：0xd2318
 // 组件：wpa_supplicant

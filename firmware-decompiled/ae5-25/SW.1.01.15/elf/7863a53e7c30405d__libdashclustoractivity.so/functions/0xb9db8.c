@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：Qt 元类型转换器：为 std::vector<unsigned char> 生成 QSequentialIterableImpl，填入类型号 0x25、迭代大小/取元素/移动/增删/比较等函数指针并返回 1 表示成功。
 // 名称：convert
 // 地址：0xb9db8
 // 组件：libdashclustoractivity.so

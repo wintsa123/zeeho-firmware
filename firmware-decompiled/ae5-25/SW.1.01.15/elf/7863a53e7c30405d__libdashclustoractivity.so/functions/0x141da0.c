@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::getInstance、IpcModule::get_ipc_setItem1 的调用。
+// 功能：单位设置参数写入：把指定单位字段（温度/距离等）组装到 IPC setItem1 后写回。
 // 名称：VHAL_Unitset
 // 地址：0x141da0
 // 组件：libdashclustoractivity.so

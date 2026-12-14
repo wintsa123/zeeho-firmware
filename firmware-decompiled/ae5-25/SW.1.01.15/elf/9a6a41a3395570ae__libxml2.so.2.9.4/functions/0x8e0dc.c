@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlSimpleError 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0008dcbc、__xmlSimpleError，使用字符串 "allocating attribute info list"，并访问全局量 LAB_0008e196，根据条件分支处理。
 // 名称：FUN_0008e0dc
 // 地址：0x8e0dc
 // 组件：libxml2.so.2.9.4

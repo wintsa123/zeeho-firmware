@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：通过 msghdr 发送数据：调用 sock->ops->sendmsg，传入 msg 长度和标志；若返回特定错误码则触发内核陷阱检查。
 // 名称：sock_sendmsg
 // 地址：0xc0616d7c
 // 组件：Linux

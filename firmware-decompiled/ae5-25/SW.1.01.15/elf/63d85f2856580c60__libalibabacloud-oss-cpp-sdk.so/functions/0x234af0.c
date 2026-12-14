@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_match_token、_M_try_char 的调用。
+// 功能：实现 _M_atom：处理相关业务逻辑；调用 _M_match_token、_M_try_char、_M_bracket_expression、_M_insert_subexpr_begin、_StateSeq，使用字符串 "Parenthesis is not closed."，根据条件分支处理，返回处理结果。
 // 名称：_M_atom
 // 地址：0x234af0
 // 组件：libalibabacloud-oss-cpp-sdk.so

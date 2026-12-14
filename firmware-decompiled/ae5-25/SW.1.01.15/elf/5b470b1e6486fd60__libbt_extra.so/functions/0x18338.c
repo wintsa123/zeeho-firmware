@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 copys 的调用。
+// 功能：实现 savespeech：处理相关业务逻辑；调用 copys。
 // 名称：savespeech
 // 地址：0x18338
 // 组件：libbt_extra.so

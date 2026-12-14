@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、allocate_partition 的调用。
+// 功能：添加 MTD 分区：分配分区结构、调用 allocate_partition 校验并创建，持锁调用 add_mtd_device 注册分区设备并创建 sysfs 属性，失败时释放。
 // 名称：mtd_add_partition
 // 地址：0xc05aa528
 // 组件：Linux

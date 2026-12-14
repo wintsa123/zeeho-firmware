@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__alloc_page_frag 的调用。
+// 功能：为网络设备接收路径分配 skb：先尝试从 page frag 缓存取页片段（__alloc_page_frag）以满足较大分配，否则回退 __alloc_skb，并设置设备与 pfmemalloc 信息。
 // 名称：__netdev_alloc_skb
 // 地址：0xc061fb2c
 // 组件：Linux

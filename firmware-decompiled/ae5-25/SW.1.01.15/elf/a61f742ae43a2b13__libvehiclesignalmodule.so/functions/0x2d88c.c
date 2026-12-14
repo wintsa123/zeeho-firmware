@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：VehicleSignalModule 初始化入口：打印 initial/run 调试日志，若 this+0x10 尚无 VehicleSignalModuleImpl 则 new 0x28 字节构造并以 QSharedPointer 托管存入，随后取日志模块单例；已存在时打印 already exist。
 // 名称：initial
 // 地址：0x2d88c
 // 组件：libvehiclesignalmodule.so

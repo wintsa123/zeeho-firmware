@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strsep、match_token 的调用。
+// 功能：解析 debugfs 挂载选项字符串：按逗号分隔并用 match_token 识别 uid/gid/mode，数值用 match_int/match_octal 校验，非法返回 -EINVAL。
 // 名称：debugfs_parse_options
 // 地址：0xc04ec8f8
 // 组件：Linux

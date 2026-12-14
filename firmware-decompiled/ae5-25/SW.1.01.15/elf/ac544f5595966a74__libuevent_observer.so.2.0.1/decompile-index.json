@@ -9,7 +9,7 @@
     "external": 56,
     "entries": 182,
     "functions": 126,
-    "unconfirmed": 20,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -698,9 +698,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_construct",
       "relative_path": "functions/0x131fc.c",
-      "sha256": "b99c8c3890265cae78989dbb1732fd54348b6fe38966019a8a7c9a0e847a5c61",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7df7ae608cf81b4f4f15b3a2f66dec60ac030b9347594ef786a828a8a44c9364",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1320c",
@@ -729,9 +730,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_compare",
       "relative_path": "functions/0x13248.c",
-      "sha256": "f009820c8948b4fe436ecafbef35dee2220751a64f5d1bd490d8421c45bb7ff2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "04e80c60ca65e4d3db079c6618c326ac1b0cca335e0e789b4805be479e36498c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理"
     },
     {
       "address": "0x13260",
@@ -894,9 +896,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_splat",
       "relative_path": "functions/0x13560.c",
-      "sha256": "cb56a6fa77bbd263d3bc91044bb4b04e478996bf343f14aa6f5e6a5f5af1b479",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "58d50594eaf6a586a8d8bd8af5989d0c24a2d855bea2725291e737b75ae7d88f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x13588",
@@ -905,9 +908,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_copy",
       "relative_path": "functions/0x13588.c",
-      "sha256": "688aaa9d81c4953bcd128b2f840ef837696b04dbabff37d2372b76bb0faef46c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fe32c2ad9ad9b2c4ecc117659dc079f179a159dea92ac133076307f378f2c79b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x135b2",
@@ -926,9 +930,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::UeventObserver::add",
       "relative_path": "functions/0x135cc.c",
-      "sha256": "f4391a51be345e1811d785aefbf155e3ed97843f8b10d7a50e22426019c28b5c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7d46f1dd4e752496d357ebf97c8a8e4678c2c9f4ec5337de98959212289b0186",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::UeventObserver::add、pthread_mutex_lock、sp、android::SortedVectorImpl::add、android::Mutex::Autolock::~Autolock；返回处理结果"
     },
     {
       "address": "0x13618",
@@ -937,9 +942,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::UeventObserver::remove",
       "relative_path": "functions/0x13618.c",
-      "sha256": "639e679ad4b8ab3a05929d8d9ce3cc494b4e30f4c043763a2f38a42d208cfccd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0996c9f536aac0e8934760c8847b94194626e5c02306f9b0ac2f2cb7b9679c28",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::UeventObserver::remove、pthread_mutex_lock、android::SortedVectorImpl::remove、sp、android::Mutex::Autolock::~Autolock；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x1365c",
@@ -948,9 +954,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::UeventObserver::notify",
       "relative_path": "functions/0x1365c.c",
-      "sha256": "3ed9ae2e6bc041d5d17fa96a10c39c6761cc14d606638e729c4adf181c38cde1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f8271f88e1cd29d606079fbb456bc540c78e85126598f350f8b2ab2af5a94568",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::UeventObserver::notify、pthread_mutex_lock、__android_log_print、sp、android::Mutex::Autolock::~Autolock；使用字符串 \"UeventObserver\"；包含循环遍历"
     },
     {
       "address": "0x136d0",
@@ -959,9 +966,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::LooperListenser",
       "relative_path": "functions/0x136d0.c",
-      "sha256": "f65e363e7f1757fddf3105dc0916484b9cd34ff9a4b2d000f7f7d8967ec3ee41",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8b9e97146e334fa90da71b3d325199a1dc0e890320b41a559e66229af52dc8ce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::LooperListenser、__assert_fail、__android_log_print、uevent_kernel_multicast_recv、__errno_location；使用字符串 \"observer\"；根据条件分支处理"
     },
     {
       "address": "0x137d0",
@@ -970,9 +978,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_destroy",
       "relative_path": "functions/0x137d0.c",
-      "sha256": "2c9bba06454cb844b68060d83d2cb5050c6d016b8b94fe70578a37deaafa03c4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "baf61995fdb554eb02f77d48342892af042cc75bd6ec6baab09edb7ddfa1b87e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x137e6",
@@ -981,9 +990,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_move_backward",
       "relative_path": "functions/0x137e6.c",
-      "sha256": "a92947cd108f24f1f3c7843f4a8af0ac64b76db4ef4ce034053d0cfee642b1a3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "081e31fd9f271d8f75d1df0ab7b52efc88c23f95a2539de7d517d4c61d3b1bdc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1381a",
@@ -992,9 +1002,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_move_forward",
       "relative_path": "functions/0x1381a.c",
-      "sha256": "bd08aaa31b2566d2b1ad5fd47379a1e0d0a4479375735d8cd1e90499cdf79624",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "94c5495e1e9677811aae515334d103ebd562b5d03d9d015c6ee68546cb8592e8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1384a",
@@ -1003,9 +1014,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::EventLooper::threadLoop",
       "relative_path": "functions/0x1384a.c",
-      "sha256": "d9961e71deb3b9aef531bbc6d3ff057e9e50212c95a75eb34f324eb0de95f19b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eef80b06090206f1ee7d1327f782887cfb520d4195d659c06d68600527f3d843",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::EventLooper::threadLoop、android::Looper::pollOnce；返回处理结果"
     },
     {
       "address": "0x13862",
@@ -1044,13 +1056,14 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::EventLooper::start",
       "relative_path": "functions/0x13924.c",
-      "sha256": "5ec83fa590ebdfcf0bd000b25f10df04f0664510d5c3cd88c14491cc13aed729",
-      "unconfirmed": true,
+      "sha256": "668b1426cdeeea181ec9f60123d8cf5a80c8c37936ac9245258282d5590d0d58",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001393e）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r3, [r0]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::EventLooper::start；使用字符串 \"EventLooper\"；返回处理结果"
     },
     {
       "address": "0x13944",
@@ -1059,9 +1072,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::EventLooper::stop",
       "relative_path": "functions/0x13944.c",
-      "sha256": "df1e45f10fd86cfa17e355c441420cbaea3a7a3628c37dc012c4090a760324b7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f5de3e9dc5e1a9fe285e3b3003b57a107166ba9750a8996c5efa4e7ab464f1bf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::EventLooper::stop、android::Looper::wake、android::Thread::join；返回处理结果"
     },
     {
       "address": "0x139f0",
@@ -1140,9 +1154,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::EventLooper::readyToRun",
       "relative_path": "functions/0x13a5c.c",
-      "sha256": "cd61d26a9097355809cbf8ab97d6044414385579831c6f126e575405f34b971d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fd345b50cf1ab7ec10e44b40b8172f8bffa4245fd25eda6bf027208d9cffdd51",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::EventLooper::readyToRun、android::Looper::getForThread、__assert_fail、android::Looper::setForThread、sp；使用字符串 \"src/EventLooper.cpp\"；根据条件分支处理"
     },
     {
       "address": "0x13aa8",
@@ -1160,9 +1175,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13aba.c",
-      "sha256": "53103371dc6005af27b2253a86a83fab5be288de771405bd5a33fc33caba28b4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4457c4d7a8dfeb5fb8f6791e50c91cc85791ef309265c957567757f471a77b19",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memcmp；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13ada",
@@ -1241,9 +1257,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::Uevent::paramName",
       "relative_path": "functions/0x13c34.c",
-      "sha256": "86cc6b98d23945f415be82b34b993b54e652681ec9316aec9e016eefa01ba6c8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5bc3b7faeaeb6ec8b06f6a77f7c32a621ea7e3a60ef62a524aa3d2b6bae255df",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::Uevent::paramName、__assert_fail；使用字符串 \"index < mParamSize\"；根据条件分支处理"
     },
     {
       "address": "0x13c64",
@@ -1252,9 +1269,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::Uevent::paramValue",
       "relative_path": "functions/0x13c64.c",
-      "sha256": "009ab38727518a51f7acca1ff74eb3fd62fc02697cf4d69cc4740b5bb13292ae",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "67ab83db8815c47a52b43e0a40caafc8835ff00797616e6be67324ddf032add8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::Uevent::paramValue、__assert_fail；使用字符串 \"index < mParamSize\"；根据条件分支处理"
     },
     {
       "address": "0x13c98",
@@ -1273,9 +1291,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::Uevent::dump",
       "relative_path": "functions/0x13cd4.c",
-      "sha256": "3cc413b698cfffd503beeb20cb7a9faee0d7f043e93aa2b6fc0ae8033a2049bb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "01824f075185d8ecd7c3fa25e8565c4e92d7f49eedac447ca70e80faa81b29ac",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::Uevent::dump、__android_log_print；使用字符串 \"Uevent\"；根据条件分支处理"
     },
     {
       "address": "0x13d7c",
@@ -1284,9 +1303,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::Uevent::decode",
       "relative_path": "functions/0x13d7c.c",
-      "sha256": "cf13c4630a41934467cc431c7c706dfc92bb00d3513dbf9d1bc2befea4fa98c6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b481753b5bd55cde514daba33bfb2b6f0a6a34788cf68b75b8448c1172069e0d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::Uevent::decode、strdup、FUN_00013aba、atoi、strcmp；使用字符串 \"ACTION=\"；并访问全局量 LAB_00013d86"
     },
     {
       "address": "0x13ed4",

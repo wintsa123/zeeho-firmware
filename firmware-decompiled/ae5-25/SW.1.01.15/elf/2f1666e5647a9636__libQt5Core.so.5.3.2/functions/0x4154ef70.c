@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、QMetaMethod::fromSignalImpl 的调用。
+// 功能：实现 connectNotify：初始化、分配或创建对象并建立所需关联；调用 QBuffer::connectNotify、DataMemoryBarrier、__cxa_guard_acquire、QMetaMethod::fromSignalImpl、__cxa_guard_release，操作全局量 DAT_4178d604、DAT_4178d608，根据条件分支处理，读写参数对象字段。
 // 名称：connectNotify
 // 地址：0x4154ef70
 // 组件：libQt5Core.so.5.3.2

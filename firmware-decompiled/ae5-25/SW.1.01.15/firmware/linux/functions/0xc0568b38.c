@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、warn_slowpath_null 的调用。
+// 功能：为输入池增加熵计数：按非线性公式累计到上限，达到阈值时触发 CRNG reseed，并唤醒 random_read 等待者与 SIGIO。
 // 名称：credit_entropy_bits
 // 地址：0xc0568b38
 // 组件：Linux

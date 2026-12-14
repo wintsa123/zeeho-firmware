@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：初始化 FUSE 请求上下文：从当前进程凭据读取 fsuid/fsgid，-1 归一为 0xfffe 后写入请求头 uid/gid 字段，并记录当前 pid。
 // 名称：fuse_req_init_context
 // 地址：0xc04de808
 // 组件：Linux

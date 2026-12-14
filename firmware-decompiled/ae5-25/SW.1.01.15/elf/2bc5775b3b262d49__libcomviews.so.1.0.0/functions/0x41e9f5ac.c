@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::translate、QWidget::setWindowTitle 的调用。
+// 功能：Ui_ComDialogForm 界面文案重设：设置窗口标题和默认提示文本。
 // 名称：retranslateUi
 // 地址：0x41e9f5ac
 // 组件：libcomviews.so.1.0.0

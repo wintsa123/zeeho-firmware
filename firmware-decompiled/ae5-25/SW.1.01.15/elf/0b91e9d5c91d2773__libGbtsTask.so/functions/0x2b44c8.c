@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、分配内存的操作。
+// 功能：实现 CsrUtf82Utf16String：处理相关业务逻辑；调用 strlen、CsrPmemAlloc、FUN_002b3fb8、__stack_chk_fail，操作全局量 DAT_00320e28、LAB_002b4530，按多分支选择处理路径，包含循环遍历。
 // 名称：CsrUtf82Utf16String
 // 地址：0x2b44c8
 // 组件：libGbtsTask.so

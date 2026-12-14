@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNS_snprintf、ConvertDomainLabelToCString_withescape 的调用。
+// 功能：实现 mDNS_vsnprintf：处理相关业务逻辑；调用 mDNS_snprintf、size、ConvertDomainLabelToCString_withescape，使用字符串 "<<UNKNOWN FORMAT CONVERSION CODE %%%c>>"，并访问全局量 LAB_001559b2，按多分支选择处理路径。
 // 名称：mDNS_vsnprintf
 // 地址：0x155968
 // 组件：libECSDK.so

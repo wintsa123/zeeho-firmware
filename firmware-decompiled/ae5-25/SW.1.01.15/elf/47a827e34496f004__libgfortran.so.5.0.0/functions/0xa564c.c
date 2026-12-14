@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _gfortran_specific__sign_i4：转换、编码或序列化数据；读写参数对象字段，返回处理结果。
 // 名称：_gfortran_specific__sign_i4
 // 地址：0xa564c
 // 组件：libgfortran.so.5.0.0

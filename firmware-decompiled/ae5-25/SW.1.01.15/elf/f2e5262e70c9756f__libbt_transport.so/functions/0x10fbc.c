@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logsystem_get_level、BtUart_setBaudRate 的调用。
+// 功能：实现 BtTransport_ioCtl：处理相关业务逻辑；调用 FUN_00010d68、logsystem_get_level、printf、BtUart_setBaudRate、puts，使用字符串 "[Bt_Stack][bt_transport]%s Fail,handle is not…"，根据条件分支处理，读写参数对象字段。
 // 名称：BtTransport_ioCtl
 // 地址：0x10fbc
 // 组件：libbt_transport.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_get_u32、rtnl_act_parse 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0004b928、nla_get_u32、rtnl_act_parse，操作全局量 DAT_00070ed0，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002bdd8
 // 地址：0x2bdd8
 // 组件：libnl-route-3.so.200.26.0

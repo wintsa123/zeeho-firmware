@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、printk 的调用。
+// 功能：实现 rtw_set_ctx_destAddr：设置、写入或发送数据；调用 strlen、printk、key_2char2num，使用字符串 "%s%sRTW: %s: in=%s "，根据条件分支处理，包含循环遍历。
 // 名称：rtw_set_ctx_destAddr
 // 地址：0x8d68c
 // 组件：8821cs.ko

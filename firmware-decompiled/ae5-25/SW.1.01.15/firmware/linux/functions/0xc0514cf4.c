@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kzfree、crypto_destroy_tfm 的调用。
+// 功能：销毁散列会话：在初始化标志有效时清零释放异步请求缓冲、销毁 ahash 变换，并清除会话有效标志。
 // 名称：cryptodev_hash_deinit
 // 地址：0xc0514cf4
 // 组件：Linux

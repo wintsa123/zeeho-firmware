@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothModule::IsBtServiceEable、QMessageLogger::debug 的调用。
+// 功能：api_btphone_setconnect，按 param_1 发起或断开蓝牙连接：首次连接按远端状态选择配对或连接 HFP/A2DP，切换设备时记录新地址并断开全部连接。
 // 名称：api_btphone_setconnect
 // 地址：0x31eec
 // 组件：libdashclustormodule.so

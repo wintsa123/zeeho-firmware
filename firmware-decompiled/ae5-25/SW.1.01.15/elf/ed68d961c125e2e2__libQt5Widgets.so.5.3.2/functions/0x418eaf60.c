@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAction::isSeparator、QWidget::style 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418e91b2、FUN_418d6bc2、FUN_418ec7fc、QAction::isSeparator、QWidget::style，操作全局量 LAB_418eafde、LAB_418eb06e，根据条件分支处理，包含循环遍历。
 // 名称：FUN_418eaf60
 // 地址：0x418eaf60
 // 组件：libQt5Widgets.so.5.3.2

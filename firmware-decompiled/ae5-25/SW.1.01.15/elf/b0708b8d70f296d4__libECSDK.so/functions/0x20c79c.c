@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 ENGINE_get_default_ECDSA：查询、读取或获取所需数据；操作全局量 LAB_000e65ec、DAT_00372d54，返回处理结果。
 // 名称：ENGINE_get_default_ECDSA
 // 地址：0x20c79c
 // 组件：libECSDK.so

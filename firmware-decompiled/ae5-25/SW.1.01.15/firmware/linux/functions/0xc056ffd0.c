@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Register_Sppsu_fops、sp_power_cfg 的调用。
+// 功能：设置 GPU 时钟/电源状态：注册 SPP 电源文件操作，依据状态调用 sp_power_cfg 并反注册。
 // 名称：GPU_SetClock
 // 地址：0xc056ffd0
 // 组件：Linux

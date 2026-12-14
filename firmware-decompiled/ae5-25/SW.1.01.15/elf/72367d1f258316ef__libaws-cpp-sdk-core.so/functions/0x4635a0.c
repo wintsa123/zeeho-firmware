@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socket、__errno_location 的调用。
+// 功能：创建底层 socket，设置非阻塞与 CLOEXEC 标志并应用选项
 // 名称：FUN_004635a0
 // 地址：0x4635a0
 // 组件：libaws-cpp-sdk-core.so

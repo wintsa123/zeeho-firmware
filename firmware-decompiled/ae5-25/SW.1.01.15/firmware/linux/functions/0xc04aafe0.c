@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：wb 写回链表变空后的清理：若 WB_has_dirty_io 位已清且三个 io 链表(wb+0xc/+0x14/+0x1c) 均为空，则关中断清 flag&~4 的 WB_has_dirty_io 位，并用 atomic 把 wb->nr_dirty/writeback 计数(param_1[0x19]) 从上层 bdi 计数(*wb+0x28) 中减去；若结果为负触发 WARN(fs/fs-writeback.c:0x78)。
 // 名称：wb_io_lists_depopulated
 // 地址：0xc04aafe0
 // 组件：Linux

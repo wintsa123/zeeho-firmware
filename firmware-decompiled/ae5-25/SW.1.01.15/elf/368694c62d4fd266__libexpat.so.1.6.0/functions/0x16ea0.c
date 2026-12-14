@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time、srand 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 time、srand、rand、FUN_00013d5c，使用字符串 "xml=http://www.w3.org/XML/1998/namespace"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00016ea0
 // 地址：0x16ea0
 // 组件：libexpat.so.1.6.0

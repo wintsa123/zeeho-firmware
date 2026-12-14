@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 deallocate 的调用。
+// 功能：list<Array<uchar>>::_M_put_node：调用节点分配器 deallocate 释放链表节点内存。
 // 名称：_M_put_node
 // 地址：0x34b2cc
 // 组件：libaws-cpp-sdk-core.so

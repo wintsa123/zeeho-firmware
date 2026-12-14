@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_timer_key、kmem_cache_alloc 的调用。
+// 功能：为网络命名空间初始化 IPv6 FIB：初始化 fib6 表头、定时器，分配三个 fib6_info 节点并设置默认路由与邻居表，失败时释放。
 // 名称：fib6_net_init
 // 地址：0xc07f267c
 // 组件：Linux

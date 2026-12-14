@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、VectorAdd 的调用。
+// 功能：计算 AEC 延迟指标：从延迟直方图求中位数和标准差并清零统计直方图。
 // 名称：WebRtcAec_GetDelayMetricsCore
 // 地址：0x84b64
 // 组件：libbt-ipc.so

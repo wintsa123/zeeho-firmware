@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sha_init、disableIRQinterrupts 的调用。
+// 功能：从随机池提取熵：对池内容做 SHA 变换，混入池并清零局部缓冲。
 // 名称：extract_buf
 // 地址：0xc0568538
 // 组件：Linux

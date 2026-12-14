@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_profile_collection_new_from_file、aws_logger_get 的调用。
+// 功能：profile 凭证提供者的获取回调：按需加载并合并 config/credentials 两个 profile collection，查找目标 profile 后由 aws_credentials_new_from_profile 生成凭证并回调返回，失败记录对应日志。
 // 名称：FUN_004178fe
 // 地址：0x4178fe
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、CARRY4 的调用。
+// 功能：实现 proc_set_btc_reduce_wl_txpwr：设置、写入或发送数据；调用 memset、printk、s、CARRY4、arm_copy_from_user，使用字符串 "%s%sRTW: %s(%s): input buffer is NULL! "，根据条件分支处理，读写参数对象字段。
 // 名称：proc_set_btc_reduce_wl_txpwr
 // 地址：0x86c90
 // 组件：8733bs.ko

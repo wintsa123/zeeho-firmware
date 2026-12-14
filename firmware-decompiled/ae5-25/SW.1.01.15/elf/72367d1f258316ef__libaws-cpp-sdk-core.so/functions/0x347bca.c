@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00347c74。
+// 功能：range find_if 的迭代器类别分发：保存区间首尾并通过 FUN_00347bf6/FUN_00347c74 进入实现。
 // 名称：FUN_00347bca
 // 地址：0x347bca
 // 组件：libaws-cpp-sdk-core.so

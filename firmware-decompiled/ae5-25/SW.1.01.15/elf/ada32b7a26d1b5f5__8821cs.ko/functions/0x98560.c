@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 SetHalDefVar：设置、写入或发送数据；调用 printk、HAL_DEF_VARIABLE，使用字符串 "%s%sRTW: %s: [WARNING] HAL_DEF_VARIABLE(%d) n…"，根据条件分支处理，读写参数对象字段。
 // 名称：SetHalDefVar
 // 地址：0x98560
 // 组件：8821cs.ko

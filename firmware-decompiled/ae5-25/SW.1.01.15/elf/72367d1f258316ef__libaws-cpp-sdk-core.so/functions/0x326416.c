@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 std::vector<std::string> 元素迁移到新存储，必要时析构原元素
 // 名称：_S_do_relocate
 // 地址：0x326416
 // 组件：libaws-cpp-sdk-core.so

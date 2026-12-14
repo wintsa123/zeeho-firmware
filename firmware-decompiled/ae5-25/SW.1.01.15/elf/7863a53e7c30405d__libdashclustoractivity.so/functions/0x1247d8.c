@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：CallInfo::DownLongOperator：仅记录调试日志 CallBook::DownLongOperator 并打印参数 mSec。
 // 名称：DownLongOperator
 // 地址：0x1247d8
 // 组件：libdashclustoractivity.so

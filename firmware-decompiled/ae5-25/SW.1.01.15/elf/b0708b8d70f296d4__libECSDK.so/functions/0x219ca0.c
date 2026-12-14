@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、X509_get_issuer_name 的调用。
+// 功能：实现 CMS_RecipientInfo_ktri_cert_cmp：处理相关业务逻辑；调用 ERR_put_error、X509_get_issuer_name、X509_NAME_cmp、X509_get_serialNumber、ASN1_INTEGER_cmp，使用字符串 "cms_env.c"，根据条件分支处理，返回处理结果。
 // 名称：CMS_RecipientInfo_ktri_cert_cmp
 // 地址：0x219ca0
 // 组件：libECSDK.so

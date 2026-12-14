@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_gettime 的调用。
+// 功能：初始化 Blueware 运行循环：清零处理项链表、保存消息队列头和回调参数并记录起始时间。
 // 名称：run_loop_init
 // 地址：0x53ef0
 // 组件：libbt-ipc.so

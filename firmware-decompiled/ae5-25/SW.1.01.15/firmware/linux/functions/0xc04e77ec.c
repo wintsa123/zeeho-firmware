@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的归还路径（fuse_put_super），调用 mutex_lock、fuse_ctl_remove_conn、mutex_unlock。
+// 功能：FUSE put_super 回调：加锁把连接从控制文件全局链表摘除并调用 fuse_ctl_remove_conn，解锁后在 bdi 已创建时 bdi_destroy，最后 fuse_conn_put。
 // 名称：fuse_put_super
 // 地址：0xc04e77ec
 // 组件：Linux

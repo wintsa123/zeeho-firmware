@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、__aeabi_uidivmod 的调用。
+// 功能：配置 I2CM 模块 1 的时钟分频：按 27000/param_2 计算系数并写入位域，饱和到 0x7ff，同时清除时钟源选择位。
 // 名称：hal_i2cm_clock_freq_set
 // 地址：0xc05ef5d4
 // 组件：Linux

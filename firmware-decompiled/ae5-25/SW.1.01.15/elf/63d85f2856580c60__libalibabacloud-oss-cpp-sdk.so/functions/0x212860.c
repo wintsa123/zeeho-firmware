@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OssObjectRequest::validate、std::ios::bad 的调用。
+// 功能：实现 validate：检查条件或比较数据并返回判断结果；调用 AlibabaCloud::OSS::UploadPartRequest::validate、OssObjectRequest::validate、std::ios::bad、std::ios::fail、FUN_0022c5d4，根据条件分支处理，返回处理结果。
 // 名称：validate
 // 地址：0x212860
 // 组件：libalibabacloud-oss-cpp-sdk.so

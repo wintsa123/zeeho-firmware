@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_mount、graft_tree 的调用。
+// 功能：把新挂载加入指定路径：先 lock_mount 锁住目标挂载点并检查命名空间归属，若目标已是同一文件系统的根则返回 -EBUSY；对不支持的传播标志组合返回错误，按参数设置 mnt_flags 并调用 graft_tree 挂接，最后 unlock_mount
 // 名称：do_add_mount
 // 地址：0xc04a6c4c
 // 组件：Linux

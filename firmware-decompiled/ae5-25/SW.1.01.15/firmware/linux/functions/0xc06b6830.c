@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_v6_send_response_constprop_0 的调用。
+// 功能：为IPv6 TCP报文生成RST：根据接收报文及监听/时间等待状态确定序列号与标志，调用tcp_v6_send_response。
 // 名称：tcp_v6_send_reset
 // 地址：0xc06b6830
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、proc_pid_get_link_part_0 的调用。
+// 功能：proc_map_files_get_link：/proc/pid/map_files 链接的 get_link；requires CAP_SYS_ADMIN(capable(0x15))，无权限返回 -EPERM，inode 空返回 -EINVAL，否则转 proc_pid_get_link.part.0 完成访问检查与路径跳转。
 // 名称：proc_map_files_get_link
 // 地址：0xc04c5a5c
 // 组件：Linux

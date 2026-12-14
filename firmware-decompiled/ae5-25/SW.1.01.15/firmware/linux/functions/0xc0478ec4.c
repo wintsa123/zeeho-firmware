@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：计算可回收 shadow nodes 数量：先用 list_lru_count_one 取当前 node 的 shadow 条目数；对非 memcg 情况以节点 ACTIVE_FILE+INACTIVE_FILE 页数>>4 为保留上限，返回超出的数量。
 // 名称：count_shadow_nodes
 // 地址：0xc0478ec4
 // 组件：Linux

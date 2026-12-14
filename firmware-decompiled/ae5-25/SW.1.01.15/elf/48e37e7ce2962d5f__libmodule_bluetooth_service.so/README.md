@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 217 · 未确认 119 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 217 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libmodule_bluetooth_service.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · createOperate、onAsBinder、getInterfaceDescriptor。以下功能依据静态注释推断。
+共享库 · btSrv\_startAutoConnectionAddr、btSrv\_setBondedDevice、btSrv\_isScoAudioOn。以下功能依据静态注释推断。
 
-- [0x1f6fc](functions/0x1f6fc.c) BlueToothOperationFactory：创建 Operate。
-- [0x1f730](functions/0x1f730.c) BnInterface：处理 AsBinder 事件。
-- [0x1f734](functions/0x1f734.c) 将调用转交给 spbt::IBlueTooth::getInterfaceDescriptor，不传入参数。
+- [0x1f864](functions/0x1f864.c) 实现 btSrv\_startAutoConnectionAddr：初始化、分配或创建对象并建立所需关联；调用 spbt::RG440\_BlueTooth::btSrv\_startAutoConnectionAddr、\_\_android\_log\_print、pstBtAddr、BTSrv\_startAutoConnectionAddr，使用字符串 "RG440\_BlueTooth"，返回处理结果。
+- [0x1f8b0](functions/0x1f8b0.c) 实现 btSrv\_setBondedDevice：设置、写入或发送数据；调用 spbt::RG440\_BlueTooth::btSrv\_setBondedDevice、\_\_android\_log\_print、BTSrv\_setBondedDevice，使用字符串 "RG440\_BlueTooth"，返回处理结果。
+- [0x1f8ec](functions/0x1f8ec.c) 实现 btSrv\_isScoAudioOn：检查条件或比较数据并返回判断结果；调用 spbt::RG440\_BlueTooth::btSrv\_isScoAudioOn、\_\_android\_log\_print、BTSrv\_isScoAudioOn，使用字符串 "RG440\_BlueTooth"，返回处理结果。
 
 ## 调用线索
 

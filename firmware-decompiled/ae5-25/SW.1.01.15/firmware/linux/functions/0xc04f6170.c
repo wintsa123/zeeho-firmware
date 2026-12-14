@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、yaffs_do_endian_packed_tags2 的调用。
+// 功能：解包 YAFFS2 packed tags：先清零输出结构，若 chunk 未擦除则做端序转换并填充基础字段；对 0x80000000 扩展标签解析出软删除/已删除标志、链接/inode 模式与设备号等字段。
 // 名称：yaffs_unpack_tags2_tags_only
 // 地址：0xc04f6170
 // 组件：Linux

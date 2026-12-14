@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_pid_make_inode、d_set_d_op 的调用。
+// 功能：实例化 /proc/pid/map_files/<start>-<end> 目录项：proc_pid_make_inode 创建 inode，按 vma 所映射文件的 f_mode 设置 inode 权限位（0xa000/0xa100，并可按位追加 0x80），设置 map_files 的 inode_operations，d_set_d_op 与 d_add 挂接 dentry。
 // 名称：proc_map_files_instantiate
 // 地址：0xc04c5d74
 // 组件：Linux

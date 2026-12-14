@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bit_waitqueue、prepare_to_wait 的调用。
+// 功能：等待 inode 的直接 I/O 完成：当 i_dio_count 非零时在 i_dio_count 位等待队列休眠，清零后 finish_wait；供 truncate/invalidate 前同步。
 // 名称：inode_dio_wait
 // 地址：0xc04a2918
 // 组件：Linux

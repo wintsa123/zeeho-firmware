@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextCursor::isNull、QTextCursor::selectionEnd 的调用。
+// 功能：实现 find：查询、读取或获取所需数据；调用 QTextDocument::find、QTextCursor::isNull、QTextCursor::selectionEnd、QTextCursor::selectionStart，根据条件分支处理，返回处理结果。
 // 名称：find
 // 地址：0x41b2a260
 // 组件：libQt5Gui.so.5.3.2

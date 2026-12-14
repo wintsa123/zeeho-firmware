@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Malloc 的调用。
+// 功能：Aws::New<SymmetricCryptoBufSink>：用 Aws::Malloc 申请对象空间并 placement new 构造输出加密缓冲流，转发 ostream/cipher/mode/blockSize 及末尾 short 标志参数后返回指针。
 // 名称：New<Aws::Utils::Crypto::SymmetricCryptoBufSink,std::ostream&,Aws::Utils::Crypto::SymmetricCipher&,Aws::Utils::Crypto::CipherMode&,unsigned_int&,short&>
 // 地址：0x3526f6
 // 组件：libaws-cpp-sdk-core.so

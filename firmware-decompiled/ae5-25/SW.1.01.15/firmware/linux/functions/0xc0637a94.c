@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 csum_partial、CARRY4 的调用。
+// 功能：BPF 辅助函数 bpf_skb_vlan_push：检查/更新 skb 校验和，规范 VLAN 协议为 0x8100/0x88a8，调用 skb_vlan_push 压入 VLAN 标签并再次调整校验和。
 // 名称：bpf_skb_vlan_push
 // 地址：0xc0637a94
 // 组件：Linux

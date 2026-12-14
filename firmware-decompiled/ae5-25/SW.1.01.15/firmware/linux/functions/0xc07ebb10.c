@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_cache_level 的调用。
+// 功能：缓存信息 sysfs 初始化入口：可见逻辑仅调用 init_cache_level 后返回 -ENOENT（0xfffffffe），其余遍历缓存等级与创建节点代码在反编译产物中未保留。
 // 名称：cacheinfo_sysfs_init
 // 地址：0xc07ebb10
 // 组件：Linux

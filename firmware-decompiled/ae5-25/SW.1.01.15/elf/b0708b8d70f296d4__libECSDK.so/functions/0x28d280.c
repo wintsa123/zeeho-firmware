@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wcslen、__throw_out_of_range_fmt 的调用。
+// 功能：实现 replace：处理相关业务逻辑；调用 std::__cxx11::wstring::replace、wcslen、__throw_out_of_range_fmt、__pos、size，使用字符串 "%s: __pos (which is %zu) > this->size() (whic…"，根据条件分支处理，返回处理结果。
 // 名称：replace
 // 地址：0x28d280
 // 组件：libECSDK.so

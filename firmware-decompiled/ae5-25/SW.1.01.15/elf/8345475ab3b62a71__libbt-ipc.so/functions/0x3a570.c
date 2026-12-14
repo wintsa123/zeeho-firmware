@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 str2hex、le_peripheral_set_uuid 的调用。
+// 功能：把命令中的十六进制字符串解析为字节并设置 LE peripheral 的 UUID 列表，解析失败返回 0x52。
 // 名称：FUN_0003a570
 // 地址：0x3a570
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：DisplayControlPrivate::rectFromQtToDisplay()：把 Qt 矩形对角点坐标转换为显示驱动矩形（x、y、宽=right-left+1、高=bottom-top+1）。
 // 名称：rectFromQtToDisplay
 // 地址：0x3a648
 // 组件：libapis.so.1.0.0

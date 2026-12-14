@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：安全擦除缓冲区：给定缓冲区和长度，缓冲区非空时用 memset 字节清零；缓冲为空但长度非0会触发断言。
 // 名称：aws_secure_zero
 // 地址：0x55fb9c
 // 组件：libaws-cpp-sdk-core.so

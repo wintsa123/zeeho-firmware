@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：初始化 NDISC 邻居项：校验地址范围、设置输出回调、组播映射与邻居参数。
 // 名称：ndisc_constructor
 // 地址：0xc06aa47c
 // 组件：Linux

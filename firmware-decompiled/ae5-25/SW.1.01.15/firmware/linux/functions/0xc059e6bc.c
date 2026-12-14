@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的添加路径（scsi_dev_info_list_add_keyed），调用 kmem_cache_alloc、scsi_strcpy_devinfo、simple_strtoul。
+// 功能：向指定键的 devinfo 列表插入一条厂商/型号条目：按参数复制并补空格，解析标志，同名条目已存在时直接返回，按键标志插到列表头部或尾部。
 // 名称：scsi_dev_info_list_add_keyed
 // 地址：0xc059e6bc
 // 组件：Linux

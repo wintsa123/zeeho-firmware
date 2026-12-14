@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QEvent::QEvent、QtPrivate::ResultStoreBase::begin 的调用。
+// 功能：实现 connectOutputInterface：初始化、分配或创建对象并建立所需关联；调用 QFutureWatcherBase::connectOutputInterface、FUN_414de02c、FUN_414de048、FUN_414de084、QEvent::QEvent，操作全局量 DAT_41782b98，根据条件分支处理，包含循环遍历。
 // 名称：connectOutputInterface
 // 地址：0x414de368
 // 组件：libQt5Core.so.5.3.2

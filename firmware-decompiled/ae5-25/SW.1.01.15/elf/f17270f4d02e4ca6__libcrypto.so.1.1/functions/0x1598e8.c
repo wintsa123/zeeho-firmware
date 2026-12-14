@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_write、X509_REQ_get_version 的调用。
+// 功能：实现 X509_REQ_print_ex：输出日志或调试信息；调用 BIO_write、X509_REQ_get_version、BIO_printf、ld、Unknown，使用字符串 "Certificate Request: "，并访问全局量 DAT_001b1658，根据条件分支处理。
 // 名称：X509_REQ_print_ex
 // 地址：0x1598e8
 // 组件：libcrypto.so.1.1

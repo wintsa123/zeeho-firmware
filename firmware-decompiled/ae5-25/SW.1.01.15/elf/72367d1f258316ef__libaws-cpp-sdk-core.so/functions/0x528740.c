@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2n 设置密码 as 客户端；入参 param_1、param_2，主要调用 FUN_0049f7a4、memcmp、FUN_004ad578、FUN_004ad504，并写入 p1+0xb4、p1+0x558、p1+0xac 字段，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00528740
 // 地址：0x528740
 // 组件：libaws-cpp-sdk-core.so

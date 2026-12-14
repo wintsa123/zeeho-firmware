@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、SUB84 的调用。
+// 功能：实现 nexttowardf：处理相关业务逻辑；调用 ABS、coprocessor_movefromRt，操作全局量 LAB_41f37278、LAB_41f3726c，根据条件分支处理，返回处理结果。
 // 名称：nexttowardf
 // 地址：0x41f3720c
 // 组件：libm-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x1a0 处的操作。
+// 功能：实现 XML_ParserReset：清理、释放相关资源或注销对象；调用 FUN_00013b64，操作全局量 LAB_00016f8c、LAB_00016fb8，根据条件分支处理，包含循环遍历。
 // 名称：XML_ParserReset
 // 地址：0x16ee8
 // 组件：libexpat.so.1.6.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、QModelIndex::isValid 的调用。
+// 功能：刷新当前选中列表项控件：取当前索引的 0x104 角色值，并让对应 indexWidget 的 ComListViewItem 刷新。
 // 名称：refreshItem
 // 地址：0x41ea6a68
 // 组件：libcomviews.so.1.0.0

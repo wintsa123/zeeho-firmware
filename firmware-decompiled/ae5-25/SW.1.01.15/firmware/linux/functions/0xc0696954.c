@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unix_dgram_peer_wake_disconnect_wakeup、unix_dgram_disconnected 的调用。
+// 功能：unix 数据报 connect：解析目标地址/查对端，校验并设置 peer、处理连接/断开唤醒及重复连接。
 // 名称：unix_dgram_connect
 // 地址：0xc0696954
 // 组件：Linux

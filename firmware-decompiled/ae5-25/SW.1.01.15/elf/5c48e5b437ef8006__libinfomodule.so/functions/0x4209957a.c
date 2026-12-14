@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 parserReadyActivity、QtPrivate::QStringList_contains 的调用。
+// 功能：判断指定活动是否就绪：先刷新依赖解析再在就绪列表中查找。
 // 名称：isActivityReady
 // 地址：0x4209957a
 // 组件：libinfomodule.so

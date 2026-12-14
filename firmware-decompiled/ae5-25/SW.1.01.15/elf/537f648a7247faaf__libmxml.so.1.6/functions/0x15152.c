@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vasprintf 的调用。
+// 功能：实现 _mxml_vstrdupf：处理相关业务逻辑；调用 vasprintf，根据条件分支处理，返回处理结果。
 // 名称：_mxml_vstrdupf
 // 地址：0x15152
 // 组件：libmxml.so.1.6

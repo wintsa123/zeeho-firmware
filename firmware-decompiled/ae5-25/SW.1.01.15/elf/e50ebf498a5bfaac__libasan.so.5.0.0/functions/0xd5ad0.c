@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight 的调用。
+// 功能：实现 __sanitizer_annotate_contiguous_container：处理相关业务逻辑；调用 FUN_000e6ef0、FUN_000e833c、FUN_000dbd74、FUN_000e88fc、FUN_000dab68，使用字符串 "contiguous_container: %p %p %p %p "，并访问全局量 DAT_0015ae40，根据条件分支处理。
 // 名称：__sanitizer_annotate_contiguous_container
 // 地址：0xd5ad0
 // 组件：libasan.so.5.0.0

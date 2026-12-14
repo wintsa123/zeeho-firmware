@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_channel_task_init 的调用。
+// 功能：批量处理待获取连接队列：循环从队列取出请求，若已带错误则记录日志；否则取得 channel，不在该 channel 线程时调度获取任务后返回，在则记录成功日志；随后调用完成回调并释放请求节点。
 // 名称：FUN_00425cb0
 // 地址：0x425cb0
 // 组件：libaws-cpp-sdk-core.so

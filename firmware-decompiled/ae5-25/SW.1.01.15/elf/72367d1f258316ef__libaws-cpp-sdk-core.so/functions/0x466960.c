@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_event_loop_thread_is_callers_thread 的调用。
+// 功能：从 socket 读取数据到字节缓冲区并返回读取长度
 // 名称：aws_socket_read
 // 地址：0x466960
 // 组件：libaws-cpp-sdk-core.so

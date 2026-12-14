@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_credentials_get_access_key_id 的调用。
+// 功能：获取凭证的 Access Key ID：调用 aws_credentials_get_access_key_id 返回 aws_byte_cursor，失败时返回空游标。
 // 名称：GetAccessKeyId
 // 地址：0x3ed116
 // 组件：libaws-cpp-sdk-core.so

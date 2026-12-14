@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_get_error_ptr、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 png_get_error_ptr、FUN_00011ce4、__assert_fail、FUN_00011a54、PNG，使用字符串 "read callback for 0 bytes"，并访问全局量 LAB_00013938，按多分支选择处理路径。
 // 名称：FUN_000138f8
 // 地址：0x138f8
 // 组件：pngfix

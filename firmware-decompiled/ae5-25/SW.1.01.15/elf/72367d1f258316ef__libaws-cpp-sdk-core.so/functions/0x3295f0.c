@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Http::HttpRequest::GetMethod、curl_easy_setopt 的调用。
+// 功能：按 HttpRequest 的 HTTP 方法为 curl 句柄设置选项：GET/HEAD 设 HTTPGET 或 NOBODY，POST/PUT/PATCH/DELETE 按 content-length/transfer-encoding 选择 POSTFIELDS 或上传模式
 // 名称：SetOptCodeForHttpMethod
 // 地址：0x3295f0
 // 组件：libaws-cpp-sdk-core.so

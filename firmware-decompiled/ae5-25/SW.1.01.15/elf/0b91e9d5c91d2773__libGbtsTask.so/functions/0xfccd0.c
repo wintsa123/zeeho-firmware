@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrStrDup、CsrBtFopen 的调用。
+// 功能：实现 mapcGetMessage：输出日志或调试信息；调用 CsrStrDup、memset、CsrBtFopen、ap_is_log_enable、get_log_level，使用字符串 "Could not open file! "，并访问全局量 DAT_00300144，根据条件分支处理。
 // 名称：mapcGetMessage
 // 地址：0xfccd0
 // 组件：libGbtsTask.so

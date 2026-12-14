@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：分离设备 PM domain：若设备存在 PM domain 且实现 detach 回调则执行。
 // 名称：dev_pm_domain_detach
 // 地址：0xc0589604
 // 组件：Linux

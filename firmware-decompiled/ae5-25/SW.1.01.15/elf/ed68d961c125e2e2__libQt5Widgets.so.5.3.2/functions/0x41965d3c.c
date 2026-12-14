@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsSceneDragDropEvent::pos、QWidget::childAt 的调用。
+// 功能：实现 dragMoveEvent：复制、移动或整理数据；调用 QGraphicsProxyWidget::dragMoveEvent、FUN_4186e0fe、QGraphicsSceneDragDropEvent::pos、FUN_4187399e、QWidget::childAt，操作全局量 LAB_41965e76、LAB_41965f3a，根据条件分支处理，包含循环遍历。
 // 名称：dragMoveEvent
 // 地址：0x41965d3c
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debug_info_real、mutex_unlock 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 debug_info_real、mutex_unlock，使用字符串 "sbservices_unlock"，读写参数对象字段。
 // 名称：FUN_0001cf84
 // 地址：0x1cf84
 // 组件：libimobiledevice.so

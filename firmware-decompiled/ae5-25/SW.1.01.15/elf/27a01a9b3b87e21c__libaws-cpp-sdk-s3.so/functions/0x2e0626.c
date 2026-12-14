@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _Destroy<std::__cxx11::string*>：清理、释放相关资源或注销对象；调用 std::_Destroy<std::__cxx11::string*>、_Destroy_aux<false>::__destroy<std::__cxx11::string*>，返回处理结果。
 // 名称：_Destroy<std::__cxx11::string*>
 // 地址：0x2e0626
 // 组件：libaws-cpp-sdk-s3.so

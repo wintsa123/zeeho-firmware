@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 tty 文件私有结构加入 tty->tty_files 双向链表，并记录 tty/file 指针
 // 名称：tty_add_file
 // 地址：0xc0552b10
 // 组件：Linux

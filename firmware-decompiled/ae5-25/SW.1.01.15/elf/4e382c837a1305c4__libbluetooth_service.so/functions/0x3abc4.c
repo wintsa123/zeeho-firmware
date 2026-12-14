@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、abort 的调用。
+// 功能：实现 btPhoneMgr_BTPhone_deactivateVoiceRecognition：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btPhoneMgr_BTPhone_deactivateVoiceRecognition、__android_log_print、abort、pstBtAddr、BTPhoneMgr_BTPhone_deactivateVoiceRecognition，使用字符串 "BlueToothImpl"，根据条件分支处理，返回处理结果。
 // 名称：btPhoneMgr_BTPhone_deactivateVoiceRecognition
 // 地址：0x3abc4
 // 组件：libbluetooth_service.so

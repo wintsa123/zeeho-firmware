@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的复位路径（usb_stor_report_device_reset），调用 scsi_report_device_reset。
+// 功能：向 SCSI 层报告设备复位：对 LUN 0 及 us->max_lun 范围内的各 LUN 调用 scsi_report_device_reset。
 // 名称：usb_stor_report_device_reset
 // 地址：0xc05cc98c
 // 组件：Linux

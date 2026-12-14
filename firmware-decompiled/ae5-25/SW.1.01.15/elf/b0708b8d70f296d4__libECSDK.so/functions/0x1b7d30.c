@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 ERR_remove_state：清理、释放相关资源或注销对象；操作全局量 LAB_000e959c。
 // 名称：ERR_remove_state
 // 地址：0x1b7d30
 // 组件：libECSDK.so

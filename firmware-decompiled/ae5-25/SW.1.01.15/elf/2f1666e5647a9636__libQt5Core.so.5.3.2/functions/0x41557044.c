@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDir::QDir 的调用。
+// 功能：实现 dir：处理相关业务逻辑；调用 QFileInfo::dir、FUN_415737c8、QDir::QDir、FUN_414d7bdc，返回处理结果。
 // 名称：dir
 // 地址：0x41557044
 // 组件：libQt5Core.so.5.3.2

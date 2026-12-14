@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 packet_rcv_has_room、__skb_get_hash 的调用。
+// 功能：fanout 组成员重选(rollover)：若当前成员有空间且哈希桶统计正常则保留，哈希冲突过多时用 prandom_u32 更换哈希槽；否则从给定起点循环探测其他成员，跳过原成员，选中有空间的(packet_rcv_has_room==2)成员并更新 rollover 计数/指针，返回新成员索引。
 // 名称：fanout_demux_rollover
 // 地址：0xc06c451c
 // 组件：Linux

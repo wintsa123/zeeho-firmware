@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_strutil_is_http_token 的调用。
+// 功能：解析 H1 请求行：按空格切成方法、请求目标、版本三段，校验方法为合法 token、目标合法且版本为 HTTP/1.1，解析方法枚举并保存三段游标，随后切换到头部解析状态 0x42e2b1；失败记日志并抛 0x81a
 // 名称：FUN_0042eb00
 // 地址：0x42eb00
 // 组件：libaws-cpp-sdk-core.so

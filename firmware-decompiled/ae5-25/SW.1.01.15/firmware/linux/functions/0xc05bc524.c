@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、usb_set_configuration 的调用。
+// 功能：取消 USB 设备授权：加锁并把设备状态设为未授权/禁用。
 // 名称：usb_deauthorize_device
 // 地址：0xc05bc524
 // 组件：Linux

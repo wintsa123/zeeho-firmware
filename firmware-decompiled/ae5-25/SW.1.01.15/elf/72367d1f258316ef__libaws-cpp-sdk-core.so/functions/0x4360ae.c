@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s_get_active_stream_for_incoming_frame、aws_h2err_failed 的调用。
+// 功能：处理入站 HEADERS 结束回调：按 stream id 用帧类型 1 查找活动流，调用 aws_h2_stream_on_decoder_headers_end 并传入 end-stream 标志，传播产生的 H2 错误
 // 名称：FUN_004360ae
 // 地址：0x4360ae
 // 组件：libaws-cpp-sdk-core.so

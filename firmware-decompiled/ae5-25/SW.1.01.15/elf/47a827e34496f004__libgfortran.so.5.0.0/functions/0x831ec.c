@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_runtime_error、_gfortran_compare_string_char4 的调用。
+// 功能：实现 _gfortran_sfindloc0_s4：处理相关业务逻辑；调用 FUN_00023b80、FUN_000229a8、FUN_000223d8、_gfortran_runtime_error、_gfortran_compare_string_char4，使用字符串 "Rank of array needs to be > 0"，并访问全局量 DAT_000c49cc，根据条件分支处理。
 // 名称：_gfortran_sfindloc0_s4
 // 地址：0x831ec
 // 组件：libgfortran.so.5.0.0

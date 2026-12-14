@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nlmsg_total_size、nlmsg_size 的调用。
+// 功能：实现 nlmsg_padlen：处理相关业务逻辑；调用 nlmsg_total_size、nlmsg_size，返回处理结果。
 // 名称：nlmsg_padlen
 // 地址：0x1b794
 // 组件：libnl-3.so.200.26.0

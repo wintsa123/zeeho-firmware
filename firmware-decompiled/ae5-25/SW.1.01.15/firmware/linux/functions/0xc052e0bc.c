@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：原子测试并翻转指定位，返回翻转前的值
 // 名称：_test_and_change_bit
 // 地址：0xc052e0bc
 // 组件：Linux

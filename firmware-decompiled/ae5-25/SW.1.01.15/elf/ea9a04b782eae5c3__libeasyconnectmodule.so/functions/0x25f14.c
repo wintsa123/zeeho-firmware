@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectModule::multiPointsDispatch：把 QList<QTouchEvent::TouchPoint> 参数复制后转发给 EasyConnectModuleImpl::multiPointsDispatch；mImpl 为空时打印 instance is NULL 日志。
 // 名称：multiPointsDispatch
 // 地址：0x25f14
 // 组件：libeasyconnectmodule.so

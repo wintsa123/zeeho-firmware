@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sigqueue_alloc 的调用。
+// 功能：分配信号队列节点：调用 __sigqueue_alloc 为当前进程分配 sigqueue 缓存项，用于排队实时信号或附带 siginfo 的信号。
 // 名称：sigqueue_alloc
 // 地址：0xc04263d0
 // 组件：Linux

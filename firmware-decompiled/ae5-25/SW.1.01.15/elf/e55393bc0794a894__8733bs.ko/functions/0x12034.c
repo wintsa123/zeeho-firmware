@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_zmalloc、lps_ctrl_wk_hdl 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 _rtw_zmalloc、lps_ctrl_wk_hdl、_rtw_mfree、_rtw_init_listhead、rtw_enqueue_cmd，使用字符串 "_rtw_lps_ctrl_wk_cmd"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00012034
 // 地址：0x12034
 // 组件：8733bs.ko

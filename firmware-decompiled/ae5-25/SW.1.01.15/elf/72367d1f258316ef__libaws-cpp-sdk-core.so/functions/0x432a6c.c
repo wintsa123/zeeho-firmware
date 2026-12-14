@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_h1_encoder_message_init_from_request 的调用。
+// 功能：创建客户端 H1 请求流：调用公共流构造函数并保存编码消息初始化选项，在可用时触发连接的流创建回调，初始化发送进度/窗口字段，再调用 aws_h1_encoder_message_init_from_request 校验并编码请求；失败时销毁流返回 NULL
 // 名称：aws_h1_stream_new_request
 // 地址：0x432a6c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x44 处的操作。
+// 功能：实现 avpriv_mpegts_parse_packet：解析输入并执行相应处理流程；调用 FUN_000634fc，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：avpriv_mpegts_parse_packet
 // 地址：0x669a0
 // 组件：libavformat.so.56.15.102

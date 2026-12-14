@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见分配内存的操作。
+// 功能：实现 sdp_control_conftab：处理相关业务逻辑；调用 CsrPmemAlloc、__stack_chk_fail，根据条件分支处理。
 // 名称：sdp_control_conftab
 // 地址：0x256f74
 // 组件：libGbtsTask.so

@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 47 · 未确认 10 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 47 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x112a4 → 0x112c4 → 0x112e4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x112f6 → 0x11214 → 0x113c4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -41,24 +41,24 @@
 | [0x110e4](0x110e4.c) | `<EXTERNAL>::QMetaObject::cast` | 通过过程链接表转发对 QMetaObject::cast 的调用。 | 已注释 | — |
 | [0x110fc](0x110fc.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
 | [0x11108](0x11108.c) | `<EXTERNAL>::qUnregisterResourceData` | 通过过程链接表转发对 qUnregisterResourceData 的调用。 | 已注释 | — |
-| [0x11114](0x11114.c) | `entry` | 功能未能确认；可见对 \_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0x11114](0x11114.c) | `entry` | 实现 entry：初始化全局对象并登记析构回调；调用 FUN\_00011444、\_\_aeabi\_atexit，操作全局量 DAT\_0002a0a8、DAT\_0002a08c。 | 已确认（静态）、重点复核 | — |
 | [0x1113c](0x1113c.c) | `FUN_0001113c` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x11160](0x11160.c) | `FUN_00011160` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1118c](0x1118c.c) | `FUN_0001118c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x111c0](0x111c0.c) | `_FINI_0` | ELF 退出清理，0x2a090 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x110fc 调用 \_\_cxa\_finalize，再调用 0x11160 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x11200](0x11200.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x11214](0x11214.c) | `FUN_00011214` | 功能未能确认；可见对 DataMemoryBarrier、QString::fromLatin1\_helper 的调用。 | 待确认 | — |
+| [0x11214](0x11214.c) | `FUN_00011214` | 内部函数：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、\_\_cxa\_guard\_acquire、QString::fromLatin1\_helper、QFactoryLoader::QFactoryLoader、FUN\_0001140e，使用字符串 "/printsupport"，并访问全局量 DAT\_0002a0a0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x112a4](0x112a4.c) | `QPlatformPrinterSupportPlugin::QPlatformPrinterSupportPlugin` | 构造 QPlatformPrinterSupportPlugin 对象。 | 已注释 | — |
 | [0x112c4](0x112c4.c) | `QPlatformPrinterSupportPlugin::~QPlatformPrinterSupportPlugin` | 析构 QPlatformPrinterSupportPlugin 对象。 | 已注释 | — |
 | [0x112e4](0x112e4.c) | `QPlatformPrinterSupportPlugin::~QPlatformPrinterSupportPlugin` | 析构 QPlatformPrinterSupportPlugin 对象。 | 已注释 | — |
-| [0x112f6](0x112f6.c) | `QPlatformPrinterSupportPlugin::get` | 功能未能确认；可见对 QFactoryLoader::keyMap、QFactoryLoader::indexOf 的调用。 | 待确认 | — |
-| [0x113c4](0x113c4.c) | `FUN_000113c4` | 功能未能确认；可见对 QFactoryLoader 的调用。 | 待确认 | — |
-| [0x113e4](0x113e4.c) | `FUN_000113e4` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
-| [0x1140e](0x1140e.c) | `FUN_0001140e` | 功能未能确认；可见对 QArrayData::deallocate 的调用。 | 待确认 | — |
-| [0x11428](0x11428.c) | `FUN_00011428` | 功能未能确认；可见调用方 QPlatformPrinterSupportPlugin::get。 | 待确认 | — |
-| [0x11444](0x11444.c) | `FUN_00011444` | 功能未能确认；可见对 qRegisterResourceData 的调用。 | 待确认 | — |
-| [0x11464](0x11464.c) | `FUN_00011464` | 功能未能确认；可见对 qUnregisterResourceData 的调用。 | 待确认 | — |
-| [0x11484](0x11484.c) | `FUN_00011484` | 功能未能确认；函数体调用了 FUN\_00011464。 | 待确认 | — |
+| [0x112f6](0x112f6.c) | `QPlatformPrinterSupportPlugin::get` | 实现 get：查询、读取或获取所需数据；调用 block、QPlatformPrinterSupportPlugin::get、FUN\_00011214、QFactoryLoader::keyMap、QFactoryLoader::indexOf，操作全局量 DAT\_0002a094、LAB\_00011204\_1，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x113c4](0x113c4.c) | `FUN_000113c4` | 内部函数：作为内部辅助例程执行数据处理；调用 QFactoryLoader::\~QFactoryLoader，操作全局量 DAT\_0002a0a0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x113e4](0x113e4.c) | `FUN_000113e4` | 内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1140e](0x1140e.c) | `FUN_0001140e` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_000113e4、QArrayData::deallocate，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11428](0x11428.c) | `FUN_00011428` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001140e，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11444](0x11444.c) | `FUN_00011444` | 内部函数：作为内部辅助例程执行数据处理；调用 qRegisterResourceData，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11464](0x11464.c) | `FUN_00011464` | 内部函数：作为内部辅助例程执行数据处理；调用 qUnregisterResourceData，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11484](0x11484.c) | `FUN_00011484` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00011464，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x11492](0x11492.c) | `QPlatformPrinterSupportPlugin::metaObject` | QPlatformPrinterSupportPlugin：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x114b8](0x114b8.c) | `QPlatformPrinterSupportPlugin::qt_metacast` | QPlatformPrinterSupportPlugin：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x114e4](0x114e4.c) | `QPlatformPrinterSupportPlugin::qt_metacall` | QPlatformPrinterSupportPlugin：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |

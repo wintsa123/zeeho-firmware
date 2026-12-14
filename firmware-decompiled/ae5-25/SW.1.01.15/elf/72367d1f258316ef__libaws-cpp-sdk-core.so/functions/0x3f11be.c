@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size 的调用。
+// 功能：_S_max_size<StlAllocator<token_pair> const>：返回 token_pair 分配器的最大元素数量，用于容量计算。
 // 名称：_S_max_size<Aws::Crt::StlAllocator<aws_cognito_identity_provider_token_pair>const>
 // 地址：0x3f11be
 // 组件：libaws-cpp-sdk-core.so

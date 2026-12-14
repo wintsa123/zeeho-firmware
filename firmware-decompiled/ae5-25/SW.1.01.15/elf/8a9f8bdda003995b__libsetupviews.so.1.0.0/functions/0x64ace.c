@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QList::append。
+// 功能：复制 QSharedPointer 外部引用计数控制块：分配 8 字节节点并递增其引用计数。
 // 名称：FUN_00064ace
 // 地址：0x64ace
 // 组件：libsetupviews.so.1.0.0

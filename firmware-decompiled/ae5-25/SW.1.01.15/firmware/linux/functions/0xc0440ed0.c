@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：per-CPU 中断的流控处理：确认 action 后直接调用 handle_irq_event_percpu，结束后按需结束中断
 // 名称：handle_percpu_irq
 // 地址：0xc0440ed0
 // 组件：Linux

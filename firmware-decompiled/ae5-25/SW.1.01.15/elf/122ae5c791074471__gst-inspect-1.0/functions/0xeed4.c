@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gst_element_factory_get_metadata、g_return_if_fail_warning 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst_element_factory_get_metadata、g_return_if_fail_warning、strstr、gst_element_factory_get_static_pad_templates、gst_static_pad_template_get_caps，使用字符串 "klass"，并访问全局量 DAT_00010a08，根据条件分支处理。
 // 名称：FUN_0000eed4
 // 地址：0xeed4
 // 组件：gst-inspect-1.0

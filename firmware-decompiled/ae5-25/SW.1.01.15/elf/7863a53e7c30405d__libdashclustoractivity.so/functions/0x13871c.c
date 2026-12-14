@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、FirstBaseWidget::GetTitleRow 的调用。
+// 功能：MotoSet::slot_setItem2_updata：把 _tStrInfo_SetIt2 拆成三路状态值——"ABS" 行取值 param_2&0xff、"eTCS" 行取 (param_2>>8)&0xff、DAT_0019ee12 对应行取 (param_2>>16)&0xff——经 GetTitleRow 查行号后调用 SetStateData 更新，最后 UpdateSelectRow 刷新选中行。
 // 名称：slot_setItem2_updata
 // 地址：0x13871c
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 fill_n<bool*,unsigned_int,bool>：处理相关业务逻辑；调用 std::fill_n<bool*, unsigned int, bool>、std::fill_n<bool*,unsigned_int,bool>、__niter_base<bool*>、__fill_n_a<bool*,unsigned_int,bool>、__niter_wrap<bool*>，返回处理结果。
 // 名称：fill_n<bool*,unsigned_int,bool>
 // 地址：0x233e64
 // 组件：libalibabacloud-oss-cpp-sdk.so

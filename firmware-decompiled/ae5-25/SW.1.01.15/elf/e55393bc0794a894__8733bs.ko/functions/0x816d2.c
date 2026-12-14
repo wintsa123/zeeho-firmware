@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_rtw_memcpy 的调用。
+// 功能：实现 rtw_cfg80211_issue_p2p_provision_request：处理相关业务逻辑；调用 memset、printk、_rtw_memcpy、rtw_get_wps_ie、rtw_get_wps_attr_content，使用字符串 "%s%sRTW: [%s] In "，按多分支选择处理路径，读写参数对象字段。
 // 名称：rtw_cfg80211_issue_p2p_provision_request
 // 地址：0x816d2
 // 组件：8733bs.ko

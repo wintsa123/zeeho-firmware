@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000b1eae、FUN_000204c8、FUN_000b25fc、EVP_PKEY_free、FUN_00032d64，使用字符串 "DPP: Failed to parse private key"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00032fb8
 // 地址：0x32fb8
 // 组件：wpa_supplicant

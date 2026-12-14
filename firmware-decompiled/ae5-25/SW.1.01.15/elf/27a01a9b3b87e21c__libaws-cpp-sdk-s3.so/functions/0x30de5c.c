@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _M_deleter：处理相关业务逻辑；调用 Aws::ArrayDeleter<std::__cxx11::string>>。
 // 名称：_M_deleter
 // 地址：0x30de5c
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcf_destroy 的调用。
+// 功能：销毁整条过滤器链：循环取出 tcf_proto 链头并摘链，逐个调用 tcf_destroy 释放过滤器。
 // 名称：tcf_destroy_chain
 // 地址：0xc06403e8
 // 组件：Linux

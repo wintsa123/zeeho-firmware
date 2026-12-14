@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strspn 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strspn，使用字符串 "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRS…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000150b0
 // 地址：0x150b0
 // 组件：init

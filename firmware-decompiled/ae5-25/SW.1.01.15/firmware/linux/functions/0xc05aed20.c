@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 2。
+// 功能：小页 NAND 的 ECC 布局回调：在 OOB 起始处按 ECC 总长度划分校验字节区段。
 // 名称：nand_ooblayout_ecc_sp
 // 地址：0xc05aed20
 // 组件：Linux

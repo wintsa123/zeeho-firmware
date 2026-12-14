@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ipv6_addr_type、ipv6_chk_acast_addr 的调用。
+// 功能：检查源地址是否为设备的任播地址：先按地址类型过滤，再调用 ipv6_chk_acast_addr。
 // 名称：ipv6_chk_acast_addr_src
 // 地址：0xc0698c44
 // 组件：Linux

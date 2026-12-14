@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach_helper 的调用。
+// 功能：实现 detach：清理、释放相关资源或注销对象；调用 QPainterPath::detach、detach_helper、FUN_41b930ea、operator_delete，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：detach
 // 地址：0x41b9061c
 // 组件：libQt5Gui.so.5.3.2

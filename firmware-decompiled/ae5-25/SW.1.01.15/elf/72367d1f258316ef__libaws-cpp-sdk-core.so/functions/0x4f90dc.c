@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：随机数生成：获取用于 DRBG 初始化的种子熵；先检查 param_1 是否为空；返回计算结果或状态码。
 // 名称：FUN_004f90dc
 // 地址：0x4f90dc
 // 组件：libaws-cpp-sdk-core.so

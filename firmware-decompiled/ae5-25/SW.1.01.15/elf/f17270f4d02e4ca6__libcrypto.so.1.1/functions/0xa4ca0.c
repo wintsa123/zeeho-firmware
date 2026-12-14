@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、i2d_X509_PUBKEY 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_malloc、i2d_X509_PUBKEY、EVP_sha256、EVP_Digest、CRYPTO_free，使用字符串 "crypto/ct/ct_sct_ctx.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000a4ca0
 // 地址：0xa4ca0
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 absoluteFilePath、setFile 的调用。
+// 功能：实现 makeAbsolute：处理相关业务逻辑；调用 QFileInfo::makeAbsolute、FUN_4157371c、absoluteFilePath、setFile、FUN_414d7bdc，根据条件分支处理，返回处理结果。
 // 名称：makeAbsolute
 // 地址：0x41557ada
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 malloc、allocator、std::__cxx11::string::string、Json::Value::duplicateStringValue、FUN_001bbfa6，使用字符串 "in Json::Value::duplicateStringValue(): Faile…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_001bbddc
 // 地址：0x1bbddc
 // 组件：libalibabacloud-oss-cpp-sdk.so

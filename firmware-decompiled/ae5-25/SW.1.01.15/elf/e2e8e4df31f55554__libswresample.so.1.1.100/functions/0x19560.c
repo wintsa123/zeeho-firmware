@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swr_is_initialized、swr_config_frame 的调用。
+// 功能：实现 swr_convert_frame：转换、编码或序列化数据；调用 swr_is_initialized、swr_config_frame、swr_init、swr_convert、swr_get_delay，操作全局量 LAB_0001960c、LAB_0001961a，根据条件分支处理，读写参数对象字段。
 // 名称：swr_convert_frame
 // 地址：0x19560
 // 组件：libswresample.so.1.1.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018e284。
+// 功能：实现 GeneratePresignedUrl[abi:cxx11]：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssClient::GeneratePresignedUrl_abi_cxx11_、FUN_0017cf3a、FUN_0018e284，返回处理结果。
 // 名称：GeneratePresignedUrl[abi:cxx11]
 // 地址：0x170ec6
 // 组件：libalibabacloud-oss-cpp-sdk.so

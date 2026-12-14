@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_invalidatepage、unlock_page 的调用。
+// 功能：块文件系统 writepage 入口：若页完全越界则 do_invalidatepage 并解锁，否则清零 EOF 之后的尾部、flush dcache 并调用 __block_write_full_page 提交
 // 名称：block_write_full_page
 // 地址：0xc04b2924
 // 组件：Linux

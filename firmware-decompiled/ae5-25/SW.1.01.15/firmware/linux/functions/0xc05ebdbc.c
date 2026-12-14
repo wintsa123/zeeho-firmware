@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的检查路径（__i2c_check_addr_busy），调用 __i2c_check_addr_busy_part_0。
+// 功能：检查 I2C 地址占用的包装函数：验证 device 类型为 i2c_client 后调用核心地址冲突检查。
 // 名称：__i2c_check_addr_busy
 // 地址：0xc05ebdbc
 // 组件：Linux

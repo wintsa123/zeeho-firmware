@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImageIOHandler::device、QByteArray::QByteArray 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QImageIOHandler::device、FUN_00011d1c、FUN_00012c9c、QByteArray::QByteArray、QImageIOHandler::setFormat，使用字符串 "gif"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00012d14
 // 地址：0x12d14
 // 组件：libqgif.so

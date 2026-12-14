@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的创建路径（__clk_create_clk），调用 __clk_create_clk_part_0。
+// 功能：为 hw 创建 clk 句柄：空或错误指针直接透传，否则调用 __clk_create_clk_part_0 分配并初始化 clk 结构
 // 名称：__clk_create_clk
 // 地址：0xc054ec60
 // 组件：Linux

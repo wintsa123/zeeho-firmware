@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_OCTET_STRING_new、ASN1_OCTET_STRING_set 的调用。
+// 功能：实现 a2i_IPADDRESS：处理相关业务逻辑；调用 FUN_00170f58、ASN1_OCTET_STRING_new、ASN1_OCTET_STRING_set、ASN1_OCTET_STRING_free，根据条件分支处理，返回处理结果。
 // 名称：a2i_IPADDRESS
 // 地址：0x1710b0
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、将 UTF-8 数据转换为 Qt 字符串数据的操作。
+// 功能：QString::fromUtf8：若传入 C 字符串非空且长度为 -1，则先 strlen 求长度，再调用 QString::fromUtf8_helper 构造 UTF-8 字符串。
 // 名称：fromUtf8
 // 地址：0x52b96
 // 组件：libcfeasyconnect.so

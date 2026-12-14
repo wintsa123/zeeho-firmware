@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrStateEventExceptionWithInfo 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 CsrCmnListSearch、CsrStateEventExceptionWithInfo、fsm_32bit_run、CsrBtGattStartScanProcedure、__stack_chk_fail，使用字符串 "No conn or invalid state"，并访问全局量 LAB_002d402a，根据条件分支处理。
 // 名称：FUN_002d3f88
 // 地址：0x2d3f88
 // 组件：libGbtsTask.so

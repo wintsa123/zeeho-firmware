@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_fatal_assert 的调用。
+// 功能：断言 MQTT 库已初始化：若尚未初始化则记录错误日志、尝试初始化并触发 aws_fatal_assert。
 // 名称：aws_mqtt_fatal_assert_library_initialized
 // 地址：0x4021c8
 // 组件：libaws-cpp-sdk-core.so

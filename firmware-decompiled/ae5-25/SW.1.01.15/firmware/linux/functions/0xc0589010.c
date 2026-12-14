@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_get_devnode、__init_waitqueue_head 的调用。
+// 功能：向 devtmpfsd 提交删除设备节点请求：取 devnode 后入队、唤醒线程并等待删除完成。
 // 名称：devtmpfs_delete_node
 // 地址：0xc0589010
 // 组件：Linux

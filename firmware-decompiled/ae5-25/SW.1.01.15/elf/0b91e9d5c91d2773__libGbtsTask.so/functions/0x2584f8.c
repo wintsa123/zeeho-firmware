@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 sds_fn_connect_cfm_pos：初始化、分配或创建对象并建立所需关联；调用 block，读写参数对象字段。
 // 名称：sds_fn_connect_cfm_pos
 // 地址：0x2584f8
 // 组件：libGbtsTask.so

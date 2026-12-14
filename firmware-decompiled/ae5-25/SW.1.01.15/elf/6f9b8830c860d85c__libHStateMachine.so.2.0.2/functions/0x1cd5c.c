@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 atomic::add、__android_log_print 的调用。
+// 功能：实现 putRef：设置、写入或发送数据；调用 atomic::add、operator_delete、__android_log_print、Mutex::~Mutex、Semaphore::~Semaphore，操作全局量 DAT_0001d6c3、DAT_0001d8e3，根据条件分支处理，读写参数对象字段。
 // 名称：putRef
 // 地址：0x1cd5c
 // 组件：libHStateMachine.so.2.0.2

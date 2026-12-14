@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read_trylock、warn_slowpath_fmt 的调用。
+// 功能：卸载时销毁该超级块的全部 dentry 树：断言 s_umount 已被持有，遍历 s_root 用 do_one_tree 逐棵摘除销毁，并处理并发引用告警。
 // 名称：shrink_dcache_for_umount
 // 地址：0xc04a15e0
 // 组件：Linux

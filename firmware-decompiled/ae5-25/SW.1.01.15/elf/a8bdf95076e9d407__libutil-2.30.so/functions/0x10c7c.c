@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 utmpname、setutent 的调用。
+// 功能：实现 logout：处理相关业务逻辑；调用 utmpname、setutent、strncpy、getutline_r、memset，使用字符串 "/var/run/utmp"，根据条件分支处理，读写参数对象字段。
 // 名称：logout
 // 地址：0x10c7c
 // 组件：libutil-2.30.so

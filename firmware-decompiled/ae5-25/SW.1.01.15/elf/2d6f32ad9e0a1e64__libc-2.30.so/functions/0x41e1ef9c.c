@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、getpid 的调用。
+// 功能：实现 bindresvport：处理相关业务逻辑；调用 coprocessor_movefromRt、getpid、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier，操作全局量 DAT_41e64030、DAT_41e61818，根据条件分支处理，包含循环遍历。
 // 名称：bindresvport
 // 地址：0x41e1ef9c
 // 组件：libc-2.30.so

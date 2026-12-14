@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dev_close_many、rtmsg_ifinfo 的调用。
+// 功能：批量关闭设备的外层流程：检查设备状态与上下层关系，调用 __dev_close_many 停用设备并广播 DOWN 通知，关闭后用 rtmsg_ifinfo 发送链接变更消息，出错时恢复设备标志并返回错误码。
 // 名称：dev_close_many
 // 地址：0xc0624808
 // 组件：Linux

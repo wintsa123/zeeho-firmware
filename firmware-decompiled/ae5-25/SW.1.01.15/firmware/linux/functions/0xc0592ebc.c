@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 zs_free、zs_destroy_pool 的调用。
+// 功能：释放 zram 元数据：遍历页表槽位释放仍存活的 zsmalloc 对象、销毁 zs pool、释放元数据表并释放 meta。
 // 名称：zram_meta_free
 // 地址：0xc0592ebc
 // 组件：Linux

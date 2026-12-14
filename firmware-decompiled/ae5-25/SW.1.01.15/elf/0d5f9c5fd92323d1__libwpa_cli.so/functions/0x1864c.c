@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wpa_printf、strdup 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 wpa_printf、puts、FUN_00016d58、FUN_00015f00、free，使用字符串 "Func:[%s], Invalid parameter, Break!"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001864c
 // 地址：0x1864c
 // 组件：libwpa_cli.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QGridLayoutEngine::setRowSizeHint。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41bb57d0，根据条件分支处理。
 // 名称：FUN_41bb58ec
 // 地址：0x41bb58ec
 // 组件：libQt5Gui.so.5.3.2

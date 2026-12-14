@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、seq_printf 的调用。
+// 功能：输出ICMPv6消息统计：按进入/发出方向与消息类型格式化打印snmp计数。
 // 名称：snmp6_seq_show_icmpv6msg
 // 地址：0xc06bc474
 // 组件：Linux

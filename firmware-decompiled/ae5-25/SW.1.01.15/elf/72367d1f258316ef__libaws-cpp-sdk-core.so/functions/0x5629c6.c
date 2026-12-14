@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_release 的调用。
+// 功能：销毁 UTF-8 解码器实例：指针非空时用保存在首字段的分配器释放该对象。
 // 名称：aws_utf8_decoder_destroy
 // 地址：0x5629c6
 // 组件：libaws-cpp-sdk-core.so

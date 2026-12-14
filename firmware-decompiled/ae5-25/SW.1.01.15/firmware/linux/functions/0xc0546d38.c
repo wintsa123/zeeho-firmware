@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gpiod_find_lookup_table、strcmp 的调用。
+// 功能：通用版 GPIO 数量统计：通过 gpiod_find_lookup_table(dev) 查表（无表或首项为空返回 -ENOENT），按 0x14 字节步长遍历 lookup 表项，统计 con_id 与 con_id 参数匹配的条目（参数为 NULL 时匹配空项），到达表结束标记时若计数为 0 返回 -ENOENT，否则返回计数。
 // 名称：gpiod_count
 // 地址：0xc0546d38
 // 组件：Linux

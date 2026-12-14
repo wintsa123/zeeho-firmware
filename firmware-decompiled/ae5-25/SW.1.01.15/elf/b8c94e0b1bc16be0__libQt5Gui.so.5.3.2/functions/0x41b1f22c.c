@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b22946。
+// 功能：实现 textStart：初始化、分配或创建对象并建立所需关联；调用 QTextLine::textStart、FUN_41b22946，返回处理结果。
 // 名称：textStart
 // 地址：0x41b1f22c
 // 组件：libQt5Gui.so.5.3.2

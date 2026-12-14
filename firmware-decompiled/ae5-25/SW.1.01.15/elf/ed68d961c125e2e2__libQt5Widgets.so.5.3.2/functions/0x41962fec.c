@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 updateGeometry：设置、写入或发送数据；调用 QGraphicsLayout::updateGeometry、instantInvalidatePropagation、QGraphicsLayoutItem::updateGeometry、QGraphicsLayoutItem::parentLayoutItem、QGraphicsLayoutItem::isLayout，操作全局量 LAB_4196303c，根据条件分支处理，读写参数对象字段。
 // 名称：updateGeometry
 // 地址：0x41962fec
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 功能：实现 __asan_poison_memory_region：处理相关业务逻辑；调用 FUN_000e6ef0、FUN_000ed6e4、AddrIsInMem、SBORROW4，使用字符串 "Trying to poison memory region [%p, %p) "，并访问全局量 DAT_0015ae7c，根据条件分支处理。
 // 名称：__asan_poison_memory_region
 // 地址：0xd4680
 // 组件：libasan.so.5.0.0

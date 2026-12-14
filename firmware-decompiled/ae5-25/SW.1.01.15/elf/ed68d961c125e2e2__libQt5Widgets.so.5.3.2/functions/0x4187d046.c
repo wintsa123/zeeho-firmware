@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getContentsMargins 的调用。
+// 功能：实现 contentsRect：处理相关业务逻辑；调用 QLayout::contentsRect、getContentsMargins，返回处理结果。
 // 名称：contentsRect
 // 地址：0x4187d046
 // 组件：libQt5Widgets.so.5.3.2

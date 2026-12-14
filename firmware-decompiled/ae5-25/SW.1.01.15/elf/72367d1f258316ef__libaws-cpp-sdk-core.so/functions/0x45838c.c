@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_event_loop_new_default_with_options 的调用。
+// 功能：使用默认选项创建指定时钟的 epoll 事件循环
 // 名称：aws_event_loop_new_default
 // 地址：0x45838c
 // 组件：libaws-cpp-sdk-core.so

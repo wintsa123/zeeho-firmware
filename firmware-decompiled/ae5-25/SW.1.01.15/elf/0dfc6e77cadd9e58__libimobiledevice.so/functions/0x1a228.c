@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 功能：实现 instproxy_check_capabilities_match：检查条件或比较数据并返回判断结果；调用 plist_new_dict、plist_new_string、plist_dict_set_item、plist_copy、plist_new_array，使用字符串 "CheckCapabilitiesMatch"，并访问全局量 LAB_000190f8_1，根据条件分支处理。
 // 名称：instproxy_check_capabilities_match
 // 地址：0x1a228
 // 组件：libimobiledevice.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSchemaGetValType、xmlSchemaValidateLengthFacetWhtsp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00075cb8、FUN_00076d48、xmlSchemaGetValType、xmlSchemaValidateLengthFacetWhtsp、xmlSchemaValidateFacetWhtsp，使用字符串 "validating against a atomic type facet"，并访问全局量 LAB_0007a680，根据条件分支处理。
 // 名称：FUN_0007a654
 // 地址：0x7a654
 // 组件：libxml2.so.2.7.8

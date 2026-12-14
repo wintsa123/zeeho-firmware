@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、vector 的调用。
+// 功能：ECCallBack::OnOTAUpdateRequestDownload：输出待下载软件数量日志，拷贝 ECOTAUpdateSoftware 向量并转发给 EasyConnectModuleImpl::OnOTAUpdateRequestDownloadHandler。
 // 名称：OnOTAUpdateRequestDownload
 // 地址：0x2b784
 // 组件：libeasyconnectmodule.so

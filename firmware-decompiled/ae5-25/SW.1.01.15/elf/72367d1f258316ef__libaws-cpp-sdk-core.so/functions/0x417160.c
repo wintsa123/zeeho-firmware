@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：带有效性断言（string.inl 第 0x19 行）的 aws_string 字节缓冲访问器，返回对象 +8 的字符指针。
 // 名称：FUN_00417160
 // 地址：0x417160
 // 组件：libaws-cpp-sdk-core.so

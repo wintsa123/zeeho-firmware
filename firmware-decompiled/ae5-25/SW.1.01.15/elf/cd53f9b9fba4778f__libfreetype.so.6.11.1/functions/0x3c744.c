@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ft_validator_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ft_validator_error，操作全局量 LAB_0003c7be、LAB_0003c898，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0003c744
 // 地址：0x3c744
 // 组件：libfreetype.so.6.11.1

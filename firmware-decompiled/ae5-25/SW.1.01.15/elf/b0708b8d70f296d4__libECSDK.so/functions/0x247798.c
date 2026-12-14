@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::string::reserve、equal 的调用。
+// 功能：实现 _M_extract<false>：查询、读取或获取所需数据；调用 std::istreambuf_iterator<char, std::char_traits<char> > >::_M_extract<false>、std::istreambuf_iterator<char,std::char_traits<char>>>::_M_extract<false>、use_facet<std::ctype<char>>、operator、std::string::reserve，操作全局量 LAB_0…
 // 名称：_M_extract<false>
 // 地址：0x247798
 // 组件：libECSDK.so

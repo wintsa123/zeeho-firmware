@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_42021628、FUN_4202c04c。
+// 功能：实现 dbus_message_iter_get_signature：输出日志或调试信息；调用 FUN_42021628、FUN_4202c04c、_dbus_message_iter_check、FUN_4202d4dc、FUN_4201fb3c，使用字符串 "dbus_message_iter_get_signature"，并访问全局量 DAT_42049414，根据条件分支处理。
 // 名称：dbus_message_iter_get_signature
 // 地址：0x42022770
 // 组件：libdbus-1.so.3.8.12

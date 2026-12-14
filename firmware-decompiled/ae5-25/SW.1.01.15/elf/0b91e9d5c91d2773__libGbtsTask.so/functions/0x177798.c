@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtHfSendHfStatusInd 的调用。
+// 功能：实现 CsrBtHfConnectedStateCmModeChangeIndHandler：处理相关业务逻辑；调用 CsrBtHfSendHfStatusInd、__stack_chk_fail，操作全局量 LAB_001777c8，按多分支选择处理路径，读写参数对象字段。
 // 名称：CsrBtHfConnectedStateCmModeChangeIndHandler
 // 地址：0x177798
 // 组件：libGbtsTask.so

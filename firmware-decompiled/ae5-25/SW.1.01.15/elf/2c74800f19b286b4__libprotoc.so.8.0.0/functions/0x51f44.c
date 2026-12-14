@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 GenerateInlineAccessorDefinitions：处理相关业务逻辑；调用 google::protobuf::compiler::cpp::StringFieldGenerator::GenerateInlineAccessorDefinitions、google::protobuf::io::Printer::Print，根据条件分支处理，返回处理结果。
 // 名称：GenerateInlineAccessorDefinitions
 // 地址：0x51f44
 // 组件：libprotoc.so.8.0.0

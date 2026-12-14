@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：实现 qtVectorPathForPath：处理相关业务逻辑；调用 operator_new、FUN_41b7cafc、FUN_41b7cb26，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：qtVectorPathForPath
 // 地址：0x41b7bbc4
 // 组件：libQt5Gui.so.5.3.2

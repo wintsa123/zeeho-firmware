@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Get、testing::MatchResultListener::stream 的调用。
+// 功能：MatcherBase<string>::MatchAndExplainImpl：从 ValuePolicy 取出 EqMatcher，调用其 MatchAndExplain<string> 并返回匹配结果。
 // 名称：_ZN7testing8internal11MatcherBaseINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEE19MatchAndExplainImplINS8_11ValuePolicyINS0_9EqMatcherIS7_EELb0EEEEEDTcldtclsrT_3Getfp_E15MatchAndExplainfp0_clptfp1_L_ZNS_19MatchResultListener6streamEvEEEERKS8_RKS7_PSF_
 // 地址：0xcff48
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、CARRY4 的调用。
+// 功能：实现 rtw_mp_disable_bt_coexist：清理、释放相关资源或注销对象；调用 _rtw_memset、CARRY4、arm_copy_from_user、rtw_atoi、printk，使用字符串 "%s%sRTW: Set OID_RT_SET_DISABLE_BT_COEXIST: d…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_mp_disable_bt_coexist
 // 地址：0x8b39c
 // 组件：8733bs.ko

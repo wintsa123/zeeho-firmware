@@ -9,7 +9,7 @@
     "external": 71,
     "entries": 157,
     "functions": 86,
-    "unconfirmed": 15,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -719,9 +719,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1173c.c",
-      "sha256": "31a1f5ec5e01e11ee0cd21f3992f7c591e1f544ca209c424fb0c7e0f3204cb14",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c5a11248ebe592bf4d6abf6caca1efbcc75d6c8d67f405fe9a25c5a0ee635c74",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、_Jv_RegisterClasses；操作全局量 DAT_0001d008；根据条件分支处理"
     },
     {
       "address": "0x11784",
@@ -729,9 +730,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11784.c",
-      "sha256": "97309546193d41d1f5a88146bbec18057190cdfb2fc94b937d652b90d721b173",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b992d6047cb40ae70a5acecd2db7041f924d8c6743f6864ae4b1e57981128c34",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_put_error、ERR_add_error_data、CRYPTO_lock、strlen、BIO_write；使用字符串 \"e_sureware.c\"；并访问全局量 DAT_0001d3cc"
     },
     {
       "address": "0x11900",
@@ -739,9 +741,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11900.c",
-      "sha256": "c9a7295baddca3a0b1cfc0e2b699f6288bfbf57d3ab36fd3319668e9cf9f2794",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fe9145167fd0ebae201b122aa6d0f05b13afc0a160a76e0420fb211881989f08",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_unload_strings；操作全局量 DAT_0001d244、DAT_0001d3d0；根据条件分支处理"
     },
     {
       "address": "0x11968",
@@ -749,9 +752,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11968.c",
-      "sha256": "fe1bdf9f9cfd62b3178e0b84badd04a94183f803838441fdd144aaf7482ff5e1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f09b9b36349a5e811e3faea19a32d385c7be90d7f04efbcbe474d228c257c829",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_put_error；使用字符串 \"e_sureware.c\"；并访问全局量 DAT_0001d3d0"
     },
     {
       "address": "0x119c8",
@@ -759,9 +763,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x119c8.c",
-      "sha256": "0a35baac14201324b688599dd1d6d5478702eaec6553ad6228da4551b0f732d4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d35498828f23b0fd3f651e51d6c3aeb1d64779abc820d26d9126a5261ec3adc6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_put_error；使用字符串 \"e_sureware.c\"；并访问全局量 DAT_0001d3d4"
     },
     {
       "address": "0x11a30",
@@ -769,9 +774,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11a30.c",
-      "sha256": "8c8326d336bd2b90df45072071bbac8fb1cf744a26800c8c70b120708ea07b9d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bdb3ced56b33d9e9850b6ab006666661e96802f805d4216bdd948ce6f582c0da",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_put_error、DSO_free、BIO_free；使用字符串 \"e_sureware.c\"；并访问全局量 DAT_0001d3d8"
     },
     {
       "address": "0x11e3c",
@@ -779,9 +785,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11e3c.c",
-      "sha256": "884954e9bd3c0c35f2207621ab3da1362af6866fcac8b48fbb7c63c371499637",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0033a4a043e528b3b3ef1c12497a2180cd8660497022f1c484abae85d9f6aca3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、ERR_get_next_error_library、ERR_put_error、DSA_get_ex_data、DSA_SIG_new；使用字符串 \"e_sureware.c\"；并访问全局量 DAT_0001d3fc"
     },
     {
       "address": "0x122e0",
@@ -789,9 +796,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x122e0.c",
-      "sha256": "3057f2c351e374a1b4574f7f158b5e5f0804bcf1551c074b5d0517a2605731ca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ebddc81578fc0cddbf5ec56cd64a908c67c565ec7d4d7fe0aedcef48fe20f2ca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、ERR_get_next_error_library、ERR_put_error、ERR_add_error_data、CRYPTO_lock；使用字符串 \"e_sureware.c\"；并访问全局量 DAT_0001d3e8"
     },
     {
       "address": "0x12504",
@@ -799,9 +807,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x12504.c",
-      "sha256": "47e8d2550648231ef8cf5ccf8296167aeebb17d6d09747f8c176cd94fce50e1f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "76e80fcb198964950376a6a2d2ceb090f2dcb44548e29ed4dbfa4910837f8e75",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、ERR_get_next_error_library、ERR_put_error、ERR_add_error_data、CRYPTO_lock；使用字符串 \"e_sureware.c\"；并访问全局量 DAT_0001d3e4"
     },
     {
       "address": "0x12754",
@@ -809,9 +818,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x12754.c",
-      "sha256": "7534f2dd273c2d9c0ba9267cd535cd132832bbe434f7068bf31a6c758775707b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3f523944b05e0491743a1d91e0e79dc4cb61b215029cca0e7d0613ffba0eb459",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、ERR_get_next_error_library、ERR_put_error、ERR_add_error_data、RSA_new_method；使用字符串 \"e_sureware.c\"；并访问全局量 DAT_0001d400"
     },
     {
       "address": "0x12dd8",
@@ -819,9 +829,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x12dd8.c",
-      "sha256": "3dedeeefc62cdcd739040d45fc3a569ad7470cfa64d8fb472ed481765f2f6690",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "64b3021a07e6bc0174f22ce89f05d3342bac6bdb3feacf066cdca95a58dfc53c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、ERR_get_next_error_library、ERR_put_error、ERR_add_error_data、CRYPTO_lock；使用字符串 \"e_sureware.c\"；并访问全局量 DAT_0001d3e8"
     },
     {
       "address": "0x134b0",
@@ -829,9 +840,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x134b0.c",
-      "sha256": "df5c36f9ea3322e120fa1b50164d6749cc2f4179db968e1571e1f8574f1c10c1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ae542488b0882efd91a8ed3864a4be13f08501cc74b4df4cec413b86f619afce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_put_error、ERR_add_error_data、memset、RSA_new_method；使用字符串 \"e_sureware.c\"；并访问全局量 DAT_0001d3ec"
     },
     {
       "address": "0x14020",
@@ -839,9 +851,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x14020.c",
-      "sha256": "64465ca6a2c07ae830c4e3741b46e5898272f2a256e067d0be5cb36876be99ab",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ff3c76da16f8288cff7cfa78d7525befaab3c8aa7eb86c68766830987d14ec0c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_put_error、RSA_get_ex_data、FUN_00011784、CRYPTO_malloc；使用字符串 \"e_sureware.c\"；并访问全局量 DAT_0001d3f4"
     },
     {
       "address": "0x14390",
@@ -849,9 +862,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x14390.c",
-      "sha256": "6e27daf4c2e563aed6a0ab21091929e65e60707fce96bfcae1223d7d4e87c641",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "83b528e17456ff055096fee08177d11d9ca5912f2aa1cbc663e73beee0f7a79b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x20000；返回处理结果"
     },
     {
       "address": "0x143a0",
@@ -859,9 +873,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x143a0.c",
-      "sha256": "3161a48998238518518fcae73cf24f1dbcecbf7b37b6a87204d92e543b52d812",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5bde62f78a2064b97ebb7185ddeebcb3193c7a0563be08180806ca58fd145db9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ENGINE_get_static_state、CRYPTO_set_mem_functions、CRYPTO_set_locking_callback、CRYPTO_set_add_lock_callback、CRYPTO_set_dynlock_create_callback；使用字符串 \"sureware\"；并访问全局量 DAT_0001d324"
     },
     {
       "address": "0x14678",

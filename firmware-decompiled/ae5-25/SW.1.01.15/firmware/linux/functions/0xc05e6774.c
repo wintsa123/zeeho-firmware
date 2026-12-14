@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的生成输出路径（input_dev_show_cap_ev），调用 input_print_bitmap。
+// 功能：sysfs 显示设备支持的事件类型（EV）能力位图，调用 input_print_bitmap 输出。
 // 名称：input_dev_show_cap_ev
 // 地址：0xc05e6774
 // 组件：Linux

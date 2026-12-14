@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、if_nlmsg_size 的调用。
+// 功能：计算转储响应的建议缓冲区大小：解析 ifinfomsg 与 IFLA_IFNAME/kind 等过滤条件，查找目标设备并调用 if_nlmsg_size 估算大小，取最大与 NLMSG_GOODSIZE。
 // 名称：rtnl_calcit
 // 地址：0xc0632f08
 // 组件：Linux

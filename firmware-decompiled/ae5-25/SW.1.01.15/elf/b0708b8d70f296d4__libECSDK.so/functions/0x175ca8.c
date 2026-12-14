@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::swap、parse 的调用。
+// 功能：实现 parse：解析输入并执行相应处理流程；调用 Json::Reader::parse、FUN_001722a0、std::__cxx11::string::swap、operator_delete，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：parse
 // 地址：0x175ca8
 // 组件：libECSDK.so

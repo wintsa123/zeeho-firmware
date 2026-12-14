@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：向 JsonObject 的 map<string,JsonView> 就地插入成员：转调 _Rb_tree::_M_emplace_unique，按键比较结果创建节点并返回 pair<iterator,bool>。
 // 名称：emplace<std::__cxx11::basic_string<char,std::char_traits<char>,Aws::Crt::StlAllocator<char>>,Aws::Crt::JsonView>
 // 地址：0x3ea9ae
 // 组件：libaws-cpp-sdk-core.so

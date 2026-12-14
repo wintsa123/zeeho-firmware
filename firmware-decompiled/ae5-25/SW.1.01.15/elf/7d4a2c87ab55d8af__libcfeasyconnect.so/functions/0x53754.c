@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseDialog::getBaseWidgetTheme：打印带时间戳和参数的调试日志，随后以 this+0x34 处首字节作为布尔参数调用 DialogControl::getBaseWidgetTheme 获取基础控件主题。
 // 名称：getBaseWidgetTheme
 // 地址：0x53754
 // 组件：libcfeasyconnect.so

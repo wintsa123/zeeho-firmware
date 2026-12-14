@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、mbedtls_platform_zeroize 的调用。
+// 功能：实现 mbedtls_ssl_set_hostname：设置、写入或发送数据；调用 strlen、mbedtls_platform_zeroize、mbedtls_free、mbedtls_calloc、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mbedtls_ssl_set_hostname
 // 地址：0x2721e
 // 组件：libaiot.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 mbedtls_pk_debug：输出日志或调试信息；根据条件分支处理，读写参数对象字段，使用常量 0xffffc180、0xffffc100，返回处理结果。
 // 名称：mbedtls_pk_debug
 // 地址：0x1f258
 // 组件：libaiot.so

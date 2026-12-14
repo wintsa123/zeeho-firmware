@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 功能：QList<CCallbacllAdapter<BoardBottomBar,void>>::detach_helper：写时复制分离底栏回调列表并复制全部元素。
 // 名称：detach_helper
 // 地址：0x4b77e
 // 组件：libcfeasyconnect.so

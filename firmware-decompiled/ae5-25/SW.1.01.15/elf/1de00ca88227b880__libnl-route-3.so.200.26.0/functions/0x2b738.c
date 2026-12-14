@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0002b4c0。
+// 功能：实现 rtnl_meta_value_alloc_id：初始化、分配或创建对象并建立所需关联；调用 FUN_0002b4c0，根据条件分支处理。
 // 名称：rtnl_meta_value_alloc_id
 // 地址：0x2b738
 // 组件：libnl-route-3.so.200.26.0

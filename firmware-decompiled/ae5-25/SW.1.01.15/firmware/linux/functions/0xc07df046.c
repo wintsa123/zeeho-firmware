@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_strtoul 的调用。
+// 功能：解析启动参数 lpj：用 simple_strtoul 解析每 jiffies 的 BogoMIPS 循环数，保存到全局 _DAT_c0836034(loops_per_jiffy 预设值)，返回1。
 // 名称：lpj_setup
 // 地址：0xc07df046
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_link_unregister_info 的调用。
+// 功能：实现 _FINI_26：处理相关业务逻辑；调用 rtnl_link_unregister_info，操作全局量 DAT_000716e0、DAT_00071714。
 // 名称：_FINI_26
 // 地址：0x26390
 // 组件：libnl-route-3.so.200.26.0

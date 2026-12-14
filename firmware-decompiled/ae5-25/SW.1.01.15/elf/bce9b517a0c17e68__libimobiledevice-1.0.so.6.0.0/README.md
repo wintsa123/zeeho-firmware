@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 630 · 未确认 341 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 630 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libimobiledevice-1.0.so.6.0.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · idevice\_set\_debug\_level、idevice\_connection\_disable\_ssl、service\_receive。以下功能依据静态注释推断。
+共享库 · idevice\_event\_subscribe、idevice\_event\_unsubscribe、idevice\_get\_device\_list\_extended。以下功能依据静态注释推断。
 
-- [0x17c20](functions/0x17c20.c) 直接返回，伪代码中未见其他操作。
-- [0x182cc](functions/0x182cc.c) 将调用转交给 idevice\_connection\_disable\_bypass\_ssl。
-- [0x183ec](functions/0x183ec.c) 将调用转交给 service\_receive\_with\_timeout，不传入参数。
+- [0x179d0](functions/0x179d0.c) 实现 idevice\_event\_subscribe：处理相关业务逻辑；调用 usbmuxd\_subscribe，操作全局量 DAT\_0003749c、LAB\_00017994\_1，根据条件分支处理，返回处理结果。
+- [0x179f8](functions/0x179f8.c) 实现 idevice\_event\_unsubscribe：处理相关业务逻辑；调用 usbmuxd\_unsubscribe，操作全局量 DAT\_0003749c，根据条件分支处理，返回处理结果。
+- [0x17a14](functions/0x17a14.c) 实现 idevice\_get\_device\_list\_extended：查询、读取或获取所需数据；调用 usbmuxd\_get\_device\_list、realloc、malloc、strdup、memcpy，操作全局量 LAB\_00017a52，根据条件分支处理，包含循环遍历。
 
 ## 调用线索
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000337a0、FUN_0006861c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000337a0、FUN_0006861c，使用字符串 "DPP: Timeout while waiting for relayed connec…"。
 // 名称：FUN_0006862c
 // 地址：0x6862c
 // 组件：hostapd

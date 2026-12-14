@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d251ce、FUN_ram_02e464cc。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d251ce、FUN_ram_02e464cc、FUN_ram_02d24f2e、FUN_ram_02e6869e，使用字符串 "[%s %d] Reg VideoIn IPC failed.(%d) "，并访问全局量 LAB_ram_02d21348，根据条件分支处理。
 // 名称：FUN_ram_02d1da58
 // 地址：0x2d1da58
 // 组件：eCos

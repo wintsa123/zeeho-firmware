@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_bad_cast、_M_widen_init 的调用。
+// 功能：实现 PrintHelpText：输出日志或调试信息；调用 google::protobuf::compiler::CommandLineInterface::PrintHelpText、std::__ostream_insert<char,std::char_traits<char>>、FileDescriptorSet、std::__throw_bad_cast、operator_delete，使用字符串 "Usage:"，并访问全局量 LAB_000370e6，根据条件分支处理。
 // 名称：PrintHelpText
 // 地址：0x36f48
 // 组件：libprotoc.so.8.0.0

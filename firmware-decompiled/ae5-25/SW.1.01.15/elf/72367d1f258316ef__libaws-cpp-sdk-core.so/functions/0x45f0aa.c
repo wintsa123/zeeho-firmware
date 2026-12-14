@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：查询主机解析器中指定主机缓存的地址数量
 // 名称：aws_host_resolver_get_host_address_count
 // 地址：0x45f0aa
 // 组件：libaws-cpp-sdk-core.so

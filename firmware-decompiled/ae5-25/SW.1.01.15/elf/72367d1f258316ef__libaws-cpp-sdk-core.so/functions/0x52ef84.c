@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：校验 ClientHello 消息字段与长度：检查消息长度/版本常量，不满足时返回 -1；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0052ef84
 // 地址：0x52ef84
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0045a220。
+// 功能：创建保存指针结果的 future 实现对象
 // 名称：aws_future_impl_new_pointer
 // 地址：0x45a330
 // 组件：libaws-cpp-sdk-core.so

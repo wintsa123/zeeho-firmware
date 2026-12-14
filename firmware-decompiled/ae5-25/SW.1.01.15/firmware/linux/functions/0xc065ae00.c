@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_route_output_flow、dst_release 的调用。
+// 功能：为请求套接字（SYN-ACK）查找输出路由：按请求 sock 的地址、端口与标识构造 flowi4，调用 ip_route_output_flow 获取路由。
 // 名称：inet_csk_route_req
 // 地址：0xc065ae00
 // 组件：Linux

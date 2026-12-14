@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_pages_part_0 的调用。
+// 功能：释放 exact 分配：按页对齐的 size 从起始地址逐页调用 free_pages 归还。
 // 名称：free_pages_exact
 // 地址：0xc0466a50
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sectionNode、sectionSize 的调用。
+// 功能：实现 sectionText：处理相关业务逻辑；调用 QDateTimeParser::sectionText、sectionNode、sectionSize、QString::mid、FUN_414d7bdc，根据条件分支处理，返回处理结果。
 // 名称：sectionText
 // 地址：0x414f68d8
 // 组件：libQt5Core.so.5.3.2

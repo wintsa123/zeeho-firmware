@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台主题 slots_FestivalEggsIndex 中可见启动定时器。
+// 功能：platformtheme::slots_FestivalEggsIndex：节日彩蛋索引槽，参数非 0 时启动 this+0x4d0 处的 QTimer 定时器。
 // 名称：slots_FestivalEggsIndex
 // 地址：0xccffe
 // 组件：libdashclustoractivity.so

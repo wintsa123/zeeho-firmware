@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_sql、sqlite3_mutex_enter 的调用。
+// 功能：实现 sqlite3_expanded_sql：处理相关业务逻辑；调用 sqlite3_sql、sqlite3_mutex_enter、FUN_0003d368、sqlite3_mutex_leave，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：sqlite3_expanded_sql
 // 地址：0x3d61c
 // 组件：libsqlite3.so.0.8.6

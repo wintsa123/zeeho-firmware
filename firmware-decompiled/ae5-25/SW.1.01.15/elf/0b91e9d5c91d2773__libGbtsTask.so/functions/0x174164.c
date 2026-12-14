@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrMessageQueuePop 的调用。
+// 功能：实现 CsrBtAvrcpHandler：处理相关业务逻辑；调用 CsrSchedMessageGet、CsrMessageQueuePop、CsrStateEventExceptionWithInfo、CsrBtAvrcpFreeDownstreamMessageContents、CsrBtCmFreeUpstreamMessageContents，使用字符串 "AVRCP"，并访问全局量 PTR_CsrBtAvrcpConfiqReqIdleState_004668b0，根据条件分支处理。
 // 名称：CsrBtAvrcpHandler
 // 地址：0x174164
 // 组件：libGbtsTask.so

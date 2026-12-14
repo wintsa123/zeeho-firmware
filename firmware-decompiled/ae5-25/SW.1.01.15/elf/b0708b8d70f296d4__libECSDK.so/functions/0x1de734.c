@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_add_lock 的调用。
+// 功能：实现 asn1_do_lock：执行同步、等待或加解锁操作；调用 CRYPTO_add_lock，使用字符串 "tasn_utl.c"，根据条件分支处理，返回处理结果。
 // 名称：asn1_do_lock
 // 地址：0x1de734
 // 组件：libECSDK.so

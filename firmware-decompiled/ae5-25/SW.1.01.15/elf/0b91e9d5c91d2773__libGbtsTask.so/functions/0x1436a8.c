@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 spp_get_connection_by_channel：查询、读取或获取所需数据；调用 block，根据条件分支处理，包含循环遍历。
 // 名称：spp_get_connection_by_channel
 // 地址：0x1436a8
 // 组件：libGbtsTask.so

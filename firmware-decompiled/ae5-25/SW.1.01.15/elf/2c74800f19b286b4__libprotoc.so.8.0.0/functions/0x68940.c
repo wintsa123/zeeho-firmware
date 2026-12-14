@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::compare 的调用。
+// 功能：实现 GeneratingDescriptorProto：处理相关业务逻辑；调用 google::protobuf::compiler::python::Generator::GeneratingDescriptorProto、std::__cxx11::string::compare，返回处理结果。
 // 名称：GeneratingDescriptorProto
 // 地址：0x68940
 // 组件：libprotoc.so.8.0.0

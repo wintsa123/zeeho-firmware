@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：转发到 _Destroy_aux<false>::__destroy<TraceInfo*>，逐个析构 [first,last) 的 TraceInfo 对象。
 // 名称：_Destroy<testing::internal::TraceInfo*>
 // 地址：0xcf6f0
 // 组件：libtesting-resources.so

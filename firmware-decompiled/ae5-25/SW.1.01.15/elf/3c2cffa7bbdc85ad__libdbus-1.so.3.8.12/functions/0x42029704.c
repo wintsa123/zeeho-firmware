@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_set_error 的调用。
+// 功能：实现 dbus_validate_error_name：检查条件或比较数据并返回判断结果；调用 FUN_4202c04c、FUN_4202d504、thunk_FUN_42020fa4、FUN_4202dff4、dbus_set_error，使用字符串 "dbus_validate_error_name"，并访问全局量 DAT_42049414，根据条件分支处理。
 // 名称：dbus_validate_error_name
 // 地址：0x42029704
 // 组件：libdbus-1.so.3.8.12

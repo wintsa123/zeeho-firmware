@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_get_data、BIO_next 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BIO_get_data、BIO_next、SSL_shutdown、SSL_set_connect_state、SSL_set_accept_state，使用字符串 "ssl/bio_ssl.c"，并访问全局量 LAB_000225f6，按多分支选择处理路径。
 // 名称：FUN_000223b8
 // 地址：0x223b8
 // 组件：libssl.so.1.1

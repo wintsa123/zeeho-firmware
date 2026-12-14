@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_bad_alloc、__aeabi_uidivmod 的调用。
+// 功能：std::_Hashtable<int,ECSDKAccessDevice*>::_M_rehash，按新桶数重建传输设备映射桶。
 // 名称：_M_rehash
 // 地址：0x62bac
 // 组件：libECSDKFramework.so

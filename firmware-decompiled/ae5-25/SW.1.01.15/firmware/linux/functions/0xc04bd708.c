@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __init_waitqueue_head、kill_ioctx 的调用。
+// 功能：进程退出时清理其所有 AIO 上下文：取 mm->ioctx_table（mm+0x180），在栈上初始化 completion wait（__init_waitqueue_head 名为 "&x->wait"）；遍历表中每个非空 ioctx，清 ctx+0x54（禁止 vm_munmap）并调用 kill_ioctx 结束；原子从表计数（表+8）中扣除已处理项，仍有余项时 wait_for_completion 等待释放；最后清 mm->ioctx_table 并 kfree 表
 // 名称：exit_aio
 // 地址：0xc04bd708
 // 组件：Linux

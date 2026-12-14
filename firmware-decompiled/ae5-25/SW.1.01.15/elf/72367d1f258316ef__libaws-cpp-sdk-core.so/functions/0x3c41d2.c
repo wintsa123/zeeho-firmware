@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：以移动（不可移动时拷贝）方式把 shared_ptr<Aws::Client::AWSAuthSigner> 元素搬入未初始化缓冲区，返回目标尾指针。
 // 名称：__uninitialized_move_if_noexcept_a<std::shared_ptr<Aws::Client::AWSAuthSigner>*,std::shared_ptr<Aws::Client::AWSAuthSigner>*,std::allocator<std::shared_ptr<Aws::Client::AWSAuthSigner>>>
 // 地址：0x3c41d2
 // 组件：libaws-cpp-sdk-core.so

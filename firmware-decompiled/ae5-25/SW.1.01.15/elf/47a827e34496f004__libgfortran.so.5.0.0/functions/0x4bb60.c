@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_sum_c8、_gfortran_runtime_error 的调用。
+// 功能：实现 _gfortran_ssum_c8：处理相关业务逻辑；调用 _gfortran_sum_c8、_gfortran_runtime_error、FUN_000229a8，使用字符串 "Dim argument incorrect in SUM intrinsic: is %…"，并访问全局量 LAB_0004bc18，根据条件分支处理。
 // 名称：_gfortran_ssum_c8
 // 地址：0x4bb60
 // 组件：libgfortran.so.5.0.0

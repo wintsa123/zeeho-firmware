@@ -1,4 +1,4 @@
-// 功能：功能未能确认；蓝牙电话接口 api_btphone_confirm_btPair 通过 LAB_000267a4 间接转交，实际处理方法待核。
+// 功能：蓝牙配对确认接口 api_btphone_confirm_btPair：经跳板 LAB_000267a4 转发，参数为 this+0x4d0 的蓝牙服务对象与确认标志。
 // 名称：api_btphone_confirm_btPair
 // 地址：0x2f5fc
 // 组件：libdashclustormodule.so

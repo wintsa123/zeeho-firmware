@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：std::_Destroy<Array<uchar>**>：调用 _Destroy_aux<true>::__destroy 处理裸指针区间，因元素为平凡指针而不执行额外析构。
 // 名称：_Destroy<Aws::Utils::Array<unsigned_char>**>
 // 地址：0x351d96
 // 组件：libaws-cpp-sdk-core.so

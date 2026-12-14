@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00019d68。
+// 功能：实现 mnt_cache_find_tag_value：查询、读取或获取所需数据；调用 FUN_00019d68，根据条件分支处理，返回处理结果。
 // 名称：mnt_cache_find_tag_value
 // 地址：0x19dd8
 // 组件：libmount.so.1.1.0

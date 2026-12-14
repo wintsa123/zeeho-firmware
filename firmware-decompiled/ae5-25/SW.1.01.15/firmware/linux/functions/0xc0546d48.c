@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、gpiod_get_direction 的调用。
+// 功能：输出 gpiolib 序列文件：打印 gpio_chip 名称、GPIO 编号范围及父设备，若芯片提供 debug_show 回调则调用，否则逐线打印方向、label、申请者、电平与 IRQ 状态。
 // 名称：gpiolib_seq_show
 // 地址：0xc0546d48
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_get1_EC_KEY、EC_KEY_set_conv_form 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_PKEY_get1_EC_KEY、EC_KEY_set_conv_form、i2o_ECPublicKey、FUN_000204c8、EC_KEY_free，使用字符串 "OpenSSL: Failed to determine public key encod…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000b2314
 // 地址：0xb2314
 // 组件：wpa_supplicant

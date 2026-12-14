@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrUtf8StringSerLen 的调用。
+// 功能：实现 CsrBtMapcGetMessageListingReqSizeof：输出日志或调试信息；调用 CsrUtf8StringSerLen、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtMapcGetMessageListingReqSizeof
 // 地址：0x234dd8
 // 组件：libGbtsTask.so

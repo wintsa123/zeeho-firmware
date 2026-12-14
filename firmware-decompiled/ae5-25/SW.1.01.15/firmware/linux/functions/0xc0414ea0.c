@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_moveto 的调用。
+// 功能：设置 v7 扩展页表项：写入 PTE 并计算扩展属性（TEX/AP/XN 等），最后执行 set_pte_ext
 // 名称：cpu_v7_set_pte_ext
 // 地址：0xc0414ea0
 // 组件：Linux

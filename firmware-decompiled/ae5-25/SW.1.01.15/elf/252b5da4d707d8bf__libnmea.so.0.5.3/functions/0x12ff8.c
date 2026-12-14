@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nmea_radian2degree、modf 的调用。
+// 功能：实现 nmea_radian2ndeg：处理相关业务逻辑；调用 nmea_radian2degree、modf，返回处理结果。
 // 名称：nmea_radian2ndeg
 // 地址：0x12ff8
 // 组件：libnmea.so.0.5.3

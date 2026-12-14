@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：s2n 密码套件 usesChaCha20alg；入参 param_1，并写入 p1+0x14 字段，返回单字节标志/状态。
 // 名称：FUN_00528eb2
 // 地址：0x528eb2
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_eq_ignore_case、aws_http_proxy_strategy_new_basic_auth 的调用。
+// 功能：从环境变量代理配置发起连接：查找代理 URI，无则直接连接；解析 scheme/主机/端口/认证信息，必要时创建代理 TLS 选项与基本认证策略，复制选项并调用 0x449d98 连接，最后清理临时对象
 // 名称：FUN_00449f5c
 // 地址：0x449f5c
 // 组件：libaws-cpp-sdk-core.so

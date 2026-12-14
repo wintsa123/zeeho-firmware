@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41bb8a8e。
+// 功能：实现 rotate：处理相关业务逻辑；调用 QMatrix4x4::rotate、FUN_41bb8a8e，读写参数对象字段，返回处理结果。
 // 名称：rotate
 // 地址：0x41bb7520
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_lib_error_string、BIO_snprintf 的调用。
+// 功能：实现 ERR_error_string_n：输出日志或调试信息；调用 ERR_lib_error_string、BIO_snprintf、lib、ERR_func_error_string、func，使用字符串 "lib(%lu)"，根据条件分支处理。
 // 名称：ERR_error_string_n
 // 地址：0xffc64
 // 组件：libcrypto.so.1.1

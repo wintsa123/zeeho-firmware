@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __init_waitqueue_head、kmem_cache_alloc 的调用。
+// 功能：初始化 bdi：初始化等待队列、定时器与 wb，分配 per-cpu 比例计数并设置默认阈值。
 // 名称：bdi_init
 // 地址：0xc04752a4
 // 组件：Linux

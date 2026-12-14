@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logsystem_get_level、pthread_mutex_destroy 的调用。
+// 功能：实现 GL_MutexDelete：清理、释放相关资源或注销对象；调用 logsystem_get_level、puts、pthread_mutex_lock、pthread_mutex_unlock、pthread_mutex_destroy，使用字符串 "[Bt_Stack][gsl_mutex]mutex id is null"，并访问全局量 LAB_000125d2，根据条件分支处理。
 // 名称：GL_MutexDelete
 // 地址：0x125a8
 // 组件：libbt_gsl.so

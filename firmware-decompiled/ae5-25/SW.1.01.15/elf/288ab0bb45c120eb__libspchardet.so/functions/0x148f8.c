@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 findPossibleEncodings、strcasecmp 的调用。
+// 功能：实现 SpGuessCodePage：处理相关业务逻辑；调用 printf、findPossibleEncodings、strcasecmp、strlen、malloc，使用字符串 "[E][CODECGUSS]%s %d input param is NULL "，按多分支选择处理路径，包含循环遍历。
 // 名称：SpGuessCodePage
 // 地址：0x148f8
 // 组件：libspchardet.so

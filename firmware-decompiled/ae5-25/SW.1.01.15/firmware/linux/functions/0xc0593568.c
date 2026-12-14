@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、ExclusiveAccess 的调用。
+// 功能：输出 zram 四组 IO 统计（读写请求/字节等 64 位计数）。
 // 名称：io_stat_show
 // 地址：0xc0593568
 // 组件：Linux

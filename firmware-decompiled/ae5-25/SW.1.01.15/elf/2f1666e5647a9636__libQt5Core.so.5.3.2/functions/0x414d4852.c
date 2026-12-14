@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::invokeMethod 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_414d3e98、FUN_414d482a、FUN_414d54e6、FUN_414d55a8、FUN_414d47ce，使用字符串 "stopTimer"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_414d4852
 // 地址：0x414d4852
 // 组件：libQt5Core.so.5.3.2

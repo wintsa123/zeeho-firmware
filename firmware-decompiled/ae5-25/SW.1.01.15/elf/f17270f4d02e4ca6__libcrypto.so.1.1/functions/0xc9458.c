@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 EC_KEY_METHOD_get_init：初始化、分配或创建对象并建立所需关联；根据条件分支处理，读写参数对象字段。
 // 名称：EC_KEY_METHOD_get_init
 // 地址：0xc9458
 // 组件：libcrypto.so.1.1

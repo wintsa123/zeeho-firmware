@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_allocate、_M_get_Tp_allocator 的调用。
+// 功能：实现 _M_allocate_and_copy<__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::Tag_const*,std::vector<Aliba…：初始化、分配或创建对象并建立所需关联；调用 std::allocator<AlibabaCloud::OSS::Tag> > > >、std::allocator<AlibabaCloud::OSS::Tag>>>>、_M_allocate、_M_get_Tp_allocator。
 // 名称：_M_allocate_and_copy<__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::Tag_const*,std::vector<AlibabaCloud::OSS::Tag,std::allocator<AlibabaCloud::OSS::Tag>>>>
 // 地址：0x1e10c0
 // 组件：libalibabacloud-oss-cpp-sdk.so

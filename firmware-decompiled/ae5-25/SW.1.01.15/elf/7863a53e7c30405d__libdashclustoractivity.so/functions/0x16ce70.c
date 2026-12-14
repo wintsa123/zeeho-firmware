@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：清空日期文本项：取父对象 +0xec/+0xf0 的 QSharedPointer<QGraphicsTextItem>，若非空则把两字段置空并析构释放。
 // 名称：NewDayTxt
 // 地址：0x16ce70
 // 组件：libdashclustoractivity.so

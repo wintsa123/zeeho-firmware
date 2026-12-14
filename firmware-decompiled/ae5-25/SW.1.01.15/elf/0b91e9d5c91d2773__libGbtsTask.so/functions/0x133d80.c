@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、snprintf 的调用。
+// 功能：实现 gap_set_passkey：设置、写入或发送数据；调用 ap_is_log_enable、get_log_level、__android_log_print、snprintf、strlen，使用字符串 "gocgap"，根据条件分支处理。
 // 名称：gap_set_passkey
 // 地址：0x133d80
 // 组件：libGbtsTask.so

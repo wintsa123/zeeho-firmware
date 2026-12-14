@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：实现IP_MSFILTER setsockopt：解析用户msfilter，检查接口/组，先ip_mc_leave_group或清理旧过滤，再按include/exclude模式调用ip_mc_add_src并回写计数。
 // 名称：ip_mc_msfilter
 // 地址：0xc067c56c
 // 组件：Linux

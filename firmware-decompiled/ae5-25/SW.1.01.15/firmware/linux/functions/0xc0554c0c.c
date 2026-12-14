@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：process_echoes 的尾部辅助：直接调用 tty 驱动 write 回调把回显数据写出（无输出回调则返回）
 // 名称：process_echoes.part.0
 // 地址：0xc0554c0c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdp_decreate_service、rfcomm_unregister_service 的调用。
+// 功能：注销 HFP HF 服务：删除 SDP 记录并注销 RFCOMM 服务，清零注册标志。
 // 名称：lib_hfp_hf_unregister_service
 // 地址：0x6a8c0
 // 组件：libbt-ipc.so

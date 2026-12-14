@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::this_thread::get_id、Aws::Utils::Threading::DefaultExecutor::Detach 的调用。
+// 功能：执行传入的 std::function<void()> 任务；随后取出执行器指针并按当前线程 id 调用 DefaultExecutor::Detach 解除执行器与线程的关联。
 // 名称：FUN_00392a18
 // 地址：0x392a18
 // 组件：libaws-cpp-sdk-core.so

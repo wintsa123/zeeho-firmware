@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_get_database、memcmp 的调用。
+// 功能：按蓝牙地址删除配对设备：在 3 个配对槽位中匹配地址，找到后按其序号调用 app_delete_paired_device_of_index。
 // 名称：app_delete_paired_device_of_addr
 // 地址：0x40e20
 // 组件：libbt-ipc.so

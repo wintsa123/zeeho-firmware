@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：将曲线名称映射为 OpenSSL NID：按名称查表，不支持的曲线返回错误；入参 param_1，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00546ff2
 // 地址：0x546ff2
 // 组件：libaws-cpp-sdk-core.so

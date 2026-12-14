@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_FreeMemory 的调用。
+// 功能：实现 gcoOS_Free：清理、释放相关资源或注销对象；调用 gcoOS_FreeMemory、FUN_0001f258，操作全局量 DAT_00055498，根据条件分支处理，读写参数对象字段。
 // 名称：gcoOS_Free
 // 地址：0x35c90
 // 组件：libGAL.so

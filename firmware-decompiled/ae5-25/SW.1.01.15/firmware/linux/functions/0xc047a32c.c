@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_moveto、HintPreloadData 的调用。
+// 功能：释放 [addr,end) 页表：沿 pgd/pud/pmd 递归下降，叶子通过 free_pud_range/pmd_range/pte_range 回收 PTE 页并记入 mmu_gather，跳过不完整的共享页表。
 // 名称：free_pgd_range
 // 地址：0xc047a32c
 // 组件：Linux

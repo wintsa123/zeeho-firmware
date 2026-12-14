@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vasprintf 的调用。
+// 功能：实现 asprintf：处理相关业务逻辑；调用 FUN_000d9ddc、vasprintf，操作全局量 DAT_0015ea00、DAT_0015b3fc，根据条件分支处理，返回处理结果。
 // 名称：asprintf
 // 地址：0x8b908
 // 组件：libasan.so.5.0.0

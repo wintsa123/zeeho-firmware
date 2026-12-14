@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *param_2 + 8 处的函数指针间接调用。
+// 功能：实现 __messages_open<wchar_t>：初始化、分配或创建对象并建立所需关联；调用 std::__facet_shims::__messages_open<wchar_t>、__cxx11::string::_M_construct<char_const*>、operator_delete，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：__messages_open<wchar_t>
 // 地址：0x41cc2724
 // 组件：libstdc++.so.6.0.28

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inode_to_wb_and_lock_list、wb_io_lists_depopulated 的调用。
+// 功能：把 inode 从其 wb 的 io 链表移除：调用 inode_to_wb_and_lock_list(inode) 取得 wb/list_lock，解链 inode+0x80 的 i_io_list 节点并重置为自环，然后 wb_io_lists_depopulated 更新 wb 链表空/非空状态与计数。
 // 名称：inode_io_list_del
 // 地址：0xc04abbf8
 // 组件：Linux

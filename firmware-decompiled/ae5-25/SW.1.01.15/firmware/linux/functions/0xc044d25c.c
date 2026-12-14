@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __init_rwsem、cdev_init 的调用。
+// 功能：初始化 posix_clock 公共部分并注册字符设备：设置引用计数、rwsem、cdev 和 ops，记录设备号并调用 cdev_add。
 // 名称：posix_clock_register
 // 地址：0xc044d25c
 // 组件：Linux

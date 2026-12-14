@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::prepend、detach_helper_grow 的调用。
+// 功能：QList<DIALOG_INFO>::prepend：分配 0x1c 字节 DIALOG_INFO 并拷贝构造后插入列表头部。
 // 名称：prepend
 // 地址：0x145f9e
 // 组件：libdashclustoractivity.so

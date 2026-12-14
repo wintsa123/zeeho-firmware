@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、queue_work_on 的调用。
+// 功能：紧急同步触发：从 kmem_cache 分配 work 结构(kmem_cache_alloc(_DAT_c08424ac,0x2080020))，初始化工作项函数为 do_sync_work(0xc04adff9)并置 data=0xffffffe0，调用 queue_work_on(1,...) 排入工作队列执行；分配失败直接返回。
 // 名称：emergency_sync
 // 地址：0xc04ae218
 // 组件：Linux

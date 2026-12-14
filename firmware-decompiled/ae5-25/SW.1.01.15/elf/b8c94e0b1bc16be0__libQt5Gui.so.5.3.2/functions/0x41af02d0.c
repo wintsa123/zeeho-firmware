@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QColorDialogOptions::setWindowTitle。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 operator_new、FUN_41ad6a76、FUN_41aefe48、FUN_41ad7834、FUN_41af02b8，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41af02d0
 // 地址：0x41af02d0
 // 组件：libQt5Gui.so.5.3.2

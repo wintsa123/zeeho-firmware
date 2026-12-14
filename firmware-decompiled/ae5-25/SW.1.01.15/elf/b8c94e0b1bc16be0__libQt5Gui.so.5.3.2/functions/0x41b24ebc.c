@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QTextBlockFormat::tabPositions。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41ad6ab4、FUN_41b22d86，根据条件分支处理，返回处理结果。
 // 名称：FUN_41b24ebc
 // 地址：0x41b24ebc
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、strchr 的调用。
+// 功能：实现 HfSendHfClccInd：设置、写入或发送数据；调用 ap_is_log_enable、get_log_level、__android_log_print、strchr、StrATLen，使用字符串 "clcc:%s"，并访问全局量 DAT_002fd634，按多分支选择处理路径。
 // 名称：HfSendHfClccInd
 // 地址：0x12d684
 // 组件：libGbtsTask.so

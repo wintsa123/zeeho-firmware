@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::MessageLite::SerializeToString、memcmp 的调用。
+// 功能：实现 PrintFieldDescriptor：输出日志或调试信息；调用 block、google::protobuf::compiler::python::Generator::PrintFieldDescriptor、google::protobuf::MessageLite::SerializeToString、std::__cxx11::string::_M_construct<char_const*>、std::tuple<std::__cxx11::string&&>,std::tuple<>>，…
 // 名称：PrintFieldDescriptor
 // 地址：0x6b48c
 // 组件：libprotoc.so.8.0.0

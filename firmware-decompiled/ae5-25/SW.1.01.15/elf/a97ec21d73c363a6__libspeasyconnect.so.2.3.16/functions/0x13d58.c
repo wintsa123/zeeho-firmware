@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00016950、std::__cxx11::string::_M_assign、FUN_00012d9e、FUN_00013d20，读写参数对象字段，返回处理结果。
 // 名称：FUN_00013d58
 // 地址：0x13d58
 // 组件：libspeasyconnect.so.2.3.16

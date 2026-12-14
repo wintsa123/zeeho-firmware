@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、klist_iter_init_node 的调用。
+// 功能：在某个 class 中按匹配回调查找设备：命中后增加设备引用计数并返回，否则返回 NULL。
 // 名称：class_find_device
 // 地址：0xc05863b8
 // 组件：Linux

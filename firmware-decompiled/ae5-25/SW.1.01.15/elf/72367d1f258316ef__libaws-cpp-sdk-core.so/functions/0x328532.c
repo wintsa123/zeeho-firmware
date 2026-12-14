@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Http::HttpClient::ContinueRequest、Aws::Http::HttpClient::IsRequestProcessingEnabled 的调用。
+// 功能：libcurl 响应写回调：检查请求继续/处理开关，更新响应校验哈希，把收到的数据写入响应流并返回处理字节数
 // 名称：FUN_00328532
 // 地址：0x328532
 // 组件：libaws-cpp-sdk-core.so

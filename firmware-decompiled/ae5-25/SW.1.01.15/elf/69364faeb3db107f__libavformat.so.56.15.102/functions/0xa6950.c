@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_seek、avio_rl32 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 avio_seek、avio_rl32、avio_rl64、av_log、avio_skip，使用字符串 "negative data_size and/or sample_count in ds6…"，并访问全局量 LAB_000a7224，根据条件分支处理。
 // 名称：FUN_000a6950
 // 地址：0xa6950
 // 组件：libavformat.so.56.15.102

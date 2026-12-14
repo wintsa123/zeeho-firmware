@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_valptr、_Reuse_or_alloc_node::operator 的调用。
+// 功能：克隆 std::string→std::pair<std::string const, Aws::Config::Profile> 的单个节点：用 _M_create_node 构造值副本并复制左右子节点指针，供树拷贝构造使用。
 // 名称：_M_clone_node<std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,Aws::Config::Profile>,std::_Select1st<std::pair<std::__cxx11::string_const,Aws::Config::Profile>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,Aws::Config::Profile>>>::_Reuse_or_alloc_node>
 // 地址：0x3cd688
 // 组件：libaws-cpp-sdk-core.so

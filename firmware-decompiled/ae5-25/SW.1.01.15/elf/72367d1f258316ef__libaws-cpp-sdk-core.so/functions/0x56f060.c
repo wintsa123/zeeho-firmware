@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：取节点的后继节点：校验节点 next 有效，保存 node->next 并校验该后继的 prev 有效，断言结果一致后返回后继指针。
 // 名称：FUN_0056f060
 // 地址：0x56f060
 // 组件：libaws-cpp-sdk-core.so

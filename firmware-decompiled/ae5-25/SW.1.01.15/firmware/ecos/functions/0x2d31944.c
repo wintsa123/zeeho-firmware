@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x39 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d34786、FUN_ram_02d31752、FUN_ram_02d3488c、FUN_ram_02d34b04、FUN_ram_02d31572，使用字符串 "assertion failed: count>0"，并访问全局量 LAB_ram_02d31f36，根据条件分支处理。
 // 名称：FUN_ram_02d31944
 // 地址：0x2d31944
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、av_malloc 的调用。
+// 功能：实现 av_tempfile：处理相关业务逻辑；调用 strlen、av_malloc、av_log、snprintf、mkstemp64，使用字符串 "ff_tempfile: Cannot allocate file name "，并访问全局量 DAT_00059e7c，根据条件分支处理。
 // 名称：av_tempfile
 // 地址：0x20120
 // 组件：libavutil.so.54.15.100

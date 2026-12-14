@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 8 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02ddbdf0、FUN_ram_02e6ac52、d、FUN_ram_02e6869e、FUN_ram_02dce982，使用字符串 "cma_bank_size:%d (MBytes) "，并访问全局量 LAB_ram_02dcea14，根据条件分支处理。
 // 名称：FUN_ram_02dce9d4
 // 地址：0x2dce9d4
 // 组件：eCos

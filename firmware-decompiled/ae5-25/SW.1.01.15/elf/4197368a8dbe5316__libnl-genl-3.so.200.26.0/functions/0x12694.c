@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nlmsg_valid_hdr、nlmsg_data 的调用。
+// 功能：实现 genlmsg_valid_hdr：处理相关业务逻辑；调用 nlmsg_valid_hdr、nlmsg_data、genlmsg_len，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：genlmsg_valid_hdr
 // 地址：0x12694
 // 组件：libnl-genl-3.so.200.26.0

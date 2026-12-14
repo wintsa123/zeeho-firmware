@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2c_transfer 的调用。
+// 功能：实现 regmap_i2c 的 gather 写：先写寄存器地址，再拼接数据段组成两段 i2c_msg 传输。
 // 名称：regmap_i2c_gather_write
 // 地址：0xc0590860
 // 组件：Linux

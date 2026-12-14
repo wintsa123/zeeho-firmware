@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlCtxtReset、xmlParserInputBufferCreateMem 的调用。
+// 功能：实现 xmlCtxtReadMemory：查询、读取或获取所需数据；调用 xmlCtxtReset、xmlParserInputBufferCreateMem、xmlNewIOInputStream、inputPush、FUN_0003f9ce，根据条件分支处理。
 // 名称：xmlCtxtReadMemory
 // 地址：0x4011a
 // 组件：libxml2.so.2.7.8

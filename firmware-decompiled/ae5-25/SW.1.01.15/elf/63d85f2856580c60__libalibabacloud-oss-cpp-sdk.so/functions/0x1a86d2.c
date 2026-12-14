@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001a8d70、FUN_001a8df8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001a8d70、std::forward<std::iostream&>、std::forward<std::shared_ptr<AlibabaCloud::OSS::SymmetricCipher>&>、std::vector<unsigned_char,std::allocator<unsigned_char>>const&>、std::forward<std::vector<unsigned_char,std::allocator<unsigne…
 // 名称：FUN_001a86d2
 // 地址：0x1a86d2
 // 组件：libalibabacloud-oss-cpp-sdk.so

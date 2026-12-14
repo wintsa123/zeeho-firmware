@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dynamic_cast、ExclusiveAccess 的调用。
+// 功能：qSharedPointerDynamicCast<InfoModulePlugin,Module>：用 __dynamic_cast 转换对象并原子维护 QObject 共享引用计数。
 // 名称：qSharedPointerDynamicCast<InfoModulePlugin,spappframework::Module>
 // 地址：0x18b7c
 // 组件：libnipcmodule.so

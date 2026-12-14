@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、disableIRQinterrupts 的调用。
+// 功能：打开 pty 主/从端：检查对端 link 与两端状态/open 计数，清除 hung 标志、置 PTY_OPEN? 状态位，防止重复打开并返回相应错误码（如 -ELOOP/-EIO）
 // 名称：pty_open
 // 地址：0xc055901c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtHiddModeChangeIndSend 的调用。
+// 功能：实现 CsrBtHiddChangeModeNotConnectedHandler：处理相关业务逻辑；调用 CsrBtHiddModeChangeIndSend、FUN_0014bb60、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHiddChangeModeNotConnectedHandler
 // 地址：0x14c67c
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、cfg80211_mlme_deauth 的调用。
+// 功能：实现 nl80211_deauthenticate：处理相关业务逻辑；调用 mutex_lock、cfg80211_mlme_deauth、mutex_unlock，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：nl80211_deauthenticate
 // 地址：0x20f4c
 // 组件：cfg80211.ko

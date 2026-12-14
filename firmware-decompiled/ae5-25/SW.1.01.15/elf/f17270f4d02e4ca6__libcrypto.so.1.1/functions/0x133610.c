@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RAND_set_rand_method、CRYPTO_THREAD_lock_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 RAND_set_rand_method、FUN_00133988、CRYPTO_THREAD_lock_free，操作全局量 DAT_001de1d4、DAT_001de1e8，根据条件分支处理。
 // 名称：FUN_00133610
 // 地址：0x133610
 // 组件：libcrypto.so.1.1

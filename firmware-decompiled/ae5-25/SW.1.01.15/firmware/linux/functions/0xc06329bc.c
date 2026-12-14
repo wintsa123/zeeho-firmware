@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、netdev_run_todo 的调用。
+// 功能：注销地址族操作：在互斥锁保护下把 af_ops 从全局 rtnl_af_ops 链表摘除并调用 netdev_run_todo。
 // 名称：rtnl_af_unregister
 // 地址：0xc06329bc
 // 组件：Linux

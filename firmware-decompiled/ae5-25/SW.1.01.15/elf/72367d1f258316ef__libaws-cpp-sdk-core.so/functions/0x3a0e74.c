@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a2682、FUN_0039d720。
+// 功能：调用器：取捕获上下文（3a2682/3a2eac+3a2ec4）并调用 39d720，把 HTTP Outcome 搬入 AmazonWebServiceResult<XmlDocument>。
 // 名称：FUN_003a0e74
 // 地址：0x3a0e74
 // 组件：libaws-cpp-sdk-core.so

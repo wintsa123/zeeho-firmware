@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_percpu、inet_ctl_sock_create 的调用。
+// 功能：为网络命名空间初始化 TCP 控制块：分配 per-CPU 数据并创建 TCP 控制 socket，设置默认 TCP 参数（超时、窗口、重传等），失败时释放。
 // 名称：tcp_sk_init
 // 地址：0xc07ef4d8
 // 组件：Linux

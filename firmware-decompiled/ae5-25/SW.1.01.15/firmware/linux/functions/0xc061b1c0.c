@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：向 skb 追加页分片：若末尾分片同页且偏移连续则直接扩展其长度，否则新建分片并增加页引用；分片数超过 16 时返回 -EMSGSIZE。
 // 名称：skb_append_pagefrags
 // 地址：0xc061b1c0
 // 组件：Linux

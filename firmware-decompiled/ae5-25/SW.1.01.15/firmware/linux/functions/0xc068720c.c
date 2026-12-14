@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_route_me_harder 的调用。
+// 功能：netfilter重路由回调：若skb命中需要重路由标记则调用ip_route_me_harder。
 // 名称：nf_ip_reroute
 // 地址：0xc068720c
 // 组件：Linux

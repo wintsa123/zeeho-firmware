@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_checksum_help、xfrm_output_resume 的调用。
+// 功能：xfrm 输出入口：处理 GSO/校验和后逐层 xfrm 封装，失败释放 skb 链。
 // 名称：xfrm_output
 // 地址：0xc0690d74
 // 组件：Linux

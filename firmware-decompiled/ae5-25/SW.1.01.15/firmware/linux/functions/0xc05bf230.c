@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、del_timer 的调用。
+// 功能：在 HCD 中执行一次 urb 取消链接：加锁检查并摘除端点队列，返回取消状态。
 // 名称：unlink1
 // 地址：0xc05bf230
 // 组件：Linux

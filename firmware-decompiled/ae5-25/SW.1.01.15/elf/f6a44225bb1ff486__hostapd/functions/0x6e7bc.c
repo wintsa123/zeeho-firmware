@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000337a0、FUN_00033dac、FUN_00033632、free、FUN_0006e52c，使用字符串 "EAP: Server state machine removed"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0006e7bc
 // 地址：0x6e7bc
 // 组件：hostapd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、bus_register 的调用。
+// 功能：初始化 HID 子系统：注册 hid 总线，初始化 hidraw 字符设备接口和 hid debug 支持，失败时注销总线。
 // 名称：hid_init
 // 地址：0xc07ed7b0
 // 组件：Linux

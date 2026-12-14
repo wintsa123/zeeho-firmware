@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 L2CA_ConfigCfm、CID_ConfigComplete 的调用。
+// 功能：实现 CID_FsmConfigCfm：处理相关业务逻辑；调用 FUN_0027249c、FUN_002724dc、FUN_00272258、L2CA_ConfigCfm、FUN_002723f8，操作全局量 LAB_0027340c、LAB_002734c4，根据条件分支处理，包含循环遍历。
 // 名称：CID_FsmConfigCfm
 // 地址：0x2733e0
 // 组件：libGbtsTask.so

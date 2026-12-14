@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __alloc_on_copy<std::allocator<unsigned_char>>：初始化、分配或创建对象并建立所需关联；调用 std::__alloc_on_copy<std::allocator<unsigned char> >、std::__alloc_on_copy<std::allocator<unsigned_char>>、__do_alloc_on_copy<std::allocator<unsigned_char>>。
 // 名称：__alloc_on_copy<std::allocator<unsigned_char>>
 // 地址：0x1a88b2
 // 组件：libalibabacloud-oss-cpp-sdk.so

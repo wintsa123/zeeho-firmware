@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdio_local_reg_dump 的调用。
+// 功能：实现 proc_get_sdio_local_reg_dump：输出日志或调试信息；调用 sdio_local_reg_dump，读写参数对象字段。
 // 名称：proc_get_sdio_local_reg_dump
 // 地址：0x885c4
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 iVar1 偏移 8 处的操作。
+// 功能：实现 xmlSchemaNewQNameValue：初始化、分配或创建对象并建立所需关联；调用 FUN_00089cc8，根据条件分支处理，读写参数对象字段。
 // 名称：xmlSchemaNewQNameValue
 // 地址：0x8aa0a
 // 组件：libxml2.so.2.7.8

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 368 · 未确认 263 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 24 · 已解释 0 · 剩余疑点 24
+正文 368 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 24 · 已解释 0 · 剩余疑点 24
 
 原件路径 `filesystems/spsdk/lib/libjpeg.so.62.2.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · jpeg\_destroy\_compress、jpeg\_abort\_compress、jpeg\_write\_m\_byte。以下功能依据静态注释推断。
+共享库 · jpeg\_CreateCompress、jpeg\_suppress\_tables、jpeg\_finish\_compress。以下功能依据静态注释推断。
 
-- [0x12c10](functions/0x12c10.c) 将调用转交给 jpeg\_destroy，不传入参数。
-- [0x12c14](functions/0x12c14.c) 将调用转交给 jpeg\_abort，不传入参数。
-- [0x12dc8](functions/0x12dc8.c) 通过表中偏移 0x18 处的函数指针转发调用。
+- [0x12b68](functions/0x12b68.c) 实现 jpeg\_CreateCompress：转换、编码或序列化数据；调用 memset、jinit\_memory\_mgr，根据条件分支处理，读写参数对象字段。
+- [0x12c18](functions/0x12c18.c) 实现 jpeg\_suppress\_tables：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x114。
+- [0x12c7c](functions/0x12c7c.c) 实现 jpeg\_finish\_compress：转换、编码或序列化数据；调用 jpeg\_abort，操作全局量 LAB\_00012ce4，根据条件分支处理，包含循环遍历。
 
 ## 调用线索
 

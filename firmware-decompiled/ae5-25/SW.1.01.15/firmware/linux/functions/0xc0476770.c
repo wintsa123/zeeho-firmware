@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、seq_list_start 的调用。
+// 功能：slabinfo 序列起始：加锁后调用 seq_list_start 定位缓存链表入口。
 // 名称：slab_start
 // 地址：0xc0476770
 // 组件：Linux

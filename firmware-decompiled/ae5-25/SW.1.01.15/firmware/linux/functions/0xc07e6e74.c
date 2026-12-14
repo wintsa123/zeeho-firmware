@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：完成 SLAB 分配器后期初始化：持锁遍历所有已创建缓存，为每个缓存调用 enable_cpucache 启用每 CPU 缓存，失败触发异常，完成后置状态 4。
 // 名称：kmem_cache_init_late
 // 地址：0xc07e6e74
 // 组件：Linux

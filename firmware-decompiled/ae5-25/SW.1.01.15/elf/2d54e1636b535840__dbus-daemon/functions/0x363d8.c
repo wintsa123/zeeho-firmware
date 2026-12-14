@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setgroups、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00030994、FUN_00036d34、FUN_00024214、setgroups、__errno_location，使用字符串 "org.freedesktop.DBus.Error.Failed"，根据条件分支处理，返回处理结果。
 // 名称：FUN_000363d8
 // 地址：0x363d8
 // 组件：dbus-daemon

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_1 < 0x3c。
+// 功能：校验 RTC 时间结构合法性：检查 tm_year、tm_mon、tm_mday、tm_hour、tm_min、tm_sec、tm_wday 等字段范围，越界返回 -EINVAL。
 // 名称：rtc_valid_tm
 // 地址：0xc05e94a0
 // 组件：Linux

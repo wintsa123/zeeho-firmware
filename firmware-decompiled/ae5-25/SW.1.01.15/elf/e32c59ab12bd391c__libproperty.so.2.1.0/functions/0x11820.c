@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PropertyLogTypeVNL 的调用。
+// 功能：实现 PropertyLogError：输出日志或调试信息；调用 PropertyLogTypeVNL。
 // 名称：PropertyLogError
 // 地址：0x11820
 // 组件：libproperty.so.2.1.0

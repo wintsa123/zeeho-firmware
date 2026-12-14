@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_mc_loop、ipv6_chk_mcast_addr 的调用。
+// 功能：IPv6 输出第二段：解析目的邻居、必要时组播回环，构造二层帧并通过邻居输出/发送。
 // 名称：ip6_finish_output2
 // 地址：0xc0698d48
 // 组件：Linux

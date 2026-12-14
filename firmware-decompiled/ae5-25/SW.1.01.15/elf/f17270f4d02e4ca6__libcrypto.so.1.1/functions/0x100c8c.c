@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、strlen 的调用。
+// 功能：实现 ERR_add_error_vdata：输出日志或调试信息；调用 CRYPTO_malloc、strlen、CRYPTO_realloc、CRYPTO_free、OPENSSL_strlcat，使用字符串 "crypto/err/err.c"，根据条件分支处理，包含循环遍历。
 // 名称：ERR_add_error_vdata
 // 地址：0x100c8c
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get、hrtimer_init 的调用。
+// 功能：初始化每 CPU 的调度 tick hrtimer，绑定 tick_sched_timer 回调，以当前 tick 时间为起点启动，并标记单次调度模式。
 // 名称：tick_setup_sched_timer
 // 地址：0xc044fa58
 // 组件：Linux

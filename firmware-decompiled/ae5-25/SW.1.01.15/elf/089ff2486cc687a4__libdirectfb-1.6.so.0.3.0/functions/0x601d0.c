@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 dfb_wm_remove_window_property：清理、释放相关资源或注销对象；操作全局量 DAT_000c0f20，读写参数对象字段，使用常量 0x188。
 // 名称：dfb_wm_remove_window_property
 // 地址：0x601d0
 // 组件：libdirectfb-1.6.so.0.3.0

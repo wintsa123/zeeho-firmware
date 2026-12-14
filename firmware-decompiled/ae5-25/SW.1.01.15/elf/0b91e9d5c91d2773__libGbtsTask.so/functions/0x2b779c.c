@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：实现 CsrMessageCsrUint16CsrCharStringSizeof：输出日志或调试信息；调用 strlen、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrMessageCsrUint16CsrCharStringSizeof
 // 地址：0x2b779c
 // 组件：libGbtsTask.so

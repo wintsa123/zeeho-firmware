@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QArrayData::allocate、VectorSignedToFloat 的调用。
+// 功能：实现 map：处理相关业务逻辑；调用 QMatrix::map、FUN_41b747ac、QArrayData::allocate、FUN_41b748f0、VectorSignedToFloat，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：map
 // 地址：0x41b74604
 // 组件：libQt5Gui.so.5.3.2

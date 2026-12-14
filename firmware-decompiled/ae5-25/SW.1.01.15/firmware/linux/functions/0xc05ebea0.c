@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、device_unregister 的调用。
+// 功能：注销 I2C 客户端：跳过名称为 "dummy" 的占位设备，其余调用 device_unregister 移除。
 // 名称：__unregister_client
 // 地址：0xc05ebea0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；内核线程的创建路径（__kthread_create_on_node），调用 kmem_cache_alloc、wake_up_process、wait_for_completion_killable。
+// 功能：在指定 NUMA 节点创建内核线程：构造 kthread_create_info，启动创建线程并等待完成量，设置线程名与调度参数后返回 task。
 // 名称：__kthread_create_on_node
 // 地址：0xc042f800
 // 组件：Linux

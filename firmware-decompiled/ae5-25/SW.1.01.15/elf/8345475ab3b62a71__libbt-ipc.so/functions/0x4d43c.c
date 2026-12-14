@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 le_central_set_state、AT_INDICATE_LE_CHARACTERISTIC 的调用。
+// 功能：BLE Central 使能通知：按 client_cfg_mask 依次写入 CCC 句柄，全部成功后进入发现服务状态。
 // 名称：FUN_0004d43c
 // 地址：0x4d43c
 // 组件：libbt-ipc.so

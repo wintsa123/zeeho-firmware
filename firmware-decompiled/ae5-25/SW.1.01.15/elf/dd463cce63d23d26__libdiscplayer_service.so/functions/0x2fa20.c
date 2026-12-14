@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spdiscplayer::IDiscPlayer::getInterfaceDescriptor 的调用。
+// 功能：实现 DVD_Finalize：清理、释放相关资源或注销对象；调用 BpDiscPlayer::DVD_Finalize、android::Parcel::Parcel、spdiscplayer::IDiscPlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，使用字符串 "DiscPlayerServer"，根据条件分支处理，返回处理结果。
 // 名称：DVD_Finalize
 // 地址：0x2fa20
 // 组件：libdiscplayer_service.so

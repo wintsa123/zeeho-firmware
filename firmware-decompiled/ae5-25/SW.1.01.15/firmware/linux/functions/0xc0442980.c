@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __init_waitqueue_head、wait_for_completion 的调用。
+// 功能：等待一组 RCU flavor 的宽限期/回调完成：初始化完成量并逐一调用传入的加速等待函数
 // 名称：__wait_rcu_gp
 // 地址：0xc0442980
 // 组件：Linux

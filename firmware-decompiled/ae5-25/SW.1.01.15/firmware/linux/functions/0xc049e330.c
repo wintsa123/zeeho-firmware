@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memchr、__put_user_8 的调用。
+// 功能：getdents64 的填充回调：按 linux_dirent64 布局写 d_ino、d_off、d_reclen、d_type 与名字，使用 __put_user_8 处理 64 位 inode/offset，缓冲不足返回 -EINVAL。
 // 名称：filldir64
 // 地址：0xc049e330
 // 组件：Linux

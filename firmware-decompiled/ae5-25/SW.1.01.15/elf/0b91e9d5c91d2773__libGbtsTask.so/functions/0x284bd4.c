@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkDestroy、L2CA_FreeConfigPtrs 的调用。
+// 功能：实现 L2CA_FreePrimitive：清理、释放相关资源或注销对象；调用 CsrMblkDestroy、L2CA_FreeConfigPtrs、CsrPmemFree、__stack_chk_fail，操作全局量 LAB_00284c6a、LAB_00284c9e，根据条件分支处理，读写参数对象字段。
 // 名称：L2CA_FreePrimitive
 // 地址：0x284bd4
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrEq、CsrBtCmScDmAuthoriseResSimpleInclInstReset 的调用。
+// 功能：实现 CsrBtScAuthoriseResHandler：处理相关业务逻辑；调用 CsrBtBdAddrEq、CsrBtCmScDmAuthoriseResSimpleInclInstReset、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScAuthoriseResHandler
 // 地址：0x1838d4
 // 组件：libGbtsTask.so

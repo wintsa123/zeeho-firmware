@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_destroy 的调用。
+// 功能：注销帧缓冲的字符设备节点：检查 minor（+4）<32 且 registered_fb[minor] 等于本 fb_info；若 fb_info->dev（+0x228）非空则 device_destroy(fb_class, minor | 0x1d00000)（主设备号 29）并清零 dev 指针，返回 0；号非法或未注册返回 -EINVAL。
 // 名称：__unlink_framebuffer
 // 地址：0xc054a2c0
 // 组件：Linux

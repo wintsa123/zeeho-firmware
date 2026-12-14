@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_putc、seq_escape 的调用。
+// 功能：输出 cgroup 文件系统挂载选项：已挂载控制器、noprefix/xattr、release_agent、clone_children 和 name 等。
 // 名称：cgroup_show_options
 // 地址：0xc0457114
 // 组件：Linux

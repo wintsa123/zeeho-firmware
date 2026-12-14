@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、seq_puts 的调用。
+// 功能：输出 /proc/modules 一行：模块名、大小、引用计数、依赖列表、Live/Loading/Unloading 状态、地址和 taint 标记。
 // 名称：m_show
 // 地址：0xc0452d54
 // 组件：Linux

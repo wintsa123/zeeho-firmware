@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、QMessageLogger::debug 的调用。
+// 功能：TcCalibrationCalc::PerformCalibration：用固定点与触摸点数据计算触摸校准变换参数（含行列式与误差校验），输出 New/out/Error 调试日志，成功返回对应结果并释放临时数组。
 // 名称：PerformCalibration
 // 地址：0x81b60
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unlock_page、__memzero 的调用。
+// 功能：无 buffer_head 模式页写回：页末越过 EOF 的部分清零并 flush dcache，调用 mpage_writepage 写回，返回 -EAGAIN 时回退 __block_write_full_page
 // 名称：nobh_writepage
 // 地址：0xc04b2848
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SystemUpgradeBaseView clickBack 中可见停止定时器，间接调用目标待核。
+// 功能：升级基类视图返回键回调：记录日志，比较当前类名 "SystemUpgrade"，调用 BaseWidget::slots_theme_chage 恢复主题并停止定时器。
 // 名称：clickBack
 // 地址：0x15e8f8
 // 组件：libdashclustoractivity.so

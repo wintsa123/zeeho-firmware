@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB168、VectorTableLookup 的调用。
+// 功能：调整 SBC bitneed 以适配 bitpool：按优先级削减/重分配各子带位数，使总分配不超过 bitpool 并返回剩余位数。
 // 名称：adjustToFitBitpool
 // 地址：0x7ced0
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlGenericError、__xmlGenericErrorContext 的调用。
+// 功能：实现 entityDecl：处理相关业务逻辑；调用 __xmlGenericError、__xmlGenericErrorContext、xmlSAX2EntityDecl，使用字符串 "Use of deprecated SAXv1 function %s "，并访问全局量 DAT_000d7c14，根据条件分支处理。
 // 名称：entityDecl
 // 地址：0xa0650
 // 组件：libxml2.so.2.7.8

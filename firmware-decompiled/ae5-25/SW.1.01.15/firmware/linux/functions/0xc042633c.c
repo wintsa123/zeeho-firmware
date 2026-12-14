@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pid_task、group_send_sig_info 的调用。
+// 功能：按 pid 结构向进程发送信号：用 pid_task 取出进程组或进程任务，再调用 group_send_sig_info 投递信号并返回结果。
 // 名称：kill_pid_info
 // 地址：0xc042633c
 // 组件：Linux

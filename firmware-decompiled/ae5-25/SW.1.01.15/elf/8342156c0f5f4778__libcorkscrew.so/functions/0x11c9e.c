@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、ptrace 的调用。
+// 功能：实现 try_get_word：查询、读取或获取所需数据；调用 __errno_location、ptrace、is_readable_map，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：try_get_word
 // 地址：0x11c9e
 // 组件：libcorkscrew.so

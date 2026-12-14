@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、shared_ptr 的调用。
+// 功能：实现 processMsg：解析输入并执行相应处理流程；调用 HierarchicalStateMachine::SmHandler::processMsg、AutoTrace::AutoTrace、shared_ptr、promote、putRef，使用字符串 "SmHandler"，并访问全局量 LAB_00019a84，根据条件分支处理。
 // 名称：processMsg
 // 地址：0x199a0
 // 组件：libHStateMachine.so.2.0.3

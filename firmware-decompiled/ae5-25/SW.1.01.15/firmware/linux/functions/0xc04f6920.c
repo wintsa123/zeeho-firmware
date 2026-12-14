@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_rd_chunk_nand、__sw_hweight8 的调用。
+// 功能：读取 YAFFS1 chunk 数据与 tags：调用 yaffs_rd_chunk_nand 读数据，检查标签有效性（擦除检查），做端序转换与 tags ECC 校验，解出对象号、chunkId、chunkId 高位及有效标志。
 // 名称：yaffs_tags_compat_rd
 // 地址：0xc04f6920
 // 组件：Linux

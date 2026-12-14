@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、GOMP_loop_ull_ordered_static_start 的调用。
+// 功能：实现 GOMP_loop_ull_ordered_runtime_start：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、GOMP_loop_ull_ordered_static_start、GOMP_loop_ull_ordered_dynamic_start、GOMP_loop_ull_ordered_guided_start、abort，操作全局量 DAT_000421d0，按多分支选择处理路径，读写参数对象字段。
 // 名称：GOMP_loop_ull_ordered_runtime_start
 // 地址：0x1ca74
 // 组件：libgomp.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 int_array_len、realloc 的调用。
+// 功能：实现 int_array_concat：处理相关业务逻辑；调用 int_array_len、realloc、free，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：int_array_concat
 // 地址：0x1a2f2
 // 组件：libwpa_cli.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_000258e4、FUN_0002b7e8，使用字符串 "Trying to update [%p..%p) object when only [%…"，并访问全局量 LAB_00027f26，根据条件分支处理。
 // 名称：FUN_00027ee0
 // 地址：0x27ee0
 // 组件：libgomp.so.1.0.0

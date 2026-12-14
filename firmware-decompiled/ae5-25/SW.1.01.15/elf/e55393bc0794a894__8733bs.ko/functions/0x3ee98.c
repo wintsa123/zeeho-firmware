@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_sec_clr_cam_ent、_clear_cam_entry 的调用。
+// 功能：实现 rtw_clean_hw_dk_cam：清理、释放相关资源或注销对象；调用 rtw_sec_clr_cam_ent、_clear_cam_entry，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：rtw_clean_hw_dk_cam
 // 地址：0x3ee98
 // 组件：8733bs.ko

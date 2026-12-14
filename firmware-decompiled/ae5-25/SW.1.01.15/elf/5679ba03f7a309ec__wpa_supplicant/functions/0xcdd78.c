@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xce0 处的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000caca2、FUN_000ccb84、FUN_0001e012、FUN_000204c8、FUN_00083b80，使用字符串 "Already associated with the selected network …"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000cdd78
 // 地址：0xcdd78
 // 组件：wpa_supplicant

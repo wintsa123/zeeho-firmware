@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnitTest::GetInstance、UnitTest::RecordProperty 的调用。
+// 功能：Test::RecordProperty(string,string)：把属性键值对转发给全局 UnitTest 实例。
 // 名称：RecordProperty
 // 地址：0xaaf9a
 // 组件：libtesting-resources.so

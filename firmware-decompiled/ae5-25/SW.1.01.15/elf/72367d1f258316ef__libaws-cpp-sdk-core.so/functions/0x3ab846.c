@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FindAttribute、XMLAttribute::QueryUnsignedValue 的调用。
+// 功能：按名称查找 XML 元素属性并解析为 unsigned int；属性缺失时返回错误码 1。
 // 名称：QueryUnsignedAttribute
 // 地址：0x3ab846
 // 组件：libaws-cpp-sdk-core.so

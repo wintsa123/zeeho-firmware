@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、flush_cache_range 的调用。
+// 功能：页保护修改入口：按 VMA 类型分派 hugetlb 的 change_huge_range 或 change_protection_range，并包装 mmu_notifier 范围失效通知，返回修改页数。
 // 名称：change_protection
 // 地址：0xc048088c
 // 组件：Linux

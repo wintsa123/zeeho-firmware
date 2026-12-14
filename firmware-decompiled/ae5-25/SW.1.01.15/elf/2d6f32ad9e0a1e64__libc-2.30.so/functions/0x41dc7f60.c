@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 malloc_stats：初始化、分配或创建对象并建立所需关联；调用 FUN_41dc4000、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_41dc3328，使用字符串 "Arena %d: "，并访问全局量 DAT_41e6173c，根据条件分支处理。
 // 名称：malloc_stats
 // 地址：0x41dc7f60
 // 组件：libc-2.30.so

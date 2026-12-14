@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的获取路径（clk_core_get_parent_by_index），调用 clk_core_lookup。
+// 功能：按索引获取时钟的父 core：校验 core 非空且 index 小于父数量（core+0x1c 字节），读取 core+0x18 的父指针缓存数组；缓存为空时用 core+0x14 的 parent_names[index] 调用 clk_core_lookup 解析并写回缓存，返回解析后的父 core；越界或未解析返回 NULL。
 // 名称：clk_core_get_parent_by_index
 // 地址：0xc054dc00
 // 组件：Linux

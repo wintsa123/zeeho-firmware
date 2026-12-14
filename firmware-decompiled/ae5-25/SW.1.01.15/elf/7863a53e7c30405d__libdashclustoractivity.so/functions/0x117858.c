@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、strlen 的调用。
+// 功能：PropertyDelegate::GetBlackLightFromProperty：读取属性 persist.sys.blacklight_level，经 std::string/atoi 转整数并打印日志；超过 255 时返回 0xfffffffe 作为非法值。
 // 名称：GetBlackLightFromProperty
 // 地址：0x117858
 // 组件：libdashclustoractivity.so

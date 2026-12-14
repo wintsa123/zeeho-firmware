@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：取 vector<unsigned int> 源/目标底层指针后调用 __relocate_a_1，把 [first,last) 重定位到目标区间并返回尾指针。
 // 名称：__relocate_a<unsigned_int*,unsigned_int*,std::allocator<unsigned_int>>
 // 地址：0xd238c
 // 组件：libtesting-resources.so

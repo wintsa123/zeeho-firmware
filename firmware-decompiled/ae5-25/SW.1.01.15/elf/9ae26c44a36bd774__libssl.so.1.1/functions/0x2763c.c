@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_md、EVP_MD_size 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_MD_CTX_md、EVP_MD_size、FUN_00053c80、EVP_CIPHER_CTX_cipher、EVP_CIPHER_flags，使用字符串 "666666666666666666666666666666666666666666666…"，并访问全局量 LAB_000277a6，根据条件分支处理。
 // 名称：FUN_0002763c
 // 地址：0x2763c
 // 组件：libssl.so.1.1

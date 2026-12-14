@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_msnprintf、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 thunk_FUN_00023ad8、FUN_0002e1c0、FUN_00020dc4、FUN_0004afa8、FUN_00023c48，使用字符串 "\r "，并访问全局量 LAB_0002f2bc，根据条件分支处理。
 // 名称：FUN_0002f0b8
 // 地址：0x2f0b8
 // 组件：libcurl.so

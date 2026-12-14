@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy 的调用。
+// 功能：写入 uevent_helper 路径：将用户输入复制到内核缓冲并以空字符结尾，默认路径为 /sbin/hotplug，用于 kobject uevent 调用辅助程序。
 // 名称：uevent_helper_store
 // 地址：0xc0430a94
 // 组件：Linux

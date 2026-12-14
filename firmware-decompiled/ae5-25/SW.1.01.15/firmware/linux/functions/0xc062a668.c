@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、__memzero 的调用。
+// 功能：通用 ethtool 单值设置：拷贝用户态 8 字节参数并调用回调（如 set_msglevel），失败时清零并返回 -EFAULT。
 // 名称：ethtool_set_value
 // 地址：0xc062a668
 // 组件：Linux

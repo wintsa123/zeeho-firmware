@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up_sync_key、sock_wake_async 的调用。
+// 功能：默认可写空间回调：仅在发送缓冲空闲达到两倍低水位以上时唤醒写等待者，并向异步队列发送写事件。
 // 名称：sock_def_write_space
 // 地址：0xc0618cf8
 // 组件：Linux

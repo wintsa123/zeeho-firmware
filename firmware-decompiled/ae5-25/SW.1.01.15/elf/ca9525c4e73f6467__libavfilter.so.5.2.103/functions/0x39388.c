@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avfilter_next、strcmp 的调用。
+// 功能：实现 avfilter_get_by_name：查询、读取或获取所需数据；调用 avfilter_next、strcmp，操作全局量 LAB_000393a8，根据条件分支处理，包含循环遍历。
 // 名称：avfilter_get_by_name
 // 地址：0x39388
 // 组件：libavfilter.so.5.2.103

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、shmem_truncate_range 的调用。
+// 功能：释放 shmem inode：截断文件内容、释放符号链接内存并清空 inode。
 // 名称：shmem_evict_inode
 // 地址：0xc0472ee4
 // 组件：Linux

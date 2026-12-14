@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_message_get_headers、aws_http_message_is_request 的调用。
+// 功能：把 HTTP/1 消息转换为 HTTP/2 消息：按请求/响应创建目标消息，请求写入 :method、:scheme、可选 :authority、:path，响应写入 :status；逐条转写头名（转小写并跳过 connection 专用头），最后迁移消息体流
 // 名称：aws_http2_message_new_from_http1
 // 地址：0x44fb48
 // 组件：libaws-cpp-sdk-core.so

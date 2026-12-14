@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、show_regs_print_info 的调用。
+// 功能：在内核 oops 时转储寄存器现场：打印 PC/LR 符号、r0-r12/sp/ip/fp、CPSR 各标志、CP15 控制/表/DAC 寄存器及栈内容
 // 名称：__show_regs
 // 地址：0xc040e240
 // 组件：Linux

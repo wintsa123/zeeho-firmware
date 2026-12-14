@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 invalidate_inode_pages2、generic_file_mmap 的调用。
+// 功能：直接 I/O 文件 mmap 校验：带写入的映射返回 -ENODEV；否则先 invalidate_inode_pages2 丢弃页缓存，再调用 generic_file_mmap。
 // 名称：fuse_direct_mmap
 // 地址：0xc04e32ac
 // 组件：Linux

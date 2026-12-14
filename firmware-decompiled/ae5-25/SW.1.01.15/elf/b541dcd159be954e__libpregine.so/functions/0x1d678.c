@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GL_SemaphoreTake、GL_SemaphoreGive 的调用。
+// 功能：实现 SOBJ_SetVODBuf_Threshold_High：设置、写入或发送数据；调用 GL_SemaphoreTake、GL_SemaphoreGive、FUN_0001a77c、GL_QueueSend、GL_TaskSleep，操作全局量 LAB_0001d720，根据条件分支处理，包含循环遍历。
 // 名称：SOBJ_SetVODBuf_Threshold_High
 // 地址：0x1d678
 // 组件：libpregine.so

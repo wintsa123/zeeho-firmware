@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、snprintf 的调用。
+// 功能：把原始 HID 报告格式化为十六进制字节串，送入调试事件 fifo 并释放临时缓冲。
 // 名称：hid_dump_report
 // 地址：0xc060bfe4
 // 组件：Linux

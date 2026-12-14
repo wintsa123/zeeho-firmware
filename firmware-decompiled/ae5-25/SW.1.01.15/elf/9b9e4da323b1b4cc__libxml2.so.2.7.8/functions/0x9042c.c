@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrdup、xmlStrcat 的调用。
+// 功能：实现 xmlTextReaderName：处理相关业务逻辑；调用 xmlStrdup、xmlStrcat，使用字符串 "#text"，并访问全局量 LAB_000904c6，按多分支选择处理路径。
 // 名称：xmlTextReaderName
 // 地址：0x9042c
 // 组件：libxml2.so.2.7.8

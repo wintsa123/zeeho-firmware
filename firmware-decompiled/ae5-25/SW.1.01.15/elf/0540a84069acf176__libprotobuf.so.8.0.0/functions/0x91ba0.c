@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::ArrayInputStream::ArrayInputStream、ParseFromZeroCopyStream 的调用。
+// 功能：实现 ParseFromArray：解析输入并执行相应处理流程；调用 google::protobuf::UnknownFieldSet::ParseFromArray、io::ArrayInputStream::ArrayInputStream、ParseFromZeroCopyStream、io::ArrayInputStream::~ArrayInputStream，返回处理结果。
 // 名称：ParseFromArray
 // 地址：0x91ba0
 // 组件：libprotobuf.so.8.0.0

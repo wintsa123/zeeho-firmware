@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_self、LogPrint 的调用。
+// 功能：实现 _threadLoop：处理相关业务逻辑；调用 XOSAL::Thread::_threadLoop、pthread_self、LogPrint、pthread_equal、PV，使用字符串 "<4>[ xosal ][%s %s %s %d] BUG:"，并访问全局量 LAB_0001752e，根据条件分支处理。
 // 名称：_threadLoop
 // 地址：0x1744c
 // 组件：libxosal.so

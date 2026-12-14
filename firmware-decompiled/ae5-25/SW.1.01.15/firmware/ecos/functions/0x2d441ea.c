@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d31168、FUN_ram_02d4491e。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d31168、FUN_ram_02d4491e、FUN_ram_02d45f1a、FUN_ram_02d4604c、FUN_ram_02d447d4，使用字符串 "assertion failed: NLSF_mu_Q20 > 0"，并访问全局量 LAB_ram_02d44264，根据条件分支处理。
 // 名称：FUN_ram_02d441ea
 // 地址：0x2d441ea
 // 组件：eCos

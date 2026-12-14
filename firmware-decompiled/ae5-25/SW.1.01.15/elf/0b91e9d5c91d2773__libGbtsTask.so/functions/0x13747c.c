@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 char_for_nibble 的调用。
+// 功能：实现 bd_addr_to_str：处理相关业务逻辑；调用 char_for_nibble、__stack_chk_fail，操作全局量 DAT_0047db59、DAT_0047db48，根据条件分支处理，包含循环遍历。
 // 名称：bd_addr_to_str
 // 地址：0x13747c
 // 组件：libGbtsTask.so

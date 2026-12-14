@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_setup_cork、__ip_append_data 的调用。
+// 功能：为 cork 发送路径构造 skb：初始化 cork，调用 __ip_append_data 追加数据，再调用 __ip_make_skb 组包；失败时刷新挂起帧并返回错误。
 // 名称：ip_make_skb
 // 地址：0xc0657414
 // 组件：Linux

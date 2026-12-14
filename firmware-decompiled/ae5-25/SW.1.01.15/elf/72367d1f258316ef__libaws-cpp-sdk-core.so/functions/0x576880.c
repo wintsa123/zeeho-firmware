@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_CreateArray、cJSON_CreateString 的调用。
+// 功能：从字符串指针数组创建 cJSON 数组：校验参数，逐个复制创建字符串节点并串联，失败清理
 // 名称：cJSON_CreateStringArray
 // 地址：0x576880
 // 组件：libaws-cpp-sdk-core.so

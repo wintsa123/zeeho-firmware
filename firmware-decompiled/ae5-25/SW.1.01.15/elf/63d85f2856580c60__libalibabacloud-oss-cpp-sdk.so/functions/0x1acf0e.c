@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetObjectRequest::GetObjectRequest、shared_ptr 的调用。
+// 功能：实现 GetObject：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::OssEncryptionClient::GetObject、GetObjectRequest::GetObjectRequest、shared_ptr、FUN_001aec18、ServiceRequest::setResponseStreamFactory，返回处理结果。
 // 名称：GetObject
 // 地址：0x1acf0e
 // 组件：libalibabacloud-oss-cpp-sdk.so

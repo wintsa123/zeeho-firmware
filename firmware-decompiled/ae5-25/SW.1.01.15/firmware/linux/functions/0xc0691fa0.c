@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_policy_flush、km_policy_notify 的调用。
+// 功能：处理用户态 flush policy 请求：调用 xfrm_policy_flush 并按结果广播策略通知。
 // 名称：xfrm_flush_policy
 // 地址：0xc0691fa0
 // 组件：Linux

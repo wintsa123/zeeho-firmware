@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ctype_toupper_loc 的调用。
+// 功能：实现 ascii_2_hex：处理相关业务逻辑；调用 __ctype_toupper_loc，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：ascii_2_hex
 // 地址：0x10a68
 // 组件：libbt_util.so

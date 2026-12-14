@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectWidget::exitToHome：输出退出到主页日志，调用 ActivityManager 单例虚函数以 "home" 参数切换 Activity，并释放返回的 QSharedPointer 引用。
 // 名称：exitToHome
 // 地址：0x177e98
 // 组件：libdashclustoractivity.so

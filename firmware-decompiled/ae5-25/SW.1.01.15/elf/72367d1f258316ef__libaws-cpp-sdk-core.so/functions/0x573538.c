@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：获取 XML 节点名：断言节点非空，把节点 +4 处的字节游标复制到输出并返回输出指针
 // 名称：aws_xml_node_get_name
 // 地址：0x573538
 // 组件：libaws-cpp-sdk-core.so

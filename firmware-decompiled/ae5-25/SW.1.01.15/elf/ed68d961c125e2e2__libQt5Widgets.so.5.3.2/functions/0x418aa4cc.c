@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::setProperty、QVariant 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418739be、FUN_418b6308、FUN_418b687a、FUN_418b65b2、FUN_418b61bc，使用字符串 "_q_stylesheet_minw"，并访问全局量 DAT_41a3a5f8，根据条件分支处理。
 // 名称：FUN_418aa4cc
 // 地址：0x418aa4cc
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sentry::sentry、ios::clear 的调用。
+// 功能：实现 operator>>：处理相关业务逻辑；调用 std::istream::TEMPNAMEPLACEHOLDERVALUE、sentry::sentry、__copy_streambufs_eof<char,std::char_traits<char>>、ios::clear，操作全局量 LAB_41cec820，根据条件分支处理，返回处理结果。
 // 名称：operator>>
 // 地址：0x41cec7dc
 // 组件：libstdc++.so.6.0.28

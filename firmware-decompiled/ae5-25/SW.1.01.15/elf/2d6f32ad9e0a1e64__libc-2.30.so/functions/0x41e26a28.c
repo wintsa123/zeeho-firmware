@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dcgettext、calloc 的调用。
+// 功能：实现 svcudp_enablecache：处理相关业务逻辑；调用 dcgettext、FUN_41db7a70、malloc、calloc、free，使用字符串 "enablecache: cache already enabled"，根据条件分支处理，读写参数对象字段。
 // 名称：svcudp_enablecache
 // 地址：0x41e26a28
 // 组件：libc-2.30.so

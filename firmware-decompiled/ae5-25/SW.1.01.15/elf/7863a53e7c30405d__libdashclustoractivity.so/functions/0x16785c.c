@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList、size 的调用。
+// 功能：扫描列表去重：复制 +0xb4 设备列表后逐条在当前列表中按 0x28 字节 memcmp 查找，对重复项执行 detach、operator_delete(0x28) 与 QListData::remove 删除。
 // 名称：RefreshScanList
 // 地址：0x16785c
 // 组件：libdashclustoractivity.so

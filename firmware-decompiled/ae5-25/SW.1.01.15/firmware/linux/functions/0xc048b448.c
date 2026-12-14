@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、___cache_free 的调用。
+// 功能：kfree 实现：过滤低地址与空指针，由对象所在 page 取 slab_cache，关中断后调用 ___cache_free 归还对象
 // 名称：kfree
 // 地址：0xc048b448
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::getInstance、IpcModule::get_ipc_setItem4 的调用。
+// 功能：LockSet::ReInit：IpcModule 存在时读取 setItem4 当前报文并调用 slot_setItem4_updata 刷新界面。
 // 名称：ReInit
 // 地址：0x13debc
 // 组件：libdashclustoractivity.so

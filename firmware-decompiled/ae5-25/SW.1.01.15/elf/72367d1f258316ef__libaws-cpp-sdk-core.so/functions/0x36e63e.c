@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、std::ifstream::ifstream 的调用。
+// 功能：GeneralHTTPCredentialsProvider 的 LoadTokenFromFile 实现：读取并解析本地令牌文件中的访问令牌、过期时间等字段，失败时记录日志并返回加载状态。
 // 名称：LoadTokenFromFile[abi:cxx11]
 // 地址：0x36e63e
 // 组件：libaws-cpp-sdk-core.so

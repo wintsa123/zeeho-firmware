@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：SetupUsbTest 信号分发包装：param_2==0 时把 param_3 转发给已合并的 FUN_000a65dc；param_2==10 时校验 exitEqSig 方法指针并清理记录。
 // 名称：FUN_000a6630
 // 地址：0xa6630
 // 组件：libsetupviews.so.1.0.0

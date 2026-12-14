@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 uVar2 == 0x5b。
+// 功能：实现 atWordSeparator：处理相关业务逻辑；调用 QTextEngine::atWordSeparator、FUN_41b17f96，操作全局量 LAB_41b18a22，根据条件分支处理，读写参数对象字段。
 // 名称：atWordSeparator
 // 地址：0x41b18a02
 // 组件：libQt5Gui.so.5.3.2

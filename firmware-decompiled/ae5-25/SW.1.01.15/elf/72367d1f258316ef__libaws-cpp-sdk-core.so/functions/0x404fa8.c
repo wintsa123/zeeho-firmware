@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_event_stream_header_value_as_int64 的调用。
+// 功能：读取 header 的 timestamp 值：断言 header 非空并复用 int64 解码得到时间戳。
 // 名称：aws_event_stream_header_value_as_timestamp
 // 地址：0x404fa8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::StringUtils::Split、std::__cxx11::stringstream::stringstream 的调用。
+// 功能：按 / 拆分路径段，逐段 URLEncode 后重新拼成编码路径
 // 名称：URLEncodePath
 // 地址：0x323818
 // 组件：libaws-cpp-sdk-core.so

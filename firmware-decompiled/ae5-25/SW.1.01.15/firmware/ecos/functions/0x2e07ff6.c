@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02e07ce8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02e07ce8、FUN_ram_02d114ec，使用字符串 "OGG do header: ip:%x "，并访问全局量 DAT_ram_02ea900c，根据条件分支处理。
 // 名称：FUN_ram_02e07ff6
 // 地址：0x2e07ff6
 // 组件：eCos

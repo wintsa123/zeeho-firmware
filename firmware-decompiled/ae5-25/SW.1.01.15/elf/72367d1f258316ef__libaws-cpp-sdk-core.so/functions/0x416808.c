@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_from_string 的调用。
+// 功能：发起 ECS 凭证请求：断言连接存在，清理旧消息后按 URI 缓存的路径调用请求构造，构造失败则直接进行响应解析以回调错误。
 // 名称：FUN_00416808
 // 地址：0x416808
 // 组件：libaws-cpp-sdk-core.so

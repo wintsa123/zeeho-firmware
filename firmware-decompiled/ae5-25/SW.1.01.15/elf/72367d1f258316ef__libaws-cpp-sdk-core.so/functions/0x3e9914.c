@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AsDouble、__aeabi_d2lz 的调用。
+// 功能：把 JsonView 当前节点解释为 64 位整数：先取 AsDouble 的浮点值，再经 __aeabi_d2lz 向零截断为 int64_t。
 // 名称：AsInt64
 // 地址：0x3e9914
 // 组件：libaws-cpp-sdk-core.so

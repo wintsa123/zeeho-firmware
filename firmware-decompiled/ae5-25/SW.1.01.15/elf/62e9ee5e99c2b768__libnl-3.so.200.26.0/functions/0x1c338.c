@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nlmsg_hdr、fwrite 的调用。
+// 功能：实现 nl_msg_dump：输出日志或调试信息；调用 nlmsg_hdr、fwrite、fprintf、FUN_0001c1c8、nlmsg_data，使用字符串 "-------------------------- BEGIN NETLINK ME…"，并访问全局量 DAT_00021c78，根据条件分支处理。
 // 名称：nl_msg_dump
 // 地址：0x1c338
 // 组件：libnl-3.so.200.26.0

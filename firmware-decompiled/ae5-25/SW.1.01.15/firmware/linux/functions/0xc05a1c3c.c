@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、sdev_prefix_printk 的调用。
+// 功能：重新验证 sd 磁盘：分配缓冲后发送 TEST UNIT READY，处理未就绪与介质不存在，必要时等待磁盘启动；读取 VPD 与缓存模式，读取容量（优先 READ CAPACITY(16)，否则 10），校验并设置逻辑/物理块大小、丢弃与保护配置及只读状态。
 // 名称：sd_revalidate_disk
 // 地址：0xc05a1c3c
 // 组件：Linux

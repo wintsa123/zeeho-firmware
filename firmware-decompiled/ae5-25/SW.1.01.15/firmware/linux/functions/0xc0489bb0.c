@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _set_bit、HintPreloadData 的调用。
+// 功能：frontswap 写入页：校验交换区与位图，遍历 ops 调 store 回调，成功后置位位图并更新 frontswap 统计计数
 // 名称：__frontswap_store
 // 地址：0xc0489bb0
 // 组件：Linux

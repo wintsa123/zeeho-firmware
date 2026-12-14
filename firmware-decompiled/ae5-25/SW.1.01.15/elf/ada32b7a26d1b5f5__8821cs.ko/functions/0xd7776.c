@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、snprintf 的调用。
+// 功能：实现 phydm_crc32_cnt_dbg：处理相关业务逻辑；调用 memset、strcmp、snprintf、sscanf、phydm_set_crc32_cnt2_rate，使用字符串 "[CRC32 Cnt] {rate_idx} "，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_crc32_cnt_dbg
 // 地址：0xd7776
 // 组件：8821cs.ko

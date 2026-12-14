@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 check_kill_permission、do_send_sig_info 的调用。
+// 功能：向指定进程或进程组投递信号：先调用 check_kill_permission 检查发送权限，权限通过且目标任务有效时调用 do_send_sig_info 完成信号发送，否则直接返回。
 // 名称：group_send_sig_info
 // 地址：0xc04262b0
 // 组件：Linux

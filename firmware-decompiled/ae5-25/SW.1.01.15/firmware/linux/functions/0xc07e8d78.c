@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_init_proc_interface 的调用。
+// 功能：创建 /proc/sysvipc/shm 展示文件，供查看 System V 共享内存段。
 // 名称：shm_init
 // 地址：0xc07e8d78
 // 组件：Linux

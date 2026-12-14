@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_clean_up、aws_credentials_provider_release 的调用。
+// 功能：ECS/IMDS 凭证请求上下文销毁：空指针检查后清理偏移 0xc 的字节缓冲、释放所引用的提供者并释放上下文内存。
 // 名称：FUN_00416f80
 // 地址：0x416f80
 // 组件：libaws-cpp-sdk-core.so

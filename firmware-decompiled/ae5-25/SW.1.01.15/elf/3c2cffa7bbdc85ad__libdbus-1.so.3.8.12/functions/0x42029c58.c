@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_threads_init_default 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 dbus_threads_init_default、FUN_4203051c，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_42029c58
 // 地址：0x42029c58
 // 组件：libdbus-1.so.3.8.12

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logsystem_get_level、strtoul 的调用。
+// 功能：实现 str2bd_t：处理相关业务逻辑；调用 logsystem_get_level、puts、strtoul，使用字符串 "[Bt_Stack][BT_UTIL_BTADDR]src or addr NULL"，根据条件分支处理，包含循环遍历。
 // 名称：str2bd_t
 // 地址：0x10980
 // 组件：libbt_util.so

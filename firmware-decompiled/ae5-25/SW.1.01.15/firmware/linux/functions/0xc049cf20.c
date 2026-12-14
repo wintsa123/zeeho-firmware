@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：把 file 的 owner 设置为给定 pid：持关中断锁检查 force 与 f_owner.pid，替换 pid 引用（put_pid 后原子加一）、记录 pid_type，并写入当前进程的 uid/euid；pid 为空时清空 owner。
 // 名称：__f_setown
 // 地址：0xc049cf20
 // 组件：Linux

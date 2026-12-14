@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的新建路径（clk_calc_new_rates），调用 clk_core_get_boundaries、clk_core_get_parent_by_index、clk_calc_subtree。
+// 功能：计算时钟变更后的目标速率：校验 core 指针后读取 rate 上下限，按 clk_hw_ops->determine_rate 或 round_rate 在范围内求最接近目标值的新速率（越界或失败返回 0）；若父指针或速率变化且存在 CLK_SET_RATE_PARENT 标志，则递归计算父时钟新速率并在时钟已启用时校验改父/变频约束；确认新父索引后调用 clk_calc_subtree 保存整棵子树的新速率与父指针，返回用于提交的目标速率。
 // 名称：clk_calc_new_rates
 // 地址：0xc054dc68
 // 组件：Linux

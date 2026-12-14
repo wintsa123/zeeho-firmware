@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcVad_SplitFilter、WebRtcVad_LogOfEnergy 的调用。
+// 功能：实现 WebRtcVad_get_features：查询、读取或获取所需数据；调用 WebRtcVad_SplitFilter、WebRtcVad_LogOfEnergy、WebRtcVad_HpOutput，读写参数对象字段，返回处理结果。
 // 名称：WebRtcVad_get_features
 // 地址：0x2aee0
 // 组件：libwapm.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：分配并构造 CRT 凭据对象，转发访问密钥、密钥、会话令牌三个 byte_cursor 与过期时间。
 // 名称：MakeShared<Aws::Crt::Auth::Credentials,aws_byte_cursor,aws_byte_cursor,aws_byte_cursor,long_long>
 // 地址：0x3b0772
 // 组件：libaws-cpp-sdk-core.so

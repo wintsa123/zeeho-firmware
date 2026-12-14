@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、QMetaObject::tr 的调用。
+// 功能：显示来电请求提示：取翻译文案创建模态对话框并连接按钮点击槽。
 // 名称：ShowCallRequestInfo
 // 地址：0x41e99188
 // 组件：libcomviews.so.1.0.0

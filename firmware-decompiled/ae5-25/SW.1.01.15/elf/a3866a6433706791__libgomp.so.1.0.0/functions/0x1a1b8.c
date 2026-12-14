@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_000421ec 的操作。
+// 功能：实现 omp_set_max_active_levels：设置、写入或发送数据；操作全局量 DAT_000421ec，根据条件分支处理。
 // 名称：omp_set_max_active_levels
 // 地址：0x1a1b8
 // 组件：libgomp.so.1.0.0

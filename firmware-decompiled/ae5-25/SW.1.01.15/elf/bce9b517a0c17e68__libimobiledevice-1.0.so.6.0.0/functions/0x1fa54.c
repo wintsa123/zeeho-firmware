@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_list_service_client_new、strdup 的调用。
+// 功能：实现 restored_client_new：初始化、分配或创建对象并建立所需关联；调用 property_list_service_client_new、malloc、strdup、idevice_get_udid、restored_client_free，操作全局量 DAT_00037494、DAT_00025b14，根据条件分支处理，读写参数对象字段。
 // 名称：restored_client_new
 // 地址：0x1fa54
 // 组件：libimobiledevice-1.0.so.6.0.0

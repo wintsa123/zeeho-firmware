@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的设置路径（clk_gpio_mux_set_parent），调用 gpiod_set_value。
+// 功能：通过 GPIO 选择 mux 父时钟：调用 gpiod_set_value 输出对应电平并返回 0
 // 名称：clk_gpio_mux_set_parent
 // 地址：0xc0550aec
 // 组件：Linux

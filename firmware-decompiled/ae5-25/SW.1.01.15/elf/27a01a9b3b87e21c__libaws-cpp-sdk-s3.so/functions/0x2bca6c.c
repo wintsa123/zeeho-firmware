@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：实现 MakeShared<std::mutex>：处理相关业务逻辑；调用 std::shared_ptr<std::mutex> Aws::MakeShared<std::mutex>、Aws::MakeShared<std::mutex>、allocator、std::allocate_shared<std::mutex,std::allocator<std::mutex>>，返回处理结果。
 // 名称：MakeShared<std::mutex>
 // 地址：0x2bca6c
 // 组件：libaws-cpp-sdk-s3.so

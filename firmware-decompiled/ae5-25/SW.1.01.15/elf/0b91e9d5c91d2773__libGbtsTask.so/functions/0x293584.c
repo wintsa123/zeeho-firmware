@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、strstr 的调用。
+// 功能：实现 ble_config_read：查询、读取或获取所需数据；调用 pthread_mutex_lock、ap_is_log_enable、get_log_level、__android_log_print、pthread_mutex_unlock，使用字符串 "ble_config_read"，并访问全局量 DAT_0048341c，根据条件分支处理。
 // 名称：ble_config_read
 // 地址：0x293584
 // 组件：libGbtsTask.so

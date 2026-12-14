@@ -1,4 +1,4 @@
-// 功能：功能未能确认；AmbientLightSetting UpOperator 中可见请求重绘。
+// 功能：AmbientLightSetting::UpOperator：按配置字节 0x19 bit1 决定步进——该位为 0 时值减 1，小于 1 则归 0x18；该位为 1 时仅当值≥7 才减 6，否则保持原值；写入 this+0xac 后刷新控件。
 // 名称：UpOperator
 // 地址：0x13ae14
 // 组件：libdashclustoractivity.so

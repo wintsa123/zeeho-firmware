@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _dl_catch_exception 的调用。
+// 功能：实现 _dl_catch_error：输出日志或调试信息；调用 _dl_catch_exception，读写参数对象字段。
 // 名称：_dl_catch_error
 // 地址：0x41010f1c
 // 组件：ld-2.30.so

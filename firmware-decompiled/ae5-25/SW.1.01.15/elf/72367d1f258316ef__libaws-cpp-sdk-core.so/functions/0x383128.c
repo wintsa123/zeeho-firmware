@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：Defaults::SetStandardClientConfiguration 为客户端应用 standard 模式默认配置：写入固定配置值 0xc1c，并以 "standard" 初始化客户端重试策略。
 // 名称：SetStandardClientConfiguration
 // 地址：0x383128
 // 组件：libaws-cpp-sdk-core.so

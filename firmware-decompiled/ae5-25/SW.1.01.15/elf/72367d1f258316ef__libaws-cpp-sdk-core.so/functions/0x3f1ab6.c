@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：设置 URI 是否双重编码的开关：把布尔值写入 AwsSigningConfig 的 use_double_uri_encode 字段。
 // 名称：SetUseDoubleUriEncode
 // 地址：0x3f1ab6
 // 组件：libaws-cpp-sdk-core.so

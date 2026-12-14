@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_rb16、avio_rb32 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avio_rb16、avio_rb32、avio_skip、av_append_packet、av_log，使用字符串 "failed to grow packet "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0004d050
 // 地址：0x4d050
 // 组件：libavformat.so.56.15.102

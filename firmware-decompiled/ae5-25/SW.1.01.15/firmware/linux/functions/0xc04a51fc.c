@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、ida_pre_get 的调用。
+// 功能：分配 vfsmount 结构：kmem_cache_alloc 取 mnt_cache 对象，ida_pre_get/ida_get_new_above 分配 mnt id，kstrdup_const 复制 devname，初始化 mnt_count、锁与 wait 等待队列，失败回滚释放。
 // 名称：alloc_vfsmnt
 // 地址：0xc04a51fc
 // 组件：Linux

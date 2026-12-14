@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 skb 时归还其占用的套接字接收内存：对 skb->sk 的 sk_rmem_alloc 原子减去 skb->truesize，保证接收缓冲记账准确。
 // 名称：sock_rmem_free
 // 地址：0xc061b0e8
 // 组件：Linux

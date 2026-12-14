@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 ft_property_do：处理相关业务逻辑；调用 strcmp，使用字符串 "properties"，根据条件分支处理，包含循环遍历。
 // 名称：ft_property_do
 // 地址：0x19800
 // 组件：libfreetype.so.6.11.1

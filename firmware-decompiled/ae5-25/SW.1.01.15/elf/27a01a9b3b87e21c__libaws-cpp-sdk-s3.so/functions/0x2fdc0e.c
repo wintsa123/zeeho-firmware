@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_a_1<Aws::S3::Model::MetricsConfiguration*,Aws::S3::Model::MetricsConfiguration*,std::a…：处理相关业务逻辑；调用 std::allocator<Aws::S3::Model::MetricsConfiguration> >、std::allocator<Aws::S3::Model::MetricsConfiguration>>、__addressof<Aws::S3::Model::Metric…
 // 名称：__relocate_a_1<Aws::S3::Model::MetricsConfiguration*,Aws::S3::Model::MetricsConfiguration*,std::allocator<Aws::S3::Model::MetricsConfiguration>>
 // 地址：0x2fdc0e
 // 组件：libaws-cpp-sdk-s3.so

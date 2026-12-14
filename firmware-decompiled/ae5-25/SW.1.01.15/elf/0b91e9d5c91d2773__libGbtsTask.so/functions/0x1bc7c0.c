@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 DAT_0047f2a8 的操作。
+// 功能：实现 CsrBtBnepInit：初始化、分配或创建对象并建立所需关联；调用 block，操作全局量 DAT_0047f2a8、DAT_0047f2ac。
 // 名称：CsrBtBnepInit
 // 地址：0x1bc7c0
 // 组件：libGbtsTask.so

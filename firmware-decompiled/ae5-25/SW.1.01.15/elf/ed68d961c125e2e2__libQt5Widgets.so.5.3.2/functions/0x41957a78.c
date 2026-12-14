@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、QGraphicsItem::toGraphicsObject 的调用。
+// 功能：实现 children_at：处理相关业务逻辑；调用 QGraphicsItemPrivate::children_at、software_udf、FUN_4195ff1a、QGraphicsItem::toGraphicsObject，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：children_at
 // 地址：0x41957a78
 // 组件：libQt5Widgets.so.5.3.2

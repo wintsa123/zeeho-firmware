@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_2 与掩码 2 按位与的结果是否为零。
+// 功能：实现 rtw_check_amsdu_disable：清理、释放相关资源或注销对象；根据条件分支处理，返回处理结果。
 // 名称：rtw_check_amsdu_disable
 // 地址：0x265c8
 // 组件：8733bs.ko

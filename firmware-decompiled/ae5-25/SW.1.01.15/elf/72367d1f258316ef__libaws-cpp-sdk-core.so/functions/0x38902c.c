@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLNode::SetValue 的调用。
+// 功能：分配 XMLUnknown 节点并写入未知标记文本，返回新节点。
 // 名称：NewUnknown
 // 地址：0x38902c
 // 组件：libaws-cpp-sdk-core.so

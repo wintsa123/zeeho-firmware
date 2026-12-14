@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iov_iter_pipe_part_0、warn_slowpath_null 的调用。
+// 功能：初始化基于 bio_vec 的 iov_iter：记录 bvec 数组指针、段数、总长度与迭代方向，供块设备直接 I/O 使用。
 // 名称：iov_iter_bvec
 // 地址：0xc053b62c
 // 组件：Linux

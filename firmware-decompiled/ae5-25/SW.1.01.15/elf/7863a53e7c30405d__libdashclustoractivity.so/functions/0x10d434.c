@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::get_ipc_setItem4、QMessageLogger::debug 的调用。
+// 功能：BaseWidget::do_button_click：按键事件分派；键码 0x1100226/227/22b/22e 分别在声音开关开启时播放按键音并调用 button_click_en/up/down/re，0x1100236/238（配置字 +0x18 & 6 非 0）调用 button_click_CustomL/R，0x110023a 调 button_click_logo，0x110023c/23e（配置字 +0x19 bit1）调用 button_click_mode_add/sub。
 // 名称：do_button_click
 // 地址：0x10d434
 // 组件：libdashclustoractivity.so

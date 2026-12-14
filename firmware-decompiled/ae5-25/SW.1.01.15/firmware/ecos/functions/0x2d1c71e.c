@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e68bfc、FUN_ram_02d1c4fe。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 FUN_ram_02e68bfc、FUN_ram_02d1c4fe、FUN_ram_02d19f98、FUN_ram_02d1a0f2，使用字符串 "Buffered_UART_Sender"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02d1c71e
 // 地址：0x2d1c71e
 // 组件：eCos

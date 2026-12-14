@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的获取路径（tty_ldisc_get.part.0），调用 get_ldops、__request_module、kmem_cache_alloc。
+// 功能：获取线路规程实例：get_ldops 查已注册 ops，未找到时尝试 __request_module 自动加载 tty-ldisc-%d，成功后分配 tty_ldisc 结构填 ops 与 tty
 // 名称：tty_ldisc_get.part.0
 // 地址：0xc0557b7c
 // 组件：Linux

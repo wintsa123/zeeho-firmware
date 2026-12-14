@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __insert_resource、printk 的调用。
+// 功能：将资源插入资源树，并尝试扩展资源范围以适配现有父资源。
 // 名称：insert_resource_expand_to_fit
 // 地址：0xc0422408
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 input_ff_event、hidinput_find_field 的调用。
+// 功能：处理 input_dev 的事件回调：EV_FF 交给力反馈核心，EV_LED 查找 LED 字段写入并排队 LED worker，其余事件返回错误。
 // 名称：hidinput_input_event
 // 地址：0xc060b434
 // 组件：Linux

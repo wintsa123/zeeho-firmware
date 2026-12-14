@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtouint 的调用。
+// 功能：sysfs bitflip_threshold 写回调：解析用户写入的无符号整数，校验其不超过设备的 ecc_strength 后写入 mtd 的位翻转阈值，解析或范围非法时返回错误。
 // 名称：mtd_bitflip_threshold_store
 // 地址：0xc05a8020
 // 组件：Linux

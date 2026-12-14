@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、up_write 的调用。
+// 功能：条件注册阻塞通知链回调：若相同 notifier_block 已注册则返回 -EEXIST，否则在 down_write 保护下插入并返回 0。
 // 名称：blocking_notifier_chain_cond_register
 // 地址：0xc0430728
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x40 处的操作。
+// 功能：T10 DIF CRC 的 shash 初始化：将上下文 +0x40 处的 16 位 CRC 状态清零并返回 0。
 // 名称：chksum_init
 // 地址：0xc050fccc
 // 组件：Linux

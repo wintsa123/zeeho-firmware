@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _V2::system_category、remove 的调用。
+// 功能：实现 remove：构造异常对象并抛出异常；调用 std::filesystem::remove、_V2::system_category、__cxa_allocate_exception、FUN_41c9a030、__cxx11::filesystem_error::filesystem_error，使用字符串 "cannot remove"，根据条件分支处理，返回处理结果。
 // 名称：remove
 // 地址：0x41d1ed7c
 // 组件：libstdc++.so.6.0.28

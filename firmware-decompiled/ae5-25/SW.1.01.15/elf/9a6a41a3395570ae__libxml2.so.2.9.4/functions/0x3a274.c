@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlParseName、xmlStrEqual 的调用。
+// 功能：实现 xmlParsePITarget：解析输入并执行相应处理流程；调用 xmlParseName、FUN_00036bac、FUN_00035ac8、xmlStrEqual、FUN_00037560，使用字符串 "XML declaration allowed only at the start of …"，并访问全局量 DAT_000f26b4，根据条件分支处理。
 // 名称：xmlParsePITarget
 // 地址：0x3a274
 // 组件：libxml2.so.2.9.4

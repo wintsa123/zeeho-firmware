@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_num_bits、CRYPTO_malloc 的调用。
+// 功能：实现 BN_generate_dsa_nonce：处理相关业务逻辑；调用 BN_num_bits、CRYPTO_malloc、ERR_put_error、memcpy、memset，使用字符串 "crypto/bn/bn_rand.c"，并访问全局量 LAB_000954ce，根据条件分支处理。
 // 名称：BN_generate_dsa_nonce
 // 地址：0x953e8
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::GetInstance、MCUCOMModule::mcucom_get_tireInfo 的调用。
+// 功能：重新初始化胎压数据：按蓝牙或 MCU 轮胎配置读取前后轮胎压/温度/学习状态，刷新胎压与报警。
 // 名称：reinitTire
 // 地址：0x77790
 // 组件：libcfeasyconnect.so

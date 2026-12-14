@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 path_get、HintPreloadData 的调用。
+// 功能：建立打开文件的 file 结构：填充 f_mode/f_flags、path_get、绑定 inode/f_op，处理 O_PATH 快速路径与普通文件权限检查、调用 f_op->open、初始化预读状态，失败回滚
 // 名称：do_dentry_open.constprop.0
 // 地址：0xc0490ad8
 // 组件：Linux

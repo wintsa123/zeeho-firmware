@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor 的调用。
+// 功能：实现 vendor_data_write_int：设置、写入或发送数据；调用 BpPlatformControl::vendor_data_write_int、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。
 // 名称：vendor_data_write_int
 // 地址：0x1da72
 // 组件：libpfc_service.so

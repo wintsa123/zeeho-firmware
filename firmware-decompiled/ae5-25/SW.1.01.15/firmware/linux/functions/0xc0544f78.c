@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up 的调用。
+// 功能：唤醒在 sbitmap_queue 上等待的所有线程：遍历等待队列并调用 __wake_up。
 // 名称：sbitmap_queue_wake_all
 // 地址：0xc0544f78
 // 组件：Linux

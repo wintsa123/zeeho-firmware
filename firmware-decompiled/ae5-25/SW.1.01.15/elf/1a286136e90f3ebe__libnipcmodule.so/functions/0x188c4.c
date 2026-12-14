@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、QString::fromUtf8_helper 的调用。
+// 功能：QDebug 输出 C 字符串：先按 UTF-8 构造 QString，再写入 QTextStream 并补空格。
 // 名称：operator<<
 // 地址：0x188c4
 // 组件：libnipcmodule.so

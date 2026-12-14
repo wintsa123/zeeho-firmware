@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cfg80211_rdev_free_coalesce、__kmalloc 的调用。
+// 功能：实现 nl80211_set_coalesce：设置、写入或发送数据；调用 cfg80211_rdev_free_coalesce、__kmalloc、nla_parse、memcpy、kmemdup，操作全局量 DAT_0002e00c、LAB_00025eb0，根据条件分支处理，包含循环遍历。
 // 名称：nl80211_set_coalesce
 // 地址：0x25c24
 // 组件：cfg80211.ko

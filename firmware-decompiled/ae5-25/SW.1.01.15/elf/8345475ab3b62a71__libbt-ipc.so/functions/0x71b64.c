@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_gatt_server_can_send_now、l2cap_reserve_packet_buffer 的调用。
+// 功能：LE 服务端发送 ATT Notification(0x1b)：检查可发送状态后分配 L2CAP 出包缓冲，写入属性句柄和值并按连接 MTU 截断负载。
 // 名称：le_server_notify
 // 地址：0x71b64
 // 组件：libbt-ipc.so

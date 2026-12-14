@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 3。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02e3a6ce，使用字符串 "[Disp][%s:%d] Set OSD brightness id=%d, brigh…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_ram_02e44d6a
 // 地址：0x2e44d6a
 // 组件：eCos

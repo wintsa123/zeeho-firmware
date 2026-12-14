@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcpm_suck_dst 的调用。
+// 功能：检查 tcp_metrics 时间戳新鲜度：条目存在且记录时间超过约 390 秒时，调用 tcpm_suck_dst 从 dst 重新采样指标。
 // 名称：tcpm_check_stamp
 // 地址：0xc066eb74
 // 组件：Linux

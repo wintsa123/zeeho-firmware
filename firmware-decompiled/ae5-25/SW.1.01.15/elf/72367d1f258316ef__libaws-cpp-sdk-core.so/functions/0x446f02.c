@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 HTTP 版本枚举转换为字符串游标：合法值 0–3 取对应名称，越界或负数回退为 Unknown
 // 名称：aws_http_version_to_str
 // 地址：0x446f02
 // 组件：libaws-cpp-sdk-core.so

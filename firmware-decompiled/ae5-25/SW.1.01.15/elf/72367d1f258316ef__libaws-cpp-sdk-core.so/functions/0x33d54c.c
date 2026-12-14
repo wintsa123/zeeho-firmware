@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetUnderlyingSocket、recv 的调用。
+// 功能：SimpleUDP::ReceiveData：对底层套接字 fd 调用 recv 将数据读入给定缓冲区。
 // 名称：ReceiveData
 // 地址：0x33d54c
 // 组件：libaws-cpp-sdk-core.so

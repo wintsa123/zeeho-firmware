@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __set_current_blocked、schedule 的调用。
+// 功能：实现 sigsuspend 系统调用：用传入信号集替换当前阻塞集，循环调用 schedule 等待信号到达，恢复原阻塞集后返回中断码。
 // 名称：sigsuspend
 // 地址：0xc0426dc4
 // 组件：Linux

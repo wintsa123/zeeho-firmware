@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_common_library_init、aws_register_error_info 的调用。
+// 功能：AWS 压缩库初始化：注册压缩错误与日志主题，并调用公共库初始化；入参 param_1，主要调用 aws_common_library_init、aws_register_error_info，返回无返回值。
 // 名称：aws_compression_library_init
 // 地址：0x5448c4
 // 组件：libaws-cpp-sdk-core.so

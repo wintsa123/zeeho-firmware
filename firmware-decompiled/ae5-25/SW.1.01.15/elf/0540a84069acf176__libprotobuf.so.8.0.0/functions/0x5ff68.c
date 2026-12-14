@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod 的调用。
+// 功能：实现 FindFieldByName：查询、读取或获取所需数据；调用 google::protobuf::Descriptor::FindFieldByName、__aeabi_uidivmod、FUN_0005eeb4，操作全局量 DAT_000c1364、DAT_000c1360，根据条件分支处理，包含循环遍历。
 // 名称：FindFieldByName
 // 地址：0x5ff68
 // 组件：libprotobuf.so.8.0.0

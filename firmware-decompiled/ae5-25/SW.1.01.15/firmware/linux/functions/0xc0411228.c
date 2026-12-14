@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernel_text_address、core_kernel_text 的调用。
+// 功能：ARM EHABI 栈展开核心：根据当前 PC 查 unwind 表，解析紧凑型指令更新寄存器与 SP/PC，返回下一帧
 // 名称：unwind_frame
 // 地址：0xc0411228
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 c_str、ByteCursorFromCString 的调用。
+// 功能：设置 SigV4 签名服务名：取 service 字符串 c_str 构造 ByteCursor，写入签名配置的 service 字段。
 // 名称：SetService
 // 地址：0x3f19fa
 // 组件：libaws-cpp-sdk-core.so

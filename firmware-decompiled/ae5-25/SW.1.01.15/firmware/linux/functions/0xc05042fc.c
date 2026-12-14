@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prepare_creds、commit_creds 的调用。
+// 功能：cap_task_prctl 回调：处理能力相关 prctl（PR_CAPBSET_READ/DROP、PR_SET_KEEPCAPS、PR_SET_SECUREBITS、PR_CAP_AMBIENT 等），校验权限后 prepare_creds 修改凭据能力/securebits 并 commit_creds，未知选项返回 -ENOSYS。
 // 名称：cap_task_prctl
 // 地址：0xc05042fc
 // 组件：Linux

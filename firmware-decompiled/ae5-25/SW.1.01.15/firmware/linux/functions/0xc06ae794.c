@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x260 处的操作。
+// 功能：初始化 raw IPv6 socket 的校验和与偏移参数：对 ICMPv6 协议置 checksum=1、offset=2，对 0x87 协议置 checksum=1、offset=4。
 // 名称：rawv6_init_sk
 // 地址：0xc06ae794
 // 组件：Linux

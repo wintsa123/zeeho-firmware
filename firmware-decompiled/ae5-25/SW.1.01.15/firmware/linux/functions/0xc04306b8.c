@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：执行 raw 通知链：直接调用 notifier_call_chain 遍历链表执行回调，不获取锁，返回最终通知状态。
 // 名称：__raw_notifier_call_chain
 // 地址：0xc04306b8
 // 组件：Linux

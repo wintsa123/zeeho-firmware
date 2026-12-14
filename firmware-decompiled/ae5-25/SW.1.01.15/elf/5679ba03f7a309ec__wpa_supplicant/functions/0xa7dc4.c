@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_2 偏移 0x2ac 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000a79b4、FUN_000204c8、ms、FUN_000ec26c、FUN_000256e6，使用字符串 "WPA: Use EAPOL-Key timeout of %u ms (retry co…"，并访问全局量 LAB_000a7e44，根据条件分支处理。
 // 名称：FUN_000a7dc4
 // 地址：0xa7dc4
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reverse_bd_addr、bd_addr_to_str 的调用。
+// 功能：解析 BLE 广播/扫描报告：提取地址、随机类型、RSSI、名称和厂商字段并上报，支持按配置触发连接。
 // 名称：le_advertise_event_report
 // 地址：0x4ce34
 // 组件：libbt-ipc.so

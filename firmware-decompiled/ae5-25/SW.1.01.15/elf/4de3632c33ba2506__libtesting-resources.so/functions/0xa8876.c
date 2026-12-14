@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 map 的调用。
+// 功能：构造 map<string,unsigned int> 对象。
 // 名称：FUN_000a8876
 // 地址：0xa8876
 // 组件：libtesting-resources.so

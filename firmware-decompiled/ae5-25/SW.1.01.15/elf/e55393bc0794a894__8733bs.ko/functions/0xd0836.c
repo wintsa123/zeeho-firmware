@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x25ee 处的操作。
+// 功能：实现 phydm_common_info_self_reset：清理、释放相关资源或注销对象；读写参数对象字段，使用常量 0x25ef、0x25ee、0x11b4。
 // 名称：phydm_common_info_self_reset
 // 地址：0xd0836
 // 组件：8733bs.ko

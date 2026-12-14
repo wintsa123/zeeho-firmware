@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的创建路径（usb_create_shared_hcd），调用 __kmalloc、kmem_cache_alloc、__mutex_init。
+// 功能：创建 HCD 或共享 HCD 结构：分配内存并初始化带宽锁、地址锁、定时器、总线与 root hub 状态。
 // 名称：usb_create_shared_hcd
 // 地址：0xc05bf62c
 // 组件：Linux

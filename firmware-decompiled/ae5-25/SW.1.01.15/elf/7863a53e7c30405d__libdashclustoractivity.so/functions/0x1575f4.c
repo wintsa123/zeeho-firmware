@@ -1,4 +1,4 @@
-// 功能：功能未能确认；无线设备 ModesubOperator 中可见请求重绘，间接调用目标待核。
+// 功能：Wi-Fi 连接模式减操作：取当前选中项，删除该项、调用 setStaState(false) 关闭 Wi-Fi，清空网络列表并重新读取保存配置、更新设备列表与界面。
 // 名称：ModesubOperator
 // 地址：0x1575f4
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB168、VectorUnzip 的调用。
+// 功能：实现 jpeg_fdct_ifast：处理相关业务逻辑；调用 undefined1、SUB168、VectorUnzip、VectorAdd、VectorSub，读写参数对象字段。
 // 名称：jpeg_fdct_ifast
 // 地址：0x31cc8
 // 组件：libjpeg.so.62.2.0

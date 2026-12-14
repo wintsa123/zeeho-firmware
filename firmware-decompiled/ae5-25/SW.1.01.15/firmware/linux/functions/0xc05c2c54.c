@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的设置路径（usb_set_interface），调用 usb_ifnum_to_if、usb_altnum_to_altsetting、dev_warn。
+// 功能：切换接口 altsetting：校验接口与目标 altsetting，禁用旧端点与 LPM、切换带宽、发送 SET_INTERFACE 控制请求，更新 altsetting 指针并重建 sysfs 与 LPM。
 // 名称：usb_set_interface
 // 地址：0xc05c2c54
 // 组件：Linux

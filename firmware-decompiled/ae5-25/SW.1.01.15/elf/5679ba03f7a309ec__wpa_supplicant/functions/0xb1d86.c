@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_KEY_new_by_curve_name、EC_KEY_set_asn1_flag 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000252ba、FUN_000b16fc、EC_KEY_new_by_curve_name、FUN_000204c8、EC_KEY_set_asn1_flag，使用字符串 "OpenSSL: Failed to generate EC_KEY parameters"，并访问全局量 LAB_000b1e42，根据条件分支处理。
 // 名称：FUN_000b1d86
 // 地址：0xb1d86
 // 组件：wpa_supplicant

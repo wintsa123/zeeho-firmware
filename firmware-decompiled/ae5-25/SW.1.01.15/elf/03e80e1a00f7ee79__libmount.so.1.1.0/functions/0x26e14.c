@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_fs_get_options、mnt_get_builtin_optmap 的调用。
+// 功能：实现 mnt_context_get_mflags：查询、读取或获取所需数据；调用 mnt_fs_get_options、mnt_get_builtin_optmap、mnt_optstr_get_flags，操作全局量 LAB_00026e96、LAB_00026e82，根据条件分支处理，包含循环遍历。
 // 名称：mnt_context_get_mflags
 // 地址：0x26e14
 // 组件：libmount.so.1.1.0

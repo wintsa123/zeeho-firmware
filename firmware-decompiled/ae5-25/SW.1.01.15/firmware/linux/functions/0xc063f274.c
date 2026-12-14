@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：转储单个 qdisc 下的类别：若 qdisc 有 class_ops 且满足 dump 跳转计数与 parent 过滤，则调用 class_ops->walk 遍历类并回填 tclass 消息；成功则递增计数返回 0。
 // 名称：tc_dump_tclass_qdisc
 // 地址：0xc063f274
 // 组件：Linux

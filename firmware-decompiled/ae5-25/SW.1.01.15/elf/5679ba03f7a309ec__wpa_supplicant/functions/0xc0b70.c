@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000204c8、FUN_0004207c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_0004207c、FUN_00045e90、FUN_00020888、FUN_00020a34，使用字符串 "SME: SAE completed - setting PMK for 4-way ha…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000c0b70
 // 地址：0xc0b70
 // 组件：wpa_supplicant

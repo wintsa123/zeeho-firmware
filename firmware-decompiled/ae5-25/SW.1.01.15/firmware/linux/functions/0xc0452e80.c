@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 symbol_put_addr_part_0 的调用。
+// 功能：在已加载模块的 core/init 地址区间中查找包含给定地址的模块并返回，区间外或模块状态异常时返回 NULL。
 // 名称：__module_address
 // 地址：0xc0452e80
 // 组件：Linux

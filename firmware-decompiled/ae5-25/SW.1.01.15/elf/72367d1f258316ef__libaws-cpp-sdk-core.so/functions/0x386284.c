@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strncmp 的调用。
+// 功能：StrPair 的 ParseText 实现：在给定 XML 文本区间内扫描直到匹配结束符，记录起始/结束指针并按折叠空白选项处理。
 // 名称：ParseText
 // 地址：0x386284
 // 组件：libaws-cpp-sdk-core.so

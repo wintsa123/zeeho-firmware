@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cdev_get 的调用。
+// 功能：kobj_map 精确锁回调：调用 cdev_get 获取 cdev 引用，失败返回 -1 表示无此设备
 // 名称：exact_lock
 // 地址：0xc04951d4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：遍历块状态统计空闲 chunk 数：按块状态（free/collecting/bad 等）累计空闲 chunk，使用块内已用/总 chunk 计数计算，越界安全返回当前累计值。
 // 名称：yaffs_count_free_chunks
 // 地址：0xc04f5560
 // 组件：Linux

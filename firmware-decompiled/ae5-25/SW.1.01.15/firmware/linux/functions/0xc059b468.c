@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的设置路径（scsi_set_sense_information），调用 scsi_sense_desc_find。
+// 功能：在 sense 数据中写入 INFORMATION 字段：fixed 格式写字节 3-6，descriptor 格式追加/查 TYPE0 描述符；缓冲不足返回 -EINVAL。
 // 名称：scsi_set_sense_information
 // 地址：0xc059b468
 // 组件：Linux

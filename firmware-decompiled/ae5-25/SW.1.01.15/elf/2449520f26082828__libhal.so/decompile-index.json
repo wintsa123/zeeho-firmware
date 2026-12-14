@@ -9,7 +9,7 @@
     "external": 10,
     "entries": 26,
     "functions": 16,
-    "unconfirmed": 1,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -156,9 +156,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10618.c",
-      "sha256": "3a1e0de26889419ddf3090efc1ae4e9fe1121e08c81c38c464657f3a263ce019",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "457ee1b7c59ba126a5044b8d031ec8bca727a245984c55858818b49eadd9cc18",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件：检查 param_1 及 +0x18 字段后调用 dlclose"
     },
     {
       "address": "0x10628",

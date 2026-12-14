@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的申请路径（fuse_request_send_background_locked），调用 software_udf、set_wb_congested、flush_bg_queue。
+// 功能：在持锁下发送后台请求：断言请求带 FR_BACKGROUND 标志，置 FR_SENT 并在需要时递增等待计数，更新背景请求计数与拥塞阈值，挂入 bg_queue 后调用 flush_bg_queue 下发。
 // 名称：fuse_request_send_background_locked
 // 地址：0xc04e0f1c
 // 组件：Linux

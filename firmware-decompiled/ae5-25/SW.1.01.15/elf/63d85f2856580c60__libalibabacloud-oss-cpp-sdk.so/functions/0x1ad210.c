@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr、PutObjectRequest::PutObjectRequest 的调用。
+// 功能：实现 PutObject：设置、写入或发送数据；调用 AlibabaCloud::OSS::OssEncryptionClient::PutObject、std::make_shared<std::fstream,std::__cxx11::string_const&,std::_Ios_Openmode>、std::shared_ptr<std::iostream>::shared_ptr<std::fstream,void>、shared_ptr、PutObjectRequest::PutObjectRe…
 // 名称：PutObject
 // 地址：0x1ad210
 // 组件：libalibabacloud-oss-cpp-sdk.so

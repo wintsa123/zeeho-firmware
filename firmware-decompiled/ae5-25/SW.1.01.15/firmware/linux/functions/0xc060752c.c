@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _set_bit、_test_and_set_bit 的调用。
+// 功能：解析 HID 报告描述符，为各应用集合分配并注册 input_dev，建立 usage 到按键/轴/相对事件的映射，处理 LED、力反馈与设备 quirks，并在失败时回收资源。
 // 名称：hidinput_connect
 // 地址：0xc060752c
 // 组件：Linux

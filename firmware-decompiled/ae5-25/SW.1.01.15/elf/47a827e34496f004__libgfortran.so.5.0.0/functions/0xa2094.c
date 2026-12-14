@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _gfortran_selected_real_kind2008：处理相关业务逻辑；根据条件分支处理，使用常量 0x134、0xfffffffb、0xfffffffd，返回处理结果。
 // 名称：_gfortran_selected_real_kind2008
 // 地址：0xa2094
 // 组件：libgfortran.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fat_get_short_entry 的调用。
+// 功能：按起始簇（logstart）扫描目录项：fat_get_short_entry 遍历，比较目录项中的起始簇字段，返回匹配的偏移与缓冲信息。
 // 名称：fat_scan_logstart
 // 地址：0xc04d7ea8
 // 组件：Linux

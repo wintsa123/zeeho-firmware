@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、ap_get_module 的调用。
+// 功能：实现 CsrBtHfAcceptIncomingSco：处理相关业务逻辑；调用 ap_is_log_enable、get_log_level、__android_log_print、ap_get_module、CsrBtCmScoAcceptConnectReq_struct，使用字符串 "BtHfAcceptIncomingSco"，并访问全局量 DAT_002fd634，按多分支选择处理路径。
 // 名称：CsrBtHfAcceptIncomingSco
 // 地址：0x17486c
 // 组件：libGbtsTask.so

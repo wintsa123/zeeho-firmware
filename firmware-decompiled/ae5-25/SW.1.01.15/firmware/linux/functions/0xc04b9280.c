@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、fsnotify_get_group 的调用。
+// 功能：在 group 锁保护下添加 fsnotify mark：校验 inode/vfsmount 参数、设置 mark 标志并 link 入 group->marks 链表、增加 group 与 mark 引用，按目标类型调用 fsnotify_add_inode_mark 或 fsnotify_add_vfsmount_mark；失败时摘链、put_group 并把 mark 挂入延迟销毁链表调度清理，成功则按需设置 inode 锁定与更新子 dentry 标志
 // 名称：fsnotify_add_mark_locked
 // 地址：0xc04b9280
 // 组件：Linux

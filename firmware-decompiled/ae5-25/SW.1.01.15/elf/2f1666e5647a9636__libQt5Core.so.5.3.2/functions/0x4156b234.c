@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::left 的调用。
+// 功能：实现 group：处理相关业务逻辑；调用 QSettings::group、QString::left，返回处理结果。
 // 名称：group
 // 地址：0x4156b234
 // 组件：libQt5Core.so.5.3.2

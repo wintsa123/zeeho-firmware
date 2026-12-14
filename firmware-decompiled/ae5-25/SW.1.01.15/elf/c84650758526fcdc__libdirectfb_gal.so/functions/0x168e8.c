@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0x211780。
+// 功能：实现 gal_pixel_to_color_wo_expantion：处理相关业务逻辑；操作全局量 LAB_000169fc、LAB_00016924，根据条件分支处理，读写参数对象字段，使用常量 0x211780、0x7fff、0x3ff。
 // 名称：gal_pixel_to_color_wo_expantion
 // 地址：0x168e8
 // 组件：libdirectfb_gal.so

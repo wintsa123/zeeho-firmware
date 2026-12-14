@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_credentials_get_secret_access_key 的调用。
+// 功能：派生 AWS4 签名密钥：按 kSecret、日期、区域、服务、aws4_request 顺序做 HMAC-SHA256 链并输出最终密钥。
 // 名称：FUN_0040f800
 // 地址：0x40f800
 // 组件：libaws-cpp-sdk-core.so

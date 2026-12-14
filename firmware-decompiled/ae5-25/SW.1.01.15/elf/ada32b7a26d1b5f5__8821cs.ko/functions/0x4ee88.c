@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_end_of_queue_search、__local_bh_enable_ip 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 rtw_end_of_queue_search、__local_bh_enable_ip、_rtw_spinlock_free、warn_slowpath_null，使用字符串 "../sdk/wifi/drivers/rtl8821cs/core/rtw_ap.c"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0004ee88
 // 地址：0x4ee88
 // 组件：8821cs.ko

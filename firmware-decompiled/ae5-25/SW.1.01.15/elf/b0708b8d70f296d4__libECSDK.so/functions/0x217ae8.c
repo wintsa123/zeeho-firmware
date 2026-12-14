@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 UI_get0_user_data：查询、读取或获取所需数据；返回处理结果。
 // 名称：UI_get0_user_data
 // 地址：0x217ae8
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Key、QPixmap 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41afc648、FUN_41afc6da、QPixmapCache::Key::~Key、QPixmap::~QPixmap，操作全局量 PTR_FUN_41afc702_1_41bf1828，读写参数对象字段，返回处理结果。
 // 名称：FUN_41afc702
 // 地址：0x41afc702
 // 组件：libQt5Gui.so.5.3.2

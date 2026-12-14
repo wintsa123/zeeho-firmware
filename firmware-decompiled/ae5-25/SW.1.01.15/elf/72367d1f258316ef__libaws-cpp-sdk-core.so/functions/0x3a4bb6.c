@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Profile::SetSourceProfile：设置 sourceProfile 字符串成员。
 // 名称：SetSourceProfile
 // 地址：0x3a4bb6
 // 组件：libaws-cpp-sdk-core.so

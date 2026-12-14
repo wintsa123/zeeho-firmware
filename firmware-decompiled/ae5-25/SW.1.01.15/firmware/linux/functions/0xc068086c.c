@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_find_alias、fib_nh_match 的调用。
+// 功能：从FIB表删除路由：按配置查找匹配alias，确认fib_info匹配，摘除alias并回收空节点（put_child/node_pull_suffix/resize），调用notifier和rtmsg_fib广播删除，释放fib_info并刷新缓存。
 // 名称：fib_table_delete
 // 地址：0xc068086c
 // 组件：Linux

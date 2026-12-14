@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_headers_add_header 的调用。
+// 功能：添加 HTTP 头的便捷入口：用名称游标、值游标和值类型组装头结构后调用 aws_http_headers_add_header
 // 名称：aws_http_headers_add
 // 地址：0x44e00c
 // 组件：libaws-cpp-sdk-core.so

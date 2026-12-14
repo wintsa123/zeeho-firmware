@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Endpoint::AWSEndpoint::GetURI、Endpoint::AWSEndpoint::GetAttributes 的调用。
+// 功能：MakeRequestWithUnparsedResponse 核心实现：AttemptExhaustively 发送请求，成功时把响应体封装为 ResponseStream 的 AmazonWebServiceResult 返回。
 // 名称：MakeRequestWithUnparsedResponse
 // 地址：0x398d78
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：清除配置的默认证书选择状态与引用
 // 名称：FUN_004982e4
 // 地址：0x4982e4
 // 组件：libaws-cpp-sdk-core.so

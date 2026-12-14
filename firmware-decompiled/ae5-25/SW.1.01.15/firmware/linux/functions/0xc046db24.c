@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：获取 lruvec 上指定 LRU 链表的页数，结合 per-cpu 差值修正。
 // 名称：lruvec_lru_size
 // 地址：0xc046db24
 // 组件：Linux

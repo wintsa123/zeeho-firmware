@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、mmiocpy 的调用。
+// 功能：从物理页/高地址映射初始化 ablkcipher walk 状态（设置 src/dst scatterlist、块大小与 IV），然后启动第一段遍历。
 // 名称：ablkcipher_walk_phys
 // 地址：0xc05072b4
 // 组件：Linux

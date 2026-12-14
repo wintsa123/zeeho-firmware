@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 flush_work、xfrm_policy_flush 的调用。
+// 功能：xfrm 策略子系统退出：等待工作完成、刷新全部策略并释放哈希表。
 // 名称：xfrm_policy_fini
 // 地址：0xc068b158
 // 组件：Linux

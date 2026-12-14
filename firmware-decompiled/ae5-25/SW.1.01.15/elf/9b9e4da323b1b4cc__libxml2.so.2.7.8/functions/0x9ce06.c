@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 xmlSAX2InitHtmlDefaultSAXHandler：初始化、分配或创建对象并建立所需关联；根据条件分支处理，读写参数对象字段，使用常量 0x9c505、0x9cb7d、0x9aec9。
 // 名称：xmlSAX2InitHtmlDefaultSAXHandler
 // 地址：0x9ce06
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idivmod、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 operator_new、FUN_41b9ff94、malloc、FUN_41ba04a2、__aeabi_idivmod，操作全局量 LAB_41b9f43c、LAB_41b9eff8，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41b9ed1e
 // 地址：0x41b9ed1e
 // 组件：libQt5Gui.so.5.3.2

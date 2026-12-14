@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hashmapGet、strtof 的调用。
+// 功能：实现 str_parms_get_float：查询、读取或获取所需数据；调用 hashmapGet、strtof，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：str_parms_get_float
 // 地址：0x42184128
 // 组件：libcutils.so

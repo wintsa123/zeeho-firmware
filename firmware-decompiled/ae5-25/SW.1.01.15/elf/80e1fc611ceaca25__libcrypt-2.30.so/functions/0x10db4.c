@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcspn、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strcspn、strlen、__libc_alloca_cutoff、malloc、memcpy，使用字符串 "$1$"，并访问全局量 LAB_00010e48，根据条件分支处理。
 // 名称：FUN_00010db4
 // 地址：0x10db4
 // 组件：libcrypt-2.30.so

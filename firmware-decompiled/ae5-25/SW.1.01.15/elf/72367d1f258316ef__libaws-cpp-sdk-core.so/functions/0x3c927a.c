@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_h1 的调用。
+// 功能：计算 std::thread::id→std::thread 中给定 std::thread::id 键的哈希值：调用 _M_h1()(key)。
 // 名称：_M_hash_code
 // 地址：0x3c927a
 // 组件：libaws-cpp-sdk-core.so

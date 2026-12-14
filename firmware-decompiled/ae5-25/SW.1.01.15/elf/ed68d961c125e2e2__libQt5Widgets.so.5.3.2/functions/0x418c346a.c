@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::isActiveWindow、QWidget::style 的调用。
+// 功能：实现 changeEvent：处理相关业务逻辑；调用 QAbstractSpinBox::changeEvent、QWidget::isActiveWindow、FUN_418c17a2、QWidget::style、FUN_418739be，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：changeEvent
 // 地址：0x418c346a
 // 组件：libQt5Widgets.so.5.3.2

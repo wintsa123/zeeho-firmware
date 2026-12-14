@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btMalloc、linked_list_add 的调用。
+// 功能：分配并初始化一个 RFCOMM DLC 记录：设置上下行帧类型/流控/优先级/信用与通道参数，并加入 DLC 链表。
 // 名称：FUN_0006a9c4
 // 地址：0x6a9c4
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find、end 的调用。
+// 功能：DirectoryTree::Diff：构造结果 map，对源树和目标树分别以写入/对比回调执行深度优先遍历，返回两棵目录树差异的 map。
 // 名称：FUN_00342256
 // 地址：0x342256
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::createData、copy 的调用。
+// 功能：QMap<SetupBalanceMode,QList<int>>::detach：引用计数>1 时写时复制：新建 QMapData、递归复制节点树，递减旧数据引用并在归零时销毁，最后重算最左节点。
 // 名称：detach
 // 地址：0x78444
 // 组件：libsetupviews.so.1.0.0

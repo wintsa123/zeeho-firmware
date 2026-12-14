@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00f1a4a8、FUN_00f19c9c。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00f1a4a8、FUN_00f19c9c、malloc、FUN_00f19820、FUN_00f1a278，使用字符串 "Can\'t allocate buffers for environment "，并访问全局量 LAB_00f0eaec，根据条件分支处理。
 // 名称：FUN_00f0e850
 // 地址：0xf0e850
 // 组件：U-Boot

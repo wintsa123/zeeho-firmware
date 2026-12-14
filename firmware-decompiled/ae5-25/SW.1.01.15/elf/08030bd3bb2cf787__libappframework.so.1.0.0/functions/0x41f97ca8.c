@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：QSharedPointer<WorkItem> 自定义删除器：被管对象非空时经其虚表调用删除槽释放 WorkItem。
 // 名称：deleter
 // 地址：0x41f97ca8
 // 组件：libappframework.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；CommonMessageBox ConnectCancle 中可见建立信号连接，间接调用目标待核。
+// 功能：连接 easyconnect 模块信号：取 ModuleManager 单例的 "easyconnect" 模块，将其 ecActivieStateChanged(int) 信号连到本对象 slot_enterMotoplayCancle(int)，并输出调试日志。
 // 名称：ConnectCancle
 // 地址：0x1656b4
 // 组件：libdashclustoractivity.so

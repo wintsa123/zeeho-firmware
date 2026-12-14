@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d2i_PKCS12、PKCS12_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 d2i_PKCS12、PKCS12_free、PKCS12_verify_mac、FUN_0014eaa4、ERR_put_error，使用字符串 "PKCS12 import password"，并访问全局量 LAB_0014f154，根据条件分支处理。
 // 名称：FUN_0014f08c
 // 地址：0x14f08c
 // 组件：libcrypto.so.1.1

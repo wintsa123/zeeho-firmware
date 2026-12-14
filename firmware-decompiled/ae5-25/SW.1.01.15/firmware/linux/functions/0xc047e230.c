@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、__remove_shared_vm_struct 的调用。
+// 功能：解除 VMA 与文件共享映射的关联：对文件 address_space 加写锁后调用 __remove_shared_vm_struct，从 i_mmap 区间树移除并处理写计数。
 // 名称：unlink_file_vma
 // 地址：0xc047e230
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorFloatToSignedFixed、lockFace 的调用。
+// 功能：实现 alphaMapBoundingBox：处理相关业务逻辑；调用 QFontEngineFT::alphaMapBoundingBox、VectorFloatToSignedFixed、lockFace、FT_Matrix_Multiply、loadGlyph，操作全局量 LAB_0001db1e、LAB_0001dba4，根据条件分支处理，包含循环遍历。
 // 名称：alphaMapBoundingBox
 // 地址：0x1d97e
 // 组件：libqoffscreen.so

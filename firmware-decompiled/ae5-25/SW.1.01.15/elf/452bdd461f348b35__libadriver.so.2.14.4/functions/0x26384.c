@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 audioPrint、exit 的调用。
+// 功能：实现 write：设置、写入或发送数据；调用 SpRiscSound::write、audioPrint、exit、AudioSleep、memcpy，使用字符串 "<4>[%s %s %s %d] BUG:"，根据条件分支处理，包含循环遍历。
 // 名称：write
 // 地址：0x26384
 // 组件：libadriver.so.2.14.4

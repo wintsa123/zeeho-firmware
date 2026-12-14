@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 esp_input_done2、xfrm_input_resume 的调用。
+// 功能：ESP输入异步完成回调：调用esp_input_done2处理结果，成功后xfrm_input_resume继续输入链。
 // 名称：esp_input_done
 // 地址：0xc0685e10
 // 组件：Linux

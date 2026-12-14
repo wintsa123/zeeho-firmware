@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_get_pages_tag 的调用。
+// 功能：按 radix 标签批量查找页缓存页并填充 pagevec，调用 find_get_pages_tag。
 // 名称：pagevec_lookup_tag
 // 地址：0xc046b364
 // 组件：Linux

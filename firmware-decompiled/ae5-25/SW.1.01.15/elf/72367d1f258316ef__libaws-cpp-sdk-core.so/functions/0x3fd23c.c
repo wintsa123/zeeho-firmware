@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：_Tuple_impl<1, _Result_base::_Deleter>::_M_assign：复制或移动删除器成员。
 // 名称：_M_assign<std::__future_base::_Result_base::_Deleter>
 // 地址：0x3fd23c
 // 组件：libaws-cpp-sdk-core.so

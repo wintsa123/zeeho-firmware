@@ -1,4 +1,4 @@
-// 功能：功能未能确认；虚拟文件系统的初始化路径（vfs_caches_init_early），调用 alloc_large_system_hash、inode_init_early。
+// 功能：VFS 缓存早期初始化：用 alloc_large_system_hash 分配 dentry 哈希表，并调用 inode_init_early 建立 inode 哈希表。
 // 名称：vfs_caches_init_early
 // 地址：0xc07e7b8e
 // 组件：Linux

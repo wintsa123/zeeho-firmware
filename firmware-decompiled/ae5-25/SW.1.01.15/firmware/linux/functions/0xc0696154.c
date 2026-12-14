@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unix_release_sock 的调用。
+// 功能：unix socket release：调用 unix_release_sock 完成释放并返回。
 // 名称：unix_release
 // 地址：0xc0696154
 // 组件：Linux

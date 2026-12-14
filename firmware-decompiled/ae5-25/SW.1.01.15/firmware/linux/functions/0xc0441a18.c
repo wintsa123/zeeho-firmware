@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_get_irq_data、warn_slowpath_fmt 的调用。
+// 功能：建立 hwirq 到 virq 的关联：写入 irq_data，插入 radix tree 映射，设置状态并回调 domain 激活，错误时打印
 // 名称：irq_domain_associate
 // 地址：0xc0441a18
 // 组件：Linux

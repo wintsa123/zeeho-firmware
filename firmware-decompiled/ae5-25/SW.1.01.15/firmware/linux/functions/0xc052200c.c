@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的入队路径（blk_mq_queue_reinit_prepare），调用 _set_bit、blk_mq_queue_reinit_work。
+// 功能：CPU 上线前准备回调：在队列标志位上设置重初始化标记，并运行 blk_mq_queue_reinit_work 处理映射。
 // 名称：blk_mq_queue_reinit_prepare
 // 地址：0xc052200c
 // 组件：Linux

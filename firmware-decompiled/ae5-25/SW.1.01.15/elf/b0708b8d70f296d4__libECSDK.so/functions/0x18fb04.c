@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::swap、operator_delete__ 的调用。
+// 功能：实现 SetDoc：设置、写入或发送数据；调用 ECSDK_MARKUP::CMarkup::SetDoc、std::__cxx11::string::swap、operator_delete__、operator_delete、strlen，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：SetDoc
 // 地址：0x18fb04
 // 组件：libECSDK.so

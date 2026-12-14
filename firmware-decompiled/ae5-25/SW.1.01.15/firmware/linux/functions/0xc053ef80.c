@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、call_rcu_sched 的调用。
+// 功能：应用一次 assoc_array 编辑：按编辑记录逐项写回前驱/替换/删除/新建节点到父节点槽位，最后用 call_rcu_sched 延迟释放旧节点。
 // 名称：assoc_array_apply_edit
 // 地址：0xc053ef80
 // 组件：Linux

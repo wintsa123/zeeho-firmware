@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __gnu_end_cleanup、_Unwind_Resume 的调用。
+// 功能：实现 __cxa_end_cleanup：清理、释放相关资源或注销对象；调用 __gnu_end_cleanup、_Unwind_Resume。
 // 名称：__cxa_end_cleanup
 // 地址：0x235338
 // 组件：libECSDK.so

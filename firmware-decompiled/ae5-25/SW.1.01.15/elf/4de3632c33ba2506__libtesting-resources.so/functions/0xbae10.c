@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：递增 TestResult 中的死亡测试计数。
 // 名称：increment_death_test_count
 // 地址：0xbae10
 // 组件：libtesting-resources.so

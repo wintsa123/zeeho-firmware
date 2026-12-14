@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __rtnl_unlock、__netlink_dump_start 的调用。
+// 功能：逐条处理 rtnetlink 请求消息：校验 nlmsghdr 长度与权限，查找 protocol/type 对应的 handler；dump 请求通过 __netlink_dump_start 启动带 RTNL 锁的转储，doit 请求在加锁后调用。
 // 名称：rtnetlink_rcv_msg
 // 地址：0xc0635f78
 // 组件：Linux

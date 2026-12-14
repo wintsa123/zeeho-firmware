@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_filter、kmem_cache_alloc 的调用。
+// 功能：把经典 BPF 过滤器附加到 socket：__get_filter 获取过滤器并分配 sk_filter 外壳，sk_filter_charge 记账，在锁内替换 sk_filter 并释放旧过滤器，失败时回滚。
 // 名称：sk_attach_filter
 // 地址：0xc06387f8
 // 组件：Linux

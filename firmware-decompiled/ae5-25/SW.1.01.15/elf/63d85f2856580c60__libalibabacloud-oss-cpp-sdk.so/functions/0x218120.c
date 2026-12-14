@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 end 的调用。
+// 功能：实现 _M_erase：清理、释放相关资源或注销对象；调用 end、std::allocator<AlibabaCloud::OSS::Part>>>>、std::allocator<AlibabaCloud::OSS::Part>>::destroy<AlibabaCloud::OSS::Part>，根据条件分支处理，读写参数对象字段。
 // 名称：_M_erase
 // 地址：0x218120
 // 组件：libalibabacloud-oss-cpp-sdk.so

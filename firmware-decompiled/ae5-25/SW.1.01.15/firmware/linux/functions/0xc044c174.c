@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、warn_slowpath_fmt 的调用。
+// 功能：更新 clocksource 的频率/缩放参数：校验频率范围，重算 mult、shift、max_idle_ns 与 max_cycles，设置标志并用 printk 报告过频等异常。
 // 名称：__clocksource_update_freq_scale
 // 地址：0xc044c174
 // 组件：Linux

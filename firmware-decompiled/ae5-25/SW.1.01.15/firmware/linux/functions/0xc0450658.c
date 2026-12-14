@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc 的调用。
+// 功能：从 kmem_cache 分配并初始化 pi_state，引用计数设为 1、链表头自环后缓存到当前任务的 pi_state_cache 字段，失败返回 -ENOMEM。
 // 名称：refill_pi_state_cache.part.0
 // 地址：0xc0450658
 // 组件：Linux

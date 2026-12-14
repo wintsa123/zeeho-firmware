@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、AEvent::findABuffer 的调用。
+// 功能：实现 makeCustomDataBuffer：处理相关业务逻辑；调用 block、CarbitECSDK::ECCustomManager::makeCustomDataBuffer、builtin_strncpy、AEvent::findABuffer、operator_delete，使用字符串 "resu"，根据条件分支处理，包含循环遍历。
 // 名称：makeCustomDataBuffer
 // 地址：0x11f9a8
 // 组件：libECSDK.so

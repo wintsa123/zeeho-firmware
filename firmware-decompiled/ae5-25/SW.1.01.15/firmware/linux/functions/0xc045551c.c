@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 update_iter 的调用。
+// 功能：将 kallsyms 迭代位置递增并调用 update_iter 刷新当前符号；没有下一项时返回 NULL。
 // 名称：s_next
 // 地址：0xc045551c
 // 组件：Linux

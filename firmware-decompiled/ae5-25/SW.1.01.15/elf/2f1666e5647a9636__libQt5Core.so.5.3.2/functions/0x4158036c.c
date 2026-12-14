@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObjectPrivate 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_4157fd4c、FUN_41580350、FUN_4157fd92、QObjectPrivate::~QObjectPrivate，操作全局量 PTR_FUN_4158036c_1_41787678，读写参数对象字段，返回处理结果。
 // 名称：FUN_4158036c
 // 地址：0x4158036c
 // 组件：libQt5Core.so.5.3.2

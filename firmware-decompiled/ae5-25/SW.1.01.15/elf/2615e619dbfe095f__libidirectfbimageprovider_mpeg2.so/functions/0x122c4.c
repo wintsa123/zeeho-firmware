@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MPEG2_Get_Luma_DC_dct_diff、MPEG2_Get_Chroma_DC_dct_diff 的调用。
+// 功能：实现 MPEG2_Decode_MPEG2_Intra_Block：解析输入并执行相应处理流程；调用 MPEG2_Get_Luma_DC_dct_diff、MPEG2_Get_Chroma_DC_dct_diff、MPEG2_Show_Bits、puts、MPEG2_Flush_Buffer，使用字符串 "invalid Huffman code in MPEG2_Decode_MPEG2_In…"，并访问全局量 LAB_000123ec，根据条件分支处理。
 // 名称：MPEG2_Decode_MPEG2_Intra_Block
 // 地址：0x122c4
 // 组件：libidirectfbimageprovider_mpeg2.so

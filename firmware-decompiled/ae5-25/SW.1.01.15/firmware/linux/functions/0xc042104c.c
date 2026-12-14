@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：降低本地 bottom-half 禁用计数：按 param_1 从 preempt_count 减去，并检查计数异常。
 // 名称：__local_bh_enable
 // 地址：0xc042104c
 // 组件：Linux

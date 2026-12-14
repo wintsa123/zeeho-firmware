@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 aws_event_loop_register_tick_end。
+// 功能：比较两个 64 位数并返回较小值
 // 名称：FUN_00457910
 // 地址：0x457910
 // 组件：libaws-cpp-sdk-core.so

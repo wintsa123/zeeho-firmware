@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 csum_and_copy_from_iter、software_udf 的调用。
+// 功能：为ping报文生成分片数据：通过csum_and_copy_from_iter从用户缓冲拷贝数据并计算校验和，填充skb片段。
 // 名称：ping_getfrag
 // 地址：0xc06821e4
 // 组件：Linux

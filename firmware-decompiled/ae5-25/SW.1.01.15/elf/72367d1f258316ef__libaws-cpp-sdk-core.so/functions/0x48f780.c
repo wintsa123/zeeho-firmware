@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：renegotiation_info 缺失时按连接是否允许缺失进行校验，不允许则报错
 // 名称：FUN_0048f780
 // 地址：0x48f780
 // 组件：libaws-cpp-sdk-core.so

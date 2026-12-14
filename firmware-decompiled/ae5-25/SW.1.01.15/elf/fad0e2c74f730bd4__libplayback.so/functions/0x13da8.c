@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogPrint、exit 的调用。
+// 功能：实现 travmeta：处理相关业务逻辑；调用 block、playback::ClientMetaData::travmeta、LogPrint、exit、XOSAL::RemoteCall::allocParameter，使用字符串 "<4>[-lplayback][%s %s %s %d] BUG:"，根据条件分支处理，读写参数对象字段。
 // 名称：travmeta
 // 地址：0x13da8
 // 组件：libplayback.so

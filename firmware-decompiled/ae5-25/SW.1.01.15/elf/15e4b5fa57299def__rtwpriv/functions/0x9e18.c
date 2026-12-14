@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_00009cb8、FUN_00009e02、abort，使用字符串 "FORTIFY_SOURCE: %s. Calling abort()."，根据条件分支处理。
 // 名称：FUN_00009e18
 // 地址：0x9e18
 // 组件：rtwpriv

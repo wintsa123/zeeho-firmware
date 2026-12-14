@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、LZCOUNT 的调用。
+// 功能：内部函数：构造异常对象并抛出异常；调用 operator_new__、FUN_00048e78、LZCOUNT、FUN_00048f88、__cxa_throw_bad_array_new_length，操作全局量 LAB_000490be、LAB_00049160，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00048ff0
 // 地址：0x48ff0
 // 组件：libprotoc.so.8.0.0

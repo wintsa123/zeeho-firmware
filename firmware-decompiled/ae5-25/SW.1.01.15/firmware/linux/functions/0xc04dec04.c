@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：递减连接等待计数：连接仍在线时仅原子递减 num_waiting；连接已断开时递减并在计数归零时唤醒 blocked_waitq 上的等待者。
 // 名称：fuse_drop_waiting
 // 地址：0xc04dec04
 // 组件：Linux

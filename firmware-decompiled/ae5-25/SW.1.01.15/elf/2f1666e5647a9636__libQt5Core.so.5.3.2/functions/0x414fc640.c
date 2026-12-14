@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 angle 的调用。
+// 功能：实现 angleTo：处理相关业务逻辑；调用 QLineF::angleTo、FUN_414fc954、angle、FUN_414fc2e8，根据条件分支处理，返回处理结果。
 // 名称：angleTo
 // 地址：0x414fc640
 // 组件：libQt5Core.so.5.3.2

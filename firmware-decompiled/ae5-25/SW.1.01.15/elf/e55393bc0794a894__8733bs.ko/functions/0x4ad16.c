@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcmp、rtw_get_stainfo 的调用。
+// 功能：实现 validate_recv_ctrl_frame：检查条件或比较数据并返回判断结果；调用 _rtw_memcmp、rtw_get_stainfo、_rtw_get_current_time、rtw_process_bar_frame、printk，使用字符串 "%s%sRTW: %s alive check-rx ps-poll "，并访问全局量 LAB_0004aefc，根据条件分支处理。
 // 名称：validate_recv_ctrl_frame
 // 地址：0x4ad16
 // 组件：8733bs.ko

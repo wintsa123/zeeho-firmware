@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ctype_b_loc、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __ctype_b_loc、__errno_location、strtoul、strtol、FUN_00027210，操作全局量 DAT_0004243c、DAT_00042460，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00017f50
 // 地址：0x17f50
 // 组件：libgomp.so.1.0.0

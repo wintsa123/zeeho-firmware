@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：递归计算设备的下层嵌套层级：检查 rtnl 锁，遍历 lower 邻接列表对每个下层设备递归取最大层级，结果加 1；无 lower 设备返回 0。
 // 名称：dev_get_nest_level
 // 地址：0xc0624360
 // 组件：Linux

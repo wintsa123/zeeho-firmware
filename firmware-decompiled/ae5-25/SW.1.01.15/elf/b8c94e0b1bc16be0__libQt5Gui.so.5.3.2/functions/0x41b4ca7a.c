@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCss::Symbol::lexem 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QCss::Symbol::lexem，返回处理结果。
 // 名称：FUN_41b4ca7a
 // 地址：0x41b4ca7a
 // 组件：libQt5Gui.so.5.3.2

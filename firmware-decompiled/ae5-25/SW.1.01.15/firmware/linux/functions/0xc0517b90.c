@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、__memzero 的调用。
+// 功能：分配并初始化 bio：无 bioset 时直接 kmalloc 头部，有 bioset 时从前端填充区或 mempool 分配并支持救援路径回退；清零头部、设置计数、按向量数分配 bvec，初始化 bi_pool、bi_max_vecs 与 bi_io_vec。
 // 名称：bio_alloc_bioset
 // 地址：0xc0517b90
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_6 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02debbd0、FUN_ram_02d114ec、FUN_ram_02e6869e、FUN_ram_02df6bc8，使用字符串 "======> forward play "，并访问全局量 LAB_ram_02df6e90，根据条件分支处理。
 // 名称：FUN_ram_02df6dea
 // 地址：0x2df6dea
 // 组件：eCos

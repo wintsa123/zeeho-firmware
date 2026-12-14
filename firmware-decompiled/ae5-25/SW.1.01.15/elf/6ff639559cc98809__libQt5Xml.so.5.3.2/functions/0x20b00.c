@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDomNode::QDomNode 的调用。
+// 功能：实现 importNode：处理相关业务逻辑；调用 QDomDocument::importNode、operator_new、FUN_0001f1c0、FUN_00020a0c、QDomNode::QDomNode，根据条件分支处理，返回处理结果。
 // 名称：importNode
 // 地址：0x20b00
 // 组件：libQt5Xml.so.5.3.2

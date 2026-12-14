@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000189fe。
+// 功能：QSharedPointer<IpcModule>::deref：对非空控制块调用公用的引用计数释放函数。
 // 名称：deref
 // 地址：0x1916a
 // 组件：libnipcmodule.so

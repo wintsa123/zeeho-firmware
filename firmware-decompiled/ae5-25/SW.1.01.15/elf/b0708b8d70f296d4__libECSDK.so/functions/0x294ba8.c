@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。
+// 功能：实现 __cxa_demangle：处理相关业务逻辑；调用 FUN_0029489c、free、strlen、memcpy，操作全局量 LAB_00294bbe、LAB_00294c6a，根据条件分支处理，读写参数对象字段。
 // 名称：__cxa_demangle
 // 地址：0x294ba8
 // 组件：libECSDK.so

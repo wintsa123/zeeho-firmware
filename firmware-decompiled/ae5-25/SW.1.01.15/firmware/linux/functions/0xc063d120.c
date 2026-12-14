@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、skb_copy_bits 的调用。
+// 功能：以太网接收路径确定 skb 协议类型：设置 skb->dev 并下移 14 字节以太网头，按目的 MAC 判定 pkt_type（本机/组播/广播/其他主机），h_proto 大于 0x5ff 直接返回协议号，否则检查 LLC 首部返回 ETH_P_802_3 或 ETH_P_802_2。
 // 名称：eth_type_trans
 // 地址：0xc063d120
 // 组件：Linux

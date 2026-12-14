@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_generate_error 的调用。
+// 功能：实现 _gfortran_st_flush：复制、移动或整理数据；调用 FUN_00091a8c、FUN_0009792c、_gfortran_generate_error、FUN_0009ca30、FUN_00097cbc，使用字符串 "Specified UNIT in FLUSH is not connected"，根据条件分支处理，读写参数对象字段。
 // 名称：_gfortran_st_flush
 // 地址：0x8a8a4
 // 组件：libgfortran.so.5.0.0

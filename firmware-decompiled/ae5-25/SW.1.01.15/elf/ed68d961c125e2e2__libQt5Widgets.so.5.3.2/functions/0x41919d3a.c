@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::setHidden、QMessageBox::buttonClicked 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418739be、FUN_4191ac32、QWidget::setHidden、FUN_41919014、FUN_41918f36，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41919d3a
 // 地址：0x41919d3a
 // 组件：libQt5Widgets.so.5.3.2

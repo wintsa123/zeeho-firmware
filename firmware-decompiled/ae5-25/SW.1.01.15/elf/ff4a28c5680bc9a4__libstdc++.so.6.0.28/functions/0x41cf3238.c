@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::string::string、operator_new__ 的调用。
+// 功能：实现 _M_cache：处理相关业务逻辑；调用 block、use_facet<std::numpunct<char>>、std::string::string、operator_new__、std::string::copy，操作全局量 LAB_41cf3392、LAB_41cf33d8，根据条件分支处理，包含循环遍历。
 // 名称：_M_cache
 // 地址：0x41cf3238
 // 组件：libstdc++.so.6.0.28

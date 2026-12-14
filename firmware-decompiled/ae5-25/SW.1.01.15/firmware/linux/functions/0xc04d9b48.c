@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fat_get_cluster 的调用。
+// 功能：计算 FAT 目录大小：从 inode 起始簇沿簇链计数，换算成字节数写入 i_size。
 // 名称：fat_calc_dir_size
 // 地址：0xc04d9b48
 // 组件：Linux

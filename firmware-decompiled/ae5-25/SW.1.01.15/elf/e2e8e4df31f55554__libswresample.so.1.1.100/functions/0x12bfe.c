@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_freep 的调用。
+// 功能：实现 swr_free：清理、释放相关资源或注销对象；调用 FUN_00012b22、av_freep，根据条件分支处理。
 // 名称：swr_free
 // 地址：0x12bfe
 // 组件：libswresample.so.1.1.100

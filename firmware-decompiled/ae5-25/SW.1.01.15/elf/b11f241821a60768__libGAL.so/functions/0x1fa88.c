@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcsRECT_RelativeRotation、gcoOS_DebugStatus2Name 的调用。
+// 功能：实现 gcsRECT_Rotate：处理相关业务逻辑；调用 gcsRECT_RelativeRotation、gcoOS_DebugStatus2Name，操作全局量 DAT_0005552c、LAB_0001fae6，按多分支选择处理路径，读写参数对象字段。
 // 名称：gcsRECT_Rotate
 // 地址：0x1fa88
 // 组件：libGAL.so

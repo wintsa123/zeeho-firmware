@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：allocator_traits<StlAllocator<char>>::select_on_container_copy_construction：委托 _S_select 得到拷贝构造时的分配器。
 // 名称：select_on_container_copy_construction
 // 地址：0x401034
 // 组件：libaws-cpp-sdk-core.so

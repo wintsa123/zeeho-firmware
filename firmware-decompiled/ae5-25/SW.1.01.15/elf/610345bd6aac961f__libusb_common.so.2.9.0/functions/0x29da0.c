@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。
+// 功能：实现 aoaModeSwitchFilter：处理相关业务逻辑；调用 usb::BpUsbManager::aoaModeSwitchFilter、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、__android_log_print，使用字符串 "IUsbManager"，根据条件分支处理，读写参数对象字段。
 // 名称：aoaModeSwitchFilter
 // 地址：0x29da0
 // 组件：libusb_common.so.2.9.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memset、strchr、strlen、curl_msnprintf、FUN_0003ef70，使用字符串 "%s"，并访问全局量 DAT_00061a1c，根据条件分支处理。
 // 名称：FUN_00051904
 // 地址：0x51904
 // 组件：libcurl.so

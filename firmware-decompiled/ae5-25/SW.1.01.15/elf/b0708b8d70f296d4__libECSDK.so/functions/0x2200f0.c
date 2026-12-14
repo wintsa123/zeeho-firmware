@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_size、ERR_put_error 的调用。
+// 功能：实现 RSA_padding_add_PKCS1_PSS_mgf1：设置、写入或发送数据；调用 EVP_MD_size、ERR_put_error、BN_num_bits、RSA_size、EVP_MD_CTX_init，使用字符串 "rsa_pss.c"，并访问全局量 LAB_002201d8，根据条件分支处理。
 // 名称：RSA_padding_add_PKCS1_PSS_mgf1
 // 地址：0x2200f0
 // 组件：libECSDK.so

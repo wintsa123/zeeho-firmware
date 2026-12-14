@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_get_tx_rate 的调用。
+// 功能：实现 get_delta_swing_table_8733b：查询、读取或获取所需数据；调用 phydm_get_tx_rate，根据条件分支处理，读写参数对象字段。
 // 名称：get_delta_swing_table_8733b
 // 地址：0x100a5a
 // 组件：8733bs.ko

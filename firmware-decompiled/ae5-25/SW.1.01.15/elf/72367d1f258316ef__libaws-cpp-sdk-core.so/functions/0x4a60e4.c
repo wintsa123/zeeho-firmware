@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：动态缓冲模式下清空并释放连接的发送缓冲区
 // 名称：FUN_004a60e4
 // 地址：0x4a60e4
 // 组件：libaws-cpp-sdk-core.so

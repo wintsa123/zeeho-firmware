@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、rescan_partitions 的调用。
+// 功能：重新读取分区的核心函数：检查 CAP_SYS_ADMIN 后调用 rescan_partitions 重新扫描设备分区表。
 // 名称：__blkdev_reread_part
 // 地址：0xc0523538
 // 组件：Linux

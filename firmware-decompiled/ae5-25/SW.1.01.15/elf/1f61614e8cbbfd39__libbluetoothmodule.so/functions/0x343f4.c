@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BtScreenTransferProgram::action：仅打印一条 Error 级 action 日志（行号 0xba）。
 // 名称：action
 // 地址：0x343f4
 // 组件：libbluetoothmodule.so

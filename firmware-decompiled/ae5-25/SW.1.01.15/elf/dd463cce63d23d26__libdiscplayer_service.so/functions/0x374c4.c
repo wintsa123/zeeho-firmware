@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 CDDA_Get_PlaybackMode：查询、读取或获取所需数据；调用 spdiscplayer::DiscPlayer::CDDA_Get_PlaybackMode，操作全局量 LAB_00029638，返回处理结果。
 // 名称：CDDA_Get_PlaybackMode
 // 地址：0x374c4
 // 组件：libdiscplayer_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的入队路径（blk_mq_unfreeze_queue），调用 warn_slowpath_null、percpu_ref_reinit、__wake_up。
+// 功能：解冻 mq 队列：递减冻结深度，归零时调用 percpu_ref_reinit 重新启用队列引用并唤醒 mq_freeze_wq 上的等待者。
 // 名称：blk_mq_unfreeze_queue
 // 地址：0xc05211ec
 // 组件：Linux

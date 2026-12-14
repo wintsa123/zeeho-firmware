@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把可调用对象/tuple 参数按 std::forward 转发到 __invoke_impl 执行（目标 std::function<void()>），返回其结果。
 // 名称：__invoke<std::function<void()>>
 // 地址：0x3e6ee6
 // 组件：libaws-cpp-sdk-core.so

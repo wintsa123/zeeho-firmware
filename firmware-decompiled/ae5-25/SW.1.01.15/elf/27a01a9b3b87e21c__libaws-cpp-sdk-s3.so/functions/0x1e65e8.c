@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、allocator 的调用。
+// 功能：实现 GetEndpointContextParams：查询、读取或获取所需数据；调用 Aws::S3::Model::GetBucketPolicyStatusRequest::GetEndpointContextParams、vector、allocator、std::__cxx11::string::string、std::__cxx11::string::~string，使用字符串 "UseS3ExpressControlEndpoint"，根据条件分支处理，返回处理结果。
 // 名称：GetEndpointContextParams
 // 地址：0x1e65e8
 // 组件：libaws-cpp-sdk-s3.so

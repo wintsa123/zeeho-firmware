@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hub_activate 的调用。
+// 功能：hub 系统恢复回调：调用 hub_activate 恢复 hub 状态。
 // 名称：hub_resume
 // 地址：0xc05ba91c
 // 组件：Linux

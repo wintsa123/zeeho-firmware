@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 11 · 未确认 1 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 11 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/directfb-1.6-0-pure/systems/libdirectfb_dummy.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库。以下功能依据静态注释推断。
+共享库 · directfb\_dummy。以下功能依据静态注释推断。
 
+- [0x10690](functions/0x10690.c) 实现 directfb\_dummy：处理相关业务逻辑；操作全局量 LAB\_0001066c、UNK\_000108fc。
 - [0x106c0](functions/0x106c0.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
 - [0x106e4](functions/0x106e4.c) 直接返回，伪代码中未见其他操作。
-- [0x10710](functions/0x10710.c) 直接返回，伪代码中未见其他操作。
 
 ## 调用线索
 

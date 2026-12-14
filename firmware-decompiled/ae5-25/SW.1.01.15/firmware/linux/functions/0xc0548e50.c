@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gpio_ds_part_0 的调用。
+// 功能：GPIO 驱动强度接口：mode(param_2) 为 0 时直接返回 0，否则调用 gpio_ds.part.0 配置驱动强度并返回其结果。
 // 名称：gpio_ds
 // 地址：0xc0548e50
 // 组件：Linux

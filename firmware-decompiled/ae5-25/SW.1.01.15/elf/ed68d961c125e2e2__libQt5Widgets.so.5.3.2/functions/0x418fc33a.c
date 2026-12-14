@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBasicTimer::stop 的调用。
+// 功能：实现 dropEvent：处理相关业务逻辑；调用 QTextEdit::dropEvent、QBasicTimer::stop、FUN_418fe74e，读写参数对象字段，返回处理结果。
 // 名称：dropEvent
 // 地址：0x418fc33a
 // 组件：libQt5Widgets.so.5.3.2

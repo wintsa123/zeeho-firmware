@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_compare_lexical 的调用。
+// 功能：规范化查询参数比较器：先按键、键相同再按值做字典序比较。
 // 名称：s_canonical_query_param_comparator
 // 地址：0x40d7f2
 // 组件：libaws-cpp-sdk-core.so

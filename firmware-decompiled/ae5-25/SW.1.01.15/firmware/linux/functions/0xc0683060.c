@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、gro_find_receive_by_type 的调用。
+// 功能：GRE GRO接收：解析GRE头与协议，校验校验和，按内层协议调用gro_find_receive_by_type合并报文，返回合并结果。
 // 名称：gre_gro_receive
 // 地址：0xc0683060
 // 组件：Linux

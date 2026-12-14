@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swr_alloc_set_opts、av_opt_set_int 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 swr_alloc_set_opts、av_opt_set_int、swr_init、av_get_int、av_log，使用字符串 "Assertion %s failed at %s:%d "，并访问全局量 DAT_0007eb00，根据条件分支处理。
 // 名称：FUN_0002b274
 // 地址：0x2b274
 // 组件：libavfilter.so.5.2.103

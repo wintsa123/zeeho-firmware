@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、disableIRQinterrupts 的调用。
+// 功能：向设备邻接链表插入 adjacent_dev 项：分配 kmalloc 缓存对象并填写 dev、private、ref_nr 与 master 标志，插入 upper/lower 链表并通过 sysfs 创建链接，失败时回滚删除并释放。
 // 名称：__netdev_adjacent_dev_insert
 // 地址：0xc0627b14
 // 组件：Linux

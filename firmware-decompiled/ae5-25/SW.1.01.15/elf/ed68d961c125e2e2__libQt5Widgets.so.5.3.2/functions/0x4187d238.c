@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 parentWidget、QWidget::ensurePolished 的调用。
+// 功能：实现 totalMinimumSize：检查条件或比较数据并返回判断结果；调用 QLayout::totalMinimumSize、parentWidget、QWidget::ensurePolished、FUN_4187cb82，根据条件分支处理，返回处理结果。
 // 名称：totalMinimumSize
 // 地址：0x4187d238
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__queue_work 的调用。
+// 功能：延迟工作入队：初始化 work 内嵌定时器并设置过期字段，delay 为零时直接 __queue_work，否则按指定 CPU 调用 add_timer/add_timer_on。
 // 名称：__queue_delayed_work
 // 地址：0xc042c78c
 // 组件：Linux

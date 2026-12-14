@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的复制路径（fuse_copy_args），调用 fuse_copy_one、fuse_copy_page。
+// 功能：按 FUSE 参数数组逐个拷贝参数：普通参数调用 fuse_copy_one；最后一个参数带页标记时按页数循环调用 fuse_copy_page 搬运多页数据。
 // 名称：fuse_copy_args
 // 地址：0xc04df478
 // 组件：Linux

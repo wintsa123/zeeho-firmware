@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unix_dgram_recvmsg 的调用。
+// 功能：顺序包 unix 接收：套接字须处于已连接状态(1)，否则返回 -ENOTCONN；已连接时转数据报接收。
 // 名称：unix_seqpacket_recvmsg
 // 地址：0xc0694e28
 // 组件：Linux

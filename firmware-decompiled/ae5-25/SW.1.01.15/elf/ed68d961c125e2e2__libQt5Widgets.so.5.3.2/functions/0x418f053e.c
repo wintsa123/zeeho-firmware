@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 transpose：处理相关业务逻辑；调用 QSizePolicy::transpose，返回处理结果。
 // 名称：transpose
 // 地址：0x418f053e
 // 组件：libQt5Widgets.so.5.3.2

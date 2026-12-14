@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idiv、VectorSignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __aeabi_idiv、VectorSignedToFloat、sqrtf，根据条件分支处理。
 // 名称：FUN_41b68bb6
 // 地址：0x41b68bb6
 // 组件：libQt5Gui.so.5.3.2

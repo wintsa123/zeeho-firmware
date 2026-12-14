@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00079b30、FUN_0008b602。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00079b30、FUN_0008b602、FUN_000204c8，使用字符串 "No WPS operation in progress at this time"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00086a0c
 // 地址：0x86a0c
 // 组件：wpa_supplicant

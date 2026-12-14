@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x31 写入 iVar1 偏移 0x223 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6c0e8、FUN_ram_02e6c0a2、FUN_ram_02e6c108、FUN_ram_02d10b6c、FUN_ram_02dc0e8a，使用字符串 "VIDEO_TS/"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02dc0d04
 // 地址：0x2dc0d04
 // 组件：eCos

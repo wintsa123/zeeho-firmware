@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：读取 HTTP/2 最近收到的 GOAWAY 信息并输出错误码与最后 stream id：断言后转发 vtable 槽 +0x5c。
 // 名称：aws_http2_connection_get_received_goaway
 // 地址：0x42270c
 // 组件：libaws-cpp-sdk-core.so

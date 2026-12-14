@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strdup、getpid 的调用。
+// 功能：实现 blkid_devno_to_devname：处理相关业务逻辑；调用 FUN_00037200、strdup、FUN_000182cc、getpid、fprintf，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_0004f414，根据条件分支处理。
 // 名称：blkid_devno_to_devname
 // 地址：0x184ac
 // 组件：libblkid.so.1.1.0

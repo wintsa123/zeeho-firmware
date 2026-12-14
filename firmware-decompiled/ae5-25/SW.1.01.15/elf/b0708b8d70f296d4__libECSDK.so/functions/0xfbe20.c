@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、DataSocket::DataSocket 的调用。
+// 功能：实现 start：初始化、分配或创建对象并建立所需关联；调用 CarbitECSDK::DataService::start、ecLog、operator_new、DataSocket::DataSocket、Socket::open，使用字符串 "DEBUG"，根据条件分支处理，读写参数对象字段。
 // 名称：start
 // 地址：0xfbe20
 // 组件：libECSDK.so

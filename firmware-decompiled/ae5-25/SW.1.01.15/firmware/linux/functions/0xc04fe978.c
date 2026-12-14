@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shm_destroy 的调用。
+// 功能：尝试销毁孤儿共享内存段：若段标记了删除且 shm_nattch 为 0，则调用 shm_destroy 回收。
 // 名称：shm_try_destroy_orphaned
 // 地址：0xc04fe978
 // 组件：Linux

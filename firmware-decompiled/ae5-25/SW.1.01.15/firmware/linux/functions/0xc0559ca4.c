@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 show_regs 的调用。
+// 功能：SysRq 寄存器转储处理函数，调用 show_regs 输出当前 CPU 寄存器与栈现场。
 // 名称：sysrq_handle_showregs
 // 地址：0xc0559ca4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：分配 fsnotify 事件唯一 cookie：在原子锁保护下递增全局计数 _DAT_c08448f0，返回新值用于关联 inode 事件
 // 名称：fsnotify_get_cookie
 // 地址：0xc04b8c3c
 // 组件：Linux

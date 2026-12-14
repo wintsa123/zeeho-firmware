@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar4 与掩码 0x801c000 按位与的结果是否为零。
+// 功能：实现 adjustFlags：处理相关业务逻辑；调用 QWidgetPrivate::adjustFlags、FUN_418739be，操作全局量 LAB_41880f6a、LAB_41880f7e，根据条件分支处理，读写参数对象字段。
 // 名称：adjustFlags
 // 地址：0x41880f2a
 // 组件：libQt5Widgets.so.5.3.2

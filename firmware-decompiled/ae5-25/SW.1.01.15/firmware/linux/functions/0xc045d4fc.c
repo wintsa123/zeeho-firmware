@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fmeter_update 的调用。
+// 功能：累加当前 cpuset 的内存压力计数：更新 fmeter 并给 memory_pressure 字段加 1000，上限封顶 1000000。
 // 名称：__cpuset_memory_pressure_bump
 // 地址：0xc045d4fc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2ncheck 记录数限制；入参 param_1、param_2，主要调用 FUN_005175c8、FUN_004f35f8，并写入 p1+0xb4、p1+0xcbc 字段，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00539d98
 // 地址：0x539d98
 // 组件：libaws-cpp-sdk-core.so

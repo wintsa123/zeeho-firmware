@@ -1,4 +1,4 @@
-// 功能：功能未能确认；工作队列的设置路径（workqueue_set_max_active），调用 warn_slowpath_null、mutex_lock、pwq_adjust_max_active。
+// 功能：设置工作队列并发上限：持 wq 锁更新 max_active 字段，遍历其 pwq 调用 pwq_adjust_max_active 生效，状态非法时打印告警。
 // 名称：workqueue_set_max_active
 // 地址：0xc042c978
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Qt 元类型 ACTIVITY_STATE 的构造回调：源非空时拷贝 4 字节枚举值。
 // 名称：Construct
 // 地址：0x41f9d962
 // 组件：libappframework.so.1.0.0

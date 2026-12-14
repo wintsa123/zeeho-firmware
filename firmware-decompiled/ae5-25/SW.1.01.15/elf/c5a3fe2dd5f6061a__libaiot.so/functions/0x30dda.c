@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_mpi_init、mbedtls_mpi_sub_int 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 mbedtls_mpi_init、mbedtls_mpi_sub_int、mbedtls_mpi_lsb、mbedtls_mpi_copy、mbedtls_mpi_shift_r，操作全局量 LAB_00030f0c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00030dda
 // 地址：0x30dda
 // 组件：libaiot.so

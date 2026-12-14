@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 mbedtls_cipher_info_from_values：处理相关业务逻辑；包含循环遍历。
 // 名称：mbedtls_cipher_info_from_values
 // 地址：0x2c3a0
 // 组件：libaiot.so

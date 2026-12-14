@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的启用路径（clk_enable_unlock），调用 warn_slowpath_null。
+// 功能：释放时钟 enable 锁并恢复中断：核对当前中断状态与保存的 clk_enable_lock_flags 是否一致（不一致告警）、检测解锁时锁计数为 0 的不平衡（告警），递减锁计数，归零时清除保存的标志，最后恢复中断。
 // 名称：clk_enable_unlock
 // 地址：0xc054d6dc
 // 组件：Linux

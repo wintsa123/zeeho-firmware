@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::RefBase、android::Thread::Thread 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 block、android::RefBase::RefBase、android::Thread::Thread、android::SortedVectorImpl::SortedVectorImpl、inotify_init，使用字符串 "mFd > 0"，并访问全局量 PTR_FUN_00027260_1_00042d10，根据条件分支处理。
 // 名称：FUN_00027670
 // 地址：0x27670
 // 组件：device_server

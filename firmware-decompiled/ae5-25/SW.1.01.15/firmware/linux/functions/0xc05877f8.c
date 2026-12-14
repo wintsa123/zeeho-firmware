@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的移除路径（devm_remove_action），调用 devres_remove、warn_slowpath_null、devres_free。
+// 功能：删除设备托管的动作节点：devres_remove 查找失败时告警，成功后 devres_free 释放节点。
 // 名称：devm_remove_action
 // 地址：0xc05877f8
 // 组件：Linux

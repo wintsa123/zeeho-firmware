@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDomDocumentType::QDomDocumentType 的调用。
+// 功能：实现 doctype：处理相关业务逻辑；调用 QDomDocument::doctype、QDomDocumentType::QDomDocumentType，根据条件分支处理，返回处理结果。
 // 名称：doctype
 // 地址：0x1d688
 // 组件：libQt5Xml.so.5.3.2

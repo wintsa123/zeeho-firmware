@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 __sanitizer_purge_allocator：清理、释放相关资源或注销对象；调用 FUN_000da268、FUN_000e833c、FUN_000dbd74、FUN_000e88fc、FUN_000dab68，操作全局量 DAT_001899ba、DAT_0015e9ec，根据条件分支处理，包含循环遍历。
 // 名称：__sanitizer_purge_allocator
 // 地址：0x329ac
 // 组件：libasan.so.5.0.0

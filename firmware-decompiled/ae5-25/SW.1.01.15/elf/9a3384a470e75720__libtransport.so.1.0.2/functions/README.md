@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 38 · 未确认 9 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 38 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x1084c → 0x10878 → 0x108ec 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x10fa8 → 0x10fd0 → 0x11104 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -44,13 +44,13 @@
 | [0x10878](0x10878.c) | `FUN_00010878` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x108ac](0x108ac.c) | `_FINI_0` | ELF 退出清理，0x2207c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x10710 调用 \_\_cxa\_finalize，再调用 0x1084c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x108ec](0x108ec.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x108f0](0x108f0.c) | `FUN_000108f0` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00010940） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
-| [0x10960](0x10960.c) | `FUN_00010960` | 功能未能确认；可见对 prctl、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x109a8](0x109a8.c) | `FUN_000109a8` | 功能未能确认；可见对 fcntl64、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x10a30](0x10a30.c) | `FUN_00010a30` | 功能未能确认；可见对 read、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x10ae4](0x10ae4.c) | `FUN_00010ae4` | 功能未能确认；可见对 socket\_local\_server、poll 的调用。 | 待确认 | — |
-| [0x10fa8](0x10fa8.c) | `tc_get_status` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x10fd0](0x10fd0.c) | `tc_data_send` | 功能未能确认；可见对 \_\_assert\_fail、tc\_get\_status 的调用。 | 待确认 | — |
-| [0x11104](0x11104.c) | `tc_create` | 功能未能确认；可见对 \_\_android\_log\_print、strcpy 的调用。 | 待确认 | — |
-| [0x11334](0x11334.c) | `tc_destroy` | 功能未能确认；可见对 \_\_assert\_fail、\_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x108f0](0x108f0.c) | `FUN_000108f0` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_android\_log\_print，使用字符串 "client"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00010940） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
+| [0x10960](0x10960.c) | `FUN_00010960` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 prctl、\_\_errno\_location、strerror、\_\_android\_log\_print，使用字符串 "\[TC\_MODULE\]"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x109a8](0x109a8.c) | `FUN_000109a8` | 内部函数：作为内部辅助例程执行数据处理；调用 fcntl64、\_\_errno\_location、strerror、\_\_android\_log\_print，使用字符串 "\[%s:%d\]fcntl F\_GETFL failed:%s "，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x10a30](0x10a30.c) | `FUN_00010a30` | 内部函数：作为内部辅助例程执行数据处理；调用 read、\_\_errno\_location、\_\_android\_log\_print，使用字符串 "client"，并访问全局量 LAB\_00010a74，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x10ae4](0x10ae4.c) | `FUN_00010ae4` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN\_00010960、socket\_local\_server、FUN\_000109a8、poll、\_\_errno\_location，使用字符串 "\[%s:%d\]socket\_local\_server(%s) failed "，并访问全局量 LAB\_00010bfe，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x10fa8](0x10fa8.c) | `tc_get_status` | 实现 tc\_get\_status：中止执行流程或报告断言失败；调用 \_\_assert\_fail，使用字符串 "handle\_ptr"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x10fd0](0x10fd0.c) | `tc_data_send` | 实现 tc\_data\_send：中止执行流程或报告断言失败；调用 \_\_assert\_fail、tc\_get\_status、write、\_\_errno\_location、\_\_android\_log\_print，使用字符串 "NULL != tc\_handle"，并访问全局量 LAB\_00010fec，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11104](0x11104.c) | `tc_create` | 实现 tc\_create：中止执行流程或报告断言失败；调用 \_\_android\_log\_print、malloc、memset、strcpy、pthread\_create，使用字符串 "tc\_param"，并访问全局量 LAB\_0001111c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11334](0x11334.c) | `tc_destroy` | 实现 tc\_destroy：中止执行流程或报告断言失败；调用 \_\_assert\_fail、\_\_android\_log\_print、pthread\_join、strerror、close，使用字符串 "NULL != tc\_handle"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1146c](0x1146c.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

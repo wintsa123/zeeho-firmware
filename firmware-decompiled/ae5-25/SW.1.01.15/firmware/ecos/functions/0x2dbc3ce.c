@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1[0x16f] + 0x40 处的函数指针间接调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d10d20、FUN_ram_02d1110c、FUN_ram_02e6869e、s、FUN_ram_02dbe490，使用字符串 "[PE FILE] Enter %s(), GotoTime = (%lld:%lld) …"，并访问全局量 DAT_ram_02e9b290，根据条件分支处理。
 // 名称：FUN_ram_02dbc3ce
 // 地址：0x2dbc3ce
 // 组件：eCos

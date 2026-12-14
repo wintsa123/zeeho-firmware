@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __mpage_writepage、mpage_bio_submit 的调用。
+// 功能：单页 mpage 写回入口：调用 __mpage_writepage 处理页并收集可能生成的 bio，若上下文有 bio 则按 writeback 上下文标志调用 mpage_bio_submit 提交，返回 __mpage_writepage 的结果
 // 名称：mpage_writepage
 // 地址：0xc04b8244
 // 组件：Linux

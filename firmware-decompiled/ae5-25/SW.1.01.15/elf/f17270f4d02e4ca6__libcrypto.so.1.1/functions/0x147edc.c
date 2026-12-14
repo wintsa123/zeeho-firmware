@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_new、EC_KEY_get0_group 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_MD_CTX_new、EC_KEY_get0_group、EC_GROUP_get0_order、EC_KEY_get0_public_key、EVP_MD_size，使用字符串 "crypto/sm2/sm2_crypt.c"，并访问全局量 LAB_00148078，根据条件分支处理。
 // 名称：FUN_00147edc
 // 地址：0x147edc
 // 组件：libcrypto.so.1.1

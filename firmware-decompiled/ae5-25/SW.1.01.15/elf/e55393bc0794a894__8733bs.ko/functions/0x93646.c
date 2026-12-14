@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 iVar2 偏移 0x3e68 处的操作。
+// 功能：实现 rtw_init_hal_com_default_value：初始化、分配或创建对象并建立所需关联；读写参数对象字段，使用常量 0x44f0、0x3e68、0xa2dc。
 // 名称：rtw_init_hal_com_default_value
 // 地址：0x93646
 // 组件：8733bs.ko

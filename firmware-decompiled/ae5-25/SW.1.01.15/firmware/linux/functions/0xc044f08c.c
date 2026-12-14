@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、CARRY4 的调用。
+// 功能：更新 64 位 jiffies：快路径按已过 tick 数推进并调用 do_timer；慢路径用 ktime 差值计算应补 tick 数，更新 jiffies、下一到期点并调用 update_wall_time。
 // 名称：tick_do_update_jiffies64
 // 地址：0xc044f08c
 // 组件：Linux

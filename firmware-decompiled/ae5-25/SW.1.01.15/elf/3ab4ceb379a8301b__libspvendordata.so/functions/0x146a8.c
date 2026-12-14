@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rwflow_align2page、VectorShiftRight 的调用。
+// 功能：实现 rwflow_find_next_writable_page：查询、读取或获取所需数据；调用 malloc、rwflow_align2page、FUN_00014bbc、FUN_00014960、VectorShiftRight，使用字符串 "%s [%s:%d] Error: read %s failed"，并访问全局量 LAB_00014762，根据条件分支处理。
 // 名称：rwflow_find_next_writable_page
 // 地址：0x146a8
 // 组件：libspvendordata.so

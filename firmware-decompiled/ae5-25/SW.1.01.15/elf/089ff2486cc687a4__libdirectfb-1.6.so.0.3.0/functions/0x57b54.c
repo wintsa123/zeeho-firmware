@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CoreSurface_PreLockBuffer3、dfb_surface_pool_lock 的调用。
+// 功能：实现 dfb_surface_lock_buffer2：执行同步、等待或加解锁操作；调用 CoreSurface_PreLockBuffer3、dfb_surface_pool_lock、direct_messages_derror、fusion_ref_down，使用字符串 "Core/SurfBuffer: Locking allocation failed! […"，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_surface_lock_buffer2
 // 地址：0x57b54
 // 组件：libdirectfb-1.6.so.0.3.0

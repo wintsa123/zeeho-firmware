@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::_M_dispose 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__cxx11::string::string、FUN_0001bd90、std::__cxx11::string::_M_dispose、__android_log_print、FUN_000187e0，使用字符串 "ipc call fail,sub service proxy is null!!!,su…"，并访问全局量 LAB_00018a86，根据条件分支处理。
 // 名称：FUN_00018a38
 // 地址：0x18a38
 // 组件：libservice_framework_2_0.so.1.0.4

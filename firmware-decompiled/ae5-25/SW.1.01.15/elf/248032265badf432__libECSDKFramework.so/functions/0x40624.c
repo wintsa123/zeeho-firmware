@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calculateFrameTimeSpan、DataMemoryBarrier 的调用。
+// 功能：若启用缓存时长统计，则按单帧时长原子扣减缓存剩余时间。
 // 名称：reduceCacheFrameCount
 // 地址：0x40624
 // 组件：libECSDKFramework.so

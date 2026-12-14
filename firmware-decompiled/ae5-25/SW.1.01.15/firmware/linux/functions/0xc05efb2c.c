@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__get_user_1 的调用。
+// 功能：看门狗字符设备写：从用户态读取一个字节，加锁确认设备可用后调用 watchdog_ping 触发喂狗。
 // 名称：watchdog_write
 // 地址：0xc05efb2c
 // 组件：Linux

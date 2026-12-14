@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：首次调用时注册 CD-ROM sysctl 表并缓存其表头与若干 sysctl 数据指针，后续调用跳过。
 // 名称：cdrom_sysctl_register
 // 地址：0xc0614b4c
 // 组件：Linux

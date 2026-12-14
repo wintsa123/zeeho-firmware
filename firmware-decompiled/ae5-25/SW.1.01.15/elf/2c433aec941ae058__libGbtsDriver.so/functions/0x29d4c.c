@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_module 的调用。
+// 功能：实现 vendor_init：初始化、分配或创建对象并建立所需关联；调用 driver_get_module，操作全局量 LAB_00029e38、LAB_00029e60，根据条件分支处理。
 // 名称：vendor_init
 // 地址：0x29d4c
 // 组件：libGbtsDriver.so

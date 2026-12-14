@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_Allocate、gcoBRUSH_CACHE_Construct 的调用。
+// 功能：实现 gco2D_Construct：处理相关业务逻辑；调用 gcoOS_Allocate、memset、FUN_0002f150、gcoBRUSH_CACHE_Construct、gcoHAL_IsFeatureAvailable，操作全局量 DAT_00055520、DAT_000380ec，根据条件分支处理，包含循环遍历。
 // 名称：gco2D_Construct
 // 地址：0x1b834
 // 组件：libGAL.so

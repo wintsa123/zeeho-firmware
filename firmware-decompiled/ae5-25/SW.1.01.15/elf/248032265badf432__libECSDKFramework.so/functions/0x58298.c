@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::AEvent、std::__cxx11::string::_M_create 的调用。
+// 功能：上报加速度计状态事件（type 14），携带三个整型分量。
 // 名称：uploadAccelerometerStatus
 // 地址：0x58298
 // 组件：libECSDKFramework.so

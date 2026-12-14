@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 1.3 握手密钥计算：根据协商版本计算 TLS 1.3 共享密钥；先检查 param_1 是否为空；主要调用 FUN_004e4f18、FUN_004e3fc6、FUN_004e450c、FUN_0049c628；失败返回 -1。
 // 名称：FUN_004e4f3c
 // 地址：0x4e4f3c
 // 组件：libaws-cpp-sdk-core.so

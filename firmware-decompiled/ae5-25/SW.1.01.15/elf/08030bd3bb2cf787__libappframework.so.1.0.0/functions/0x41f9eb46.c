@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 erase 的调用。
+// 功能：从 this+0x18 的运行名队列中删除首个与给定名称相同的条目。
 // 名称：activityRunNameQueClear
 // 地址：0x41f9eb46
 // 组件：libappframework.so.1.0.0

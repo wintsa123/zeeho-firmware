@@ -9,7 +9,7 @@
     "external": 23,
     "entries": 58,
     "functions": 35,
-    "unconfirmed": 5,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -286,9 +286,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10b00.c",
-      "sha256": "4a3175c4d601803d998ea41c0787f670b65891bb3460c8f2253f89db5f562248",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ae270fd52dfa2ddeb9ac56d476b9e1772ab18b08b9a50929906e5d8443d1328d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 tcgetattr、__android_log_print、cfmakeraw、cfsetispeed、cfsetospeed；使用字符串 \"DPQToolkit\"；根据条件分支处理"
     },
     {
       "address": "0x10b7c",
@@ -305,9 +306,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10b80.c",
-      "sha256": "2fd9bb998d35ce8bc0089cb0ee0d0a2a723df1977ebb827de54ffea2facf0faa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "da1b6c5649f352df84c06c4f4e8e6ec7f1f7c0db3cd73883d1780439d4a4a0fb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、__android_log_print、FUN_00010b7c、write、read；使用字符串 \"DPQToolkit\"；并访问全局量 DAT_00022078"
     },
     {
       "address": "0x10cb0",
@@ -324,9 +326,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10cb4.c",
-      "sha256": "209e1c762788a3cd77c459837d2a34998a195347a09eb382ac6fe0d2c4656c09",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "966985f0dbae90fc83d967d23a12d4eb7458d4190b3111b1b82218ee5234c6ff",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、__android_log_print、FUN_00010cb0、write、read；使用字符串 \"DPQToolkit\"；并访问全局量 DAT_0002206c"
     },
     {
       "address": "0x10de4",
@@ -334,9 +337,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10de4.c",
-      "sha256": "d3f9b13804e22979ce60244713ecdf7b55565a6b9a6134956554a4814a3e564c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c381671d2c2c5244cdabb1f98efe915828e765ec7d87fb4e4f429fb96d334bd8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __android_log_print、open64、FUN_00010b00、read、FUN_00010b80；使用字符串 \"DPQToolkit\"；并访问全局量 DAT_00022074"
     },
     {
       "address": "0x11110",
@@ -344,9 +348,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11110.c",
-      "sha256": "6862803bd80ed71ebfb3bc8bc04cb93190d17cf2e5d2eed472437a3e5b7dddc8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9a84c23788a35f29e50314f26c501f1b95f949e435846363753d788d084c8adc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x11154",

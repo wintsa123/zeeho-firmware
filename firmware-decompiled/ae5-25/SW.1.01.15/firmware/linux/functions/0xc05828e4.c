@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_open_group、devres_release_group 的调用。
+// 功能：尝试启用一个 master：用匹配回调为每个 match 槽寻找 component 并登记，再打开 devres 组执行 master->ops->bind。
 // 名称：try_to_bring_up_master
 // 地址：0xc05828e4
 // 组件：Linux

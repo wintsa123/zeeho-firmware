@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ExclusiveAccess 的调用。
+// 功能：实现 sem_clockwait：处理相关业务逻辑；调用 coprocessor_movefromRt、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、_pthread_cleanup_push，操作全局量 LAB_420fd5ac、LAB_420fd4d4，根据条件分支处理，包含循环遍历。
 // 名称：sem_clockwait
 // 地址：0x420fd578
 // 组件：libpthread-2.30.so

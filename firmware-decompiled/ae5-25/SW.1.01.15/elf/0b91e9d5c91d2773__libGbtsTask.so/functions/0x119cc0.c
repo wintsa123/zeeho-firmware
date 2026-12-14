@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、filtersCheck 的调用。
+// 功能：实现 filtersInstall：处理相关业务逻辑；调用 ap_is_log_enable、get_log_level、__android_log_print、filtersCheck、filtersSetup，使用字符串 "Selecting source filters setup... "，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：filtersInstall
 // 地址：0x119cc0
 // 组件：libGbtsTask.so

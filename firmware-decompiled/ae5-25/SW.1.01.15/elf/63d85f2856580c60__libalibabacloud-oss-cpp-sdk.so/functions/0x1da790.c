@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string 的调用。
+// 功能：实现 host[abi:cxx11]：处理相关业务逻辑；调用 AlibabaCloud::OSS::Url::host_abi_cxx11_、std::__cxx11::string::string，返回处理结果。
 // 名称：host[abi:cxx11]
 // 地址：0x1da790
 // 组件：libalibabacloud-oss-cpp-sdk.so

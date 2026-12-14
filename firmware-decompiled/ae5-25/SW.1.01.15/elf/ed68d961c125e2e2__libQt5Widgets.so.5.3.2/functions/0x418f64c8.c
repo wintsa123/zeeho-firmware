@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 currentMessage：输出日志或调试信息；调用 QStatusBar::currentMessage、ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：currentMessage
 // 地址：0x418f64c8
 // 组件：libQt5Widgets.so.5.3.2

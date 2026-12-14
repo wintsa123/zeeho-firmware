@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time、__xstat64 的调用。
+// 功能：实现 blkid_verify：检查条件或比较数据并返回判断结果；调用 time、__xstat64、__errno_location、getpid、fprintf，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_0004f5b4，根据条件分支处理。
 // 名称：blkid_verify
 // 地址：0x1d7c0
 // 组件：libblkid.so.1.1.0

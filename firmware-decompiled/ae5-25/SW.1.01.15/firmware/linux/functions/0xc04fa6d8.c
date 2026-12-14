@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_addr_to_chunk、yaffs_find_tnode_0 的调用。
+// 功能：校验普通文件的 chunk 数据：按 chunk 号用 yaffs_addr_to_chunk 换算、yaffs_find_tnode_0 找 tnode，并用 yaffs_rd_chunk_tags_nand 读取标签，核对标签中的对象 ID 与 chunk 号，不一致时 printk。
 // 名称：yaffs_verify_file
 // 地址：0xc04fa6d8
 // 组件：Linux

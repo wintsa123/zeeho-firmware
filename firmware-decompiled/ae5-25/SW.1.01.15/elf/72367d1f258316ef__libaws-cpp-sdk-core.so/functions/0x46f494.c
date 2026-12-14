@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_current_clock_time、aws_channel_schedule_task_future 的调用。
+// 功能：标记 TLS 协商进行中，记录开始时间并按超时调度通道任务
 // 名称：aws_on_drive_tls_negotiation
 // 地址：0x46f494
 // 组件：libaws-cpp-sdk-core.so

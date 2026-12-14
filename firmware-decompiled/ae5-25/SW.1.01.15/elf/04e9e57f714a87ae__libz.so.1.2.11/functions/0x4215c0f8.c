@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inflateInit2_、read 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 malloc、free、FUN_4215c068、inflateInit2_、read，使用字符串 "out of memory"，并访问全局量 LAB_4215c10c，根据条件分支处理。
 // 名称：FUN_4215c0f8
 // 地址：0x4215c0f8
 // 组件：libz.so.1.2.11

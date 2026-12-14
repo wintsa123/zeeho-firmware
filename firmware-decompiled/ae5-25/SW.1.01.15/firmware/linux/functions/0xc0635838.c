@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、unregister_netdevice_many 的调用。
+// 功能：处理 RTM_DELLINK 请求：解析属性按 ifindex 或 ifname 查找设备，若指定 kind 则校验 rtnl_link_ops，把设备加入待注销列表并调用 rtnl_delete_link/unregister_netdevice_many，发送通知。
 // 名称：rtnl_dellink
 // 地址：0xc0635838
 // 组件：Linux

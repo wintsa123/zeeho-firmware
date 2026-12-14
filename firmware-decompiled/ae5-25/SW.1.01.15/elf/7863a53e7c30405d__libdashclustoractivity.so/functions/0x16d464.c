@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：仅打印调试日志：输出 BoardTopBar::NewLowBeamLight，无其他布局动作。
 // 名称：NewLowBeamLight
 // 地址：0x16d464
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理信息模块自定义系统事件：按事件索引读写系统状态、智能手机信息和活动依赖。
 // 名称：customEvent
 // 地址：0x42097d94
 // 组件：libinfomodule.so

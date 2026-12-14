@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::layoutDirection、QWidget::contentsRect 的调用。
+// 功能：实现 moveSplitter：复制、移动或整理数据；调用 QSplitterHandle::moveSplitter、QWidget::layoutDirection、QWidget::contentsRect、QSplitter::indexOf、FUN_418f609a，操作全局量 LAB_418f4f50，根据条件分支处理，包含循环遍历。
 // 名称：moveSplitter
 // 地址：0x418f4fee
 // 组件：libQt5Widgets.so.5.3.2

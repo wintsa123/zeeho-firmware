@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MakeDomainNameFromDNSNameString、AppendDomainName 的调用。
+// 功能：实现 mDNS_GetDomains：查询、读取或获取所需数据；调用 MakeDomainNameFromDNSNameString、AppendDomainName、mDNS_StartQuery，操作全局量 DAT_002bc90c，根据条件分支处理，读写参数对象字段。
 // 名称：mDNS_GetDomains
 // 地址：0x1666cc
 // 组件：libECSDK.so

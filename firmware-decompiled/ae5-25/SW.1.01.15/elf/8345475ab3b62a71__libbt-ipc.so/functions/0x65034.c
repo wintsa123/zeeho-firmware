@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_store_24、big_endian_store_16 的调用。
+// 功能：查询 AVRCP 播放器当前播放状态，构造 GetPlayStatus 命令并请求发送。
 // 名称：lib_avctp_controller_get_play_status
 // 地址：0x65034
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv4_pktinfo_prepare、sock_queue_rcv_skb 的调用。
+// 功能：把原始报文交付到套接字接收队列：调用 ipv4_pktinfo_prepare 填充控制信息，sock_queue_rcv_skb 入队，失败则 kfree_skb。
 // 名称：raw_rcv_skb
 // 地址：0xc0671240
 // 组件：Linux

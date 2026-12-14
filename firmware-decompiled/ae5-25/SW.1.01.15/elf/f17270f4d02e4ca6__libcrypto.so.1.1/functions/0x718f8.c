@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_printf、ASN1_BIT_STRING_get_bit 的调用。
+// 功能：实现 ASN1_BIT_STRING_name_print：输出日志或调试信息；调用 BIO_printf、ASN1_BIT_STRING_get_bit、BIO_puts，使用字符串 "%*s"，根据条件分支处理，包含循环遍历。
 // 名称：ASN1_BIT_STRING_name_print
 // 地址：0x718f8
 // 组件：libcrypto.so.1.1

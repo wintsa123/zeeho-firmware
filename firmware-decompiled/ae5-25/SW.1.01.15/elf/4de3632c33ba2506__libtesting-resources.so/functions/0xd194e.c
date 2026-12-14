@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AnyEq::operator 的调用。
+// 功能：用 AnyEq 比较目标 string 与 EqMatcher 保存的期望 string，返回匹配结果。
 // 名称：MatchAndExplain<std::__cxx11::string>
 // 地址：0xd194e
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnitTest::failed_test_count、std::__cxx11::string::c_str 的调用。
+// 功能：Pretty 打印器输出失败测试列表，并在每项后标注类型/值参数。
 // 名称：PrintFailedTests
 // 地址：0xace44
 // 组件：libtesting-resources.so

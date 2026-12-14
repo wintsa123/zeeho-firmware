@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：按 64 位设备 ID 在设备列表中线性查找下标，遇到空指针项打印警告，未找到返回 -1。
 // 名称：indexOfDevId
 // 地址：0x41ea306c
 // 组件：libcomviews.so.1.0.0

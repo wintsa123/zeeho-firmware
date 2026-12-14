@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、Print 的调用。
+// 功能：用 UniversalTersePrinter<char const*> 把 C 字符串写入 stringstream，返回其 str() 结果。
 // 名称：PrintToString<char_const*>
 // 地址：0xbe504
 // 组件：libtesting-resources.so

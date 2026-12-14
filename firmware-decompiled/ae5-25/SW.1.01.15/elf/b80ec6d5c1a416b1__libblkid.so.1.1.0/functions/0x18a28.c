@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strnlen、__ctype_b_loc 的调用。
+// 功能：实现 blkid_safe_string：处理相关业务逻辑；调用 strnlen、__ctype_b_loc、FUN_00018920、FUN_000187fc，使用字符串 "/ $%?,"，并访问全局量 LAB_00018a72，根据条件分支处理。
 // 名称：blkid_safe_string
 // 地址：0x18a28
 // 组件：libblkid.so.1.1.0

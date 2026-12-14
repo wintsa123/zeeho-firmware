@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、QString::fromUtf8 的调用。
+// 功能：QString 拼接辅助：复制已有 QString（param_2 数据），将 UTF-8 字符串 param_3 追加到结果并返回。
 // 名称：FUN_41f987a4
 // 地址：0x41f987a4
 // 组件：libappframework.so.1.0.0

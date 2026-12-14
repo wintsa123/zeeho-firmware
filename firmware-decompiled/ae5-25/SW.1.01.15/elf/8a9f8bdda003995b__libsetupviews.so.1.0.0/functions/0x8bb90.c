@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 refreshUphy、QMessageLogger::debug 的调用。
+// 功能：SetupUsbTest::uphyDecClicked：UPHY 参数减一槽，按模式在参数区间内递减并处理回绕，更新 this+0x38 并刷新显示。
 // 名称：uphyDecClicked
 // 地址：0x8bb90
 // 组件：libsetupviews.so.1.0.0

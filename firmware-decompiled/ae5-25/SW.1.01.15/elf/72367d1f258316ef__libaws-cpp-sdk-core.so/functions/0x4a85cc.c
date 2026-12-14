@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：根据 early data 状态、PSK 与版本检查结果接受或拒绝 0-RTT 并更新连接状态
 // 名称：FUN_004a85cc
 // 地址：0x4a85cc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlUnlinkNode、xmlFreeNode 的调用。
+// 功能：实现 xmlAddSibling：设置、写入或发送数据；调用 xmlUnlinkNode、FUN_0004b5c8、xmlFreeNode、xmlSetTreeDoc、xmlHasNsProp，操作全局量 LAB_0004c2cc、LAB_0004c2e6，根据条件分支处理，包含循环遍历。
 // 名称：xmlAddSibling
 // 地址：0x4c290
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::wstring::wstring 的调用。
+// 功能：实现 do_negative_sign：转换、编码或序列化数据；调用 std::wstring::wstring，返回处理结果。
 // 名称：do_negative_sign
 // 地址：0x271340
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 thread_join、thread_free 的调用。
+// 功能：实现 syslog_relay_stop_capture：清理、释放相关资源或注销对象；调用 thread_join、thread_free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：syslog_relay_stop_capture
 // 地址：0x224c4
 // 组件：libimobiledevice.so

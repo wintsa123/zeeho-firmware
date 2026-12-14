@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把裸指针重新包装为对应 vector 迭代器类型
 // 名称：__niter_wrap<__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,std::__cxx11::string*>
 // 地址：0x3264ea
 // 组件：libaws-cpp-sdk-core.so

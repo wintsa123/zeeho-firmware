@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：sysctl 目录项 revalidate 回调：若查询标志包含第 6 位（param_2 << 25 为负，对应 RCU 路径标志）则返回 -ECHILD 让 VFS 重走引用检查；否则检查 inode 关联 sysctl header（inode-0x18）的 +0x10 注销标志，为 0 返回 1 表示目录项有效，否则返回 0。
 // 名称：proc_sys_revalidate
 // 地址：0xc04ca36c
 // 组件：Linux

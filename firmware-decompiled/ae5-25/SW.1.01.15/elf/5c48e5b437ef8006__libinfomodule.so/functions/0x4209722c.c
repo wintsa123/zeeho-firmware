@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 InfoModulePlugin::initial。
+// 功能：QSharedPointer 控制块释放例程：弱计数归零调用删除器、强计数归零释放控制块。
 // 名称：FUN_4209722c
 // 地址：0x4209722c
 // 组件：libinfomodule.so

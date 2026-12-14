@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、__errno_location 的调用。
+// 功能：实现 _updateDumpConfigFile：设置、写入或发送数据；调用 AudioAutoDump::_updateDumpConfigFile、fopen、__errno_location、strerror、audioPrint，使用字符串 "/media/flash/nvm/audio_data_dump.cfg"，根据条件分支处理，包含循环遍历。
 // 名称：_updateDumpConfigFile
 // 地址：0x2e9bc
 // 组件：libasclient.so.2.14.4

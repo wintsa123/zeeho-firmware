@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kmem_cache_alloc 的调用。
+// 功能：发起 SADB_DUMP 状态 dump：在 dump_lock 下若无活动 dump，校验 satype<10 并查表映射地址族；如带地址过滤参数则分配缓存并拷贝 0x24 字节，设置 dump/walk 回调，xfrm_state_walk_init 初始化遍历，随后 pfkey_do_dump；已有 dump 返回-EBUSY，非法 satype 返回-EINVAL。
 // 名称：pfkey_dump
 // 地址：0xc06c53f4
 // 组件：Linux

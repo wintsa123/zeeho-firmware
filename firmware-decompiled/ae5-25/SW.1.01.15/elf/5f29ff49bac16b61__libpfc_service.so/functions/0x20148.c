@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 system、__android_log_print 的调用。
+// 功能：实现 NET_TCP_Server：处理相关业务逻辑；调用 spplfctrl::PlatformControl::NET_TCP_Server、system、__android_log_print，使用字符串 "echo n > /sys/devices/platform/sp-udc.1/full_…"，返回处理结果。
 // 名称：NET_TCP_Server
 // 地址：0x20148
 // 组件：libpfc_service.so

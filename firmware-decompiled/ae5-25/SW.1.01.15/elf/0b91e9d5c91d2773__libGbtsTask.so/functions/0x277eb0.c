@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timer_start 的调用。
+// 功能：实现 FLOW_DataWriteComplete：设置、写入或发送数据；调用 FUN_00276abc、FUN_00276a6c、timer_start、__stack_chk_fail，操作全局量 LAB_00277ed8、DAT_00276999，根据条件分支处理，读写参数对象字段。
 // 名称：FLOW_DataWriteComplete
 // 地址：0x277eb0
 // 组件：libGbtsTask.so

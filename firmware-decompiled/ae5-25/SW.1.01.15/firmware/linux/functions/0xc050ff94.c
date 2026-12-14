@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_destroy_tfm、crypto_put_default_null_skcipher 的调用。
+// 功能：authenc 退出清理：销毁内部 ahash tfm（tfm+0x80）和 skcipher tfm（tfm+0x84），并归还默认 null skcipher 引用。
 // 名称：crypto_authenc_exit_tfm
 // 地址：0xc050ff94
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strdup、wpa_debug_close_file 的调用。
+// 功能：实现 wpa_debug_reopen_file：输出日志或调试信息；调用 strdup、wpa_debug_close_file、wpa_debug_open_file、free，操作全局量 DAT_000342e4，根据条件分支处理，返回处理结果。
 // 名称：wpa_debug_reopen_file
 // 地址：0x195d8
 // 组件：libwpa_cli.so

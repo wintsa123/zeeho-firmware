@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaType::convert 的调用。
+// 功能：实现 toReal：处理相关业务逻辑；调用 QVariant::toReal、QMetaType::convert、FUN_415b1d30，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：toReal
 // 地址：0x415b2ffe
 // 组件：libQt5Core.so.5.3.2

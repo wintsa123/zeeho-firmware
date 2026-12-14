@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value::Value、decodeDouble 的调用。
+// 功能：Json::Reader::decodeDouble（单参数重载），解码浮点数并写回当前 Value。
 // 名称：decodeDouble
 // 地址：0x6d6ac
 // 组件：libECSDKFramework.so

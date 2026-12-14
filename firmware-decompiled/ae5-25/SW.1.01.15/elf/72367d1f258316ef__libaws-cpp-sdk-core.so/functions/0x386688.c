@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：XMLUtil 的 ReadBOM 实现：从 XML 输入开头检测并跳过 BOM（UTF-8/UTF-16/UTF-32 字节序标记），返回编码类型。
 // 名称：ReadBOM
 // 地址：0x386688
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：设置设备 DMA 操作表：按 coherent 标志选用 coherent 或通用 dma_ops，并保存到 dev->dma_ops
 // 名称：arch_setup_dma_ops
 // 地址：0xc041296c
 // 组件：Linux

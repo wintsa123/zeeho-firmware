@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_gadget_vbus_draw 的调用。
+// 功能：composite 恢复通知：调用 gadget 驱动 resume 回调与各函数 resume 回调，按配置 bMaxPower 与连接速度限制后调用 usb_gadget_vbus_draw 恢复供电。
 // 名称：composite_resume
 // 地址：0xc05cf288
 // 组件：Linux

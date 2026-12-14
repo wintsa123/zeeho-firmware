@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 signal_queue 节点：递减 user_struct sigpending 计数，归零时 free_uid，再归还 sigqueue 缓存。
 // 名称：__sigqueue_free.part.0
 // 地址：0xc0424c28
 // 组件：Linux

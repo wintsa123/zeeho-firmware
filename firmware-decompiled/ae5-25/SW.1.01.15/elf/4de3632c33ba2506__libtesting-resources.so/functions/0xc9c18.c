@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_end、_S_key 的调用。
+// 功能：set<string>::_M_insert_<string>：判断插入方向，用 Alloc_node 分配节点并 _Rb_tree_insert_and_rebalance 平衡，size 加一后返回迭代器。
 // 名称：_M_insert_<std::__cxx11::string,std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_Alloc_node>
 // 地址：0xc9c18
 // 组件：libtesting-resources.so

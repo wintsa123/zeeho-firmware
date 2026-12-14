@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、skb_copy_bits 的调用。
+// 功能：发送 ICMP 差错报文：校验输入 skb 与路由头，按类型命中特殊处理表时解析原始传输层端口，分配并填充 ICMP 差错头及原始 IP 头，经 icmp_route_lookup、xfrm 策略与限速检查后计算 MTU 并交付发送，失败释放报文。
 // 名称：__icmp_send
 // 地址：0xc0677320
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：调整 sbitmap 容量：按新 depth 重新计算字数、清零未用位并更新 depth/words 字段，已置位保持不变。
 // 名称：sbitmap_resize
 // 地址：0xc0544ca8
 // 组件：Linux

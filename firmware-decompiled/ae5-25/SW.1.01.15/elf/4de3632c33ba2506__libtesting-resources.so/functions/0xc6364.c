@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__detail::_List_node_base::_M_hook、_M_inc_size 的调用。
+// 功能：list<pair<char,const char*>>::_M_insert：转发 pair 调用 _M_create_node，再 _List_node_base::_M_hook 挂入指定位置并增加 size。
 // 名称：_M_insert<std::pair<char,char_const*>>
 // 地址：0xc6364
 // 组件：libtesting-resources.so

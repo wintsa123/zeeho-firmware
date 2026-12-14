@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtSdUtilDLAddCmInqRes、CsrBtSdSearchValidateResult 的调用。
+// 功能：实现 CsrBtSdCmInquiryResultIndHandler：处理相关业务逻辑；调用 CsrBtSdUtilDLAddCmInqRes、CsrBtSdSearchValidateResult、__stack_chk_fail、CsrPmemFree，根据条件分支处理。
 // 名称：CsrBtSdCmInquiryResultIndHandler
 // 地址：0x18dda8
 // 组件：libGbtsTask.so

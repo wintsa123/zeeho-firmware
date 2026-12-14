@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把源迭代器区间（元素 std::reference_wrapper<std::vector<Aws::Endpoint::EndpointParameter,allocator<Aws::Endpoint::EndpointParameter>>const>）逐元素拷贝构造到 std::reference_wrapper<std::vector<Aws::Endpoint::EndpointParameter,allocator<Aws::Endpoint::EndpointParameter>>const>* 指向的未初始化目标存储（uninitialized_copy），返回目标末指针。
 // 名称：uninitialized_copy<std::reference_wrapper<std::vector<Aws::Endpoint::EndpointParameter,std::allocator<Aws::Endpoint::EndpointParameter>>const>const*,std::reference_wrapper<std::vector<Aws::Endpoint::EndpointParameter,std::allocator<Aws::Endpoint::EndpointParameter>>const>*>
 // 地址：0x3ce062
 // 组件：libaws-cpp-sdk-core.so

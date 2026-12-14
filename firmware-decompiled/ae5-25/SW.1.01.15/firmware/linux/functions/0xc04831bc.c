@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、kmem_cache_alloc 的调用。
+// 功能：在 vmalloc 地址空间分配空闲区间：按 size/align 搜索 vmap_area_root 的间隙，找到后插入新 vmap_area 并处理延迟 purge，失败返回 -ENOMEM。
 // 名称：alloc_vmap_area.constprop.0
 // 地址：0xc04831bc
 // 组件：Linux

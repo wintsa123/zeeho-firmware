@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::property、QVariant::QVariant 的调用。
+// 功能：实现 savedValueForRestorable：处理相关业务逻辑；调用 QStateMachinePrivate::savedValueForRestorable、FUN_415c5f26、FUN_415c617a、FUN_414d5726、FUN_415c5f82，操作全局量 LAB_415c2cae，根据条件分支处理，包含循环遍历。
 // 名称：savedValueForRestorable
 // 地址：0x415c2c32
 // 组件：libQt5Core.so.5.3.2

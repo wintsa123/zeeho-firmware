@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put、tcf_exts_dump 的调用。
+// 功能：u32 节点 netlink 导出：hnode 输出 divisor，knode 输出 TCA_U32_SEL 选择器、TCA_U32_CLASSID、TCA_U32_LINK、TCA_U32_FLAGS、TCA_U32_PCNT 及动作 tcf_exts_dump/stats，失败时回滚 skb 长度。
 // 名称：u32_dump
 // 地址：0xc0644560
 // 组件：Linux

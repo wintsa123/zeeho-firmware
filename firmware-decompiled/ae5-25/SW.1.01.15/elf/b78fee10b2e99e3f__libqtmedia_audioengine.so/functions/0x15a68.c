@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAudioDeviceInfo、QListData::dispose 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_000150aa、QAudioDeviceInfo::~QAudioDeviceInfo、operator_delete、QListData::dispose，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_00015a68
 // 地址：0x15a68
 // 组件：libqtmedia_audioengine.so

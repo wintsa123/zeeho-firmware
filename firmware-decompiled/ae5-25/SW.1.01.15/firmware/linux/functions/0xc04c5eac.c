@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_pid_make_inode、set_nlink 的调用。
+// 功能：实例化 /proc/pid/task/<tid> 目录项：proc_pid_make_inode 创建 inode，设置 task 目录的 inode_operations/file_operations 和 S_IFDIR|0555 模式，扫描 task 静态目录表统计子目录数并 set_nlink，d_set_d_op 与 d_add 后 pid_revalidate。
 // 名称：proc_task_instantiate
 // 地址：0xc04c5eac
 // 组件：Linux

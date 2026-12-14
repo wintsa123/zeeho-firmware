@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cfg80211_get_bss、cfg80211_put_bss 的调用。
+// 功能：实现 cfg80211_mlme_auth：处理相关业务逻辑；调用 cfg80211_get_bss、cfg80211_put_bss，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_mlme_auth
 // 地址：0x27f58
 // 组件：cfg80211.ko

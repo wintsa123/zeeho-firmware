@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncpy、nla_put 的调用。
+// 功能：构造 blkcipher 类型（"blkcipher"）的 netlink 报告，包含 blocksize、min/max keysize、ivsize 与驱动名，缺省驱动名 "<default>"。
 // 名称：crypto_blkcipher_report
 // 地址：0xc0507e24
 // 组件：Linux

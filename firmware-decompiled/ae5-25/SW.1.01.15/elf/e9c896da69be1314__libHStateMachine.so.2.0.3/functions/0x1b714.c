@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HierarchicalStateMachine::Message::Message 的调用。
+// 功能：实现 __uninit_copy<HierarchicalStateMachine::Message_const*,HierarchicalStateMachine::Message*>：清理、释放相关资源或注销对象；调用 HierarchicalStateMachine::Message::Message，包含循环遍历，读写参数对象字段。
 // 名称：__uninit_copy<HierarchicalStateMachine::Message_const*,HierarchicalStateMachine::Message*>
 // 地址：0x1b714
 // 组件：libHStateMachine.so.2.0.3

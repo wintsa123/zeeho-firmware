@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMessageQueuePop、CsrMessageQueuePush 的调用。
+// 功能：实现 cancelDmMsg：处理相关业务逻辑；调用 CsrMessageQueuePop、__stack_chk_fail、CsrMessageQueuePush、ap_is_log_enable、get_log_level，使用字符串 "MessageQueuePop free BT_CM_READ_REMOTE_NAME_R…"，并访问全局量 LAB_0019fd44，根据条件分支处理。
 // 名称：cancelDmMsg
 // 地址：0x19fcdc
 // 组件：libGbtsTask.so

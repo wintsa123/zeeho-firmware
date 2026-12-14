@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ProcessingComponent::is_component_enabled、AudioBuffer::samples_per_split_channel 的调用。
+// 功能：实现 AnalyzeCaptureAudio：中止执行流程或报告断言失败；调用 webrtc::GainControlImpl::AnalyzeCaptureAudio、ProcessingComponent::is_component_enabled、AudioBuffer::samples_per_split_channel、AudioBuffer::num_channels、ProcessingComponent::num_handles，使用字符串 "audio->num_channels() == …
 // 名称：AnalyzeCaptureAudio
 // 地址：0x39d6c
 // 组件：libwapm.so

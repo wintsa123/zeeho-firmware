@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、BUF_strndup 的调用。
+// 功能：实现 BUF_strdup：处理相关业务逻辑；调用 strlen、BUF_strndup，根据条件分支处理，返回处理结果。
 // 名称：BUF_strdup
 // 地址：0x1ce4e0
 // 组件：libECSDK.so

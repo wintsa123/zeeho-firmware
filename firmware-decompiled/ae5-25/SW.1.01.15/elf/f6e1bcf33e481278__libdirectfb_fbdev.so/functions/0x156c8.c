@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、fcntl 的调用。
+// 功能：实现 fbdev_bg_lock：执行同步、等待或加解锁操作；调用 getpid、printf、d、fcntl，使用字符串 "%s %d (%d) locktype = %d"，根据条件分支处理，返回处理结果。
 // 名称：fbdev_bg_lock
 // 地址：0x156c8
 // 组件：libdirectfb_fbdev.so

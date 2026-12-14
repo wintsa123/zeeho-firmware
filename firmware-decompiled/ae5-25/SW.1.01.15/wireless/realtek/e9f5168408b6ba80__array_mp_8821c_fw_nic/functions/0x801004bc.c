@@ -1,4 +1,4 @@
-// 功能：功能未能确认。写入 v0+0x0 指向的字，运算见 0x801004d0 addiu a1,5。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rtl_read_special、rtl_write_special、rtl_leave，返回处理结果。
 // 名称：FUN_801004bc
 // 地址：0x801004bc
 // 组件：array_mp_8821c_fw_nic

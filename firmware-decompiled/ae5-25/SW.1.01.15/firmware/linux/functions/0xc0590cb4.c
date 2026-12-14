@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：输出 loop 设备的 direct IO 标志，将内部标志位翻译成 0/1 文本。
 // 名称：loop_attr_do_show_dio
 // 地址：0xc0590cb4
 // 组件：Linux

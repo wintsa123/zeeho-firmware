@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::hide、QColor::setRgb 的调用。
+// 功能：ComBar 状态刷新：按能力位掩码控制遮罩颜色与显示、蓝牙信号图标、CarPlay/AirPlay 和 AA/AL/IM 图标的显隐。
 // 名称：refreshComBar
 // 地址：0x41e96120
 // 组件：libcomviews.so.1.0.0

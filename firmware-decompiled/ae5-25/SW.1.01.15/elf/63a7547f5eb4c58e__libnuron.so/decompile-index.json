@@ -9,7 +9,7 @@
     "external": 41,
     "entries": 92,
     "functions": 51,
-    "unconfirmed": 10,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -419,9 +419,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x10f88.c",
-      "sha256": "eae4306427de943a2a5a755f69d51b16454725ba901753bda989400e186e2da3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d414dc9d4fc8737d0ac164876426b00527fea828f5e5e7c5fc6a5277f1be1681",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、_Jv_RegisterClasses；操作全局量 DAT_00019bf0；根据条件分支处理"
     },
     {
       "address": "0x10fd0",
@@ -429,9 +430,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x10fd0.c",
-      "sha256": "19c0a921d85d5e06d3031c7b19f13be3a4c0a8af39934be7b71437c7488ff7d6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e869915748d89838861ffb319cab93928bb282d8d9034de82c77b06d32274d17",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 CRYPTO_free、ERR_unload_strings；操作全局量 DAT_00019ed8、DAT_00019dd4；根据条件分支处理"
     },
     {
       "address": "0x11058",
@@ -439,9 +441,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11058.c",
-      "sha256": "7b5a98d13c4eb8aec74dc96c37cee4e35dd194b4677ca1a5afefd301055427d9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f0537de90458f61b0f21c3febca3c8eff44c43e06f0cf4ad7dc04f5f84286034",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_put_error；使用字符串 \"e_nuron.c\"；并访问全局量 DAT_00019ee0"
     },
     {
       "address": "0x110dc",
@@ -449,9 +452,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x110dc.c",
-      "sha256": "2b40f6fb06777178d5bc944c9ed87b7e65a1ed9bf7037f1c242828aedc752aef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9c9477ebfcedb540895a0344224e54a051c5366195097d80b5f04c420a0985a6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_put_error、CRYPTO_free、BUF_strdup；使用字符串 \"e_nuron.c\"；并访问全局量 DAT_00019edc"
     },
     {
       "address": "0x11314",
@@ -459,9 +463,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11314.c",
-      "sha256": "e9063dca511b8cd30f4f2e14946587d92a9592d0d146d91f20e5f0cd8eeef5eb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "429dfec16b7da3b0f4a40880158c47900c6093260b26e8ea68d3c966dfa7b813",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 DSO_load、ERR_get_next_error_library、ERR_put_error、DSO_bind_func；使用字符串 \"nuronssl\"；并访问全局量 DAT_00019ee0"
     },
     {
       "address": "0x11460",
@@ -469,9 +474,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11460.c",
-      "sha256": "c777711fffbaf52efbab231a4e31ff86a018de9ebd7240218e7d788744ba720d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fdaa266aad4bff509b3b13392aff67d6e659a169786824ac14cb41be07862540",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_put_error；使用字符串 \"e_nuron.c\"；并访问全局量 DAT_00019ee0"
     },
     {
       "address": "0x114e0",
@@ -479,9 +485,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x114e0.c",
-      "sha256": "5d243dcdf2e3787439a4878435b6eb0e0d36ff6b80e87e90ea0c3b52d1985fa4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5a5f1301fab07b819c5dabe2a0febf0b22d974b9d0fbf072ac86530fc927dddc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BN_init、ERR_get_next_error_library、ERR_put_error、BN_mod_mul、BN_free；使用字符串 \"e_nuron.c\"；并访问全局量 DAT_00019ee0"
     },
     {
       "address": "0x11624",
@@ -489,9 +496,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11624.c",
-      "sha256": "c9618183691a2d6deb4ad4e053f29fd1df9a239286dfcff4227b2af9cf833862",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "76366d0f05dc6e5068403e1139fe6d209b62f6b4d3addcc2b6e294e9e766b0ca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_put_error；使用字符串 \"e_nuron.c\"；并访问全局量 DAT_00019ee0"
     },
     {
       "address": "0x1171c",
@@ -499,9 +507,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1171c.c",
-      "sha256": "1ce26c263d576111a1c17f31d5ce0b70a3408442b4d9e6c70db44fba6ca4ac4b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "faea1b19b0191631eab0ddc54cc2de9da60baf92ad105e23643d65afd76d42fb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x20000；返回处理结果"
     },
     {
       "address": "0x1172c",
@@ -509,9 +518,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1172c.c",
-      "sha256": "01c79cce66eb59adb610b35ca4add9700ef00bf0df9a7974c9ba5bccd0a6c5e9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bbed842df66e87105c447cb5a33967c0ef559d5fddeedc6ce9f0db41ec496559",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ENGINE_get_static_state、CRYPTO_set_mem_functions、CRYPTO_set_locking_callback、CRYPTO_set_add_lock_callback、CRYPTO_set_dynlock_create_callback；使用字符串 \"nuron\"；并访问全局量 DAT_00019e48"
     },
     {
       "address": "0x119c0",

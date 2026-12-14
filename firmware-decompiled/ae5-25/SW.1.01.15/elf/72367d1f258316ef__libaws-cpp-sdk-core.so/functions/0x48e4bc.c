@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：读取 1 字节最大分片长度并校验为允许档位，保存到连接记录分片配置
 // 名称：FUN_0048e4bc
 // 地址：0x48e4bc
 // 组件：libaws-cpp-sdk-core.so

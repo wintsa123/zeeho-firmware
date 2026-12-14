@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Crt::Endpoints::RuleEngine::operator_cast_to_bool、Utils::Logging::GetLogSystem 的调用。
+// 功能：Endpoint 的 ResolveEndpointDefaultImpl 实现：使用内置参数、规则集与客户端上下文解析服务端点，执行端点规则树并返回 AWSEndpoint。
 // 名称：ResolveEndpointDefaultImpl
 // 地址：0x38496c
 // 组件：libaws-cpp-sdk-core.so

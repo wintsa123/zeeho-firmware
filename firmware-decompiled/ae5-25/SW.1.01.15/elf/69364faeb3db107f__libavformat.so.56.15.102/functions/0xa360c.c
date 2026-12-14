@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_opt_free、av_dict_free 的调用。
+// 功能：实现 avformat_free_context：清理、释放相关资源或注销对象；调用 av_opt_free、FUN_000a34e0、av_dict_free、av_freep、av_free_packet，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：avformat_free_context
 // 地址：0xa360c
 // 组件：libavformat.so.56.15.102

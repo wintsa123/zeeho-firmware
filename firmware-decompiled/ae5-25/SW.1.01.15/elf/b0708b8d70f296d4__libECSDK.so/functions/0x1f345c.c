@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_ctrl、BIO_write 的调用。
+// 功能：实现 OCSP_REQ_CTX_nbio：处理相关业务逻辑；调用 BIO_ctrl、BIO_write、BIO_test_flags、BIO_read、memchr，使用字符串 "\r "，并访问全局量 LAB_001f34e8，根据条件分支处理。
 // 名称：OCSP_REQ_CTX_nbio
 // 地址：0x1f345c
 // 组件：libECSDK.so

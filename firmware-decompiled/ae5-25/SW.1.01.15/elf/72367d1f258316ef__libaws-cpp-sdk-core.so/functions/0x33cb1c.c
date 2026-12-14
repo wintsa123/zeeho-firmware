@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_pton 的调用。
+// 功能：以 IPv4/IPv6 地址族调用 inet_pton 解析文本地址到 128 字节缓冲，返回是否恰好解析成功（结果==1）。
 // 名称：FUN_0033cb1c
 // 地址：0x33cb1c
 // 组件：libaws-cpp-sdk-core.so

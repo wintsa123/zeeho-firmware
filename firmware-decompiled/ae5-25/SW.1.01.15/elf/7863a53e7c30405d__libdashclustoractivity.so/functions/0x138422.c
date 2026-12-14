@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::IsRowHidden 的调用。
+// 功能：MotoSet::DownOperator：取当前行并环绕下移（末行回 0），再按其跳过隐藏行的循环逻辑递增计数，最后 SetSelectRow 选中目标行（IsRowHidden 调用仅带控件参数，逻辑可能被反编译简化）。
 // 名称：DownOperator
 // 地址：0x138422
 // 组件：libdashclustoractivity.so

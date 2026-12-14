@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_queue_enter、__test_set_page_writeback 的调用。
+// 功能：块设备按页写：声明页 writeback 并把页扇区加上 bdev 偏移后调用 write_page 回调，成功时清理页 buffer 并解锁页，失败结束 writeback，随后退出请求队列
 // 名称：bdev_write_page
 // 地址：0xc04b2ef8
 // 组件：Linux

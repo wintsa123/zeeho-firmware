@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：销毁 ThreadTask* 数组区间内的元素，仅执行指针类型析构步骤而不释放所指 ThreadTask 对象，用于 vector<ThreadTask*> 缩容/释放前清理。
 // 名称：_Destroy<Aws::Utils::Threading::ThreadTask**,Aws::Utils::Threading::ThreadTask*>
 // 地址：0x3c1048
 // 组件：libaws-cpp-sdk-core.so

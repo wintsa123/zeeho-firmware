@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的设置路径（input_set_keycode），调用 input_pass_values_part_0、dev_warn。
+// 功能：设置设备键码：关中断检查设备处于打开态后调用 setkeycode 回调，必要时触发 EV_MSC/EV_KEY 事件并告警。
 // 名称：input_set_keycode
 // 地址：0xc05e5abc
 // 组件：Linux

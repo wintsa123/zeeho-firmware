@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__device_release_driver 的调用。
+// 功能：在设备互斥锁保护下调用 __device_release_driver 解除驱动绑定。
 // 名称：device_release_driver
 // 地址：0xc0585790
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QColor::invalidate、QBrush::QBrush 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QColor::invalidate、QBrush::QBrush、QPalette::setBrush、QBrush::~QBrush，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，包含循环遍历。
 // 名称：FUN_41aeb7f0
 // 地址：0x41aeb7f0
 // 组件：libQt5Gui.so.5.3.2

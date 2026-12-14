@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pfn_valid、CARRY4 的调用。
+// 功能：同步 D-cache 与 I-cache：可执行页先刷新 D-cache，再按 page 标志决定是否执行 I-cache invalidate
 // 名称：__sync_icache_dcache
 // 地址：0xc0412f80
 // 组件：Linux

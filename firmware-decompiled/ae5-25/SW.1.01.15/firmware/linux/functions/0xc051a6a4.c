@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的同步路径（blk_sync_queue），调用 del_timer、cancel_work_sync、cancel_delayed_work_sync。
+// 功能：同步并撤销队列的延迟处理：删除队列定时器、取消 delay_work，并在 MQ 队列上取消每个 hctx 的工作，防止并发回调继续运行。
 // 名称：blk_sync_queue
 // 地址：0xc051a6a4
 // 组件：Linux

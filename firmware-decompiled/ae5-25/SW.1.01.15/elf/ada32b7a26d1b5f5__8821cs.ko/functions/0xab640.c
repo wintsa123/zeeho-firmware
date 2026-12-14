@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、ex_halbtc8821c2ant_media_status_notify 的调用。
+// 功能：实现 EXhalbtcoutsrc_media_status_notify：处理相关业务逻辑；调用 FUN_000a8fe0、printk、ex_halbtc8821c2ant_media_status_notify、ex_halbtc8821c1ant_media_status_notify，使用字符串 "%s%sRTW: ERROR %s unknow band type "，根据条件分支处理，读写参数对象字段。
 // 名称：EXhalbtcoutsrc_media_status_notify
 // 地址：0xab640
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wait_for_completion、printk 的调用。
+// 功能：提交一次对称加密或 AEAD 加密请求：根据会话类型填充底层异步请求的源/目的/长度/IV/完成回调，遇到 -EINPROGRESS 或 -EBUSY 时等待完成并返回最终状态，失败时打印日志。
 // 名称：cryptodev_cipher_encrypt
 // 地址：0xc0514a00
 // 组件：Linux

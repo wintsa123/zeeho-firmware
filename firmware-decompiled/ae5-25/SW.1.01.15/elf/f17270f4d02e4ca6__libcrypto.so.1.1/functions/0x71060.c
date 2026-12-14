@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PBKDF2PARAM_new、ASN1_OCTET_STRING_new 的调用。
+// 功能：实现 PKCS5_pbkdf2_set：设置、写入或发送数据；调用 PBKDF2PARAM_new、ASN1_OCTET_STRING_new、CRYPTO_malloc、RAND_bytes、memcpy，使用字符串 "crypto/asn1/p5_pbev2.c"，并访问全局量 LAB_0007113a，根据条件分支处理。
 // 名称：PKCS5_pbkdf2_set
 // 地址：0x71060
 // 组件：libcrypto.so.1.1

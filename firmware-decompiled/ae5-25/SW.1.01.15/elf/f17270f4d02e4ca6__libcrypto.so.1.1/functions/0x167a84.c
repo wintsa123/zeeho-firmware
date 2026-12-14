@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_OCTET_STRING_free 的调用。
+// 功能：实现 PROFESSION_INFO_set0_addProfessionInfo：设置、写入或发送数据；调用 ASN1_OCTET_STRING_free，读写参数对象字段。
 // 名称：PROFESSION_INFO_set0_addProfessionInfo
 // 地址：0x167a84
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 path_connected、__lookup_mnt 的调用。
+// 功能：RCU 模式下处理“..”：沿 dentry 父指针与 mount 父链向上回溯，跳过挂载根并检查 rename_lock 序号，任一序号不一致返回 -ECHILD 交由 ref-walk 重试。
 // 名称：follow_dotdot_rcu
 // 地址：0xc0498a38
 // 组件：Linux

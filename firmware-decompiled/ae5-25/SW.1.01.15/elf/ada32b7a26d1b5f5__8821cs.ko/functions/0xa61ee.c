@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mgn_rate_to_rs、phy_get_current_tx_num 的调用。
+// 功能：实现 phy_get_tx_power_final_absolute_value：查询、读取或获取所需数据；调用 mgn_rate_to_rs、phy_get_current_tx_num、phy_get_txpwr_target、__aeabi_idiv，读写参数对象字段。
 // 名称：phy_get_tx_power_final_absolute_value
 // 地址：0xa61ee
 // 组件：8821cs.ko

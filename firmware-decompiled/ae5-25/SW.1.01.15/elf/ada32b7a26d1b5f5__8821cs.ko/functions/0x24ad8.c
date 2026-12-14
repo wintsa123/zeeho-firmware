@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 key_2char2num 的调用。
+// 功能：实现 macstr2num：处理相关业务逻辑；调用 key_2char2num，包含循环遍历，读写参数对象字段。
 // 名称：macstr2num
 // 地址：0x24ad8
 // 组件：8821cs.ko

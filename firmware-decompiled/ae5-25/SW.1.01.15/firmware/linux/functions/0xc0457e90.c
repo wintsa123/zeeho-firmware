@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable、HintPreloadData 的调用。
+// 功能：把任务的 nsproxy 切换到指定 cgroup 命名空间：检查 NS_CAPABLE(CAP_SYS_ADMIN) 权限，递增新命名空间引用、递减旧引用并按需释放旧的 cgroup_namespace。
 // 名称：cgroupns_install
 // 地址：0xc0457e90
 // 组件：Linux

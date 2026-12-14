@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_release 的调用。
+// 功能：StlAllocator<JsonView>::deallocate：断言内嵌 aws_allocator 非空后，将 n 个 JsonView 所占内存交还 aws_mem_release。
 // 名称：deallocate
 // 地址：0x3eba60
 // 组件：libaws-cpp-sdk-core.so

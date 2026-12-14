@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 4 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000b25fc、FUN_00032d64、FUN_000252ba、FUN_0002be12、FUN_0002ef60，使用字符串 "DPP: Unsupported group in c-sign-key"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0002fffc
 // 地址：0x2fffc
 // 组件：wpa_supplicant

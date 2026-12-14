@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_skirmish_prevail、dfb_layer_context_lock 的调用。
+// 功能：实现 dfb_layer_remove_context：清理、释放相关资源或注销对象；调用 fusion_skirmish_prevail、dfb_layer_context_lock、fusion_skirmish_dismiss、fusion_vector_remove、dfb_layer_context_deactivate，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：dfb_layer_remove_context
 // 地址：0x52b9c
 // 组件：libdirectfb-1.6.so.0.3.0

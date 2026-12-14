@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nla_reserve 的调用。
+// 功能：向 skb 追加 64 位对齐的 netlink 属性：校验尾部空间后调用 __nla_reserve_64bit，成功返回属性数据指针，空间不足返回 NULL。
 // 名称：nla_reserve_64bit
 // 地址：0xc05445b0
 // 组件：Linux

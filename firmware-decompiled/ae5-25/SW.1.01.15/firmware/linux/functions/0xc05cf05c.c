@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、warn_slowpath_null 的调用。
+// 功能：减少 gadget 函数停用计数：计数为 0 时告警并返回错误，减到 0 时调用 usb_gadget_activate 重新激活 gadget。
 // 名称：usb_function_activate
 // 地址：0xc05cf05c
 // 组件：Linux

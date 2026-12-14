@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：查询可随机写入区域：发送 READ DISC INFO/格式相关命令并解析随机可写地址信息。
 // 名称：cdrom_get_random_writable
 // 地址：0xc05b5b90
 // 组件：Linux

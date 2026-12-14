@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::ios_base、std::ios::init 的调用。
+// 功能：实现 decodeDouble：解析输入并执行相应处理流程；调用 Json::Reader::decodeDouble、FUN_001722a0、std::ios_base::ios_base、std::ios::init、std::locale::locale，使用字符串 "\'"，并访问全局量 DAT_003283ec，根据条件分支处理。
 // 名称：decodeDouble
 // 地址：0x17436c
 // 组件：libECSDK.so

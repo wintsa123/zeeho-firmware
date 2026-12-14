@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、munmap 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、munmap、free，使用字符串 "mapped->counter == 0"，根据条件分支处理。
 // 名称：FUN_41e29d18
 // 地址：0x41e29d18
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、memcpy 的调用。
+// 功能：实现 CsrBtCmEirRemoveServiceRecord：清理、释放相关资源或注销对象；调用 block、CsrPmemAlloc、memcpy、CsrPmemFree、CsrBtCmEirUpdateManufacturerDataReqSend，使用字符串 "Service record not found"，并访问全局量 LAB_0019b0ce，根据条件分支处理。
 // 名称：CsrBtCmEirRemoveServiceRecord
 // 地址：0x19b05c
 // 组件：libGbtsTask.so

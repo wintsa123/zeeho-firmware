@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：释放实数 FFT C 实现句柄。
 // 名称：WebRtcSpl_FreeRealFFTC
 // 地址：0x8bf50
 // 组件：libbt-ipc.so

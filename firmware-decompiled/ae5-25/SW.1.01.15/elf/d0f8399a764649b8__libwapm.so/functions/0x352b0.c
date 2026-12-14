@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、memcpy 的调用。
+// 功能：实现 WebRtcNs_ProcessCore：解析输入并执行相应处理流程；调用 VectorSignedToFloat、memcpy、memset、WebRtc_rdft、ABS，操作全局量 LAB_00035c0a，根据条件分支处理，包含循环遍历。
 // 名称：WebRtcNs_ProcessCore
 // 地址：0x352b0
 // 组件：libwapm.so

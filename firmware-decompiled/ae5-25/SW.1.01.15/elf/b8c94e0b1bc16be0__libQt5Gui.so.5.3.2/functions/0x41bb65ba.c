@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar4 与掩码 1 按位与的结果是否为零。
+// 功能：实现 transposed：处理相关业务逻辑；调用 QMatrix4x4::transposed，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：transposed
 // 地址：0x41bb65ba
 // 组件：libQt5Gui.so.5.3.2

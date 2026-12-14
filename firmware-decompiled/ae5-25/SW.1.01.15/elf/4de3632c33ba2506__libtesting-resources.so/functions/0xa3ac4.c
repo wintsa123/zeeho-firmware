@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsEmpty、RemoveTrailingPathSeparator 的调用。
+// 功能：拼接两个路径：first 为空返回 second，否则去掉 first 尾部分隔符后连接 second。
 // 名称：ConcatPaths
 // 地址：0xa3ac4
 // 组件：libtesting-resources.so

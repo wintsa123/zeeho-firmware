@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的读取路径（yaffs_internal_read_super.constprop.0），调用 __memzero、yaffs_parse_options、get_mtd_device。
+// 功能：YAFFS/YAFFS2 超级块初始化：解析挂载选项与 MTD 设备、校验块几何、分配 dev/param、安装 MTD 驱动并登记全局链表、yaffs_guts_initialise 初始化、启动后台线程、建立根 inode 并填充 superblock（版本 1/2 不同分支）。
 // 名称：yaffs_internal_read_super.constprop.0
 // 地址：0xc04f0584
 // 组件：Linux

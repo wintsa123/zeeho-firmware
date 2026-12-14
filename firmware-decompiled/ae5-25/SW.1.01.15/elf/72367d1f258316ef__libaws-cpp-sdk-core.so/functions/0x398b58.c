@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AttemptExhaustively、IsSuccess 的调用。
+// 功能：MakeRequestWithUnparsedResponse 重载：解析端点、认证方案并构造请求，准备返回未解析的流式响应。
 // 名称：MakeRequestWithUnparsedResponse
 // 地址：0x398b58
 // 组件：libaws-cpp-sdk-core.so

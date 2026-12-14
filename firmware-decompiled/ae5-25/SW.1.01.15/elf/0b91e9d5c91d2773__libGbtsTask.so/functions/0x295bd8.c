@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrHciUnregisterHandle、CsrHciSendUnregisterScoHandlerCfm 的调用。
+// 功能：实现 CsrHciUnregisterScoHandlerReqHandler：清理、释放相关资源或注销对象；调用 CsrHciUnregisterHandle、CsrHciSendUnregisterScoHandlerCfm，读写参数对象字段。
 // 名称：CsrHciUnregisterScoHandlerReqHandler
 // 地址：0x295bd8
 // 组件：libGbtsTask.so

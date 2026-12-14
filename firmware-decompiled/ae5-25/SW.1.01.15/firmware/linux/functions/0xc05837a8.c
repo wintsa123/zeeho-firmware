@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、___cache_free 的调用。
+// 功能：device_create 分配的设备的析构回调：通过页描述符缓存回收设备外层内存。
 // 名称：device_create_release
 // 地址：0xc05837a8
 // 组件：Linux

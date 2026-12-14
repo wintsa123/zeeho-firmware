@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 eventfd_ctx_read、__put_user_8 的调用。
+// 功能：读取 eventfd：count 小于 8 返回 -EINVAL；调用 eventfd_ctx_read（传入 O_NONBLOCK 标志）读取 64 位计数，成功则 __put_user_8 写用户缓冲，写入成功返回 8，失败返回 -EFAULT
 // 名称：eventfd_read
 // 地址：0xc04bc6f0
 // 组件：Linux

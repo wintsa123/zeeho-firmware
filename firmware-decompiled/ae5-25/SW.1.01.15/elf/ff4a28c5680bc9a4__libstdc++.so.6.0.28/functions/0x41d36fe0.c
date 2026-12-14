@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _List::_List、_List::begin 的调用。
+// 功能：实现 relative_path：处理相关业务逻辑；调用 block、std::filesystem::path::relative_path、_List::_List、_List::begin、_List::end，使用字符串 "%s: __pos (which is %zu) > this->size() (whic…"，根据条件分支处理，包含循环遍历。
 // 名称：relative_path
 // 地址：0x41d36fe0
 // 组件：libstdc++.so.6.0.28

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、is_bad_inode 的调用。
+// 功能：FUSE fsync 公共实现：写回并等待映射脏页，建立 nowrite 边界并检查映射错误，同步 inode 元数据；需要时发送带 fh、fsync_flags 与 lock_owner 的 FUSE_FSYNC（opcode 0x14）。
 // 名称：fuse_fsync_common
 // 地址：0xc04e6074
 // 组件：Linux

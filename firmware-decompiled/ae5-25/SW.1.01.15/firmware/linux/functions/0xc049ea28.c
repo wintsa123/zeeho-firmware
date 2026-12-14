@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 select_estimate_accuracy、__fdget 的调用。
+// 功能：select 核心循环：按 n 遍历 fd_set，对每个 fd 取文件并调用 f_op->poll 设置掩码，汇总可读/可写/异常位；无就绪时 poll_freewait 后 poll_schedule_timeout 休眠，按超时/信号/就绪决定返回，并更新 res_in/res_out/res_ex。
 // 名称：do_select
 // 地址：0xc049ea28
 // 组件：Linux

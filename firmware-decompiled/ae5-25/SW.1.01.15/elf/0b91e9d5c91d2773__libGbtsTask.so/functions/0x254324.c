@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 sizeof_struct：处理相关业务逻辑；调用 block，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：sizeof_struct
 // 地址：0x254324
 // 组件：libGbtsTask.so

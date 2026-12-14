@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_2 分派处理分支。
+// 功能：实现 _Unwind_VRS_Pop：处理相关业务逻辑；调用 FUN_420d92b0、FUN_420d92c0、FUN_420d92b8、FUN_420d92d0、FUN_420d92c8，操作全局量 LAB_420d9236、LAB_420d9244，按多分支选择处理路径，包含循环遍历。
 // 名称：_Unwind_VRS_Pop
 // 地址：0x420d8fd0
 // 组件：libgcc_s.so.1

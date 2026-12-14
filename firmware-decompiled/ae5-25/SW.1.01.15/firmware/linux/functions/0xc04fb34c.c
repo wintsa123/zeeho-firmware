@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 ipc_rcu 引用：原子递减 refcount，归零时用 call_rcu_sched 安排延迟释放。
 // 名称：ipc_rcu_putref
 // 地址：0xc04fb34c
 // 组件：Linux

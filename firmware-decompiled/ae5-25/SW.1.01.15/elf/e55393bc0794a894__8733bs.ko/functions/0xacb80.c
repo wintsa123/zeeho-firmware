@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_halmac_fill_hal_spec、rtw_macid_ctl_init_sleep_reg 的调用。
+// 功能：实现 rtl8733b_init_hal_spec：初始化、分配或创建对象并建立所需关联；调用 rtw_halmac_fill_hal_spec、rtw_macid_ctl_init_sleep_reg、rtw_macid_ctl_init_drop_reg，使用字符串 "rtl8733b"，读写参数对象字段。
 // 名称：rtl8733b_init_hal_spec
 // 地址：0xacb80
 // 组件：8733bs.ko

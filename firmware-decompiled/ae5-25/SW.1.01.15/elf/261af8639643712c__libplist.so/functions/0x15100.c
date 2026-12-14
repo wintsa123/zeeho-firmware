@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_access_pathv 的调用。
+// 功能：实现 plist_access_path：处理相关业务逻辑；调用 plist_access_pathv。
 // 名称：plist_access_path
 // 地址：0x15100
 // 组件：libplist.so

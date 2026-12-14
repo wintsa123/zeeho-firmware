@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 str2hex、btAPI_HID_SendCommand 的调用。
+// 功能：解析十六进制 HID 命令并调用 btAPI_HID_SendCommand(data,2) 发送。
 // 名称：FUN_0003b6d8
 // 地址：0x3b6d8
 // 组件：libbt-ipc.so

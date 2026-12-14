@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、RAND_DRBG_set 的调用。
+// 功能：实现 RAND_DRBG_uninstantiate：处理相关业务逻辑；调用 ERR_put_error、RAND_DRBG_set，使用字符串 "crypto/rand/drbg_lib.c"，根据条件分支处理，读写参数对象字段。
 // 名称：RAND_DRBG_uninstantiate
 // 地址：0x13244c
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_get_def_var、printk 的调用。
+// 功能：实现 rtl8821c_dbg_dump_tx_desc：输出日志或调试信息；调用 rtw_hal_get_def_var、printk、Offset00、Offset04、Offset08，使用字符串 "%s%sRTW: dump tx_desc for data frame "，根据条件分支处理。
 // 名称：rtl8821c_dbg_dump_tx_desc
 // 地址：0xb3c8c
 // 组件：8821cs.ko

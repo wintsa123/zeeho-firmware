@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：检查重传队列中是否还有已标记 SACK 但尚未确认的 skb。
 // 名称：tcp_any_retrans_done.part.0
 // 地址：0xc0660f84
 // 组件：Linux

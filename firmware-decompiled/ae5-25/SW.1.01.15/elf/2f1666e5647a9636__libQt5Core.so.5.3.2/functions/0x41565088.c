@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 toString 的调用。
+// 功能：实现 toDisplayString：处理相关业务逻辑；调用 QUrl::toDisplayString、toString，返回处理结果。
 // 名称：toDisplayString
 // 地址：0x41565088
 // 组件：libQt5Core.so.5.3.2

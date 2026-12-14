@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：从 wb 的脏 inode 链表中按时间条件摘取过期 inode：依 param_3/param_4(writeback_work) 选择截止时间（work->older_than_this、jiffies-30s 或仅同步模式不做时间限制）；从链表尾逐项检查 inode->dirtied_when 是否到期，移入临时链表，非 sync 时给 inode i_state 置 I_SYNC(0x1000)；跟踪并比较 inode 所属 wb，若发现跨多个 wb 则按 wb 分组把节点重新挂到 param_2 目标队列；返回移动的 inode 数量。
 // 名称：move_expired_inodes
 // 地址：0xc04aab98
 // 组件：Linux

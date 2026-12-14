@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的获取路径（uart_get_baud_rate），调用 tty_termios_baud_rate、tty_termios_encode_baud_rate、warn_slowpath_null。
+// 功能：选择 UART 波特率：根据 termios 请求速率、端口最小/最大范围与旧速率选取可用值，并用 tty_termios_encode_baud_rate 规范化 termios。
 // 名称：uart_get_baud_rate
 // 地址：0xc0564068
 // 组件：Linux

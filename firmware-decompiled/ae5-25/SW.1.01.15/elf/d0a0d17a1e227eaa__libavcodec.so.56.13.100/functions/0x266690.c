@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_1[9] 与掩码 0xfffffffe 按位与的结果是否为零。
+// 功能：实现 avpriv_mpeg4audio_get_config：查询、读取或获取所需数据；操作全局量 DAT_004a3030、LAB_0026680e，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：avpriv_mpeg4audio_get_config
 // 地址：0x266690
 // 组件：libavcodec.so.56.13.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的注册路径（scsi_register），调用 scsi_host_alloc、dump_stack。
+// 功能：旧式 SCSI host 注册入口：调用 scsi_host_alloc 分配 host，失败打印错误，并检查热插拔能力。
 // 名称：scsi_register
 // 地址：0xc05963fc
 // 组件：Linux

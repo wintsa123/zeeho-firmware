@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：校验用户传入的 fiemap 标志：仅允许 FM_FLAGS_COMPAT（0x3）范围内的位，若出现未知位则写回剩余标志并返回 -EOPNOTSUPP（-0x35）。
 // 名称：fiemap_check_flags
 // 地址：0xc049d604
 // 组件：Linux

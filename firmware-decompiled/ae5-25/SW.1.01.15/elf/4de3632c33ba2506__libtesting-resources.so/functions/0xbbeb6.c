@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get 的调用。
+// 功能：返回死亡测试工厂对象的指针。
 // 名称：death_test_factory
 // 地址：0xbbeb6
 // 组件：libtesting-resources.so

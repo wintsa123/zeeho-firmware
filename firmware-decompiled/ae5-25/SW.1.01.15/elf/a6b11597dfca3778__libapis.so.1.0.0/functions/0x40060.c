@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、QMetaObject::tr 的调用。
+// 功能：PlatformControlPrivate::getPlatformMacName()：先用 QMetaObject::tr 取默认名称串，再通过虚函数（vtable+0x64）读取 MAC 地址并把第 4~6 字节以 %02x 追加生成名称；失败时打印日志并追加默认后缀。
 // 名称：getPlatformMacName
 // 地址：0x40060
 // 组件：libapis.so.1.0.0

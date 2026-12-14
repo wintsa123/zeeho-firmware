@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、software_udf 的调用。
+// 功能：注销指定协议的 sock_diag 处理器：协议号合法时在互斥锁下核对并清空对应表项，表项不匹配触发 BUG。
 // 名称：sock_diag_unregister
 // 地址：0xc06393e4
 // 组件：Linux

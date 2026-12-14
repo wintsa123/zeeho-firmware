@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_json_value_destroy、aws_string_destroy 的调用。
+// 功能：内部辅助逻辑：调用 aws_json_value_destroy、aws_string_destroy、aws_hash_table_clean_up、aws_mem_release，读取字段并返回状态；入参 param_1，返回无返回值。
 // 名称：FUN_00555c84
 // 地址：0x555c84
 // 组件：libaws-cpp-sdk-core.so

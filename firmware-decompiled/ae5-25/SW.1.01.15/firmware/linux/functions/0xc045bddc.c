@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：cpuset 整型文件写回调（sched_load_balance 标志，文件类型 9）：加 cpuset_mutex，校验 cpuset 在线且非 dying，比较并更新 cpuset 字段。
 // 名称：cpuset_write_s64
 // 地址：0xc045bddc
 // 组件：Linux

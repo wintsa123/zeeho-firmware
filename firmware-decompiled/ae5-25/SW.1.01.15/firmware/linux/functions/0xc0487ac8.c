@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read_trylock、activate_page 的调用。
+// 功能：swapoff 时处理一个 mm：遍历其所有 VMA，跳过 VM_LOCKED，对每个 VMA 调用 unuse_vma 将仍指向该 swap entry 的 PTE 换入，推进到下一 VMA。
 // 名称：unuse_mm
 // 地址：0xc0487ac8
 // 组件：Linux

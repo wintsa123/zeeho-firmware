@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_flush_plug_list、__delayacct_blkio_start 的调用。
+// 功能：执行 IO 调度等待(io_schedule_timeout)：设置当前任务的 in_iowait 标志(标志位2)，若存在块设备 plug 则 blk_flush_plug_list 刷出请求；启用块 IO 延迟统计(__delayacct_blkio_start)，原子递增全局 iowait 计数 DAT_c0809ce8，调用 schedule_timeout 睡眠指定时间；醒来后恢复任务标志、递减全局计数并 __delayacct_blkio_end，返回剩余时间。
 // 名称：io_schedule_timeout
 // 地址：0xc06ccc08
 // 组件：Linux

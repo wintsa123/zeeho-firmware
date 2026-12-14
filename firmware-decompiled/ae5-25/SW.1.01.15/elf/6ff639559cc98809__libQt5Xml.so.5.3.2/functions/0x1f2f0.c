@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QDomDocument::QDomDocument。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_0001c538、operator_new、FUN_00021d7a、FUN_0001e748、FUN_000220ba，使用字符串 "#document"，并访问全局量 PTR_FUN_0001f43e_1_0003ca38，读写参数对象字段。
 // 名称：FUN_0001f2f0
 // 地址：0x1f2f0
 // 组件：libQt5Xml.so.5.3.2

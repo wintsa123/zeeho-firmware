@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fasync_helper、vcs_poll_data_get_part_0 的调用。
+// 功能：为 vcs 文件配置异步通知：必要时创建 poll 私有数据，再调用 fasync_helper 把该 file 加入 fasync 链表。
 // 名称：vcs_fasync
 // 地址：0xc055bf08
 // 组件：Linux

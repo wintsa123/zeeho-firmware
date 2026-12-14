@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 assoc_array_walk 的调用。
+// 功能：在 assoc_array 中按键查找对象：调用 assoc_array_walk 定位，若路径末节点存在对象则返回其指针，否则返回 NULL。
 // 名称：assoc_array_find
 // 地址：0xc053eedc
 // 组件：Linux

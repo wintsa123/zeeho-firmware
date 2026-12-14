@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：ATE 请求 960 蓝牙设备版本。
 // 名称：ate_reqBtDeviceVersion960
 // 地址：0x2ced4
 // 组件：libdashclustormodule.so

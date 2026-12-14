@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xfrm_policy_check、__csum_ipv6_magic 的调用。
+// 功能：RAWv6 接收分发：校验和与 XFRM 检查后查找匹配 socket，克隆并排队交付，失败时释放 skb。
 // 名称：rawv6_rcv
 // 地址：0xc06af960
 // 组件：Linux

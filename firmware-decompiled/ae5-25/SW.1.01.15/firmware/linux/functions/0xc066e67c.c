@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：按 key 查找拥塞控制算法：线性遍历注册表匹配 key，找到后 try_module_get 并返回，未命中返回 NULL。
 // 名称：tcp_ca_find_key
 // 地址：0xc066e67c
 // 组件：Linux

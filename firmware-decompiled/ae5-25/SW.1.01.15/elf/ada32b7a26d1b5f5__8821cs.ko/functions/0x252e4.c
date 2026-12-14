@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_offset_by_chbw、printk 的调用。
+// 功能：实现 rtw_sync_chbw：执行同步、等待或加解锁操作；调用 rtw_get_offset_by_chbw、printk、warn_slowpath_null，使用字符串 "%s%sRTW: ERROR %s req 80MHz BW without offset…"，并访问全局量 LAB_000253f4，根据条件分支处理。
 // 名称：rtw_sync_chbw
 // 地址：0x252e4
 // 组件：8821cs.ko

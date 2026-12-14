@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_remove_file、driver_remove_groups 的调用。
+// 功能：从总线移除驱动：删除驱动的 bind/unbind、uevent 属性与属性组，摘除驱动链表并 detach 其所绑定设备。
 // 名称：bus_remove_driver
 // 地址：0xc05853f8
 // 组件：Linux

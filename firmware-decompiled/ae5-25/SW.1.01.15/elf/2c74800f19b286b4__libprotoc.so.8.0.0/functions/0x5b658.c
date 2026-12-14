@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ClassName_abi_cxx11_、google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 GenerateBuilderParsingMethods：处理相关业务逻辑；调用 google::protobuf::compiler::java::MessageGenerator::GenerateBuilderParsingMethods、ClassName_abi_cxx11_、google::protobuf::io::Printer::Print、mergeFrom、parsePartialFrom，使用字符串 "public Builder mergeFrom( com.google.p…
 // 名称：GenerateBuilderParsingMethods
 // 地址：0x5b658
 // 组件：libprotoc.so.8.0.0

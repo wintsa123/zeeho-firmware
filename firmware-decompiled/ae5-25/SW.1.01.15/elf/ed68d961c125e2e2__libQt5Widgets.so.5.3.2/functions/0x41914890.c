@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetTextControl::document、QTextDocument::defaultTextOption 的调用。
+// 功能：实现 tabStopWidth：清理、释放相关资源或注销对象；调用 QPlainTextEdit::tabStopWidth、QWidgetTextControl::document、QTextDocument::defaultTextOption、FUN_4187385a、QTextOption::~QTextOption，返回处理结果。
 // 名称：tabStopWidth
 // 地址：0x41914890
 // 组件：libQt5Widgets.so.5.3.2

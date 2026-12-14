@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MaybeNewExtension、Reserve 的调用。
+// 功能：实现 AddBool：设置、写入或发送数据；调用 google::protobuf::internal::ExtensionSet::AddBool、MaybeNewExtension、operator_new、Reserve，操作全局量 LAB_0001efe2，根据条件分支处理，读写参数对象字段。
 // 名称：AddBool
 // 地址：0x1efc0
 // 组件：libprotobuf-lite.so.8.0.0

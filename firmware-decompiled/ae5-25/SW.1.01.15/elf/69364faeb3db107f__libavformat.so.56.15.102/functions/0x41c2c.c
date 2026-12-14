@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_mallocz、av_init_packet 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_mallocz、av_init_packet、FUN_0009c140、av_dynarray_add、strtol，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_00041c2c
 // 地址：0x41c2c
 // 组件：libavformat.so.56.15.102

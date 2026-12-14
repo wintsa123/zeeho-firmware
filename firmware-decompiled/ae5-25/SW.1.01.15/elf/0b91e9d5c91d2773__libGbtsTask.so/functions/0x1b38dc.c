@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrPmemFree 的调用。
+// 功能：实现 CsrBtCmRfcRegisterCfmHandler：初始化、分配或创建对象并建立所需关联；调用 FUN_001b35b4、CsrPmemAlloc、CsrPmemFree、ap_is_log_enable、RfcUnregisterReqSend，使用字符串 "%s %d CsrBtCmServiceManagerLocalQueueHandler"，并访问全局量 LAB_001b39e2，根据条件分支处理。
 // 名称：CsrBtCmRfcRegisterCfmHandler
 // 地址：0x1b38dc
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLDocument::MarkInUse 的调用。
+// 功能：XMLNode 的 DeleteNode 实现：释放 tinyxml2 节点对象及其内存池中的存储。
 // 名称：DeleteNode
 // 地址：0x3875e8
 // 组件：libaws-cpp-sdk-core.so

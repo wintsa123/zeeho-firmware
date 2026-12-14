@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TextElement、QArrayData::deallocate 的调用。
+// 功能：释放 QVector<TextElement> 数据：对每个 0x20 字节元素调用 TextElement 析构，再 QArrayData::deallocate。
 // 名称：FUN_0007df90
 // 地址：0x7df90
 // 组件：libcfeasyconnect.so

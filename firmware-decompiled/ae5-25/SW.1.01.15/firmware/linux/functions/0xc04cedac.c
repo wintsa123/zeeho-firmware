@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_super_ns、kernfs_kill_sb 的调用。
+// 功能：销毁 sysfs 超级块：取超级块命名空间标签，调用 kernfs_kill_sb，再 kobj_ns_drop 释放命名空间引用。
 // 名称：sysfs_kill_sb
 // 地址：0xc04cedac
 // 组件：Linux

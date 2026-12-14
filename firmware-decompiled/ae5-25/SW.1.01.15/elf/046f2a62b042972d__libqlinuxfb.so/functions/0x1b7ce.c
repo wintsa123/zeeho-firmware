@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRegion::QRegion、QRegion::isEmpty 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QRegion::QRegion、FUN_0001c408、QRegion::isEmpty、QRegion::rects、FUN_0001b644，操作全局量 LAB_0001ba80，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001b7ce
 // 地址：0x1b7ce
 // 组件：libqlinuxfb.so

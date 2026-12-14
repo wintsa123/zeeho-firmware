@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_clone、mmioset 的调用。
+// 功能：处理netlink FIB查询请求：解析请求结构，调用fib_table_lookup查找路由，构造响应并通过netlink_unicast回给发送者。
 // 名称：nl_fib_input
 // 地址：0xc067cd34
 // 组件：Linux

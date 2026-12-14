@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_item_ex_i2d、ASN1_object_size 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ASN1_item_ex_i2d、ASN1_object_size、ASN1_put_object、ASN1_put_eoc、sk_num，使用字符串 "tasn_enc.c"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_001da688
 // 地址：0x1da688
 // 组件：libECSDK.so

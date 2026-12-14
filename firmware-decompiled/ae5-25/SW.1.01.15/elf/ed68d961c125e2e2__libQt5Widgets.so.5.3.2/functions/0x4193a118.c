@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::model、QWidget::ensurePolished 的调用。
+// 功能：实现 sizeHintForColumn：检查条件或比较数据并返回判断结果；调用 QTableView::sizeHintForColumn、QAbstractItemView::model、QWidget::ensurePolished、QHeaderView::resizeContentsPrecision、QHeaderView::visualIndexAt，操作全局量 LAB_4193a244、LAB_4193a26e，根据条件分支处理，包含循环遍历。
 // 名称：sizeHintForColumn
 // 地址：0x4193a118
 // 组件：libQt5Widgets.so.5.3.2

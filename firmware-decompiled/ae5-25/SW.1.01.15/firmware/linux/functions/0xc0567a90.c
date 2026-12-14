@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strstr、printk 的调用。
+// 功能：串口控制台 XON/XOFF 流控处理：匹配命令行 console=ttyS0 且满足设备状态时，根据参数和硬件寄存器修改 termios/硬件控制位以启用或处理流控。
 // 名称：console_xoff_xon
 // 地址：0xc0567a90
 // 组件：Linux

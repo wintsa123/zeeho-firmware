@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoHAL_IsFeatureAvailable、gcoBRUSH_ConstructColor 的调用。
+// 功能：实现 gco2D_ConstructColorBrush：处理相关业务逻辑；调用 gcoHAL_IsFeatureAvailable、gcoBRUSH_ConstructColor、gcoOS_DebugStatus2Name，操作全局量 DAT_00055520，根据条件分支处理。
 // 名称：gco2D_ConstructColorBrush
 // 地址：0x1c774
 // 组件：libGAL.so

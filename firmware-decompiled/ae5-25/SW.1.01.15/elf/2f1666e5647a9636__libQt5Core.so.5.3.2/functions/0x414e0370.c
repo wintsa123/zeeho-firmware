@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QThreadPoolPrivate::waitForDone、QThreadPoolPrivate::reset 的调用。
+// 功能：实现 waitForDone：执行同步、等待或加解锁操作；调用 QThreadPool::waitForDone、QThreadPoolPrivate::waitForDone、QThreadPoolPrivate::reset，根据条件分支处理，返回处理结果。
 // 名称：waitForDone
 // 地址：0x414e0370
 // 组件：libQt5Core.so.5.3.2

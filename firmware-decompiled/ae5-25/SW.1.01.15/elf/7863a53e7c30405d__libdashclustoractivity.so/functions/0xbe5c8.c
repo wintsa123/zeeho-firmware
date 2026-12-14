@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qt_metatype_id、QVariant::QVariant 的调用。
+// 功能：qVariantSetValue<QList<QString>>：把 QList<QString> 写入 QVariant；类型不匹配或为共享对象时构造临时 QVariant 并交换，否则更新类型并按原位拷贝赋值。
 // 名称：qVariantSetValue<QList<QString>>
 // 地址：0xbe5c8
 // 组件：libdashclustoractivity.so

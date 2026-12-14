@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x34 处的操作。
+// 功能：实现 BlockedStep：处理相关业务逻辑；调用 webrtc::intelligibility::VarianceArray::BlockedStep、FUN_00050cb8、FUN_00088518、FUN_00087e1c、FUN_00050c8c，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：BlockedStep
 // 地址：0x50ce0
 // 组件：gocsdk

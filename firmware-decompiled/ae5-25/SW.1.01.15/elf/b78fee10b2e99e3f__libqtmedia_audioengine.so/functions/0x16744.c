@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAudioInput::resume、QAudioDeviceInfo::isNull 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_00017050、QAudioInput::resume、QAudioDeviceInfo::isNull、FUN_00015ec4、QAudioDeviceInfo::nearestFormat，使用字符串 "2stateChanged(QAudio::State)"，并访问全局量 DAT_000179a8，根据条件分支处理。
 // 名称：FUN_00016744
 // 地址：0x16744
 // 组件：libqtmedia_audioengine.so

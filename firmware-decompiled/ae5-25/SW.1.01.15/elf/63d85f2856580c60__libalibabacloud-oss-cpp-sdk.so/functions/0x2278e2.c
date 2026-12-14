@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 compare_exchange_strong、find 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 compare_exchange_strong、find、end、std::thread::detach、erase，使用字符串 "it != threads_.end()"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_002278e2
 // 地址：0x2278e2
 // 组件：libalibabacloud-oss-cpp-sdk.so

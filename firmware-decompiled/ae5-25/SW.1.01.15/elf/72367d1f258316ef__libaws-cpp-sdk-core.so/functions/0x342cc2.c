@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_3 分派处理分支。
+// 功能：调用包装器：从 Any_data 取出 DeepCopyDirectory 回调对象后调用其 operator()，转调文件复制函数。
 // 名称：FUN_00342cc2
 // 地址：0x342cc2
 // 组件：libaws-cpp-sdk-core.so

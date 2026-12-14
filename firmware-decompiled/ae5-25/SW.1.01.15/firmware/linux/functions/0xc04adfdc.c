@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sync_inodes_sb 的调用。
+// 功能：超级块遍历回调：若 sb 处于只读状态(sb+0x34 bit31 即 SB_RDONLY)直接返回，否则调用 sync_inodes_sb(sb) 同步该文件系统的 inode 数据。
 // 名称：sync_inodes_one_sb
 // 地址：0xc04adfdc
 // 组件：Linux

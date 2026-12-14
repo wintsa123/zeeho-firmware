@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 iVar1 + 4。
+// 功能：估算数字模式编码位数：每 3 位 10 bit，余 1 位 +4、余 2 位 +7。
 // 名称：QRinput_estimateBitsModeNum
 // 地址：0x41ea8d2e
 // 组件：libcomviews.so.1.0.0

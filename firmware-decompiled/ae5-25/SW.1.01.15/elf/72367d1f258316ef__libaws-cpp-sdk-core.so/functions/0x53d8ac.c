@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_004ad504、FUN_00487198。
+// 功能：处理 kTLS 控制消息：从 cmsg 读取 TLS record 类型/偏移等元数据并写入连接状态；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0053d8ac
 // 地址：0x53d8ac
 // 组件：libaws-cpp-sdk-core.so

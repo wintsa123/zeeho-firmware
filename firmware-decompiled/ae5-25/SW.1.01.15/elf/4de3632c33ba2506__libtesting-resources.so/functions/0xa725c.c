@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 count、begin 的调用。
+// 功能：在过滤对象中查找名称：先查负向 unordered_set，未命中则在正向 vector 中匹配。
 // 名称：FUN_000a725c
 // 地址：0xa725c
 // 组件：libtesting-resources.so

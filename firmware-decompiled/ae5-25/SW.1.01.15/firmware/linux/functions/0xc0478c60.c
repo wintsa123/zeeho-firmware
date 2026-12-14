@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 iVar2 偏移 4 处的操作。
+// 功能：向 list_lru 添加对象：按对象所在 node 取对应 lru 锁，若 item 为空则加入链表、递增 nr_items 并在首次非空时置 active node 标志，返回是否新增。
 // 名称：list_lru_add
 // 地址：0xc0478c60
 // 组件：Linux

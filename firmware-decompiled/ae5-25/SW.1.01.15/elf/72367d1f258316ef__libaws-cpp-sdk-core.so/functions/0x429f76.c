@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_h1_stream_send_response 的调用。
+// 功能：发送 H1 响应：断言连接与消息非空后转调 aws_h1_stream_send_response
 // 名称：FUN_00429f76
 // 地址：0x429f76
 // 组件：libaws-cpp-sdk-core.so

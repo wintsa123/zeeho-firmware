@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、mutex_lock 的调用。
+// 功能：分配簇：加锁扫描 FAT 查找空闲项，标记为结束簇、收集并同步 buffer、更新 FSINFO；空间不足时返回 -ENOSPC 或 -ENOSPC/-EIO。
 // 名称：fat_alloc_clusters
 // 地址：0xc04d8a48
 // 组件：Linux

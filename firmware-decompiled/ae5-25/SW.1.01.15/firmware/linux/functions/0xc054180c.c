@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、lzo1x_1_do_compress 的调用。
+// 功能：LZO 通用 1X 压缩入口：先清零 16KB 哈希表（0x4000 项），调用 lzo1x_1_do_compress 压缩主体，再写入结束标记并回填输出长度与状态，返回 LZO 状态码。
 // 名称：lzogeneric1x_1_compress
 // 地址：0xc054180c
 // 组件：Linux

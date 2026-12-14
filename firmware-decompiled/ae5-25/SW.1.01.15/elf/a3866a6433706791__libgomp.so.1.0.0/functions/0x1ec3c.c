@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、DataMemoryBarrier 的调用。
+// 功能：实现 GOMP_sections_end_nowait：处理相关业务逻辑；调用 coprocessor_movefromRt、free、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess，操作全局量 LAB_00025744，根据条件分支处理，包含循环遍历。
 // 名称：GOMP_sections_end_nowait
 // 地址：0x1ec3c
 // 组件：libgomp.so.1.0.0

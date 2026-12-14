@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_internal_strncmp、__asan_internal_strlen 的调用。
+// 功能：实现 __asan_cplus_demangle_v3_callback：处理相关业务逻辑；调用 __asan_internal_strncmp、__asan_internal_strlen、__asan_cplus_demangle_init_info、__asan_cplus_demangle_mangled_name、FUN_000fb424，使用字符串 "_GLOBAL_"，根据条件分支处理，读写参数对象字段。
 // 名称：__asan_cplus_demangle_v3_callback
 // 地址：0xfbeb8
 // 组件：libasan.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：查询媒介事件：发送 GET EVENT STATUS 命令，解析事件与媒体状态到输出结构。
 // 名称：cdrom_get_media_event
 // 地址：0xc05b5b1c
 // 组件：Linux

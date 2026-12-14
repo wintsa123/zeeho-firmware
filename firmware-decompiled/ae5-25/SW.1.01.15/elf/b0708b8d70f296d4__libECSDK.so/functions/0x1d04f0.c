@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、CRYPTO_free 的调用。
+// 功能：实现 sk_deep_copy：复制、移动或整理数据；调用 CRYPTO_malloc、CRYPTO_free、memset、sk_free，使用字符串 "stack.c"，并访问全局量 LAB_001d059c，根据条件分支处理。
 // 名称：sk_deep_copy
 // 地址：0x1d04f0
 // 组件：libECSDK.so

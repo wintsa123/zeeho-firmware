@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QUnicodeTools::initScripts、qBadAlloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_41514080、FUN_415140ae、QUnicodeTools::initScripts、malloc、qBadAlloc，操作全局量 DAT_4164a6e4，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41513e40
 // 地址：0x41513e40
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtAvIsCleanUpFinished 的调用。
+// 功能：实现 CsrBtAvCmSdsUnregisterCfmHandlerCleanup：清理、释放相关资源或注销对象；调用 __stack_chk_fail、CsrBtAvIsCleanUpFinished，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CsrBtAvCmSdsUnregisterCfmHandlerCleanup
 // 地址：0x165248
 // 组件：libGbtsTask.so

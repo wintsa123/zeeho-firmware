@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、coprocessor_moveto 的调用。
+// 功能：用户态未定义指令入口：退出上下文跟踪后按 ARM/Thumb 与协处理器号查表分派 FPE/VFP 处理
 // 名称：__und_usr
 // 地址：0xc0410620
 // 组件：Linux

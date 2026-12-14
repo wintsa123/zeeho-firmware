@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bdi_unregister、bdi_exit 的调用。
+// 功能：销毁 bdi：先调 bdi_unregister 注销，再调 bdi_exit 释放资源。
 // 名称：bdi_destroy
 // 地址：0xc047564c
 // 组件：Linux

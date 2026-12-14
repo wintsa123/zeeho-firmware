@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 propertyOffset：处理相关业务逻辑；调用 QMetaObject::propertyOffset，包含循环遍历，返回处理结果。
 // 名称：propertyOffset
 // 地址：0x4159cf66
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的解锁路径（i2c_parent_unlock_bus），调用 rt_mutex_unlock。
+// 功能：mux 父总线解锁回调：取父适配器并调用其 unlock_bus 算法回调，然后释放父适配器的 rt_mutex。
 // 名称：i2c_parent_unlock_bus
 // 地址：0xc05edd48
 // 组件：Linux

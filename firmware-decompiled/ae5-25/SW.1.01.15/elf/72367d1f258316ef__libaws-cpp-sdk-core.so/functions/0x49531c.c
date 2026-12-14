@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_gettime、CARRY4 的调用。
+// 功能：用 clock_gettime(CLOCK_MONOTONIC) 读取单调时钟并写回纳秒值
 // 名称：FUN_0049531c
 // 地址：0x49531c
 // 组件：libaws-cpp-sdk-core.so

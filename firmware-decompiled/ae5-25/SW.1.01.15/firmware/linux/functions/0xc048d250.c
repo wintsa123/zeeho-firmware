@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cleancache_get_key 的调用。
+// 功能：cleancache inode 失效：零初始化文件键后调用 ops->invalidate_inode 使该 inode 的所有缓存页失效
 // 名称：__cleancache_invalidate_inode
 // 地址：0xc048d250
 // 组件：Linux

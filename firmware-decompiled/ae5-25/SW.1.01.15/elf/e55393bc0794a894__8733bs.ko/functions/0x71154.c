@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、ATOMIC_READ 的调用。
+// 功能：实现 rtw_priv_get：查询、读取或获取所需数据；调用 printk、ATOMIC_READ、rtw_msleep_os、mutex_lock_interruptible、rtw_mp_write_reg，使用字符串 "%s%sRTW: %s fail =>(padapter->bup == _FALSE …"，并访问全局量 DAT_00000004，按多分支选择处理路径。
 // 名称：rtw_priv_get
 // 地址：0x71154
 // 组件：8733bs.ko

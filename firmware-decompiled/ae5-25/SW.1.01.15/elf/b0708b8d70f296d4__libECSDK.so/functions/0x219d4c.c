@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cms_get0_enveloped、ERR_put_error 的调用。
+// 功能：实现 CMS_add0_recipient_key：设置、写入或发送数据；调用 cms_get0_enveloped、ERR_put_error、ASN1_item_new、sk_push、ASN1_STRING_set0，使用字符串 "cms_env.c"，并访问全局量 DAT_002e87f8，根据条件分支处理。
 // 名称：CMS_add0_recipient_key
 // 地址：0x219d4c
 // 组件：libECSDK.so

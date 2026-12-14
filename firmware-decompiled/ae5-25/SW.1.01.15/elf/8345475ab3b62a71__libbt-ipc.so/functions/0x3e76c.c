@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：inquiry 结果处理的末尾共享片段：把设备记录写入缓存、填充 CarPlay UUID、上报 EVENT_SRV_DEVICE_FOUND 并递增环形计数。
 // 名称：FUN_0003e76c
 // 地址：0x3e76c
 // 组件：libbt-ipc.so

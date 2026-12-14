@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：由 fb_videomode 还原 fb_var_screeninfo：xres/yres 取模式宽高，xres_virtual/yres_virtual 等于宽高，xoffset/yoffset 清零，复制 pixclock、边距、hsync/vsync 长度以及 sync/vmode 标志到 var 对应字段。
 // 名称：fb_videomode_to_var
 // 地址：0xc054bfc0
 // 组件：Linux

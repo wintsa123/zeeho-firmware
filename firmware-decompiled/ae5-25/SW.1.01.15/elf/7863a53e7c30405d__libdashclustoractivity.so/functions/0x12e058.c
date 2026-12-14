@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、QList 的调用。
+// 功能：RideDataInfo::testFunc：按 DAT_021368a0%10 分派测试场景——0 置未绑定，1 置到期并按测试数据高位的位域构造 3/6 种信息类型列表并调用 FUN_0012a9a0 生成假记录，2 清标志并在 m_valueValid(0xd9)==0 时 requestData，3/4/5/6 分别换用 3/2/6/6 种类型列表，7/8 设 this+0x90 为 2/4，9 生成记录后 writeDataToFile/readDataFromFile；各分支均清空并重置 this+0x88 与 this+0x8c 月份列表，调用 SetRideInfo(this, local_f58, local_fb0) 写入测试记录；随后若 this[0xda]!=0 且配置位允许则 this+0xc0=0xffffff60，重置 this+0x78 点列表、调用虚函数 +0x128(Init)，并令 DAT_021368a0 自增。
 // 名称：testFunc
 // 地址：0x12e058
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 *param_2 与掩码 0xfe 按位与的结果是否为零。
+// 功能：实现 rtw_tim_map_anyone_be_set_exclude_aid0：设置、写入或发送数据；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0x14b9。
 // 名称：rtw_tim_map_anyone_be_set_exclude_aid0
 // 地址：0x41e7a
 // 组件：8733bs.ko

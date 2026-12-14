@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_gross_lock、kmem_cache_alloc 的调用。
+// 功能：目录读取（readdir）实现：持全局锁遍历 yaffs_obj 的子对象链表，按 ctx->pos 跳过已读项，逐项调用 VFS 填充回调传入名称、inode 号与 d_type，用临时缓存节点链表保证遍历期间对象存续并同步目录偏移。
 // 名称：yaffs_iterate
 // 地址：0xc04ee774
 // 组件：Linux

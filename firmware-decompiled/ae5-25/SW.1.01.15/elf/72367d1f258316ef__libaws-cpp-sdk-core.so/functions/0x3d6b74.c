@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocate、__allocated_ptr 的调用。
+// 功能：为 shared_ptr<Aws::Auth::STSAssumeRoleWebIdentityCredentialsProvider> 分配内嵌对象的 _Sp_counted_ptr_inplace 控制块，并返回带自动回滚的 __allocated_ptr 守卫。
 // 名称：__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<Aws::Auth::STSAssumeRoleWebIdentityCredentialsProvider,std::allocator<Aws::Auth::STSAssumeRoleWebIdentityCredentialsProvider>,(__gnu_cxx::_Lock_policy)2>>>
 // 地址：0x3d6b74
 // 组件：libaws-cpp-sdk-core.so

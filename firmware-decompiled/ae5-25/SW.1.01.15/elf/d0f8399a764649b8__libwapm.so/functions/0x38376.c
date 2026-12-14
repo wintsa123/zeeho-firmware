@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AudioBuffer::AudioBuffer 的调用。
+// 功能：实现 InitializeLocked：初始化、分配或创建对象并建立所需关联；调用 webrtc::AudioProcessingImpl::InitializeLocked、operator_new、AudioBuffer::AudioBuffer，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：InitializeLocked
 // 地址：0x38376
 // 组件：libwapm.so

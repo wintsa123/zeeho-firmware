@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_busy_loop 的调用。
+// 功能：socket poll 入口：在协议支持且存在 NAPI 时先尝试 sk_busy_loop 忙轮询，再调用 sock->ops->poll 并或上额外事件位返回。
 // 名称：sock_poll
 // 地址：0xc0616554
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlRelaxNGSetValidErrors、xmlRelaxNGSetValidStructuredErrors 的调用。
+// 功能：实现 xmlTextReaderSetStructuredErrorHandler：输出日志或调试信息；调用 xmlRelaxNGSetValidErrors、xmlRelaxNGSetValidStructuredErrors、xmlSchemaSetValidErrors、xmlSchemaSetValidStructuredErrors，操作全局量 LAB_0008ebbe_1、LAB_0008f0f4_1，根据条件分支处理，读写参数对象字段。
 // 名称：xmlTextReaderSetStructuredErrorHandler
 // 地址：0x91694
 // 组件：libxml2.so.2.7.8

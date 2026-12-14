@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 function、TransferHandle::TransferHandle 的调用。
+// 功能：TransferManager::DownloadFile（输入流工厂重载）：构造共享 DownloadConfiguration/TransferHandle、应用配置与上下文、加入任务表并投递 DoDownload。
 // 名称：DownloadFile
 // 地址：0x38ccc
 // 组件：libvehiclesignalmodule.so

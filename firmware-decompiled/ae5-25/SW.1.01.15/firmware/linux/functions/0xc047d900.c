@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mlock_fixup、_cond_resched 的调用。
+// 功能：应用 mlockall 标志：更新 mm->def_flags 中的 VM_LOCKED 继承位，遍历所有 VMA 调用 mlock_fixup 设置/清除当前锁定，忽略单个错误。
 // 名称：apply_mlockall_flags
 // 地址：0xc047d900
 // 组件：Linux

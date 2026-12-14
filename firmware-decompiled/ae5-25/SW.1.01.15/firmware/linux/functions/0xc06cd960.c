@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：可被杀死信号中断的获取互斥锁快路径(mutex_lock_killable)：原子递减锁计数，非负返回0；否则调用 __mutex_lock_killable_slowpath 进入慢路径并返回其结果。
 // 名称：mutex_lock_killable
 // 地址：0xc06cd960
 // 组件：Linux

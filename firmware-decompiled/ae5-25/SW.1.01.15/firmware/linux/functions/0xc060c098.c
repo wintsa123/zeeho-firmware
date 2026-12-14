@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hid_resolv_usage、strlen 的调用。
+// 功能：把一次 HID input 事件解析成可读 usage 名称并连同数值追加到调试事件 fifo。
 // 名称：hid_dump_input
 // 地址：0xc060c098
 // 组件：Linux

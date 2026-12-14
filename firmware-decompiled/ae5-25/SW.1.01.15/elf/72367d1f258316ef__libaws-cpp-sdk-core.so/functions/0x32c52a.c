@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 select_on_container_copy_construction 的调用。
+// 功能：按 allocator_traits 规则选择容器拷贝时使用的分配器
 // 名称：_S_select_on_copy
 // 地址：0x32c52a
 // 组件：libaws-cpp-sdk-core.so

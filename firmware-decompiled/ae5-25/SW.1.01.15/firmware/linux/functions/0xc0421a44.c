@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 file_ns_capable、seq_printf 的调用。
+// 功能：打印资源树节点：按深度缩进输出 start-end 范围与资源名称。
 // 名称：r_show
 // 地址：0xc0421a44
 // 组件：Linux

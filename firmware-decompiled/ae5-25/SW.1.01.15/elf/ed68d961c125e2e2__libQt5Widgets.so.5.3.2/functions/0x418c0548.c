@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::realloc、QHashData::nextNode 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::realloc、FUN_418c0504、QHashData::nextNode、QListData::append、FUN_4187ead6，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_418c0548
 // 地址：0x418c0548
 // 组件：libQt5Widgets.so.5.3.2

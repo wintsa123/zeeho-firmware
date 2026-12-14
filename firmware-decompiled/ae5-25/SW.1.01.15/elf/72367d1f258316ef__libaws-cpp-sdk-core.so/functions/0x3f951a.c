@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_assign 的调用。
+// 功能：把 UnmanagedConnection 的 this 与控制块写入其 enable_shared_from_this 弱引用，供后续 weak_from_this 使用。
 // 名称：_M_weak_assign<Aws::Crt::Http::UnmanagedConnection>
 // 地址：0x3f951a
 // 组件：libaws-cpp-sdk-core.so

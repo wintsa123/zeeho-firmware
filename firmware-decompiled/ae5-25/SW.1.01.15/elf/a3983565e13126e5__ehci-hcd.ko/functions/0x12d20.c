@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：实现 ehci_suspend：处理相关业务逻辑；调用 msleep、FUN_00012a94、disableIRQinterrupts、DataSynchronizationBarrier、SCARRY4，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：ehci_suspend
 // 地址：0x12d20
 // 组件：ehci-hcd.ko

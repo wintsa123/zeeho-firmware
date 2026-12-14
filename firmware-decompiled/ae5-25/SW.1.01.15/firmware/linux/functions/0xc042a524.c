@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kthread_data 的调用。
+// 功能：获取当前 worker 正在执行的工作：调用 kthread_data 取得 worker 描述，返回其中的 current_work 字段。
 // 名称：current_work
 // 地址：0xc042a524
 // 组件：Linux

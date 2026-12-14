@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RSA_size、EVP_MD_size 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_0013747c、RSA_size、EVP_MD_size、RSA_bits、ERR_put_error，使用字符串 "crypto/rsa/rsa_pmeth.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0013bf3a
 // 地址：0x13bf3a
 // 组件：libcrypto.so.1.1

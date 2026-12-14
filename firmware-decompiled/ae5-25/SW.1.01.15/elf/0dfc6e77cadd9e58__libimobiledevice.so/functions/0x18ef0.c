@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen64、fseek 的调用。
+// 功能：实现 buffer_read_from_filename：查询、读取或获取所需数据；调用 fopen64、fseek、ftell、rewind、malloc，使用字符串 "rb"，根据条件分支处理，读写参数对象字段。
 // 名称：buffer_read_from_filename
 // 地址：0x18ef0
 // 组件：libimobiledevice.so

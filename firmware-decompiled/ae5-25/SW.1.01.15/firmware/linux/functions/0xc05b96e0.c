@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的设置路径（usb_set_device_initiated_lpm），调用 usb_control_msg、dev_warn。
+// 功能：启用/禁用设备发起的 USB LPM 状态（U1/U2/U3）：发送 SET_FEATURE/CLEAR_FEATURE 控制请求并记录结果。
 // 名称：usb_set_device_initiated_lpm
 // 地址：0xc05b96e0
 // 组件：Linux

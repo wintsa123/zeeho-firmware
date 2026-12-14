@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 WebRtcSpl_ElementwiseVectorMult：处理相关业务逻辑；包含循环遍历，读写参数对象字段。
 // 名称：WebRtcSpl_ElementwiseVectorMult
 // 地址：0x2801c
 // 组件：libwapm.so

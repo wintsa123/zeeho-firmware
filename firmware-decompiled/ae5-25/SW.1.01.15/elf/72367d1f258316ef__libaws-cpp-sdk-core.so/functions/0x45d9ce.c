@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_calloc 的调用。
+// 功能：将解析得到的地址列表写入主机缓存并更新记录状态
 // 名称：FUN_0045d9ce
 // 地址：0x45d9ce
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、strlen 的调用。
+// 功能：request_key 核心流程：先在进程 keyring 中搜索，未命中则确定目标 keyring、分配并链接新 key、建立 request_key_auth 授权并触发构造（进程内构造或 /sbin/request-key），处理已存在/竞争与错误路径。
 // 名称：request_key_and_link
 // 地址：0xc0502d20
 // 组件：Linux

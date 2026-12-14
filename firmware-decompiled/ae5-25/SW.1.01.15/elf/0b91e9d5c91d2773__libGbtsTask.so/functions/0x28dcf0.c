@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0。
+// 功能：实现 CsrBtUtilBllFindDataPointer：查询、读取或获取所需数据；调用 __stack_chk_fail，操作全局量 LAB_0028dd1c，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtUtilBllFindDataPointer
 // 地址：0x28dcf0
 // 组件：libGbtsTask.so

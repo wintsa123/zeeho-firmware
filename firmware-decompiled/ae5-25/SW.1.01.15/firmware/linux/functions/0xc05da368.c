@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：在 Android 配置中按名称启用函数：遍历函数名表 strcmp 找到对应 android_function，并将其节点加入 config 的函数链表。
 // 名称：android_enable_function
 // 地址：0xc05da368
 // 组件：Linux

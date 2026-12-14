@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_gettime、bw_debug 的调用。
+// 功能：设置蓝牙芯片串口波特率并用 clock_gettime 统计耗时。
 // 名称：FUN_00031428
 // 地址：0x31428
 // 组件：libbt-ipc.so

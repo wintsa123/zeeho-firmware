@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rt_mutex_trylock、rt_mutex_unlock 的调用。
+// 功能：mux 总线 trylock：尝试加锁父适配器互斥锁，若带分离段标志则再调用父适配器的 trylock_bus 回调。
 // 名称：i2c_mux_trylock_bus
 // 地址：0xc05eddc4
 // 组件：Linux

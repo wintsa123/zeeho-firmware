@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_gettime 的调用。
+// 功能：实现 av_gettime_relative：处理相关业务逻辑；调用 clock_gettime，返回处理结果。
 // 名称：av_gettime_relative
 // 地址：0x3c9d0
 // 组件：libavutil.so.54.15.100

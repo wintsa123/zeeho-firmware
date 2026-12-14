@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、obj_malloc 的调用。
+// 功能：zsmalloc 分配对象入口：按大小选择 size class 与空闲 zspage，取槽或分配新页构建 zspage（create_page_chain/SetPageMovable），返回对象 handle
 // 名称：zs_malloc
 // 地址：0xc048dfe8
 // 组件：Linux

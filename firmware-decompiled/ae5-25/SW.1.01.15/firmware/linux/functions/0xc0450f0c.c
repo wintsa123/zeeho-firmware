@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __unqueue_futex、software_udf 的调用。
+// 功能：从 futex 等待队列移除 PI 等待项，断言 pi_state 非空，递减 pi_state 引用并清空等待项中的 pi_state 指针。
 // 名称：unqueue_me_pi
 // 地址：0xc0450f0c
 // 组件：Linux

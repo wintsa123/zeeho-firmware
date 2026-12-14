@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpufreq_cpu_get、down_read 的调用。
+// 功能：读取 CPU 当前频率的对外接口：取得 policy 引用并在 policy 读锁下调用 __cpufreq_get。
 // 名称：cpufreq_get
 // 地址：0xc05f18dc
 // 组件：Linux

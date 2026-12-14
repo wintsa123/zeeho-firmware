@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::_M_dispose 的调用。
+// 功能：获取已连接客户端的 IP 字符串：返回值为 std::string，连接对象存在时复制其 +0x14 偏移的字符串，否则返回空串。
 // 名称：getConnectedClientIP[abi:cxx11]
 // 地址：0x4fae8
 // 组件：libapis.so.1.0.0

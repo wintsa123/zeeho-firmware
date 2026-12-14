@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、rtc_timer_init 的调用。
+// 功能：初始化 alarmtimer 框架：清零 alarmtimer 工作结构、设置定时器基础、注册 POSIX 时钟与 RTC 定时器，并注册平台驱动/设备和类接口，失败时回滚。
 // 名称：alarmtimer_init
 // 地址：0xc07e3ec0
 // 组件：Linux

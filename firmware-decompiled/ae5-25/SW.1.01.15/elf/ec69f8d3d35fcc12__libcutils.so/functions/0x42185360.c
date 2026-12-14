@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __system_property_get、strlen 的调用。
+// 功能：实现 property_get：查询、读取或获取所需数据；调用 __system_property_get、strlen、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：property_get
 // 地址：0x42185360
 // 组件：libcutils.so

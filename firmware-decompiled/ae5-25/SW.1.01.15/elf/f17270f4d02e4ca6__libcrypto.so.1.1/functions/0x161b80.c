@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_get0_pubkey_bitstr、EVP_Digest 的调用。
+// 功能：实现 X509_pubkey_digest：处理相关业务逻辑；调用 X509_get0_pubkey_bitstr、EVP_Digest，根据条件分支处理，返回处理结果。
 // 名称：X509_pubkey_digest
 // 地址：0x161b80
 // 组件：libcrypto.so.1.1

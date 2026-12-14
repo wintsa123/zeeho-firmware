@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_samples_get_buffer_size、av_malloc 的调用。
+// 功能：实现 av_samples_alloc：初始化、分配或创建对象并建立所需关联；调用 av_samples_get_buffer_size、av_malloc、av_samples_fill_arrays、av_free、av_samples_set_silence，根据条件分支处理，返回处理结果。
 // 名称：av_samples_alloc
 // 地址：0x2e98c
 // 组件：libavutil.so.54.15.100

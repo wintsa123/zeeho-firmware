@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtAvrcpUtilConnectAcceptCancel、CsrBtAvrcpUtilGo2Busy 的调用。
+// 功能：实现 CsrBtAvrcpDeactivateReqIdleState：处理相关业务逻辑；调用 CsrBtAvrcpUtilConnectAcceptCancel、CsrBtAvrcpUtilGo2Busy、CsrBtAvrcpDeactivateCfmSend、CsrBtAvrcpUtilGo2Idle、__stack_chk_fail，操作全局量 LAB_0016af70，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvrcpDeactivateReqIdleState
 // 地址：0x16af0c
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：在 /proc/sysvipc/msg 中输出一条消息队列记录：用 seq_printf 打印 msqid、key、权限位、cbytes、qnum、lspid/lrpid 及 ct ime/stime/rtime 等字段。
 // 名称：sysvipc_msg_proc_show
 // 地址：0xc04fbbe0
 // 组件：Linux

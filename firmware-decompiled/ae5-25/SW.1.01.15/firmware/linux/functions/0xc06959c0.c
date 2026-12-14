@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unix_stream_read_generic 的调用。
+// 功能：unix 流 recvmsg 入口：调用 unix_stream_read_generic 处理接收。
 // 名称：unix_stream_recvmsg
 // 地址：0xc06959c0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_internal_strlen、__asan_cplus_demangle_init_info 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __asan_internal_strlen、__asan_cplus_demangle_init_info、__asan_cplus_demangle_mangled_name，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00035b94
 // 地址：0x35b94
 // 组件：libubsan.so.1.0.0

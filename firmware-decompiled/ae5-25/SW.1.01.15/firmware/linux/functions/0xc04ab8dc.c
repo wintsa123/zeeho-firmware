@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：同步整个 super_block 的全部 inode：由 sb->s_bdi(0x70) 取 wb，构造 WB_SYNC_ALL 的 writeback_work(nr_to_write=INT_MAX、sync_mode 0x10)并 wb_queue_work 提交、wb_wait_for_completion 等待；随后加锁 sb+0x2d8，遍历 sb->s_inodes_wb(0x2f0) 链表，对仍有 tagged 回写页(mapping_tagged(...,1)) 的 inode 做 __iget/filemap_fdatawait_keep_errors/_cond_resched/iput 等待，直到所有页写回完成，最后解锁。
 // 名称：sync_inodes_sb
 // 地址：0xc04ab8dc
 // 组件：Linux

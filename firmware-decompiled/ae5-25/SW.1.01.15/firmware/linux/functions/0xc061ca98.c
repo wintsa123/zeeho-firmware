@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、mmiocpy 的调用。
+// 功能：将 skb 数据拷贝到线性缓冲区并计算校验和；CHECKSUM_PARTIAL 报文把折叠后的 16 位校验和写回 csum_offset 指向的位置。
 // 名称：skb_copy_and_csum_dev
 // 地址：0xc061ca98
 // 组件：Linux

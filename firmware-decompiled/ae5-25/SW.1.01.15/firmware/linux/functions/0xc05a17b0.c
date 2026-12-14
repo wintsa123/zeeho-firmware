@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdev_prefix_printk、sd_sync_cache 的调用。
+// 功能：挂起 sd 设备：若开启写缓存则打印 Synchronizing SCSI cache 并调用 sd_sync_cache 刷新缓存，再按 manage_start_stop 等条件打印 Stopping disk 并调用 sd_start_stop_device 停转，返回错误码。
 // 名称：sd_suspend_common
 // 地址：0xc05a17b0
 // 组件：Linux

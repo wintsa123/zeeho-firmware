@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_mallocz、av_freep 的调用。
+// 功能：实现 av_buffer_create：初始化、分配或创建对象并建立所需关联；调用 av_mallocz、av_freep，根据条件分支处理。
 // 名称：av_buffer_create
 // 地址：0x1b658
 // 组件：libavutil.so.54.15.100

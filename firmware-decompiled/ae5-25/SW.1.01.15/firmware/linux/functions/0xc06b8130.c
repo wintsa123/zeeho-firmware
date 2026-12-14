@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：修正IPv6选项指针与长度：补齐未设置选项的默认缓冲并重置hopopt/dstop/rthdr/tclass等长度字段。
 // 名称：ipv6_fixup_options
 // 地址：0xc06b8130
 // 组件：Linux

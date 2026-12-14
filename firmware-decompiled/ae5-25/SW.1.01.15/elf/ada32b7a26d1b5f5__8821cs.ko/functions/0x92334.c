@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_spinlock_init、hal_load_txpwr_info 的调用。
+// 功能：实现 rtw_hal_dm_init：初始化、分配或创建对象并建立所需关联；调用 _rtw_spinlock_init、hal_load_txpwr_info、phy_load_tx_power_ext_info，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_hal_dm_init
 // 地址：0x92334
 // 组件：8821cs.ko

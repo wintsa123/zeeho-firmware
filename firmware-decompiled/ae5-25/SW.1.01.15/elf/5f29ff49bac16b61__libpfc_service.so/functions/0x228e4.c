@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GL_TimerDelete、munmap 的调用。
+// 功能：实现 SAR_ADC_disable：清理、释放相关资源或注销对象；调用 GL_TimerDelete、munmap、__android_log_print、close，使用字符串 "SAR_adc"，并访问全局量 DAT_00038410，根据条件分支处理。
 // 名称：SAR_ADC_disable
 // 地址：0x228e4
 // 组件：libpfc_service.so

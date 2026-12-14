@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cdev_del、kfree 的调用。
+// 功能：注销适配器对应的 i2c-dev 实例：在全局链表按编号查找后删除字符设备与内核对象、释放 i2c_dev，并销毁 /dev/i2c-N 节点。
 // 名称：i2cdev_detach_adapter.part.0
 // 地址：0xc05eda24
 // 组件：Linux

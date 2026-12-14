@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 iVar2 偏移 0x28 处的操作。
+// 功能：实现 afc_file_write：设置、写入或发送数据；调用 pthread_mutex_lock、FUN_0001a3dc、FUN_0001a4c8、pthread_mutex_unlock，根据条件分支处理，读写参数对象字段。
 // 名称：afc_file_write
 // 地址：0x1af20
 // 组件：libimobiledevice-1.0.so.6.0.1

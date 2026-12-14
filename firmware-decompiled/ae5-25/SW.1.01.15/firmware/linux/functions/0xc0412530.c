@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pfn_valid、sg_alloc_table 的调用。
+// 功能：DMA 缓冲导出为 scatterlist：校验 pfn 合法性，分配单表项 sg_table 并填入页与长度
 // 名称：arm_dma_get_sgtable
 // 地址：0xc0412530
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_ctrl、RAND_priv_bytes 的调用。
+// 功能：实现 EVP_CIPHER_CTX_rand_key：处理相关业务逻辑；调用 EVP_CIPHER_CTX_ctrl、RAND_priv_bytes，根据条件分支处理，返回处理结果。
 // 名称：EVP_CIPHER_CTX_rand_key
 // 地址：0x10bc6c
 // 组件：libcrypto.so.1.1

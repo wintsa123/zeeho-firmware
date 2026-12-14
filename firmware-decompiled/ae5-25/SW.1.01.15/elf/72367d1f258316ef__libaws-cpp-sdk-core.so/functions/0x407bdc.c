@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：初始化空链表：设置 head/tail 哨兵，使首尾自环。
 // 名称：FUN_00407bdc
 // 地址：0x407bdc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtMemCpyUnpack、dm_sm_update_device_link_key 的调用。
+// 功能：实现 dm_sm_handle_key_request_rsp：解析输入并执行相应处理流程；调用 CsrBtMemCpyUnpack、dm_sm_update_device_link_key、dm_sm_current_link_key_acceptable、ap_is_log_enable、get_log_level，使用字符串 "%s dm_sm_accept:%d"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：dm_sm_handle_key_request_rsp
 // 地址：0x265210
 // 组件：libGbtsTask.so

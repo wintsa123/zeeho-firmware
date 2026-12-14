@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsArray 的调用。
+// 功能：判断节点是否为 JSON 数组类型。
 // 名称：IsListType
 // 地址：0x369c0e
 // 组件：libaws-cpp-sdk-core.so

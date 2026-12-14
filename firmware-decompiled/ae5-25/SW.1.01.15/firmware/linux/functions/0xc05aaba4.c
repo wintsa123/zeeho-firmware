@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mtd_read_fact_prot_reg、mtd_read_user_prot_reg 的调用。
+// 功能：选择 OTP 文件模式：按请求模式 0/1/2 分别关闭、选择工厂保护区或用户保护区，通过 read_fact_prot_reg/read_user_prot_reg 探测区域是否可用，不支持时返回 -EOPNOTSUPP，成功则记录 otp_mode。
 // 名称：otp_select_filemode
 // 地址：0xc05aaba4
 // 组件：Linux

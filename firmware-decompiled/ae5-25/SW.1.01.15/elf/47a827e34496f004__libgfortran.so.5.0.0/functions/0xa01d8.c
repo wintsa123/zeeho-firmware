@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_runtime_error、memcpy 的调用。
+// 功能：实现 _gfortran_spread_char：处理相关业务逻辑；调用 _gfortran_runtime_error、spread、FUN_000229a8、memcpy，使用字符串 "return rank too large in spread()"，并访问全局量 LAB_0009fe54，根据条件分支处理。
 // 名称：_gfortran_spread_char
 // 地址：0xa01d8
 // 组件：libgfortran.so.5.0.0

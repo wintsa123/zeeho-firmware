@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、s2i_ASN1_OCTET_STRING 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 strcmp、s2i_ASN1_OCTET_STRING、ASN1_STRING_type_new、ERR_put_error、EVP_sha1，使用字符串 "hash"，并访问全局量 LAB_001ebfc0，根据条件分支处理。
 // 名称：FUN_001ebf38
 // 地址：0x1ebf38
 // 组件：libECSDK.so

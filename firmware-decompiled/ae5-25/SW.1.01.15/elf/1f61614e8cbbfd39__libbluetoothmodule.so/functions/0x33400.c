@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：触发“电话通话结束”隐式规则：构造名称 bluetooth、类型 2、值 4 的 ImplicitSource，并通过 ImplicitRuleTrigger 触发。
 // 名称：ruleTriggerPhoneCallEnd
 // 地址：0x33400
 // 组件：libbluetoothmodule.so

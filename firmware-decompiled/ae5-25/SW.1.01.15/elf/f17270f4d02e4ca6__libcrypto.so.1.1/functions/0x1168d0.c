@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 CRYPTO_get_mem_functions：查询、读取或获取所需数据；操作全局量 DAT_001dc0bc、DAT_001dc0c0，根据条件分支处理。
 // 名称：CRYPTO_get_mem_functions
 // 地址：0x1168d0
 // 组件：libcrypto.so.1.1

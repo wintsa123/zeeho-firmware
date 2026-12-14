@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：取IPv6路由dst的hoplimit：存在dst时读入其hoplimit，否则返回默认值。
 // 名称：ip6_dst_hoplimit
 // 地址：0xc06bef24
 // 组件：Linux

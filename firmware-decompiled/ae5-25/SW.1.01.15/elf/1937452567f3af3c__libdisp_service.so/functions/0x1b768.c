@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。
+// 功能：实现 SetSupFrontPanelLayerON：设置、写入或发送数据；调用 BpDispControl::SetSupFrontPanelLayerON、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，返回处理结果。
 // 名称：SetSupFrontPanelLayerON
 // 地址：0x1b768
 // 组件：libdisp_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_node_type、plist_to_xml 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 plist_get_node_type、plist_to_xml、plist_new_data、free、plist_copy，根据条件分支处理，返回处理结果。
 // 名称：FUN_000210b4
 // 地址：0x210b4
 // 组件：libimobiledevice-1.0.so.6.0.1

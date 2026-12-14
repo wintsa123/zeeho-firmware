@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainter::pen、QPen::QPen 的调用。
+// 功能：实现 draw：处理相关业务逻辑；调用 QTextLine::draw、FUN_41b22946、QPainter::pen、QPen::QPen、QTextFormat::property，操作全局量 LAB_41b1f41e、LAB_41b1f43c，根据条件分支处理，包含循环遍历。
 // 名称：draw
 // 地址：0x41b1f286
 // 组件：libQt5Gui.so.5.3.2

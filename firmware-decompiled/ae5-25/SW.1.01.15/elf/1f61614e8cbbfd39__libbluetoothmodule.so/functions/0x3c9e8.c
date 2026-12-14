@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：关闭蓝牙服务，返回底层调用是否非零。
 // 名称：BTIMPL_SetServiceDisable
 // 地址：0x3c9e8
 // 组件：libbluetoothmodule.so

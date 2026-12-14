@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strstr、builtin_strncpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strstr、FUN_0005ca18、builtin_strncpy、strchr、strlen，使用字符串 "conf=sta-"，并访问全局量 LAB_0005cb8e，根据条件分支处理。
 // 名称：FUN_0005cb08
 // 地址：0x5cb08
 // 组件：hostapd

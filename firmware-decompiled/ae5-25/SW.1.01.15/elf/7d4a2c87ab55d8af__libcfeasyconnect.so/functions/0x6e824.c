@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：电机温度显示：0xff 显示 "--"，否则减去40偏移并按温度单位转换，带一位小数输出到 UI 槽 +0x1c8。
 // 名称：slots_motor_temp
 // 地址：0x6e824
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 si_meminfo、kmem_cache_create 的调用。
+// 功能：初始化 inet_peer 缓存：按系统内存大小调整 peer 阈值，创建 inet_peer_cache slab 缓存，并初始化 peer 定时器与垃圾回收参数。
 // 名称：inet_initpeers
 // 地址：0xc07ef118
 // 组件：Linux

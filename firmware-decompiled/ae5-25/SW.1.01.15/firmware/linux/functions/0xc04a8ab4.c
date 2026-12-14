@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：RCU 版 hlist 带表头定位：与 seq_hlist_start_head 逻辑一致，用于在 RCU 读锁下定位 pos 对应的节点或表头哨兵
 // 名称：seq_hlist_start_head_rcu
 // 地址：0xc04a8ab4
 // 组件：Linux

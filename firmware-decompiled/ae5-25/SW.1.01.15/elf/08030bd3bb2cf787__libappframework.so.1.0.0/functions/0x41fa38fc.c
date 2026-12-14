@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ImplicitRuleManagerImpl::self、QSharedPointer 的调用。
+// 功能：获取隐式规则管理器接口共享指针：调用 ImplicitRuleManagerImpl::self() 取单例并返回其共享指针拷贝。
 // 名称：self
 // 地址：0x41fa38fc
 // 组件：libappframework.so.1.0.0

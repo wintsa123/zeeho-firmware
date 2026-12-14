@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回整型向量载荷的 RTTI 类型信息。
 // 名称：type
 // 地址：0x50e78
 // 组件：libECSDKFramework.so

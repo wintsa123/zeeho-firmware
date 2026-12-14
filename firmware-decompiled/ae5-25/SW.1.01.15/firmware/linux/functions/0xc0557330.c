@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的刷新路径（tty_perform_flush），调用 tty_check_change、tty_ldisc_ref_wait、__tty_perform_flush。
+// 功能：tty 缓冲清理入口：调用 tty_check_change 校验进程组权限，取 ldisc 引用后执行 __tty_perform_flush，完成后释放引用
 // 名称：tty_perform_flush
 // 地址：0xc0557330
 // 组件：Linux

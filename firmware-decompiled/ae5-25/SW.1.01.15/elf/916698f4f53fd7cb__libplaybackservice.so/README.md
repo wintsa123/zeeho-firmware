@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 126 · 未确认 29 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 27 · 已解释 0 · 剩余疑点 27
+正文 126 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 27 · 已解释 0 · 剩余疑点 27
 
 原件路径 `filesystems/spsdk/lib/libplaybackservice.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · destroyCallee、\~MetaDataService。以下功能依据静态注释推断。
+共享库 · name、transform。以下功能依据静态注释推断。
 
-- [0x136ac](functions/0x136ac.c) MetaDataService：销毁 Callee。
-- [0x136b8](functions/0x136b8.c) 析构 MetaDataService 对象。
-- [0x136e4](functions/0x136e4.c) 析构 MetaDataService 对象。
+- [0x136a0](functions/0x136a0.c) 实现 name：处理相关业务逻辑；调用 MetaDataService::name，使用字符串 "MetaDataService"，返回处理结果。
+- [0x13788](functions/0x13788.c) 实现 name：处理相关业务逻辑；调用 PlayerService::name，使用字符串 "PlayerService"，返回处理结果。
+- [0x1387c](functions/0x1387c.c) 实现 transform：转换、编码或序列化数据；调用 block、ServerMetaData::transform、operator\_new、Parameter::Parameter、Parameter::readInt，使用字符串 "&lt;3&gt;\[xxxxxxxxxx\]\[%s %s %s %d\] ERR:"，并访问全局量 LAB\_00013b6e，按多分支选择处理路径。
 
 ## 调用线索
 
-[0x136e4](functions/0x136e4.c) → [0x13744](functions/0x13744.c) · [0x13350](functions/0x13350.c) → [0x135d8](functions/0x135d8.c) · [0x133d0](functions/0x133d0.c) → [0x13838](functions/0x13838.c) · [0x13550](functions/0x13550.c) → [0x13744](functions/0x13744.c) · [0x1365c](functions/0x1365c.c) → [0x135fc](functions/0x135fc.c)
+[0x13350](functions/0x13350.c) → [0x135d8](functions/0x135d8.c) · [0x133d0](functions/0x133d0.c) → [0x13838](functions/0x13838.c) · [0x13550](functions/0x13550.c) → [0x13744](functions/0x13744.c) · [0x1365c](functions/0x1365c.c) → [0x135fc](functions/0x135fc.c) · [0x136e4](functions/0x136e4.c) → [0x13744](functions/0x13744.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

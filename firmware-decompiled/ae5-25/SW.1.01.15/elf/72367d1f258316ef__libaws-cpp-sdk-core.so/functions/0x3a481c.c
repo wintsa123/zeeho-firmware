@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：SsoSession::SetName：将 name 字符串赋值到会话名称成员。
 // 名称：SetName
 // 地址：0x3a481c
 // 组件：libaws-cpp-sdk-core.so

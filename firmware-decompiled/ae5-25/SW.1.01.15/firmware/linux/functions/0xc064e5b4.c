@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：xt CLASSIFY 目标：把 skb->priority 设置为配置的 class 值，返回 XT_CONTINUE(-1)。
 // 名称：classify_tg
 // 地址：0xc064e5b4
 // 组件：Linux

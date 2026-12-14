@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：蓝牙电话状态槽：保存状态；状态2时刷新音乐信息并走虚表 +0x12c，否则走 +0x114 与 +0x130。
 // 名称：app_phone_status
 // 地址：0x6bb5c
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shared_count 的调用。
+// 功能：实现 do_destroy：清理、释放相关资源或注销对象；调用 __shared_count，包含循环遍历，读写参数对象字段。
 // 名称：do_destroy
 // 地址：0x21e58
 // 组件：libresourcemanager_client.so

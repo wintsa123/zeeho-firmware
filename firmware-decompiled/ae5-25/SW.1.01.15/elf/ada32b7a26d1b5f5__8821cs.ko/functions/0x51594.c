@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_bcmc_stainfo、rtw_tim_map_is_set 的调用。
+// 功能：实现 rtw_ap_bmc_frames_hdl：处理相关业务逻辑；调用 rtw_get_bcmc_stainfo、rtw_tim_map_is_set、_update_beacon、printk、rtw_end_of_queue_search，使用字符串 "update TIM with TIB=1"，并访问全局量 LAB_000516be，根据条件分支处理。
 // 名称：rtw_ap_bmc_frames_hdl
 // 地址：0x51594
 // 组件：8821cs.ko

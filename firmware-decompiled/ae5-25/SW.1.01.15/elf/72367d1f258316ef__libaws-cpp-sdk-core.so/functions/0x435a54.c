@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：尝试触发 H2 出站发送：断言通道线程，若发送状态标志 offset 0x142 尚未置位则置位并调用 FUN_004350d4(conn,1) 立即驱动出站任务
 // 名称：aws_h2_try_write_outgoing_frames
 // 地址：0x435a54
 // 组件：libaws-cpp-sdk-core.so

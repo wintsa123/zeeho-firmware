@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __percpu_down_read 的调用。
+// 功能：获取文件系统写者计数/读锁：增加 write 计数，冻结状态下按可睡眠模式调用 __percpu_down_read 等待解冻
 // 名称：__sb_start_write
 // 地址：0xc0493fc8
 // 组件：Linux

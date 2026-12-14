@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clnt_sa_query_timeout、report_sta_timeout_event 的调用。
+// 功能：实现 sa_query_timer_hdl：查询、读取或获取所需数据；调用 clnt_sa_query_timeout、report_sta_timeout_event，根据条件分支处理，读写参数对象字段。
 // 名称：sa_query_timer_hdl
 // 地址：0x38d80
 // 组件：8821cs.ko

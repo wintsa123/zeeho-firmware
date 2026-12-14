@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_avdtp_disconnect 的调用。
+// 功能：A2DP Sink 断开接口：状态≥3时调用 lib_avdtp_disconnect，返回0x50，否则返回0x53。
 // 名称：btAPI_A2DP_SNK_Disconnect
 // 地址：0x45edc
 // 组件：libbt-ipc.so

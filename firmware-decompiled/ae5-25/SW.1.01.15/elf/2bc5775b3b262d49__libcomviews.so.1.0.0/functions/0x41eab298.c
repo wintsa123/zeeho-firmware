@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：构建 EasyConnect 二维码 URL 界面：712x392 窗口，含 5 个 QLabel（其中 3 个设置图片）并设几何/字体。
 // 名称：setupUi
 // 地址：0x41eab298
 // 组件：libcomviews.so.1.0.0

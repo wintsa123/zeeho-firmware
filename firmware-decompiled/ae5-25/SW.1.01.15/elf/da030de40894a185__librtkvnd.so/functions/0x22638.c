@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、rtk_notify_extension_version_to_wifi 的调用。
+// 功能：实现 rtk_handle_event_from_wifi：解析输入并执行相应处理流程；调用 FUN_0001f620、memcmp、rtk_notify_extension_version_to_wifi、btcoex_chr_send、udpsocket_send，使用字符串 "receive invite rsp from wifi msg : %s"，并访问全局量 LAB_000227ec，按多分支选择处理路径。
 // 名称：rtk_handle_event_from_wifi
 // 地址：0x22638
 // 组件：librtkvnd.so

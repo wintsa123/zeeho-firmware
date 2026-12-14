@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 pthread_attr_setscope：处理相关业务逻辑；根据条件分支处理，使用常量 0xfffffffb，返回处理结果。
 // 名称：pthread_attr_setscope
 // 地址：0x420f7184
 // 组件：libpthread-2.30.so

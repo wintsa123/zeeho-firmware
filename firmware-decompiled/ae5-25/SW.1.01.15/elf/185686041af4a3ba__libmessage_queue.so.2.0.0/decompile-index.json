@@ -9,7 +9,7 @@
     "external": 33,
     "entries": 88,
     "functions": 55,
-    "unconfirmed": 6,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -308,9 +308,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::MessageQueue::threadLoop",
       "relative_path": "functions/0x11744.c",
-      "sha256": "2be490629dfb2bba5a635fdae3b2b559269ad99758920afb35efe3f686710e05",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e12bd116a565252214084d610d2cdaaacab937aa79694af14d884ec5d89a8e1f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::MessageQueue::threadLoop、android::Looper::pollOnce；返回处理结果"
     },
     {
       "address": "0x1175c",
@@ -328,9 +329,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1176e.c",
-      "sha256": "38d1949f2c9097c8e6ecf44c8a5cdb573855eb39de0fd6bc57df4b7af73a6e84",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "74e12a9cffcf92d8586f998840568203fca19fe53810a4f802f09bb36bb4ed1f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::incStrong、android::RefBase::decStrong；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1179c",
@@ -339,9 +341,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::MessageQueue::stop",
       "relative_path": "functions/0x1179c.c",
-      "sha256": "65f5a3fb6869623ed173af54905b9bfc2a913d765508aa06101e3ff0904b0dbd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7ef1230053d88c0e098309c53146cc8adc3f63c0cb7de4a5458e91860cf116cd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::MessageQueue::stop、android::Thread::requestExitAndWait、android::RefBase::decStrong；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x117c0",
@@ -410,9 +413,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::MessageQueue::waitReady",
       "relative_path": "functions/0x11900.c",
-      "sha256": "7477e53110eeb504b4668bf7637df44e951dd5384fe11f1c76edcaeb2d415978",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5ddbf78d673acb622bfa1dca5d6b06dd3b237bfa69e23db4e4a06b9262a9305b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::MessageQueue::waitReady、usleep、__android_log_print；使用字符串 \"MessageQueue\"；根据条件分支处理"
     },
     {
       "address": "0x1193c",
@@ -421,9 +425,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::MessageQueue::start",
       "relative_path": "functions/0x1193c.c",
-      "sha256": "811bb3ea49b7c5d4d945f35fc57a0cb73f368db878c84b4ebec2f8d91d903e2a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7537f33bb582490ce2afb61dd523f806f1d7da440cdd352369f7d687ef764a6a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::MessageQueue::start、usleep、__android_log_print；使用字符串 \"MessageQueue\"；根据条件分支处理"
     },
     {
       "address": "0x1195e",
@@ -532,9 +537,10 @@
       "mode": "Thumb",
       "qualified_name": "service_utils::MessageQueue::readyToRun",
       "relative_path": "functions/0x11b34.c",
-      "sha256": "f1c4ad8bd046275d40e7a38484b7f82fa02b860e07f1327d9e37f01b96c008a2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5f91797478d4821c252e31140e6eb562f11814410eca87388b6c586c63757322",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 service_utils::MessageQueue::readyToRun、android::Looper::prepare、android::RefBase::incStrong、android::RefBase::decStrong、sp；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11b78",

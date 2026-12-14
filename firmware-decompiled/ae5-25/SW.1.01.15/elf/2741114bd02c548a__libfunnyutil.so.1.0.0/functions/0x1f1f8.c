@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QMessageLogger::debug 的调用。
+// 功能：实现 SubCharToQstring：处理相关业务逻辑；调用 QFunnyMetaDataSession::SubCharToQstring、QString::QString、FUN_0001e422、FUN_0001e304、QMessageLogger::debug，使用字符串 "ISO-8859-1"，并访问全局量 LAB_0001f23e，按多分支选择处理路径。
 // 名称：SubCharToQstring
 // 地址：0x1f1f8
 // 组件：libfunnyutil.so.1.0.0

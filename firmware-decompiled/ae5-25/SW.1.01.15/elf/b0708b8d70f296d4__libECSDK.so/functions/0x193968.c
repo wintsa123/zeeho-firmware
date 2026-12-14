@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、_M_get_insert_unique_pos 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 operator_new、FUN_001935c4、memcmp、_M_get_insert_unique_pos、operator_delete，操作全局量 LAB_00193aa2、LAB_00193a90，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00193968
 // 地址：0x193968
 // 组件：libECSDK.so

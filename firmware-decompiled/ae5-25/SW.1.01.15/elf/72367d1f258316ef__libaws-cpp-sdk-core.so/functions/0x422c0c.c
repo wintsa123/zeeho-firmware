@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_http_connection_new_channel_handler 的调用。
+// 功能：HTTP 服务端新连接处理回调：在传入 channel 上创建服务端 HTTP 连接对象，将其登记到连接哈希表并调用用户的 on_incoming_connection 回调交付连接；服务关闭、回调未配置或登记失败时记录日志、回调错误并关闭 channel，最后释放连接引用。
 // 名称：FUN_00422c0c
 // 地址：0x422c0c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：初始化xfrm模板选择器：设置saddr/daddr、spi、proto、端口等匹配字段及family。
 // 名称：__xfrm4_init_tempsel
 // 地址：0xc0689194
 // 组件：Linux

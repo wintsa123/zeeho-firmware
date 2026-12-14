@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_frame_free、av_frame_copy_props 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_frame_free、FUN_0007a260、av_frame_copy_props、av_image_copy_plane、FUN_000399b0，操作全局量 LAB_0004e208、LAB_0004e09a，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0004dfb0
 // 地址：0x4dfb0
 // 组件：libavfilter.so.5.2.103

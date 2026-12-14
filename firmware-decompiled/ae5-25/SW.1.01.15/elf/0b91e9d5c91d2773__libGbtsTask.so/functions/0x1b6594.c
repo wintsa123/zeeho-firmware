@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmEirAddServiceRecord、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtCmSdsRegisterCfmHandler：初始化、分配或创建对象并建立所需关联；调用 CsrBtCmEirAddServiceRecord、CsrPmemAlloc、CsrSchedMessagePut、ap_is_log_enable、CsrPmemFree，使用字符串 "%s %d CsrBtCmServiceManagerLocalQueueHandler"，并访问全局量 DAT_001b4a55，根据条件分支处理。
 // 名称：CsrBtCmSdsRegisterCfmHandler
 // 地址：0x1b6594
 // 组件：libGbtsTask.so

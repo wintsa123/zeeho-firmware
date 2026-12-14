@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_next_split、memchr 的调用。
+// 功能：读取下一个查询参数：以 & 分割游标、跳过空段，并在段内按 = 拆出名称和值游标，找到返回 1，扫描结束返回 0
 // 名称：aws_query_string_next_param
 // 地址：0x5711ec
 // 组件：libaws-cpp-sdk-core.so

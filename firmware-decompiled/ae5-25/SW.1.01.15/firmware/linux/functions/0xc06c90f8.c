@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：初始化单个 klist 节点：节点 next/prev 指向自身、kref 置1、记录所属 klist 头；若 klist 头注册了 get 回调则调用它以获取对所属对象的引用，klist 头带删除标记时告警。
 // 名称：klist_node_init
 // 地址：0xc06c90f8
 // 组件：Linux

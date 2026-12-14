@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、warn_slowpath_null 的调用。
+// 功能：实现 proc_set_monitor：设置、写入或发送数据；调用 printk、warn_slowpath_null、CARRY4、arm_copy_from_user、sscanf，使用字符串 "%s%sRTW: argument size is less than 3 "，根据条件分支处理，读写参数对象字段。
 // 名称：proc_set_monitor
 // 地址：0x21076
 // 组件：8733bs.ko

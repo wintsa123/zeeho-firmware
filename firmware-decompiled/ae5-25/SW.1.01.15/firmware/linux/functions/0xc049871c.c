@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc 的调用。
+// 功能：扩展 nameidata 栈存储：当任务内嵌的 nameidata 栈不足时，从 slab 缓存分配新的栈帧（不同 GFP 标志分两次尝试），并把当前帧的 saved 链表/深度等字段拷贝到新对象；失败返回 -ENOMEM 或 -ENOMEM 对应的负错误码。
 // 名称：__nd_alloc_stack
 // 地址：0xc049871c
 // 组件：Linux

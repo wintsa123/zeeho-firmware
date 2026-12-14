@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_CreateObject、cJSON_AS4CPP_CreateNumber 的调用。
+// 功能：JsonValue::WithDouble：向 JSON 对象以指定键写入 double 值，返回当前 JsonValue。（参数：char const*, double）
 // 名称：WithDouble
 // 地址：0x368c06
 // 组件：libaws-cpp-sdk-core.so

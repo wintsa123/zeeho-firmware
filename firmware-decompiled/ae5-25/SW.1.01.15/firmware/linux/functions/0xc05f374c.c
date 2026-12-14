@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __mutex_init、mutex_lock 的调用。
+// 功能：dbs 调速器通用初始化：分配 policy_dbs，初始化定时器互斥锁与 gov_attr_set，注册 sysfs 属性组、设置默认采样参数并加入全局 dbs 链表。
 // 名称：cpufreq_dbs_governor_init
 // 地址：0xc05f374c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dlopen、dlerror 的调用。
+// 功能：用 dlopen 加载共享库并保存句柄
 // 名称：aws_shared_library_init
 // 地址：0x4749ba
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a27ee、FUN_0039dec8。
+// 功能：调用器：取捕获上下文（3a27ee/3a2f24+3a2f3c）并调用 39dec8，把 HTTP Outcome 转为 XML 结果。
 // 名称：FUN_003a1044
 // 地址：0x3a1044
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QByteArray::QByteArray 的调用。
+// 功能：DialogConnect::AcceptCall：this+0x84 非空且地址非空时，打印 6 字节蓝牙地址十六进制日志，调用 Api_BtPhone::api_btphone_AcceptCall 接听来电（实参取 this+0x84 成员）。
 // 名称：AcceptCall
 // 地址：0x13615c
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 bVar1 与掩码 2 按位与的结果是否为零。
+// 功能：实现 dbus_signature_iter_next：处理相关业务逻辑；调用 FUN_4201f64c，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：dbus_signature_iter_next
 // 地址：0x4202920c
 // 组件：libdbus-1.so.3.8.12

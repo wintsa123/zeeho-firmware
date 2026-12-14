@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：打印 worker pool 续行信息：输出 pool 编号、flags 与 worker 名称/ID 等字段。
 // 名称：pr_cont_pool_info
 // 地址：0xc0460cf6
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：实现 HandleSigHup：中止执行流程或报告断言失败；调用 __assert_fail，使用字符串 "sigraised == SIGHUP"，并访问全局量 DAT_003635c0，根据条件分支处理。
 // 名称：HandleSigHup
 // 地址：0x14664c
 // 组件：libECSDK.so

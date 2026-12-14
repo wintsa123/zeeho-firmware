@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 c_str、aws_byte_cursor_from_c_str 的调用。
+// 功能：创建 Cognito 凭证提供器：将配置中的身份提供器名称/令牌对、可选 endpoint 等转换为 C 结构并调用 aws_credentials_provider_new_cognito。
 // 名称：CreateCredentialsProviderCognito
 // 地址：0x3eda52
 // 组件：libaws-cpp-sdk-core.so

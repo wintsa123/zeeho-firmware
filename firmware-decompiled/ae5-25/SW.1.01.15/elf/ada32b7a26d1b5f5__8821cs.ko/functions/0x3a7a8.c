@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcpy、printk 的调用。
+// 功能：实现 rtw_ap_wep_pk_setting：处理相关业务逻辑；调用 _rtw_memcpy、printk、s、set_stakey_hdl，使用字符串 "%s%sRTW: %s(%s)set WEP - PK with %02x:%02x:%0…"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_ap_wep_pk_setting
 // 地址：0x3a7a8
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、strstr 的调用。
+// 功能：处理未知模块参数：async_probe 设置模块异步探测标志，dyndbg 静默忽略，其他参数打印未知参数告警并返回 0。
 // 名称：unknown_module_param_cb
 // 地址：0xc0452c94
 // 组件：Linux

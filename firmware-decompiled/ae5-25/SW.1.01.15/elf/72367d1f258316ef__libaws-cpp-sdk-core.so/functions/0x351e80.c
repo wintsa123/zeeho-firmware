@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size 的调用。
+// 功能：vector<Array<uchar>*>::_S_max_size：取分配器 max_size 与 0x1fffffff（指针 4 字节时的元素数上限）中的较小值返回。
 // 名称：_S_max_size
 // 地址：0x351e80
 // 组件：libaws-cpp-sdk-core.so

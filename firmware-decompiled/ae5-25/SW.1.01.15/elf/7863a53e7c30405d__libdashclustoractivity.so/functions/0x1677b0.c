@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 功能：QList<BtFoundDeviceInfo> 分离入口：共享计数大于 1 时执行 detach_helper 深拷贝，否则直接返回。
 // 名称：detach
 // 地址：0x1677b0
 // 组件：libdashclustoractivity.so

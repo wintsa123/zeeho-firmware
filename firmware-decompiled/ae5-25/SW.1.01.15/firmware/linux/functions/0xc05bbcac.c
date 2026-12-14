@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的设置路径（usb_hub_set_port_power），调用 usb_clear_port_feature、_clear_bit、set_port_feature。
+// 功能：设置 hub 端口供电状态：按开关请求发送 SET/CLEAR_FEATURE，并更新端口状态位。
 // 名称：usb_hub_set_port_power
 // 地址：0xc05bbcac
 // 组件：Linux

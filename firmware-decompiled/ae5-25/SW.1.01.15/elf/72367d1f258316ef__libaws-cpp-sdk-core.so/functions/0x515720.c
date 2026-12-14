@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：HMAC 计算层：分配并初始化 HMAC 状态对象；先检查 param_1 是否为空；主要调用 FUN_00512104、FUN_00515874、FUN_004fbab4；返回计算结果或状态码。
 // 名称：FUN_00515720
 // 地址：0x515720
 // 组件：libaws-cpp-sdk-core.so

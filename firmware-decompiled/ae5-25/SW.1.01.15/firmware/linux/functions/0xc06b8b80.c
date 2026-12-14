@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_sock_nested、__ip6_datagram_connect 的调用。
+// 功能：锁定socket后调用__ip6_datagram_connect建立IPv6数据报连接的包装函数。
 // 名称：ip6_datagram_connect
 // 地址：0xc06b8b80
 // 组件：Linux

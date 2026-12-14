@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_descriptor_fillbuf_part_0 的调用。
+// 功能：包装入口：描述符数组为空指针时返回 -EINVAL，否则调用内部填充逻辑。
 // 名称：usb_descriptor_fillbuf
 // 地址：0xc05ceb7c
 // 组件：Linux

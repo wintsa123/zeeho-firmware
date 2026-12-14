@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对 unique_ptr<MonitoringInterface> 区间执行 __uninitialized_move_if_noexcept_a：逐个移动构造到未初始化目标并返回目标尾指针。
 // 名称：__uninitialized_move_if_noexcept_a<std::unique_ptr<Aws::Monitoring::MonitoringInterface,Aws::Deleter<Aws::Monitoring::MonitoringInterface>>*,std::unique_ptr<Aws::Monitoring::MonitoringInterface,Aws::Deleter<Aws::Monitoring::MonitoringInterface>>*,std::allocator<std::unique_ptr<Aws::Monitoring::MonitoringInterface,Aws::Deleter<Aws::Monitoring::MonitoringInterface>>>>
 // 地址：0x33bcce
 // 组件：libaws-cpp-sdk-core.so

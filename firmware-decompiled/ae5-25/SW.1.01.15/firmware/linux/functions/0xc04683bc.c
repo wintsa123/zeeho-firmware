@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、first_online_pgdat 的调用。
+// 功能：重新计算各 zone 的水位：基于 min_free_kbytes、watermark_scale_factor 与 zone 大小求 min/low/high，并更新总预留页。
 // 名称：setup_per_zone_wmarks
 // 地址：0xc04683bc
 // 组件：Linux

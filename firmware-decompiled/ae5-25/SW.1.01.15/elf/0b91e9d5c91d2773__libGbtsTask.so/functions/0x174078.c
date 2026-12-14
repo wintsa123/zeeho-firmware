@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMessageQueuePop、CsrSchedMessageGet 的调用。
+// 功能：实现 CsrBtAvrcpDeinit：清理、释放相关资源或注销对象；调用 CsrMessageQueuePop、CsrSchedMessageGet、CsrBtUtilSdcRfcDeinit、CsrCmnListDeinit、CsrPmemFree，使用字符串 "AVRCP"，并访问全局量 LAB_00174130，根据条件分支处理。
 // 名称：CsrBtAvrcpDeinit
 // 地址：0x174078
 // 组件：libGbtsTask.so

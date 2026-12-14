@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IPC_FunctionCall 的调用。
+// 功能：实现 DI_IF_GetDiHandle：解析输入并执行相应处理流程；调用 IPC_FunctionCall，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：DI_IF_GetDiHandle
 // 地址：0x13a14
 // 组件：libdisc_ipc.so

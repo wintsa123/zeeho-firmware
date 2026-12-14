@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、bio_alloc_bioset 的调用。
+// 功能：完整克隆 bio：按源 bio 的向量数量分配新的 bio 和独立 bvec 数组，复制读写标志与扇区范围，逐段复制 bvec 并按源偏移裁剪首尾长度，最后继承 blkcg 关联；分配失败返回空指针。
 // 名称：bio_clone_bioset
 // 地址：0xc05189b8
 // 组件：Linux

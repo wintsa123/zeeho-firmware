@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：可中断 ww_mutex 快速加锁：原子递减锁计数成功(非负)后记录 ctx 并递增其获取计数、必要时唤醒等待队列中的任务，返回0；竞争时调用 __ww_mutex_lock_interruptible_slowpath 并返回其结果。
 // 名称：__ww_mutex_lock_interruptible
 // 地址：0xc06cdbb0
 // 组件：Linux

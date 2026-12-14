@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swap_count_continued、mmioset 的调用。
+// 功能：递减 swap entry 的使用计数：区分 SWAP_HAS_CACHE 与 SHMEM/MAX/续计数编码，按 usage 扣减；计数归零时清除槽位、更新 cluster/inuse 统计并归还空闲 cluster，返回剩余计数。
 // 名称：swap_entry_free
 // 地址：0xc04878bc
 // 组件：Linux

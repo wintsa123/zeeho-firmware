@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrMessageQueuePop 的调用。
+// 功能：实现 CsrBtAvHandler：处理相关业务逻辑；调用 CsrSchedMessageGet、CsrMessageQueuePop、CsrStateEventExceptionWithInfo、CsrBtAvFreeDownstreamMessageContents、CsrBtAvClearStream，操作全局量 PTR_CsrBtAvSaveMessage_004665c8、LAB_001648fc，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtAvHandler
 // 地址：0x164890
 // 组件：libGbtsTask.so

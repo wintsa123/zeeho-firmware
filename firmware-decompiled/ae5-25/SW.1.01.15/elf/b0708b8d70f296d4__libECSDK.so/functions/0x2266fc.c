@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CMS_ContentInfo_new、OBJ_nid2obj 的调用。
+// 功能：实现 cms_Data_create：初始化、分配或创建对象并建立所需关联；调用 CMS_ContentInfo_new、OBJ_nid2obj、CMS_set_detached，根据条件分支处理，返回处理结果。
 // 名称：cms_Data_create
 // 地址：0x2266fc
 // 组件：libECSDK.so

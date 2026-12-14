@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Mutex::lock、__android_log_assert 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 android::Mutex::lock、FUN_00019480、__android_log_assert、valueFor、FUN_00014974，使用字符串 "%s: key not found"，并访问全局量 DAT_00025447，根据条件分支处理。
 // 名称：FUN_000194b8
 // 地址：0x194b8
 // 组件：resourcemanager

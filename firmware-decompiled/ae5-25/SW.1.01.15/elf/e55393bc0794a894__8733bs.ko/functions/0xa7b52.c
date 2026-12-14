@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_get_hwreg 的调用。
+// 功能：实现 halbtcoutsrc_UnderIps：处理相关业务逻辑；调用 rtw_hal_get_hwreg，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：halbtcoutsrc_UnderIps
 // 地址：0xa7b52
 // 组件：8733bs.ko

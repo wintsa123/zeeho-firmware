@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sf_markstate、__local_bh_enable_ip 的调用。
+// 功能：向IPv6组播过滤集合添加源地址：分配源数组、按gsf_mode合并源表，调用ip6_mc_del1_src删除冲突源并sf_setstate更新状态，末尾mld_ifc_event触发报告。
 // 名称：ip6_mc_add_src
 // 地址：0xc06b1bb0
 // 组件：Linux

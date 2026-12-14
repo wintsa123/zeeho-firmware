@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、strlcpy 的调用。
+// 功能：打印 kernfs 节点名的日志辅助函数：关中断后选择根名 "/" 或节点名，strlcpy 到全局 0xc0844bf8 缓冲，再以格式串 DAT_c0757f9c 调用 printk 输出到内核日志。
 // 名称：pr_cont_kernfs_name
 // 地址：0xc04cd080
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr 的调用。
+// 功能：构造 AES-GCM 对称加密实现并返回 shared_ptr<SymmetricCipher>；异常路径释放局部 shared_ptr 并清理构造状态。
 // 名称：FUN_0035611c
 // 地址：0x35611c
 // 组件：libaws-cpp-sdk-core.so

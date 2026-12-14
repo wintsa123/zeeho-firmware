@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、QPolygon::setPoints 的调用。
+// 功能：实现 mapToPolygon：处理相关业务逻辑；调用 QTransform::mapToPolygon、FUN_41b8ed76、FUN_41b747ac、VectorSignedToFloat、FUN_41ad8038，操作全局量 LAB_41ba519a、LAB_41ba53fe，根据条件分支处理，返回处理结果。
 // 名称：mapToPolygon
 // 地址：0x41ba50e6
 // 组件：libQt5Gui.so.5.3.2

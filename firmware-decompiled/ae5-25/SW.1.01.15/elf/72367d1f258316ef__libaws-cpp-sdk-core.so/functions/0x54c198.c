@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_find 的调用。
+// 功能：获取配置属性的指定子属性；入参 param_1、param_2，主要调用 aws_hash_table_find，并更新 p1+0xc 指针对应字段，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_profile_property_get_sub_property
 // 地址：0x54c198
 // 组件：libaws-cpp-sdk-core.so

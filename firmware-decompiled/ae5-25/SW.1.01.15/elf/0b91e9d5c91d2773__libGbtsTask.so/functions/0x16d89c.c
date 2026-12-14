@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCml2caModeChangeReq_struct、CsrBtCmPutMessageDownstream 的调用。
+// 功能：实现 CsrBtAvrcpLpTimeoutHandler：执行同步、等待或加解锁操作；调用 CsrBtCml2caModeChangeReq_struct、CsrBtCmPutMessageDownstream、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvrcpLpTimeoutHandler
 // 地址：0x16d89c
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、bn_expand2 的调用。
+// 功能：实现 BN_usub：处理相关业务逻辑；调用 ERR_put_error、bn_expand2，使用字符串 "bn_add.c"，并访问全局量 LAB_001c0c6e，根据条件分支处理。
 // 名称：BN_usub
 // 地址：0x1c0b98
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：在设备 qdisc 散列表中按句柄查找 qdisc：先判断根 qdisc（无父）句柄匹配，否则用兜底 hash（handle*0x61c88647>>28）定位 dev->qdisc_hash 桶并遍历冲突链返回匹配 qdisc，未找到返回 NULL。
 // 名称：qdisc_match_from_root
 // 地址：0xc063e650
 // 组件：Linux

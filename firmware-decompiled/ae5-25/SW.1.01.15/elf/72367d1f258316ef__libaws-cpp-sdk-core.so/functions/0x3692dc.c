@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsBool、__assert_fail 的调用。
+// 功能：JsonView::AsBool：返回 JsonView 指向节点的布尔值，类型不符返回 false/默认值。
 // 名称：AsBool
 // 地址：0x3692dc
 // 组件：libaws-cpp-sdk-core.so

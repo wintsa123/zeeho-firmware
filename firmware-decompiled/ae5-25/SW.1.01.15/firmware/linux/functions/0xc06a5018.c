@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、__memzero 的调用。
+// 功能：处理 RTM_GETROUTE：解析目的/源地址与入接口属性，执行输入或输出路由查找，并用 rt6_fill_node 构造响应单播返回。
 // 名称：inet6_rtm_getroute
 // 地址：0xc06a5018
 // 组件：Linux

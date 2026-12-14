@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TransferHandle::GetQueuedParts、__shared_ptr 的调用。
+// 功能：TransferManager::DoSinglePartDownload：取队首分片、构造 GetObjectRequest（含 Range/版本等），异步发起 S3 GetObject 并据结果更新分片与整体状态。
 // 名称：DoSinglePartDownload
 // 地址：0x3a428
 // 组件：libvehiclesignalmodule.so

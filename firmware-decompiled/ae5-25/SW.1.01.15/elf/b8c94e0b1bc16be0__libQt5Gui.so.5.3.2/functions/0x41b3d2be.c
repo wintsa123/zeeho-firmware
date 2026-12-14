@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 complexSelectionTable、selectedTableCells 的调用。
+// 功能：实现 remove：清理、释放相关资源或注销对象；调用 QTextCursorPrivate::remove、complexSelectionTable、FUN_41b2f434、FUN_41b2ff10、selectedTableCells，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：remove
 // 地址：0x41b3d2be
 // 组件：libQt5Gui.so.5.3.2

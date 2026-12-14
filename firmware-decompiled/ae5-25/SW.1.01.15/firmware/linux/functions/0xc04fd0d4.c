@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_smart_wakeup_zero、update_queue 的调用。
+// 功能：执行 smart update：对发生变化的 sem 调用 do_smart_wakeup_zero 处理归零唤醒，再遍历相关 sem_queue 调用 update_queue 重试操作，并用 set_semotime 更新时间戳。
 // 名称：do_smart_update
 // 地址：0xc04fd0d4
 // 组件：Linux

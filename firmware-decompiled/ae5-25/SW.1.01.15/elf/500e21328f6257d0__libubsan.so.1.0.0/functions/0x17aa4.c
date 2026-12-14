@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000164a8、FUN_0002a4d0。
+// 功能：实现 __ubsan_handle_shift_out_of_bounds_abort：解析输入并执行相应处理流程；调用 FUN_000164a8、FUN_0002a4d0。
 // 名称：__ubsan_handle_shift_out_of_bounds_abort
 // 地址：0x17aa4
 // 组件：libubsan.so.1.0.0

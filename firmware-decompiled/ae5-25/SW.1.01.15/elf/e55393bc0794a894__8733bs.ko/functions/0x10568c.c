@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_get_bb_reg 的调用。
+// 功能：实现 halrf_tssi_set_de_8733b：设置、写入或发送数据；调用 printk、odm_get_bb_reg、phydm_get_tssi_trim_de、odm_set_bb_reg，使用字符串 "%s%sRTW: [RF] [RF][TSSI] ======>%s "，根据条件分支处理，读写参数对象字段。
 // 名称：halrf_tssi_set_de_8733b
 // 地址：0x10568c
 // 组件：8733bs.ko

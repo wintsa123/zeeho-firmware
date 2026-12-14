@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2nchoose 支持的组；入参 param_1，主要调用 FUN_004a028c、FUN_0049fb44、FUN_004b4670，并写入 p1+0x26c、p1+0x2a8、p1+0x270 字段，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00520a40
 // 地址：0x520a40
 // 组件：libaws-cpp-sdk-core.so

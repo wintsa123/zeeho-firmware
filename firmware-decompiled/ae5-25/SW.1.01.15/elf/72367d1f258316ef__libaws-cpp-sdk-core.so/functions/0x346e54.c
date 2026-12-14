@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsBool、__assert_fail 的调用。
+// 功能：DocumentView::AsBool() const：断言当前节点经 cJSON_IsBool 判断为布尔，再调用 cJSON_IsTrue 返回真值。
 // 名称：AsBool
 // 地址：0x346e54
 // 组件：libaws-cpp-sdk-core.so

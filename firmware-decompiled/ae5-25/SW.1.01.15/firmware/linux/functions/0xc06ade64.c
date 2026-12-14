@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xfrm_policy_check、__skb_checksum_complete 的调用。
+// 功能：UDPv6 接收校验与入队：执行 XFRM 策略检查、校验和验证和过滤器，按 socket 类型入队或释放 skb。
 // 名称：udpv6_queue_rcv_skb
 // 地址：0xc06ade64
 // 组件：Linux

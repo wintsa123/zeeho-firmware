@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_stainfo、_update_beacon 的调用。
+// 功能：实现 rtw_process_public_act_bsscoex：解析输入并执行相应处理流程；调用 rtw_get_stainfo、_update_beacon、FUN_0004ecc4、rtw_dm_ra_mask_wk_cmd，使用字符串 "rtw_process_public_act_bsscoex"，并访问全局量 LAB_000513da，根据条件分支处理。
 // 名称：rtw_process_public_act_bsscoex
 // 地址：0x513b0
 // 组件：8733bs.ko

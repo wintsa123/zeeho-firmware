@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、HintPreloadData 的调用。
+// 功能：触发延迟探测：在延迟探测锁下递增触发计数，把 pending 链表整体拼接到 work 链表并排队到工作队列。
 // 名称：driver_deferred_probe_trigger.part.0
 // 地址：0xc0585654
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Function_base::_Function_base 的调用。
+// 功能：为 DeepDeleteDirectory 的 std::function 回调构造包装：调用 _Function_base 构造并登记目标对象的复制/析构管理函数。
 // 名称：FUN_0034277a
 // 地址：0x34277a
 // 组件：libaws-cpp-sdk-core.so

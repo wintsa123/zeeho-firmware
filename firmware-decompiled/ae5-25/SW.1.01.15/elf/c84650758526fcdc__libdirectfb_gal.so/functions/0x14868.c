@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoSURF_Unlock、gcoSURF_Destroy 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 gcoSURF_Unlock、gcoSURF_Destroy、gcoSURF_Construct、gcoSURF_Lock、gcoSURF_GetAlignedSize，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_00014868
 // 地址：0x14868
 // 组件：libdirectfb_gal.so

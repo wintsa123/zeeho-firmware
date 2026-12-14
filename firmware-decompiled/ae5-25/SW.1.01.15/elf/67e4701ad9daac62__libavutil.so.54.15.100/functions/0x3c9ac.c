@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettimeofday 的调用。
+// 功能：实现 av_gettime：处理相关业务逻辑；调用 gettimeofday，返回处理结果。
 // 名称：av_gettime
 // 地址：0x3c9ac
 // 组件：libavutil.so.54.15.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 up_write、rcu_sync_exit 的调用。
+// 功能：释放 percpu 写锁：up_write 释放内部 rwsem 并调用 rcu_sync_exit 退出 RCU 同步（允许宽限期结束）。
 // 名称：percpu_up_write
 // 地址：0xc043ac20
 // 组件：Linux

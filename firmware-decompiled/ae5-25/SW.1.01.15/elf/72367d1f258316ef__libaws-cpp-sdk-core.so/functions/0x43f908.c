@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_write、aws_fatal_assert 的调用。
+// 功能：创建 PING 帧：分配 8 字节负载帧，写入 8 字节不透明数据并保存 ACK 标志
 // 名称：aws_h2_frame_new_ping
 // 地址：0x43f908
 // 组件：libaws-cpp-sdk-core.so

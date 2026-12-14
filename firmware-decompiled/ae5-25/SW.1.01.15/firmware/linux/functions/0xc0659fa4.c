@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_get_local_port_range、__aeabi_uidivmod 的调用。
+// 功能：为主动连接选择并绑定临时端口：确定本地端口范围，按偏移扫描候选端口，检查绑定冲突与时间等待套接字，找到后建桶并插入 ehash，失败则回退。
 // 名称：__inet_hash_connect
 // 地址：0xc0659fa4
 // 组件：Linux

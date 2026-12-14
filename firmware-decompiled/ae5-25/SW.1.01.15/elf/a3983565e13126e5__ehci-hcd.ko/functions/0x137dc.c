@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、kmem_cache_alloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 disableIRQinterrupts、kmem_cache_alloc、__aeabi_idiv、usb_calc_bus_time，操作全局量 DAT_00018327，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000137dc
 // 地址：0x137dc
 // 组件：ehci-hcd.ko

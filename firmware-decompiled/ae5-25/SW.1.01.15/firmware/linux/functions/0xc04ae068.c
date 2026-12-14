@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：vfs_fsync_range 实现：取 file->f_op->fsync，缺失返回 -EINVAL；若 datasync=0 且 inode 有 I_DIRTY_TIME 标志则清除该位并以 I_DIRTY_SYNC 调用 __mark_inode_dirty 标记需写元数据，再调用 fsync(file, start, end, datasync)。
 // 名称：vfs_fsync_range
 // 地址：0xc04ae068
 // 组件：Linux

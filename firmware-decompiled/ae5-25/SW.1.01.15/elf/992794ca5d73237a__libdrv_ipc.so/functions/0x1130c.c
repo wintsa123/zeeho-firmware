@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、rpc_write 的调用。
+// 功能：实现 IPC_FunctionCall：处理相关业务逻辑；调用 memcpy、rpc_write、fprintf，使用字符串 "%s error cmd=%d len=%d ret=%d "，根据条件分支处理，返回处理结果。
 // 名称：IPC_FunctionCall
 // 地址：0x1130c
 // 组件：libdrv_ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_xmit_retransmit_queue_part_0、tcp_current_mss 的调用。
+// 功能：处理 TCP TSQ（TCP Small Queues）回调：按当前 MSS 推动写队列发送或重传，释放超出限额的队列占用。
 // 名称：tcp_tsq_handler.part.0
 // 地址：0xc0669c68
 // 组件：Linux

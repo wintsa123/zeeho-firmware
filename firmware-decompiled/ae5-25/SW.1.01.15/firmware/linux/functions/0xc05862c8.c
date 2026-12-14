@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_create_link、sysfs_remove_link 的调用。
+// 功能：为 class_compat 创建 sysfs 兼容链接：在兼容类目录下链接设备节点，若指定 companion 设备再建立 device 链接。
 // 名称：class_compat_create_link
 // 地址：0xc05862c8
 // 组件：Linux

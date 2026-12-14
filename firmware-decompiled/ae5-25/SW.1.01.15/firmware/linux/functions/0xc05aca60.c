@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 queue_work_on、blk_fetch_request 的调用。
+// 功能：块设备请求回调：从块队列取出请求并排队到对应的 mtd_blktrans workqueue，若无法处理则直接结束请求。
 // 名称：mtd_blktrans_request
 // 地址：0xc05aca60
 // 组件：Linux

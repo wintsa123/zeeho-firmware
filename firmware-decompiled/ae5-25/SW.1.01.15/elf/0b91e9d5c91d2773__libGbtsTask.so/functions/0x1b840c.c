@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmFreeDownstreamMessageContents、CsrBtCmPropgateEvent 的调用。
+// 功能：实现 CsrBtCmLeScanReqHandler：解析输入并执行相应处理流程；调用 FUN_001b754c、CsrBtCmFreeDownstreamMessageContents、CsrBtCmPropgateEvent、dm_hci_ulp_set_scan_parameters_req、dm_hci_ulp_clear_white_list_req，使用字符串 "Invalid Mode"，并访问全局量 LAB_001b8050_1，根据条件分支处理。
 // 名称：CsrBtCmLeScanReqHandler
 // 地址：0x1b840c
 // 组件：libGbtsTask.so

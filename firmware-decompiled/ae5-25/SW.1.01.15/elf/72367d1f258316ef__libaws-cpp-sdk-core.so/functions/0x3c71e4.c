@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_find_before_node 的调用。
+// 功能：在 SsoSession 引用哈希表中查找键对应节点：先调用 _M_find_before_node 定位前驱节点，再判断是否命中并返回节点指针或空。
 // 名称：_M_find_node
 // 地址：0x3c71e4
 // 组件：libaws-cpp-sdk-core.so

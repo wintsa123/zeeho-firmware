@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __icmp_send、ip_route_input_noref 的调用。
+// 功能：处理收到的 IPv4 严格/宽松源路由选项：校验下一跳地址与路由方向，若指定了离开设备则重新查输入路由并更新 skb 目的项，异常时发 ICMP 参数错误。
 // 名称：ip_options_rcv_srr
 // 地址：0xc06544cc
 // 组件：Linux

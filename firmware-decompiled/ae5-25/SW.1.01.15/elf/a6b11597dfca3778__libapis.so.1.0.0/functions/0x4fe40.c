@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：执行系统升级：先通过 SPPlatformControl 虚表 +0x84 写入 Vendor_Data_Write_String，检查存在 GEMINI_PACK.BIN 后构造 20 字节 CFCP 升级消息（帧头 FE 5A AA A5 及 0x40101/1 字段并计算校验和），设置 persist.sys.upgrade 与 persist.sys.TBOX_newVersion 属性、休眠 3 秒，再打开 /dev/cfmoto_cfcp 以 ioctl 0x4544 发送升级命令并最多重试 3 次。
 // 名称：upgradeSystem
 // 地址：0x4fe40
 // 组件：libapis.so.1.0.0

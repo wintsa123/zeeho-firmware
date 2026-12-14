@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、cfg80211_validate_beacon_int 的调用。
+// 功能：实现 nl80211_join_mesh：处理相关业务逻辑；调用 memcpy、FUN_0001e5d8、FUN_00017f20、cfg80211_validate_beacon_int、nla_parse，操作全局量 LAB_0002054a、DAT_0002df94，根据条件分支处理，包含循环遍历。
 // 名称：nl80211_join_mesh
 // 地址：0x2041c
 // 组件：cfg80211.ko

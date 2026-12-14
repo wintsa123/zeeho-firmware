@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的入队路径（__blk_drain_queue），调用 elv_drain_elevator、blkcg_drain_queue、__blk_run_queue。
+// 功能：排空队列：在锁保护下循环等待 in-flight 请求、调度器队列计数、flush 队列和 blkcg 计数归零，并给新请求设置排空标记，期间休眠避免忙等。
 // 名称：__blk_drain_queue
 // 地址：0xc0519d84
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_ucmp、BN_is_zero 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 BN_ucmp、BN_is_zero、FUN_00042048、BN_num_bits、SRP_check_known_gN_param，使用字符串 "ssl/tls_srp.c"，并访问全局量 LAB_00053b4c，根据条件分支处理。
 // 名称：FUN_00053ac4
 // 地址：0x53ac4
 // 组件：libssl.so.1.1

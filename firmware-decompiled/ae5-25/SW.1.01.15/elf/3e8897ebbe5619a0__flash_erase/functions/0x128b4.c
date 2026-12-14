@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xstat、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_00013c68、__xstat、FUN_000123a0、__errno_location、FUN_00011e00，使用字符串 "%s: error!: "%s" is not a character device "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000128b4
 // 地址：0x128b4
 // 组件：flash_erase

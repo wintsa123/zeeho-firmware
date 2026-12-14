@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0029bbb6、FUN_002a5eaa。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0029bbb6、FUN_002a5eaa。
 // 名称：FUN_0029bbcc
 // 地址：0x29bbcc
 // 组件：libaws-cpp-sdk-s3.so

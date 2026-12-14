@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、strlen 的调用。
+// 功能：实现 BIO_parse_hostserv：解析输入并执行相应处理流程；调用 strchr、strlen、ERR_put_error、CRYPTO_strndup、strrchr，使用字符串 "crypto/bio/b_addr.c"，并访问全局量 LAB_00078abc，根据条件分支处理。
 // 名称：BIO_parse_hostserv
 // 地址：0x78a78
 // 组件：libcrypto.so.1.1

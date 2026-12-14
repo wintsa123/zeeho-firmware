@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 sqlite3_log、FUN_000346c4，使用字符串 "API call with %s database connection pointer"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00034864
 // 地址：0x34864
 // 组件：libsqlite3.so.0.8.6

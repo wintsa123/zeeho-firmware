@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_http2_headers_get_response_status 的调用。
+// 功能：获取响应状态码：HTTP/1.1 读取内部整数字段，HTTP/2 读取 :status 伪首部；未设置返回 0x80e，协议未知返回 0x25
 // 名称：aws_http_message_get_response_status
 // 地址：0x44f2e8
 // 组件：libaws-cpp-sdk-core.so

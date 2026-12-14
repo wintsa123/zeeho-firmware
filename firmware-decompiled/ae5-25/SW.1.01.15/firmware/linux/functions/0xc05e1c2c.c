@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、find_ep 的调用。
+// 功能：IAP 端点绑定：检查全局 gadget 指针 _DAT_c084aa10 非空否则打印返回；初始化请求链表头，用 find_ep 查找 ep8in-bulk 与 ep2out-bulk 端点，分别写入端点描述符地址与端点号 0x88/0x02、maxpacket 0x200、mult=1，再调用 enable_iap 启用端点与注册 IAP 设备并打印绑定日志。
 // 名称：iap_bind
 // 地址：0xc05e1c2c
 // 组件：Linux

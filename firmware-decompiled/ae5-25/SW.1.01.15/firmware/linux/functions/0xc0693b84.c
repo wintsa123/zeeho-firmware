@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、__nlmsg_put 的调用。
+// 功能：构造 SPD 信息响应：调用 xfrm_spd_getinfo 填 netlink 属性返回。
 // 名称：xfrm_get_spdinfo
 // 地址：0xc0693b84
 // 组件：Linux

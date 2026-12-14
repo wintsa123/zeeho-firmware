@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、EC_POINT_set_to_infinity 的调用。
+// 功能：实现 EC_POINT_oct2point：处理相关业务逻辑；调用 ERR_put_error、EC_POINT_set_to_infinity、BN_num_bits、BN_CTX_new、BN_CTX_start，使用字符串 "crypto/ec/ec_oct.c"，并访问全局量 LAB_000f6082，根据条件分支处理。
 // 名称：EC_POINT_oct2point
 // 地址：0xcbad8
 // 组件：libcrypto.so.1.1

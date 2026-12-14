@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 zram_remove 的调用。
+// 功能：zram 块设备删除回调，转调 zram_remove 执行销毁。
 // 名称：zram_remove_cb
 // 地址：0xc0593040
 // 组件：Linux

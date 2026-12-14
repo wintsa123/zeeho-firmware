@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 css_next_child、is_cpuset_subset 的调用。
+// 功能：修改 cpuset 前的合法性校验：遍历子 css 校验 cpuset 掩码是其父集（is_cpuset_subset），并在缩小 CPU 掩码时调用 cpuset_cpumask_can_shrink。
 // 名称：validate_change
 // 地址：0xc045c600
 // 组件：Linux

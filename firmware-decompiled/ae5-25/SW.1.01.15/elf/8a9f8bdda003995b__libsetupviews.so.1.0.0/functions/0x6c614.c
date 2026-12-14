@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、QVariant::QVariant 的调用。
+// 功能：SetupView::refreshView：按 SetupMessage 分派刷新：消息 2 时调用 RefreshSelectItem 且成功即返回；消息 0 或 4 时调用 refreshViewAll；其余情况最终发出 viewListChanged。
 // 名称：refreshView
 // 地址：0x6c614
 // 组件：libsetupviews.so.1.0.0

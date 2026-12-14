@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_last_error 的调用。
+// 功能：循环处理连接读缓冲中的所有消息：以防重入位保护，逐条按是否切换协议走 FUN_0042c8f4 或正常解码 FUN_0042d0d4，窗口不足则停，出错统一关闭连接
 // 名称：aws_h1_connection_try_process_read_messages
 // 地址：0x42cfc0
 // 组件：libaws-cpp-sdk-core.so

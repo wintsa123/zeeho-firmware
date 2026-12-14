@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 msdos_format_name、memcmp 的调用。
+// 功能：MSDOS 名称比较：把目标名格式化为 8.3 后与目录项名做 memcmp，返回是否相同。
 // 名称：msdos_cmp
 // 地址：0xc04de07c
 // 组件：Linux

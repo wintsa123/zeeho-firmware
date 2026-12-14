@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：在指定协议族注册 xt target：按 target 的 family 字段（+0x46）加对应 xt 互斥锁，把 target 插入该协议族 targets 链表并返回 0。
 // 名称：xt_register_target
 // 地址：0xc064d1ac
 // 组件：Linux

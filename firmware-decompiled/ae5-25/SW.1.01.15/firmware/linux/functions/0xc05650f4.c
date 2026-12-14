@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的关闭路径（uart_tty_port_shutdown），调用 warn_slowpath_fmt、uart_port_shutdown。
+// 功能：tty_port 关闭回调：检查端口保存状态，调用 uart_port_shutdown 清理端口并复位计数。
 // 名称：uart_tty_port_shutdown
 // 地址：0xc05650f4
 // 组件：Linux

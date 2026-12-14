@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IPC_FunctionCall 的调用。
+// 功能：实现 PE_FILE_ClosePSIMonitor：清理、释放相关资源或注销对象；调用 IPC_FunctionCall，根据条件分支处理，返回处理结果。
 // 名称：PE_FILE_ClosePSIMonitor
 // 地址：0x19c48
 // 组件：libpregine.so

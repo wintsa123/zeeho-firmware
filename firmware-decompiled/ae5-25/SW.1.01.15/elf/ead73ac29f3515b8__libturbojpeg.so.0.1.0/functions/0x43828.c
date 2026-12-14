@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、builtin_strncpy 的调用。
+// 功能：实现 tjInitTransform：转换、编码或序列化数据；调用 calloc、builtin_strncpy、FUN_0003f0bc、FUN_00030674、_setjmp，使用字符串 "tjInitTra"，并访问全局量 DAT_000621d4，根据条件分支处理。
 // 名称：tjInitTransform
 // 地址：0x43828
 // 组件：libturbojpeg.so.0.1.0

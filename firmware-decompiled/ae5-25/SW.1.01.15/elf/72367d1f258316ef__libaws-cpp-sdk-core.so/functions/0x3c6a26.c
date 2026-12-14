@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_end、_S_key 的调用。
+// 功能：将新建的 Profile map 节点链接到红黑树指定位置，调用 _Rb_tree_insert_and_rebalance 并更新节点计数，返回新节点迭代器。
 // 名称：_M_insert_node
 // 地址：0x3c6a26
 // 组件：libaws-cpp-sdk-core.so

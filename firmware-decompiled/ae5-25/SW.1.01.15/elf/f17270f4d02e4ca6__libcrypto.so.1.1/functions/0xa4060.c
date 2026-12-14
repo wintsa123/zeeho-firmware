@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d2i_ASN1_OCTET_STRING、o2i_SCT_LIST 的调用。
+// 功能：实现 d2i_SCT_LIST：处理相关业务逻辑；调用 d2i_ASN1_OCTET_STRING、o2i_SCT_LIST、ASN1_OCTET_STRING_free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：d2i_SCT_LIST
 // 地址：0xa4060
 // 组件：libcrypto.so.1.1

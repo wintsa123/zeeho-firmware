@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcf_exts_destroy、kfree 的调用。
+// 功能：释放 u32 knode：销毁动作扩展，递减所链接 hnode 的引用计数，然后 kfree 节点。
 // 名称：u32_destroy_key.constprop.0
 // 地址：0xc0644dac
 // 组件：Linux

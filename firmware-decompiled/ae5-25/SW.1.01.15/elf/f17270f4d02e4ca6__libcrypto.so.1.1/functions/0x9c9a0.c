@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、OBJ_nid2sn 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 OBJ_obj2nid、OBJ_nid2sn、EVP_get_digestbyname、ASN1_item_digest、CMS_signed_add1_attr_by_NID，使用字符串 "crypto/cms/cms_ess.c"，并访问全局量 DAT_001c7168，根据条件分支处理。
 // 名称：FUN_0009c9a0
 // 地址：0x9c9a0
 // 组件：libcrypto.so.1.1

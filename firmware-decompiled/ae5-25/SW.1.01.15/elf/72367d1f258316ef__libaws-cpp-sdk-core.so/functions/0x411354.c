@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：重置链表节点：memset 8 字节清零并断言全零。
 // 名称：FUN_00411354
 // 地址：0x411354
 // 组件：libaws-cpp-sdk-core.so

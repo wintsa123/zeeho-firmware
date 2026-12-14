@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0x15。
+// 功能：处理 EV_FF 力反馈事件：FF_GAIN、FF_AUTOCENTER 校验能力后调用 set_gain/set_autocenter 回调，其他效果码在范围内调用 play 回调。
 // 名称：input_ff_event
 // 地址：0xc05e7550
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 iVar1 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02da8e76、FUN_ram_02e6869e、FUN_ram_02da8e94、FUN_ram_02ddaa26、FUN_ram_02dda9bc，使用字符串 "ERROR, %s:%d\t%s "，并访问全局量 DAT_ram_02e9dc48，按多分支选择处理路径。
 // 名称：FUN_ram_02ddad14
 // 地址：0x2ddad14
 // 组件：eCos

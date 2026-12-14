@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::cast、jpeg_std_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 operator_new、QMetaObject::cast、jpeg_std_error、jpeg_CreateDecompress、_setjmp，使用字符串 "Description"，并访问全局量 DAT_00012da1，根据条件分支处理。
 // 名称：FUN_000138f6
 // 地址：0x138f6
 // 组件：libqjpeg.so

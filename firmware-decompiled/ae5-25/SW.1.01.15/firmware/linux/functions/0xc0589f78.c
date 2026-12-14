@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__dev_pm_qos_update_request 的调用。
+// 功能：设置设备用户延迟容忍度：添加、更新或移除 latency tolerance 请求，负值表示自动或清除。
 // 名称：dev_pm_qos_update_user_latency_tolerance
 // 地址：0xc0589f78
 // 组件：Linux

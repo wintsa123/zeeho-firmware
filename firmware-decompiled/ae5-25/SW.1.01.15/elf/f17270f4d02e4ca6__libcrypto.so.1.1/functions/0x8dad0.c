@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、BN_num_bits 的调用。
+// 功能：实现 BN_mod_exp2_mont：处理相关业务逻辑；调用 ERR_put_error、BN_num_bits、BN_set_word、BN_CTX_start、BN_CTX_get，使用字符串 "crypto/bn/bn_exp2.c"，并访问全局量 LAB_0008ddc6，根据条件分支处理。
 // 名称：BN_mod_exp2_mont
 // 地址：0x8dad0
 // 组件：libcrypto.so.1.1

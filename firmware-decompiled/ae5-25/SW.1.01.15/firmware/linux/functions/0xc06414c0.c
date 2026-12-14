@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_pernet_subsys 的调用。
+// 功能：注销 tcf 动作模块：在全局动作 ops 链表中查找目标项，找到后摘链并写入毒化指针，随后调用 unregister_pernet_subsys 反注册子系统，返回 0；未找到返回 -ENOENT。
 // 名称：tcf_unregister_action
 // 地址：0xc06414c0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：计算并填写 SquashFS 的 statfs：魔数 "hsqs"、块大小、总块数/空闲块、文件数和文件名长度限制。
 // 名称：squashfs_statfs
 // 地址：0xc04d4220
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：销毁设备组播状态：调用ip_mc_down摘除硬件过滤并释放清单，最后ip_ma_put释放残留组对象。
 // 名称：ip_mc_destroy_dev
 // 地址：0xc067c234
 // 组件：Linux

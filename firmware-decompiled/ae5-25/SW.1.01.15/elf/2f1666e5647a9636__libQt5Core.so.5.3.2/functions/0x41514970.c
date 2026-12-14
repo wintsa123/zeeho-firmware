@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 isDaylightTime：检查条件或比较数据并返回判断结果；调用 QTimeZone::isDaylightTime、hasDaylightTime、QDateTime::toMSecsSinceEpoch，根据条件分支处理，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。
 // 名称：isDaylightTime
 // 地址：0x41514970
 // 组件：libQt5Core.so.5.3.2

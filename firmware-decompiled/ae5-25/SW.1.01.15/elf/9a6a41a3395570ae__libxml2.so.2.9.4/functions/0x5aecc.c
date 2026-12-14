@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNextChar、xmlDictLookup 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlNextChar、xmlDictLookup，操作全局量 LAB_0005af62，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0005aecc
 // 地址：0x5aecc
 // 组件：libxml2.so.2.9.4

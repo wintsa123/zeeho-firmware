@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up、kill_fasync 的调用。
+// 功能：向 fsnotify notification group 添加事件：group 已关闭返回 2；未超队列上限且 merge 回调存在时先尝试合并，队列满且无合并机会返回 2；否则把事件插入 group 的通知链表、递增计数、唤醒等待队列并 kill_fasync 发送 SIGIO
 // 名称：fsnotify_add_event
 // 地址：0xc04b8ca8
 // 组件：Linux

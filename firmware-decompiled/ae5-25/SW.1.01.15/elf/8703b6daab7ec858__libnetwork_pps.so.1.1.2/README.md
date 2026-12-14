@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 139 · 未确认 43 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 139 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libnetwork_pps.so.1.1.2`、`filesystems/spsdk/lib/libnetwork_pps.so.1.1.3`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · \~NetEventPublisher、PPSAttribute、\~PPSAttribute。以下功能依据静态注释推断。
+共享库 · self、publishWifiApEvent、publishWifiStaEvent。以下功能依据静态注释推断。
 
-- [0x14728](functions/0x14728.c) 析构 NetEventPublisher 对象。
-- [0x147ac](functions/0x147ac.c) 构造 PPSAttribute 对象。
-- [0x147c6](functions/0x147c6.c) 析构 PPSAttribute 对象。
+- [0x14804](functions/0x14804.c) 实现 self：初始化全局对象并登记析构回调；调用 network\_pps::NetEventPublisher::self、DataMemoryBarrier、\_\_cxa\_guard\_acquire、\_\_cxa\_guard\_release、\_\_aeabi\_atexit，操作全局量 DAT\_0002813c、DAT\_00028140，根据条件分支处理，返回处理结果。
+- [0x149f0](functions/0x149f0.c) 实现 publishWifiApEvent：设置、写入或发送数据；调用 network\_pps::NetEventPublisher::publishWifiApEvent、android::String8::String8、\_\_android\_log\_print、std::\_\_cxx11::string::append、splus\_pps::Publisher::self，使用字符串 "NetEventPublisher"，根据条件分支处理，读写参数对象字段。
+- [0x14c08](functions/0x14c08.c) 实现 publishWifiStaEvent：设置、写入或发送数据；调用 network\_pps::NetEventPublisher::publishWifiStaEvent、android::String8::String8、\_\_android\_log\_print、std::\_\_cxx11::string::append、splus\_pps::Publisher::self，使用字符串 "NetEventPublisher"，根据条件分支处理，读写参数对象字段。
 
 ## 调用线索
 
-[0x1434c](functions/0x1434c.c) → [0x14660](functions/0x14660.c) · [0x146e4](functions/0x146e4.c) → [0x14684](functions/0x14684.c) · [0x149f0](functions/0x149f0.c) → [0x1472c](functions/0x1472c.c) · [0x149f0](functions/0x149f0.c) → [0x14750](functions/0x14750.c) · [0x14c08](functions/0x14c08.c) → [0x1472c](functions/0x1472c.c)
+[0x149f0](functions/0x149f0.c) → [0x1472c](functions/0x1472c.c) · [0x149f0](functions/0x149f0.c) → [0x14750](functions/0x14750.c) · [0x14c08](functions/0x14c08.c) → [0x1472c](functions/0x1472c.c) · [0x14c08](functions/0x14c08.c) → [0x14750](functions/0x14750.c) · [0x1434c](functions/0x1434c.c) → [0x14660](functions/0x14660.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

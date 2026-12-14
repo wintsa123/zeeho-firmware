@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、ida_pre_get 的调用。
+// 功能：实现 mmc_alloc_host：初始化、分配或创建对象并建立所需关联；调用 __kmalloc、ida_pre_get、ida_get_new_above、dev_set_name、device_initialize，使用字符串 "mmc%d"，并访问全局量 LAB_00012c44，根据条件分支处理。
 // 名称：mmc_alloc_host
 // 地址：0x12bf4
 // 组件：mmc_core.ko

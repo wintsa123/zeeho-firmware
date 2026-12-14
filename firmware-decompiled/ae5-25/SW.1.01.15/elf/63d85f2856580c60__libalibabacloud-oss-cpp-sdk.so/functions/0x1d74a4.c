@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_copy_a<void**,void**,void*>：复制、移动或整理数据；调用 std::__uninitialized_copy_a<void**, void**, void*>、std::__uninitialized_copy_a<void**,void**,void*>、uninitialized_copy<void**,void**>。
 // 名称：__uninitialized_copy_a<void**,void**,void*>
 // 地址：0x1d74a4
 // 组件：libalibabacloud-oss-cpp-sdk.so

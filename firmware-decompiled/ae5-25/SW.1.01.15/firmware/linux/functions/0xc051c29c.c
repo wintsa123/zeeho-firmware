@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的申请路径（blk_fetch_request），调用 blk_peek_request、blk_start_request。
+// 功能：取出下一个可用请求并立即启动：调用 blk_peek_request 获取请求，成功后交给 blk_start_request 标记运行并返回。
 // 名称：blk_fetch_request
 // 地址：0xc051c29c
 // 组件：Linux

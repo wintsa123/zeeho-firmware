@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：处理 BT936 扫描设备回调：当扫描标志参数为1时把 0x120 字节的 _Scan_Device_List 追加到 this+0x10 的 vector，遍历打印各设备的 index/mac/name/rssi，并发出 m_signal_bt960Discover(this,0,flag,2)。
 // 名称：rec_device_bt960scandevice
 // 地址：0x3ab4c
 // 组件：libdashclustormodule.so

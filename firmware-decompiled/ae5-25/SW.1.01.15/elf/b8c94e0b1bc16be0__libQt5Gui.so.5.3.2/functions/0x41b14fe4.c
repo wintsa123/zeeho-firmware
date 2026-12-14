@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b13978、FUN_41ad9c3a。
+// 功能：实现 qt_fontdata_from_index：处理相关业务逻辑；调用 FUN_41b13978、FUN_41ad9c3a、FUN_41b139e0、FUN_41b174c8、FUN_41b1746e，根据条件分支处理，返回处理结果。
 // 名称：qt_fontdata_from_index
 // 地址：0x41b14fe4
 // 组件：libQt5Gui.so.5.3.2

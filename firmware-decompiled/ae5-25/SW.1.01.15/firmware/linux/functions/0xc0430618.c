@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：在原子通知链注册回调：关中断后按优先级插入 notifier_block，释放中断并返回 0 或错误。
 // 名称：atomic_notifier_chain_register
 // 地址：0xc0430618
 // 组件：Linux

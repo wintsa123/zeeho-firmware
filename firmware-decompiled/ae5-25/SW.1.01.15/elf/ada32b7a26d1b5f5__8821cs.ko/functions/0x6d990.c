@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ATOMIC_READ、sdio_readb 的调用。
+// 功能：实现 _sd_read：查询、读取或获取所需数据；调用 ATOMIC_READ、sdio_readb、printk、sdio_memcpy_fromio、FAIL，使用字符串 "%s%sRTW: ERROR %s: FAIL!(%d) addr=0x%05x "，根据条件分支处理，包含循环遍历。
 // 名称：_sd_read
 // 地址：0x6d990
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x14 处的操作。
+// 功能：实现 X509_STORE_CTX_set0_trusted_stack：设置、写入或发送数据；读写参数对象字段，使用常量 0x15e035、0x15d4fd。
 // 名称：X509_STORE_CTX_set0_trusted_stack
 // 地址：0x15fc88
 // 组件：libcrypto.so.1.1

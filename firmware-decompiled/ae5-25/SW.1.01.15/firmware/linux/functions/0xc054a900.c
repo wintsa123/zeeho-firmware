@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_fb_ioctl 的调用。
+// 功能：帧缓冲 unlocked_ioctl 入口：由 file->private_data 校验其对应的 registered_fb[minor] 非空且一致，条件满足则调用 do_fb_ioctl 分发各 FBIO 命令，否则返回 -ENODEV。
 // 名称：fb_ioctl
 // 地址：0xc054a900
 // 组件：Linux

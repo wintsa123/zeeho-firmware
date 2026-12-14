@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、_ipc_swapbuf 的调用。
+// 功能：fbdss pan_display：更新可见区域偏移并提交缓冲交换，随后读取 UI 分辨率为各 fb 补齐宽度。
 // 名称：fbdss_pan_display
 // 地址：0xc0581080
 // 组件：Linux

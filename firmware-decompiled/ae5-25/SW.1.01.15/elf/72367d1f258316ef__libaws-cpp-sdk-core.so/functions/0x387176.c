@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 InsertChildPreamble 的调用。
+// 功能：XMLNode 的 InsertFirstChild 实现：把给定子节点插入当前节点子链开头。
 // 名称：InsertFirstChild
 // 地址：0x387176
 // 组件：libaws-cpp-sdk-core.so

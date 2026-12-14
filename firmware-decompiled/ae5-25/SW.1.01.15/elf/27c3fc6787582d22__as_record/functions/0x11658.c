@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rand、audioPrint 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rand、audioPrint、AudioSleep，使用字符串 "<3>[%s %s %s %d] ERR:"，并访问全局量 LAB_000116ea，按多分支选择处理路径。
 // 名称：FUN_00011658
 // 地址：0x11658
 // 组件：as_record

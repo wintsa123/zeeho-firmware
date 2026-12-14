@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 goep_client_create_connection 的调用。
+// 功能：PBAP 客户端建立连接：按 PSM（L2CAP ERTM）或 RFCOMM 通道参数调用 GOEP 建连，保存应用参数并置状态 2。
 // 名称：lib_pbap_client_connect
 // 地址：0x706fc
 // 组件：libbt-ipc.so

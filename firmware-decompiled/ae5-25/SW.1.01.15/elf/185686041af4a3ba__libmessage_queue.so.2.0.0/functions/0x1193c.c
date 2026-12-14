@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usleep、__android_log_print 的调用。
+// 功能：实现 start：初始化、分配或创建对象并建立所需关联；调用 service_utils::MessageQueue::start、usleep、__android_log_print，使用字符串 "MessageQueue"，根据条件分支处理，包含循环遍历。
 // 名称：start
 // 地址：0x1193c
 // 组件：libmessage_queue.so.2.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusArgument::beginStructure、QVariant::QVariant 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QDBusArgument::beginStructure、FUN_000153b0、QVariant::QVariant、FUN_00014e74、FUN_00015528，读写参数对象字段。
 // 名称：FUN_000155be
 // 地址：0x155be
 // 组件：libibusplatforminputcontextplugin.so

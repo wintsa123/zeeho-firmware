@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_log_enable、__android_log_print 的调用。
+// 功能：实现 BTSrv_initBTService：初始化、分配或创建对象并建立所需关联；调用 is_log_enable、get_log_level、__android_log_print、memset、pthread_create，使用字符串 "goc-ipc"，并访问全局量 LAB_0001d8e0，根据条件分支处理。
 // 名称：BTSrv_initBTService
 // 地址：0x1d7cc
 // 组件：libbt-ipc.so

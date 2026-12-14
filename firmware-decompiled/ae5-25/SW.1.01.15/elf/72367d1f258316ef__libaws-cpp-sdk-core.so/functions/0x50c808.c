@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_CTX_free 的调用。
+// 功能：释放 EVP 密钥上下文：参数槽和内部的 EVP_PKEY_CTX 指针均非空时调用 EVP_PKEY_CTX_free。
 // 名称：FUN_0050c808
 // 地址：0x50c808
 // 组件：libaws-cpp-sdk-core.so

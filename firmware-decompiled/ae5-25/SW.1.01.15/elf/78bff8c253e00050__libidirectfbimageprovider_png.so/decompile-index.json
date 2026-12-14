@@ -9,7 +9,7 @@
     "external": 44,
     "entries": 98,
     "functions": 54,
-    "unconfirmed": 10,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -390,9 +390,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10fa0.c",
-      "sha256": "0066ab20456bc958e66a8abe6dd13bac02d1927bc40d8e1d3a6f54eaf025e17f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4cde9e62cb6faaaa816009c618c0b45dfe78bb9544c7f172d35ac6aa1aa2ec34",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00010e84、PTR_s_HxDpG_000230cc"
     },
     {
       "address": "0x10fac",
@@ -400,9 +401,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10fac.c",
-      "sha256": "f6a25dd1e3b9517d44f4ceac263f75ae0d878ca1860aca7b03749dc12ffa4e7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "09510ef6f7c9112456b2f1fc578f7ddeef505452e20fc96e9afd204fb8aee681",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00010f48、PTR_s_HxDpG_000230cc"
     },
     {
       "address": "0x10fb8",
@@ -466,9 +468,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x110fc.c",
-      "sha256": "822f6728dcaea78b9dfa5370158c8e0c1326a7360c5ffa76529df5afad09ead7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9024f524afef5559132de2743bffa5b5d616835e31195c56e14ec4597fba49b0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 png_destroy_read_struct、direct_free；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1111c",
@@ -476,9 +479,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1111c.c",
-      "sha256": "98dad91eb3e2868f390fce3810e5ad3dc87f82c0fd2e3312e9e7dec13ad00579",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b3fef21faee5b958af7090e6df87fd27d79697c1c4beafd591b76a884ae44215",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_free；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11138",
@@ -486,9 +490,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11138.c",
-      "sha256": "cc976b0a1d2d2f74bbf6d82ba4aa901b67259412f399ed510558d021e43a1c6e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf21492f161474d065d67c0a15870561e43bd79ead54e67427980d9e754313c4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dfb_primary_layer_pixelformat；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x111b8",
@@ -496,9 +501,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x111b8.c",
-      "sha256": "328125a646f91aafaae123aa8abd69852368c42417649dc815447d4ac12d9f33",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0f76fc289694fcdedf4d9a599f6b3235598f062e2812e9fda7222c0126f671fc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 png_get_progressive_ptr、direct_calloc、direct_messages_error、png_get_tRNS、direct_messages_once；使用字符串 \"DirectFB/ImageProvider_PNG: Could not allocat…\"；并访问全局量 DAT_00012738"
     },
     {
       "address": "0x113c8",
@@ -506,9 +512,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x113c8.c",
-      "sha256": "12642a6094e8f7ead17a2a966c667612bd14f7350383f839b881e0c266783484",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "40f1a80c865b8c476f0355643e35ac0afd13c3654c91a2b5bdad1349a20ed4e5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 png_get_progressive_ptr、png_get_IHDR、png_get_valid、png_get_PLTE、png_get_tRNS；操作全局量 LAB_000118b0、LAB_000118c2；按多分支选择处理路径"
     },
     {
       "address": "0x118f0",
@@ -516,9 +523,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x118f0.c",
-      "sha256": "60bae0dd0b607a1cbdfde77ddcb3a8a5f706b76fb7ca22ce7e6ee0e7f7febd82",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "436a921276ed26a8ac6498002382ae467e2229793f7ecc7486f37dabb983b0e7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 png_process_data；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x11b0c",
@@ -526,9 +534,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11b0c.c",
-      "sha256": "c6090f5f8fd8e810c4885790aae9c7a8a3444db7511c7dc8a8276c88a9e52950",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "57a337e39e49453dc9f691aa6ac3b5a7b0d5bb55abc9423a38e54a0ae99b0d58",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 png_set_longjmp_fn、_setjmp、FUN_000118f0、direct_messages_error、dfb_rectangle_intersect_by_region；使用字符串 \"ImageProvider/PNG: Error during decoding! \"；并访问全局量 LAB_00011c64"
     },
     {
       "address": "0x122f8",
@@ -536,13 +545,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x122f8.c",
-      "sha256": "3fe316ba836591decea7bbfb24f0228c9ba1c81e5ec1f2ab65c2c4cdd92bbf16",
-      "unconfirmed": true,
+      "sha256": "04197a7653ef162c4c4bca5ef7618c51e7d7b6f53777e7a8560c9e437ce2ee74",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00012338）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 raise、LZCOUNT；操作全局量 UNK_00012340；根据条件分支处理"
     },
     {
       "address": "0x125b4",

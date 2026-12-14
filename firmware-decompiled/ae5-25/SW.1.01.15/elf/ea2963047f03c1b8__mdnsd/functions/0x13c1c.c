@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 bVar1 与掩码 0x3c 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00034170、FUN_0003cd9c，使用字符串 "SetNextAnnounceProbeTime: ProbeCount %d Next …"，并访问全局量 DAT_0006414c，根据条件分支处理。
 // 名称：FUN_00013c1c
 // 地址：0x13c1c
 // 组件：mdnsd

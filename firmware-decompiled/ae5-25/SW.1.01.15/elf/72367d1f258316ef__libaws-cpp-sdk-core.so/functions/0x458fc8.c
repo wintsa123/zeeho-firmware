@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：把任务调度到事件循环立即执行
 // 名称：aws_event_loop_schedule_task_now
 // 地址：0x458fc8
 // 组件：libaws-cpp-sdk-core.so

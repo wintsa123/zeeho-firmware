@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：查询 GPIO 方向：若 desc 标志显示已知为输出则直接返回 0；否则需 chip->get_direction 回调（+0x18），缺失返回 -EINVAL；回调返回 0（输出）时置位 desc 方向缓存位并返回 0，返回 >0（输入）时清除该位并返回 1。
 // 名称：gpiod_get_direction
 // 地址：0xc0545b0c
 // 组件：Linux

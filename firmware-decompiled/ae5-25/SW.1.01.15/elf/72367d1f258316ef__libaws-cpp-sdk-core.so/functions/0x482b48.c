@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_connection_release_buffers。
+// 功能：判断 stuffer 是否处于空状态（读位置等于写位置）
 // 名称：FUN_00482b48
 // 地址：0x482b48
 // 组件：libaws-cpp-sdk-core.so

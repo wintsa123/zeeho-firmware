@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、irq_modify_status 的调用。
+// 功能：为设备设置专用唤醒中断：分配 wakeirq，修改 IRQ 状态并 request_threaded_irq，注册后标记专用并挂接设备。
 // 名称：dev_pm_set_dedicated_wake_irq
 // 地址：0xc058b508
 // 组件：Linux

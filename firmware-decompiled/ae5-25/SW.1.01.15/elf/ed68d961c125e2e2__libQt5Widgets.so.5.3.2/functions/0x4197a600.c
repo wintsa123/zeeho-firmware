@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、QWidget::setFocusPolicy 的调用。
+// 功能：实现 setupViewport：处理相关业务逻辑；调用 QGraphicsView::setupViewport、QMessageLogger::warning、QWidget::setFocusPolicy、QWidget::setAutoFillBackground、FUN_4186e0fe，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，包含循环遍历。
 // 名称：setupViewport
 // 地址：0x4197a600
 // 组件：libQt5Widgets.so.5.3.2

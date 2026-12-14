@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_get_by_index_rcu、mmiocpy 的调用。
+// 功能：AF_PACKET getname：填充sockaddr_ll的协议、接口索引、硬件类型、地址长度与设备MAC。
 // 名称：packet_getname
 // 地址：0xc06c1220
 // 组件：Linux

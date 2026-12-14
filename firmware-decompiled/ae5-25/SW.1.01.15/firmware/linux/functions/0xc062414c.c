@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_get_by_name_rcu、disableIRQinterrupts 的调用。
+// 功能：按名称查找网络设备并增加引用计数：调用 dev_get_by_name_rcu 后关中断递增引用（dev_hold），返回带引用 dev 或 NULL。
 // 名称：dev_get_by_name
 // 地址：0xc062414c
 // 组件：Linux

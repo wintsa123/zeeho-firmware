@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、DataMemoryBarrier 的调用。
+// 功能：实现 otaNotifyLoop：构造异常对象并抛出异常；调用 block、CarbitECSDK::OTAManager::otaNotifyLoop、ecLog、DataMemoryBarrier、pthread_mutex_lock，使用字符串 "DEBUG"，并访问全局量 LAB_0013b862，根据条件分支处理。
 // 名称：otaNotifyLoop
 // 地址：0x13b0bc
 // 组件：libECSDK.so

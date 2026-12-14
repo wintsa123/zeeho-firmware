@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmc_io_rw_direct 的调用。
+// 功能：实现 sdio_disable_func：清理、释放相关资源或注销对象；调用 mmc_io_rw_direct，根据条件分支处理，返回处理结果。
 // 名称：sdio_disable_func
 // 地址：0x18d74
 // 组件：mmc_core.ko

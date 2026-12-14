@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfcomm_send 的调用。
+// 功能：通过串口实例发送数据：空实例返回 0x77，否则转调 rfcomm_send 发送。
 // 名称：lib_serial_port_send_data
 // 地址：0x6df44
 // 组件：libbt-ipc.so

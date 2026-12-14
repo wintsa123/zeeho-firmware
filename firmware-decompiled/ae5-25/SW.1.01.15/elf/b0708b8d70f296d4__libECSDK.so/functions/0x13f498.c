@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、uploadFile 的调用。
+// 功能：实现 uploadLogFilesByPxc：输出日志或调试信息；调用 CarbitECSDK::OTAManager::uploadLogFilesByPxc、ecLog、uploadFile、computeFileMd5、ECSDKImp::sendNotifyOTAFtpFile，使用字符串 "DEBUG"，并访问全局量 LAB_0013f5b4，根据条件分支处理。
 // 名称：uploadLogFilesByPxc
 // 地址：0x13f498
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_move_memory、printk 的调用。
+// 功能：实现 phydm_print_phy_sts_jgr2：输出日志或调试信息；调用 odm_move_memory、printk，使用字符串 "Phy Status Rpt: OFDM_%d "，根据条件分支处理，包含循环遍历。
 // 名称：phydm_print_phy_sts_jgr2
 // 地址：0xd1636
 // 组件：8821cs.ko

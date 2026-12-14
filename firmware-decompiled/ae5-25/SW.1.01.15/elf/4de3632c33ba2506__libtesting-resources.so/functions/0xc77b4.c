@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 end 的调用。
+// 功能：vector<TestEventListener*>::_M_erase：把删除位置后的元素前移一位，尾指针减 4 并销毁末尾槽位，返回删除位置迭代器。
 // 名称：_M_erase
 // 地址：0xc77b4
 // 组件：libtesting-resources.so

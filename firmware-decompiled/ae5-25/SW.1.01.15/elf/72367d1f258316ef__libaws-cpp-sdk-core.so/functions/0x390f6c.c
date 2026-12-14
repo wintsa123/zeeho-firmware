@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock、FlushPutArea 的调用。
+// 功能：设置输入到达 EOF：加锁置 +0x90 标志并保存上游流，通知条件变量唤醒阻塞的读取方。
 // 名称：SetEofInput
 // 地址：0x390f6c
 // 组件：libaws-cpp-sdk-core.so

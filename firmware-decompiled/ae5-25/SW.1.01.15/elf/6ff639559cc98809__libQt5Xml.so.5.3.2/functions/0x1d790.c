@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDomComment::QDomComment 的调用。
+// 功能：实现 toComment：处理相关业务逻辑；调用 QDomNode::toComment、FUN_00021cd4、QDomComment::QDomComment，根据条件分支处理，返回处理结果。
 // 名称：toComment
 // 地址：0x1d790
 // 组件：libQt5Xml.so.5.3.2

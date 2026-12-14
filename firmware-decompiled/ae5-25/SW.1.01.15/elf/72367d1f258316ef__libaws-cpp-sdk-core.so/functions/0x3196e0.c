@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：删除全局 EnumParseOverflowContainer 并置空指针
 // 名称：CleanupEnumOverflowContainer
 // 地址：0x3196e0
 // 组件：libaws-cpp-sdk-core.so

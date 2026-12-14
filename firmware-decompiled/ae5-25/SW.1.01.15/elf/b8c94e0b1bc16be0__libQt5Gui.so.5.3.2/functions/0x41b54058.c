@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromUtf8_helper、QVariant::QVariant 的调用。
+// 功能：实现 extractHeaderField：查询、读取或获取所需数据；调用 QFontEngineQPA::extractHeaderField、FUN_41b549e6、QString::fromUtf8_helper、QVariant::QVariant、FUN_41ad6ade，操作全局量 DAT_41bcf04c，按多分支选择处理路径，包含循环遍历。
 // 名称：extractHeaderField
 // 地址：0x41b54058
 // 组件：libQt5Gui.so.5.3.2

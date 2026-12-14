@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_create、std::__cxx11::string::_S_copy_chars 的调用。
+// 功能：__to_xstring<std::string,char> 的 vsnprintf 包装：按长度（8字节对齐）在 128 字节栈缓冲上格式化，然后用结果构造 std::string（长度超过15走 _M_create 堆分配）。
 // 名称：__to_xstring<std::__cxx11::string,char>
 // 地址：0x3ba8c
 // 组件：libdashclustormodule.so

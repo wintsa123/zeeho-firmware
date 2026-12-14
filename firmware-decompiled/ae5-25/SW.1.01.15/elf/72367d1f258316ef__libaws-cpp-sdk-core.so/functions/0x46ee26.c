@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_destroy、aws_string_new_from_cursor 的调用。
+// 功能：设置 TLS 连接选项的服务器名称
 // 名称：aws_tls_connection_options_set_server_name
 // 地址：0x46ee26
 // 组件：libaws-cpp-sdk-core.so

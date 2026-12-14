@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_autopm_get_host、dev_printk 的调用。
+// 功能：启动 host 扫描：同步模式直接扫描；异步模式投递 do_scan_async 并等待扫描完成。
 // 名称：scsi_scan_host
 // 地址：0xc059cd50
 // 组件：Linux

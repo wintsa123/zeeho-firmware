@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：初始化 deadline 电梯队列：elevator_alloc 分配电梯对象、kmem_cache_alloc 分配 deadline_data，初始化读写 fifo 链表与红黑树，设置默认超时、fifo_batch、writes_starved、front_merges 并挂到队列。
 // 名称：deadline_init_queue
 // 地址：0xc052b5c8
 // 组件：Linux

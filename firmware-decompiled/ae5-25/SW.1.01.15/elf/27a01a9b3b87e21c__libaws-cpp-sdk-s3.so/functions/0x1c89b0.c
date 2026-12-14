@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 S3::S3ErrorMapper::GetErrorForName、GetErrorType 的调用。
+// 功能：实现 FindErrorByName：输出日志或调试信息；调用 Aws::Client::S3ErrorMarshaller::FindErrorByName、S3::S3ErrorMapper::GetErrorForName、GetErrorType、Aws::Client::AWSErrorMarshaller::FindErrorByName、AWSError，根据条件分支处理，返回处理结果。
 // 名称：FindErrorByName
 // 地址：0x1c89b0
 // 组件：libaws-cpp-sdk-s3.so

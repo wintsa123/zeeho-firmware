@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GTestLog::GTestLog、GTestLog::GetStream 的调用。
+// 功能：加锁互斥量，失败时通过 GTestLog 输出 pthread_mutex_lock 错误原因。
 // 名称：Lock
 // 地址：0xb99e8
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_act_alloc、nlmsg_parse 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rtnl_act_alloc、nlmsg_parse、nlmsg_data、rtnl_act_parse、__nl_cache_mngt_require，使用字符串 "route/link"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000274f4
 // 地址：0x274f4
 // 组件：libnl-route-3.so.200.26.0

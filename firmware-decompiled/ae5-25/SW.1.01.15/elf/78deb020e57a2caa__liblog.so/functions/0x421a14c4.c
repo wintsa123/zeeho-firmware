@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 access 的调用。
+// 功能：实现 __android_log_dev_available：输出日志或调试信息；调用 access，使用字符串 "/dev/log_main"，并访问全局量 DAT_421b4114，根据条件分支处理。
 // 名称：__android_log_dev_available
 // 地址：0x421a14c4
 // 组件：liblog.so

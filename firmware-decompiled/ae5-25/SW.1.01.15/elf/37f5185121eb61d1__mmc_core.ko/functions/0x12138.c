@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disable_irq、cancel_delayed_work_sync 的调用。
+// 功能：实现 mmc_stop_host：清理、释放相关资源或注销对象；调用 disable_irq、cancel_delayed_work_sync、disableIRQinterrupts、__mmc_claim_host、mmc_detach_bus，根据条件分支处理，读写参数对象字段。
 // 名称：mmc_stop_host
 // 地址：0x12138
 // 组件：mmc_core.ko

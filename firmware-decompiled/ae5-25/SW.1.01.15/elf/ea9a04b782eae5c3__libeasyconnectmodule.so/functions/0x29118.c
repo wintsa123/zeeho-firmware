@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug 的调用。
+// 功能：ECIntegration::queryGPS：调用 *(this+0x18) 虚表 +0x10 的接口查询 GPS 信息，并输出成功/失败日志。
 // 名称：queryGPS
 // 地址：0x29118
 // 组件：libeasyconnectmodule.so

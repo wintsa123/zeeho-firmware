@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unmap_urb_for_dma、usb_anchor_suspend_wakeups 的调用。
+// 功能：urb 完成归还处理：从锚点摘除 urb、递减引用并调用用户完成回调，唤醒锚点等待者。
 // 名称：__usb_hcd_giveback_urb
 // 地址：0xc05bef9c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pfn_valid、__page_mapcount 的调用。
+// 功能：读取 /proc/kpagecount：按 8 字节对齐解析 pos 为 PFN，逐页校验 pfn_valid，定位 struct page 及其 compound head，用 __page_mapcount 或 page->_mapcount+1 得到映射计数，__put_user_8 写入用户缓冲；越界/畸形位置返回 -EINVAL，拷贝失败返回 -EFAULT(-14)，并更新 *ppos。
 // 名称：kpagecount_read
 // 地址：0xc04cba4c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_next 的调用。
+// 功能：DMA scatter-gather 设备方向同步：逐项调用架构 sync_single_for_device
 // 名称：arm_dma_sync_sg_for_device
 // 地址：0xc04123f0
 // 组件：Linux

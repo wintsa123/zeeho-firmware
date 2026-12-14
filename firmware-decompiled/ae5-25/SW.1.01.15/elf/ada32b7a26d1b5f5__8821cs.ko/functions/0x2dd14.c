@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_sync_chbw、rtw_chset_is_chbw_valid 的调用。
+// 功能：实现 rtw_chset_sync_chbw：执行同步、等待或加解锁操作；调用 rtw_sync_chbw、rtw_chset_is_chbw_valid、warn_slowpath_null，使用字符串 "../sdk/wifi/drivers/rtl8821cs/core/rtw_mlme_e…"，并访问全局量 LAB_0002ddae，根据条件分支处理。
 // 名称：rtw_chset_sync_chbw
 // 地址：0x2dd14
 // 组件：8821cs.ko

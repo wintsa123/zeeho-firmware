@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_SDBG_CMD_READ 的调用。
+// 功能：实现 SDBG_CMD_READ：查询、读取或获取所需数据；调用 dispctrl::DispControl::SDBG_CMD_READ、MID_DISP_SDBG_CMD_READ，返回处理结果。
 // 名称：SDBG_CMD_READ
 // 地址：0x207d0
 // 组件：libdisp_service.so

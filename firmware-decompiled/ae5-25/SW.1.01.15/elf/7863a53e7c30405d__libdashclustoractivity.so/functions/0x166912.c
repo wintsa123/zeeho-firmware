@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：QList<BtFoundDeviceInfo> 节点释放器：倒序 operator_delete 每个 0x28 字节节点，再调用 QListData::dispose 释放共享数组。
 // 名称：FUN_00166912
 // 地址：0x166912
 // 组件：libdashclustoractivity.so

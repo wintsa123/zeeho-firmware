@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、strchr 的调用。
+// 功能：实现 CONF_parse_list：解析输入并执行相应处理流程；调用 ERR_put_error、strchr、strlen、__ctype_b_loc，使用字符串 "crypto/conf/conf_mod.c"，并访问全局量 LAB_000a2e26，根据条件分支处理。
 // 名称：CONF_parse_list
 // 地址：0xa2dd4
 // 组件：libcrypto.so.1.1

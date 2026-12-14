@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_message_unref、QDBusMessage 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dbus_message_unref、QDBusMessage::~QDBusMessage、operator_delete、FUN_00022f08、FUN_000242b0，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_0002cb90
 // 地址：0x2cb90
 // 组件：libQt5DBus.so.5.3.2

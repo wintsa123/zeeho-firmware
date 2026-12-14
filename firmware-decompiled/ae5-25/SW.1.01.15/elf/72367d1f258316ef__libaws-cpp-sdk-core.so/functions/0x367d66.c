@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 const unsigned char* 区间插入 vector<unsigned char> 指定位置，按随机访问迭代器分派到范围插入实现。
 // 名称：_M_insert_dispatch<unsigned_char_const*>
 // 地址：0x367d66
 // 组件：libaws-cpp-sdk-core.so

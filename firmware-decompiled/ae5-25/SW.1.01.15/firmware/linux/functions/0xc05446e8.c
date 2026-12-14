@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nla_reserve_nohdr、mmiocpy 的调用。
+// 功能：向 skb 追加无属性头的 netlink 数据：检查尾部空间后调用 __nla_put_nohdr 复制数据，空间不足返回 -ENOSPC。
 // 名称：nla_put_nohdr
 // 地址：0xc05446e8
 // 组件：Linux

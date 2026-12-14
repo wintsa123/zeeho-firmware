@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、std::__cxx11::string::_M_create 的调用。
+// 功能：C 字符串版 std::string 构造函数：用 param_2 指向的字符串初始化 std::string，超过 15 字节时调用 _M_create 动态分配。
 // 名称：FUN_00012c56
 // 地址：0x12c56
 // 组件：ec_manager_service

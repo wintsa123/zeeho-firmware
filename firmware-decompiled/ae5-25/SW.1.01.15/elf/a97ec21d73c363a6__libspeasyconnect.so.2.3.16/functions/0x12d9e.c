@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、operator_delete，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_00012d9e
 // 地址：0x12d9e
 // 组件：libspeasyconnect.so.2.3.16

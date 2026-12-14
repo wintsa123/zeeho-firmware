@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、curl_strnequal 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strlen、curl_strnequal，操作全局量 PTR_s_HTTPS_000745b0、PTR_PTR_00074e30，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0004bca8
 // 地址：0x4bca8
 // 组件：libcurl.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Json::Value::nullSingleton 的调用。
+// 功能：实现 _INIT_3：初始化、分配或创建对象并建立所需关联；调用 Json::Value::nullSingleton。
 // 名称：_INIT_3
 // 地址：0xeb798
 // 组件：libECSDK.so

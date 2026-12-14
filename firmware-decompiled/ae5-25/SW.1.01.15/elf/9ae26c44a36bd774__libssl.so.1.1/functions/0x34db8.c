@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 SSL_export_keying_material：处理相关业务逻辑；根据条件分支处理，使用常量 0x100、0x300、0x00034dda。
 // 名称：SSL_export_keying_material
 // 地址：0x34db8
 // 组件：libssl.so.1.1

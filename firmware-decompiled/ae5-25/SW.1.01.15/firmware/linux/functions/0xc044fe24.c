@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、fixup_user_fault 的调用。
+// 功能：持有目标 mm 的 mmap_sem 读锁，调用 fixup_user_fault 尝试补缺用户页，使 futex 字可写，并返回故障处理结果。
 // 名称：fault_in_user_writeable
 // 地址：0xc044fe24
 // 组件：Linux

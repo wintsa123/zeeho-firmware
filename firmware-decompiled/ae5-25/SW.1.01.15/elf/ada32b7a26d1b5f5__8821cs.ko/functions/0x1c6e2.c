@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、CARRY4 的调用。
+// 功能：实现 proc_set_fwdl_test_case：检查条件或比较数据并返回判断结果；调用 warn_slowpath_null、CARRY4、arm_copy_from_user、sscanf、__memzero，使用字符串 "../sdk/wifi/drivers/rtl8821cs/core/rtw_debug.…"，并访问全局量 DAT_001c2cb1，根据条件分支处理。
 // 名称：proc_set_fwdl_test_case
 // 地址：0x1c6e2
 // 组件：8821cs.ko

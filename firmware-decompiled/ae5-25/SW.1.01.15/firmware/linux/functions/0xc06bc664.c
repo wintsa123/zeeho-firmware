@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snmp6_seq_show_item64_constprop_0、snmp6_seq_show_item 的调用。
+// 功能：/proc/net/snmp6入口：依次调用item64输出IP6/UDP6等、item输出ICMP6、icmpv6msg输出消息计数。
 // 名称：snmp6_seq_show
 // 地址：0xc06bc664
 // 组件：Linux

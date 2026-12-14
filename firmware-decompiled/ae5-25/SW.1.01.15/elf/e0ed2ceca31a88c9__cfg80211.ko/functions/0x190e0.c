@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、warn_slowpath_null 的调用。
+// 功能：实现 cfg80211_vendor_cmd_reply：处理相关业务逻辑；调用 __memzero、warn_slowpath_null、kfree_skb、netlink_unicast，使用字符串 "net/wireless/nl80211.c"，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_vendor_cmd_reply
 // 地址：0x190e0
 // 组件：cfg80211.ko

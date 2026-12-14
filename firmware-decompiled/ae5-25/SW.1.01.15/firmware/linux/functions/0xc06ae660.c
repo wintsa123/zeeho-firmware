@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet6_unregister_protosw、inet6_del_protocol 的调用。
+// 功能：UDPv6 协议注销：注销 protosw 与 inet6 协议处理程序。
 // 名称：udpv6_exit
 // 地址：0xc06ae660
 // 组件：Linux

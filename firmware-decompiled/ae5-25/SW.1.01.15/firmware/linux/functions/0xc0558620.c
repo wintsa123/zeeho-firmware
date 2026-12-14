@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的注册路径（tty_port_register_device_attr），调用 tty_port_link_device、tty_register_device_attr。
+// 功能：绑定 tty_port 到驱动并注册带设备属性的 tty 设备节点
 // 名称：tty_port_register_device_attr
 // 地址：0xc0558620
 // 组件：Linux

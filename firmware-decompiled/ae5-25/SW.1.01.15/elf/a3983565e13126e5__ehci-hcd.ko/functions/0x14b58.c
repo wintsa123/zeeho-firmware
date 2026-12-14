@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 end_unlink_async、DataSynchronizationBarrier 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 end_unlink_async、DataSynchronizationBarrier、FUN_00010bd4，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00014b58
 // 地址：0x14b58
 // 组件：ehci-hcd.ko

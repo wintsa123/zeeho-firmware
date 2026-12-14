@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的写入路径（yaffs_proc_write），调用 __memzero、simple_strtol、mutex_lock。
+// 功能：YAFFS proc 调试写入：解析 ".b <block>" 打印块状态、".c <obj>:<chunk>" 打印对象 chunk 映射，以及由 +/-/= 与标志名组成的调试掩码修改命令，更新全局调试变量并列出各标志开关状态。
 // 名称：yaffs_proc_write
 // 地址：0xc04efde8
 // 组件：Linux

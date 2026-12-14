@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、disableIRQinterrupts 的调用。
+// 功能：实现 nl80211_set_station：设置、写入或发送数据；调用 __memzero、FUN_0001e3c8、FUN_00017d5c、FUN_000222fc、FUN_000215a0，操作全局量 LAB_0002249c、LAB_000224a0，根据条件分支处理，读写参数对象字段。
 // 名称：nl80211_set_station
 // 地址：0x22364
 // 组件：cfg80211.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::append 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_414dabe4、QString::append、FUN_414e76c0，操作全局量 DAT_4167f089。
 // 名称：FUN_41563d3a
 // 地址：0x41563d3a
 // 组件：libQt5Core.so.5.3.2

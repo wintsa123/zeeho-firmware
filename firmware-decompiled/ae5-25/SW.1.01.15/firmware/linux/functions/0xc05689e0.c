@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfer_secondary_pool、software_udf 的调用。
+// 功能：提取随机熵入口：优先使用 secondary pool，必要时转移熵并记账，随后调用核心提取函数。
 // 名称：extract_entropy
 // 地址：0xc05689e0
 // 组件：Linux

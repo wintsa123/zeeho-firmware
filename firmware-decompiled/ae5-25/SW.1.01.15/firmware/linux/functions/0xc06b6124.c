@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet6_csk_update_pmtu、tcp_sync_mss 的调用。
+// 功能：收到ICMPv6包太大后重设TCP MSS：inet6_csk_update_pmtu取新路由dst，tcp_sync_mss更新MSS并按需tcp_simple_retransmit。
 // 名称：tcp_v6_mtu_reduced.part.0
 // 地址：0xc06b6124
 // 组件：Linux

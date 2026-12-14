@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：实现 EXhalbtcoutsrc_SetChipType：设置、写入或发送数据；按多分支选择处理路径。
 // 名称：EXhalbtcoutsrc_SetChipType
 // 地址：0xab9dc
 // 组件：8821cs.ko

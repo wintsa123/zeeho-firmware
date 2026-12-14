@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、link_pwq 的调用。
+// 功能：提交工作队列属性变更：持 wq 锁遍历新 pwq 数组并 link_pwq 挂入队列，同时替换旧 pwq 引用，使新属性生效。
 // 名称：apply_wqattrs_commit
 // 地址：0xc042aad0
 // 组件：Linux

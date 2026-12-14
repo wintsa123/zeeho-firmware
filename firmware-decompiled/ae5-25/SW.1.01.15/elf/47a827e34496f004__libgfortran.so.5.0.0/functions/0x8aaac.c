@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ctype_b_loc 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0008a9e8、__ctype_b_loc，使用字符串 "Unterminated character constant in format"，并访问全局量 LAB_0008ac02，按多分支选择处理路径。
 // 名称：FUN_0008aaac
 // 地址：0x8aaac
 // 组件：libgfortran.so.5.0.0

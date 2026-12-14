@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、std::mutex::unlock 的调用。
+// 功能：解锁当前持有的互斥量并清除所有权标志
 // 名称：unlock
 // 地址：0x317648
 // 组件：libaws-cpp-sdk-core.so

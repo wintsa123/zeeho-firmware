@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、vmalloc 的调用。
+// 功能：为页指针数组分配内存：小数组走 __kmalloc（带 0x24000c0 GFP 标志），超过阈值的大数组退回 vmalloc。
 // 名称：get_pages_array
 // 地址：0xc053a64c
 // 组件：Linux

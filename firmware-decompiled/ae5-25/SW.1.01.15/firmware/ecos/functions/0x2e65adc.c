@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 (char)puVar15[1] 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02d82f4e、FUN_ram_02d8b142、FUN_ram_02d8adb8、FUN_ram_02e65874，操作全局量 LAB_ram_02e65c0c、LAB_ram_02e65d10，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_ram_02e65adc
 // 地址：0x2e65adc
 // 组件：eCos

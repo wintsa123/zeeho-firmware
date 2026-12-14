@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的分配路径（__irq_domain_alloc_irqs），调用 warn_slowpath_fmt、irq_domain_alloc_descs、mutex_lock。
+// 功能：为 domain 分配一组 virq 并建立 hwirq 映射的核心路径：分配描述符、缓存 irq_data、写 radix 映射、调用 alloc、失败回滚
 // 名称：__irq_domain_alloc_irqs
 // 地址：0xc0442020
 // 组件：Linux

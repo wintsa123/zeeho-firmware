@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：重建非侵入式顶层对话框：复用/新建 TopDialog(this+0x10)，更新消息与按钮显示，启动定时器连接 dialogTimeSlot。
 // 名称：reinitializesNonInvasivedialog
 // 地址：0x41e994e8
 // 组件：libcomviews.so.1.0.0

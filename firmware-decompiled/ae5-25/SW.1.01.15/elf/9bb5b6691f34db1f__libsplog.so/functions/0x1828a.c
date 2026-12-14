@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 4 处的操作。
+// 功能：实现 androidLogClearAllFilterRule：清理、释放相关资源或注销对象；调用 splog::LogService::androidLogClearAllFilterRule、free，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：androidLogClearAllFilterRule
 // 地址：0x1828a
 // 组件：libsplog.so

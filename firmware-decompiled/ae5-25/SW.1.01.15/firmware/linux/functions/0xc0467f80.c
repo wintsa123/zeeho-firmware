@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skip_free_areas_node_part_0 的调用。
+// 功能：判断在内核命令行指定了 numa 节点过滤时是否跳过该节点的空闲区统计，委托 skip_free_areas_node_part_0 处理。
 // 名称：skip_free_areas_node
 // 地址：0xc0467f80
 // 组件：Linux

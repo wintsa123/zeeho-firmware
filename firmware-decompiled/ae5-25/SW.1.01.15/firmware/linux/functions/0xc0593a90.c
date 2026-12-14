@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、up_read 的调用。
+// 功能：手动触发 zsmalloc 内存池整理（compaction）；设备未初始化返回 -EINVAL。
 // 名称：compact_store
 // 地址：0xc0593a90
 // 组件：Linux

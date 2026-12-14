@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::size、std::__cxx11::string::resize 的调用。
+// 功能：把当前 GMT 时间格式化为日志时间戳文本（日期/时间及毫秒），写入输出缓冲区。
 // 名称：FUN_00390288
 // 地址：0x390288
 // 组件：libaws-cpp-sdk-core.so

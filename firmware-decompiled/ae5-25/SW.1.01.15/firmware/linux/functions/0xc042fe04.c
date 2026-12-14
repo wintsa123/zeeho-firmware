@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、wake_up_state 的调用。
+// 功能：解除内核线程暂停：清除 PARK 标志并关中断唤醒线程，按需设置运行状态，返回是否已处于运行态。
 // 名称：__kthread_unpark
 // 地址：0xc042fe04
 // 组件：Linux

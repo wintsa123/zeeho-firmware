@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：DownloadUpgrade 元调用分派（qt_static_metacall）：按方法索引分派升级流程：0 显示下载进度 showDownLoadProcess；1 显示蓝牙升级解压进度 showUnzipProcess(315,315,708,324)；2 下载失败槽(置状态2、背景图、hide)；3 置状态4并显示解压进度；4 调 Vertify 后 DoUpgrade 或失败置3；5/6 显示不同阶段解压进度；错误时更新界面。
 // 名称：FUN_0018546c
 // 地址：0x18546c
 // 组件：libdashclustoractivity.so

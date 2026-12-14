@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 access、__uuid_generate_random 的调用。
+// 功能：实现 uuid_generate：处理相关业务逻辑；调用 block、access、__uuid_generate_random、__tls_get_addr、time，使用字符串 "/dev/random"，并访问全局量 PTR_000250c8，根据条件分支处理。
 // 名称：uuid_generate
 // 地址：0x11968
 // 组件：libuuid.so.1.3.0

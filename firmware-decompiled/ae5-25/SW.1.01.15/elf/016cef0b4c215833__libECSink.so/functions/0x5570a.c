@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 zero、count 的调用。
+// 功能：实现 sleep_for<long_long,std::ratio<1ll,1000000ll>>：执行同步、等待或加解锁操作；调用 std::this_thread::sleep_for<long long, std::ratio<1ll, 1000000ll> >、std::this_thread::sleep_for<long_long,std::ratio<1ll,1000000ll>>、zero、std::ratio<1ll,1ll>>,long_long,std::ratio<1ll,100000…
 // 名称：sleep_for<long_long,std::ratio<1ll,1000000ll>>
 // 地址：0x5570a
 // 组件：libECSink.so

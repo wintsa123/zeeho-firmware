@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 strcmp、FUN_0004f0e0、FUN_000204c8，使用字符串 "Remove calling_wpa_s P2P group"，并访问全局量 DAT_0010bf59，根据条件分支处理。
 // 名称：FUN_0004f114
 // 地址：0x4f114
 // 组件：wpa_supplicant

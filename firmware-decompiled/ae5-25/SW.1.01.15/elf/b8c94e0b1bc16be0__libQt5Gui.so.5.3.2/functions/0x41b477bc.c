@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::toString、QString::endsWith 的调用。
+// 功能：实现 lengthValue：检查条件或比较数据并返回判断结果；调用 QCss::ValueExtractor::lengthValue、QVariant::toString、FUN_41b2c666、FUN_41ae827e、QString::endsWith，使用字符串 "em"，并访问全局量 DAT_41bcd1be，根据条件分支处理。
 // 名称：lengthValue
 // 地址：0x41b477bc
 // 组件：libQt5Gui.so.5.3.2

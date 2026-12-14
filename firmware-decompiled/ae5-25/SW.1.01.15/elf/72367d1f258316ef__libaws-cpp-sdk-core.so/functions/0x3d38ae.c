@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 EndpointParameter* 原始指针重新包装为 vector<EndpointParameter>::iterator，返回与容器对应状态的迭代器。
 // 名称：__niter_wrap<__gnu_cxx::__normal_iterator<Aws::Endpoint::EndpointParameter*,std::vector<Aws::Endpoint::EndpointParameter,std::allocator<Aws::Endpoint::EndpointParameter>>>,Aws::Endpoint::EndpointParameter*>
 // 地址：0x3d38ae
 // 组件：libaws-cpp-sdk-core.so

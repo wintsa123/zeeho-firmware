@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ip_options_echo、fib_compute_spec_dst 的调用。
+// 功能：构造并发送 ICMP 应答：回显 IP 选项，取接收报文 TOS/源地址并计算 fib 特定源地址，建立输出路由，经 icmpv4_xrlim_allow 限速后调用 icmp_push_reply。
 // 名称：icmp_reply.constprop.0
 // 地址：0xc0677140
 // 组件：Linux

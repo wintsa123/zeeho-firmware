@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setIcon、QWidget::style 的调用。
+// 功能：实现 changeEvent：处理相关业务逻辑；调用 QMessageBox::changeEvent、setIcon、QWidget::style、QLabel::setTextInteractionFlags、QDialogButtonBox::setCenterButtons，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：changeEvent
 // 地址：0x4191a360
 // 组件：libQt5Widgets.so.5.3.2

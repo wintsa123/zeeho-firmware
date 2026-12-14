@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::GetInstance、MCUCOMModule::mcucom_get_sysState 的调用。
+// 功能：CurrentDataInfo::getserviceExpireFlag（静态）：MCUCOMModule 单例为空时置 m_serviceExpireFlag=1；否则调用 mcucom_get_sysState、取当前时间秒数（大于 0x7080 时减去 0x7080，即 8 小时时区偏移）换算为日期并打印调试信息，最后调用 updateExpireTimeAndFlag(日期) 更新到期时间与标志。
 // 名称：getserviceExpireFlag
 // 地址：0x127f24
 // 组件：libdashclustoractivity.so

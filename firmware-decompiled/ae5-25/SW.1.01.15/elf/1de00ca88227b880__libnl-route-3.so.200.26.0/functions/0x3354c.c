@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_size2str、nl_dump_line 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 nl_size2str、nl_dump_line、rtnl_link_inet6_flags2str、nl_dump、VectorUnsignedToFloat，使用字符串 "ipv6 max-reasm-len %s"，并访问全局量 DAT_00053aa0，根据条件分支处理。
 // 名称：FUN_0003354c
 // 地址：0x3354c
 // 组件：libnl-route-3.so.200.26.0

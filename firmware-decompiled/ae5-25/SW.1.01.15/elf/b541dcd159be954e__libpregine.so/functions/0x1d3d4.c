@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GL_SemaphoreTake、GL_SemaphoreGive 的调用。
+// 功能：实现 SOBJ_UpdateBitrate：设置、写入或发送数据；调用 GL_SemaphoreTake、GL_SemaphoreGive，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：SOBJ_UpdateBitrate
 // 地址：0x1d3d4
 // 组件：libpregine.so

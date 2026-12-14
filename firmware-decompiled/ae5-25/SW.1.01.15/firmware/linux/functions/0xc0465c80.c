@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 first_online_pgdat、next_zone 的调用。
+// 功能：估算系统可用内存（供 free 命令等使用）：汇总各 zone 空闲页、可回收页与保留水位，计算 available 页数并钳制非负。
 // 名称：si_mem_available
 // 地址：0xc0465c80
 // 组件：Linux

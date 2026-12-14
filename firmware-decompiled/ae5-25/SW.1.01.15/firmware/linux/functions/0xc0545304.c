@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_find_mapping、generic_handle_irq 的调用。
+// 功能：处理级联 GIC 中断：先调用父中断 chip 的 ack/mask/eoi/unmask 回调，读取 GIC CPU 接口 +0xc 的中断确认寄存器（低 10 位），非 0x3ff 时经 irq_find_mapping 映射后 generic_handle_irq 分发，硬件号不在 0x20..0x3fc 范围时 handle_bad_irq，最后执行结束/解屏蔽回调。
 // 名称：gic_handle_cascade_irq
 // 地址：0xc0545304
 // 组件：Linux

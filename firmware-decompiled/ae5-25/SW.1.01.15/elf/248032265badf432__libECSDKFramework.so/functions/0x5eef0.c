@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、CarbitECSDK::ECSDK::getInstance 的调用。
+// 功能：ECSDKFrameworkImpl::ECSDKInitialize，用回调初始化底层 SDK 并注册音频回调。
 // 名称：ECSDKInitialize
 // 地址：0x5eef0
 // 组件：libECSDKFramework.so

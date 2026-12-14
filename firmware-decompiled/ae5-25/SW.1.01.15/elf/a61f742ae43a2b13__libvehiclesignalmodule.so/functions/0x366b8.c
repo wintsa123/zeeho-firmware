@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_bad_function_call、AWSError 的调用。
+// 功能：执行 UploadPart 异步回调的调用包装：复制 UploadPartResult 与错误并转发给 std::function，回调为空时抛出 bad_function_call。
 // 名称：FUN_000366b8
 // 地址：0x366b8
 // 组件：libvehiclesignalmodule.so

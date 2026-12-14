@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、retrigger_next_event_part_0 的调用。
+// 功能：系统从挂起恢复时重启各 CPU 的 hrtimer 并重新编程时钟事件，异常状态打印告警
 // 名称：hrtimers_resume
 // 地址：0xc04452c4
 // 组件：Linux

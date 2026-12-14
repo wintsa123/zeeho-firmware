@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：将 AT 错误响应转发给上层错误回调。
 // 名称：responseError
 // 地址：0x17380
 // 组件：libbt936module.so

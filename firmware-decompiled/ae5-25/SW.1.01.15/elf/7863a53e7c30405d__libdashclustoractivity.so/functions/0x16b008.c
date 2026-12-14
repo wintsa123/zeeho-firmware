@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Menu::GetInstance、Menu::slot_keyLongEn 的调用。
+// 功能：长按确认键：取 Menu 单例并调用 slot_keyLongEn，返回 1。
 // 名称：clickLongEnter
 // 地址：0x16b008
 // 组件：libdashclustoractivity.so

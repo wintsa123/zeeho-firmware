@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRegion::rectCount、QRegion::boundingRect 的调用。
+// 功能：实现 clip：处理相关业务逻辑；调用 QRasterPaintEngine::clip、QRegion::rectCount、QRegion::boundingRect、FUN_41b7defe、FUN_41b7ff1e，操作全局量 LAB_41b81dee、LAB_41b81d96，根据条件分支处理，读写参数对象字段。
 // 名称：clip
 // 地址：0x41b81ce6
 // 组件：libQt5Gui.so.5.3.2

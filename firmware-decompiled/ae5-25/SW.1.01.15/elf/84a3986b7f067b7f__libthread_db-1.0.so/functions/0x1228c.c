@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write 的调用。
+// 功能：实现 td_ta_event_addr：处理相关业务逻辑；调用 write、FUN_00012d4c，使用字符串 "td_ta_event_addr "，并访问全局量 DAT_00025190，根据条件分支处理。
 // 名称：td_ta_event_addr
 // 地址：0x1228c
 // 组件：libthread_db-1.0.so

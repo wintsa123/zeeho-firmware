@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：关闭语音识别功能。
 // 名称：BTPhoneIMPL_deactivateVoiceRecognition
 // 地址：0x3e400
 // 组件：libbluetoothmodule.so

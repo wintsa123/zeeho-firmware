@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrEqZero 的调用。
+// 功能：实现 CsrBtCmBnepRoleSwitchAllowed：处理相关业务逻辑；调用 CsrBtBdAddrEqZero、__stack_chk_fail，操作全局量 LAB_00196e10，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtCmBnepRoleSwitchAllowed
 // 地址：0x196de8
 // 组件：libGbtsTask.so

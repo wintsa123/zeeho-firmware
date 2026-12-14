@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusError::name、QDBusError::message 的调用。
+// 功能：实现 callWithArgumentList：处理相关业务逻辑；调用 QDBusAbstractInterface::callWithArgumentList、FUN_0002dc80、QDBusError::name、QDBusError::message、QDBusMessage::createError，使用字符串 "Q_NOREPLY"，并访问全局量 LAB_0002e0a6，根据条件分支处理。
 // 名称：callWithArgumentList
 // 地址：0x2e062
 // 组件：libQt5DBus.so.5.3.2

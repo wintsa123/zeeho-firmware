@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、DataMemoryBarrier 的调用。
+// 功能：实现 GOMP_doacross_ull_post：设置、写入或发送数据；调用 coprocessor_movefromRt、DataMemoryBarrier、FUN_0002feb8、VectorShiftLeft，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：GOMP_doacross_ull_post
 // 地址：0x1e1ac
 // 组件：libgomp.so.1.0.0

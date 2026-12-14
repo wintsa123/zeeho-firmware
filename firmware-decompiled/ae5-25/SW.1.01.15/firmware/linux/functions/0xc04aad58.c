@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bit_waitqueue、__wait_on_bit 的调用。
+// 功能：等待 inode 写回完成：用 inode->i_state(inode+0x60) 第 7 位(I_SYNC) 对应的 bit_waitqueue 构造等待键，调用 __wait_on_bit 以 TASK_INTERRUPTIBLE(2) 睡眠，循环直到 i_state 的 I_SYNC 位清除后返回。
 // 名称：__inode_wait_for_writeback
 // 地址：0xc04aad58
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 writeback_inode、filemap_flush 的调用。
+// 功能：刷新 FAT 超级块上的所有 inode：遍历 inode 哈希桶，对每个 inode 调用 writeback_inode 并 filemap_flush。
 // 名称：fat_flush_inodes
 // 地址：0xc04da434
 // 组件：Linux

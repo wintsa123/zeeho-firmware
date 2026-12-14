@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_option、__request_resource 的调用。
+// 功能：解析 reserve= 启动参数：循环读取起始地址与长度，构造名为 reserved 的资源节点并调用 __request_resource 插入 iomem/ioport 资源树，最多登记 4 项。
 // 名称：reserve_setup
 // 地址：0xc07e26f2
 // 组件：Linux

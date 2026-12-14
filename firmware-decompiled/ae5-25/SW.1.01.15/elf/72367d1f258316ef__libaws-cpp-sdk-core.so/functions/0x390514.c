@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *param_1 + 0x10 处的函数指针间接调用。
+// 功能：FormattedLogSystem::Log：按级别生成前缀并格式化可变参数日志文本，再写入目标日志系统。
 // 名称：Log
 // 地址：0x390514
 // 组件：libaws-cpp-sdk-core.so

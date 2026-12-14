@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：实现 _M_set_retrieved_flag：设置、写入或发送数据；调用 std::__future_base::_State_baseV2::_M_set_retrieved_flag、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、std::__throw_future_error，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：_M_set_retrieved_flag
 // 地址：0x17b9d6
 // 组件：libalibabacloud-oss-cpp-sdk.so

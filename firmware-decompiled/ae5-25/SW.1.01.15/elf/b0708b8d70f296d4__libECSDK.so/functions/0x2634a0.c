@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::string::string、DataMemoryBarrier 的调用。
+// 功能：实现 __time_get<char>：查询、读取或获取所需数据；调用 block、std::char_traits<char> > std::__facet_shims::__time_get<char>、std::__facet_shims::__time_get<char>、std::string::string、DataMemoryBarrier，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：__time_get<char>
 // 地址：0x2634a0
 // 组件：libECSDK.so

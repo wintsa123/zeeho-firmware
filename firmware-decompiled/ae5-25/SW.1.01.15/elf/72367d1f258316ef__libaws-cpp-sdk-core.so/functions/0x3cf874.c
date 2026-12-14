@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __deque_buf_size、__aeabi_uidiv 的调用。
+// 功能：初始化 deque<function<void()>*> 的 map：按请求元素数计算节点数，分配 map 数组与若干节点，并设置 start/finish 迭代器。
 // 名称：_M_initialize_map
 // 地址：0x3cf874
 // 组件：libaws-cpp-sdk-core.so

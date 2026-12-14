@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettext、g_printerr 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 gettext、g_printerr、FUN_00009868、relocatable，使用字符串 "No such schema \'%s\' "，根据条件分支处理，返回处理结果。
 // 名称：FUN_0000992c
 // 地址：0x992c
 // 组件：gsettings

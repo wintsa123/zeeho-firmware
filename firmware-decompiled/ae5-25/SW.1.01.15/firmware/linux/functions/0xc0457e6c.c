@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：递减 cgroup 命名空间引用计数，计数归零时调用 free_cgroup_ns 销毁命名空间。
 // 名称：cgroupns_put
 // 地址：0xc0457e6c
 // 组件：Linux

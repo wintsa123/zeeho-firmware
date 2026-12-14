@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_new_null、ERR_put_error 的调用。
+// 功能：实现 v2i_GENERAL_NAMES：处理相关业务逻辑；调用 sk_new_null、ERR_put_error、sk_num、sk_value、v2i_GENERAL_NAME，使用字符串 "v3_alt.c"，根据条件分支处理，包含循环遍历。
 // 名称：v2i_GENERAL_NAMES
 // 地址：0x1ebe58
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000cb6b4、FUN_00020a34。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000cb6b4、FUN_00020a34、mismatch、FUN_000d2318，使用字符串 "interface status ifindex %d mismatch (%d)"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000d3cf0
 // 地址：0xd3cf0
 // 组件：wpa_supplicant

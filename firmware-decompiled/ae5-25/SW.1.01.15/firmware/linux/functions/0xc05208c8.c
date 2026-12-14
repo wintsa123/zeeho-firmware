@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的映射路径（blk_mq_map_request），调用 __blk_mq_alloc_request。
+// 功能：把 bio 映射到 mq 软队列并分配请求：关中断后按当前 CPU 选择 hw queue 上下文，完成队列映射后调用 __blk_mq_alloc_request 获取请求，失败返回 NULL。
 // 名称：blk_mq_map_request
 // 地址：0xc05208c8
 // 组件：Linux

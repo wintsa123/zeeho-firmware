@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inode_permission、inode_owner_or_capable 的调用。
+// 功能：open 前的访问模式检查：按 acc_mode 调用 inode_permission，O_TRUNC 需写权限并检查 append-only/immutable，O_DIRECTORY 要求目录、目录打开需写/执行权限，并做 inode_owner_or_capable 相关判定。
 // 名称：may_open
 // 地址：0xc049acec
 // 组件：Linux

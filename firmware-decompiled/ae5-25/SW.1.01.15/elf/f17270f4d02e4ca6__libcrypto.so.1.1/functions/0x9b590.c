@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_new、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_MD_CTX_new、ERR_put_error、EVP_MD_CTX_free、FUN_0009daf8、EVP_DigestFinal_ex，使用字符串 "crypto/cms/cms_dd.c"，并访问全局量 LAB_0009b5b2，根据条件分支处理。
 // 名称：FUN_0009b590
 // 地址：0x9b590
 // 组件：libcrypto.so.1.1

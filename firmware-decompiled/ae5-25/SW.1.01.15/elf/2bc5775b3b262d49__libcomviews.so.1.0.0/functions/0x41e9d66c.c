@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、QtPrivate::RefCount::deref 的调用。
+// 功能：QList<SpIconButton*> 分离共享：分配独立数据并把全部元素指针搬移过去。
 // 名称：detach_helper
 // 地址：0x41e9d66c
 // 组件：libcomviews.so.1.0.0

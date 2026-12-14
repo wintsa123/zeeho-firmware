@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pcpu_mem_zalloc、disableIRQinterrupts 的调用。
+// 功能：把 per-CPU 首块分配用到的位图迁移到常驻内存：为相关 chunk 各申请 512 字节并关中断复制旧元数据、替换指针，分配失败触发软件异常。
 // 名称：percpu_init_late
 // 地址：0xc07e5c50
 // 组件：Linux

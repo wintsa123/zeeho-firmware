@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debug_info_real、property_list_service_receive_plist_with_timeout 的调用。
+// 功能：实现 np_notifier：处理相关业务逻辑；调用 debug_info_real、FUN_00020988、property_list_service_receive_plist_with_timeout、plist_dict_get_item、plist_get_node_type，使用字符串 "np_notifier"，并访问全局量 LAB_00020b54，根据条件分支处理。
 // 名称：np_notifier
 // 地址：0x209e0
 // 组件：libimobiledevice.so

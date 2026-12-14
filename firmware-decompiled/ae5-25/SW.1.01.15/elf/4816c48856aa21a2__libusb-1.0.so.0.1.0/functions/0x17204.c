@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_lock、pthread_mutex_unlock 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_00013230、pthread_mutex_lock、pthread_mutex_unlock、FUN_00018724、FUN_000166a8，使用字符串 "usbi_handle_disconnect"，并访问全局量 LAB_00017240，根据条件分支处理。
 // 名称：FUN_00017204
 // 地址：0x17204
 // 组件：libusb-1.0.so.0.1.0

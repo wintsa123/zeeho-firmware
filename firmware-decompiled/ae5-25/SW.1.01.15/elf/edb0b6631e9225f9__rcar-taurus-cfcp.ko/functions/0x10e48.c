@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、__memzero 的调用。
+// 功能：实现 cfcp_dequeue_addr_fifo：处理相关业务逻辑；调用 memcpy、__memzero、__kfifo_out、printk、cfcp_ret_mempool_buff，使用字符串 "cfcp_move_frame_to_tx"，并访问全局量 DAT_000192d4，根据条件分支处理。
 // 名称：cfcp_dequeue_addr_fifo
 // 地址：0x10e48
 // 组件：rcar-taurus-cfcp.ko

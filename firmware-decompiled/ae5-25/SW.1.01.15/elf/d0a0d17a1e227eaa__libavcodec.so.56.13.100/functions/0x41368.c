@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_image_check_size 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_log、slices、av_image_check_size、FUN_00030044、FUN_0003537c，使用字符串 "decoding to AV_PIX_FMT_NONE is not supported.…"，并访问全局量 LAB_000413e8，根据条件分支处理。
 // 名称：FUN_00041368
 // 地址：0x41368
 // 组件：libavcodec.so.56.13.100

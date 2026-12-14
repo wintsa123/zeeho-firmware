@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextBlock::layout、QTextLayout::boundingRect 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QTextBlock::layout、QTextLayout::boundingRect、QTextLayout::position、QTextBlock::position、VectorSignedFixedToFloat，操作全局量 LAB_41b36094，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41b35f60
 // 地址：0x41b35f60
 // 组件：libQt5Gui.so.5.3.2

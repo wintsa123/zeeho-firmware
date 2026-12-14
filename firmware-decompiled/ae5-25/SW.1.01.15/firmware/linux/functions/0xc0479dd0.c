@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_pages_nodemask、HintPreloadData 的调用。
+// 功能：文件映射缺页读入：调用 vma->vm_ops->fault（或特殊 mapping 的 fault）取得页，处理 NOPAGE/ERROR/RETRY，校验页 mapping/index 并加锁，设置 vmf->page 返回 VM_FAULT 状态。
 // 名称：__do_fault
 // 地址：0xc0479dd0
 // 组件：Linux

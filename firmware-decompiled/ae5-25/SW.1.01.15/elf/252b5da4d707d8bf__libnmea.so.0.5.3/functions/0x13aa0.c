@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nmea_ndeg2radian 的调用。
+// 功能：实现 nmea_info2pos：处理相关业务逻辑；调用 nmea_ndeg2radian，读写参数对象字段。
 // 名称：nmea_info2pos
 // 地址：0x13aa0
 // 组件：libnmea.so.0.5.3

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcpy、aes_encrypt_deinit 的调用。
+// 功能：实现 aes_gcm_ae：处理相关业务逻辑；调用 FUN_000655c0、FUN_00065842、_rtw_memcpy、FUN_000654c8、FUN_000657b2，根据条件分支处理。
 // 名称：aes_gcm_ae
 // 地址：0x658e4
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_passing_time_ms 的调用。
+// 功能：实现 rtw_sta_linking_test_wait_done：检查条件或比较数据并返回判断结果；调用 _rtw_get_passing_time_ms，操作全局量 DAT_001c2cb8、DAT_001c2cbc，返回处理结果。
 // 名称：rtw_sta_linking_test_wait_done
 // 地址：0x1933a
 // 组件：8821cs.ko

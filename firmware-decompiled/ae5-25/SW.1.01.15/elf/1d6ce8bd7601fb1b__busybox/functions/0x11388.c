@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB84 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00080540、FUN_0009c91e、FUN_0001eee0、bytes、FUN_0008f9b4，使用字符串 "%llu+%llu records in %llu+%llu records out "，并访问全局量 DAT_000d9244，根据条件分支处理。
 // 名称：FUN_00011388
 // 地址：0x11388
 // 组件：busybox

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 GetSize：检查条件或比较数据并返回判断结果；调用 google::protobuf::internal::ExtensionSet::Extension::GetSize、LogMessage::LogMessage、LogMessage::~LogMessage，使用字符串 "google/protobuf/extension_set.cc"，按多分支选择处理路径，返回处理结果。
 // 名称：GetSize
 // 地址：0x57ce4
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 input_alloc_absinfo、device_property_read_u32_array 的调用。
+// 功能：解析触摸屏设备树属性并补齐 ABS 轴参数：读取 touchscreen-size-x/y、fuzz-x/y、max-pressure 与 fuzz-pressure 更新对应轴最大值和抖动，读取 inverted-x/y、swapped-x-y 写入配置结构；按是否多点触控选择 ABS_X/ABS_Y/ABS_PRESSURE 或 ABS_MT_POSITION_X/Y/ABS_MT_PRESSURE，并在交换标志置位时对调两轴 absinfo。
 // 名称：touchscreen_parse_properties
 // 地址：0xc05e9134
 // 组件：Linux

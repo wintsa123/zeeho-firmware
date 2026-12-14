@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_end_of_queue_search、printk 的调用。
+// 功能：实现 rtw_ap_sta_states_check：检查条件或比较数据并返回判断结果；调用 rtw_end_of_queue_search、printk、__local_bh_enable_ip，使用字符串 "%s%sRTW: %s- SoftAP/Mesh - sta under linking,…"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_ap_sta_states_check
 // 地址：0x540ac
 // 组件：8733bs.ko

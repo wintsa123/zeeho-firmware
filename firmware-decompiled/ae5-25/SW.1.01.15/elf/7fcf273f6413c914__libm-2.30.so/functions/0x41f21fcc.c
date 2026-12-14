@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB84、sincos 的调用。
+// 功能：实现 __y1_finite：处理相关业务逻辑；调用 sincos、cosf32x、FUN_41f217a0、FUN_41f21a78、SQRT，根据条件分支处理，返回处理结果。
 // 名称：__y1_finite
 // 地址：0x41f21fcc
 // 组件：libm-2.30.so

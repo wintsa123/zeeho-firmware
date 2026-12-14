@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QKeyEvent::QKeyEvent、QKeyEvent 的调用。
+// 功能：实现 focusNextPrevChild：处理相关业务逻辑；调用 QAbstractItemView::focusNextPrevChild、FUN_418739be、QKeyEvent::QKeyEvent、FUN_4186e0ca、QKeyEvent::~QKeyEvent，根据条件分支处理，返回处理结果。
 // 名称：focusNextPrevChild
 // 地址：0x41928bb6
 // 组件：libQt5Widgets.so.5.3.2

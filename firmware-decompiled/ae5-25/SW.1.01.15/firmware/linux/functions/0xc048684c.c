@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_swap_info、__set_page_dirty_no_writeback 的调用。
+// 功能：swap cache 页的 set_page_dirty 实现：若 swap 后台存储提供自定义 a_ops->set_page_dirty（如前端设备）则调用它，否则调用 __set_page_dirty_no_writeback。
 // 名称：swap_set_page_dirty
 // 地址：0xc048684c
 // 组件：Linux

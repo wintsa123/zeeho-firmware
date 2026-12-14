@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、neigh_sysctl_register 的调用。
+// 功能：注册设备的 IPv4 与邻居 sysctl：拒绝 default/all 名称，先注册 neigh_sysctl，再注册 inet devinet sysctl，后者失败回滚邻居表。
 // 名称：devinet_sysctl_register
 // 地址：0xc06795dc
 // 组件：Linux

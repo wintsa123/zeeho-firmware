@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、QSqlField 的调用。
+// 功能：实现 value：处理相关业务逻辑；调用 QSqlRecord::value、FUN_00021646、QVariant::QVariant、QSqlField::~QSqlField，返回处理结果。
 // 名称：value
 // 地址：0x21688
 // 组件：libQt5Sql.so.5.3.2

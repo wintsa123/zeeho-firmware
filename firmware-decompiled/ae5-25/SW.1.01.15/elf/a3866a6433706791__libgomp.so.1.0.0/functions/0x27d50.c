@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00027c84、FUN_0002b7e8、FUN_00027a64、FUN_00019fd8，使用字符串 "Pointer target of array section wasn\'t mappe…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00027d50
 // 地址：0x27d50
 // 组件：libgomp.so.1.0.0

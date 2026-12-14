@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectoryEntry 的调用。
+// 功能：std::_Destroy<DirectoryEntry> 单对象版本：调用该 DirectoryEntry 的析构函数清理其字符串等成员。
 // 名称：_Destroy<Aws::FileSystem::DirectoryEntry>
 // 地址：0x345d06
 // 组件：libaws-cpp-sdk-core.so

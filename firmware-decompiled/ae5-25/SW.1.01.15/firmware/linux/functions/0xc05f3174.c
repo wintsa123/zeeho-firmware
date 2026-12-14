@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpufreq_cpu_get_raw 的调用。
+// 功能：设置 ondemand 的 powersave_bias：保存全局偏置值，若 CPU0 正处于 ondemand 调速器则同步到其 dbs 数据。
 // 名称：od_set_powersave_bias
 // 地址：0xc05f3174
 // 组件：Linux

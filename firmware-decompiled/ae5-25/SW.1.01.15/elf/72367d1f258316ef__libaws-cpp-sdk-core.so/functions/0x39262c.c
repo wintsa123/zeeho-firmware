@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：GrowBuffer：将容量翻倍，分配新 char 缓冲、拷贝已有内容并释放旧缓冲，更新 begin/end/cur 指针。
 // 名称：GrowBuffer
 // 地址：0x39262c
 // 组件：libaws-cpp-sdk-core.so

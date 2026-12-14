@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock、try_lock 的调用。
+// 功能：underflow：加锁等待缓冲有可读字节或 EOF；设置 get 区指针并返回首字节，无数据时返回 EOF。
 // 名称：underflow
 // 地址：0x39151c
 // 组件：libaws-cpp-sdk-core.so

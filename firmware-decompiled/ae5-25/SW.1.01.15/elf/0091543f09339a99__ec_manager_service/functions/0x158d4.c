@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IPCString 的调用。
+// 功能：析构 0x90 字节 IPC 记录：设置 vtable 0x2a78c，释放 +0x84 动态存储并析构 +0xc、+0x28、+0x44、+0x68 四个 IPCString。
 // 名称：FUN_000158d4
 // 地址：0x158d4
 // 组件：ec_manager_service

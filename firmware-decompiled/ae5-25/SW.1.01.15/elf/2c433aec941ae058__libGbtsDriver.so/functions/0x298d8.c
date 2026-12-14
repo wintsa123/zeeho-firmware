@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_is_patch_done 的调用。
+// 功能：实现 driver_onHciEvtBtVendorMct：处理相关业务逻辑；调用 driver_is_patch_done、FUN_00028ff0、FUN_00029200，根据条件分支处理。
 // 名称：driver_onHciEvtBtVendorMct
 // 地址：0x298d8
 // 组件：libGbtsDriver.so

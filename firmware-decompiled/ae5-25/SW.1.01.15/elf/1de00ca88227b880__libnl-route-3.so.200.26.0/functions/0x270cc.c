@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 flnl_request_get_table：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，使用常量 0xffffffff，返回处理结果。
 // 名称：flnl_request_get_table
 // 地址：0x270cc
 // 组件：libnl-route-3.so.200.26.0

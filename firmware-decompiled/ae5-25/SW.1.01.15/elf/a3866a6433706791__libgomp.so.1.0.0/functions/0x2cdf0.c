@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 acc_set_device_num：设置、写入或发送数据；调用 FUN_0002881c、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_0002c34c，操作全局量 DAT_00042464、DAT_000423fc，根据条件分支处理，包含循环遍历。
 // 名称：acc_set_device_num
 // 地址：0x2cdf0
 // 组件：libgomp.so.1.0.0

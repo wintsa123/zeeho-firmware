@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_420d8b58。
+// 功能：实现 _Unwind_Resume：处理相关业务逻辑；调用 FUN_420d8b58。
 // 名称：_Unwind_Resume
 // 地址：0x420d93ac
 // 组件：libgcc_s.so.1

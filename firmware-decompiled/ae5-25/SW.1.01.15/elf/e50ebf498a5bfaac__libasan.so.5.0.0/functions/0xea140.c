@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight、sched_yield 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_000e3b24、FUN_000e39d4、FUN_000e3af4、FUN_000e44b8、FUN_000e538c，使用字符串 "ScopedStackWithGuard"，并访问全局量 DAT_00187970，根据条件分支处理。
 // 名称：FUN_000ea140
 // 地址：0xea140
 // 组件：libasan.so.5.0.0

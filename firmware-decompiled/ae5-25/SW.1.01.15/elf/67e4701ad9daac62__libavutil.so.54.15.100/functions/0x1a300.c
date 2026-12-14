@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 == 0。
+// 功能：实现 av_blowfish_crypt_ecb：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xffffff、0x112、0xffff。
 // 名称：av_blowfish_crypt_ecb
 // 地址：0x1a300
 // 组件：libavutil.so.54.15.100

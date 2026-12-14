@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见创建线程的操作。
+// 功能：实现 RTK_btservice_thread_start：初始化、分配或创建对象并建立所需关联；调用 pthread_create，操作全局量 DAT_0003d7c0、LAB_0001de98_1，根据条件分支处理，读写参数对象字段。
 // 名称：RTK_btservice_thread_start
 // 地址：0x1e4d0
 // 组件：libbt-vendor.so

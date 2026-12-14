@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、pair 的调用。
+// 功能：拷贝构造类型参数化测试套件记录对象（字符串与 pair 成员）。
 // 名称：FUN_000a6920
 // 地址：0xa6920
 // 组件：libtesting-resources.so

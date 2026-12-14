@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str 的调用。
+// 功能：事件流 V4 签名器的带 bool SignRequest 重载，把双重编码标志透传给内部实现。
 // 名称：SignRequest
 // 地址：0x3a66ec
 // 组件：libaws-cpp-sdk-core.so

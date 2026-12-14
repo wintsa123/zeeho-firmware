@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、__cleancache_get_page 的调用。
+// 功能：SquashFS 读页实现：根据文件块定位 metadata block，读取并解压数据块或 fragment，填充页缓存或临时缓冲，处理出错、稀疏零页和页解锁。
 // 名称：squashfs_readpage
 // 地址：0xc04d3254
 // 组件：Linux

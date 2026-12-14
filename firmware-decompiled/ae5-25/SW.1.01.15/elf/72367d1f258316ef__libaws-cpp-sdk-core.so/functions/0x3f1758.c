@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 SigV4 是否签名请求体的常量串（UNSIGNED-PAYLOAD），用于指定不校验负载的签名模式。
 // 名称：UnsignedPayloadStr
 // 地址：0x3f1758
 // 组件：libaws-cpp-sdk-core.so

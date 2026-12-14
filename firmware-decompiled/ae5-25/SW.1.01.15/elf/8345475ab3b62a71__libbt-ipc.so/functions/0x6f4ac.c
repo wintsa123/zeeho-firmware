@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_read_16 的调用。
+// 功能：推进 OBEX 头字段迭代器到下一个头：按首字节高 2 位判断 Byte/Word（2 字节长度）或 Variable（2 字节大端长度）并累加偏移。
 // 名称：obex_iterator_next
 // 地址：0x6f4ac
 // 组件：libbt-ipc.so

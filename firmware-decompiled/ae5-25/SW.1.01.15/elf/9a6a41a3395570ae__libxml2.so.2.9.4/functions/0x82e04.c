@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBufFree 的调用。
+// 功能：实现 xmlBufBackToBuffer：处理相关业务逻辑；调用 xmlBufFree、FUN_00081fa0，使用字符串 "Used size too big for xmlBuffer"，根据条件分支处理。
 // 名称：xmlBufBackToBuffer
 // 地址：0x82e04
 // 组件：libxml2.so.2.9.4

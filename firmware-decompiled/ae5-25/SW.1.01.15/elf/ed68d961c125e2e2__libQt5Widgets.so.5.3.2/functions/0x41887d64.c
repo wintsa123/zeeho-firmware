@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QEvent::QEvent、QCoreApplication::sendEvent 的调用。
+// 功能：实现 ensurePolished：处理相关业务逻辑；调用 QWidget::ensurePolished、QEvent::QEvent、QCoreApplication::sendEvent、FUN_41876bae、FUN_4188ac06，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：ensurePolished
 // 地址：0x41887d64
 // 组件：libQt5Widgets.so.5.3.2

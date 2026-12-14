@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_cmn_sta_info_update、printk 的调用。
+// 功能：实现 phydm_common_info_self_update：设置、写入或发送数据；调用 phydm_cmn_sta_info_update、printk、phydm_traffic_load_decision、phydm_is_dfs_band，使用字符串 "%s%sRTW: [PHYDM] TP[%d]: ((%d )) bit/sec "，根据条件分支处理，包含循环遍历。
 // 名称：phydm_common_info_self_update
 // 地址：0xd2d84
 // 组件：8821cs.ko

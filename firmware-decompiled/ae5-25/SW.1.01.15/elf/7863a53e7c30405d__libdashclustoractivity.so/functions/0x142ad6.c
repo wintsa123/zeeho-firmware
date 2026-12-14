@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::SetSelectRow 的调用。
+// 功能：时间设置下操作：选中行下移，末行时循环回第 0 行。
 // 名称：DownOperator
 // 地址：0x142ad6
 // 组件：libdashclustoractivity.so

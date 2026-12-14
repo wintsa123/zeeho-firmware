@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlMutexLock、xmlMutexUnlock 的调用。
+// 功能：实现 xmlThrDefGetWarningsDefaultValue：查询、读取或获取所需数据；调用 xmlMutexLock、xmlMutexUnlock，操作全局量 DAT_000f7ac8、DAT_000f65d8，返回处理结果。
 // 名称：xmlThrDefGetWarningsDefaultValue
 // 地址：0x7f0c4
 // 组件：libxml2.so.2.9.4

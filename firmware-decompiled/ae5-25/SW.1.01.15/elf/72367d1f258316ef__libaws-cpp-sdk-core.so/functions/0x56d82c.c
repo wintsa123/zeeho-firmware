@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_getname_np、aws_string_new_from_c_str 的调用。
+// 功能：获取指定线程名称：清空输出指针，调用 pthread_getname_np 将名称读入 256 字节缓冲，成功时用分配器创建 aws_string 并写入输出，失败上报错误 0x2e。
 // 名称：aws_thread_name
 // 地址：0x56d82c
 // 组件：libaws-cpp-sdk-core.so

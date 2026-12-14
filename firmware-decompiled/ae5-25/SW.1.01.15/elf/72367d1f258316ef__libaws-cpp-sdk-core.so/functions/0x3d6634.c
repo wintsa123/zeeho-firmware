@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：uninitialized_copy 的内层实现：对源迭代器区间的 std::shared_ptr<Aws::Auth::AWSCredentialsProvider> 元素逐个调用 _Construct 拷贝构造到 std::shared_ptr<Aws::Auth::AWSCredentialsProvider>* 并返回尾指针，异常时回滚已构造对象。
 // 名称：__uninit_copy<std::move_iterator<std::shared_ptr<Aws::Auth::AWSCredentialsProvider>*>,std::shared_ptr<Aws::Auth::AWSCredentialsProvider>*>
 // 地址：0x3d6634
 // 组件：libaws-cpp-sdk-core.so

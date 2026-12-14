@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 iVar1 偏移 0x28 处的操作。
+// 功能：实现 afc_file_close：清理、释放相关资源或注销对象；调用 pthread_mutex_lock、FUN_0001a3dc、pthread_mutex_unlock、FUN_0001a4c8，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：afc_file_close
 // 地址：0x1afc4
 // 组件：libimobiledevice-1.0.so.6.0.1

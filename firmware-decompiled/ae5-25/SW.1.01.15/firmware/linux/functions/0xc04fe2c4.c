@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_lock、get_seconds 的调用。
+// 功能：首次映射打开共享内存段：ipc_lock 获取 shmid_kernel，刷新 shm_atim 为当前时间、shm_lprid 为当前 tgid，并把 shm_nattch 加一。
 // 名称：__shm_open
 // 地址：0xc04fe2c4
 // 组件：Linux

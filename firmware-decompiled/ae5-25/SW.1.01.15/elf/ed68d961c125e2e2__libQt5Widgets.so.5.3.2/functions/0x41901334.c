@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStyleOptionToolBar::QStyleOptionToolBar、initStyleOption 的调用。
+// 功能：实现 event：处理相关业务逻辑；调用 QToolBar::event、QStyleOptionToolBar::QStyleOptionToolBar、initStyleOption、QWidget::style、FUN_4187399e，操作全局量 LAB_419013b6，按多分支选择处理路径，读写参数对象字段。
 // 名称：event
 // 地址：0x41901334
 // 组件：libQt5Widgets.so.5.3.2

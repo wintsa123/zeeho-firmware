@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、tcgetattr 的调用。
+// 功能：实现 ttyname：处理相关业务逻辑；调用 coprocessor_movefromRt、tcgetattr、__fxstat64、builtin_strncpy、FUN_41da3684，使用字符串 "/proc/self/f"，并访问全局量 DAT_41e632fc，根据条件分支处理。
 // 名称：ttyname
 // 地址：0x41dfe598
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 validate_mp_recv_frame、rtw_free_recvframe 的调用。
+// 功能：实现 mp_recv_frame：查询、读取或获取所需数据；调用 validate_mp_recv_frame、rtw_free_recvframe、_rtw_memcpy、sta2sta_data_frame、sta2ap_data_frame，操作全局量 LAB_0004cda6、LAB_0004cde0，按多分支选择处理路径，读写参数对象字段。
 // 名称：mp_recv_frame
 // 地址：0x4cad0
 // 组件：8821cs.ko

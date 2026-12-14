@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__zone_watermark_ok 的调用。
+// 功能：从伙伴系统隔离空闲页：检查页是否空闲及 zone 水位，满足条件后从空闲链表摘除并设置页块迁移类型。
 // 名称：__isolate_free_page
 // 地址：0xc04672d0
 // 组件：Linux

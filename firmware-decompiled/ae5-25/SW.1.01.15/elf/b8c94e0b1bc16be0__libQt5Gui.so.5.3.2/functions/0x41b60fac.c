@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hsvSaturationF 的调用。
+// 功能：实现 saturationF：处理相关业务逻辑；调用 QColor::saturationF、hsvSaturationF，返回处理结果。
 // 名称：saturationF
 // 地址：0x41b60fac
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cgroup_taskset_first、sched_move_task 的调用。
+// 功能：cgroup cpu 子系统的 attach 回调：用 cgroup_taskset_first/cgroup_taskset_next 遍历本轮迁移的任务，逐个调用 sched_move_task 完成归属切换。
 // 名称：cpu_cgroup_attach
 // 地址：0xc04355f4
 // 组件：Linux

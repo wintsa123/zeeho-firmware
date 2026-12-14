@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_concurrence_lock_error、DataMemoryBarrier 的调用。
+// 功能：实现 _M_deallocate_single_object：处理相关业务逻辑；调用 pthread_mutex_lock、__throw_concurrence_lock_error、DataMemoryBarrier、free_list::_M_get_mutex、__cxa_guard_acquire，操作全局量 LAB_41ca5ec6、LAB_41ca5f0a，根据条件分支处理，包含循环遍历。
 // 名称：_M_deallocate_single_object
 // 地址：0x41ca5e50
 // 组件：libstdc++.so.6.0.28

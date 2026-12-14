@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_new_null、OCSP_SINGLERESP_new 的调用。
+// 功能：实现 OCSP_basic_add1_status：设置、写入或发送数据；调用 OPENSSL_sk_new_null、OCSP_SINGLERESP_new、ASN1_TIME_to_generalizedtime、OCSP_CERTID_free、OCSP_CERTID_dup，使用字符串 "crypto/ocsp/ocsp_srv.c"，并访问全局量 LAB_001240a4，根据条件分支处理。
 // 名称：OCSP_basic_add1_status
 // 地址：0x124090
 // 组件：libcrypto.so.1.1

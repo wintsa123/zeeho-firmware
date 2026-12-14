@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 le_peripheral_send_packet、bw_debug 的调用。
+// 功能：按指定 UUID 通过 BLE 外设发送数据：查询 UUID 对应句柄、分片发送并处理未知 UUID。
 // 名称：le_peripheral_send_uuid_packet
 // 地址：0x4c018
 // 组件：libbt-ipc.so

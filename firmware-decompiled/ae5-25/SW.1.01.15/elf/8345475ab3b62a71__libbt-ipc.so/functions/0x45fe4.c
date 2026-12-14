@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_is_profile_enabled、get_global_config 的调用。
+// 功能：推进 A2DP Sink 状态机：登记/注销服务和事件通知、更新 profile 状态，并在各状态启动连接器或 AVRCP/HFP 联动。
 // 名称：a2dp_sink_set_state
 // 地址：0x45fe4
 // 组件：libbt-ipc.so

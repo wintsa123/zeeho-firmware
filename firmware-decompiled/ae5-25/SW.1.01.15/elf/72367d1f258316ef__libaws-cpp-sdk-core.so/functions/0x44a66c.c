@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00448068。
+// 功能：校验代理配置：缺少代理选项时抛出错误 0x22；代理类型为 1 却配置了 TLS 选项，或代理策略记录的类型与配置类型不一致时抛出错误 0x26；通过返回 0
 // 名称：aws_http_options_validate_proxy_configuration
 // 地址：0x44a66c
 // 组件：libaws-cpp-sdk-core.so

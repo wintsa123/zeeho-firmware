@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：内部函数：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、__cxa_guard_acquire、FUN_414ff458、FUN_41501ce4、FUN_41501e34，操作全局量 DAT_4178d500、DAT_4178d4fc，根据条件分支处理，返回处理结果。
 // 名称：FUN_415013f0
 // 地址：0x415013f0
 // 组件：libQt5Core.so.5.3.2

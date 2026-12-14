@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location 的调用。
+// 功能：QRinput_new2：校验版本<=40 且纠错等级<=3 后分配 0x1c 字节 QRinput 结构，初始化版本、纠错等级与各链表字段为空。
 // 名称：QRinput_new2
 // 地址：0x17a992
 // 组件：libdashclustoractivity.so

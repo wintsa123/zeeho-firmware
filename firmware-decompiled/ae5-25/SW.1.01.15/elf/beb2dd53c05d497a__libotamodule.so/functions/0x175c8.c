@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dynamic_cast、ref 的调用。
+// 功能：将 QSharedPointer<spappframework::Module> 动态向下转换为 QSharedPointer<MCUCOMPlugin>，类型不匹配时返回空共享指针。
 // 名称：qSharedPointerDynamicCast<MCUCOMPlugin,spappframework::Module>
 // 地址：0x175c8
 // 组件：libotamodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：队列 sysfs 属性读取通用包装：取 sysfs 锁并检查队列未死亡后，调用具体属性 show 回调生成输出；队列死亡时返回 -ENODEV。
 // 名称：queue_attr_show
 // 地址：0xc051d0f4
 // 组件：Linux

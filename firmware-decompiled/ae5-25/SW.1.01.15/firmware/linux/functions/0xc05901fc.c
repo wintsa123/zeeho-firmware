@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、kmem_cache_alloc 的调用。
+// 功能：输出 regmap 所有可访问区间列表，逐区间格式化为 "start-end" 行并按用户长度截断。
 // 名称：regmap_reg_ranges_read_file
 // 地址：0xc05901fc
 // 组件：Linux

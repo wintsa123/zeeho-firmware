@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB41、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0001d5c0、memset、FUN_0001e378、FUN_0003ad74、FUN_0007d5b0，使用字符串 "no query solution"，并访问全局量 LAB_0003b8cc，根据条件分支处理。
 // 名称：FUN_0003b7bc
 // 地址：0x3b7bc
 // 组件：libsqlite3.so.0.8.6

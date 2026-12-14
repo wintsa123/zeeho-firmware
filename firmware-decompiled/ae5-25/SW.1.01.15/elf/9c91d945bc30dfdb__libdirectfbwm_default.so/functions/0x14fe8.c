@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_layer_at、dfb_layer_wait_vsync 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 dfb_layer_at、printf、dfb_layer_wait_vsync、dfb_gfx_copy_regions、fusion_skirmish_prevail，使用字符串 "%s %d 0x%x, region = %d %d %d %d "，并访问全局量 LAB_00015410，根据条件分支处理。
 // 名称：FUN_00014fe8
 // 地址：0x14fe8
 // 组件：libdirectfbwm_default.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_global_config、strtol 的调用。
+// 功能：HFP 扬声器静音接口：切换静音标志，并投递0x21/0x22消息按配置延迟恢复/上报。
 // 名称：btAPI_HFP_SNK_Mute_Speaker
 // 地址：0x49974
 // 组件：libbt-ipc.so

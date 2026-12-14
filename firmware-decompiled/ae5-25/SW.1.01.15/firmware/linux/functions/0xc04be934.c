@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up 的调用。
+// 功能：唤醒被该锁阻塞的所有等待锁：遍历 fl->fl_blocked_requests（+0x14）链表，逐个把等待锁从链表中摘除并清其阻塞标志（-5）；若等待锁的 fl_lmops 提供 lm_notify 回调（+0x10）则调用通知，否则调用 __wake_up 唤醒其等待队列
 // 名称：locks_wake_up_blocks
 // 地址：0xc04be934
 // 组件：Linux

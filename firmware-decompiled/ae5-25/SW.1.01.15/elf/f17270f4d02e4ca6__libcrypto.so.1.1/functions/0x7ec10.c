@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 block、BIO_clear_flags、BIO_ADDRINFO_address、BIO_connect、BIO_sock_error，使用字符串 "crypto/bio/bss_conn.c"，并访问全局量 LAB_0007ec2a，按多分支选择处理路径。
 // 名称：FUN_0007ec10
 // 地址：0x7ec10
 // 组件：libcrypto.so.1.1

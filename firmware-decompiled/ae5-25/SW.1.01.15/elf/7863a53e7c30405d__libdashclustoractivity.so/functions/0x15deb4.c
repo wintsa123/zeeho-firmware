@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spappframework::ModuleManager::self、QString::QString 的调用。
+// 功能：执行升级：取 OTAModulePlugin 的 OTAModule 并调用 doUpgrade 启动升级写入。
 // 名称：DoUpgrade
 // 地址：0x15deb4
 // 组件：libdashclustoractivity.so

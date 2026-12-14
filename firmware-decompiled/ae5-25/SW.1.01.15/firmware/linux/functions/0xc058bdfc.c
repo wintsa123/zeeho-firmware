@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_alloc_node、dma_declare_coherent_memory 的调用。
+// 功能：设备托管声明一致内存：调用 dma_declare_coherent_memory 声明区域并登记 devres 自动释放。
 // 名称：dmam_declare_coherent_memory
 // 地址：0xc058bdfc
 // 组件：Linux

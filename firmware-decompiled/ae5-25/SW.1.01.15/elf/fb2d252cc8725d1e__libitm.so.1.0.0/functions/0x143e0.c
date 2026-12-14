@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、coprocessor_movefromRt 的调用。
+// 功能：实现 nothrow_t_const&)：处理相关业务逻辑；调用 std::nothrow_t_const__、operator_new__、coprocessor_movefromRt、FUN_0001413c，操作全局量 LAB_0001433c_1，根据条件分支处理。
 // 名称：nothrow_t_const&)
 // 地址：0x143e0
 // 组件：libitm.so.1.0.0

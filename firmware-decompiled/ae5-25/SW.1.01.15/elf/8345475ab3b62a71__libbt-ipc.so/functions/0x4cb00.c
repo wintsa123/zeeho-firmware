@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、lib_gap_disconnect_by_handle 的调用。
+// 功能：断开 BLE Central 连接：状态≥3时调用 lib_gap_disconnect_by_handle。
 // 名称：btAPI_Central_Disconnect
 // 地址：0x4cb00
 // 组件：libbt-ipc.so

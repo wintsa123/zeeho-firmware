@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Alloc_node::_Alloc_node 的调用。
+// 功能：实现 _M_copy：复制、移动或整理数据；调用 _Alloc_node::_Alloc_node。
 // 名称：_M_copy
 // 地址：0x17efec
 // 组件：libalibabacloud-oss-cpp-sdk.so

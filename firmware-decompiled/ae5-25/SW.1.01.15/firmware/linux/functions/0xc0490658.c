@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：标记文件不可定位：清除 file->f_mode 的 FMODE_LSEEK/PREAD/PWRITE (0x1c) 位，返回 0
 // 名称：nonseekable_open
 // 地址：0xc0490658
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_random_bytes、__flow_cache_shrink 的调用。
+// 功能：在 flow cache 中查找或创建 flow：按 key 计算哈希查桶并逐项匹配，命中时检查代际与缓存有效性、必要时调用构造函数；未命中时按需收缩缓存、分配表项、调用 resolver 回调生成 flow 后插入缓存。
 // 名称：flow_cache_lookup
 // 地址：0xc063a530
 // 组件：Linux

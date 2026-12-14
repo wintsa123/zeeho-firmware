@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_mallocz、av_strdup 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_mallocz、av_strdup、av_opt_set_defaults、avfilter_pad_count、av_malloc，操作全局量 PTR_s_AVFilter_000a5618、LAB_00039520，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00039410
 // 地址：0x39410
 // 组件：libavfilter.so.5.2.103

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、_dl_mcount_wrapper_check 的调用。
+// 功能：实现 innetgr：中止执行流程或报告断言失败；调用 FUN_41e29710、FUN_41e170c8、__assert_fail、_dl_mcount_wrapper_check、__nss_lookup_function，使用字符串 "entry.data == NULL"，并访问全局量 DAT_41e64764，根据条件分支处理。
 // 名称：innetgr
 // 地址：0x41e175c4
 // 组件：libc-2.30.so

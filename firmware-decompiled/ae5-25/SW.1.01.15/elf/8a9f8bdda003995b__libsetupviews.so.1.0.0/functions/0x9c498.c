@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QLabel::text、QMetaObject::tr 的调用。
+// 功能：SetupBongiovi::clickedItem：比较提示标签文本与翻译后的默认文案，选择输出或 Profile 模型，更新其选中行索引并打印 clickedItem 日志。
 // 名称：clickedItem
 // 地址：0x9c498
 // 组件：libsetupviews.so.1.0.0

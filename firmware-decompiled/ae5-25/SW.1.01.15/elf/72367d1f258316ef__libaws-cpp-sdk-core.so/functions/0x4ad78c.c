@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：读取扩展位图中的 EMS 位并同步握手 EMS 标志，不一致时报错
 // 名称：FUN_004ad78c
 // 地址：0x4ad78c
 // 组件：libaws-cpp-sdk-core.so

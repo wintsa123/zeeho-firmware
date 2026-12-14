@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00f3f75c、FUN_00f19ce4。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 FUN_00f3f75c、FUN_00f19ce4，使用字符串 "EHCI failed: timeout when disabling periodic …"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00f3feac
 // 地址：0xf3feac
 // 组件：U-Boot

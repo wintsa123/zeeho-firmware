@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：判断设备是否存在任意上层邻接：检查 rtnl 锁后判断 adj_list.upper 是否非空并返回布尔值。
 // 名称：netdev_has_any_upper_dev
 // 地址：0xc06242e8
 // 组件：Linux

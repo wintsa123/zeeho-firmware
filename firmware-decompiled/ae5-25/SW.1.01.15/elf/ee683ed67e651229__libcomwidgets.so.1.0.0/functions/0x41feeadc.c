@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList、SpSetupSliderContainer::valueChangeSig 的调用。
+// 功能：SpSetupSliderContainer 的 moc 静态元调用分发器：action 0 按索引触发 valueChangeSig（空 QList<int>）/saveDataSig/valueChangeSlot/saveDataSlot，action 0xc 返回 QList<int> 元类型 id，action 10 映射信号索引。
 // 名称：FUN_41feeadc
 // 地址：0x41feeadc
 // 组件：libcomwidgets.so.1.0.0

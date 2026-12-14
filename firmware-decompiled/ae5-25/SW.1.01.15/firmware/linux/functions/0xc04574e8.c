@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：处理 clone_children 写入：非零值置位 cgroup 的 clone_children 标志，零值清除该标志。
 // 名称：cgroup_clone_children_write
 // 地址：0xc04574e8
 // 组件：Linux

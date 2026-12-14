@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 phydm_dfs_polling_time：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x10420a0、0x494。
 // 名称：phydm_dfs_polling_time
 // 地址：0xe0f1a
 // 组件：8821cs.ko

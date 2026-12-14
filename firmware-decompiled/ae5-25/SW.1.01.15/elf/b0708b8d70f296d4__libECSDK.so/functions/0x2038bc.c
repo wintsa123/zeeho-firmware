@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ECDSA_size、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ECDSA_size、ERR_put_error、EVP_MD_type、ECDSA_sign，使用字符串 "ec_pmeth.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_002038bc
 // 地址：0x2038bc
 // 组件：libECSDK.so

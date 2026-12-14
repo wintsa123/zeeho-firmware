@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 1.3 密钥与导出器：使用 HKDF-Extract 提取 TLS 1.3 密钥；先检查 param_1、param_2 是否为空；主要调用 FUN_004fbab4；通过循环遍历或分批处理数据；失败返回 -1。
 // 名称：FUN_004e92b0
 // 地址：0x4e92b0
 // 组件：libaws-cpp-sdk-core.so

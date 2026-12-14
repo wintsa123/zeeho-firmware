@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_nid、OBJ_nid2obj 的调用。
+// 功能：实现 EVP_CIPHER_type：处理相关业务逻辑；调用 EVP_CIPHER_nid、OBJ_nid2obj、OBJ_get0_data、ASN1_OBJECT_free，按多分支选择处理路径，返回处理结果。
 // 名称：EVP_CIPHER_type
 // 地址：0x10c1f8
 // 组件：libcrypto.so.1.1

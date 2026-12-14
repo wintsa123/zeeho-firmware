@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pkt、att_send_error_rsp 的调用。
+// 功能：实现 att_process_queued_ind：解析输入并执行相应处理流程；调用 get_pkt、att_send_error_rsp、att_pend_check、CsrPmemFree、__stack_chk_fail，操作全局量 LAB_0027b8f2，根据条件分支处理，读写参数对象字段。
 // 名称：att_process_queued_ind
 // 地址：0x27b8c4
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_destroy_node、_M_put_node 的调用。
+// 功能：释放一个 SsoSession map 红黑树节点：析构键值对并把内存还回分配器。
 // 名称：_M_drop_node
 // 地址：0x3c64f6
 // 组件：libaws-cpp-sdk-core.so

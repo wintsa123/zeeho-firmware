@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ctrl_fill_info 的调用。
+// 功能：genetlink 控制族家族列表 dump 回调：按 cb->args[0] 记录的位置遍历家族哈希数组，跳过未注册项，调用 ctrl_fill_info 生成新族消息，写满或遍历完返回。
 // 名称：ctrl_dumpfamily
 // 地址：0xc0648aa4
 // 组件：Linux

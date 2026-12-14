@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。
+// 功能：ZeehoSet::RightLongOperator：取当前行 OperatorWidget，若该行文本为 StatusDataInfo(DAT_0019ccfd) 则调用控件虚函数 +0xec(0) 并打印调试日志，否则无操作。
 // 名称：RightLongOperator
 // 地址：0x126718
 // 组件：libdashclustoractivity.so

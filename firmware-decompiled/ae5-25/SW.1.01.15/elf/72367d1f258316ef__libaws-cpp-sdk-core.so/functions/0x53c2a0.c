@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2n kTLSsendv 携带 offset；入参 param_1、param_2，主要调用 FUN_0053bc98、FUN_004fbab4、FUN_004a67b8、FUN_005174c4，并写入 p1+0xac、p1+0x68 字段，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0053c2a0
 // 地址：0x53c2a0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dma_release_from_coherent、LZCOUNT 的调用。
+// 功能：释放 TRB ring：把 DMA 内存归还给一致性池或 arm_dma_free，然后释放 ring 结构。
 // 名称：trb_ring_free
 // 地址：0xc05f4ad2
 // 组件：Linux

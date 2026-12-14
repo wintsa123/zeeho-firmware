@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socket、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 socket、__errno_location、FUN_4202f008、FUN_42031990、FUN_4202eac8，使用字符串 "Failed to open socket: %s"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_4202f230
 // 地址：0x4202f230
 // 组件：libdbus-1.so.3.8.12

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kthread_unpark 的调用。
+// 功能：CPU 上线时解除 smpboot 线程暂停：加锁遍历并 kthread_unpark，解锁返回。
 // 名称：smpboot_unpark_threads
 // 地址：0xc0431ef8
 // 组件：Linux

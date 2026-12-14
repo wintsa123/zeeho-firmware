@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_new、BN_CTX_start 的调用。
+// 功能：实现 RSA_setup_blinding：处理相关业务逻辑；调用 BN_CTX_new、BN_CTX_start、BN_CTX_get、ERR_put_error、BN_value_one，使用字符串 "rsa_crpt.c"，并访问全局量 LAB_001b5d32，根据条件分支处理。
 // 名称：RSA_setup_blinding
 // 地址：0x1b5d08
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __enable_shared_from_this_base 的调用。
+// 功能：为 HttpClientStream 初始化 enable_shared_from_this 基类：查找 shared_ptr 的 enable_shared_from_this 基址并 _M_weak_assign 绑定 this 与控制块。
 // 名称：_M_enable_shared_from_this_with<Aws::Crt::Http::HttpClientStream,Aws::Crt::Http::HttpClientStream>
 // 地址：0x3f8d60
 // 组件：libaws-cpp-sdk-core.so

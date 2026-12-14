@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、allocator 的调用。
+// 功能：实现 GetNameForInventoryFormat[abi:cxx11]：转换、编码或序列化数据；调用 Aws::S3::Model::InventoryFormatMapper::GetNameForInventoryFormat_abi_cxx11_、std::__cxx11::string::string、allocator、Aws::GetEnumOverflowContainer、Aws::Utils::EnumParseOverflowContainer::RetrieveOverflow_…
 // 名称：GetNameForInventoryFormat[abi:cxx11]
 // 地址：0x1f513c
 // 组件：libaws-cpp-sdk-s3.so

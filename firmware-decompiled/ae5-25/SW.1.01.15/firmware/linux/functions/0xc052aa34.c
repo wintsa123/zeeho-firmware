@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、HintPreloadData 的调用。
+// 功能：分配并初始化 blkg：kmem_cache_alloc 分配结构、初始化 pd 数组与请求列表（blk_init_rl），失败时 blkg_free 回滚。
 // 名称：blkg_alloc
 // 地址：0xc052aa34
 // 组件：Linux

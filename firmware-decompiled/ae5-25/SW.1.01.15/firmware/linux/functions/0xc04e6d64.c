@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：设置 inode 键：把给定 nodeid 和 generation 写入 fuse_inode 的 +0x128、+0x12c 字段。
 // 名称：fuse_inode_set
 // 地址：0xc04e6d64
 // 组件：Linux

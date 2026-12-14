@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Environment::GetEnv_abi_cxx11_、std::__cxx11::string::empty 的调用。
+// 功能：Client 的 InitRetryStrategy 实现：根据配置创建标准或自适应重试策略对象并返回接口指针，初始化重试配额与策略参数。
 // 名称：InitRetryStrategy
 // 地址：0x37d59c
 // 组件：libaws-cpp-sdk-core.so

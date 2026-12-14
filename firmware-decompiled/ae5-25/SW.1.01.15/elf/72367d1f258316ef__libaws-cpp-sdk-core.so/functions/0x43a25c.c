@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_destroy、aws_byte_buf_reset 的调用。
+// 功能：清理 HTTP/2 解码器的 5 个字符串缓存及临时字段，清空一段状态区后恢复字节缓冲头并重置偏移，保留已分配的缓冲存储
 // 名称：FUN_0043a25c
 // 地址：0x43a25c
 // 组件：libaws-cpp-sdk-core.so

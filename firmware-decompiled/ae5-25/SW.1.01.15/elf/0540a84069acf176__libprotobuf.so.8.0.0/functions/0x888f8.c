@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FindInitializationErrors、JoinStrings 的调用。
+// 功能：实现 InitializationErrorString[abi:cxx11]：输出日志或调试信息；调用 google::protobuf::Message::InitializationErrorString_abi_cxx11_、FindInitializationErrors、JoinStrings、operator_delete，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：InitializationErrorString[abi:cxx11]
 // 地址：0x888f8
 // 组件：libprotobuf.so.8.0.0

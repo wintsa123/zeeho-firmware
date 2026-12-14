@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_sock_nested、__udp_disconnect 的调用。
+// 功能：UDP abort 回调：加锁后保存错误码，调用套接字错误回调唤醒等待者，再执行 __udp_disconnect 断开连接并解锁。
 // 名称：udp_abort
 // 地址：0xc0672730
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断是否需要进行 checkpoint：dev+0x41 标志为 0、dev+0xe8 为 0 且分区块数（末块-首块+1）大于 0x3b 时返回 true。
 // 名称：yaffs2_checkpt_required.part.0
 // 地址：0xc04f83b8
 // 组件：Linux

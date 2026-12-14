@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、send_at_cmd 的调用。
+// 功能：恢复出厂设置：发送 AT+RESTORE 命令并返回失败标志。
 // 名称：BTSrv_factoryReset
 // 地址：0x356a0
 // 组件：libbt-ipc.so

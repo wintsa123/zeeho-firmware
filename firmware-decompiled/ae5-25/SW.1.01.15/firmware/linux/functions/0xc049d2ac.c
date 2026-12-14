@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pid_vnr 的调用。
+// 功能：读取 file->f_owner 的属主 pid 并转换为调用者 pid 命名空间中的编号（pid_vnr），失败返回 0；用于 F_GETOWN。
 // 名称：f_getown
 // 地址：0xc049d2ac
 // 组件：Linux

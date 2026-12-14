@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把传入共享指针赋值给全局默认 TlsConnectionOptions（DAT_00688254）
 // 名称：SetDefaultTlsConnectionOptions
 // 地址：0x3194d0
 // 组件：libaws-cpp-sdk-core.so

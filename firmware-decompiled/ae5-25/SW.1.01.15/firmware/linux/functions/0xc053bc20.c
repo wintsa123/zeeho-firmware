@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、kfifo_copy_from_user 的调用。
+// 功能：从用户空间向 kfifo 写入最多 len 字节：计算可用空间后调用 kfifo_copy_from_user，成功返回 0，用户访问失败返回 -EFAULT。
 // 名称：__kfifo_from_user
 // 地址：0xc053bc20
 // 组件：Linux

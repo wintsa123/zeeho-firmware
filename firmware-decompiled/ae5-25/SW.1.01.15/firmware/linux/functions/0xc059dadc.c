@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncmp、strlen 的调用。
+// 功能：sysfs state 写回调：把写入的状态名与 scsi_device_state 名称表逐项比较（要求以换行结尾），找到可设置状态后调用 scsi_device_set_state 切换状态。
 // 名称：store_state_field
 // 地址：0xc059dadc
 // 组件：Linux

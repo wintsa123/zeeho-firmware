@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::compare、QMessageLogger::debug 的调用。
+// 功能：EasyConnectModuleImpl::curResoureStateGetting：按资源名读取状态对象（this+0x94）中对应槽位的状态值（+0xc 或 +8），无状态对象时返回 0。
 // 名称：curResoureStateGetting
 // 地址：0x2ade8
 // 组件：libeasyconnectmodule.so

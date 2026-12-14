@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_message_new_method_call、dbus_message_append_args 的调用。
+// 功能：实现 dbus_bus_start_service_by_name：初始化、分配或创建对象并建立所需关联；调用 FUN_4202c04c、FUN_420211ac、_dbus_check_is_valid_bus_name、dbus_message_new_method_call、dbus_message_append_args，使用字符串 "dbus_bus_start_service_by_name"，并访问全局量 DAT_42049414，根据条件分支处理。
 // 名称：dbus_bus_start_service_by_name
 // 地址：0x42018d9c
 // 组件：libdbus-1.so.3.8.12

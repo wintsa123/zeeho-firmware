@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 puVar1 + 2。
+// 功能：校验并获取指定类型的算法属性：调用 crypto_get_attr_type 取属性后检查其类型是否等于 param_2，不等返回 -EINVAL，属性缺失时传播错误返回。
 // 名称：crypto_check_attr_type
 // 地址：0xc05058b4
 // 组件：Linux

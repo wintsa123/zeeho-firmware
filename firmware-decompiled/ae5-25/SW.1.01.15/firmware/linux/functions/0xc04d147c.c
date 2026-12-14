@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 configfs_dirent_is_ready、config_item_get 的调用。
+// 功能：创建 configfs 符号链接：检查目录就绪，config_item_get 取得父亲与目标，kern_path 解析目标路径并做权限检查，分配并调用 configfs_create_link。
 // 名称：configfs_symlink
 // 地址：0xc04d147c
 // 组件：Linux

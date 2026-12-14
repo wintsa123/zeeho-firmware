@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按 16 位 UUID 发现服务的特征：取服务结构中的起始/结束句柄，转调 gatt_client_discover_characteristics_for_handle_range_by_uuid16。
 // 名称：gatt_client_discover_characteristics_for_service_by_uuid16
 // 地址：0x743ac
 // 组件：libbt-ipc.so

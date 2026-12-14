@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、memmove 的调用。
+// 功能：实现 __inet_pton_length：检查条件或比较数据并返回判断结果；调用 FUN_41e1b174、coprocessor_movefromRt、memmove、memset，操作全局量 LAB_41e1b26e、LAB_41e1b29a，根据条件分支处理，包含循环遍历。
 // 名称：__inet_pton_length
 // 地址：0x41e1b204
 // 组件：libc-2.30.so

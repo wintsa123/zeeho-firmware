@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdc_close_search_req、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtCmSdcCloseReqHandler：清理、释放相关资源或注销对象；调用 sdc_close_search_req、CsrPmemAlloc、CsrBtCmPutMessageDownstream、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmSdcCloseReqHandler
 // 地址：0x1b5a14
 // 组件：libGbtsTask.so

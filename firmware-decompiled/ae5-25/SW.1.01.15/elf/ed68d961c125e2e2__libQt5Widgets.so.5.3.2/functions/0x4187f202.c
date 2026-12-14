@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idivmod、QWidgetItem::heightForWidth 的调用。
+// 功能：实现 heightForWidth：处理相关业务逻辑；调用 QWidgetItemV2::heightForWidth、__aeabi_idivmod、QWidgetItem::heightForWidth，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：heightForWidth
 // 地址：0x4187f202
 // 组件：libQt5Widgets.so.5.3.2

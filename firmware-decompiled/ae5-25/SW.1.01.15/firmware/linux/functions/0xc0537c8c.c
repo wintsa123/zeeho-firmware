@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__bitmap_weight 的调用。
+// 功能：按 remap 数组重映射位图：把旧位置转换为新位图位置
 // 名称：bitmap_remap
 // 地址：0xc0537c8c
 // 组件：Linux

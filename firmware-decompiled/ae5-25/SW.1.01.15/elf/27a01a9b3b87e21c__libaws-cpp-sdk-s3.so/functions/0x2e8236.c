@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_move_if_noexcept_a<Aws::S3::Model::DeleteMarkerEntry*,Aws::S3::Model::DeleteMarke…：复制、移动或整理数据；调用 std::allocator<Aws::S3::Model::DeleteMarkerEntry> >、std::allocator<Aws::S3::Model::DeleteMarkerEntry>>、std::move_iterator<Aws::S3::Model::Del…
 // 名称：__uninitialized_move_if_noexcept_a<Aws::S3::Model::DeleteMarkerEntry*,Aws::S3::Model::DeleteMarkerEntry*,std::allocator<Aws::S3::Model::DeleteMarkerEntry>>
 // 地址：0x2e8236
 // 组件：libaws-cpp-sdk-s3.so

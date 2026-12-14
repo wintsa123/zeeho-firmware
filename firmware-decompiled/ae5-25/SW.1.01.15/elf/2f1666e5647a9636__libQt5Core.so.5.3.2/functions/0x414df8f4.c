@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414de02c、FUN_414df644。
+// 功能：实现 priority：处理相关业务逻辑；调用 QThread::priority、FUN_414de02c、FUN_414df644，返回处理结果。
 // 名称：priority
 // 地址：0x414df8f4
 // 组件：libQt5Core.so.5.3.2

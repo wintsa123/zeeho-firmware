@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、warn_slowpath_null 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 software_udf、warn_slowpath_null、mmc_set_bus_mode、mmc_go_idle、mmc_send_op_cond，使用字符串 "drivers/mmc/core/mmc.c"，并访问全局量 LAB_00013642，根据条件分支处理。
 // 名称：FUN_000135f8
 // 地址：0x135f8
 // 组件：mmc_core.ko

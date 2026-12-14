@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_rwlock_rdlock、pthread_rwlock_unlock 的调用。
+// 功能：实现 nl_cache_ops_foreach：处理相关业务逻辑；调用 pthread_rwlock_rdlock、pthread_rwlock_unlock，操作全局量 DAT_000353e4、DAT_000353e0，包含循环遍历。
 // 名称：nl_cache_ops_foreach
 // 地址：0x1a10c
 // 组件：libnl-3.so.200.26.0

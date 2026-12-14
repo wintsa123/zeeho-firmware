@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把一段 shared_ptr<AWSCredentialsProvider> 源区间以移动构造方式复制到未初始化存储区，返回目标区间尾指针。
 // 名称：__uninitialized_move_if_noexcept_a<std::shared_ptr<Aws::Auth::AWSCredentialsProvider>*,std::shared_ptr<Aws::Auth::AWSCredentialsProvider>*,std::allocator<std::shared_ptr<Aws::Auth::AWSCredentialsProvider>>>
 // 地址：0x3c3542
 // 组件：libaws-cpp-sdk-core.so

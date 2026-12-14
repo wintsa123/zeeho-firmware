@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0x48 处的函数指针间接调用。
+// 功能：实现 keyboardRectangle：处理相关业务逻辑；调用 QInputMethod::keyboardRectangle、FUN_41aea964，根据条件分支处理，返回处理结果，反编译提示：通过 *piVar1 + 0x48 处的函数指针间接调用。
 // 名称：keyboardRectangle
 // 地址：0x41aeaa68
 // 组件：libQt5Gui.so.5.3.2

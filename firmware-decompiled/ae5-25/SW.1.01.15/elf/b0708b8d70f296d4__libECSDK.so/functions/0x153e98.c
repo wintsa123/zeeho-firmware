@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNS_vsnprintf 的调用。
+// 功能：实现 mDNS_snprintf：处理相关业务逻辑；调用 mDNS_vsnprintf。
 // 名称：mDNS_snprintf
 // 地址：0x153e98
 // 组件：libECSDK.so

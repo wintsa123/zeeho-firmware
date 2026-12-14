@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、std::__cxx11::string::c_str 的调用。
+// 功能：DocumentView::GetString(const string&) const：断言 m_json 非空，按键查找子项并取 cJSON_GetStringValue，命中则构造 Aws::String 返回空串或字符串值。
 // 名称：GetString
 // 地址：0x346cc8
 // 组件：libaws-cpp-sdk-core.so

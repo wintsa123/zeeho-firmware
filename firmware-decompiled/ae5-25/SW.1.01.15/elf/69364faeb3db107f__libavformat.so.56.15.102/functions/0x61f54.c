@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_seek、avio_feof 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avio_seek、avio_feof、avio_r8、avio_rb16、avio_skip，使用字符串 "ofdec"，并访问全局量 LAB_00061f86，根据条件分支处理。
 // 名称：FUN_00061f54
 // 地址：0x61f54
 // 组件：libavformat.so.56.15.102

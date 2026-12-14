@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 0xff800000。
+// 功能：实现 __gnu_satfractsaha2：处理相关业务逻辑；根据条件分支处理，使用常量 0xff800000、0x8000、0x7fffff，返回处理结果。
 // 名称：__gnu_satfractsaha2
 // 地址：0x420d5eb0
 // 组件：libgcc_s.so.1

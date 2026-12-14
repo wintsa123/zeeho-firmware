@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 libusb_handle_events_locked：解析输入并执行相应处理流程；调用 FUN_00016ce4、FUN_0001620c、FUN_00016104，操作全局量 DAT_000301f8，根据条件分支处理。
 // 名称：libusb_handle_events_locked
 // 地址：0x16ea0
 // 组件：libusb-1.0.so.0.1.0

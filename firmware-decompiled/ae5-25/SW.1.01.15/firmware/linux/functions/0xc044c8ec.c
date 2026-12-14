@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SEQ_printf、print_name_offset 的调用。
+// 功能：输出指定 CPU 的定时器调试信息：读取 tick_sched、tick 设备与 hrtimer 基础队列，遍历 timerqueue 并打印各定时器回调名称和到期信息。
 // 名称：print_cpu
 // 地址：0xc044c8ec
 // 组件：Linux

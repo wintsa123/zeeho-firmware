@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_txt2obj、OBJ_obj2nid 的调用。
+// 功能：实现 OBJ_txt2nid：处理相关业务逻辑；调用 OBJ_txt2obj、OBJ_obj2nid、ASN1_OBJECT_free，返回处理结果。
 // 名称：OBJ_txt2nid
 // 地址：0x1c077c
 // 组件：libECSDK.so

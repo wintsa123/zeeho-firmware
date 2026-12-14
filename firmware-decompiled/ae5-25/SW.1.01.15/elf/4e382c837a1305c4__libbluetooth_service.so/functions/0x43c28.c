@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、abort 的调用。
+// 功能：实现 connectFisrtDevice：中止执行流程或报告断言失败；调用 spbt::AutoConnectDevice::connectFisrtDevice、FUN_0004320c、__android_log_print、abort、memcmp，使用字符串 "AutoConnectDevice"，并访问全局量 DAT_0006ba84，根据条件分支处理。
 // 名称：connectFisrtDevice
 // 地址：0x43c28
 // 组件：libbluetooth_service.so

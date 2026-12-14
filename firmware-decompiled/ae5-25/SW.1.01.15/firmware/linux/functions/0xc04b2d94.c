@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、get_active_super 的调用。
+// 功能：冻结块设备所属文件系统：在 bd_fsfreeze_mutex 下递增 bd_fsfreeze_count，首次冻结时查找活动超级块并调用其 freeze_fs 回调或 freeze_super，成功后写回 bdev 页缓存；失败回滚计数并返回错误，已冻结时仅校验活动超级块存在
 // 名称：freeze_bdev
 // 地址：0xc04b2d94
 // 组件：Linux

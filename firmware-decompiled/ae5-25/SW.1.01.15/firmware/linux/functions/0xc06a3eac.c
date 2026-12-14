@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib6_add、__local_bh_enable_ip 的调用。
+// 功能：将 IPv6 路由插入 FIB 表的内部封装：取路由所属表的节点并调用 fib6_add，随后恢复 BH。
 // 名称：__ip6_ins_rt
 // 地址：0xc06a3eac
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_cleanse、VectorShiftRight 的调用。
+// 功能：实现 SHA256_Final：处理相关业务逻辑；调用 memset、FUN_00143280、OPENSSL_cleanse、VectorShiftRight、VectorCopyNarrow，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：SHA256_Final
 // 地址：0x144c38
 // 组件：libcrypto.so.1.1

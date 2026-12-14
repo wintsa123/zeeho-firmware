@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 checkTimestamp、sem_post 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 FUN_00011888、FUN_0001191c、printf、checkTimestamp、sem_post，使用字符串 "[BT-INIT-CLIENT] %s:%s . status is [%s]. "，并访问全局量 DAT_000230e4，根据条件分支处理。
 // 名称：FUN_00011820
 // 地址：0x11820
 // 组件：bt_init_client

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cdev_del、class_destroy 的调用。
+// 功能：注销 hidraw 驱动：删除 cdev、销毁设备类并释放 0..63 的字符设备号区。
 // 名称：hidraw_exit
 // 地址：0xc060cebc
 // 组件：Linux

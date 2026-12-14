@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cellAt、QTextTableCell::row 的调用。
+// 功能：实现 mergeCells：复制、移动或整理数据；调用 QTextTable::mergeCells、FUN_41b436b0、cellAt、QTextTableCell::row、QTextTableCell::column，操作全局量 LAB_41b44656、LAB_41b4450a，根据条件分支处理，包含循环遍历。
 // 名称：mergeCells
 // 地址：0x41b44134
 // 组件：libQt5Gui.so.5.3.2

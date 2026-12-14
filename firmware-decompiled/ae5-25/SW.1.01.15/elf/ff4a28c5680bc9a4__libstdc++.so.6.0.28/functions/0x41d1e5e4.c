@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __cxx11::path::_List::_List、getenv 的调用。
+// 功能：实现 temp_directory_path[abi:cxx11]：处理相关业务逻辑；调用 std::filesystem::temp_directory_path_abi_cxx11_、__cxx11::path::_List::_List、getenv、strlen、std::__cxx11::string::_M_construct<char_const*>，使用字符串 "/tmp"，并访问全局量 DAT_41d69138，根据条件分支处理。
 // 名称：temp_directory_path[abi:cxx11]
 // 地址：0x41d1e5e4
 // 组件：libstdc++.so.6.0.28

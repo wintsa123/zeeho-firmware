@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、thaw_super 的调用。
+// 功能：解冻块设备文件系统：在 mutex 下递减 bd_fsfreeze_count，计数归零且提供超级块时调用其 thaw_fs/thaw_super 回调；计数为零时返回 -EINVAL，解冻失败恢复计数并返回错误
 // 名称：thaw_bdev
 // 地址：0xc04b2e0c
 // 组件：Linux

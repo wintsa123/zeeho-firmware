@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 QR 版本 7-40 的 18 位版本信息位串，范围外返回 0。
 // 名称：QRspec_getVersionPattern
 // 地址：0x41ea9c34
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、time 的调用。
+// 功能：实现 uuid_generate_time_safe：处理相关业务逻辑；调用 block、__tls_get_addr、time、FUN_00011ab4、FUN_00011330，使用字符串 "clock: %04x tv: %lu %lu adj: %d "，并访问全局量 PTR_000250c8，根据条件分支处理。
 // 名称：uuid_generate_time_safe
 // 地址：0x118d8
 // 组件：libuuid.so.1.3.0

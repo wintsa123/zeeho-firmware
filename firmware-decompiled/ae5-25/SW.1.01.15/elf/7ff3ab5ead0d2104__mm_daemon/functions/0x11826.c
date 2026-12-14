@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、getopt_long 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memcpy、getopt_long、printf、FUN_00011810、strcpy，使用字符串 "p:S:n:N:t:T:bsgGrhd"，并访问全局量 DAT_00015ee8，按多分支选择处理路径。
 // 名称：FUN_00011826
 // 地址：0x11826
 // 组件：mm_daemon

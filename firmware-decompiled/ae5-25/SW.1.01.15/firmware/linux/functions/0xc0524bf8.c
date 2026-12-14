@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 badblocks_show 的调用。
+// 功能：sysfs badblocks 属性读回调：转调 badblocks_show 输出坏块列表。
 // 名称：disk_badblocks_show
 // 地址：0xc0524bf8
 // 组件：Linux

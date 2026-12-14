@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reserve 的调用。
+// 功能：实现 shrink_to_fit：处理相关业务逻辑；调用 std::__cxx11::string::shrink_to_fit、reserve，根据条件分支处理，返回处理结果。
 // 名称：shrink_to_fit
 // 地址：0x23b4b8
 // 组件：libECSDK.so

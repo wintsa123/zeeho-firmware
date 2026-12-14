@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 move_iterator 的调用。
+// 功能：实现 __make_move_if_noexcept_iterator<Aws::S3::Model::ObjectPart,std::move_iterator<Aws::S3::Model::Ob…：复制、移动或整理数据；调用 std::move_iterator<Aws::S3::Model::ObjectPart*> >、std::move_iterator<Aws::S3::Model::ObjectPart*>>、move_iterator。
 // 名称：__make_move_if_noexcept_iterator<Aws::S3::Model::ObjectPart,std::move_iterator<Aws::S3::Model::ObjectPart*>>
 // 地址：0x2f19ec
 // 组件：libaws-cpp-sdk-s3.so

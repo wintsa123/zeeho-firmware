@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018d48c。
+// 功能：实现 GetObjectMeta：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::OssClient::GetObjectMeta、FUN_0017cf3a、FUN_0018d48c，返回处理结果。
 // 名称：GetObjectMeta
 // 地址：0x170c30
 // 组件：libalibabacloud-oss-cpp-sdk.so

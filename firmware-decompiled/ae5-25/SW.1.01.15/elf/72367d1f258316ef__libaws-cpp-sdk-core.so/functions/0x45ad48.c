@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_future_impl_get_result_address 的调用。
+// 功能：读取 bool 类型 future 的结果值
 // 名称：aws_future_bool_get_result
 // 地址：0x45ad48
 // 组件：libaws-cpp-sdk-core.so

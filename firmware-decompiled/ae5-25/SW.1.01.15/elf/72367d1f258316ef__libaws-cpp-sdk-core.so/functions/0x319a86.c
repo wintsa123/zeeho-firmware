@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EnumParseOverflowContainer、Free 的调用。
+// 功能：非空时调用 EnumParseOverflowContainer 析构函数并释放内存
 // 名称：Delete<Aws::Utils::EnumParseOverflowContainer>
 // 地址：0x319a86
 // 组件：libaws-cpp-sdk-core.so

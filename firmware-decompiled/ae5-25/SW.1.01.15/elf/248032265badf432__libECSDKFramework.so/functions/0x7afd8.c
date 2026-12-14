@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StreamWriterBuilder::StreamWriterBuilder、StreamWriterBuilder::newStreamWriter 的调用。
+// 功能：Json::operator<<(ostream&, Value const&)：构造默认 StreamWriterBuilder 并创建写手，按虚表分派调用 write 把 Value 格式化输出到 ostream，最后销毁写手。
 // 名称：operator<<
 // 地址：0x7afd8
 // 组件：libECSDKFramework.so

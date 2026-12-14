@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、detach_if_pending 的调用。
+// 功能：删除定时器主体：持锁调用 detach_if_pending 摘链并清除 pending 状态
 // 名称：del_timer.part.0
 // 地址：0xc04445b8
 // 组件：Linux

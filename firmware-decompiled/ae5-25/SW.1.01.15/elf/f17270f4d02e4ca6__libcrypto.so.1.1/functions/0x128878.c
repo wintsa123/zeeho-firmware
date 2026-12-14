@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RSA_new、EVP_PKEY_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 RSA_new、EVP_PKEY_new、BN_new、BN_set_word、BN_lebin2bn，使用字符串 "crypto/pem/pvkfmt.c"，并访问全局量 LAB_001289a0，根据条件分支处理。
 // 名称：FUN_00128878
 // 地址：0x128878
 // 组件：libcrypto.so.1.1

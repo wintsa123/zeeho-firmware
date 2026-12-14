@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Array、GetUnderlyingData 的调用。
+// 功能：用 HMAC_CTX 以给定密钥执行 SHA256-HMAC，Update 输入并 Final 后返回 32 字节 MAC。
 // 名称：Calculate
 // 地址：0x38d494
 // 组件：libaws-cpp-sdk-core.so

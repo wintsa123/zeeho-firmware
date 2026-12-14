@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_deallocate_node 的调用。
+// 功能：销毁 deque<function<void()>*> 中连续节点缓冲区并释放其内存，供析构或初始化失败回滚。
 // 名称：_M_destroy_nodes
 // 地址：0x3c93d8
 // 组件：libaws-cpp-sdk-core.so

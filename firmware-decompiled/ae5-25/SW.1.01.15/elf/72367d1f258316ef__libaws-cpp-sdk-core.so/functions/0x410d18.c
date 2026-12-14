@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：判断凭证是否为匿名类型（类型字段等于 2），并对空指针断言。
 // 名称：aws_credentials_is_anonymous
 // 地址：0x410d18
 // 组件：libaws-cpp-sdk-core.so

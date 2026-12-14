@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、cmd_write 的调用。
+// 功能：实现 BTAudioMgr_SendCmd_getFolderInfo：设置、写入或发送数据；调用 memset、snprintf、cmd_write、__stack_chk_fail，使用字符串 "%d,%d"，根据条件分支处理。
 // 名称：BTAudioMgr_SendCmd_getFolderInfo
 // 地址：0x1c694
 // 组件：libbt-ipc.so

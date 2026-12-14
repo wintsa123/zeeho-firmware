@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Message 的调用。
+// 功能：实现 __destroy<HierarchicalStateMachine::Message*>：清理、释放相关资源或注销对象；调用 std::_Destroy_aux<false>::__destroy<HierarchicalStateMachine::Message*>、HierarchicalStateMachine::Message::~Message，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：__destroy<HierarchicalStateMachine::Message*>
 // 地址：0x1a8d4
 // 组件：libHStateMachine.so.2.0.3

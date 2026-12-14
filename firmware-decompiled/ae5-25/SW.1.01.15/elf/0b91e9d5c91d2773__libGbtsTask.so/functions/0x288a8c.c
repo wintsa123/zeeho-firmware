@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
+// 功能：实现 dm_lp_write_always_master_devices_req：设置、写入或发送数据；调用 CsrPmemAlloc、CsrSchedMessagePut、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：dm_lp_write_always_master_devices_req
 // 地址：0x288a8c
 // 组件：libGbtsTask.so

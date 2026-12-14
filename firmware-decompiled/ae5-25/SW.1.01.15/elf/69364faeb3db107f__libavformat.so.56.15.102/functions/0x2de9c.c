@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、CARRY4 的调用。
+// 功能：实现 avio_write：设置、写入或发送数据；调用 memcpy、CARRY4、avio_flush，操作全局量 LAB_0002debe、LAB_0002defa，根据条件分支处理，包含循环遍历。
 // 名称：avio_write
 // 地址：0x2de9c
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、std::__cxx11::string::_M_create 的调用。
+// 功能：从 C 字符串构造 std::string：长度不超过 0xf 用 SSO 内联缓冲，否则调用 _M_create 分配并复制。
 // 名称：FUN_0002b2c0
 // 地址：0x2b2c0
 // 组件：libbluetoothmodule.so

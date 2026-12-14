@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 list_lru_walk_one、shrink_dentry_list 的调用。
+// 功能：按超级块修剪 dcache：list_lru_walk_one 只回收未使用 dentry 并把命中项交给 shrink_dentry_list 批量销毁。
 // 名称：prune_dcache_sb
 // 地址：0xc04a154c
 // 组件：Linux

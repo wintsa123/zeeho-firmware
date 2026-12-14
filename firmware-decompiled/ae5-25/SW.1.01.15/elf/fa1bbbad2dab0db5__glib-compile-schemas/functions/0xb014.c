@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_hash_table_size、g_hash_table_foreach 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 g_hash_table_size、FUN_0000a944、g_hash_table_foreach、FUN_0000a424、FUN_0000ad94，使用字符串 "GLib-GIO"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0000b014
 // 地址：0xb014
 // 组件：glib-compile-schemas

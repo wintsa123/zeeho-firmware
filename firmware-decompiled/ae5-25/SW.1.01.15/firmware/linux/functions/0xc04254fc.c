@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 retarget_shared_pending、recalc_sigpending 的调用。
+// 功能：设置任务阻塞信号掩码：若为线程组 leader 则先对共享挂起信号做重定向，再写入 blocked 掩码并重算 pending。
 // 名称：__set_task_blocked
 // 地址：0xc04254fc
 // 组件：Linux

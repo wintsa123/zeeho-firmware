@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d2i_ECPrivateKey、ERR_get_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 d2i_ECPrivateKey、ERR_get_error、ERR_error_string、FUN_000204c8、EC_KEY_set_conv_form，使用字符串 "OpenSSL: d2i_ECPrivateKey() failed: %s"，根据条件分支处理，返回处理结果。
 // 名称：FUN_000b1eae
 // 地址：0xb1eae
 // 组件：wpa_supplicant

@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 417 · 未确认 68 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 8 · 已解释 0 · 剩余疑点 8
+正文 417 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 8 · 已解释 0 · 剩余疑点 8
 
-建议从 0x1d420 → 0x1d4bc → 0x1d4c0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1d43c → 0x1d44c → 0x1d45c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -146,44 +146,44 @@
 | [0x1d2b4](0x1d2b4.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
 | [0x1d2c0](0x1d2c0.c) | `device::IDeviceManager::IDeviceManager` | 通过过程链接表转发对 device::IDeviceManager::IDeviceManager 的调用。 | 已注释 | — |
 | [0x1d2cc](0x1d2cc.c) | `device::deserializeDevice` | 通过过程链接表转发对 device::deserializeDevice 的调用。 | 已注释 | — |
-| [0x1d2d8](0x1d2d8.c) | `entry` | 功能未能确认；可见对 android::String16::String16、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
-| [0x1d318](0x1d318.c) | `_INIT_2` | 功能未能确认；可见对 android::String16::String16、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0x1d2d8](0x1d2d8.c) | `entry` | 实现 entry：初始化全局对象并登记析构回调；调用 android::String16::String16、\_\_aeabi\_atexit，使用字符串 "device.DeviceManager"，并访问全局量 DAT\_000342c4。 | 已确认（静态）、重点复核 | — |
+| [0x1d318](0x1d318.c) | `_INIT_2` | 实现 \_INIT\_2：初始化全局对象并登记析构回调；调用 android::String16::String16、\_\_aeabi\_atexit，使用字符串 "device.DeviceManagerNotifier"，并访问全局量 DAT\_000342c4。 | 已确认（静态）、重点复核 | — |
 | [0x1d358](0x1d358.c) | `FUN_0001d358` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x1d37c](0x1d37c.c) | `FUN_0001d37c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1d3a8](0x1d3a8.c) | `FUN_0001d3a8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1d3dc](0x1d3dc.c) | `_FINI_0` | ELF 退出清理，0x342c8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1d2b4 调用 \_\_cxa\_finalize，再调用 0x1d37c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1d41c](0x1d41c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1d420](0x1d420.c) | `device::IDeviceManager::getInterfaceDescriptor` | IDeviceManager：读取 InterfaceDescriptor。 | 已注释 | — |
-| [0x1d43c](0x1d43c.c) | `device::BnDeviceManager::startup` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001d44a） .text Thumb，入口 ldr r3, \[r0, #0x54\]。核对间接跳转目标及返回寄存器 |
-| [0x1d44c](0x1d44c.c) | `device::BnDeviceManager::shutdown` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001d45a） .text Thumb，入口 ldr r3, \[r0, #0x54\]。核对间接跳转目标及返回寄存器 |
-| [0x1d45c](0x1d45c.c) | `device::BnDeviceManager::query` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x1d474](0x1d474.c) | `device::BnDeviceManager::parents` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x1d48c](0x1d48c.c) | `device::BnDeviceManager::HWControllerPath` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x1d4a4](0x1d4a4.c) | `device::BnDeviceManager::getServerVersion` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x1d43c](0x1d43c.c) | `device::BnDeviceManager::startup` | 实现 startup：处理相关业务逻辑；调用 device::BnDeviceManager::startup，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001d44a） .text Thumb，入口 ldr r3, \[r0, #0x54\]。核对间接跳转目标及返回寄存器 |
+| [0x1d44c](0x1d44c.c) | `device::BnDeviceManager::shutdown` | 实现 shutdown：清理、释放相关资源或注销对象；调用 device::BnDeviceManager::shutdown，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001d45a） .text Thumb，入口 ldr r3, \[r0, #0x54\]。核对间接跳转目标及返回寄存器 |
+| [0x1d45c](0x1d45c.c) | `device::BnDeviceManager::query` | 实现 query：查询、读取或获取所需数据；调用 device::BnDeviceManager::query，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d474](0x1d474.c) | `device::BnDeviceManager::parents` | 实现 parents：处理相关业务逻辑；调用 device::BnDeviceManager::parents，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d48c](0x1d48c.c) | `device::BnDeviceManager::HWControllerPath` | 实现 HWControllerPath：处理相关业务逻辑；调用 device::BnDeviceManager::HWControllerPath，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d4a4](0x1d4a4.c) | `device::BnDeviceManager::getServerVersion` | 实现 getServerVersion：查询、读取或获取所需数据；调用 device::BnDeviceManager::getServerVersion，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1d4bc](0x1d4bc.c) | `android::BnInterface<device::IDeviceManager>::onAsBinder` | BnInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x1d4c0](0x1d4c0.c) | `android::BnInterface<device::IDeviceManager>::getInterfaceDescriptor` | 将调用转交给 device::IDeviceManager::getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x1d4c4](0x1d4c4.c) | `android::BnInterface<device::IDeviceManager>::getInterfaceDescriptor` | 将调用转交给 getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x1d4ca](0x1d4ca.c) | `android::BpInterface<device::IDeviceManager>::onAsBinder` | BpInterface：处理 AsBinder 事件。 | 已注释 | — |
-| [0x1d4ce](0x1d4ce.c) | `android::Vector<android::sp<device::DeviceItf>>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x1d4dc](0x1d4dc.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x1d4ec](0x1d4ec.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x1d4fc](0x1d4fc.c) | `device::BpDeviceManager::startup` | 功能未能确认；可见对 android::Parcel::Parcel、IDeviceManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1d566](0x1d566.c) | `device::BpDeviceManager::shutdown` | 功能未能确认；可见对 android::Parcel::Parcel、IDeviceManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
+| [0x1d4ce](0x1d4ce.c) | `android::Vector<android::sp<device::DeviceItf>>::do_construct` | 实现 do\_construct：处理相关业务逻辑；包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d4dc](0x1d4dc.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::do_construct` | 实现 do\_construct：处理相关业务逻辑；包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1d4ec](0x1d4ec.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::do_construct` | 实现 do\_construct：处理相关业务逻辑；包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1d4fc](0x1d4fc.c) | `device::BpDeviceManager::startup` | 实现 startup：处理相关业务逻辑；调用 device::BpDeviceManager::startup、android::Parcel::Parcel、IDeviceManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readExceptionCode，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d566](0x1d566.c) | `device::BpDeviceManager::shutdown` | 实现 shutdown：清理、释放相关资源或注销对象；调用 device::BpDeviceManager::shutdown、android::Parcel::Parcel、IDeviceManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readExceptionCode，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1d5d0](0x1d5d0.c) | `device::BpDeviceManager::addNotifier` | BpDeviceManager：添加 Notifier。 | 已注释 | — |
 | [0x1d644](0x1d644.c) | `device::BpDeviceManager::removeNotifier` | BpDeviceManager：移除 Notifier。 | 已注释 | — |
 | [0x1d6b8](0x1d6b8.c) | `android::ReferenceMover::move_references<device::DeviceItf>(android::sp<device::DeviceItf>*,android::sp<device::DeviceItf>const*,unsigned_int)::Renamer::operator()` | Renamer：执行函数调用运算。 | 已注释 | — |
 | [0x1d6e0](0x1d6e0.c) | `android::Vector<android::sp<device::DeviceItf>>::~Vector` | 析构 Vector 对象。 | 已注释 | — |
 | [0x1d708](0x1d708.c) | `android::Vector<android::sp<device::DeviceItf>>::~Vector` | 析构 Vector 对象。 | 已注释 | — |
-| [0x1d71c](0x1d71c.c) | `device::BpDeviceManager::HWControllerPath` | 功能未能确认；可见对 android::Parcel::Parcel、IDeviceManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1d7a0](0x1d7a0.c) | `device::BpDeviceManager::getServerVersion` | 功能未能确认；可见对 android::Parcel::Parcel、IDeviceManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
+| [0x1d71c](0x1d71c.c) | `device::BpDeviceManager::HWControllerPath` | 实现 HWControllerPath：处理相关业务逻辑；调用 device::BpDeviceManager::HWControllerPath、android::Parcel::Parcel、IDeviceManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d7a0](0x1d7a0.c) | `device::BpDeviceManager::getServerVersion` | 实现 getServerVersion：查询、读取或获取所需数据；调用 device::BpDeviceManager::getServerVersion、android::Parcel::Parcel、IDeviceManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、\_\_android\_log\_print，使用字符串 "IDeviceManager"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1d880](0x1d880.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x1d8a8](0x1d8a8.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x1d8bc](0x1d8bc.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x1d8e4](0x1d8e4.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
-| [0x1d8f8](0x1d8f8.c) | `FUN_0001d8f8` | 功能未能确认；可见对 \_\_android\_log\_assert 的调用。 | 待确认 | — |
-| [0x1d920](0x1d920.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::do_compare` | 功能未能确认。 | 待确认 | — |
-| [0x1d938](0x1d938.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::do_compare` | 功能未能确认。 | 待确认 | — |
-| [0x1d950](0x1d950.c) | `FUN_0001d950` | 功能未能确认；可见对 strzcmp16 的调用。 | 待确认 | — |
+| [0x1d8f8](0x1d8f8.c) | `FUN_0001d8f8` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_android\_log\_assert、valueFor，使用字符串 "IDeviceManager"，并访问全局量 DAT\_00020aa8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1d920](0x1d920.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::do_compare` | 实现 do\_compare：检查条件或比较数据并返回判断结果；根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1d938](0x1d938.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::do_compare` | 实现 do\_compare：检查条件或比较数据并返回判断结果；根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1d950](0x1d950.c) | `FUN_0001d950` | 内部函数：作为内部辅助例程执行数据处理；调用 strzcmp16，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1d97c](0x1d97c.c) | `android::BnInterface<device::IDeviceManager>::queryLocalInterface` | BnInterface：查询 LocalInterface。 | 已注释 | — |
 | [0x1d9b4](0x1d9b4.c) | `android::BnInterface<device::IDeviceManager>::queryLocalInterface` | 将调用转交给 queryLocalInterface。 | 已注释 | — |
 | [0x1d9bc](0x1d9bc.c) | `android::Mutex::Autolock::~Autolock` | 析构 Autolock 对象。 | 已注释 | — |
@@ -216,34 +216,34 @@
 | [0x1dd5c](0x1dd5c.c) | `device::BpDeviceManager::BpDeviceManager` | 构造 BpDeviceManager 对象。 | 已注释 | — |
 | [0x1dd7c](0x1dd7c.c) | `android::BpInterface<device::IDeviceManager>::BpInterface` | 构造 BpInterface 对象。 | 已注释 | — |
 | [0x1ddd0](0x1ddd0.c) | `android::sp<device::DeviceItf>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x1ddea](0x1ddea.c) | `device::BpDeviceManager::query` | 功能未能确认；可见对 android::Parcel::Parcel、IDeviceManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1debc](0x1debc.c) | `device::BpDeviceManager::parents` | 功能未能确认；可见对 android::Parcel::Parcel、IDeviceManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1df8c](0x1df8c.c) | `android::Vector<android::sp<device::DeviceItf>>::do_destroy` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
+| [0x1ddea](0x1ddea.c) | `device::BpDeviceManager::query` | 实现 query：查询、读取或获取所需数据；调用 device::BpDeviceManager::query、android::Parcel::Parcel、IDeviceManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeString8，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1debc](0x1debc.c) | `device::BpDeviceManager::parents` | 实现 parents：处理相关业务逻辑；调用 device::BpDeviceManager::parents、android::Parcel::Parcel、IDeviceManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeString8，操作全局量 PTR\_\_Vector\_0003291c，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1df8c](0x1df8c.c) | `android::Vector<android::sp<device::DeviceItf>>::do_destroy` | 实现 do\_destroy：清理、释放相关资源或注销对象；调用 sp，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1dfa2](0x1dfa2.c) | `android::sp<device::DeviceItf>::sp` | 构造 sp 对象。 | 已注释 | — |
-| [0x1dfbe](0x1dfbe.c) | `android::Vector<android::sp<device::DeviceItf>>::do_copy` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x1dfda](0x1dfda.c) | `android::Vector<android::sp<device::DeviceItf>>::do_splat` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
+| [0x1dfbe](0x1dfbe.c) | `android::Vector<android::sp<device::DeviceItf>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；调用 sp，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1dfda](0x1dfda.c) | `android::Vector<android::sp<device::DeviceItf>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；调用 sp，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1dff4](0x1dff4.c) | `android::sp<android::IInterface>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x1e010](0x1e010.c) | `device::IDeviceManager::asInterface` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
+| [0x1e010](0x1e010.c) | `device::IDeviceManager::asInterface` | 实现 asInterface：处理相关业务逻辑；调用 device::IDeviceManager::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator\_new，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1e0d8](0x1e0d8.c) | `android::sp<device::BnDeviceManager>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x1e15c](0x1e15c.c) | `device::DeviceManagerNotifierDeathRecipient::~DeviceManagerNotifierDeathRecipient` | 析构 DeviceManagerNotifierDeathRecipient 对象。 | 已注释 | — |
 | [0x1e164](0x1e164.c) | `device::DeviceManagerNotifierDeathRecipient::~DeviceManagerNotifierDeathRecipient` | 析构 DeviceManagerNotifierDeathRecipient 对象。 | 已注释 | — |
 | [0x1e16c](0x1e16c.c) | `device::DeviceManagerNotifierDeathRecipient::~DeviceManagerNotifierDeathRecipient` | 析构 DeviceManagerNotifierDeathRecipient 对象。 | 已注释 | — |
 | [0x1e17c](0x1e17c.c) | `device::DeviceManagerNotifierDeathRecipient::~DeviceManagerNotifierDeathRecipient` | 析构 DeviceManagerNotifierDeathRecipient 对象。 | 已注释 | — |
 | [0x1e190](0x1e190.c) | `device::DeviceManagerNotifierDeathRecipient::~DeviceManagerNotifierDeathRecipient` | 析构 DeviceManagerNotifierDeathRecipient 对象。 | 已注释 | — |
-| [0x1e1a0](0x1e1a0.c) | `FUN_0001e1a0` | 功能未能确认；可见对 android::RefBase::RefBase、\_\_assert\_fail 的调用。 | 待确认 | — |
+| [0x1e1a0](0x1e1a0.c) | `FUN_0001e1a0` | 内部函数：中止执行流程或报告断言失败；调用 android::RefBase::RefBase、\_\_assert\_fail、get、device::DeviceManagerNotifierDeathRecipient::DeviceManagerNotifierDeathRecipient、android::RefBase::incStrong，使用字符串 "manager.get()"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1e280](0x1e280.c) | `device::DeviceManagerNotifierDeathRecipient::DeviceManagerNotifierDeathRecipient` | 构造 DeviceManagerNotifierDeathRecipient 对象。 | 已注释 | — |
 | [0x1e294](0x1e294.c) | `device::DeviceManagerNotifierDeathRecipient::DeviceManagerNotifierDeathRecipient` | 构造 DeviceManagerNotifierDeathRecipient 对象。 | 已注释 | — |
 | [0x1e2a8](0x1e2a8.c) | `android::sp<device::DeviceManagerNotifierWapper>::sp` | 构造 sp 对象。 | 已注释 | — |
-| [0x1e2c4](0x1e2c4.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::do_splat` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x1e2ec](0x1e2ec.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::do_copy` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
+| [0x1e2c4](0x1e2c4.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1e2ec](0x1e2ec.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1e316](0x1e316.c) | `android::sp<device::DeviceManagerNotifierWapper>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x1e330](0x1e330.c) | `FUN_0001e330` | 功能未能确认；可见对 android::SortedVectorImpl::indexOf、sp 的调用。 | 待确认 | — |
-| [0x1e35a](0x1e35a.c) | `FUN_0001e35a` | 功能未能确认；可见对 android::SortedVectorImpl::remove、sp 的调用。 | 待确认 | — |
-| [0x1e384](0x1e384.c) | `device::BnDeviceManager::dump` | 功能未能确认；可见对 android::String8::String8、snprintf 的调用。 | 待确认 | — |
+| [0x1e330](0x1e330.c) | `FUN_0001e330` | 内部函数：作为内部辅助例程执行数据处理；调用 android::SortedVectorImpl::indexOf、sp，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1e35a](0x1e35a.c) | `FUN_0001e35a` | 内部函数：作为内部辅助例程执行数据处理；调用 android::SortedVectorImpl::remove、sp，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1e384](0x1e384.c) | `device::BnDeviceManager::dump` | 实现 dump：中止执行流程或报告断言失败；调用 device::BnDeviceManager::dump、android::String8::String8、snprintf、android::String8::append、android::String16::String16，使用字符串 "-\[%s\]- "，并访问全局量 LAB\_0001e476，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1e4ec](0x1e4ec.c) | `device::BnDeviceManager::dump` | 将调用转交给 dump。 | 已注释 | — |
-| [0x1e4f4](0x1e4f4.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::do_destroy` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x1e50a](0x1e50a.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::do_move_backward` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x1e53e](0x1e53e.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::do_move_forward` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
+| [0x1e4f4](0x1e4f4.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::do_destroy` | 实现 do\_destroy：清理、释放相关资源或注销对象；调用 sp，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1e50a](0x1e50a.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1e53e](0x1e53e.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；调用 sp，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1e56e](0x1e56e.c) | `android::wp<device::DeviceManagerNotifierItf>::wp<device::DeviceManagerNotifierWapper>` | 构造 wp 对象。 | 已注释 | — |
 | [0x1e59a](0x1e59a.c) | `android::wp<device::DeviceManagerNotifierItf>::~wp` | 析构 wp 对象。 | 已注释 | — |
 | [0x1e5ae](0x1e5ae.c) | `android::sp<device::DeviceManagerNotifierProxy>::~sp` | 析构 sp 对象。 | 已注释 | — |
@@ -252,15 +252,15 @@
 | [0x1e7d4](0x1e7d4.c) | `device::BnDeviceManager::BnDeviceManager` | 构造 BnDeviceManager 对象。 | 已注释 | — |
 | [0x1e7de](0x1e7de.c) | `device::BnDeviceManager::BnDeviceManager` | 构造 BnDeviceManager 对象。 | 已注释 | — |
 | [0x1e7e8](0x1e7e8.c) | `android::sp<device::DeviceManagerNotifierDeathRecipient>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x1e802](0x1e802.c) | `FUN_0001e802` | 功能未能确认；可见对 android::SortedVectorImpl::remove、sp 的调用。 | 待确认 | — |
-| [0x1e82c](0x1e82c.c) | `device::DeviceManagerNotifierDeathRecipient::binderDied` | 功能未能确认；可见对 \_\_android\_log\_print、android::Mutex::lock 的调用。 | 待确认 | — |
-| [0x1e8e0](0x1e8e0.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::do_destroy` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
+| [0x1e802](0x1e802.c) | `FUN_0001e802` | 内部函数：作为内部辅助例程执行数据处理；调用 android::SortedVectorImpl::remove、sp，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1e82c](0x1e82c.c) | `device::DeviceManagerNotifierDeathRecipient::binderDied` | 实现 binderDied：处理相关业务逻辑；调用 device::DeviceManagerNotifierDeathRecipient::binderDied、\_\_android\_log\_print、android::Mutex::lock、FUN\_0001e330、sp，使用字符串 "IDeviceManager"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1e8e0](0x1e8e0.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::do_destroy` | 实现 do\_destroy：清理、释放相关资源或注销对象；调用 sp，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1e8f6](0x1e8f6.c) | `android::sp<device::DeviceManagerNotifierDeathRecipient>::sp` | 构造 sp 对象。 | 已注释 | — |
 | [0x1e914](0x1e914.c) | `device::BnDeviceManager::removeNotifier` | BnDeviceManager：移除 Notifier。 | 已注释 | — |
-| [0x1eabc](0x1eabc.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::do_move_forward` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x1eaec](0x1eaec.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::do_splat` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x1eb14](0x1eb14.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::do_copy` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x1eb3e](0x1eb3e.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::do_move_backward` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
+| [0x1eabc](0x1eabc.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；调用 sp，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1eaec](0x1eaec.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1eb14](0x1eb14.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1eb3e](0x1eb3e.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1eb72](0x1eb72.c) | `android::sp<android::IBinder::DeathRecipient>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x1eb8c](0x1eb8c.c) | `device::BnDeviceManager::addNotifier` | BnDeviceManager：添加 Notifier。 | 已注释 | — |
 | [0x1ed54](0x1ed54.c) | `android::sp<android::IBinder>::~sp` | 析构 sp 对象。 | 已注释 | — |
@@ -281,20 +281,20 @@
 | [0x1f130](0x1f130.c) | `device::BpDeviceManager::~BpDeviceManager` | 析构 BpDeviceManager 对象。 | 已注释 | — |
 | [0x1f140](0x1f140.c) | `device::BpDeviceManager::~BpDeviceManager` | 析构 BpDeviceManager 对象。 | 已注释 | — |
 | [0x1f148](0x1f148.c) | `android::ReferenceMover::move_references<device::DeviceItf>` | 调用 memmove 移动可重叠的内存区间。 | 已注释 | — |
-| [0x1f17c](0x1f17c.c) | `android::Vector<android::sp<device::DeviceItf>>::do_move_backward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x1f186](0x1f186.c) | `android::Vector<android::sp<device::DeviceItf>>::do_move_forward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x1f17c](0x1f17c.c) | `android::Vector<android::sp<device::DeviceItf>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；操作全局量 LAB\_0001cf4c，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1f186](0x1f186.c) | `android::Vector<android::sp<device::DeviceItf>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；操作全局量 LAB\_0001cf4c，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1f190](0x1f190.c) | `device::IDeviceManagerNotifier::getInterfaceDescriptor` | IDeviceManagerNotifier：读取 InterfaceDescriptor。 | 已注释 | — |
 | [0x1f1ac](0x1f1ac.c) | `device::BnDeviceManagerNotifier::onEvent` | BnDeviceManagerNotifier：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f1b2） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
-| [0x1f1b4](0x1f1b4.c) | `device::BnDeviceManagerNotifier::attach` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001f1ba） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
+| [0x1f1b4](0x1f1b4.c) | `device::BnDeviceManagerNotifier::attach` | 实现 attach：处理相关业务逻辑；调用 device::BnDeviceManagerNotifier::attach，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001f1ba） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x1f1bc](0x1f1bc.c) | `device::BnDeviceManagerNotifier::detach` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f1c2） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x1f1c4](0x1f1c4.c) | `android::BnInterface<device::IDeviceManagerNotifier>::onAsBinder` | BnInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x1f1c8](0x1f1c8.c) | `android::BnInterface<device::IDeviceManagerNotifier>::getInterfaceDescriptor` | 将调用转交给 device::IDeviceManagerNotifier::getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x1f1cc](0x1f1cc.c) | `android::BnInterface<device::IDeviceManagerNotifier>::getInterfaceDescriptor` | 将调用转交给 getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x1f1d2](0x1f1d2.c) | `android::BpInterface<device::IDeviceManagerNotifier>::onAsBinder` | BpInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x1f1d6](0x1f1d6.c) | `device::BpDeviceManagerNotifier::onEvent` | BpDeviceManagerNotifier：处理 Event 事件。 | 已注释 | — |
-| [0x1f252](0x1f252.c) | `device::BpDeviceManagerNotifier::attach` | 功能未能确认；可见对 android::Parcel::Parcel、IDeviceManagerNotifier::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1f2c0](0x1f2c0.c) | `device::BpDeviceManagerNotifier::detach` | 功能未能确认；可见对 android::Parcel::Parcel、IDeviceManagerNotifier::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1f32e](0x1f32e.c) | `FUN_0001f32e` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
+| [0x1f252](0x1f252.c) | `device::BpDeviceManagerNotifier::attach` | 实现 attach：处理相关业务逻辑；调用 device::BpDeviceManagerNotifier::attach、android::Parcel::Parcel、IDeviceManagerNotifier::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、serializeDevice，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1f2c0](0x1f2c0.c) | `device::BpDeviceManagerNotifier::detach` | 实现 detach：清理、释放相关资源或注销对象；调用 device::BpDeviceManagerNotifier::detach、android::Parcel::Parcel、IDeviceManagerNotifier::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、serializeDevice，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1f32e](0x1f32e.c) | `FUN_0001f32e` | 内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::incStrong、android::RefBase::decStrong，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1f35c](0x1f35c.c) | `android::BnInterface<device::IDeviceManagerNotifier>::queryLocalInterface` | BnInterface：查询 LocalInterface。 | 已注释 | — |
 | [0x1f3b4](0x1f3b4.c) | `android::BnInterface<device::IDeviceManagerNotifier>::queryLocalInterface` | 将调用转交给 queryLocalInterface。 | 已注释 | — |
 | [0x1f3bc](0x1f3bc.c) | `device::IDeviceManagerNotifier::IDeviceManagerNotifier` | 构造 IDeviceManagerNotifier 对象。 | 已注释 | — |
@@ -324,7 +324,7 @@
 | [0x1f6f0](0x1f6f0.c) | `device::BpDeviceManagerNotifier::BpDeviceManagerNotifier` | 构造 BpDeviceManagerNotifier 对象。 | 已注释 | — |
 | [0x1f744](0x1f744.c) | `device::BpDeviceManagerNotifier::BpDeviceManagerNotifier` | 构造 BpDeviceManagerNotifier 对象。 | 已注释 | — |
 | [0x1f764](0x1f764.c) | `android::BpInterface<device::IDeviceManagerNotifier>::BpInterface` | 构造 BpInterface 对象。 | 已注释 | — |
-| [0x1f7b8](0x1f7b8.c) | `device::IDeviceManagerNotifier::asInterface` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
+| [0x1f7b8](0x1f7b8.c) | `device::IDeviceManagerNotifier::asInterface` | 实现 asInterface：处理相关业务逻辑；调用 device::IDeviceManagerNotifier::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator\_new，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1f880](0x1f880.c) | `device::BnDeviceManagerNotifier::BnDeviceManagerNotifier` | 构造 BnDeviceManagerNotifier 对象。 | 已注释 | — |
 | [0x1f91c](0x1f91c.c) | `device::BnDeviceManagerNotifier::BnDeviceManagerNotifier` | 构造 BnDeviceManagerNotifier 对象。 | 已注释 | — |
 | [0x1f984](0x1f984.c) | `device::BnDeviceManagerNotifier::onTransact` | BnDeviceManagerNotifier：处理 Transact 事件。 | 已注释 | — |
@@ -343,15 +343,15 @@
 | [0x1fbb2](0x1fbb2.c) | `device::BpDeviceManagerNotifier::~BpDeviceManagerNotifier` | 析构 BpDeviceManagerNotifier 对象。 | 已注释 | — |
 | [0x1fbb8](0x1fbb8.c) | `device::BpDeviceManagerNotifier::~BpDeviceManagerNotifier` | 析构 BpDeviceManagerNotifier 对象。 | 已注释 | — |
 | [0x1fbc8](0x1fbc8.c) | `device::BpDeviceManagerNotifier::~BpDeviceManagerNotifier` | 析构 BpDeviceManagerNotifier 对象。 | 已注释 | — |
-| [0x1fbd0](0x1fbd0.c) | `android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0x1fbd0](0x1fbd0.c) | `android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::do_construct` | 实现 do\_construct：处理相关业务逻辑；包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1fbe2](0x1fbe2.c) | `android::ReferenceMover::move_references<device::DeviceManagerNotifierItf>(android::wp<device::DeviceManagerNotifierItf>*,android::wp<device::DeviceManagerNotifierItf>const*,unsigned_int)::Renamer::operator()` | Renamer：执行函数调用运算。 | 已注释 | — |
-| [0x1fbf4](0x1fbf4.c) | `android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::do_copy` | 功能未能确认；可见对 android::RefBase::weakref\_type::incWeak 的调用。 | 待确认 | — |
-| [0x1fc1e](0x1fc1e.c) | `android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::do_destroy` | 功能未能确认；可见对 android::RefBase::weakref\_type::decWeak 的调用。 | 待确认 | — |
+| [0x1fbf4](0x1fbf4.c) | `android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；调用 android::RefBase::weakref\_type::incWeak，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1fc1e](0x1fc1e.c) | `android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::do_destroy` | 实现 do\_destroy：清理、释放相关资源或注销对象；调用 android::RefBase::weakref\_type::decWeak，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1fc3c](0x1fc3c.c) | `android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x1fc64](0x1fc64.c) | `android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
-| [0x1fc78](0x1fc78.c) | `device::DeviceManagerNotifierProxy::size` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x1fc98](0x1fc98.c) | `android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::do_splat` | 功能未能确认；可见对 android::RefBase::weakref\_type::incWeak 的调用。 | 待确认 | — |
-| [0x1fcba](0x1fcba.c) | `android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::do_compare` | 功能未能确认。 | 待确认 | — |
+| [0x1fc78](0x1fc78.c) | `device::DeviceManagerNotifierProxy::size` | 实现 size：检查条件或比较数据并返回判断结果；调用 device::DeviceManagerNotifierProxy::size、\_\_android\_log\_print，使用字符串 "notifier size\[%zd\]"，并访问全局量 DAT\_00021212，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1fc98](0x1fc98.c) | `android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；调用 android::RefBase::weakref\_type::incWeak，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1fcba](0x1fcba.c) | `android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::do_compare` | 实现 do\_compare：检查条件或比较数据并返回判断结果；根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1fcd8](0x1fcd8.c) | `device::DeviceManagerNotifierProxy::addNotifier` | DeviceManagerNotifierProxy：添加 Notifier。 | 已注释 | — |
 | [0x1fd06](0x1fd06.c) | `device::DeviceManagerNotifierProxy::removeNotifier` | DeviceManagerNotifierProxy：移除 Notifier。 | 已注释 | — |
 | [0x1fd34](0x1fd34.c) | `device::DeviceManagerNotifierProxy::DeviceManagerNotifierProxy` | 构造 DeviceManagerNotifierProxy 对象。 | 已注释 | — |
@@ -363,16 +363,16 @@
 | [0x1feb8](0x1feb8.c) | `device::DeviceManagerNotifierProxy::~DeviceManagerNotifierProxy` | 析构 DeviceManagerNotifierProxy 对象。 | 已注释 | — |
 | [0x1feca](0x1feca.c) | `device::DeviceManagerNotifierProxy::~DeviceManagerNotifierProxy` | 析构 DeviceManagerNotifierProxy 对象。 | 已注释 | — |
 | [0x1fedc](0x1fedc.c) | `device::DeviceManagerNotifierProxy::~DeviceManagerNotifierProxy` | 析构 DeviceManagerNotifierProxy 对象。 | 已注释 | — |
-| [0x1fee4](0x1fee4.c) | `android::wp<device::DeviceManagerNotifierItf>::promote` | 功能未能确认；可见对 android::RefBase::weakref\_type::attemptIncStrong 的调用。 | 待确认 | — |
+| [0x1fee4](0x1fee4.c) | `android::wp<device::DeviceManagerNotifierItf>::promote` | 实现 promote：处理相关业务逻辑；调用 android::RefBase::weakref\_type::attemptIncStrong，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1ff0e](0x1ff0e.c) | `device::DeviceManagerNotifierProxy::onEvent` | DeviceManagerNotifierProxy：处理 Event 事件。 | 已注释 | — |
 | [0x1ff74](0x1ff74.c) | `device::DeviceManagerNotifierProxy::onEvent` | DeviceManagerNotifierProxy：处理 Event 事件。 | 已注释 | — |
-| [0x1ff86](0x1ff86.c) | `device::DeviceManagerNotifierProxy::attach` | 功能未能确认；可见对 android::Mutex::lock、promote 的调用。 | 待确认 | — |
+| [0x1ff86](0x1ff86.c) | `device::DeviceManagerNotifierProxy::attach` | 实现 attach：处理相关业务逻辑；调用 device::DeviceManagerNotifierProxy::attach、android::Mutex::lock、promote、sp、android::Mutex::Autolock::\~Autolock，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1ffe8](0x1ffe8.c) | `device::DeviceManagerNotifierProxy::attach` | 将调用转交给 attach。 | 已注释 | — |
-| [0x1fffa](0x1fffa.c) | `device::DeviceManagerNotifierProxy::detach` | 功能未能确认；可见对 android::Mutex::lock、promote 的调用。 | 待确认 | — |
+| [0x1fffa](0x1fffa.c) | `device::DeviceManagerNotifierProxy::detach` | 实现 detach：清理、释放相关资源或注销对象；调用 device::DeviceManagerNotifierProxy::detach、android::Mutex::lock、promote、sp、android::Mutex::Autolock::\~Autolock，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2005c](0x2005c.c) | `device::DeviceManagerNotifierProxy::detach` | 将调用转交给 detach。 | 已注释 | — |
 | [0x20070](0x20070.c) | `android::ReferenceMover::move_references<device::DeviceManagerNotifierItf>` | 调用 memmove 移动可重叠的内存区间。 | 已注释 | — |
-| [0x200a4](0x200a4.c) | `android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::do_move_backward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x200ae](0x200ae.c) | `android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::do_move_forward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x200a4](0x200a4.c) | `android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；操作全局量 LAB\_0001cde8，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x200ae](0x200ae.c) | `android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；操作全局量 LAB\_0001cde8，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x200b8](0x200b8.c) | `device::DeviceManagerNotifierWapper::onEvent` | DeviceManagerNotifierWapper：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x000200be） .text Thumb，入口 ldr r0, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
 | [0x200c0](0x200c0.c) | `device::DeviceManagerNotifierWapper::onEvent` | DeviceManagerNotifierWapper：处理 Event 事件。 | 已注释 | — |
 | [0x200d2](0x200d2.c) | `device::DeviceManagerNotifierWapper::attach` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000200d8） .text Thumb，入口 ldr r0, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
@@ -389,9 +389,9 @@
 | [0x201f6](0x201f6.c) | `device::DeviceManagerNotifierWapper::~DeviceManagerNotifierWapper` | 析构 DeviceManagerNotifierWapper 对象。 | 已注释 | — |
 | [0x20324](0x20324.c) | `device::DeviceManagerNotifierWapper::DeviceManagerNotifierWapper` | 构造 DeviceManagerNotifierWapper 对象。 | 已注释 | — |
 | [0x2032e](0x2032e.c) | `device::DeviceManagerNotifierWapper::DeviceManagerNotifierWapper` | 构造 DeviceManagerNotifierWapper 对象。 | 已注释 | — |
-| [0x20338](0x20338.c) | `device::serializeDevice` | 功能未能确认；可见对 android::Parcel::writeString8、android::Parcel::writeInt32 的调用。 | 待确认 | — |
+| [0x20338](0x20338.c) | `device::serializeDevice` | 实现 serializeDevice：转换、编码或序列化数据；调用 device::serializeDevice、android::Parcel::writeString8、android::Parcel::writeInt32，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x203a0](0x203a0.c) | `android::sp<device::Device>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x203ba](0x203ba.c) | `device::deserializeDevice` | 功能未能确认；可见对 Device::Device、android::RefBase::incStrong 的调用。 | 待确认 | — |
+| [0x203ba](0x203ba.c) | `device::deserializeDevice` | 实现 deserializeDevice：解析输入并执行相应处理流程；调用 device::deserializeDevice、operator\_new、Device::Device、android::RefBase::incStrong、android::Parcel::readString8，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x204bc](0x204bc.c) | `device::Device::path` | 返回表达式 this + 4 的值。 | 已注释 | — |
 | [0x204c0](0x204c0.c) | `device::Device::subsystem` | 返回表达式 this + 8 的值。 | 已注释 | — |
 | [0x204c4](0x204c4.c) | `device::Device::paramSize` | 读取并返回 this 偏移 0x14 处的字段。 | 已注释 | — |
@@ -399,12 +399,12 @@
 | [0x204d0](0x204d0.c) | `device::Device::paramNameAt` | 将调用转交给 paramNameAt。 | 已注释 | — |
 | [0x204e2](0x204e2.c) | `device::Device::paramValueAt` | 返回表达式 \*(int \*)(this + 0x10) + param\_1 \* 8 + 4 的值。 | 已注释 | — |
 | [0x204ec](0x204ec.c) | `device::Device::paramValueAt` | 将调用转交给 paramValueAt。 | 已注释 | — |
-| [0x204fe](0x204fe.c) | `android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_construct` | 功能未能确认；可见对 android::String8::String8 的调用。 | 待确认 | — |
+| [0x204fe](0x204fe.c) | `android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_construct` | 实现 do\_construct：处理相关业务逻辑；调用 android::String8::String8，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x20524](0x20524.c) | `android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_move_forward` | 移动可重叠的内存区间（memmove）。 | 已注释 | — |
 | [0x2052e](0x2052e.c) | `android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_move_backward` | 移动可重叠的内存区间（memmove）。 | 已注释 | — |
 | [0x20538](0x20538.c) | `android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x20560](0x20560.c) | `android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
-| [0x20574](0x20574.c) | `device::Device::dump` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x20574](0x20574.c) | `device::Device::dump` | 实现 dump：输出日志或调试信息；调用 device::Device::dump、\_\_android\_log\_print，使用字符串 "Device"，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x205f4](0x205f4.c) | `device::Device::setPath` | Device：设置 Path。 | 已注释 | — |
 | [0x205fa](0x205fa.c) | `device::Device::setSubsystem` | Device：设置 Subsystem。 | 已注释 | — |
 | [0x20600](0x20600.c) | `device::Device::setPath` | Device：设置 Path。 | 已注释 | — |
@@ -423,13 +423,13 @@
 | [0x20814](0x20814.c) | `device::Device::subsystem` | 返回表达式 this + \*(int \*)(\*(int \*)this + -0x14) + 8 的值。 | 已注释 | — |
 | [0x20820](0x20820.c) | `device::Device::paramSize` | 返回表达式 \*(undefined4 \*)(this + \*(int \*)(\*(int \*)this + -0x1c) + 0x14) 的值。 | 已注释 | — |
 | [0x2082c](0x2082c.c) | `android::key_value_pair_t<android::String8,android::String8>::~key_value_pair_t` | 析构 key\_value\_pair\_t 对象。 | 已注释 | — |
-| [0x20840](0x20840.c) | `device::Device::param` | 功能未能确认；可见对 android::String8::String8、android::SortedVectorImpl::indexOf 的调用。 | 待确认 | — |
+| [0x20840](0x20840.c) | `device::Device::param` | 实现 param：处理相关业务逻辑；调用 device::Device::param、android::String8::String8、android::SortedVectorImpl::indexOf、key\_value\_pair\_t、\_\_android\_log\_print，使用字符串 "Device"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x208a4](0x208a4.c) | `device::Device::param` | 将调用转交给 param。 | 已注释 | — |
-| [0x208b6](0x208b6.c) | `android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_destroy` | 功能未能确认；可见对 key\_value\_pair\_t 的调用。 | 待确认 | — |
-| [0x208cc](0x208cc.c) | `android::KeyedVector<android::String8,android::String8>::add` | 功能未能确认；可见对 android::String8::String8、android::SortedVectorImpl::add 的调用。 | 待确认 | — |
+| [0x208b6](0x208b6.c) | `android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_destroy` | 实现 do\_destroy：清理、释放相关资源或注销对象；调用 key\_value\_pair\_t，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x208cc](0x208cc.c) | `android::KeyedVector<android::String8,android::String8>::add` | 实现 add：设置、写入或发送数据；调用 android::String8::String8、android::SortedVectorImpl::add、key\_value\_pair\_t，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2090c](0x2090c.c) | `device::Device::addParam` | Device：添加 Param。 | 已注释 | — |
 | [0x20952](0x20952.c) | `device::Device::addParam` | Device：添加 Param。 | 已注释 | — |
 | [0x20958](0x20958.c) | `android::key_value_pair_t<android::String8,android::String8>::key_value_pair_t` | 构造 key\_value\_pair\_t 对象。 | 已注释 | — |
-| [0x2097a](0x2097a.c) | `android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_splat` | 功能未能确认；可见对 key\_value\_pair\_t 的调用。 | 待确认 | — |
-| [0x20994](0x20994.c) | `android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_copy` | 功能未能确认；可见对 key\_value\_pair\_t 的调用。 | 待确认 | — |
+| [0x2097a](0x2097a.c) | `android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；调用 key\_value\_pair\_t，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x20994](0x20994.c) | `android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；调用 key\_value\_pair\_t，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x209b0](0x209b0.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

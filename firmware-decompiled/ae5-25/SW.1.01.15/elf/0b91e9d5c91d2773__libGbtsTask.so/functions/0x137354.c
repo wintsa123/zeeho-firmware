@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 printf_hexdump：处理相关业务逻辑；调用 ap_is_log_enable、get_log_level、__android_log_print、__stack_chk_fail，使用字符串 "%02X"，并访问全局量 LAB_001373a2，根据条件分支处理。
 // 名称：printf_hexdump
 // 地址：0x137354
 // 组件：libGbtsTask.so

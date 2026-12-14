@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNS_Lock_、GetRRDisplayString_rdb 的调用。
+// 功能：实现 mDNS_ReconfirmByValue：处理相关业务逻辑；调用 mDNS_Lock_、FUN_0015a744、GetRRDisplayString_rdb、debugf_、FUN_0015aecc，使用字符串 "mDNS_ReconfirmByValue"，根据条件分支处理，读写参数对象字段。
 // 名称：mDNS_ReconfirmByValue
 // 地址：0x15fee4
 // 组件：libECSDK.so

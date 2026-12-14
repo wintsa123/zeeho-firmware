@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的添加路径（fuse_ctl_add_conn），调用 inc_nlink、fuse_ctl_add_dentry、fuse_ctl_remove_conn。
+// 功能：在控制文件系统添加连接入口：递增根目录链接数，按连接号创建目录并向其中添加 waiting、abort、max_background、congestion_threshold 四个控制文件，失败时调用 fuse_ctl_remove_conn 清理并返回 ENOMEM。
 // 名称：fuse_ctl_add_conn
 // 地址：0xc04e8434
 // 组件：Linux

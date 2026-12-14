@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unlink、fdopen 的调用。
+// 功能：实现 tmpfile：处理相关业务逻辑；调用 FUN_41da7c00、FUN_41da71d0、FUN_41da72dc、unlink、fdopen，使用字符串 "w+b"，并访问全局量 DAT_41e4311c，根据条件分支处理。
 // 名称：tmpfile
 // 地址：0x41da6fd4
 // 组件：libc-2.30.so

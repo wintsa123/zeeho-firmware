@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：实现 afc_make_directory：处理相关业务逻辑；调用 FUN_0001aee0、strlen、FUN_0001af10、FUN_0001b044、FUN_0001b3ec，根据条件分支处理，返回处理结果。
 // 名称：afc_make_directory
 // 地址：0x1b834
 // 组件：libimobiledevice.so

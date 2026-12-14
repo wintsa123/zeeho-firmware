@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、HintPreloadData 的调用。
+// 功能：以任务/命名空间的挂载列表打开 seq_file：按 pid 取 task，获取 task_namespace 的 mnt_ns（无则返回 -EINVAL），持有其引用和当前工作路径 path_get，调用 seq_open_private 分配私有状态，记录 ns、path、type 与初始位置 -1，返回 0
 // 名称：mounts_open_common
 // 地址：0xc04b8344
 // 组件：Linux

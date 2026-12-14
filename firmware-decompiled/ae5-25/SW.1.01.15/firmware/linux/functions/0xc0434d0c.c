@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_process_by_pid_part_0、find_task_by_vpid 的调用。
+// 功能：设置进程 CPU 亲和性：按 pid 查找任务并做权限（ns_capable、cap_task_setscheduler）检查，取用户 cpumask、经 cpuset_cpus_allowed 限制后更新任务 cpus_allowed 并在需要时迁移任务，最后释放引用。
 // 名称：sched_setaffinity
 // 地址：0xc0434d0c
 // 组件：Linux

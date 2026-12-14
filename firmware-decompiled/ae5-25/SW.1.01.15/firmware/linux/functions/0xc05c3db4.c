@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的挂起路径（usb_suspend_both），调用 dev_err、usb_hcd_flush_endpoint、usb_get_status。
+// 功能：挂起设备及其全部接口：倒序调用接口驱动的 suspend 回调（失败回滚可挂起的接口），再挂起设备驱动，最后冲刷主机端点。
 // 名称：usb_suspend_both
 // 地址：0xc05c3db4
 // 组件：Linux

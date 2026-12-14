@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 fsm_32bit_run：解析输入并执行相应处理流程；调用 ap_is_log_enable、get_log_level、__android_log_print、__stack_chk_fail，使用字符串 "fsm_32bit_run return FSM_RESULT_FAIL"，并访问全局量 LAB_00290a22，根据条件分支处理。
 // 名称：fsm_32bit_run
 // 地址：0x2909c4
 // 组件：libGbtsTask.so

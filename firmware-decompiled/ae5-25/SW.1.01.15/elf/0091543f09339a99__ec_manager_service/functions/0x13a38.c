@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：构造 EasyConnectManagerService 外层对象：创建 ECManagerNotifier 与 ECManagerAccControlHandle 两个 8 字节回调对象，再构造内嵌 ECManagerService，并清零 +0x1ac/+0x1b0。
 // 名称：FUN_00013a38
 // 地址：0x13a38
 // 组件：ec_manager_service

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 allocator、std::__cxx11::string::string、std::__cxx11::string::append、std::__cxx11::string::~string，使用字符串 "acs:oss:::"，返回处理结果。
 // 名称：FUN_0022cf30
 // 地址：0x22cf30
 // 组件：libalibabacloud-oss-cpp-sdk.so

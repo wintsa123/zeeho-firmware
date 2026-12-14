@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的注销路径（devm_rtc_device_unregister），调用 devres_release、warn_slowpath_null。
+// 功能：托管式注销 RTC 设备：通过 devres_release 查找并释放注册时添加的 devres 节点，空指针触发 warn_slowpath_null。
 // 名称：devm_rtc_device_unregister
 // 地址：0xc05e9a34
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 ListParsedFiles：处理相关业务逻辑；调用 google::protobuf::compiler::GeneratorResponseContext::ListParsedFiles，操作全局量 LAB_00034c04，返回处理结果。
 // 名称：ListParsedFiles
 // 地址：0x3d8dc
 // 组件：libprotoc.so.8.0.0

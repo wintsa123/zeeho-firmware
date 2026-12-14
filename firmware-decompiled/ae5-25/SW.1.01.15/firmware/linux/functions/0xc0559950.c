@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、queue_work_on 的调用。
+// 功能：SysRq-u 处理：分配 work 并异步调度 emergency_remount，把文件系统紧急重挂载为只读
 // 名称：sysrq_handle_mountro
 // 地址：0xc0559950
 // 组件：Linux

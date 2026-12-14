@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGuiApplication::primaryScreen、destroy 的调用。
+// 功能：实现 screenDestroyed：处理相关业务逻辑；调用 QOffscreenSurface::screenDestroyed、QGuiApplication::primaryScreen、destroy、QObject::disconnect、QObject::connect，使用字符串 "2destroyed(QObject*)"，根据条件分支处理，读写参数对象字段。
 // 名称：screenDestroyed
 // 地址：0x41ae6b30
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wait_for_completion、printk 的调用。
+// 功能：导入散列中间状态：检查算法支持能力后调用 ahash import 回调恢复上下文，异步时等待完成并返回导入结果。
 // 名称：cryptodev_hash_import
 // 地址：0xc0514ee8
 // 组件：Linux

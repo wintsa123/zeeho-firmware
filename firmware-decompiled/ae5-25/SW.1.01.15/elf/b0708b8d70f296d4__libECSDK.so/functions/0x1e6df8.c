@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_ATTRIBUTE_new、ERR_put_error 的调用。
+// 功能：实现 X509_ATTRIBUTE_create_by_OBJ：初始化、分配或创建对象并建立所需关联；调用 X509_ATTRIBUTE_new、ERR_put_error、X509_ATTRIBUTE_set1_object、X509_ATTRIBUTE_set1_data、X509_ATTRIBUTE_free，使用字符串 "x509_att.c"，并访问全局量 LAB_001e6e54，根据条件分支处理。
 // 名称：X509_ATTRIBUTE_create_by_OBJ
 // 地址：0x1e6df8
 // 组件：libECSDK.so

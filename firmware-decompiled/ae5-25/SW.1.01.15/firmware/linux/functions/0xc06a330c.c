@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ipv6_addr_type、kmem_cache_alloc 的调用。
+// 功能：分配并初始化地址标签规则对象：校验前缀地址类型、分配缓存对象并拷贝前缀、标签与设备信息。
 // 名称：ip6addrlbl_alloc.constprop.0
 // 地址：0xc06a330c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_vlan_untag、skb_copy_ubufs 的调用。
+// 功能：协议栈收包主路径：处理 skb 克隆/共享与非线性的 UBUF 复制，解封 VLAN 与检查协议类型，依次经过设备 rx_handler、ptype_all/ptype_base 协议包处理器和 VLAN 重注入完成分发，维护时间戳与统计并在无人接收时 kfree_skb。
 // 名称：__netif_receive_skb_core
 // 地址：0xc06254d0
 // 组件：Linux

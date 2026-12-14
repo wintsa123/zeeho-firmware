@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 elevator_find、__request_module 的调用。
+// 功能：按名称获取调度器模块：先查找已注册类型，必要时按名字请求加载 %s-iosched 模块，找到后递增模块引用计数，失败返回空。
 // 名称：elevator_get
 // 地址：0xc0518e28
 // 组件：Linux

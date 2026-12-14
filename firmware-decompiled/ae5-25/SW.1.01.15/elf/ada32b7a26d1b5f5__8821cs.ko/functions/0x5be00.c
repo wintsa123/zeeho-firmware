@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_ie、rtw_get_p2p_ie 的调用。
+// 功能：实现 process_probe_req_p2p_ie：解析输入并执行相应处理流程；调用 rtw_get_ie、rtw_get_p2p_ie、_rtw_memcmp，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：process_probe_req_p2p_ie
 // 地址：0x5be00
 // 组件：8821cs.ko

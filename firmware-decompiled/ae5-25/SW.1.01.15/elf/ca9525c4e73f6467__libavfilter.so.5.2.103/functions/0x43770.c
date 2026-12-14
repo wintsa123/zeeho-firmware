@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：实现 avfilter_transform：转换、编码或序列化数据；调用 VectorSignedToFloat，操作全局量 LAB_0004324c_1、LAB_000433ac_1，根据条件分支处理，包含循环遍历。
 // 名称：avfilter_transform
 // 地址：0x43770
 // 组件：libavfilter.so.5.2.103

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MFiLogDbgVNL 的调用。
+// 功能：实现 MFiLogDbgNL：输出日志或调试信息；调用 MFiLogDbgVNL，操作全局量 DAT_0002718e，根据条件分支处理。
 // 名称：MFiLogDbgNL
 // 地址：0x15130
 // 组件：libdevice_detector_1_0.so.0.0.0

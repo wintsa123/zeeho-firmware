@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：单字节 NLS 代码页 char2uni：取一个输入字节查反向表转成 Unicode 码点，无映射返回 -EINVAL。
 // 名称：char2uni
 // 地址：0xc04de38c
 // 组件：Linux

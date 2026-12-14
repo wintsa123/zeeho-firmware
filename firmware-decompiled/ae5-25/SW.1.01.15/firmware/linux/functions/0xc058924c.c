@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：导出设备 PM QoS remote wakeup 标志值。
 // 名称：pm_qos_remote_wakeup_show
 // 地址：0xc058924c
 // 组件：Linux

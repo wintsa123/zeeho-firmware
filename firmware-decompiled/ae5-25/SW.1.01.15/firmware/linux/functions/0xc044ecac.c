@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clockevents_tick_resume、tick_setup_periodic 的调用。
+// 功能：本地 CPU 的 tick 恢复：调用时钟事件恢复钩子，再按当前模式恢复周期 tick 或单次 tick。
 // 名称：tick_resume_local
 // 地址：0xc044ecac
 // 组件：Linux

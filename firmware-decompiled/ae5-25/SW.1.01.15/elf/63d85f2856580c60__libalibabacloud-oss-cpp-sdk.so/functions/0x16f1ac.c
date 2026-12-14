@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsSdkInitialized 的调用。
+// 功能：实现 ShutdownSdk：清理、释放相关资源或注销对象；调用 AlibabaCloud::OSS::ShutdownSdk、IsSdkInitialized、FUN_001d51f8、FUN_00225e74，操作全局量 DAT_0027c625，根据条件分支处理，返回处理结果。
 // 名称：ShutdownSdk
 // 地址：0x16f1ac
 // 组件：libalibabacloud-oss-cpp-sdk.so

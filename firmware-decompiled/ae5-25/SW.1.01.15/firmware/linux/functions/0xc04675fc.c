@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __next_zones_zonelist、get_page_from_freelist 的调用。
+// 功能：页分配主路径：遍历 zonelist 做快速分配，失败时唤醒 kswapd、触发直接回收与直接压缩并重试，处理迁移类型回退。
 // 名称：__alloc_pages_nodemask
 // 地址：0xc04675fc
 // 组件：Linux

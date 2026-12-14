@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的初始化路径（usb_init），调用 usb_init_pool_max、proc_mkdir、proc_create_data。
+// 功能：初始化 USB 子系统：创建 proc 验证项和 debugfs 目录，注册 USB 总线、主设备号、通知链、USB 驱动及 hub、复合设备和 UDC 相关驱动，失败时按相反顺序回滚。
 // 名称：usb_init
 // 地址：0xc07ec5dc
 // 组件：Linux

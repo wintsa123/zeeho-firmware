@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 session_tracker_chk_for_adapter、session_tracker_chk_for_sta 的调用。
+// 功能：实现 session_tracker_cmd_hdl：处理相关业务逻辑；调用 session_tracker_chk_for_adapter、session_tracker_chk_for_sta、rtw_end_of_queue_search、__local_bh_enable_ip、dbg_rtw_mfree，使用字符串 "session_tracker_cmd_hdl"，并访问全局量 LAB_0001463a，根据条件分支处理。
 // 名称：session_tracker_cmd_hdl
 // 地址：0x14578
 // 组件：8821cs.ko

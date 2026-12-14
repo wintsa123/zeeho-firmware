@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_create_file、printk 的调用。
+// 功能：创建 debugfs 文件 fault_around_bytes，用于读取和调整缺页时批量映射的字节数，失败时打印错误。
 // 名称：fault_around_debugfs
 // 地址：0xc07e5ebe
 // 组件：Linux

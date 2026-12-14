@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、mmiocpy 的调用。
+// 功能：解析 token 中的数字到新分配的字符串，支持正负号
 // 名称：match_number
 // 地址：0xc05369d4
 // 组件：Linux

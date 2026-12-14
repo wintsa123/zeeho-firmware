@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、abort 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 memset、av_log、abort、strncmp、av_read_image_line，使用字符串 "yuv420p"，并访问全局量 LAB_0002b17e，根据条件分支处理。
 // 名称：FUN_0002ae0c
 // 地址：0x2ae0c
 // 组件：libavutil.so.54.15.100

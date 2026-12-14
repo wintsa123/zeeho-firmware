@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_get_bb_reg 的调用。
+// 功能：实现 phydm_dump_bb_reg2_jgr3：输出日志或调试信息；调用 printk、odm_get_bb_reg，使用字符串 "%s%sRTW: ------ BB report-register start ----…"，根据条件分支处理，包含循环遍历。
 // 名称：phydm_dump_bb_reg2_jgr3
 // 地址：0xcb67e
 // 组件：8733bs.ko

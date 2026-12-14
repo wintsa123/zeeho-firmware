@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：显示接口关联描述符的 bFunctionSubClass 字段。
 // 名称：iad_bFunctionSubClass_show
 // 地址：0xc05c6468
 // 组件：Linux

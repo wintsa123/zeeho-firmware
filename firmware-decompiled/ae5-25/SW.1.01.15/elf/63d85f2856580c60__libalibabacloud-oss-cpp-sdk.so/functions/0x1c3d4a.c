@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 _INIT_12。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001bbcec，操作全局量 DAT_0027c668、DAT_0027c66c，根据条件分支处理。
 // 名称：FUN_001c3d4a
 // 地址：0x1c3d4a
 // 组件：libalibabacloud-oss-cpp-sdk.so

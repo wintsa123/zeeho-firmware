@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor 的调用。
+// 功能：实现 BTConnectionCbk：处理相关业务逻辑；调用 spbt::BpBlueToothCallbackImpl::BTConnectionCbk、android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，根据条件分支处理，返回处理结果。
 // 名称：BTConnectionCbk
 // 地址：0x40658
 // 组件：libbluetooth_service.so

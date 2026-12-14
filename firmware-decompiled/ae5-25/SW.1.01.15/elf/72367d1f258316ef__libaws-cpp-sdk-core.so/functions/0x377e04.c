@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：AWSAuthV4Signer 的 ServiceRequireUnsignedPayload 实现：判断当前服务签名配置是否要求以 UNSIGNED-PAYLOAD 作为 CanonicalRequest 载荷哈希。
 // 名称：ServiceRequireUnsignedPayload
 // 地址：0x377e04
 // 组件：libaws-cpp-sdk-core.so

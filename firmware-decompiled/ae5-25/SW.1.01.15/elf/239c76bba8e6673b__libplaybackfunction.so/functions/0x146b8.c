@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、LogPrint 的调用。
+// 功能：实现 analyseType：处理相关业务逻辑；调用 playback::FFmpegMetaData::analyseType、strcmp、LogPrint，使用字符串 "mov,mp4,m4a,3gp,3g2,mj2"，根据条件分支处理，返回处理结果。
 // 名称：analyseType
 // 地址：0x146b8
 // 组件：libplaybackfunction.so

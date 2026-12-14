@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_err、_kstrtoul 的调用。
+// 功能：写入传感器 wakeup 开关：解析布尔值、检查 wakeup 回调并调用，成功后把归一化后的 0/1 保存到 class+0x48。
 // 名称：sensors_enable_wakeup_store
 // 地址：0xc06135a8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 uVar20 偏移 0x44 处的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_ram_02e48576、FUN_ram_02e484da、FUN_ram_02e6869e、FUN_ram_02d1a22a、FUN_ram_02e4831e，使用字符串 "[Aud_Parser] ALERT!! BS start address error !…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_ram_02d86be0
 // 地址：0x2d86be0
 // 组件：eCos

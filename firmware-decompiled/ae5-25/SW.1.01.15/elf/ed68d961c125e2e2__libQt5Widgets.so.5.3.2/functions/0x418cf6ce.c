@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDateTimeParser::sectionType 的调用。
+// 功能：实现 sectionAt：处理相关业务逻辑；调用 QDateTimeEdit::sectionAt、QDateTimeParser::sectionType、FUN_418cf63a，根据条件分支处理，返回处理结果。
 // 名称：sectionAt
 // 地址：0x418cf6ce
 // 组件：libQt5Widgets.so.5.3.2

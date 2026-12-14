@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socket、is_log_enable 的调用。
+// 功能：实现 spp_socket_open：初始化、分配或创建对象并建立所需关联；调用 socket、is_log_enable、get_log_level、__android_log_print、memset，使用字符串 "goc-ipc"，根据条件分支处理，包含循环遍历。
 // 名称：spp_socket_open
 // 地址：0x2098c
 // 组件：libbt-ipc.so

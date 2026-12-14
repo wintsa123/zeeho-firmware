@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IPC_RegFunc、SOBJ_Initialize 的调用。
+// 功能：实现 IPC_INIT_ALL：初始化、分配或创建对象并建立所需关联；调用 IPC_RegFunc、SOBJ_Initialize、pthread_create、LogPrint，使用字符串 "<3>[xxxxxxxxxx][%s %s %s %d] ERR:"，根据条件分支处理，返回处理结果。
 // 名称：IPC_INIT_ALL
 // 地址：0x166e8
 // 组件：libplaybackfunction.so

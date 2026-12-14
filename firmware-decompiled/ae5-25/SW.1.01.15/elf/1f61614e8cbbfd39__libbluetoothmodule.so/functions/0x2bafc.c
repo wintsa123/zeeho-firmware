@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0002bae6。
+// 功能：获取蓝牙模块共享指针：复制 this+0x10 的模块指针与 this+0x14 的共享计数指针，非空时增加引用计数。
 // 名称：getBtModule
 // 地址：0x2bafc
 // 组件：libbluetoothmodule.so

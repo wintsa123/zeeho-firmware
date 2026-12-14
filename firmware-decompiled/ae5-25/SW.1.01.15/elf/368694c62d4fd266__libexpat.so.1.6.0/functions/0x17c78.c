@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XML_GetBuffer、memcpy 的调用。
+// 功能：实现 XML_Parse：解析输入并执行相应处理流程；调用 FUN_00016ea0、XML_GetBuffer、memcpy，操作全局量 LAB_00012460_1，根据条件分支处理，读写参数对象字段。
 // 名称：XML_Parse
 // 地址：0x17c78
 // 组件：libexpat.so.1.6.0

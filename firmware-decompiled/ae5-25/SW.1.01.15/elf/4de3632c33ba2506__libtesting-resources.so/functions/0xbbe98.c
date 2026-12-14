@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get 的调用。
+// 功能：返回死亡测试子进程控制标志的 unique_ptr 引用。
 // 名称：internal_run_death_test_flag
 // 地址：0xbbe98
 // 组件：libtesting-resources.so

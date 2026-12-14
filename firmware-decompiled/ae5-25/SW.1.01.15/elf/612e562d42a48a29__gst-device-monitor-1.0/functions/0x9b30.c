@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setlocale、bindtextdomain 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、setlocale、bindtextdomain、bind_textdomain_codeset、textdomain，使用字符串 "version"，并访问全局量 DAT_0000a22c，根据条件分支处理。
 // 名称：FUN_00009b30
 // 地址：0x9b30
 // 组件：gst-device-monitor-1.0

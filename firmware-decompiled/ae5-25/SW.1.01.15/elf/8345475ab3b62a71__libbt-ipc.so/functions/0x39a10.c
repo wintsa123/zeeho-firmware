@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、close 的调用。
+// 功能：关闭蓝牙通信套接字：描述符非负时打印日志并 close。
 // 名称：bt_disc_socket
 // 地址：0x39a10
 // 组件：libbt-ipc.so

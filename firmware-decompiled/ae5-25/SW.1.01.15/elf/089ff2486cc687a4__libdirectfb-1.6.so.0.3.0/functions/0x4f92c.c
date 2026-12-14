@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettimeofday、CoreInputHub_DispatchEvent 的调用。
+// 功能：实现 dfb_input_dispatch：解析输入并执行相应处理流程；调用 gettimeofday、FUN_0004ee00、FUN_0004ee60、FUN_0004eaf8、CoreInputHub_DispatchEvent，操作全局量 LAB_0004f964、LAB_0004fa1c，按多分支选择处理路径，包含循环遍历。
 // 名称：dfb_input_dispatch
 // 地址：0x4f92c
 // 组件：libdirectfb-1.6.so.0.3.0

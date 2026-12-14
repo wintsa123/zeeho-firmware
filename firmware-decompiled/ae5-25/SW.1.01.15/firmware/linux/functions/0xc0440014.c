@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_to_desc、request_threaded_irq 的调用。
+// 功能：请求可在原子上下文或线程上下文运行的 IRQ：先判断描述符状态，再分派到合适的中断请求路径
 // 名称：request_any_context_irq
 // 地址：0xc0440014
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：页表遍历的 pgd 层实现：对 [start,end) 按 pud 分块调用 walk_pud_range，处理 hugetlb 与 walk->vma/test 回调，累计返回值，遇到错误或 walk->action 终止时退出。
 // 名称：walk_pgd_range
 // 地址：0xc048429c
 // 组件：Linux

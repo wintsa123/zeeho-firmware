@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 _gfortran_move_alloc_c：初始化、分配或创建对象并建立所需关联；操作全局量 LAB_00021898。
 // 名称：_gfortran_move_alloc_c
 // 地址：0x9f600
 // 组件：libgfortran.so.5.0.0

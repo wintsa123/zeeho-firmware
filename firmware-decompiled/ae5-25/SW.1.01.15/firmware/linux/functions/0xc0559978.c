@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get、SEQ_printf 的调用。
+// 功能：SysRq 定时器诊断：读取当前 ktime，打印 hrtimer 时钟基数、各 CPU 定时器列表及 tick 设备信息
 // 名称：sysrq_handle_show_timers
 // 地址：0xc0559978
 // 组件：Linux

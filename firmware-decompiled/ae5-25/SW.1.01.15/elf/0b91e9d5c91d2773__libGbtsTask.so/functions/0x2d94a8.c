@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_002d626c。
+// 功能：实现 CsrBtGattConnFsmPrivatePeripheralAttConnectUndirected：初始化、分配或创建对象并建立所需关联；调用 FUN_002d626c、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtGattConnFsmPrivatePeripheralAttConnectUndirected
 // 地址：0x2d94a8
 // 组件：libGbtsTask.so

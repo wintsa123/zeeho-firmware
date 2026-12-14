@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_allocate_node 的调用。
+// 功能：_Deque_base 的 _M_create_nodes：在给定的节点指针区间内逐块调用 _M_allocate_node 分配缓冲区。
 // 名称：_M_create_nodes
 // 地址：0x345658
 // 组件：libaws-cpp-sdk-core.so

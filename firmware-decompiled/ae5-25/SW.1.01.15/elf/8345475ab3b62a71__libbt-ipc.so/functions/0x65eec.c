@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_disconnect 的调用。
+// 功能：断开 AVBP 浏览信道。
 // 名称：lib_avbp_ct_disconnect
 // 地址：0x65eec
 // 组件：libbt-ipc.so

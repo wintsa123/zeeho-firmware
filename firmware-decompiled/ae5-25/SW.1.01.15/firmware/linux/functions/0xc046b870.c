@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_1[5] 与掩码 1 按位与的结果是否为零。
+// 功能：pagevec 回调：把未 actived 的页提升为活动页或在链表间移动，并更新 lruvec 计数。
 // 名称：pagevec_move_tail_fn
 // 地址：0xc046b870
 // 组件：Linux

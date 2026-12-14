@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strnlen、strchr 的调用。
+// 功能：校验 xtables 表名/proc 名称合法性：不接受空串、长度达到上限（strnlen==size 返回 -ENAMETOOLONG）、单独 '.'/'..' 及包含 '/' 的名称，合法返回 0。
 // 名称：xt_check_proc_name
 // 地址：0xc064d620
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 功能：析构 std::string→std::pair<std::string const, Aws::Config::Profile::SsoSession> 节点中保存的值（pair 或 string），但不释放节点内存。
 // 名称：_M_destroy_node
 // 地址：0x3cce44
 // 组件：libaws-cpp-sdk-core.so

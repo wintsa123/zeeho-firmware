@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、localeconv 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 CARRY4、FUN_00037860、localeconv、snprintf、strncpy，使用字符串 "%d%s%02llu"，并访问全局量 LAB_0002d804，根据条件分支处理。
 // 名称：FUN_0002d7ac
 // 地址：0x2d7ac
 // 组件：libblkid.so.1.1.0

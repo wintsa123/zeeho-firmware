@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrGeneralWarningWithInfo 的调用。
+// 功能：实现 CsrBtObexUtilExtractApplicationParametersHeaderValueField：查询、读取或获取所需数据；调用 CsrGeneralWarningWithInfo、__stack_chk_fail，使用字符串 "Application response header is not found "，并访问全局量 LAB_00154242，根据条件分支处理。
 // 名称：CsrBtObexUtilExtractApplicationParametersHeaderValueField
 // 地址：0x154200
 // 组件：libGbtsTask.so

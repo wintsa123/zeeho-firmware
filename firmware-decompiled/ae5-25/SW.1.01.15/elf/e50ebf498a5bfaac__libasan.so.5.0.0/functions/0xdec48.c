@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_1 == 0。
+// 功能：实现 __sanitizer_cov_trace_pc_guard：输出日志或调试信息；调用 FUN_000ed6e4，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 DAT_001899a0，根据条件分支处理。
 // 名称：__sanitizer_cov_trace_pc_guard
 // 地址：0xdec48
 // 组件：libasan.so.5.0.0

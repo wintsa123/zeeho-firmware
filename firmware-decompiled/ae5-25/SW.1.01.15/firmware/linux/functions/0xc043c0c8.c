@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 _DAT_c0838500 是否为空。
+// 功能：系统关机流程：调用关机通知链、禁用 usermodehelper、device_shutdown 关闭设备、migrate_to_reboot_cpu、syscore_shutdown、kmsg_dump，最后 machine_power_off。
 // 名称：do_poweroff
 // 地址：0xc043c0c8
 // 组件：Linux

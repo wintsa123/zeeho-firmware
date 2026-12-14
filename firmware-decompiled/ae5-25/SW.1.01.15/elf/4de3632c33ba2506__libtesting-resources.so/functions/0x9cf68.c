@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::Init::Init、__aeabi_atexit 的调用。
+// 功能：静态初始化器：初始化标准流全局对象，构造 AWS 测试套件的全局 SDKOptions，并登记其析构与测试内存系统 unique_ptr 的析构。
 // 名称：FUN_0009cf68
 // 地址：0x9cf68
 // 组件：libtesting-resources.so

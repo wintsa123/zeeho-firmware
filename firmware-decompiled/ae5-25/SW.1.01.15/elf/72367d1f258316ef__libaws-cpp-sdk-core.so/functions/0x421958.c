@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_profile_get_property、aws_profile_property_get_value 的调用。
+// 功能：读取 profile 中指定名称的属性值并返回对应 aws_string，属性不存在返回 0。
 // 名称：FUN_00421958
 // 地址：0x421958
 // 组件：libaws-cpp-sdk-core.so

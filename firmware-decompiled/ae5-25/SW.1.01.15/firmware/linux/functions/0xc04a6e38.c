@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 user_path_at_empty、ns_capable 的调用。
+// 功能：挂载系统调用主实现：解析 MS_* 标志并映射为 MNT_* 与传播类型，路径查找后区分 MS_REMOUNT（调用 do_remount_sb 并同步 mount 标志）、MS_BIND（clone_mnt/copy_tree 后 attach_recursive_mnt 或 graft_tree）、MS_SHARED/SLAVE/PRIVATE/UNBINDABLE（change_mnt_propagation）与普通挂载（get_fs_type + vfs_kern_mount + do_add_mount）；含 MS_MOVE 时的子树校验、命名空间权限检查及失败清理
 // 名称：do_mount
 // 地址：0xc04a6e38
 // 组件：Linux

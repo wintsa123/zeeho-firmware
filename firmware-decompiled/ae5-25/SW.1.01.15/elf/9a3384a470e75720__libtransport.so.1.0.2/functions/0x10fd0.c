@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、tc_get_status 的调用。
+// 功能：实现 tc_data_send：中止执行流程或报告断言失败；调用 __assert_fail、tc_get_status、write、__errno_location、__android_log_print，使用字符串 "NULL != tc_handle"，并访问全局量 LAB_00010fec，根据条件分支处理。
 // 名称：tc_data_send
 // 地址：0x10fd0
 // 组件：libtransport.so.1.0.2

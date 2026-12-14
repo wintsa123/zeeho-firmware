@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b54af6、FUN_41ade9bc。
+// 功能：实现 init：初始化、分配或创建对象并建立所需关联；调用 QFontEngineMultiQPA::init、FUN_41b54af6、FUN_41ade9bc、FUN_41b54a40，读写参数对象字段，返回处理结果。
 // 名称：init
 // 地址：0x41b5430c
 // 组件：libQt5Gui.so.5.3.2

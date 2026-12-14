@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、printk 的调用。
+// 功能：启用 fast_switch：若 policy 支持 fast_switch 则加锁递增全局启用计数并置位 policy 标志，存在未就绪驱动时打印警告。
 // 名称：cpufreq_enable_fast_switch
 // 地址：0xc05f121c
 // 组件：Linux

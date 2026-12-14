@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getODDdrv_fd、__android_log_print 的调用。
+// 功能：实现 atapi_read_toc_info：查询、读取或获取所需数据；调用 getODDdrv_fd、__android_log_print、malloc、memset、atapiReadToc，使用字符串 "DiscATAPI"，并访问全局量 LAB_00011b42，根据条件分支处理。
 // 名称：atapi_read_toc_info
 // 地址：0x11ac4
 // 组件：libservo_atapi.so

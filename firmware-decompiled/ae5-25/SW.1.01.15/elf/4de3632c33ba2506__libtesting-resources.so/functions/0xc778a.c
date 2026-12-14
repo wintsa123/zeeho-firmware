@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：计算两个 TestEventListener 常量迭代器的距离，返回指针差除以 4。
 // 名称：operator-
 // 地址：0xc778a
 // 组件：libtesting-resources.so

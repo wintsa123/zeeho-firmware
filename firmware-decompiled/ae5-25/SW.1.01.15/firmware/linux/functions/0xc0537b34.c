@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchrnul、__bitmap_parselist 的调用。
+// 功能：解析 NUL 结尾的位图列表字符串
 // 名称：bitmap_parselist
 // 地址：0xc0537b34
 // 组件：Linux

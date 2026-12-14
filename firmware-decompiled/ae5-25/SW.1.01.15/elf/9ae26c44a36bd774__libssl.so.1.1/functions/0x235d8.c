@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_get_wbio、BIO_ctrl 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000235c0、SSL_get_wbio、BIO_ctrl、SSL_get_options，根据条件分支处理，返回处理结果。
 // 名称：FUN_000235d8
 // 地址：0x235d8
 // 组件：libssl.so.1.1

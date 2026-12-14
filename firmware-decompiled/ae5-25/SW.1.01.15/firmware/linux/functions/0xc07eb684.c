@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kset_create_and_add 的调用。
+// 功能：初始化总线层级：创建 buses kset 及其下的 system kset，供设备模型注册各类总线。
 // 名称：buses_init
 // 地址：0xc07eb684
 // 组件：Linux

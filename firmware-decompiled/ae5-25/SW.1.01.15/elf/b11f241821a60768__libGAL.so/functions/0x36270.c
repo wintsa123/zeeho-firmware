@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtod 的调用。
+// 功能：实现 gcoOS_StrToFloat：处理相关业务逻辑；调用 strtod，读写参数对象字段，返回处理结果。
 // 名称：gcoOS_StrToFloat
 // 地址：0x36270
 // 组件：libGAL.so

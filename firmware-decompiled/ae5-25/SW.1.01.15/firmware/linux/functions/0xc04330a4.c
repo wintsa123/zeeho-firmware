@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、capable 的调用。
+// 功能：设置任务调度策略与优先级的核心实现：校验 capable 与策略参数，处理 RT 带宽、CFS 配额、运行队列迁移和 RT 互斥锁优先级调整，异常时回滚。
 // 名称：__sched_setscheduler
 // 地址：0xc04330a4
 // 组件：Linux

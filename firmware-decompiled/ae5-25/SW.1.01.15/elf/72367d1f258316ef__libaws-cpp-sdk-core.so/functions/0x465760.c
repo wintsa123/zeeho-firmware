@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、setsockopt 的调用。
+// 功能：设置 socket 选项（keepalive、TCP_NODELAY、缓冲区等）
 // 名称：aws_socket_set_options
 // 地址：0x465760
 // 组件：libaws-cpp-sdk-core.so

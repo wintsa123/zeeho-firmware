@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_etherdev_mqs、snprintf 的调用。
+// 功能：分配并默认初始化 USB Ethernet 网卡：alloc_etherdev_mqs(0x60,1) 创建 netdev 和私有数据，初始化各队列链表头、设备标志、随机本地 MAC 与主机以太网地址等字段，失败打印错误并返回错误指针。
 // 名称：gether_setup_name_default
 // 地址：0xc05ddffc
 // 组件：Linux

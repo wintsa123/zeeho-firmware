@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000c47a8、FUN_000204c8。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000c47a8、FUN_000204c8、FUN_0009d640、FUN_0009d74c、FUN_0009d792，使用字符串 "DFS: No current_mode information - assume no …"，并访问全局量 DAT_0014422c，根据条件分支处理。
 // 名称：FUN_0009dd94
 // 地址：0x9dd94
 // 组件：wpa_supplicant

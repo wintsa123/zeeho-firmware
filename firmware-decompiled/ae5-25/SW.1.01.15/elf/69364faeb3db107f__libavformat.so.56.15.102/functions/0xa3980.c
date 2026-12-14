@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_realloc_array 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_log、av_realloc_array，使用字符串 "stream index %d is not valid "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000a3980
 // 地址：0xa3980
 // 组件：libavformat.so.56.15.102

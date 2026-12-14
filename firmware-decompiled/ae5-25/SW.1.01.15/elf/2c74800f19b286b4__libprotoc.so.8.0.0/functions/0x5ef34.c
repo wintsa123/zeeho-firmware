@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PrintNestedBuilderCondition、google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 GenerateBuilderClearCode：清理、释放相关资源或注销对象；调用 google::protobuf::compiler::java::MessageFieldGenerator::GenerateBuilderClearCode、PrintNestedBuilderCondition、getDefaultInstance、google::protobuf::io::Printer::Print，使用字符串 "$name$_ = $type$.getDefaultInstance();…
 // 名称：GenerateBuilderClearCode
 // 地址：0x5ef34
 // 组件：libprotoc.so.8.0.0

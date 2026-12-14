@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、Aws::Utils::HashingUtils::HashString 的调用。
+// 功能：实现 GetExistingObjectReplicationStatusForName：查询、读取或获取所需数据；调用 Aws::S3::Model::ExistingObjectReplicationStatusMapper::GetExistingObjectReplicationStatusForName、std::__cxx11::string::c_str、Aws::Utils::HashingUtils::HashString、Aws::GetEnumOverflowContainer、Aws:…
 // 名称：GetExistingObjectReplicationStatusForName
 // 地址：0x1e10d8
 // 组件：libaws-cpp-sdk-s3.so

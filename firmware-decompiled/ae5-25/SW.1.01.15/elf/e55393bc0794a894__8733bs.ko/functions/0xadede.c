@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_halmac_phy_power_switch、config_phydm_parameter_init_8733b 的调用。
+// 功能：实现 rtl8733b_phy_init：初始化、分配或创建对象并建立所需关联；调用 rtw_halmac_phy_power_switch、config_phydm_parameter_init_8733b、phy_ConfigBBWithParaFile、odm_config_bb_with_header_file、rtw_phydm_set_crystal_cap，使用字符串 "PHY_REG.txt"，并访问全局量 LAB_000ae0ce，根据条件分支处理。
 // 名称：rtl8733b_phy_init
 // 地址：0xadede
 // 组件：8733bs.ko

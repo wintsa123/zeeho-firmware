@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_release、HintPreloadData 的调用。
+// 功能：复制 IPv6 skb 元数据：克隆 dst、secpath、标记、优先级等并管理引用。
 // 名称：ip6_copy_metadata
 // 地址：0xc06991ac
 // 组件：Linux

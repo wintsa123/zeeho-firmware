@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：构造 JsonErrorMarshaller 的 unique_ptr（使用 Aws Deleter）
 // 名称：MakeUnique<Aws::Client::JsonErrorMarshaller>
 // 地址：0x332b9c
 // 组件：libaws-cpp-sdk-core.so

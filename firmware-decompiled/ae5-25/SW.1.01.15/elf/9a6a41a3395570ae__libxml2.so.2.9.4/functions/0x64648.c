@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlLsOneNode 的调用。
+// 功能：实现 xmlShellList：处理相关业务逻辑；调用 FUN_00063254、xmlLsOneNode，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：xmlShellList
 // 地址：0x64648
 // 组件：libxml2.so.2.9.4

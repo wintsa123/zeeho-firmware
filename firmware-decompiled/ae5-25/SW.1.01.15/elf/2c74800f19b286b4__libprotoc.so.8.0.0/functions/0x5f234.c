@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PrintNestedBuilderCondition 的调用。
+// 功能：实现 GenerateMergingCode：处理相关业务逻辑；调用 google::protobuf::compiler::java::RepeatedMessageFieldGenerator::GenerateMergingCode、PrintNestedBuilderCondition、isEmpty、ensure$capitalized_name$IsMutable、addAll，使用字符串 "if (!other.$name$_.isEmpty()) { if ($name$_…"，根据条件分支处…
 // 名称：GenerateMergingCode
 // 地址：0x5f234
 // 组件：libprotoc.so.8.0.0

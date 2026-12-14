@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locks_get_lock_context_part_0、locks_alloc_lock 的调用。
+// 功能：对 inode 执行 POSIX 文件锁加锁/解锁（核心实现）：取/创建 inode->i_flc_ctx；按 fl_type 区分加锁与 F_UNLCK；加锁时分配两把临时锁（locks_alloc_lock）用于记录被分割/合并的区间，遍历 inode 上 POSIX 锁链表，用 posix_locks_conflict 判断冲突、对同 owner 且区间相接的锁做合并/截断（调整 fl_start/fl_end），无冲突时把请求锁锁入链表（locks_insert_lock_ctx）并唤醒阻塞者；有冲突时若允许等待则 __locks_insert_block 插入阻塞链返回等待，否则返回 -EAGAIN；解锁时遍历锁链表删除或缩短重叠锁区间并 locks_wake_up_blocks 唤醒等待者；清理时 locks_dispose_list/locks_free_lock 释放临时锁，返回 0 或错误
 // 名称：posix_lock_inode
 // 地址：0xc04bf7f4
 // 组件：Linux

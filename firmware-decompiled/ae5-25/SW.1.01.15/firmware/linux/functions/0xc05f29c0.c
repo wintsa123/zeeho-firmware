@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：检查 policy 频率表是否包含 boost 频率项（flags 带 CPUFREQ_BOOST_FREQ）。
 // 名称：policy_has_boost_freq
 // 地址：0xc05f29c0
 // 组件：Linux

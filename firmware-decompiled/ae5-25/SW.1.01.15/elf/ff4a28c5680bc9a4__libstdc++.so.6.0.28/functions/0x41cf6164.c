@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uldivmod 的调用。
+// 功能：实现 __int_to_char<char,unsigned_long_long>：处理相关业务逻辑；调用 std::__int_to_char<char, unsigned long long>、std::__int_to_char<char,unsigned_long_long>、__aeabi_uldivmod，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：__int_to_char<char,unsigned_long_long>
 // 地址：0x41cf6164
 // 组件：libstdc++.so.6.0.28

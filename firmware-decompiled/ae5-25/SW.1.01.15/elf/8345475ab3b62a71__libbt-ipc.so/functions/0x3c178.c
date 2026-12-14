@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_is_powered_on、app_get_state 的调用。
+// 功能：蓝牙开关控制命令：查询时输出上电状态；参数为 0/1 时设置 theAPP[0x32] 并调用 app_reset_state(0x8000) 或 app_set_state 开关蓝牙，未上电查询返回 0x53。
 // 名称：FUN_0003c178
 // 地址：0x3c178
 // 组件：libbt-ipc.so

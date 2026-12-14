@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error 的调用。
+// 功能：实现 getWifiPhoneIp[abi:cxx11]：查询、读取或获取所需数据；调用 block、CarbitECSDK::ECContext::getWifiPhoneIp_abi_cxx11_、pthread_mutex_lock、std::__throw_system_error、pthread_mutex_unlock，根据条件分支处理，返回处理结果。
 // 名称：getWifiPhoneIp[abi:cxx11]
 // 地址：0x11a554
 // 组件：libECSDK.so

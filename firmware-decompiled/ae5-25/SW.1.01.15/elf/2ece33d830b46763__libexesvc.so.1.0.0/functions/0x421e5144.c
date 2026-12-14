@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::reallocData 的调用。
+// 功能：QByteArray::detach：若数据未共享且偏移/容量条件满足则直接返回；否则按当前 size+1 调用 reallocData 复制数据，参数中带 shared_null 标志及容量预留位。
 // 名称：detach
 // 地址：0x421e5144
 // 组件：libexesvc.so.1.0.0

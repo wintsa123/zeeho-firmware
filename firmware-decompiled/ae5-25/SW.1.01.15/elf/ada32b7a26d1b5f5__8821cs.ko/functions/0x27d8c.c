@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mlmeext_joinbss_event_callback、rtw_mi_os_xmit_schedule 的调用。
+// 功能：实现 rtw_joinbss_event_callback：处理相关业务逻辑；调用 mlmeext_joinbss_event_callback、rtw_mi_os_xmit_schedule，读写参数对象字段。
 // 名称：rtw_joinbss_event_callback
 // 地址：0x27d8c
 // 组件：8821cs.ko

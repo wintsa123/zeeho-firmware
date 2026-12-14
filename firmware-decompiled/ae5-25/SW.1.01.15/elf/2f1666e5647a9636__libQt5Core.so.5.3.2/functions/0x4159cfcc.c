@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 classInfoCount：检查条件或比较数据并返回判断结果；调用 QMetaObject::classInfoCount，包含循环遍历，返回处理结果。
 // 名称：classInfoCount
 // 地址：0x4159cfcc
 // 组件：libQt5Core.so.5.3.2

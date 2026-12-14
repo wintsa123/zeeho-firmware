@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getActivityByName、QSharedPointer 的调用。
+// 功能：按名销毁活动：查找到活动后调用虚表 +0xc 的销毁函数并返回其结果，未找到返回 -1。
 // 名称：activityOnDestory
 // 地址：0x41fa0f2c
 // 组件：libappframework.so.1.0.0

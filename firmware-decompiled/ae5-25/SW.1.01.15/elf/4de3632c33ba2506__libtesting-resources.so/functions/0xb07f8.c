@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Message::Message、TestResult::test_property_count 的调用。
+// 功能：将测试结果中的测试属性（TestProperty）拼接为 XML 属性字符串。
 // 名称：TestPropertiesAsXmlAttributes[abi:cxx11]
 // 地址：0xb07f8
 // 组件：libtesting-resources.so

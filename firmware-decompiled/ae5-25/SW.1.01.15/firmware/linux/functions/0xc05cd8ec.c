@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的复位路径（usb_stor_post_reset），调用 usb_stor_report_bus_reset、mutex_unlock。
+// 功能：SCSI EH 复位后回调：报告总线复位并释放设备互斥锁。
 // 名称：usb_stor_post_reset
 // 地址：0xc05cd8ec
 // 组件：Linux

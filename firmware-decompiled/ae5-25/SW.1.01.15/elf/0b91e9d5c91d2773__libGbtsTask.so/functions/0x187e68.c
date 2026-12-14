@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtScDbRead、tbdaddr_eq_bd_addr 的调用。
+// 功能：实现 CsrBtScSmKeyRequestIndHandler：处理相关业务逻辑；调用 CsrBtScDbRead、tbdaddr_eq_bd_addr、CsrPmemAlloc、CsrBtCmSmKeyRequestRes_struct、CsrBtCmPutMessageDownstream，操作全局量 LAB_00187f9a、LAB_00187ec2，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScSmKeyRequestIndHandler
 // 地址：0x187e68
 // 组件：libGbtsTask.so

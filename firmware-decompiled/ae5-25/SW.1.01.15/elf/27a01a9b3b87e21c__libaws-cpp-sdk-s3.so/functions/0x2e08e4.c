@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、_S_max_size 的调用。
+// 功能：实现 _S_check_init_len：检查条件或比较数据并返回判断结果；调用 allocator、_S_max_size、std::__throw_length_error、max_size，使用字符串 "cannot create std::vector larger than max_siz…"，根据条件分支处理。
 // 名称：_S_check_init_len
 // 地址：0x2e08e4
 // 组件：libaws-cpp-sdk-s3.so

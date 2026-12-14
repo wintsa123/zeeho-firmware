@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusMessage::arguments、QVariant::toString 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QDBusMessage::arguments、FUN_0002abc4、QVariant::toString、FUN_000242b0、QString::toUtf8_helper，操作全局量 LAB_00034100、LAB_0003410c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0003402c
 // 地址：0x3402c
 // 组件：libQt5DBus.so.5.3.2

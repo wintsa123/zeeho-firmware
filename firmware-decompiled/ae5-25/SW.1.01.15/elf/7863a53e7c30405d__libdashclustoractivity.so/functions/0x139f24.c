@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::getInstance、IpcModule::get_ipc_setItem3 的调用。
+// 功能：AmbientLight::VHAL_AmbientLight：IpcModule 存在时读取 setItem3 报文；若功能名为 DAT_0019eea1（氛围灯开关）：值为 0 则调用 List_ctrl(0) 隐藏后续行、清空报文对应字节并下发，写入系统属性 persist.sys.ambientlight="no"；非 0 则 List_ctrl(1) 显示、属性置 "yes"，并用 SetStateData 更新该行状态后 UpdateSelectRow；若为 DAT_0019ef45/DAT_0019ef52/DAT_0019ef5f（亮度/各模式项），把 param_3 低字节写入 setItem3 对应字段并 ipc_set_setItem3 下发；其他名称直接返回。
 // 名称：VHAL_AmbientLight
 // 地址：0x139f24
 // 组件：libdashclustoractivity.so

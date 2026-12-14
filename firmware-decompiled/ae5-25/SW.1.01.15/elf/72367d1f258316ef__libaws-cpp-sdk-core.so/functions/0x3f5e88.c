@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_raise_error_private 的调用。
+// 功能：错误上报桩：把 param_1 交给 aws_raise_error_private 并返回 -1，用于 string_view 相关包装的错误路径。
 // 名称：FUN_003f5e88
 // 地址：0x3f5e88
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 xmlSAX2UnparsedEntityDecl：处理相关业务逻辑；调用 xmlAddDocEntity、Entity、FUN_000b87c0、xmlAddDtdEntity、xmlBuildURI，使用字符串 "Entity(%s) already defined in the internal su…"，并访问全局量 LAB_000b8b26，根据条件分支处理。
 // 名称：xmlSAX2UnparsedEntityDecl
 // 地址：0xb8a70
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：调用 _Destroy_aux<false>::__destroy 逐个析构 [first,last) 区间内的 std::string。
 // 名称：_Destroy<std::__cxx11::string*>
 // 地址：0xc8eae
 // 组件：libtesting-resources.so

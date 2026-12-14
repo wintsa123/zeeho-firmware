@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_load、coprocessor_loadlong 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 coprocessor_load、coprocessor_loadlong，操作全局量 DAT_000daf94，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0008a0a4
 // 地址：0x8a0a4
 // 组件：busybox

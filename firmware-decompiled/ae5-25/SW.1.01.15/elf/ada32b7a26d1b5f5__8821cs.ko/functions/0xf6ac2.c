@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_get_bb_reg、odm_set_bb_reg 的调用。
+// 功能：实现 halrf_psd：处理相关业务逻辑；调用 odm_get_bb_reg、odm_set_bb_reg、halrf_get_psd_data、CARRY4、phydm_division64，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：halrf_psd
 // 地址：0xf6ac2
 // 组件：8821cs.ko

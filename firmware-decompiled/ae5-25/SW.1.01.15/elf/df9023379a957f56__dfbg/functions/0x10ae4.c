@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __monstartup 的调用。
+// 功能：实现 __gmon_start__：初始化全局对象并登记析构回调；调用 __monstartup、__cxa_atexit，使用字符串 "1.6.3"，并访问全局量 DAT_0002206c，根据条件分支处理。
 // 名称：__gmon_start__
 // 地址：0x10ae4
 // 组件：dfbg

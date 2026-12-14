@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrBtHfFreeUpstreamMessageContents 的调用。
+// 功能：实现 CsrBtHfAppDeinit：清理、释放相关资源或注销对象；调用 CsrSchedMessageGet、CsrBtHfFreeUpstreamMessageContents、CsrBccmdFreeUpstreamMessageContents、ap_is_log_enable、get_log_level，使用字符串 "hf Unknown primitive received: 0x%04x"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrBtHfAppDeinit
 // 地址：0x1216b8
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 addrconf_dad_end、net_ratelimit 的调用。
+// 功能：处理 DAD 失败：打印地址冲突信息、标记地址不可用，稳定地址会更换 IID 重试，必要时重建地址并通知用户态。
 // 名称：addrconf_dad_failure
 // 地址：0xc06a1c0c
 // 组件：Linux

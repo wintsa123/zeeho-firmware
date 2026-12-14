@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、snprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_0001e62c、get_log_level、__android_log_print、snprintf、hfp_send_atcmd，使用字符串 "goc_app"，并访问全局量 DAT_0008c710，根据条件分支处理。
 // 名称：FUN_000226d8
 // 地址：0x226d8
 // 组件：gocsdk

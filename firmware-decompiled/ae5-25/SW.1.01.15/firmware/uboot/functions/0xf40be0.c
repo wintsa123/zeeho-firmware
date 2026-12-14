@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00f15e58、FUN_00f19ce4。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_00f15e58、FUN_00f19ce4、FUN_00f4079c、FUN_00f005d0、FUN_00f40ab8，使用字符串 "%s: Interrupt transfers requiring several tra…"，并访问全局量 LAB_00f40c84，根据条件分支处理。
 // 名称：FUN_00f40be0
 // 地址：0xf40be0
 // 组件：U-Boot

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 DAT_0003e3c0 的操作。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_00009138、thunk_FUN_00015410、FUN_00009c18、FUN_0000e144、FUN_0000a640，使用字符串 "pthread_create failed: couldn\'t allocate thr…"，并访问全局量 DAT_0003e3c0，根据条件分支处理。
 // 名称：FUN_0000e334
 // 地址：0xe334
 // 组件：rtwpriv

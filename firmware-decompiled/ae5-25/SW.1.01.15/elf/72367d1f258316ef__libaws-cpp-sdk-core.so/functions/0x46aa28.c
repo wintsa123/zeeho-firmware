@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_tls_is_cipher_pref_supported 的调用。
+// 功能：创建 s2n TLS 上下文并应用密码套件、证书与验证选项
 // 名称：FUN_0046aa28
 // 地址：0x46aa28
 // 组件：libaws-cpp-sdk-core.so

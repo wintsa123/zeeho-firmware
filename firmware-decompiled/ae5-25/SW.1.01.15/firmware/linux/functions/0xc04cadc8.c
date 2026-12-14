@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：通过 inode 获取 sysctl header 引用：从 inode-0x18 读 header，若为空返回默认 header（DAT_c0819d9c）；header 未处于注销中（+0x10==0）时递增其使用计数（+4）并返回 header，否则返回 -ENOENT。
 // 名称：grab_header
 // 地址：0xc04cadc8
 // 组件：Linux

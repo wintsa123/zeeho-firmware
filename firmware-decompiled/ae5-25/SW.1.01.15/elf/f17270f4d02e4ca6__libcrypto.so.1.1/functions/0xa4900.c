@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CTLOG_STORE_get0_log_by_id、CTLOG_get0_public_key 的调用。
+// 功能：实现 SCT_validate：检查条件或比较数据并返回判断结果；调用 CTLOG_STORE_get0_log_by_id、FUN_000a4a34、CTLOG_get0_public_key、X509_PUBKEY_set、FUN_000a4d60，操作全局量 LAB_000a497e、LAB_000a494a，根据条件分支处理，返回处理结果。
 // 名称：SCT_validate
 // 地址：0xa4900
 // 组件：libcrypto.so.1.1

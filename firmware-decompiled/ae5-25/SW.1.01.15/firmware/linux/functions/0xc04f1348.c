@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、software_udf 的调用。
+// 功能：跳过当前分配块的剩余 chunk：若当前块处于 collecting(0x40) 状态则改为 full(0x50) 并清空当前块号，块号越界时触发异常。
 // 名称：yaffs_skip_rest_of_block
 // 地址：0xc04f1348
 // 组件：Linux

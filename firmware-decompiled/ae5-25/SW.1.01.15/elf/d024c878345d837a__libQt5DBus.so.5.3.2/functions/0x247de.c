@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、QString::fromLatin1_helper 的调用。
+// 功能：实现 errorString：输出日志或调试信息；调用 QDBusError::errorString、FUN_00024514、strlen、QString::fromLatin1_helper，根据条件分支处理，返回处理结果。
 // 名称：errorString
 // 地址：0x247de
 // 组件：libQt5DBus.so.5.3.2

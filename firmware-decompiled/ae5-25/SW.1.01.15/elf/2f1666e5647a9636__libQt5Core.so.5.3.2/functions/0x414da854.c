@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromLatin1_helper、QSettings::beginGroup 的调用。
+// 功能：实现 location：处理相关业务逻辑；调用 QLibraryInfo::location、FUN_414dacc8、FUN_414dac1c、FUN_414dabe4、FUN_414dac3c，使用字符串 "qt_prfxpath=/home4/r.zhou/codebase/xu/prebuil…"，并访问全局量 LAB_414da8b2，根据条件分支处理。
 // 名称：location
 // 地址：0x414da854
 // 组件：libQt5Core.so.5.3.2

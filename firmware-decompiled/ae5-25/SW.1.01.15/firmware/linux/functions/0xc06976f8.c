@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 SCM 文件描述符转换为 unix socket 指针：按文件类型/操作表判断并返回对应 sock。
 // 名称：unix_get_socket
 // 地址：0xc06976f8
 // 组件：Linux

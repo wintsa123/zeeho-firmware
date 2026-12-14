@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 new_inode、current_time 的调用。
+// 功能：填充简单文件系统 super_block：设置 s_magic(0x3c)=param_2、块大小 0x1000、块指数 0xc、默认 inode_operations 与 s_xattr，创建根 inode(S_IFDIR|0755、nlink=2) 并 d_make_root；从 param_3 起遍历以 NULL 结尾的 {name, mode, fops} 表，为每项 d_alloc_name/new_inode/d_add 建立根下固定节点；出错时 d_genocide/shrink_dcache_parent/dput 并返回 -ENOMEM。
 // 名称：simple_fill_super
 // 地址：0xc04aa2c4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 input_event 的调用。
+// 功能：上报触控工具按键状态：根据活动触点数（1-5）分别设置 BTN_TOOL_FINGER、BTN_TOOL_DOUBLETAP、BTN_TOOL_TRIPLETAP、BTN_TOOL_QUADTAP、BTN_TOOL_QUINTTAP 事件。
 // 名称：input_mt_report_finger_count
 // 地址：0xc05e7120
 // 组件：Linux

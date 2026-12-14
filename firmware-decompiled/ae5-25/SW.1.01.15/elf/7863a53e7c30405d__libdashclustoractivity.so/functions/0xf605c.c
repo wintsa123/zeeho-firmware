@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：BaseTheme::viewHideACCFollowCarDistance：隐藏 ACC 跟车距离的基类虚函数；默认实现仅输出带时间戳的 [BaseTheme] ... ===|viewHideACCFollowDistanceBg 调试日志。
 // 名称：viewHideACCFollowCarDistance
 // 地址：0xf605c
 // 组件：libdashclustoractivity.so

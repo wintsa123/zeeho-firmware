@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：Ui_SetupVersionForm::setupUi：构建版本/GPL 信息界面，使用 :/images/01_bg.jpg 背景、返回按钮及透明样式 QTextBrowser，1024x600 布局。
 // 名称：setupUi
 // 地址：0x8919c
 // 组件：libsetupviews.so.1.0.0

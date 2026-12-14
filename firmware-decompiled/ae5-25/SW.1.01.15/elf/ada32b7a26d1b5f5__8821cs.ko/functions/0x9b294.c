@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、warn_slowpath_null 的调用。
+// 功能：实现 hal_pg_txpwr_def_info：处理相关业务逻辑；调用 printk、warn_slowpath_null，使用字符串 "%s%sRTW: ERROR %s: unknown chip_type:%u "，并访问全局量 DAT_00120efc，根据条件分支处理。
 // 名称：hal_pg_txpwr_def_info
 // 地址：0x9b294
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AWSClient::AttemptExhaustively、IsSuccess 的调用。
+// 功能：AWSXMLClient::MakeRequest 另一核心重载：使用空 XML/备用解析 lambda 经 AttemptExhaustively 发送并返回 AmazonWebServiceResult<XmlDocument>。
 // 名称：MakeRequest
 // 地址：0x39e026
 // 组件：libaws-cpp-sdk-core.so

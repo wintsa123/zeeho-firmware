@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothServerToApplicationEventHandler::getInstance、BlueToothServerToApplicationEventHandler::releaseCallback 的调用。
+// 功能：实现 releaseCallback：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::releaseCallback、BlueToothServerToApplicationEventHandler::getInstance、BlueToothServerToApplicationEventHandler::releaseCallback、RfcommFilterEventHandler::getInstance、RfcommFilterEventHandler::btRfcommMgr…
 // 名称：releaseCallback
 // 地址：0x3c340
 // 组件：libbluetooth_service.so

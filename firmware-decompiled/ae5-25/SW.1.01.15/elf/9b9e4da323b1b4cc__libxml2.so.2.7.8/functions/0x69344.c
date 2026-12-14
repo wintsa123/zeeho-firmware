@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNanoFTPInit、xmlNanoFTPNewCtxt 的调用。
+// 功能：实现 xmlNanoFTPConnectTo：初始化、分配或创建对象并建立所需关联；调用 xmlNanoFTPInit、xmlNanoFTPNewCtxt、xmlNanoFTPConnect、xmlNanoFTPFreeCtxt，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：xmlNanoFTPConnectTo
 // 地址：0x69344
 // 组件：libxml2.so.2.7.8

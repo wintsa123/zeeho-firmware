@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlcpy 的调用。
+// 功能：以太网网卡驱动信息查询：把驱动名 g_ether、版本 29-May-2008、总线名和固件版本（从 usb gadget 驱动 name 或产品串中选择）分别 strlcpy 到 ethtool_drvinfo 的 driver/version/bus_info/fw_version 字段。
 // 名称：eth_get_drvinfo
 // 地址：0xc05ddebc
 // 组件：Linux

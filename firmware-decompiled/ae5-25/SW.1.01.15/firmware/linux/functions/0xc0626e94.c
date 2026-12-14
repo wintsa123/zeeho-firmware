@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 call_netdevice_notifiers_info、rtmsg_ifinfo 的调用。
+// 功能：设备状态变化通告：仅在设备处于运行态（flags 检查）时广播 NETDEV_CHANGE(4) 通知，并调用 rtmsg_ifinfo 向用户态发送 RTM_NEWLINK 链接消息。
 // 名称：netdev_state_change
 // 地址：0xc0626e94
 // 组件：Linux

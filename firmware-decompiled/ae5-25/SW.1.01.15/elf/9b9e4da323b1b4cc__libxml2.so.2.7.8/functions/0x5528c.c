@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_000d64dc 的操作。
+// 功能：实现 htmlHandleOmittedElem：解析输入并执行相应处理流程；操作全局量 DAT_000d64dc，返回处理结果。
 // 名称：htmlHandleOmittedElem
 // 地址：0x5528c
 // 组件：libxml2.so.2.7.8

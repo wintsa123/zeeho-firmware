@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_REQ_get_attr_by_NID、X509_REQ_get_attr 的调用。
+// 功能：实现 X509_REQ_get_extensions：查询、读取或获取所需数据；调用 X509_REQ_get_attr_by_NID、X509_REQ_get_attr、sk_num、sk_value、ASN1_item_d2i，操作全局量 DAT_00362d94，根据条件分支处理，包含循环遍历。
 // 名称：X509_REQ_get_extensions
 // 地址：0x214488
 // 组件：libECSDK.so

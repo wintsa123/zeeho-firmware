@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_zalloc、CRYPTO_free 的调用。
+// 功能：实现 ASN1_item_ex_new：初始化、分配或创建对象并建立所需关联；调用 block、CRYPTO_zalloc、FUN_000760a8、FUN_000760b8、CRYPTO_free，使用字符串 "crypto/asn1/tasn_new.c"，并访问全局量 LAB_00074c18，按多分支选择处理路径。
 // 名称：ASN1_item_ex_new
 // 地址：0x74b88
 // 组件：libcrypto.so.1.1

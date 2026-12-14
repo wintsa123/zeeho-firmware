@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_hid_device_connect、bd_addr_to_str 的调用。
+// 功能：HID 连接接口：空闲时调用 lib_hid_device_connect 并按地址进入连接中状态。
 // 名称：btAPI_HID_Connect
 // 地址：0x52adc
 // 组件：libbt-ipc.so

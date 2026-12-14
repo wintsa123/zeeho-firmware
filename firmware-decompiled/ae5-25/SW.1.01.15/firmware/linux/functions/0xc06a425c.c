@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：设备下线时清理 IPv6 目的项持有的 inet6_dev 引用，比较后释放并重置指针。
 // 名称：ip6_dst_ifdown
 // 地址：0xc06a425c
 // 组件：Linux

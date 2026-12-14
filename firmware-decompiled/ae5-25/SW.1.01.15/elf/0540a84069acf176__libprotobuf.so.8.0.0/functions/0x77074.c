@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::WireFormatLite::ReadString、io::CodedInputStream::ReadTagFallback 的调用。
+// 功能：实现 MergePartialFromCodedStream：复制、移动或整理数据；调用 google::protobuf::FileOptions::MergePartialFromCodedStream、operator_new、internal::WireFormatLite::ReadString、io::CodedInputStream::ReadTagFallback、internal::ExtensionSet::ParseField，操作全局量 LAB_00077090、LAB_0007709…
 // 名称：MergePartialFromCodedStream
 // 地址：0x77074
 // 组件：libprotobuf.so.8.0.0

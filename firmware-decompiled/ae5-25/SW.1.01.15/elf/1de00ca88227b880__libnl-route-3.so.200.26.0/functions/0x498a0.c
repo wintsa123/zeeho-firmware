@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_addr_clone、rtnl_route_nh_clone 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 nl_addr_clone、rtnl_route_nh_clone、rtnl_route_add_nexthop，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_000498a0
 // 地址：0x498a0
 // 组件：libnl-route-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::QByteArray、QString::fromLocal8Bit 的调用。
+// 功能：BaseWidget::arrayToQString(char const*,int)：把原始 char 数组转为 QString；输入指针为空或长度<1 时返回空 QString（shared_null）；否则构造 QByteArray，从数据区扫描到 NUL 或长度上限，再 QString::fromLocal8Bit 生成本地编码字符串。
 // 名称：arrayToQString
 // 地址：0xf92fc
 // 组件：libdashclustoractivity.so

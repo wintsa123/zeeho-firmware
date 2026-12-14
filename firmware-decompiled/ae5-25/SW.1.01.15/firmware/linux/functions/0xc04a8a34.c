@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：带表头的链表定位（seq_list_start_head）：pos 为 0 时返回表头节点（调用者可把它当作 head），否则从首节点起按 64 位 pos 步进，越界返回 NULL
 // 名称：seq_list_start_head
 // 地址：0xc04a8a34
 // 组件：Linux

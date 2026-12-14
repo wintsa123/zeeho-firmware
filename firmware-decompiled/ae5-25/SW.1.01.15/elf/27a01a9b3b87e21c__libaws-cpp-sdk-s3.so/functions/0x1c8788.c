@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：实现 GetDisableS3ExpressSessionAuth：清理、释放相关资源或注销对象；调用 Aws::S3::Endpoint::S3ClientContextParameters::GetDisableS3ExpressSessionAuth、allocator、std::__cxx11::string::string、Aws::Endpoint::ClientContextParameters::GetParameter、std::__cxx11::string::~string，使用字符串 …
 // 名称：GetDisableS3ExpressSessionAuth
 // 地址：0x1c8788
 // 组件：libaws-cpp-sdk-s3.so

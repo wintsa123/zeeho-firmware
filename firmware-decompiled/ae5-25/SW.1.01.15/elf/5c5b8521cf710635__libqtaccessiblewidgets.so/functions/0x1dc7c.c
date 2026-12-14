@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QAccessibleActionInterface::showMenuAction、QAccessibleActionInterface::pressAction、FUN_0001db66、QComboBox::view、QWidget::isVisible，根据条件分支处理，反编译提示：可见间接跳转，跳转表未能完全还原。
 // 名称：FUN_0001dc7c
 // 地址：0x1dc7c
 // 组件：libqtaccessiblewidgets.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 flush_dcache_page、warn_slowpath_fmt 的调用。
+// 功能：刷新请求关联的页缓存：遍历请求中每个 bio 及其 bvec，对每页执行 dcache flush 以便设备看到内存最新数据。
 // 名称：rq_flush_dcache_pages
 // 地址：0xc051a36c
 // 组件：Linux

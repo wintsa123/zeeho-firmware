@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_get_active、kernfs_put_active 的调用。
+// 功能：kernfs 文件 poll 回调：取 inode 私有节点 kn 和 of，记录 kn->open_node；kernfs_get_active(kn) 成功后若有 poll_table 回调则用 on+8 的 poll waitqueue 注册等待；释放 active 后比较 of 中记录的 poll 计数与 open_node 当前计数，一致返回可读事件 0x145，否则或取引用失败返回默认事件 0x14f。
 // 名称：kernfs_fop_poll
 // 地址：0xc04cdcb8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：debugfs size_t 属性读回调：读取 size_t 存储并零扩展为 64 位写入结果缓冲。
 // 名称：debugfs_size_t_get
 // 地址：0xc04edfd0
 // 组件：Linux

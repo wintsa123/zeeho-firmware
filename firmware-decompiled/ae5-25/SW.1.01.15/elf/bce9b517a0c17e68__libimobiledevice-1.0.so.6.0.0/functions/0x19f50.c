@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 功能：实现 lockdownd_start_service_with_escrow_bag：初始化、分配或创建对象并建立所需关联；调用 plist_new_dict、FUN_00018ebc、plist_new_string、plist_dict_set_item、userpref_read_pair_record，使用字符串 "StartService"，并访问全局量 DAT_000242c0，根据条件分支处理。
 // 名称：lockdownd_start_service_with_escrow_bag
 // 地址：0x19f50
 // 组件：libimobiledevice-1.0.so.6.0.0

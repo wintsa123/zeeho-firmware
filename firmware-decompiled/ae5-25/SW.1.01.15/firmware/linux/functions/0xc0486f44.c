@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：/proc/swaps 的 poll 回调：poll_wait 挂到 seq_file 的 poll_wait 队列，若 seq->poll_event 非 0 返回 POLLIN|POLLRDNORM，否则 0。
 // 名称：swaps_poll
 // 地址：0xc0486f44
 // 组件：Linux

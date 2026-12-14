@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::scroll、QString::remove 的调用。
+// 功能：SpRollingText 的 moc 静态元调用分发器：action 0 的分支 0 调 paintFinish、分支 1 按等待/滚动计数调 QWidget::scroll(-1) 或累加、分支 2 执行滚动文本刷新（删首字符、追加下一字符、重算宽度），action 10 将 paintFinish 映射为索引 0。
 // 名称：FUN_41feeff0
 // 地址：0x41feeff0
 // 组件：libcomwidgets.so.1.0.0

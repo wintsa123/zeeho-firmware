@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：密钥交换框架：服务端密钥交换流程中读取原始密钥数据；先检查 param_1、param_2、param_3 是否为空；返回计算结果或状态码。
 // 名称：FUN_004b6a9c
 // 地址：0x4b6a9c
 // 组件：libaws-cpp-sdk-core.so

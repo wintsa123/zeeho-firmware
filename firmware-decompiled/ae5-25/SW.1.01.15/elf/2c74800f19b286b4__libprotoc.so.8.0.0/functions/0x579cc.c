@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetJavaType、RepeatedEnumFieldGenerator::RepeatedEnumFieldGenerator 的调用。
+// 功能：实现 MakeGenerator：处理相关业务逻辑；调用 google::protobuf::compiler::java::FieldGeneratorMap::MakeGenerator、GetJavaType、operator_new、RepeatedEnumFieldGenerator::RepeatedEnumFieldGenerator、RepeatedMessageFieldGenerator::RepeatedMessageFieldGenerator，根据条件分支处理，读写参数对象字段，返回…
 // 名称：MakeGenerator
 // 地址：0x579cc
 // 组件：libprotoc.so.8.0.0

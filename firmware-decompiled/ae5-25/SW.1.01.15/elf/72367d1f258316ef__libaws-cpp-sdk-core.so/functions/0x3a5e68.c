@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：原子地设置签名器的时钟偏差毫秒时长。
 // 名称：SetClockSkew
 // 地址：0x3a5e68
 // 组件：libaws-cpp-sdk-core.so

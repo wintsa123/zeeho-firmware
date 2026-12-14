@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、qEnvironmentVariableIsSet 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 DataMemoryBarrier、__cxa_guard_acquire、qEnvironmentVariableIsSet、__cxa_guard_release，使用字符串 "QT_LOGGING_DEBUG"，并访问全局量 DAT_4178d6d4，根据条件分支处理。
 // 名称：FUN_41574c58
 // 地址：0x41574c58
 // 组件：libQt5Core.so.5.3.2

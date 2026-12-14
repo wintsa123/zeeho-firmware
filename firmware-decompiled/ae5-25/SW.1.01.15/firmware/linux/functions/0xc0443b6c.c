@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 功能：安全相加两个 timespec，溢出时返回 TIME64_MAX 哨兵值
 // 名称：timespec_add_safe
 // 地址：0xc0443b6c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的初始化路径（fuse_dev_init），调用 kmem_cache_create、misc_register、kmem_cache_destroy。
+// 功能：初始化 FUSE 字符设备：创建 fuse_request slab 缓存并注册 misc 设备（/dev/fuse），注册失败时销毁缓存并返回错误。
 // 名称：fuse_dev_init
 // 地址：0xc07e89bc
 // 组件：Linux

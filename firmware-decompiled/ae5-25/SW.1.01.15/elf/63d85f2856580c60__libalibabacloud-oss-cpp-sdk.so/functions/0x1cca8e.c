@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001cd89a。
+// 功能：实现 __uninit_copy<std::move_iterator<AlibabaCloud::OSS::Json::PathArgument_const**>,AlibabaCloud::OSS…：清理、释放相关资源或注销对象；调用 FUN_001cd89a。
 // 名称：__uninit_copy<std::move_iterator<AlibabaCloud::OSS::Json::PathArgument_const**>,AlibabaCloud::OSS::Json::PathArgument_const**>
 // 地址：0x1cca8e
 // 组件：libalibabacloud-oss-cpp-sdk.so

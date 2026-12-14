@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcVad_Downsampling、WebRtcVad_CalcVad8khz 的调用。
+// 功能：实现 WebRtcVad_CalcVad32khz：处理相关业务逻辑；调用 WebRtcVad_Downsampling、WebRtcVad_CalcVad8khz，读写参数对象字段。
 // 名称：WebRtcVad_CalcVad32khz
 // 地址：0x2ac70
 // 组件：libwapm.so

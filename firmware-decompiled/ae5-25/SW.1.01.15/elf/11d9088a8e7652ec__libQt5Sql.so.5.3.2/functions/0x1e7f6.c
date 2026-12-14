@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 lastInsertId：设置、写入或发送数据；调用 QSqlQuery::lastInsertId，返回处理结果。
 // 名称：lastInsertId
 // 地址：0x1e7f6
 // 组件：libQt5Sql.so.5.3.2

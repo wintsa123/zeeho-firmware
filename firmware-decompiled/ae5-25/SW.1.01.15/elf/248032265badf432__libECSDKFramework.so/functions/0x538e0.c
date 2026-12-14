@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：加锁设置音效参数字典中的字符串键值；未初始化返回 -1。
 // 名称：configSEParam
 // 地址：0x538e0
 // 组件：libECSDKFramework.so

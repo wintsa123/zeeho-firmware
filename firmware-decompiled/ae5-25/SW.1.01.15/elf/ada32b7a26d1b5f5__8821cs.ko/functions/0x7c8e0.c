@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_ieee802_11_parse_elems、rtw_rsne_info_parse 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rtw_ieee802_11_parse_elems、rtw_rsne_info_parse、memcmp，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_0007c8e0
 // 地址：0x7c8e0
 // 组件：8821cs.ko

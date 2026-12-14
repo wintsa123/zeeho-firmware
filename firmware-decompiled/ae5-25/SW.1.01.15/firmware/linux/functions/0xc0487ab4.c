@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swap_info_get、swap_entry_free 的调用。
+// 功能：释放 swap entry 引用：swap_info_get 取对应 swap_info 后调用 swap_entry_free(si, entry, 1) 递减计数；无效 entry 直接返回。
 // 名称：swap_free
 // 地址：0xc0487ab4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __detail::_Prime_rehash_policy::_M_state、std::__detail::_Prime_rehash_policy::_M_need_rehash 的调用。
+// 功能：把已分配节点插入哈希表唯一位置：设置节点 next 指针链接桶链、更新元素计数并记录哈希值。
 // 名称：_M_insert_unique_node
 // 地址：0x3f4d74
 // 组件：libaws-cpp-sdk-core.so

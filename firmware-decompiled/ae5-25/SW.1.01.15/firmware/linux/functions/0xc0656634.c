@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_send_check 的调用。
+// 功能：IPv4 本地输出第一步：设置 IP 首部总长度与校验和，然后经 NF_HOOK 进入 dst_output。
 // 名称：__ip_local_out
 // 地址：0xc0656634
 // 组件：Linux

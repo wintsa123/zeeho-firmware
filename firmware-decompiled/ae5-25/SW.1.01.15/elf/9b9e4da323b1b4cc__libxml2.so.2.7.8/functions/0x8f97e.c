@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrdup、__xmlGenericError 的调用。
+// 功能：实现 xmlTextReaderReadString：查询、读取或获取所需数据；调用 xmlStrdup、FUN_0008f140、FUN_0008ee8c、__xmlGenericError、__xmlGenericErrorContext，使用字符串 "Unimplemented block at %s:%d "，根据条件分支处理，读写参数对象字段。
 // 名称：xmlTextReaderReadString
 // 地址：0x8f97e
 // 组件：libxml2.so.2.7.8

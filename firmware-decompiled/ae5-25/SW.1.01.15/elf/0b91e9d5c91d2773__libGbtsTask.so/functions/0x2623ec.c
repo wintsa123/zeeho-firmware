@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、DM_SendMessageAMphandle 的调用。
+// 功能：实现 LYM_Set_BT_Version_CFM：设置、写入或发送数据；调用 CsrPmemAlloc、__stack_chk_fail、DM_SendMessageAMphandle，根据条件分支处理，读写参数对象字段。
 // 名称：LYM_Set_BT_Version_CFM
 // 地址：0x2623ec
 // 组件：libGbtsTask.so

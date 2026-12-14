@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inotify_handle_event、inotify_remove_from_idr 的调用。
+// 功能：inotify mark 销毁回调：向 group 投递 FS_IN_IGNORED（0x8000）事件，从 group 的 idr 中移除该 wd 映射，并递减 inotify 私有数据的 mark 计数
 // 名称：inotify_freeing_mark
 // 地址：0xc04b9814
 // 组件：Linux

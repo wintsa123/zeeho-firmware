@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a2510、FUN_0039c230。
+// 功能：调用器：取捕获上下文（3a2510/3a2e34+3a2e4c）并调用 39c230，解析响应体 JSON 并填充 AmazonWebServiceResult。
 // 名称：FUN_003a0ca4
 // 地址：0x3a0ca4
 // 组件：libaws-cpp-sdk-core.so

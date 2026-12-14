@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc 的调用。
+// 功能：分配 overlayfs 目录项层信息：按层数申请 size=0x1c+8*n 字节内存并把层数写入 +0x18 字段。
 // 名称：ovl_alloc_entry
 // 地址：0xc04e8aec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::compare、google::protobuf::internal::LogMessage::LogMessage 的调用。
+// 功能：实现 GenerateOutput：处理相关业务逻辑；调用 google::protobuf::compiler::CommandLineInterface::GenerateOutput、std::__cxx11::string::_M_construct<char_const*>、std::__cxx11::string::compare、google::protobuf::internal::LogMessage::LogMessage、HasPrefixString，使用字符串 "google/pro…
 // 名称：GenerateOutput
 // 地址：0x39dc0
 // 组件：libprotoc.so.8.0.0

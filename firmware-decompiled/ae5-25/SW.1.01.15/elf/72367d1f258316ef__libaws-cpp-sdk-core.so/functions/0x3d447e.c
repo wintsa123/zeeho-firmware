@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr 的调用。
+// 功能：返回红黑树节点 _Rb_tree_node<std::pair<int const, std::pair<std::string, std::string > >> 的 _M_storage._M_value 的const 地址，供树算法访问节点值。
 // 名称：_M_valptr
 // 地址：0x3d447e
 // 组件：libaws-cpp-sdk-core.so

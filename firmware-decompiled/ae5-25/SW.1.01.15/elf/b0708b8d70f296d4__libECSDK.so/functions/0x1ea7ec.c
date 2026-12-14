@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_get_ext_d2i、sk_num 的调用。
+// 功能：实现 X509_get1_ocsp：查询、读取或获取所需数据；调用 X509_get_ext_d2i、sk_num、sk_value、OBJ_obj2nid、sk_new，操作全局量 DAT_001e992d，根据条件分支处理，包含循环遍历。
 // 名称：X509_get1_ocsp
 // 地址：0x1ea7ec
 // 组件：libECSDK.so

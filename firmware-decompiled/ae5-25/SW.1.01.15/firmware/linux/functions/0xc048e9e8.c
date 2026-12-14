@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_zspage_mapping_part_0、page_mapping 的调用。
+// 功能：zsmalloc 页放回回调：清除页的 isolation 标记，把 zspage 通过 putback_zspage 放回 fullness 链表，并在池销毁等待时唤醒迁移工作
 // 名称：zs_page_putback
 // 地址：0xc048e9e8
 // 组件：Linux

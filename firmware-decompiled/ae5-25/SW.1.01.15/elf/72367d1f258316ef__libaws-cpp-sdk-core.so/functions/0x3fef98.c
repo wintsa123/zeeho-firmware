@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size 的调用。
+// 功能：计算 vector<aws_host_address> 最大容量：取分配器 max_size 与 0x3333333 元素上限的较小值。
 // 名称：_S_max_size
 // 地址：0x3fef98
 // 组件：libaws-cpp-sdk-core.so

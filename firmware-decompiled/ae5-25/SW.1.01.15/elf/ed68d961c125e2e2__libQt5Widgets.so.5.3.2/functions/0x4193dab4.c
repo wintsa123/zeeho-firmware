@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::setSelectionBehavior、QAbstractItemView::setSelectionMode 的调用。
+// 功能：实现 initialize：初始化、分配或创建对象并建立所需关联；调用 QTreeViewPrivate::initialize、FUN_418dd77e、QAbstractItemView::setSelectionBehavior、QAbstractItemView::setSelectionMode、QAbstractItemView::setHorizontalScrollMode，使用字符串 "2finished()"，返回处理结果。
 // 名称：initialize
 // 地址：0x4193dab4
 // 组件：libQt5Widgets.so.5.3.2

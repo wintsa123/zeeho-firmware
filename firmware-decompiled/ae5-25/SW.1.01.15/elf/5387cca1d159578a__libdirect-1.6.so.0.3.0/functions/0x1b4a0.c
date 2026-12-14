@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 recv、direct_realloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 recv、direct_realloc、direct_messages_warn，使用字符串 "rvp_read_packet"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001b4a0
 // 地址：0x1b4a0
 // 组件：libdirect-1.6.so.0.3.0

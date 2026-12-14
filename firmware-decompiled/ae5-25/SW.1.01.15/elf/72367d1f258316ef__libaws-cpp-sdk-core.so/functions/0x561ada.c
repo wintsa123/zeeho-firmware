@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_from_empty_array、aws_device_random_buffer 的调用。
+// 功能：生成32位设备随机数：在指定地址构造长度4的空字节缓冲区并调用设备随机源填充。
 // 名称：aws_device_random_u32
 // 地址：0x561ada
 // 组件：libaws-cpp-sdk-core.so

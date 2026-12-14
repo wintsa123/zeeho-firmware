@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：HTTP/2 发送 GOAWAY 帧：断言对象/vtable/版本后转发 vtable 槽 +0x54。
 // 名称：aws_http2_connection_send_goaway
 // 地址：0x4225a4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s2n_async_pkey_op_free 的调用。
+// 功能：释放异步私钥操作对象，非空时调用 s2n_async_pkey_op_free
 // 名称：FUN_004906f0
 // 地址：0x4906f0
 // 组件：libaws-cpp-sdk-core.so

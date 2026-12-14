@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__tasklet_schedule 的调用。
+// 功能：gserial 解除流控：若端口打开，则关中断置位标志并调度 RX tasklet 继续接收，同时打印端口号日志。
 // 名称：gs_unthrottle
 // 地址：0xc05daa48
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 8。
+// 功能：实现 sws_getCoefficients：查询、读取或获取所需数据；操作全局量 DAT_00047a64，根据条件分支处理，返回处理结果。
 // 名称：sws_getCoefficients
 // 地址：0x45258
 // 组件：libswscale.so.3.1.101

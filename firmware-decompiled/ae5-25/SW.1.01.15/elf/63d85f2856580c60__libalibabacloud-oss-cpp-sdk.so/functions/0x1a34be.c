@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001a3758。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::forward<AlibabaCloud::OSS::CipherAlgorithm>、std::forward<AlibabaCloud::OSS::CipherMode>、std::forward<AlibabaCloud::OSS::CipherPadding>、FUN_001a3758，读写参数对象字段。
 // 名称：FUN_001a34be
 // 地址：0x1a34be
 // 组件：libalibabacloud-oss-cpp-sdk.so

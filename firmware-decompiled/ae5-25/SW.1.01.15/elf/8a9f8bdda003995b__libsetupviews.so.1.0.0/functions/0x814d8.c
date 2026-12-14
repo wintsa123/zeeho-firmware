@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QPixmap::QPixmap 的调用。
+// 功能：TouchCalibration::creatLightList：加载 ":/images/06_point" 指示点图像，按界面尺寸计算行列数并生成 QLabel 指示点列表，定位每个点并启动 QTimer 动画。
 // 名称：creatLightList
 // 地址：0x814d8
 // 组件：libsetupviews.so.1.0.0

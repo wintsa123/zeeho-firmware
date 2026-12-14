@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_right、_M_erase 的调用。
+// 功能：递归释放 string→Aws::Utils::Json::JsonView 红黑树节点的右/左子树后调用 _M_drop_node 回收当前节点。
 // 名称：_M_erase
 // 地址：0x3bf2a8
 // 组件：libaws-cpp-sdk-core.so

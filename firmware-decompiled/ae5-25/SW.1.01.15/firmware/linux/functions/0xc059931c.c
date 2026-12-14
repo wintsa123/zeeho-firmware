@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的入队路径（scsi_run_queue），调用 scsi_kick_queue、scsi_device_get、scsi_device_put。
+// 功能：运行 SCSI 设备请求队列：在设备可用时唤醒队列、处理 requeue 列表和饥饿设备。
 // 名称：scsi_run_queue
 // 地址：0xc059931c
 // 组件：Linux

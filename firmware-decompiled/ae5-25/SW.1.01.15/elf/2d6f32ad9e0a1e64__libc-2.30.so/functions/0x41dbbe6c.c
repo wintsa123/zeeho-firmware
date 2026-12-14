@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、memmove 的调用。
+// 功能：实现 _IO_wfile_underflow：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、FUN_41dbd11c、memmove、free、_IO_doallocbuf，使用字符串 "status == __codecvt_partial"，并访问全局量 LAB_41dbc034，根据条件分支处理。
 // 名称：_IO_wfile_underflow
 // 地址：0x41dbbe6c
 // 组件：libc-2.30.so

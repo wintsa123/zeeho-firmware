@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：激活网络设备调度：若设备当前 qdisc 还是 noop_qdisc，则按队列数与 IFF_NO_QUEUE 标志为单队列或多队列创建默认 qdisc（pfifo_fast/noqueue）并挂载、加入散列；随后为每个发送队列设置 qdisc_sleeping、清除停用状态、初始化 trans_start 并启动看门狗。
 // 名称：dev_activate
 // 地址：0xc063de2c
 // 组件：Linux

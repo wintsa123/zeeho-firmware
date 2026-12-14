@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、inet_peer_base_init 的调用。
+// 功能：为网络命名空间分配并初始化 inet_peer 基结构，失败返回 -ENOMEM。
 // 名称：ipv4_inetpeer_init
 // 地址：0xc07eef2e
 // 组件：Linux

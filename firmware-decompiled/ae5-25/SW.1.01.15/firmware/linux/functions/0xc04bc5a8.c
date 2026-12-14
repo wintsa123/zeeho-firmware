@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 eventfd 上下文引用：原子递减 ctx->kref，计数归零时 kfree 释放 ctx 对象
 // 名称：eventfd_ctx_put
 // 地址：0xc04bc5a8
 // 组件：Linux

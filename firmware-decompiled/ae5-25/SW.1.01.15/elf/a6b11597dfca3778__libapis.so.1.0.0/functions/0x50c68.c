@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::substr、strtol 的调用。
+// 功能：十六进制字符串转 UTF-8/字节串：每 2 个字符截取子串经 strtol(base 16) 转成一个字节并追加到 vector，最后由字节序列构造 std::string 返回。
 // 名称：hexToUtf8String
 // 地址：0x50c68
 // 组件：libapis.so.1.0.0

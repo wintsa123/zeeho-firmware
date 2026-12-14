@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_new、ERR_GOST_error 的调用。
+// 功能：实现 fill_GOST2001_params：处理相关业务逻辑；调用 BN_CTX_new、ERR_GOST_error、BN_CTX_start、BN_CTX_get、BN_hex2bn，使用字符串 "gost2001.c"，并访问全局量 LAB_0001583c，根据条件分支处理。
 // 名称：fill_GOST2001_params
 // 地址：0x15770
 // 组件：libgost.so

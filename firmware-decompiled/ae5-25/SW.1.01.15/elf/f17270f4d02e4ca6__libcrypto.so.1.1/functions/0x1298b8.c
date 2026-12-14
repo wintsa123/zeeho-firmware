@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_write、CRYPTO_free 的调用。
+// 功能：实现 i2b_PublicKey_bio：处理相关业务逻辑；调用 FUN_00128cf8、BIO_write、CRYPTO_free，根据条件分支处理，返回处理结果。
 // 名称：i2b_PublicKey_bio
 // 地址：0x1298b8
 // 组件：libcrypto.so.1.1

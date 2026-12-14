@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSbcMemMove、polyPhaseAnalysisSB4 的调用。
+// 功能：实现 CsrSbcEncode：转换、编码或序列化数据；调用 CsrSbcMemMove、polyPhaseAnalysisSB4、polyPhaseAnalysisSB8、FUN_0015064c、FUN_00150ad4，操作全局量 LAB_001509f4、LAB_00150a56，根据条件分支处理，包含循环遍历。
 // 名称：CsrSbcEncode
 // 地址：0x150ec4
 // 组件：libGbtsTask.so

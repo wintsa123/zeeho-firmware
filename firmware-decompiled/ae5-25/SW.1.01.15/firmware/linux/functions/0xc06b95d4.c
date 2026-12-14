@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_i_uid、sock_i_ino 的调用。
+// 功能：输出/proc中IPv6数据报套接字行：格式化本地/远端地址端口、状态、队列、uid、inode等字段。
 // 名称：ip6_dgram_sock_seq_show
 // 地址：0xc06b95d4
 // 组件：Linux

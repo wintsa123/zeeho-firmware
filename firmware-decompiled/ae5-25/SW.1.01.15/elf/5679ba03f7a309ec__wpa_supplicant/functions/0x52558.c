@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar3 偏移 0xb50 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00020a34、FUN_00053a04、FUN_0004f0ac、FUN_00060f94、FUN_00057604，使用字符串 "P2P: Disable P2P since removing the managemen…"，并访问全局量 LAB_0005259e，根据条件分支处理。
 // 名称：FUN_00052558
 // 地址：0x52558
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __msecs_to_jiffies、jiffies_to_msecs 的调用。
+// 功能：可中断的毫秒睡眠，返回被信号打断时剩余的毫秒数
 // 名称：msleep_interruptible
 // 地址：0xc0444624
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、DataMemoryBarrier 的调用。
+// 功能：内部函数：初始化全局对象并登记析构回调；调用 software_udf、DataMemoryBarrier、__cxa_guard_acquire、FUN_0002421c、FUN_00024232，使用字符串 "org.freedesktop.DBus"，并访问全局量 DAT_000590e0，根据条件分支处理。
 // 名称：FUN_00024be8
 // 地址：0x24be8
 // 组件：libQt5DBus.so.5.3.2

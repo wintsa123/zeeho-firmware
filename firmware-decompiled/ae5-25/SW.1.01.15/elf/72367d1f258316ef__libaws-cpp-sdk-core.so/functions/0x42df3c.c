@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：报告入站 chunk 行缺少结尾 CRLF 的错误：长度为 0 时把状态机置为 FUN_0042e0bd 并返回 0，否则记录日志并抛出 HTTP 解析错误 0x81a
 // 名称：FUN_0042df3c
 // 地址：0x42df3c
 // 组件：libaws-cpp-sdk-core.so

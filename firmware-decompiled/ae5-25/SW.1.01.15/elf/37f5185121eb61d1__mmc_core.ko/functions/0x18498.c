@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pm_runtime_resume、printk 的调用。
+// 功能：实现 sdio_bus_remove：清理、释放相关资源或注销对象；调用 __pm_runtime_resume、printk、sdio_claim_host、sdio_release_irq、sdio_release_host，操作全局量 LAB_000184f6，根据条件分支处理，包含循环遍历。
 // 名称：sdio_bus_remove
 // 地址：0x18498
 // 组件：mmc_core.ko

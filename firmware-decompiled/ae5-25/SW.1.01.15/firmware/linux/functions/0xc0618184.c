@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：把 skb 加入接收队列：检查接收队列长度与 rmem 限额，超限递增 sk_drops 并返回错误；否则记账并调用 sk_data_ready 唤醒，将 skb 挂到 sk_receive_queue。
 // 名称：__sock_queue_rcv_skb
 // 地址：0xc0618184
 // 组件：Linux

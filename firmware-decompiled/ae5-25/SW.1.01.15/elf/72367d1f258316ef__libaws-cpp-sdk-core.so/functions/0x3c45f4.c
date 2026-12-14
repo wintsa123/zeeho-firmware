@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_end、_S_key 的调用。
+// 功能：在事件头映射红黑树中把已构造节点链接到指定父位置并调用 _Rb_tree_insert_and_rebalance 调整平衡，递增0x14处节点计数，返回新节点迭代器。
 // 名称：_M_insert_node
 // 地址：0x3c45f4
 // 组件：libaws-cpp-sdk-core.so

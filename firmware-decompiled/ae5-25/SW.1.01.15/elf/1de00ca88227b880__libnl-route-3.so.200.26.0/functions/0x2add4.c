@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、nla_parse_nested 的调用。
+// 功能：实现 rtnl_ematch_parse_attr：解析输入并执行相应处理流程；调用 __errno_location、fprintf、nla_parse_nested、nla_data、nla_len，使用字符串 "DBG<2>%20s:%-4u %s: Parsing attribute %p as e…"，并访问全局量 DAT_00070d7c，根据条件分支处理。
 // 名称：rtnl_ematch_parse_attr
 // 地址：0x2add4
 // 组件：libnl-route-3.so.200.26.0

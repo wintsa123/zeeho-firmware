@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_remove_group 的调用。
+// 功能：遍历属性组数组，对每个组依次调用 sysfs_remove_group 清理。
 // 名称：sysfs_remove_groups
 // 地址：0xc04cf268
 // 组件：Linux

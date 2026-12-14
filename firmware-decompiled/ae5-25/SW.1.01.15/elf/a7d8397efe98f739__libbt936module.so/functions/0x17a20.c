@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：将查询到的蓝牙地址回调给上层。
 // 名称：responseAddr
 // 地址：0x17a20
 // 组件：libbt936module.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、将 UTF-8 数据转换为 Qt 字符串数据的操作。
+// 功能：QString::fromUtf8(char const*, int)：长度为 -1 时先取 strlen，再调用 fromUtf8_helper 构造 QString。
 // 名称：fromUtf8
 // 地址：0x2b354
 // 组件：libbluetoothmodule.so

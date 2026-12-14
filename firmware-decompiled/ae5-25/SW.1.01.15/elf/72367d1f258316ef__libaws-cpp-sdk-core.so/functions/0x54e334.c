@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_clean_up、aws_hash_table_clean_up 的调用。
+// 功能：销毁端点请求上下文：清理请求变量、缓冲与哈希表后归还；入参 param_1，返回无返回值。
 // 名称：FUN_0054e334
 // 地址：0x54e334
 // 组件：libaws-cpp-sdk-core.so

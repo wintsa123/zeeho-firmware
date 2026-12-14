@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的清除路径（yaffs_clear_chunk_bits），调用 __memzero、software_udf。
+// 功能：清空整块的 chunk 位图：对每个块把 dev+0x140 指向的位图区中该块对应部分（长度 dev+0x148）用 __memzero 清零，越界时触发异常。
 // 名称：yaffs_clear_chunk_bits
 // 地址：0xc04f9b48
 // 组件：Linux

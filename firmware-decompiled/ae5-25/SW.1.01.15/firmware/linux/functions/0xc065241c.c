@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__fib_lookup 的调用。
+// 功能：根据路由与目的地址确定出站报文的源地址，把选定地址写入 IPv4 首部；若路由未带首选源则查 FIB 并用 inet_select_addr 选择。
 // 名称：ip_rt_get_source
 // 地址：0xc065241c
 // 组件：Linux

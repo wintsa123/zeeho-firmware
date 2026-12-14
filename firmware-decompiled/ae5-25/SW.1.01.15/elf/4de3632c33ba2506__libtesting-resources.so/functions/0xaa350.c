@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、std::setw 的调用。
+// 功能：String::FormatIntWidthN：把整数格式化为指定宽度（左侧补 0）的字符串。
 // 名称：FormatIntWidthN[abi:cxx11]
 // 地址：0xaa350
 // 组件：libtesting-resources.so

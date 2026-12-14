@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __cleancache_get_page、squashfs_read_metadata 的调用。
+// 功能：读取 SquashFS 符号链接目标页：读取符号链接元数据/数据块到页，处理清零和页解锁，供 symlink 读取使用。
 // 名称：squashfs_symlink_readpage
 // 地址：0xc04d47ec
 // 组件：Linux

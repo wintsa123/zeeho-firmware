@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的启动路径（rtc_timer_start），调用 mutex_lock、rtc_timer_remove、rtc_timer_enqueue。
+// 功能：启动 RTC 定时器：持 ops 互斥锁，设置 timerqueue_node 的 expires 值，先移除同名节点再加入 timerqueue，并解锁。
 // 名称：rtc_timer_start
 // 地址：0xc05ea6a0
 // 组件：Linux

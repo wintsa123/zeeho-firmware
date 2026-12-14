@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：解析 PEM 字节中的 CA 证书并加入配置信任库，失败时释放临时对象
 // 名称：s2n_config_add_pem_to_trust_store
 // 地址：0x4971d8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PlatformControl::getInstance、QtPrivate::RefCount::ref 的调用。
+// 功能：UserUpdateDialog 确认按钮槽：读取系统语言与用户升级数据，按厂商数据偏移写入升级信息后执行 reboot 重启；无数据时仅关闭对话框。
 // 名称：btnClicked
 // 地址：0x84ff0
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListView::mouseMoveEvent、QPointF::toPoint 的调用。
+// 功能：SmartPhoneListView::mouseMoveEvent：先交给 QListView 基类处理，再根据鼠标位置换算滚动条偏移，通过 verticalScrollBar 的 value/min/max 调整列表垂直滚动位置（拖动滚动）。
 // 名称：mouseMoveEvent
 // 地址：0xa28ec
 // 组件：libsetupviews.so.1.0.0

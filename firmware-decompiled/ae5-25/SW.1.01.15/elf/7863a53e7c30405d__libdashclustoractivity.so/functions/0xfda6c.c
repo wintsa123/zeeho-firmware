@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件 app_keyReLong10s 中可见停止定时器。
+// 功能：BaseWidget::app_keyReLong10s：返回键长按 10 秒回调；输出带时间戳日志 [BaseWidget] ... app_keyReLong10s keylong10s: 0xd 后调用 QTimer::stop()。
 // 名称：app_keyReLong10s
 // 地址：0xfda6c
 // 组件：libdashclustoractivity.so

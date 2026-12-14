@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __isoc99_sscanf、chmod 的调用。
+// 功能：实现 _gfortran_chmod_func：处理相关业务逻辑；调用 FUN_00022ab8、__isoc99_sscanf、chmod、__xstat64、umask，操作全局量 DAT_000b1ef8、LAB_000a2d70，根据条件分支处理，返回处理结果。
 // 名称：_gfortran_chmod_func
 // 地址：0xa2d3c
 // 组件：libgfortran.so.5.0.0

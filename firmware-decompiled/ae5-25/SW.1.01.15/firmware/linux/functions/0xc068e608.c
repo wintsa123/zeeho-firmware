@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：查找符合条件的已存在 SA：按 family/地址/spi 匹配哈希桶并验证状态、模式、mark 等条件。
 // 名称：xfrm_stateonly_find
 // 地址：0xc068e608
 // 组件：Linux

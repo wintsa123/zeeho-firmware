@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_object_keygen、nl_object_identical 的调用。
+// 功能：实现 nl_hash_table_lookup：查询、读取或获取所需数据；调用 nl_object_keygen、nl_object_identical，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：nl_hash_table_lookup
 // 地址：0x1af28
 // 组件：libnl-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 impl_createApp、abort 的调用。
+// 功能：实现 impl_setUplinkConfig：中止执行流程或报告断言失败；调用 ISettingAppAdaptee::impl_setUplinkConfig、impl_createApp、printf、abort、impl_destroy，使用字符串 "[%s][%s][line is %d] CHECK_API is not success…"，根据条件分支处理，读写参数对象字段。
 // 名称：impl_setUplinkConfig
 // 地址：0x193bc
 // 组件：libbt_extra.so

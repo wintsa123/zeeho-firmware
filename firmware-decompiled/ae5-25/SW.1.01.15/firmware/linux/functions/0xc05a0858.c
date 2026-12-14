@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：关闭 sd 块设备：减少磁盘打开计数，最后一个使用者关闭且设备可移除时解除介质移除锁定，然后释放磁盘引用。
 // 名称：sd_release
 // 地址：0xc05a0858
 // 组件：Linux

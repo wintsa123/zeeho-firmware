@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_get_pw_prompt、EVP_read_pw_string_min 的调用。
+// 功能：实现 PEM_def_callback：处理相关业务逻辑；调用 EVP_get_pw_prompt、EVP_read_pw_string_min、strlen、ERR_put_error、memset，使用字符串 "Enter PEM pass phrase:"，根据条件分支处理，返回处理结果。
 // 名称：PEM_def_callback
 // 地址：0x1e1e38
 // 组件：libECSDK.so

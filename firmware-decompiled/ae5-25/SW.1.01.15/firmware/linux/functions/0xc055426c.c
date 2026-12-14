@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0xff。
+// 功能：将字符写入 n_tty 回显缓冲：处理 0xff 转义标记与 TTY_ECHO 下的控制字符前缀，环形写入 echo_buf 并更新计数
 // 名称：echo_char
 // 地址：0xc055426c
 // 组件：Linux

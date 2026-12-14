@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、do_timer 的调用。
+// 功能：周期 tick 处理：更新 jiffies 计数，调用 do_timer、update_wall_time 和 update_process_times，并区分当前任务是用户态还是内核态采样。
 // 名称：tick_periodic.constprop.0
 // 地址：0xc044ea34
 // 组件：Linux

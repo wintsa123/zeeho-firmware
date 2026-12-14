@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcmp 的调用。
+// 功能：实现 rtw_get_p2p_merged_ies_len：查询、读取或获取所需数据；调用 _rtw_memcmp，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：rtw_get_p2p_merged_ies_len
 // 地址：0x25428
 // 组件：8821cs.ko

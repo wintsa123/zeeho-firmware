@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 search_extable、search_module_extables 的调用。
+// 功能：查找异常修复表：先在核心内核 extable 中搜索故障指令地址，未命中再查模块异常表，返回对应修复记录。
 // 名称：search_exception_tables
 // 地址：0xc042e924
 // 组件：Linux

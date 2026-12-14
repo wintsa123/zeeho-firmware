@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlUnlinkNode、xmlStrEqual 的调用。
+// 功能：实现 xmlDOMWrapAdoptNode：处理相关业务逻辑；调用 xmlUnlinkNode、FUN_00040488、xmlStrEqual、FUN_00040310、FUN_000413e0，使用字符串 "http://www.w3.org/XML/1998/namespace"，并访问全局量 LAB_000460fc，按多分支选择处理路径。
 // 名称：xmlDOMWrapAdoptNode
 // 地址：0x460bc
 // 组件：libxml2.so.2.7.8

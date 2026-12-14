@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_debug_print_msg、mbedtls_ssl_write_handshake_msg 的调用。
+// 功能：实现 mbedtls_ssl_write_change_cipher_spec：设置、写入或发送数据；调用 mbedtls_debug_print_msg、mbedtls_ssl_write_handshake_msg、mbedtls_debug_print_ret，使用字符串 "external/mbedtls/library/ssl_tls.c"，根据条件分支处理，读写参数对象字段。
 // 名称：mbedtls_ssl_write_change_cipher_spec
 // 地址：0x292c0
 // 组件：libaiot.so

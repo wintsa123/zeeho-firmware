@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、celt_pitch_xcorr_neon 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT、celt_pitch_xcorr_neon、FUN_0001b554、SBORROW4，操作全局量 LAB_0001bcce、LAB_0001bc00，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001bb7c
 // 地址：0x1bb7c
 // 组件：libopus.so.0.5.3

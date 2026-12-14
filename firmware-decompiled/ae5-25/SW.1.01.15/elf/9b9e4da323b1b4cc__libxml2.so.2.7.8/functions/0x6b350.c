@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual、xmlGetProp 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlStrEqual、FUN_0006b1e8、xmlGetProp、FUN_0006a504、xmlGetNsProp，使用字符串 "urn:oasis:names:tc:entity:xmlns:xml:catalog"，并访问全局量 LAB_0006b48a，根据条件分支处理。
 // 名称：FUN_0006b350
 // 地址：0x6b350
 // 组件：libxml2.so.2.7.8

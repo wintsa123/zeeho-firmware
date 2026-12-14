@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、std::__cxx11::string::c_str 的调用。
+// 功能：DocumentView::GetDouble(const string&) const：断言 m_json 非空，按键取子项并返回其 valuedouble 字段表示的双精度值。
 // 名称：GetDouble
 // 地址：0x3471c0
 // 组件：libaws-cpp-sdk-core.so

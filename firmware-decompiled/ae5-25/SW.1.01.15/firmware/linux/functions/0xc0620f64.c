@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree_skb、warn_slowpath_null 的调用。
+// 功能：销毁流式 socket 时清理队列：清空接收队列、写队列、错误队列与 backlog，释放所有 skb 并回收 socket 内存，复位状态并唤醒等待者。
 // 名称：sk_stream_kill_queues
 // 地址：0xc0620f64
 // 组件：Linux

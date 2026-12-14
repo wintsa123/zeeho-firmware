@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_const_cast、_M_end 的调用。
+// 功能：在 string→Profile 红黑树中按给定迭代器提示位置执行唯一插入：比较提示节点键决定是否可直接插入，否则退化到唯一位置查找。
 // 名称：_M_get_insert_hint_unique_pos
 // 地址：0x3c67ba
 // 组件：libaws-cpp-sdk-core.so

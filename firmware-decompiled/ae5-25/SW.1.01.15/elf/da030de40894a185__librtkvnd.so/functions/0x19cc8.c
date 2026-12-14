@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 userial_to_tcio_baud、bw_debug 的调用。
+// 功能：实现 userial_vendor_open：初始化、分配或创建对象并建立所需关联；调用 userial_to_tcio_baud、bw_debug、open、__errno_location、strerror，使用字符串 "userial vendor open: unsupported data bits"，并访问全局量 DAT_00046f70，根据条件分支处理。
 // 名称：userial_vendor_open
 // 地址：0x19cc8
 // 组件：librtkvnd.so

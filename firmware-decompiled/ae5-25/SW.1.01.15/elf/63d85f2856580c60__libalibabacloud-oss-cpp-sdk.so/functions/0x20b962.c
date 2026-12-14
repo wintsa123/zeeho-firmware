@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __alloc_on_copy<std::allocator<std::_List_node<AlibabaCloud::OSS::CORSRule>>>：初始化、分配或创建对象并建立所需关联；调用 std::allocator<std::_List_node<AlibabaCloud::OSS::CORSRule> > >、std::__alloc_on_copy<std::allocator<std::_List_node<AlibabaCloud::OSS::CORSRule>>>、__do_al…
 // 名称：__alloc_on_copy<std::allocator<std::_List_node<AlibabaCloud::OSS::CORSRule>>>
 // 地址：0x20b962
 // 组件：libalibabacloud-oss-cpp-sdk.so

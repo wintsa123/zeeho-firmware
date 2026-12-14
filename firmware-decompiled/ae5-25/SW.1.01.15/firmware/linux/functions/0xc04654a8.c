@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 first_online_pgdat、next_online_pgdat 的调用。
+// 功能：重新汇总所有在线 zone 的预留页数：遍历 pgdat/zone，用 watermark 与 lowmem_reserve 计算每 zone 的 reserved 数量并累加到 totalreserve_pages。
 // 名称：calculate_totalreserve_pages
 // 地址：0xc04654a8
 // 组件：Linux

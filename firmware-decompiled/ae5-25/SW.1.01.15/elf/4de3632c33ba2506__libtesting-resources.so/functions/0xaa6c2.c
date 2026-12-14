@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 test_property_count、internal::posix::Abort 的调用。
+// 功能：TestResult::GetTestProperty：按索引返回测试属性，越界时 Abort。
 // 名称：GetTestProperty
 // 地址：0xaa6c2
 // 组件：libtesting-resources.so

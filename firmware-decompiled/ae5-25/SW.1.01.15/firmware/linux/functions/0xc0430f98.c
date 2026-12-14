@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、HintPreloadData 的调用。
+// 功能：准备内核或内核线程凭据：复制当前任务或指定任务的 cred，重置 uid/gid、清空 capability 集合并设置安全字段，返回新 cred。
 // 名称：prepare_kernel_cred
 // 地址：0xc0430f98
 // 组件：Linux

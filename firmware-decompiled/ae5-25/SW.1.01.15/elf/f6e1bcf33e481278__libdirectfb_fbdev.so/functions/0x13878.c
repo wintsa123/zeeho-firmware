@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_error、direct_messages_bug 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 direct_messages_error、direct_messages_bug、FUN_00017c34、ioctl、__errno_location，使用字符串 "DirectFB/FBDev: xres %d, vxres %d, xoffset %d…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00013878
 // 地址：0x13878
 // 组件：libdirectfb_fbdev.so
