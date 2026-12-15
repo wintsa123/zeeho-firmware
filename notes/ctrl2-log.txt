@@ -1,0 +1,609 @@
+# ctrl2 原始中间输出日志
+
+## [1] /tmp/table.md — 69 行 fault_list 位表
+```
+| # | payload字节 | bit | 点号信号名 | MCUCOM_SIGNAL | 通知ID | 真实地址 | .c 行 |
+|---|---|---|---|---|---|---|---|
+| 1 | 0 | 7 | fault_list.battery_over_voltage | MCUCOM_SIGNAL_BATTERY_OVER_VOLTAGE | 113 | 0x038170 | 31880 |
+| 2 | 0 | 6 | fault_list.mos | MCUCOM_SIGNAL_MOS | 114 | 0x038198 | 31883 |
+| 3 | 0 | 5 | fault_list.mcu_driver | MCUCOM_SIGNAL_MCU_DRIVER | 115 | 0x0381c2 | 31886 |
+| 4 | 0 | 4 | fault_list.mcu_over_temperature | MCUCOM_SIGNAL_MCU_OVER_TEMPERATURE | 116 | 0x0381ec | 31889 |
+| 5 | 0 | 3 | fault_list.mcu_over_voltage | MCUCOM_SIGNAL_MCU_OVER_VOLTAGE | 117 | 0x038214 | 31892 |
+| 6 | 0 | 2 | fault_list.mcu_under_voltage | MCUCOM_SIGNAL_MCU_UNDER_VOLTAGE | 118 | 0x03823e | 31895 |
+| 7 | 0 | 1 | fault_list.motor_phase_loss | MCUCOM_SIGNAL_MOTOR_PHASE_LOSS | 119 | 0x038266 | 31898 |
+| 8 | 0 | 0 | fault_list.motor_position_sensor | MCUCOM_SIGNAL_MOTOR_POSITION_SENSOR | 120 | 0x03828c | 31901 |
+| 9 | 1 | 7 | fault_list.motor_stalling | MCUCOM_SIGNAL_MOTOR_STALLING | 121 | 0x0382b4 | 31903 |
+| 10 | 1 | 6 | fault_list.motor_over_temperature | MCUCOM_SIGNAL_MOTOR_OVER_TEMPERATURE | 122 | 0x0382dc | 31906 |
+| 11 | 1 | 5 | fault_list.turn_around | MCUCOM_SIGNAL_TURN_AROUND | 123 | 0x038306 | 31909 |
+| 12 | 1 | 4 | fault_list.motor_self_study | MCUCOM_SIGNAL_MOTOR_SELF_STUDY | 124 | 0x038330 | 31912 |
+| 13 | 1 | 3 | fault_list.controller_overcurrent | MCUCOM_SIGNAL_CONTROLLER_OVERCURRENT | 125 | 0x038358 | 31915 |
+| 14 | 1 | 2 | fault_list.motor_over_speed | MCUCOM_SIGNAL_MOTOR_OVER_SPEED | 126 | 0x038382 | 31918 |
+| 15 | 1 | 1 | fault_list.poweron_selftest | MCUCOM_SIGNAL_POWERON_SELFTEST | 127 | 0x0383aa | 31921 |
+| 16 | 1 | 0 | fault_list.mcu_over_temperature_warn | MCUCOM_SIGNAL_MCU_OVER_TEMPERATURE_WARN | 128 | 0x0383d4 | 31924 |
+| 17 | 2 | 7 | fault_list.motor_over_temperature_warn | MCUCOM_SIGNAL_MOTOR_OVER_TEMPERATURE_WARN | 129 | 0x0383fc | 31926 |
+| 18 | 2 | 6 | fault_list.mcu_under_voltage_warn | MCUCOM_SIGNAL_MCU_UNDER_VOLTAGE_WARN | 130 | 0x038424 | 31929 |
+| 19 | 2 | 5 | fault_list.tbox_communication | MCUCOM_SIGNAL_TBOX_COMMUNICATION | 131 | 0x03844e | 31932 |
+| 20 | 2 | 4 | fault_list.radar_obstructed | MCUCOM_SIGNAL_RADAR_OBSTRUCTED | 132 | 0x038478 | 31935 |
+| 21 | 2 | 3 | fault_list.radar_not_calibrated | MCUCOM_SIGNAL_RADAR_NOT_CALIBRATED | 133 | 0x0384a0 | 31938 |
+| 22 | 2 | 2 | fault_list.left_led_short_circuit | MCUCOM_SIGNAL_LEFT_LED_SHORT_CIRCUIT | 134 | 0x0384ca | 31941 |
+| 23 | 2 | 1 | fault_list.left_led_open_circuit | MCUCOM_SIGNAL_LEFT_LED_OPEN_CIRCUIT | 135 | 0x0384f2 | 31944 |
+| 24 | 2 | 0 | fault_list.right_led_short_circuit | MCUCOM_SIGNAL_RIGHT_LED_SHORT_CIRCUIT | 136 | 0x03851c | 31947 |
+| 25 | 3 | 7 | fault_list.right_led_open_circuit | MCUCOM_SIGNAL_RIGHT_LED_OPEN_CIRCUIT | 137 | 0x038544 | 31949 |
+| 26 | 3 | 6 | fault_list.buzzer_short_circuit | MCUCOM_SIGNAL_BUZZER_SHORT_CIRCUIT | 138 | 0x03856c | 31952 |
+| 27 | 3 | 5 | fault_list.hardware_fault | MCUCOM_SIGNAL_HARDWARE_FAULT | 139 | 0x038596 | 31955 |
+| 28 | 3 | 4 | fault_list.high_temperature | MCUCOM_SIGNAL_HIGH_TEMPERATURE | 140 | 0x0385c0 | 31958 |
+| 29 | 3 | 3 | fault_list.instrument_communicate | MCUCOM_SIGNAL_INSTRUMENT_COMMUNICATE | 141 | 0x0385e8 | 31961 |
+| 30 | 3 | 2 | fault_list.mcu_communicate | MCUCOM_SIGNAL_MCU_CONMUNICATE | 142 | 0x038612 | 31964 |
+| 31 | 3 | 1 | fault_list.self_check_abnormality | MCUCOM_SIGNAL_SELF_CHECK_ABNORMALITY | 143 | 0x03863a | 31967 |
+| 32 | 3 | 0 | fault_list.supply_voltage_low | MCUCOM_SIGNAL_SUPPLY_VOLTAGE_LOW | 144 | 0x038664 | 31970 |
+| 33 | 4 | 7 | fault_list.supply_voltage_high | MCUCOM_SIGNAL_SUPPLY_VOLTAGE_HIGH | 145 | 0x03868c | 31972 |
+| 34 | 4 | 6 | fault_list.bms_communicate | MCUCOM_SIGNAL_BMS_COMMUNICATE | 146 | 0x0386b4 | 31975 |
+| 35 | 4 | 5 | fault_list.seat_cushion_ready | MCUCOM_SIGNAL_SEAT_CUSHION_READY | 147 | 0x0386de | 31978 |
+| 36 | 4 | 4 | fault_list.mcu_fault | MCUCOM_SIGNAL_MCU_FAULT | 148 | 0x038708 | 31981 |
+| 37 | 4 | 3 | fault_list.brs_communicate | MCUCOM_SIGNAL_BRS_COMMUNICATE | 149 | 0x038730 | 31984 |
+| 38 | 4 | 2 | fault_list.tbox_ble | MCUCOM_SIGNAL_TBOX_BLE | 150 | 0x03875a | 31987 |
+| 39 | 4 | 1 | fault_list.tbox_lte | MCUCOM_SIGNAL_TBOX_LTE | 151 | 0x038782 | 31990 |
+| 40 | 4 | 0 | fault_list.tbox_position | MCUCOM_SIGNAL_TBOX_POSITION | 152 | 0x0387ac | 31993 |
+| 41 | 5 | 7 | fault_list.tbox_flash_memory | MCUCOM_SIGNAL_TBOX_FLASH_MEMORY | 153 | 0x0387d4 | 31995 |
+| 42 | 5 | 6 | fault_list.tbox_backup_battery | MCUCOM_SIGNAL_TBOX_BACKUP_BATTERY | 154 | 0x0387fc | 31998 |
+| 43 | 5 | 5 | fault_list.tbox_sim | MCUCOM_SIGNAL_TBOX_SIM | 155 | 0x038826 | 32001 |
+| 44 | 5 | 4 | fault_list.front_left_turn_signal | MCUCOM_SIGNAL_FRONT_LEFT_TRUN_SIGNAL | 156 | 0x038850 | 32004 |
+| 45 | 5 | 3 | fault_list.front_right_turn_signal | MCUCOM_SIGNAL_FRONT_RIGHT_TRUN_SIGNAL | 157 | 0x038878 | 32007 |
+| 46 | 5 | 2 | fault_list.rear_left_turn_signal | MCUCOM_SIGNAL_REAR_LEFT_TRUN_SIGNAL | 158 | 0x0388a2 | 32010 |
+| 47 | 5 | 1 | fault_list.rear_right_turn_signal | MCUCOM_SIGNAL_REAR_RIGHT_TRUN_SIGNAL | 159 | 0x0388ca | 32013 |
+| 48 | 5 | 0 | fault_list.low_beam | MCUCOM_SIGNAL_LOW_BEAM | 160 | 0x0388f4 | 32016 |
+| 49 | 6 | 7 | fault_list.high_beam | MCUCOM_SIGNAL_HIGH_BEAM | 161 | 0x03891c | 32018 |
+| 50 | 6 | 6 | fault_list.left_turn_signal | MCUCOM_SIGNAL_LEFT_TRUN_SIGNAL | 162 | 0x038944 | 32021 |
+| 51 | 6 | 5 | fault_list.right_turn_signal | MCUCOM_SIGNAL_RIGHT_TRUN_SIGNAL | 163 | 0x03896e | 32024 |
+| 52 | 6 | 4 | fault_list.brake_light | MCUCOM_SIGNAL_BRAKE_LIGHT | 164 | 0x038998 | 32027 |
+| 53 | 6 | 3 | fault_list.position_light | MCUCOM_SIGNAL_POSITION_LIGHT | 165 | 0x0389c0 | 32030 |
+| 54 | 6 | 2 | fault_list.driving_discharge_overcurrent | MCUCOM_SIGNAL_DRIVING_DISCHARGE_OVERCURRENT | 166 | 0x0389ea | 32033 |
+| 55 | 6 | 1 | fault_list.ac_charging_overcurrent | MCUCOM_SIGNAL_AC_CHARGING_OVERCURRENT | 167 | 0x038a12 | 32036 |
+| 56 | 6 | 0 | fault_list.driving_charging_overcurrent | MCUCOM_SIGNAL_DRIVING_CHARGING_OVERCURRENT | 168 | 0x038a3c | 32039 |
+| 57 | 7 | 7 | fault_list.battery_low_temperature | MCUCOM_SIGNAL_BATTERY_LOW_TEMPERATURE | 169 | 0x038a60 | 32041 |
+| 58 | 7 | 6 | fault_list.battery_high_temperature | MCUCOM_SIGNAL_BATTERY_HIGH_TEMPERATURE | 170 | 0x038a84 | 32044 |
+| 59 | 7 | 5 | fault_list.battery_low_voltage | MCUCOM_SIGNAL_BATTERY_LOW_VOLTAGE | 171 | 0x038aaa | 32047 |
+| 60 | 7 | 3 | fault_list.battery_voltage_uneven | MCUCOM_SIGNAL_BATTERY_VOLTAGE_UNEVEN | 172 | 0x038ace | 32050 |
+| 61 | 7 | 2 | fault_list.battery_temperature_uneven | MCUCOM_SIGNAL_BATTERY_TEMPERATURE_UNEVEN | 173 | 0x038af4 | 32053 |
+| 62 | 7 | 1 | fault_list.hot_runaway_alarm | MCUCOM_SIGNAL_HOT_RUNAWAY_ALARM | 174 | 0x038b18 | 32056 |
+| 63 | 8 | 6 | fault_list.main_positive_relay | MCUCOM_SIGNAL_MAIN_POSITIVE_RELAY | 175 | 0x038b3c | 32059 |
+| 64 | 8 | 5 | fault_list.cell_temperature_sensor_open_circuit | MCUCOM_SIGNAL_CELL_TEMPERATURE_SENSOR_OPEN_CIRCUIT | 176 | 0x038b62 | 32062 |
+| 65 | 8 | 4 | fault_list.cell_temperature_sensor_short_circuit | MCUCOM_SIGNAL_CELL_TEMPERATURE_SENSOR_SHORT_CIRCUIT | 177 | 0x038b88 | 32065 |
+| 66 | 8 | 3 | fault_list.pre_charging_relay | MCUCOM_SIGNAL_PRE_CHARGING_RELAY | 178 | 0x038bac | 32068 |
+| 67 | 8 | 2 | fault_list.obc_port_over_temperature | MCUCOM_SIGNAL_OBC_PORT_OVER_TEMPERATURE | 179 | 0x038bd2 | 32071 |
+| 68 | 8 | 1 | fault_list.front_tire_pressure_sensor_failure | MCUCOM_SIGNAL_FRONT_TIRE_PRESSURE_SENSOR_FAILURE | 180 | 0x038bf6 | 32076 |
+| 69 | 8 | 0 | fault_list.rear_tire_pressure_sensor_failure | MCUCOM_SIGNAL_REAR_TIRE_PRESSURE_SENSOR_FAILURE | 181 | 0x038c18 | 32081 |
+```
+
+## [2] /tmp/sigid2.txt — 信号名→通知ID 全表（319 行）
+```
+   - 0003b264 mcucom_ATE_Requ_WifiTestEiSt6vectorIiSaIiE
+   - 0003adb8 mcucom_rx_RspABS
+   - 0003af54 mcucom_rx_RspAdjBrighness
+   - 0003aec8 mcucom_rx_RspDriveMode
+   - 0003ad2c mcucom_rx_RspESS
+   - 0003aca0 mcucom_rx_RspLanguage
+   - 0003ae44 mcucom_rx_RspMTC
+   - 000424fc mcucom_rx_online_time_switch_handle
+   - 0004181c mcucom_rx_tire_warnEiSt6vectorIiSaIiE
+   - 00042ee4 mcucom_set_Tbox_update_complate
+   - 0003f5b4 sendCustomWallpaperUsedStatusResp
+   - 000314c0 set_lcd_black_light
+   0 0004ff9c MCUCOM_SIGNAL_ODO
+   0 000427fc mcucom_set_ABS
+   0 00042a14 mcucom_set_AUTO_HEADLIGHT
+   0 00042964 mcucom_set_DRIVEMODE
+   0 0004274c mcucom_set_ESS
+   0 000428b4 mcucom_set_MTC
+   0 00042c24 mcucom_set_brighness_adj
+   0 00042e34 mcucom_set_car_theme
+   0 0004269c mcucom_set_lanuage
+   0 000434e0 mcucom_set_online_time_switch
+   0 00042cd4 mcucom_set_spd_unit
+   0 00042d84 mcucom_set_tmp_unit
+   0 00042ac4 mcucom_set_trip1_clean
+   0 00042b74 mcucom_set_trip2_clean
+   1 0004ffc8 MCUCOM_SIGNAL_ODO_AVERAGE_FUEL
+   1 0003c164 mcucom_ATE_Resp_btDeviceTest
+   1 0003a84c mcucom_rx_KL15_STATE_handle
+   1 0004b83c mcucom_tx_soundeffect_play
+   1 00041380 mcucom_tx_tire_front_Leakage
+   1 0004141c mcucom_tx_tire_rear_Leakage
+   1 0003422c slotSendBleSoundEffectCrcCheckHandle
+   1 00034394 slotSendTestBleResponseDataCmdHandle
+   2 0004fff8 MCUCOM_SIGNAL_ODO_AVERAGE_POWER_CONSUM
+   3 00050028 MCUCOM_SIGNAL_ODO_AVERAGE_SPD
+   5 00050084 MCUCOM_SIGNAL_TRIP1
+   6 000500b4 MCUCOM_SIGNAL_TRIP1_AVERAGE_FUEL
+   7 000500e4 MCUCOM_SIGNAL_TRIP1_AVERAGE_POWER_CONSUM
+   8 00050114 MCUCOM_SIGNAL_TRIP1_AVERAGE_SPD
+  10 00050170 MCUCOM_SIGNAL_TRIP2
+  11 000501a0 MCUCOM_SIGNAL_TRIP2_AVERAGE_FUEL
+  12 000501d0 MCUCOM_SIGNAL_TRIP2_AVERAGE_POWER_CONSUM
+  13 00050200 MCUCOM_SIGNAL_TRIP2_AVERAGE_SPD
+  15 0005025c MCUCOM_SIGNAL_INSTANT_FUEL_CONSUM
+  16 0005028c MCUCOM_SIGNAL_REMAIND_MILAGE
+  17 000502bc MCUCOM_SIGNAL_MAINTANCE_MILAGE
+  18 000502ec MCUCOM_SIGNAL_MAINTANCE_DAY
+  21 0005035c MCUCOM_SIGNAL_FAULT_KEY_LOW_BATT
+  22 0005038c MCUCOM_SIGNAL_FAULT_ANTI_THEFT_NOT_CERTIFIED
+  23 000503bc MCUCOM_SIGNAL_FAULT_RESET_SHUTDOWN
+  24 000503ec MCUCOM_SIGNAL_FAULT_KEY_PARK_TURN_OFF_ENGINE
+  25 0005041c MCUCOM_SIGNAL_FAULT_KEY_MISSING
+  26 0005044c MCUCOM_SIGNAL_FAULT_BCM_FAULT
+  27 0005047c MCUCOM_SIGNAL_FAULT_ANTI_THEFT_MISSING
+  28 000504ac MCUCOM_SIGNAL_FAULT_WIND_WING_FAULT
+  29 000504dc MCUCOM_SIGNAL_FAULT_GEAR_FAULT
+  30 0005050c MCUCOM_SIGNAL_FAULT_FRONT_MOTO_FAULT
+  31 0005053c MCUCOM_SIGNAL_FAULT_BACK_MOTO_FAULT
+  32 0005056c MCUCOM_SIGNAL_FAULT_CHARGING_GUN_NOT_REMOVE_TOAST
+  33 0005059c MCUCOM_SIGNAL_FAULT_GEAR_TOAST
+  34 000505cc MCUCOM_SIGNAL_FAULT_ECU_FAULT
+  35 000505fc MCUCOM_SIGNAL_SWATICH_PN_TO_START
+  36 0005062c MCUCOM_SIGNAL_WHEEL_SPD
+  37 0005065c MCUCOM_SIGNAL_INSTANT_ELEC_CONSUME
+  38 0005068c MCUCOM_SIGNAL_INSTANT_ELEC_CONSUME_100
+  39 000506bc MCUCOM_SIGNAL_ENGINE_RPM
+  41 00050718 MCUCOM_SIGNAL_REMAIND_FUEL
+  42 00050748 MCUCOM_SIGNAL_GEAR_INFO
+  43 00050778 MCUCOM_SIGNAL_AUTO_HOLD
+  44 000507a8 MCUCOM_SIGNAL_BATTY_VOLT
+  45 000507d8 MCUCOM_SIGNAL_KL15_STATE
+  47 00050834 MCUCOM_SIGNAL_CAR_LANGUAGE
+  48 00050864 MCUCOM_SIGNAL_CAR_ESS
+  49 00050894 mcucom_signal_RspABS
+  50 000508c4 MCUCOM_SIGNAL_CAR_MTC
+  51 000508f4 MCUCOM_SIGNAL_CAR_DRIVEMODE
+  52 00050924 MCUCOM_SIGNAL_CAR_AUTO_HEADLIGHT
+  53 00050954 MCUCOM_SIGNAL_CAR_BRIGHTNESS
+  54 00050984 MCUCOM_SIGNAL_CAR_SPD_UNIT
+  55 000509b4 MCUCOM_SIGNAL_CAR_TEMP_UNIT
+  56 000509e4 MCUCOM_SIGNAL_CAR_IPKTHEME
+  62 00050af0 MCUCOM_SIGNAL_TIME_FORMAT
+  63 00050b20 MCUCOM_SIGNAL_LAMP_ABS_off
+  64 00050b50 MCUCOM_SIGNAL_LAMP_ABS_fault
+  65 00050b80 MCUCOM_SIGNAL_LAMP_camera
+  66 00050bb0 MCUCOM_SIGNAL_LAMP_TC
+  67 00050be0 MCUCOM_SIGNAL_LAMP_sideStand
+  68 00050c10 MCUCOM_SIGNAL_LAMP_vin_not_write
+  69 00050c40 MCUCOM_SIGNAL_LAMP_OTA_not_regist
+  70 00050c70 MCUCOM_SIGNAL_LAMP_EV_READY
+  71 00050ca0 MCUCOM_SIGNAL_LAMP_CruiseControl
+  72 00050cd0 MCUCOM_SIGNAL_LAMP_engine_kill
+  73 00050d00 MCUCOM_SIGNAL_LAMP_AUTO_START_STOP
+  74 00050d30 MCUCOM_SIGNAL_LAMP_AUTO_LIGHT
+  75 00050d60 MCUCOM_SIGNAL_LAMP_WING_WIND
+  76 00050d90 MCUCOM_SIGNAL_LAMP_POWER_BATTERY_CUT
+  77 00050dc0 MCUCOM_SIGNAL_LAMP_POWER_BATTERY_FAULT
+  78 00050df0 MCUCOM_SIGNAL_LAMP_POWER_LIMITING
+  79 00050e20 MCUCOM_SIGNAL_LAMP_DOWNHILL
+  80 00050e50 MCUCOM_SIGNAL_LAMP_ELECTRICITY_CONNECT
+  81 00050e80 MCUCOM_SIGNAL_LAMP_CHARGING
+  82 00050eb0 MCUCOM_SIGNAL_LAMP_DISCHARGING
+  83 00050ee0 MCUCOM_SIGNAL_LAMP_LOW_BRAKE_FLUID
+  84 00050f10 MCUCOM_SIGNAL_LAMP_EPS_FAULT
+  85 00050f40 MCUCOM_SIGNAL_LAMP_LOW_ENGLINE_OIL
+  86 00050f70 MCUCOM_SIGNAL_LAMP_BOOSTING
+  87 00050fa0 MCUCOM_SIGNAL_LAMP_PARKING
+  88 00050fd0 MCUCOM_SIGNAL_LAMP_OPC_ALARM
+  89 00051000 MCUCOM_SIGNAL_LAMP_BATTER_FAULT
+  90 00051030 MCUCOM_SIGNAL_LAMP_LOW_CHARGE
+  91 00051060 MCUCOM_SIGNAL_LAMP_LOW_VOLTAGE
+  92 00051090 MCUCOM_SIGNAL_LAMP_TURN_LEFT
+  93 000510c0 MCUCOM_SIGNAL_LAMP_TURN_RIGHT
+  94 000510f0 MCUCOM_SIGNAL_LAMP_BIG_LIGHT
+  95 00051120 MCUCOM_SIGNAL_LAMP_POS_LIGHT
+  96 00051150 MCUCOM_SIGNAL_LAMP_ENGINE_FAULT
+  97 00051180 MCUCOM_SIGNAL_LAMP_PROMOTION_ASSIST
+  98 000511b0 MCUCOM_SIGNAL_LAMP_REVERSE_ASSIST_POWER
+  99 000511e0 MCUCOM_SIGNAL_LAMP_HIGH_BEAM
+ 100 00051210 MCUCOM_SIGNAL_LAMP_DRAGON_HEAD_LOCK_DISABLE_STATE
+ 101 00051240 MCUCOM_SIGNAL_LAMP_SEAT_CUSHION_LOCK_CONTROL
+ 102 00051270 MCUCOM_SIGNAL_LAMP_BLUETOOTH_KEY
+ 103 000512a0 MCUCOM_SIGNAL_LAMP_RCW_WARN_STATUS
+ 104 000512d0 MCUCOM_SIGNAL_LAMP_BSD_STATUS
+ 105 00051300 MCUCOM_SIGNAL_LAMP_LOW_TEMPTURE
+ 106 00051330 MCUCOM_SIGNAL_LAMP_SYS_FAULT
+ 107 00051360 MCUCOM_SIGNAL_LAMP_CHARGE_STATUS
+ 108 00051390 MCUCOM_SIGNAL_LAMP_GENERAL_FAULT
+ 109 000513c0 MCUCOM_SIGNAL_LAMP_FAST_TRUN_GEAR
+ 110 000513f0 MCUCOM_SIGNAL_POWER_BATTERY_LELECTRICITY_LEVEL1
+ 111 00051420 MCUCOM_SIGNAL_POWER_BATTERY_LELECTRICITY_LEVEL2
+ 112 00051450 MCUCOM_SIGNAL_POWER_BATTERY_LELECTRICITY_ALL
+ 113 00051480 MCUCOM_SIGNAL_BATTERY_OVER_VOLTAGE
+ 114 000514b0 MCUCOM_SIGNAL_MOS
+ 115 000514e0 MCUCOM_SIGNAL_MCU_DRIVER
+ 116 00051510 MCUCOM_SIGNAL_MCU_OVER_TEMPERATURE
+ 117 00051540 MCUCOM_SIGNAL_MCU_OVER_VOLTAGE
+ 118 00051570 MCUCOM_SIGNAL_MCU_UNDER_VOLTAGE
+ 119 000515a0 MCUCOM_SIGNAL_MOTOR_PHASE_LOSS
+ 120 000515d0 MCUCOM_SIGNAL_MOTOR_POSITION_SENSOR
+ 121 00051600 MCUCOM_SIGNAL_MOTOR_STALLING
+ 122 00051630 MCUCOM_SIGNAL_MOTOR_OVER_TEMPERATURE
+ 123 00051660 MCUCOM_SIGNAL_TURN_AROUND
+ 124 00051690 MCUCOM_SIGNAL_MOTOR_SELF_STUDY
+ 125 000516c0 MCUCOM_SIGNAL_CONTROLLER_OVERCURRENT
+ 126 000516f0 MCUCOM_SIGNAL_MOTOR_OVER_SPEED
+ 127 00051720 MCUCOM_SIGNAL_POWERON_SELFTEST
+ 128 00051750 MCUCOM_SIGNAL_MCU_OVER_TEMPERATURE_WARN
+ 129 00051780 MCUCOM_SIGNAL_MOTOR_OVER_TEMPERATURE_WARN
+ 130 000517b0 MCUCOM_SIGNAL_MCU_UNDER_VOLTAGE_WARN
+ 131 000517e0 MCUCOM_SIGNAL_TBOX_COMMUNICATION
+ 132 00051810 MCUCOM_SIGNAL_RADAR_OBSTRUCTED
+ 133 00051840 MCUCOM_SIGNAL_RADAR_NOT_CALIBRATED
+ 134 00051870 MCUCOM_SIGNAL_LEFT_LED_SHORT_CIRCUIT
+ 135 000518a0 MCUCOM_SIGNAL_LEFT_LED_OPEN_CIRCUIT
+ 136 000518d0 MCUCOM_SIGNAL_RIGHT_LED_SHORT_CIRCUIT
+ 137 00051900 MCUCOM_SIGNAL_RIGHT_LED_OPEN_CIRCUIT
+ 138 00051930 MCUCOM_SIGNAL_BUZZER_SHORT_CIRCUIT
+ 139 00051960 MCUCOM_SIGNAL_HARDWARE_FAULT
+ 140 00051990 MCUCOM_SIGNAL_HIGH_TEMPERATURE
+ 141 000519c0 MCUCOM_SIGNAL_INSTRUMENT_COMMUNICATE
+ 142 000519f0 MCUCOM_SIGNAL_MCU_CONMUNICATE
+ 143 00051a20 MCUCOM_SIGNAL_SELF_CHECK_ABNORMALITY
+ 144 00051a50 MCUCOM_SIGNAL_SUPPLY_VOLTAGE_LOW
+ 145 00051a80 MCUCOM_SIGNAL_SUPPLY_VOLTAGE_HIGH
+ 146 00051ab0 MCUCOM_SIGNAL_BMS_COMMUNICATE
+ 147 00051ae0 MCUCOM_SIGNAL_SEAT_CUSHION_READY
+ 148 00051b10 MCUCOM_SIGNAL_MCU_FAULT
+ 149 00051b40 MCUCOM_SIGNAL_BRS_COMMUNICATE
+ 150 00051b70 MCUCOM_SIGNAL_TBOX_BLE
+ 151 00051ba0 MCUCOM_SIGNAL_TBOX_LTE
+ 152 00051bd0 MCUCOM_SIGNAL_TBOX_POSITION
+ 153 00051c00 MCUCOM_SIGNAL_TBOX_FLASH_MEMORY
+ 154 00051c30 MCUCOM_SIGNAL_TBOX_BACKUP_BATTERY
+ 155 00051c60 MCUCOM_SIGNAL_TBOX_SIM
+ 156 00051c90 MCUCOM_SIGNAL_FRONT_LEFT_TRUN_SIGNAL
+ 157 00051cc0 MCUCOM_SIGNAL_FRONT_RIGHT_TRUN_SIGNAL
+ 158 00051cf0 MCUCOM_SIGNAL_REAR_LEFT_TRUN_SIGNAL
+ 159 00051d20 MCUCOM_SIGNAL_REAR_RIGHT_TRUN_SIGNAL
+ 160 00051d50 MCUCOM_SIGNAL_LOW_BEAM
+ 161 00051d80 MCUCOM_SIGNAL_HIGH_BEAM
+ 162 00051db0 MCUCOM_SIGNAL_LEFT_TRUN_SIGNAL
+ 163 00051de0 MCUCOM_SIGNAL_RIGHT_TRUN_SIGNAL
+ 164 00051e10 MCUCOM_SIGNAL_BRAKE_LIGHT
+ 165 00051e40 MCUCOM_SIGNAL_POSITION_LIGHT
+ 166 00051e70 MCUCOM_SIGNAL_DRIVING_DISCHARGE_OVERCURRENT
+ 167 00051ea0 MCUCOM_SIGNAL_AC_CHARGING_OVERCURRENT
+ 168 00051ed0 MCUCOM_SIGNAL_DRIVING_CHARGING_OVERCURRENT
+ 169 00051f00 MCUCOM_SIGNAL_BATTERY_LOW_TEMPERATURE
+ 170 00051f30 MCUCOM_SIGNAL_BATTERY_HIGH_TEMPERATURE
+ 171 00051f60 MCUCOM_SIGNAL_BATTERY_LOW_VOLTAGE
+ 172 00051f90 MCUCOM_SIGNAL_BATTERY_VOLTAGE_UNEVEN
+ 173 00051fc0 MCUCOM_SIGNAL_BATTERY_TEMPERATURE_UNEVEN
+ 174 00051ff0 MCUCOM_SIGNAL_HOT_RUNAWAY_ALARM
+ 175 00052020 MCUCOM_SIGNAL_MAIN_POSITIVE_RELAY
+ 176 00052050 MCUCOM_SIGNAL_CELL_TEMPERATURE_SENSOR_OPEN_CIRCUIT
+ 177 00052080 MCUCOM_SIGNAL_CELL_TEMPERATURE_SENSOR_SHORT_CIRCUIT
+ 178 000520b0 MCUCOM_SIGNAL_PRE_CHARGING_RELAY
+ 179 000520e0 MCUCOM_SIGNAL_OBC_PORT_OVER_TEMPERATURE
+ 180 00052110 MCUCOM_SIGNAL_FRONT_TIRE_PRESSURE_SENSOR_FAILURE
+ 181 00052140 MCUCOM_SIGNAL_REAR_TIRE_PRESSURE_SENSOR_FAILURE
+ 182 00052170 MCUCOM_SIGNAL_CRUISE_DEST_SPEED
+ 183 000521a0 MCUCOM_SIGNAL_WEATHER_STATE
+ 184 000521d0 MCUCOM_SIGNAL_WEATHER_WARN
+ 185 00052200 MCUCOM_SIGNAL_WEATHER_TEMPERATURE
+ 186 00052230 MCUCOM_SIGNAL_FESTIVAL_EGGS
+ 187 00052260 MCUCOM_SIGNAL_PRIVATE_EGGS
+ 188 00052290 MCUCOM_SIGNAL_RIDE_EGGS
+ 189 000522c0 MCUCOM_SIGNAL_INTERACT_EGGS
+ 190 000522f0 MCUCOM_SIGNAL_LOCATION_EGGS
+ 191 00052320 MCUCOM_SIGNAL_LIMITED_SLIP_MODE
+ 192 00052350 MCUCOM_SIGNAL_ANTI_TILT_HEAD_MODE
+ 193 00052380 MCUCOM_SIGNAL_MTC_MODE
+ 194 000523b0 MCUCOM_SIGNAL_LAUNCH_STATE
+ 195 000523e0 MCUCOM_SIGNAL_ABS_MODE
+ 196 00052410 MCUCOM_SIGNAL_THROTTLE_RESPONSE_MODE
+ 197 00052440 MCUCOM_SIGNAL_HANDLE_HEATING_MODE
+ 198 00052470 MCUCOM_SIGNAL_SEAT_CUSHION
+ 199 000524a0 MCUCOM_SIGNAL_SET_SUCCESS
+ 200 000524d0 MCUCOM_SIGNAL_NFC_POP_UP
+ 201 00052500 MCUCOM_SIGNAL_EDGE_BRACE_NOT_LIFTED_INTO_READY_FAILED
+ 202 00052530 MCUCOM_SIGNAL_RUN_AND_SIT_ON_SEAT_CUSHION
+ 203 00052560 MCUCOM_SIGNAL_UNLOCK_THE_FAUCET_LOCK_FAILED
+ 204 00052590 MCUCOM_SIGNAL_P_GEAR_ROTARY_SWITCH_INVALID
+ 205 000525c0 MCUCOM_SIGNAL_PLEASE_STOP_CAR
+ 206 000525f0 MCUCOM_SIGNAL_SEAT_CUSHION_NOT_CLOSE
+ 207 00052620 MCUCOM_SIGNAL_USE_REVERSE_IN_READY_STATE
+ 208 00052650 MCUCOM_SIGNAL_EDGE_BRACE_FALL_BE_CAREFUL
+ 209 00052680 MCUCOM_SIGNAL_FRONT_REAR_TIRE_PRESSURE_SENSOR_NOT_LEARNED
+ 210 000526b0 MCUCOM_SIGNAL_FRONT_REAR_TIRE_PRESSURE_SENSOR_BATTERY_LOW
+ 211 000526e0 MCUCOM_SIGNAL_SELF_DEFINE_KEY_GUIDE
+ 212 00052710 MCUCOM_SIGNAL_POWER_BATTERY_LOW
+ 213 00052740 MCUCOM_SIGNAL_EMS_FAULT
+ 214 00052770 MCUCOM_SIGNAL_MAINTENANCE_EXPIRATION_REMINDER
+ 215 000527a0 MCUCOM_SIGNAL_FAUCET_LOCK_FAULT
+ 216 000527d0 MCUCOM_SIGNAL_PLEASE_TURN_HANDLE
+ 217 00052800 MCUCOM_SIGNAL_TC_FAULT
+ 218 00052830 MCUCOM_SIGNAL_TC_INVALID
+ 219 00052860 MCUCOM_SIGNAL_BATTERY_LEVEL_LOW
+ 220 00052890 MCUCOM_SIGNAL_ENABLE_STEEP_SLOPE_DESCENT
+ 221 000528c0 MCUCOM_SIGNAL_LEAVE_CAR_TRUN_OFF_TIPS
+ 222 000528f0 MCUCOM_SIGNAL_BATTERY_TEMPERATURE_LOW
+ 223 00052920 MCUCOM_SIGNAL_ABS_INVALID
+ 224 00052950 MCUCOM_SIGNAL_ACC_RELATED_OPEN_TCS_AND_FCW
+ 225 00052980 MCUCOM_SIGNAL_TCS_RELATED_CLOSE_ACC
+ 226 000529b0 MCUCOM_SIGNAL_FCW_RELATED_CLOSE_ACC
+ 227 000529e0 MCUCOM_SIGNAL_FIRST_USE_ACC
+ 228 00052a10 MCUCOM_SIGNAL_URGENT_RIDE
+ 229 00052a40 MCUCOM_SIGNAL_ACC_RESTRAIN
+ 230 00052a70 MCUCOM_SIGNAL_VEHICLE_ABNORMAL_ALARM
+ 231 00052aa0 MCUCOM_SIGNAL_STEEP_SLOPE_DESCENT_WEAKENED
+ 232 00052ad0 MCUCOM_SIGNAL_STEEP_SLOPE_DESCENT_NOT_AVAILABLE
+ 236 00052ba8 MCUCOM_SIGNAL_UPDATE_SOUND_EFFECT
+ 237 00052bd8 MCU_SIGNAL_AUTOMATIC_SHUTDOWN
+ 238 00052c08 MCU_SIGNAL_INTER_OAT_BACKDOOE
+ 239 00052c38 MCU_SIGNAL_VEHICLE_SELECTION
+ 241 00052c94 MCU_SIGNAL_SOUND_EFFECT_NOTIFY
+ 242 00052cc4 MCU_SIGNAL_UNLOCK_NOTIFY
+ 243 00052cf4 MCUCOM_SIGNAL_HELLO_EFFECT_SET_STATUS1_NOTIFY
+ 244 00052d24 MCUCOM_SIGNAL_HELLO_EFFECT_SET_STATUS2_NOTIFY
+ 245 00052d54 MCUCOM_SIGNAL_BATTERY_TYPE
+ 246 00052d84 MCUCOM_SIGNAL_APP_BONDING_STATUS
+ 247 00052db4 MCUCOM_SIGNAL_SERVICE_EXPIRATION_TIMESTAMP
+ 248 00052de4 MCUCOM_SIGNAL_POWER_ON_PASSWD_GO_INTO_UI
+ 249 00052e14 MCUCOM_SIGNAL_POWER_ON_PASSWD_CHECK_PASSWD
+ 251 00052e64 MCUCOM_SIGNAL_POWER_ON_PASSWD_SHUTDOWN_NOTIFY
+ 252 00052e94 MCUCOM_SIGNAL_POWER_ON_PASSWD_CHECK_PASSWD_SUCCESS
+ 253 00052ec4 MCUCOM_SIGNAL_POWER_ON_PASSWD_TRYNUMBER_ERROR_LOCK_NOTIFY
+ 254 00052ef4 MCUCOM_SIGNAL_FCW_SWITCH_STATUS_LIGHT
+ 255 00052f24 MCUCOM_SIGNAL_ACC_SWITCH_STATUS_LIGHT
+ 256 00052f54 MCUCOM_SIGNAL_ACC_FUNCTION_STATUS_LIGHT
+ 257 00052f84 MCUCOM_SIGNAL_SHOW_ACC_FOLLOW_CAR_DEST
+ 258 00052fb4 MCUCOM_SIGNAL_BSD_SET_FAILURE_POP_UP
+ 259 00052fe4 MCUCOM_SIGNAL_STEEP_SLOPE_DESCENT_STATUS
+ 260 00053014 MCUCOM_SIGNAL_RECOVERY_LEVEL_STATUS
+ 261 00053044 MCUCOM_SIGNAL_FCW_STATUS
+ 262 00053074 MCUCOM_SIGNAL_RCW_STATUS
+ 263 000530a4 MCUCOM_SIGNAL_BSD_STATUS
+ 264 000530d4 MCUCOM_SIGNAL_SHOW_ACC_DEST_SPEED
+ 266 00053128 MCUCOM_SIGNAL_FOLLOWE_CAR_DISTANCE_LIGHT
+ 267 00053158 MCUCOM_SIGNAL_BSD_LIFT_WARN_LIGHT
+ 268 00053188 MCUCOM_SIGNAL_BSD_RIGHT_WARN_LIGHT
+ 269 000531b8 MCUCOM_SIGNAL_FCW_WARN_LIGHT
+ 270 000531e8 MCUCOM_SIGNAL_RCW_WARN_LIGHT
+ 271 00053218 MCUCOM_SIGNAL_DRIVING_TAKEOVER_REMINDER
+ 272 00053248 MCUCOM_SIGNAL_RCW_SET_FAILURE_POP_UP
+ 273 00053278 MCUCOM_SIGNAL_FCW_SET_FAILURE_POP_UP
+ 274 000532a8 MCUCOM_SIGNAL_MIRROR_BRIGHTNESS_SETTING_FAILED_POP_UP
+ 275 000532d8 MCUCOM_SIGNAL_ACC_FUNCTION_SET_FAILURE_POP_UP
+ 276 00053308 MCUCOM_SIGNAL_ACC_FOLLOW_CAR_DISTANCE_SET_FAILURE_POP_UP
+ 278 0005336c MCUCOM_SIGNAL_TBOX_NEWVERSION_EVENT
+ 279 0005339c MCUCOM_SIGNAL_ONLINE_TIME_SWITCH
+ 280 000533cc MCUCOM_SIGNAL_DRIVING_MODE
+ 281 000533fc MCUCOM_SIGNAL_DRIVE_MODE
+ 282 0005342c MCUCOM_SIGNAL_BATTERY
+ 283 0005345c MCUCOM_SIGNAL_MOTOR_TEMP
+ 284 0005348c MCUCOM_SIGNAL_POS_ANGLE
+ 285 000534bc MCUCOM_SIGNAL_POWER_NUM
+ 286 000534ec MCUCOM_SIGNAL_POWER_100
+ 287 0005351c MCUCOM_SIGNAL_BATTERY_TEMP
+ 288 0005354c MCUCOM_SIGNAL_POWER_BATT_VOLTAGE
+ 289 0005357c MCUCOM_SIGNAL_POWER_BATT_CURRENT
+ 290 000535ac MCUCOM_SIGNAL_POWER_CHARGING_TIME
+ 293 00053644 mcucom_signal_Requ_TestLED
+ 294 00053674 mcucom_signal_Requ_BTVersion
+ 295 000536a4 mcucom_signal_Requ_TestBTDevice
+ 296 000536d4 mcucom_signal_Requ_BTVersion960
+ 300 0005378c mcucom_signal_camera_status
+ 307 000538c4 mcucom_signal_update_setitem4_ride_eggs_notice
+ 308 000538f4 mcucom_signal_auto_shutdown
+ 309 00053924 mcucom_signal_powerDown_charger
+ 310 00053954 mcucom_signal_pop_password_set_status
+ 311 00053984 mcucom_signal_pop_abs_fault_ui
+ 312 000539b4 mcucom_signal_pop_Please_pullout_gun
+ 313 000539e4 mcucom_signal_pop_Please_startKey_run
+ 314 00053a14 mcucom_signal_wifi_status
+ 315 00053a44 mcucom_signal_BTDeInit_status
+ 321 00053b50 mcucom_signal_update_soundEffect_file
+```
+
+## [script] /tmp/faultx.py
+```python
+import sys, struct, re, json
+from elfutil import ELF
+from capstone import *
+p=sys.argv[1]; start=int(sys.argv[2],16); end=int(sys.argv[3],16)
+e=ELF(p)
+sym_by_addr={}
+for v,nm,t in e.syms: sym_by_addr.setdefault(v & ~1, nm)
+slot2={}
+for secn in ('.rel.plt','.rel.dyn'):
+    s=e.byname.get(secn)
+    if not s: continue
+    for i in range(s['size']//8):
+        off=s['off']+i*8
+        r_off,r_info=struct.unpack_from('<II',e.d,off)
+        t=r_info&0xff; sym=r_info>>8
+        if sym<len(e.syms): slot2[r_off]=(e.syms[sym][1],t)
+def short(n):
+    if not n: return None
+    n=re.sub(r'^_ZN12MCUCOMModule','',n); n=re.sub(r'Ei$','',n); n=re.sub(r'^_Z','',n)
+    return n
+def cstr(v):
+    o=e.v2o(v)
+    if o is None: return None
+    i=e.d.find(b'\x00',o)
+    if i<0 or i-o>300: return None
+    try: return e.d[o:i].decode('utf-8')
+    except: return None
+md=Cs(CS_ARCH_ARM, CS_MODE_THUMB|CS_MODE_LITTLE_ENDIAN)
+ins=list(md.disasm(e.read(start,end-start),start))
+# find r7 base: ldr r7,[pc,#imm] ; add r7,pc
+r7base=None
+for i,x in enumerate(ins):
+    m=re.match(r'^r7, \[pc, #(0x[0-9a-f]+|\d+)\]$',x.op_str)
+    if x.mnemonic.startswith('ldr') and m:
+        v=e.u32(((x.address+4)&~3)+int(m.group(1),0))
+        for y in ins[i+1:i+4]:
+            if y.mnemonic.startswith('add') and y.op_str.strip()=='r7, pc':
+                r7base=(v+(y.address+4))&0xffffffff; break
+        break
+sys.stderr.write('r7base=%s\n'%(hex(r7base) if r7base else None))
+regs={}; cur={}; rows=[]
+for x in ins:
+    a=x.address; mn=x.mnemonic; o=x.op_str
+    m=re.match(r'^(r\d+|sb|sl|fp|ip|r8), \[pc, #(0x[0-9a-f]+|\d+)\]$',o)
+    if mn.startswith('ldr') and m: regs[m.group(1)]=('LIT', e.u32(((a+4)&~3)+int(m.group(2),0)), a); continue
+    m=re.match(r'^(r\d+|sb|sl|fp|ip|r8), #(0x[0-9a-f]+|\d+)$',o)
+    if mn in ('movs','mov.w','mov','movw') and m: regs[m.group(1)]=('IMM', int(m.group(2),0), a); continue
+    if mn in ('add','add.w','adds') and o.endswith(', pc'):
+        r0=o.split(',')[0].strip(); v=regs.get(r0)
+        if v and v[0]=='LIT': regs[r0]=('ADR',(v[1]+(a+4))&0xffffffff,v[2])
+        continue
+    m=re.match(r'^r3, \[(\w+), r3\]$',o)
+    if mn=='ldr' and m:
+        off=regs.get('r3')
+        if r7base is not None and off and off[0] in ('IMM','LIT'):
+            slot=(r7base+off[1])&0xffffffff
+            cur['slot']=slot
+            vv=e.u32(slot)
+            r_=e.reloc.get(slot)
+            if r_ and r_[1] < len(e.syms): cur['sym']=short(e.syms[r_[1]][1])
+            elif vv: cur['sym']=short(e.name_at(vv))
+        else: cur['indirect']=True
+        continue
+    m=re.match(r'^r2, \[(r4|\w+), #(0x[0-9a-f]+|\d+)\]$',o)
+    if mn.startswith('ldrb') and m: cur['byte_off']=int(m.group(2),0); continue
+    m=re.match(r'^r2, r2, #(\d+), #(\d+)$',o)
+    if mn=='ubfx' and m: cur['shift']=int(m.group(1)); continue
+    m=re.match(r'^r2, r2, #(\d+)$',o)
+    if mn in ('lsrs','lsr.w','asrs','asr.w') and m: cur['shift']=int(m.group(1)); continue
+    m=re.match(r'^r2, (\w+)$',o)
+    if mn in ('ands','and','ands.w','and.w') and m:
+        v=regs.get(m.group(1))
+        if v and v[0]=='IMM' and v[1]==1: cur['shift']=0
+        continue
+    if mn.startswith('str'):
+        parts=[q.strip() for q in o.split(',')]
+        for pi in range(len(parts)-1):
+            if parts[pi] in ('r3','r1','r2') and parts[pi+1].startswith('[sp'):
+                v=regs.get(parts[pi])
+                if v and v[0]=='ADR':
+                    s=cstr(v[1])
+                    if s:
+                        if re.match(r'^[A-Za-z][A-Za-z0-9_]*\.[A-Za-z0-9_]{2,}$', s): cur['name']=s
+                        else: cur.setdefault('raw',[]).append(s[:50])
+                break
+        continue
+    if mn in ('blx','bl'):
+        if '0x1e73c' in o: rows.append(dict(kind='BIT', addr=a, **cur)); cur={}
+        elif '0x1d84c' in o: rows.append(dict(kind='INT', addr=a, **cur)); cur={}
+        continue
+json.dump(rows, open(sys.argv[4],'w'), indent=0)
+for r in rows:
+    print('%-8s %-4s byte=%-4s shift=%-4s slot=%-9s %-46s %-42s %s'%('0x%06x'%r['addr'],r['kind'],r.get('byte_off'),r.get('shift'),hex(r['slot']) if r.get('slot') else '-',r.get('name') or '',r.get('sym') or '', ','.join(r.get('raw',[]))))```
+
+## [script] /tmp/mktable.py
+```python
+import json,re,sys,subprocess
+rows=json.load(open('/tmp/faultlist.json'))
+c=open(sys.argv[1],encoding='utf-8',errors='replace').read().split(chr(10))
+lines=[i+1 for i,l in enumerate(c) if 31855<=i+1<=32110 and 'checkUint8AndEmitSignalIntWithBit' in l]
+ids={}
+for l in open('/tmp/sigid2.txt'):
+    p=l.split()
+    if len(p)>=3: ids[p[2]]=p[0]
+out=[]
+used=set()
+out.append('| # | payload字节 | bit | 点号信号名 | MCUCOM_SIGNAL | 通知ID | 真实地址 | .c 行 |')
+out.append('|---|---|---|---|---|---|---|---|')
+for k,(r,ln) in enumerate(zip(rows,lines)):
+    sym=(r.get('sym') or '').lstrip('0123456789')
+    tid=ids.get(sym,'?')
+    out.append('| %d | %d | %d | %s | %s | %s | 0x%06x | %d |'%(k+1, r['byte_off']-0x7c, r['shift'], r.get('name') or '', sym, tid, r['addr'], ln))
+print(chr(10).join(out))```
+
+## [script] /tmp/faultverify.py
+```python
+import sys, struct, re
+from elfutil import ELF
+from capstone import *
+e=ELF(sys.argv[1])
+start=int(sys.argv[2],16); end=int(sys.argv[3],16)
+md=Cs(CS_ARCH_ARM, CS_MODE_THUMB|CS_MODE_LITTLE_ENDIAN)
+ins=list(md.disasm(e.read(start,end-start),start))
+# index blx 0x1e73c positions
+marks=[i for i,x in enumerate(ins) if x.mnemonic.startswith('bl') and '0x1e73c' in x.op_str]
+print('WithBit calls:',len(marks))
+for mi in marks:
+    byte=None; bit=None
+    for x in reversed(ins[max(0,mi-12):mi]):
+        m=re.match(r'^r2, \[(\w+), #(0x[0-9a-f]+|\d+)\]$', x.op_str)
+        if byte is None and x.mnemonic.startswith('ldrb') and m:
+            byte=int(m.group(2),0); continue
+        m=re.match(r'^r2, r2, #(\d+), #(\d+)$', x.op_str)
+        if bit is None and x.mnemonic=='ubfx' and m:
+            bit=int(m.group(1)); continue
+        m=re.match(r'^r2, r2, #(\d+)$', x.op_str)
+        if bit is None and x.mnemonic.startswith('lsr') and m: bit=int(m.group(1)); continue
+    print('%08x byte=%s(0x%s) bit=%s'%(ins[mi].address, byte, hex(byte) if byte else '?', bit))```
+
+## [script] /tmp/sigid2.py
+```python
+import sys, struct, re, json
+from capstone import *
+from elfutil import ELF
+e=ELF(sys.argv[1])
+md=Cs(CS_ARCH_ARM, CS_MODE_THUMB|CS_MODE_LITTLE_ENDIAN)
+def dem(n):
+    m=re.match(r'_ZN12MCUCOMModule(\d+)(.*)Ei$', n)
+    return m.group(2) if m else None
+sigs=[]
+for v,nm,t in e.syms:
+    if t!=2: continue
+    d=dem(nm)
+    if d: sigs.append((v & ~1, d, nm))
+res={}
+for v,d,nm in sigs:
+    ins=list(md.disasm(e.read(v, 0x40), v))
+    last=None
+    for x in ins:
+        if x.mnemonic.startswith('mov') and x.op_str.startswith('r2, #'):
+            last=int(x.op_str.split('#')[1],0)
+        if x.mnemonic in ('blx','bl'):
+            res[d]=(last, v); break
+print('thunks', len(sigs), 'resolved', len(res), file=sys.stderr)
+items=sorted(res.items(), key=lambda kv: (kv[1][0] if kv[1][0] is not None else -1, kv[0]))
+for k,(idx,v) in items: print('%4s %08x %s'%(idx if idx is not None else '-', v, k))```
+
+```json
+[
+{
+"kind": "BIT",
+"addr": 229744,
+"name": "fault_list.battery_over_voltage",
+"raw": [
+"void MCUCOMModule::mcucom_rx_fault_list_handle(std",
+"default"
+],
+"byte_off": 124,
+"shift": 7,
+"slot": 561404,
+"sym": "34MCUCOM_SIGNAL_BATTERY_OVER_VOLTAGE"
+},
+{
+"kind": "BIT",
+"addr": 229784,
+"byte_off": 124,
+"slot": 561688,
+"sym": "17MCUCOM_SIGNAL_MOS",
+"shift": 6,
+"name": "fault_list.mos"
+},
+{
+"kind": "BIT",
+"addr": 229826,
+"byte_off": 124,
+"slot": 561444,
+"sym": "24MCUCOM_SIGNAL_MCU_DRIVER",
+"shift": 5,
+"name": "fault_list.mcu_driver"
+},
+{
+"kind": "BIT",
+"addr": 229868,
+"byte_off": 124,
+"slot": 561304,
+
+```

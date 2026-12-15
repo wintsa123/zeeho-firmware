@@ -1,0 +1,627 @@
+[
+{
+"kind": "BIT",
+"addr": 229744,
+"name": "fault_list.battery_over_voltage",
+"raw": [
+"void MCUCOMModule::mcucom_rx_fault_list_handle(std",
+"default"
+],
+"byte_off": 124,
+"shift": 7,
+"slot": 561404,
+"sym": "34MCUCOM_SIGNAL_BATTERY_OVER_VOLTAGE"
+},
+{
+"kind": "BIT",
+"addr": 229784,
+"byte_off": 124,
+"slot": 561688,
+"sym": "17MCUCOM_SIGNAL_MOS",
+"shift": 6,
+"name": "fault_list.mos"
+},
+{
+"kind": "BIT",
+"addr": 229826,
+"byte_off": 124,
+"slot": 561444,
+"sym": "24MCUCOM_SIGNAL_MCU_DRIVER",
+"shift": 5,
+"name": "fault_list.mcu_driver"
+},
+{
+"kind": "BIT",
+"addr": 229868,
+"byte_off": 124,
+"slot": 561304,
+"sym": "34MCUCOM_SIGNAL_MCU_OVER_TEMPERATURE",
+"shift": 4,
+"name": "fault_list.mcu_over_temperature"
+},
+{
+"kind": "BIT",
+"addr": 229908,
+"byte_off": 124,
+"slot": 562444,
+"sym": "30MCUCOM_SIGNAL_MCU_OVER_VOLTAGE",
+"shift": 3,
+"name": "fault_list.mcu_over_voltage"
+},
+{
+"kind": "BIT",
+"addr": 229950,
+"byte_off": 124,
+"slot": 562440,
+"sym": "31MCUCOM_SIGNAL_MCU_UNDER_VOLTAGE",
+"shift": 2,
+"name": "fault_list.mcu_under_voltage"
+},
+{
+"kind": "BIT",
+"addr": 229990,
+"byte_off": 124,
+"slot": 562496,
+"sym": "30MCUCOM_SIGNAL_MOTOR_PHASE_LOSS",
+"shift": 1,
+"name": "fault_list.motor_phase_loss"
+},
+{
+"kind": "BIT",
+"addr": 230028,
+"byte_off": 124,
+"slot": 563116,
+"sym": "35MCUCOM_SIGNAL_MOTOR_POSITION_SENSOR",
+"shift": 0,
+"name": "fault_list.motor_position_sensor"
+},
+{
+"kind": "BIT",
+"addr": 230068,
+"byte_off": 125,
+"slot": 562104,
+"sym": "28MCUCOM_SIGNAL_MOTOR_STALLING",
+"shift": 7,
+"name": "fault_list.motor_stalling"
+},
+{
+"kind": "BIT",
+"addr": 230108,
+"byte_off": 125,
+"slot": 562036,
+"sym": "36MCUCOM_SIGNAL_MOTOR_OVER_TEMPERATURE",
+"shift": 6,
+"name": "fault_list.motor_over_temperature"
+},
+{
+"kind": "BIT",
+"addr": 230150,
+"byte_off": 125,
+"slot": 562588,
+"sym": "25MCUCOM_SIGNAL_TURN_AROUND",
+"shift": 5,
+"name": "fault_list.turn_around"
+},
+{
+"kind": "BIT",
+"addr": 230192,
+"byte_off": 125,
+"slot": 562572,
+"sym": "30MCUCOM_SIGNAL_MOTOR_SELF_STUDY",
+"shift": 4,
+"name": "fault_list.motor_self_study"
+},
+{
+"kind": "BIT",
+"addr": 230232,
+"byte_off": 125,
+"slot": 561708,
+"sym": "36MCUCOM_SIGNAL_CONTROLLER_OVERCURRENT",
+"shift": 3,
+"name": "fault_list.controller_overcurrent"
+},
+{
+"kind": "BIT",
+"addr": 230274,
+"byte_off": 125,
+"slot": 561576,
+"sym": "30MCUCOM_SIGNAL_MOTOR_OVER_SPEED",
+"shift": 2,
+"name": "fault_list.motor_over_speed"
+},
+{
+"kind": "BIT",
+"addr": 230314,
+"byte_off": 125,
+"slot": 563092,
+"sym": "30MCUCOM_SIGNAL_POWERON_SELFTEST",
+"shift": 1,
+"name": "fault_list.poweron_selftest"
+},
+{
+"kind": "BIT",
+"addr": 230356,
+"byte_off": 125,
+"slot": 562636,
+"sym": "39MCUCOM_SIGNAL_MCU_OVER_TEMPERATURE_WARN",
+"shift": 0,
+"name": "fault_list.mcu_over_temperature_warn"
+},
+{
+"kind": "BIT",
+"addr": 230396,
+"byte_off": 126,
+"slot": 562564,
+"sym": "41MCUCOM_SIGNAL_MOTOR_OVER_TEMPERATURE_WARN",
+"shift": 7,
+"name": "fault_list.motor_over_temperature_warn"
+},
+{
+"kind": "BIT",
+"addr": 230436,
+"byte_off": 126,
+"slot": 561684,
+"sym": "36MCUCOM_SIGNAL_MCU_UNDER_VOLTAGE_WARN",
+"shift": 6,
+"name": "fault_list.mcu_under_voltage_warn"
+},
+{
+"kind": "BIT",
+"addr": 230478,
+"byte_off": 126,
+"slot": 561516,
+"sym": "32MCUCOM_SIGNAL_TBOX_COMMUNICATION",
+"shift": 5,
+"name": "fault_list.tbox_communication"
+},
+{
+"kind": "BIT",
+"addr": 230520,
+"byte_off": 126,
+"slot": 562248,
+"sym": "30MCUCOM_SIGNAL_RADAR_OBSTRUCTED",
+"shift": 4,
+"name": "fault_list.radar_obstructed"
+},
+{
+"kind": "BIT",
+"addr": 230560,
+"byte_off": 126,
+"slot": 562176,
+"sym": "34MCUCOM_SIGNAL_RADAR_NOT_CALIBRATED",
+"shift": 3,
+"name": "fault_list.radar_not_calibrated"
+},
+{
+"kind": "BIT",
+"addr": 230602,
+"byte_off": 126,
+"slot": 562932,
+"sym": "36MCUCOM_SIGNAL_LEFT_LED_SHORT_CIRCUIT",
+"shift": 2,
+"name": "fault_list.left_led_short_circuit"
+},
+{
+"kind": "BIT",
+"addr": 230642,
+"byte_off": 126,
+"slot": 562504,
+"sym": "35MCUCOM_SIGNAL_LEFT_LED_OPEN_CIRCUIT",
+"shift": 1,
+"name": "fault_list.left_led_open_circuit"
+},
+{
+"kind": "BIT",
+"addr": 230684,
+"byte_off": 126,
+"slot": 562960,
+"sym": "37MCUCOM_SIGNAL_RIGHT_LED_SHORT_CIRCUIT",
+"shift": 0,
+"name": "fault_list.right_led_short_circuit"
+},
+{
+"kind": "BIT",
+"addr": 230724,
+"byte_off": 127,
+"slot": 561460,
+"sym": "36MCUCOM_SIGNAL_RIGHT_LED_OPEN_CIRCUIT",
+"shift": 7,
+"name": "fault_list.right_led_open_circuit"
+},
+{
+"kind": "BIT",
+"addr": 230764,
+"byte_off": 127,
+"slot": 563256,
+"sym": "34MCUCOM_SIGNAL_BUZZER_SHORT_CIRCUIT",
+"shift": 6,
+"name": "fault_list.buzzer_short_circuit"
+},
+{
+"kind": "BIT",
+"addr": 230806,
+"byte_off": 127,
+"slot": 562072,
+"sym": "28MCUCOM_SIGNAL_HARDWARE_FAULT",
+"shift": 5,
+"name": "fault_list.hardware_fault"
+},
+{
+"kind": "BIT",
+"addr": 230848,
+"byte_off": 127,
+"slot": 561676,
+"sym": "30MCUCOM_SIGNAL_HIGH_TEMPERATURE",
+"shift": 4,
+"name": "fault_list.high_temperature"
+},
+{
+"kind": "BIT",
+"addr": 230888,
+"byte_off": 127,
+"slot": 563104,
+"sym": "36MCUCOM_SIGNAL_INSTRUMENT_COMMUNICATE",
+"shift": 3,
+"name": "fault_list.instrument_communicate"
+},
+{
+"kind": "BIT",
+"addr": 230930,
+"byte_off": 127,
+"slot": 562836,
+"sym": "29MCUCOM_SIGNAL_MCU_CONMUNICATE",
+"shift": 2,
+"name": "fault_list.mcu_communicate"
+},
+{
+"kind": "BIT",
+"addr": 230970,
+"byte_off": 127,
+"slot": 561568,
+"sym": "36MCUCOM_SIGNAL_SELF_CHECK_ABNORMALITY",
+"shift": 1,
+"name": "fault_list.self_check_abnormality"
+},
+{
+"kind": "BIT",
+"addr": 231012,
+"byte_off": 127,
+"slot": 562324,
+"sym": "32MCUCOM_SIGNAL_SUPPLY_VOLTAGE_LOW",
+"shift": 0,
+"name": "fault_list.supply_voltage_low"
+},
+{
+"kind": "BIT",
+"addr": 231052,
+"byte_off": 128,
+"slot": 562044,
+"sym": "33MCUCOM_SIGNAL_SUPPLY_VOLTAGE_HIGH",
+"shift": 7,
+"name": "fault_list.supply_voltage_high"
+},
+{
+"kind": "BIT",
+"addr": 231092,
+"byte_off": 128,
+"slot": 562700,
+"sym": "29MCUCOM_SIGNAL_BMS_COMMUNICATE",
+"shift": 6,
+"name": "fault_list.bms_communicate"
+},
+{
+"kind": "BIT",
+"addr": 231134,
+"byte_off": 128,
+"slot": 563008,
+"sym": "32MCUCOM_SIGNAL_SEAT_CUSHION_READY",
+"shift": 5,
+"name": "fault_list.seat_cushion_ready"
+},
+{
+"kind": "BIT",
+"addr": 231176,
+"byte_off": 128,
+"slot": 563112,
+"sym": "23MCUCOM_SIGNAL_MCU_FAULT",
+"shift": 4,
+"name": "fault_list.mcu_fault"
+},
+{
+"kind": "BIT",
+"addr": 231216,
+"byte_off": 128,
+"slot": 561780,
+"sym": "29MCUCOM_SIGNAL_BRS_COMMUNICATE",
+"shift": 3,
+"name": "fault_list.brs_communicate"
+},
+{
+"kind": "BIT",
+"addr": 231258,
+"byte_off": 128,
+"slot": 563208,
+"sym": "22MCUCOM_SIGNAL_TBOX_BLE",
+"shift": 2,
+"name": "fault_list.tbox_ble"
+},
+{
+"kind": "BIT",
+"addr": 231298,
+"byte_off": 128,
+"slot": 562492,
+"sym": "22MCUCOM_SIGNAL_TBOX_LTE",
+"shift": 1,
+"name": "fault_list.tbox_lte"
+},
+{
+"kind": "BIT",
+"addr": 231340,
+"byte_off": 128,
+"slot": 562244,
+"sym": "27MCUCOM_SIGNAL_TBOX_POSITION",
+"shift": 0,
+"name": "fault_list.tbox_position"
+},
+{
+"kind": "BIT",
+"addr": 231380,
+"byte_off": 129,
+"slot": 561472,
+"sym": "31MCUCOM_SIGNAL_TBOX_FLASH_MEMORY",
+"shift": 7,
+"name": "fault_list.tbox_flash_memory"
+},
+{
+"kind": "BIT",
+"addr": 231420,
+"byte_off": 129,
+"slot": 561948,
+"sym": "33MCUCOM_SIGNAL_TBOX_BACKUP_BATTERY",
+"shift": 6,
+"name": "fault_list.tbox_backup_battery"
+},
+{
+"kind": "BIT",
+"addr": 231462,
+"byte_off": 129,
+"slot": 562100,
+"sym": "22MCUCOM_SIGNAL_TBOX_SIM",
+"shift": 5,
+"name": "fault_list.tbox_sim"
+},
+{
+"kind": "BIT",
+"addr": 231504,
+"byte_off": 129,
+"slot": 562476,
+"sym": "36MCUCOM_SIGNAL_FRONT_LEFT_TRUN_SIGNAL",
+"shift": 4,
+"name": "fault_list.front_left_turn_signal"
+},
+{
+"kind": "BIT",
+"addr": 231544,
+"byte_off": 129,
+"slot": 561980,
+"sym": "37MCUCOM_SIGNAL_FRONT_RIGHT_TRUN_SIGNAL",
+"shift": 3,
+"name": "fault_list.front_right_turn_signal"
+},
+{
+"kind": "BIT",
+"addr": 231586,
+"byte_off": 129,
+"slot": 562412,
+"sym": "35MCUCOM_SIGNAL_REAR_LEFT_TRUN_SIGNAL",
+"shift": 2,
+"name": "fault_list.rear_left_turn_signal"
+},
+{
+"kind": "BIT",
+"addr": 231626,
+"byte_off": 129,
+"slot": 562768,
+"sym": "36MCUCOM_SIGNAL_REAR_RIGHT_TRUN_SIGNAL",
+"shift": 1,
+"name": "fault_list.rear_right_turn_signal"
+},
+{
+"kind": "BIT",
+"addr": 231668,
+"byte_off": 129,
+"slot": 563132,
+"sym": "22MCUCOM_SIGNAL_LOW_BEAM",
+"shift": 0,
+"name": "fault_list.low_beam"
+},
+{
+"kind": "BIT",
+"addr": 231708,
+"byte_off": 130,
+"slot": 562460,
+"sym": "23MCUCOM_SIGNAL_HIGH_BEAM",
+"shift": 7,
+"name": "fault_list.high_beam"
+},
+{
+"kind": "BIT",
+"addr": 231748,
+"byte_off": 130,
+"slot": 561520,
+"sym": "30MCUCOM_SIGNAL_LEFT_TRUN_SIGNAL",
+"shift": 6,
+"name": "fault_list.left_turn_signal"
+},
+{
+"kind": "BIT",
+"addr": 231790,
+"byte_off": 130,
+"slot": 561252,
+"sym": "31MCUCOM_SIGNAL_RIGHT_TRUN_SIGNAL",
+"shift": 5,
+"name": "fault_list.right_turn_signal"
+},
+{
+"kind": "BIT",
+"addr": 231832,
+"byte_off": 130,
+"slot": 562864,
+"sym": "25MCUCOM_SIGNAL_BRAKE_LIGHT",
+"shift": 4,
+"name": "fault_list.brake_light"
+},
+{
+"kind": "BIT",
+"addr": 231872,
+"byte_off": 130,
+"slot": 561840,
+"sym": "28MCUCOM_SIGNAL_POSITION_LIGHT",
+"shift": 3,
+"name": "fault_list.position_light"
+},
+{
+"kind": "BIT",
+"addr": 231914,
+"byte_off": 130,
+"slot": 563148,
+"sym": "43MCUCOM_SIGNAL_DRIVING_DISCHARGE_OVERCURRENT",
+"shift": 2,
+"name": "fault_list.driving_discharge_overcurrent"
+},
+{
+"kind": "BIT",
+"addr": 231954,
+"byte_off": 130,
+"slot": 562068,
+"sym": "37MCUCOM_SIGNAL_AC_CHARGING_OVERCURRENT",
+"shift": 1,
+"name": "fault_list.ac_charging_overcurrent"
+},
+{
+"kind": "BIT",
+"addr": 231996,
+"byte_off": 130,
+"slot": 562948,
+"sym": "42MCUCOM_SIGNAL_DRIVING_CHARGING_OVERCURRENT",
+"shift": 0,
+"name": "fault_list.driving_charging_overcurrent"
+},
+{
+"kind": "BIT",
+"addr": 232032,
+"byte_off": 131,
+"slot": 561908,
+"sym": "37MCUCOM_SIGNAL_BATTERY_LOW_TEMPERATURE",
+"shift": 7,
+"name": "fault_list.battery_low_temperature"
+},
+{
+"kind": "BIT",
+"addr": 232068,
+"byte_off": 131,
+"slot": 561852,
+"sym": "38MCUCOM_SIGNAL_BATTERY_HIGH_TEMPERATURE",
+"shift": 6,
+"name": "fault_list.battery_high_temperature"
+},
+{
+"kind": "BIT",
+"addr": 232106,
+"byte_off": 131,
+"slot": 561488,
+"sym": "33MCUCOM_SIGNAL_BATTERY_LOW_VOLTAGE",
+"shift": 5,
+"name": "fault_list.battery_low_voltage"
+},
+{
+"kind": "BIT",
+"addr": 232142,
+"byte_off": 131,
+"slot": 561320,
+"sym": "36MCUCOM_SIGNAL_BATTERY_VOLTAGE_UNEVEN",
+"shift": 3,
+"name": "fault_list.battery_voltage_uneven"
+},
+{
+"kind": "BIT",
+"addr": 232180,
+"byte_off": 131,
+"slot": 561964,
+"sym": "40MCUCOM_SIGNAL_BATTERY_TEMPERATURE_UNEVEN",
+"shift": 2,
+"name": "fault_list.battery_temperature_uneven"
+},
+{
+"kind": "BIT",
+"addr": 232216,
+"byte_off": 131,
+"slot": 563000,
+"sym": "31MCUCOM_SIGNAL_HOT_RUNAWAY_ALARM",
+"shift": 1,
+"name": "fault_list.hot_runaway_alarm"
+},
+{
+"kind": "BIT",
+"addr": 232252,
+"byte_off": 132,
+"slot": 561736,
+"sym": "33MCUCOM_SIGNAL_MAIN_POSITIVE_RELAY",
+"shift": 6,
+"name": "fault_list.main_positive_relay"
+},
+{
+"kind": "BIT",
+"addr": 232290,
+"byte_off": 132,
+"slot": 563040,
+"sym": "50MCUCOM_SIGNAL_CELL_TEMPERATURE_SENSOR_OPEN_CIRCUIT",
+"shift": 5,
+"name": "fault_list.cell_temperature_sensor_open_circuit"
+},
+{
+"kind": "BIT",
+"addr": 232328,
+"byte_off": 132,
+"slot": 561540,
+"sym": "51MCUCOM_SIGNAL_CELL_TEMPERATURE_SENSOR_SHORT_CIRCUIT",
+"shift": 4,
+"name": "fault_list.cell_temperature_sensor_short_circuit"
+},
+{
+"kind": "BIT",
+"addr": 232364,
+"byte_off": 132,
+"slot": 561236,
+"sym": "32MCUCOM_SIGNAL_PRE_CHARGING_RELAY",
+"shift": 3,
+"name": "fault_list.pre_charging_relay"
+},
+{
+"kind": "BIT",
+"addr": 232402,
+"byte_off": 132,
+"slot": 562144,
+"sym": "39MCUCOM_SIGNAL_OBC_PORT_OVER_TEMPERATURE",
+"shift": 2,
+"name": "fault_list.obc_port_over_temperature"
+},
+{
+"kind": "BIT",
+"addr": 232438,
+"byte_off": 132,
+"slot": 562880,
+"sym": "48MCUCOM_SIGNAL_FRONT_TIRE_PRESSURE_SENSOR_FAILURE",
+"shift": 1,
+"name": "fault_list.front_tire_pressure_sensor_failure"
+},
+{
+"kind": "BIT",
+"addr": 232472,
+"byte_off": 132,
+"slot": 561984,
+"sym": "47MCUCOM_SIGNAL_REAR_TIRE_PRESSURE_SENSOR_FAILURE",
+"shift": 0,
+"name": "fault_list.rear_tire_pressure_sensor_failure"
+}
+]
