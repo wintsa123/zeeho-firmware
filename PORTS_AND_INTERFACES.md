@@ -96,6 +96,71 @@
 - 相关符号（`libapis.so.1.0.0` 导出）：`CmdSocketClient::wallpaperStartMessage`、`wirtewallpaperData`、`wallpaperEndMessage`、`wallpaperVerifyMessage`、`wallpaperVerifyMessageAck`、`endWallpaperByIndex`、`startWallpaperByIndex`、`unZIPWallPaperFile`、`getWallpaperPath`、`checkWallpaperStorage`、`checkWallpaperSetRequirements`、`slots_recvWallPaperVerifyAckTimeout`、`signalStartWallpaper`、`signalUseWallpaper`、`sendCustomWallpaperTransferResp`、`stopWallPaperVerifyAckTimer`。
 - 该端口同时承载 OTA 包传输（`signalStartOta`/`signalDownloadProgress`/`signalPrepareTransferData` 等信号挂在同一 `LinkPhoneManager` 上），所以“壁纸”与“OTA 升级”共用一条 TCP 连接通道，不是两个独立服务。
 
+### TCP 10950 消息格式
+
+每条报文由 **10 字节协议头** + 负载组成，头部由 `SocketClient::proHead` [0x4914a.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4914a.c) 解析，`rectData` [0x4f87c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4f87c.c) 判定 `长度 > 9` 才处理：
+
+| 偏移 | 长度 | 含义 |
+| --- | --- | --- |
+| 0 | 2 | 保留；**第 2 字节非 0 时整包丢弃** |
+| 2 | 4 | 消息类型（大端 u32） |
+| 6 | 4 | 负载长度（大端 u32） |
+| 10 | N | 负载（Wallpaper/OTA 数据块时为裸文件分片） |
+
+消息类型按高位区分方向：`0x1000_00xx` 为**手机 → 车机**下发/请求，`0x8000_00xx` 为**车机 → 手机**应答/上报。
+
+### 手机 → 车机（下发接口全集）
+
+分派表即 `CmdObserver::rectData` 的 `switch`（[0x4f87c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4f87c.c)），共 **12 个已解出的入站类型**，其余值直接返回丢弃：
+
+| 类型 | 处理函数 | 语义 |
+| --- | --- | --- |
+| `0x10000001` | `otaStartMessage` [0x4d5d4.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4d5d4.c) | OTA 开始：解析 fileName/md5/fileSize，建 `/media/flash/userdata/update.zip` 流，校验空间与升级前置条件 |
+| `0x10000002` | `otaPrepareTransferMessage` [0x4dbec.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4dbec.c) | OTA 传输准备：置位传输标志，按结果增删自动关机定时器 |
+| `0x10000003` | `otaEndMessage` [0x4df8c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4df8c.c) | OTA 结束：校验整包 MD5、解压、校验 `GEMINI_PACK.BIN`、检查车辆状态后进入升级 |
+| `0x10000005` | 内联写块（等价 `wirteOtaData` [0x4b69c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4b69c.c)） | OTA 数据块：累加已收长度、按 5% 步进回进度、`fwrite` 到 `this+0x40` 的 update.zip 流；收满触发 `endOta` |
+| `0x10000006` | `otaDownloadProgressMessage` [0x4d9e4.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4d9e4.c) | 手机侧下载进度上报，转发给 UI（前置未通过则丢弃） |
+| `0x10000007` | `otaCancelOtaReqMessage` [0x4e578.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4e578.c) | 取消 OTA 请求 |
+| `0x10000011` | `versionMessage` [0x4e69c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4e69c.c) | 版本查询：读 `persist.sys.vin` 与型号/项目代码环境变量回报版本 |
+| `0x10000043` | `wallpaperStartMessage` [0x4eb04.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4eb04.c) | 壁纸传输开始：解析 fileName/wallpaperNum/md5/fileSize/displayWallpaperSet |
+| `0x10000044` | 内联写块（等价 `wirtewallpaperData` [0x4ce54.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4ce54.c)） | 壁纸数据块：按 5% 步进回进度、`fwrite` 到 `this+0x130` 的 `<编号>.zip` 流；收满调用 `endWallpaperByIndex` |
+| `0x10000045` | `wallpaperEndMessage` [0x4f418.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4f418.c) | 壁纸传输结束：校验 MD5 → 删旧目录 → `unzip` → 发“使用壁纸”信号 → 删 zip → 发校验询问并起应答定时器 |
+| `0x80000004` | `otaVerifyMessageAck` [0x4b614.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4b614.c) | 手机对车机 `0x10000004` 校验询问的应答（收到才继续升级） |
+| `0x80000046` | `wallpaperVerifyMessageAck` [0x4d54c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4d54c.c) | 手机对车机 `0x10000046` 校验询问的应答，清除重试定时器 |
+
+### 车机 → 手机（上报/请求接口）
+
+响应与主动上报由 `SocketClient::requestMsg` 发出，类型由各处理函数写死：
+
+| 类型 | 发起处 | 语义 |
+| --- | --- | --- |
+| `0x80000001` | `otaStartMessage` [0x4d5d4.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4d5d4.c) | OTA 开始应答（JSON `code`） |
+| `0x80000002` | `otaPrepareTransferMessage` [0x4dbec.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4dbec.c) | 传输准备应答（JSON `code`） |
+| `0x80000003` | `otaEndMessage` [0x4df8c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4df8c.c) | OTA 结束应答（JSON `code`） |
+| `0x10000004` | `otaVerifyMessage` [0x4dd94.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4dd94.c) | 请手机校验升级包；超时未收 ack 则重发（`slots_recvVerifyAckTimeout` [0x4de1c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4de1c.c)） |
+| `0x80000007` | `otaCancelOtaReqMessage` [0x4e578.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4e578.c) | 取消 OTA 应答（JSON `code`） |
+| `0x80000011` | `versionMessage` [0x4e69c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4e69c.c) | 版本应答（JSON `versionCode`/`vin`/`code`） |
+| `0x80000031` | `logMessage` [0x4e974.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4e974.c) | 日志上传：打包日志目录，回 `fileName`/`fileSize`；配合 `startLog` [0x4a828.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4a828.c) 起线程跑 `uploadFile` [0x4ab64.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4ab64.c) 分片回传 |
+| `0x80000043` | `wallpaperStartMessage` [0x4eb04.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4eb04.c) | 壁纸开始应答（JSON `code`） |
+| `0x80000045` | `wallpaperEndMessage` [0x4f418.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4f418.c) | 壁纸结束应答（JSON `code`） |
+| `0x10000046` | `wallpaperVerifyMessage` [0x4f204.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4f204.c) | 请手机校验壁纸包；`slots_recvWallPaperVerifyAckTimeout` [0x4f28c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4f28c.c) 重发上限 11 次 |
+
+### 通道上的文件落点
+
+`libapis` 全部绝对路径串（`grep '"' functions/*.c`）显示这条通道只落地以下几个位置，无其它目录写入：
+
+- `/media/flash/userdata/update.zip` — OTA 包（写流 `this+0x40`），结束后由 `unZIPPackage` [0x4b1bc.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4b1bc.c) 用 `/usr/bin/unzip` 解到 `/media/flash/userdata/`。
+- `/media/flash/userdata/wallpaper/<编号>.zip` → 解压出 `1_top.png`/`1_bot.png`/`1.png`/`2_1024_600.png`/`2.png`（写流 `this+0x130`）。
+- `/media/flash/userdata/GEMINI_PACK.BIN`（升级包校验目标，`OTAControl::verifyUpdateFile` [0x37918.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x37918.c)）、`/media/flash/userdata/GocBT960.bin`、`/media/flash/userdata/result.json`。
+- `/media/flash/nvm/{softap.conf,wpa_supplicant.conf,wpa_supplicant_wlan0.conf}` — WiFi 配置回写。
+- 设备节点：`/dev/cfmoto_cfcp`（`OTAControl::upgradeSystem` [0x38404.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x38404.c) 最多 3 次 `ioctl(0x4544)` 触发 CFCP 升级帧）、`/dev/ttyS4`。
+
+### 未确认项（10950 相关）
+
+- `logMessage` / `0x80000031` 与 `0x10000031`：`logMessage` 会发 `0x80000031` 请求，但 `rectData` 分派表里**没有** `0x10000031` 分支，0x10000031 在 `libapis` 全库常量普查中亦无使用点，因此日志上传属于**单向（车机 → 手机）**还是另有接收路径未确认。
+- `0x10000000`、`0x10000013`、`0x10000031`、`0x10000046` 这几个值在常量扫描中出现过，但只有 `0x10000044`/`0x10000045`/`0x10000046` 能在函数体内找到明确语义；`0x1000000d`–`0x10000010` 属普通数值，与协议无关。
+- 数据块写入（`0x10000005`/`0x10000044`）在分派器内**内联实现**，没有独立 `MsgHead` 处理函数，所以带 `MsgHead` 形参的函数只有 13 个——这是为什么单看函数清单会漏掉数据块接口。
+
 ### 相关但不同的路径
 
 - EasyConnect 投屏侧：`libECSDK.so` 的 `P2CService::handleWallpaperAction` [0x10a564.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/b0708b8d70f296d4__libECSDK.so/functions/0x10a564.c) 与 `handleQueryWallpaperInfo` [0x10a4e4.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/b0708b8d70f296d4__libECSDK.so/functions/0x10a4e4.c) 分别用命令字 `0x20521`、`0x20511` 走 P2C 命令通道，回调为 `IECCallback::onECWallPaperAction`、`onECQueryWallPaperInfo`（同族实现见 `libECSDKFramework.so`、`libeasyconnectmodule.so`）；这条路径复用 EasyConnect 的既有连接，不新开端口。
