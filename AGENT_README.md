@@ -153,6 +153,14 @@ rg -n '待确认|截断|只读候选|conditional' firmware-decompiled --glob 'fu
 rg -n 'WARNING:|halt_' firmware-decompiled/ae5-25/SW.1.01.15/elf --glob '*.c' | head
 ```
 
+查蓝牙 BT960 / ATE 产测与 DFU：
+
+BT960（代码类名 `BT936Module`、`BT936Control`）只走 `/dev/ttyS4` 串口与 CFCP 属性，不占网络端口；串口 AT 命令表、ATE 产测流程、MCU 属性 `0x21709501` 至 `0x21709503`、`GocBT960.bin` DFU 与未确认点见 [端口与接口清单](PORTS_AND_INTERFACES.md) 的「蓝牙 BT960（BT936）」一节。
+
+```bash
+rg -n -i 'bt960|BT936Module|AT#TE|0x21709502|GocBT960' firmware-decompiled/ae5-25/SW.1.01.15/elf -g '*.c' | head
+```
+
 ## 更新与校验
 
 1. 修改正文前，先读原文件和该组件的 `decompile-index.json` 对应行；不要改已生成目录 README，直接改机器索引/正文后由生成器刷新。

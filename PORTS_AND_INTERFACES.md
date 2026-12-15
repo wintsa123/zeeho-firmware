@@ -181,6 +181,7 @@
 
 - `rootfs/etc/inittab` 在 `ttyS0` 上 respawn `/bin/sh`；`rootfs/init.rc:69` 定义 `service console /bin/sh`（root）。串口控制台/调试 shell 是本地物理接口，不是网络端口。
 - 蓝牙模块固定使用 `/dev/ttyS2`（`blueware.properties`：`UART_INTERFACE=/dev/ttyS2`，`UART_BAUDRATE=1500000`，`UART_FLOWCTL=1`，`VOICE_TYPE=PCM`；`BTEN_INTERFACE=/dev/sp_gpio,89`）；`btDefSetting.json` 给出 `serial_port=/dev/ttyS2`、`virtual_serial_port=/dev/goc_serial`、默认名称 `GOC-GBTS`、`simplePair=true`、`pairingCode=0000`、`btDiscoverableEnable=true`、`btEnable=true`、`maxPairDevSize=3`、`hid_enable=0`。芯片配置分别按 `blueware.properties` 的 `MODULE_TYPE=BW2231` 与 `btDefSetting.json` 的 `RTL8821CS` 标注，实际由 `chipcheck`/`btlib.ini` 分支加载对应驱动；默认配置值只表示出厂设置。
+- 另一路独立蓝牙模块 **BT960（代码名 BT936）** 走 `/dev/ttyS4`（8N1 115200）与 `AT#` 命令，含 ATE 产测和 `GocBT960.bin` DFU，详见下文「蓝牙 BT960（BT936）」专节；不占 TCP/UDP 端口。
 
 ### USB 与热插拔
 
@@ -202,8 +203,57 @@
 - 看门狗：`rootfs/sbin/start_wd.sh` 使用 `/dev/watchdog`，由 `init.rc` 的 `watchdog_pet` 服务运行。
 - 其它：`readbtchip`、`gocsdk`、`bluetooth_server`、`bt_init_client` 的服务脚本存在于 init.rc；多数为属性/启动链服务，未见自动产生新的 IP 端口。
 
+## 蓝牙 BT960（BT936）：串口 AT、ATE 产测与 DFU 升级
+
+BT960 是 AE5i 外挂蓝牙模块的型号/代号（代码里类名为 `BT936Module` / `BT936Control`，升级文件为 `/media/flash/userdata/GocBT960.bin`）。整条链路只走板内串口 `/dev/ttyS4` 和 CFCP 车辆属性，**不占 TCP/UDP 端口**，因此不新增端口总表行，归在「本地接口」。
+
+### 串口通道与 AT 命令
+
+- `BT936Control::bt_serial_open` [0x30cb8.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x30cb8.c) 打开 `/dev/ttyS4` 并配置为 raw、8N1、115200bps（失败打印日志返回 -1，成功 0）；`bt_serial_close` [0x30b84.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x30b84.c) 关闭句柄。AT 命令、版本查询和 DFU 都复用这条串口。
+- `BT936Control` 的 AT 命令全部经 `BT936Module` 的 `sent_command` 按 `AT#XX...\r\n` 发送（libbt936module.so）：
+
+| AT 命令 | 函数页面 | 用途 |
+| --- | --- | --- |
+| `AT#MM%s` | [0x19774.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a7d8397efe98f739__libbt936module.so/functions/0x19774.c) | 设置模块名称（setName） |
+| `AT#CV%s` | [0x19b7c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a7d8397efe98f739__libbt936module.so/functions/0x19b7c.c) | 删除配对（deletePaired） |
+| `AT#MN%s` | [0x1a19c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a7d8397efe98f739__libbt936module.so/functions/0x1a19c.c) | 设置 PIN（setPIN） |
+| `AT#AP%s%d` | [0x1a2d0.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a7d8397efe98f739__libbt936module.so/functions/0x1a2d0.c) | 配对请求（pairedRequest） |
+| `AT#CA%d` | [0x1a404.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a7d8397efe98f739__libbt936module.so/functions/0x1a404.c) | 可发现模式（setDiscoverMode） |
+| `AT#CB%d` | [0x1a668.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a7d8397efe98f739__libbt936module.so/functions/0x1a668.c) | 连接模式（setConnMode） |
+| `AT#CC%s` / `AT#DC%s` | [0x1a8cc.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a7d8397efe98f739__libbt936module.so/functions/0x1a8cc.c) | 连接耳机（connectHeadset） |
+| `AT#CD%s` | [0x1ab48.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a7d8397efe98f739__libbt936module.so/functions/0x1ab48.c) | 断开 HFP（disconnectHFP） |
+| `AT#AU%d` | [0x1ac7c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a7d8397efe98f739__libbt936module.so/functions/0x1ac7c.c) | 音频模式（AudioMode） |
+| `AT#OT%d` | [0x1b140.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a7d8397efe98f739__libbt936module.so/functions/0x1b140.c) | 启动 OTA（OTAUpdate） |
+| `AT#PN%d` | [0x1bbd8.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a7d8397efe98f739__libbt936module.so/functions/0x1bbd8.c) | 配对列表数量（setPairListCount） |
+| `AT#TE%d` | [0x1bc80.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a7d8397efe98f739__libbt936module.so/functions/0x1bc80.c) | 切换 ATE 产测模式（setATEMode） |
+
+### ATE 产测模式
+
+- **MCU/CFCP 入口**：`MCUCOMModule::parse_byte_vector_value` [0x5e138.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/ea7e5f26677355a8__libmcucommodule.so/functions/0x5e138.c) 按属性 ID 分派，与蓝牙 ATE 相关的三项为 `0x21709501`（普通蓝牙版本）、`0x21709502`（BT960 版本）、`0x21709503`（蓝牙设备连接测试），另有 `0x21709504` WiFi 版本、`0x21709506` 屏幕检查、`0x21709507` LED 检查、`0x21709510` 二维码。
+- **请求路径**：`mcucom_ATE_Requ_btVersion960` [0x4b440.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/ea7e5f26677355a8__libmcucommodule.so/functions/0x4b440.c) 取向量首字节并发出信号 `mcucom_signal_Requ_BTVersion960(int)` [0x636d4.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/ea7e5f26677355a8__libmcucommodule.so/functions/0x636d4.c)；`dashclustor_getMCUComModule_init` [0x2c23c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/ee98be23d0fa2930__libdashclustormodule.so/functions/0x2c23c.c) 把该信号接到仪表模块的槽，随后由 `DashClustorModule::ate_reqBtDeviceVersion960` [0x2ced4.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/ee98be23d0fa2930__libdashclustormodule.so/functions/0x2ced4.c) 经 `Api_BtDevice::get_device_bt960version` [0x3a8d4.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/ee98be23d0fa2930__libdashclustormodule.so/functions/0x3a8d4.c) 调 `BT936Module::getVersion` [0x1991c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a7d8397efe98f739__libbt936module.so/functions/0x1991c.c)（DFU 忙标志 `this[0x24]` 置位时直接返回 -1 并打印 `QA960 dfu upgradeing...`）。
+- **应答路径**：模块回调 `responseATEMode` [0x18f10.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a7d8397efe98f739__libbt936module.so/functions/0x18f10.c) / `bt936CallBackVersion` [0x1c5c0.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a7d8397efe98f739__libbt936module.so/functions/0x1c5c0.c) 经 QMetaObject 信号回到仪表模块（`m_signal_ateTestBtVersion960(QString)`），再进 `mcucom_ATE_Resp_btVersion960` [0x4c294.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/ea7e5f26677355a8__libmcucommodule.so/functions/0x4c294.c)：打印 `BT960Version:`，把版本字符串 UTF-8 写入 32 字节向量（不足补 0），用 `CfcpControl::setBytesVehiclePropValue(..., 0x21709502, 0, &vec)` 写回车辆属性。普通版本和测试结果分别走 [0x4bff8.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/ea7e5f26677355a8__libmcucommodule.so/functions/0x4bff8.c)（`0x21709501`）和 [0x4c164.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/ea7e5f26677355a8__libmcucommodule.so/functions/0x4c164.c)（`0x21709503`）。
+- **连接测试**：`mcucom_ATE_Requ_btDeviceTest` [0x4b4d8.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/ea7e5f26677355a8__libmcucommodule.so/functions/0x4b4d8.c) 触发 `ate_reqTestBtDeviceAny(int)` [0x2cc48.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/ee98be23d0fa2930__libdashclustormodule.so/functions/0x2cc48.c)。参数为 1 时状态 `this+0x4f4` 置 2；若 `MCUCOMModule` 实例存在且 `mcucom_get_commonSet_Info` 给出 6 字节蓝牙地址，则调用 `api_btphone_setconnect(btphone,1,addr)` 并把状态推进到 3；若实例不存在则打印 `[mcucom] GetInstance: MCUCOMmodule not running, please try later!`，转而执行 `set_device_bt960DisConnectAll` + `set_device_bt960toAteMode(bt960,1)` + 读名称/地址。
+- **测试收尾**：`ate_resTestBtDeviceAny(uchar)` [0x2d2bc.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/ee98be23d0fa2930__libdashclustormodule.so/functions/0x2d2bc.c) 在状态 3 时清零、发出 `m_signal_ateTestBtDeviceResult(int)`、打印 BtConnectDeviceInfo，随后 sleep(1) 断开手机蓝牙连接、sleep(1) 以 `0` 调 `set_device_bt960toAteMode` 退出 ATE 模式，最后 `api_btphone_RemoveBond` 解绑。
+- **模式切换**：`Api_BtDevice::set_device_bt960toAteMode(char)` [0x3a620.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/ee98be23d0fa2930__libdashclustormodule.so/functions/0x3a620.c) 在 `this+200`（BT936Module 指针）非空时调 `BT936Module::setATEMode` [0x1bc80.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a7d8397efe98f739__libbt936module.so/functions/0x1bc80.c)，发送 `AT#TE%d\r\n`。**反编译显示 char 参数未传入 `setATEMode`，实际发送值取自 `*(int*)(this+200)`**；按上下文 1=进入、0=退出，属存疑推断。
+- **仪表侧初始化**：`BaseWidget::initWidget` [0x10c010.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/7863a53e7c30405d__libdashclustoractivity.so/functions/0x10c010.c) 无条件调用 `initAteTest` [0xf7b88.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/7863a53e7c30405d__libdashclustoractivity.so/functions/0xf7b88.c)（QTimer 超时 → `slots_init_ate` [0xfc708.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/7863a53e7c30405d__libdashclustoractivity.so/functions/0xfc708.c)，PLT 转发桩 [0xa327c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/7863a53e7c30405d__libdashclustoractivity.so/functions/0xa327c.c) / [0xa8abc.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/7863a53e7c30405d__libdashclustoractivity.so/functions/0xa8abc.c)）；`slots_init_ate` 停止定时器、连接 `m_signal_ateTestColor(bool,int)` → `ate_logic_test(bool,int)`，并调用 `dashclustorModule_getBtDeviceVersion`、`dashclustorModule_getBtDeviceAddr`、`dashclustorModule_getBtDeviceInfo960`（[0x2b5e8.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/ee98be23d0fa2930__libdashclustormodule.so/functions/0x2b5e8.c)，依次请求名称、版本、地址）。该槽经 `BaseWidget::qt_metacall` [0x17f118.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/7863a53e7c30405d__libdashclustoractivity.so/functions/0x17f118.c) 分派，属于 Qt 元对象调用，静态层面看不到直接调用点。
+- **定时测试辅助**：`DashClustorModule::test` 定时器回调 [0x2cfac.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/ee98be23d0fa2930__libdashclustormodule.so/functions/0x2cfac.c) 依次发起蓝牙版本、任意设备测试和 960 版本请求后停止定时器。元方法分派集中在 [0x3e8e4.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/ee98be23d0fa2930__libdashclustormodule.so/functions/0x3e8e4.c)（`DashClustorModule::qt_metacall` 转入），`Api_BtDevice` 侧为 [0x4150c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/ee98be23d0fa2930__libdashclustormodule.so/functions/0x4150c.c)。
+
+### 蓝牙 DFU 升级（GocBT960.bin）
+
+- **触发**：`OTAModule::doUpgrade` [0x1add4.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/beb2dd53c05d497a__libotamodule.so/functions/0x1add4.c) 检查 `/media/flash/userdata/GocBT960.bin` 存在且 `(local_45 & 0x30) != 0x30`，是则从 ModuleManager 取 `bt936` → `BT936Plugin`，连接 `bt936CallBackDFUProgress` → `bt960DFUProgress`、`upgradeBT960Finished` → `upgradeSystem`，调用 `BleControl::getInstance().stopScan()` 和 `BT936Module::DFU(..., GocBT960.bin)`；否则打印 `no bt960 upgrade file,upgrade system direct` 直接走系统升级。
+- **DFU 执行**：`BT936Module::DFU` [0x1bfec.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a7d8397efe98f739__libbt936module.so/functions/0x1bfec.c) 先 `version_parse`，置忙标志 `this[0x24]=1`，发 2 条 AT 命令并 sleep(4)/sleep(3)，关闭串口后启动 `DFUProgressThread` [0x1c24c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a7d8397efe98f739__libbt936module.so/functions/0x1c24c.c)：每秒 `GetProgress()` → `responseDFUProgress`，到 100 退出，累计 0x1a4（420 秒）仍未完成则报 `DFU timeout!!!` 并发送 -1；串口数据由 `BtDFU` [0x12124.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/8477e054a7975ecf__libgocdfu.so/functions/0x12124.c) 处理（`/dev/ttyS4`，115200）。完成后打印 `DFU UPGRADE_SUCCESS` 或 `DFU error:`，重新 `bt_serial_open` 并清忙标志。
+- **进度与界面**：`bt960DFUProgress` [0x19888.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/beb2dd53c05d497a__libotamodule.so/functions/0x19888.c) 把 100 和 -1 都作为结束通知发送，其它值作为进度，故仅凭结束信号无法判断升级成功。仪表侧 `DownloadUpgrade` 在 [0x15e034.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/7863a53e7c30405d__libdashclustoractivity.so/functions/0x15e034.c) 连接 `2bt960UpgradeProgress(int)` → `1slot_showBT960UpgradeProgress(int)` [0x15d7f8.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/7863a53e7c30405d__libdashclustoractivity.so/functions/0x15d7f8.c) 和 `2upgradeBT960Start()` → `1slot_upgradeBT960Start()` [0x15cf2c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/7863a53e7c30405d__libdashclustoractivity.so/functions/0x15cf2c.c)（状态码 9、进度区域 315,315,708,324）。
+- **清理**：`OTAControl::deleteUpgradeFiles` [0x37b28.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x37b28.c) 的 `execl("/bin/rm", ...)` 列表包含 `/media/flash/userdata/GocBT960.bin`。
+
+### BT960 未确认点
+
+- CFCP 属性 `0x21709501` / `0x21709502` / `0x21709503` 由 MCU 侧写入并触发，本 rootfs 中只能追到解析与应答函数，无法静态确认 MCU 何时下发。
+- `AT#TE` 的模式参数在反编译中被丢弃（见上），进入/退出 ATE 时实际发给模块的数值需实机抓 `/dev/ttyS4` 确认；`AT#TE1` 对模块广播名、可发现性和连接策略的具体影响属于模块固件行为。
+- `slots_init_ate` 由 Qt 元对象调用触发，静态无直接调用者；`test` 定时器回调的启动方同样需运行时确认。
+- 除 `/dev/ttyS4` 串口外，BT960 链路未发现任何 socket/listen 调用，不产生新的网络端口。
 ## 未确认项与边界
 
+- **BT960/ATE 链路边界**：串口 `/dev/ttyS4` 上的 AT/ATE 与 DFU 见上文专节；其触发来自 CFCP 属性 `0x21709501` 至 `0x21709503`，模块侧实际行为未在板端验证。
 - **未见实现或解包缺失**：`init.rc` 中 `aa_manager_service`、`apple_carplay_server`、`apple_iap_server`、`carlife_server`、`autolink_server`、`iosmirror_server`、`airplay_server`、`airplay_accessory` 对应的二进制在解包目录中未找到；它们由属性控制且 `disabled`/`oneshot`，因此不列为“已有端口”。相关配置 XML 只说明功能配置存在。
 - **BusyBox 网络工具**：rootfs 中可找到 `httpd`、`telnetd`、`ftpd`、`tftpd` 等 applet，但未发现 init 服务、启动脚本或配置开启它们，不列为默认监听端口。
 - **通用网络库**：`libcurl`、`libaws-cpp`、`libaiot` 等提供客户端/协议能力；本仓库没有找到它们作为本机固定监听服务的证据。未发现可确认的 HTTP/REST、MQTT、AWS IoT 本机监听端口。
