@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 2,524 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 26 · 已解释 3 · 剩余疑点 23
+正文 2,524 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 26 · 已判定 3 · 待运行验证 23
 
 原件路径 `filesystems/spsdk/lib/libxml2.so.2.7.8`
 

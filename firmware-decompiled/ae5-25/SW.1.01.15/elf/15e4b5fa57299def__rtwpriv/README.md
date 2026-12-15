@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 615 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 4 · 剩余疑点 0
+正文 615 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 4 · 已判定 4 · 待运行验证 0
 
 原件路径 `filesystems/spsdk/bin/rtwpriv`
 

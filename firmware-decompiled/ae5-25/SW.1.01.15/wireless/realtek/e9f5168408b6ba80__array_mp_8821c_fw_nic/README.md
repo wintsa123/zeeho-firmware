@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json) · [地址换算和分支约定](../realtek-review.md)
 
-正文 593 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 484 · 已解释 484 · 剩余疑点 0
+正文 593 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 484 · 已判定 484 · 待运行验证 0
 
 原件路径 `filesystems/spsdk/drivers/8821cs.ko`
 

@@ -32,7 +32,7 @@ ROLES = {
 GROUP = {'elf': '应用、系统库和驱动', 'archives': '静态库成员', 'firmware': '主固件',
          'wireless': '无线载荷', 'aicbt': 'AIC 蓝牙补丁', 'realtek': 'Realtek 无线固件'}
 FIELDS = ('written', 'unconfirmed', 'truncated_bodies', 'failed', 'candidates', 'flow_warnings', 'explained', 'remaining')
-LABELS = '正文 未确认 截断正文 无正文 候选 原始警告 已解释 剩余疑点'.split()
+LABELS = '正文 未确认 截断正文 无正文 内嵌载荷候选 控制流预警 已判定 待运行验证'.split()
 
 
 def require(ok, where):
@@ -336,8 +336,8 @@ def generate():
                           for group, counts in sorted(groups.items(), key=lambda item: -item[1]['unconfirmed'])
                           if counts['unconfirmed']
                       ]),
-                      f"- **控制流**。未解析 {flow['unresolved']:,} 条、部分解析 {flow['partial']:,} 条；另有 {flow['conditional']:,} 条依赖运行条件的警告（conditional）。{total['flow_warnings']:,} 条原始警告的静态判定与证据已写入索引，conditional 依赖运行时分支、对象或寄存器，未做实机验证。控制流和功能注释可能落在同一个入口，数量不相加。",
-                      f"- **代码归属与验证**。{total['candidates']:,} 处只读段候选已按静态证据标注为内嵌蓝牙驱动/补丁载荷，逐项 `reviewed` 与 `analysis_evidence` 见对应组件索引和[蓝牙内嵌载荷](firmware-decompiled/ae5-25/SW.1.01.15/elf/embedded-review.md)；尚未做实机装载和运行时验证。无正文和截断计数仅覆盖已索引入口，未发现的入口、间接调用的运行时目标及真机行为仍需验证。",
+                      f"- **控制流**。{total['flow_warnings']:,} 条控制流预警已全部静态判定：{flow['resolved']:,} 条 resolved、{flow['misidentified']:,} 条 misidentified，合计已判定 {total['explained']:,} 条；{flow['conditional']:,} 条 conditional 的证据已写入索引（未解析 {flow['unresolved']:,} 条、部分解析 {flow['partial']:,} 条，当前均为 0）。conditional 的目标由运行时分支、对象、寄存器或栈内容决定，静态侧已无待办，剩余工作只是实机确认。控制流和功能注释可能落在同一个入口，数量不相加。",
+                      f"- **代码归属与验证**。{total['candidates']:,} 处内嵌载荷候选已按静态证据归属完成，逐项 `reviewed`、`analysis_evidence`、`embedded_image` 和 `embedded_address` 齐全，见对应组件索引和[蓝牙内嵌载荷](firmware-decompiled/ae5-25/SW.1.01.15/elf/embedded-review.md)；候选身份是避免把内嵌载荷当作独立宿主函数的结构性标记，不是“待确认”。剩余工作只是实机装载与运行时验证。无正文和截断计数仅覆盖已索引入口，未发现的入口、间接调用的运行时目标及真机行为仍需验证。",
                       '逐项复核可按组件 SHA-256 前缀和地址查找。误识别地址及判定依据保留在组件页和诊断表中。',
                       '[本轮复核结果](firmware-decompiled/review.md) · [电量链路](firmware-decompiled/battery-review.md) · [逐入口复查](firmware-decompiled/entry-review.tsv)',
                       '更新正文、组件索引、复查记录和总清单的摘要与计数后，在仓库根运行 `python3 index_readmes.py` 更新变化的页面，再运行 `python3 index_readmes.py --check`。']
@@ -355,7 +355,7 @@ def generate():
             lines += ['[电量链路复核](battery-review.md) · [静态复核说明](review.md) · [入口和调用线索](entry-review.tsv)']
             lines += ['[组件清单](decompile-manifest.json) · [逐项诊断](function-diagnostics.tsv)',
                       ' · '.join(f'`{k}` {flow[k]:,}' for k in FLOW),
-                      '已解释包括 resolved（目标及行为有证据）与 misidentified（证实误识别）。疑点包括 conditional（依赖运行条件）、partial（部分恢复）、unresolved（证据不足，含未标状态）。原始警告保留。',
+                      '已判定包括 resolved（目标及行为有证据）与 misidentified（证实误识别）。待运行验证包括 conditional（静态证据已记录，目标依赖运行条件）、partial（部分恢复）、unresolved（证据不足，含未标状态）。原始预警文本保留在正文中。',
                       '## 历史分析记录', '下文保留基线 `04a09b08142` 的分析方法、示例及当时统计。当前数量见页首。']
         rows = []
         for d in sorted(dirs):

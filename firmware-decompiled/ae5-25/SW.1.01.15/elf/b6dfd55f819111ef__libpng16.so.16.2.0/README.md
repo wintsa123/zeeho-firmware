@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 604 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 14 · 已解释 5 · 剩余疑点 9
+正文 604 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 14 · 已判定 5 · 待运行验证 9
 
 原件路径 `filesystems/spsdk/lib/libpng16.so.16.2.0`
 

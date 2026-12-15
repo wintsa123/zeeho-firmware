@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json) · [内嵌载荷与地址映射](../embedded-review.md)
 
-正文 2,209 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 1,423 · 原始警告 22 · 已解释 13 · 剩余疑点 9
+正文 2,209 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 1,423 · 控制流预警 22 · 已判定 13 · 待运行验证 9
 
 原件路径 `filesystems/spsdk/lib/libGbtsDriver.so`
 

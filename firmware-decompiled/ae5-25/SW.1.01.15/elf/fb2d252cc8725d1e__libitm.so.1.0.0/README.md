@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 301 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 72 · 已解释 1 · 剩余疑点 71
+正文 301 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 72 · 已判定 1 · 待运行验证 71
 
 原件路径 `filesystems/rootfs/lib/libitm.so.1.0.0`
 

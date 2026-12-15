@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 2,698 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 75 · 已解释 8 · 剩余疑点 67
+正文 2,698 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 75 · 已判定 8 · 待运行验证 67
 
 原件路径 `filesystems/rootfs/lib/libc-2.30.so`
 

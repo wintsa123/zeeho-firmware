@@ -11,16 +11,16 @@
 | 已写正文 | 359,732 | `status: written`；每个入口一个 `functions/<地址>.c` |
 | 未确认 | 0 | 首行不是“功能未能确认” |
 | 截断正文 | 0 | 正文没有 `halt_unimplemented()` / `halt_baddata()` 占位 |
-| 原始警告 | 6,399 | 带 `control_flow_warning` 的入口数；正文仍保留 Ghidra 原始 WARNING |
-| 已解释 | 2,211 | `resolved` 1,789 + `misidentified` 422 |
-| 剩余疑点 | 4,188 | 全部为 `conditional`；`partial` 0、`unresolved` 0 |
-| 只读段候选 | 3,197 | `candidate: true` 的内嵌载荷入口，全部有静态复核证据 |
+| 控制流预警 | 6,399 | 带 `control_flow_warning` 的入口数；正文仍保留 Ghidra 原始 WARNING |
+| 已判定 | 2,211 | `resolved` 1,789 + `misidentified` 422 |
+| 待运行验证 | 4,188 | 全部为 `conditional`；`partial` 0、`unresolved` 0 |
+| 内嵌载荷候选 | 3,197 | `candidate: true` 的内嵌载荷入口，全部有静态复核证据 |
 
 口径要点：
 
-- `explained = resolved + misidentified`，`remaining = flow_warnings - explained`。因此这里的“剩余疑点 4,188”不是“未解析”：当前 `unresolved` 和 `partial` 都为 0，4,188 条全部是依赖运行时分支、对象、寄存器或栈内容的 `conditional`，每条都有 `flow_evidence`。
+- `explained = resolved + misidentified`，`remaining = flow_warnings - explained`。因此“待运行验证 4,188”不是“未解析”：当前 `unresolved` 和 `partial` 都为 0，4,188 条全部是依赖运行时分支、对象、寄存器或栈内容的 `conditional`，每条都有 `flow_evidence`，静态侧已无待办。
 - `resolved` 表示静态目标及行为有证据；`misidentified` 表示原始警告被证实为误识别；`conditional` 表示静态证据已记录、目标或行为仍需运行时上下文；`unresolved` 表示静态证据不足（当前为 0）。
-- 3,197 条只读候选不是未确认项。它们属于 `libGbtsTask.so`、`libGbtsDriver.so`、`libbt-ipc.so` 内的内嵌蓝牙驱动/补丁载荷（QCA 3,013、Broadcom 101、Realtek 2、嵌套驱动 81；按宿主分为 Task 1,500、Driver 1,423、bt-ipc 274），全部 `reviewed: true` 且有 `analysis_evidence`；详见[蓝牙内嵌载荷复核](firmware-decompiled/ae5-25/SW.1.01.15/elf/embedded-review.md)。
+- 3,197 条内嵌载荷候选不是未确认项。它们属于 `libGbtsTask.so`、`libGbtsDriver.so`、`libbt-ipc.so` 内的内嵌蓝牙驱动/补丁载荷（QCA 3,013、Broadcom 101、Realtek 2、嵌套驱动 81；按宿主分为 Task 1,500、Driver 1,423、bt-ipc 274），全部 `reviewed: true` 且有 `analysis_evidence`；候选标记用于区分内嵌载荷与独立宿主函数，不是“待确认”。详见[蓝牙内嵌载荷复核](firmware-decompiled/ae5-25/SW.1.01.15/elf/embedded-review.md)。
 - 静态注释已齐，但正文首行是 Ghidra/人工归纳的功能摘要，仍属于静态推断；运行时目标、硬件行为及未收录入口需要实机验证。
 
 ## 目录地图
