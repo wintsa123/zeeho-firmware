@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 288 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 34 · 已判定 1 · 待运行验证 33
+正文 288 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 34 · 已判定 2 · 待运行验证 32
 
 原件路径 `filesystems/spsdk/lib/libbt_extra.so`
 

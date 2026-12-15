@@ -488,8 +488,8 @@
       "reason": "0x13276 的 B.W 指向 0x13068，BX PC 在 0x1306c 切到 ARM，0x13074 经 0x250c4 的 R_ARM_JUMP_SLOT 转给 service_utils::EventLooper::stop()，本件定义 0x13944",
       "control_flow_warning": true,
       "flow_review": "0x13074 通过 PLT 间接跳转",
-      "flow_status": "conditional",
-      "flow_evidence": "重定位指向本件 0x13944，实际绑定由动态链接器决定",
+      "flow_status": "resolved",
+      "flow_evidence": "原入口警告：0x13074 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R_ARM_JUMP_SLOT，符号 _ZN13service_utils11EventLooper4stopEv 定义在同一 ELF 内（索引地址 0x13944，函数 stop，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x13944，实际绑定由动态链接器决定",
       "entry_bytes": "7847fde700c68fe212ca8ce250f0bce5",
       "arm_continuation": "0x1306c",
       "target_address": "0x13944"
@@ -628,8 +628,8 @@
       "reason": "0x13270 的 B.W 指向 0x13118，BX PC 在 0x1311c 切到 ARM，0x13124 经 0x250fc 的 R_ARM_JUMP_SLOT 转给 service_utils::EventLooper::start()，本件定义 0x13924",
       "control_flow_warning": true,
       "flow_review": "0x13124 通过 PLT 间接跳转",
-      "flow_status": "conditional",
-      "flow_evidence": "重定位指向本件 0x13924，实际绑定由动态链接器决定",
+      "flow_status": "resolved",
+      "flow_evidence": "原入口警告：0x13124 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R_ARM_JUMP_SLOT，符号 _ZN13service_utils11EventLooper5startEv 定义在同一 ELF 内（索引地址 0x13924，函数 start，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x13924，实际绑定由动态链接器决定",
       "entry_bytes": "7847fde700c68fe211ca8ce2d8ffbce5",
       "arm_continuation": "0x1311c",
       "target_address": "0x13924"

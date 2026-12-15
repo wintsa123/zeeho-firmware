@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 126 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 3 · 已判定 0 · 待运行验证 3
+正文 126 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 3 · 已判定 2 · 待运行验证 1
 
 建议从 0x131fc → 0x13248 → 0x1326e 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -62,7 +62,7 @@
 | [0x13044](0x13044.c) | `<EXTERNAL>::uevent_kernel_multicast_recv` | 通过过程链接表转发对 uevent\_kernel\_multicast\_recv 的调用。 | 已注释 | — |
 | [0x13050](0x13050.c) | `<EXTERNAL>::android::VectorImpl::finish_vector` | 通过过程链接表转发对 android::VectorImpl::finish\_vector 的调用。 | 已注释 | — |
 | [0x1305c](0x1305c.c) | `android::sp<service_utils::EventLooper>::~sp` | 通过过程链接表转发对 android::sp::\~sp 的调用。 | 已注释 | — |
-| [0x13068](0x13068.c) | `plt__ZN13service_utils11EventLooper4stopEv` | 0x13274 的过程链接表入口，通过槽 0x250c4 转发到 service\_utils::EventLooper::stop()，本件定义在 0x13944。 | 已注释、重点复核 | conditional 0x13074 通过 PLT 间接跳转 重定位指向本件 0x13944，实际绑定由动态链接器决定 |
+| [0x13068](0x13068.c) | `plt__ZN13service_utils11EventLooper4stopEv` | 0x13274 的过程链接表入口，通过槽 0x250c4 转发到 service\_utils::EventLooper::stop()，本件定义在 0x13944。 | 已注释、重点复核 | resolved 0x13074 通过 PLT 间接跳转 原入口警告：0x13074 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 \_ZN13service\_utils11EventLooper4stopEv 定义在同一 ELF 内（索引地址 0x13944，函数 stop，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x13944，实际绑定由动态链接器决定 |
 | [0x13078](0x13078.c) | `<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl` | 通过过程链接表转发对 android::SortedVectorImpl::SortedVectorImpl 的调用。 | 已注释 | — |
 | [0x13084](0x13084.c) | `android::sp<service_utils::UeventObserverNotifier>::sp` | 通过过程链接表转发对 android::sp::sp 的调用。 | 已注释 | — |
 | [0x13090](0x13090.c) | `service_utils::UeventObserver::~UeventObserver` | 通过过程链接表转发对 service\_utils::UeventObserver::\~UeventObserver 的调用。 | 已注释 | — |
@@ -75,7 +75,7 @@
 | [0x130f4](0x130f4.c) | `service_utils::EventLooper::EventLooper` | 通过过程链接表转发对 service\_utils::EventLooper::EventLooper 的调用。 | 已注释 | — |
 | [0x13100](0x13100.c) | `<EXTERNAL>::strcmp` | 通过过程链接表转发对 strcmp 的调用。 | 已注释 | — |
 | [0x1310c](0x1310c.c) | `<EXTERNAL>::__errno_location` | 通过过程链接表转发对 \_\_errno\_location 的调用。 | 已注释 | — |
-| [0x13118](0x13118.c) | `plt__ZN13service_utils11EventLooper5startEv` | 0x1326e 的过程链接表入口，通过槽 0x250fc 转发到 service\_utils::EventLooper::start()，本件定义在 0x13924。 | 已注释、重点复核 | conditional 0x13124 通过 PLT 间接跳转 重定位指向本件 0x13924，实际绑定由动态链接器决定 |
+| [0x13118](0x13118.c) | `plt__ZN13service_utils11EventLooper5startEv` | 0x1326e 的过程链接表入口，通过槽 0x250fc 转发到 service\_utils::EventLooper::start()，本件定义在 0x13924。 | 已注释、重点复核 | resolved 0x13124 通过 PLT 间接跳转 原入口警告：0x13124 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 \_ZN13service\_utils11EventLooper5startEv 定义在同一 ELF 内（索引地址 0x13924，函数 start，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x13924，实际绑定由动态链接器决定 |
 | [0x13128](0x13128.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
 | [0x13134](0x13134.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x13158](0x13158.c) | `FUN_00013158` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

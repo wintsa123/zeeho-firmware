@@ -168,8 +168,8 @@
       "reason": "0x1c916 的 B.W 指向 0x181a8，BX PC 在 0x181ac 切到 ARM，0x181b4 经 0x2f040 的 R_ARM_JUMP_SLOT 转给 HierarchicalStateMachine::WorkQueueImpl::shutdown()，本件定义 0x1c830",
       "control_flow_warning": true,
       "flow_review": "0x181b4 通过 PLT 间接跳转",
-      "flow_status": "conditional",
-      "flow_evidence": "重定位指向本件 0x1c830，实际绑定由动态链接器决定",
+      "flow_status": "resolved",
+      "flow_evidence": "原入口警告：0x181b4 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R_ARM_JUMP_SLOT，符号 _ZN24HierarchicalStateMachine13WorkQueueImpl8shutdownEv 定义在同一 ELF 内（索引地址 0x1c830，函数 shutdown，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x1c830，实际绑定由动态链接器决定",
       "entry_bytes": "7847fde700c68fe216ca8ce28cfebce5",
       "arm_continuation": "0x181ac",
       "target_address": "0x1c830"

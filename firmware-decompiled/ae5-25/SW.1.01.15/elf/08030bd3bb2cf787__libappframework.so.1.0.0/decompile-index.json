@@ -538,8 +538,8 @@
       "reason": "0x41fa5982 的 B.W 指向 0x41f9612c，BX PC 在 0x41f96130 切到 ARM，0x41f96138 经 0x41fbd8c8 的 R_ARM_JUMP_SLOT 转给 spappframework::AnimationPrivate::stop()，本件定义 0x41fa5974",
       "control_flow_warning": true,
       "flow_review": "0x41f96138 通过 PLT 间接跳转",
-      "flow_status": "conditional",
-      "flow_evidence": "重定位指向本件 0x41fa5974，实际绑定由动态链接器决定",
+      "flow_status": "resolved",
+      "flow_evidence": "原入口警告：0x41f96138 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R_ARM_JUMP_SLOT，符号 _ZN14spappframework16AnimationPrivate4stopEv 定义在同一 ELF 内（索引地址 0x41fa5974，函数 stop，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x41fa5974，实际绑定由动态链接器决定",
       "entry_bytes": "7847fde700c68fe227ca8ce290f7bce5",
       "arm_continuation": "0x41f96130",
       "target_address": "0x41fa5974"

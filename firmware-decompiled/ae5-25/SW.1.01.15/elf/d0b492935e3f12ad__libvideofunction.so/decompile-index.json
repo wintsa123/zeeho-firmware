@@ -77,8 +77,8 @@
       "reason": "0x1355a 的 B.W 指向 0x12d30，BX PC 在 0x12d34 切到 ARM，0x12d3c 经 0x2701c 的 R_ARM_JUMP_SLOT 转给 PE_VPP_DispFbGetAnchor，本件定义 0x15148",
       "control_flow_warning": true,
       "flow_review": "0x12d3c 通过 PLT 间接跳转",
-      "flow_status": "conditional",
-      "flow_evidence": "重定位指向本件 0x15148，实际绑定由动态链接器决定",
+      "flow_status": "resolved",
+      "flow_evidence": "原入口警告：0x12d3c 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R_ARM_JUMP_SLOT，符号 PE_VPP_DispFbGetAnchor 定义在同一 ELF 内（索引地址 0x15148，函数 PE_VPP_DispFbGetAnchor，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x15148，实际绑定由动态链接器决定",
       "entry_bytes": "7847fde700c68fe214ca8ce2e0f2bce5",
       "arm_continuation": "0x12d34",
       "target_address": "0x15148"
@@ -399,8 +399,8 @@
       "reason": "0x1354a 的 B.W 指向 0x12f14，BX PC 在 0x12f18 切到 ARM，0x12f20 经 0x270b0 的 R_ARM_JUMP_SLOT 转给 PE_VPP_GetFrame，本件定义 0x1508c",
       "control_flow_warning": true,
       "flow_review": "0x12f20 通过 PLT 间接跳转",
-      "flow_status": "conditional",
-      "flow_evidence": "重定位指向本件 0x1508c，实际绑定由动态链接器决定",
+      "flow_status": "resolved",
+      "flow_evidence": "原入口警告：0x12f20 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R_ARM_JUMP_SLOT，符号 PE_VPP_GetFrame 定义在同一 ELF 内（索引地址 0x1508c，函数 PE_VPP_GetFrame，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x1508c，实际绑定由动态链接器决定",
       "entry_bytes": "7847fde700c68fe214ca8ce290f1bce5",
       "arm_continuation": "0x12f18",
       "target_address": "0x1508c"
@@ -613,8 +613,8 @@
       "reason": "0x13552 的 B.W 指向 0x13024，BX PC 在 0x13028 切到 ARM，0x13030 经 0x27108 的 R_ARM_JUMP_SLOT 转给 PE_VPP_DispFbGetNum，本件定义 0x150e4",
       "control_flow_warning": true,
       "flow_review": "0x13030 通过 PLT 间接跳转",
-      "flow_status": "conditional",
-      "flow_evidence": "重定位指向本件 0x150e4，实际绑定由动态链接器决定",
+      "flow_status": "resolved",
+      "flow_evidence": "原入口警告：0x13030 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R_ARM_JUMP_SLOT，符号 PE_VPP_DispFbGetNum 定义在同一 ELF 内（索引地址 0x150e4，函数 PE_VPP_DispFbGetNum，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x150e4，实际绑定由动态链接器决定",
       "entry_bytes": "7847fde700c68fe214ca8ce2d8f0bce5",
       "arm_continuation": "0x13028",
       "target_address": "0x150e4"
@@ -769,8 +769,8 @@
       "reason": "0x13542 的 B.W 指向 0x130e8，BX PC 在 0x130ec 切到 ARM，0x130f4 经 0x27144 的 R_ARM_JUMP_SLOT 转给 PE_VPP_PutFrame，本件定义 0x15034",
       "control_flow_warning": true,
       "flow_review": "0x130f4 通过 PLT 间接跳转",
-      "flow_status": "conditional",
-      "flow_evidence": "重定位指向本件 0x15034，实际绑定由动态链接器决定",
+      "flow_status": "resolved",
+      "flow_evidence": "原入口警告：0x130f4 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R_ARM_JUMP_SLOT，符号 PE_VPP_PutFrame 定义在同一 ELF 内（索引地址 0x15034，函数 PE_VPP_PutFrame，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x15034，实际绑定由动态链接器决定",
       "entry_bytes": "7847fde700c68fe214ca8ce250f0bce5",
       "arm_continuation": "0x130ec",
       "target_address": "0x15034"

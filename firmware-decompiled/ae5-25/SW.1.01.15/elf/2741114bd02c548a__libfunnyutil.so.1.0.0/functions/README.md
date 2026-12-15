@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 452 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 2 · 已判定 0 · 待运行验证 2
+正文 452 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 2 · 已判定 2 · 待运行验证 0
 
 建议从 0x19742 → 0x19756 → 0x19760 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -83,7 +83,7 @@
 | [0x18de4](0x18de4.c) | `<EXTERNAL>::QVariant::QVariant` | 通过过程链接表转发对 QVariant::QVariant 的调用。 | 已注释 | — |
 | [0x18df0](0x18df0.c) | `QFunnyPlayerSession::volumeChanged` | 通过过程链接表转发对 QFunnyPlayerSession::volumeChanged 的调用。 | 已注释 | — |
 | [0x18dfc](0x18dfc.c) | `<EXTERNAL>::QListData::detach` | 通过过程链接表转发对 QListData::detach 的调用。 | 已注释 | — |
-| [0x18e08](0x18e08.c) | `plt__ZNK26QFunnyPlayerSessionPrivate8durationEv` | 0x1b4da 的过程链接表入口，通过槽 0x35114 转发到 QFunnyPlayerSessionPrivate::duration() const，本件定义在 0x1a690。 | 已注释、重点复核 | conditional 0x18e14 通过 PLT 间接跳转 重定位指向本件 0x1a690，实际绑定由动态链接器决定 |
+| [0x18e08](0x18e08.c) | `plt__ZNK26QFunnyPlayerSessionPrivate8durationEv` | 0x1b4da 的过程链接表入口，通过槽 0x35114 转发到 QFunnyPlayerSessionPrivate::duration() const，本件定义在 0x1a690。 | 已注释、重点复核 | resolved 0x18e14 通过 PLT 间接跳转 原入口警告：0x18e14 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 \_ZNK26QFunnyPlayerSessionPrivate8durationEv 定义在同一 ELF 内（索引地址 0x1a690，函数 duration，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x1a690，实际绑定由动态链接器决定 |
 | [0x18e18](0x18e18.c) | `<EXTERNAL>::QTextStream::operator<<` | 通过过程链接表转发对 QTextStream::operator&lt;&lt; 的调用。 | 已注释 | — |
 | [0x18e24](0x18e24.c) | `QString::fromUtf8` | 通过过程链接表转发对 QString::fromUtf8 的调用。 | 已注释 | — |
 | [0x18e30](0x18e30.c) | `<EXTERNAL>::QString::QString` | 通过过程链接表转发对 QString::QString 的调用。 | 已注释 | — |
@@ -200,7 +200,7 @@
 | [0x19378](0x19378.c) | `QMap<QString,QVariant>::insert` | 通过过程链接表转发对 QMap::insert 的调用。 | 已注释 | — |
 | [0x19384](0x19384.c) | `<EXTERNAL>::QVariant::toUInt` | 通过过程链接表转发对 QVariant::toUInt 的调用。 | 已注释 | — |
 | [0x19390](0x19390.c) | `QFunnyMetaDataSession::updateSubtitleMetadata` | 通过过程链接表转发对 QFunnyMetaDataSession::updateSubtitleMetadata 的调用。 | 已注释 | — |
-| [0x1939c](0x1939c.c) | `plt__ZNK26QFunnyPlayerSessionPrivate8positionEv` | 0x1b4e6 的过程链接表入口，通过槽 0x352e8 转发到 QFunnyPlayerSessionPrivate::position() const，本件定义在 0x1a630。 | 已注释、重点复核 | conditional 0x193a8 通过 PLT 间接跳转 重定位指向本件 0x1a630，实际绑定由动态链接器决定 |
+| [0x1939c](0x1939c.c) | `plt__ZNK26QFunnyPlayerSessionPrivate8positionEv` | 0x1b4e6 的过程链接表入口，通过槽 0x352e8 转发到 QFunnyPlayerSessionPrivate::position() const，本件定义在 0x1a630。 | 已注释、重点复核 | resolved 0x193a8 通过 PLT 间接跳转 原入口警告：0x193a8 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 \_ZNK26QFunnyPlayerSessionPrivate8positionEv 定义在同一 ELF 内（索引地址 0x1a630，函数 position，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x1a630，实际绑定由动态链接器决定 |
 | [0x193ac](0x193ac.c) | `<EXTERNAL>::QVariant::QVariant` | 通过过程链接表转发对 QVariant::QVariant 的调用。 | 已注释 | — |
 | [0x193b8](0x193b8.c) | `<EXTERNAL>::uchardet_handle_data` | 通过过程链接表转发对 uchardet\_handle\_data 的调用。 | 已注释 | — |
 | [0x193c4](0x193c4.c) | `<EXTERNAL>::QMetaObject::normalizedType` | 通过过程链接表转发对 QMetaObject::normalizedType 的调用。 | 已注释 | — |

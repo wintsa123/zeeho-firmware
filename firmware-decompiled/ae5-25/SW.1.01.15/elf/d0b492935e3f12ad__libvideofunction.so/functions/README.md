@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 184 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 4 · 已判定 0 · 待运行验证 4
+正文 184 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 4 · 已判定 4 · 待运行验证 0
 
 建议从 0x13540 → 0x13548 → 0x13550 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -21,7 +21,7 @@
 | [0x12d0c](0x12d0c.c) | `ZepRender::start` | 通过过程链接表转发对 ZepRender::start 的调用。 | 已注释 | — |
 | [0x12d18](0x12d18.c) | `PE_ES_Control` | 通过过程链接表转发对 PE\_ES\_Control 的调用。 | 已注释 | — |
 | [0x12d24](0x12d24.c) | `video::VideoUiRender::~VideoUiRender` | 通过过程链接表转发对 video::VideoUiRender::\~VideoUiRender 的调用。 | 已注释 | — |
-| [0x12d30](0x12d30.c) | `plt_PE_VPP_DispFbGetAnchor` | 0x13558 的过程链接表入口，通过槽 0x2701c 转发到 PE\_VPP\_DispFbGetAnchor，本件定义在 0x15148。 | 已注释、重点复核 | conditional 0x12d3c 通过 PLT 间接跳转 重定位指向本件 0x15148，实际绑定由动态链接器决定 |
+| [0x12d30](0x12d30.c) | `plt_PE_VPP_DispFbGetAnchor` | 0x13558 的过程链接表入口，通过槽 0x2701c 转发到 PE\_VPP\_DispFbGetAnchor，本件定义在 0x15148。 | 已注释、重点复核 | resolved 0x12d3c 通过 PLT 间接跳转 原入口警告：0x12d3c 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 PE\_VPP\_DispFbGetAnchor 定义在同一 ELF 内（索引地址 0x15148，函数 PE\_VPP\_DispFbGetAnchor，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x15148，实际绑定由动态链接器决定 |
 | [0x12d40](0x12d40.c) | `PE_ES_GetVersion` | 通过过程链接表转发对 PE\_ES\_GetVersion 的调用。 | 已注释 | — |
 | [0x12d44](0x12d44.c) | `PE_ES_GetVersion` | 通过过程链接表转发对 PE\_ES\_GetVersion 的调用。 | 已注释 | — |
 | [0x12d54](0x12d54.c) | `PE_ES_GetInitialInfo` | 通过过程链接表转发对 PE\_ES\_GetInitialInfo 的调用。 | 已注释 | — |
@@ -53,7 +53,7 @@
 | [0x12eec](0x12eec.c) | `<EXTERNAL>::memcpy` | 通过过程链接表转发对 memcpy 的调用。 | 已注释 | — |
 | [0x12ef8](0x12ef8.c) | `ZepRender::writeStreamHeader` | 通过过程链接表转发对 ZepRender::writeStreamHeader 的调用。 | 已注释 | — |
 | [0x12f08](0x12f08.c) | `<EXTERNAL>::IPC_FunctionCall` | 通过过程链接表转发对 IPC\_FunctionCall 的调用。 | 已注释 | — |
-| [0x12f14](0x12f14.c) | `plt_PE_VPP_GetFrame` | 0x13548 的过程链接表入口，通过槽 0x270b0 转发到 PE\_VPP\_GetFrame，本件定义在 0x1508c。 | 已注释、重点复核 | conditional 0x12f20 通过 PLT 间接跳转 重定位指向本件 0x1508c，实际绑定由动态链接器决定 |
+| [0x12f14](0x12f14.c) | `plt_PE_VPP_GetFrame` | 0x13548 的过程链接表入口，通过槽 0x270b0 转发到 PE\_VPP\_GetFrame，本件定义在 0x1508c。 | 已注释、重点复核 | resolved 0x12f20 通过 PLT 间接跳转 原入口警告：0x12f20 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 PE\_VPP\_GetFrame 定义在同一 ELF 内（索引地址 0x1508c，函数 PE\_VPP\_GetFrame，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x1508c，实际绑定由动态链接器决定 |
 | [0x12f24](0x12f24.c) | `PE_ES_Feed` | 通过过程链接表转发对 PE\_ES\_Feed 的调用。 | 已注释 | — |
 | [0x12f30](0x12f30.c) | `<EXTERNAL>::sem_post` | 通过过程链接表转发对 sem\_post 的调用。 | 已注释 | — |
 | [0x12f3c](0x12f3c.c) | `<EXTERNAL>::__cxa_end_cleanup` | 通过过程链接表转发对 \_\_cxa\_end\_cleanup 的调用。 | 已注释 | — |
@@ -74,7 +74,7 @@
 | [0x13000](0x13000.c) | `<EXTERNAL>::hwmem_alloc` | 通过过程链接表转发对 hwmem\_alloc 的调用。 | 已注释 | — |
 | [0x1300c](0x1300c.c) | `<EXTERNAL>::malloc` | 通过过程链接表转发对 malloc 的调用。 | 已注释 | — |
 | [0x13018](0x13018.c) | `<EXTERNAL>::mmap64` | 通过过程链接表转发对 mmap64 的调用。 | 已注释 | — |
-| [0x13024](0x13024.c) | `plt_PE_VPP_DispFbGetNum` | 0x13550 的过程链接表入口，通过槽 0x27108 转发到 PE\_VPP\_DispFbGetNum，本件定义在 0x150e4。 | 已注释、重点复核 | conditional 0x13030 通过 PLT 间接跳转 重定位指向本件 0x150e4，实际绑定由动态链接器决定 |
+| [0x13024](0x13024.c) | `plt_PE_VPP_DispFbGetNum` | 0x13550 的过程链接表入口，通过槽 0x27108 转发到 PE\_VPP\_DispFbGetNum，本件定义在 0x150e4。 | 已注释、重点复核 | resolved 0x13030 通过 PLT 间接跳转 原入口警告：0x13030 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 PE\_VPP\_DispFbGetNum 定义在同一 ELF 内（索引地址 0x150e4，函数 PE\_VPP\_DispFbGetNum，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x150e4，实际绑定由动态链接器决定 |
 | [0x13034](0x13034.c) | `ZepRender::ZepRender` | 通过过程链接表转发对 ZepRender::ZepRender 的调用。 | 已注释 | — |
 | [0x13040](0x13040.c) | `PE_VPP_GetVersion` | 通过过程链接表转发对 PE\_VPP\_GetVersion 的调用。 | 已注释 | — |
 | [0x13044](0x13044.c) | `PE_VPP_GetVersion` | 通过过程链接表转发对 PE\_VPP\_GetVersion 的调用。 | 已注释 | — |
@@ -89,7 +89,7 @@
 | [0x130c4](0x130c4.c) | `video::VideoRender::~VideoRender` | 通过过程链接表转发对 video::VideoRender::\~VideoRender 的调用。 | 已注释 | — |
 | [0x130d0](0x130d0.c) | `<EXTERNAL>::LogPrint` | 通过过程链接表转发对 LogPrint 的调用。 | 已注释 | — |
 | [0x130dc](0x130dc.c) | `<EXTERNAL>::operator.delete` | 通过过程链接表转发对 operator.delete 的调用。 | 已注释 | — |
-| [0x130e8](0x130e8.c) | `plt_PE_VPP_PutFrame` | 0x13540 的过程链接表入口，通过槽 0x27144 转发到 PE\_VPP\_PutFrame，本件定义在 0x15034。 | 已注释、重点复核 | conditional 0x130f4 通过 PLT 间接跳转 重定位指向本件 0x15034，实际绑定由动态链接器决定 |
+| [0x130e8](0x130e8.c) | `plt_PE_VPP_PutFrame` | 0x13540 的过程链接表入口，通过槽 0x27144 转发到 PE\_VPP\_PutFrame，本件定义在 0x15034。 | 已注释、重点复核 | resolved 0x130f4 通过 PLT 间接跳转 原入口警告：0x130f4 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 PE\_VPP\_PutFrame 定义在同一 ELF 内（索引地址 0x15034，函数 PE\_VPP\_PutFrame，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x15034，实际绑定由动态链接器决定 |
 | [0x130f8](0x130f8.c) | `<EXTERNAL>::operator.new` | 通过过程链接表转发对 operator.new 的调用。 | 已注释 | — |
 | [0x13104](0x13104.c) | `<EXTERNAL>::hwmem_init` | 通过过程链接表转发对 hwmem\_init 的调用。 | 已注释 | — |
 | [0x13110](0x13110.c) | `<EXTERNAL>::sem_wait` | 通过过程链接表转发对 sem\_wait 的调用。 | 已注释 | — |

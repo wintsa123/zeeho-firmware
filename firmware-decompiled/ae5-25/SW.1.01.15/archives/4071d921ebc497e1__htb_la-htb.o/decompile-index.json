@@ -273,8 +273,8 @@
       "control_flow_warning": true,
       "status": "written",
       "reason": ".text.startup 保留描述符偏移 .data+0xc0、.data+0xd8，同包 htb.so（1fecc92eb823c8b5）0x1073c 的调用与描述符对应关系为 0x10836 对应 0x22128、0x10842 对应 0x22140，跳板绑定 nl_cli_tc_register",
-      "flow_status": "conditional",
-      "flow_evidence": "0x10842 处的 B.W 为链接占位，动态插件的 0x10752 B.W 到 0x10648，重定位符号为 nl_cli_tc_register",
+      "flow_status": "resolved",
+      "flow_evidence": "归档成员无链接后地址，本入口的分支占位由已链接插件消解：0x10842 处的 B.W 为链接占位，动态插件的 0x10752 B.W 到 0x10648，重定位符号为 nl_cli_tc_register。重定位符号 nl_cli_tc_register 为外部函数名，目标在链接后唯一确定，静态即可定向，不再属于未恢复间接跳转。",
       "analysis_evidence": ".text.startup 保留描述符偏移 .data+0xc0、.data+0xd8，同包 htb.so（1fecc92eb823c8b5）0x1073c 的调用与描述符对应关系为 0x10836 对应 0x22128、0x10842 对应 0x22140，跳板绑定 nl_cli_tc_register",
       "original_warnings": [
         "/* WARNING: Do nothing block with infinite loop */"
@@ -307,8 +307,8 @@
       "control_flow_warning": true,
       "status": "written",
       "reason": ".text.exit 保留描述符偏移 .data+0xd8、.data+0xc0，同包 htb.so（1fecc92eb823c8b5）0x1071c 的调用与描述符对应关系为 0x1085a 对应 0x22140、0x10866 对应 0x22128，跳板绑定 nl_cli_tc_unregister",
-      "flow_status": "conditional",
-      "flow_evidence": "0x10866 处的 B.W 为链接占位，动态插件的 0x10732 B.W 到 0x106f4，重定位符号为 nl_cli_tc_unregister",
+      "flow_status": "resolved",
+      "flow_evidence": "归档成员无链接后地址，本入口的分支占位由已链接插件消解：0x10866 处的 B.W 为链接占位，动态插件的 0x10732 B.W 到 0x106f4，重定位符号为 nl_cli_tc_unregister。重定位符号 nl_cli_tc_unregister 为外部函数名，目标在链接后唯一确定，静态即可定向，不再属于未恢复间接跳转。",
       "analysis_evidence": ".text.exit 保留描述符偏移 .data+0xd8、.data+0xc0，同包 htb.so（1fecc92eb823c8b5）0x1071c 的调用与描述符对应关系为 0x1085a 对应 0x22140、0x10866 对应 0x22128，跳板绑定 nl_cli_tc_unregister",
       "original_warnings": [
         "/* WARNING: Do nothing block with infinite loop */"

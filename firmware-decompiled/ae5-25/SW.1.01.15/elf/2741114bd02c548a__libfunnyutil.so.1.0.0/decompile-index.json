@@ -697,8 +697,8 @@
       "reason": "0x1b4dc 的 B.W 指向 0x18e08，BX PC 在 0x18e0c 切到 ARM，0x18e14 经 0x35114 的 R_ARM_JUMP_SLOT 转给 QFunnyPlayerSessionPrivate::duration() const，本件定义 0x1a690",
       "control_flow_warning": true,
       "flow_review": "0x18e14 通过 PLT 间接跳转",
-      "flow_status": "conditional",
-      "flow_evidence": "重定位指向本件 0x1a690，实际绑定由动态链接器决定",
+      "flow_status": "resolved",
+      "flow_evidence": "原入口警告：0x18e14 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R_ARM_JUMP_SLOT，符号 _ZNK26QFunnyPlayerSessionPrivate8durationEv 定义在同一 ELF 内（索引地址 0x1a690，函数 duration，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x1a690，实际绑定由动态链接器决定",
       "entry_bytes": "7847fde700c68fe21cca8ce200f3bce5",
       "arm_continuation": "0x18e0c",
       "target_address": "0x1a690"
@@ -1873,8 +1873,8 @@
       "reason": "0x1b4e8 的 B.W 指向 0x1939c，BX PC 在 0x193a0 切到 ARM，0x193a8 经 0x352e8 的 R_ARM_JUMP_SLOT 转给 QFunnyPlayerSessionPrivate::position() const，本件定义 0x1a630",
       "control_flow_warning": true,
       "flow_review": "0x193a8 通过 PLT 间接跳转",
-      "flow_status": "conditional",
-      "flow_evidence": "重定位指向本件 0x1a630，实际绑定由动态链接器决定",
+      "flow_status": "resolved",
+      "flow_evidence": "原入口警告：0x193a8 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R_ARM_JUMP_SLOT，符号 _ZNK26QFunnyPlayerSessionPrivate8positionEv 定义在同一 ELF 内（索引地址 0x1a630，函数 position，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x1a630，实际绑定由动态链接器决定",
       "entry_bytes": "7847fde700c68fe21bca8ce240ffbce5",
       "arm_continuation": "0x193a0",
       "target_address": "0x1a630"

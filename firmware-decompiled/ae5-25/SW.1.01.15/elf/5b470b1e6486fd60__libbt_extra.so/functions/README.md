@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 288 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 34 · 已判定 1 · 待运行验证 33
+正文 288 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 34 · 已判定 2 · 待运行验证 32
 
 建议从 0x14d38 → 0x14df0 → 0x14e20 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -67,7 +67,7 @@
 | [0x148d8](0x148d8.c) | `audio_recorder_impl_destory` | 通过过程链接表转发对 audio\_recorder\_impl\_destory 的调用。 | 已注释 | — |
 | [0x148e4](0x148e4.c) | `BtAudioAdapterSemWaitAndPost::BtAudioAdapterSemWaitAndPost` | 通过过程链接表转发对 BtAudioAdapterSemWaitAndPost::BtAudioAdapterSemWaitAndPost 的调用。 | 已注释 | — |
 | [0x148f0](0x148f0.c) | `ImplAudioPlayerAdapter::destroy` | 通过过程链接表转发对 ImplAudioPlayerAdapter::destroy 的调用。 | 已注释 | — |
-| [0x148fc](0x148fc.c) | `plt__ZN21ISettingSourceAdaptee25impl_enablePcmHwInterfaceEb` | 0x15090 的过程链接表入口，通过槽 0x2c0f0 转发到 ISettingSourceAdaptee::impl\_enablePcmHwInterface(bool)，本件定义在 0x19510。 | 已注释、重点复核 | conditional 0x14908 通过 PLT 间接跳转 重定位指向本件 0x19510，实际绑定由动态链接器决定 |
+| [0x148fc](0x148fc.c) | `plt__ZN21ISettingSourceAdaptee25impl_enablePcmHwInterfaceEb` | 0x15090 的过程链接表入口，通过槽 0x2c0f0 转发到 ISettingSourceAdaptee::impl\_enablePcmHwInterface(bool)，本件定义在 0x19510。 | 已注释、重点复核 | resolved 0x14908 通过 PLT 间接跳转 原入口警告：0x14908 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 \_ZN21ISettingSourceAdaptee25impl\_enablePcmHwInterfaceEb 定义在同一 ELF 内（索引地址 0x19510，函数 impl\_enablePcmHwInterface，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x19510，实际绑定由动态链接器决定 |
 | [0x14910](0x14910.c) | `ISettingAppAdaptee::impl_createApp` | 通过过程链接表转发对 ISettingAppAdaptee::impl\_createApp 的调用。 | 已注释 | — |
 | [0x1491c](0x1491c.c) | `ImplAudioRecorderAdapter::getvolume` | 通过过程链接表转发对 ImplAudioRecorderAdapter::getvolume 的调用。 | 已注释 | — |
 | [0x14938](0x14938.c) | `ImplAudioPlayerAdapter::getloopsize` | 通过过程链接表转发对 ImplAudioPlayerAdapter::getloopsize 的调用。 | 已注释 | — |

@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 392 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 1 · 已判定 0 · 待运行验证 1
+正文 392 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 1 · 已判定 1 · 待运行验证 0
 
 建议从 0x18a96 → 0x18b78 → 0x18b8c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -30,7 +30,7 @@
 | [0x1818c](0x1818c.c) | `HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>::putRef` | 通过过程链接表转发对 HierarchicalStateMachine::shared\_ptr::putRef 的调用。 | 已注释 | — |
 | [0x18198](0x18198.c) | `<EXTERNAL>::operator.new[]` | 通过过程链接表转发对 operator.new\[\] 的调用。 | 已注释 | — |
 | [0x181a4](0x181a4.c) | `HierarchicalStateMachine::LogRec::update` | 通过过程链接表转发对 HierarchicalStateMachine::LogRec::update 的调用。 | 已注释 | — |
-| [0x181b0](0x181b0.c) | `plt__ZN24HierarchicalStateMachine13WorkQueueImpl8shutdownEv` | 0x1c96c 的过程链接表入口，通过槽 0x2f040 转发到 HierarchicalStateMachine::WorkQueueImpl::shutdown()，本件定义在 0x1c888。 | 已注释、重点复核 | conditional 0x181bc 通过 PLT 间接跳转 重定位指向本件 0x1c888，实际绑定由动态链接器决定 |
+| [0x181b0](0x181b0.c) | `plt__ZN24HierarchicalStateMachine13WorkQueueImpl8shutdownEv` | 0x1c96c 的过程链接表入口，通过槽 0x2f040 转发到 HierarchicalStateMachine::WorkQueueImpl::shutdown()，本件定义在 0x1c888。 | 已注释、重点复核 | resolved 0x181bc 通过 PLT 间接跳转 原入口警告：0x181bc 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 \_ZN24HierarchicalStateMachine13WorkQueueImpl8shutdownEv 定义在同一 ELF 内（索引地址 0x1c888，函数 shutdown，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x1c888，实际绑定由动态链接器决定 |
 | [0x181c0](0x181c0.c) | `<EXTERNAL>::__cxa_begin_catch` | 通过过程链接表转发对 \_\_cxa\_begin\_catch 的调用。 | 已注释 | — |
 | [0x181cc](0x181cc.c) | `HierarchicalStateMachine::Looper::requestStop` | 通过过程链接表转发对 HierarchicalStateMachine::Looper::requestStop 的调用。 | 已注释 | — |
 | [0x181d8](0x181d8.c) | `HierarchicalStateMachine::Message::setTarget` | 通过过程链接表转发对 HierarchicalStateMachine::Message::setTarget 的调用。 | 已注释 | — |

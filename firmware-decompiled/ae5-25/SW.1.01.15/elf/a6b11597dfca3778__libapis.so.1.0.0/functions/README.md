@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 1,725 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 25 · 已判定 0 · 待运行验证 25
+正文 1,725 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 25 · 已判定 13 · 待运行验证 12
 
 建议从 0x30b84 → 0x30c00 → 0x30cb8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -51,7 +51,7 @@
 | [0x2dd14](0x2dd14.c) | `<EXTERNAL>::curl_easy_getinfo` | 通过过程链接表转发对 curl\_easy\_getinfo 的调用。 | 已注释 | — |
 | [0x2dd20](0x2dd20.c) | `<EXTERNAL>::round` | 通过过程链接表转发对 round 的调用。 | 已注释 | — |
 | [0x2dd2c](0x2dd2c.c) | `<EXTERNAL>::__aeabi_uldivmod` | 通过过程链接表转发对 \_\_aeabi\_uldivmod 的调用。 | 已注释 | — |
-| [0x2dd38](0x2dd38.c) | `plt__ZN4apis8socket_l15CmdSocketClient22wifiDisconnectedHandleEv` | 0x4b9b8 的过程链接表入口，通过槽 0x7e094 转发到 apis::socket\_l::CmdSocketClient::wifiDisconnectedHandle()，本件定义在 0x4b8f8。 | 已注释、重点复核 | conditional 0x2dd44 通过 PLT 间接跳转 重定位指向本件 0x4b8f8，实际绑定由动态链接器决定 |
+| [0x2dd38](0x2dd38.c) | `plt__ZN4apis8socket_l15CmdSocketClient22wifiDisconnectedHandleEv` | 0x4b9b8 的过程链接表入口，通过槽 0x7e094 转发到 apis::socket\_l::CmdSocketClient::wifiDisconnectedHandle()，本件定义在 0x4b8f8。 | 已注释、重点复核 | resolved 0x2dd44 通过 PLT 间接跳转 原入口警告：0x2dd44 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 \_ZN4apis8socket\_l15CmdSocketClient22wifiDisconnectedHandleEv 定义在同一 ELF 内（索引地址 0x4b8f8，函数 wifiDisconnectedHandle，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x4b8f8，实际绑定由动态链接器决定 |
 | [0x2dd58](0x2dd58.c) | `QMapData<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::findNode` | 通过过程链接表转发对 QMapData::findNode 的调用。 | 已注释 | — |
 | [0x2dd64](0x2dd64.c) | `std::vector<char,std::allocator<char>>::push_back` | 通过过程链接表转发对 std::vector::push\_back 的调用。 | 已注释 | — |
 | [0x2dd70](0x2dd70.c) | `<EXTERNAL>::rand` | 通过过程链接表转发对 rand 的调用。 | 已注释 | — |
@@ -77,7 +77,7 @@
 | [0x2de84](0x2de84.c) | `BT936Control::str2dec` | 通过过程链接表转发对 BT936Control::str2dec 的调用。 | 已注释 | — |
 | [0x2de90](0x2de90.c) | `<EXTERNAL>::QString::toUtf8_helper` | 通过过程链接表转发对 QString::toUtf8\_helper 的调用。 | 已注释 | — |
 | [0x2dea0](0x2dea0.c) | `<EXTERNAL>::QMetaObject::activate` | 通过过程链接表转发对 QMetaObject::activate 的调用。 | 已注释 | — |
-| [0x2deac](0x2deac.c) | `plt__ZN18WifiControlPrivate10staConnectERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_S7_N11WifiControl11WifiEncryptE` | 0x56684 的过程链接表入口，通过槽 0x7e108 转发到 WifiControlPrivate::staConnect(std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, WifiControl::WifiEncrypt)，本件定义在 0x54c68。 | 已注释、重点复核 | conditional 0x2deb8 通过 PLT 间接跳转 重定位指向本件 0x54c68，实际绑定由动态链接器决定 |
+| [0x2deac](0x2deac.c) | `plt__ZN18WifiControlPrivate10staConnectERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_S7_N11WifiControl11WifiEncryptE` | 0x56684 的过程链接表入口，通过槽 0x7e108 转发到 WifiControlPrivate::staConnect(std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, WifiControl::WifiEncrypt)，本件定义在 0x54c68。 | 已注释、重点复核 | resolved 0x2deb8 通过 PLT 间接跳转 原入口警告：0x2deb8 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 \_ZN18WifiControlPrivate10staConnectERKNSt7\_\_cxx1112basic\_stringIcSt11char\_traitsIcESaIcEEES7\_S7\_N11WifiControl11WifiEncryptE 定义在同一 ELF 内（索引地址 0x54c68，函数 staConnect，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x54c68，实际绑定由动态链接器决定 |
 | [0x2debc](0x2debc.c) | `<EXTERNAL>::aiot_bootstrap_setopt` | 通过过程链接表转发对 aiot\_bootstrap\_setopt 的调用。 | 已注释 | — |
 | [0x2dec8](0x2dec8.c) | `<EXTERNAL>::QByteArray::clear` | 通过过程链接表转发对 QByteArray::clear 的调用。 | 已注释 | — |
 | [0x2ded4](0x2ded4.c) | `<EXTERNAL>::QByteArray::toHex` | 通过过程链接表转发对 QByteArray::toHex 的调用。 | 已注释 | — |
@@ -208,11 +208,11 @@
 | [0x2e528](0x2e528.c) | `<EXTERNAL>::std::__cxx11::string::substr` | 通过过程链接表转发对 std::\_\_cxx11::string::substr 的调用。 | 已注释 | — |
 | [0x2e534](0x2e534.c) | `QString::toStdString[abi:cxx11]` | 通过过程链接表转发对 QString::toStdString\[abi:cxx11\] 的调用。 | 已注释 | — |
 | [0x2e540](0x2e540.c) | `WifiControl::wifiApAttrChanged` | 通过过程链接表转发对 WifiControl::wifiApAttrChanged 的调用。 | 已注释 | — |
-| [0x2e55c](0x2e55c.c) | `plt__ZN19AudioControlPrivate21getVolumeByStreamTypeEPKcRh` | 0x42924 的过程链接表入口，通过槽 0x7e330 转发到 AudioControlPrivate::getVolumeByStreamType(char const\*, unsigned char&amp;)，本件定义在 0x426e0。 | 已注释、重点复核 | conditional 0x2e568 通过 PLT 间接跳转 重定位指向本件 0x426e0，实际绑定由动态链接器决定 |
+| [0x2e55c](0x2e55c.c) | `plt__ZN19AudioControlPrivate21getVolumeByStreamTypeEPKcRh` | 0x42924 的过程链接表入口，通过槽 0x7e330 转发到 AudioControlPrivate::getVolumeByStreamType(char const\*, unsigned char&amp;)，本件定义在 0x426e0。 | 已注释、重点复核 | resolved 0x2e568 通过 PLT 间接跳转 原入口警告：0x2e568 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 \_ZN19AudioControlPrivate21getVolumeByStreamTypeEPKcRh 定义在同一 ELF 内（索引地址 0x426e0，函数 getVolumeByStreamType，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x426e0，实际绑定由动态链接器决定 |
 | [0x2e56c](0x2e56c.c) | `<EXTERNAL>::QThread::qt_metacall` | 通过过程链接表转发对 QThread::qt\_metacall 的调用。 | 已注释 | — |
 | [0x2e578](0x2e578.c) | `WifiControl::set_save_wifi_info_to_sys` | 通过过程链接表转发对 WifiControl::set\_save\_wifi\_info\_to\_sys 的调用。 | 已注释 | — |
 | [0x2e584](0x2e584.c) | `OTAControl::checkDeviceRegister` | 通过过程链接表转发对 OTAControl::checkDeviceRegister 的调用。 | 已注释 | — |
-| [0x2e590](0x2e590.c) | `plt__ZN19AudioControlPrivate18getTrackStreamTypeEN12AudioControl8AudioTagEPKcRNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE` | 0x44634 的过程链接表入口，通过槽 0x7e340 转发到 AudioControlPrivate::getTrackStreamType(AudioControl::AudioTag, char const\*, std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;&amp;)，本件定义在 0x442f4。 | 已注释、重点复核 | conditional 0x2e59c 通过 PLT 间接跳转 重定位指向本件 0x442f4，实际绑定由动态链接器决定 |
+| [0x2e590](0x2e590.c) | `plt__ZN19AudioControlPrivate18getTrackStreamTypeEN12AudioControl8AudioTagEPKcRNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE` | 0x44634 的过程链接表入口，通过槽 0x7e340 转发到 AudioControlPrivate::getTrackStreamType(AudioControl::AudioTag, char const\*, std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;&amp;)，本件定义在 0x442f4。 | 已注释、重点复核 | resolved 0x2e59c 通过 PLT 间接跳转 原入口警告：0x2e59c 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 \_ZN19AudioControlPrivate18getTrackStreamTypeEN12AudioControl8AudioTagEPKcRNSt7\_\_cxx1112basic\_stringIcSt11char\_traitsIcESaIcEEE 定义在同一 ELF 内（索引地址 0x442f4，函数 getTrackStreamType，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x442f4，实际绑定由动态链接器决定 |
 | [0x2e5a0](0x2e5a0.c) | `OTAControl::initalOta` | 通过过程链接表转发对 OTAControl::initalOta 的调用。 | 已注释 | — |
 | [0x2e5ac](0x2e5ac.c) | `QMap<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::detach` | 通过过程链接表转发对 QMap::detach 的调用。 | 已注释 | — |
 | [0x2e5b8](0x2e5b8.c) | `BT936Control::bt_serial_write` | 通过过程链接表转发对 BT936Control::bt\_serial\_write 的调用。 | 已注释 | — |
@@ -254,7 +254,7 @@
 | [0x2e7a0](0x2e7a0.c) | `PlatformControlPrivate::getSDKVer` | 通过过程链接表转发对 PlatformControlPrivate::getSDKVer 的调用。 | 已注释 | — |
 | [0x2e7ac](0x2e7ac.c) | `AudioControlPrivate::tagNameFromQtToSp` | 通过过程链接表转发对 AudioControlPrivate::tagNameFromQtToSp 的调用。 | 已注释 | — |
 | [0x2e7b8](0x2e7b8.c) | `<EXTERNAL>::aiot_mqtt_setopt` | 通过过程链接表转发对 aiot\_mqtt\_setopt 的调用。 | 已注释 | — |
-| [0x2e7c4](0x2e7c4.c) | `plt__ZN19AudioControlPrivate17changeAlterVolumeEbhRh` | 0x4482c 的过程链接表入口，通过槽 0x7e3f4 转发到 AudioControlPrivate::changeAlterVolume(bool, unsigned char, unsigned char&amp;)，本件定义在 0x4463c。 | 已注释、重点复核 | conditional 0x2e7d0 通过 PLT 间接跳转 重定位指向本件 0x4463c，实际绑定由动态链接器决定 |
+| [0x2e7c4](0x2e7c4.c) | `plt__ZN19AudioControlPrivate17changeAlterVolumeEbhRh` | 0x4482c 的过程链接表入口，通过槽 0x7e3f4 转发到 AudioControlPrivate::changeAlterVolume(bool, unsigned char, unsigned char&amp;)，本件定义在 0x4463c。 | 已注释、重点复核 | resolved 0x2e7d0 通过 PLT 间接跳转 原入口警告：0x2e7d0 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 \_ZN19AudioControlPrivate17changeAlterVolumeEbhRh 定义在同一 ELF 内（索引地址 0x4463c，函数 changeAlterVolume，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x4463c，实际绑定由动态链接器决定 |
 | [0x2e7d4](0x2e7d4.c) | `<EXTERNAL>::audio::SPAudioSetting::createApp` | 通过过程链接表转发对 audio::SPAudioSetting::createApp 的调用。 | 已注释 | — |
 | [0x2e7e0](0x2e7e0.c) | `<EXTERNAL>::std::__cxx11::string::at` | 通过过程链接表转发对 std::\_\_cxx11::string::at 的调用。 | 已注释 | — |
 | [0x2e7ec](0x2e7ec.c) | `<EXTERNAL>::QProcessEnvironment::~QProcessEnvironment` | 通过过程链接表转发对 QProcessEnvironment::\~QProcessEnvironment 的调用。 | 已注释 | — |
@@ -279,7 +279,7 @@
 | [0x2e8e4](0x2e8e4.c) | `<EXTERNAL>::audio::SPAudioSetting::createSource` | 通过过程链接表转发对 audio::SPAudioSetting::createSource 的调用。 | 已注释 | — |
 | [0x2e8f0](0x2e8f0.c) | `apis::socket_l::CmdSocketClient::slots_checkWallpaperSetRequirements` | 通过过程链接表转发对 apis::socket\_l::CmdSocketClient::slots\_checkWallpaperSetRequirements 的调用。 | 已注释 | — |
 | [0x2e90c](0x2e90c.c) | `QHash<QString,QStringList>::insert` | 通过过程链接表转发对 QHash::insert 的调用。 | 已注释 | — |
-| [0x2e918](0x2e918.c) | `plt__ZN22PlatformControlPrivate19Stop_Animation_LogoEv` | 0x402f4 的过程链接表入口，通过槽 0x7e460 转发到 PlatformControlPrivate::Stop\_Animation\_Logo()，本件定义在 0x40250。 | 已注释、重点复核 | conditional 0x2e924 通过 PLT 间接跳转 重定位指向本件 0x40250，实际绑定由动态链接器决定 |
+| [0x2e918](0x2e918.c) | `plt__ZN22PlatformControlPrivate19Stop_Animation_LogoEv` | 0x402f4 的过程链接表入口，通过槽 0x7e460 转发到 PlatformControlPrivate::Stop\_Animation\_Logo()，本件定义在 0x40250。 | 已注释、重点复核 | resolved 0x2e924 通过 PLT 间接跳转 原入口警告：0x2e924 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 \_ZN22PlatformControlPrivate19Stop\_Animation\_LogoEv 定义在同一 ELF 内（索引地址 0x40250，函数 Stop\_Animation\_Logo，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x40250，实际绑定由动态链接器决定 |
 | [0x2e928](0x2e928.c) | `std::vector<network::SubElement,std::allocator<network::SubElement>>::~vector` | 通过过程链接表转发对 std::vector::\~vector 的调用。 | 已注释 | — |
 | [0x2e934](0x2e934.c) | `QMap<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::insert` | 通过过程链接表转发对 QMap::insert 的调用。 | 已注释 | — |
 | [0x2e940](0x2e940.c) | `std::_Rb_tree<int,std::pair<int_const,char>,std::_Select1st<std::pair<int_const,char>>,std::less<int>,std::allocator<std::pair<int_const,char>>>::_M_get_insert_unique_pos` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_get\_insert\_unique\_pos 的调用。 | 已注释 | — |
@@ -315,7 +315,7 @@
 | [0x2eaa8](0x2eaa8.c) | `<EXTERNAL>::std::istream::read` | 通过过程链接表转发对 std::istream::read 的调用。 | 已注释 | — |
 | [0x2eab4](0x2eab4.c) | `<EXTERNAL>::recv` | 通过过程链接表转发对 recv 的调用。 | 已注释 | — |
 | [0x2eac0](0x2eac0.c) | `WifiControlPrivate::updateApP2pInfo` | 通过过程链接表转发对 WifiControlPrivate::updateApP2pInfo 的调用。 | 已注释 | — |
-| [0x2eacc](0x2eacc.c) | `plt__ZN19AudioControlPrivate17getStreamTypeListERSt6vectorINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESaIS6_EE` | 0x426d4 的过程链接表入口，通过槽 0x7e4ec 转发到 AudioControlPrivate::getStreamTypeList(std::vector&lt;std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, std::allocator&lt;std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; &gt; &gt;&amp;)，本件定义在 0x42570。 | 已注释、重点复核 | conditional 0x2ead8 通过 PLT 间接跳转 重定位指向本件 0x42570，实际绑定由动态链接器决定 |
+| [0x2eacc](0x2eacc.c) | `plt__ZN19AudioControlPrivate17getStreamTypeListERSt6vectorINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESaIS6_EE` | 0x426d4 的过程链接表入口，通过槽 0x7e4ec 转发到 AudioControlPrivate::getStreamTypeList(std::vector&lt;std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, std::allocator&lt;std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; &gt; &gt;&amp;)，本件定义在 0x42570。 | 已注释、重点复核 | resolved 0x2ead8 通过 PLT 间接跳转 原入口警告：0x2ead8 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 \_ZN19AudioControlPrivate17getStreamTypeListERSt6vectorINSt7\_\_cxx1112basic\_stringIcSt11char\_traitsIcESaIcEEESaIS6\_EE 定义在同一 ELF 内（索引地址 0x42570，函数 getStreamTypeList，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x42570，实际绑定由动态链接器决定 |
 | [0x2eadc](0x2eadc.c) | `<EXTERNAL>::aiot_state_set_logcb` | 通过过程链接表转发对 aiot\_state\_set\_logcb 的调用。 | 已注释 | — |
 | [0x2eaf8](0x2eaf8.c) | `CfcpControl::connect` | 通过过程链接表转发对 CfcpControl::connect 的调用。 | 已注释 | — |
 | [0x2eb04](0x2eb04.c) | `<EXTERNAL>::QString::startsWith` | 通过过程链接表转发对 QString::startsWith 的调用。 | 已注释 | — |
@@ -329,7 +329,7 @@
 | [0x2eb6c](0x2eb6c.c) | `<EXTERNAL>::statfs64` | 通过过程链接表转发对 statfs64 的调用。 | 已注释 | — |
 | [0x2eb78](0x2eb78.c) | `WifiControlPrivate::getWifiApAttribute` | 通过过程链接表转发对 WifiControlPrivate::getWifiApAttribute 的调用。 | 已注释 | — |
 | [0x2eb84](0x2eb84.c) | `<EXTERNAL>::cfsetispeed` | 通过过程链接表转发对 cfsetispeed 的调用。 | 已注释 | — |
-| [0x2eb90](0x2eb90.c) | `plt__ZN22PlatformControlPrivate14getDimmerLevelEv` | 0x3fc70 的过程链接表入口，通过槽 0x7e528 转发到 PlatformControlPrivate::getDimmerLevel()，本件定义在 0x3fbc4。 | 已注释、重点复核 | conditional 0x2eb9c 通过 PLT 间接跳转 重定位指向本件 0x3fbc4，实际绑定由动态链接器决定 |
+| [0x2eb90](0x2eb90.c) | `plt__ZN22PlatformControlPrivate14getDimmerLevelEv` | 0x3fc70 的过程链接表入口，通过槽 0x7e528 转发到 PlatformControlPrivate::getDimmerLevel()，本件定义在 0x3fbc4。 | 已注释、重点复核 | resolved 0x2eb9c 通过 PLT 间接跳转 原入口警告：0x2eb9c 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 \_ZN22PlatformControlPrivate14getDimmerLevelEv 定义在同一 ELF 内（索引地址 0x3fbc4，函数 getDimmerLevel，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x3fbc4，实际绑定由动态链接器决定 |
 | [0x2eba0](0x2eba0.c) | `<EXTERNAL>::listen` | 通过过程链接表转发对 listen 的调用。 | 已注释 | — |
 | [0x2ebac](0x2ebac.c) | `<EXTERNAL>::std::__cxx11::string::string` | 通过过程链接表转发对 std::\_\_cxx11::string::string 的调用。 | 已注释 | — |
 | [0x2ebb8](0x2ebb8.c) | `<EXTERNAL>::snprintf` | 通过过程链接表转发对 snprintf 的调用。 | 已注释 | — |
@@ -473,7 +473,7 @@
 | [0x2f28c](0x2f28c.c) | `<EXTERNAL>::QString::split` | 通过过程链接表转发对 QString::split 的调用。 | 已注释 | — |
 | [0x2f298](0x2f298.c) | `<EXTERNAL>::std::endl<char,std::char_traits<char>>` | 通过过程链接表转发对 std::endl 的调用。 | 已注释 | — |
 | [0x2f2a4](0x2f2a4.c) | `QList<int>::count` | 通过过程链接表转发对 QList::count 的调用。 | 已注释 | — |
-| [0x2f2b0](0x2f2b0.c) | `plt__ZNK21DisplayControlPrivate15aspectRatioModeEv` | 0x3b19c 的过程链接表入口，通过槽 0x7e774 转发到 DisplayControlPrivate::aspectRatioMode() const，本件定义在 0x3b0e8。 | 已注释、重点复核 | conditional 0x2f2bc 通过 PLT 间接跳转 重定位指向本件 0x3b0e8，实际绑定由动态链接器决定 |
+| [0x2f2b0](0x2f2b0.c) | `plt__ZNK21DisplayControlPrivate15aspectRatioModeEv` | 0x3b19c 的过程链接表入口，通过槽 0x7e774 转发到 DisplayControlPrivate::aspectRatioMode() const，本件定义在 0x3b0e8。 | 已注释、重点复核 | resolved 0x2f2bc 通过 PLT 间接跳转 原入口警告：0x2f2bc 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 \_ZNK21DisplayControlPrivate15aspectRatioModeEv 定义在同一 ELF 内（索引地址 0x3b0e8，函数 aspectRatioMode，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x3b0e8，实际绑定由动态链接器决定 |
 | [0x2f2c0](0x2f2c0.c) | `std::_Vector_base<int,std::allocator<int>>::~_Vector_base` | 通过过程链接表转发对 std::\_Vector\_base::\~\_Vector\_base 的调用。 | 已注释 | — |
 | [0x2f2cc](0x2f2cc.c) | `std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(apis::socket_l::CmdSocketClient*),apis::socket_l::CmdSocketClient*>>>::~_State_impl` | 通过过程链接表转发对 std::thread::\_State\_impl::\~\_State\_impl 的调用。 | 已注释 | — |
 | [0x2f2d8](0x2f2d8.c) | `QList<WifiControl::WifiStaInfo>::removeAt` | 通过过程链接表转发对 QList::removeAt 的调用。 | 已注释 | — |
@@ -513,7 +513,7 @@
 | [0x2f49c](0x2f49c.c) | `<EXTERNAL>::QJsonObject::~QJsonObject` | 通过过程链接表转发对 QJsonObject::\~QJsonObject 的调用。 | 已注释 | — |
 | [0x2f4a8](0x2f4a8.c) | `CfcpControl::rxMsg` | 通过过程链接表转发对 CfcpControl::rxMsg 的调用。 | 已注释 | — |
 | [0x2f4b4](0x2f4b4.c) | `PlatformControl::setDimmerLevel` | 通过过程链接表转发对 PlatformControl::setDimmerLevel 的调用。 | 已注释 | — |
-| [0x2f4c0](0x2f4c0.c) | `plt__ZN18WifiControlPrivate16staIgnoreNetworkERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_` | 0x56694 的过程链接表入口，通过槽 0x7e81c 转发到 WifiControlPrivate::staIgnoreNetwork(std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;)，本件定义在 0x54e84。 | 已注释、重点复核 | conditional 0x2f4cc 通过 PLT 间接跳转 重定位指向本件 0x54e84，实际绑定由动态链接器决定 |
+| [0x2f4c0](0x2f4c0.c) | `plt__ZN18WifiControlPrivate16staIgnoreNetworkERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_` | 0x56694 的过程链接表入口，通过槽 0x7e81c 转发到 WifiControlPrivate::staIgnoreNetwork(std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;)，本件定义在 0x54e84。 | 已注释、重点复核 | resolved 0x2f4cc 通过 PLT 间接跳转 原入口警告：0x2f4cc 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 \_ZN18WifiControlPrivate16staIgnoreNetworkERKNSt7\_\_cxx1112basic\_stringIcSt11char\_traitsIcESaIcEEES7\_ 定义在同一 ELF 内（索引地址 0x54e84，函数 staIgnoreNetwork，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x54e84，实际绑定由动态链接器决定 |
 | [0x2f4d0](0x2f4d0.c) | `CfcpControl::setIntVehiclePropValue` | 通过过程链接表转发对 CfcpControl::setIntVehiclePropValue 的调用。 | 已注释 | — |
 | [0x2f4e0](0x2f4e0.c) | `DisplayControl::videoSaturationChanged` | 通过过程链接表转发对 DisplayControl::videoSaturationChanged 的调用。 | 已注释 | — |
 | [0x2f4ec](0x2f4ec.c) | `QList<int>::append` | 通过过程链接表转发对 QList::append 的调用。 | 已注释 | — |
@@ -543,7 +543,7 @@
 | [0x2f62c](0x2f62c.c) | `std::thread::~thread` | 通过过程链接表转发对 std::thread::\~thread 的调用。 | 已注释 | — |
 | [0x2f638](0x2f638.c) | `<EXTERNAL>::std::thread::_M_start_thread` | 通过过程链接表转发对 std::thread::\_M\_start\_thread 的调用。 | 已注释 | — |
 | [0x2f644](0x2f644.c) | `<EXTERNAL>::property_set` | 通过过程链接表转发对 property\_set 的调用。 | 已注释 | — |
-| [0x2f650](0x2f650.c) | `plt__ZN22PlatformControlPrivate13softWareResetEv` | 0x3fbbc 的过程链接表入口，通过槽 0x7e898 转发到 PlatformControlPrivate::softWareReset()，本件定义在 0x3fb24。 | 已注释、重点复核 | conditional 0x2f65c 通过 PLT 间接跳转 重定位指向本件 0x3fb24，实际绑定由动态链接器决定 |
+| [0x2f650](0x2f650.c) | `plt__ZN22PlatformControlPrivate13softWareResetEv` | 0x3fbbc 的过程链接表入口，通过槽 0x7e898 转发到 PlatformControlPrivate::softWareReset()，本件定义在 0x3fb24。 | 已注释、重点复核 | resolved 0x2f65c 通过 PLT 间接跳转 原入口警告：0x2f65c 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 \_ZN22PlatformControlPrivate13softWareResetEv 定义在同一 ELF 内（索引地址 0x3fb24，函数 softWareReset，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x3fb24，实际绑定由动态链接器决定 |
 | [0x2f660](0x2f660.c) | `apis::socket_l::CmdSocketClient::signalStartWallpaper` | 通过过程链接表转发对 apis::socket\_l::CmdSocketClient::signalStartWallpaper 的调用。 | 已注释 | — |
 | [0x2f66c](0x2f66c.c) | `WifiControlPrivate::staReset` | 通过过程链接表转发对 WifiControlPrivate::staReset 的调用。 | 已注释 | — |
 | [0x2f678](0x2f678.c) | `QString::append` | 通过过程链接表转发对 QString::append 的调用。 | 已注释 | — |
@@ -606,7 +606,7 @@
 | [0x2f930](0x2f930.c) | `qSharedPointerDynamicCast<MCUCOMPlugin,spappframework::Module>` | 通过过程链接表转发对 qSharedPointerDynamicCast 的调用。 | 已注释 | — |
 | [0x2f93c](0x2f93c.c) | `<EXTERNAL>::QMapDataBase::freeTree` | 通过过程链接表转发对 QMapDataBase::freeTree 的调用。 | 已注释 | — |
 | [0x2f948](0x2f948.c) | `<EXTERNAL>::std::__cxx11::string::find_last_not_of` | 通过过程链接表转发对 std::\_\_cxx11::string::find\_last\_not\_of 的调用。 | 已注释 | — |
-| [0x2f954](0x2f954.c) | `plt__ZN19AudioControlPrivate19getActiveTracksNameEN12AudioControl8AudioTagERSt6vectorINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESaIS8_EE` | 0x442ec 的过程链接表入口，通过槽 0x7e994 转发到 AudioControlPrivate::getActiveTracksName(AudioControl::AudioTag, std::vector&lt;std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, std::allocator&lt;std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; &gt; &gt;&amp;)，本件定义在 0x4403c。 | 已注释、重点复核 | conditional 0x2f960 通过 PLT 间接跳转 重定位指向本件 0x4403c，实际绑定由动态链接器决定 |
+| [0x2f954](0x2f954.c) | `plt__ZN19AudioControlPrivate19getActiveTracksNameEN12AudioControl8AudioTagERSt6vectorINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESaIS8_EE` | 0x442ec 的过程链接表入口，通过槽 0x7e994 转发到 AudioControlPrivate::getActiveTracksName(AudioControl::AudioTag, std::vector&lt;std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, std::allocator&lt;std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; &gt; &gt;&amp;)，本件定义在 0x4403c。 | 已注释、重点复核 | resolved 0x2f960 通过 PLT 间接跳转 原入口警告：0x2f960 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 \_ZN19AudioControlPrivate19getActiveTracksNameEN12AudioControl8AudioTagERSt6vectorINSt7\_\_cxx1112basic\_stringIcSt11char\_traitsIcESaIcEEESaIS8\_EE 定义在同一 ELF 内（索引地址 0x4403c，函数 getActiveTracksName，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x4403c，实际绑定由动态链接器决定 |
 | [0x2f964](0x2f964.c) | `<EXTERNAL>::std::istream::tellg` | 通过过程链接表转发对 std::istream::tellg 的调用。 | 已注释 | — |
 | [0x2f970](0x2f970.c) | `BT936Control::responseAT` | 通过过程链接表转发对 BT936Control::responseAT 的调用。 | 已注释 | — |
 | [0x2f97c](0x2f97c.c) | `QDebug::operator<<` | 通过过程链接表转发对 QDebug::operator&lt;&lt; 的调用。 | 已注释 | — |
@@ -642,7 +642,7 @@
 | [0x2fb08](0x2fb08.c) | `BT936Control::ATResponseMusicStatus` | 通过过程链接表转发对 BT936Control::ATResponseMusicStatus 的调用。 | 已注释 | — |
 | [0x2fb14](0x2fb14.c) | `<EXTERNAL>::__cxa_end_catch` | 通过过程链接表转发对 \_\_cxa\_end\_catch 的调用。 | 已注释 | — |
 | [0x2fb20](0x2fb20.c) | `<EXTERNAL>::curl_global_init` | 通过过程链接表转发对 curl\_global\_init 的调用。 | 已注释 | — |
-| [0x2fb3c](0x2fb3c.c) | `plt__ZN18WifiControlPrivate13staDisconnectERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE` | 0x5668a 的过程链接表入口，通过槽 0x7ea30 转发到 WifiControlPrivate::staDisconnect(std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;)，本件定义在 0x54dac。 | 已注释、重点复核 | conditional 0x2fb48 通过 PLT 间接跳转 重定位指向本件 0x54dac，实际绑定由动态链接器决定 |
+| [0x2fb3c](0x2fb3c.c) | `plt__ZN18WifiControlPrivate13staDisconnectERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE` | 0x5668a 的过程链接表入口，通过槽 0x7ea30 转发到 WifiControlPrivate::staDisconnect(std::\_\_cxx11::basic\_string&lt;char, std::char\_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;)，本件定义在 0x54dac。 | 已注释、重点复核 | resolved 0x2fb48 通过 PLT 间接跳转 原入口警告：0x2fb48 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 \_ZN18WifiControlPrivate13staDisconnectERKNSt7\_\_cxx1112basic\_stringIcSt11char\_traitsIcESaIcEEE 定义在同一 ELF 内（索引地址 0x54dac，函数 staDisconnect，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x54dac，实际绑定由动态链接器决定 |
 | [0x2fb4c](0x2fb4c.c) | `apis::socket_l::CmdSocketClient::signalStartUnzip` | 通过过程链接表转发对 apis::socket\_l::CmdSocketClient::signalStartUnzip 的调用。 | 已注释 | — |
 | [0x2fb58](0x2fb58.c) | `QHash<QString,unsigned_char>::value` | 通过过程链接表转发对 QHash::value 的调用。 | 已注释 | — |
 | [0x2fb64](0x2fb64.c) | `<EXTERNAL>::neb::CJsonObject::Add` | 通过过程链接表转发对 neb::CJsonObject::Add 的调用。 | 已注释 | — |

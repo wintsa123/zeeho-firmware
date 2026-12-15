@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 751 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 29 · 已判定 0 · 待运行验证 29
+正文 751 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 29 · 已判定 1 · 待运行验证 28
 
 建议从 0x2eec4 → 0x25aa4 → 0x2494c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -87,7 +87,7 @@
 | [0x23c40](0x23c40.c) | `<EXTERNAL>::__cxa_begin_catch` | 通过过程链接表转发对 \_\_cxa\_begin\_catch 的调用。 | 已注释 | — |
 | [0x23c4c](0x23c4c.c) | `EasyConnectModuleImpl::SendQRCodeUrl` | 通过过程链接表转发对 EasyConnectModuleImpl::SendQRCodeUrl 的调用。 | 已注释 | — |
 | [0x23c58](0x23c58.c) | `<EXTERNAL>::spnetwork::SPWifiManager::create` | 通过过程链接表转发对 spnetwork::SPWifiManager::create 的调用。 | 已注释 | — |
-| [0x23c74](0x23c74.c) | `plt__ZN21EasyConnectModuleImpl24OnECStatusMessageHandlerEN14ECSDKFrameWork15ECStatusMessageE` | 0x2eebc 的过程链接表入口，通过槽 0x4912c 转发到 EasyConnectModuleImpl::OnECStatusMessageHandler(ECSDKFrameWork::ECStatusMessage)，本件定义在 0x2ed28。 | 已注释、重点复核 | conditional 0x23c80 通过 PLT 间接跳转 重定位指向本件 0x2ed28，实际绑定由动态链接器决定 |
+| [0x23c74](0x23c74.c) | `plt__ZN21EasyConnectModuleImpl24OnECStatusMessageHandlerEN14ECSDKFrameWork15ECStatusMessageE` | 0x2eebc 的过程链接表入口，通过槽 0x4912c 转发到 EasyConnectModuleImpl::OnECStatusMessageHandler(ECSDKFrameWork::ECStatusMessage)，本件定义在 0x2ed28。 | 已注释、重点复核 | resolved 0x23c80 通过 PLT 间接跳转 原入口警告：0x23c80 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 \_ZN21EasyConnectModuleImpl24OnECStatusMessageHandlerEN14ECSDKFrameWork15ECStatusMessageE 定义在同一 ELF 内（索引地址 0x2ed28，函数 OnECStatusMessageHandler，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x2ed28，实际绑定由动态链接器决定 |
 | [0x23c84](0x23c84.c) | `std::vector<ECSDKFrameWork::ECVideoView,std::allocator<ECSDKFrameWork::ECVideoView>>::_M_realloc_insert<ECSDKFrameWork::ECVideoView_const&>` | 通过过程链接表转发对 std::vector::\_M\_realloc\_insert 的调用。 | 已注释 | — |
 | [0x23c90](0x23c90.c) | `<EXTERNAL>::std::__cxx11::string::string` | 通过过程链接表转发对 std::\_\_cxx11::string::string 的调用。 | 已注释 | — |
 | [0x23c9c](0x23c9c.c) | `<EXTERNAL>::ECSDKFrameWork::IECAudioRecorder::~IECAudioRecorder` | 通过过程链接表转发对 ECSDKFrameWork::IECAudioRecorder::\~IECAudioRecorder 的调用。 | 已注释 | — |

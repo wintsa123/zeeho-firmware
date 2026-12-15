@@ -2,7 +2,7 @@
 
 [上级目录](../README.md)
 
-正文 359,732 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 3,197 · 控制流预警 6,399 · 已判定 2,211 · 待运行验证 4,188
+正文 359,732 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 3,197 · 控制流预警 6,399 · 已判定 2,381 · 待运行验证 4,018
 
 AE5i · SW.1.01.15 · ARM:LE:32:Cortex、ARM:LE:32:v7、ARM:LE:32:v8、MIPS:LE:32:16e、NDS32:LE:32:default
 
@@ -10,7 +10,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:Cortex、ARM:LE:32:v7、ARM:LE:32:v8、MIPS:LE:3
 
 | 目录 | 职责或入口线索 | 正文 | 未确认 | 截断正文 | 无正文 | 内嵌载荷候选 | 控制流预警 | 已判定 | 待运行验证 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ae5-25](ae5-25/README.md) | 原厂反编译 | 359732 | 0 | 0 | 0 | 3197 | 6399 | 2211 | 4188 |
+| [ae5-25](ae5-25/README.md) | 原厂反编译 | 359732 | 0 | 0 | 0 | 3197 | 6399 | 2381 | 4018 |
 
 从目录表进入组件，先读推荐入口，再查函数表的状态和控制流。统计按组件内地址去重，注释中的推断仍需复核。
 
@@ -20,7 +20,7 @@ AE5i · SW.1.01.15 · ARM:LE:32:Cortex、ARM:LE:32:v7、ARM:LE:32:v8、MIPS:LE:3
 
 [组件清单](decompile-manifest.json) · [逐项诊断](function-diagnostics.tsv)
 
-`resolved` 1,789 · `conditional` 4,188 · `partial` 0 · `unresolved` 0 · `misidentified` 422
+`resolved` 1,959 · `conditional` 4,018 · `partial` 0 · `unresolved` 0 · `misidentified` 422
 
 已判定包括 resolved（目标及行为有证据）与 misidentified（证实误识别）。待运行验证包括 conditional（静态证据已记录，目标依赖运行条件）、partial（部分恢复）、unresolved（证据不足，含未标状态）。原始预警文本保留在正文中。
 

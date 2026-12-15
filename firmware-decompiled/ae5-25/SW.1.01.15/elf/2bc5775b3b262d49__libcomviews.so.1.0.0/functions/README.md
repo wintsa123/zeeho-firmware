@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 1,582 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 4 · 已判定 0 · 待运行验证 4
+正文 1,582 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 4 · 已判定 3 · 待运行验证 1
 
 建议从 0x41e94708 → 0x41e94868 → 0x41e9492e 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -81,7 +81,7 @@
 | [0x41e92254](0x41e92254.c) | `AutoPrint::~AutoPrint` | 通过过程链接表转发对 AutoPrint::\~AutoPrint 的调用。 | 已注释 | — |
 | [0x41e92260](0x41e92260.c) | `BitStream_free` | 通过过程链接表转发对 BitStream\_free 的调用。 | 已注释 | — |
 | [0x41e9226c](0x41e9226c.c) | `<EXTERNAL>::QFont::QFont` | 通过过程链接表转发对 QFont::QFont 的调用。 | 已注释 | — |
-| [0x41e92278](0x41e92278.c) | `plt__ZN11BaseControl15keyReleaseEventEP9QKeyEvent` | 0x41e9492e 的过程链接表入口，通过槽 0x41f05f88 转发到 BaseControl::keyReleaseEvent(QKeyEvent\*)，本件定义在 0x41e97b30。 | 已注释、重点复核 | conditional 0x41e92284 通过 PLT 间接跳转 重定位指向本件 0x41e97b30，实际绑定由动态链接器决定 |
+| [0x41e92278](0x41e92278.c) | `plt__ZN11BaseControl15keyReleaseEventEP9QKeyEvent` | 0x41e9492e 的过程链接表入口，通过槽 0x41f05f88 转发到 BaseControl::keyReleaseEvent(QKeyEvent\*)，本件定义在 0x41e97b30。 | 已注释、重点复核 | resolved 0x41e92284 通过 PLT 间接跳转 原入口警告：0x41e92284 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 \_ZN11BaseControl15keyReleaseEventEP9QKeyEvent 定义在同一 ELF 内（索引地址 0x41e97b30，函数 keyReleaseEvent，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x41e97b30，实际绑定由动态链接器决定 |
 | [0x41e92298](0x41e92298.c) | `<EXTERNAL>::QDateTime::~QDateTime` | 通过过程链接表转发对 QDateTime::\~QDateTime 的调用。 | 已注释 | — |
 | [0x41e922a4](0x41e922a4.c) | `QString::toLocal8Bit` | 通过过程链接表转发对 QString::toLocal8Bit 的调用。 | 已注释 | — |
 | [0x41e922b0](0x41e922b0.c) | `<EXTERNAL>::QString::number` | 通过过程链接表转发对 QString::number 的调用。 | 已注释 | — |
@@ -131,7 +131,7 @@
 | [0x41e92500](0x41e92500.c) | `ComLoading::~ComLoading` | 通过过程链接表转发对 ComLoading::\~ComLoading 的调用。 | 已注释 | — |
 | [0x41e92510](0x41e92510.c) | `QDebug::maybeSpace` | 通过过程链接表转发对 QDebug::maybeSpace 的调用。 | 已注释 | — |
 | [0x41e92520](0x41e92520.c) | `IconGrid::changeToPage` | 通过过程链接表转发对 IconGrid::changeToPage 的调用。 | 已注释 | — |
-| [0x41e9252c](0x41e9252c.c) | `plt__ZN18BaseControlPrivate13volumeChangedERK7QStringib` | 0x41e97930 的过程链接表入口，通过槽 0x41f06060 转发到 BaseControlPrivate::volumeChanged(QString const&amp;, int, bool)，本件定义在 0x41e97818。 | 已注释、重点复核 | conditional 0x41e92538 通过 PLT 间接跳转 重定位指向本件 0x41e97818，实际绑定由动态链接器决定 |
+| [0x41e9252c](0x41e9252c.c) | `plt__ZN18BaseControlPrivate13volumeChangedERK7QStringib` | 0x41e97930 的过程链接表入口，通过槽 0x41f06060 转发到 BaseControlPrivate::volumeChanged(QString const&amp;, int, bool)，本件定义在 0x41e97818。 | 已注释、重点复核 | resolved 0x41e92538 通过 PLT 间接跳转 原入口警告：0x41e92538 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 \_ZN18BaseControlPrivate13volumeChangedERK7QStringib 定义在同一 ELF 内（索引地址 0x41e97818，函数 volumeChanged，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x41e97818，实际绑定由动态链接器决定 |
 | [0x41e9253c](0x41e9253c.c) | `<EXTERNAL>::__cxa_rethrow` | 通过过程链接表转发对 \_\_cxa\_rethrow 的调用。 | 已注释 | — |
 | [0x41e92548](0x41e92548.c) | `QrInfo::getWifiName` | 通过过程链接表转发对 QrInfo::getWifiName 的调用。 | 已注释 | — |
 | [0x41e92554](0x41e92554.c) | `QDebug::~QDebug` | 通过过程链接表转发对 QDebug::\~QDebug 的调用。 | 已注释 | — |
@@ -331,7 +331,7 @@
 | [0x41e92f38](0x41e92f38.c) | `<EXTERNAL>::QMapDataBase::recalcMostLeftNode` | 通过过程链接表转发对 QMapDataBase::recalcMostLeftNode 的调用。 | 已注释 | — |
 | [0x41e92f44](0x41e92f44.c) | `QrInfo::updateWifiName` | 通过过程链接表转发对 QrInfo::updateWifiName 的调用。 | 已注释 | — |
 | [0x41e92f50](0x41e92f50.c) | `<EXTERNAL>::InfoModule::getSysState` | 通过过程链接表转发对 InfoModule::getSysState 的调用。 | 已注释 | — |
-| [0x41e92f5c](0x41e92f5c.c) | `plt__ZN11BaseControl11nativeEventERK10QByteArrayPvPl` | 0x41e94934 的过程链接表入口，通过槽 0x41f063a8 转发到 BaseControl::nativeEvent(QByteArray const&amp;, void\*, long\*)，本件定义在 0x41e987f0。 | 已注释、重点复核 | conditional 0x41e92f68 通过 PLT 间接跳转 重定位指向本件 0x41e987f0，实际绑定由动态链接器决定 |
+| [0x41e92f5c](0x41e92f5c.c) | `plt__ZN11BaseControl11nativeEventERK10QByteArrayPvPl` | 0x41e94934 的过程链接表入口，通过槽 0x41f063a8 转发到 BaseControl::nativeEvent(QByteArray const&amp;, void\*, long\*)，本件定义在 0x41e987f0。 | 已注释、重点复核 | resolved 0x41e92f68 通过 PLT 间接跳转 原入口警告：0x41e92f68 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 \_ZN11BaseControl11nativeEventERK10QByteArrayPvPl 定义在同一 ELF 内（索引地址 0x41e987f0，函数 nativeEvent，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x41e987f0，实际绑定由动态链接器决定 |
 | [0x41e92f6c](0x41e92f6c.c) | `<EXTERNAL>::QLabel::setWordWrap` | 通过过程链接表转发对 QLabel::setWordWrap 的调用。 | 已注释 | — |
 | [0x41e92f78](0x41e92f78.c) | `BaseBar::homeLongRelease` | 通过过程链接表转发对 BaseBar::homeLongRelease 的调用。 | 已注释 | — |
 | [0x41e92f84](0x41e92f84.c) | `<EXTERNAL>::memmove` | 通过过程链接表转发对 memmove 的调用。 | 已注释 | — |

@@ -671,8 +671,8 @@
       "reason": "0x41e94930 的 B.W 指向 0x41e92278，BX PC 在 0x41e9227c 切到 ARM，0x41e92284 经 0x41f05f88 的 R_ARM_JUMP_SLOT 转给 BaseControl::keyReleaseEvent(QKeyEvent*)，本件定义 0x41e97b30",
       "control_flow_warning": true,
       "flow_review": "0x41e92284 通过 PLT 间接跳转",
-      "flow_status": "conditional",
-      "flow_evidence": "重定位指向本件 0x41e97b30，实际绑定由动态链接器决定",
+      "flow_status": "resolved",
+      "flow_evidence": "原入口警告：0x41e92284 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R_ARM_JUMP_SLOT，符号 _ZN11BaseControl15keyReleaseEventEP9QKeyEvent 定义在同一 ELF 内（索引地址 0x41e97b30，函数 keyReleaseEvent，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x41e97b30，实际绑定由动态链接器决定",
       "entry_bytes": "7847fde700c68fe273ca8ce204fdbce5",
       "arm_continuation": "0x41e9227c",
       "target_address": "0x41e97b30"
@@ -1177,8 +1177,8 @@
       "reason": "0x41e97932 的 B.W 指向 0x41e9252c，BX PC 在 0x41e92530 切到 ARM，0x41e92538 经 0x41f06060 的 R_ARM_JUMP_SLOT 转给 BaseControlPrivate::volumeChanged(QString const&, int, bool)，本件定义 0x41e97818",
       "control_flow_warning": true,
       "flow_review": "0x41e92538 通过 PLT 间接跳转",
-      "flow_status": "conditional",
-      "flow_evidence": "重定位指向本件 0x41e97818，实际绑定由动态链接器决定",
+      "flow_status": "resolved",
+      "flow_evidence": "原入口警告：0x41e92538 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R_ARM_JUMP_SLOT，符号 _ZN18BaseControlPrivate13volumeChangedERK7QStringib 定义在同一 ELF 内（索引地址 0x41e97818，函数 volumeChanged，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x41e97818，实际绑定由动态链接器决定",
       "entry_bytes": "7847fde700c68fe273ca8ce228fbbce5",
       "arm_continuation": "0x41e92530",
       "target_address": "0x41e97818"
@@ -3167,8 +3167,8 @@
       "reason": "0x41e94936 的 B.W 指向 0x41e92f5c，BX PC 在 0x41e92f60 切到 ARM，0x41e92f68 经 0x41f063a8 的 R_ARM_JUMP_SLOT 转给 BaseControl::nativeEvent(QByteArray const&, void*, long*)，本件定义 0x41e987f0",
       "control_flow_warning": true,
       "flow_review": "0x41e92f68 通过 PLT 间接跳转",
-      "flow_status": "conditional",
-      "flow_evidence": "重定位指向本件 0x41e987f0，实际绑定由动态链接器决定",
+      "flow_status": "resolved",
+      "flow_evidence": "原入口警告：0x41e92f68 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R_ARM_JUMP_SLOT，符号 _ZN11BaseControl11nativeEventERK10QByteArrayPvPl 定义在同一 ELF 内（索引地址 0x41e987f0，函数 nativeEvent，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x41e987f0，实际绑定由动态链接器决定",
       "entry_bytes": "7847fde700c68fe273ca8ce240f4bce5",
       "arm_continuation": "0x41e92f60",
       "target_address": "0x41e987f0"

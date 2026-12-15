@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 1,131 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 21 · 已判定 0 · 待运行验证 21
+正文 1,131 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 21 · 已判定 1 · 待运行验证 20
 
 建议从 0x41f978e0 → 0x41f97bb8 → 0x41f97bdc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -67,7 +67,7 @@
 | [0x41f96108](0x41f96108.c) | `QSharedPointer<spappframework::ActivityManagerImpl>::~QSharedPointer` | 通过过程链接表转发对 QSharedPointer::\~QSharedPointer 的调用。 | 已注释 | — |
 | [0x41f96114](0x41f96114.c) | `spappframework::ActivityManagerImpl::setMainActivity` | 通过过程链接表转发对 spappframework::ActivityManagerImpl::setMainActivity 的调用。 | 已注释 | — |
 | [0x41f96120](0x41f96120.c) | `QString::toLocal8Bit` | 通过过程链接表转发对 QString::toLocal8Bit 的调用。 | 已注释 | — |
-| [0x41f9612c](0x41f9612c.c) | `plt__ZN14spappframework16AnimationPrivate4stopEv` | 0x41fa5980 的过程链接表入口，通过槽 0x41fbd8c8 转发到 spappframework::AnimationPrivate::stop()，本件定义在 0x41fa5974。 | 已注释、重点复核 | conditional 0x41f96138 通过 PLT 间接跳转 重定位指向本件 0x41fa5974，实际绑定由动态链接器决定 |
+| [0x41f9612c](0x41f9612c.c) | `plt__ZN14spappframework16AnimationPrivate4stopEv` | 0x41fa5980 的过程链接表入口，通过槽 0x41fbd8c8 转发到 spappframework::AnimationPrivate::stop()，本件定义在 0x41fa5974。 | 已注释、重点复核 | resolved 0x41f96138 通过 PLT 间接跳转 原入口警告：0x41f96138 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 \_ZN14spappframework16AnimationPrivate4stopEv 定义在同一 ELF 内（索引地址 0x41fa5974，函数 stop，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x41fa5974，实际绑定由动态链接器决定 |
 | [0x41f9613c](0x41f9613c.c) | `spappframework::Thread::yield` | 通过过程链接表转发对 spappframework::Thread::yield 的调用。 | 已注释 | — |
 | [0x41f96158](0x41f96158.c) | `<EXTERNAL>::QHashData::allocateNode` | 通过过程链接表转发对 QHashData::allocateNode 的调用。 | 已注释 | — |
 | [0x41f96164](0x41f96164.c) | `spappframework::UIManagerIpml::initNotifyManager` | 通过过程链接表转发对 spappframework::UIManagerIpml::initNotifyManager 的调用。 | 已注释 | — |

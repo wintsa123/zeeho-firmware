@@ -336,7 +336,7 @@ def generate():
                           for group, counts in sorted(groups.items(), key=lambda item: -item[1]['unconfirmed'])
                           if counts['unconfirmed']
                       ]),
-                      f"- **控制流**。{total['flow_warnings']:,} 条控制流预警已全部静态判定：{flow['resolved']:,} 条 resolved、{flow['misidentified']:,} 条 misidentified，合计已判定 {total['explained']:,} 条；{flow['conditional']:,} 条 conditional 的证据已写入索引（未解析 {flow['unresolved']:,} 条、部分解析 {flow['partial']:,} 条，当前均为 0）。conditional 的目标由运行时分支、对象、寄存器或栈内容决定，静态侧已无待办，剩余工作只是实机确认。控制流和功能注释可能落在同一个入口，数量不相加。",
+                      f"- **控制流**。{total['flow_warnings']:,} 条控制流预警已全部静态判定：{flow['resolved']:,} 条 resolved、{flow['misidentified']:,} 条 misidentified，合计已判定 {total['explained']:,} 条；{flow['conditional']:,} 条 conditional 的证据已写入索引（未解析 {flow['unresolved']:,} 条、部分解析 {flow['partial']:,} 条，当前均为 0）。静态可定向的都已在索引中定向，包括 .rel.plt 指向本件具名函数的 PLT 槽、.rel.dyn 的 RELATIVE 槽、静态跳转表与归档成员重定位符号；剩余 conditional 的目标来自运行时对象字段、调用方传入寄存器或栈内容，只在真机上才能确定。控制流和功能注释可能落在同一个入口，数量不相加。",
                       f"- **代码归属与验证**。{total['candidates']:,} 处内嵌载荷候选已按静态证据归属完成，逐项 `reviewed`、`analysis_evidence`、`embedded_image` 和 `embedded_address` 齐全，见对应组件索引和[蓝牙内嵌载荷](firmware-decompiled/ae5-25/SW.1.01.15/elf/embedded-review.md)；候选身份是避免把内嵌载荷当作独立宿主函数的结构性标记，不是“待确认”。剩余工作只是实机装载与运行时验证。无正文和截断计数仅覆盖已索引入口，未发现的入口、间接调用的运行时目标及真机行为仍需验证。",
                       '逐项复核可按组件 SHA-256 前缀和地址查找。误识别地址及判定依据保留在组件页和诊断表中。',
                       '[本轮复核结果](firmware-decompiled/review.md) · [电量链路](firmware-decompiled/battery-review.md) · [逐入口复查](firmware-decompiled/entry-review.tsv)',

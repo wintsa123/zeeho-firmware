@@ -738,8 +738,8 @@
       "reason": "0x2eebe 的 B.W 指向 0x23c74，BX PC 在 0x23c78 切到 ARM，0x23c80 经 0x4912c 的 R_ARM_JUMP_SLOT 转给 EasyConnectModuleImpl::OnECStatusMessageHandler(ECSDKFrameWork::ECStatusMessage)，本件定义 0x2ed28",
       "control_flow_warning": true,
       "flow_review": "0x23c80 通过 PLT 间接跳转",
-      "flow_status": "conditional",
-      "flow_evidence": "重定位指向本件 0x2ed28，实际绑定由动态链接器决定",
+      "flow_status": "resolved",
+      "flow_evidence": "原入口警告：0x23c80 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R_ARM_JUMP_SLOT，符号 _ZN21EasyConnectModuleImpl24OnECStatusMessageHandlerEN14ECSDKFrameWork15ECStatusMessageE 定义在同一 ELF 内（索引地址 0x2ed28，函数 OnECStatusMessageHandler，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x2ed28，实际绑定由动态链接器决定",
       "entry_bytes": "7847fde700c68fe225ca8ce2acf4bce5",
       "arm_continuation": "0x23c78",
       "target_address": "0x2ed28"

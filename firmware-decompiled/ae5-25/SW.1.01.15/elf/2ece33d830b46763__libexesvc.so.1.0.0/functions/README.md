@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 246 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 1 · 已判定 0 · 待运行验证 1
+正文 246 · 未确认 0 · 截断正文 0 · 无正文 0 · 内嵌载荷候选 0 · 控制流预警 1 · 已判定 1 · 待运行验证 0
 
 建议从 0x421e4e78 → 0x421e4f42 → 0x421e4f4c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -108,7 +108,7 @@
 | [0x421e4b80](0x421e4b80.c) | `<EXTERNAL>::QListData::dispose` | 通过过程链接表转发对 QListData::dispose 的调用。 | 已注释 | — |
 | [0x421e4b8c](0x421e4b8c.c) | `<EXTERNAL>::DataSaveControl::saveResumeData` | 通过过程链接表转发对 DataSaveControl::saveResumeData 的调用。 | 已注释 | — |
 | [0x421e4b98](0x421e4b98.c) | `<EXTERNAL>::property_set` | 通过过程链接表转发对 property\_set 的调用。 | 已注释 | — |
-| [0x421e4ba4](0x421e4ba4.c) | `plt__ZN13ExeSvcControl12isResumeModeEv` | 0x421e5226 的过程链接表入口，通过槽 0x421fb2cc 转发到 ExeSvcControl::isResumeMode()，本件定义在 0x421e521e。 | 已注释、重点复核 | conditional 0x421e4bb0 通过 PLT 间接跳转 重定位指向本件 0x421e521e，实际绑定由动态链接器决定 |
+| [0x421e4ba4](0x421e4ba4.c) | `plt__ZN13ExeSvcControl12isResumeModeEv` | 0x421e5226 的过程链接表入口，通过槽 0x421fb2cc 转发到 ExeSvcControl::isResumeMode()，本件定义在 0x421e521e。 | 已注释、重点复核 | resolved 0x421e4bb0 通过 PLT 间接跳转 原入口警告：0x421e4bb0 通过 PLT 间接跳转。该 PLT 槽在 .rel.plt 为重定位类型 R\_ARM\_JUMP\_SLOT，符号 \_ZN13ExeSvcControl12isResumeModeEv 定义在同一 ELF 内（索引地址 0x421e521e，函数 isResumeMode，status written）。装载期由动态链接器按本地定义解析，静态即可定向；只有外部符号抢占才可能改指他处。原静态判定：重定位指向本件 0x421e521e，实际绑定由动态链接器决定 |
 | [0x421e4bb8](0x421e4bb8.c) | `ExeSvcControl::pfc_server_start` | 通过过程链接表转发对 ExeSvcControl::pfc\_server\_start 的调用。 | 已注释 | — |
 | [0x421e4bc4](0x421e4bc4.c) | `<EXTERNAL>::QtPrivate::QStringList_contains` | 通过过程链接表转发对 QtPrivate::QStringList\_contains 的调用。 | 已注释 | — |
 | [0x421e4bd0](0x421e4bd0.c) | `<EXTERNAL>::QProcessEnvironment::value` | 通过过程链接表转发对 QProcessEnvironment::value 的调用。 | 已注释 | — |

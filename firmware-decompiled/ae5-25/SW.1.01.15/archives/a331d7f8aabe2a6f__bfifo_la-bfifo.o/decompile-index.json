@@ -98,8 +98,8 @@
       "control_flow_warning": true,
       "status": "written",
       "reason": ".text.startup 保留描述符偏移 .data+0x30，同包 bfifo.so（d3b2ccc1d97c7186）0x104bc 的调用与描述符对应关系为 0x10242 对应 0x21078，跳板绑定 nl_cli_tc_register",
-      "flow_status": "conditional",
-      "flow_evidence": "0x10242 处的 B.W 为链接占位，动态插件的 0x104c2 B.W 到 0x10438，重定位符号为 nl_cli_tc_register",
+      "flow_status": "resolved",
+      "flow_evidence": "归档成员无链接后地址，本入口的分支占位由已链接插件消解：0x10242 处的 B.W 为链接占位，动态插件的 0x104c2 B.W 到 0x10438，重定位符号为 nl_cli_tc_register。重定位符号 nl_cli_tc_register 为外部函数名，目标在链接后唯一确定，静态即可定向，不再属于未恢复间接跳转。",
       "analysis_evidence": ".text.startup 保留描述符偏移 .data+0x30，同包 bfifo.so（d3b2ccc1d97c7186）0x104bc 的调用与描述符对应关系为 0x10242 对应 0x21078，跳板绑定 nl_cli_tc_register",
       "original_warnings": [
         "/* WARNING: Do nothing block with infinite loop */"
@@ -123,8 +123,8 @@
       "control_flow_warning": true,
       "status": "written",
       "reason": ".text.exit 保留描述符偏移 .data+0x30，同包 bfifo.so（d3b2ccc1d97c7186）0x104ac 的调用与描述符对应关系为 0x10252 对应 0x21078，跳板绑定 nl_cli_tc_unregister",
-      "flow_status": "conditional",
-      "flow_evidence": "0x10252 处的 B.W 为链接占位，动态插件的 0x104b2 B.W 到 0x10490，重定位符号为 nl_cli_tc_unregister",
+      "flow_status": "resolved",
+      "flow_evidence": "归档成员无链接后地址，本入口的分支占位由已链接插件消解：0x10252 处的 B.W 为链接占位，动态插件的 0x104b2 B.W 到 0x10490，重定位符号为 nl_cli_tc_unregister。重定位符号 nl_cli_tc_unregister 为外部函数名，目标在链接后唯一确定，静态即可定向，不再属于未恢复间接跳转。",
       "analysis_evidence": ".text.exit 保留描述符偏移 .data+0x30，同包 bfifo.so（d3b2ccc1d97c7186）0x104ac 的调用与描述符对应关系为 0x10252 对应 0x21078，跳板绑定 nl_cli_tc_unregister",
       "original_warnings": [
         "/* WARNING: Do nothing block with infinite loop */"
