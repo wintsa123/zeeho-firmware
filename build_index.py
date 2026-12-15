@@ -3,7 +3,8 @@ import json, os, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-FIRMWARE = ROOT / "firmware-decompiled" / "ae3-original" / "SW.1.03.91"
+# 扁平化后：反编译正文（cf_dash/elf/raw）直铺仓库根。
+FIRMWARE = ROOT
 CACHE = ROOT / ".index-cache"
 
 WARN_LABEL = (

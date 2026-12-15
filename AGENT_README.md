@@ -1,6 +1,6 @@
 # AE3 Pro 反编译索引：Agent 使用指南
 
-本仓库保存 CFMOTO AE3 Pro（车机代号 ae3-original，软件版本 `SW.1.03.91`）反编译树的 Ghidra 伪代码正文与分层索引：598 个组件、527,811 个函数页。先读本页，再按目录或函数总表定位，不要先翻正文猜结构。
+本仓库保存 CFMOTO AE3 Pro（固件版本 `SW.1.03.91`，原车机代号 ae3-original）反编译树的 Ghidra 伪代码正文与分层索引：598 个组件、527,811 个函数页。先读本页，再按目录或函数总表定位，不要先翻正文猜结构。
 
 所有功能注释均为**静态分析**结果，来自 Ghidra 12.2 反编译正文首行注释与人工归纳，**未做实机加载、板级芯片/ROM、运行时内存或时序验证**。固件本体（原厂升级包）不在本仓库。
 
@@ -8,19 +8,21 @@
 
 ## 本页归属：AE3，不是 AE5
 
-本仓库的 `main`/`stock` 与 `ae5-25-stock` 分支保存的是 **AE5i（`SW.1.01.15`，ARM 32 位混合架构）** 的反编译树与它自己的 `PORTS_AND_INTERFACES.md`、`AGENT_README.md`、`index_readmes.py`。本分支（`dsh-13a04da3-ce03`，基于 `ae3pro-stock`）保存的是 **AE3 Pro（`SW.1.03.91`，AArch64）**，两者是**不同的固件、不同的组件集、不同的端口结论**，文档不可互换：
+本仓库的 `ae5-25-stock` / `ae5-25-ws` 分支保存的是 **AE5i（`SW.1.01.15`，ARM 32 位混合架构）** 的反编译树与它自己的 `PORTS_AND_INTERFACES.md`、`AGENT_README.md`、`index_readmes.py`。本分支（`ae3pro-stock`）保存的是 **AE3 Pro（`SW.1.03.91`，AArch64）**，两者是**不同的固件、不同的组件集、不同的端口结论**，文档不可互换：
 
 | 维度 | AE5i（`ae5-25-stock`） | AE3 Pro（本分支） |
 | --- | --- | --- |
 | 固件版本 | `SW.1.01.15` | `SW.1.03.91` |
 | 架构 | `ARM:LE:32:Cortex` / `v7` / `v8`、MIPS、NDS32 | **AArch64**（`raw/ble.img`、`ble2`、`mcu` 为 ARM Thumb） |
-| 反编译树根 | `firmware-decompiled/ae5-25/SW.1.01.15/{archives,elf,firmware,wireless}` | `firmware-decompiled/ae3-original/SW.1.03.91/{cf_dash,elf,raw}` |
+| 反编译树根 | `ae5-25-stock` 分支根下的 `{archives,elf,firmware,wireless}` 四类 | 本分支（`ae3pro-stock`）根下的 `{cf_dash,elf,raw}` 三类 |
+| 目录层级 | 反编译正文直铺分支根，无车型/固件版本中间层 | 同上（本分支已完成扁平化） |
 | 组件数 | 与 AE3 完全不同的一批（含 `archives`、`firmware`、`wireless` 分类） | 598（`elf` 593、`cf_dash` 1、`raw` 4） |
 | 机器索引 | `decompile-index.json`、`external-symbols.json`、`decompile-manifest.json`、`entry-review.tsv` | **无**；索引由 `build_index.py` 现算到 `.index-cache/functions.json` |
 | 生成脚本 | `index_readmes.py`（依赖 manifest） | `index_readmes.py`（依赖 `.index-cache`），两者不是同一个文件 |
 | 端口基线 | 10086 绑 `0.0.0.0`、10950 LinkPhoneManager、独立 `mdnsd`、UDP 30000/30001/8872 蓝牙环回、TCP 8908 DPP | 10086 绑 `192.168.49.1`、无 10950、`libECSDK` 内嵌 mDNSResponder、无蓝牙环回 UDP、无 DPP |
 
-因此：本分支的任何 README / 端口结论，**不要与 AE5i 分支的同名文件混用**；引用端口行为时以本分支 `PORTS_AND_INTERFACES.md` 与 `firmware-decompiled/ae3-original/SW.1.03.91/` 下的证据为准。跨固件对比只在「与 AE5（SW.1.01.15）基线的差异」一节里出现，且已逐条标注 AE3 侧实测结果。
+因此：本分支的任何 README / 端口结论，**不要与 AE5i 分支的同名文件混用**；引用端口行为时以本分支 `PORTS_AND_INTERFACES.md` 与分支根下 `cf_dash/`、`elf/`、`raw/` 目录里的证据为准。跨固件对比只在「与 AE5（SW.1.01.15）基线的差异」一节里出现，且已逐条标注 AE3 侧实测结果。
+
 ## 当前状态
 
 | 项目 | 数量 | 说明 |
@@ -44,11 +46,9 @@
 
 ## 目录地图
 
-- [仓库根 README](README.md)：总统计、架构、目录入口。由 `index_readmes.py` 覆盖生成，不要手改。
+- [仓库根 README](README.md)：总统计、架构、目录入口，以及与反编译正文同处一页的「已确证的对外监听」速查表（端口/协议/实现库/绑定地址/启动方式）。由 `index_readmes.py` 覆盖生成，不要手改。它的目录表直接进入 `cf_dash` / `elf` / `raw` 三个分类——反编译正文直铺本分支根，中间层（车型目录、固件版本目录）已取消。
 - [端口与接口清单](PORTS_AND_INTERFACES.md)：静态证据支撑的 TCP/UDP 端口、Unix socket、netlink、串口、设备节点与本地 IPC 通道清单，含逐项协议格式、触发链与证据路径。**做网络/接口分析先读这份。**
-- [反编译产物目录说明](firmware-decompiled/README.md) → [ae3-original](firmware-decompiled/ae3-original/README.md) → [SW.1.03.91 总览](firmware-decompiled/ae3-original/SW.1.03.91/README.md)：三层目录表，进入 `cf_dash` / `elf` / `raw` 三个分类。
 - [生成与校验工具](index_readmes.py)：生成全部 README 的函数总表与目录表。
-- [SW.1.03.91 总览](firmware-decompiled/ae3-original/SW.1.03.91/README.md) 的正文里内嵌了「已确证的对外监听」速查表（端口/协议/实现库/绑定地址/启动方式），进分类层前先扫一眼，能直接定位到该读哪个组件。
 - [索引缓存](.index-cache/functions.json)：约 210 MB 机器索引，598 个组件键，每个函数一条 `note/name/addr/rng/warnings/truncated/unconfirmed/external/blank/tokens` 记录。
 - [组件统计表](.index-cache/components.tsv)：列 `key/top/component/functions/unconfirmed/truncated/external/warn/empty/lo/hi`，便于批量筛选。
 
@@ -65,18 +65,15 @@
   .index-cache/
     functions.json
     components.tsv
-  firmware-decompiled/
-    README.md
-    ae3-original/
-      README.md
-      SW.1.03.91/
-        README.md
-        cf_dash/README.md + functions/README.md + 0x<地址>.c    # 主仪表单体
-        elf/<16位hash>__<原文件名>/
-          README.md               # 组件页：职责、推荐阅读顺序、调用线索、待复核
-          functions/README.md     # 函数总表（分地址段）
-          functions/0x<地址>.c    # 单函数伪代码正文
-        raw/{ble.img,ble2,mcu,swu-kernel}/  同上
+  cf_dash/README.md                                      # 组件页（单组件分类，不另设分类层）
+  cf_dash/functions/README.md + functions/0x<地址>.c      # 函数总表 + 主仪表单体正文
+  elf/README.md                                          # 分类层 README（593 个组件）
+  elf/<16位hash>__<原文件名>/
+    README.md                 # 组件页：职责、推荐阅读顺序、调用线索、待复核
+    functions/README.md       # 函数总表（分地址段）
+    functions/0x<地址>.c      # 单函数伪代码正文
+  raw/README.md                                          # 分类层 README（4 个裸载荷）
+  raw/{ble.img,ble2,mcu,swu-kernel}/  同上
 ```
 
 ## 函数页格式
@@ -121,7 +118,7 @@
 定位组件（按名字）：
 
 ```bash
-ls firmware-decompiled/ae3-original/SW.1.03.91/elf | grep -i libcfnet
+ls elf | grep -i libcfnet
 ```
 
 按函数名或地址查：
@@ -139,8 +136,8 @@ for fn, r in idx[key]:
 找端口/接口证据（在正文里搜字面量与系统调用）：
 
 ```bash
-rg -n 'bind\(|listen\(|htons\(|inet_pton' firmware-decompiled --glob '*.c' -l | head
-rg -n '\"/var/run/[^\"]*\"|\"/tmp/[^\"]*\"' firmware-decompiled -g '*.c' | head
+rg -n 'bind\(|listen\(|htons\(|inet_pton' cf_dash elf raw --glob '*.c' -l | head
+rg -n '\"/var/run/[^\"]*\"|\"/tmp/[^\"]*\"' cf_dash elf raw -g '*.c' | head
 ```
 
 找未确认与截断集中的组件：
@@ -152,8 +149,8 @@ sort -t$'\t' -k5,5nr .index-cache/components.tsv | head -20
 ## 更新与校验
 
 1. 改正文前先读原文件；不要手改任何生成的 `README.md`（带 `<!-- index_readmes.py -->` 标记），改完 `.c` 或元数据后由生成器刷新。
-2. 改了 `.c` 头部（`// 功能：`、`// name:` 等）后，重跑 `python3 build_index.py`（约 60-70 秒，重建 `.index-cache/functions.json`），再跑 `python3 agg_components.py`。
-3. `python3 index_readmes.py` 重新生成全部 1203 份 README；`python3 index_readmes.py --check` 只统计不落盘，用于确认页数（应为 `total README: 1203`）。
+2. 改了 `.c` 头部（`// 功能：`、`// name:` 等）后，重跑 `python3 build_index.py`（全量重扫 53 万文件，实测约 20-25 分钟，重建 `.index-cache/functions.json`），再跑 `python3 agg_components.py`。
+3. `python3 index_readmes.py` 重新生成全部 1199 份 README（598 组件页 + 598 函数总表 + 2 分类层 + 1 根页；`cf_dash` 是单组件分类，组件页即分类页，不再单独生成分类层）；`python3 index_readmes.py --check` 只统计不落盘，用于确认页数（应为 `total README: 1199`）。
 4. 新增组件目录并希望它出现在总表里，需要让 `build_index.py` 的 `components()` 扫到它（`<分类>/<组件>/functions/` 结构）。
 
 ## 端口与接口分析的三条口径

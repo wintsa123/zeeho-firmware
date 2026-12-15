@@ -1,0 +1,50 @@
+// 功能：功能未能确认；可见对 memmove、__overflow 的调用。
+// rea decompile_all
+// name: FUN_00142a4c
+// address: 0x142a4c
+// body: available
+// range: 0x142a4c-0x142b47 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: caa89b5095c205194de5a1691fd86ba385adba15467077299dfb881811095503
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Ghidra Listing reports a terminal call at 0x142b38 to 0x16d738 __overflow (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+uint FUN_00142a4c(_IO_FILE *param_1,byte param_2)
+
+{
+  uint uVar1;
+  char *pcVar2;
+  char *pcVar3;
+  byte *pbVar4;
+  int iVar5;
+  long lVar6;
+  
+  pbVar4 = (byte *)param_1->_IO_write_ptr;
+  pcVar3 = param_1->_IO_write_base;
+  iVar5 = (int)pbVar4 - (int)pcVar3;
+  if (iVar5 != 0) {
+    pcVar2 = param_1[1]._IO_read_ptr;
+    lVar6 = *(long *)(pcVar2 + 0xd8);
+    if (0xbcf < lVar6 - 0x243db0U) {
+      FUN_0016a2d8();
+      pcVar3 = param_1->_IO_write_base;
+    }
+    lVar6 = (**(code **)(lVar6 + 0x38))(pcVar2,pcVar3,(long)iVar5);
+    if (0xfffffffffffffffc < lVar6 - 1U && lVar6 != -2) {
+      return 0xffffffff;
+    }
+    memmove(param_1->_IO_write_base,param_1->_IO_write_base + lVar6,iVar5 - lVar6);
+    pbVar4 = (byte *)(param_1->_IO_write_ptr + -lVar6);
+    param_1->_IO_write_ptr = (char *)pbVar4;
+  }
+  if (pbVar4 < param_1->_IO_write_end) {
+    param_1->_IO_write_ptr = (char *)(pbVar4 + 1);
+    *pbVar4 = param_2;
+    return (uint)param_2;
+  }
+  uVar1 = __overflow(param_1,(uint)param_2);
+  return uVar1;
+}
+

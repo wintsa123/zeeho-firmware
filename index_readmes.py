@@ -6,6 +6,12 @@
   python3 index_readmes.py --check    # 只统计将要写入的文件，不落盘
 
 数据源：.index-cache/functions.json（由 build_index.py 生成）。
+
+目录布局：反编译正文直铺本分支根 —— `cf_dash/`、`elf/`、`raw/` 三个分类，
+不再有 `firmware-decompiled/<车型>/<固件版本>/` 中间层。因此本脚本只生成一层
+分类 README（`elf/README.md`、`raw/README.md`）加一份仓库根 README
+（`README.md`，内含端口速查表与三类目录表）。`cf_dash` 是单组件分类，
+组件目录即分类目录，只保留组件页与函数总表，不另设分类层。
 """
 import json
 import os
@@ -14,7 +20,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-FIRMWARE = ROOT / "firmware-decompiled" / "ae3-original" / "SW.1.03.91"
+# 扁平化后：反编译正文（cf_dash/elf/raw）直铺仓库根，不再有
+# firmware-decompiled/<车型>/<固件版本>/ 三层嵌套。
+FIRMWARE = ROOT
 CACHE = ROOT / ".index-cache"
 BANNER = "<!-- index_readmes.py -->"
 
@@ -240,9 +248,14 @@ def render_component(key, comp, funcs, child_readmes):
     st = stats(funcs)
     role = role_of(key, comp)
     kind = kind_of(comp)
+    top = key.partition("/")[0]
     out = [BANNER, "", headline(key, comp), ""]
-    up = "../README.md"
-    out.append("[上级分类](%s) · [全部函数与疑点](functions/README.md)" % up)
+    # 组件页在 <分类>/<组件>/README.md，上一级就是分类层 README。
+    # cf_dash 是单组件分类（组件目录即分类目录），上一级直接是仓库根 README。
+    if top == "cf_dash":
+        out.append("[仓库根 README](../README.md) · [全部函数与疑点](functions/README.md)")
+    else:
+        out.append("[上级分类](../README.md) · [全部函数与疑点](functions/README.md)")
     out.append("")
     out.append(stats_line(st))
     out.append("")
@@ -250,7 +263,7 @@ def render_component(key, comp, funcs, child_readmes):
     out.append("- 目录：\`%s/functions/\`，共 %d 个伪代码文件" % (comp, st["total"]))
     if role:
         out.append("- 职责：%s" % role)
-    out.append("- 组件目录：\`firmware-decompiled/ae3-original/SW.1.03.91/%s\`" % key.replace("/", "/", 1))
+    out.append("- 组件目录：\`%s\`" % key)
     out.append("")
     out.append("## 建议阅读顺序")
     out.append("")
@@ -350,7 +363,7 @@ INTERFACE_HINT = NL + NL + NL.join([
     '| 5005 | UDP | `libcfimumanager.so` IMU 姿态上报 | 出站 → `192.168.49.10` | 随 `cf_mw`/`cf_dash` |',
     '| 67 | UDP | busybox `udhcpd` applet，配置 `/usr/bin/udhcpd-p2p.conf` | `192.168.49.1`，`p2p0` | 由 `libcfwifi` P2P 流程拉起 |',
     '',
-    '逐项协议格式、触发链、本地 IPC（`/var/run/cfem/ctl.sock`、`/dev/log`、netlink proto 22 等）、设备节点与启动脚本证据见 [端口与接口清单](../../../PORTS_AND_INTERFACES.md)。',
+    '逐项协议格式、触发链、本地 IPC（`/var/run/cfem/ctl.sock`、`/dev/log`、netlink proto 22 等）、设备节点与启动脚本证据见 [端口与接口清单](PORTS_AND_INTERFACES.md)。',
 ])
 
 
@@ -411,9 +424,16 @@ def main():
             (cdir / "functions" / "README.md").write_text(render_functions(key, comp, funcs), encoding="utf-8")
     print("components:", len(comp_rows))
     print("README files:", len(written))
-    # 分类层 README
+    # 分类层 README（elf / raw 各一份，位于仓库根下一层）。
+    # cf_dash 是「单组件分类」：组件目录即分类目录（cf_dash/ 自身就是那一个组件），
+    # 生成分类层必然覆盖同路径的组件页，且表格里唯一的组件链接会自指到
+    # cf_dash/cf_dash/README.md（不存在）。因此 cf_dash 只保留组件页 + 函数总表，
+    # 它的分类信息已经完整地出现在根页目录表那一行。
     for top, keys in sorted(by_top.items()):
-        base = FIRMWARE / top if top != "cf_dash" else FIRMWARE / "cf_dash"
+        if top == "cf_dash":
+            print(top, len(keys), "(单组件分类，跳过分类层，仅保留组件页)")
+            continue
+        base = FIRMWARE / top
         rows = []
         agg = dict(written=0, unconfirmed=0, truncated=0, blank=0, candidates=0, warnings=0, total=0)
         for key in keys:
@@ -434,10 +454,11 @@ def main():
             (base / "README.md").write_text("\n".join(out), encoding="utf-8")
         written.append(base / "README.md")
         print(top, len(rows))
-    # 顶层 README（仓库根、firmware-decompiled、ae3-original、SW.1.03.91）
+    # 顶层 README：扁平化后只剩一份，就在仓库根（FIRMWARE == ROOT）。
+    # 原先分开写的「SW.1.03.91 层总览」与「仓库根说明」合并成本页：统计行、架构、
+    # 端口速查表（INTERFACE_HINT）在前，cf_dash/elf/raw 三类目录表居中，导航与服务说明收尾。
     tops = sorted(by_top)
     comps_n = sum(len(by_top[t]) for t in tops)
-    top_label = {"cf_dash": "cf_dash", "elf": "elf", "raw": "raw"}
     ver_agg = blank_agg()
     for top in tops:
         for key in by_top[top]:
@@ -448,41 +469,22 @@ def main():
         for key in by_top[top]:
             agg_add(agg, comp_rows[key][2])
         sw_rows.append(tree_row(top, "%s/README.md" % top, TOP_ROLES.get(top, ""), len(by_top[top]), agg))
-    intro_sw = stats_line(ver_agg) + INTERFACE_HINT
-    tail_sw = "\n".join([
-        "分类层 README 由 `index_readmes.py` 生成，列出该分类下每个组件的职责、函数数与解析状态；组件名可点进去看推荐阅读顺序与函数总表。",
-        "",
-        "[Agent 使用指南](../../../AGENT_README.md) · [端口与接口清单](../../../PORTS_AND_INTERFACES.md) · [仓库根说明](../../../README.md)",
-    ])
-    sw_md = render_tree("# AE3 SW.1.03.91 · 反编译总览", "../README.md", intro_sw, sw_rows, tail_sw)
-    if not check:
-        (FIRMWARE / "README.md").write_text(sw_md, encoding="utf-8")
-    written.append(FIRMWARE / "README.md")
-    orig_agg = blank_agg()
-    agg_add(orig_agg, ver_agg)
-    orig_rows = [tree_row("SW.1.03.91", "SW.1.03.91/README.md", "原厂整包反编译结果（cf_dash、elf、raw 三类）", comps_n, orig_agg)]
-    orig_md = render_tree("# AE3 原厂固件（ae3-original）", "../README.md", stats_line(orig_agg), orig_rows,
-                          "[仓库根说明](../../README.md) · [Agent 使用指南](../../AGENT_README.md) · [端口与接口清单](../../PORTS_AND_INTERFACES.md)")
-    if not check:
-        (FIRMWARE.parent / "README.md").write_text(orig_md, encoding="utf-8")
-    written.append(FIRMWARE.parent / "README.md")
-    fw_rows = [tree_row("ae3-original", "ae3-original/README.md", "原厂固件解包与反编译正文", comps_n, orig_agg)]
-    fw_md = render_tree("# 反编译产物（firmware-decompiled）", "../README.md", stats_line(orig_agg), fw_rows,
-                        "[仓库根说明](../README.md) · [Agent 使用指南](../AGENT_README.md) · [端口与接口清单](../PORTS_AND_INTERFACES.md)")
-    if not check:
-        (ROOT / "firmware-decompiled" / "README.md").write_text(fw_md, encoding="utf-8")
-    written.append(ROOT / "firmware-decompiled" / "README.md")
-    root_rows = [tree_row("firmware-decompiled", "firmware-decompiled/README.md", "反编译正文与分层索引", comps_n, orig_agg)]
+    intro_root = "\n\n".join([
+        stats_line(ver_agg),
+        ARCH_LINE,
+        BRANCH_NOTE,
+        "固件本体不在本仓库。反编译正文与分层索引直铺本分支根目录：`cf_dash`、`elf`、`raw` 三类共 %d 个组件，不再有 `firmware-decompiled/<车型>/<固件版本>/` 中间层。" % comps_n,
+    ]) + INTERFACE_HINT
     root_tail = "\n".join([
+        "分类层 README 由 `index_readmes.py` 生成，列出该分类下每个组件的职责、函数数与解析状态；组件名可点进去看推荐阅读顺序与函数总表。`cf_dash` 是单组件分类（组件目录即分类目录），不另设分类层，其入口就是上表那一行直接指向的组件页。",
+        "",
         "按目录表进入分类层，再进组件层读推荐入口，最后用 `functions/README.md` 的函数总表按地址定位。统计按组件内地址计数，注释中的推断仍需复核。",
         "",
         "[Agent 使用指南](AGENT_README.md) · [端口与接口清单](PORTS_AND_INTERFACES.md) · [生成与校验工具](index_readmes.py)",
         "",
         "用 `rg -n \"待确认|截断|未确认\" -g README.md .` 找到待复核项。",
     ])
-    root_md = render_tree(ROOT_TITLE, "", stats_line(orig_agg) + "\n\n" + ARCH_LINE + "\n\n" +
-                          BRANCH_NOTE + "\n\n" +
-                          "固件本体不在本仓库，反编译正文与索引位于 `firmware-decompiled/`。", root_rows, root_tail)
+    root_md = render_tree(ROOT_TITLE, "", intro_root, sw_rows, root_tail)
     if not check:
         (ROOT / "README.md").write_text(root_md, encoding="utf-8")
     written.append(ROOT / "README.md")
