@@ -1,0 +1,5 @@
+# 索引构建产物（可用 build_index.py + agg_components.py 重建，约 210 MB）
+.index-cache/
+
+# 生成器日志
+readmes.log
