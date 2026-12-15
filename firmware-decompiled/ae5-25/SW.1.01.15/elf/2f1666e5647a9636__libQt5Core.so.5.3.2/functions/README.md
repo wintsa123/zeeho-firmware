@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 10,314 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 92 · 已解释 0 · 剩余疑点 92
+正文 10,314 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 92 · 已解释 4 · 剩余疑点 88
 
 建议从 0x414d36a8 → 0x414d36e0 → 0x414d3710 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -2503,13 +2503,13 @@
 | [0x414d3e3c](0x414d3e3c.c) | `QUnifiedTimer::canUninstallAnimationDriver` | 实现 canUninstallAnimationDriver：检查条件或比较数据并返回判断结果；调用 QUnifiedTimer::canUninstallAnimationDriver，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x414d3e50](0x414d3e50.c) | `FUN_414d3e50` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QObject::QObject，操作全局量 PTR\_LAB\_415d91dc\_1\_41788268，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x414d3e98](0x414d3e98.c) | `FUN_414d3e98` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN\_414d3b10、QThreadStorageData::get、operator\_new、FUN\_414d3e50、QThreadStorageData::set，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x414d3ef4](0x414d3ef4.c) | `FUN_414d3ef4` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_414d3e98，根据条件分支处理，反编译提示：通过 \*piVar1 + 0x34 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x414d3f06） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x414d3ef4](0x414d3ef4.c) | `FUN_414d3ef4` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_414d3e98，根据条件分支处理，反编译提示：通过 \*piVar1 + 0x34 处的函数指针间接调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x414d3f06） 按原厂 ELF（Thumb）反汇编至警告点：0x414d3f06: 0x414d3f04 ldr r3, \[r3, #0x34\]；0x414d3f06 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x414d3f0a](0x414d3f0a.c) | `QAnimationDriver::QAnimationDriver` | 构造 QAnimationDriver 对象。 | 已注释 | — |
 | [0x414d3f6c](0x414d3f6c.c) | `QAnimationDriver::QAnimationDriver` | 构造 QAnimationDriver 对象。 | 已注释 | — |
 | [0x414d3f8c](0x414d3f8c.c) | `QAnimationDriver::setStartTime` | QAnimationDriver：设置 StartTime。 | 已注释 | — |
 | [0x414d3f94](0x414d3f94.c) | `QAnimationDriver::startTime` | QAnimationDriver：启动 时间。 | 已注释 | — |
 | [0x414d3f9c](0x414d3f9c.c) | `QAnimationDriver::isRunning` | QAnimationDriver：判断是否为 Running。 | 已注释 | — |
-| [0x414d3fa4](0x414d3fa4.c) | `QUnifiedTimer::setTimingInterval` | QUnifiedTimer：设置 TimingInterval。 | 已注释 | unresolved 跳转目标未完全恢复（0x414d3fe6） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x414d3fa4](0x414d3fa4.c) | `QUnifiedTimer::setTimingInterval` | QUnifiedTimer：设置 TimingInterval。 | 已注释 | conditional 跳转目标未完全恢复（0x414d3fe6） 按原厂 ELF（Thumb）反汇编至警告点：0x414d3fe6: 0x414d3fe4 ldr r3, \[r3, #0x38\]；0x414d3fe6 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x414d3ff0](0x414d3ff0.c) | `QUnifiedTimer::installAnimationDriver` | 实现 installAnimationDriver：处理相关业务逻辑；调用 QUnifiedTimer::installAnimationDriver、QAnimationDriver::isRunning、QElapsedTimer::isValid、QElapsedTimer::elapsed、QAnimationDriver::setStartTime，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt\_new/prebui…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x414d4078](0x414d4078.c) | `QUnifiedTimer::uninstallAnimationDriver` | 实现 uninstallAnimationDriver：处理相关业务逻辑；调用 QUnifiedTimer::uninstallAnimationDriver、QAnimationDriver::isRunning、QElapsedTimer::isValid、QElapsedTimer::elapsed、QAnimationDriver::setStartTime，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt\_new/prebui…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x414d4104](0x414d4104.c) | `FUN_414d4104` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QAnimationDriver::QAnimationDriver、QObject::connect、QMetaObject::Connection::\~Connection，使用字符串 "2started()"，并访问全局量 PTR\_LAB\_415d9176\_1\_41788220，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
@@ -2536,7 +2536,7 @@
 | [0x414d4488](0x414d4488.c) | `FUN_414d4488` | 内部函数：作为内部辅助例程执行数据处理；调用 QAbstractAnimation::direction、QAbstractAnimation::currentLoopTime，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x414d44de](0x414d44de.c) | `QAbstractAnimation::currentTime` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x48) 的值。 | 已注释 | — |
 | [0x414d44e4](0x414d44e4.c) | `QUnifiedTimer::stopTimer` | QUnifiedTimer：停止 Timer。 | 已注释 | — |
-| [0x414d4514](0x414d4514.c) | `QUnifiedTimer::localRestart` | 实现 localRestart：处理相关业务逻辑；调用 QUnifiedTimer::localRestart、FUN\_414d5484、closestPausedAnimationTimerTimeToFinish、QAbstractEventDispatcher::instance、QBasicTimer::start，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt\_new/prebui…"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x414d45aa） .text Thumb，入口 ldrb.w r3, \[r0, #0x41\]。核对非连续块和共享尾段 |
+| [0x414d4514](0x414d4514.c) | `QUnifiedTimer::localRestart` | 实现 localRestart：处理相关业务逻辑；调用 QUnifiedTimer::localRestart、FUN\_414d5484、closestPausedAnimationTimerTimeToFinish、QAbstractEventDispatcher::instance、QBasicTimer::start，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt\_new/prebui…"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x414d45aa） 按原厂 ELF（Thumb）反汇编至警告点：0x414d45aa: 0x414d45a8 ldr r3, \[r3, #0x38\]；0x414d45aa bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x414d45b4](0x414d45b4.c) | `QUnifiedTimer::restart` | 实现 restart：处理相关业务逻辑；调用 QUnifiedTimer::restart、localRestart，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x414d45ee](0x414d45ee.c) | `QAnimationDriver::advanceAnimation` | 实现 advanceAnimation：处理相关业务逻辑；调用 QAnimationDriver::advanceAnimation、QUnifiedTimer::instance、QUnifiedTimer::updateAnimationTimers、QUnifiedTimer::localRestart，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x414d460c](0x414d460c.c) | `QAnimationDriver::advance` | 实现 advance：处理相关业务逻辑；调用 QAnimationDriver::advance，操作全局量 LAB\_414ce4a8，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -2602,7 +2602,7 @@
 | [0x414d5940](0x414d5940.c) | `FUN_414d5940` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 QMutex::unlock，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x414d5954](0x414d5954.c) | `FUN_414d5954` | 返回表达式 param\_1 + \*(int \*)(param\_1 + 4) \* 0x18 + \*(int \*)(param\_1 + 0xc) 的值。 | 已注释 | — |
 | [0x414d5962](0x414d5962.c) | `FUN_414d5962` | 将 param\_2 \* 0x18 + \*param\_1 写入 \*param\_1。 | 已注释 | — |
-| [0x414d596e](0x414d596e.c) | `FUN_414d596e` | 内部函数：作为内部辅助例程执行数据处理；使用常量 0x414d5974，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x414d5974） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
+| [0x414d596e](0x414d596e.c) | `FUN_414d596e` | 内部函数：作为内部辅助例程执行数据处理；使用常量 0x414d5974，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x414d5974） 按原厂 ELF（Thumb）反汇编至警告点：0x414d5974: 0x414d595e add r0, r3；0x414d596e mov r3, r0；0x414d5974 bx r3；目标寄存器 r3 由运行期计算/装载，属运行时间接尾跳。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x414d5976](0x414d5976.c) | `FUN_414d5976` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_414d5954、QVariant::\~QVariant、QArrayData::deallocate，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x414d59a2](0x414d59a2.c) | `FUN_414d59a2` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QObjectPrivate::QObjectPrivate、QEasingCurve::QEasingCurve，操作全局量 DAT\_41782b20、LAB\_414d57da\_1，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x414d5a54](0x414d5a54.c) | `QVariantAnimation::QVariantAnimation` | 构造 QVariantAnimation 对象。 | 已注释 | — |
@@ -2830,7 +2830,7 @@
 | [0x414dac3c](0x414dac3c.c) | `FUN_414dac3c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_414dabfa、FUN\_414d7bdc，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x414dac68](0x414dac68.c) | `FUN_414dac68` | 调用 memcpy 复制指定字节数的内存。 | 已注释 | — |
 | [0x414dac86](0x414dac86.c) | `FUN_414dac86` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_414d5546、FUN\_414d7bdc、QListData::dispose，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x414dacbc](0x414dacbc.c) | `FUN_414dacbc` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x414dacc2，反编译提示：通过 \*param\_1 + 0x10 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x414dacc2） .text Thumb，入口 cbz r0, #0x414dacc4。核对间接跳转目标及返回寄存器 |
+| [0x414dacbc](0x414dacbc.c) | `FUN_414dacbc` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x414dacc2，反编译提示：通过 \*param\_1 + 0x10 处的函数指针间接调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x414dacc2） 按原厂 ELF（Thumb）反汇编至警告点：0x414dacc2: 0x414dacc0 ldr r3, \[r3, #0x10\]；0x414dacc2 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x414dacc8](0x414dacc8.c) | `FUN_414dacc8` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_414da7d8，操作全局量 DAT\_4178d1a4，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x414dad14](0x414dad14.c) | `qMalloc` | 分配堆内存（malloc）。 | 已注释 | — |
 | [0x414dad18](0x414dad18.c) | `qFree` | 释放堆内存（free）。 | 已注释 | — |
@@ -2901,7 +2901,7 @@
 | [0x414dca3c](0x414dca3c.c) | `QUnhandledException::clone` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x414dca5c](0x414dca5c.c) | `QtPrivate::ExceptionHolder::exception` | 返回表达式 \*(undefined4 \*)(\*(int \*)this + 4) 的值。 | 已注释 | — |
 | [0x414dca62](0x414dca62.c) | `QtPrivate::ExceptionStore::hasException` | ExceptionStore：检查是否具有 Exception。 | 已注释 | — |
-| [0x414dca70](0x414dca70.c) | `QtPrivate::ExceptionStore::throwPossibleException` | 实现 throwPossibleException：处理异常、断言或终止执行流程；调用 QtPrivate::ExceptionStore::throwPossibleException、hasException、ExceptionHolder::exception，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x414dca8e） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x414dca70](0x414dca70.c) | `QtPrivate::ExceptionStore::throwPossibleException` | 实现 throwPossibleException：处理异常、断言或终止执行流程；调用 QtPrivate::ExceptionStore::throwPossibleException、hasException、ExceptionHolder::exception，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x414dca8e） 按原厂 ELF（Thumb）反汇编至警告点：0x414dca8e: 0x414dca8c ldr r3, \[r3, #0xc\]；0x414dca8e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x414dca92](0x414dca92.c) | `QtPrivate::ExceptionStore::hasThrown` | ExceptionStore：检查是否具有 Thrown。 | 已注释 | — |
 | [0x414dca98](0x414dca98.c) | `QtPrivate::ExceptionHolder::ExceptionHolder` | 构造 ExceptionHolder 对象。 | 已注释 | — |
 | [0x414dcaaa](0x414dcaaa.c) | `QtPrivate::ExceptionStore::exception` | 实现 exception：处理相关业务逻辑；调用 QtPrivate::ExceptionStore::exception、ExceptionHolder::ExceptionHolder，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -3168,7 +3168,7 @@
 | [0x414e088a](0x414e088a.c) | `FUN_414e088a` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_414d5546、QListData::dispose，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x414e08a0](0x414e08a0.c) | `FUN_414e08a0` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QWaitCondition::\~QWaitCondition、FUN\_414e0874、FUN\_414e088a、FUN\_414e0844、QMutex::\~QMutex，操作全局量 PTR\_FUN\_414e08a0\_1\_41786b0c，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x414e08f0](0x414e08f0.c) | `FUN_414e08f0` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x414e0902](0x414e0902.c) | `FUN_414e0902` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x414e0908，反编译提示：通过 \*param\_1 + 0x10 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x414e0908） .text Thumb，入口 cbz r0, #0x414e090a。核对间接跳转目标及返回寄存器 |
+| [0x414e0902](0x414e0902.c) | `FUN_414e0902` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x414e0908，反编译提示：通过 \*param\_1 + 0x10 处的函数指针间接调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x414e0908） 按原厂 ELF（Thumb）反汇编至警告点：0x414e0908: 0x414e0906 ldr r3, \[r3, #0x10\]；0x414e0908 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x414e090c](0x414e090c.c) | `FUN_414e090c` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::detach\_grow、FUN\_414dfdf2、FUN\_414d5546、QListData::dispose，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x414e0984](0x414e0984.c) | `FUN_414e0984` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::append、FUN\_414e090c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x414e09ba](0x414e09ba.c) | `FUN_414e09ba` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::detach、FUN\_414dfdf2、FUN\_414d5546、QListData::dispose，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
@@ -3210,7 +3210,7 @@
 | [0x414e1744](0x414e1744.c) | `FUN_414e1744` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 \_\_tls\_get\_addr、pthread\_setspecific，操作全局量 PTR\_4178c034、DAT\_4178d440，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x414e1770](0x414e1770.c) | `FUN_414e1770` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 \_\_tls\_get\_addr、operator\_new、FUN\_414dfa82、FUN\_414e1570、FUN\_414dfb68，操作全局量 PTR\_4178c034，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x414e1830](0x414e1830.c) | `FUN_414e1830` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread\_self，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x414e183e](0x414e183e.c) | `FUN_414e183e` | 调用 operator\_new 分配对象存储空间；调用 DataMemoryBarrier 执行内存屏障。 | 已注释 | unresolved 跳转目标未完全恢复（0x414e1860） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x414e183e](0x414e183e.c) | `FUN_414e183e` | 调用 operator\_new 分配对象存储空间；调用 DataMemoryBarrier 执行内存屏障。 | 已注释 | conditional 跳转目标未完全恢复（0x414e1860） 按原厂 ELF（Thumb）反汇编至警告点：0x414e1860: 0x414e185e ldr r3, \[r3, #0x60\]；0x414e1860 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x414e186c](0x414e186c.c) | `QThread::currentThreadId` | 将调用转交给 pthread\_self，不传入参数。 | 已注释 | — |
 | [0x414e1870](0x414e1870.c) | `QThread::idealThreadCount` | 将调用转交给 sysconf。 | 已注释 | — |
 | [0x414e1876](0x414e1876.c) | `QThread::yieldCurrentThread` | 将调用转交给 sched\_yield，不传入参数。 | 已注释 | — |
@@ -3763,7 +3763,7 @@
 | [0x414f96ec](0x414f96ec.c) | `QEasingCurve::overshoot` | 实现 overshoot：处理相关业务逻辑；调用 QEasingCurve::overshoot，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x414f9704](0x414f9704.c) | `QEasingCurve::type` | 返回表达式 \*\*(undefined4 \*\*)this 的值。 | 已注释 | — |
 | [0x414f970a](0x414f970a.c) | `QEasingCurve::customType` | 实现 customType：处理相关业务逻辑；调用 QEasingCurve::customType，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x414f9718](0x414f9718.c) | `QEasingCurve::valueForProgress` | 实现 valueForProgress：处理相关业务逻辑；调用 QEasingCurve::valueForProgress，根据条件分支处理，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x414f973a、0x414f974a） .text Thumb，入口 vmov.f32 s15, #1.000000e+00。核对间接跳转目标及返回寄存器 |
+| [0x414f9718](0x414f9718.c) | `QEasingCurve::valueForProgress` | 实现 valueForProgress：处理相关业务逻辑；调用 QEasingCurve::valueForProgress，根据条件分支处理，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x414f973a、0x414f974a） 按原厂 ELF（Thumb）反汇编至警告点：0x414f973a: 0x414f9736 ldr r2, \[r3, #8\]；0x414f973a bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表；0x414f974a: 0x414f9748 ldr r3, \[r3, #8\]；0x414f974a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x414f9754](0x414f9754.c) | `operator<<` | 实现 operator&lt;&lt;：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、FUN\_414f55f2、FUN\_414f557e、QString::fromLatin1\_helper、QString::arg，使用字符串 "type:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x414f98f8](0x414f98f8.c) | `operator<<` | 实现 operator&lt;&lt;：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x414f99da](0x414f99da.c) | `QEasingCurve::operator==` | QEasingCurve：比较两个值是否相等。 | 已注释 | — |
@@ -4646,7 +4646,7 @@
 | [0x415129ec](0x415129ec.c) | `FUN_415129ec` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、QArrayData::allocate、qBadAlloc、memcpy、FUN\_414d5546，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x41512a1e](0x41512a1e.c) | `QAbstractConcatenable::convertFromAscii` | QAbstractConcatenable：转换 FromAscii。 | 已注释 | — |
 | [0x41512ad0](0x41512ad0.c) | `FUN_41512ad0` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；对传入参数执行基本运算并返回结果。 | 已确认（静态）、重点复核 | — |
-| [0x41512ad8](0x41512ad8.c) | `FUN_41512ad8` | 内部函数：作为内部辅助例程执行数据处理；使用常量 0x41512ae0，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x41512ae0） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
+| [0x41512ad8](0x41512ad8.c) | `FUN_41512ad8` | 内部函数：作为内部辅助例程执行数据处理；使用常量 0x41512ae0，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x41512ae0） 按原厂 ELF（Thumb）反汇编至警告点：0x41512ae0: 0x41512ad2 ldr r0, \[r0\]；0x41512ad8 mov r3, r0；0x41512ae0 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x41512afe](0x41512afe.c) | `FUN_41512afe` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QHashData::detach\_helper、FUN\_414d5546、QHashData::free\_helper，操作全局量 LAB\_41513140\_1、LAB\_41513150\_1，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x41512b74](0x41512b74.c) | `QtPrivate::QStringList_contains` | 实现 QStringList\_contains：处理相关业务逻辑；调用 QtPrivate::QStringList\_contains、FUN\_41513156、FUN\_414f55d0、QString::compare，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x41512bb6](0x41512bb6.c) | `QtPrivate::QStringList_join` | 实现 QStringList\_join：处理相关业务逻辑；调用 block、QtPrivate::QStringList\_join、FUN\_41513156、FUN\_414f55d0、QString::reallocData，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
@@ -4718,7 +4718,7 @@
 | [0x4151425e](0x4151425e.c) | `QTimeLine::setEasingCurve` | QTimeLine：设置 EasingCurve。 | 已注释 | — |
 | [0x41514284](0x41514284.c) | `QTimeLine::setCurveShape` | QTimeLine：设置 CurveShape。 | 已注释 | — |
 | [0x41514320](0x41514320.c) | `QTimeLine::currentTime` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x70) 的值。 | 已注释 | — |
-| [0x41514326](0x41514326.c) | `QTimeLine::currentValue` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x4151432e） .text Thumb，入口 ldrd r3, r2, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x41514326](0x41514326.c) | `QTimeLine::currentValue` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x4151432e） 按原厂 ELF（Thumb）反汇编至警告点：0x4151432e: 0x4151432a ldr r3, \[r3, #0x30\]；0x4151432e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x41514330](0x41514330.c) | `QTimeLine::frameForTime` | 实现 frameForTime：处理相关业务逻辑；调用 QTimeLine::frameForTime、VectorSignedToFloat、ceilf，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41514378](0x41514378.c) | `QTimeLine::currentFrame` | 将调用转交给 frameForTime。 | 已注释 | — |
 | [0x41514380](0x41514380.c) | `QTimeLine::valueForTime` | 实现 valueForTime：处理相关业务逻辑；调用 QTimeLine::valueForTime、VectorSignedToFloat、QEasingCurve::valueForProgress，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -4741,17 +4741,17 @@
 | [0x41514778](0x41514778.c) | `QTimeZone::operator!=` | QTimeZone：比较两个值是否不同。 | 已注释 | — |
 | [0x4151478c](0x4151478c.c) | `QTimeZone::isValid` | 实现 isValid：检查条件或比较数据并返回判断结果；调用 QTimeZone::isValid、QTimeZonePrivate::isValid，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41514796](0x41514796.c) | `QTimeZone::id` | 实现 id：处理相关业务逻辑；调用 QTimeZone::id、QTimeZonePrivate::id，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x415147bc](0x415147bc.c) | `QTimeZone::country` | 实现 country：处理相关业务逻辑；调用 QTimeZone::country、isValid，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x415147d0） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x415147bc](0x415147bc.c) | `QTimeZone::country` | 实现 country：处理相关业务逻辑；调用 QTimeZone::country、isValid，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x415147d0） 按原厂 ELF（Thumb）反汇编至警告点：0x415147d0: 0x415147ce ldr r3, \[r3, #0xc\]；0x415147d0 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415147d4](0x415147d4.c) | `QTimeZone::comment` | 实现 comment：处理相关业务逻辑；调用 QTimeZone::comment、isValid，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41514804](0x41514804.c) | `QTimeZone::displayName` | 实现 displayName：处理相关业务逻辑；调用 QTimeZone::displayName、isValid、QDateTime::toMSecsSinceEpoch，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41514858](0x41514858.c) | `QTimeZone::displayName` | 实现 displayName：处理相关业务逻辑；调用 QTimeZone::displayName、isValid，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415148a0](0x415148a0.c) | `QTimeZone::abbreviation` | 实现 abbreviation：处理相关业务逻辑；调用 QTimeZone::abbreviation、isValid、QDateTime::toMSecsSinceEpoch，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x415148e0](0x415148e0.c) | `QTimeZone::offsetFromUtc` | 实现 offsetFromUtc：处理相关业务逻辑；调用 QTimeZone::offsetFromUtc、isValid、QDateTime::toMSecsSinceEpoch，根据条件分支处理，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x41514904） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x41514908](0x41514908.c) | `QTimeZone::standardTimeOffset` | 实现 standardTimeOffset：处理相关业务逻辑；调用 QTimeZone::standardTimeOffset、isValid、QDateTime::toMSecsSinceEpoch，根据条件分支处理，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x4151492c） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x41514930](0x41514930.c) | `QTimeZone::hasDaylightTime` | 实现 hasDaylightTime：检查条件或比较数据并返回判断结果；调用 QTimeZone::hasDaylightTime、isValid，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x41514944） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
-| [0x41514948](0x41514948.c) | `QTimeZone::daylightTimeOffset` | 实现 daylightTimeOffset：处理相关业务逻辑；调用 QTimeZone::daylightTimeOffset、hasDaylightTime、QDateTime::toMSecsSinceEpoch，根据条件分支处理，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x4151496c） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x41514970](0x41514970.c) | `QTimeZone::isDaylightTime` | 实现 isDaylightTime：检查条件或比较数据并返回判断结果；调用 QTimeZone::isDaylightTime、hasDaylightTime、QDateTime::toMSecsSinceEpoch，根据条件分支处理，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x41514994） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x41514998](0x41514998.c) | `QTimeZone::hasTransitions` | 实现 hasTransitions：检查条件或比较数据并返回判断结果；调用 QTimeZone::hasTransitions、isValid，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x415149ac） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x415148e0](0x415148e0.c) | `QTimeZone::offsetFromUtc` | 实现 offsetFromUtc：处理相关业务逻辑；调用 QTimeZone::offsetFromUtc、isValid、QDateTime::toMSecsSinceEpoch，根据条件分支处理，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x41514904） 按原厂 ELF（Thumb）反汇编至警告点：0x41514904: 0x415148f2 ldr r6, \[r3, #0x20\]；0x415148fe mov r1, r6；0x41514904 bx r1；目标寄存器 r1 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x41514908](0x41514908.c) | `QTimeZone::standardTimeOffset` | 实现 standardTimeOffset：处理相关业务逻辑；调用 QTimeZone::standardTimeOffset、isValid、QDateTime::toMSecsSinceEpoch，根据条件分支处理，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x4151492c） 按原厂 ELF（Thumb）反汇编至警告点：0x4151492c: 0x4151491a ldr r6, \[r3, #0x24\]；0x41514926 mov r1, r6；0x4151492c bx r1；目标寄存器 r1 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x41514930](0x41514930.c) | `QTimeZone::hasDaylightTime` | 实现 hasDaylightTime：检查条件或比较数据并返回判断结果；调用 QTimeZone::hasDaylightTime、isValid，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x41514944） 按原厂 ELF（Thumb）反汇编至警告点：0x41514944: 0x41514942 ldr r3, \[r3, #0x2c\]；0x41514944 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x41514948](0x41514948.c) | `QTimeZone::daylightTimeOffset` | 实现 daylightTimeOffset：处理相关业务逻辑；调用 QTimeZone::daylightTimeOffset、hasDaylightTime、QDateTime::toMSecsSinceEpoch，根据条件分支处理，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x4151496c） 按原厂 ELF（Thumb）反汇编至警告点：0x4151496c: 0x4151495a ldr r6, \[r3, #0x28\]；0x41514966 mov r1, r6；0x4151496c bx r1；目标寄存器 r1 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x41514970](0x41514970.c) | `QTimeZone::isDaylightTime` | 实现 isDaylightTime：检查条件或比较数据并返回判断结果；调用 QTimeZone::isDaylightTime、hasDaylightTime、QDateTime::toMSecsSinceEpoch，根据条件分支处理，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x41514994） 按原厂 ELF（Thumb）反汇编至警告点：0x41514994: 0x41514982 ldr r6, \[r3, #0x30\]；0x4151498e mov r1, r6；0x41514994 bx r1；目标寄存器 r1 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x41514998](0x41514998.c) | `QTimeZone::hasTransitions` | 实现 hasTransitions：检查条件或比较数据并返回判断结果；调用 QTimeZone::hasTransitions、isValid，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x415149ac） 按原厂 ELF（Thumb）反汇编至警告点：0x415149ac: 0x415149aa ldr r3, \[r3, #0x3c\]；0x415149ac bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415149b0](0x415149b0.c) | `QTimeZone::ianaIdToWindowsId` | 实现 ianaIdToWindowsId：处理相关业务逻辑；调用 QTimeZone::ianaIdToWindowsId、QTimeZonePrivate::ianaIdToWindowsId，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415149bc](0x415149bc.c) | `QTimeZone::windowsIdToDefaultIanaId` | 实现 windowsIdToDefaultIanaId：处理相关业务逻辑；调用 QTimeZone::windowsIdToDefaultIanaId、QTimeZonePrivate::windowsIdToDefaultIanaId，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415149c8](0x415149c8.c) | `QTimeZone::windowsIdToDefaultIanaId` | 实现 windowsIdToDefaultIanaId：处理相关业务逻辑；调用 QTimeZone::windowsIdToDefaultIanaId、QTimeZonePrivate::windowsIdToDefaultIanaId，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -4848,7 +4848,7 @@
 | [0x41516828](0x41516828.c) | `QTimeZonePrivate::displayName` | 实现 displayName：处理相关业务逻辑；调用 QTimeZonePrivate::displayName、isoOffsetFormat，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4151688c](0x4151688c.c) | `QTimeZonePrivate::windowsIdToDefaultIanaId` | 实现 windowsIdToDefaultIanaId：处理相关业务逻辑；调用 QTimeZonePrivate::windowsIdToDefaultIanaId、FUN\_415161c2、FUN\_415160fc，操作全局量 DAT\_4164a8e8、DAT\_4164a8ec，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x415168dc](0x415168dc.c) | `QTimeZonePrivate::windowsIdToIanaIds` | 实现 windowsIdToIanaIds：处理相关业务逻辑；调用 QTimeZonePrivate::windowsIdToIanaIds、FUN\_415161c2、FUN\_415160fc、QByteArray::split、FUN\_414d7bbc，操作全局量 DAT\_4164b6f4、DAT\_4164b6f8，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
-| [0x41516960](0x41516960.c) | `FUN_41516960` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41516966） .text Thumb，入口 ldr r0, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x41516960](0x41516960.c) | `FUN_41516960` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x41516966） 按原厂 ELF（Thumb）反汇编至警告点：0x41516966: 0x41516964 ldr r3, \[r3, #8\]；0x41516966 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x41516968](0x41516968.c) | `FUN_41516968` | 内部函数：作为内部辅助例程执行数据处理；调用 QTimeZonePrivate::QTimeZonePrivate、FUN\_414d5462，操作全局量 PTR\_FUN\_41516248\_1\_41786c44，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415169cc](0x415169cc.c) | `FUN_415169cc` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x41516a0a](0x41516a0a.c) | `FUN_41516a0a` | 内部函数：作为内部辅助例程执行数据处理；调用 QTimeZonePrivate::QTimeZonePrivate、FUN\_415169cc、FUN\_414d7bbc、FUN\_414d7bdc，操作全局量 PTR\_FUN\_41516248\_1\_41786c44、DAT\_4164bed4，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -5035,7 +5035,7 @@
 | [0x4152e43c](0x4152e43c.c) | `FUN_4152e43c` | 内部函数：作为内部辅助例程执行数据处理；包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4152e44c](0x4152e44c.c) | `FUN_4152e44c` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_4152e49c、LAB\_4152e4ce，根据条件分支处理，读写参数对象字段，使用常量 0x104、0xfc00、0xd800。 | 已确认（静态）、重点复核 | — |
 | [0x4152e504](0x4152e504.c) | `FUN_4152e504` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_4165fbb4、DAT\_41650eb0，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x4152e5e0](0x4152e5e0.c) | `FUN_4152e5e0` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 DAT\_4178d59c，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x4152e65c） .text Thumb，入口 ldr r3, \[pc, #0xac\]。核对间接跳转目标及返回寄存器 |
+| [0x4152e5e0](0x4152e5e0.c) | `FUN_4152e5e0` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 DAT\_4178d59c，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x4152e65c） 按原厂 ELF（Thumb）反汇编至警告点：0x4152e65c: 0x4152e656 mov r3, r6；0x4152e65c bx r3；目标寄存器 r3 经寄存器传递自 r6，属运行时间接尾跳。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 
 <a id="range-5000"></a>
 
@@ -5308,7 +5308,7 @@
 | [0x4154e5b0](0x4154e5b0.c) | `QAbstractFileEngine::create` | 实现 create：初始化、分配或创建对象并建立所需关联；调用 QAbstractFileEngine::create、FUN\_41573570、FUN\_41573e04、FUN\_41573670、operator\_new，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4154e614](0x4154e614.c) | `QAbstractFileEngine::QAbstractFileEngine` | 构造 QAbstractFileEngine 对象。 | 已注释 | — |
 | [0x4154e654](0x4154e654.c) | `QAbstractFileEngine::QAbstractFileEngine` | 构造 QAbstractFileEngine 对象。 | 已注释 | — |
-| [0x4154e670](0x4154e670.c) | `QAbstractFileEngine::atEnd` | 通过表中偏移 0x88 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x4154e684） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x4154e670](0x4154e670.c) | `QAbstractFileEngine::atEnd` | 通过表中偏移 0x88 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x4154e684） 按原厂 ELF（Thumb）反汇编至警告点：0x4154e684: 0x4154e674 ldr.w r4, \[r3, #0x88\]；0x4154e67e mov ip, r4；0x4154e684 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x4154e686](0x4154e686.c) | `QAbstractFileEngine::map` | 实现 map：处理相关业务逻辑；调用 QAbstractFileEngine::map，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4154e6b0](0x4154e6b0.c) | `QAbstractFileEngine::unmap` | 实现 unmap：处理相关业务逻辑；调用 QAbstractFileEngine::unmap，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4154e6c6](0x4154e6c6.c) | `QAbstractFileEngineIterator::path` | 实现 path：处理相关业务逻辑；调用 QAbstractFileEngineIterator::path、FUN\_414d5462，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -5366,7 +5366,7 @@
 | [0x4154f604](0x4154f604.c) | `QDataStream::QDataStream` | 构造 QDataStream 对象。 | 已注释 | — |
 | [0x4154f616](0x4154f616.c) | `QDataStream::setDevice` | QDataStream：设置 Device。 | 已注释 | — |
 | [0x4154f632](0x4154f632.c) | `QDataStream::unsetDevice` | 实现 unsetDevice：处理相关业务逻辑；调用 QDataStream::unsetDevice，操作全局量 LAB\_414d2cd8，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x4154f638](0x4154f638.c) | `QDataStream::atEnd` | 实现 atEnd：处理相关业务逻辑；调用 QDataStream::atEnd，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x4154f640） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x4154f638](0x4154f638.c) | `QDataStream::atEnd` | 实现 atEnd：处理相关业务逻辑；调用 QDataStream::atEnd，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x4154f640） 按原厂 ELF（Thumb）反汇编至警告点：0x4154f640: 0x4154f63e ldr r3, \[r3, #0x48\]；0x4154f640 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x4154f646](0x4154f646.c) | `QDataStream::floatingPointPrecision` | 实现 floatingPointPrecision：处理相关业务逻辑；调用 QDataStream::floatingPointPrecision，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4154f652](0x4154f652.c) | `QDataStream::setFloatingPointPrecision` | QDataStream：设置 FloatingPointPrecision。 | 已注释 | — |
 | [0x4154f67c](0x4154f67c.c) | `QDataStream::status` | 读取并返回 this 偏移 0x14 处的字段。 | 已注释 | — |
@@ -5416,7 +5416,7 @@
 | [0x415502d8](0x415502d8.c) | `QDir::isReadable` | QDir：判断是否为 Readable。 | 已注释 | — |
 | [0x41550318](0x41550318.c) | `QDir::exists` | 将调用转交给 FUN\_41550268。 | 已注释 | — |
 | [0x4155031c](0x4155031c.c) | `QDir::isRoot` | QDir：判断是否为 Root。 | 已注释 | — |
-| [0x41550340](0x41550340.c) | `QDir::isRelative` | 实现 isRelative：检查条件或比较数据并返回判断结果；调用 QDir::isRelative、FUN\_4157371c，根据条件分支处理，返回处理结果，反编译提示：通过 \*piVar1 + 0x4c 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x41550352） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x41550340](0x41550340.c) | `QDir::isRelative` | 实现 isRelative：检查条件或比较数据并返回判断结果；调用 QDir::isRelative、FUN\_4157371c，根据条件分支处理，返回处理结果，反编译提示：通过 \*piVar1 + 0x4c 处的函数指针间接调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x41550352） 按原厂 ELF（Thumb）反汇编至警告点：0x41550352: 0x41550350 ldr r3, \[r3, #0x4c\]；0x41550352 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x41550354](0x41550354.c) | `QDir::drives` | 实现 drives：处理相关业务逻辑；调用 QDir::drives、FUN\_41576d3e，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41550360](0x41550360.c) | `QDir::separator` | 直接返回常量 0x2f。 | 已注释 | — |
 | [0x41550366](0x41550366.c) | `QDir::homePath` | 实现 homePath：处理相关业务逻辑；调用 QDir::homePath、FUN\_415775ac，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -5484,7 +5484,7 @@
 | [0x41552960](0x41552960.c) | `FUN_41552960` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_414e5ca0、FUN\_414dac86，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41552988](0x41552988.c) | `FUN_41552988` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_414d5546、FUN\_4155023c，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415529a0](0x415529a0.c) | `FUN_415529a0` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_414dac86、FUN\_41552988，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x415529d8](0x415529d8.c) | `FUN_415529d8` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x415529de，反编译提示：通过 \*param\_1 + 4 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x415529de） .text Thumb，入口 cbz r0, #0x415529e0。核对间接跳转目标及返回寄存器 |
+| [0x415529d8](0x415529d8.c) | `FUN_415529d8` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x415529de，反编译提示：通过 \*param\_1 + 4 处的函数指针间接调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x415529de） 按原厂 ELF（Thumb）反汇编至警告点：0x415529de: 0x415529dc ldr r3, \[r3, #4\]；0x415529de bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415529e2](0x415529e2.c) | `FUN_415529e2` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_41573e04、FUN\_415529d8，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x41552a04](0x41552a04.c) | `FUN_41552a04` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QDir::fromNativeSeparators、QString::endsWith、QString::truncate、FUN\_41573598、FUN\_4154ead6，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x41552aaa](0x41552aaa.c) | `FUN_41552aaa` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_4154ead6、FUN\_415529d8、FUN\_414dac86、FUN\_41552988，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -5590,10 +5590,10 @@
 | [0x41555b04](0x41555b04.c) | `FUN_41555b04` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x41555b10](0x41555b10.c) | `FUN_41555b10` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 qt\_error\_string、FUN\_414d7bdc，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x41555b34](0x41555b34.c) | `QFileDevice::QFileDevice` | 构造 QFileDevice 对象。 | 已注释 | — |
-| [0x41555b54](0x41555b54.c) | `QFileDevice::isSequential` | 实现 isSequential：检查条件或比较数据并返回判断结果；调用 QFileDevice::isSequential，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x41555b60） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
-| [0x41555b64](0x41555b64.c) | `QFileDevice::handle` | 实现 handle：解析输入并执行相应处理流程；调用 QFileDevice::handle、QIODevice::isOpen，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x41555b7c） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41555b54](0x41555b54.c) | `QFileDevice::isSequential` | 实现 isSequential：检查条件或比较数据并返回判断结果；调用 QFileDevice::isSequential，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x41555b60） 按原厂 ELF（Thumb）反汇编至警告点：0x41555b60: 0x41555b5e ldr r3, \[r3, #0x24\]；0x41555b60 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x41555b64](0x41555b64.c) | `QFileDevice::handle` | 实现 handle：解析输入并执行相应处理流程；调用 QFileDevice::handle、QIODevice::isOpen，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x41555b7c） 按原厂 ELF（Thumb）反汇编至警告点：0x41555b7c: 0x41555b7a ldr r3, \[r3, #0x70\]；0x41555b7c bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x41555b84](0x41555b84.c) | `QFileDevice::fileName` | 实现 fileName：处理相关业务逻辑；调用 QFileDevice::fileName，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x41555b98](0x41555b98.c) | `QFileDevice::syncToDisk` | 实现 syncToDisk：执行同步、等待或加解锁操作；调用 QFileDevice::syncToDisk、QIODevice::isOpen，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x41555bb0） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41555b98](0x41555b98.c) | `QFileDevice::syncToDisk` | 实现 syncToDisk：执行同步、等待或加解锁操作；调用 QFileDevice::syncToDisk、QIODevice::isOpen，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x41555bb0） 按原厂 ELF（Thumb）反汇编至警告点：0x41555bb0: 0x41555bae ldr r3, \[r3, #0x14\]；0x41555bb0 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x41555bb6](0x41555bb6.c) | `QFileDevice::error` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0xac) 的值。 | 已注释 | — |
 | [0x41555bbe](0x41555bbe.c) | `QFileDevice::unsetError` | 实现 unsetError：输出日志或调试信息；调用 QFileDevice::unsetError、FUN\_414d7bdc，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41555bf0](0x41555bf0.c) | `QFileDevice::permissions` | 实现 permissions：处理相关业务逻辑；调用 QFileDevice::permissions，返回处理结果，反编译提示：通过 \*piVar2 + 0x54 处的函数指针间接调用。 | 已确认（静态）、重点复核 | — |
@@ -5606,7 +5606,7 @@
 | [0x41555e7c](0x41555e7c.c) | `QFileDevice::QFileDevice` | 构造 QFileDevice 对象。 | 已注释 | — |
 | [0x41555ebc](0x41555ebc.c) | `QFileDevice::QFileDevice` | 构造 QFileDevice 对象。 | 已注释 | — |
 | [0x41555efc](0x41555efc.c) | `QFileDevice::flush` | 实现 flush：复制、移动或整理数据；调用 QFileDevice::flush、QMessageLogger::warning、FUN\_41556640、FUN\_41556824、QAbstractFileEngine::error，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt\_new/prebui…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x41556038](0x41556038.c) | `QFileDevice::atEnd` | 实现 atEnd：处理相关业务逻辑；调用 QFileDevice::atEnd、QIODevice::isOpen、FUN\_415568ca、SBORROW4，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x4154e684） .text Thumb，入口 push {r4, r5, r6, lr}。核对非连续块和共享尾段 |
+| [0x41556038](0x41556038.c) | `QFileDevice::atEnd` | 实现 atEnd：处理相关业务逻辑；调用 QFileDevice::atEnd、QIODevice::isOpen、FUN\_415568ca、SBORROW4，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | misidentified 跳转目标未完全恢复（0x4154e684） 警告地址 0x4154e684 不在本函数范围 \[0x41556038, 0x4155609e) 内，位于相邻/被调函数；该 WARNING 是 Ghidra 的跨函数回显，本入口无可对应的指令。 |
 | [0x4155609e](0x4155609e.c) | `QFileDevice::readData` | QFileDevice：读取 数据。 | 已注释 | — |
 | [0x4155613e](0x4155613e.c) | `QFileDevice::size` | 实现 size：检查条件或比较数据并返回判断结果；调用 QFileDevice::size、FUN\_415568ca，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41556164](0x41556164.c) | `QFileDevice::resize` | 实现 resize：处理相关业务逻辑；调用 QFileDevice::resize、FUN\_415568ca、QIODevice::isOpen、SBORROW4、QAbstractFileEngine::errorString，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -5629,7 +5629,7 @@
 | [0x415568e0](0x415568e0.c) | `FUN_415568e0` | 内部函数：作为内部辅助例程执行数据处理；调用 QDateTime::\~QDateTime、QArrayData::deallocate，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x4155690c](0x4155690c.c) | `FUN_4155690c` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_415569b2、LAB\_41556972，根据条件分支处理，读写参数对象字段，使用常量 0xfff0000、0xff60000、0x10000。 | 已确认（静态）、重点复核 | — |
 | [0x415569cc](0x415569cc.c) | `QFileInfo::path` | 实现 path：处理相关业务逻辑；调用 QFileInfo::path、FUN\_414dabe4、FUN\_414f8bc8、FUN\_415737c8，操作全局量 DAT\_4168a095，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x41556a04](0x41556a04.c) | `QFileInfo::isRelative` | QFileInfo：判断是否为 Relative。 | 已注释 | unresolved 跳转目标未完全恢复（0x41556a1a） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x41556a04](0x41556a04.c) | `QFileInfo::isRelative` | QFileInfo：判断是否为 Relative。 | 已注释 | conditional 跳转目标未完全恢复（0x41556a1a） 按原厂 ELF（Thumb）反汇编至警告点：0x41556a1a: 0x41556a18 ldr r3, \[r3, #0x4c\]；0x41556a1a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x41556a24](0x41556a24.c) | `QFileInfo::exists` | 实现 exists：处理相关业务逻辑；调用 QFileInfo::exists、FUN\_41577040、FUN\_4155690c，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41556a6a](0x41556a6a.c) | `QFileInfo::filePath` | 实现 filePath：处理相关业务逻辑；调用 QFileInfo::filePath、FUN\_414dabe4、FUN\_414f8bc8、FUN\_41573670，操作全局量 DAT\_4168a095，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41556aa0](0x41556aa0.c) | `QFileInfo::fileName` | 实现 fileName：处理相关业务逻辑；调用 QFileInfo::fileName、FUN\_414dabe4、FUN\_414f8bc8、FUN\_415737a6，操作全局量 DAT\_4168a095，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -5647,8 +5647,8 @@
 | [0x41556d84](0x41556d84.c) | `QFileInfo::isBundle` | QFileInfo：判断是否为 Bundle。 | 已注释 | — |
 | [0x41556dc0](0x41556dc0.c) | `QFileInfo::isSymLink` | QFileInfo：判断是否为 SymLink。 | 已注释 | — |
 | [0x41556e06](0x41556e06.c) | `QFileInfo::isRoot` | QFileInfo：判断是否为 Root。 | 已注释 | — |
-| [0x41556e36](0x41556e36.c) | `QFileInfo::ownerId` | 实现 ownerId：处理相关业务逻辑；调用 QFileInfo::ownerId、FUN\_41577040，根据条件分支处理，返回处理结果，反编译提示：通过 \*piVar2 + 0x60 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x41556e72） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
-| [0x41556e74](0x41556e74.c) | `QFileInfo::groupId` | 实现 groupId：处理相关业务逻辑；调用 QFileInfo::groupId、FUN\_41577040，根据条件分支处理，返回处理结果，反编译提示：通过 \*piVar1 + 0x60 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x41556eae） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41556e36](0x41556e36.c) | `QFileInfo::ownerId` | 实现 ownerId：处理相关业务逻辑；调用 QFileInfo::ownerId、FUN\_41577040，根据条件分支处理，返回处理结果，反编译提示：通过 \*piVar2 + 0x60 处的函数指针间接调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x41556e72） 按原厂 ELF（Thumb）反汇编至警告点：0x41556e72: 0x41556e70 ldr r3, \[r3, #0x60\]；0x41556e72 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x41556e74](0x41556e74.c) | `QFileInfo::groupId` | 实现 groupId：处理相关业务逻辑；调用 QFileInfo::groupId、FUN\_41577040，根据条件分支处理，返回处理结果，反编译提示：通过 \*piVar1 + 0x60 处的函数指针间接调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x41556eae） 按原厂 ELF（Thumb）反汇编至警告点：0x41556eae: 0x41556eac ldr r3, \[r3, #0x60\]；0x41556eae bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x41556eb0](0x41556eb0.c) | `QFileInfo::permission` | 实现 permission：处理相关业务逻辑；调用 QFileInfo::permission、FUN\_41577040、FUN\_4155690c，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41556f06](0x41556f06.c) | `QFileInfo::permissions` | 实现 permissions：处理相关业务逻辑；调用 QFileInfo::permissions、FUN\_41577040、FUN\_4155690c，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41556f54](0x41556f54.c) | `QFileInfo::size` | 读取 QFileInfo 的尺寸。 | 已注释 | — |
@@ -5686,7 +5686,7 @@
 | [0x41557b20](0x41557b20.c) | `QFileInfo::d_func` | 实现 d\_func：处理相关业务逻辑；调用 QFileInfo::d\_func、FUN\_41557f38，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41557b2c](0x41557b2c.c) | `QFileInfo::refresh` | 实现 refresh：处理相关业务逻辑；调用 QFileInfo::refresh、d\_func、FUN\_41557b7c、QString::clear，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41557b64](0x41557b64.c) | `QFileInfo::setCaching` | QFileInfo：设置 Caching。 | 已注释 | — |
-| [0x41557b7c](0x41557b7c.c) | `FUN_41557b7c` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0xc0000000、0x41557b94、0x1000000。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x41557b94） .text Thumb，入口 ldr r3, \[r0, #0x70\]。核对间接跳转目标及返回寄存器 |
+| [0x41557b7c](0x41557b7c.c) | `FUN_41557b7c` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0xc0000000、0x41557b94、0x1000000。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x41557b94） 按原厂 ELF（Thumb）反汇编至警告点：0x41557b94: 0x41557b92 ldr r3, \[r3, #0x54\]；0x41557b94 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x41557b98](0x41557b98.c) | `FUN_41557b98` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_414d7b82，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41557bac](0x41557bac.c) | `FUN_41557bac` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QDir::fromNativeSeparators、FUN\_41573570、FUN\_414d7bdc、FUN\_41573e04，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41557c38](0x41557c38.c) | `FUN_41557c38` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_414d5546、FUN\_415568e0、FUN\_414d7bdc、FUN\_4154ead6，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
@@ -5724,10 +5724,10 @@
 | [0x41558898](0x41558898.c) | `QIODevice::open` | 实现 open：初始化、分配或创建对象并建立所需关联；调用 QIODevice::open、FUN\_41559ae8，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415588c6](0x415588c6.c) | `QIODevice::close` | 实现 close：清理、释放相关资源或注销对象；调用 QIODevice::close、aboutToClose、FUN\_414d7bdc、FUN\_41559ae8，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41558914](0x41558914.c) | `QIODevice::pos` | 返回表达式 \*(undefined8 \*)(\*(int \*)(this + 4) + 0x58) 的值。 | 已注释 | — |
-| [0x4155891c](0x4155891c.c) | `QIODevice::size` | 读取 QIODevice 的尺寸。 | 已注释 | unresolved 跳转目标未完全恢复（0x41558932） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x4155891c](0x4155891c.c) | `QIODevice::size` | 读取 QIODevice 的尺寸。 | 已注释 | conditional 跳转目标未完全恢复（0x41558932） 按原厂 ELF（Thumb）反汇编至警告点：0x41558932: 0x41558930 ldr r3, \[r3, #0x50\]；0x41558932 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x4155893a](0x4155893a.c) | `QIODevice::seek` | 实现 seek：处理相关业务逻辑；调用 QIODevice::seek、FUN\_41559b90、QMessageLogger::warning、SBORROW4、FUN\_41559ae8，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt\_new/prebui…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x41558a64](0x41558a64.c) | `QIODevice::atEnd` | 实现 atEnd：处理相关业务逻辑；调用 QIODevice::atEnd，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x41558a8a](0x41558a8a.c) | `QIODevice::reset` | 通过表中偏移 0x44 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41558a92） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x41558a8a](0x41558a8a.c) | `QIODevice::reset` | 通过表中偏移 0x44 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x41558a92） 按原厂 ELF（Thumb）反汇编至警告点：0x41558a92: 0x41558a8e ldr r1, \[r3, #0x44\]；0x41558a92 bx r1；目标寄存器 r1 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x41558a94](0x41558a94.c) | `QIODevice::bytesAvailable` | 实现 bytesAvailable：处理相关业务逻辑；调用 QIODevice::bytesAvailable、FUN\_41559b90，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41558ac8](0x41558ac8.c) | `QIODevice::bytesToWrite` | 直接返回常量 0。 | 已注释 | — |
 | [0x41558ace](0x41558ace.c) | `QIODevice::read` | 实现 read：查询、读取或获取所需数据；调用 QIODevice::read、memcpy、FUN\_41559b90、SBORROW4、FUN\_41559b00，使用字符串 "QIODevice::read: device not open"，并访问全局量 LAB\_41558b5a，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
@@ -5743,9 +5743,9 @@
 | [0x41559710](0x41559710.c) | `QIODevicePrivate::putCharHelper` | 实现 putCharHelper：设置、写入或发送数据；调用 QIODevicePrivate::putCharHelper、QIODevice::write，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41559734](0x41559734.c) | `QIODevice::write` | 实现 write：设置、写入或发送数据；调用 QIODevice::write、strlen，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41559756](0x41559756.c) | `QIODevice::ungetChar` | 实现 ungetChar：处理相关业务逻辑；调用 QIODevice::ungetChar、FUN\_41559b00、FUN\_41559b90、QMessageLogger::warning，使用字符串 "QIODevice::read: device not open"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x4155980c](0x4155980c.c) | `QIODevice::putChar` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41559812） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x4155980c](0x4155980c.c) | `QIODevice::putChar` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x41559812） 按原厂 ELF（Thumb）反汇编至警告点：0x41559812: 0x41559810 ldr r3, \[r3, #8\]；0x41559812 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x41559814](0x41559814.c) | `QIODevice::getChar` | QIODevice：读取 Char。 | 已注释 | — |
-| [0x41559834](0x41559834.c) | `QIODevice::peek` | 实现 peek：查询、读取或获取所需数据；调用 QIODevice::peek，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x41559842） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x41559834](0x41559834.c) | `QIODevice::peek` | 实现 peek：查询、读取或获取所需数据；调用 QIODevice::peek，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x41559842） 按原厂 ELF（Thumb）反汇编至警告点：0x41559842: 0x4155983a ldr r4, \[r4, #0xc\]；0x4155983c mov ip, r4；0x41559842 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x41559844](0x41559844.c) | `QIODevice::peek` | 实现 peek：查询、读取或获取所需数据；调用 QIODevice::peek，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41559854](0x41559854.c) | `QIODevice::waitForBytesWritten` | 直接返回常量 0。 | 已注释 | — |
 | [0x41559858](0x41559858.c) | `QIODevice::setErrorString` | QIODevice：设置 ErrorString。 | 已注释 | — |
@@ -5774,7 +5774,7 @@
 | [0x4155a002](0x4155a002.c) | `FUN_4155a002` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QIODevice::\~QIODevice，操作全局量 PTR\_metaObject\_41786fd4，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4155a01c](0x4155a01c.c) | `FUN_4155a01c` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
 | [0x4155a02e](0x4155a02e.c) | `FUN_4155a02e` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x4155a072](0x4155a072.c) | `FUN_4155a072` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x4155a088，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x4155a088） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x4155a072](0x4155a072.c) | `FUN_4155a072` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x4155a088，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x4155a088） 按原厂 ELF（Thumb）反汇编至警告点：0x4155a088: 0x4155a086 ldr r3, \[r3, #0x40\]；0x4155a088 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x4155a090](0x4155a090.c) | `FUN_4155a090` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_4155a824、SBORROW4，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4155a0e4](0x4155a0e4.c) | `QNonContiguousByteDevice::QNonContiguousByteDevice` | 构造 QNonContiguousByteDevice 对象。 | 已注释 | — |
 | [0x4155a10c](0x4155a10c.c) | `QNonContiguousByteDevice::~QNonContiguousByteDevice` | 析构 QNonContiguousByteDevice 对象。 | 已注释 | — |
@@ -6116,7 +6116,7 @@
 | [0x41560640](0x41560640.c) | `FUN_41560640` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_415710b8、FUN\_41573670、FUN\_41560a9c、QString::append、FUN\_41573598，使用字符串 ".XXXXXX"，并访问全局量 LAB\_415606d8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x41560908](0x41560908.c) | `FUN_41560908` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_41570f20、FUN\_41576454、FUN\_41573550、FUN\_41560ab4、FUN\_4154ead6，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41560940](0x41560940.c) | `FUN_41560940` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_41570f20、FUN\_41573570、FUN\_4157742c、FUN\_4154ead6、QSystemError::toString，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x41560956](0x41560956.c) | `FUN_41560956` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_41570f20，读写参数对象字段，反编译提示：通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x41576500） .text Thumb，入口 push {r3, r4, r5, lr}。核对非连续块和共享尾段 |
+| [0x41560956](0x41560956.c) | `FUN_41560956` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_41570f20，读写参数对象字段，反编译提示：通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 已确认（静态）、重点复核 | misidentified 跳转目标未完全恢复（0x41576500） 警告地址 0x41576500 不在本函数范围 \[0x41560956, 0x4156096c) 内，位于相邻/被调函数；该 WARNING 是 Ghidra 的跨函数回显，本入口无可对应的指令。 |
 | [0x4156096c](0x4156096c.c) | `QTemporaryFile::open` | 实现 open：初始化、分配或创建对象并建立所需关联；调用 QTemporaryFile::open、FUN\_4156023a、QIODevice::setOpenMode、QFile::open、FUN\_414d7bdc，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415609cc](0x415609cc.c) | `QTemporaryFile::createNativeFile` | QTemporaryFile：创建 NativeFile。 | 已注释 | — |
 | [0x41560a9c](0x41560a9c.c) | `FUN_41560a9c` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -6411,12 +6411,12 @@
 | [0x4156afb0](0x4156afb0.c) | `FUN_4156afb0` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QObjectPrivate::QObjectPrivate，操作全局量 DAT\_417873e8，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4156b006](0x4156b006.c) | `FUN_4156b006` | 内部函数：作为内部辅助例程执行数据处理；读写参数对象字段，反编译提示：通过 \*param\_1 + 0x20 处的函数指针间接调用。 | 已确认（静态）、重点复核 | — |
 | [0x4156b018](0x4156b018.c) | `FUN_4156b018` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 operator\_new、QEvent::QEvent、QCoreApplication::postEvent，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x4156b050](0x4156b050.c) | `FUN_4156b050` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x4156b05e，反编译提示：通过 \*param\_1 + 0x1c 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x4156b05e） .text Thumb，入口 ldr r3, \[r0, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0x4156b050](0x4156b050.c) | `FUN_4156b050` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x4156b05e，反编译提示：通过 \*param\_1 + 0x1c 处的函数指针间接调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x4156b05e） 按原厂 ELF（Thumb）反汇编至警告点：0x4156b05e: 0x4156b05c ldr r3, \[r3, #0x1c\]；0x4156b05e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x4156b078](0x4156b078.c) | `FUN_4156b078` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 DAT\_41683fb8、LAB\_4156b0bc，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x4156b19c](0x4156b19c.c) | `QSettings::~QSettings` | 析构 QSettings 对象。 | 已注释 | — |
 | [0x4156b1d8](0x4156b1d8.c) | `QSettings::~QSettings` | 析构 QSettings 对象。 | 已注释 | — |
 | [0x4156b1ea](0x4156b1ea.c) | `QSettings::clear` | 实现 clear：清理、释放相关资源或注销对象；调用 QSettings::clear、FUN\_4156b018，返回处理结果，反编译提示：通过 \*piVar1 + 0x18 处的函数指针间接调用。 | 已确认（静态）、重点复核 | — |
-| [0x4156b1fe](0x4156b1fe.c) | `QSettings::sync` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x4156b204） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x4156b1fe](0x4156b1fe.c) | `QSettings::sync` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x4156b204） 按原厂 ELF（Thumb）反汇编至警告点：0x4156b204: 0x4156b202 ldr r3, \[r3, #0x1c\]；0x4156b204 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x4156b206](0x4156b206.c) | `QSettings::fileName` | 实现 fileName：处理相关业务逻辑；调用 QSettings::fileName，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4156b216](0x4156b216.c) | `QSettings::format` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x40) 的值。 | 已注释 | — |
 | [0x4156b21c](0x4156b21c.c) | `QSettings::scope` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x44) 的值。 | 已注释 | — |
@@ -6427,7 +6427,7 @@
 | [0x4156b24a](0x4156b24a.c) | `QSettings::allKeys` | 实现 allKeys：处理相关业务逻辑；调用 QSettings::allKeys，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4156b260](0x4156b260.c) | `QSettings::childKeys` | 实现 childKeys：处理相关业务逻辑；调用 QSettings::childKeys，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4156b276](0x4156b276.c) | `QSettings::childGroups` | 实现 childGroups：处理相关业务逻辑；调用 QSettings::childGroups，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x4156b28c](0x4156b28c.c) | `QSettings::isWritable` | 通过表中偏移 0x24 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x4156b292） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x4156b28c](0x4156b28c.c) | `QSettings::isWritable` | 通过表中偏移 0x24 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x4156b292） 按原厂 ELF（Thumb）反汇编至警告点：0x4156b292: 0x4156b290 ldr r3, \[r3, #0x24\]；0x4156b292 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x4156b294](0x4156b294.c) | `QSettings::setFallbacksEnabled` | QSettings：设置 FallbacksEnabled。 | 已注释 | — |
 | [0x4156b29c](0x4156b29c.c) | `QSettings::fallbacksEnabled` | 返回表达式 \*(undefined1 \*)(\*(int \*)(this + 4) + 0x60) 的值。 | 已注释 | — |
 | [0x4156b2a4](0x4156b2a4.c) | `QSettings::setDefaultFormat` | QSettings：设置 DefaultFormat。 | 已注释 | — |
@@ -6915,7 +6915,7 @@
 | [0x4157ca0e](0x4157ca0e.c) | `FUN_4157ca0e` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QVariant::userType，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4157ca58](0x4157ca58.c) | `QAbstractItemModel::headerData` | 实现 headerData：处理相关业务逻辑；调用 QAbstractItemModel::headerData、QVariant::QVariant，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4157ca76](0x4157ca76.c) | `QAbstractItemModel::sibling` | 实现 sibling：处理相关业务逻辑；调用 QAbstractItemModel::sibling，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x4157cac0](0x4157cac0.c) | `QAbstractItemModel::supportedDragActions` | 实现 supportedDragActions：处理相关业务逻辑；调用 QAbstractItemModel::supportedDragActions，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x4157cacc） .text Thumb，入口 ldr r2, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x4157cac0](0x4157cac0.c) | `QAbstractItemModel::supportedDragActions` | 实现 supportedDragActions：处理相关业务逻辑；调用 QAbstractItemModel::supportedDragActions，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x4157cacc） 按原厂 ELF（Thumb）反汇编至警告点：0x4157cacc: 0x4157caca ldr r3, \[r3, #0x70\]；0x4157cacc bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x4157cad2](0x4157cad2.c) | `FUN_4157cad2` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QHashData::allocateNode，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4157cb18](0x4157cb18.c) | `FUN_4157cb18` | 返回表达式 param\_1 + \*(int \*)(param\_1 + 0xc) + \*(int \*)(param\_1 + 4) \* 4 的值。 | 已注释 | — |
 | [0x4157cb24](0x4157cb24.c) | `QAbstractItemModel::setItemData` | QAbstractItemModel：设置 ItemData。 | 已注释 | — |
@@ -7083,8 +7083,8 @@
 | [0x41580dfc](0x41580dfc.c) | `FUN_41580dfc` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_4157fc72、FUN\_41580cb4，操作全局量 LAB\_41580e20，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x41580e5a](0x41580e5a.c) | `FUN_41580e5a` | 内部函数：作为内部辅助例程执行数据处理；调用 QArrayData::allocate、FUN\_41580cb4、FUN\_4157fc72，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41580ed8](0x41580ed8.c) | `FUN_41580ed8` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 QPersistentModelIndex::QPersistentModelIndex、QPersistentModelIndex::\~QPersistentModelIndex、QArrayData::allocate、qBadAlloc、memcpy，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x41581080](0x41581080.c) | `QAbstractProxyModel::submit` | 通过表中偏移 0xb0 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x4158108a） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
-| [0x4158108c](0x4158108c.c) | `QAbstractProxyModel::revert` | 通过表中偏移 0xb4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41581096） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x41581080](0x41581080.c) | `QAbstractProxyModel::submit` | 通过表中偏移 0xb0 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x4158108a） 按原厂 ELF（Thumb）反汇编至警告点：0x4158108a: 0x41581086 ldr.w r3, \[r3, #0xb0\]；0x4158108a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x4158108c](0x4158108c.c) | `QAbstractProxyModel::revert` | 通过表中偏移 0xb4 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x41581096） 按原厂 ELF（Thumb）反汇编至警告点：0x41581096: 0x41581092 ldr.w r3, \[r3, #0xb4\]；0x41581096 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x41581098](0x41581098.c) | `QAbstractProxyModel::data` | 实现 data：处理相关业务逻辑；调用 QAbstractProxyModel::data，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415810c8](0x415810c8.c) | `QAbstractProxyModel::headerData` | 实现 headerData：处理相关业务逻辑；调用 QAbstractProxyModel::headerData，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41581146](0x41581146.c) | `QAbstractProxyModel::flags` | 实现 flags：处理相关业务逻辑；调用 QAbstractProxyModel::flags，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -7093,12 +7093,12 @@
 | [0x4158121a](0x4158121a.c) | `QAbstractProxyModel::buddy` | 实现 buddy：处理相关业务逻辑；调用 QAbstractProxyModel::buddy，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41581258](0x41581258.c) | `QAbstractProxyModel::canFetchMore` | 实现 canFetchMore：查询、读取或获取所需数据；调用 QAbstractProxyModel::canFetchMore，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4158127e](0x4158127e.c) | `QAbstractProxyModel::fetchMore` | 实现 fetchMore：查询、读取或获取所需数据；调用 QAbstractProxyModel::fetchMore，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x415812a4](0x415812a4.c) | `QAbstractProxyModel::sort` | 通过表中偏移 0x9c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x415812ae） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x415812a4](0x415812a4.c) | `QAbstractProxyModel::sort` | 通过表中偏移 0x9c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x415812ae） 按原厂 ELF（Thumb）反汇编至警告点：0x415812ae: 0x415812aa ldr.w r3, \[r3, #0x9c\]；0x415812ae bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415812b0](0x415812b0.c) | `QAbstractProxyModel::span` | 实现 span：处理相关业务逻辑；调用 QAbstractProxyModel::span，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415812da](0x415812da.c) | `QAbstractProxyModel::hasChildren` | 实现 hasChildren：检查条件或比较数据并返回判断结果；调用 QAbstractProxyModel::hasChildren，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415812fe](0x415812fe.c) | `QAbstractProxyModel::sibling` | 实现 sibling：处理相关业务逻辑；调用 QAbstractProxyModel::sibling，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41581344](0x41581344.c) | `QAbstractProxyModel::mimeTypes` | 实现 mimeTypes：处理相关业务逻辑；调用 QAbstractProxyModel::mimeTypes，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x41581356](0x41581356.c) | `QAbstractProxyModel::supportedDropActions` | 通过表中偏移 0x70 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x4158135e） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x41581356](0x41581356.c) | `QAbstractProxyModel::supportedDropActions` | 通过表中偏移 0x70 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x4158135e） 按原厂 ELF（Thumb）反汇编至警告点：0x4158135e: 0x4158135c ldr r3, \[r3, #0x70\]；0x4158135e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x41581360](0x41581360.c) | `QAbstractProxyModel::metaObject` | QAbstractProxyModel：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x41581388](0x41581388.c) | `QAbstractProxyModel::sourceModelChanged` | 发出 QAbstractProxyModel 的 sourceModelChanged 信号。 | 已注释 | — |
 | [0x415813d8](0x415813d8.c) | `QAbstractProxyModel::~QAbstractProxyModel` | 析构 QAbstractProxyModel 对象。 | 已注释 | — |
@@ -7110,7 +7110,7 @@
 | [0x41581472](0x41581472.c) | `QAbstractProxyModel::setSourceModel` | QAbstractProxyModel：设置 SourceModel。 | 已注释 | — |
 | [0x415814f8](0x415814f8.c) | `QAbstractProxyModel::QAbstractProxyModel` | 构造 QAbstractProxyModel 对象。 | 已注释 | — |
 | [0x41581530](0x41581530.c) | `QAbstractProxyModel::resetInternalData` | QAbstractProxyModel：重置 InternalData。 | 已注释 | — |
-| [0x41581554](0x41581554.c) | `FUN_41581554` | 调用 QAbstractProxyModel::sourceModelChanged 处理状态变化。 | 已注释 | unresolved 跳转目标未完全恢复（0x41581580） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41581554](0x41581554.c) | `FUN_41581554` | 调用 QAbstractProxyModel::sourceModelChanged 处理状态变化。 | 已注释 | conditional 跳转目标未完全恢复（0x41581580） 按原厂 ELF（Thumb）反汇编至警告点：0x41581580: 0x4158157e ldr r3, \[r3, #8\]；0x41581580 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415815bc](0x415815bc.c) | `QAbstractProxyModel::QAbstractProxyModel` | 构造 QAbstractProxyModel 对象。 | 已注释 | — |
 | [0x415816cc](0x415816cc.c) | `QAbstractProxyModel::mapSelectionToSource` | 实现 mapSelectionToSource：处理相关业务逻辑；调用 QAbstractProxyModel::mapSelectionToSource、QItemSelection::indexes、FUN\_415819f8、FUN\_41581ca8、FUN\_41581a32，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x4158176c](0x4158176c.c) | `QAbstractProxyModel::mapSelectionFromSource` | 实现 mapSelectionFromSource：处理相关业务逻辑；调用 QAbstractProxyModel::mapSelectionFromSource、QItemSelection::indexes、FUN\_415819f8、FUN\_41581ca8、FUN\_41581a32，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
@@ -7157,7 +7157,7 @@
 | [0x415823e0](0x415823e0.c) | `QItemSelection::contains` | 实现 contains：处理相关业务逻辑；调用 QItemSelection::contains、FUN\_41585576、FUN\_41585586，操作全局量 LAB\_4158241e，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x41582422](0x41582422.c) | `QItemSelectionModel::currentIndex` | 实现 currentIndex：处理相关业务逻辑；调用 QItemSelectionModel::currentIndex、QPersistentModelIndex::operator\_cast\_to\_QModelIndex\_，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41582438](0x41582438.c) | `QItemSelectionModel::clearSelection` | QItemSelectionModel：清除 Selection。 | 已注释 | — |
-| [0x41582488](0x41582488.c) | `QItemSelectionModel::clear` | 实现 clear：清理、释放相关资源或注销对象；调用 QItemSelectionModel::clear、clearSelection，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x4158249a） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41582488](0x41582488.c) | `QItemSelectionModel::clear` | 实现 clear：清理、释放相关资源或注销对象；调用 QItemSelectionModel::clear、clearSelection，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x4158249a） 按原厂 ELF（Thumb）反汇编至警告点：0x4158249a: 0x41582498 ldr r3, \[r3, #0x44\]；0x4158249a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x4158249c](0x4158249c.c) | `FUN_4158249c` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QtSharedPointer::ExternalRefCountData::getAndRef、FUN\_414d7b82、FUN\_414d552c、operator\_delete、FUN\_414d5726，使用字符串 "2rowsAboutToBeRemoved(QModelIndex,int,int)"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x4158267c](0x4158267c.c) | `QItemSelectionModel::QItemSelectionModel` | 构造 QItemSelectionModel 对象。 | 已注释 | — |
 | [0x415826cc](0x415826cc.c) | `QItemSelectionModel::QItemSelectionModel` | 构造 QItemSelectionModel 对象。 | 已注释 | — |
@@ -7204,7 +7204,7 @@
 | [0x41585516](0x41585516.c) | `FUN_41585516` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QObject::blockSignals，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4158552c](0x4158552c.c) | `FUN_4158552c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_4157fc28，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4158553a](0x4158553a.c) | `FUN_4158553a` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x41585576](0x41585576.c) | `FUN_41585576` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x41585582，反编译提示：通过 \*piVar1 + 0x98 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x41585582） .text Thumb，入口 mov r1, r0。核对间接跳转目标及返回寄存器 |
+| [0x41585576](0x41585576.c) | `FUN_41585576` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x41585582，反编译提示：通过 \*piVar1 + 0x98 处的函数指针间接调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x41585582） 按原厂 ELF（Thumb）反汇编至警告点：0x41585582: 0x4158557e ldr.w r3, \[r3, #0x98\]；0x41585582 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x41585586](0x41585586.c) | `FUN_41585586` | 内部函数：作为内部辅助例程执行数据处理；调用 QPersistentModelIndex::parent、FUN\_4157fc50、FUN\_4157fc28、QPersistentModelIndex::row、QPersistentModelIndex::column，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415855ea](0x415855ea.c) | `FUN_415855ea` | 内部函数：作为内部辅助例程执行数据处理；调用 QPersistentModelIndex::parent、FUN\_4157fc28、QPersistentModelIndex::row、QPersistentModelIndex::column，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41585642](0x41585642.c) | `FUN_41585642` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
@@ -7268,7 +7268,7 @@
 | [0x41586e00](0x41586e00.c) | `FUN_41586e00` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_41586b92、FUN\_41586bfc，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x41586e7c](0x41586e7c.c) | `FUN_41586e7c` | 内部函数：作为内部辅助例程执行数据处理；调用 operator\_new、FUN\_41586a2a、FUN\_41586e00、FUN\_41585eae，操作全局量 LAB\_41586eb2，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x41586f3c](0x41586f3c.c) | `QSortFilterProxyModel::mimeTypes` | 实现 mimeTypes：处理相关业务逻辑；调用 QSortFilterProxyModel::mimeTypes，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x41586f4e](0x41586f4e.c) | `QSortFilterProxyModel::supportedDropActions` | 通过表中偏移 0x70 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x41586f56） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x41586f4e](0x41586f4e.c) | `QSortFilterProxyModel::supportedDropActions` | 通过表中偏移 0x70 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x41586f56） 按原厂 ELF（Thumb）反汇编至警告点：0x41586f56: 0x41586f54 ldr r3, \[r3, #0x70\]；0x41586f56 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x41586f58](0x41586f58.c) | `QSortFilterProxyModel::filterAcceptsColumn` | 直接返回常量 1。 | 已注释 | — |
 | [0x41586f5c](0x41586f5c.c) | `QSortFilterProxyModel::metaObject` | QSortFilterProxyModel：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x41586f84](0x41586f84.c) | `FUN_41586f84` | 返回表达式 param\_1 + \*(int \*)(param\_1 + 0xc) + \*(int \*)(param\_1 + 4) \* 4 的值。 | 已注释 | — |
@@ -7483,7 +7483,7 @@
 | [0x4158dc30](0x4158dc30.c) | `FUN_4158dc30` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_4158da94、FUN\_4158dbce，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x4158dc9a](0x4158dc9a.c) | `FUN_4158dc9a` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_4158db60、FUN\_4158c3fe、FUN\_41587058、FUN\_415886b8、FUN\_415886fa，操作全局量 LAB\_4158dd0a，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x4158de7a](0x4158de7a.c) | `FUN_4158de7a` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_4158dc30、FUN\_4158dc9a，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x4158df06](0x4158df06.c) | `FUN_4158df06` | 内部函数：作为内部辅助例程执行数据处理；使用常量 0x4158df10，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x4158df10） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
+| [0x4158df06](0x4158df06.c) | `FUN_4158df06` | 内部函数：作为内部辅助例程执行数据处理；使用常量 0x4158df10，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x4158df10） 按原厂 ELF（Thumb）反汇编至警告点：0x4158df10: 0x4158defc mov r3, r1；0x4158df00 mov r0, r3；0x4158df06 mov r3, r0；0x4158df10 bx r3；目标寄存器 r3 经寄存器传递自 r0，属运行时间接尾跳。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x4158df8a](0x4158df8a.c) | `FUN_4158df8a` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_414d7bdc、operator\_delete，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x4158dfac](0x4158dfac.c) | `FUN_4158dfac` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_4158df8a、QListData::dispose，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x4158dfce](0x4158dfce.c) | `QStringListModel::QStringListModel` | 构造 QStringListModel 对象。 | 已注释 | — |
@@ -7849,11 +7849,11 @@
 | [0x41598fec](0x41598fec.c) | `QEventLoop::QEventLoop` | 构造 QEventLoop 对象。 | 已注释 | — |
 | [0x415990b0](0x415990b0.c) | `QEventLoop::~QEventLoop` | 析构 QEventLoop 对象。 | 已注释 | — |
 | [0x415990d0](0x415990d0.c) | `QEventLoop::~QEventLoop` | 析构 QEventLoop 对象。 | 已注释 | — |
-| [0x415990e2](0x415990e2.c) | `QEventLoop::processEvents` | 实现 processEvents：解析输入并执行相应处理流程；调用 QEventLoop::processEvents，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x415990ee） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x415990e2](0x415990e2.c) | `QEventLoop::processEvents` | 实现 processEvents：解析输入并执行相应处理流程；调用 QEventLoop::processEvents，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x415990ee） 按原厂 ELF（Thumb）反汇编至警告点：0x415990ee: 0x415990ec ldr r3, \[r3, #0x30\]；0x415990ee bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415990f2](0x415990f2.c) | `QEventLoop::processEvents` | 实现 processEvents：解析输入并执行相应处理流程；调用 QEventLoop::processEvents、QElapsedTimer::start、QElapsedTimer::elapsed、SBORROW4，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x41599130](0x41599130.c) | `QEventLoop::exit` | 实现 exit：处理相关业务逻辑；调用 QEventLoop::exit、DataMemoryBarrier，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x4159914a） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x41599130](0x41599130.c) | `QEventLoop::exit` | 实现 exit：处理相关业务逻辑；调用 QEventLoop::exit、DataMemoryBarrier，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x4159914a） 按原厂 ELF（Thumb）反汇编至警告点：0x4159914a: 0x41599148 ldr r3, \[r3, #0x58\]；0x4159914a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x4159914e](0x4159914e.c) | `QEventLoop::isRunning` | QEventLoop：判断是否为 Running。 | 已注释 | — |
-| [0x4159915e](0x4159915e.c) | `QEventLoop::wakeUp` | 实现 wakeUp：处理相关业务逻辑；调用 QEventLoop::wakeUp，根据条件分支处理，返回处理结果，反编译提示：通过 \*piVar1 + 0x54 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x4159916a） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x4159915e](0x4159915e.c) | `QEventLoop::wakeUp` | 实现 wakeUp：处理相关业务逻辑；调用 QEventLoop::wakeUp，根据条件分支处理，返回处理结果，反编译提示：通过 \*piVar1 + 0x54 处的函数指针间接调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x4159916a） 按原厂 ELF（Thumb）反汇编至警告点：0x4159916a: 0x41599168 ldr r3, \[r3, #0x54\]；0x4159916a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x4159916e](0x4159916e.c) | `QEventLoop::quit` | 将调用转交给 exit。 | 已注释 | — |
 | [0x41599174](0x41599174.c) | `QEventLoopLocker::QEventLoopLocker` | 构造 QEventLoopLocker 对象。 | 已注释 | — |
 | [0x415991b4](0x415991b4.c) | `QEventLoopLocker::QEventLoopLocker` | 构造 QEventLoopLocker 对象。 | 已注释 | — |
@@ -7882,7 +7882,7 @@
 | [0x41599928](0x41599928.c) | `QCoreApplicationPrivate::mainThread` | 实现 mainThread：处理相关业务逻辑；调用 QCoreApplicationPrivate::mainThread，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4159993c](0x4159993c.c) | `QCoreApplicationPrivate::checkReceiverThread` | QCoreApplicationPrivate：检查 ReceiverThread。 | 已注释 | — |
 | [0x4159994e](0x4159994e.c) | `QCoreApplicationPrivate::initLocale` | QCoreApplicationPrivate：初始化 Locale。 | 已注释 | — |
-| [0x41599974](0x41599974.c) | `QCoreApplication::flush` | 实现 flush：复制、移动或整理数据；调用 QCoreApplication::flush，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x4159998c） .text Thumb，入口 ldr r3, \[pc, #0x18\]。核对间接跳转目标及返回寄存器 |
+| [0x41599974](0x41599974.c) | `QCoreApplication::flush` | 实现 flush：复制、移动或整理数据；调用 QCoreApplication::flush，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x4159998c） 按原厂 ELF（Thumb）反汇编至警告点：0x4159998c: 0x4159998a ldr r3, \[r3, #0x5c\]；0x4159998c bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x4159999c](0x4159999c.c) | `QCoreApplication::setSetuidAllowed` | QCoreApplication：设置 SetuidAllowed。 | 已注释 | — |
 | [0x415999b0](0x415999b0.c) | `QCoreApplication::isSetuidAllowed` | QCoreApplication：判断是否为 SetuidAllowed。 | 已注释 | — |
 | [0x415999c4](0x415999c4.c) | `QCoreApplication::setAttribute` | QCoreApplication：设置 Attribute。 | 已注释 | — |
@@ -7892,11 +7892,11 @@
 | [0x41599a24](0x41599a24.c) | `QCoreApplication::notifyInternal` | QCoreApplication：通知 Internal。 | 已注释 | — |
 | [0x41599a76](0x41599a76.c) | `QCoreApplicationPrivate::sendThroughApplicationEventFilters` | QCoreApplicationPrivate：发送 ThroughApplicationEventFilters。 | 已注释 | — |
 | [0x41599b18](0x41599b18.c) | `QCoreApplicationPrivate::sendThroughObjectEventFilters` | QCoreApplicationPrivate：发送 ThroughObjectEventFilters。 | 已注释 | — |
-| [0x41599bc0](0x41599bc0.c) | `QCoreApplicationPrivate::notify_helper` | QCoreApplicationPrivate：通知 helper。 | 已注释 | unresolved 跳转目标未完全恢复（0x41599be6） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41599bc0](0x41599bc0.c) | `QCoreApplicationPrivate::notify_helper` | QCoreApplicationPrivate：通知 helper。 | 已注释 | conditional 跳转目标未完全恢复（0x41599be6） 按原厂 ELF（Thumb）反汇编至警告点：0x41599be6: 0x41599be4 ldr r3, \[r3, #0x14\]；0x41599be6 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x41599bec](0x41599bec.c) | `QCoreApplication::notify` | 实现 notify：处理相关业务逻辑；调用 QCoreApplication::notify、QMessageLogger::warning、QCoreApplicationPrivate::notify\_helper，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt\_new/prebui…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x41599c54](0x41599c54.c) | `QCoreApplication::startingUp` | 实现 startingUp：处理相关业务逻辑；调用 QCoreApplication::startingUp，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41599c6c](0x41599c6c.c) | `QCoreApplication::closingDown` | 实现 closingDown：处理相关业务逻辑；调用 QCoreApplication::closingDown，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x41599c80](0x41599c80.c) | `QCoreApplication::processEvents` | 获取当前线程的事件分发器，存在时按标志调用事件处理方法。 | 已注释、重点复核 | unresolved 跳转目标未完全恢复（0x41599c98） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41599c80](0x41599c80.c) | `QCoreApplication::processEvents` | 获取当前线程的事件分发器，存在时按标志调用事件处理方法。 | 已注释、重点复核 | conditional 跳转目标未完全恢复（0x41599c98） 按原厂 ELF（Thumb）反汇编至警告点：0x41599c98: 0x41599c96 ldr r3, \[r3, #0x30\]；0x41599c98 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x41599c9c](0x41599c9c.c) | `QCoreApplication::processEvents` | 用 QElapsedTimer 统计已用时间，在时间预算内循环分派事件。 | 已注释、重点复核 | — |
 | [0x41599cde](0x41599cde.c) | `QCoreApplication::exit` | 实现 exit：处理相关业务逻辑；调用 QCoreApplication::exit、QEventLoop::exit，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x41599d20](0x41599d20.c) | `QCoreApplication::compressEvent` | 实现 compressEvent：转换、编码或序列化数据；调用 QCoreApplication::compressEvent，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
@@ -7910,7 +7910,7 @@
 | [0x41599ed8](0x41599ed8.c) | `QCoreApplication::setApplicationVersion` | QCoreApplication：设置 ApplicationVersion。 | 已注释 | — |
 | [0x41599f14](0x41599f14.c) | `QCoreApplication::installNativeEventFilter` | 实现 installNativeEventFilter：处理相关业务逻辑；调用 QCoreApplication::installNativeEventFilter、QAbstractEventDispatcher::instance、FUN\_41598d7e、QListData::prepend、FUN\_41598df4，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41599f40](0x41599f40.c) | `QCoreApplication::removeNativeEventFilter` | QCoreApplication：移除 NativeEventFilter。 | 已注释 | — |
-| [0x41599f5a](0x41599f5a.c) | `QCoreApplication::hasPendingEvents` | 实现 hasPendingEvents：检查条件或比较数据并返回判断结果；调用 QCoreApplication::hasPendingEvents、QAbstractEventDispatcher::instance，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x41599f6c） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41599f5a](0x41599f5a.c) | `QCoreApplication::hasPendingEvents` | 实现 hasPendingEvents：检查条件或比较数据并返回判断结果；调用 QCoreApplication::hasPendingEvents、QAbstractEventDispatcher::instance，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x41599f6c） 按原厂 ELF（Thumb）反汇编至警告点：0x41599f6c: 0x41599f6a ldr r3, \[r3, #0x34\]；0x41599f6c bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x41599f70](0x41599f70.c) | `QCoreApplication::eventDispatcher` | 实现 eventDispatcher：处理相关业务逻辑；调用 QCoreApplication::eventDispatcher，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41599f8c](0x41599f8c.c) | `QCoreApplication::setEventDispatcher` | QCoreApplication：设置 EventDispatcher。 | 已注释 | — |
 | [0x41599fb4](0x41599fb4.c) | `QCoreApplicationPrivate::setApplicationFilePath` | QCoreApplicationPrivate：设置 ApplicationFilePath。 | 已注释 | — |
@@ -8016,7 +8016,7 @@
 | [0x4159ce14](0x4159ce14.c) | `FUN_4159ce14` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_4159cd08，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x4159ce5e](0x4159ce5e.c) | `FUN_4159ce5e` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_4159cd08，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x4159ceae](0x4159ceae.c) | `QMetaObject::static_metacall` | 实现 static\_metacall：处理相关业务逻辑；调用 QMetaObject::static\_metacall，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x4159cec2](0x4159cec2.c) | `QMetaObject::metacall` | 实现 metacall：处理相关业务逻辑；调用 QMetaObject::metacall，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x4159cef4） .text Thumb，入口 push.w {r0, r1, r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x4159cec2](0x4159cec2.c) | `QMetaObject::metacall` | 实现 metacall：处理相关业务逻辑；调用 QMetaObject::metacall，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x4159cef4） 按原厂 ELF（Thumb）反汇编至警告点：0x4159cef4: 0x4159ceea ldr r4, \[r4, #8\]；0x4159ceec mov ip, r4；0x4159cef4 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x4159cef6](0x4159cef6.c) | `QMetaObject::className` | 将调用转交给 FUN\_4159c804。 | 已注释 | — |
 | [0x4159cefa](0x4159cefa.c) | `QMetaObject::cast` | 实现 cast：处理相关业务逻辑；调用 QMetaObject::cast，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4159cf1a](0x4159cf1a.c) | `QMetaObject::cast` | 实现 cast：处理相关业务逻辑；调用 QMetaObject::cast，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -8040,7 +8040,7 @@
 | [0x4159d23e](0x4159d23e.c) | `QMetaObjectPrivate::signal` | 实现 signal：执行同步、等待或加解锁操作；调用 QMetaObjectPrivate::signal、signalOffset，操作全局量 LAB\_4159d24e、LAB\_4159d264，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x4159d280](0x4159d280.c) | `FUN_4159d280` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_414d7b48，操作全局量 LAB\_4159d2ca，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x4159d2ce](0x4159d2ce.c) | `QMetaObject::indexOfEnumerator` | 实现 indexOfEnumerator：处理相关业务逻辑；调用 QMetaObject::indexOfEnumerator、FUN\_4159c804、strcmp、enumeratorOffset，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x4159d326](0x4159d326.c) | `QMetaObject::indexOfProperty` | 实现 indexOfProperty：处理相关业务逻辑；调用 QMetaObject::indexOfProperty、FUN\_4159c804、strcmp、propertyOffset，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x4159d396） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
+| [0x4159d326](0x4159d326.c) | `QMetaObject::indexOfProperty` | 实现 indexOfProperty：处理相关业务逻辑；调用 QMetaObject::indexOfProperty、FUN\_4159c804、strcmp、propertyOffset，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x4159d396） 按原厂 ELF（Thumb）反汇编至警告点：0x4159d396: 0x4159d394 ldr r3, \[r3, #0x14\]；0x4159d396 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x4159d39e](0x4159d39e.c) | `QMetaObject::indexOfClassInfo` | 实现 indexOfClassInfo：处理相关业务逻辑；调用 QMetaObject::indexOfClassInfo、FUN\_4159c804、strcmp、classInfoOffset，操作全局量 LAB\_4159d3d4，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x4159d3e0](0x4159d3e0.c) | `QMetaObject::constructor` | 实现 constructor：初始化、分配或创建对象并建立所需关联；调用 QMetaObject::constructor，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4159d404](0x4159d404.c) | `QMetaObject::method` | 实现 method：处理相关业务逻辑；调用 QMetaObject::method、methodOffset，操作全局量 LAB\_4159d430，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
@@ -8140,10 +8140,10 @@
 | [0x4159f3b4](0x4159f3b4.c) | `FUN_4159f3b4` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_4159f15a、FUN\_4151bc12、FUN\_4159f14c、FUN\_4159c7da、FUN\_414e5288，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4159f42c](0x4159f42c.c) | `FUN_4159f42c` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QByteArray::reserve、FUN\_4159f138、QByteArray::append、FUN\_414d7bbc、FUN\_4159f3b4，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4159f4d8](0x4159f4d8.c) | `FUN_4159f4d8` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_4159f15a、FUN\_4151bc12、FUN\_4159f14c、FUN\_414e5288、FUN\_414d7bbc，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x4159f558](0x4159f558.c) | `FUN_4159f558` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，使用常量 0x4159f574、0x900。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x4159f574） .text Thumb，入口 ldr r2, \[pc, #0x1c\]。核对间接跳转目标及返回寄存器 |
-| [0x4159f580](0x4159f580.c) | `FUN_4159f580` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，使用常量 0x4159f59c、0x8fc。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x4159f59c） .text Thumb，入口 ldr r2, \[pc, #0x1c\]。核对间接跳转目标及返回寄存器 |
-| [0x4159f5a8](0x4159f5a8.c) | `FUN_4159f5a8` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，使用常量 0x4159f5ce、0x8f0。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x4159f5ce） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0x4159f5e0](0x4159f5e0.c) | `FUN_4159f5e0` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，使用常量 0x4159f5fc、0x8ec。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x4159f5fc） .text Thumb，入口 ldr r2, \[pc, #0x1c\]。核对间接跳转目标及返回寄存器 |
+| [0x4159f558](0x4159f558.c) | `FUN_4159f558` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，使用常量 0x4159f574、0x900。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x4159f574） 按原厂 ELF（Thumb）反汇编至警告点：0x4159f574: 0x4159f572 ldr r3, \[r3\]；0x4159f574 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x4159f580](0x4159f580.c) | `FUN_4159f580` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，使用常量 0x4159f59c、0x8fc。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x4159f59c） 按原厂 ELF（Thumb）反汇编至警告点：0x4159f59c: 0x4159f59a ldr r3, \[r3, #4\]；0x4159f59c bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x4159f5a8](0x4159f5a8.c) | `FUN_4159f5a8` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，使用常量 0x4159f5ce、0x8f0。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x4159f5ce） 按原厂 ELF（Thumb）反汇编至警告点：0x4159f5ce: 0x4159f5cc ldr r3, \[r3, #0x10\]；0x4159f5ce bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x4159f5e0](0x4159f5e0.c) | `FUN_4159f5e0` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，使用常量 0x4159f5fc、0x8ec。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x4159f5fc） 按原厂 ELF（Thumb）反汇编至警告点：0x4159f5fc: 0x4159f5fa ldr r3, \[r3, #0x14\]；0x4159f5fc bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x4159f608](0x4159f608.c) | `FUN_4159f608` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，使用常量 0x8e8，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4159f630](0x4159f630.c) | `FUN_4159f630` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，使用常量 0x8e4，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4159f658](0x4159f658.c) | `FUN_4159f658` | 内部函数：作为内部辅助例程执行数据处理；调用 strcmp，操作全局量 DAT\_41783040、DAT\_41783048，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -8587,7 +8587,7 @@
 | [0x415a9d2c](0x415a9d2c.c) | `QObject::qt_metacast` | QObject：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x415a9d4c](0x415a9d4c.c) | `FUN_415a9d4c` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 check\_parent\_thread、QMetaObject::className、QMessageLogger::warning、n、s，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt\_new/prebui…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x415a9de0](0x415a9de0.c) | `FUN_415a9de0` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 check\_method\_code、QMetaObject::className、QMessageLogger::warning，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt\_new/prebui…"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x415a9e40](0x415a9e40.c) | `QMetaCallEvent::placeMetaCall` | 实现 placeMetaCall：处理相关业务逻辑；调用 QMetaCallEvent::placeMetaCall、QMetaObject::methodOffset、QMetaObject::metacall，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x415a9e86） .text Thumb，入口 push {r0, r1, r2, r4, r5, r6, r7, lr}。核对非连续块和共享尾段 |
+| [0x415a9e40](0x415a9e40.c) | `QMetaCallEvent::placeMetaCall` | 实现 placeMetaCall：处理相关业务逻辑；调用 QMetaCallEvent::placeMetaCall、QMetaObject::methodOffset、QMetaObject::metacall，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x415a9e86） 按原厂 ELF（Thumb）反汇编至警告点：0x415a9e86: 0x415a9e74 ldr r7, \[r4, #0x28\]；0x415a9e7e mov ip, r7；0x415a9e86 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415a9e9e](0x415a9e9e.c) | `FUN_415a9e9e` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 QMutex::unlock，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x415a9eb2](0x415a9eb2.c) | `FUN_415a9eb2` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 QMutex::lock，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x415a9ed0](0x415a9ed0.c) | `FUN_415a9ed0` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcpy，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
@@ -8613,7 +8613,7 @@
 | [0x415aa47a](0x415aa47a.c) | `QObject::dumpObjectInfo` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x415aa47c](0x415aa47c.c) | `QObject::registerUserData` | QObject：注册 UserData。 | 已注释 | — |
 | [0x415aa490](0x415aa490.c) | `QObject::userData` | 实现 userData：处理相关业务逻辑；调用 QObject::userData，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x415aa4ac](0x415aa4ac.c) | `qDeleteInEventHandler` | 实现 qDeleteInEventHandler：清理、释放相关资源或注销对象；根据条件分支处理，读写参数对象字段，使用常量 0x415aa4b2，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x415aa4b2） .text Thumb，入口 cbz r0, #0x415aa4b4。核对间接跳转目标及返回寄存器 |
+| [0x415aa4ac](0x415aa4ac.c) | `qDeleteInEventHandler` | 实现 qDeleteInEventHandler：清理、释放相关资源或注销对象；根据条件分支处理，读写参数对象字段，使用常量 0x415aa4b2，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x415aa4b2） 按原厂 ELF（Thumb）反汇编至警告点：0x415aa4b2: 0x415aa4b0 ldr r3, \[r3, #0x10\]；0x415aa4b2 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415aa4b6](0x415aa4b6.c) | `QMetaObject::Connection::Connection` | 构造 Connection 对象。 | 已注释 | — |
 | [0x415aa4bc](0x415aa4bc.c) | `QObject::objectName` | 实现 objectName：处理相关业务逻辑；调用 QObject::objectName、FUN\_414d5462，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415aa4e8](0x415aa4e8.c) | `FUN_415aa4e8` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_414d5462，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
@@ -8691,7 +8691,7 @@
 | [0x415addbc](0x415addbc.c) | `QMetaObject::connectSlotsByName` | 实现 connectSlotsByName：初始化、分配或创建对象并建立所需关联；调用 QMetaObject::connectSlotsByName、qt\_qFindChildren\_helper、FUN\_415ae94a、FUN\_415ae4e2、FUN\_415ae684，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt\_new/prebui…"，并访问全局量 LAB\_415ade7c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x415ae130](0x415ae130.c) | `QObject::setProperty` | QObject：设置 Property。 | 已注释 | — |
 | [0x415ae33c](0x415ae33c.c) | `FUN_415ae33c` | 内部函数：作为内部辅助例程执行数据处理；读写参数对象字段，返回处理结果，反编译提示：通过 param\_1 + 4 处的函数指针间接调用。 | 已确认（静态）、重点复核 | — |
-| [0x415ae358](0x415ae358.c) | `FUN_415ae358` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x415ae38e，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x415ae38e） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0x415ae358](0x415ae358.c) | `FUN_415ae358` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x415ae38e，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x415ae38e） 按原厂 ELF（Thumb）反汇编至警告点：0x415ae38e: 0x415ae386 ldr r3, \[r3\]；0x415ae38e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415ae3a0](0x415ae3a0.c) | `FUN_415ae3a0` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 QMutex::lock，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415ae3de](0x415ae3de.c) | `FUN_415ae3de` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 QMutex::tryLock、QMutex::unlock、QMutex::lock，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415ae414](0x415ae414.c) | `FUN_415ae414` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
@@ -8773,7 +8773,7 @@
 | [0x415afeb0](0x415afeb0.c) | `QSocketNotifier::socket` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x40) 的值。 | 已注释 | — |
 | [0x415afeb6](0x415afeb6.c) | `QSocketNotifier::type` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x44) 的值。 | 已注释 | — |
 | [0x415afebc](0x415afebc.c) | `QSocketNotifier::isEnabled` | QSocketNotifier：判断是否为 启用状态。 | 已注释 | — |
-| [0x415afec4](0x415afec4.c) | `QSocketNotifier::setEnabled` | 实现 setEnabled：设置、写入或发送数据；调用 QSocketNotifier::setEnabled，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x415afee8） .text Thumb，入口 ldr r2, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x415afec4](0x415afec4.c) | `QSocketNotifier::setEnabled` | 实现 setEnabled：设置、写入或发送数据；调用 QSocketNotifier::setEnabled，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x415afee8） 按原厂 ELF（Thumb）反汇编至警告点：0x415afee8: 0x415afee4 ldr r2, \[r2, #0x38\]；0x415afee8 bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415afef0](0x415afef0.c) | `QSocketNotifier::~QSocketNotifier` | 析构 QSocketNotifier 对象。 | 已注释 | — |
 | [0x415aff18](0x415aff18.c) | `QSocketNotifier::~QSocketNotifier` | 析构 QSocketNotifier 对象。 | 已注释 | — |
 | [0x415aff2a](0x415aff2a.c) | `QSocketNotifier::event` | 实现 event：处理相关业务逻辑；调用 QSocketNotifier::event、QMetaObject::invokeMethod、setEnabled、QObject::event、activated，使用字符串 "setEnabled"，并访问全局量 DAT\_4168988e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
@@ -8791,7 +8791,7 @@
 | [0x415b025c](0x415b025c.c) | `QTimer::singleShot` | 实现 singleShot：处理相关业务逻辑；调用 QTimer::singleShot、strchr、QMessageLogger::warning、QByteArray::QByteArray、QMetaObject::invokeMethod，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt\_new/prebui…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x415b03a4](0x415b03a4.c) | `QTimer::singleShot` | 实现 singleShot：处理相关业务逻辑；调用 QTimer::singleShot、strchr、QMessageLogger::warning、QByteArray::QByteArray、QMetaObject::invokeMethod，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt\_new/prebui…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x415b03b6](0x415b03b6.c) | `QTimer::setInterval` | QTimer：设置 Interval。 | 已注释 | — |
-| [0x415b03da](0x415b03da.c) | `QTimer::remainingTime` | 实现 remainingTime：处理相关业务逻辑；调用 QTimer::remainingTime、QAbstractEventDispatcher::instance，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x415b03f4） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x415b03da](0x415b03da.c) | `QTimer::remainingTime` | 实现 remainingTime：处理相关业务逻辑；调用 QTimer::remainingTime、QAbstractEventDispatcher::instance，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x415b03f4） 按原厂 ELF（Thumb）反汇编至警告点：0x415b03f4: 0x415b03f2 ldr r3, \[r3, #0x50\]；0x415b03f4 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415b03f8](0x415b03f8.c) | `FUN_415b03f8` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 strcmp、QObject::qt\_metacast，使用字符串 "QSingleShotTimer"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415b0458](0x415b0458.c) | `FUN_415b0458` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0xf0000000。 | 已确认（静态）、重点复核 | — |
 | [0x415b047e](0x415b047e.c) | `FUN_415b047e` | 内部函数：作为内部辅助例程执行数据处理；调用 memcmp，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -8834,7 +8834,7 @@
 | [0x415b1f64](0x415b1f64.c) | `FUN_415b1f64` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QMetaType::QMetaType、QMetaType::sizeExtended、customConstruct、QMessageLogger::warning、QMetaType::flagsExtended，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt\_new/prebui…"，并访问全局量 LAB\_415b1fc0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x415b2054](0x415b2054.c) | `qcoreVariantHandler` | 实现 qcoreVariantHandler：处理相关业务逻辑；操作全局量 PTR\_LAB\_415b4ae4\_1\_417834dc，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415b2060](0x415b2060.c) | `QVariantPrivate::registerHandler` | QVariantPrivate：注册 Handler。 | 已注释 | — |
-| [0x415b2070](0x415b2070.c) | `QVariant::create` | 实现 create：初始化、分配或创建对象并建立所需关联；调用 QVariant::create、FUN\_415b1d30，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x415b208c） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x415b2070](0x415b2070.c) | `QVariant::create` | 实现 create：初始化、分配或创建对象并建立所需关联；调用 QVariant::create、FUN\_415b1d30，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x415b208c） 按原厂 ELF（Thumb）反汇编至警告点：0x415b208c: 0x415b2084 ldr r3, \[r0\]；0x415b208c bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415b208e](0x415b208e.c) | `QVariant::QVariant` | 构造 QVariant 对象。 | 已注释 | — |
 | [0x415b20a4](0x415b20a4.c) | `QVariant::QVariant` | 构造 QVariant 对象。 | 已注释 | — |
 | [0x415b20c2](0x415b20c2.c) | `QVariant::QVariant` | 构造 QVariant 对象。 | 已注释 | — |
@@ -8904,25 +8904,25 @@
 | [0x415b2f34](0x415b2f34.c) | `QVariant::toDouble` | 实现 toDouble：处理相关业务逻辑；调用 QVariant::toDouble、QMetaType::convert、FUN\_415b1d30，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415b2f9c](0x415b2f9c.c) | `QVariant::toFloat` | 实现 toFloat：处理相关业务逻辑；调用 QVariant::toFloat、QMetaType::convert、FUN\_415b1d30，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415b2ffe](0x415b2ffe.c) | `QVariant::toReal` | 实现 toReal：处理相关业务逻辑；调用 QVariant::toReal、QMetaType::convert、FUN\_415b1d30，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x415b3000](0x415b3000.c) | `QVariant::convert` | 实现 convert：转换、编码或序列化数据；调用 QVariant::convert、FUN\_415b1d30，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x415b301a） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x415b3000](0x415b3000.c) | `QVariant::convert` | 实现 convert：转换、编码或序列化数据；调用 QVariant::convert、FUN\_415b1d30，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x415b301a） 按原厂 ELF（Thumb）反汇编至警告点：0x415b301a: 0x415b3010 ldr r6, \[r0, #0x18\]；0x415b3014 mov ip, r6；0x415b301a bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415b301c](0x415b301c.c) | `QVariant::constData` | 实现 constData：处理相关业务逻辑；调用 QVariant::constData，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x415b3028](0x415b3028.c) | `QVariant::isNull` | 实现 isNull：检查条件或比较数据并返回判断结果；调用 QVariant::isNull、FUN\_415b1d30，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x415b303e） .text Thumb，入口 mov r1, r0。核对间接跳转目标及返回寄存器 |
+| [0x415b3028](0x415b3028.c) | `QVariant::isNull` | 实现 isNull：检查条件或比较数据并返回判断结果；调用 QVariant::isNull、FUN\_415b1d30，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x415b303e） 按原厂 ELF（Thumb）反汇编至警告点：0x415b303e: 0x415b303a ldr r3, \[r0, #8\]；0x415b303e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415b31b0](0x415b31b0.c) | `QSequentialIterable::QSequentialIterable` | 构造 QSequentialIterable 对象。 | 已注释 | — |
-| [0x415b31dc](0x415b31dc.c) | `QSequentialIterable::const_iterator::begin` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x415b31e2） .text Thumb，入口 ldr r3, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
-| [0x415b31e4](0x415b31e4.c) | `QSequentialIterable::const_iterator::end` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x415b31ea） .text Thumb，入口 ldr r3, \[r0, #0x20\]。核对间接跳转目标及返回寄存器 |
-| [0x415b31ec](0x415b31ec.c) | `QSequentialIterable::size` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x415b31f0） .text Thumb，入口 ldr r3, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x415b31dc](0x415b31dc.c) | `QSequentialIterable::const_iterator::begin` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x415b31e2） 按原厂 ELF（Thumb）反汇编至警告点：0x415b31e2: 0x415b31dc ldr r3, \[r0, #0x1c\]；0x415b31e2 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x415b31e4](0x415b31e4.c) | `QSequentialIterable::const_iterator::end` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x415b31ea） 按原厂 ELF（Thumb）反汇编至警告点：0x415b31ea: 0x415b31e4 ldr r3, \[r0, #0x20\]；0x415b31ea bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x415b31ec](0x415b31ec.c) | `QSequentialIterable::size` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x415b31f0） 按原厂 ELF（Thumb）反汇编至警告点：0x415b31f0: 0x415b31ec ldr r3, \[r0, #0x14\]；0x415b31f0 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415b31f2](0x415b31f2.c) | `QSequentialIterable::canReverseIterate` | 返回表达式 (\*(uint \*)(this + 0x10) &amp; 3) &gt;&gt; 1 的值。 | 已注释 | — |
-| [0x415b31fa](0x415b31fa.c) | `QSequentialIterable::const_iterator::operator==` | const\_iterator：比较两个值是否相等。 | 已注释 | unresolved 跳转目标未完全恢复（0x415b6f2e） .text Thumb，入口 b.w #0x415b6f28。核对间接跳转目标及返回寄存器 |
+| [0x415b31fa](0x415b31fa.c) | `QSequentialIterable::const_iterator::operator==` | const\_iterator：比较两个值是否相等。 | 已注释 | misidentified 跳转目标未完全恢复（0x415b6f2e） 警告地址 0x415b6f2e 不在本函数范围 \[0x415b31fa, 0x415b31fe) 内，位于相邻/被调函数；该 WARNING 是 Ghidra 的跨函数回显，本入口无可对应的指令。 |
 | [0x415b31fe](0x415b31fe.c) | `QSequentialIterable::const_iterator::operator!=` | const\_iterator：比较两个值是否不同。 | 已注释 | — |
 | [0x415b320c](0x415b320c.c) | `QSequentialIterable::const_iterator::operator++` | const\_iterator：执行递增操作。 | 已注释 | — |
 | [0x415b321a](0x415b321a.c) | `QSequentialIterable::const_iterator::operator--` | const\_iterator：执行递减操作。 | 已注释 | — |
 | [0x415b322a](0x415b322a.c) | `QSequentialIterable::const_iterator::operator+=` | 实现 operator+=：处理相关业务逻辑；调用 QSequentialIterable::const\_iterator::TEMPNAMEPLACEHOLDERVALUE、FUN\_415b6f30。 | 已确认（静态）、重点复核 | — |
 | [0x415b3236](0x415b3236.c) | `QSequentialIterable::const_iterator::operator-=` | 实现 operator-=：处理相关业务逻辑；调用 QSequentialIterable::const\_iterator::TEMPNAMEPLACEHOLDERVALUE、FUN\_415b6f30。 | 已确认（静态）、重点复核 | — |
 | [0x415b3244](0x415b3244.c) | `QAssociativeIterable::QAssociativeIterable` | 构造 QAssociativeIterable 对象。 | 已注释 | — |
-| [0x415b3270](0x415b3270.c) | `QAssociativeIterable::const_iterator::begin` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x415b3276） .text Thumb，入口 ldr r3, \[r0, #0x20\]。核对间接跳转目标及返回寄存器 |
-| [0x415b3278](0x415b3278.c) | `QAssociativeIterable::const_iterator::end` | 通过表中偏移 0x24 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x415b327e） .text Thumb，入口 ldr r3, \[r0, #0x24\]。核对间接跳转目标及返回寄存器 |
-| [0x415b3280](0x415b3280.c) | `QAssociativeIterable::size` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x415b3284） .text Thumb，入口 ldr r3, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
-| [0x415b3286](0x415b3286.c) | `QAssociativeIterable::const_iterator::operator==` | const\_iterator：比较两个值是否相等。 | 已注释 | unresolved 跳转目标未完全恢复（0x415b6fea） .text Thumb，入口 b.w #0x415b6fe4。核对间接跳转目标及返回寄存器 |
+| [0x415b3270](0x415b3270.c) | `QAssociativeIterable::const_iterator::begin` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x415b3276） 按原厂 ELF（Thumb）反汇编至警告点：0x415b3276: 0x415b3270 ldr r3, \[r0, #0x20\]；0x415b3276 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x415b3278](0x415b3278.c) | `QAssociativeIterable::const_iterator::end` | 通过表中偏移 0x24 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x415b327e） 按原厂 ELF（Thumb）反汇编至警告点：0x415b327e: 0x415b3278 ldr r3, \[r0, #0x24\]；0x415b327e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x415b3280](0x415b3280.c) | `QAssociativeIterable::size` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x415b3284） 按原厂 ELF（Thumb）反汇编至警告点：0x415b3284: 0x415b3280 ldr r3, \[r0, #0x18\]；0x415b3284 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x415b3286](0x415b3286.c) | `QAssociativeIterable::const_iterator::operator==` | const\_iterator：比较两个值是否相等。 | 已注释 | misidentified 跳转目标未完全恢复（0x415b6fea） 警告地址 0x415b6fea 不在本函数范围 \[0x415b3286, 0x415b328a) 内，位于相邻/被调函数；该 WARNING 是 Ghidra 的跨函数回显，本入口无可对应的指令。 |
 | [0x415b328a](0x415b328a.c) | `QAssociativeIterable::const_iterator::operator!=` | const\_iterator：比较两个值是否不同。 | 已注释 | — |
 | [0x415b3298](0x415b3298.c) | `QAssociativeIterable::const_iterator::operator++` | const\_iterator：执行递增操作。 | 已注释 | — |
 | [0x415b32a6](0x415b32a6.c) | `QAssociativeIterable::const_iterator::operator--` | const\_iterator：执行递减操作。 | 已注释 | — |
@@ -8999,15 +8999,15 @@
 | [0x415b6eac](0x415b6eac.c) | `FUN_415b6eac` | 内部函数：作为内部辅助例程执行数据处理；读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x415b6ecc](0x415b6ecc.c) | `FUN_415b6ecc` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_415b6eac，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415b6ef4](0x415b6ef4.c) | `FUN_415b6ef4` | 内部函数：作为内部辅助例程执行数据处理；调用 operator\_new、FUN\_415b6eac，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x415b6f28](0x415b6f28.c) | `FUN_415b6f28` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x415b6f2e） .text Thumb，入口 ldr r3, \[r0, #0x30\]。核对间接跳转目标及返回寄存器 |
+| [0x415b6f28](0x415b6f28.c) | `FUN_415b6f28` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x415b6f2e） 按原厂 ELF（Thumb）反汇编至警告点：0x415b6f2e: 0x415b6f28 ldr r3, \[r0, #0x30\]；0x415b6f2e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415b6f30](0x415b6f30.c) | `FUN_415b6f30` | 内部函数：作为内部辅助例程执行数据处理；读写参数对象字段，返回处理结果，反编译提示：通过 param\_1 + 0x24 处的函数指针间接调用。 | 已确认（静态）、重点复核 | — |
-| [0x415b6f3e](0x415b6f3e.c) | `FUN_415b6f3e` | 内部函数：作为内部辅助例程执行数据处理；读写参数对象字段，使用常量 0x415b6f64。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x415b6f64） .text Thumb，入口 push {r4, r5, r6, r7}。核对间接跳转目标及返回寄存器 |
+| [0x415b6f3e](0x415b6f3e.c) | `FUN_415b6f3e` | 内部函数：作为内部辅助例程执行数据处理；读写参数对象字段，使用常量 0x415b6f64。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x415b6f64） 按原厂 ELF（Thumb）反汇编至警告点：0x415b6f64: 0x415b6f5e ldr r3, \[r6, #0x34\]；0x415b6f64 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415b6f66](0x415b6f66.c) | `FUN_415b6f66` | 内部函数：作为内部辅助例程执行数据处理；读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x415b6f88](0x415b6f88.c) | `FUN_415b6f88` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_415b6f66，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415b6fb0](0x415b6fb0.c) | `FUN_415b6fb0` | 内部函数：作为内部辅助例程执行数据处理；调用 operator\_new、FUN\_415b6f66，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x415b6fe4](0x415b6fe4.c) | `FUN_415b6fe4` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x415b6fea） .text Thumb，入口 ldr r3, \[r0, #0x38\]。核对间接跳转目标及返回寄存器 |
+| [0x415b6fe4](0x415b6fe4.c) | `FUN_415b6fe4` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x415b6fea） 按原厂 ELF（Thumb）反汇编至警告点：0x415b6fea: 0x415b6fe4 ldr r3, \[r0, #0x38\]；0x415b6fea bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415b6fec](0x415b6fec.c) | `FUN_415b6fec` | 内部函数：作为内部辅助例程执行数据处理；读写参数对象字段，返回处理结果，反编译提示：通过 param\_1 + 0x28 处的函数指针间接调用。 | 已确认（静态）、重点复核 | — |
-| [0x415b6ffa](0x415b6ffa.c) | `FUN_415b6ffa` | 内部函数：作为内部辅助例程执行数据处理；读写参数对象字段，使用常量 0x415b7020。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x415b7020） .text Thumb，入口 push {r4, r5, r6, r7}。核对间接跳转目标及返回寄存器 |
+| [0x415b6ffa](0x415b6ffa.c) | `FUN_415b6ffa` | 内部函数：作为内部辅助例程执行数据处理；读写参数对象字段，使用常量 0x415b7020。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x415b7020） 按原厂 ELF（Thumb）反汇编至警告点：0x415b7020: 0x415b701a ldr r3, \[r6, #0x3c\]；0x415b7020 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415b7022](0x415b7022.c) | `FUN_415b7022` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_414d67c6，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415b7044](0x415b7044.c) | `FUN_415b7044` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_415b1dfc、QMetaObject::normalizedType、QMetaType::registerNormalizedType、FUN\_414d7bbc，使用字符串 "QtMetaTypePrivate::QSequentialIterableImpl"，并访问全局量 DAT\_4178dd40，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x415b70d0](0x415b70d0.c) | `FUN_415b70d0` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_415b1dfc、QMetaObject::normalizedType、QMetaType::registerNormalizedType、FUN\_414d7bbc，使用字符串 "QtMetaTypePrivate::QAssociativeIterableImpl"，并访问全局量 DAT\_4178dd3c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
@@ -9256,10 +9256,10 @@
 | [0x415beb96](0x415beb96.c) | `FUN_415beb96` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_415be74c，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415bebae](0x415bebae.c) | `FUN_415bebae` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_415bea28，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415bef4c](0x415bef4c.c) | `FUN_415bef4c` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x415bf080](0x415bf080.c) | `FUN_415bf080` | 内部函数：作为内部辅助例程执行数据处理；调用 block，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x415bf090） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x415bf080](0x415bf080.c) | `FUN_415bf080` | 内部函数：作为内部辅助例程执行数据处理；调用 block，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x415bf090） 按原厂 ELF（Thumb）反汇编至警告点：0x415bf090: 0x415bf08e ldr r3, \[r3, #0xc\]；0x415bf090 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415bf0a8](0x415bf0a8.c) | `FUN_415bf0a8` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_415bef4c，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415bf0be](0x415bf0be.c) | `FUN_415bf0be` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_415bf0a8，根据条件分支处理，读写参数对象字段，反编译提示：通过 \*param\_1 + 0x1c 处的函数指针间接调用。 | 已确认（静态）、重点复核 | — |
-| [0x415bf0dc](0x415bf0dc.c) | `FUN_415bf0dc` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_415bf080，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x415bf142） .text Thumb，入口 push {r4, r5}。核对非连续块和共享尾段 |
+| [0x415bf0dc](0x415bf0dc.c) | `FUN_415bf0dc` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_415bf080，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x415bf142） 按原厂 ELF（Thumb）反汇编至警告点：0x415bf142: 0x415bf140 ldr r3, \[r3, #0x10\]；0x415bf142 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415bf156](0x415bf156.c) | `FUN_415bf156` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_415bf0be，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415bf1c6](0x415bf1c6.c) | `FUN_415bf1c6` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 qgetenv、QByteArray::isNull、QByteArray::indexOf、QByteArray::mid、QByteArray::trimmed，使用字符串 "unicode-0.9"，并访问全局量 PTR\_LAB\_415bf65c\_1\_41785954，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
 | [0x415bf500](0x415bf500.c) | `FUN_415bf500` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 DAT\_416aa74e，根据条件分支处理，读写参数对象字段，使用常量 0x406、0xb8d2。 | 已确认（静态）、重点复核 | — |
@@ -9335,7 +9335,7 @@
 | [0x415c1334](0x415c1334.c) | `FUN_415c1334` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QVariant::\~QVariant、operator\_delete，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x415c1378](0x415c1378.c) | `FUN_415c1378` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcpy，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x415c1396](0x415c1396.c) | `FUN_415c1396` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcpy，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x415c13b4](0x415c13b4.c) | `FUN_415c13b4` | 内部函数：作为内部辅助例程执行数据处理；使用常量 0x415c13be，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x415c13be） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
+| [0x415c13b4](0x415c13b4.c) | `FUN_415c13b4` | 内部函数：作为内部辅助例程执行数据处理；使用常量 0x415c13be，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x415c13be） 按原厂 ELF（Thumb）反汇编至警告点：0x415c13be: 0x415c13b4 mov r3, r0；0x415c13be bx r3；目标寄存器 r3 经寄存器传递自 r0，属运行时间接尾跳。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415c13c0](0x415c13c0.c) | `QStateMachinePrivate::get` | 实现 get：查询、读取或获取所需数据；调用 QStateMachinePrivate::get，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415c13c6](0x415c13c6.c) | `QStateMachinePrivate::rootState` | 读取并返回 this 偏移 4 处的字段。 | 已注释 | — |
 | [0x415c13ca](0x415c13ca.c) | `qcoreStateMachineHandler` | 返回表达式 &amp;DAT\_417863d8 的值。 | 已注释 | — |
@@ -9596,8 +9596,8 @@
 | [0x415c87c4](0x415c87c4.c) | `FUN_415c87c4` | 读取并返回 param\_1 偏移 4 处的字段。 | 已注释 | — |
 | [0x415c87c8](0x415c87c8.c) | `FUN_415c87c8` | 读取并返回 param\_1 偏移 4 处的字段。 | 已注释 | — |
 | [0x415c87cc](0x415c87cc.c) | `FUN_415c87cc` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QMetaObject::cast，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x415c87fc](0x415c87fc.c) | `FUN_415c87fc` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x415c8802） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
-| [0x415c8804](0x415c8804.c) | `FUN_415c8804` | 通过表中偏移 0x34 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x415c880a） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x415c87fc](0x415c87fc.c) | `FUN_415c87fc` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x415c8802） 按原厂 ELF（Thumb）反汇编至警告点：0x415c8802: 0x415c8800 ldr r3, \[r3, #0x30\]；0x415c8802 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x415c8804](0x415c8804.c) | `FUN_415c8804` | 通过表中偏移 0x34 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x415c880a） 按原厂 ELF（Thumb）反汇编至警告点：0x415c880a: 0x415c8808 ldr r3, \[r3, #0x34\]；0x415c880a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415c880c](0x415c880c.c) | `FUN_415c880c` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_414cbacc，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x415c8816](0x415c8816.c) | `FUN_415c8816` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_414cf4b0，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x415c8820](0x415c8820.c) | `QAbstractState::QAbstractState` | 构造 QAbstractState 对象。 | 已注释 | — |
@@ -9661,10 +9661,10 @@
 | [0x415c9762](0x415c9762.c) | `QHistoryState::setHistoryType` | QHistoryState：设置 HistoryType。 | 已注释 | — |
 | [0x415c9768](0x415c9768.c) | `QHistoryState::onEntry` | 当前实现仅执行 Thumb BX LR，直接返回，未见业务操作。伪代码返回值的类型与含义待核。 | 已注释 | — |
 | [0x415c976a](0x415c976a.c) | `QHistoryState::event` | 将调用转交给 QAbstractState::event。 | 已注释 | — |
-| [0x415c97d0](0x415c97d0.c) | `QAbstractTransitionPrivate::callOnTransition` | 通过表中偏移 0x34 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x415c97d6） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x415c97d0](0x415c97d0.c) | `QAbstractTransitionPrivate::callOnTransition` | 通过表中偏移 0x34 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x415c97d6） 按原厂 ELF（Thumb）反汇编至警告点：0x415c97d6: 0x415c97d4 ldr r3, \[r3, #0x34\]；0x415c97d6 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415c97f6](0x415c97f6.c) | `QAbstractTransitionPrivate::QAbstractTransitionPrivate` | 构造 QAbstractTransitionPrivate 对象。 | 已注释 | — |
 | [0x415c9828](0x415c9828.c) | `QAbstractTransitionPrivate::get` | 读取并返回 param\_1 偏移 4 处的字段。 | 已注释 | — |
-| [0x415c982c](0x415c982c.c) | `QAbstractTransitionPrivate::callEventTest` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x415c9832） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x415c982c](0x415c982c.c) | `QAbstractTransitionPrivate::callEventTest` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x415c9832） 按原厂 ELF（Thumb）反汇编至警告点：0x415c9832: 0x415c9830 ldr r3, \[r3, #0x30\]；0x415c9832 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415c9834](0x415c9834.c) | `QAbstractTransitionPrivate::sourceState` | 实现 sourceState：处理相关业务逻辑；调用 QAbstractTransitionPrivate::sourceState、QMetaObject::cast，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415c9854](0x415c9854.c) | `QAbstractTransitionPrivate::machine` | 实现 machine：处理相关业务逻辑；调用 QAbstractTransitionPrivate::machine、sourceState、QAbstractState::machine，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x415c9866](0x415c9866.c) | `QAbstractTransitionPrivate::emitTriggered` | QAbstractTransitionPrivate：发出 Triggered。 | 已注释 | — |
@@ -9928,7 +9928,7 @@
 | [0x415d1436](0x415d1436.c) | `QXmlStreamReader::addData` | QXmlStreamReader：添加 数据。 | 已注释 | — |
 | [0x415d1484](0x415d1484.c) | `QXmlStreamReader::addData` | QXmlStreamReader：添加 数据。 | 已注释 | — |
 | [0x415d14be](0x415d14be.c) | `QXmlStreamReader::addData` | QXmlStreamReader：添加 数据。 | 已注释 | — |
-| [0x415d14ea](0x415d14ea.c) | `QXmlStreamReader::atEnd` | 实现 atEnd：处理相关业务逻辑；调用 QXmlStreamReader::atEnd，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x415d1508） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x415d14ea](0x415d14ea.c) | `QXmlStreamReader::atEnd` | 实现 atEnd：处理相关业务逻辑；调用 QXmlStreamReader::atEnd，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x415d1508） 按原厂 ELF（Thumb）反汇编至警告点：0x415d1508: 0x415d1506 ldr r3, \[r3, #0x48\]；0x415d1508 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x415d1522](0x415d1522.c) | `QXmlStreamReader::tokenType` | 返回表达式 \*(undefined4 \*)(\*(int \*)this + 0x7c) 的值。 | 已注释 | — |
 | [0x415d1528](0x415d1528.c) | `QXmlStreamReader::setNamespaceProcessing` | QXmlStreamReader：设置 NamespaceProcessing。 | 已注释 | — |
 | [0x415d1538](0x415d1538.c) | `QXmlStreamReader::namespaceProcessing` | 返回表达式 (\*(byte \*)(\*(int \*)this + 0x181) &amp; 0x1f) &gt;&gt; 4 的值。 | 已注释 | — |

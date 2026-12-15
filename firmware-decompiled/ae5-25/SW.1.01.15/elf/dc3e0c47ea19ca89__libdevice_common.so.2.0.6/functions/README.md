@@ -154,8 +154,8 @@
 | [0x1d3dc](0x1d3dc.c) | `_FINI_0` | ELF 退出清理，0x342c8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1d2b4 调用 \_\_cxa\_finalize，再调用 0x1d37c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1d41c](0x1d41c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1d420](0x1d420.c) | `device::IDeviceManager::getInterfaceDescriptor` | IDeviceManager：读取 InterfaceDescriptor。 | 已注释 | — |
-| [0x1d43c](0x1d43c.c) | `device::BnDeviceManager::startup` | 实现 startup：处理相关业务逻辑；调用 device::BnDeviceManager::startup，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001d44a） .text Thumb，入口 ldr r3, \[r0, #0x54\]。核对间接跳转目标及返回寄存器 |
-| [0x1d44c](0x1d44c.c) | `device::BnDeviceManager::shutdown` | 实现 shutdown：清理、释放相关资源或注销对象；调用 device::BnDeviceManager::shutdown，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001d45a） .text Thumb，入口 ldr r3, \[r0, #0x54\]。核对间接跳转目标及返回寄存器 |
+| [0x1d43c](0x1d43c.c) | `device::BnDeviceManager::startup` | 实现 startup：处理相关业务逻辑；调用 device::BnDeviceManager::startup，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001d44a） 按原厂 ELF（Thumb）反汇编至警告点：0x1d44a: 0xd448 ldr r2, \[r2\]；0xd44a bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x1d44c](0x1d44c.c) | `device::BnDeviceManager::shutdown` | 实现 shutdown：清理、释放相关资源或注销对象；调用 device::BnDeviceManager::shutdown，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001d45a） 按原厂 ELF（Thumb）反汇编至警告点：0x1d45a: 0xd458 ldr r2, \[r2, #4\]；0xd45a bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1d45c](0x1d45c.c) | `device::BnDeviceManager::query` | 实现 query：查询、读取或获取所需数据；调用 device::BnDeviceManager::query，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1d474](0x1d474.c) | `device::BnDeviceManager::parents` | 实现 parents：处理相关业务逻辑；调用 device::BnDeviceManager::parents，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1d48c](0x1d48c.c) | `device::BnDeviceManager::HWControllerPath` | 实现 HWControllerPath：处理相关业务逻辑；调用 device::BnDeviceManager::HWControllerPath，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -284,9 +284,9 @@
 | [0x1f17c](0x1f17c.c) | `android::Vector<android::sp<device::DeviceItf>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；操作全局量 LAB\_0001cf4c，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1f186](0x1f186.c) | `android::Vector<android::sp<device::DeviceItf>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；操作全局量 LAB\_0001cf4c，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1f190](0x1f190.c) | `device::IDeviceManagerNotifier::getInterfaceDescriptor` | IDeviceManagerNotifier：读取 InterfaceDescriptor。 | 已注释 | — |
-| [0x1f1ac](0x1f1ac.c) | `device::BnDeviceManagerNotifier::onEvent` | BnDeviceManagerNotifier：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f1b2） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
-| [0x1f1b4](0x1f1b4.c) | `device::BnDeviceManagerNotifier::attach` | 实现 attach：处理相关业务逻辑；调用 device::BnDeviceManagerNotifier::attach，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001f1ba） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
-| [0x1f1bc](0x1f1bc.c) | `device::BnDeviceManagerNotifier::detach` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f1c2） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
+| [0x1f1ac](0x1f1ac.c) | `device::BnDeviceManagerNotifier::onEvent` | BnDeviceManagerNotifier：处理 Event 事件。 | 已注释 | conditional 跳转目标未完全恢复（0x0001f1b2） 按原厂 ELF（Thumb）反汇编至警告点：0x1f1b2: 0xf1b0 ldr r3, \[r3, #8\]；0xf1b2 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x1f1b4](0x1f1b4.c) | `device::BnDeviceManagerNotifier::attach` | 实现 attach：处理相关业务逻辑；调用 device::BnDeviceManagerNotifier::attach，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001f1ba） 按原厂 ELF（Thumb）反汇编至警告点：0x1f1ba: 0xf1b8 ldr r3, \[r3\]；0xf1ba bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x1f1bc](0x1f1bc.c) | `device::BnDeviceManagerNotifier::detach` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x0001f1c2） 按原厂 ELF（Thumb）反汇编至警告点：0x1f1c2: 0xf1c0 ldr r3, \[r3, #4\]；0xf1c2 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1f1c4](0x1f1c4.c) | `android::BnInterface<device::IDeviceManagerNotifier>::onAsBinder` | BnInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x1f1c8](0x1f1c8.c) | `android::BnInterface<device::IDeviceManagerNotifier>::getInterfaceDescriptor` | 将调用转交给 device::IDeviceManagerNotifier::getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x1f1cc](0x1f1cc.c) | `android::BnInterface<device::IDeviceManagerNotifier>::getInterfaceDescriptor` | 将调用转交给 getInterfaceDescriptor，不传入参数。 | 已注释 | — |
@@ -373,11 +373,11 @@
 | [0x20070](0x20070.c) | `android::ReferenceMover::move_references<device::DeviceManagerNotifierItf>` | 调用 memmove 移动可重叠的内存区间。 | 已注释 | — |
 | [0x200a4](0x200a4.c) | `android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；操作全局量 LAB\_0001cde8，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x200ae](0x200ae.c) | `android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；操作全局量 LAB\_0001cde8，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x200b8](0x200b8.c) | `device::DeviceManagerNotifierWapper::onEvent` | DeviceManagerNotifierWapper：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x000200be） .text Thumb，入口 ldr r0, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
+| [0x200b8](0x200b8.c) | `device::DeviceManagerNotifierWapper::onEvent` | DeviceManagerNotifierWapper：处理 Event 事件。 | 已注释 | conditional 跳转目标未完全恢复（0x000200be） 按原厂 ELF（Thumb）反汇编至警告点：0x200be: 0x100bc ldr r3, \[r3, #0x10\]；0x100be bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x200c0](0x200c0.c) | `device::DeviceManagerNotifierWapper::onEvent` | DeviceManagerNotifierWapper：处理 Event 事件。 | 已注释 | — |
-| [0x200d2](0x200d2.c) | `device::DeviceManagerNotifierWapper::attach` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000200d8） .text Thumb，入口 ldr r0, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
+| [0x200d2](0x200d2.c) | `device::DeviceManagerNotifierWapper::attach` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x000200d8） 按原厂 ELF（Thumb）反汇编至警告点：0x200d8: 0x100d6 ldr r3, \[r3, #0x14\]；0x100d8 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x200da](0x200da.c) | `device::DeviceManagerNotifierWapper::attach` | 将调用转交给 attach。 | 已注释 | — |
-| [0x200ec](0x200ec.c) | `device::DeviceManagerNotifierWapper::detach` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000200f2） .text Thumb，入口 ldr r0, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
+| [0x200ec](0x200ec.c) | `device::DeviceManagerNotifierWapper::detach` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x000200f2） 按原厂 ELF（Thumb）反汇编至警告点：0x200f2: 0x100f0 ldr r3, \[r3, #0x18\]；0x100f2 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x200f4](0x200f4.c) | `device::DeviceManagerNotifierWapper::detach` | 将调用转交给 detach。 | 已注释 | — |
 | [0x20106](0x20106.c) | `android::sp<device::IDeviceManagerNotifier>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x2019c](0x2019c.c) | `device::DeviceManagerNotifierWapper::~DeviceManagerNotifierWapper` | 析构 DeviceManagerNotifierWapper 对象。 | 已注释 | — |

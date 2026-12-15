@@ -573,8 +573,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x421a1418）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x421a1418: 0x421a1416 ldr r3, [r3]；0x421a1418 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、open64、pthread_mutex_unlock；使用字符串 \"/dev/log_main\"；并访问全局量 DAT_421b4118"
     },
@@ -923,8 +923,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x421a2d80）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x421a2d80: 0x421a2d7e ldr r3, [r3]；0x421a2d80 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 getenv、strcmp；使用字符串 \"ANDROID_WRAPSIM\"；并访问全局量 DAT_421b4190"
     },
@@ -938,8 +938,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x421a2de6）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #4]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x421a2de6: 0x421a2de4 ldr r3, [r3]；0x421a2de6 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_421b418c；使用常量 0x421a2de6；反编译提示：间接跳转在伪代码中表示为通过 DAT_421b418c 的调用"
     },
@@ -953,8 +953,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x421a2df2）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #4]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x421a2df2: 0x421a2df0 ldr r3, [r3]；0x421a2df2 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_421b4194；使用常量 0x421a2df2；反编译提示：间接跳转在伪代码中表示为通过 DAT_421b4194 的调用"
     },

@@ -1081,8 +1081,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001702a）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x1702a: 0x17026 ldr r2, [r3]；0x1702a bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 fflush、ferror；根据条件分支处理；读写参数对象字段"
     },
@@ -1107,8 +1107,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00017170）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器",
+      "flow_status": "resolved",
+      "flow_evidence": "按原厂 ELF（Thumb）由 0x17166 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x17178+k*0x10（k=0..31，首 0x17178、末 0x17368）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 raise、LZCOUNT；操作全局量 UNK_00017178；根据条件分支处理"
     },
@@ -1122,8 +1122,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000173f8）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 cmp r1, #0。核对非连续块和共享尾段",
+      "flow_status": "misidentified",
+      "flow_evidence": "警告地址 0x173f8 不在本函数范围 [0x173b8, 0x173be) 内，位于相邻/被调函数；该 WARNING 是 Ghidra 的跨函数回显，本入口无可对应的指令。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 raise、LZCOUNT；操作全局量 UNK_00017400；根据条件分支处理"
     },
@@ -1137,8 +1137,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000173f8）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器",
+      "flow_status": "resolved",
+      "flow_evidence": "按原厂 ELF（Thumb）由 0x173ee 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x17400+k*0x10（k=0..31，首 0x17400、末 0x175f0）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 LZCOUNT；操作全局量 UNK_00017400；根据条件分支处理"
     },

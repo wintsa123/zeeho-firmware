@@ -66,9 +66,9 @@
 | [0x128d8](0x128d8.c) | `FUN_000128d8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1290c](0x1290c.c) | `_FINI_0` | ELF 退出清理，0x240f0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x127cc 调用 \_\_cxa\_finalize，再调用 0x128ac 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1294c](0x1294c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x12950](0x12950.c) | `device::DeviceManager::startup` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001295a） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x12950](0x12950.c) | `device::DeviceManager::startup` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x0001295a） 按原厂 ELF（Thumb）反汇编至警告点：0x1295a: 0x2958 ldr r3, \[r3, #0x10\]；0x295a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x12960](0x12960.c) | `device::DeviceManager::startup` | 将调用转交给 startup，不传入参数。 | 已注释 | — |
-| [0x12974](0x12974.c) | `device::DeviceManager::shutdown` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001297e） .text Thumb，入口 ldr r3, \[pc, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x12974](0x12974.c) | `device::DeviceManager::shutdown` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x0001297e） 按原厂 ELF（Thumb）反汇编至警告点：0x1297e: 0x297c ldr r3, \[r3, #0x14\]；0x297e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x12984](0x12984.c) | `device::DeviceManager::shutdown` | 将调用转交给 shutdown，不传入参数。 | 已注释 | — |
 | [0x12998](0x12998.c) | `device::DeviceManager::query` | 实现 query：查询、读取或获取所需数据；调用 device::DeviceManager::query，操作全局量 DAT\_00024114，返回处理结果，反编译提示：通过 \*DAT\_00024114 + 0x20 处的函数指针间接调用。 | 已确认（静态）、重点复核 | — |
 | [0x129b0](0x129b0.c) | `device::DeviceManager::query` | 将调用转交给 query。 | 已注释 | — |

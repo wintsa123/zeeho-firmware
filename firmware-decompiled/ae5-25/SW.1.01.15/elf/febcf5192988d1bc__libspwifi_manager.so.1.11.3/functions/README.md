@@ -160,7 +160,7 @@
 | [0x168ec](0x168ec.c) | `spnetwork::SPWifiEventListenerImpl::onWifiApEvent` | SPWifiEventListenerImpl：处理 WifiApEvent 事件。 | 已注释 | — |
 | [0x1698c](0x1698c.c) | `spnetwork::SPWifiEventListenerImpl::onWifiStaEvent` | SPWifiEventListenerImpl：处理 WifiStaEvent 事件。 | 已注释 | — |
 | [0x16a2c](0x16a2c.c) | `spnetwork::SPWifiEventListenerImpl::onWifiP2pEvent` | SPWifiEventListenerImpl：处理 WifiP2pEvent 事件。 | 已注释 | — |
-| [0x16acc](0x16acc.c) | `spnetwork::SPWifiManager::ReleaseInstance` | 实现 ReleaseInstance：中止执行流程或报告断言失败；调用 spnetwork::SPWifiManager::ReleaseInstance、\_\_dynamic\_cast、\_\_assert\_fail，使用字符串 "instance != NULL"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00016b1c） .text Thumb，入口 ldr r3, \[pc, #0x50\]。核对间接跳转目标及返回寄存器 |
+| [0x16acc](0x16acc.c) | `spnetwork::SPWifiManager::ReleaseInstance` | 实现 ReleaseInstance：中止执行流程或报告断言失败；调用 spnetwork::SPWifiManager::ReleaseInstance、\_\_dynamic\_cast、\_\_assert\_fail，使用字符串 "instance != NULL"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00016b1c） 按原厂 ELF（Thumb）反汇编至警告点：0x16b1c: 0x6b14 ldr r3, \[r3, #4\]；0x6b1c bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16b44](0x16b44.c) | `spnetwork::SPWifiEventListenerImpl::SPWifiEventListenerImpl` | 构造 SPWifiEventListenerImpl 对象。 | 已注释 | — |
 | [0x16b4c](0x16b4c.c) | `spnetwork::SPWifiEventListenerImpl::SPWifiEventListenerImpl` | 构造 SPWifiEventListenerImpl 对象。 | 已注释 | — |
 | [0x16b54](0x16b54.c) | `spnetwork::SPWifiEventListenerImpl::self` | 实现 self：处理相关业务逻辑；调用 spnetwork::SPWifiEventListenerImpl::self、FUN\_00015e20、operator\_new、SPWifiEventListenerImpl、android::RefBase::incStrong，使用字符串 "SPWifiManagerImpl"，并访问全局量 DAT\_000179cf，根据条件分支处理。 | 已确认（静态）、重点复核 | — |

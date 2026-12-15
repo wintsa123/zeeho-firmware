@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 1,385 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 13 · 已解释 0 · 剩余疑点 13
+正文 1,385 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 13 · 已解释 1 · 剩余疑点 12
 
 建议从 0x22804 → 0x22848 → 0x22878 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -638,7 +638,7 @@
 | [0x2c738](0x2c738.c) | `FUN_0002c738` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN\_00042048、EVP\_PKEY\_CTX\_new、EVP\_PKEY\_derive\_init、EVP\_PKEY\_derive\_set\_peer、EVP\_PKEY\_derive，使用字符串 "ssl/s3\_lib.c"，并访问全局量 LAB\_0002c806，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x2c8dc](0x2c8dc.c) | `FUN_0002c8dc` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_new、EVP\_PKEY\_set1\_DH、EVP\_PKEY\_free，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2d4f4](0x2d4f4.c) | `FUN_0002d4f4` | 内部函数：作为内部辅助例程执行数据处理；调用 ERR\_put\_error，使用字符串 "ssl/s3\_msg.c"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x2d560](0x2d560.c) | `FUN_0002d560` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN\_00053118、SSL\_CTX\_remove\_session、FUN\_00025410，操作全局量 LAB\_0002d5a0、LAB\_0002d5a6，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0002d5ce） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x2d560](0x2d560.c) | `FUN_0002d560` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN\_00053118、SSL\_CTX\_remove\_session、FUN\_00025410，操作全局量 LAB\_0002d5a0、LAB\_0002d5a6，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0002d5ce） 按原厂 ELF（Thumb）反汇编至警告点：0x2d5ce: 0x1d5cc ldr r3, \[r3, #0x40\]；0x1d5ce bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x2d604](0x2d604.c) | `FUN_0002d604` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN\_00025948、BIO\_ctrl，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2d69c](0x2d69c.c) | `i2d_SSL_SESSION` | 实现 i2d\_SSL\_SESSION：处理相关业务逻辑；调用 memset、strlen、ASN1\_item\_i2d，操作全局量 DAT\_0006d960，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2d86c](0x2d86c.c) | `d2i_SSL_SESSION` | 实现 d2i\_SSL\_SESSION：处理相关业务逻辑；调用 ASN1\_item\_d2i、ASN1\_item\_free、SSL\_SESSION\_new、FUN\_0002bb4c、memcpy，使用字符串 "ssl/ssl\_asn1.c"，并访问全局量 DAT\_0006d960，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
@@ -714,7 +714,7 @@
 | [0x31488](0x31488.c) | `SSL_COMP_get0_name` | 读取并返回 param\_1 偏移 4 处的字段。 | 已注释 | — |
 | [0x3148c](0x3148c.c) | `SSL_COMP_get_id` | 读取并返回 param\_1 指向的值。 | 已注释 | — |
 | [0x31490](0x31490.c) | `FUN_00031490` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x314ac](0x314ac.c) | `SSL_CIPHER_find` | 通过表中偏移 0x4c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000314b2） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x314ac](0x314ac.c) | `SSL_CIPHER_find` | 通过表中偏移 0x4c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x000314b2） 按原厂 ELF（Thumb）反汇编至警告点：0x314b2: 0x214b0 ldr r3, \[r3, #0x4c\]；0x214b2 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x314b4](0x314b4.c) | `SSL_CIPHER_get_cipher_nid` | 实现 SSL\_CIPHER\_get\_cipher\_nid：查询、读取或获取所需数据；操作全局量 DAT\_00057020、DAT\_00057024，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x314dc](0x314dc.c) | `SSL_CIPHER_get_digest_nid` | 实现 SSL\_CIPHER\_get\_digest\_nid：查询、读取或获取所需数据；操作全局量 DAT\_000570d4，根据条件分支处理，读写参数对象字段，使用常量 0x100、0x200。 | 已确认（静态）、重点复核 | — |
 | [0x31544](0x31544.c) | `SSL_CIPHER_get_kx_nid` | 实现 SSL\_CIPHER\_get\_kx\_nid：查询、读取或获取所需数据；操作全局量 DAT\_00057134，根据条件分支处理，读写参数对象字段，使用常量 0x100。 | 已确认（静态）、重点复核 | — |
@@ -816,7 +816,7 @@
 | [0x33d18](0x33d18.c) | `SSL_waiting_for_async` | 返回表达式 \*(int \*)(param\_1 + 0xf2c) != 0 的值。 | 已注释 | — |
 | [0x33d24](0x33d24.c) | `SSL_get_all_async_fds` | 实现 SSL\_get\_all\_async\_fds：查询、读取或获取所需数据；调用 ASYNC\_WAIT\_CTX\_get\_all\_fds，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x33d30](0x33d30.c) | `SSL_get_changed_async_fds` | 实现 SSL\_get\_changed\_async\_fds：查询、读取或获取所需数据；调用 ASYNC\_WAIT\_CTX\_get\_changed\_fds，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x33d3c](0x33d3c.c) | `SSL_get_default_timeout` | 实现 SSL\_get\_default\_timeout：执行同步、等待或加解锁操作；使用常量 0x00033d40，返回处理结果，反编译提示：通过 s-&gt;type + 0x60 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00033d40） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x33d3c](0x33d3c.c) | `SSL_get_default_timeout` | 实现 SSL\_get\_default\_timeout：执行同步、等待或加解锁操作；使用常量 0x00033d40，返回处理结果，反编译提示：通过 s-&gt;type + 0x60 处的函数指针间接调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00033d40） 按原厂 ELF（Thumb）反汇编至警告点：0x33d40: 0x23d3e ldr r3, \[r3, #0x60\]；0x23d40 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x33d44](0x33d44.c) | `FUN_00033d44` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ERR\_put\_error、FUN\_0004291c、ASYNC\_get\_current\_job、FUN\_00032d80，使用字符串 "ssl/ssl\_lib.c"，并访问全局量 LAB\_00032cf8\_1，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x33e0c](0x33e0c.c) | `SSL_read` | 实现 SSL\_read：查询、读取或获取所需数据；调用 ERR\_put\_error、FUN\_00033d44，使用字符串 "ssl/ssl\_lib.c"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x33e48](0x33e48.c) | `SSL_read_ex` | 实现 SSL\_read\_ex：查询、读取或获取所需数据；调用 FUN\_00033d44，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -829,15 +829,15 @@
 | [0x340d4](0x340d4.c) | `SSL_shutdown` | 实现 SSL\_shutdown：清理、释放相关资源或注销对象；调用 ERR\_put\_error、SSL\_in\_init、ASYNC\_get\_current\_job、FUN\_00032d80，使用字符串 "ssl/ssl\_lib.c"，并访问全局量 LAB\_00032cf8\_1，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x34160](0x34160.c) | `SSL_key_update` | 实现 SSL\_key\_update：设置、写入或发送数据；调用 ERR\_put\_error、SSL\_is\_init\_finished、FUN\_000428e0，使用字符串 "ssl/ssl\_lib.c"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x3420c](0x3420c.c) | `SSL_get_key_update_type` | 读取并返回 param\_1 偏移 0x5d8 处的字段。 | 已注释 | — |
-| [0x34214](0x34214.c) | `SSL_renegotiate` | 实现 SSL\_renegotiate：处理相关业务逻辑；调用 ERR\_put\_error，使用字符串 "ssl/ssl\_lib.c"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00034250） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
-| [0x3429c](0x3429c.c) | `SSL_renegotiate_abbreviated` | 实现 SSL\_renegotiate\_abbreviated：处理相关业务逻辑；调用 ERR\_put\_error，使用字符串 "ssl/ssl\_lib.c"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000342da） .text Thumb，入口 ldr r2, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x34214](0x34214.c) | `SSL_renegotiate` | 实现 SSL\_renegotiate：处理相关业务逻辑；调用 ERR\_put\_error，使用字符串 "ssl/ssl\_lib.c"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00034250） 按原厂 ELF（Thumb）反汇编至警告点：0x34250: 0x24240 ldr r2, \[r3, #0x30\]；0x24250 bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x3429c](0x3429c.c) | `SSL_renegotiate_abbreviated` | 实现 SSL\_renegotiate\_abbreviated：处理相关业务逻辑；调用 ERR\_put\_error，使用字符串 "ssl/ssl\_lib.c"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000342da） 按原厂 ELF（Thumb）反汇编至警告点：0x342da: 0x242ce ldr r3, \[r2, #0x30\]；0x242da bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x34324](0x34324.c) | `SSL_renegotiate_pending` | 实现 SSL\_renegotiate\_pending：处理相关业务逻辑；返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x34330](0x34330.c) | `SSL_ctrl` | 实现 SSL\_ctrl：处理相关业务逻辑；调用 SSL\_in\_init、FUN\_000428e4、FUN\_00032e5c、FUN\_000495a0，操作全局量 LAB\_000344a8、LAB\_0003448a，按多分支选择处理路径，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00034438） .text Thumb，入口 push {r4, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x34330](0x34330.c) | `SSL_ctrl` | 实现 SSL\_ctrl：处理相关业务逻辑；调用 SSL\_in\_init、FUN\_000428e4、FUN\_00032e5c、FUN\_000495a0，操作全局量 LAB\_000344a8、LAB\_0003448a，按多分支选择处理路径，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00034438） 按原厂 ELF（Thumb）反汇编至警告点：0x34438: 0x2442e ldr r4, \[r6, #0x44\]；0x24430 mov ip, r4；0x24438 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x34598](0x34598.c) | `SSL_dane_enable` | 实现 SSL\_dane\_enable：初始化、分配或创建对象并建立所需关联；调用 ERR\_put\_error、SSL\_ctrl、X509\_VERIFY\_PARAM\_set1\_host、OPENSSL\_sk\_new\_null，使用字符串 "ssl/ssl\_lib.c"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x34690](0x34690.c) | `SSL_callback_ctrl` | 实现 SSL\_callback\_ctrl：处理相关业务逻辑；根据条件分支处理，使用常量 0x0003469a，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0003469a） .text Thumb，入口 cmp r1, #0xf。核对间接跳转目标及返回寄存器 |
+| [0x34690](0x34690.c) | `SSL_callback_ctrl` | 实现 SSL\_callback\_ctrl：处理相关业务逻辑；根据条件分支处理，使用常量 0x0003469a，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0003469a） 按原厂 ELF（Thumb）反汇编至警告点：0x3469a: 0x24698 ldr r3, \[r3, #0x6c\]；0x2469a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x346ac](0x346ac.c) | `SSL_CTX_sessions` | 实现 SSL\_CTX\_sessions：处理相关业务逻辑；返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x346b0](0x346b0.c) | `SSL_CTX_ctrl` | 实现 SSL\_CTX\_ctrl：处理相关业务逻辑；调用 FUN\_000514cc、FUN\_0004fe8c、OPENSSL\_LH\_num\_items、FUN\_00032e5c、FUN\_000495a0，操作全局量 LAB\_00034808，按多分支选择处理路径，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00034932） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x34934](0x34934.c) | `SSL_CTX_callback_ctrl` | 实现 SSL\_CTX\_callback\_ctrl：处理相关业务逻辑；根据条件分支处理，使用常量 0x0003493e，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0003493e） .text Thumb，入口 cmp r1, #0xf。核对间接跳转目标及返回寄存器 |
+| [0x346b0](0x346b0.c) | `SSL_CTX_ctrl` | 实现 SSL\_CTX\_ctrl：处理相关业务逻辑；调用 FUN\_000514cc、FUN\_0004fe8c、OPENSSL\_LH\_num\_items、FUN\_00032e5c、FUN\_000495a0，操作全局量 LAB\_00034808，按多分支选择处理路径，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00034932） 按原厂 ELF（Thumb）反汇编至警告点：0x34932: 0x2492a ldr r4, \[r6, #0x48\]；0x2492c mov ip, r4；0x24932 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x34934](0x34934.c) | `SSL_CTX_callback_ctrl` | 实现 SSL\_CTX\_callback\_ctrl：处理相关业务逻辑；根据条件分支处理，使用常量 0x0003493e，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0003493e） 按原厂 ELF（Thumb）反汇编至警告点：0x3493e: 0x2493c ldr r3, \[r3, #0x70\]；0x2493e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x34988](0x34988.c) | `SSL_get_ciphers` | 实现 SSL\_get\_ciphers：查询、读取或获取所需数据；调用 block，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x349a8](0x349a8.c) | `SSL_get_client_ciphers` | 实现 SSL\_get\_client\_ciphers：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，使用常量 0x474、0x104，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x349c0](0x349c0.c) | `SSL_get1_supported_ciphers` | 实现 SSL\_get1\_supported\_ciphers：查询、读取或获取所需数据；调用 SSL\_get\_ciphers、FUN\_00050ddc、OPENSSL\_sk\_num、OPENSSL\_sk\_value、FUN\_00050640，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -857,7 +857,7 @@
 | [0x34d38](0x34d38.c) | `SSL_set_alpn_protos` | 实现 SSL\_set\_alpn\_protos：设置、写入或发送数据；调用 CRYPTO\_free、CRYPTO\_memdup、ERR\_put\_error，使用字符串 "ssl/ssl\_lib.c"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x34d90](0x34d90.c) | `SSL_CTX_set_alpn_select_cb` | 实现 SSL\_CTX\_set\_alpn\_select\_cb：查询、读取或获取所需数据；读写参数对象字段，使用常量 0x16c、0x170。 | 已确认（静态）、重点复核 | — |
 | [0x34d98](0x34d98.c) | `SSL_get0_alpn_selected` | 实现 SSL\_get0\_alpn\_selected：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，使用常量 0x340、0x344。 | 已确认（静态）、重点复核 | — |
-| [0x34db8](0x34db8.c) | `SSL_export_keying_material` | 实现 SSL\_export\_keying\_material：处理相关业务逻辑；根据条件分支处理，使用常量 0x100、0x300、0x00034dda。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00034dda） .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
+| [0x34db8](0x34db8.c) | `SSL_export_keying_material` | 实现 SSL\_export\_keying\_material：处理相关业务逻辑；根据条件分支处理，使用常量 0x100、0x300、0x00034dda。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00034dda） 按原厂 ELF（Thumb）反汇编至警告点：0x34dda: 0x24dd4 ldr r4, \[r4, #0x2c\]；0x24dd6 mov ip, r4；0x24dda bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x34de4](0x34de4.c) | `SSL_export_keying_material_early` | 实现 SSL\_export\_keying\_material\_early：处理相关业务逻辑；调用 EVP\_MD\_CTX\_new、FUN\_00042a1c、SSL\_SESSION\_get0\_cipher、FUN\_00030528、EVP\_DigestInit\_ex，使用字符串 "exporter"，并访问全局量 LAB\_00053248，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x34e00](0x34e00.c) | `SSL_CTX_up_ref` | 实现 SSL\_CTX\_up\_ref：处理相关业务逻辑；调用 ExclusiveAccess、hasExclusiveAccess，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x34e1c](0x34e1c.c) | `SSL_CTX_free` | 实现 SSL\_CTX\_free：清理、释放相关资源或注销对象；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、X509\_VERIFY\_PARAM\_free、CRYPTO\_free，使用字符串 "ssl/ssl\_lib.c"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
@@ -1172,7 +1172,7 @@
 | [0x3c0fc](0x3c0fc.c) | `FUN_0003c0fc` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0003f114，操作全局量 DAT\_00071a24，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x3c198](0x3c198.c) | `FUN_0003c198` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_0003c202、LAB\_0003c1b6，根据条件分支处理，读写参数对象字段，使用常量 0x800、0x300、0x10000。 | 已确认（静态）、重点复核 | — |
 | [0x3c240](0x3c240.c) | `FUN_0003c240` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN\_0003f160、CRYPTO\_zalloc、FUN\_00042048、FUN\_0003c198、FUN\_0003f114，使用字符串 "ssl/statem/extensions.c"，并访问全局量 LAB\_0003c4c4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x3c52c](0x3c52c.c) | `FUN_0003c52c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0003c198、FUN\_0003f178，操作全局量 DAT\_00071a24、DAT\_00071a2c，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0003c590） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x3c52c](0x3c52c.c) | `FUN_0003c52c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0003c198、FUN\_0003f178，操作全局量 DAT\_00071a24、DAT\_00071a2c，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0003c590） 按原厂 ELF（Thumb）反汇编至警告点：0x3c590: 0x2c584 mov ip, lr；0x2c590 bx ip；目标寄存器 ip 经寄存器传递自 lr，属运行时间接尾跳。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x3c5bc](0x3c5bc.c) | `FUN_0003c5bc` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0003c52c，操作全局量 DAT\_00071a20、DAT\_00071d60，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x3c648](0x3c648.c) | `FUN_0003c648` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0003c198，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x3c650](0x3c650.c) | `FUN_0003c650` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0003c198，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -1254,7 +1254,7 @@
 | [0x46714](0x46714.c) | `FUN_00046714` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00042048、SRP\_Calc\_A\_param、FUN\_0004667c，使用字符串 "ssl/statem/statem\_clnt.c"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x4678c](0x4678c.c) | `FUN_0004678c` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN\_00042048、FUN\_0002d560、SSL\_renegotiate、SSL\_renegotiate\_abbreviated，使用字符串 "ssl/statem/statem\_clnt.c"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x467ec](0x467ec.c) | `FUN_000467ec` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN\_00044570、FUN\_000445d8、FUN\_00044d4c、FUN\_000459f0、FUN\_00045cf8，使用字符串 "ssl/statem/statem\_clnt.c"，并访问全局量 LAB\_0004689c，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
-| [0x46938](0x46938.c) | `FUN_00046938` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 SSL\_get\_client\_CA\_list、ENGINE\_load\_ssl\_client\_cert，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00046984） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x46938](0x46938.c) | `FUN_00046938` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 SSL\_get\_client\_CA\_list、ENGINE\_load\_ssl\_client\_cert，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00046984） 按原厂 ELF（Thumb）反汇编至警告点：0x46984: 0x36972 ldr r5, \[r5, #0x78\]；0x3697c mov r3, r5；0x36984 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x46b5c](0x46b5c.c) | `FUN_00046b5c` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN\_00042048、FUN\_00051e64、FUN\_00051608、FUN\_00046938、ERR\_put\_error，使用字符串 "ssl/statem/statem\_clnt.c"，并访问全局量 LAB\_000469a8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x46b90](0x46b90.c) | `FUN_00046b90` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO\_malloc、ERR\_put\_error、CRYPTO\_zalloc、CRYPTO\_free，使用字符串 "ssl/statem/statem\_dtls.c"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x46c50](0x46c50.c) | `FUN_00046c50` | 内部函数：作为内部辅助例程执行数据处理；调用 BUF\_MEM\_grow\_clean、FUN\_00042048，使用字符串 "ssl/statem/statem\_dtls.c"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
@@ -1403,6 +1403,6 @@
 | [0x53c64](0x53c64.c) | `SSL_CTX_set_srp_cb_arg` | 实现 SSL\_CTX\_set\_srp\_cb\_arg：设置、写入或发送数据；调用 block，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x53c70](0x53c70.c) | `SSL_CTX_set_srp_username_callback` | 实现 SSL\_CTX\_set\_srp\_username\_callback：设置、写入或发送数据；调用 block，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x53c78](0x53c78.c) | `SSL_CTX_set_srp_client_pwd_callback` | 实现 SSL\_CTX\_set\_srp\_client\_pwd\_callback：设置、写入或发送数据；调用 block，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x53c80](0x53c80.c) | `FUN_00053c80` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00053cb8，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00053cb0） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0x53c80](0x53c80.c) | `FUN_00053c80` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00053cb8，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x00053cb0） 按原厂 ELF（Thumb）由 0x53ca6 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x53cb8+k\*0x10（k=0..31，首 0x53cb8、末 0x53ea8）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0x53edc](0x53edc.c) | `FUN_00053edc` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_00053c80，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x541b4](0x541b4.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

@@ -1,0 +1,133 @@
+# AE5i 端口与接口清单
+
+范围：AE5i `SW.1.01.15` 原厂包解包文件、`rootfs/spsdk/spapp` 启动脚本和配置，以及本仓库反编译索引。所有结论来自静态检查，**未在板端运行 `netstat`/`ss` 验证**；没有找到监听实现的协议不表示一定不存在，实机行为需另行确认。
+
+状态分为：
+
+- **条件启动**：实现中存在固定端口监听，但是否运行取决于 init 属性、服务启动、AP/DPP/调试开关或配置。
+- **本地接口**：Unix socket、Binder、串口、USB gadget、设备节点或共享内存/FIFO，不占 TCP/UDP 端口。
+- **可选/调试**：只在库功能、调试开关或协议选项启用时出现。
+- **未确认启用**：包内有实现或重复实现，但缺少启动/调用证据；不应当按默认开放端口计。
+
+## 端口总表
+
+| 协议/端口 | 绑定地址 | 服务与入口 | 触发条件/状态 |
+| --- | --- | --- | --- |
+| TCP **10086** | `0.0.0.0` | `cfmoto_P2p_server`：[0x11dfe.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/7df5ce55c1ddc611__cfmoto_P2p_server/functions/0x11dfe.c) | init.rc 中 `p2ptoolserver` 为 disabled/oneshot，由属性 `p2ptoolserver.start=1` 触发。**条件启动** |
+| TCP **10086** | `0.0.0.0` | `libapis.so.1.0.0`：`SocketManager::initConnect` [0x48a64.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x48a64.c) | 与 cfmoto P2P 服务同协议的库内实现；未发现 `SocketManager` 构造器（0x389e8）的静态调用/引用。**未确认启用** |
+| TCP **10930** | `0.0.0.0` | `libECSDK.so`：`WifiManager::openWifiService` [0x1457bc.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/b0708b8d70f296d4__libECSDK.so/functions/0x1457bc.c) → `createWifiSocket` [0x144d10.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/b0708b8d70f296d4__libECSDK.so/functions/0x144d10.c) | EasyConnect/EasyConn 打开 WiFi 服务时监听，并发布 mDNS `_EasyConn._tcp.local.`。**条件启动** |
+| UDP **5353** | 默认通配 | `mdnsd`：[0x29bf8.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/ea2963047f03c1b8__mdnsd/functions/0x29bf8.c)（默认端口）、[0x12020.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/ea2963047f03c1b8__mdnsd/functions/0x12020.c)（bind）；`libECSDK.so` 内嵌 mDNSResponder：[0x147ae4.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/b0708b8d70f296d4__libECSDK.so/functions/0x147ae4.c)、[0x146cf8.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/b0708b8d70f296d4__libECSDK.so/functions/0x146cf8.c) | `mdnsd_daemon` 由属性 `mdnsd_daemon.start=1` 启动；EasyConnect 库内另有嵌入式 mDNSResponder。**条件启动，两套实现** |
+| UDP **67** | wlan0（由 `udhcpd` 绑定） | `networkmanager` 的 DhcpController：[0x23944.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/17b9863902276a52__networkmanager/functions/0x23944.c)、[0x23e00.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/17b9863902276a52__networkmanager/functions/0x23e00.c)；配置文件 `spsdk/etc/wifimanager/udhcpd.conf` | SoftAP/DHCP server 启用时由 DhcpController 启动 `/usr/sbin/udhcpd`。**条件启动** |
+| UDP **30000 / 30001** | `127.0.0.1` | `libbt-vendor.so` [0x1dac8.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/b764c16a61c513d2__libbt-vendor.so/functions/0x1dac8.c)、`librtkvnd.so` [0x22a5c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/da030de40894a185__librtkvnd.so/functions/0x22a5c.c) | Realtek BT vendor 共存/通知通道；绑定 30001、向 30000 发送。**仅本机环回，非对外业务端口** |
+| UDP **8872** | `192.168.10.226` | `librtkvnd.so` [0x27bfc.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/da030de40894a185__librtkvnd.so/functions/0x27bfc.c)（`rtk_btsnoop_net`） | btsnoop 网络抓包调试路径；没有配置/启动证据。**调试可选，默认未证实** |
+| TCP **8908** | DPP controller 绑定地址 | `hostapd` [0x69c00.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/f6a44225bb1ff486__hostapd/functions/0x69c00.c)、`wpa_supplicant` [0x38dd4.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/5679ba03f7a309ec__wpa_supplicant/functions/0x38dd4.c) | 仅 DPP controller 启用且未显式指定端口时使用默认 8908；当前 softap/wpa 配置未启用 DPP。**可选** |
+| UDP，端口取自配置 | RADIUS/DAS 配置地址 | `hostapd` [0x3d424.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/f6a44225bb1ff486__hostapd/functions/0x3d424.c) | RADIUS DAS 功能启用时；不是固定端口。**可选** |
+| TCP，端口取自 `tcp:<port>` | `127.0.0.1` | `adbd` [0x13850.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/b64546b9b8774309__adbd/functions/0x13850.c) | 只有配置 `tcp:<port>` 监听地址才创建，且固定绑定 loopback；启动脚本只启用 USB ADB。**默认未启用** |
+
+## 逐项说明
+
+### TCP 10086：cfmoto P2P 服务
+
+- `cfmoto_P2p_server` 的监听函数 [0x11dfe.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/7df5ce55c1ddc611__cfmoto_P2p_server/functions/0x11dfe.c) 创建 `socket(2,1,0)`（AF_INET、SOCK_STREAM）， `sockaddr_in` 端口为 `htons(0x2766)`（10086），地址为 `INADDR_ANY`，随后 `bind`、`listen(fd,5)`、`accept`，接收数据后按 `"ACK"`、`"LOG"`、`"OTA"` 字符串分支处理，并访问 `/dev/cfmoto_cfcp`（由内核模块 `rcar-taurus-cfcp.ko` 提供）。
+- `rootfs/init.rc:334` 定义 `service p2ptoolserver /usr/local/bin/cfmoto_P2p_server`，标记 `disabled`、`oneshot`；`rootfs/init.rc:186` 仅在 `on property:p2ptoolserver.start=1` 时 `start p2ptoolserver`。因此应是条件启动，不是开机必监听。
+- `libapis.so.1.0.0` 的 `SocketManager::initConnect` [0x48a64.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x48a64.c) 有同一套端口/协议代码（`0x2766`、`listen(5)`、`accept/recv`）；对 `.text` 中 BL 和目标字面量的扫描没有发现 `SocketManager` 构造器（0x389e8）的引用，也未发现 `init_array` 中对其构造的调用。它可能是未实例化的重复实现；静态检查不足以证明运行时一定执行，若多个实现被加载，需核对实际持有 10086 监听的进程。`libsetupviews.so` 依赖 `libapis.so.1`，`Launcher` 依赖 `libsetupviews`，库本身会随启动链加载，但这不等于 `SocketManager` 被构造。
+
+### TCP 10930：EasyConnect WiFiService 与 mDNS
+
+- `libECSDK.so` 的 `WifiManager::openWifiService` [0x1457bc.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/b0708b8d70f296d4__libECSDK.so/functions/0x1457bc.c) 把局部端口变量初始化为 `0x2ab2`（10930），调用 `createWifiSocket`，成功后 `publishMdns(this, local_1e)` 并启动 `selectLoop` 线程。
+- `createWifiSocket` [0x144d10.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/b0708b8d70f296d4__libECSDK.so/functions/0x144d10.c) 创建 AF_INET/SOCK_STREAM，设置 `SO_REUSEADDR`/`SO_REUSEPORT`，端口字节序转换后绑定 `0.0.0.0:10930`，`listen(5)` 并设为非阻塞，失败时最多重试 10 次。
+- `publishMdns` [0x14514c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/b0708b8d70f296d4__libECSDK.so/functions/0x14514c.c) 注册服务名 `EasyConn`、类型 `_EasyConn._tcp`、域 `local.`、端口 10930，因此 mDNS 服务实例为 `_EasyConn._tcp.local.`。
+- 启动链：`rootfs/init.rc` 定义 `service ecserver /usr/local/bin/ec_manager_service`（disabled/oneshot），`on property:ecserver.start=1` 触发；该服务链接 service framework/Binder 库。何时调用 `openWifiService` 取决于 EasyConnect/EC 服务或库使用方的运行流程，当前静态证据能确认的是端口实现与发布内容，板端是否在运行仍需实机确认。
+
+### UDP 5353：mDNS 的两套实现
+
+- `mdnsd` 的端口函数 [0x29bf8.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/ea2963047f03c1b8__mdnsd/functions/0x29bf8.c) 默认返回 `0x14e9`（5353）；[0x12020.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/ea2963047f03c1b8__mdnsd/functions/0x12020.c) 创建 UDP socket 并绑定传入端口。[0x3b6b8.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/ea2963047f03c1b8__mdnsd/functions/0x3b6b8.c) 创建 AF_UNIX/SOCK_STREAM 控制 socket `/var/run/mdnsd`，并写 `/var/run/mdnsd.pid`；`dns-sd`/`mdns` 是命令行/控制侧工具。
+- `libECSDK.so` 内嵌 Apple mDNSResponder：`mDNSPlatformInit` [0x147ae4.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/b0708b8d70f296d4__libECSDK.so/functions/0x147ae4.c) 测试 UDP 5353 绑定，`SetupSocket` [0x146cf8.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/b0708b8d70f296d4__libECSDK.so/functions/0x146cf8.c) 创建/绑定 mDNS UDP 套接字。它和独立 `mdnsd` 是两套实现，若同时启动可能涉及端口复用或只运行其一，需实机确认。
+- `init.rc` 中 `mdnsd_daemon` 服务 disabled，由 `mdnsd_daemon.start=1` 启动；若 EasyConnect 服务启动且自带 mDNSResponder，也可能由库内 responder 占用 5353。因此把 5353 标为条件端口，而不是默认唯一进程。
+
+### UDP 67：SoftAP 的 DHCP server
+
+- `networkmanager` 的 DhcpController（[0x23944.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/17b9863902276a52__networkmanager/functions/0x23944.c) 与 [0x23e00.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/17b9863902276a52__networkmanager/functions/0x23e00.c)）在 AP/DHCP 流程中 `execl("/usr/sbin/udhcpd", ...)` 启动 DHCP 服务，日志字符串包含 `Set %s's dhcpd config file fail`。
+- `spsdk/etc/wifimanager/udhcpd.conf` 的 `interface` 为 `wlan0`，地址池 `192.168.0.2`–`192.168.0.244`，DNS/网关配置指向 `192.168.0.1`，租期 `864000` 秒；`rootfs/usr/sbin/udhcpd` 存在于 rootfs。`init.rc` 的 `nwserver` 服务定义存在，但初始触发段的 `#start nwserver` 被注释；`rootfs/sbin/startup_wifiap.sh` 通过 `wifi_control --enableap`、`nw_control --startup/--ebdev wifi/--ebap wlan0` 序列启用 SoftAP。具体由哪个进程在这些命令后启动/复用 `networkmanager` 需实机核对。
+- `udhcpd` 本身的监听端口是 DHCP 标准端口 67；当前配置没有端口覆盖项。
+
+### UDP 30000 / 30001、UDP 8872：Realtek 厂商通道
+
+- `libbt-vendor.so` 的 `create_udpsocket_socket`（[0x1dac8.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/b764c16a61c513d2__libbt-vendor.so/functions/0x1dac8.c)）和 `librtkvnd.so` 的 [0x22a5c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/da030de40894a185__librtkvnd.so/functions/0x22a5c.c) 创建 UDP socket，sockaddr 字节为 `127.0.0.1:30001`（`0x7531`）与对端 `127.0.0.1:30000`（`0x7530`），供 Realtek BT/Wi-Fi 厂商服务通信。由于地址是 loopback，不是外部可访问端口。
+- `librtkvnd.so` 的 `rtk_btsnoop_net` 调试函数 [0x27bfc.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/da030de40894a185__librtkvnd.so/functions/0x27bfc.c) 使用 `prctl("rtk_btsnoop_net")` 相关路径，绑定 UDP 8872（`0x22a8`）到 `192.168.10.226`，用于 btsnoop 网络抓包调试；当前启动脚本/配置没有打开该调试功能的证据。
+
+### hostapd / wpa_supplicant 可选监听
+
+- 两者的 DPP controller（hostapd [0x69c00.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/f6a44225bb1ff486__hostapd/functions/0x69c00.c)、wpa_supplicant [0x38dd4.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/5679ba03f7a309ec__wpa_supplicant/functions/0x38dd4.c)）在配置未给端口时使用 TCP 8908（`0x22cc`），`bind` 后 `listen(10)`。当前 `softap.conf`/wpa 配置没有启用 DPP。
+- hostapd 的 RADIUS DAS（[0x3d424.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/f6a44225bb1ff486__hostapd/functions/0x3d424.c)）创建 UDP socket 并绑定配置给出的端口；不是固定默认值，且启用 RADIUS 配置才会出现。
+- 两者的控制接口是 Unix socket：当前配置可见 `ctrl_interface=/var/run/hostapd` 和 `/var/run/wpa_supplicant`，不属于 TCP/UDP 端口。
+
+### adbd 的 `tcp:` 监听
+
+- `adbd` [0x13850.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/b64546b9b8774309__adbd/functions/0x13850.c) 解析 `tcp:<port>`：对端口 `strtol` 后创建 AF_INET/SOCK_STREAM、设置地址 `127.0.0.1`、`bind`、`listen(4)`。`local:` 使用 AF_UNIX 抽象命名空间；`localabstract:`、`localfilesystem:` 也是本地 socket 路径。
+- `rootfs/sbin/adbd_start.sh` 只写 `android_usb` gadget 的 `idVendor=18d1`、`idProduct=4e12`、`functions=adb` 并启动 `/sbin/adbd`，没有传入 `tcp:` 监听地址，所以出厂启动路径默认只有 USB ADB，不打开 TCP 端口。
+- 如需启用，`adb` 的 `service.adb.listen_addrs` 等方式（取决于该版本 adbd 支持的启动参数）可以在运行时配置 `tcp:<port>`，但仍只在 loopback 上监听。
+
+## 本地 IPC 与 Binder 线索
+
+- **Unix socket**：`mdnsd` 控制 socket `/var/run/mdnsd`；`as_server` 的 `linux/AudioListener.cpp` 监听函数 [0x39770.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/0e89b531df2dc926__as_server/functions/0x39770.c) 使用 `socket(1,1,0)`（AF_UNIX、SOCK_STREAM），把传入 socket 名称 `bind` 后 `listen(128)`，名称由上层参数/配置决定；`hostapd`/`wpa_supplicant` 的控制接口分别使用 `/var/run/hostapd`、`/var/run/wpa_supplicant`；`adbd` 使用 `local:` 抽象命名空间。
+- **D-Bus**：`spsdk/etc/dbus-1/system.conf` 的 `<listen>` 为 `unix:path=/usr/local/var/run/dbus/system_bus_socket`，`session.conf` 为 `unix:tmpdir=/tmp`，均无 TCP 监听配置；`dbus-daemon` 在 spsdk/bin 中存在。
+- **Binder 服务线索**：`servicemanager` 位于 spsdk/bin；`ec_manager_service` 链接 service framework，字符串含 `easyconnect.manager`、`easyconnect.accessory`、`ec_mananger`；`resourcemanager` 含 `resource_server`；`pfc_server` 含 `dispctrl`、`system`；`bluetooth_server` 链接 libbinder/libbluetooth_service。上述名称来自二进制字符串/依赖关系，运行时注册状态需实机确认；`as_server`、`vsserver` 主要使用 libdrv_ipc、共享内存和 FIFO，不直接依赖 libbinder。
+- **音频**：`as_server`/`vsserver` + 音频驱动/库，使用设备节点、共享内存/FIFO 和本地 socket，配置在 `spsdk/etc/as_server/server_config.xml`；未发现固定 TCP 业务端口。
+
+## 设备接口、启动与配置
+
+### 串口与调试 shell
+
+- `rootfs/etc/inittab` 在 `ttyS0` 上 respawn `/bin/sh`；`rootfs/init.rc:69` 定义 `service console /bin/sh`（root）。串口控制台/调试 shell 是本地物理接口，不是网络端口。
+- 蓝牙模块固定使用 `/dev/ttyS2`（`blueware.properties`：`UART_INTERFACE=/dev/ttyS2`，`UART_BAUDRATE=1500000`，`UART_FLOWCTL=1`，`VOICE_TYPE=PCM`；`BTEN_INTERFACE=/dev/sp_gpio,89`）；`btDefSetting.json` 给出 `serial_port=/dev/ttyS2`、`virtual_serial_port=/dev/goc_serial`、默认名称 `GOC-GBTS`、`simplePair=true`、`pairingCode=0000`、`btDiscoverableEnable=true`、`btEnable=true`、`maxPairDevSize=3`、`hid_enable=0`。芯片配置分别按 `blueware.properties` 的 `MODULE_TYPE=BW2231` 与 `btDefSetting.json` 的 `RTL8821CS` 标注，实际由 `chipcheck`/`btlib.ini` 分支加载对应驱动；默认配置值只表示出厂设置。
+
+### USB 与热插拔
+
+- `rootfs/sbin/adbd_start.sh` 使用 `android_usb` gadget：`idVendor=18d1`、`idProduct=4e12`、`functions=adb`，启动 `/sbin/adbd`；没有 TCP 监听配置。USB 物理接口本身是 ADB 的默认入口。
+- `rootfs/etc/usb_action`、`rootfs/etc/card_action` 配合 mdev 热插拔：USB/SD 存储（`/dev/sd*`、`/dev/mmcblk*`）以 vfat/exfat 挂载到 `/mnt` 并软链到 `/media`；`rootfs/etc/fstab`/启动脚本还涉及 `/media/flash/{nvm,userdata}`。
+- init.rc 引用了 `/usr/local/bin/usb_control`（解包 spsdk/bin 中未见该文件；`device_control` 存在）以及 `/usr/local/bin/usb_uphy`、`volume_control`。`usb_control` 缺失，不把它列入已确认接口。
+- `spsdk/etc/accessory/iap2_*.xml`（8 个 iAP2 传输配置）、`spsdk/etc/aoa_feature/aoa_androidauto.xml`、`aoa_autolink.xml`、`aoa_carlife.xml`、`aoa_weblink.xml`、`spsdk/etc/carplay/carplay_config.xml`、`spsdk/etc/easyconnect/easyconnect_config.xml` 存在；CarPlay/Android Auto/CarLife/AirPlay/iAP2 的服务端可执行文件不在解包 spsdk/rootfs/spapp 中，不足以据此确认对应服务或端口。
+
+### Wi-Fi / SoftAP
+
+- `spsdk/etc/wifimanager/softap.conf`：`interface=wlan0`、`driver=nl80211`、`ctrl_interface=/var/run/hostapd`、`ssid=DEMO-WiFi-AP`、`channel=149`、`wpa=2`、WPA2-PSK `passphrase=88888888`；是出厂默认 AP 配置，不是当前启动状态。
+- `spsdk/bin/insmod_wifi_driver.sh` 根据 `chipcheck`/`btlib.ini` 选择 `8821cs.ko` 或 `8733bs.ko`，`init.rc` 的 `ro.wifi.start=1` 会加载 cfg80211/mmc_core 并执行 `/usr/local/bin/insmod_wifi_driver.sh`；`rootfs/sbin/startup_wifiap.sh` 调 `wifi_control`/`nw_control` 打开 AP；`networkmanager` 的 DHCP 启动链见 UDP 67 一节。
+- `wpa_0_8.conf` 的 `ctrl_interface=/var/run/wpa_supplicant`；WPA 客户端/SoftAP 控制均走 Unix socket 与 nl80211，而不是固定 TCP 端口。
+
+### 显示、输入、存储与专用设备
+
+- 显示/输入：init.gui.rc 设置 Qt/DirectFB/tslib 环境，使用 `/dev/fb0`、触摸 `/dev/input/event1`、按键 `/dev/input/event0`。
+- 存储/固件环境：`/dev/mmcblk0p*`（SD/MMC 分区）、`/dev/mtd4`（`fw_env`）、`/dev/blockrom8`（SD 检测线索）；`rcar-taurus-cfcp.ko` 提供 `/dev/cfmoto_cfcp`，由 cfmoto P2P 服务使用。
+- 看门狗：`rootfs/sbin/start_wd.sh` 使用 `/dev/watchdog`，由 `init.rc` 的 `watchdog_pet` 服务运行。
+- 其它：`readbtchip`、`gocsdk`、`bluetooth_server`、`bt_init_client` 的服务脚本存在于 init.rc；多数为属性/启动链服务，未见自动产生新的 IP 端口。
+
+## 未确认项与边界
+
+- **未见实现或解包缺失**：`init.rc` 中 `aa_manager_service`、`apple_carplay_server`、`apple_iap_server`、`carlife_server`、`autolink_server`、`iosmirror_server`、`airplay_server`、`airplay_accessory` 对应的二进制在解包目录中未找到；它们由属性控制且 `disabled`/`oneshot`，因此不列为“已有端口”。相关配置 XML 只说明功能配置存在。
+- **BusyBox 网络工具**：rootfs 中可找到 `httpd`、`telnetd`、`ftpd`、`tftpd` 等 applet，但未发现 init 服务、启动脚本或配置开启它们，不列为默认监听端口。
+- **通用网络库**：`libcurl`、`libaws-cpp`、`libaiot` 等提供客户端/协议能力；本仓库没有找到它们作为本机固定监听服务的证据。未发现可确认的 HTTP/REST、MQTT、AWS IoT 本机监听端口。
+- **条件性**：`mdnsd_daemon`、`ecserver`、`p2ptoolserver`、`nwserver`（初始启动被注释）、SoftAP、DPP、RADIUS DAS、adbd TCP 都依赖运行时属性/配置/调用链；上表的“条件启动/可选”是静态判定，不是实机端口扫描结果。
+
+## 实机确认建议
+
+在板端（经串口 shell 或 ADB shell）执行：
+
+```sh
+cat /proc/net/tcp /proc/net/tcp6 /proc/net/udp /proc/net/udp6
+ss -lntup
+ps
+```
+
+用十六进制端口对照 `/proc/net`（10086=`0x2766`、10930=`0x2AB2`、5353=`0x14E9`、67=`0x0043`、30001=`0x7531`、8872=`0x22A8`、8908=`0x22CC`），再用 `ss -lntup` 关联进程。已知静态入口与源码/索引的对应关系见上表。
+
+## 证据路径
+
+反编译页面均位于本仓库对应组件目录；原始启动/配置文件位于分析工作区：
+
+- `/vol1/1000/project/ae5-analysis-sw10115/fresh/filesystems/rootfs/init.rc`
+- `/vol1/1000/project/ae5-analysis-sw10115/fresh/filesystems/rootfs/sbin/startup_wifiap.sh`、`adbd_start.sh`、`start_wd.sh`、`etc/inittab`
+- `/vol1/1000/project/ae5-analysis-sw10115/fresh/filesystems/spsdk/etc/wifimanager/softap.conf`、`udhcpd.conf`
+- `/vol1/1000/project/ae5-analysis-sw10115/fresh/filesystems/spsdk/etc/bluetooth/blueware.properties`、`btDefSetting.json`
+- `/vol1/1000/project/ae5-analysis-sw10115/fresh/filesystems/spsdk/etc/dbus-1/system.conf`、`session.conf`
+- `/vol1/1000/project/ae5-analysis-sw10115/fresh/filesystems/spsdk/etc/as_server/server_config.xml`

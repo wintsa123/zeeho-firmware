@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 534 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
+正文 534 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 1 · 剩余疑点 6
 
 建议从 0x15ee4 → 0x1637c → 0x163a0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -329,8 +329,8 @@
 | [0x18e00](0x18e00.c) | `direct_log_printf` | 实现 direct\_log\_printf：输出日志或调试信息；调用 direct\_log\_default、direct\_vsnprintf、direct\_mutex\_lock、direct\_mutex\_unlock、direct\_malloc，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x18ee4](0x18ee4.c) | `direct_log_lock` | 实现 direct\_log\_lock：执行同步、等待或加解锁操作；调用 direct\_log\_default、direct\_mutex\_lock，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x18efc](0x18efc.c) | `direct_log_unlock` | 实现 direct\_log\_unlock：执行同步、等待或加解锁操作；调用 direct\_log\_default、direct\_mutex\_unlock，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x18f14](0x18f14.c) | `direct_log_set_buffer` | 实现 direct\_log\_set\_buffer：设置、写入或发送数据；调用 direct\_log\_default，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00018f36、0x00018f1a） .text Thumb，入口 cbz r0, #0x18f1c。核对间接跳转目标及返回寄存器 |
-| [0x18f50](0x18f50.c) | `direct_log_flush` | 实现 direct\_log\_flush：复制、移动或整理数据；调用 direct\_log\_default，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00018f6e、0x00018f56） .text Thumb，入口 cbz r0, #0x18f58。核对间接跳转目标及返回寄存器 |
+| [0x18f14](0x18f14.c) | `direct_log_set_buffer` | 实现 direct\_log\_set\_buffer：设置、写入或发送数据；调用 direct\_log\_default，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00018f36、0x00018f1a） 按原厂 ELF（Thumb）反汇编至警告点：0x18f36: 0x8f2c ldr r3, \[r0, #0x2c\]；0x8f36 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表；0x18f1a: 0x8f16 ldr r3, \[r0, #0x2c\]；0x8f1a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x18f50](0x18f50.c) | `direct_log_flush` | 实现 direct\_log\_flush：复制、移动或整理数据；调用 direct\_log\_default，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00018f6e、0x00018f56） 按原厂 ELF（Thumb）反汇编至警告点：0x18f6e: 0x8f64 ldr r3, \[r0, #0x28\]；0x8f6e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表；0x18f56: 0x8f52 ldr r3, \[r0, #0x28\]；0x8f56 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x18f88](0x18f88.c) | `FUN_00018f88` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 direct\_mutex\_lock、strchr、direct\_strcasecmp、strlen、direct\_strncasecmp，操作全局量 DAT\_000356b8、LAB\_00018fa0，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x1908c](0x1908c.c) | `__D_log_domain_init` | 实现 \_\_D\_log\_domain\_init：初始化、分配或创建对象并建立所需关联；操作全局量 DAT\_000356b8、LAB\_00015258。 | 已确认（静态）、重点复核 | — |
 | [0x190a0](0x190a0.c) | `__D_log_domain_deinit` | 将调用转交给 direct\_mutex\_deinit。 | 已注释 | — |
@@ -421,10 +421,10 @@
 | [0x1e228](0x1e228.c) | `direct_stream_mime` | 读取并返回 param\_1 偏移 0x1c 处的字段。 | 已注释 | — |
 | [0x1e22c](0x1e22c.c) | `direct_stream_offset` | 读取并返回 param\_1 偏移 0x14 处的字段。 | 已注释 | — |
 | [0x1e230](0x1e230.c) | `direct_stream_length` | 实现 direct\_stream\_length：检查条件或比较数据并返回判断结果；根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x1e23c](0x1e23c.c) | `direct_stream_wait` | 实现 direct\_stream\_wait：执行同步、等待或加解锁操作；根据条件分支处理，读写参数对象字段，使用常量 0x0001e242，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001e242） .text Thumb，入口 cbz r1, #0x1e244。核对间接跳转目标及返回寄存器 |
-| [0x1e248](0x1e248.c) | `direct_stream_peek` | 实现 direct\_stream\_peek：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，使用常量 0x192fa3c8、0x192fa3ad、0x0001e264，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001e264） .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
-| [0x1e280](0x1e280.c) | `direct_stream_read` | 实现 direct\_stream\_read：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，使用常量 0x192fa3c8、0x192fa3ad、0x0001e296，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001e296） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
-| [0x1e2b0](0x1e2b0.c) | `direct_stream_seek` | 实现 direct\_stream\_seek：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x192fa3ad、0x0001e2c6，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001e2c6） .text Thumb，入口 ldr r3, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x1e23c](0x1e23c.c) | `direct_stream_wait` | 实现 direct\_stream\_wait：执行同步、等待或加解锁操作；根据条件分支处理，读写参数对象字段，使用常量 0x0001e242，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001e242） 按原厂 ELF（Thumb）反汇编至警告点：0x1e242: 0xe23e ldr r3, \[r0, #0x54\]；0xe242 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x1e248](0x1e248.c) | `direct_stream_peek` | 实现 direct\_stream\_peek：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，使用常量 0x192fa3c8、0x192fa3ad、0x0001e264，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001e264） 按原厂 ELF（Thumb）反汇编至警告点：0x1e264: 0xe25a ldr r4, \[r0, #0x58\]；0xe25e mov ip, r4；0xe264 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x1e280](0x1e280.c) | `direct_stream_read` | 实现 direct\_stream\_read：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，使用常量 0x192fa3c8、0x192fa3ad、0x0001e296，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001e296） 按原厂 ELF（Thumb）反汇编至警告点：0x1e296: 0xe28e ldr r4, \[r0, #0x5c\]；0xe292 mov ip, r4；0xe296 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x1e2b0](0x1e2b0.c) | `direct_stream_seek` | 实现 direct\_stream\_seek：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x192fa3ad、0x0001e2c6，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001e2c6） 按原厂 ELF（Thumb）反汇编至警告点：0x1e2c6: 0xe2c2 ldr r3, \[r0, #0x60\]；0xe2c6 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1e2d8](0x1e2d8.c) | `direct_stream_destroy` | 实现 direct\_stream\_destroy：清理、释放相关资源或注销对象；调用 FUN\_0001b3f4、direct\_free，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1e2f4](0x1e2f4.c) | `direct_futex_wait` | 实现 direct\_futex\_wait：执行同步、等待或加解锁操作；调用 direct\_futex、direct\_messages\_derror、FUTEX\_WAIT，使用字符串 "Direct/Futex: FUTEX\_WAIT (%p, %d) failed! "，并访问全局量 LAB\_0001e354，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1e36c](0x1e36c.c) | `direct_futex_wait_timed` | 实现 direct\_futex\_wait\_timed：执行同步、等待或加解锁操作；调用 direct\_futex、direct\_messages\_derror、FUTEX\_WAIT，使用字符串 "Direct/Futex: FUTEX\_WAIT (%p, %d) failed! "，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
@@ -544,7 +544,7 @@
 | [0x20718](0x20718.c) | `direct_strncasecmp` | 调用 strncasecmp 并返回其结果。 | 已注释 | — |
 | [0x2071c](0x2071c.c) | `direct_vsscanf` | 将调用转交给 \_\_isoc99\_vsscanf，不传入参数。 | 已注释 | — |
 | [0x20720](0x20720.c) | `direct_inet_ntop` | 调用 inet\_ntop 并返回其结果。 | 已注释 | — |
-| [0x20728](0x20728.c) | `FUN_00020728` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00020760，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00020758） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0x20728](0x20728.c) | `FUN_00020728` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00020760，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x00020758） 按原厂 ELF（Thumb）由 0x2074e 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x20760+k\*0x10（k=0..31，首 0x20760、末 0x20950）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0x20984](0x20984.c) | `FUN_00020984` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_00020728，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x209a0](0x209a0.c) | `FUN_000209a0` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_00020a4c，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x20a4c](0x20a4c.c) | `FUN_00020a4c` | 内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT、CARRY4，操作全局量 LAB\_00020af8，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |

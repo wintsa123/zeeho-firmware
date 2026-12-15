@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 988 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 40 · 已解释 0 · 剩余疑点 40
+正文 988 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 40 · 已解释 4 · 剩余疑点 36
 
 原件路径 `filesystems/spsdk/lib/libfreetype.so.6.11.1`
 

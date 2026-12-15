@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 123 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
+正文 123 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 2 · 剩余疑点 2
 
 建议从 0x11640 → 0x12bfe → 0x12c26 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -127,13 +127,13 @@
 | [0x18a78](0x18a78.c) | `swr_convert` | 实现 swr\_convert：中止执行流程或报告断言失败；调用 swr\_is\_initialized、av\_log、FUN\_00017d44、memcpy、abort，使用字符串 "Context has not been initialized "，并访问全局量 LAB\_00018b6a，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x19070](0x19070.c) | `swr_drop_output` | 实现 swr\_drop\_output：处理相关业务逻辑；调用 av\_log、swr\_convert，使用字符串 "discarding %d audio samples "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x190ac](0x190ac.c) | `swr_inject_silence` | 实现 swr\_inject\_silence：处理相关业务逻辑；调用 FUN\_00017d44、memset、memcpy、av\_log、swr\_convert，使用字符串 "adding %d audio samples of silence "，并访问全局量 LAB\_00019196，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x191b0](0x191b0.c) | `swr_get_delay` | 实现 swr\_get\_delay：执行同步、等待或加解锁操作；调用 FUN\_00019d28、CARRY4，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000191d0） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
-| [0x19200](0x19200.c) | `swr_set_compensation` | 实现 swr\_set\_compensation：设置、写入或发送数据；调用 swr\_init，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00019238） .text Thumb，入口 lsrs r3, r2, #0x1f。核对间接跳转目标及返回寄存器 |
+| [0x191b0](0x191b0.c) | `swr_get_delay` | 实现 swr\_get\_delay：执行同步、等待或加解锁操作；调用 FUN\_00019d28、CARRY4，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000191d0） 按原厂 ELF（Thumb）反汇编至警告点：0x191d0: 0x91ca ldr r1, \[r5, #0x14\]；0x91d0 bx r1；目标寄存器 r1 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x19200](0x19200.c) | `swr_set_compensation` | 实现 swr\_set\_compensation：设置、写入或发送数据；调用 swr\_init，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00019238） 按原厂 ELF（Thumb）反汇编至警告点：0x19238: 0x922c ldr r3, \[r3, #0x10\]；0x9238 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x19264](0x19264.c) | `swr_next_pts` | 实现 swr\_next\_pts：处理相关业务逻辑；调用 NAN、swr\_get\_delay、VectorShiftRight、FUN\_00019ccc、ABS，使用字符串 "Failed to compensate for timestamp delta of %…"，并访问全局量 LAB\_0001944c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x19498](0x19498.c) | `swr_config_frame` | 实现 swr\_config\_frame：处理相关业务逻辑；调用 swr\_close、av\_opt\_set\_int、av\_log，使用字符串 "Failed to set option "，并访问全局量 DAT\_0001a9f4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x19560](0x19560.c) | `swr_convert_frame` | 实现 swr\_convert\_frame：转换、编码或序列化数据；调用 swr\_is\_initialized、swr\_config\_frame、swr\_init、swr\_convert、swr\_get\_delay，操作全局量 LAB\_0001960c、LAB\_0001961a，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x19700](0x19700.c) | `FUN_00019700` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00019748，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00019740） .text Thumb，入口 cmp r1, #0。核对非连续块和共享尾段 |
-| [0x19706](0x19706.c) | `FUN_00019706` | 内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT，操作全局量 UNK\_00019748，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00019740） .text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器 |
+| [0x19700](0x19700.c) | `FUN_00019700` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00019748，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | misidentified 跳转目标未完全恢复（0x00019740） 警告地址 0x19740 不在本函数范围 \[0x19700, 0x19706) 内，位于相邻/被调函数；该 WARNING 是 Ghidra 的跨函数回显，本入口无可对应的指令。 |
+| [0x19706](0x19706.c) | `FUN_00019706` | 内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT，操作全局量 UNK\_00019748，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x00019740） 按原厂 ELF（Thumb）由 0x19736 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x19748+k\*0x10（k=0..31，首 0x19748、末 0x19938）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0x19994](0x19994.c) | `FUN_00019994` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_00019706，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x19ccc](0x19ccc.c) | `FUN_00019ccc` | 内部函数：作为内部辅助例程执行数据处理；调用 CARRY4、LZCOUNT、SBORROW4、SCARRY4，操作全局量 LAB\_00019ac8、LAB\_00019b40，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x19d28](0x19d28.c) | `FUN_00019d28` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_00019dd4，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |

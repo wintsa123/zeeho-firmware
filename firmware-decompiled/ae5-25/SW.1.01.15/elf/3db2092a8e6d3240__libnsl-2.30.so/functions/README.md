@@ -213,7 +213,7 @@
 | [0x15840](0x15840.c) | `nis_sperror` | 调用 nis\_sperror\_r 并返回其结果。 | 已注释 | — |
 | [0x15850](0x15850.c) | `FUN_00015850` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 nis\_dir\_cmp、FUN\_00018b90、\_\_nis\_finddirectory、nis\_free\_directory、calloc，按多分支选择处理路径，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x15a44](0x15a44.c) | `FUN_00015a44` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcpy、inet\_addr，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
-| [0x15a98](0x15a98.c) | `__nisbind_destroy` | 实现 \_\_nisbind\_destroy：清理、释放相关资源或注销对象；根据条件分支处理，使用常量 0x00015ab6。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00015ab6） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15a98](0x15a98.c) | `__nisbind_destroy` | 实现 \_\_nisbind\_destroy：清理、释放相关资源或注销对象；根据条件分支处理，使用常量 0x00015ab6。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00015ab6） 按原厂 ELF（Thumb）反汇编至警告点：0x15ab6: 0x5ab4 ldr r3, \[r3, #0x10\]；0x5ab6 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x15abc](0x15abc.c) | `__nisbind_next` | 实现 \_\_nisbind\_next：处理相关业务逻辑；调用 strcmp，使用字符串 "inet"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x15ba0](0x15ba0.c) | `__nisbind_connect` | 实现 \_\_nisbind\_connect：初始化、分配或创建对象并建立所需关联；调用 FUN\_00015a44、FUN\_000195ec、clnttcp\_create、clntudp\_create、fcntl，使用字符串 " "，并访问全局量 DAT\_0002e240，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x15eb0](0x15eb0.c) | `FUN_00015eb0` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00019ae8、\_\_nisbind\_next、\_\_nisbind\_connect，操作全局量 DAT\_0001b00c，按多分支选择处理路径，包含循环遍历。 | 已确认（静态）、重点复核 | — |

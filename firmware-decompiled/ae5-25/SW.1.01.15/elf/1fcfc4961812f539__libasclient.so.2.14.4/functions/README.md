@@ -301,8 +301,8 @@
 | [0x1fe48](0x1fe48.c) | `ClientAppSetting::getQualityOfSound` | ClientAppSetting：读取 QualityOfSound。 | 已注释 | — |
 | [0x1fef0](0x1fef0.c) | `ClientAppSetting::setSpeakerDelay` | ClientAppSetting：设置 SpeakerDelay。 | 已注释 | — |
 | [0x1ffac](0x1ffac.c) | `ClientAppSetting::ClientAppSetting` | 构造 ClientAppSetting 对象。 | 已注释 | — |
-| [0x1fff0](0x1fff0.c) | `AudioAppSetting::setLoudness` | AudioAppSetting：设置 Loudness。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001fff6） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
-| [0x1fff8](0x1fff8.c) | `AudioAppSetting::getLoudness` | 通过表中偏移 0xe0 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001fffe） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x1fff0](0x1fff0.c) | `AudioAppSetting::setLoudness` | AudioAppSetting：设置 Loudness。 | 已注释 | conditional 跳转目标未完全恢复（0x0001fff6） 按原厂 ELF（Thumb）反汇编至警告点：0x1fff6: 0xfff2 ldr.w r3, \[r3, #0xdc\]；0xfff6 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x1fff8](0x1fff8.c) | `AudioAppSetting::getLoudness` | 通过表中偏移 0xe0 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x0001fffe） 按原厂 ELF（Thumb）反汇编至警告点：0x1fffe: 0xfffa ldr.w r3, \[r3, #0xe0\]；0xfffe bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x20000](0x20000.c) | `AudioCreator::ctreateAudioCtrl` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x20054](0x20054.c) | `AudioCreator::createAudioAppSetting` | AudioCreator：创建 AudioAppSetting。 | 已注释 | — |
 | [0x200a8](0x200a8.c) | `AudioCreator::createAudioCodecSetting` | AudioCreator：创建 AudioCodecSetting。 | 已注释 | — |
@@ -424,16 +424,16 @@
 | [0x249ec](0x249ec.c) | `ClientSink::write` | 实现 write：设置、写入或发送数据；调用 ClientSink::write、writeOnce、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x24a70](0x24a70.c) | `ClientSink::getPerLoopTime` | ClientSink：读取 PerLoopTime。 | 已注释 | — |
 | [0x24a74](0x24a74.c) | `ClientSink::getShareMemory` | ClientSink：读取 ShareMemory。 | 已注释 | — |
-| [0x24b78](0x24b78.c) | `ClientSink::processMessage` | 使用互斥锁并通过条件变量通知等待者。 | 已注释 | unresolved 跳转目标未完全恢复（0x00024c54） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x24b78](0x24b78.c) | `ClientSink::processMessage` | 使用互斥锁并通过条件变量通知等待者。 | 已注释 | conditional 跳转目标未完全恢复（0x00024c54） 按原厂 ELF（Thumb）反汇编至警告点：0x24c54: 0x14c4c ldr r3, \[r3, #0x50\]；0x14c54 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x24d58](0x24d58.c) | `ClientSink::notifierCallbackFunc` | 将调用转交给 processMessage。 | 已注释 | — |
 | [0x24d5c](0x24d5c.c) | `ClientSink::init` | 实现 init：初始化、分配或创建对象并建立所需关联；调用 ClientSink::init、pthread\_mutex\_lock、RemoteCall::rcalloc、AudioGetPid、RemoteCall::call，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x24ea0](0x24ea0.c) | `ClientSink::ClientSink` | 构造 ClientSink 对象。 | 已注释 | — |
 | [0x25048](0x25048.c) | `ClientSink::init` | 实现 init：初始化、分配或创建对象并建立所需关联；调用 ClientSink::init、pthread\_mutex\_lock、RemoteCall::rcalloc、AudioGetPid、RemoteCall::call，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x251bc](0x251bc.c) | `ClientSink::ClientSink` | 构造 ClientSink 对象。 | 已注释 | — |
 | [0x25360](0x25360.c) | `audio::SPAudioTrackCallback::finish` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0x25364](0x25364.c) | `AudioSink::setVolume` | AudioSink：设置 音量。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002536a） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
-| [0x2536c](0x2536c.c) | `AudioSink::duck` | 通过表中偏移 0x48 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00025372） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
-| [0x25374](0x25374.c) | `AudioSink::unduck` | 通过表中偏移 0x4c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002537a） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x25364](0x25364.c) | `AudioSink::setVolume` | AudioSink：设置 音量。 | 已注释 | conditional 跳转目标未完全恢复（0x0002536a） 按原厂 ELF（Thumb）反汇编至警告点：0x2536a: 0x15368 ldr r3, \[r3, #0x40\]；0x1536a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x2536c](0x2536c.c) | `AudioSink::duck` | 通过表中偏移 0x48 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00025372） 按原厂 ELF（Thumb）反汇编至警告点：0x25372: 0x15370 ldr r3, \[r3, #0x48\]；0x15372 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x25374](0x25374.c) | `AudioSink::unduck` | 通过表中偏移 0x4c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x0002537a） 按原厂 ELF（Thumb）反汇编至警告点：0x2537a: 0x15378 ldr r3, \[r3, #0x4c\]；0x1537a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x2537c](0x2537c.c) | `ClientSourceSetting::~ClientSourceSetting` | 析构 ClientSourceSetting 对象。 | 已注释 | — |
 | [0x253ac](0x253ac.c) | `ClientSourceSetting::~ClientSourceSetting` | 析构 ClientSourceSetting 对象。 | 已注释 | — |
 | [0x253c0](0x253c0.c) | `ClientSourceSetting::setFrontAudioState` | ClientSourceSetting：设置 FrontAudioState。 | 已注释 | — |
@@ -473,8 +473,8 @@
 | [0x26c84](0x26c84.c) | `ClientSourceSetting::ClientSourceSetting` | 构造 ClientSourceSetting 对象。 | 已注释 | — |
 | [0x26cf0](0x26cf0.c) | `ClientSourceSetting::getOutPutTrackInfoList` | ClientSourceSetting：读取 OutPutTrackInfoList。 | 已注释 | — |
 | [0x26d7c](0x26d7c.c) | `ClientSourceSetting::getActiveTracksName` | ClientSourceSetting：读取 ActiveTracksName。 | 已注释 | — |
-| [0x26f50](0x26f50.c) | `AudioSourceSetting::setInputMuxPin` | AudioSourceSetting：设置 InputMuxPin。 | 已注释 | unresolved 跳转目标未完全恢复（0x00026f56） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
-| [0x26f58](0x26f58.c) | `AudioSourceSetting::getInputMuxPin` | 通过表中偏移 0x98 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00026f5e） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x26f50](0x26f50.c) | `AudioSourceSetting::setInputMuxPin` | AudioSourceSetting：设置 InputMuxPin。 | 已注释 | conditional 跳转目标未完全恢复（0x00026f56） 按原厂 ELF（Thumb）反汇编至警告点：0x26f56: 0x16f52 ldr.w r3, \[r3, #0x94\]；0x16f56 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x26f58](0x26f58.c) | `AudioSourceSetting::getInputMuxPin` | 通过表中偏移 0x98 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00026f5e） 按原厂 ELF（Thumb）反汇编至警告点：0x26f5e: 0x16f5a ldr.w r3, \[r3, #0x98\]；0x16f5e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x26f60](0x26f60.c) | `std::vector<audio::audio_output_src_parameter_t,std::allocator<audio::audio_output_src_parameter_t>>::_M_realloc_insert<audio::audio_output_src_parameter_t_const&>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
 | [0x27078](0x27078.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_realloc_insert<std::__cxx11::string>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
 | [0x2724c](0x2724c.c) | `ClientToolSetting::~ClientToolSetting` | 析构 ClientToolSetting 对象。 | 已注释 | — |
@@ -515,9 +515,9 @@
 | [0x28988](0x28988.c) | `ClientTrack::getRdPtr` | ClientTrack：读取 RdPtr。 | 已注释 | — |
 | [0x289dc](0x289dc.c) | `ClientTrack::setWtPtr` | ClientTrack：设置 WtPtr。 | 已注释 | — |
 | [0x28a30](0x28a30.c) | `ClientTrack::write` | 在互斥锁保护下等待条件变量通知。 | 已注释 | — |
-| [0x28eac](0x28eac.c) | `AudioTrack::setVolume` | AudioTrack：设置 音量。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028eb2） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
-| [0x28eb4](0x28eb4.c) | `AudioTrack::duck` | 通过表中偏移 0x50 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028eba） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
-| [0x28ebc](0x28ebc.c) | `AudioTrack::unduck` | 通过表中偏移 0x54 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028ec2） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x28eac](0x28eac.c) | `AudioTrack::setVolume` | AudioTrack：设置 音量。 | 已注释 | conditional 跳转目标未完全恢复（0x00028eb2） 按原厂 ELF（Thumb）反汇编至警告点：0x28eb2: 0x18eb0 ldr r3, \[r3, #0x40\]；0x18eb2 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x28eb4](0x28eb4.c) | `AudioTrack::duck` | 通过表中偏移 0x50 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00028eba） 按原厂 ELF（Thumb）反汇编至警告点：0x28eba: 0x18eb8 ldr r3, \[r3, #0x50\]；0x18eba bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x28ebc](0x28ebc.c) | `AudioTrack::unduck` | 通过表中偏移 0x54 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00028ec2） 按原厂 ELF（Thumb）反汇编至警告点：0x28ec2: 0x18ec0 ldr r3, \[r3, #0x54\]；0x18ec2 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x28ec4](0x28ec4.c) | `AudioTrack::write` | 实现 write：设置、写入或发送数据；调用 AudioTrack::write，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x28ed8](0x28ed8.c) | `ClientVersionSetting::~ClientVersionSetting` | 析构 ClientVersionSetting 对象。 | 已注释 | — |
 | [0x28f08](0x28f08.c) | `ClientVersionSetting::~ClientVersionSetting` | 析构 ClientVersionSetting 对象。 | 已注释 | — |
@@ -527,7 +527,7 @@
 | [0x29018](0x29018.c) | `ClientVolumeSetting::setMainAudioDunkingMode` | ClientVolumeSetting：设置 MainAudioDunkingMode。 | 已注释 | — |
 | [0x29058](0x29058.c) | `ClientVolumeSetting::setMainAudioDunkingTargetGain` | ClientVolumeSetting：设置 MainAudioDunkingTargetGain。 | 已注释 | — |
 | [0x29098](0x29098.c) | `ClientVolumeSetting::setMainAudioDunkingTargetGain` | ClientVolumeSetting：设置 MainAudioDunkingTargetGain。 | 已注释 | — |
-| [0x290d8](0x290d8.c) | `ClientVolumeSetting::setMicAnalogGain` | ClientVolumeSetting：设置 MicAnalogGain。 | 已注释 | unresolved 跳转目标未完全恢复（0x00029172） .text Thumb，入口 vmov.f32 s15, #-2.400000e+01。核对间接跳转目标及返回寄存器 |
+| [0x290d8](0x290d8.c) | `ClientVolumeSetting::setMicAnalogGain` | ClientVolumeSetting：设置 MicAnalogGain。 | 已注释 | conditional 跳转目标未完全恢复（0x00029172） 按原厂 ELF（Thumb）反汇编至警告点：0x29172: 0x19162 ldr r3, \[r3, #0x54\]；0x19172 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x29214](0x29214.c) | `ClientVolumeSetting::setFadeBalance` | ClientVolumeSetting：设置 FadeBalance。 | 已注释 | — |
 | [0x29540](0x29540.c) | `ClientVolumeSetting::~ClientVolumeSetting` | 析构 ClientVolumeSetting 对象。 | 已注释 | — |
 | [0x29570](0x29570.c) | `ClientVolumeSetting::~ClientVolumeSetting` | 析构 ClientVolumeSetting 对象。 | 已注释 | — |
@@ -572,13 +572,13 @@
 | [0x2ba00](0x2ba00.c) | `ClientVolumeSetting::getVolumeByStreamType` | ClientVolumeSetting：读取 VolumeByStreamType。 | 已注释 | — |
 | [0x2bb00](0x2bb00.c) | `ClientVolumeSetting::setGainByStreamType` | ClientVolumeSetting：设置 GainByStreamType。 | 已注释 | — |
 | [0x2bc5c](0x2bc5c.c) | `ClientVolumeSetting::getGainByStreamType` | ClientVolumeSetting：读取 GainByStreamType。 | 已注释 | — |
-| [0x2bd5c](0x2bd5c.c) | `ClientVolumeSetting::setMute` | ClientVolumeSetting：设置 Mute。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002bd66、0x0002bd6e） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x2bd5c](0x2bd5c.c) | `ClientVolumeSetting::setMute` | ClientVolumeSetting：设置 Mute。 | 已注释 | conditional 跳转目标未完全恢复（0x0002bd66、0x0002bd6e） 按原厂 ELF（Thumb）反汇编至警告点：0x2bd66: 0x1bd60 ldr.w r3, \[r3, #0xc4\]；0x1bd66 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表；0x2bd6e: 0x1bd68 ldr.w r3, \[r3, #0xc8\]；0x1bd6e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x2bd70](0x2bd70.c) | `ClientVolumeSetting::mute` | 实现 mute：处理相关业务逻辑；调用 ClientVolumeSetting::mute、audioPrint、strcmp、RemoteCall::callFuncId，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，并访问全局量 DAT\_00032020，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x2bea8](0x2bea8.c) | `ClientVolumeSetting::demute` | 实现 demute：处理相关业务逻辑；调用 ClientVolumeSetting::demute、audioPrint、strcmp、RemoteCall::callFuncId，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，并访问全局量 DAT\_00032020，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x2bfe0](0x2bfe0.c) | `ClientVolumeSetting::ClientVolumeSetting` | 构造 ClientVolumeSetting 对象。 | 已注释 | — |
 | [0x2c024](0x2c024.c) | `ClientVolumeSetting::getStreamTypeList` | ClientVolumeSetting：读取 StreamTypeList。 | 已注释 | — |
-| [0x2c1b8](0x2c1b8.c) | `ClientVolumeSetting::setSecondAudioVolume` | ClientVolumeSetting：设置 SecondAudioVolume。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002c1be） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
-| [0x2c1c0](0x2c1c0.c) | `ClientVolumeSetting::getSecondAudioVolume` | 通过表中偏移 0xd0 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002c1c6） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x2c1b8](0x2c1b8.c) | `ClientVolumeSetting::setSecondAudioVolume` | ClientVolumeSetting：设置 SecondAudioVolume。 | 已注释 | conditional 跳转目标未完全恢复（0x0002c1be） 按原厂 ELF（Thumb）反汇编至警告点：0x2c1be: 0x1c1ba ldr.w r3, \[r3, #0xcc\]；0x1c1be bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x2c1c0](0x2c1c0.c) | `ClientVolumeSetting::getSecondAudioVolume` | 通过表中偏移 0xd0 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x0002c1c6） 按原厂 ELF（Thumb）反汇编至警告点：0x2c1c6: 0x1c1c2 ldr.w r3, \[r3, #0xd0\]；0x1c1c6 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x2c1c8](0x2c1c8.c) | `asGetBitDepth` | 实现 asGetBitDepth：查询、读取或获取所需数据；操作全局量 DAT\_00032214，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2c1e0](0x2c1e0.c) | `asGetChannelNumber` | 实现 asGetChannelNumber：查询、读取或获取所需数据；操作全局量 DAT\_00032258，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2c1f8](0x2c1f8.c) | `AudioRingBuffer::AudioRingBuffer` | 构造 AudioRingBuffer 对象。 | 已注释 | — |
@@ -597,7 +597,7 @@
 | [0x2c928](0x2c928.c) | `PerformanceChecker::PerformanceChecker` | 构造 PerformanceChecker 对象。 | 已注释 | — |
 | [0x2c948](0x2c948.c) | `PerformanceChecker::~PerformanceChecker` | 析构 PerformanceChecker 对象。 | 已注释 | — |
 | [0x2c9c4](0x2c9c4.c) | `RemoteCall::notifyCbk` | RemoteCall：通知 Cbk。 | 已注释 | — |
-| [0x2cabc](0x2cabc.c) | `RemoteCall::notify` | 实现 notify：处理相关业务逻辑；调用 RemoteCall::notify，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0002cac2） .text Thumb，入口 ldr r3, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
+| [0x2cabc](0x2cabc.c) | `RemoteCall::notify` | 实现 notify：处理相关业务逻辑；调用 RemoteCall::notify，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0002cac2） 按原厂 ELF（Thumb）反汇编至警告点：0x2cac2: 0x1cabc ldr r3, \[r0, #0x18\]；0x1cac2 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x2cac8](0x2cac8.c) | `RemoteCall::init_audio_param` | RemoteCall：初始化 audio\_param。 | 已注释 | — |
 | [0x2cb00](0x2cb00.c) | `RemoteCall::RemoteCall` | 构造 RemoteCall 对象。 | 已注释 | — |
 | [0x2cd3c](0x2cd3c.c) | `RemoteCall::~RemoteCall` | 析构 RemoteCall 对象。 | 已注释 | — |

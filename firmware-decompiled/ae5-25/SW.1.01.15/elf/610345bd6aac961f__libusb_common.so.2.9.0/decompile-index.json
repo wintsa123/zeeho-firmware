@@ -2046,8 +2046,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002894c）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x2894c: 0x1894a ldr r2, [r2]；0x1894c bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::startup；返回处理结果"
     },
@@ -2062,8 +2062,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002895e）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x2895e: 0x1895c ldr r2, [r2, #4]；0x1895e bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::shutdown；返回处理结果"
     },
@@ -2078,8 +2078,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028970）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x28970: 0x1896e ldr r2, [r2, #0x24]；0x18970 bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::configUsbEnumerateScheme；读写参数对象字段；返回处理结果"
     },
@@ -2094,8 +2094,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002898a）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x2898a: 0x18982 ldr r4, [r4, #0x28]；0x18984 mov r3, r4；0x1898a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::configHostEnumFeature；读写参数对象字段；返回处理结果"
     },
@@ -2110,8 +2110,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002899c）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x2899c: 0x1899a ldr r2, [r2, #0x10]；0x1899c bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。"
     },
     {
       "address": "0x2899e",
@@ -2124,8 +2124,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000289ae）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x289ae: 0x189ac ldr r2, [r2, #0x14]；0x189ae bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::configAoaFeature；读写参数对象字段；返回处理结果"
     },
@@ -2140,8 +2140,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000289c0）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x289c0: 0x189be ldr r2, [r2, #0x18]；0x189c0 bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::aoaModeSwitchFilter；读写参数对象字段；返回处理结果"
     },
@@ -2156,8 +2156,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000289d2）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x289d2: 0x189d0 ldr r2, [r2, #0x1c]；0x189d2 bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::configAoaTimeoutAction；读写参数对象字段；返回处理结果"
     },
@@ -2172,8 +2172,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000289e4）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x289e4: 0x189e2 ldr r2, [r2, #0x20]；0x189e4 bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::configAoaEnable；读写参数对象字段；返回处理结果"
     },
@@ -2188,8 +2188,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000289f6）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x289f6: 0x189f4 ldr r2, [r2, #0x2c]；0x189f6 bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::configAppleFunction；读写参数对象字段；返回处理结果"
     },
@@ -2204,8 +2204,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028a08）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x28a08: 0x18a06 ldr r2, [r2, #0x30]；0x18a08 bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::configUsbFunction；读写参数对象字段；返回处理结果"
     },
@@ -2220,8 +2220,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028a1a）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x28a1a: 0x18a18 ldr r2, [r2, #0x34]；0x18a1a bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::configAppleIapNodeName；读写参数对象字段；返回处理结果"
     },
@@ -2236,8 +2236,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028a2c）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x28a2c: 0x18a2a ldr r2, [r2, #0x38]；0x18a2c bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::configAppleEanNodeName；读写参数对象字段；返回处理结果"
     },
@@ -2252,8 +2252,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028a3e）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x28a3e: 0x18a3c ldr r2, [r2, #0x3c]；0x18a3e bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。"
     },
     {
       "address": "0x28a40",
@@ -2266,8 +2266,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028a50）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x28a50: 0x18a4e ldr r2, [r2, #0x40]；0x18a50 bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::appleRoleSwitch；读写参数对象字段；返回处理结果"
     },
@@ -2282,8 +2282,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028a62）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x28a62: 0x18a60 ldr r2, [r2, #0x44]；0x18a62 bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::isAppleCarplaySupport；读写参数对象字段；返回处理结果"
     },
@@ -2298,8 +2298,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028a74）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x28a74: 0x18a72 ldr r2, [r2, #0x48]；0x18a74 bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::configAppleEanStringName；读写参数对象字段；返回处理结果"
     },
@@ -2314,8 +2314,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028a8c）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r0, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x28a8c: 0x18a86 ldr r5, [r5, #0x4c]；0x18a88 mov ip, r5；0x18a8c bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::requestHiCarNcmSwitch；读写参数对象字段；返回处理结果"
     },
@@ -2342,8 +2342,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028ac0）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x28ac0: 0x18ab8 ldr r4, [r4, #0x54]；0x18aba mov r3, r4；0x18ac0 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::power；读写参数对象字段；返回处理结果"
     },
@@ -2358,8 +2358,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028ad2）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x28ad2: 0x18ad0 ldr r2, [r2, #0x58]；0x18ad2 bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::reset；读写参数对象字段；返回处理结果"
     },
@@ -2374,8 +2374,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028ae4）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x28ae4: 0x18ae2 ldr r2, [r2, #0x5c]；0x18ae4 bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::getUsbDeviceCount；返回处理结果"
     },
@@ -2400,8 +2400,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028b10）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x28b10: 0x18b0e ldr r2, [r2, #0x64]；0x18b10 bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::usbDeviceIsActived；读写参数对象字段；返回处理结果"
     },
@@ -2428,8 +2428,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028b3c）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x28b3c: 0x18b3a ldr r2, [r2, #0x6c]；0x18b3c bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::configMessageEvent；读写参数对象字段；返回处理结果"
     },
@@ -2444,8 +2444,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028b4e）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x28b4e: 0x18b4c ldr r2, [r2, #0x70]；0x18b4e bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。"
     },
     {
       "address": "0x28b50",
@@ -2458,8 +2458,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028b68）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x28b68: 0x18b60 ldr r4, [r4, #0x74]；0x18b62 mov r3, r4；0x18b68 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。"
     },
     {
       "address": "0x28b6a",
@@ -2472,8 +2472,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028b7a）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x28b7a: 0x18b78 ldr r2, [r2, #0x78]；0x18b7a bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::getUsbBcMode；读写参数对象字段；返回处理结果"
     },
@@ -2488,8 +2488,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028b8c）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x28b8c: 0x18b8a ldr r2, [r2, #0x7c]；0x18b8c bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。"
     },
     {
       "address": "0x28b8e",
@@ -2502,8 +2502,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028ba0）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x28ba0: 0x18b9c ldr.w r2, [r2, #0x80]；0x18ba0 bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。"
     },
     {
       "address": "0x28ba2",
@@ -2516,8 +2516,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028bb4）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x28bb4: 0x18bb0 ldr.w r2, [r2, #0x84]；0x18bb4 bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。"
     },
     {
       "address": "0x28bb6",
@@ -2530,8 +2530,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028bc8）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x28bc8: 0x18bc4 ldr.w r2, [r2, #0x88]；0x18bc8 bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。"
     },
     {
       "address": "0x28bca",
@@ -2544,8 +2544,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028bdc）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x28bdc: 0x18bd8 ldr.w r2, [r2, #0x8c]；0x18bdc bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::getUsbCertificationSetting；返回处理结果"
     },
@@ -5180,8 +5180,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002d2be）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0x10]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x2d2be: 0x1d2bc ldr r3, [r3]；0x1d2be bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。"
     },
     {
       "address": "0x2d2c0",
@@ -6003,8 +6003,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002df86）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0x1c]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x2df86: 0x1df84 ldr r3, [r3, #0x10]；0x1df86 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。"
     },
     {
       "address": "0x2df88",
@@ -6137,8 +6137,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002e1ee）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0x10]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x2e1ee: 0x1e1ec ldr r3, [r3, #8]；0x1e1ee bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。"
     },
     {
       "address": "0x2e1f0",
@@ -6151,8 +6151,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002e1f6）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0x10]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x2e1f6: 0x1e1f4 ldr r3, [r3]；0x1e1f6 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbHostNotifier::attach；读写参数对象字段；返回处理结果"
     },
@@ -6167,8 +6167,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002e1fe）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0x10]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x2e1fe: 0x1e1fc ldr r3, [r3, #4]；0x1e1fe bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。"
     },
     {
       "address": "0x2e200",
@@ -7070,8 +7070,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002f0fa）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0x1c]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x2f0fa: 0x1f0f8 ldr r3, [r3, #0x10]；0x1f0fa bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。"
     },
     {
       "address": "0x2f0fc",
@@ -7094,8 +7094,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002f114）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0x1c]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x2f114: 0x1f112 ldr r3, [r3, #0x14]；0x1f114 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。"
     },
     {
       "address": "0x2f116",
@@ -7118,8 +7118,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002f12e）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0x1c]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x2f12e: 0x1f12c ldr r3, [r3, #0x18]；0x1f12e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。"
     },
     {
       "address": "0x2f130",
@@ -7252,8 +7252,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002f396）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0x10]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x2f396: 0x1f394 ldr r3, [r3, #8]；0x1f396 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。"
     },
     {
       "address": "0x2f398",
@@ -7266,8 +7266,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002f39e）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0x10]。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x2f39e: 0x1f39c ldr r3, [r3]；0x1f39e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbDeviceNotifier::attach；读写参数对象字段；返回处理结果"
     },
@@ -7282,8 +7282,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002f3a6）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0x10]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x2f3a6: 0x1f3a4 ldr r3, [r3, #4]；0x1f3a6 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。"
     },
     {
       "address": "0x2f3a8",
@@ -8195,8 +8195,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000302ee）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0x1c]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x302ee: 0x202ec ldr r3, [r3, #0x10]；0x202ee bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。"
     },
     {
       "address": "0x302f0",
@@ -8219,8 +8219,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00030308）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0x1c]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x30308: 0x20306 ldr r3, [r3, #0x14]；0x20308 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。"
     },
     {
       "address": "0x3030a",
@@ -8243,8 +8243,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00030322）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0x1c]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x30322: 0x20320 ldr r3, [r3, #0x18]；0x20322 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。"
     },
     {
       "address": "0x30324",

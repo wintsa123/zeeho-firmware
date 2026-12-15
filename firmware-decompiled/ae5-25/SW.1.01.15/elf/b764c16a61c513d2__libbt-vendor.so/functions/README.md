@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 476 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 9 · 已解释 0 · 剩余疑点 9
+正文 476 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 9 · 已解释 2 · 剩余疑点 7
 
 建议从 0x159d8 → 0x15a70 → 0x15abc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -272,7 +272,7 @@
 | [0x16dcc](0x16dcc.c) | `rtk_get_fw_project_id` | 实现 rtk\_get\_fw\_project\_id：查询、读取或获取所需数据；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x16e04](0x16e04.c) | `get_heartbeat_from_hardware` | 读取 heartbeat\_from\_hardware。 | 已注释 | — |
 | [0x16e1c](0x16e1c.c) | `rtk_get_patch_entry` | 实现 rtk\_get\_patch\_entry：查询、读取或获取所需数据；调用 malloc、free，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x16ec0](0x16ec0.c) | `hw_lpm_ctrl_cback` | 实现 hw\_lpm\_ctrl\_cback：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x00016ee6，反编译提示：通过 bt\_vendor\_cbacks + 0xc 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00016ee6） .text Thumb，入口 ldr r3, \[pc, #0x28\]。核对间接跳转目标及返回寄存器 |
+| [0x16ec0](0x16ec0.c) | `hw_lpm_ctrl_cback` | 实现 hw\_lpm\_ctrl\_cback：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x00016ee6，反编译提示：通过 bt\_vendor\_cbacks + 0xc 处的函数指针间接调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00016ee6） 按原厂 ELF（Thumb）反汇编至警告点：0x16ee6: 0x6ee4 ldr r3, \[r3, #0x18\]；0x6ee6 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16f84](0x16f84.c) | `FUN_00016f84` | 内部函数：作为内部辅助例程执行数据处理；调用 epoll\_wait，操作全局量 DAT\_0003b580、DAT\_0003b42c，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x17454](0x17454.c) | `FUN_00017454` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcpy，操作全局量 DAT\_0003c5b0、DAT\_0003c5b4，按多分支选择处理路径，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x17724](0x17724.c) | `FUN_00017724` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、FUN\_00017454、write、\_\_errno\_location、RtbAllocate，操作全局量 DAT\_0003c5d0、LAB\_000177cc，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
@@ -291,7 +291,7 @@
 | [0x180cc](0x180cc.c) | `userial_socket_open` | 实现 userial\_socket\_open：初始化、分配或创建对象并建立所需关联；调用 socketpair、epoll\_create、epoll\_ctl、pthread\_attr\_init、pthread\_attr\_setdetachstate，操作全局量 DAT\_0003b41c、DAT\_0003b424，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x18290](0x18290.c) | `userial_vendor_usb_ioctl` | 实现 userial\_vendor\_usb\_ioctl：处理相关业务逻辑；操作全局量 LAB\_0001511c、DAT\_0003b418。 | 已确认（静态）、重点复核 | — |
 | [0x18ad8](0x18ad8.c) | `userial_vendor_usb_open` | 实现 userial\_vendor\_usb\_open：初始化、分配或创建对象并建立所需关联；调用 open，操作全局量 DAT\_0003b418、DAT\_0003b474，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x18afc](0x18afc.c) | `userial_set_bt_interface_state` | 实现 userial\_set\_bt\_interface\_state：设置、写入或发送数据；操作全局量 DAT\_0003bda8，根据条件分支处理，使用常量 0x00018b0a，反编译提示：通过 DAT\_0003bda8 + 0x20 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00018b0a） .text Thumb，入口 ldr r3, \[pc, #0x10\]。核对间接跳转目标及返回寄存器 |
+| [0x18afc](0x18afc.c) | `userial_set_bt_interface_state` | 实现 userial\_set\_bt\_interface\_state：设置、写入或发送数据；操作全局量 DAT\_0003bda8，根据条件分支处理，使用常量 0x00018b0a，反编译提示：通过 DAT\_0003bda8 + 0x20 处的函数指针间接调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00018b0a） 按原厂 ELF（Thumb）反汇编至警告点：0x18b0a: 0x8b06 ldr r3, \[r3, #0x20\]；0x8b0a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x18b14](0x18b14.c) | `bt_wake_up_host_mode_set` | 实现 bt\_wake\_up\_host\_mode\_set：设置、写入或发送数据；调用 builtin\_strncpy、open、write、close，使用字符串 "/proc/bluetooth/sleep/lpm"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x18b74](0x18b74.c) | `upio_init` | 实现 upio\_init：初始化、分配或创建对象并建立所需关联；操作全局量 DAT\_0003ce3c、DAT\_0003ce3e。 | 已确认（静态）、重点复核 | — |
 | [0x18b84](0x18b84.c) | `upio_cleanup` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -416,7 +416,7 @@
 | [0x1b934](0x1b934.c) | `init_coex_hash` | 初始化 coex\_hash。 | 已注释 | — |
 | [0x1b93c](0x1b93c.c) | `delete_coex_from_hash` | 删除 coex\_from\_hash。 | 已注释 | — |
 | [0x1b954](0x1b954.c) | `flush_coex_hash` | 实现 flush\_coex\_hash：复制、移动或整理数据；调用 pthread\_mutex\_lock、delete\_coex\_from\_hash、pthread\_mutex\_unlock，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x1b994](0x1b994.c) | `rtk_vendor_cmd_to_fw` | 实现 rtk\_vendor\_cmd\_to\_fw：处理相关业务逻辑；调用 memset、FUN\_0001b100、memcpy、pthread\_mutex\_lock、pthread\_mutex\_unlock，使用字符串 "rtk\_vendor\_cmd\_to\_fw: Opcode:%x, parameter\_le…"，并访问全局量 DAT\_0003d7b8，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001ba60） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1b994](0x1b994.c) | `rtk_vendor_cmd_to_fw` | 实现 rtk\_vendor\_cmd\_to\_fw：处理相关业务逻辑；调用 memset、FUN\_0001b100、memcpy、pthread\_mutex\_lock、pthread\_mutex\_unlock，使用字符串 "rtk\_vendor\_cmd\_to\_fw: Opcode:%x, parameter\_le…"，并访问全局量 DAT\_0003d7b8，根据条件分支处理。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001ba60） 按原厂 ELF（Thumb）反汇编至警告点：0x1ba60: 0xba56 ldr r3, \[r3, #0x1c\]；0xba60 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1bae0](0x1bae0.c) | `rtk_set_bt_on` | 实现 rtk\_set\_bt\_on：设置、写入或发送数据；调用 FUN\_0001b100、pthread\_mutex\_lock、pthread\_mutex\_unlock、rtk\_vendor\_cmd\_to\_fw，使用字符串 "bt stack is init"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1bb30](0x1bb30.c) | `rtk_notify_profileinfo_to_fw` | 实现 rtk\_notify\_profileinfo\_to\_fw：处理相关业务逻辑；调用 malloc、FUN\_0001b100、rtk\_vendor\_cmd\_to\_fw、free，使用字符串 "rtk\_notify\_profileinfo\_to\_fw, BufferSize is %…"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x1bc4c](0x1bc4c.c) | `update_profile_state` | 更新 profile\_state。 | 已注释 | — |
@@ -466,12 +466,12 @@
 | [0x1e89c](0x1e89c.c) | `RTK_btservice_destroyed` | 实现 RTK\_btservice\_destroyed：处理相关业务逻辑；调用 RTK\_btservice\_thread\_stop、close、sem\_destroy、pthread\_mutex\_lock、ListDeleteNode，操作全局量 DAT\_0003d7c0，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x1e940](0x1e940.c) | `FUN_0001e940` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、stpcpy、strcpy、\_\_xstat、open，操作全局量 LAB\_0001ea0c、LAB\_0001ea2c，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x1eac8](0x1eac8.c) | `FUN_0001eac8` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 calloc、memset、open、read、close，使用字符串 " \\r"，并访问全局量 DAT\_0003d7c4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x1ef18](0x1ef18.c) | `hw_config_cback` | 实现 hw\_config\_cback：处理相关业务逻辑；调用 getpid、kill、FUN\_0001e940、FUN\_0001eac8、rtk\_get\_bt\_firmware，操作全局量 LAB\_0001ef46、LAB\_0001ef4e，按多分支选择处理路径，包含循环遍历。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001f264） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
-| [0x1f8b0](0x1f8b0.c) | `hw_config_start` | 实现 hw\_config\_start：初始化、分配或创建对象并建立所需关联；根据条件分支处理，读写参数对象字段，使用常量 0x11f、0x32000、0x0001f946。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001f946、0x0001f924） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1ef18](0x1ef18.c) | `hw_config_cback` | 实现 hw\_config\_cback：处理相关业务逻辑；调用 getpid、kill、FUN\_0001e940、FUN\_0001eac8、rtk\_get\_bt\_firmware，操作全局量 LAB\_0001ef46、LAB\_0001ef4e，按多分支选择处理路径，包含循环遍历。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001f264） 按原厂 ELF（Thumb）反汇编至警告点：0x1f264: 0xf25a ldr r3, \[r2, #0x18\]；0xf264 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x1f8b0](0x1f8b0.c) | `hw_config_start` | 实现 hw\_config\_start：初始化、分配或创建对象并建立所需关联；根据条件分支处理，读写参数对象字段，使用常量 0x11f、0x32000、0x0001f946。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001f946、0x0001f924） 按原厂 ELF（Thumb）反汇编至警告点：0x1f946: 0xf940 ldr r3, \[r6, #0x1c\]；0xf946 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表；0x1f924: 0xf91e ldr r3, \[r6, #0x1c\]；0xf924 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1f960](0x1f960.c) | `FUN_0001f960` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、stpcpy、strcpy、\_\_xstat、open，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1fafc](0x1fafc.c) | `FUN_0001fafc` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 calloc、memset、open、read、close，使用字符串 " \\r"，并访问全局量 DAT\_0003d7d0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x1ff40](0x1ff40.c) | `hw_usb_config_cback` | 实现 hw\_usb\_config\_cback：处理相关业务逻辑；调用 free、FUN\_0001f960、rtk\_get\_bt\_firmware、userial\_vendor\_usb\_ioctl、FUN\_0001fafc，操作全局量 LAB\_0001ffd0、LAB\_0001ff92，按多分支选择处理路径，包含循环遍历。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000203e6） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
-| [0x206a4](0x206a4.c) | `hw_usb_config_start` | 实现 hw\_usb\_config\_start：初始化、分配或创建对象并建立所需关联；根据条件分支处理，读写参数对象字段，使用常量 0x11f、0xffff0000、0xc03。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0002070e） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1ff40](0x1ff40.c) | `hw_usb_config_cback` | 实现 hw\_usb\_config\_cback：处理相关业务逻辑；调用 free、FUN\_0001f960、rtk\_get\_bt\_firmware、userial\_vendor\_usb\_ioctl、FUN\_0001fafc，操作全局量 LAB\_0001ffd0、LAB\_0001ff92，按多分支选择处理路径，包含循环遍历。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000203e6） 按原厂 ELF（Thumb）反汇编至警告点：0x203e6: 0x103dc ldr r3, \[r3, #0x18\]；0x103e6 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x206a4](0x206a4.c) | `hw_usb_config_start` | 实现 hw\_usb\_config\_start：初始化、分配或创建对象并建立所需关联；根据条件分支处理，读写参数对象字段，使用常量 0x11f、0xffff0000、0xc03。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0002070e） 按原厂 ELF（Thumb）反汇编至警告点：0x2070e: 0x10708 ldr r3, \[r6, #0x1c\]；0x1070e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x20730](0x20730.c) | `FUN_00020730` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 pthread\_mutex\_lock、pthread\_mutex\_unlock、malloc、Rtk\_Service\_Vendorcmd\_Hook、free，使用字符串 "host stack: heartbeat hw error: %d:%d:%d:%d "，并访问全局量 DAT\_0003d7dc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x208dc](0x208dc.c) | `FUN_000208dc` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 fopen、fgets、\_\_ctype\_b\_loc、strlen、strchr，使用字符串 "rt"，并访问全局量 LAB\_00020914，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x20b38](0x20b38.c) | `Heartbeat_cleanup` | 实现 Heartbeat\_cleanup：清理、释放相关资源或注销对象；调用 poll\_enable、timer\_delete，操作全局量 DAT\_0003d7dc、DAT\_0003d7fc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
@@ -487,8 +487,8 @@
 | [0x21128](0x21128.c) | `rtk_btsnoop_net_open` | 调用 pthread\_create 创建线程。 | 已注释 | — |
 | [0x21150](0x21150.c) | `rtk_btsnoop_net_close` | 实现 rtk\_btsnoop\_net\_close：清理、释放相关资源或注销对象；调用 shutdown、pthread\_join，操作全局量 DAT\_0003d82c、DAT\_000361f4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x21180](0x21180.c) | `rtk_btsnoop_net_write` | 实现 rtk\_btsnoop\_net\_write：设置、写入或发送数据；调用 memset、time、localtime、gettimeofday、memcpy，使用字符串 "\_ ( \\x03"，并访问全局量 DAT\_000361f4，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
-| [0x213a8](0x213a8.c) | `FUN_000213a8` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000213e0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000213d8） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
-| [0x21620](0x21620.c) | `FUN_00021620` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00021668，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00021660） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
+| [0x213a8](0x213a8.c) | `FUN_000213a8` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000213e0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x000213d8） 按原厂 ELF（Thumb）由 0x213ce 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x213e0+k\*0x10（k=0..31，首 0x213e0、末 0x215d0）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
+| [0x21620](0x21620.c) | `FUN_00021620` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00021668，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x00021660） 按原厂 ELF（Thumb）由 0x21656 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x21668+k\*0x10（k=0..31，首 0x21668、末 0x21858）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0x218d0](0x218d0.c) | `FUN_000218d0` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_0002190c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x2190c](0x2190c.c) | `FUN_0002190c` | 内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT、CARRY4，操作全局量 LAB\_000219b8，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x21a20](0x21a20.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

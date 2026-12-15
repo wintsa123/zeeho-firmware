@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 15,129 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 281 · 已解释 0 · 剩余疑点 281
+正文 15,129 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 281 · 已解释 47 · 剩余疑点 234
 
 原件路径 `filesystems/spsdk/qt/lib/libQt5Widgets.so.5.3.2`
 

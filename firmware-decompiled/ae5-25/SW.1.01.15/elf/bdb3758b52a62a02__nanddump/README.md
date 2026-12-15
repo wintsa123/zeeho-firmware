@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 94 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 94 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 2 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/bin/nanddump`
 

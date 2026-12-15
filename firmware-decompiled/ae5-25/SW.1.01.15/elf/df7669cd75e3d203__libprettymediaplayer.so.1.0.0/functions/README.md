@@ -249,7 +249,7 @@
 | [0x1852a](0x1852a.c) | `FUN_0001852a` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::\~QString、QListData::dispose，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x18558](0x18558.c) | `QFunnyPlayerServicePlugin::create` | 实现 create：初始化、分配或创建对象并建立所需关联；调用 QFunnyPlayerServicePlugin::create、QMessageLogger::debug、s、QtPrivate::RefCount::ref、QString::toLocal8Bit\_helper，使用字符串 "virtual QMediaService\* QFunnyPlayerServicePlu…"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x186f8](0x186f8.c) | `QFunnyPlayerServicePlugin::create` | 将调用转交给 create。 | 已注释 | — |
-| [0x18700](0x18700.c) | `QFunnyPlayerServicePlugin::release` | 实现 release：清理、释放相关资源或注销对象；调用 QFunnyPlayerServicePlugin::release，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00018708） .text Thumb，入口 mov r0, r1。核对间接跳转目标及返回寄存器 |
+| [0x18700](0x18700.c) | `QFunnyPlayerServicePlugin::release` | 实现 release：清理、释放相关资源或注销对象；调用 QFunnyPlayerServicePlugin::release，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00018708） 按原厂 ELF（Thumb）反汇编至警告点：0x18708: 0x8706 ldr r3, \[r3, #0x10\]；0x8708 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1870c](0x1870c.c) | `QFunnyPlayerServicePlugin::release` | 将调用转交给 release。 | 已注释 | — |
 | [0x18714](0x18714.c) | `QFunnyPlayerServicePlugin::supportedFeatures` | 直接返回常量 5。 | 已注释 | — |
 | [0x18718](0x18718.c) | `QFunnyPlayerServicePlugin::supportedFeatures` | 直接返回常量 5。 | 已注释 | — |

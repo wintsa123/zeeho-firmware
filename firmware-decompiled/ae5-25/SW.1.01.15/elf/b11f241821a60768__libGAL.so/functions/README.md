@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 815 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 815 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 2 · 剩余疑点 1
 
 建议从 0x18c50 → 0x18c8c → 0x18ee8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -453,7 +453,7 @@
 | [0x1f8c0](0x1f8c0.c) | `gcsRECT_Normalize` | 实现 gcsRECT\_Normalize：处理相关业务逻辑；操作全局量 DAT\_0005552c，根据条件分支处理，读写参数对象字段，使用常量 0xffffffff。 | 已确认（静态）、重点复核 | — |
 | [0x1f908](0x1f908.c) | `gcsRECT_IsEqual` | 实现 gcsRECT\_IsEqual：检查条件或比较数据并返回判断结果；操作全局量 DAT\_0005552c，根据条件分支处理，读写参数对象字段，使用常量 0xffffffff。 | 已确认（静态）、重点复核 | — |
 | [0x1f96c](0x1f96c.c) | `gcsRECT_IsOfEqualSize` | 实现 gcsRECT\_IsOfEqualSize：检查条件或比较数据并返回判断结果；操作全局量 DAT\_0005552c，根据条件分支处理，读写参数对象字段，使用常量 0xffffffff。 | 已确认（静态）、重点复核 | — |
-| [0x1f9cc](0x1f9cc.c) | `gcsRECT_RelativeRotation` | 实现 gcsRECT\_RelativeRotation：处理相关业务逻辑；操作全局量 DAT\_0001fa10、LAB\_0001f9fc，按多分支选择处理路径，读写参数对象字段，使用常量 0x3fffffff、0xc0000000、0x0001fa0e。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001fa0e） .text Thumb，入口 bic r0, r0, #0xc0000000。核对间接跳转目标及返回寄存器 |
+| [0x1f9cc](0x1f9cc.c) | `gcsRECT_RelativeRotation` | 实现 gcsRECT\_RelativeRotation：处理相关业务逻辑；操作全局量 DAT\_0001fa10、LAB\_0001f9fc，按多分支选择处理路径，读写参数对象字段，使用常量 0x3fffffff、0xc0000000、0x0001fa0e。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001fa0e） 按原厂 ELF（Thumb）反汇编至警告点：0x1fa0e: 0xfa0c add r2, r4；0xfa0e bx r2；目标寄存器 r2 由运行期计算/装载，属运行时间接尾跳。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1fa88](0x1fa88.c) | `gcsRECT_Rotate` | 实现 gcsRECT\_Rotate：处理相关业务逻辑；调用 gcsRECT\_RelativeRotation、gcoOS\_DebugStatus2Name，操作全局量 DAT\_0005552c、LAB\_0001fae6，按多分支选择处理路径，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1fb90](0x1fb90.c) | `FUN_0001fb90` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gcoHAL\_Call、FUN\_0001b214、FUN\_0001b268、gcoOS\_FreeContiguous、FUN\_00027fcc，操作全局量 DAT\_00055530、LAB\_0001fbca，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1fc90](0x1fc90.c) | `FUN_0001fc90` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_0001fb90、gcoOS\_DestroySignal、gcoOS\_FreeSharedMemory、gcoOS\_DebugStatus2Name，操作全局量 DAT\_00055530、LAB\_0001fcd6，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
@@ -826,8 +826,8 @@
 | [0x378d0](0x378d0.c) | `gcoOS_RecordAllocation` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x378d4](0x378d4.c) | `gcoOS_EndRecordAllocation` | 直接返回常量 0。 | 已注释 | — |
 | [0x378d8](0x378d8.c) | `gcoOS_AddRecordAllocation` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x378e0](0x378e0.c) | `FUN_000378e0` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00037918，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00037910） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0x378e0](0x378e0.c) | `FUN_000378e0` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00037918，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x00037910） 按原厂 ELF（Thumb）由 0x37906 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x37918+k\*0x10（k=0..31，首 0x37918、末 0x37b08）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0x37b3c](0x37b3c.c) | `FUN_00037b3c` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_000378e0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x37b58](0x37b58.c) | `FUN_00037b58` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00037ba0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00037b98） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
+| [0x37b58](0x37b58.c) | `FUN_00037b58` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00037ba0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x00037b98） 按原厂 ELF（Thumb）由 0x37b8e 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x37ba0+k\*0x10（k=0..31，首 0x37ba0、末 0x37d90）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0x37e14](0x37e14.c) | `FUN_00037e14` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_00018224。 | 已确认（静态）、重点复核 | — |
 | [0x37e24](0x37e24.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

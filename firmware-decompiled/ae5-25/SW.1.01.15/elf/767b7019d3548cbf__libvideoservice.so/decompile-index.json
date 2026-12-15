@@ -770,8 +770,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013d3a）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x13d3a: 0x3d32 ldr r3, [r3, #4]；0x3d3a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。"
     },
     {
       "address": "0x13d54",
@@ -816,8 +816,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013ec8）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 mov r0, r1。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x13ec8: 0x3ec6 ldr r3, [r3, #4]；0x3ec8 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。"
     },
     {
       "address": "0x13ecc",
@@ -882,8 +882,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000140d0）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 mov r0, r1。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x140d0: 0x40ce ldr r3, [r3, #4]；0x40d0 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。"
     },
     {
       "address": "0x140d4",

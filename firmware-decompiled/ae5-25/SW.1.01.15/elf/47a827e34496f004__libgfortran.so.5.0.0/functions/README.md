@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 1,667 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 1,667 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 1 · 剩余疑点 2
 
 建议从 0x24104 → 0x8952c → 0x895cc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -1633,7 +1633,7 @@
 | [0xa5ac4](0xa5ac4.c) | `_gfortran_f2c_specific__mod_r4` | 实现 \_gfortran\_f2c\_specific\_\_mod\_r4：处理相关业务逻辑；调用 fmodf，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0xa5ad8](0xa5ad8.c) | `_gfortran_f2c_specific__conjg_4` | 实现 \_gfortran\_f2c\_specific\_\_conjg\_4：处理相关业务逻辑；读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0xa5aec](0xa5aec.c) | `_gfortran_f2c_specific__conjg_8` | 实现 \_gfortran\_f2c\_specific\_\_conjg\_8：处理相关业务逻辑；读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0xa5b04](0xa5b04.c) | `_gfortran_random_init` | 实现 \_gfortran\_random\_init：初始化、分配或创建对象并建立所需关联；调用 at、\_gfortran\_random\_seed\_i4、\_gfortran\_runtime\_error、\_gfortran\_runtime\_error\_at、coprocessor\_loadlong，使用字符串 "Integer overflow when calculating the amount …"，并访问全局量 DAT\_000c47ec，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 指令边界重叠（0x000a5c0c） .text Thumb，入口 ldr r3, \[pc, #0x104\]。从分支源核对重叠指令 |
+| [0xa5b04](0xa5b04.c) | `_gfortran_random_init` | 实现 \_gfortran\_random\_init：初始化、分配或创建对象并建立所需关联；调用 at、\_gfortran\_random\_seed\_i4、\_gfortran\_runtime\_error、\_gfortran\_runtime\_error\_at、coprocessor\_loadlong，使用字符串 "Integer overflow when calculating the amount …"，并访问全局量 DAT\_000c47ec，根据条件分支处理。 | 已确认（静态）、重点复核 | misidentified 指令边界重叠（0x000a5c0c） 按原厂 ELF 反汇编：有效代码在 0xa5c06 blx 0x219ec（noreturn 错误处理）后于 0xa5c0a 的 nop 结束；0xa5c0c 起为字面量池（de ec 01 00 56 ee 01 00 2c ee 01 00），Ghidra 将其按 Thumb 解码为重叠指令并发出边界警告。函数无间接跳转，警告为边界/数据误识别。 |
 | [0xa5c54](0xa5c54.c) | `FUN_000a5c54` | 内部函数：作为内部辅助例程执行数据处理；调用 CARRY4、FUN\_000ab374，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0xa5d08](0xa5d08.c) | `FUN_000a5d08` | 调用 snprintf 向有长度限制的缓冲区写入格式化文本。 | 已注释 | — |
 | [0xa5d3c](0xa5d3c.c) | `FUN_000a5d3c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_000ab200，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
@@ -1659,7 +1659,7 @@
 | [0xa7350](0xa7350.c) | `FUN_000a7350` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 DataMemoryBarrier、FUN\_000a6084、FUN\_000a60b4、FUN\_000a6100、FUN\_000a5d08，使用字符串 ".debug\_line"，并访问全局量 LAB\_000a754c，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
 | [0xa805c](0xa805c.c) | `FUN_000a805c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_000ab41c、FUN\_000a8938、FUN\_000ab274、DataMemoryBarrier、ExclusiveAccess，使用字符串 ".debug\_info"，并访问全局量 LAB\_000a8510，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0xa863c](0xa863c.c) | `FUN_000a863c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 DataMemoryBarrier、getpid、snprintf、FUN\_000a87d8、FUN\_000aafc8，使用字符串 "failed to read executable information"，并访问全局量 LAB\_000a865e，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
-| [0xa8768](0xa8768.c) | `FUN_000a8768` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_000a863c，根据条件分支处理，读写参数对象字段，反编译提示：通过 param\_1 + 0xc 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000a8796） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0xa8768](0xa8768.c) | `FUN_000a8768` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_000a863c，根据条件分支处理，读写参数对象字段，反编译提示：通过 param\_1 + 0xc 处的函数指针间接调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000a8796） 按原厂 ELF（Thumb）反汇编至警告点：0xa8796: 0x98788 ldr r5, \[r4, #0xc\]；0x98790 mov ip, r5；0x98796 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0xa87a0](0xa87a0.c) | `FUN_000a87a0` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_000a863c，根据条件分支处理，读写参数对象字段，反编译提示：通过 param\_1 + 0x14 处的函数指针间接调用。 | 已确认（静态）、重点复核 | — |
 | [0xa87d8](0xa87d8.c) | `FUN_000a87d8` | 内部函数：作为内部辅助例程执行数据处理；调用 open64、\_\_errno\_location、fcntl64，操作全局量 LAB\_000a8816，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0xa883c](0xa883c.c) | `FUN_000a883c` | 内部函数：作为内部辅助例程执行数据处理；调用 close、\_\_errno\_location，使用字符串 "close"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -1680,7 +1680,7 @@
 | [0xaaf3c](0xaaf3c.c) | `FUN_000aaf3c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_000ab274、FUN\_000a9eb0、FUN\_000ab200，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0xaafc8](0xaafc8.c) | `FUN_000aafc8` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_000a9f0c、dl\_iterate\_phdr、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess，操作全局量 DAT\_000a8b8d、LAB\_000a8ba4\_1，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0xab0dc](0xab0dc.c) | `FUN_000ab0dc` | 内部函数：作为内部辅助例程执行数据处理；调用 getpagesize、\_\_aeabi\_ldivmod、mmap64、\_\_errno\_location，使用字符串 "file size too large"，并访问全局量 DAT\_000b34b0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0xab184](0xab184.c) | `FUN_000ab184` | 内部函数：作为内部辅助例程执行数据处理；调用 munmap、\_\_errno\_location，使用字符串 "munmap"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000ab1ac） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xab184](0xab184.c) | `FUN_000ab184` | 内部函数：作为内部辅助例程执行数据处理；调用 munmap、\_\_errno\_location，使用字符串 "munmap"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000ab1ac） 按原厂 ELF（Thumb）反汇编至警告点：0xab1ac: 0x9b198 pop {r4, r5, r6, pc}；0x9b1a0 mov r3, r5；0x9b1ac bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0xab1b4](0xab1b4.c) | `FUN_000ab1b4` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0xab200](0xab200.c) | `FUN_000ab200` | 内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、getpagesize、munmap，操作全局量 LAB\_000ab22a、LAB\_000ab248，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0xab274](0xab274.c) | `FUN_000ab274` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_000ab1b4、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、getpagesize，操作全局量 DAT\_000b34b0，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |

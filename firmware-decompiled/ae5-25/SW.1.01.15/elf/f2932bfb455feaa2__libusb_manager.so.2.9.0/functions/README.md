@@ -82,69 +82,69 @@
 | [0x16904](0x16904.c) | `FUN_00016904` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x16938](0x16938.c) | `_FINI_0` | ELF 退出清理，0x2a150 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x16898 调用 \_\_cxa\_finalize，再调用 0x168d8 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x16978](0x16978.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1697c](0x1697c.c) | `sp_usb::SPUsbManagerImpl::startup` | 实现 startup：处理相关业务逻辑；调用 sp\_usb::SPUsbManagerImpl::startup，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00016982） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x1697c](0x1697c.c) | `sp_usb::SPUsbManagerImpl::startup` | 实现 startup：处理相关业务逻辑；调用 sp\_usb::SPUsbManagerImpl::startup，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00016982） 按原厂 ELF（Thumb）反汇编至警告点：0x16982: 0x6980 ldr r3, \[r3\]；0x6982 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16984](0x16984.c) | `sp_usb::SPUsbManagerImpl::startup` | 将调用转交给 startup。 | 已注释 | — |
-| [0x16996](0x16996.c) | `sp_usb::SPUsbManagerImpl::shutdown` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001699c） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16996](0x16996.c) | `sp_usb::SPUsbManagerImpl::shutdown` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x0001699c） 按原厂 ELF（Thumb）反汇编至警告点：0x1699c: 0x699a ldr r3, \[r3, #4\]；0x699c bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1699e](0x1699e.c) | `sp_usb::SPUsbManagerImpl::shutdown` | 将调用转交给 shutdown。 | 已注释 | — |
-| [0x169b0](0x169b0.c) | `sp_usb::SPUsbManagerImpl::configUsbEnumerateScheme` | 通过表中偏移 0x24 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000169b6） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x169b0](0x169b0.c) | `sp_usb::SPUsbManagerImpl::configUsbEnumerateScheme` | 通过表中偏移 0x24 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x000169b6） 按原厂 ELF（Thumb）反汇编至警告点：0x169b6: 0x69b4 ldr r3, \[r3, #0x24\]；0x69b6 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x169b8](0x169b8.c) | `sp_usb::SPUsbManagerImpl::configUsbEnumerateScheme` | 将调用转交给 configUsbEnumerateScheme。 | 已注释 | — |
-| [0x169ca](0x169ca.c) | `sp_usb::SPUsbManagerImpl::configHostEnumFeature` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000169d0） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x169ca](0x169ca.c) | `sp_usb::SPUsbManagerImpl::configHostEnumFeature` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x000169d0） 按原厂 ELF（Thumb）反汇编至警告点：0x169d0: 0x69ce ldr r3, \[r3, #0x28\]；0x69d0 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x169d2](0x169d2.c) | `sp_usb::SPUsbManagerImpl::configHostEnumFeature` | 将调用转交给 configHostEnumFeature。 | 已注释 | — |
-| [0x169e4](0x169e4.c) | `sp_usb::SPUsbManagerImpl::checkAoaModeSupport` | SPUsbManagerImpl：检查 AoaModeSupport。 | 已注释 | unresolved 跳转目标未完全恢复（0x000169ea） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x169e4](0x169e4.c) | `sp_usb::SPUsbManagerImpl::checkAoaModeSupport` | SPUsbManagerImpl：检查 AoaModeSupport。 | 已注释 | conditional 跳转目标未完全恢复（0x000169ea） 按原厂 ELF（Thumb）反汇编至警告点：0x169ea: 0x69e8 ldr r3, \[r3, #0x10\]；0x69ea bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x169ec](0x169ec.c) | `sp_usb::SPUsbManagerImpl::checkAoaModeSupport` | SPUsbManagerImpl：检查 AoaModeSupport。 | 已注释 | — |
-| [0x169fe](0x169fe.c) | `sp_usb::SPUsbManagerImpl::configAoaFeature` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016a04） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x169fe](0x169fe.c) | `sp_usb::SPUsbManagerImpl::configAoaFeature` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00016a04） 按原厂 ELF（Thumb）反汇编至警告点：0x16a04: 0x6a02 ldr r3, \[r3, #0x14\]；0x6a04 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16a06](0x16a06.c) | `sp_usb::SPUsbManagerImpl::configAoaFeature` | 将调用转交给 configAoaFeature。 | 已注释 | — |
-| [0x16a18](0x16a18.c) | `sp_usb::SPUsbManagerImpl::configAoaTimeoutAction` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016a1e） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16a18](0x16a18.c) | `sp_usb::SPUsbManagerImpl::configAoaTimeoutAction` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00016a1e） 按原厂 ELF（Thumb）反汇编至警告点：0x16a1e: 0x6a1c ldr r3, \[r3, #0x1c\]；0x6a1e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16a20](0x16a20.c) | `sp_usb::SPUsbManagerImpl::configAoaTimeoutAction` | 将调用转交给 configAoaTimeoutAction。 | 已注释 | — |
-| [0x16a32](0x16a32.c) | `sp_usb::SPUsbManagerImpl::configAoaEnable` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016a38） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16a32](0x16a32.c) | `sp_usb::SPUsbManagerImpl::configAoaEnable` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00016a38） 按原厂 ELF（Thumb）反汇编至警告点：0x16a38: 0x6a36 ldr r3, \[r3, #0x20\]；0x6a38 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16a3a](0x16a3a.c) | `sp_usb::SPUsbManagerImpl::configAoaEnable` | 将调用转交给 configAoaEnable。 | 已注释 | — |
-| [0x16a4c](0x16a4c.c) | `sp_usb::SPUsbManagerImpl::aoaModeSwitchFilter` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016a52） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16a4c](0x16a4c.c) | `sp_usb::SPUsbManagerImpl::aoaModeSwitchFilter` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00016a52） 按原厂 ELF（Thumb）反汇编至警告点：0x16a52: 0x6a50 ldr r3, \[r3, #0x18\]；0x6a52 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16a54](0x16a54.c) | `sp_usb::SPUsbManagerImpl::aoaModeSwitchFilter` | 将调用转交给 aoaModeSwitchFilter。 | 已注释 | — |
-| [0x16a66](0x16a66.c) | `sp_usb::SPUsbManagerImpl::configAppleFunction` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016a6c） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16a66](0x16a66.c) | `sp_usb::SPUsbManagerImpl::configAppleFunction` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00016a6c） 按原厂 ELF（Thumb）反汇编至警告点：0x16a6c: 0x6a6a ldr r3, \[r3, #0x2c\]；0x6a6c bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16a6e](0x16a6e.c) | `sp_usb::SPUsbManagerImpl::configAppleFunction` | 将调用转交给 configAppleFunction。 | 已注释 | — |
-| [0x16a80](0x16a80.c) | `sp_usb::SPUsbManagerImpl::configUsbFunction` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016a86） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16a80](0x16a80.c) | `sp_usb::SPUsbManagerImpl::configUsbFunction` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00016a86） 按原厂 ELF（Thumb）反汇编至警告点：0x16a86: 0x6a84 ldr r3, \[r3, #0x30\]；0x6a86 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16a88](0x16a88.c) | `sp_usb::SPUsbManagerImpl::configUsbFunction` | 将调用转交给 configUsbFunction。 | 已注释 | — |
-| [0x16a9a](0x16a9a.c) | `sp_usb::SPUsbManagerImpl::configAppleIapNodeName` | 通过表中偏移 0x34 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016aa0） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16a9a](0x16a9a.c) | `sp_usb::SPUsbManagerImpl::configAppleIapNodeName` | 通过表中偏移 0x34 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00016aa0） 按原厂 ELF（Thumb）反汇编至警告点：0x16aa0: 0x6a9e ldr r3, \[r3, #0x34\]；0x6aa0 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16aa2](0x16aa2.c) | `sp_usb::SPUsbManagerImpl::configAppleIapNodeName` | 将调用转交给 configAppleIapNodeName。 | 已注释 | — |
-| [0x16ab4](0x16ab4.c) | `sp_usb::SPUsbManagerImpl::configAppleEanNodeName` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016aba） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16ab4](0x16ab4.c) | `sp_usb::SPUsbManagerImpl::configAppleEanNodeName` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00016aba） 按原厂 ELF（Thumb）反汇编至警告点：0x16aba: 0x6ab8 ldr r3, \[r3, #0x38\]；0x6aba bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16abc](0x16abc.c) | `sp_usb::SPUsbManagerImpl::configAppleEanNodeName` | 将调用转交给 configAppleEanNodeName。 | 已注释 | — |
-| [0x16ace](0x16ace.c) | `sp_usb::SPUsbManagerImpl::configAppleEanStringName` | 通过表中偏移 0x48 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016ad4） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16ace](0x16ace.c) | `sp_usb::SPUsbManagerImpl::configAppleEanStringName` | 通过表中偏移 0x48 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00016ad4） 按原厂 ELF（Thumb）反汇编至警告点：0x16ad4: 0x6ad2 ldr r3, \[r3, #0x48\]；0x6ad4 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16ad6](0x16ad6.c) | `sp_usb::SPUsbManagerImpl::configAppleEanStringName` | 将调用转交给 configAppleEanStringName。 | 已注释 | — |
-| [0x16ae8](0x16ae8.c) | `sp_usb::SPUsbManagerImpl::setAutoAppleRoleSwitch` | SPUsbManagerImpl：设置 AutoAppleRoleSwitch。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016aee） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16ae8](0x16ae8.c) | `sp_usb::SPUsbManagerImpl::setAutoAppleRoleSwitch` | SPUsbManagerImpl：设置 AutoAppleRoleSwitch。 | 已注释 | conditional 跳转目标未完全恢复（0x00016aee） 按原厂 ELF（Thumb）反汇编至警告点：0x16aee: 0x6aec ldr r3, \[r3, #0x3c\]；0x6aee bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16af0](0x16af0.c) | `sp_usb::SPUsbManagerImpl::setAutoAppleRoleSwitch` | SPUsbManagerImpl：设置 AutoAppleRoleSwitch。 | 已注释 | — |
-| [0x16b02](0x16b02.c) | `sp_usb::SPUsbManagerImpl::appleRoleSwitch` | 通过表中偏移 0x40 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016b08） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16b02](0x16b02.c) | `sp_usb::SPUsbManagerImpl::appleRoleSwitch` | 通过表中偏移 0x40 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00016b08） 按原厂 ELF（Thumb）反汇编至警告点：0x16b08: 0x6b06 ldr r3, \[r3, #0x40\]；0x6b08 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16b0a](0x16b0a.c) | `sp_usb::SPUsbManagerImpl::appleRoleSwitch` | 将调用转交给 appleRoleSwitch。 | 已注释 | — |
-| [0x16b1c](0x16b1c.c) | `sp_usb::SPUsbManagerImpl::isAppleCarplaySupport` | 通过表中偏移 0x44 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016b22） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16b1c](0x16b1c.c) | `sp_usb::SPUsbManagerImpl::isAppleCarplaySupport` | 通过表中偏移 0x44 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00016b22） 按原厂 ELF（Thumb）反汇编至警告点：0x16b22: 0x6b20 ldr r3, \[r3, #0x44\]；0x6b22 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16b24](0x16b24.c) | `sp_usb::SPUsbManagerImpl::isAppleCarplaySupport` | 将调用转交给 isAppleCarplaySupport。 | 已注释 | — |
-| [0x16b36](0x16b36.c) | `sp_usb::SPUsbManagerImpl::requestHiCarNcmSwitch` | 通过表中偏移 0x4c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016b44） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16b36](0x16b36.c) | `sp_usb::SPUsbManagerImpl::requestHiCarNcmSwitch` | 通过表中偏移 0x4c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00016b44） 按原厂 ELF（Thumb）反汇编至警告点：0x16b44: 0x6b3c ldr r4, \[r4, #0x4c\]；0x6b3e mov ip, r4；0x6b44 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16b46](0x16b46.c) | `sp_usb::SPUsbManagerImpl::requestHiCarNcmSwitch` | 实现 requestHiCarNcmSwitch：处理相关业务逻辑；调用 sp\_usb::SPUsbManagerImpl::requestHiCarNcmSwitch，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x16b58](0x16b58.c) | `sp_usb::SPUsbManagerImpl::getUsbSerialNumber[abi:cxx11]` | 实现 getUsbSerialNumber\[abi:cxx11\]：查询、读取或获取所需数据；调用 sp\_usb::SPUsbManagerImpl::getUsbSerialNumber\_abi\_cxx11\_，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x16b68](0x16b68.c) | `sp_usb::SPUsbManagerImpl::getUsbSerialNumber[abi:cxx11]` | 将调用转交给 getUsbSerialNumber\_abi\_cxx11\_。 | 已注释 | — |
-| [0x16b7a](0x16b7a.c) | `sp_usb::SPUsbManagerImpl::reset` | 通过表中偏移 0x58 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016b80） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16b7a](0x16b7a.c) | `sp_usb::SPUsbManagerImpl::reset` | 通过表中偏移 0x58 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00016b80） 按原厂 ELF（Thumb）反汇编至警告点：0x16b80: 0x6b7e ldr r3, \[r3, #0x58\]；0x6b80 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16b82](0x16b82.c) | `sp_usb::SPUsbManagerImpl::reset` | 将调用转交给 reset。 | 已注释 | — |
-| [0x16b94](0x16b94.c) | `sp_usb::SPUsbManagerImpl::power` | 通过表中偏移 0x54 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016b9a） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16b94](0x16b94.c) | `sp_usb::SPUsbManagerImpl::power` | 通过表中偏移 0x54 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00016b9a） 按原厂 ELF（Thumb）反汇编至警告点：0x16b9a: 0x6b98 ldr r3, \[r3, #0x54\]；0x6b9a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16b9c](0x16b9c.c) | `sp_usb::SPUsbManagerImpl::power` | 将调用转交给 power。 | 已注释 | — |
-| [0x16bae](0x16bae.c) | `sp_usb::SPUsbManagerImpl::getUsbDeviceCount` | 通过表中偏移 0x5c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016bb4） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16bae](0x16bae.c) | `sp_usb::SPUsbManagerImpl::getUsbDeviceCount` | 通过表中偏移 0x5c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00016bb4） 按原厂 ELF（Thumb）反汇编至警告点：0x16bb4: 0x6bb2 ldr r3, \[r3, #0x5c\]；0x6bb4 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16bb6](0x16bb6.c) | `sp_usb::SPUsbManagerImpl::getUsbDeviceCount` | 将调用转交给 getUsbDeviceCount。 | 已注释 | — |
-| [0x16bc8](0x16bc8.c) | `sp_usb::SPUsbManagerImpl::setUsbTestMode` | SPUsbManagerImpl：设置 UsbTestMode。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016bce） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16bc8](0x16bc8.c) | `sp_usb::SPUsbManagerImpl::setUsbTestMode` | SPUsbManagerImpl：设置 UsbTestMode。 | 已注释 | conditional 跳转目标未完全恢复（0x00016bce） 按原厂 ELF（Thumb）反汇编至警告点：0x16bce: 0x6bcc ldr r3, \[r3, #0x70\]；0x6bce bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16bd0](0x16bd0.c) | `sp_usb::SPUsbManagerImpl::setUsbTestMode` | SPUsbManagerImpl：设置 UsbTestMode。 | 已注释 | — |
-| [0x16be2](0x16be2.c) | `sp_usb::SPUsbManagerImpl::setUsbBcMode` | SPUsbManagerImpl：设置 UsbBcMode。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016be8） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16be2](0x16be2.c) | `sp_usb::SPUsbManagerImpl::setUsbBcMode` | SPUsbManagerImpl：设置 UsbBcMode。 | 已注释 | conditional 跳转目标未完全恢复（0x00016be8） 按原厂 ELF（Thumb）反汇编至警告点：0x16be8: 0x6be6 ldr r3, \[r3, #0x74\]；0x6be8 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16bea](0x16bea.c) | `sp_usb::SPUsbManagerImpl::setUsbBcMode` | SPUsbManagerImpl：设置 UsbBcMode。 | 已注释 | — |
-| [0x16bfc](0x16bfc.c) | `sp_usb::SPUsbManagerImpl::getUsbBcMode` | 通过表中偏移 0x78 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016c02） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16bfc](0x16bfc.c) | `sp_usb::SPUsbManagerImpl::getUsbBcMode` | 通过表中偏移 0x78 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00016c02） 按原厂 ELF（Thumb）反汇编至警告点：0x16c02: 0x6c00 ldr r3, \[r3, #0x78\]；0x6c02 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16c04](0x16c04.c) | `sp_usb::SPUsbManagerImpl::getUsbBcMode` | 将调用转交给 getUsbBcMode。 | 已注释 | — |
-| [0x16c16](0x16c16.c) | `sp_usb::SPUsbManagerImpl::setMaxHubTier` | SPUsbManagerImpl：设置 MaxHubTier。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016c1c） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16c16](0x16c16.c) | `sp_usb::SPUsbManagerImpl::setMaxHubTier` | SPUsbManagerImpl：设置 MaxHubTier。 | 已注释 | conditional 跳转目标未完全恢复（0x00016c1c） 按原厂 ELF（Thumb）反汇编至警告点：0x16c1c: 0x6c1a ldr r3, \[r3, #0x7c\]；0x6c1c bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16c1e](0x16c1e.c) | `sp_usb::SPUsbManagerImpl::setMaxHubTier` | SPUsbManagerImpl：设置 MaxHubTier。 | 已注释 | — |
-| [0x16c30](0x16c30.c) | `sp_usb::SPUsbManagerImpl::addSupportClass` | SPUsbManagerImpl：添加 SupportClass。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016c38） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16c30](0x16c30.c) | `sp_usb::SPUsbManagerImpl::addSupportClass` | SPUsbManagerImpl：添加 SupportClass。 | 已注释 | conditional 跳转目标未完全恢复（0x00016c38） 按原厂 ELF（Thumb）反汇编至警告点：0x16c38: 0x6c34 ldr.w r3, \[r3, #0x80\]；0x6c38 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16c3a](0x16c3a.c) | `sp_usb::SPUsbManagerImpl::addSupportClass` | SPUsbManagerImpl：添加 SupportClass。 | 已注释 | — |
-| [0x16c4c](0x16c4c.c) | `sp_usb::SPUsbManagerImpl::removeSupportClass` | SPUsbManagerImpl：移除 SupportClass。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016c54） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16c4c](0x16c4c.c) | `sp_usb::SPUsbManagerImpl::removeSupportClass` | SPUsbManagerImpl：移除 SupportClass。 | 已注释 | conditional 跳转目标未完全恢复（0x00016c54） 按原厂 ELF（Thumb）反汇编至警告点：0x16c54: 0x6c50 ldr.w r3, \[r3, #0x84\]；0x6c54 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16c56](0x16c56.c) | `sp_usb::SPUsbManagerImpl::removeSupportClass` | SPUsbManagerImpl：移除 SupportClass。 | 已注释 | — |
-| [0x16c68](0x16c68.c) | `sp_usb::SPUsbManagerImpl::setUsbCertification` | SPUsbManagerImpl：设置 UsbCertification。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016c70） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16c68](0x16c68.c) | `sp_usb::SPUsbManagerImpl::setUsbCertification` | SPUsbManagerImpl：设置 UsbCertification。 | 已注释 | conditional 跳转目标未完全恢复（0x00016c70） 按原厂 ELF（Thumb）反汇编至警告点：0x16c70: 0x6c6c ldr.w r3, \[r3, #0x88\]；0x6c70 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16c72](0x16c72.c) | `sp_usb::SPUsbManagerImpl::setUsbCertification` | SPUsbManagerImpl：设置 UsbCertification。 | 已注释 | — |
-| [0x16c84](0x16c84.c) | `sp_usb::SPUsbManagerImpl::getUsbCertificationSetting` | 通过表中偏移 0x8c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016c8c） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16c84](0x16c84.c) | `sp_usb::SPUsbManagerImpl::getUsbCertificationSetting` | 通过表中偏移 0x8c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00016c8c） 按原厂 ELF（Thumb）反汇编至警告点：0x16c8c: 0x6c88 ldr.w r3, \[r3, #0x8c\]；0x6c8c bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16c8e](0x16c8e.c) | `sp_usb::SPUsbManagerImpl::getUsbCertificationSetting` | 将调用转交给 getUsbCertificationSetting。 | 已注释 | — |
-| [0x16ca0](0x16ca0.c) | `sp_usb::SPUsbManagerImpl::usbDeviceIsActived` | 通过表中偏移 100 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016ca6） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16ca0](0x16ca0.c) | `sp_usb::SPUsbManagerImpl::usbDeviceIsActived` | 通过表中偏移 100 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00016ca6） 按原厂 ELF（Thumb）反汇编至警告点：0x16ca6: 0x6ca4 ldr r3, \[r3, #0x64\]；0x6ca6 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16ca8](0x16ca8.c) | `sp_usb::SPUsbManagerImpl::usbDeviceIsActived` | 将调用转交给 usbDeviceIsActived。 | 已注释 | — |
-| [0x16cba](0x16cba.c) | `sp_usb::SPUsbManagerImpl::configMessageEvent` | 通过表中偏移 0x6c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016cc0） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x16cba](0x16cba.c) | `sp_usb::SPUsbManagerImpl::configMessageEvent` | 通过表中偏移 0x6c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00016cc0） 按原厂 ELF（Thumb）反汇编至警告点：0x16cc0: 0x6cbe ldr r3, \[r3, #0x6c\]；0x6cc0 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16cc2](0x16cc2.c) | `sp_usb::SPUsbManagerImpl::configMessageEvent` | 将调用转交给 configMessageEvent。 | 已注释 | — |
 | [0x16cd4](0x16cd4.c) | `sp_usb::SPUsbManagerImpl::getVersion` | 实现 getVersion：查询、读取或获取所需数据；调用 sp\_usb::SPUsbManagerImpl::getVersion、android::String8::\~String8，使用字符串 "2.9"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x16d10](0x16d10.c) | `sp_usb::SPUsbManagerImpl::getVersion` | 将调用转交给 getVersion。 | 已注释 | — |
@@ -161,7 +161,7 @@
 | [0x16eec](0x16eec.c) | `sp_usb::SPUsbHostCallBack::SPUsbHostCallBack` | 构造 SPUsbHostCallBack 对象。 | 已注释 | — |
 | [0x16f04](0x16f04.c) | `sp_usb::SPUsbHostCallBack::~SPUsbHostCallBack` | 析构 SPUsbHostCallBack 对象。 | 已注释 | — |
 | [0x16f06](0x16f06.c) | `sp_usb::SPUsbHostCallBack::~SPUsbHostCallBack` | 析构 SPUsbHostCallBack 对象。 | 已注释 | — |
-| [0x16f1c](0x16f1c.c) | `sp_usb::SPUsbManager::ReleaseInstance` | 实现 ReleaseInstance：中止执行流程或报告断言失败；调用 sp\_usb::SPUsbManager::ReleaseInstance、\_\_dynamic\_cast、\_\_assert\_fail，使用字符串 "instance"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00016f6c） .text Thumb，入口 ldr r3, \[pc, #0x50\]。核对间接跳转目标及返回寄存器 |
+| [0x16f1c](0x16f1c.c) | `sp_usb::SPUsbManager::ReleaseInstance` | 实现 ReleaseInstance：中止执行流程或报告断言失败；调用 sp\_usb::SPUsbManager::ReleaseInstance、\_\_dynamic\_cast、\_\_assert\_fail，使用字符串 "instance"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00016f6c） 按原厂 ELF（Thumb）反汇编至警告点：0x16f6c: 0x6f62 ldr.w r3, \[r3, #0xa0\]；0x6f6c bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16f94](0x16f94.c) | `android::sp<usb::UsbHostNotifierItf>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x16fb0](0x16fb0.c) | `sp_usb::SPUsbManagerImpl::RegisterCallback` | 实现 RegisterCallback：中止执行流程或报告断言失败；调用 sp\_usb::SPUsbManagerImpl::RegisterCallback、\_\_assert\_fail、operator\_new、SPUsbHostCallbackWapper::SPUsbHostCallbackWapper、android::RefBase::incStrong，使用字符串 "cbObj"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x17080](0x17080.c) | `sp_usb::SPUsbManagerImpl::RegisterCallback` | 将调用转交给 RegisterCallback。 | 已注释 | — |

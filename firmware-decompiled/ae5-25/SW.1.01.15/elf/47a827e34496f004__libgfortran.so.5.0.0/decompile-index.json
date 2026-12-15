@@ -17005,8 +17005,8 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "指令边界重叠（0x000a5c0c）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x104]。从分支源核对重叠指令",
+      "flow_status": "misidentified",
+      "flow_evidence": "按原厂 ELF 反汇编：有效代码在 0xa5c06 blx 0x219ec（noreturn 错误处理）后于 0xa5c0a 的 nop 结束；0xa5c0c 起为字面量池（de ec 01 00 56 ee 01 00 2c ee 01 00），Ghidra 将其按 Thumb 解码为重叠指令并发出边界警告。函数无间接跳转，警告为边界/数据误识别。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 at、_gfortran_random_seed_i4、_gfortran_runtime_error、_gfortran_runtime_error_at、coprocessor_loadlong；使用字符串 \"Integer overflow when calculating the amount …\"；并访问全局量 DAT_000c47ec"
     },
@@ -17293,8 +17293,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000a8796）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0xa8796: 0x98788 ldr r5, [r4, #0xc]；0x98790 mov ip, r5；0x98796 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000a863c；根据条件分支处理；读写参数对象字段"
     },
@@ -17528,8 +17528,8 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "跳转目标未完全恢复（0x000ab1ac）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0xab1ac: 0x9b198 pop {r4, r5, r6, pc}；0x9b1a0 mov r3, r5；0x9b1ac bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 munmap、__errno_location；使用字符串 \"munmap\"；根据条件分支处理"
     },

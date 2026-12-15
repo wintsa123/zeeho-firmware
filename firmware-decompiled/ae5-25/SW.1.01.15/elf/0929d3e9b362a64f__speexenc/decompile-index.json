@@ -860,8 +860,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0000d988）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text ARM，入口 cmp r1, #0。核对非连续块和共享尾段",
+      "flow_status": "misidentified",
+      "flow_evidence": "警告地址 0xd988 不在本函数范围 [0xd940, 0xd948) 内，位于相邻/被调函数；该 WARNING 是 Ghidra 的跨函数回显，本入口无可对应的指令。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 raise、LZCOUNT；根据条件分支处理；返回处理结果"
     },
@@ -875,8 +875,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0000d988）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text ARM，入口 eor ip, r0, r1。核对间接跳转目标及返回寄存器",
+      "flow_status": "resolved",
+      "flow_evidence": "按原厂 ELF（ARM）由 0xd988 的 ADDNE PC 和索引乘 3 后左移 2 的公式恢复 32 个静态分派目标：0xd990+k*0xc（k=0..31，首 0xd990、末 0xdb04）；均在本函数范围内且每个 12 字节块可独立解码为 cmp/adc/subhs 的移位除法步进体。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 LZCOUNT；根据条件分支处理；返回处理结果"
     },

@@ -1388,8 +1388,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0000cb48）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text ARM，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器",
+      "flow_status": "resolved",
+      "flow_evidence": "按原厂 ELF（ARM）由 0xcb48 的 ADDNE PC 和索引乘 3 后左移 2 的公式恢复 32 个静态分派目标：0xcb50+k*0xc（k=0..31，首 0xcb50、末 0xccc4）；均在本函数范围内且每个 12 字节块可独立解码为 cmp/adc/subhs 的移位除法步进体。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 raise、LZCOUNT；根据条件分支处理；读写参数对象字段"
     },

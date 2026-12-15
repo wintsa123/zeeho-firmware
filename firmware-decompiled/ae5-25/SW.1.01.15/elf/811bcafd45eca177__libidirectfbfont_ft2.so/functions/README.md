@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 47 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 47 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 1 · 剩余疑点 0
 
 建议从 0x10dd0 → 0x10ddc → 0x10f34 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -61,5 +61,5 @@
 | [0x12188](0x12188.c) | `FUN_00012188` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread\_mutex\_lock、FT\_Load\_Glyph、FT\_Render\_Glyph、pthread\_mutex\_unlock、VectorSignedToFloat，使用字符串 "DirectFB/FontFT2: Could not render glyph for …"，并访问全局量 DAT\_000240cc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x122fc](0x122fc.c) | `FUN_000122fc` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 pthread\_mutex\_lock、FT\_Init\_FreeType、pthread\_mutex\_unlock、direct\_messages\_error，使用字符串 "DirectFB/FontFT2: Initialization of the FreeT…"，并访问全局量 DAT\_000240cc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x12374](0x12374.c) | `FUN_00012374` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_000122fc、pthread\_mutex\_lock、FT\_New\_Memory\_Face、pthread\_mutex\_unlock、direct\_messages\_error，使用字符串 "DirectFB/FontFT2: Face %d from font file \`%s\\…"，并访问全局量 DAT\_000240cc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x129d8](0x129d8.c) | `FUN_000129d8` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00012a20，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00012a18） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
+| [0x129d8](0x129d8.c) | `FUN_000129d8` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00012a20，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x00012a18） 按原厂 ELF（Thumb）由 0x12a0e 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x12a20+k\*0x10（k=0..31，首 0x12a20、末 0x12c10）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0x12c94](0x12c94.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

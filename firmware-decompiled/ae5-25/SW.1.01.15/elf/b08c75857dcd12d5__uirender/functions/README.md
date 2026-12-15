@@ -54,6 +54,6 @@
 | [0x11508](0x11508.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1150c](0x1150c.c) | `FUN_0001150c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 block、puts、builtin\_strncpy、operator\_new、DataMemoryBarrier，使用字符串 "Error: mH264Playback is NULL"，并访问全局量 PTR\_LAB\_000117f4\_1\_00021e38，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x11830](0x11830.c) | `FUN_00011830` | 内部函数：作为内部辅助例程执行数据处理；调用 puts、video::SPVideoUiRender::destroy，使用字符串 "taked"，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x11878](0x11878.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release` | \_Sp\_counted\_base：释放一次共享引用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000118d6） .text Thumb，入口 ldr r3, \[pc, #0x6c\]。核对间接跳转目标及返回寄存器 |
+| [0x11878](0x11878.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release` | \_Sp\_counted\_base：释放一次共享引用。 | 已注释 | conditional 跳转目标未完全恢复（0x000118d6） 按原厂 ELF（Thumb）反汇编至警告点：0x118d6: 0x118d4 ldr r3, \[r3, #0xc\]；0x118d6 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x118f0](0x118f0.c) | `FUN_000118f0` | 内部函数：作为内部辅助例程执行数据处理；调用 \_DT\_INIT，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x11934](0x11934.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

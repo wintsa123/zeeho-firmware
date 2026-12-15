@@ -46,9 +46,9 @@
 | [0x10edc](0x10edc.c) | `_FINI_0` | ELF 退出清理，0x270f0 标记非零时直接返回，否则调用 0x10e8c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x10ef4](0x10ef4.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10ef8](0x10ef8.c) | `FUN_00010ef8` | 内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 AudioCreator::createAudioSourceSetting、strcmp、strtol、printf、puts，使用字符串 "front"，并访问全局量 LAB\_00010f5a，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x115fc](0x115fc.c) | `FUN_000115fc` | 内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 AudioCreator::createAudioCodecSetting、strcmp、puts，使用字符串 "poweron"，并访问全局量 LAB\_0001163e，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00011648） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x115fc](0x115fc.c) | `FUN_000115fc` | 内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 AudioCreator::createAudioCodecSetting、strcmp、puts，使用字符串 "poweron"，并访问全局量 LAB\_0001163e，根据条件分支处理。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00011648） 按原厂 ELF（Thumb）反汇编至警告点：0x11648: 0x11646 ldr r3, \[r3, #4\]；0x11648 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1172c](0x1172c.c) | `FUN_0001172c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 AudioCreator::createAudioMixerSetting、strcmp、strtol、strtod、printf，使用字符串 "upmix"，并访问全局量 LAB\_00011848，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x11a08](0x11a08.c) | `FUN_00011a08` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 AudioCreator::createAudioMicSetting、strcmp、strtof、printf、puts，使用字符串 "uplink"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00011a48） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x11a08](0x11a08.c) | `FUN_00011a08` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 AudioCreator::createAudioMicSetting、strcmp、strtof、printf、puts，使用字符串 "uplink"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00011a48） 按原厂 ELF（Thumb）反汇编至警告点：0x11a48: 0x11a46 ldr r3, \[r3, #4\]；0x11a48 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x11a8c](0x11a8c.c) | `FUN_00011a8c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 AudioCreator::createAudioToolSetting、puts、strcmp、memset、printf，使用字符串 "tool is null"，并访问全局量 LAB\_00011af8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x14d00](0x14d00.c) | `FUN_00014d00` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strcmp、printf，使用字符串 "found %s "，并访问全局量 DAT\_0002709c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x14dc0](0x14dc0.c) | `FUN_00014dc0` | 内部函数：作为内部辅助例程执行数据处理；调用 \_DT\_INIT，包含循环遍历。 | 已确认（静态）、重点复核 | — |

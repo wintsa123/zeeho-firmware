@@ -75,10 +75,10 @@
 | [0x11d1c](0x11d1c.c) | `FUN_00011d1c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 fputc、fwrite、buffered、time、alternative，使用字符串 "NAME "。 | 已确认（静态）、重点复核 | — |
 | [0x120b0](0x120b0.c) | `FUN_000120b0` | 内部函数：作为内部辅助例程执行数据处理；调用 fputc、fwrite，使用字符串 "NAME "。 | 已确认（静态）、重点复核 | — |
 | [0x15e14](0x15e14.c) | `FUN_00015e14` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fputc、fwrite、is、fprintf、operator\_delete，使用字符串 "NAME "，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
-| [0x17ce8](0x17ce8.c) | `AudioAppSetting::setLoudness` | AudioAppSetting：设置 Loudness。 | 已注释 | unresolved 跳转目标未完全恢复（0x00017cee） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
-| [0x17cf0](0x17cf0.c) | `AudioAppSetting::getLoudness` | 通过表中偏移 0xe0 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00017cf6） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
-| [0x17d28](0x17d28.c) | `AudioSourceSetting::setInputMuxPin` | AudioSourceSetting：设置 InputMuxPin。 | 已注释 | unresolved 跳转目标未完全恢复（0x00017d2e） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
-| [0x17d30](0x17d30.c) | `AudioSourceSetting::getInputMuxPin` | 通过表中偏移 0x98 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00017d36） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x17ce8](0x17ce8.c) | `AudioAppSetting::setLoudness` | AudioAppSetting：设置 Loudness。 | 已注释 | conditional 跳转目标未完全恢复（0x00017cee） 按原厂 ELF（Thumb）反汇编至警告点：0x17cee: 0x17cea ldr.w r3, \[r3, #0xdc\]；0x17cee bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x17cf0](0x17cf0.c) | `AudioAppSetting::getLoudness` | 通过表中偏移 0xe0 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00017cf6） 按原厂 ELF（Thumb）反汇编至警告点：0x17cf6: 0x17cf2 ldr.w r3, \[r3, #0xe0\]；0x17cf6 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x17d28](0x17d28.c) | `AudioSourceSetting::setInputMuxPin` | AudioSourceSetting：设置 InputMuxPin。 | 已注释 | conditional 跳转目标未完全恢复（0x00017d2e） 按原厂 ELF（Thumb）反汇编至警告点：0x17d2e: 0x17d2a ldr.w r3, \[r3, #0x94\]；0x17d2e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x17d30](0x17d30.c) | `AudioSourceSetting::getInputMuxPin` | 通过表中偏移 0x98 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00017d36） 按原厂 ELF（Thumb）反汇编至警告点：0x17d36: 0x17d32 ldr.w r3, \[r3, #0x98\]；0x17d36 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x17d3c](0x17d3c.c) | `FUN_00017d3c` | 内部函数：作为内部辅助例程执行数据处理；调用 operator\_delete，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x17d70](0x17d70.c) | `FUN_00017d70` | 内部函数：作为内部辅助例程执行数据处理；调用 \_DT\_INIT，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x17db4](0x17db4.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

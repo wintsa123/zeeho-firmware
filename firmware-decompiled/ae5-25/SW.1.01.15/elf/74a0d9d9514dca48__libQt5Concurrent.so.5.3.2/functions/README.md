@@ -61,7 +61,7 @@
 | [0x11a76](0x11a76.c) | `QtConcurrent::ThreadEngineBase::ThreadEngineBase` | 构造 ThreadEngineBase 对象。 | 已注释 | — |
 | [0x11ac4](0x11ac4.c) | `QtConcurrent::ThreadEngineBase::~ThreadEngineBase` | 析构 ThreadEngineBase 对象。 | 已注释 | — |
 | [0x11af0](0x11af0.c) | `QtConcurrent::ThreadEngineBase::~ThreadEngineBase` | 析构 ThreadEngineBase 对象。 | 已注释 | — |
-| [0x11b02](0x11b02.c) | `QtConcurrent::ThreadEngineBase::startSingleThreaded` | ThreadEngineBase：启动 SingleThreaded。 | 已注释 | unresolved 跳转目标未完全恢复（0x00011b22） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x11b02](0x11b02.c) | `QtConcurrent::ThreadEngineBase::startSingleThreaded` | ThreadEngineBase：启动 SingleThreaded。 | 已注释 | conditional 跳转目标未完全恢复（0x00011b22） 按原厂 ELF（Thumb）反汇编至警告点：0x11b22: 0x1b20 ldr r3, \[r3, #0x10\]；0x1b22 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x11b24](0x11b24.c) | `QtConcurrent::ThreadEngineBase::isCanceled` | 实现 isCanceled：检查条件或比较数据并返回判断结果；调用 QtConcurrent::ThreadEngineBase::isCanceled、QFutureInterfaceBase::isCanceled，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x11b2e](0x11b2e.c) | `QtConcurrent::ThreadEngineBase::waitForResume` | 实现 waitForResume：执行同步、等待或加解锁操作；调用 QtConcurrent::ThreadEngineBase::waitForResume、QFutureInterfaceBase::waitForResume，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x11b38](0x11b38.c) | `QtConcurrent::ThreadEngineBase::isProgressReportingEnabled` | ThreadEngineBase：判断是否为 ProgressReportingEnabled。 | 已注释 | — |
@@ -74,7 +74,7 @@
 | [0x11bd6](0x11bd6.c) | `QtConcurrent::ThreadEngineBase::startThreadInternal` | ThreadEngineBase：启动 ThreadInternal。 | 已注释 | — |
 | [0x11c04](0x11c04.c) | `QtConcurrent::ThreadEngineBase::startThread` | ThreadEngineBase：启动 Thread。 | 已注释 | — |
 | [0x11c08](0x11c08.c) | `QtConcurrent::ThreadEngineBase::startThreads` | ThreadEngineBase：启动 Threads。 | 已注释 | — |
-| [0x11c22](0x11c22.c) | `QtConcurrent::ThreadEngineBase::threadExit` | 实现 threadExit：处理相关业务逻辑；调用 QtConcurrent::ThreadEngineBase::threadExit、FUN\_00011b88，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00011c3c） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x11c22](0x11c22.c) | `QtConcurrent::ThreadEngineBase::threadExit` | 实现 threadExit：处理相关业务逻辑；调用 QtConcurrent::ThreadEngineBase::threadExit、FUN\_00011b88，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00011c3c） 按原厂 ELF（Thumb）反汇编至警告点：0x11c3c: 0x1c3a ldr r3, \[r3, #0x20\]；0x1c3c bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x11c40](0x11c40.c) | `FUN_00011c40` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN\_00011e0c、QSemaphore::acquire，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x11c90](0x11c90.c) | `QtConcurrent::ThreadEngineBase::threadThrottleExit` | 实现 threadThrottleExit：处理相关业务逻辑；调用 QtConcurrent::ThreadEngineBase::threadThrottleExit、FUN\_00011e0c，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x11c94](0x11c94.c) | `QtConcurrent::ThreadEngineBase::startBlocking` | ThreadEngineBase：启动 Blocking。 | 已注释 | — |

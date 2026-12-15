@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 4,666 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 4,666 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 1 · 剩余疑点 0
 
 建议从 0x102b0 → 0x102e8 → 0x102f0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -4590,7 +4590,7 @@
 | [0x10feb8](0x10feb8.c) | `rtw_btc_ext_chip_new_tdma` | 实现 rtw\_btc\_ext\_chip\_new\_tdma：初始化、分配或创建对象并建立所需关联；调用 rtw\_btc\_action\_rf4ce\_new\_tdma，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x10fecc](0x10fecc.c) | `FUN_0010fecc` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 snprintf、s、printk、FUN\_0010e528、FUN\_0010ed2c，使用字符串 "\[BTCoex\], %s() "，并访问全局量 LAB\_00110008，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x11001c](0x11001c.c) | `FUN_0011001c` | 内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 snprintf、s、printk、FUN\_0010ed2c、FUN\_0010e528，使用字符串 "\[BTCoex\], %s() "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x110130](0x110130.c) | `FUN_00110130` | 内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 block、snprintf、s、printk、FUN\_0010d8d6，使用字符串 "\[BTCoex\], %s(): reason = %d "，并访问全局量 LAB\_001103e6，按多分支选择处理路径。 | 已确认（静态）、重点复核 | unresolved 存在坏指令警告，无显式停止 .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
+| [0x110130](0x110130.c) | `FUN_00110130` | 内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 block、snprintf、s、printk、FUN\_0010d8d6，使用字符串 "\[BTCoex\], %s(): reason = %d "，并访问全局量 LAB\_001103e6，按多分支选择处理路径。 | 已确认（静态）、重点复核 | resolved 存在坏指令警告，无显式停止 先修正 ET\_REL 映射（Ghidra image\_base+0x28 对应 .text 文件偏移 0x58，地址换算为 file=addr-image\_base+0x30）再核对：函数内 2 个 TBB（0x1102e8、0x110332）、1 个 TBH（0x110742）及 1 个绝对地址表（0x1125dc，R\_ARM\_ABS32 槽）均逐项恢复，所有目标在 0x110130–0x1126c6 内且可解码；可达 2,998 条指令无非法解码，最大地址 0x1126c2 紧邻下一函数；0xbf00f024 在模块外，属误报。 |
 | [0x1126c6](0x1126c6.c) | `rtw_btc_ex_power_on_setting` | 实现 rtw\_btc\_ex\_power\_on\_setting：处理相关业务逻辑；调用 snprintf、s、printk、FUN\_0010d8d6、FUN\_0010ed2c，使用字符串 "\[BTCoex\], %s() "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x112784](0x112784.c) | `rtw_btc_ex_pre_load_firmware` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x112786](0x112786.c) | `rtw_btc_ex_init_hw_config` | 将调用转交给 FUN\_0010f4b4，不传入参数。 | 已注释 | — |

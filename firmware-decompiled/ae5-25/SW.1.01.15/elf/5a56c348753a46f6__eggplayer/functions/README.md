@@ -66,6 +66,6 @@
 | [0x11904](0x11904.c) | `FUN_00011904` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 msgrcv、printf，使用字符串 "data.text:%s "，并访问全局量 DAT\_003230dc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1198c](0x1198c.c) | `FUN_0001198c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 builtin\_strncpy、msgsnd、puts、printf，使用字符串 "playfinished"，并访问全局量 DAT\_003230dc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x119f0](0x119f0.c) | `FUN_000119f0` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 block、puts、builtin\_strncpy、operator\_new、DataMemoryBarrier，使用字符串 "Error: mH264Playback is NULL"，并访问全局量 PTR\_LAB\_00011cd8\_1\_00022e38，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x11d9c](0x11d9c.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release` | \_Sp\_counted\_base：释放一次共享引用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00011dfa） .text Thumb，入口 ldr r3, \[pc, #0x6c\]。核对间接跳转目标及返回寄存器 |
+| [0x11d9c](0x11d9c.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release` | \_Sp\_counted\_base：释放一次共享引用。 | 已注释 | conditional 跳转目标未完全恢复（0x00011dfa） 按原厂 ELF（Thumb）反汇编至警告点：0x11dfa: 0x11df8 ldr r3, \[r3, #0xc\]；0x11dfa bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x11e14](0x11e14.c) | `FUN_00011e14` | 内部函数：作为内部辅助例程执行数据处理；调用 \_DT\_INIT，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x11e58](0x11e58.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

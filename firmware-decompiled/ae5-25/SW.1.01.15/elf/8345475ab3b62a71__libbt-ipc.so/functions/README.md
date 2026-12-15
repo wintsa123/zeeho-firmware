@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 3,030 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 274 · 原始警告 24 · 已解释 0 · 剩余疑点 24
+正文 3,030 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 274 · 原始警告 24 · 已解释 4 · 剩余疑点 20
 
 建议从 0x30e38 → 0x30eac → 0x30ed8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -1094,11 +1094,11 @@
 | [0x30e28](0x30e28.c) | `HAL_Delay_Ms` | 将调用转交给 usleep。 | 已注释 | — |
 | [0x30e34](0x30e34.c) | `HAL_Delay_Us` | 调用 usleep 并返回其结果。 | 已注释 | — |
 | [0x30e38](0x30e38.c) | `HAL_System_Reset` | 记录系统复位原因到全局变量 bt\_thread\_dead 并输出调试日志的 HAL 复位接口。 | 已确认（静态）、重点复核 | — |
-| [0x30e68](0x30e68.c) | `HAL_Console_SendBytes` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00030e74） .text Thumb，入口 ldr r3, \[pc, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x30e68](0x30e68.c) | `HAL_Console_SendBytes` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00030e74） 按原厂 ELF（Thumb）反汇编至警告点：0x30e74: 0x20e72 ldr r3, \[r3, #0x20\]；0x20e74 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x30e80](0x30e80.c) | `HAL_Console_SendString` | 调用 strlen 计算字符串长度。 | 已注释 | — |
-| [0x30eac](0x30eac.c) | `HAL_HUART_Init` | 获取 host control 实例并调用其虚表初始化/启动回调完成 HUART 初始化。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00030ecc） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x30eac](0x30eac.c) | `HAL_HUART_Init` | 获取 host control 实例并调用其虚表初始化/启动回调完成 HUART 初始化。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00030ecc） 按原厂 ELF（Thumb）反汇编至警告点：0x30ecc: 0x20eca ldr r3, \[r3, #8\]；0x20ecc bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x30ed8](0x30ed8.c) | `HAL_BTCHIP_Enable` | 按开关参数控制蓝牙芯片使能：关闭时调用底层回调并延时，开启时轮询芯片检测直到就绪。 | 已确认（静态）、重点复核 | — |
-| [0x30f10](0x30f10.c) | `HAL_Init` | 初始化 HAL 全局实例，注册 NVM、BPIO、音频控制对象并调用各自初始化入口。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00030f58） .text Thumb，入口 ldr r3, \[pc, #0x48\]。核对间接跳转目标及返回寄存器 |
+| [0x30f10](0x30f10.c) | `HAL_Init` | 初始化 HAL 全局实例，注册 NVM、BPIO、音频控制对象并调用各自初始化入口。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00030f58） 按原厂 ELF（Thumb）反汇编至警告点：0x30f58: 0x20f56 ldr r3, \[r3, #8\]；0x20f58 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x31030](0x31030.c) | `FUN_00031030` | 将常用波特率数值映射为 termios 速率常量并设置串口输入/输出波特率。 | 已确认（静态）、重点复核 | — |
 | [0x31264](0x31264.c) | `FUN_00031264` | 向 host control FIFO 写入数据，余量不足时记录溢出并清空队列，随后使能发送处理流程。 | 已确认（静态）、重点复核 | — |
 | [0x31428](0x31428.c) | `FUN_00031428` | 设置蓝牙芯片串口波特率并用 clock\_gettime 统计耗时。 | 已确认（静态）、重点复核 | — |
@@ -1412,7 +1412,7 @@
 | [0x3c97c](0x3c97c.c) | `cmdQuerySWVer` | 查询软件版本命令：把全局配置中的版本字符串按 "&lt;版本&gt;,V6.2.8" 格式经 AT\_INDICATE(3) 输出。 | 已确认（静态）、重点复核 | — |
 | [0x3c9a8](0x3c9a8.c) | `cmdHFPQueryStatus` | HFP 状态查询命令：profile 未启用时输出 +HFPSTAT=0，否则查询 HFP sink 状态并输出，通话中通过 CLCC 号码生成 AT 指示。 | 已确认（静态）、重点复核 | — |
 | [0x3cb8c](0x3cb8c.c) | `AT_INDICATE_INIT_COMPLETE` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x3cb90](0x3cb90.c) | `AT_INDICATE_THREAD_DEAD` | 蓝牙线程异常终止时通过 mBTSrv\_ServiceCBK 通知服务层 BT\_ERROR(0x105) 与 RESET\_FINISHED(0x112) 两个事件。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0003cbe4） .text Thumb，入口 ldr r3, \[pc, #0x7c\]。核对间接跳转目标及返回寄存器 |
+| [0x3cb90](0x3cb90.c) | `AT_INDICATE_THREAD_DEAD` | 蓝牙线程异常终止时通过 mBTSrv\_ServiceCBK 通知服务层 BT\_ERROR(0x105) 与 RESET\_FINISHED(0x112) 两个事件。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0003cbe4） 按原厂 ELF（Thumb）反汇编至警告点：0x3cbe4: 0x2cbd8 ldr r3, \[r4\]；0x2cbe4 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x3cc50](0x3cc50.c) | `AT_INDICATE_STAT` | 蓝牙状态指示总入口：按指示编号把底层状态变化转换为配对的 AT 输出，并分发给服务层、GATT、RFCOMM、电话、音频等回调。 | 已确认（静态）、重点复核 | — |
 | [0x3da28](0x3da28.c) | `FUN_0003da28` | AT\_INDICATE\_STAT 的 LE GATT 断连分支：构造 0xf 类事件结构并经 mBTGattCbk 上报 GATT 断连后再调用 AT\_INDICATE 输出。 | 已确认（静态）、重点复核 | — |
 | [0x3e324](0x3e324.c) | `AT_INDICATE_CONN_NR` | 连接号指示定时器控制：param\_1 为 0 时取消 9 号消息，否则延迟 1000ms 重新投递 9 号消息。 | 已确认（静态）、重点复核 | — |
@@ -1485,7 +1485,7 @@
 | [0x408c4](0x408c4.c) | `app_get_paired_device_supported_profile` | 获取指定配对设备支持的 profile 掩码：查槽位映射后返回记录 +0xb4 的 16 位掩码。 | 已确认（静态）、重点复核 | — |
 | [0x408f4](0x408f4.c) | `app_check_paired_device_of_addr` | 按蓝牙地址查找已配对设备：顺序匹配 3 个配对槽位，返回 1-3 的序号并可选输出 profile 掩码。 | 已确认（静态）、重点复核 | — |
 | [0x40974](0x40974.c) | `app_next_paired_device_after_addr` | 按地址查找下一个可用配对设备：以给定地址为起点在 3 个槽位中轮转，找到支持指定 profile 的下一个配对项并更新地址。 | 已确认（静态）、重点复核 | — |
-| [0x409f0](0x409f0.c) | `app_refresh_paired_list` | 刷新配对列表：把参数转发给 BT TDL 单例实例的第 0x14 号方法（刷新配对列表回调）。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00040a06） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x409f0](0x409f0.c) | `app_refresh_paired_list` | 刷新配对列表：把参数转发给 BT TDL 单例实例的第 0x14 号方法（刷新配对列表回调）。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00040a06） 按原厂 ELF（Thumb）反汇编至警告点：0x40a06: 0x30a00 ldr r3, \[r3, #0x14\]；0x30a06 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x40a08](0x40a08.c) | `app_start_connector` | 启动连接器：若已有其他地址的连接器忙则拒绝，否则记录目标地址与要连接 profile 掩码并延迟发送 0x18 号消息。 | 已确认（静态）、重点复核 | — |
 | [0x40ac8](0x40ac8.c) | `app_poweron_reconnet_start` | 开机自动重连：蓝牙 profile(8) 启用时优先用配对设备发起连接，否则尝试 profile 0x20，未发起时若仍有挂起连接则延迟 3 秒重试。 | 已确认（静态）、重点复核 | — |
 | [0x40b5c](0x40b5c.c) | `app_stop_connector` | 停止连接器：清除指定 profile 掩码并取消相关 0x20/0x1f/0x18 消息，若仍有其他 profile 待连接则重新发起连接器。 | 已确认（静态）、重点复核 | — |
@@ -1494,7 +1494,7 @@
 | [0x40d7c](0x40d7c.c) | `app_disconnect_all_profiles` | 断开所有 profile 连接：停止连接器/链路，遍历已连接链表会话，对活动连接发起断开并在开启 removebond 时记录时间戳。 | 已确认（静态）、重点复核 | — |
 | [0x40da0](0x40da0.c) | `app_delete_paired_device_of_index` | 按序号删除配对设备：调用 BT TDL 删除对应槽位，必要时触发断开全部连接，并在 HFP 条件满足时延迟发送 0x14 号消息。 | 已确认（静态）、重点复核 | — |
 | [0x40e20](0x40e20.c) | `app_delete_paired_device_of_addr` | 按蓝牙地址删除配对设备：在 3 个配对槽位中匹配地址，找到后按其序号调用 app\_delete\_paired\_device\_of\_index。 | 已确认（静态）、重点复核 | — |
-| [0x40e94](0x40e94.c) | `app_send_data_packet` | 发送应用数据包：检查 3 号 FIFO 是否有数据/可写，然后写入待发送数据块。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00040eb8） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x40e94](0x40e94.c) | `app_send_data_packet` | 发送应用数据包：检查 3 号 FIFO 是否有数据/可写，然后写入待发送数据块。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00040eb8） 按原厂 ELF（Thumb）反汇编至警告点：0x40eb8: 0x30eb4 ldr r3, \[r0, #0x18\]；0x30eb8 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x40ebc](0x40ebc.c) | `app_handle_air_cmd_request` | 处理空中 AT 引擎命令请求：识别 "$OpenFscAtEngine$" 并回送 "$OK,Opened$"。 | 已确认（静态）、重点复核 | — |
 | [0x40ef4](0x40ef4.c) | `le_advertise_report_handle` | 处理 LE 广播报告：解析传统/扩展广播包的地址、事件类型、RSSI 与厂商数据，按地址过滤缓存匹配，再调用 AT\_INDICATE\_LE\_SCAN\_RESULT 上报扫描结果。 | 已确认（静态）、重点复核 | — |
 | [0x412b4](0x412b4.c) | `app_handle_inquiry_scan_result` | 处理 inquiry 扫描结果：应用处于可发现/正在扫描状态时，若未在连接流程则上报经典扫描结果，否则记录 RSSI 最强的候选设备地址。 | 已确认（静态）、重点复核 | — |
@@ -1549,7 +1549,7 @@
 | [0x440c4](0x440c4.c) | `FUN_000440c4` | 在 TDL 三槽位链路密钥表中写入或覆盖指定设备的密钥，维护最近使用顺序并记录调试日志。 | 已确认（静态）、重点复核 | — |
 | [0x443b8](0x443b8.c) | `FUN_000443b8` | 按蓝牙地址从 TDL 三槽位表中查询链路密钥，找到且非全零时复制16字节密钥并返回1。 | 已确认（静态）、重点复核 | — |
 | [0x445dc](0x445dc.c) | `get_bt_tdl_instance` | 读取 bt\_tdl\_instance。 | 已注释 | — |
-| [0x445e8](0x445e8.c) | `FUN_000445e8` | 从应用数据库定位 TDL 存储区并清理无效或全零的绑定记录，压缩索引数组。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000446c4） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x445e8](0x445e8.c) | `FUN_000445e8` | 从应用数据库定位 TDL 存储区并清理无效或全零的绑定记录，压缩索引数组。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000446c4） 按原厂 ELF（Thumb）反汇编至警告点：0x446c4: 0x346ba ldr r3, \[r0, #4\]；0x346c4 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x446d8](0x446d8.c) | `parse_config_file` | 解析 config\_file。 | 已注释 | — |
 | [0x4538c](0x4538c.c) | `FUN_0004538c` | 加载蓝牙默认配置与外部 btDefSetting.json：解析键值对并校验型号、串口、HFP/A2DP/AVRCP/SPP 等开关后写入全局配置。 | 已确认（静态）、重点复核 | — |
 | [0x45c9c](0x45c9c.c) | `get_global_config` | 读取 global\_config。 | 已注释 | — |
@@ -1564,13 +1564,13 @@
 | [0x45f58](0x45f58.c) | `a2dp_sink_get_connected_device` | 查询 A2DP 是否已连接（状态&gt;2）。 | 已确认（静态）、重点复核 | — |
 | [0x45f84](0x45f84.c) | `a2dp_sink_service_regiser` | 注册/注销 A2DP AVDTP 服务：参数非零时注册服务并保存句柄，为零时注销。 | 已确认（静态）、重点复核 | — |
 | [0x45fe4](0x45fe4.c) | `a2dp_sink_set_state` | 推进 A2DP Sink 状态机：登记/注销服务和事件通知、更新 profile 状态，并在各状态启动连接器或 AVRCP/HFP 联动。 | 已确认（静态）、重点复核 | — |
-| [0x46424](0x46424.c) | `a2dp_sink_evt_callback` | 处理 A2DP 事件回调：按 OPEN/OPENING/START/SUSPEND/CLOSED/CAP\_INFO 事件更新状态并记录日志。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00046498） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x46424](0x46424.c) | `a2dp_sink_evt_callback` | 处理 A2DP 事件回调：按 OPEN/OPENING/START/SUSPEND/CLOSED/CAP\_INFO 事件更新状态并记录日志。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00046498） 按原厂 ELF（Thumb）反汇编至警告点：0x46498: 0x36482 ldr r5, \[r3, #0x10\]；0x36490 mov ip, r5；0x36498 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x46574](0x46574.c) | `btAPI_A2DP_SNK_Connect` | A2DP Sink 连接接口：IDLE 时取已连接 HFP 地址或配对设备地址，调用 lib\_avdtp\_connect 并进入连接中状态。 | 已确认（静态）、重点复核 | — |
 | [0x465ec](0x465ec.c) | `a2dp_sink_init` | 初始化 A2DP Sink 实例：按 profile 使能状态清零状态区并投递初始消息。 | 已确认（静态）、重点复核 | — |
 | [0x46614](0x46614.c) | `a2dp_sink_audio_start` | 启动 A2DP 音频播放：检查状态并发起音频/解码流程，失败或繁忙时记录日志并投递重试消息。 | 已确认（静态）、重点复核 | — |
 | [0x466bc](0x466bc.c) | `a2dp_decoder_frames_put` | A2DP 解码帧计数累加：把已接收帧计数加1（用于缓冲/丢帧统计）。 | 已确认（静态）、重点复核 | — |
 | [0x466cc](0x466cc.c) | `a2dp_decoder_frames_get` | A2DP 解码帧计数读取：当已用计数大于读取计数时递增读取指针。 | 已确认（静态）、重点复核 | — |
-| [0x466e4](0x466e4.c) | `a2dp_decoder_frames_reset` | 重置 A2DP 解码帧计数并清空/重开 FIFO 通道7。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00046716） .text Thumb，入口 ldr r3, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
+| [0x466e4](0x466e4.c) | `a2dp_decoder_frames_reset` | 重置 A2DP 解码帧计数并清空/重开 FIFO 通道7。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00046716） 按原厂 ELF（Thumb）反汇编至警告点：0x46716: 0x36712 ldr r3, \[r0, #0xc\]；0x36716 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x4671c](0x4671c.c) | `a2dp_sink_audio_disconnect` | 断开 A2DP 音频链路：关闭 FIFO 通道、回调 HAL 停止音频并重置解码帧计数。 | 已确认（静态）、重点复核 | — |
 | [0x46774](0x46774.c) | `a2dp_sink_audio_stop` | 停止 A2DP 音频：取消定时消息0x32、断开音频并调用 HAL 停止接口，输出调试日志。 | 已确认（静态）、重点复核 | — |
 | [0x467b0](0x467b0.c) | `a2dp_decoder_frames_count` | 返回表达式 (int)DAT\_0012656c - DAT\_0012656c.\_4\_4\_ 的值。 | 已注释 | — |
@@ -1628,7 +1628,7 @@
 | [0x4909c](0x4909c.c) | `coverart_pull_image` | 拉取 AVRCP 封面图片：检查文件存在与句柄，连接远端后调用 lib\_bip\_pull\_cover\_art 并记录状态。 | 已确认（静态）、重点复核 | — |
 | [0x49190](0x49190.c) | `coverart_init` | 初始化 AVRCP 封面模块：按 profile 位清零状态并从全局配置确定封面目录（默认追加 cover/）。 | 已确认（静态）、重点复核 | — |
 | [0x49228](0x49228.c) | `FUN_00049228` | 处理 SCO 下行音频包：根据包长与配置从 FIFO 取数据送入 PCM 并请求发送，包长变化时调整。 | 已确认（静态）、重点复核 | — |
-| [0x492ac](0x492ac.c) | `hfp_sink_send_sco` | 从 FIFO 槽9发送 HFP SCO 音频数据：读取 PCM、写入 HFP HF 的 SCO 包缓冲并调用 lib\_hfp\_hf\_send\_sco\_data。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00049326） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x492ac](0x492ac.c) | `hfp_sink_send_sco` | 从 FIFO 槽9发送 HFP SCO 音频数据：读取 PCM、写入 HFP HF 的 SCO 包缓冲并调用 lib\_hfp\_hf\_send\_sco\_data。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00049326） 按原厂 ELF（Thumb）反汇编至警告点：0x49326: 0x39322 ldr r3, \[r0, #0x10\]；0x39326 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x49340](0x49340.c) | `hfp_sink_audio_stop` | 停止 HFP 音频：取消0x21/0x23定时消息并调用 HAL 音频停止接口。 | 已确认（静态）、重点复核 | — |
 | [0x49380](0x49380.c) | `hfp_sink_terminate_ringtone` | 终止 HFP 铃声播放：调用 HAL 音频停止接口(参数2)并记录日志。 | 已确认（静态）、重点复核 | — |
 | [0x493b0](0x493b0.c) | `hfp_sink_audio_start` | 启动 HFP 音频：检查状态并打开 HAL 音频通道，失败时停止并投递重试消息。 | 已确认（静态）、重点复核 | — |
@@ -1932,7 +1932,7 @@
 | [0x56440](0x56440.c) | `hci_le_connecting_connection` | 查找处于连接中状态的 LE 连接记录。 | 已确认（静态）、重点复核 | — |
 | [0x56478](0x56478.c) | `hci_get_primary_connection` | 返回 HCI 连接链表的首节点（主连接）。 | 已确认（静态）、重点复核 | — |
 | [0x564a4](0x564a4.c) | `hci_authentication_active_for_handle` | 检查指定连接句柄是否正在进行认证（认证标志位0x6000）。 | 已确认（静态）、重点复核 | — |
-| [0x564bc](0x564bc.c) | `hci_drop_link_key_for_bd_addr` | 请求删除指定蓝牙地址的链路密钥（调用 HCI 存储回调 +0x10）。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000564c8） .text Thumb，入口 ldr r3, \[pc, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x564bc](0x564bc.c) | `hci_drop_link_key_for_bd_addr` | 请求删除指定蓝牙地址的链路密钥（调用 HCI 存储回调 +0x10）。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000564c8） 按原厂 ELF（Thumb）反汇编至警告点：0x564c8: 0x464c6 ldr r3, \[r3, #0x10\]；0x464c8 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x564d0](0x564d0.c) | `FUN_000564d0` | 处理 HCI 连接失败：移除并释放连接记录，按标志上报 BOND\_RESULT，连接原因5时删除链路密钥。 | 已确认（静态）、重点复核 | — |
 | [0x56588](0x56588.c) | `hci_is_le_connection` | 返回表达式 \*(uint \*)(param\_1 + 0xc) &lt; 2 的值。 | 已注释 | — |
 | [0x56594](0x56594.c) | `hci_number_outgoing_packets` | 返回指定连接当前未完成出包数（句柄不存在返回0）。 | 已确认（静态）、重点复核 | — |
@@ -1952,7 +1952,7 @@
 | [0x56a98](0x56a98.c) | `lib_hci_get_transport_status` | 汇总 HCI 传输层状态位图：组合传输层就绪、包缓冲保留、命令可发、主连接 ACL/SCO 可发等状态位。 | 已确认（静态）、重点复核 | — |
 | [0x56b0c](0x56b0c.c) | `hci_max_acl_le_data_packet_length` | 返回当前控制器可用的 ACL 单包最大负载长度，优先取 LE ACL 长度，未配置 LE 长度时回退到 BR/EDR ACL 长度。 | 已确认（静态）、重点复核 | — |
 | [0x56b24](0x56b24.c) | `hci_send_acl_packet` | 发送已预留的 ACL 数据包：按句柄校验发送窗口与连接记录，依据 BR/EDR 或 LE 单包上限逐片写入 ACL 头并经传输层发送，全部发完时上报 ACL 完成事件。 | 已确认（静态）、重点复核 | — |
-| [0x56b7c](0x56b7c.c) | `hci_send_sco_packet` | 在 NVM 启用且包缓冲已预留时发送 SCO 数据包，校验 SCO 发送窗口并定位连接后经传输层类型 3 发出，条件不满足释放缓冲并返回 0x59。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00056bce） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x56b7c](0x56b7c.c) | `hci_send_sco_packet` | 在 NVM 启用且包缓冲已预留时发送 SCO 数据包，校验 SCO 发送窗口并定位连接后经传输层类型 3 发出，条件不满足释放缓冲并返回 0x59。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00056bce） 按原厂 ELF（Thumb）反汇编至警告点：0x56bce: 0x46bcc ldr r3, \[r3, #0x18\]；0x46bce bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x56be4](0x56be4.c) | `hci_usable_acl_packet_types` | 返回表达式 \*(undefined2 \*)(DAT\_00159b68 + 0x336) 的值。 | 已注释 | — |
 | [0x56bf4](0x56bf4.c) | `hci_get_outgoing_packet_buffer` | 返回表达式 DAT\_00159b68 + 0x81 的值。 | 已注释 | — |
 | [0x56c04](0x56c04.c) | `hci_extended_sco_link_supported` | 返回表达式 (uint)(int)\*(char \*)(DAT\_00159b68 + 0xf) &gt;&gt; 0x1f 的值。 | 已注释 | — |
@@ -1976,7 +1976,7 @@
 | [0x57298](0x57298.c) | `hci_local_ssp_activated` | 判断本地 SSP 是否激活：控制器支持 SSP 特性且栈内使能位为 1 时返回真，否则返回 0。 | 已确认（静态）、重点复核 | — |
 | [0x572b4](0x572b4.c) | `hci_send_cmd` | 发送由命令模板生成的 HCI 命令：确认命令通道可发送后预留包缓冲、填充命令并交给 hci\_send\_cmd\_packet，失败时打印调试信息并释放缓冲。 | 已确认（静态）、重点复核 | — |
 | [0x57324](0x57324.c) | `FUN_00057324` | 轮询并集中处理挂起的 HCI 控制请求，按 hci\_stack+0xd3 标志位依次发送取消远端名称/取消建连、厂商自定义命令、进入 DUT、读本地地址、写扫描使能、写扩展查询响应、写本地名、查询/取消查询、查询远端名与 PIN 回复等命令。 | 已确认（静态）、重点复核 | — |
-| [0x5790c](0x5790c.c) | `hci_send_bccmd_packet` | 在 NVM 启用 BCCMD 时预留包缓冲，调用厂商回调构造 BCCMD 请求并通过传输层类型 1 发送。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00057960） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x5790c](0x5790c.c) | `hci_send_bccmd_packet` | 在 NVM 启用 BCCMD 时预留包缓冲，调用厂商回调构造 BCCMD 请求并通过传输层类型 1 发送。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00057960） 按原厂 ELF（Thumb）反汇编至警告点：0x57960: 0x47956 ldr r3, \[r4, #0x18\]；0x47960 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x57970](0x57970.c) | `hci_remote_esco_supported` | 读取指定连接的对端 eSCO 支持标志（连接结构 +0x60），无连接时返回 0。 | 已确认（静态）、重点复核 | — |
 | [0x57980](0x57980.c) | `hci_remote_ssp_supported` | 读取指定连接的对端 SSP 支持标志，取自连接标志 +0x5c 的 bit2。 | 已确认（静态）、重点复核 | — |
 | [0x57994](0x57994.c) | `hci_ssp_supported_on_both_sides` | 判断本端与对端是否同时支持 SSP。 | 已确认（静态）、重点复核 | — |
@@ -2052,7 +2052,7 @@
 | [0x5dee0](0x5dee0.c) | `FUN_0005dee0` | 构造并上报 L2CAP 通道关闭指示事件，把断开原因传给注册回调。 | 已确认（静态）、重点复核 | — |
 | [0x5df48](0x5df48.c) | `FUN_0005df48` | 在可发送并预留 ACL 缓冲后，经经典 L2CAP 信令构造器生成信令帧并通过 hci\_send\_acl\_packet 发出。 | 已确认（静态）、重点复核 | — |
 | [0x5df8c](0x5df8c.c) | `FUN_0005df8c` | 在可发送并预留 ACL 缓冲后，经 LE 信令构造器生成 L2CAP 信令帧并通过 hci\_send\_acl\_packet 发出。 | 已确认（静态）、重点复核 | — |
-| [0x5dfd0](0x5dfd0.c) | `FUN_0005dfd0` | 按参数分派 L2CAP 数据分段：完整包校验长度后回调、首片缓存并累计、续片拼接并在收齐后上报。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0005e048） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x5dfd0](0x5dfd0.c) | `FUN_0005dfd0` | 按参数分派 L2CAP 数据分段：完整包校验长度后回调、首片缓存并累计、续片拼接并在收齐后上报。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0005e048） 按原厂 ELF（Thumb）反汇编至警告点：0x5e048: 0x4e03a ldr r5, \[r0, #0xc\]；0x4e042 mov ip, r5；0x4e048 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x5e08c](0x5e08c.c) | `FUN_0005e08c` | 构造并上报 L2CAP 连接请求指示事件，携带对端地址、PSM 与 MTU 等信息。 | 已确认（静态）、重点复核 | — |
 | [0x5e0f8](0x5e0f8.c) | `FUN_0005e0f8` | 生成 L2CAP 配置响应内容：非 ERTM 时写 MTU 配置项，双方均为 ERTM 时写模式、窗口和最大帧数配置项。 | 已确认（静态）、重点复核 | — |
 | [0x5e19c](0x5e19c.c) | `FUN_0005e19c` | L2CAP ERTM 重传定时器回调：查找目标信道、上报关闭指示、从链表移除并取消关联定时器和释放信道。 | 已确认（静态）、重点复核 | — |
@@ -2152,7 +2152,7 @@
 | [0x62dd4](0x62dd4.c) | `sdp_parser_handle_done` | 结束当前 SDP 查询并向上层发送 SDP\_SEARCH\_COMPLETE 指示，逐个通知会话队列中的等待查询节点。 | 已确认（静态）、重点复核 | — |
 | [0x62e9c](0x62e9c.c) | `sdp_parser_handle_chunk` | 向 SDP 流式解析器喂入新数据块：推进元素状态、定位完整属性并调用属性处理，剩余不完整数据保留。 | 已确认（静态）、重点复核 | — |
 | [0x63010](0x63010.c) | `sdp_parser_init` | 初始化 SDP 客户端解析会话：清零会话、设初始状态、记录待发送查询/地址并打印状态调试信息。 | 已确认（静态）、重点复核 | — |
-| [0x63098](0x63098.c) | `sdp_client_packet_handler` | SDP 客户端 L2CAP 事件处理：管理连接建立、发送查询 PDU、接收并流式解析响应、完成/断开及重试调度。 | 已确认（静态）、重点复核 | unresolved 间接跳转按调用表示 .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x63098](0x63098.c) | `sdp_client_packet_handler` | SDP 客户端 L2CAP 事件处理：管理连接建立、发送查询 PDU、接收并流式解析响应、完成/断开及重试调度。 | 已确认（静态）、重点复核 | resolved 间接跳转按调用表示 按原厂 ELF（Thumb）核对两个 CMP+BHI 限定的 TBB：0x63156 的表在 0x6315a，5 项 \[98 a4 8b a0 9c\] → 0x6328a、0x632a2、0x63270、0x6329a、0x63292；0x63266 的表在 0x6326a，5 项 \[9b 67 a4 a1 9e\] → 0x633a0、0x63338、0x633b2、0x633ac、0x633a6。10 个目标均在函数范围内且可独立解码，警告 0x63146/0x6325e 来自 Jumptable sanity check，不是未解析分派。 |
 | [0x637e4](0x637e4.c) | `lib_sdp_client_clean_queue` | 清理指定对端地址的 SDP 客户端查询队列：取消并释放该地址所有排队查询，输出队列/会话状态。 | 已确认（静态）、重点复核 | — |
 | [0x638cc](0x638cc.c) | `sdp_client_query` | 发起 SDP 客户端查询：初始化会话/解析器、分配并加入查询队列，创建 L2CAP PSM 1 信道发送服务搜索请求。 | 已确认（静态）、重点复核 | — |
 | [0x63cb4](0x63cb4.c) | `lib_sdp_client_query_uuid16` | 按 16 位服务 UUID 发起 SDP 查询的便捷包装。 | 已确认（静态）、重点复核 | — |
@@ -2246,7 +2246,7 @@
 | [0x6a558](0x6a558.c) | `hfp_hf_packet_handler` | HFP HF 的 RFCOMM 事件处理入口：数据事件交给 AT 解析器，连接建立事件驱动 SLC 状态机，其他 RFCOMM 事件交给 HFP 私有事件处理并轮询所有连接。 | 已确认（静态）、重点复核 | — |
 | [0x6a5c4](0x6a5c4.c) | `lib_hfp_hf_general_operations` | HFP HF 通用操作分发器：按操作码建立/释放服务级连接、控制音频连接、发送 AT 指令或关闭流程，并调度对应连接状态机。 | 已确认（静态）、重点复核 | — |
 | [0x6a894](0x6a894.c) | `lib_hfp_hf_get_sco_packet_buf` | 将调用转交给 hci\_get\_outgoing\_packet\_buffer，不传入参数。 | 已注释 | — |
-| [0x6a898](0x6a898.c) | `lib_hfp_hf_send_sco_data` | 发送 HFP SCO 音频数据：在 SCO 缓冲预留且允许发送时校验 NVM 选项与连接句柄，经传输层类型 3 发出数据。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00056bce） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x6a898](0x6a898.c) | `lib_hfp_hf_send_sco_data` | 发送 HFP SCO 音频数据：在 SCO 缓冲预留且允许发送时校验 NVM 选项与连接句柄，经传输层类型 3 发出数据。 | 已确认（静态）、重点复核 | misidentified 跳转目标未完全恢复（0x00056bce） 警告地址 0x56bce 不在本函数范围 \[0x6a898, 0x6a8ac) 内，位于相邻/被调函数；该 WARNING 是 Ghidra 的跨函数回显，本入口无可对应的指令。 |
 | [0x6a8ac](0x6a8ac.c) | `lib_hfp_hf_register_service` | 将调用转交给 sdp\_create\_rfcomm\_service。 | 已注释 | — |
 | [0x6a8c0](0x6a8c0.c) | `lib_hfp_hf_unregister_service` | 注销 HFP HF 服务：删除 SDP 记录并注销 RFCOMM 服务，清零注册标志。 | 已确认（静态）、重点复核 | — |
 | [0x6a8f0](0x6a8f0.c) | `lib_hfp_hf_init` | 初始化 HFP HF：保存配置与能力参数，注册 HCI 事件处理器、RFCOMM 服务通道及 SCO 数据处理回调。 | 已确认（静态）、重点复核 | — |
@@ -2384,7 +2384,7 @@
 | [0x71bcc](0x71bcc.c) | `lib_le_server_init` | 初始化 LE GATT 服务端：注册 HCI 事件处理器和 ATT 服务端分发回调，保存服务表、MTU 与上层回调参数。 | 已确认（静态）、重点复核 | — |
 | [0x71c08](0x71c08.c) | `FUN_00071c08` | 构造并发送 GATT Prepare Write(0x16) 请求：写入目标句柄、偏移和分片值，按 L2CAP LE MTU 限制数据长度。 | 已确认（静态）、重点复核 | — |
 | [0x71cac](0x71cac.c) | `FUN_00071cac` | 结束当前 GATT 客户端操作：清空活动状态、取消 0x71d81 超时定时器，并通过 0x3a0 报文通知上层完成。 | 已确认（静态）、重点复核 | — |
-| [0x71d08](0x71d08.c) | `FUN_00071d08` | 封装 0xa5 开头的 GATT 客户端内部发现事件（含类型、句柄范围和负载长度）并调用注册回调分发。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00071d74） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x71d08](0x71d08.c) | `FUN_00071d08` | 封装 0xa5 开头的 GATT 客户端内部发现事件（含类型、句柄范围和负载长度）并调用注册回调分发。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00071d74） 按原厂 ELF（Thumb）反汇编至警告点：0x71d74: 0x61d6a mov ip, r7；0x61d74 bx ip；目标寄存器 ip 经寄存器传递自 r7，属运行时间接尾跳。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x71d80](0x71d80.c) | `FUN_00071d80` | 取消挂起的 GATT 服务发现并发送 0x3a0 完成/失败事件，状态字节置 0x7f。 | 已确认（静态）、重点复核 | — |
 | [0x71de4](0x71de4.c) | `FUN_00071de4` | 上报 GATT 特征发现结果事件(0x1aa2)：携带连接句柄、声明/值句柄、属性字节和 128 位 UUID，并清除待上报句柄。 | 已确认（静态）、重点复核 | — |
 | [0x71e7c](0x71e7c.c) | `FUN_00071e7c` | 解析 GATT 特征列表响应：逐项读取声明句柄、属性、值句柄和 UUID，按当前过滤 UUID 匹配并保存，匹配项调用 FUN\_00071de4 上报。 | 已确认（静态）、重点复核 | — |
@@ -2450,8 +2450,8 @@
 | [0x7580c](0x7580c.c) | `hci_get_h4_transport_instance` | 返回 H4 传输层操作接口/虚表指针。 | 已确认（静态）、重点复核 | — |
 | [0x75a00](0x75a00.c) | `FUN_00075a00` | H5 链路发送完成/回调处理：清除事件标志，激活上层线程，并在仍有挂起缓冲时发送 2 字节 0x60 通知。 | 已确认（静态）、重点复核 | — |
 | [0x75a3c](0x75a3c.c) | `FUN_00075a3c` | 向 H5 接收 FIFO 写入单字节，空间不足时记录 "h5 rx fifo overflow" 并清空 FIFO。 | 已确认（静态）、重点复核 | — |
-| [0x75a84](0x75a84.c) | `FUN_00075a84` | 复位 H5 链路状态：取消两个链路定时器，清理序列号、ACK/重传位图与状态字段，并调用传输层重置回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00075ae8） .text Thumb，入口 ldr r1, \[pc, #0x64\]。核对间接跳转目标及返回寄存器 |
-| [0x75afc](0x75afc.c) | `FUN_00075afc` | H5 链路控制帧发送/状态机：根据 SYNC/CONF/CONF\_RESP 帧与链路状态构造并发送控制报文，处理重传/确认。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00076014） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x75a84](0x75a84.c) | `FUN_00075a84` | 复位 H5 链路状态：取消两个链路定时器，清理序列号、ACK/重传位图与状态字段，并调用传输层重置回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00075ae8） 按原厂 ELF（Thumb）反汇编至警告点：0x75ae8: 0x65ae2 ldr r2, \[r2, #0x2c\]；0x65ae8 bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x75afc](0x75afc.c) | `FUN_00075afc` | H5 链路控制帧发送/状态机：根据 SYNC/CONF/CONF\_RESP 帧与链路状态构造并发送控制报文，处理重传/确认。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00076014） 按原厂 ELF（Thumb）反汇编至警告点：0x76014: 0x6600c ldr r3, \[r5, #0x20\]；0x66014 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x76538](0x76538.c) | `FUN_00076538` | H5 发送入口：检查链路就绪并按包类型（1/2/3）映射 H5 帧类型，保存发送缓冲与长度、调用状态机发送，链路忙时返回 0x5b/0x5c。 | 已确认（静态）、重点复核 | — |
 | [0x76694](0x76694.c) | `FUN_00076694` | H5 接收/解帧状态机：从 FIFO 收取字节，执行 SLIP 反转义、长度/校验和/CRC 校验，处理 SYNC/CONF/LINK\_ACTIVE 及 ACK/序号，分发有效载荷。 | 已确认（静态）、重点复核 | — |
 | [0x77258](0x77258.c) | `hci_get_h5_transport_instance` | 返回 H5 传输层操作接口/虚表指针。 | 已确认（静态）、重点复核 | — |
@@ -2506,7 +2506,7 @@
 | [0x7bf50](0x7bf50.c) | `FUN_0007bf50` | RTL 共存周期定时器超时处理：释放队列中节点、重置队列头并取消定时器，清空共存启用状态。 | 已确认（静态）、重点复核 | — |
 | [0x7bf64](0x7bf64.c) | `coext_deinit` | 反初始化 RTL 共存扩展：释放队列中全部节点、取消两个定时器并清除启用标志。 | 已确认（静态）、重点复核 | — |
 | [0x7c3f8](0x7c3f8.c) | `FUN_0007c3f8` | 加载并初始化蓝牙厂商私有库：根据模块类型选择芯片/配置，读取固件配置和串口信息，dlopen 厂商库、解析 bt\_chipset\_vnd\_init 并创建初始化线程。 | 已确认（静态）、重点复核 | — |
-| [0x7cad2](0x7cad2.c) | `FUN_0007cad2` | 处理厂商库响应：校验响应操作码与状态机状态为 2 后，将长度和负载复制到全局缓冲并回调上层处理函数。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0007cb1e） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x7cad2](0x7cad2.c) | `FUN_0007cad2` | 处理厂商库响应：校验响应操作码与状态机状态为 2 后，将长度和负载复制到全局缓冲并回调上层处理函数。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0007cb1e） 按原厂 ELF（Thumb）反汇编至警告点：0x7cb1e: 0x6cb0c ldr r3, \[r6, #0x18\]；0x6cb1e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x7cb50](0x7cb50.c) | `FUN_0007cb50` | 取回待发送的厂商库请求：状态为 1 且操作码非零时，把全局缓冲区的负载复制给调用方并将状态置为 2。 | 已确认（静态）、重点复核 | — |
 | [0x7cca0](0x7cca0.c) | `hci_get_btchipset_vnd_fd` | 返回全局数据 DAT\_000d8094。 | 已注释 | — |
 | [0x7ccac](0x7ccac.c) | `hci_get_btchipset_vnd_instance` | 返回表达式 &amp;DAT\_000d58e0 的值。 | 已注释 | — |
@@ -2539,7 +2539,7 @@
 | [0x7da80](0x7da80.c) | `OI_CODEC_mSBC_DecoderReset` | 重置 mSBC 解码器：调用 SBC 解码器重置后将上下文 +0x16 置 1 以标记 mSBC 模式。 | 已确认（静态）、重点复核 | — |
 | [0x7da9c](0x7da9c.c) | `OI_CODEC_SBC_SkipFrame` | 跳过输入缓冲中的一个 SBC/mSBC 帧：搜索同步字节、解析头部与帧长、校验校验和并推进指针/剩余长度。 | 已确认（静态）、重点复核 | — |
 | [0x7db4c](0x7db4c.c) | `OI_CODEC_SBC_FrameCount` | 统计缓冲中完整 SBC 帧数：按同步字节和帧头计算每帧长度并逐帧前进。 | 已确认（静态）、重点复核 | — |
-| [0x7dbdc](0x7dbdc.c) | `OI_SBC_ReadSamplesJoint` | 联合立体声 SBC 样本读取：按 bits/scale factors 对 mid/side 通道码字做反量化并恢复左右声道频域样本。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000be4de） .text Thumb，入口 ldrb r2, \[r0, #9\]。核对非连续块和共享尾段 |
+| [0x7dbdc](0x7dbdc.c) | `OI_SBC_ReadSamplesJoint` | 联合立体声 SBC 样本读取：按 bits/scale factors 对 mid/side 通道码字做反量化并恢复左右声道频域样本。 | 已确认（静态）、重点复核 | misidentified 跳转目标未完全恢复（0x000be4de） 警告地址 0xbe4de 不在本函数范围 \[0x7dbdc, 0x7dbf0) 内，位于相邻/被调函数；该 WARNING 是 Ghidra 的跨函数回显，本入口无可对应的指令。 |
 | [0x7dbf0](0x7dbf0.c) | `internal_DecodeRaw` | 内部 SBC 原始帧解码：从位流读取 scale factor、计算位分配、读取（联合）立体声样本并执行合成，输出 PCM 并更新输入指针/长度。 | 已确认（静态）、重点复核 | — |
 | [0x7dd38](0x7dd38.c) | `OI_CODEC_SBC_DecodeFrame` | SBC 解码一帧：定位同步字节、解析标准/mSBC 头、校验 CRC、读取 scale factor/位分配/样本并合成为 PCM，处理多帧与错误码。 | 已确认（静态）、重点复核 | — |
 | [0x7df00](0x7df00.c) | `lib_sbc_decode_frame` | SBC 解码帧接口：解码器已初始化时把输入/输出缓冲交给 OI\_CODEC\_SBC\_DecodeFrame 并返回其状态。 | 已确认（静态）、重点复核 | — |
@@ -2555,7 +2555,7 @@
 | [0x7e868](0x7e868.c) | `dct2_8` | 执行 8 点子带 DCT：对 8 个输入频域样本做蝶形变换，使用高 32 位乘法常量并舍入为 int16 输出。 | 已确认（静态）、重点复核 | — |
 | [0x7e998](0x7e998.c) | `OI_SBC_SynthFrame_80` | 8 子带 SBC 合成：按块遍历，移位历史缓冲、执行 8 点 DCT 和 80 点合成窗，输出 PCM 样本。 | 已确认（静态）、重点复核 | — |
 | [0x7ea74](0x7ea74.c) | `default_mul_16s_32s_hi` | 实现 16×32 有符号乘法的高 32 位结果：按高低 16 位分解部分积并返回。 | 已确认（静态）、重点复核 | — |
-| [0x7ea88](0x7ea88.c) | `OI_SBC_SynthFrame` | SBC 合成分发入口：根据子带数（4/8）和声道模式选择对应合成函数跳转。 | 已确认（静态）、重点复核 | unresolved 间接跳转按调用表示 .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
+| [0x7ea88](0x7ea88.c) | `OI_SBC_SynthFrame` | SBC 合成分发入口：根据子带数（4/8）和声道模式选择对应合成函数跳转。 | 已确认（静态）、重点复核 | resolved 间接跳转按调用表示 按原厂 ELF 核对：分支先按 \*(ctx+9)（SBC 头表 0xbe08c=\[4,8\]）区分 4/8 子带，再用 \*(ctx+0xc)（头表 0xbe090=\[1,2,2,2\] 写入的通道数，OI\_CODEC\_SBC\_Alloc/DecodeFrame 校验为 1 或 2）索引静态表。0xd5ee8 的索引1/2均指向 OI\_SBC\_SynthFrame\_4SB(0x7ed44)，0xd5ef4 的索引1/2均指向 OI\_SBC\_SynthFrame\_80(0x7e998)；有效索引域内目标全部确定，不是缺失跳转表。 |
 | [0x7eab8](0x7eab8.c) | `SynthWindow40_int32_int32_symmetry_with_sum` | 计算 40 点 SBC 合成窗的两个对称输出样本：对参数 2 指向的历史系数做加权求和、舍入和饱和。 | 已确认（静态）、重点复核 | — |
 | [0x7ecac](0x7ecac.c) | `cosineModulateSynth4` | 执行 4 子带余弦调制：对 4 个输入样本做蝶形和常数乘法，生成 8 点输出。 | 已确认（静态）、重点复核 | — |
 | [0x7ed44](0x7ed44.c) | `OI_SBC_SynthFrame_4SB` | 4 子带 SBC 合成：按块移位历史缓冲、执行余弦调制与 40 点合成窗，输出 PCM 样本。 | 已确认（静态）、重点复核 | — |

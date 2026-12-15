@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json) · [内嵌载荷与地址映射](../embedded-review.md)
 
-正文 3,030 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 274 · 原始警告 24 · 已解释 0 · 剩余疑点 24
+正文 3,030 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 274 · 原始警告 24 · 已解释 4 · 剩余疑点 20
 
 原件路径 `filesystems/spsdk/lib/BW2231/libbt-ipc.so`
 

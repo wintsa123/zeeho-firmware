@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 367 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
+正文 367 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 2 · 剩余疑点 5
 
 建议从 0x420f4ed4 → 0x420f6b44 → 0x420f6b7c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -277,13 +277,13 @@
 | [0x420fd67c](0x420fd67c.c) | `__pthread_register_cancel_defer` | 实现 \_\_pthread\_register\_cancel\_defer：初始化、分配或创建对象并建立所需关联；调用 coprocessor\_movefromRt、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier，操作全局量 LAB\_420fd69e、LAB\_420fd6ca，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x420fd6d4](0x420fd6d4.c) | `__pthread_unregister_cancel_restore` | 实现 \_\_pthread\_unregister\_cancel\_restore：清理、释放相关资源或注销对象；调用 coprocessor\_movefromRt、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、\_\_pthread\_unwind，操作全局量 LAB\_420fd714、LAB\_420fd74a，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x420fd758](0x420fd758.c) | `_pthread_cleanup_push` | 实现 \_pthread\_cleanup\_push：清理、释放相关资源或注销对象；调用 coprocessor\_movefromRt，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x420fd774](0x420fd774.c) | `_pthread_cleanup_pop` | 实现 \_pthread\_cleanup\_pop：清理、释放相关资源或注销对象；调用 coprocessor\_movefromRt，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x420fd786） .text Thumb，入口 ldr r2, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x420fd774](0x420fd774.c) | `_pthread_cleanup_pop` | 实现 \_pthread\_cleanup\_pop：清理、释放相关资源或注销对象；调用 coprocessor\_movefromRt，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x420fd786） 按原厂 ELF（Thumb）反汇编至警告点：0x420fd786: 0x420fd782 ldrd r3, r0, \[r0\]；0x420fd786 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x420fd78c](0x420fd78c.c) | `_pthread_cleanup_push_defer` | 实现 \_pthread\_cleanup\_push\_defer：清理、释放相关资源或注销对象；调用 coprocessor\_movefromRt、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier，操作全局量 LAB\_420fd7d6，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
-| [0x420fd7e0](0x420fd7e0.c) | `_pthread_cleanup_pop_restore` | 实现 \_pthread\_cleanup\_pop\_restore：清理、释放相关资源或注销对象；调用 coprocessor\_movefromRt、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、\_\_pthread\_unwind，操作全局量 LAB\_420fd828、LAB\_420fd7f2，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x420fd7fc） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x420fd7e0](0x420fd7e0.c) | `_pthread_cleanup_pop_restore` | 实现 \_pthread\_cleanup\_pop\_restore：清理、释放相关资源或注销对象；调用 coprocessor\_movefromRt、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、\_\_pthread\_unwind，操作全局量 LAB\_420fd828、LAB\_420fd7f2，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x420fd7fc） 按原厂 ELF（Thumb）反汇编至警告点：0x420fd7fc: 0x420fd7f8 ldrd r3, r0, \[r0\]；0x420fd7fc bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x420fd868](0x420fd868.c) | `FUN_420fd868` | 内部函数：作为内部辅助例程执行数据处理；调用 coprocessor\_movefromRt、FUN\_420fefbc、\_\_libc\_longjmp，操作全局量 LAB\_420fd8ea、LAB\_420fd8f2，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x420fd92c](0x420fd92c.c) | `__pthread_unwind` | 实现 \_\_pthread\_unwind：中止执行流程或报告断言失败；调用 coprocessor\_movefromRt、FUN\_420fef70、abort，操作全局量 DAT\_420fd91d，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x420fd960](0x420fd960.c) | `__pthread_unwind_next` | 实现 \_\_pthread\_unwind\_next：处理相关业务逻辑；调用 \_\_pthread\_unwind。 | 已确认（静态）、重点复核 | — |
-| [0x420fd96c](0x420fd96c.c) | `longjmp` | 实现 longjmp：处理相关业务逻辑；调用 \_\_libc\_longjmp、coprocessor\_movefromRt，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x420fd9bc、0x420fd9c4） .text Thumb，入口 push {r3, lr}。核对间接跳转目标及返回寄存器 |
+| [0x420fd96c](0x420fd96c.c) | `longjmp` | 实现 longjmp：处理相关业务逻辑；调用 \_\_libc\_longjmp、coprocessor\_movefromRt，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | misidentified 跳转目标未完全恢复（0x420fd9bc、0x420fd9c4） 按原厂 ELF（Thumb）反汇编至警告点：0x420fd9bc: 0x420fd9bc pop.w {r3, r4, r5, r6, r7, r8, sb, pc} 为函数返回弹栈（pop 含 pc）；0x420fd9c4: 0x420fd9c4 pop.w {r3, r4, r5, r6, r7, r8, sb, pc} 为函数返回弹栈（pop 含 pc）。这是函数返回指令，Ghidra 误判为间接跳转。 |
 | [0x420fd9d0](0x420fd9d0.c) | `FUN_420fd9d0` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 coprocessor\_movefromRt、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、\_\_pthread\_unwind，操作全局量 LAB\_420fda00、LAB\_420fda36，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x420fda40](0x420fda40.c) | `FUN_420fda40` | 内部函数：作为内部辅助例程执行数据处理；调用 coprocessor\_movefromRt、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN\_420ffc30，使用字符串 "The futex facility returned an unexpected err…"，并访问全局量 LAB\_420fda6e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x420fdabc](0x420fdabc.c) | `FUN_420fdabc` | 内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN\_420ffc30，操作全局量 LAB\_420fdada，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
@@ -339,10 +339,10 @@
 | [0x420fedf0](0x420fedf0.c) | `pthread_mutexattr_getrobust_np` | 实现 pthread\_mutexattr\_getrobust\_np：处理相关业务逻辑；返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x420fedfc](0x420fedfc.c) | `pthread_mutexattr_setrobust` | 实现 pthread\_mutexattr\_setrobust：处理相关业务逻辑；根据条件分支处理，使用常量 0xbfffffff、0x40000000，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x420fee20](0x420fee20.c) | `pthread_mutex_consistent` | 实现 pthread\_mutex\_consistent：执行同步、等待或加解锁操作；调用 coprocessor\_movefromRt，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x420fee48](0x420fee48.c) | `__pthread_cleanup_routine` | 实现 \_\_pthread\_cleanup\_routine：清理、释放相关资源或注销对象；根据条件分支处理，使用常量 0x420fee50。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x420fee50） .text Thumb，入口 ldr r3, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x420fee48](0x420fee48.c) | `__pthread_cleanup_routine` | 实现 \_\_pthread\_cleanup\_routine：清理、释放相关资源或注销对象；根据条件分支处理，使用常量 0x420fee50。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x420fee50） 按原厂 ELF（Thumb）反汇编至警告点：0x420fee50: 0x420fee4c ldrd r3, r0, \[r0\]；0x420fee50 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x420fee54](0x420fee54.c) | `FUN_420fee54` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 \_\_libc\_dlopen\_mode、\_\_libc\_dlsym、\_\_libc\_fatal、DataMemoryBarrier，使用字符串 "libgcc\_s.so.1"，并访问全局量 DAT\_42114314，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x420fef70](0x420fef70.c) | `FUN_420fef70` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_420fee54、DataMemoryBarrier，操作全局量 DAT\_42114314、DAT\_4211431c，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x420fef98） .text Thumb，入口 ldr r3, \[pc, #0x38\]。核对间接跳转目标及返回寄存器 |
-| [0x420fefbc](0x420fefbc.c) | `FUN_420fefbc` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_420fee54、DataMemoryBarrier，操作全局量 DAT\_42114314、DAT\_42114320，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x420fefe4） .text Thumb，入口 ldr r3, \[pc, #0x30\]。核对间接跳转目标及返回寄存器 |
+| [0x420fef70](0x420fef70.c) | `FUN_420fef70` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_420fee54、DataMemoryBarrier，操作全局量 DAT\_42114314、DAT\_4211431c，根据条件分支处理。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x420fef98） 按原厂 ELF（Thumb）反汇编至警告点：0x420fef98: 0x420fef90 eors r3, r4；0x420fef98 bx r3；目标寄存器 r3 由运行期计算/装载，属运行时间接尾跳。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x420fefbc](0x420fefbc.c) | `FUN_420fefbc` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_420fee54、DataMemoryBarrier，操作全局量 DAT\_42114314、DAT\_42114320，根据条件分支处理。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x420fefe4） 按原厂 ELF（Thumb）反汇编至警告点：0x420fefe4: 0x420fefdc eors r3, r2；0x420fefe4 bx r3；目标寄存器 r3 由运行期计算/装载，属运行时间接尾跳。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x420ff000](0x420ff000.c) | `pthread_mutexattr_getprotocol` | 实现 pthread\_mutexattr\_getprotocol：处理相关业务逻辑；返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x420ff00c](0x420ff00c.c) | `pthread_mutexattr_setprotocol` | 实现 pthread\_mutexattr\_setprotocol：处理相关业务逻辑；根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x420ff028](0x420ff028.c) | `pthread_mutexattr_getprioceiling` | 实现 pthread\_mutexattr\_getprioceiling：处理相关业务逻辑；调用 FUN\_420ff0c0，操作全局量 DAT\_421122cc，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -380,6 +380,6 @@
 | [0x420ffc0c](0x420ffc0c.c) | `FUN_420ffc0c` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_tunable\_get\_val，操作全局量 LAB\_420ffbfc\_1。 | 已确认（静态）、重点复核 | — |
 | [0x420ffc30](0x420ffc30.c) | `FUN_420ffc30` | 将调用转交给 software\_interrupt。 | 已注释 | — |
 | [0x420ffc38](0x420ffc38.c) | `__errno_location` | 实现 \_\_errno\_location：处理相关业务逻辑；调用 coprocessor\_movefromRt，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x420ffca0](0x420ffca0.c) | `FUN_420ffca0` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_420ffcd8，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x420ffcd0） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0x420ffca0](0x420ffca0.c) | `FUN_420ffca0` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_420ffcd8，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x420ffcd0） 按原厂 ELF（Thumb）由 0x420ffcc6 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x420ffcd8+k\*0x10（k=0..31，首 0x420ffcd8、末 0x420ffec8）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0x420ffefc](0x420ffefc.c) | `FUN_420ffefc` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_420ffca0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x420fff24](0x420fff24.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

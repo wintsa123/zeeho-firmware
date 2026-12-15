@@ -138,6 +138,6 @@
 | [0x422038e0](0x422038e0.c) | `FUN_422038e0` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread\_attr\_init、\_\_pthread\_get\_minstack、pthread\_attr\_setstacksize、sigfillset、FUN\_42203790，操作全局量 DAT\_42215240、LAB\_42203798\_1，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x4220396c](0x4220396c.c) | `FUN_4220396c` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 coprocessor\_movefromRt、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、\_\_pthread\_unwind，使用字符串 "The futex facility returned an unexpected err…"，并访问全局量 LAB\_4220399c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x422039dc](0x422039dc.c) | `FUN_422039dc` | 内部函数：作为内部辅助例程执行数据处理；调用 coprocessor\_movefromRt、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN\_42203790，使用字符串 "The futex facility returned an unexpected err…"，并访问全局量 LAB\_42203a0a，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x42203a58](0x42203a58.c) | `FUN_42203a58` | 内部函数：作为内部辅助例程执行数据处理；调用 entry，操作全局量 DAT\_4221523c，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x42203a76） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
+| [0x42203a58](0x42203a58.c) | `FUN_42203a58` | 内部函数：作为内部辅助例程执行数据处理；调用 entry，操作全局量 DAT\_4221523c，根据条件分支处理。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x42203a76） 按原厂 ELF（Thumb）反汇编至警告点：0x42203a76: 0x42203a6e eors r3, r4；0x42203a76 bx r3；目标寄存器 r3 由运行期计算/装载，属运行时间接尾跳。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x42203af0](0x42203af0.c) | `FUN_42203af0` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_422015d0。 | 已确认（静态）、重点复核 | — |
 | [0x42203b2c](0x42203b2c.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

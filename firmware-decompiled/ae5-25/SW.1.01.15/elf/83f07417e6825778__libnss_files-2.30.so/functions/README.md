@@ -160,5 +160,5 @@
 | [0x15614](0x15614.c) | `_nss_files_getrpcbyname_r` | 实现 \_nss\_files\_getrpcbyname\_r：处理相关业务逻辑；调用 FUN\_00015234、FUN\_00015400、strcmp、fclose，操作全局量 LAB\_00015678，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x1568c](0x1568c.c) | `_nss_files_getrpcbynumber_r` | 实现 \_nss\_files\_getrpcbynumber\_r：处理相关业务逻辑；调用 FUN\_00015234、FUN\_00015400、fclose，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x156e4](0x156e4.c) | `_nss_files_initgroups_dyn` | 实现 \_nss\_files\_initgroups\_dyn：处理相关业务逻辑；调用 fopen、coprocessor\_movefromRt、fgetpos、\_\_getdelim、free，使用字符串 "/etc/group"，并访问全局量 LAB\_00015740，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x158b8](0x158b8.c) | `_nss_files_init` | 实现 \_nss\_files\_init：初始化、分配或创建对象并建立所需关联；使用字符串 "passwd"，并访问全局量 DAT\_0002c2e4，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00015a18） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x158b8](0x158b8.c) | `_nss_files_init` | 实现 \_nss\_files\_init：初始化、分配或创建对象并建立所需关联；使用字符串 "passwd"，并访问全局量 DAT\_0002c2e4，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00015a18） 按原厂 ELF（Thumb）反汇编至警告点：0x15a18: 0x5a08 mov r3, r8；0x5a18 bx r3；目标寄存器 r3 经寄存器传递自 r8，属运行时间接尾跳。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x15a4c](0x15a4c.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

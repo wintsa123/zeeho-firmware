@@ -1726,8 +1726,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000167b4）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 cbz r1, #0x167b8。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x167b4: 0x67b2 ldr r3, [r3, #4]；0x67b4 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PList::Array::Remove、Node::GetPlist、plist_array_get_item_index、plist_array_remove_item、_M_erase；根据条件分支处理；读写参数对象字段"
     },

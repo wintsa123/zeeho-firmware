@@ -472,7 +472,7 @@
 | [0x2a970](0x2a970.c) | `FUN_0002a970` | 内部函数：作为内部辅助例程执行数据处理；调用 audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2a9b0](0x2a9b0.c) | `FUN_0002a9b0` | 内部函数：作为内部辅助例程执行数据处理；调用 audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2ab94](0x2ab94.c) | `FUN_0002ab94` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 calloc、audioPrint、plf\_mem\_alloc、free、AudioFile\_Open，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x2ace4](0x2ace4.c) | `AudioFileIPCFunction` | 实现 AudioFileIPCFunction：处理相关业务逻辑；调用 audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，并访问全局量 PTR\_FUN\_0002a9b0\_1\_0004297c，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0002acfe） .text Thumb，入口 push {lr}。核对间接跳转目标及返回寄存器 |
+| [0x2ace4](0x2ace4.c) | `AudioFileIPCFunction` | 实现 AudioFileIPCFunction：处理相关业务逻辑；调用 audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，并访问全局量 PTR\_FUN\_0002a9b0\_1\_0004297c，根据条件分支处理。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0002acfe） 按原厂 ELF（Thumb）反汇编至警告点：0x2acfe: 0x1acf4 ldr.w r3, \[r2, r3, lsl #2\]；0x1acfe bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x2ad74](0x2ad74.c) | `AudioAutoDump::AudioAutoDump` | 构造 AudioAutoDump 对象。 | 已注释 | — |
 | [0x2ae48](0x2ae48.c) | `AudioAutoDump::suspend` | 调用 pthread\_mutex\_lock 获取互斥锁；调用 pthread\_mutex\_unlock 释放互斥锁。 | 已注释 | — |
 | [0x2ae64](0x2ae64.c) | `AudioAutoDump::resume` | 调用 pthread\_mutex\_lock 获取互斥锁；调用 pthread\_mutex\_unlock 释放互斥锁。 | 已注释 | — |

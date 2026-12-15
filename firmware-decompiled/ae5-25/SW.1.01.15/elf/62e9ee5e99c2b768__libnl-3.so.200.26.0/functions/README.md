@@ -309,7 +309,7 @@
 | [0x17d80](0x17d80.c) | `nla_nest_end_keep_empty` | 实现 nla\_nest\_end\_keep\_empty：中止执行流程或报告断言失败；调用 block、nlmsg\_tail、nla\_nest\_cancel、nlmsg\_reserve、fprintf，使用字符串 "BUG at file position %s:%d:%s "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x17d84](0x17d84.c) | `nla_parse_nested` | 实现 nla\_parse\_nested：解析输入并执行相应处理流程；调用 nla\_data、nla\_len、nla\_parse。 | 已确认（静态）、重点复核 | — |
 | [0x17db4](0x17db4.c) | `nla_is_nested` | 返回表达式 (uint)(int)\*(short \*)(param\_1 + 2) &gt;&gt; 0x1f 的值。 | 已注释 | — |
-| [0x17dbc](0x17dbc.c) | `FUN_00017dbc` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 \_\_errno\_location、fprintf，使用字符串 "DBG&lt;2&gt;%20s:%-4u %s: Requesting update from ke…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00017e20） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x17dbc](0x17dbc.c) | `FUN_00017dbc` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 \_\_errno\_location、fprintf，使用字符串 "DBG&lt;2&gt;%20s:%-4u %s: Requesting update from ke…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00017e20） 按原厂 ELF（Thumb）反汇编至警告点：0x17e20: 0x7e14 ldr r3, \[r3, #0x1c\]；0x7e20 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x17e4c](0x17e4c.c) | `FUN_00017e4c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 nl\_hash\_table\_add、\_\_errno\_location、fprintf，使用字符串 "unknown"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x17ef4](0x17ef4.c) | `FUN_00017ef4` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 \_\_errno\_location、fprintf、nl\_cb\_clone、nl\_cb\_set、nl\_recvmsgs，使用字符串 "unknown"，并访问全局量 LAB\_0001887c\_1，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1801c](0x1801c.c) | `nl_cache_nitems` | 读取并返回 param\_1 偏移 8 处的字段。 | 已注释 | — |
@@ -480,7 +480,7 @@
 | [0x1d6c4](0x1d6c4.c) | `FUN_0001d6c4` | 调用 fprintf 向文件流写入格式化内容。 | 已注释 | — |
 | [0x1d710](0x1d710.c) | `nl_object_alloc` | 实现 nl\_object\_alloc：中止执行流程或报告断言失败；调用 fprintf、\_\_assert\_fail、calloc、\_\_errno\_location，使用字符串 "BUG at file position %s:%d:%s "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1d7d4](0x1d7d4.c) | `nl_object_alloc_name` | 实现 nl\_object\_alloc\_name：初始化、分配或创建对象并建立所需关联；调用 nl\_cache\_ops\_lookup\_safe、nl\_object\_alloc、nl\_cache\_ops\_put，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x1d804](0x1d804.c) | `nl_object_update` | 实现 nl\_object\_update：设置、写入或发送数据；调用 FUN\_0001d6c4，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001d80c） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x1d804](0x1d804.c) | `nl_object_update` | 实现 nl\_object\_update：设置、写入或发送数据；调用 FUN\_0001d6c4，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001d80c） 按原厂 ELF（Thumb）反汇编至警告点：0x1d80c: 0xd808 ldr r3, \[r3, #0x28\]；0xd80c bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1d81c](0x1d81c.c) | `nl_object_free` | 实现 nl\_object\_free：清理、释放相关资源或注销对象；调用 FUN\_0001d6c4、\_\_errno\_location、fprintf、nl\_cache\_remove、free，使用字符串 "DBG&lt;1&gt;%20s:%-4u %s: Warning: Freeing object i…"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1d8f4](0x1d8f4.c) | `nl_object_clone` | 实现 nl\_object\_clone：中止执行流程或报告断言失败；调用 FUN\_0001d6c4、nl\_object\_alloc、fprintf、\_\_assert\_fail、memcpy，使用字符串 "BUG at file position %s:%d:%s "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1d9fc](0x1d9fc.c) | `nl_object_get` | 实现 nl\_object\_get：查询、读取或获取所需数据；调用 \_\_errno\_location、fprintf，使用字符串 "DBG&lt;4&gt;%20s:%-4u %s: New reference to object %…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
@@ -495,15 +495,15 @@
 | [0x1dc40](0x1dc40.c) | `nl_object_diff64` | 实现 nl\_object\_diff64：处理相关业务逻辑；调用 FUN\_0001d6c4，根据条件分支处理，读写参数对象字段，反编译提示：通过 iVar1 + 0x24 处的函数指针间接调用。 | 已确认（静态）、重点复核 | — |
 | [0x1dc74](0x1dc74.c) | `nl_object_diff` | 实现 nl\_object\_diff：处理相关业务逻辑；调用 nl\_object\_diff64，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1dc8c](0x1dc8c.c) | `nl_object_match_filter` | 实现 nl\_object\_match\_filter：检查条件或比较数据并返回判断结果；调用 FUN\_0001d6c4，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x1dcc8](0x1dcc8.c) | `nl_object_attrs2str` | 实现 nl\_object\_attrs2str：处理相关业务逻辑；调用 FUN\_0001d6c4、memset，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001dcde） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1dcc8](0x1dcc8.c) | `nl_object_attrs2str` | 实现 nl\_object\_attrs2str：处理相关业务逻辑；调用 FUN\_0001d6c4、memset，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001dcde） 按原厂 ELF（Thumb）反汇编至警告点：0x1dcde: 0xdcd2 ldr r3, \[r5, #0x30\]；0xdcde bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1dcf0](0x1dcf0.c) | `nl_object_attr_list` | 实现 nl\_object\_attr\_list：处理相关业务逻辑；操作全局量 LAB\_00015da0，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x1dcfc](0x1dcfc.c) | `nl_object_keygen` | 实现 nl\_object\_keygen：处理相关业务逻辑；调用 FUN\_0001d6c4，根据条件分支处理，读写参数对象字段，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001dd0c） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1dcfc](0x1dcfc.c) | `nl_object_keygen` | 实现 nl\_object\_keygen：处理相关业务逻辑；调用 FUN\_0001d6c4，根据条件分支处理，读写参数对象字段，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001dd0c） 按原厂 ELF（Thumb）反汇编至警告点：0x1dd0c: 0xdd02 ldr r4, \[r4, #0x2c\]；0xdd06 mov r3, r4；0xdd0c bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1dd18](0x1dd18.c) | `nl_object_get_refcnt` | 读取并返回 param\_1 指向的值。 | 已注释 | — |
 | [0x1dd1c](0x1dd1c.c) | `nl_object_get_cache` | 读取并返回 param\_1 偏移 8 处的字段。 | 已注释 | — |
 | [0x1dd20](0x1dd20.c) | `nl_object_get_type` | 实现 nl\_object\_get\_type：中止执行流程或报告断言失败；调用 fprintf、\_\_assert\_fail，使用字符串 "BUG at file position %s:%d:%s "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1dd7c](0x1dd7c.c) | `nl_object_get_msgtype` | 读取并返回 param\_1 偏移 0x14 处的字段。 | 已注释 | — |
 | [0x1dd80](0x1dd80.c) | `nl_object_get_ops` | 读取并返回 param\_1 偏移 4 处的字段。 | 已注释 | — |
-| [0x1dd84](0x1dd84.c) | `nl_object_get_id_attrs` | 实现 nl\_object\_get\_id\_attrs：查询、读取或获取所需数据；调用 FUN\_0001d6c4，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001dd8c） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x1dd84](0x1dd84.c) | `nl_object_get_id_attrs` | 实现 nl\_object\_get\_id\_attrs：查询、读取或获取所需数据；调用 FUN\_0001d6c4，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001dd8c） 按原厂 ELF（Thumb）反汇编至警告点：0x1dd8c: 0xdd88 ldr r2, \[r3, #0x34\]；0xdd8c bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1dd9c](0x1dd9c.c) | `FUN_0001dd9c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 calloc、nl\_cb\_get、time，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1ddd4](0x1ddd4.c) | `FUN_0001ddd4` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 getpid、pthread\_rwlock\_wrlock、time、pthread\_rwlock\_unlock，操作全局量 DAT\_0003540c、DAT\_0003542c，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x1deb8](0x1deb8.c) | `FUN_0001deb8` | 内部函数：中止执行流程或报告断言失败；调用 fprintf、\_\_assert\_fail、pthread\_rwlock\_wrlock、pthread\_rwlock\_unlock，使用字符串 "BUG at file position %s:%d:%s "，并访问全局量 DAT\_0003540c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
@@ -562,7 +562,7 @@
 | [0x1f500](0x1f500.c) | `nl_msec2str` | 实现 nl\_msec2str：处理相关业务逻辑；调用 snprintf、FUN\_0001ffdc，使用字符串 "0msec"，并访问全局量 DAT\_000344b0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1f67c](0x1f67c.c) | `nl_ip_proto2str` | 实现 nl\_ip\_proto2str：处理相关业务逻辑；调用 getprotobynumber、snprintf，使用字符串 "0x%x"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1f6b8](0x1f6b8.c) | `nl_str2ip_proto` | 实现 nl\_str2ip\_proto：处理相关业务逻辑；调用 getprotobyname、strtoul，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x1f6f0](0x1f6f0.c) | `nl_new_line` | 实现 nl\_new\_line：初始化、分配或创建对象并建立所需关联；调用 strlen、strncat、fputc，操作全局量 LAB\_0001f718，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001f750） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x1f6f0](0x1f6f0.c) | `nl_new_line` | 实现 nl\_new\_line：初始化、分配或创建对象并建立所需关联；调用 strlen、strncat、fputc，操作全局量 LAB\_0001f718，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001f750） 按原厂 ELF（Thumb）反汇编至警告点：0x1f750: 0xf744 ldr r3, \[r4, #0x14\]；0xf750 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1f75c](0x1f75c.c) | `nl_dump` | 将调用转交给 FUN\_0001ecc0。 | 已注释 | — |
 | [0x1f778](0x1f778.c) | `nl_dump_line` | 实现 nl\_dump\_line：输出日志或调试信息；调用 nl\_new\_line、FUN\_0001ecc0。 | 已确认（静态）、重点复核 | — |
 | [0x1f7a0](0x1f7a0.c) | `__trans_list_add` | 实现 \_\_trans\_list\_add：设置、写入或发送数据；调用 calloc、strdup，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -579,7 +579,7 @@
 | [0x1fa18](0x1fa18.c) | `nl_str2ether_proto` | 将调用转交给 \_\_str2type。 | 已注释 | — |
 | [0x1fa2c](0x1fa2c.c) | `__list_str2type` | 实现 \_\_list\_str2type：处理相关业务逻辑；调用 strtoul、strcasecmp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1fa8c](0x1fa8c.c) | `__str2flags` | 实现 \_\_str2flags：处理相关业务逻辑；调用 strchr、strlen、strncasecmp，操作全局量 LAB\_0001faba、LAB\_0001faf4，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
-| [0x1fb14](0x1fb14.c) | `FUN_0001fb14` | 内部函数：中止执行流程或报告断言失败；调用 fprintf、\_\_assert\_fail，使用字符串 "BUG at file position %s:%d:%s "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001fb3a） .text Thumb，入口 ldr r3, \[r1\]。核对间接跳转目标及返回寄存器 |
+| [0x1fb14](0x1fb14.c) | `FUN_0001fb14` | 内部函数：中止执行流程或报告断言失败；调用 fprintf、\_\_assert\_fail，使用字符串 "BUG at file position %s:%d:%s "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001fb3a） 按原厂 ELF（Thumb）反汇编至警告点：0x1fb3a: 0xfb2e ldr.w r3, \[r2, r3, lsl #2\]；0xfb3a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1fb9c](0x1fb9c.c) | `nl_has_capability` | 实现 nl\_has\_capability：检查条件或比较数据并返回判断结果；操作全局量 DAT\_00023560，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1fed0](0x1fed0.c) | `FUN_0001fed0` | 内部函数：作为内部辅助例程执行数据处理；调用 CARRY4、LZCOUNT、SBORROW4、SCARRY4，操作全局量 LAB\_0001fcdc、LAB\_0001fd54，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1ffdc](0x1ffdc.c) | `FUN_0001ffdc` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_00020018，根据条件分支处理。 | 已确认（静态）、重点复核 | — |

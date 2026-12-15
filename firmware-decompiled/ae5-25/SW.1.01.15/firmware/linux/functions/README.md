@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 19,238 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 475 · 已解释 3 · 剩余疑点 472
+正文 19,238 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 475 · 已解释 7 · 剩余疑点 468
 
 建议从 0xc07de6e6 → 0xc040d9e0 → 0xc040da44 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -17,12 +17,12 @@
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
 | [0xc0408000](0xc0408000.c) | `firmware_entry` | 内核入口转入 0xc0408008 处的 Thumb 启动代码。 | 已注释、重点复核 | — |
-| [0xc0408008](0xc0408008.c) | `FUN_c0408008` | 安装虚拟化入口桩并查询处理器类型；后续间接跳转未完全解析。 | 已注释、重点复核 | unresolved 跳转目标未完全恢复，存在坏指令警告，无显式停止（0xc0408078） .text Thumb，入口 bl #0xc04118c0。核对间接跳转目标及返回寄存器 |
+| [0xc0408008](0xc0408008.c) | `FUN_c0408008` | 安装虚拟化入口桩并查询处理器类型；后续间接跳转未完全解析。 | 已注释、重点复核 | conditional 跳转目标未完全恢复，存在坏指令警告，无显式停止（0xc0408078） 异常向量入口 0xc0408008。0xc0408072 ldr.w ip,\[sl,#0x10\]；0xc0408076 add ip,sl；0xc0408078 mov pc,ip。目标由运行时寄存器 sl 指向的结构与异常上下文计算，依赖运行条件。 |
 | [0xc0408088](0xc0408088.c) | `FUN_c0408088` | 早期 MMU 页表初始化：先把 r8+0x404000 至 0x408000 的页表区清零，再按 1MB 步长填写 0x407000 起的段表项，并根据参数补写指定物理段的映射 | 已确认（静态）、重点复核 | — |
 | [0xc0408160](0xc0408160.c) | `FUN_c0408160` | 记录当前处理器标识并初始化 PV 表修正参数，随后调用 \_\_fixup\_a\_pv\_table 修正虚拟化代码中的跳转表 | 已确认（静态）、重点复核 | — |
 | [0xc04081a8](0xc04081a8.c) | `FUN_c04081a8` | 校验 bootloader 传入的启动标签：要求指针 4 字节对齐、标签为 ATAG\_CORE(0x54410001) 且 size 为 5 或 2，不匹配时直接返回 | 已确认（静态）、重点复核 | — |
-| [0xc0408200](0xc0408200.c) | `__turn_mmu_on` | 调用 InstructionSynchronizationBarrier 执行指令同步屏障。 | 已注释 | unresolved 跳转目标未完全恢复（0xc0408216） .text Thumb，入口 mov r0, r0。核对间接跳转目标及返回寄存器 |
-| [0xc0408218](0xc0408218.c) | `cpu_v7_reset` | CPU v7 复位入口：读取 CP15 控制寄存器，清除 bit30 后写回并执行指令屏障，再跳转到恢复出的复位跳转目标 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc040822c） .text Thumb，入口 mrc p15, #0, r1, c1, c0, #0。核对间接跳转目标及返回寄存器 |
+| [0xc0408200](0xc0408200.c) | `__turn_mmu_on` | 调用 InstructionSynchronizationBarrier 执行指令同步屏障。 | 已注释 | conditional 跳转目标未完全恢复（0xc0408216） kallsyms \_\_turn\_mmu\_on。0xc0408212 mov r3,r3；0xc0408214 mov r3,sp；0xc0408216 mov pc,r3。跳转到栈上续体，目标由运行时 sp 决定，依赖运行条件。 |
+| [0xc0408218](0xc0408218.c) | `cpu_v7_reset` | CPU v7 复位入口：读取 CP15 控制寄存器，清除 bit30 后写回并执行指令屏障，再跳转到恢复出的复位跳转目标 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc040822c） kallsyms cpu\_v7\_reset。0xc040822c 的 bx r0，目标寄存器由调用上下文（函数参数/调用方）提供，无静态地址定义，依赖运行条件，非静态跳转。 |
 | [0xc0408230](0xc0408230.c) | `__idmap_text_end` | 将调用转交给 \_\_handle\_domain\_irq。 | 已注释 | — |
 | [0xc0409000](0xc0409000.c) | `asm_do_IRQ` | 将调用转交给 \_\_handle\_domain\_irq。 | 已注释 | — |
 | [0xc040900c](0xc040900c.c) | `do_undefinstr` | 处理未定义指令异常，按指令宽度读取异常指令，未被处理时通知内核异常路径。 | 已注释、重点复核 | — |
@@ -61,11 +61,11 @@
 | [0xc0409f88](0xc0409f88.c) | `vfp_flush_hwstate` | 若 0xc0836040 等于线程对象 +0xf8 的地址，则把当前 VFP 状态指针清零。 | 已确认（静态）、重点复核 | — |
 | [0xc0409fac](0xc0409fac.c) | `vfp_preserve_user_clear_hwstate` | 同步硬件寄存器并复制用户 VFP 上下文，为信号帧保存状态。 | 已确认（静态）、重点复核 | — |
 | [0xc040a014](0xc040a014.c) | `vfp_restore_user_hwstate` | 复制用户提供的浮点寄存器和异常控制信息，恢复线程 VFP 状态。 | 已确认（静态）、重点复核 | — |
-| [0xc040a078](0xc040a078.c) | `do_vfp` | 读取线程 CPU 编号，将状态指针移至 +0xf8，跳到 0xc08049a8 中登记的 VFP 入口。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc040a082） .text Thumb，入口 ldr r4, \[pc, #0x10\]。核对间接跳转目标及返回寄存器 |
+| [0xc040a078](0xc040a078.c) | `do_vfp` | 读取线程 CPU 编号，将状态指针移至 +0xf8，跳到 0xc08049a8 中登记的 VFP 入口。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc040a082） kallsyms do\_vfp。0xc040a078 ldr r4,\[pc,#0x10\] 从 0xc040a08c 取出 0xc08049a8；0xc040a082 ldr.w pc,\[r4\] 读取登记的 VFP 入口。0xc07df060 初始化该槽为 0xc040a089（指向 0xc040a088 的 vfp\_null\_entry，bx lr），随后改写为 0xc040a091（指向 0xc040a090 的 vfp\_support\_entry）；目标依赖运行时登记，属运行条件分支。 |
 | [0xc040a088](0xc040a088.c) | `vfp_null_entry` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xc040a090](0xc040a090.c) | `vfp_support_entry` | 识别内核态异常和原有 VFP 状态，按需保存旧寄存器、重载或处理异常。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc040a13c） .text Thumb，入口 ldr r3, \[sp, #0x40\]。核对间接跳转目标及返回寄存器 |
-| [0xc040a0f4](0xc040a0f4.c) | `vfp_reload_hw` | 加载 d0 至 d15，按 MVFR0 决定是否加载 d16 至 d31，再按异常标志恢复 FPINST 和 FPSCR。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc040a13c） .text Thumb，入口 str.w sl, \[r3, fp, lsl #2\]。核对间接跳转目标及返回寄存器 |
-| [0xc040a12c](0xc040a12c.c) | `vfp_hw_state_valid` | FPEXC 位 31 置位时转到 process\_exception，其他情况恢复 FPEXC，将重试地址写到栈 +0x3c 并跳回 r9。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc040a13c） .text Thumb，入口 tst.w r1, #-0x80000000。核对间接跳转目标及返回寄存器 |
+| [0xc040a090](0xc040a090.c) | `vfp_support_entry` | 识别内核态异常和原有 VFP 状态，按需保存旧寄存器、重载或处理异常。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc040a13c） kallsyms vfp\_support\_entry。0xc040a12c–0xc040a13c 为与 vfp\_reload\_hw、vfp\_hw\_state\_valid 共享的 VFP 返回尾段；0xc040a13c mov pc,sb 跳回平台寄存器 sb(r9) 保存的续体，目标依赖运行时寄存器，属运行条件分支。 |
+| [0xc040a0f4](0xc040a0f4.c) | `vfp_reload_hw` | 加载 d0 至 d15，按 MVFR0 决定是否加载 d16 至 d31，再按异常标志恢复 FPINST 和 FPSCR。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc040a13c） kallsyms vfp\_reload\_hw。0xc040a12c–0xc040a13c 为与 vfp\_support\_entry、vfp\_hw\_state\_valid 共享的 VFP 返回尾段；0xc040a13c mov pc,sb 跳回平台寄存器 sb(r9) 保存的续体，目标依赖运行时寄存器，属运行条件分支。 |
+| [0xc040a12c](0xc040a12c.c) | `vfp_hw_state_valid` | FPEXC 位 31 置位时转到 process\_exception，其他情况恢复 FPEXC，将重试地址写到栈 +0x3c 并跳回 r9。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc040a13c） kallsyms vfp\_hw\_state\_valid。0xc040a13c mov pc,sb 为本函数末尾跳转，sb(r9) 为平台寄存器，目标依赖运行时续体，属运行条件分支。 |
 | [0xc040a13e](0xc040a13e.c) | `look_for_VFP_exceptions` | 检查异常控制和 FPSCR 状态，选择异常处理或跳过当前异常。 | 已确认（静态）、重点复核 | — |
 | [0xc040a15a](0xc040a15a.c) | `skip` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xc040a15c](0xc040a15c.c) | `process_exception` | 将调用转交给 VFP\_bounce，不传入参数。 | 已注释 | — |
@@ -144,12 +144,12 @@
 | [0xc040d840](0xc040d840.c) | `elf_set_personality` | 设置 ELF 进程 personality：根据 e\_flags 的 EABI/浮点约定调整 personality 的 READ\_IMPLIES\_EXEC 位，并按 CPU 特性设置或清除地址限制相关标志 | 已确认（静态）、重点复核 | — |
 | [0xc040d8b8](0xc040d8b8.c) | `elf_check_arch` | ELF 架构检查：验证 e\_machine 为 EM\_ARM(0x28)、ABI 版本与 EABI 标志、大小端及浮点 ABI 是否被内核支持 | 已确认（静态）、重点复核 | — |
 | [0xc040d918](0xc040d918.c) | `arm_elf_read_implies_exec` | 判断旧式 ARM 可执行文件是否需要 READ\_IMPLIES\_EXEC：可执行栈标志为 1 时仅 ARMv8 以下为真，其他情况为真 | 已确认（静态）、重点复核 | — |
-| [0xc040d940](0xc040d940.c) | `ret_fast_syscall` | 保存系统调用结果并关 IRQ，依据线程低八位标志选择直接返回、退出跟踪或慢路径。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc040d9bc） .text Thumb，入口 str r0, \[sp, #8\]!。核对间接跳转目标及返回寄存器 |
-| [0xc040d958](0xc040d958.c) | `slow_work_pending` | 调用 do\_work\_pending 处理返回用户态前的任务，必要时恢复参数并跳回 local\_restart。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc040d9bc） .text Thumb，入口 mov r0, sp。核对间接跳转目标及返回寄存器 |
-| [0xc040d970](0xc040d970.c) | `ret_to_user` | 关 IRQ 后顺序进入 ret\_to\_user\_from\_irq，检查返回用户态前的线程标志。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc040d9bc） .text Thumb，入口 cpsid i。核对间接跳转目标及返回寄存器 |
-| [0xc040d974](0xc040d974.c) | `ret_to_user_from_irq` | 检查线程标志低四位，有待处理工作时跳往 slow\_work\_pending。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc040d9bc） .text Thumb，入口 ldr.w r1, \[sb\]。核对间接跳转目标及返回寄存器 |
-| [0xc040d97e](0xc040d97e.c) | `no_work_pending` | 通知用户态上下文进入，切换寄存器组恢复用户栈及返回地址，最后执行异常返回。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc040d9bc） .text Thumb，入口 bl #0xc0460810。核对间接跳转目标及返回寄存器 |
-| [0xc040d9c4](0xc040d9c4.c) | `ret_from_fork` | 完成调度切换，按需调用新任务的函数指针并转入用户态返回路径。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc040d9d2） .text Thumb，入口 bl #0xc043451c。核对间接跳转目标及返回寄存器 |
+| [0xc040d940](0xc040d940.c) | `ret_fast_syscall` | 保存系统调用结果并关 IRQ，依据线程低八位标志选择直接返回、退出跟踪或慢路径。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc040d9bc） kallsyms ret\_fast\_syscall。0xc040d9bc 位于共享尾段 no\_work\_pending；0xc040d9ae msr spsr\_fsxc,r1、0xc040d9b6 ldmdb 恢复寄存器现场后，0xc040d9bc eret 从异常返回用户态 PC，目标由运行时异常帧决定，属运行条件分支。 |
+| [0xc040d958](0xc040d958.c) | `slow_work_pending` | 调用 do\_work\_pending 处理返回用户态前的任务，必要时恢复参数并跳回 local\_restart。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc040d9bc） kallsyms slow\_work\_pending。0xc040d9bc 位于共享尾段 no\_work\_pending；0xc040d9ae msr spsr\_fsxc,r1、0xc040d9b6 ldmdb 恢复寄存器现场后，0xc040d9bc eret 从异常返回用户态 PC，目标由运行时异常帧决定，属运行条件分支。 |
+| [0xc040d970](0xc040d970.c) | `ret_to_user` | 关 IRQ 后顺序进入 ret\_to\_user\_from\_irq，检查返回用户态前的线程标志。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc040d9bc） kallsyms ret\_to\_user。0xc040d9bc 位于共享尾段 no\_work\_pending；0xc040d9ae msr spsr\_fsxc,r1、0xc040d9b6 ldmdb 恢复寄存器现场后，0xc040d9bc eret 从异常返回用户态 PC，目标由运行时异常帧决定，属运行条件分支。 |
+| [0xc040d974](0xc040d974.c) | `ret_to_user_from_irq` | 检查线程标志低四位，有待处理工作时跳往 slow\_work\_pending。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc040d9bc） kallsyms ret\_to\_user\_from\_irq。0xc040d9bc 位于共享尾段 no\_work\_pending；0xc040d9ae msr spsr\_fsxc,r1、0xc040d9b6 ldmdb 恢复寄存器现场后，0xc040d9bc eret 从异常返回用户态 PC，目标由运行时异常帧决定，属运行条件分支。 |
+| [0xc040d97e](0xc040d97e.c) | `no_work_pending` | 通知用户态上下文进入，切换寄存器组恢复用户栈及返回地址，最后执行异常返回。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc040d9bc） kallsyms no\_work\_pending。0xc040d9ae msr spsr\_fsxc,r1、0xc040d9b6 ldmdb 恢复寄存器现场后，0xc040d9bc eret 异常返回用户态 PC，目标由运行时异常帧决定，属运行条件分支。 |
+| [0xc040d9c4](0xc040d9c4.c) | `ret_from_fork` | 完成调度切换，按需调用新任务的函数指针并转入用户态返回路径。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc040d9d2） kallsyms ret\_from\_fork。0xc040d9c8 cmp r5,#0；0xc040d9ce addwne lr,pc,#5；0xc040d9d2 movne pc,r5。尾跳进入新线程入口 r5，目标依赖运行时任务上下文，属运行条件分支。 |
 | [0xc040d9e0](0xc040d9e0.c) | `vector_swi` | 保存用户寄存器、状态和原始 r0，切换上下文后进入系统调用分派。 | 已确认（静态）、重点复核 | — |
 | [0xc040da44](0xc040da44.c) | `local_restart` | 按线程标志选择跟踪或普通分派，检查调用号后跳入系统调用表或 ARM 专用处理。 | 已确认（静态）、重点复核 | — |
 | [0xc040da82](0xc040da82.c) | `__sys_trace` | 跟踪系统调用入口，按跟踪返回的调用号重新装载参数或走跳过调用的返回路径。 | 已确认（静态）、重点复核 | — |
@@ -205,7 +205,7 @@
 | [0xc040f03c](0xc040f03c.c) | `soft_restart` | 将调用转交给 \_soft\_restart。 | 已注释 | — |
 | [0xc040f044](0xc040f044.c) | `machine_shutdown` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xc040f048](0xc040f048.c) | `machine_halt` | 机器停机：关闭 IRQ 并永久自旋 | 已确认（静态）、重点复核 | — |
-| [0xc040f04c](0xc040f04c.c) | `machine_power_off` | 机器断电：关中断后调用已注册的 pm\_power\_off 回调 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc040f05c） .text Thumb，入口 cpsid i。核对间接跳转目标及返回寄存器 |
+| [0xc040f04c](0xc040f04c.c) | `machine_power_off` | 机器断电：关中断后调用已注册的 pm\_power\_off 回调 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc040f05c） kallsyms machine\_power\_off。0xc040f05c 的 bx r3 前经 0xc040f056 ldr.w r3, \[r3, #0x80\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc040f060](0xc040f060.c) | `cfmoto_set_mcu_watchdog_status` | 将指定 GPIO 切到主控输出，按第二参数是否为零驱动 MCU 看门狗状态并打印函数名。 | 已确认（静态）、重点复核 | — |
 | [0xc040f098](0xc040f098.c) | `machine_restart` | 关闭 IRQ 后按重启状态选择处理分支，通知 MCU 看门狗并等待，重启未生效时记录失败并停机。 | 已确认（静态）、重点复核 | — |
 | [0xc040f0f0](0xc040f0f0.c) | `return_address` | 直接返回常量 0。 | 已注释 | — |
@@ -248,7 +248,7 @@
 | [0xc041013c](0xc041013c.c) | `__und_invalid` | 非法异常模式入口：保存现场后调用 bad\_mode | 已确认（静态）、重点复核 | — |
 | [0xc041014e](0xc041014e.c) | `common_invalid` | 通用非法异常入口：复制 r0/r1/r2 并置 -1 后调用 bad\_mode | 已确认（静态）、重点复核 | — |
 | [0xc0410180](0xc0410180.c) | `__dabt_svc` | SVC 模式数据中止入口：保存 r0-r12 与 lr 到内核栈，切换至 SVC 栈，调用 v7\_early\_abort 处理后恢复现场返回 | 已确认（静态）、重点复核 | — |
-| [0xc0410200](0xc0410200.c) | `__irq_svc` | SVC 模式 IRQ 入口：保存寄存器现场、切到 SVC 栈并调用已注册的 IRQ 处理函数 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc041024e） .text Thumb，入口 sub sp, #0x4c。核对间接跳转目标及返回寄存器 |
+| [0xc0410200](0xc0410200.c) | `__irq_svc` | SVC 模式 IRQ 入口：保存寄存器现场、切到 SVC 栈并调用已注册的 IRQ 处理函数 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc041024e） kallsyms \_\_irq\_svc。0xc0410246 ldr r1,\[pc,#0x30\] 从 0xc0410278 取 0xc0804fe8；0xc041024e ldr.w pc,\[r1\]。槽 0xc0804fe8 镜像初值为 0，C 显示 \_\_irq\_svc 调用 (\*DAT\_c0804fe8)(...)，0xc07df1ee 在槽为 0 时写入参数，0xc07df540 从结构 +0x60 写入；该槽为运行时注册的 IRQ 处理函数，目标依赖运行时初始化，属运行条件分支。 |
 | [0xc041027c](0xc041027c.c) | `__und_fault` | 未定义指令异常公共处理：按指令长度回退 regs-&gt;ARM\_pc，然后调用 do\_undefinstr | 已确认（静态）、重点复核 | — |
 | [0xc04102a0](0xc04102a0.c) | `__und_svc` | SVC 模式未定义指令入口：保存现场后识别协处理器指令调用 call\_fpe，否则 \_\_und\_fault，最后恢复寄存器返回 | 已确认（静态）、重点复核 | — |
 | [0xc0410310](0xc0410310.c) | `__und_svc_fault` | SVC 未定义指令故障续处理：调用 \_\_und\_fault 后从异常栈恢复现场返回 | 已确认（静态）、重点复核 | — |
@@ -257,7 +257,7 @@
 | [0xc04103e0](0xc04103e0.c) | `__fiq_svc` | SVC 模式 FIQ 入口：保存现场、切换栈后调用 handle\_fiq\_as\_nmi | 已确认（静态）、重点复核 | — |
 | [0xc0410480](0xc0410480.c) | `__fiq_abt` | Abort 模式 FIQ 入口：除常规现场外额外保存 lr 与 0 到栈，再交 handle\_fiq\_as\_nmi 处理 | 已确认（静态）、重点复核 | — |
 | [0xc0410540](0xc0410540.c) | `__dabt_usr` | 用户态数据中止入口：退出用户上下文跟踪、设置域访问寄存器后调用 v7\_early\_abort，最后 ret\_from\_exception | 已确认（静态）、重点复核 | — |
-| [0xc04105a0](0xc04105a0.c) | `__irq_usr` | 用户态 IRQ 入口：退出用户上下文跟踪并把现场交给 IRQ 处理函数 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04105f4） .text Thumb，入口 sub sp, #0x48。核对间接跳转目标及返回寄存器 |
+| [0xc04105a0](0xc04105a0.c) | `__irq_usr` | 用户态 IRQ 入口：退出用户上下文跟踪并把现场交给 IRQ 处理函数 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04105f4） kallsyms \_\_irq\_usr。0xc04105ec ldr r1,\[pc,#0x1c\] 从 0xc041060c 取 0xc0804fe8；0xc04105f4 ldr.w pc,\[r1\]。槽 0xc0804fe8 为运行时注册的 IRQ 处理函数，目标依赖运行时初始化，属运行条件分支。 |
 | [0xc0410620](0xc0410620.c) | `__und_usr` | 用户态未定义指令入口：退出上下文跟踪后按 ARM/Thumb 与协处理器号查表分派 FPE/VFP 处理 | 已确认（静态）、重点复核 | — |
 | [0xc041068a](0xc041068a.c) | `__und_usr_thumb` | Thumb 状态未定义指令处理：按 16 位指令查表分派 FPE/VFP 处理函数 | 已确认（静态）、重点复核 | — |
 | [0xc04106ba](0xc04106ba.c) | `call_fpe` | 协处理器未定义指令分派：根据协处理器号与指令掩码查表，将 CP1/CP2 交给 do\_fpe，CP10/CP11 交给 do\_vfp | 已确认（静态）、重点复核 | — |
@@ -267,9 +267,9 @@
 | [0xc04107c4](0xc04107c4.c) | `__und_usr_fault_16_pan` | 将调用转交给 \_\_und\_fault，不传入参数。 | 已注释 | — |
 | [0xc04107e0](0xc04107e0.c) | `__pabt_usr` | 用户态预取中止入口：退出上下文跟踪后调用 v7\_pabort，再 ret\_to\_user | 已确认（静态）、重点复核 | — |
 | [0xc0410834](0xc0410834.c) | `ret_from_exception` | 将调用转交给 ret\_to\_user，不传入参数。 | 已注释 | — |
-| [0xc0410860](0xc0410860.c) | `__fiq_usr` | 用户态 FIQ 入口：退出上下文跟踪后调用 handle\_fiq\_as\_nmi，恢复现场并返回 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04108f2） .text Thumb，入口 sub sp, #0x48。核对间接跳转目标及返回寄存器 |
-| [0xc04108f8](0xc04108f8.c) | `__switch_to` | 进程上下文切换：保存被切换任务的 r4-r11/sp/lr，交换 VFP 状态寄存器，通知 notifier 链并调用新任务的 thread 回调 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0410936） .text Thumb，入口 add.w ip, r1, #0x18。核对间接跳转目标及返回寄存器 |
-| [0xc0410940](0xc0410940.c) | `check_other_bugs` | 检查 other\_bugs。 | 已注释 | unresolved 跳转目标未完全恢复（0xc041094c） .text Thumb，入口 movw r3, #0xd000。核对间接跳转目标及返回寄存器 |
+| [0xc0410860](0xc0410860.c) | `__fiq_usr` | 用户态 FIQ 入口：退出上下文跟踪后调用 handle\_fiq\_as\_nmi，恢复现场并返回 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04108f2） kallsyms \_\_fiq\_usr。0xc04108e4 msr spsr\_fsxc,r1、0xc04108ec ldmdb 恢复寄存器现场后，0xc04108f2 eret 异常返回用户态 PC，目标由运行时异常帧决定，属运行条件分支。 |
+| [0xc04108f8](0xc04108f8.c) | `__switch_to` | 进程上下文切换：保存被切换任务的 r4-r11/sp/lr，交换 VFP 状态寄存器，通知 notifier 链并调用新任务的 thread 回调 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0410936） kallsyms \_\_switch\_to。0xc041091c add.w r4,r2,#0x18；0xc041092a mov ip,r4；0xc041092e ldm.w ip!,{r4,r5,r6,r7,r8,sb,sl,fp}；0xc0410932 ldr sp,\[ip\],#4；0xc0410936 ldr.w pc,\[ip\]。PC 取自切换目标任务保存的上下文，目标依赖运行时任务状态，属运行条件分支。 |
+| [0xc0410940](0xc0410940.c) | `check_other_bugs` | 检查 other\_bugs。 | 已注释 | conditional 跳转目标未完全恢复（0xc041094c） kallsyms check\_other\_bugs。0xc041094c 的 bx r3 前经 0xc0410948 ldr r3, \[r3, #0xc\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0410950](0xc0410950.c) | `find_mod_section` | 查找 mod\_section。 | 已注释 | — |
 | [0xc0410994](0xc0410994.c) | `module_alloc` | 将调用转交给 \_\_vmalloc\_node\_range。 | 已注释 | — |
 | [0xc04109d0](0xc04109d0.c) | `apply_relocate` | 模块 ELF 重定位：按 Ela 表遍历重定位项，支持 ARM\_ABS32/REL32、Thumb/ARM 跳转、MOVW/MOVT、TLS 等重定位类型并做范围检查 | 已确认（静态）、重点复核 | — |
@@ -326,7 +326,7 @@
 | [0xc0411d5a](0xc0411d5a.c) | `__pgd_error` | 将调用转交给 printk。 | 已注释 | — |
 | [0xc0411d80](0xc0411d80.c) | `arm_coherent_dma_map_page` | DMA 一致性映射：根据 page 与内核 page 数组的偏移计算物理地址，并加上设备 DMA offset | 已确认（静态）、重点复核 | — |
 | [0xc0411dac](0xc0411dac.c) | `__dma_update_pte` | DMA PTE 更新回调：将物理页地址与属性 OR 后写入页表项 | 已确认（静态）、重点复核 | — |
-| [0xc0411dd8](0xc0411dd8.c) | `dma_cache_maint_page` | 按页执行 DMA cache 维护：把页帧号换算成内核虚拟地址并调用给定的 cache 操作函数 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0411e0c） .text Thumb，入口 push {r4, r5, r6, r7}。核对间接跳转目标及返回寄存器 |
+| [0xc0411dd8](0xc0411dd8.c) | `dma_cache_maint_page` | 按页执行 DMA cache 维护：把页帧号换算成内核虚拟地址并调用给定的 cache 操作函数 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0411e0c） kallsyms dma\_cache\_maint\_page。0xc0411e0c 的 bx r3 前经 0xc0411e02 ldr r3, \[sp, #0x10\]，目标从运行时栈内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0411e10](0xc0411e10.c) | `arm_dma_sync_single_for_device` | DMA 单缓冲设备方向同步：按设备 DMA offset 换算页并调用 cache clean 操作 | 已确认（静态）、重点复核 | — |
 | [0xc0411e50](0xc0411e50.c) | `arm_dma_map_page` | DMA 单页映射：非 DMA\_ATTR\_SKIP\_CPU\_SYNC 时先做 cache 维护，再返回设备可用的 DMA 地址 | 已确认（静态）、重点复核 | — |
 | [0xc0411ea4](0xc0411ea4.c) | `pool_allocator_free` | 一致性 DMA 池释放：确认虚拟地址属于全局 gen\_pool 后调用 gen\_pool\_free 归还 | 已确认（静态）、重点复核 | — |
@@ -454,7 +454,7 @@
 | [0xc0414a40](0xc0414a40.c) | `v7_dma_unmap_area` | DMA unmap 时的 cache 操作：方向为 TO\_DEVICE 时直接返回，否则使区间失效 | 已确认（静态）、重点复核 | — |
 | [0xc0414a4c](0xc0414a4c.c) | `v6_copy_user_highpage_nonaliasing` | 非别名高页复制：在禁用缺页计数保护下调用 copy\_page 复制整页 | 已确认（静态）、重点复核 | — |
 | [0xc0414b04](0xc0414b04.c) | `v6_clear_user_highpage_nonaliasing` | 非别名高页清零：在禁用缺页计数保护下用 \_\_memzero 清零整页 | 已确认（静态）、重点复核 | — |
-| [0xc0414b74](0xc0414b74.c) | `check_and_switch_context` | 检查 and\_switch\_context。 | 已注释 | unresolved 跳转目标未完全恢复（0xc0414c34） .text Thumb，入口 movw r3, #0x8cb0。核对间接跳转目标及返回寄存器 |
+| [0xc0414b74](0xc0414b74.c) | `check_and_switch_context` | 检查 and\_switch\_context。 | 已注释 | conditional 跳转目标未完全恢复（0xc0414c34） kallsyms check\_and\_switch\_context。0xc0414c34 的 bx r3 前经 0xc0414c28 ldr r3, \[r3, #0x20\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0414e0c](0xc0414e0c.c) | `v7wbi_flush_user_tlb_range` | 刷新用户态 TLB 范围：按页循环写 ITLB/DTLB 的 MVA 操作直到结束地址 | 已确认（静态）、重点复核 | — |
 | [0xc0414e3c](0xc0414e3c.c) | `v7wbi_flush_kern_tlb_range` | 刷新内核态 TLB 范围：按页循环执行 TLB 失效操作并屏障 | 已确认（静态）、重点复核 | — |
 | [0xc0414e80](0xc0414e80.c) | `cpu_v7_switch_mm` | 调用 DataSynchronizationBarrier 执行数据同步屏障；调用 InstructionSynchronizationBarrier 执行指令同步屏障。 | 已注释 | — |
@@ -1067,7 +1067,7 @@
 | [0xc04266f0](0xc04266f0.c) | `ptrace_notify` | 向调试器报告 ptrace 事件：取当前任务执行 task\_work\_run，关中断调用 ptrace\_do\_notify 传递 SIGTRAP 等状态，再开中断进入调试停顿。 | 已确认（静态）、重点复核 | — |
 | [0xc0426734](0xc0426734.c) | `get_signal` | 读取 signal。 | 已注释 | — |
 | [0xc0426bec](0xc0426bec.c) | `exit_signals` | 进程退出时的信号收尾：在 percpu 读写锁保护下置 PF\_EXITING，重定向共享待处理信号、参与组停止并通知父进程或调试器，清理退出阶段的信号状态。 | 已确认（静态）、重点复核 | — |
-| [0xc0426ccc](0xc0426ccc.c) | `sys_restart_syscall` | 系统调用 0，从当前任务偏移 0x1c0 读取重启块，按其首个函数指针恢复先前操作。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0426ce0） .text Thumb，入口 mov r3, sp。核对间接跳转目标及返回寄存器 |
+| [0xc0426ccc](0xc0426ccc.c) | `sys_restart_syscall` | 系统调用 0，从当前任务偏移 0x1c0 读取重启块，按其首个函数指针恢复先前操作。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0426ce0） kallsyms sys\_restart\_syscall。0xc0426ce0 的 bx r3 前经 0xc0426cdc ldr.w r3, \[r3, #0x1c0\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0426ce4](0xc0426ce4.c) | `do_no_restart_syscall` | 直接返回常量 0xfffffffc。 | 已注释 | — |
 | [0xc0426cec](0xc0426cec.c) | `__set_current_blocked` | 更新当前任务的阻塞信号集：关中断后把新 sigset 与旧掩码比较，调用 \_\_set\_task\_blocked 写回任务并更新 pending 状态。 | 已确认（静态）、重点复核 | — |
 | [0xc0426d1c](0xc0426d1c.c) | `set_current_blocked` | 设置 current\_blocked。 | 已注释 | — |
@@ -1287,8 +1287,8 @@
 | [0xc042e9bc](0xc042e9bc.c) | `__kernel_text_address` | 判断地址是否为内核文本地址：检查核心内核文本、模块文本以及初始化/特殊文本段，返回是否可执行。 | 已确认（静态）、重点复核 | — |
 | [0xc042ea28](0xc042ea28.c) | `kernel_text_address` | 判断地址是否属于内核文本：包含 RCU、调度器特殊标志检查，再复用 \_\_kernel\_text\_address 判断核心与模块文本。 | 已确认（静态）、重点复核 | — |
 | [0xc042ea70](0xc042ea70.c) | `func_ptr_is_kernel_text` | 判断函数指针是否指向内核文本：依次检查 core\_kernel\_text 与模块文本地址，返回布尔结果。 | 已确认（静态）、重点复核 | — |
-| [0xc042eab8](0xc042eab8.c) | `module_attr_show` | 调用模块属性的 show 方法：从属性结构偏移 8 取出回调函数指针并执行，返回其输出长度。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc042eac8） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc042ead4](0xc042ead4.c) | `module_attr_store` | 调用模块属性的 store 方法：从属性结构偏移 0xc 取出回调函数指针，传入缓冲区与长度执行写入并返回结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc042eae4） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0xc042eab8](0xc042eab8.c) | `module_attr_show` | 调用模块属性的 show 方法：从属性结构偏移 8 取出回调函数指针并执行，返回其输出长度。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc042eac8） kallsyms module\_attr\_show。0xc042eac8 的 bx r3 前经 0xc042eabc ldr r4, \[r1, #8\]；0xc042eac4 mov r3, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc042ead4](0xc042ead4.c) | `module_attr_store` | 调用模块属性的 store 方法：从属性结构偏移 0xc 取出回调函数指针，传入缓冲区与长度执行写入并返回结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc042eae4） kallsyms module\_attr\_store。0xc042eae4 的 bx ip 前经 0xc042ead8 ldr r5, \[r1, #0xc\]；0xc042eade mov ip, r5，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc042eaf0](0xc042eaf0.c) | `uevent_filter` | 返回表达式 \*(undefined \*\*)(param\_2 + 0x14) == &amp;DAT\_c0808fbc 的值。 | 已注释 | — |
 | [0xc042eb04](0xc042eb04.c) | `param_set_byte` | 将调用转交给 kstrtou8。 | 已注释 | — |
 | [0xc042eb10](0xc042eb10.c) | `param_get_byte` | 将调用转交给 scnprintf。 | 已注释 | — |
@@ -1496,7 +1496,7 @@
 | [0xc0432658](0xc0432658.c) | `tg_nop` | 直接返回常量 0。 | 已注释 | — |
 | [0xc0432664](0xc0432664.c) | `single_task_running` | 返回表达式 DAT\_c0809868 == 1 的值。 | 已注释 | — |
 | [0xc0432684](0xc0432684.c) | `bit_waitqueue` | 计算位等待队列哈希桶：将位号与地址混合哈希，返回全局 bit\_wait\_table 中对应 wait\_queue\_head 指针。 | 已确认（静态）、重点复核 | — |
-| [0xc04326ac](0xc04326ac.c) | `sched_change_group` | 切换任务所属调度组：根据任务 cgroup 与调度类，更新 sched\_entity 的组指针与负载计数，并处理 fair/rt 类的切换。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04326c6） .text Thumb，入口 ldr.w r2, \[r0, #0x418\]。核对间接跳转目标及返回寄存器 |
+| [0xc04326ac](0xc04326ac.c) | `sched_change_group` | 切换任务所属调度组：根据任务 cgroup 与调度类，更新 sched\_entity 的组指针与负载计数，并处理 fair/rt 类的切换。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04326c6） kallsyms sched\_change\_group。0xc04326c6 的 bx r3 前经 0xc04326bc ldr r4, \[r4, #0x44\]；0xc04326c0 mov r3, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04326ec](0xc04326ec.c) | `cpu_shares_read_u64` | 读取并返回 param\_1 偏移 0x70 处的字段。 | 已注释 | — |
 | [0xc0432704](0xc0432704.c) | `cpu_cfs_quota_read_s64` | 读取 CFS 带宽配额：检查 cfs\_quota\_us 是否为 -1（表示无限制），据此返回配额值，反编译保留该边界判断。 | 已确认（静态）、重点复核 | — |
 | [0xc0432768](0xc0432768.c) | `cpu_cfs_period_read_u64` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -1540,8 +1540,8 @@
 | [0xc0433e3c](0xc0433e3c.c) | `tg_set_rt_bandwidth` | 设置任务组 RT 带宽：加锁更新 rt\_runtime/rt\_period，遍历任务树更新 RT 调度实体并重新计算可运行时间，最后解锁。 | 已确认（静态）、重点复核 | — |
 | [0xc0433ec4](0xc0433ec4.c) | `cpu_rt_period_write_uint` | 将调用转交给 tg\_set\_rt\_bandwidth。 | 已注释 | — |
 | [0xc0433f0c](0xc0433f0c.c) | `cpu_rt_runtime_write` | 写入 CPU cgroup RT runtime：把新值传给 tg\_set\_rt\_bandwidth 更新实时任务组带宽限制，返回错误码。 | 已确认（静态）、重点复核 | — |
-| [0xc0433f44](0xc0433f44.c) | `activate_task` | 激活任务：更新 rq 时钟后根据 on\_rq 状态把任务入队到对应调度类，增加 nr\_running，并触发抢占检查。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0433f8a） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
-| [0xc0433fb8](0xc0433fb8.c) | `deactivate_task` | 停用任务：更新 rq 时钟后调用 dequeue\_task 把任务从运行队列摘下，递减 nr\_running 并更新负载与抢占状态。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc043401e） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0433f44](0xc0433f44.c) | `activate_task` | 激活任务：更新 rq 时钟后根据 on\_rq 状态把任务入队到对应调度类，增加 nr\_running，并触发抢占检查。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0433f8a） kallsyms activate\_task。0xc0433f8a 的 bx r3 前经 0xc0433f82 ldr r3, \[r3, #4\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0433fb8](0xc0433fb8.c) | `deactivate_task` | 停用任务：更新 rq 时钟后调用 dequeue\_task 把任务从运行队列摘下，递减 nr\_running 并更新负载与抢占状态。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc043401e） kallsyms deactivate\_task。0xc043401e 的 bx r3 前经 0xc0434016 ldr r3, \[r3, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc043404c](0xc043404c.c) | `sched_set_stop_task` | 设置每个 CPU 的 stop 调度任务：新任务非空时以 \_sched\_setscheduler 设为 SCHED\_FIFO、优先级 99，并把其 sched\_class 指向 stop\_sched\_class；旧的 stop 任务恢复为 idle 调度类指针，最后更新全局 stop 任务指针。 | 已确认（静态）、重点复核 | — |
 | [0xc0434094](0xc0434094.c) | `task_curr` | 返回表达式 DAT\_c0809cbc == param\_1 的值。 | 已注释 | — |
 | [0xc04340b4](0xc04340b4.c) | `check_preempt_curr` | 检查 preempt\_curr。 | 已注释 | — |
@@ -1977,7 +1977,7 @@
 | [0xc043e910](0xc043e910.c) | `__handle_domain_irq` | 处理中断域中的硬件中断：irq\_enter 进入中断上下文，irq\_find\_mapping 查 IRQ 号并 generic\_handle\_irq 分发，irq\_exit 退出；映射为空时打印错误提示。 | 已确认（静态）、重点复核 | — |
 | [0xc043e984](0xc043e984.c) | `irq_get_next_irq` | 将调用转交给 \_find\_next\_bit\_le。 | 已注释 | — |
 | [0xc043e99c](0xc043e99c.c) | `__irq_get_desc_lock` | 校验 IRQ 号不超过 255 并定位 irq\_desc，按锁定标志处理 bus\_lock/中断状态，记录 flags 后返回描述符供持锁访问 | 已确认（静态）、重点复核 | — |
-| [0xc043e9fc](0xc043e9fc.c) | `__irq_put_desc_unlock` | 与 \_\_irq\_get\_desc\_lock 配对，按标志调用所属中断芯片的 irq\_bus\_sync\_unlock 完成 IRQ 描述符解锁 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc043ea0c） .text Thumb，入口 msr cpsr\_c, r1。核对间接跳转目标及返回寄存器 |
+| [0xc043e9fc](0xc043e9fc.c) | `__irq_put_desc_unlock` | 与 \_\_irq\_get\_desc\_lock 配对，按标志调用所属中断芯片的 irq\_bus\_sync\_unlock 完成 IRQ 描述符解锁 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc043ea0c） kallsyms \_\_irq\_put\_desc\_unlock。0xc043ea0c 的 bx r3 前经 0xc043ea04 ldr r3, \[r3, #0x40\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc043ea10](0xc043ea10.c) | `irq_set_percpu_devid_partition` | 为 per-CPU 设备中断分配并挂接 dev\_id/分区掩码，成功后设置 IRQ\_PER\_CPU\_DEVID 系列状态位 | 已确认（静态）、重点复核 | — |
 | [0xc043ea80](0xc043ea80.c) | `irq_set_percpu_devid` | 将调用转交给 irq\_set\_percpu\_devid\_partition。 | 已注释 | — |
 | [0xc043ea88](0xc043ea88.c) | `irq_get_percpu_devid_partition` | 读取 per-CPU 设备中断登记的 dev\_id 指针（分区掩码首字段）并写入输出参数，无效 IRQ 返回 -EINVAL | 已确认（静态）、重点复核 | — |
@@ -1993,7 +1993,7 @@
 | [0xc043ee88](0xc043ee88.c) | `handle_irq_event` | 处理 irq\_event。 | 已注释 | — |
 | [0xc043eeb0](0xc043eeb0.c) | `irq_default_primary_handler` | 直接返回常量 2。 | 已注释 | — |
 | [0xc043eeb4](0xc043eeb4.c) | `synchronize_hardirq` | 等待指定 IRQ 的硬中断处理退出，再检查线程化处理计数，返回当前是否已无硬中断在执行 | 已确认（静态）、重点复核 | — |
-| [0xc043eeec](0xc043eeec.c) | `set_irq_wake_real` | 调用底层 irq\_chip 的 irq\_set\_wake 回调配置指定 IRQ 的唤醒使能，芯片未实现回调时返回 -EINVAL | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc043ef0a） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc043eeec](0xc043eeec.c) | `set_irq_wake_real` | 调用底层 irq\_chip 的 irq\_set\_wake 回调配置指定 IRQ 的唤醒使能，芯片未实现回调时返回 -EINVAL | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc043ef0a） kallsyms set\_irq\_wake\_real。0xc043ef0a 的 bx r3 前经 0xc043eefe ldr r3, \[r3, #0x38\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc043ef18](0xc043ef18.c) | `synchronize_irq` | 同步等待指定 IRQ：硬中断退出后若仍有活动线程处理器，则在描述符等待队列上睡眠直到计数清零 | 已确认（静态）、重点复核 | — |
 | [0xc043ef78](0xc043ef78.c) | `irq_set_vcpu_affinity` | 持描述符锁调用 irq\_chip 的 irq\_set\_vcpu\_affinity 回调，配置中断向目标 vCPU 的亲和性，无回调返回 -ENOSYS | 已确认（静态）、重点复核 | — |
 | [0xc043efb8](0xc043efb8.c) | `irq_set_parent` | 持锁把父 IRQ 号写入 irq\_desc 的 parent\_irq 字段，供级联唤醒传播使用 | 已确认（静态）、重点复核 | — |
@@ -2013,9 +2013,9 @@
 | [0xc043f3ac](0xc043f3ac.c) | `__free_irq` | 释放普通或共享 IRQ：定位匹配 action，停止 IRQ 线程、同步中断、关闭 IRQ 并释放 action 与 proc 项 | 已确认（静态）、重点复核 | — |
 | [0xc043f528](0xc043f528.c) | `remove_irq` | 移除 irq。 | 已注释 | — |
 | [0xc043f55c](0xc043f55c.c) | `free_irq` | 释放 IRQ 的入口：描述符不存在时告警，否则调用 \_\_free\_irq 释放 handler 并清理 action | 已确认（静态）、重点复核 | — |
-| [0xc043f594](0xc043f594.c) | `free_percpu_irq` | 释放 per-CPU IRQ 的入口：验证描述符后调用 \_\_free\_percpu\_irq 并释放每个 CPU 上的 action 链表 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc043f5ca） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc043f594](0xc043f594.c) | `free_percpu_irq` | 释放 per-CPU IRQ 的入口：验证描述符后调用 \_\_free\_percpu\_irq 并释放每个 CPU 上的 action 链表 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc043f5ca） kallsyms free\_percpu\_irq。0xc043f5ca 的 bx r3 前经 0xc043f5bc ldr r3, \[r3, #0x40\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc043f5d4](0xc043f5d4.c) | `disable_percpu_irq` | 禁用 percpu\_irq。 | 已注释 | — |
-| [0xc043f5fc](0xc043f5fc.c) | `irq_finalize_oneshot.part.0` | 完成线程化 oneshot IRQ 收尾：清除 RUNTHREAD 标志、递减活动线程计数，并按需解除线程化中断屏蔽 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc043f65c） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc043f5fc](0xc043f5fc.c) | `irq_finalize_oneshot.part.0` | 完成线程化 oneshot IRQ 收尾：清除 RUNTHREAD 标志、递减活动线程计数，并按需解除线程化中断屏蔽 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc043f65c） kallsyms irq\_finalize\_oneshot.part.0。0xc043f65c 的 bx r3 前经 0xc043f62c ldr r3, \[r3, #0x40\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc043f664](0xc043f664.c) | `irq_forced_thread_fn` | 强制线程化中断的线程处理函数：禁止本地软中断后执行 action 的 thread\_fn，记录返回需要并结束 oneshot | 已确认（静态）、重点复核 | — |
 | [0xc043f6d4](0xc043f6d4.c) | `irq_thread_fn` | 普通线程化 IRQ 的线程处理函数：调用 action 的 thread\_fn 并按返回值与 oneshot 标志完成中断收尾 | 已确认（静态）、重点复核 | — |
 | [0xc043f724](0xc043f724.c) | `wake_threads_waitq` | 递减 IRQ 描述符的活动线程计数，降到 0 时唤醒 wait\_for\_threads 等待队列 | 已确认（静态）、重点复核 | — |
@@ -2045,11 +2045,11 @@
 | [0xc0440354](0xc0440354.c) | `note_interrupt` | 处理 IRQ 异常与伪中断：累计未处理动作次数，达到阈值后启用轮询或禁用中断，并报告坏 IRQ | 已确认（静态）、重点复核 | — |
 | [0xc0440528](0xc0440528.c) | `resend_irqs` | 软中断中处理挂起的重发 IRQ 位图：逐位取出 IRQ 号、清除位并调用该描述符的中断处理入口重新触发 | 已确认（静态）、重点复核 | — |
 | [0xc0440570](0xc0440570.c) | `check_irq_resend` | 检查 irq\_resend。 | 已注释 | — |
-| [0xc04405e8](0xc04405e8.c) | `irq_chip_ack_parent` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc04405ee） .text Thumb，入口 ldr r0, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
-| [0xc04405f0](0xc04405f0.c) | `irq_chip_mask_parent` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc04405f6） .text Thumb，入口 ldr r0, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
-| [0xc04405f8](0xc04405f8.c) | `irq_chip_unmask_parent` | 通过表中偏移 0x24 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc04405fe） .text Thumb，入口 ldr r0, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
-| [0xc0440600](0xc0440600.c) | `irq_chip_eoi_parent` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc0440606） .text Thumb，入口 ldr r0, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
-| [0xc0440608](0xc0440608.c) | `irq_chip_set_type_parent` | 沿 irq\_data 父级取得父芯片并调用其 irq\_set\_type 回调设置触发类型，父芯片未实现时返回 -ENOSYS | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0440610） .text Thumb，入口 ldr r0, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
+| [0xc04405e8](0xc04405e8.c) | `irq_chip_ack_parent` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc04405ee） kallsyms irq\_chip\_ack\_parent。0xc04405ee 的 bx r3 前经 0xc04405ec ldr r3, \[r3, #0x18\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc04405f0](0xc04405f0.c) | `irq_chip_mask_parent` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc04405f6） kallsyms irq\_chip\_mask\_parent。0xc04405f6 的 bx r3 前经 0xc04405f4 ldr r3, \[r3, #0x1c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc04405f8](0xc04405f8.c) | `irq_chip_unmask_parent` | 通过表中偏移 0x24 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc04405fe） kallsyms irq\_chip\_unmask\_parent。0xc04405fe 的 bx r3 前经 0xc04405fc ldr r3, \[r3, #0x24\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0440600](0xc0440600.c) | `irq_chip_eoi_parent` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc0440606） kallsyms irq\_chip\_eoi\_parent。0xc0440606 的 bx r3 前经 0xc0440604 ldr r3, \[r3, #0x28\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0440608](0xc0440608.c) | `irq_chip_set_type_parent` | 沿 irq\_data 父级取得父芯片并调用其 irq\_set\_type 回调设置触发类型，父芯片未实现时返回 -ENOSYS | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0440610） kallsyms irq\_chip\_set\_type\_parent。0xc0440610 的 bx r3 前经 0xc044060c ldr r3, \[r3, #0x34\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0440618](0xc0440618.c) | `irq_set_handler_data` | 持描述符锁把 handler\_data 指针写入 IRQ 描述符的对应字段 | 已确认（静态）、重点复核 | — |
 | [0xc0440640](0xc0440640.c) | `irq_set_chip_data` | 持描述符锁把 chip\_data 指针保存到 irq\_data 中，供芯片回调取用 | 已确认（静态）、重点复核 | — |
 | [0xc0440668](0xc0440668.c) | `irq_modify_status` | 持锁按 set/clear 掩码修改 IRQ 描述符的 status 状态位，用于设置强制线程化、per-CPU 等属性 | 已确认（静态）、重点复核 | — |
@@ -2079,16 +2079,16 @@
 | [0xc0440e6c](0xc0440e6c.c) | `mask_irq` | 屏蔽指定 IRQ：调用芯片 irq\_mask 回调并把描述符状态标记为已屏蔽 | 已确认（静态）、重点复核 | — |
 | [0xc0440e88](0xc0440e88.c) | `unmask_irq` | 解除 IRQ 屏蔽：清除 masked 状态并调用芯片 irq\_unmask 回调 | 已确认（静态）、重点复核 | — |
 | [0xc0440ea4](0xc0440ea4.c) | `unmask_threaded_irq` | 线程化 IRQ 完成时按需解除屏蔽：若未被强制屏蔽且描述符处于 masked 状态则执行 unmask\_irq | 已确认（静态）、重点复核 | — |
-| [0xc0440ed0](0xc0440ed0.c) | `handle_percpu_irq` | per-CPU 中断的流控处理：确认 action 后直接调用 handle\_irq\_event\_percpu，结束后按需结束中断 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0440f06） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0xc0440f0c](0xc0440f0c.c) | `handle_percpu_devid_irq` | 处理带 dev\_id 的 per-CPU 中断：校验 action 的 dev\_id，执行 per-CPU handler 并在异常时打印未处理告警 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0440f4e） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0440ed0](0xc0440ed0.c) | `handle_percpu_irq` | per-CPU 中断的流控处理：确认 action 后直接调用 handle\_irq\_event\_percpu，结束后按需结束中断 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0440f06） kallsyms handle\_percpu\_irq。0xc0440f06 的 bx r3 前经 0xc0440efa ldr r3, \[r5, #0x28\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0440f0c](0xc0440f0c.c) | `handle_percpu_devid_irq` | 处理带 dev\_id 的 per-CPU 中断：校验 action 的 dev\_id，执行 per-CPU handler 并在异常时打印未处理告警 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0440f4e） kallsyms handle\_percpu\_devid\_irq。0xc0440f4e 的 bx r3 前经 0xc0440f42 ldr r3, \[r6, #0x28\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0440fac](0xc0440fac.c) | `irq_cpu_online` | CPU 上线时遍历该 CPU 的 IRQ 描述符并恢复 per-CPU 中断的使能状态 | 已确认（静态）、重点复核 | — |
 | [0xc0441004](0xc0441004.c) | `irq_cpu_offline` | CPU 下线时遍历其 IRQ 描述符并关闭该 CPU 上的 per-CPU 中断 | 已确认（静态）、重点复核 | — |
-| [0xc044105c](0xc044105c.c) | `irq_chip_enable_parent` | 调用父级 irq\_chip 的 irq\_enable 回调启用父中断 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0441068、0xc0441064） .text Thumb，入口 ldr r0, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
-| [0xc044106c](0xc044106c.c) | `irq_chip_disable_parent` | 调用父级 irq\_chip 的 irq\_disable 回调关闭父中断 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0441078、0xc0441074） .text Thumb，入口 ldr r0, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
-| [0xc044107c](0xc044107c.c) | `irq_chip_set_affinity_parent` | 调用父级 irq\_chip 的 irq\_set\_affinity 回调设置 CPU 亲和性并返回结果 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0441084） .text Thumb，入口 ldr r0, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
-| [0xc044108c](0xc044108c.c) | `irq_chip_retrigger_hierarchy` | 沿 irq\_data 的父链向上查找并调用 irq\_retrigger 回调重发中断，直至根级 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc044109c） .text Thumb，入口 ldr r0, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
-| [0xc04410a4](0xc04410a4.c) | `irq_chip_set_vcpu_affinity_parent` | 把 vCPU 亲和性配置请求转发给父级 irq\_chip 的对应回调 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04410ac） .text Thumb，入口 ldr r0, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
-| [0xc04410b4](0xc04410b4.c) | `irq_chip_set_wake_parent` | 把唤醒使能配置转发给父级 irq\_chip 的 irq\_set\_wake 回调 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04410c4） .text Thumb，入口 ldr r0, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
+| [0xc044105c](0xc044105c.c) | `irq_chip_enable_parent` | 调用父级 irq\_chip 的 irq\_enable 回调启用父中断 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0441068、0xc0441064） kallsyms irq\_chip\_enable\_parent。0xc0441068 的 bx r3 前经 0xc0441066 ldr r3, \[r2, #0x24\]，目标从运行时内存装载；0xc0441064 的 bx r3 前经 0xc0441060 ldr r3, \[r2, #0x10\]，目标从运行时内存装载；各处目标均依赖运行条件，非静态跳转。 |
+| [0xc044106c](0xc044106c.c) | `irq_chip_disable_parent` | 调用父级 irq\_chip 的 irq\_disable 回调关闭父中断 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0441078、0xc0441074） kallsyms irq\_chip\_disable\_parent。0xc0441078 的 bx r3 前经 0xc0441076 ldr r3, \[r2, #0x1c\]，目标从运行时内存装载；0xc0441074 的 bx r3 前经 0xc0441070 ldr r3, \[r2, #0x14\]，目标从运行时内存装载；各处目标均依赖运行条件，非静态跳转。 |
+| [0xc044107c](0xc044107c.c) | `irq_chip_set_affinity_parent` | 调用父级 irq\_chip 的 irq\_set\_affinity 回调设置 CPU 亲和性并返回结果 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0441084） kallsyms irq\_chip\_set\_affinity\_parent。0xc0441084 的 bx r3 前经 0xc0441080 ldr r3, \[r3, #0x2c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc044108c](0xc044108c.c) | `irq_chip_retrigger_hierarchy` | 沿 irq\_data 的父链向上查找并调用 irq\_retrigger 回调重发中断，直至根级 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc044109c） kallsyms irq\_chip\_retrigger\_hierarchy。0xc044109c 的 bx r3 前经 0xc0441096 ldr r3, \[r3, #0x30\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc04410a4](0xc04410a4.c) | `irq_chip_set_vcpu_affinity_parent` | 把 vCPU 亲和性配置请求转发给父级 irq\_chip 的对应回调 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04410ac） kallsyms irq\_chip\_set\_vcpu\_affinity\_parent。0xc04410ac 的 bx r3 前经 0xc04410a8 ldr r3, \[r3, #0x78\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc04410b4](0xc04410b4.c) | `irq_chip_set_wake_parent` | 把唤醒使能配置转发给父级 irq\_chip 的 irq\_set\_wake 回调 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04410c4） kallsyms irq\_chip\_set\_wake\_parent。0xc04410c4 的 bx r3 前经 0xc04410c0 ldr r3, \[r3, #0x38\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04410d0](0xc04410d0.c) | `irq_chip_compose_msi_msg` | 沿 irq\_data 父链查找实现 irq\_compose\_msi\_msg 的芯片，并构造 MSI 消息写入 msi\_msg | 已确认（静态）、重点复核 | — |
 | [0xc0441104](0xc0441104.c) | `irq_chip_pm_get` | 为 irq\_chip 关联设备获取运行时电源管理引用，保证芯片寄存器可访问 | 已确认（静态）、重点复核 | — |
 | [0xc044114c](0xc044114c.c) | `irq_chip_pm_put` | 释放 irq\_chip 关联设备的运行时电源管理引用 | 已确认（静态）、重点复核 | — |
@@ -2105,7 +2105,7 @@
 | [0xc0441604](0xc0441604.c) | `probe_irq_off` | 结束 IRQ 自动探测：关闭所有探测中的 IRQ、恢复中断状态并返回探测到的 IRQ 号或 0 | 已确认（静态）、重点复核 | — |
 | [0xc0441680](0xc0441680.c) | `irq_set_default_host` | 设置全局默认 irq\_domain（default\_irq\_host），供未显式指定 domain 的中断映射使用 | 已确认（静态）、重点复核 | — |
 | [0xc044168c](0xc044168c.c) | `irq_domain_reset_irq_data` | 重置 irq\_data 的 chip、chip\_data 等字段，使描述符恢复到未绑定芯片的初始状态 | 已确认（静态）、重点复核 | — |
-| [0xc04416a0](0xc04416a0.c) | `__irq_domain_activate_irq` | 递归激活 irq\_data 层级：先激活父级，再调用当前芯片的 irq\_activate 回调，失败时回滚父级 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04416c0） .text Thumb，入口 cbz r0, #0xc04416c4。核对间接跳转目标及返回寄存器 |
+| [0xc04416a0](0xc04416a0.c) | `__irq_domain_activate_irq` | 递归激活 irq\_data 层级：先激活父级，再调用当前芯片的 irq\_activate 回调，失败时回滚父级 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04416c0） kallsyms \_\_irq\_domain\_activate\_irq。0xc04416c0 的 bx r3 前经 0xc04416b4 ldr r3, \[r3, #0x1c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04416c8](0xc04416c8.c) | `irq_domain_alloc_fwnode` | 为 irq\_domain 分配并命名 fwnode（irqchip@%p），设置其类型与属性 | 已确认（静态）、重点复核 | — |
 | [0xc044171c](0xc044171c.c) | `irq_domain_free_fwnode` | 释放 irq\_domain 的 fwnode，指针为空时触发告警 | 已确认（静态）、重点复核 | — |
 | [0xc0441758](0xc0441758.c) | `irq_domain_xlate_onecell` | 解析单 cell 的中断说明符：以第一个 cell 作为 hwirq，并从参数取得触发类型 | 已确认（静态）、重点复核 | — |
@@ -2133,7 +2133,7 @@
 | [0xc0441e64](0xc0441e64.c) | `irq_domain_alloc_descs` | 在 domain 的 hwirq 区间内为中断分配 virq 描述符，处理范围与对齐限制 | 已确认（静态）、重点复核 | — |
 | [0xc0441ee0](0xc0441ee0.c) | `irq_create_mapping` | 为 hwirq 创建 Linux virq 映射：若已存在直接返回，否则分配 virq、关联并返回，domain 为空时告警 | 已确认（静态）、重点复核 | — |
 | [0xc0441f68](0xc0441f68.c) | `irq_domain_free_irqs_top` | 顶层 domain 释放 IRQ 时清理 handler 数据与类型并转交通用释放 | 已确认（静态）、重点复核 | — |
-| [0xc0441fa0](0xc0441fa0.c) | `irq_domain_alloc_irqs_recursive` | 递归分配 domain 中断：先向父域申请资源，再调用当前 domain ops 的 alloc 回调 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0441fca） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0441fa0](0xc0441fa0.c) | `irq_domain_alloc_irqs_recursive` | 递归分配 domain 中断：先向父域申请资源，再调用当前 domain ops 的 alloc 回调 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0441fca） kallsyms irq\_domain\_alloc\_irqs\_recursive。0xc0441fca 的 bx ip 前经 0xc0441fc2 ldr r4, \[r4, #0x14\]；0xc0441fc4 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0442000](0xc0442000.c) | `irq_domain_alloc_irqs_parent` | 将一组 IRQ 的分配请求交给父 domain 的递归分配函数 | 已确认（静态）、重点复核 | — |
 | [0xc0442020](0xc0442020.c) | `__irq_domain_alloc_irqs` | 为 domain 分配一组 virq 并建立 hwirq 映射的核心路径：分配描述符、缓存 irq\_data、写 radix 映射、调用 alloc、失败回滚 | 已确认（静态）、重点复核 | — |
 | [0xc044220c](0xc044220c.c) | `irq_domain_free_irqs` | 释放一段 virq：清映射、同步中断、清 chip/handler、递归释放 domain 资源并释放描述符 | 已确认（静态）、重点复核 | — |
@@ -2332,7 +2332,7 @@
 | [0xc0446c1c](0xc0446c1c.c) | `sys_clock_adjtime` | 系统调用 372，按时钟编号分派校时操作并返回更新后的参数。 | 已确认（静态）、重点复核 | — |
 | [0xc0446cfc](0xc0446cfc.c) | `sys_clock_getres` | 系统调用 264，查询指定时钟的分辨率并按需返回时间结构。 | 已确认（静态）、重点复核 | — |
 | [0xc0446d94](0xc0446d94.c) | `sys_clock_nanosleep` | 系统调用 265，依据时钟编号、标志与时间参数分派定时等待。 | 已确认（静态）、重点复核 | — |
-| [0xc0446e5c](0xc0446e5c.c) | `clock_nanosleep_restart` | clock\_nanosleep 被信号打断后的重启处理：恢复剩余时间并重新进入睡眠，异常时告警 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0446e86） .text Thumb，入口 ldr r2, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0xc0446e5c](0xc0446e5c.c) | `clock_nanosleep_restart` | clock\_nanosleep 被信号打断后的重启处理：恢复剩余时间并重新进入睡眠，异常时告警 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0446e86） kallsyms clock\_nanosleep\_restart。0xc0446e86 的 bx r3 前经 0xc0446e82 ldr r3, \[r3, #0x18\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0446ed8](0xc0446ed8.c) | `bump_cpu_timer` | 更新到期 CPU timer：重新采样 CPU 时钟、计算剩余并调整定时器到期点 | 已确认（静态）、重点复核 | — |
 | [0xc0446fac](0xc0446fac.c) | `cleanup_timers` | 清理进程的 CPU timer 链表：将各 timer 移出队列并重置状态 | 已确认（静态）、重点复核 | — |
 | [0xc0447008](0xc0447008.c) | `arm_timer` | 重新设置 CPU timer 的武装状态：根据当前采样计算下一到期点并启动或取消 hrtimer | 已确认（静态）、重点复核 | — |
@@ -2476,7 +2476,7 @@
 | [0xc044d664](0xc044d664.c) | `pc_clock_gettime` | POSIX 时钟 gettime 辅助：解析时钟 ID 对应的 posix\_clock，调用 clock\_gettime 回调并写回 timespec。 | 已确认（静态）、重点复核 | — |
 | [0xc044d6a0](0xc044d6a0.c) | `pc_clock_settime` | POSIX 时钟 settime 辅助：取得时钟描述符，校验 timespec 后调用 clock\_settime 回调，结束后释放引用。 | 已确认（静态）、重点复核 | — |
 | [0xc044d6f0](0xc044d6f0.c) | `pc_clock_getres` | POSIX 时钟 getres 辅助：取得时钟描述符，调用 clock\_getres 回调并回填分辨率 timespec。 | 已确认（静态）、重点复核 | — |
-| [0xc044d72c](0xc044d72c.c) | `posix_clock_unregister` | 注销 posix\_clock：删除字符设备、在 rwsem 写锁下设置注销标志，递减引用计数，必要时调用 release 回调并清理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc044d778） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc044d72c](0xc044d72c.c) | `posix_clock_unregister` | 注销 posix\_clock：删除字符设备、在 rwsem 写锁下设置注销标志，递减引用计数，必要时调用 release 回调并清理。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc044d778） kallsyms posix\_clock\_unregister。0xc044d778 的 bx r3 前经 0xc044d76a ldr.w r3, \[r4, #0x90\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc044d780](0xc044d780.c) | `ktime_get_real` | 返回 CLOCK\_REALTIME 的 ktime 值，直接以偏移参数 0 转调 ktime\_get\_with\_offset。 | 已确认（静态）、重点复核 | — |
 | [0xc044d790](0xc044d790.c) | `ktime_get_boottime` | 返回 CLOCK\_BOOTTIME 的 ktime 值，以 boottime 偏移类型转调 ktime\_get\_with\_offset。 | 已确认（静态）、重点复核 | — |
 | [0xc044d7a0](0xc044d7a0.c) | `alarmtimer_get_rtcdev` | 调用 disableIRQinterrupts 关闭 IRQ 中断。 | 已注释 | — |
@@ -2508,7 +2508,7 @@
 | [0xc044e0ac](0xc044e0ac.c) | `alarm_timer_nsleep` | alarmtimer nanosleep 系统调用实现：校验权限与时间，初始化 stack hrtimer、绑定唤醒回调，把绝对到期时间传给 alarmtimer\_do\_nsleep 并更新剩余时间。 | 已确认（静态）、重点复核 | — |
 | [0xc044e1fc](0xc044e1fc.c) | `cev_delta2ns` | 将 clock\_event\_device 的周期计数值按 mult/shift 缩放成纳秒，检查缩放系数有效，并把小于 1000ns 的结果钳到最小值。 | 已确认（静态）、重点复核 | — |
 | [0xc044e304](0xc044e304.c) | `clockevent_delta2ns` | 将调用转交给 cev\_delta2ns。 | 已注释 | — |
-| [0xc044e308](0xc044e308.c) | `clockevents_program_min_delta` | 将当前 tick 设备的下次到期点设为 now + min\_delta\_ns；设备处于 shutdown 状态时直接返回，否则把差值换算成周期计数并调用 set\_next\_event 回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc044e366） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc044e308](0xc044e308.c) | `clockevents_program_min_delta` | 将当前 tick 设备的下次到期点设为 now + min\_delta\_ns；设备处于 shutdown 状态时直接返回，否则把差值换算成周期计数并调用 set\_next\_event 回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc044e366） kallsyms clockevents\_program\_min\_delta。0xc044e366 的 bx r3 前经 0xc044e346 ldr r4, \[r4, #4\]；0xc044e35c mov r3, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc044e370](0xc044e370.c) | `clockevents_unbind_device` | 持有时钟事件锁，通过 smp\_call\_function\_single 在指定 CPU 执行 \_\_clockevents\_unbind，把设备从该 CPU 的 tick 链表摘除并返回执行状态。 | 已确认（静态）、重点复核 | — |
 | [0xc044e3b0](0xc044e3b0.c) | `clockevents_register_device` | 初始化时钟事件设备状态和 features 指针，将其挂入全局时钟事件设备链表，再交给 tick\_check\_new\_device 判断是否替换当前 tick 设备。 | 已确认（静态）、重点复核 | — |
 | [0xc044e428](0xc044e428.c) | `sysfs_show_current_tick_dev` | 关闭中断后读取全局当前 tick 设备的名称，用 snprintf 写入 sysfs 缓冲区，随后恢复中断。 | 已确认（静态）、重点复核 | — |
@@ -2518,10 +2518,10 @@
 | [0xc044e5b0](0xc044e5b0.c) | `__clockevents_unbind` | 在本地 CPU 解除时钟事件设备绑定：若它是当前 tick 设备，先查找可替代设备并安装，再摘除原设备；无可用替代时返回 -EBUSY。 | 已确认（静态）、重点复核 | — |
 | [0xc044e65c](0xc044e65c.c) | `clockevents_switch_state` | 按目标状态切换时钟事件设备，依据状态选择 set\_mode、set\_periodic 或 set\_next\_event 回调，校验合法性和回调结果后缓存新状态，异常时发出告警。 | 已确认（静态）、重点复核 | — |
 | [0xc044e708](0xc044e708.c) | `clockevents_shutdown` | 把时钟事件设备切到 shutdown 状态，并将下次到期时间设为无效的最大 ktime。 | 已确认（静态）、重点复核 | — |
-| [0xc044e720](0xc044e720.c) | `clockevents_tick_resume` | 调用时钟事件设备保存的 tick\_resume 回调；回调为空时直接返回 0。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc044e724） .text Thumb，入口 ldr r3, \[r0, #0x4c\]。核对间接跳转目标及返回寄存器 |
-| [0xc044e72c](0xc044e72c.c) | `clockevents_program_event` | 编程下一次时钟事件：校验到期时间、记录到期值、跳过 shutdown，按需把相对时间换算为周期计数，处理最小延迟与最大延迟并调用底层 set\_next\_event，支持广播重试。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc044e766） .text Thumb，入口 cmp r2, #0。核对间接跳转目标及返回寄存器 |
+| [0xc044e720](0xc044e720.c) | `clockevents_tick_resume` | 调用时钟事件设备保存的 tick\_resume 回调；回调为空时直接返回 0。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc044e724） kallsyms clockevents\_tick\_resume。0xc044e724 的 bx r3 前经 0xc044e720 ldr r3, \[r0, #0x4c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc044e72c](0xc044e72c.c) | `clockevents_program_event` | 编程下一次时钟事件：校验到期时间、记录到期值、跳过 shutdown，按需把相对时间换算为周期计数，处理最小延迟与最大延迟并调用底层 set\_next\_event，支持广播重试。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc044e766） kallsyms clockevents\_program\_event。0xc044e766 的 bx r3 前经 0xc044e758 ldr r3, \[r4, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc044e858](0xc044e858.c) | `clockevents_config` | 对支持周期/单次配置的设备调用 clockevents\_config\_part\_0，重新计算 mult/shift 与最小、最大延迟。 | 已确认（静态）、重点复核 | — |
-| [0xc044e864](0xc044e864.c) | `__clockevents_update_freq` | 更新时钟事件设备频率：重算缩放参数；oneshot 模式按原到期时间重编程下一次事件，周期广播模式调用 set\_periodic 或返回错误。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc044e8ac） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc044e864](0xc044e864.c) | `__clockevents_update_freq` | 更新时钟事件设备频率：重算缩放参数；oneshot 模式按原到期时间重编程下一次事件，周期广播模式调用 set\_periodic 或返回错误。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc044e8ac） kallsyms \_\_clockevents\_update\_freq。0xc044e8ac 的 bx r3 前经 0xc044e8a0 ldr r3, \[r4, #0x3c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc044e8b8](0xc044e8b8.c) | `clockevents_update_freq` | 调用 disableIRQinterrupts 关闭 IRQ 中断。 | 已注释 | — |
 | [0xc044e8cc](0xc044e8cc.c) | `clockevents_handle_noop` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xc044e8d0](0xc044e8d0.c) | `clockevents_exchange_device` | 新旧时钟事件设备交换：旧设备切到 shutdown 并移入非活动链表；新设备切到 oneshot 模式，并把到期时间置为无效值。 | 已确认（静态）、重点复核 | — |
@@ -2618,7 +2618,7 @@
 | [0xc0451e80](0xc0451e80.c) | `smp_call_function_single_async` | 调用 disableIRQinterrupts 关闭 IRQ 中断。 | 已注释 | — |
 | [0xc0451e98](0xc0451e98.c) | `on_each_cpu` | 处理 each\_cpu 事件。 | 已注释 | — |
 | [0xc0451eb0](0xc0451eb0.c) | `on_each_cpu_cond` | 处理 each\_cpu\_cond 事件。 | 已注释 | — |
-| [0xc0451ed0](0xc0451ed0.c) | `smp_call_on_cpu` | 单 CPU 的 smp\_call\_on\_cpu 实现：目标 CPU 为 0 时直接通过间接调用执行目标函数并返回其结果，其他 CPU 返回 -EFAULT。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0451ed4） .text Thumb，入口 cbnz r0, #0xc0451ed6。核对间接跳转目标及返回寄存器 |
+| [0xc0451ed0](0xc0451ed0.c) | `smp_call_on_cpu` | 单 CPU 的 smp\_call\_on\_cpu 实现：目标 CPU 为 0 时直接通过间接调用执行目标函数并返回其结果，其他 CPU 返回 -EFAULT。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0451ed4） kallsyms smp\_call\_on\_cpu。0xc0451ed4 的 bx r1，目标寄存器由调用上下文（函数参数/调用方）提供，无静态地址定义，依赖运行条件，非静态跳转。 |
 | [0xc0451edc](0xc0451edc.c) | `smp_call_function_single` | 单 CPU 的 smp\_call\_function\_single 实现：目标 CPU 非 0 时发出警告，关闭中断后直接执行回调并返回 0。 | 已确认（静态）、重点复核 | — |
 | [0xc0451f08](0xc0451f08.c) | `on_each_cpu_mask` | 处理 each\_cpu\_mask 事件。 | 已注释 | — |
 | [0xc0451f24](0xc0451f24.c) | `sys_chown16` | 系统调用 182，以 16 位标识兼容格式转交路径属主和组号变更。 | 已确认（静态）、重点复核 | — |
@@ -2748,9 +2748,9 @@
 | [0xc04560cc](0xc04560cc.c) | `acct_process` | 遍历当前进程的 pid namespace 层级，逐层原子获取各 acct 对象引用并持锁调用 do\_acct\_process 写入记录。 | 已确认（静态）、重点复核 | — |
 | [0xc0456184](0xc0456184.c) | `of_css` | 根据 cgroup 文件的 kernfs 节点定位所属 cgroup 及其 css，若文件绑定特定子系统则按子系统索引返回对应 css。 | 已确认（静态）、重点复核 | — |
 | [0xc045619c](0xc045619c.c) | `css_visible` | 判断 css 控制文件对当前 cgroup 是否可见：结合父级 subtree\_control 掩码、controllers 位和 v1/v2 根节点规则返回 0 或 1。 | 已确认（静态）、重点复核 | — |
-| [0xc0456218](0xc0456218.c) | `cgroup_seqfile_start` | 通过表中偏移 0x6c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc0456220） .text Thumb，入口 ldr r3, \[r0, #0x48\]。核对间接跳转目标及返回寄存器 |
-| [0xc0456224](0xc0456224.c) | `cgroup_seqfile_next` | 通过表中偏移 0x70 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc045622c） .text Thumb，入口 ldr r3, \[r0, #0x48\]。核对间接跳转目标及返回寄存器 |
-| [0xc0456230](0xc0456230.c) | `cgroup_seqfile_stop` | 通过表中偏移 0x74 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc0456238） .text Thumb，入口 ldr r3, \[r0, #0x48\]。核对间接跳转目标及返回寄存器 |
+| [0xc0456218](0xc0456218.c) | `cgroup_seqfile_start` | 通过表中偏移 0x6c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc0456220） kallsyms cgroup\_seqfile\_start。0xc0456220 的 bx r3 前经 0xc045621e ldr r3, \[r3, #0x6c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0456224](0xc0456224.c) | `cgroup_seqfile_next` | 通过表中偏移 0x70 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc045622c） kallsyms cgroup\_seqfile\_next。0xc045622c 的 bx r3 前经 0xc045622a ldr r3, \[r3, #0x70\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0456230](0xc0456230.c) | `cgroup_seqfile_stop` | 通过表中偏移 0x74 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc0456238） kallsyms cgroup\_seqfile\_stop。0xc0456238 的 bx r3 前经 0xc0456236 ldr r3, \[r3, #0x74\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc045623c](0xc045623c.c) | `cmppid` | 返回表达式 \*param\_1 - \*param\_2 的值。 | 已注释 | — |
 | [0xc0456244](0xc0456244.c) | `fried_cmppid` | 交换两个 pid 值的相邻比特位后相减，为 cgroup pid 列表生成排序比较结果。 | 已确认（静态）、重点复核 | — |
 | [0xc0456268](0xc0456268.c) | `cgroup_read_notify_on_release` | 返回表达式 \*(uint \*)(\*param\_1 + 0x68) &amp; 1 的值。 | 已注释 | — |
@@ -2770,7 +2770,7 @@
 | [0xc0456678](0xc0456678.c) | `css_populate_dir` | 为 css 创建控制文件目录：创建 cgroup.procs 或子系统各项 cftype 对应的 kernfs 节点，失败时回滚已建文件。 | 已确认（静态）、重点复核 | — |
 | [0xc0456738](0xc0456738.c) | `cgroup_init_cftypes` | 初始化 cftype 数组：为需要动态处理的项 kmemdup 复制模板并绑定子系统，静态项指向模板，重复初始化时告警。 | 已确认（静态）、重点复核 | — |
 | [0xc04567c0](0xc04567c0.c) | `cgroup_file_write` | cgroup 控制文件写回调：按 cftype 选择 unsigned/signed 解析并调用 write\_u64/write\_s64，或调用自定义 write 回调，解析失败返回错误。 | 已确认（静态）、重点复核 | — |
-| [0xc045683c](0xc045683c.c) | `cgroup_seqfile_show` | 输出 seq\_file 型 cgroup 文件：按 cftype 调用 seq\_show 或 read\_u64/read\_s64 回调，将结果格式化到 seq\_file。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0456862） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc045683c](0xc045683c.c) | `cgroup_seqfile_show` | 输出 seq\_file 型 cgroup 文件：按 cftype 调用 seq\_show 或 read\_u64/read\_s64 回调，将结果格式化到 seq\_file。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0456862） kallsyms cgroup\_seqfile\_show。0xc0456862 的 bx r3 前经 0xc0456856 ldr r5, \[r3, #0x68\]；0xc045685c mov r3, r5，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04568a8](0xc04568a8.c) | `cgroup_pidlist_show` | 向 seq\_file 输出 cgroup pid 列表迭代器的当前 pid 项，并返回 0。 | 已确认（静态）、重点复核 | — |
 | [0xc04568c0](0xc04568c0.c) | `cgroup_events_show` | 输出 cgroup.events 的内容：根据 cgroup 的 populated 计数是否非零打印 populated 1 或 0。 | 已确认（静态）、重点复核 | — |
 | [0xc04568f4](0xc04568f4.c) | `cgroup_kill_sb` | cgroup 超级块销毁：查找 cgroup 根并释放或终止其 percpu\_ref，处理 cgroup namespace 关联后调用 kernfs\_kill\_sb。 | 已确认（静态）、重点复核 | — |
@@ -3064,8 +3064,8 @@
 | [0xc046131c](0xc046131c.c) | `print_modules` | 打印当前加载的模块列表及其 taint 状态：遍历 modules 链表输出各模块 flags 与名字，并输出 taint 字符串。 | 已确认（静态）、重点复核 | — |
 | [0xc04613c8](0xc04613c8.c) | `filemap_check_errors` | 检查并清除 address\_space 的错误标志：针对 AS\_EIO/AS\_ENOSPC 位分别返回 -EIO/-ENOSPC 或 0，原子地清除已报告位。 | 已确认（静态）、重点复核 | — |
 | [0xc0461418](0xc0461418.c) | `generic_write_checks` | 通用写前的合法性检查：处理 O\_APPEND 位置调整、更新文件 mtime/ctime、校验写长度与 RLIMIT\_FSIZE（超限发送 SIGXFSZ），并把 count 截断到上限。 | 已确认（静态）、重点复核 | — |
-| [0xc04614f8](0xc04614f8.c) | `pagecache_write_begin` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc0461502） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc0461504](0xc0461504.c) | `pagecache_write_end` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc046150e） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc04614f8](0xc04614f8.c) | `pagecache_write_begin` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc0461502） kallsyms pagecache\_write\_begin。0xc0461502 的 bx ip 前经 0xc04614fc ldr r4, \[r4, #0x14\]；0xc04614fe mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0461504](0xc0461504.c) | `pagecache_write_end` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc046150e） kallsyms pagecache\_write\_end。0xc046150e 的 bx ip 前经 0xc0461508 ldr r4, \[r4, #0x18\]；0xc046150a mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0461510](0xc0461510.c) | `page_cache_tree_insert` | 向页缓存 radix tree 插入页：调用 \_\_radix\_tree\_create 建节点，处理已有 shadow entry（释放并统计 shadow 计数），失败返回 -EEXIST/错误。 | 已确认（静态）、重点复核 | — |
 | [0xc046158c](0xc046158c.c) | `page_waitqueue` | 将调用转交给 bit\_waitqueue。 | 已注释 | — |
 | [0xc0461594](0xc0461594.c) | `add_page_wait_queue` | 添加 page\_wait\_queue。 | 已注释 | — |
@@ -3098,7 +3098,7 @@
 | [0xc04626c4](0xc04626c4.c) | `read_cache_page_gfp` | 读取 cache\_page\_gfp。 | 已注释 | — |
 | [0xc04626dc](0xc04626dc.c) | `page_endio` | 页 IO 完成后的处理：按 uptodate 结果置 PG\_uptodate 或给 mapping 记录 AS\_EIO/AS\_ENOSPC，结束 writeback 并释放/唤醒等待页的进程。 | 已确认（静态）、重点复核 | — |
 | [0xc0462790](0xc0462790.c) | `find_get_entries_tag` | 查找 get\_entries\_tag。 | 已注释 | — |
-| [0xc04628c4](0xc04628c4.c) | `try_to_release_page` | 尝试释放页：页需未锁定，若带 private 数据顺序调用 a\_ops-&gt;releasepage 或 try\_to\_free\_buffers，返回是否成功释放。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04628ea） .text Thumb，入口 ldr r3, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0xc04628c4](0xc04628c4.c) | `try_to_release_page` | 尝试释放页：页需未锁定，若带 private 数据顺序调用 a\_ops-&gt;releasepage 或 try\_to\_free\_buffers，返回是否成功释放。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04628ea） kallsyms try\_to\_release\_page。0xc04628ea 的 bx r3 前经 0xc04628e6 ldr r3, \[r3, #0x24\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04628f8](0xc04628f8.c) | `add_to_page_cache_locked` | 添加 to\_page\_cache\_locked。 | 已注释 | — |
 | [0xc0462924](0xc0462924.c) | `__delete_from_page_cache` | 从页缓存删除页的内部实现：处理 shmem/cleancache 失效、检查页映射计数告警、radix tree 节点删除、LRU 计数与块设备脏页记账更新。 | 已确认（静态）、重点复核 | — |
 | [0xc0462be4](0xc0462be4.c) | `delete_from_page_cache` | 删除 from\_page\_cache。 | 已注释 | — |
@@ -3132,7 +3132,7 @@
 | [0xc04642a4](0xc04642a4.c) | `mempool_destroy` | 销毁 mempool：先逐个调用 free 回调归还池中备用元素，再释放空闲数组与 pool 结构。 | 已确认（静态）、重点复核 | — |
 | [0xc04642e0](0xc04642e0.c) | `mempool_create_node` | 创建 mempool：按 node 分配 pool 结构与元素数组，初始化 waitqueue，并按 min\_nr 预先填充对象；任一分配失败则销毁已建部分返回 NULL。 | 已确认（静态）、重点复核 | — |
 | [0xc04643a4](0xc04643a4.c) | `mempool_create` | 将调用转交给 mempool\_create\_node，不传入参数。 | 已注释 | — |
-| [0xc04643c0](0xc04643c0.c) | `mempool_free` | 向 mempool 归还元素：若空闲队列未满则入队并唤醒等待者，否则直接调用 pool-&gt;free 回调归还底层分配器。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04643ce、0xc046440a） .text Thumb，入口 cbz r0, #0xc04643d0。核对间接跳转目标及返回寄存器 |
+| [0xc04643c0](0xc04643c0.c) | `mempool_free` | 向 mempool 归还元素：若空闲队列未满则入队并唤醒等待者，否则直接调用 pool-&gt;free 回调归还底层分配器。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04643ce、0xc046440a） kallsyms mempool\_free。0xc04643ce 的 bx r3 前经 0xc04643ca ldr r3, \[r1, #0x14\]，目标从运行时内存装载；0xc046440a 的 bx r3 前经 0xc0464404 ldr r3, \[r1, #0x14\]，目标从运行时内存装载；各处目标均依赖运行条件，非静态跳转。 |
 | [0xc046440c](0xc046440c.c) | `task_will_free_mem` | 判断任务是否即将释放其内存：检查 mm 存在、PF\_EXITING、线程组与信号状态，遍历线程判断是否处于可被杀死的退出路径。 | 已确认（静态）、重点复核 | — |
 | [0xc04644d0](0xc04644d0.c) | `__oom_reap_task_mm` | 尝试回收 OOM 任务的地址空间：持 oom\_lock 并 trylock mmap\_sem，遍历 VMA 构造 mmu\_gather，unmap\_page\_range 释放用户页，最后 up\_read 并 mmput\_async。 | 已确认（静态）、重点复核 | — |
 | [0xc0464670](0xc0464670.c) | `oom_reaper` | OOM 回收线程主循环：等待 oom\_reaper\_list 就绪，取出待回收任务调用 \_\_oom\_reap\_task\_mm 释放其地址空间，处理冻结调度，并 put\_task\_struct 释放任务引用。 | 已确认（静态）、重点复核 | — |
@@ -3234,7 +3234,7 @@
 | [0xc0468e30](0xc0468e30.c) | `pos_ratio_polynom` | 用三次多项式计算位置比例：把输入比值经 div64\_s64 归一后求立方项并限幅，用于脏页节流。 | 已确认（静态）、重点复核 | — |
 | [0xc0468ea4](0xc0468ea4.c) | `wb_position_ratio` | 计算 wb 的位置比例：结合 wb 脏页量、阈值、写带宽与 dirty 域状态，经 pos\_ratio\_polynom 与 64 位除法求节流比例。 | 已确认（静态）、重点复核 | — |
 | [0xc0469054](0xc0469054.c) | `tag_pages_for_writeback` | 把指定索引范围的页在 radix 树中标为 PAGECACHE\_TAG\_TOWRITE，供 write\_cache\_pages 写回使用。 | 已确认（静态）、重点复核 | — |
-| [0xc04690cc](0xc04690cc.c) | `set_page_dirty` | 页标脏入口：检查映射与回写接口，调用 address\_space 的 set\_page\_dirty 回调，并更新 inode/页的脏状态。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0469128） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc04690cc](0xc04690cc.c) | `set_page_dirty` | 页标脏入口：检查映射与回写接口，调用 address\_space 的 set\_page\_dirty 回调，并更新 inode/页的脏状态。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0469128） kallsyms set\_page\_dirty。0xc04690e2 ldr r3,\[r0,#0x2c\]；0xc04690ee ldr r3,\[r3,#0xc\] 取运行时回调；0xc046911e cmp r3,#0；0xc0469114 movw r2,#0xf465、0xc0469118 movt r2,#0xc04a 得到空回调回退 0xc04af465（函数 0xc04af464），0xc0469122 moveq r3,r2；0xc0469128 bx r3。目标为运行时回调或回退函数，依赖运行条件。 |
 | [0xc0469168](0xc0469168.c) | `set_page_dirty_lock` | 设置 page\_dirty\_lock。 | 已注释 | — |
 | [0xc04691a8](0xc04691a8.c) | `clear_page_dirty_for_io` | 清除 page\_dirty\_for\_io。 | 已注释 | — |
 | [0xc0469328](0xc0469328.c) | `write_cache_pages` | 写入 cache\_pages。 | 已注释 | — |
@@ -3293,7 +3293,7 @@
 | [0xc046b808](0xc046b808.c) | `__lru_cache_add` | 将页加入 LRU 缓存：处理 PG\_unevictable 与 LRU 状态，通过 pagevec\_lru\_move\_fn 入队。 | 已确认（静态）、重点复核 | — |
 | [0xc046b870](0xc046b870.c) | `pagevec_move_tail_fn` | pagevec 回调：把未 actived 的页提升为活动页或在链表间移动，并更新 lruvec 计数。 | 已确认（静态）、重点复核 | — |
 | [0xc046b8f8](0xc046b8f8.c) | `lru_deactivate_fn` | pagevec 回调：将活动匿名/文件页降级为非活动页，更新 lruvec 链表与计数。 | 已确认（静态）、重点复核 | — |
-| [0xc046bb24](0xc046bb24.c) | `__put_page` | 释放页引用并分派：复合页取头页，按 PageAnon/PageSlab 等类型调用 \_\_page\_cache\_release 或 free\_hot\_cold\_page。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc046bb48） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc046bb24](0xc046bb24.c) | `__put_page` | 释放页引用并分派：复合页取头页，按 PageAnon/PageSlab 等类型调用 \_\_page\_cache\_release 或 free\_hot\_cold\_page。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc046bb48） kallsyms \_\_put\_page。0xc046bb48 的 bx r3 前经 0xc046bb40 ldr.w r3, \[r3, r2, lsl #2\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc046bb64](0xc046bb64.c) | `put_pages_list` | 释放由页的 lru 字段串成的页链表，逐页 \_\_put\_page。 | 已确认（静态）、重点复核 | — |
 | [0xc046bbbc](0xc046bbbc.c) | `lru_deactivate_file_fn` | pagevec 回调：将文件页降级为非活动页，清零 PG\_referenced，处理 mapped 与 unevictable 情况。 | 已确认（静态）、重点复核 | — |
 | [0xc046be58](0xc046be58.c) | `rotate_reclaimable_page` | 将可回收页轮转到 LRU 尾部，处理 PG\_lru/PG\_dirty 检查后经 pagevec\_lru\_move\_fn 执行。 | 已确认（静态）、重点复核 | — |
@@ -3317,7 +3317,7 @@
 | [0xc046c794](0xc046c794.c) | `invalidate_inode_pages2_range` | 使 inode 指定区间的页缓存强制失效：逐页加锁、等待写回与解除映射，失败时返回 -EBUSY；处理 direct IO 冲突。 | 已确认（静态）、重点复核 | — |
 | [0xc046c9ec](0xc046c9ec.c) | `invalidate_inode_pages2` | 将调用转交给 invalidate\_inode\_pages2\_range。 | 已注释 | — |
 | [0xc046c9f8](0xc046c9f8.c) | `pagecache_isize_extended` | i\_size 扩展后处理尾部页：若页被映射且需写回则 page\_mkclean、标脏并解锁。 | 已确认（静态）、重点复核 | — |
-| [0xc046cad4](0xc046cad4.c) | `do_invalidatepage` | 调用地址空间 a\_ops-&gt;invalidatepage 失效单页，未提供回调时回退 block\_invalidatepage。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc046cadc） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0xc046cad4](0xc046cad4.c) | `do_invalidatepage` | 调用地址空间 a\_ops-&gt;invalidatepage 失效单页，未提供回调时回退 block\_invalidatepage。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc046cadc） kallsyms do\_invalidatepage。0xc046cad4 ldr r3,\[r0,#4\]；0xc046cad6 ldr r3,\[r3,#0x2c\]；0xc046cad8 ldr r3,\[r3,#0x20\] 取 address\_space\_operations 的 invalidatepage 回调；0xc046cada cbz r3,#0xc046cade；0xc046cade movw r3,#0xf7dd、0xc046cae2 movt r3,#0xc04a 构造空回调回退 0xc04af7dd（block\_invalidatepage 0xc04af7dc），0xc046cae8 bne 0xc046cadc；0xc046cadc bx r3。目标为运行时回调或回退函数，依赖运行条件。 |
 | [0xc046caec](0xc046caec.c) | `truncate_inode_page` | 截断 inode 的单个页：若已映射先 unmap\_mapping\_range，取消脏标记后从页缓存删除。 | 已确认（静态）、重点复核 | — |
 | [0xc046cb7c](0xc046cb7c.c) | `generic_error_remove_page` | IO 错误时从页缓存移除页：仅对常规文件调用 truncate\_inode\_page，否则返回 -EIO。 | 已确认（静态）、重点复核 | — |
 | [0xc046cb9c](0xc046cb9c.c) | `truncate_inode_pages_range` | 截断 inode 页缓存区间：按页对齐处理边界页的部分清零、锁定并删除页与 swap 项，支持全文件截断与部分范围。 | 已确认（静态）、重点复核 | — |
@@ -3400,7 +3400,7 @@
 | [0xc04716b8](0xc04716b8.c) | `shmem_getattr` | 获取 shmem 属性：先重算 inode 页数，再调用 generic\_fillattr 填充大小与块数。 | 已确认（静态）、重点复核 | — |
 | [0xc04716e4](0xc04716e4.c) | `shmem_mount` | 将调用转交给 mount\_nodev。 | 已注释 | — |
 | [0xc04716f4](0xc04716f4.c) | `shmem_init_inode` | 将调用转交给 inode\_init\_once。 | 已注释 | — |
-| [0xc04716fc](0xc04716fc.c) | `shmem_get_unmapped_area` | shmem 映射地址回退：长度小于 0xbf000001 时委托 current-&gt;mm-&gt;get\_unmapped\_area 分配地址，否则返回 -ENOMEM。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc047171a） .text Thumb，入口 cmp.w r2, #-0x41000000。核对间接跳转目标及返回寄存器 |
+| [0xc04716fc](0xc04716fc.c) | `shmem_get_unmapped_area` | shmem 映射地址回退：长度小于 0xbf000001 时委托 current-&gt;mm-&gt;get\_unmapped\_area 分配地址，否则返回 -ENOMEM。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc047171a） kallsyms shmem\_get\_unmapped\_area。0xc047171a 的 bx ip 前经 0xc0471714 ldr r4, \[r4, #0x10\]；0xc0471716 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0471724](0xc0471724.c) | `__shmem_file_setup.part.0` | 创建 shmem 后备文件的内部实现：分配 inode/dentry/file，检查内存配额并设置伪路径。 | 已确认（静态）、重点复核 | — |
 | [0xc0471894](0xc0471894.c) | `shmem_file_setup` | 创建匿名 shmem 文件（tmpfile/memfd 用）：校验大小与名称后调用 \_\_shmem\_file\_setup。 | 已确认（静态）、重点复核 | — |
 | [0xc04718d8](0xc04718d8.c) | `shmem_radix_tree_replace` | 替换 shmem radix 树条目：校验旧条目与预期一致，再写入新页或 swap 项。 | 已确认（静态）、重点复核 | — |
@@ -3696,13 +3696,13 @@
 | [0xc047dc54](0xc047dc54.c) | `vma_gap_update` | VMA gap 向上传播：当节点 subtree\_gap 改变时沿 vm\_rb 父链逐级重算，直到某级值不再变化，保持 mm\_rb 树的最大间隙正确。 | 已确认（静态）、重点复核 | — |
 | [0xc047dc7c](0xc047dc7c.c) | `special_mapping_close` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xc047dc80](0xc047dc80.c) | `special_mapping_name` | 返回表达式 \*\*(undefined4 \*\*)(param\_1 + 0x54) 的值。 | 已注释 | — |
-| [0xc047dc88](0xc047dc88.c) | `special_mapping_mremap` | special mapping 的 mremap 回调：若 vma-&gt;vm\_ops-&gt;mremap 存在则调用并返回结果，否则返回 0，用于旧式特殊映射的重映射通知。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc047dc90） .text Thumb，入口 mov r1, r0。核对间接跳转目标及返回寄存器 |
+| [0xc047dc88](0xc047dc88.c) | `special_mapping_mremap` | special mapping 的 mremap 回调：若 vma-&gt;vm\_ops-&gt;mremap 存在则调用并返回结果，否则返回 0，用于旧式特殊映射的重映射通知。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc047dc90） kallsyms special\_mapping\_mremap。0xc047dc90 的 bx r3 前经 0xc047dc8c ldr r3, \[r0, #0xc\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc047dc98](0xc047dc98.c) | `init_user_reserve` | 初始化 user\_reserve。 | 已注释 | — |
 | [0xc047dcc0](0xc047dcc0.c) | `init_admin_reserve` | 初始化 admin\_reserve。 | 已注释 | — |
 | [0xc047dce8](0xc047dce8.c) | `__remove_shared_vm_struct` | 把 VMA 从文件 address\_space 的共享映射结构删除：在 i\_mmap\_lock 保护下 vma\_interval\_tree\_remove，VM\_SHARED 时递减 i\_mmap\_writable，并回退 VM\_DENYWRITE 的 inode 写计数。 | 已确认（静态）、重点复核 | — |
 | [0xc047dd3c](0xc047dd3c.c) | `__vma_link_file` | 把 VMA 挂入文件 address\_space：处理 VM\_DENYWRITE 的 inode-&gt;i\_writecount、VM\_SHARED 时递增 i\_mmap\_writable，在 dcache 映射锁保护下 vma\_interval\_tree\_insert。 | 已确认（静态）、重点复核 | — |
 | [0xc047dd94](0xc047dd94.c) | `remove_vma` | 移除 vma。 | 已注释 | — |
-| [0xc047ddc0](0xc047ddc0.c) | `special_mapping_fault` | special mapping 缺页处理：旧式映射按 pgoff 从 vm\_private\_data 的页面数组取页；否则调用自定义 vm\_ops-&gt;fault 或按 vm\_pgoff 偏移索引页面数组，get\_page 后设 vmf-&gt;page，越界返回 VM\_FAULT\_SIGBUS。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc047dde4） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
+| [0xc047ddc0](0xc047ddc0.c) | `special_mapping_fault` | special mapping 缺页处理：旧式映射按 pgoff 从 vm\_private\_data 的页面数组取页；否则调用自定义 vm\_ops-&gt;fault 或按 vm\_pgoff 偏移索引页面数组，get\_page 后设 vmf-&gt;page，越界返回 VM\_FAULT\_SIGBUS。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc047dde4） kallsyms special\_mapping\_fault。0xc047dde4 的 bx r3 前经 0xc047ddda ldr r4, \[r0, #8\]；0xc047dde0 mov r3, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc047de38](0xc047de38.c) | `unmap_region` | 解除区域映射并释放页表：lru\_add\_drain、tlb\_gather\_mmu、update\_hiwater\_rss，unmap\_vmas 清除 PTE，free\_pgtables 回收页表，最后 tlb\_finish\_mmu。 | 已确认（静态）、重点复核 | — |
 | [0xc047df40](0xc047df40.c) | `find_vma` | 查找 vma。 | 已注释 | — |
 | [0xc047df88](0xc047df88.c) | `can_vma_merge_before` | 判断新 VMA 能否与前一个 VMA 合并：比较 vm\_flags、vm\_pgoff 连续性、vm\_file/anon 与 vm\_ops、vm\_policy，并要求地址紧邻。 | 已确认（静态）、重点复核 | — |
@@ -3858,7 +3858,7 @@
 | [0xc0484248](0xc0484248.c) | `vzalloc` | 将调用转交给 \_\_vmalloc\_node\_constprop\_0。 | 已注释 | — |
 | [0xc0484274](0xc0484274.c) | `vmalloc` | 将调用转交给 \_\_vmalloc\_node\_constprop\_0。 | 已注释 | — |
 | [0xc048429c](0xc048429c.c) | `walk_pgd_range` | 页表遍历的 pgd 层实现：对 \[start,end) 按 pud 分块调用 walk\_pud\_range，处理 hugetlb 与 walk-&gt;vma/test 回调，累计返回值，遇到错误或 walk-&gt;action 终止时退出。 | 已确认（静态）、重点复核 | — |
-| [0xc048437c](0xc048437c.c) | `walk_page_test` | 遍历前的测试回调：若 walk-&gt;test 已设置则直接调用返回其结果；否则当 VMA 带 0x400 标志（VM\_PFNMAP）且存在 pmd\_entry 时调用 pmd\_entry 尝试处理并返回 1/其结果，其余返回 0 走常规遍历。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0484388） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc048437c](0xc048437c.c) | `walk_page_test` | 遍历前的测试回调：若 walk-&gt;test 已设置则直接调用返回其结果；否则当 VMA 带 0x400 标志（VM\_PFNMAP）且存在 pmd\_entry 时调用 pmd\_entry 尝试处理并返回 1/其结果，其余返回 0 走常规遍历。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0484388） kallsyms walk\_page\_test。0xc0484388 的 bx r3 前经 0xc048437e ldr r4, \[r2, #0x10\]；0xc0484382 mov r3, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04843a8](0xc04843a8.c) | `walk_page_range` | 按 \[start,end) 遍历页表并回调：find\_vma 定位首个 VMA，逐段对 VMA 外空洞与 VMA 内范围调用 walk\_page\_test，决定是否 walk\_pgd\_range，更新 walk-&gt;vma 并累计错误，start&gt;=end 返回 -EINVAL。 | 已确认（静态）、重点复核 | — |
 | [0xc0484430](0xc0484430.c) | `walk_page_vma` | 对单个 VMA 区间执行页表遍历：直接设置 walk-&gt;vma 后调用 walk\_page\_range(vma-&gt;vm\_start, vma-&gt;vm\_end) 并返回结果。 | 已确认（静态）、重点复核 | — |
 | [0xc0484464](0xc0484464.c) | `pgd_clear_bad` | 将调用转交给 \_\_pgd\_error。 | 已注释 | — |
@@ -3912,14 +3912,14 @@
 | [0xc0486118](0xc0486118.c) | `memblock_get_current_limit` | 返回全局数据 DAT\_c0818e54。 | 已注释 | — |
 | [0xc0486124](0xc0486124.c) | `memblock_reserved_memory_within` | 检查 \[start,end) 内是否存在保留内存：遍历 memblock.reserved 的 region，若与区间相交返回 true，否则 false；用于风险区域判断。 | 已确认（静态）、重点复核 | — |
 | [0xc0486174](0xc0486174.c) | `end_swap_bio_write` | swap 写 bio 完成回调：检查 bio 状态，出错时置 PageError 并把页重新置脏，清除 PageReclaim/写回状态，解锁页唤醒等待者，最后 bio\_put 释放 bio。 | 已确认（静态）、重点复核 | — |
-| [0xc04861ec](0xc04861ec.c) | `swap_slot_free_notify` | swap 槽释放通知（frontswap 路径）：PageSwapCache 页的 swap\_info 启用前端存储/回调时，设置页标志并调用 ops 的槽位失效回调，通知 offset 对应前端存储条目已释放。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc048623e） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0xc04861ec](0xc04861ec.c) | `swap_slot_free_notify` | swap 槽释放通知（frontswap 路径）：PageSwapCache 页的 swap\_info 启用前端存储/回调时，设置页标志并调用 ops 的槽位失效回调，通知 offset 对应前端存储条目已释放。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc048623e） kallsyms swap\_slot\_free\_notify。0xc048623e 的 bx r3 前经 0xc048623c ldr r3, \[r3, #0x2c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0486244](0xc0486244.c) | `end_swap_bio_read` | swap 读 bio 完成回调：无 I/O 错误时置 PageUptodate 并调用 swap\_slot\_free\_notify；出错时置 PageError、清 uptodate 并打印 swap 读错误日志，然后 unlock\_page 与 bio\_put。 | 已确认（静态）、重点复核 | — |
 | [0xc04862d0](0xc04862d0.c) | `get_swap_bio` | 读取 swap\_bio。 | 已注释 | — |
 | [0xc0486320](0xc0486320.c) | `generic_swapfile_activate` | 通用 swapfile 激活扫描：通过 block\_device 的 bmap 逐块遍历文件，跳过空洞、合并连续块，记录 swap\_info 的 bdev/起始块/页数，校验块范围与最大页数，设置 swap\_info 的块偏移，失败返回错误。 | 已确认（静态）、重点复核 | — |
 | [0xc048656c](0xc048656c.c) | `__swap_writepage` | 把页写回 swap 设备：对 SWP\_FILE 走 swap\_file 的 direct\_IO 路径；否则用 get\_swap\_bio 构造写 BIO（bi\_opf=REQ\_OP\_WRITE\|REQ\_SWAP、指定 end\_io 回调、bi\_private=page）并 submit\_bio；分配或 IO 失败时置 PageError、重新置脏并解锁，返回错误码。 | 已确认（静态）、重点复核 | — |
 | [0xc048671c](0xc048671c.c) | `swap_writepage` | swap aops 的 writepage 回调：先调用 try\_to\_free\_swap 尝试直接释放页的 swap cache，成功则解锁页并返回 0；否则调用 \_\_swap\_writepage（end\_io 回调 0xc0486175）提交写回并返回其错误码。 | 已确认（静态）、重点复核 | — |
-| [0xc048676c](0xc048676c.c) | `swap_readpage` | 从 swap 读入页：frontswap\_load 命中则从前端存储获取数据，否则构造 BIO（bio\_alloc、bi\_end\_io=end\_swap\_bio\_read、bvec 指向页）并 submit\_bio 或同步读；处理 I/O 错误并返回结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0486798） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
-| [0xc048684c](0xc048684c.c) | `swap_set_page_dirty` | swap cache 页的 set\_page\_dirty 实现：若 swap 后台存储提供自定义 a\_ops-&gt;set\_page\_dirty（如前端设备）则调用它，否则调用 \_\_set\_page\_dirty\_no\_writeback。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc048686c） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc048676c](0xc048676c.c) | `swap_readpage` | 从 swap 读入页：frontswap\_load 命中则从前端存储获取数据，否则构造 BIO（bio\_alloc、bi\_end\_io=end\_swap\_bio\_read、bvec 指向页）并 submit\_bio 或同步读；处理 I/O 错误并返回结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0486798） kallsyms swap\_readpage。0xc0486798 的 bx r3 前经 0xc0486790 ldr r3, \[r3, #4\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc048684c](0xc048684c.c) | `swap_set_page_dirty` | swap cache 页的 set\_page\_dirty 实现：若 swap 后台存储提供自定义 a\_ops-&gt;set\_page\_dirty（如前端设备）则调用它，否则调用 \_\_set\_page\_dirty\_no\_writeback。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc048686c） kallsyms swap\_set\_page\_dirty。0xc048686c 的 bx r3 前经 0xc048686a ldr r3, \[r3, #0xc\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0486878](0xc0486878.c) | `total_swapcache_pages` | 统计全部 swap cache 页数：遍历 swapper\_spaces 数组，累加各 address\_space 的 nrpages，返回总页数。 | 已确认（静态）、重点复核 | — |
 | [0xc0486894](0xc0486894.c) | `show_swap_cache_info` | 显示 swap\_cache\_info。 | 已注释 | — |
 | [0xc0486910](0xc0486910.c) | `__add_to_swap_cache` | 把页加入 swap cache：按 entry 选 swapper\_space，radix-tree 插入 page-&gt;index；若同 index 页已存在则返回 -EEXIST 并回滚，否则设置 PageSwapCache/PageSwapBacked，更新 address\_space nrpages 与 swapcache 统计。 | 已确认（静态）、重点复核 | — |
@@ -3943,7 +3943,7 @@
 | [0xc0487448](0xc0487448.c) | `__swap_duplicate` | 复制 swap entry 引用：校验 swap\_info/offset，读取 swap\_map 计数并处理 EMPTY/MAX/SHMEM 标志，递增计数或设置续计数，处理错误返回 -EEXIST/-ENOMEM 等。 | 已确认（静态）、重点复核 | — |
 | [0xc0487530](0xc0487530.c) | `swap_start` | /proc/swaps seq\_file 的 start 回调：按 \*pos 定位起始 swap\_info\_struct，从头或当前链表位置开始，返回对应项或 NULL。 | 已确认（静态）、重点复核 | — |
 | [0xc0487584](0xc0487584.c) | `swap_stop` | 将调用转交给 mutex\_unlock。 | 已注释 | — |
-| [0xc0487590](0xc0487590.c) | `destroy_swap_extents` | 销毁 swap\_extents。 | 已注释 | unresolved 跳转目标未完全恢复（0xc04875dc） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0487590](0xc0487590.c) | `destroy_swap_extents` | 销毁 swap\_extents。 | 已注释 | conditional 跳转目标未完全恢复（0xc04875dc） kallsyms destroy\_swap\_extents。0xc04875dc 的 bx r3 前经 0xc04875da ldr r3, \[r3, #0x50\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04875e4](0xc04875e4.c) | `swaps_open` | /proc/swaps 的 open 回调：调用 seq\_open 绑定 swap\_seq\_ops（start/next/stop/show），初始化 seq\_file 私有状态并返回结果。 | 已确认（静态）、重点复核 | — |
 | [0xc0487608](0xc0487608.c) | `swap_show` | /proc/swaps 的 show 回调：读取当前 swap\_info 的文件名、类型、总大小、已用页数（pages-inuse\_pages）与优先级，按 seq\_printf 表格格式输出。 | 已确认（静态）、重点复核 | — |
 | [0xc0487698](0xc0487698.c) | `inc_cluster_info_page` | 递增 swap cluster 计数：若 cluster 为 free 先初始化 count，已达到 SWAPFILE\_CLUSTER 上限则返回 -ENOMEM，否则 count++ 并返回 0，用于连续槽位分配。 | 已确认（静态）、重点复核 | — |
@@ -4063,7 +4063,7 @@
 | [0xc048d16c](0xc048d16c.c) | `__cleancache_put_page` | cleancache 写页：检查后端与池号，按文件键+页偏移调用 ops-&gt;put\_page 将页放入缓存 | 已确认（静态）、重点复核 | — |
 | [0xc048d1e0](0xc048d1e0.c) | `__cleancache_invalidate_page` | cleancache 页失效：检查后端与池号后计算文件键与页偏移，调用 ops-&gt;invalidate\_page 丢弃该页缓存副本 | 已确认（静态）、重点复核 | — |
 | [0xc048d250](0xc048d250.c) | `__cleancache_invalidate_inode` | cleancache inode 失效：零初始化文件键后调用 ops-&gt;invalidate\_inode 使该 inode 的所有缓存页失效 | 已确认（静态）、重点复核 | — |
-| [0xc048d2a4](0xc048d2a4.c) | `__cleancache_invalidate_fs` | cleancache 文件系统失效：把 sb 池号置 -1 后如原池有效则调用 ops-&gt;invalidate\_fs 整体清空该文件系统缓存 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc048d2cc） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
+| [0xc048d2a4](0xc048d2a4.c) | `__cleancache_invalidate_fs` | cleancache 文件系统失效：把 sb 池号置 -1 后如原池有效则调用 ops-&gt;invalidate\_fs 整体清空该文件系统缓存 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc048d2cc） kallsyms \_\_cleancache\_invalidate\_fs。0xc048d2cc 的 bx r3 前经 0xc048d2ca ldr r3, \[r2, #0x18\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc048d2d0](0xc048d2d0.c) | `cleancache_register_ops` | 注册 cleancache 后端：用 cmpxchg 把 ops 写入全局指针，已注册返回 -EBUSY，成功则 iterate\_supers 为已有超级块补建缓存池 | 已确认（静态）、重点复核 | — |
 | [0xc048d310](0xc048d310.c) | `cleancache_register_ops_sb` | 后端注册后为单个超级块补建 cleancache 池：共享 fs 走 init\_shared\_fs，私有 fs 走 init\_fs，并把返回池号写入 sb | 已确认（静态）、重点复核 | — |
 | [0xc048d364](0xc048d364.c) | `unset_migratetype_isolate` | 解除页块的迁移隔离：恢复原 migratetype，若页块空闲且仍隔离则把空闲页移回原迁移类型链表并刷新统计 | 已确认（静态）、重点复核 | — |
@@ -4183,7 +4183,7 @@
 | [0xc04918d4](0xc04918d4.c) | `vfs_setpos` | 校验并设置 file-&gt;f\_pos：检查负偏移/FMODE\_UNSIGNED\_OFFSET 与最大偏移限制，更新位置并在变化时重置预读状态，返回新偏移或错误 | 已确认（静态）、重点复核 | — |
 | [0xc049191c](0xc049191c.c) | `noop_llseek` | 读取并返回 param\_1 偏移 0x30 处的字段。 | 已注释 | — |
 | [0xc0491924](0xc0491924.c) | `no_llseek` | 直接返回常量 0xffffffffffffffe3。 | 已注释 | — |
-| [0xc0491930](0xc0491930.c) | `vfs_llseek` | 文件定位入口 vfs\_llseek：检查 FMODE\_LSEEK，取 f\_op-&gt;llseek（缺省 no\_llseek）并尾调用执行 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc049195a） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0xc0491930](0xc0491930.c) | `vfs_llseek` | 文件定位入口 vfs\_llseek：检查 FMODE\_LSEEK，取 f\_op-&gt;llseek（缺省 no\_llseek）并尾调用执行 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc049195a） kallsyms vfs\_llseek。按 f\_mode 分支，0xc049194e ldr r1,\[r1,#4\] 取运行时 f\_op 回调；0xc0491950 cmp r1,#0；0xc0491954 moveq r1,r5，回退 0xc0491925（函数 0xc0491924）；0xc049195a bx r1。目标为运行时文件操作回调或回退函数，依赖运行条件。 |
 | [0xc049195c](0xc049195c.c) | `iov_shorten` | 截短 iovec 数组：累加各段长度，超过 limit 时修改当前段长度并返回新的 iov 项数 | 已确认（静态）、重点复核 | — |
 | [0xc0491998](0xc0491998.c) | `default_llseek` | 默认 llseek 实现：按 SEEK\_SET/CUR/END 计算 64 位偏移，校验范围与 unsigned 标志，加锁写回 i\_size/f\_pos 并唤醒等待者 | 已确认（静态）、重点复核 | — |
 | [0xc0491a58](0xc0491a58.c) | `vfs_iter_read` | 通用迭代读 vfs\_iter\_read：校验 read\_iter 回调与 O\_DIRECT 等模式标志，构造 kiocb 与 iov\_iter 调用 file-&gt;f\_op-&gt;read\_iter，并更新文件偏移 | 已确认（静态）、重点复核 | — |
@@ -4305,8 +4305,8 @@
 | [0xc0495460](0xc0495460.c) | `cdev_put` | cdev 引用释放入口：参数非空时调用 cdev\_put\_part\_0 释放 kobject 与模块引用 | 已确认（静态）、重点复核 | — |
 | [0xc0495468](0xc0495468.c) | `cd_forget` | 清除 inode 的字符设备缓存：把 inode-&gt;i\_devices 从 cdev 列表摘除，清 i\_cdev 并重置 list，供 inode 复用 | 已确认（静态）、重点复核 | — |
 | [0xc0495494](0xc0495494.c) | `generic_fillattr` | 用 inode 数据填充 stat 结构 generic\_fillattr：复制 ino/mode/nlink/uid/gid/size/blocks/atime/mtime/ctime 等到 kstat | 已确认（静态）、重点复核 | — |
-| [0xc04954fc](0xc04954fc.c) | `vfs_getattr_nosec` | vfs\_getattr\_nosec：取 inode-&gt;i\_op-&gt;getattr 回调，若无则 generic\_fillattr，有则调用回调填充 kstat | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0495516） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0xc0495520](0xc0495520.c) | `vfs_getattr` | vfs\_getattr 入口：与 nosec 版本一致地优先调用 inode-&gt;i\_op-&gt;getattr，缺省用 generic\_fillattr 填充属性 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0495516） .text Thumb，入口 b.w #0xc04954fc。核对间接跳转目标及返回寄存器 |
+| [0xc04954fc](0xc04954fc.c) | `vfs_getattr_nosec` | vfs\_getattr\_nosec：取 inode-&gt;i\_op-&gt;getattr 回调，若无则 generic\_fillattr，有则调用回调填充 kstat | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0495516） kallsyms vfs\_getattr\_nosec。0xc0495516 的 bx r3 前经 0xc0495506 ldr r4, \[r4, #0x38\]；0xc049550e mov r3, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0495520](0xc0495520.c) | `vfs_getattr` | vfs\_getattr 入口：与 nosec 版本一致地优先调用 inode-&gt;i\_op-&gt;getattr，缺省用 generic\_fillattr 填充属性 | 已确认（静态）、重点复核 | misidentified 跳转目标未完全恢复（0xc0495516） kallsyms vfs\_getattr。0xc0495520 是薄跳板：b.w vfs\_getattr\_nosec（0xc04954fc）；警告地址 0xc0495516 位于跳板之前，不属于本函数。原函数控制流完整，警告为范围外误归属。 |
 | [0xc0495524](0xc0495524.c) | `__inode_add_bytes` | 增加 inode 字节计数（无锁版）：将字节数按 512 字节块换算并累加到 i\_blocks/i\_bytes，处理余数进位 | 已确认（静态）、重点复核 | — |
 | [0xc049556c](0xc049556c.c) | `inode_add_bytes` | 增加 inode 占用字节统计：把字节数按 512B 粒度累加到 i\_blocks 并处理 i\_bytes 余数进位 | 已确认（静态）、重点复核 | — |
 | [0xc04955b4](0xc04955b4.c) | `__inode_sub_bytes` | 减少 inode 字节计数（无锁版）：按 512B 块扣除 i\_blocks，i\_bytes 不足时向块借位，更新 64 位统计 | 已确认（静态）、重点复核 | — |
@@ -4399,7 +4399,7 @@
 | [0xc0498444](0xc0498444.c) | `pipe_fcntl` | 管道 fcntl 处理：识别 F\_SETPIPE\_SZ(0x407) 请求，校验目标大小与管道当前缓冲区环，检查非特权用户的页配额/上限，必要时用 \_\_kmalloc 与 mmiocpy 新建更大 buffer 环并迁移旧缓冲区，最后调整 pipe 容量；其他命令返回错误。 | 已确认（静态）、重点复核 | — |
 | [0xc04985cc](0xc04985cc.c) | `full_name_hash` | 计算长文件名的 dcache 哈希：按 4 字节一组处理输入（末尾不足补齐），组合异或与乘法 0x61c88647，并混入长度种子产生 32 位哈希。 | 已确认（静态）、重点复核 | — |
 | [0xc049864c](0xc049864c.c) | `user_path_create` | 用户态路径创建入口：先用 getname 把用户路径串拷贝到内核，再调用 filename\_create 查找/创建父目录并返回 nameidata，供 mkdir/mknod 等系统调用使用。 | 已确认（静态）、重点复核 | — |
-| [0xc049866c](0xc049866c.c) | `vfs_get_link` | 读取符号链接目标：确认 inode 类型为符号链接后调用 inode-&gt;i\_op-&gt;get\_link 获取链接内容，类型不符返回 -EINVAL(0xffffffea)。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc049868c） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc049866c](0xc049866c.c) | `vfs_get_link` | 读取符号链接目标：确认 inode 类型为符号链接后调用 inode-&gt;i\_op-&gt;get\_link 获取链接内容，类型不符返回 -EINVAL(0xffffffea)。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc049868c） kallsyms vfs\_get\_link。0xc049868c 的 bx r3 前经 0xc049868a ldr r3, \[r3, #4\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0498690](0xc0498690.c) | `restore_nameidata` | 恢复任务当前的 nameidata：从 task\_struct-&gt;nameidata 弹出栈顶帧并指回上一层，同步其 saved 指针；若该帧的 saved 列表是外部堆栈则调用 kfree 释放。 | 已确认（静态）、重点复核 | — |
 | [0xc04986bc](0xc04986bc.c) | `hashlen_string` | 一次遍历计算 NUL 结尾字符串的长度与哈希：以 4 字节对齐字循环，使用 0x80808080 位技巧定位结束字节，按 0x61c88647 乘法混合，返回高 32 位长度与低 32 位哈希。 | 已确认（静态）、重点复核 | — |
 | [0xc049871c](0xc049871c.c) | `__nd_alloc_stack` | 扩展 nameidata 栈存储：当任务内嵌的 nameidata 栈不足时，从 slab 缓存分配新的栈帧（不同 GFP 标志分两次尝试），并把当前帧的 saved 链表/深度等字段拷贝到新对象；失败返回 -ENOMEM 或 -ENOMEM 对应的负错误码。 | 已确认（静态）、重点复核 | — |
@@ -4439,7 +4439,7 @@
 | [0xc0499a54](0xc0499a54.c) | `vfs_mkdir` | 创建目录：may\_create 权限检查并确认父目录提供 i\_op-&gt;mkdir，调用 mkdir 回调生成 inode，d\_instantiate 绑定 dentry 并 fsnotify\_mkdir。 | 已确认（静态）、重点复核 | — |
 | [0xc0499af4](0xc0499af4.c) | `vfs_symlink` | 创建符号链接：may\_create 检查后调用父目录 i\_op-&gt;symlink 创建链接 inode，d\_instantiate 绑定并 fsnotify\_symlink。 | 已确认（静态）、重点复核 | — |
 | [0xc0499b7c](0xc0499b7c.c) | `vfs_link` | 创建硬链接：may\_linkat 检查源 inode 类型/可链接性，检查父目录写权限，调用 dir-&gt;i\_op-&gt;link（带 flags），并做 \_\_break\_lease、ihold、fsnotify\_link 与 d\_instantiate。 | 已确认（静态）、重点复核 | — |
-| [0xc0499d30](0xc0499d30.c) | `vfs_whiteout` | 在目录中创建 whiteout 占位节点：检查目标 dentry 尚无 inode（-EEXIST）、父目录未死亡（-ENOENT）、当前 fsuid 有效（-EOVERFLOW），通过 inode\_permission 后调用 dir-&gt;i\_op-&gt;mknod 创建 S\_IFCHR 特殊节点。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0499d7a） .text Thumb，入口 ldr r3, \[r1, #0x28\]。核对间接跳转目标及返回寄存器 |
+| [0xc0499d30](0xc0499d30.c) | `vfs_whiteout` | 在目录中创建 whiteout 占位节点：检查目标 dentry 尚无 inode（-EEXIST）、父目录未死亡（-ENOENT）、当前 fsuid 有效（-EOVERFLOW），通过 inode\_permission 后调用 dir-&gt;i\_op-&gt;mknod 创建 S\_IFCHR 特殊节点。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0499d7a） kallsyms vfs\_whiteout。0xc0499d7a 的 bx ip 前经 0xc0499d66 ldr r6, \[r2, #0x2c\]；0xc0499d70 mov ip, r6，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0499d94](0xc0499d94.c) | `may_delete` | 删除/重命名前的合法性检查：检查父目录写+执行权限、目标是否为不可删除类型（目录/挂载点/根）、粘滞位约束、不可变与只追加属性等，并给出对应错误码。 | 已确认（静态）、重点复核 | — |
 | [0xc0499e54](0xc0499e54.c) | `vfs_unlink` | 删除目录项：may\_delete 检查通过后获取目录 i\_rwsem 写锁，调用 dir-&gt;i\_op-&gt;unlink，处理挂载点拒绝、\_\_break\_lease、ihold 防 inode 释放、\_\_detach\_mounts 与 fsnotify\_unlink、d\_delete。 | 已确认（静态）、重点复核 | — |
 | [0xc0499f50](0xc0499f50.c) | `path_init` | 路径遍历初始化 nameidata：根据 LOOKUP\_ROOT/绝对路径/相对路径（pwd 或 dirfd）设置 nd-&gt;root 与初始 path，校验 nd-&gt;flags，处理 LOOKUP\_JUMPED 与 fd 引用，失败返回错误。 | 已确认（静态）、重点复核 | — |
@@ -4557,7 +4557,7 @@
 | [0xc049fed4](0xc049fed4.c) | `release_dentry_name_snapshot` | 释放 dentry 名字快照：若快照指向外置 external\_name 则 release\_dentry\_name 递减引用计数并在归零时 call\_rcu\_sched 延迟释放，内联名字无需操作。 | 已确认（静态）、重点复核 | — |
 | [0xc049ff00](0xc049ff00.c) | `d_set_d_op` | 设置 dentry 的 d\_op 操作表并同步派生标志：按 d\_op 是否提供 d\_revalidate/d\_weak\_revalidate/d\_hash/d\_compare/d\_delete/d\_init 等设置 DCACHE\_OP\_\* 位，并处理 DCACHE\_OP\_WEAK\_REVALIDATE 的 WARN。 | 已确认（静态）、重点复核 | — |
 | [0xc049ffbc](0xc049ffbc.c) | `__d_instantiate` | 把 inode 实例绑定到 dentry：置 d\_flags 的类型位、设置 d\_inode、把 dentry 挂到 inode-&gt;i\_dentry 别名链表（目录只保留一个 alias），若操作表实现 d\_instantiate 则调用它。 | 已确认（静态）、重点复核 | — |
-| [0xc04a0040](0xc04a0040.c) | `dentry_unlink_inode` | 解除 dentry 与 inode 的绑定：清空 dentry-&gt;d\_inode、把 dentry 从 inode 别名链表摘除，触发 \_\_fsnotify\_inode\_delete 与 fsnotify 事件，最后 iput 释放 inode 引用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04a008c） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc04a0040](0xc04a0040.c) | `dentry_unlink_inode` | 解除 dentry 与 inode 的绑定：清空 dentry-&gt;d\_inode、把 dentry 从 inode 别名链表摘除，触发 \_\_fsnotify\_inode\_delete 与 fsnotify 事件，最后 iput 释放 inode 引用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04a008c） kallsyms dentry\_unlink\_inode。0xc04a008c 的 bx r3 前经 0xc04a007e ldr r3, \[r3, #0x20\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04a00b4](0xc04a00b4.c) | `__d_free_external` | 释放外置名字 dentry：通过 container\_of 从 dentry 找到 external\_name 对象，kfree 归还名字对象并用 kmem\_cache\_free 归还 dentry slab。 | 已确认（静态）、重点复核 | — |
 | [0xc04a00d8](0xc04a00d8.c) | `__d_free` | 将调用转交给 kmem\_cache\_free。 | 已注释 | — |
 | [0xc04a00ec](0xc04a00ec.c) | `d_walk` | 以深度优先遍历 dentry 子树：维护遍历状态（当前节点、父节点、回调返回值），按 enter/visit/leave 阶段调用回调，处理 DCACHE\_RCUACCESS 回收、锁重试与 revalidate 标记。 | 已确认（静态）、重点复核 | — |
@@ -4636,7 +4636,7 @@
 | [0xc04a21b8](0xc04a21b8.c) | `iunique` | 生成唯一的 inode 号：遍历 inode hash 桶检查候选 ino 是否已被占用，从静态计数器递增取号，找到未占用值后返回；用于无持久 inode 号的伪文件系统。 | 已确认（静态）、重点复核 | — |
 | [0xc04a222c](0xc04a222c.c) | `find_inode_nowait` | 查找 inode\_nowait。 | 已注释 | — |
 | [0xc04a2294](0xc04a2294.c) | `generic_delete_inode` | 直接返回常量 1。 | 已注释 | — |
-| [0xc04a2298](0xc04a2298.c) | `bmap` | bmap：通过 inode-&gt;i\_op-&gt;bmap 回调把文件逻辑块映射为磁盘物理块；回调不存在返回 0。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04a22a0） .text Thumb，入口 ldr r0, \[r0, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0xc04a2298](0xc04a2298.c) | `bmap` | bmap：通过 inode-&gt;i\_op-&gt;bmap 回调把文件逻辑块映射为磁盘物理块；回调不存在返回 0。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04a22a0） kallsyms bmap。0xc04a22a0 的 bx r1 前经 0xc04a229c ldr r1, \[r1, #0x1c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04a22a8](0xc04a22a8.c) | `inode_needs_sync` | 判断 inode 是否需要同步写：若 IS\_SYNC(inode) 或目录带 IS\_DIRSYNC 则返回 1，否则返回 0；用于 writeback 决定是否同步落盘。 | 已确认（静态）、重点复核 | — |
 | [0xc04a22e0](0xc04a22e0.c) | `inode_nohighmem` | 把 inode 的 mapping gfp 掩码设为不含 \_\_GFP\_HIGHMEM 的固定掩码（0x24200c0），确保该 inode 的页缓存不分配高端内存页。 | 已确认（静态）、重点复核 | — |
 | [0xc04a22ec](0xc04a22ec.c) | `inode_init_always` | 初始化 inode 的通用字段：清零结构体、初始化 i\_rwsem、i\_mapping 与 a\_ops、i\_op/i\_fop、i\_state、i\_flags、i\_ino、i\_uid/i\_gid、fsnotify 结构、i\_devices 等，返回 0 或错误。 | 已确认（静态）、重点复核 | — |
@@ -4676,7 +4676,7 @@
 | [0xc04a2d4c](0xc04a2d4c.c) | `dentry_needs_remove_privs.part.0` | dentry\_needs\_remove\_privs 的内部判定：对 inode 调用 should\_remove\_suid 得到需要清除的 suid/sgid 位，再调用 cap\_inode\_need\_killpriv 检查文件 capability，返回 ATTR\_KILL\_\* 标志。 | 已确认（静态）、重点复核 | — |
 | [0xc04a2d70](0xc04a2d70.c) | `file_remove_privs` | 写文件前清除特权位：调用 dentry\_needs\_remove\_privs 得掩码，非零时用 notify\_change 清除 suid/sgid 或文件 capability；供 vfs\_write/open(O\_TRUNC) 调用。 | 已确认（静态）、重点复核 | — |
 | [0xc04a2e00](0xc04a2e00.c) | `clear_nlink` | 清除 nlink。 | 已注释 | — |
-| [0xc04a2e28](0xc04a2e28.c) | `destroy_inode` | 销毁 inode：若 superblock 定义了 destroy\_inode 则调用之，否则调用 \_\_destroy\_inode；随后 RCU 延迟释放或直接归还 inode 缓存。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04a2e48） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
+| [0xc04a2e28](0xc04a2e28.c) | `destroy_inode` | 销毁 inode：若 superblock 定义了 destroy\_inode 则调用之，否则调用 \_\_destroy\_inode；随后 RCU 延迟释放或直接归还 inode 缓存。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04a2e48） kallsyms destroy\_inode。0xc04a2e48 的 bx r3 前经 0xc04a2e3e ldr r3, \[r3, #4\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04a2e60](0xc04a2e60.c) | `evict` | 淘汰 inode：移出 IO 链表、等待回写完成、truncate\_inode\_pages\_final 截断页缓存、clear\_inode 清 inode、释放 buffer/blockdev 相关结构，最后 wake\_up I\_FREEING 等待者并 destroy\_inode。 | 已确认（静态）、重点复核 | — |
 | [0xc04a2f38](0xc04a2f38.c) | `dispose_list` | 处理待销毁 inode 链表：逐个调用 evict，循环中 \_cond\_resched 让出 CPU。 | 已确认（静态）、重点复核 | — |
 | [0xc04a2f68](0xc04a2f68.c) | `evict_inodes` | 淘汰超级块中未使用的 inode：遍历 sb-&gt;s\_inodes，跳过仍有引用或正脏的 inode，把可回收项从 LRU 摘下放入 dispose 链表并批量 evict。 | 已确认（静态）、重点复核 | — |
@@ -4778,7 +4778,7 @@
 | [0xc04a4f6c](0xc04a4f6c.c) | `lookup_mountpoint` | 在 mountpoint 哈希表中查找 dentry 对应的 mountpoint：按 dentry 指针与 key 做 hash，遍历桶比较 m\_dentry，命中返回 mountpoint 指针；用于挂载/卸载时查找挂载点。 | 已确认（静态）、重点复核 | — |
 | [0xc04a4fbc](0xc04a4fbc.c) | `__attach_mnt` | \_\_attach\_mnt：把 mount 挂到 mountpoint 的链表中：设置 mnt\_mountpoint、mnt\_parent，将 mnt\_child 链入父 mount 的 mnt\_mounts，把 mnt\_instance 链入 sb 的 s\_mounts 并更新计数。 | 已确认（静态）、重点复核 | — |
 | [0xc04a500c](0xc04a500c.c) | `mntget` | mntget：若 vfsmount 非空则对 mount 引用计数原子加一，并返回；用于 path/mount 引用的显式获取。 | 已确认（静态）、重点复核 | — |
-| [0xc04a5018](0xc04a5018.c) | `m_show` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc04a501e） .text Thumb，入口 ldr r3, \[r0, #0x48\]。核对间接跳转目标及返回寄存器 |
+| [0xc04a5018](0xc04a5018.c) | `m_show` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc04a501e） kallsyms m\_show。0xc04a501e 的 bx r3 前经 0xc04a501c ldr r3, \[r3, #0xc\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04a5020](0xc04a5020.c) | `mntns_owner` | 读取并返回 param\_1 偏移 0x18 处的字段。 | 已注释 | — |
 | [0xc04a5024](0xc04a5024.c) | `alloc_mnt_ns` | 分配 mount namespace：kmem\_cache\_alloc 取对象，inc\_ucount 计 ucounts，proc\_alloc\_inum 分配 inode 号，初始化 list、poll 等待队列与 seq 等字段，失败回滚释放。 | 已确认（静态）、重点复核 | — |
 | [0xc04a5110](0xc04a5110.c) | `mntns_get` | 获取挂载命名空间（或相关引用计数字段）的引用：若 task/nsproxy 中的指针非空，则在 lockref 语义的原子重试下将计数加一并返回该对象指针；字段为空返回 NULL。 | 已确认（静态）、重点复核 | — |
@@ -4912,7 +4912,7 @@
 | [0xc04a8b2c](0xc04a8b2c.c) | `seq_pad` | 向 seq\_file 追加填充：若目标宽度宽于已写内容，用 seq\_printf 输出空格补齐；参数 param\_2 非 0 时再追加一个分隔字符 | 已确认（静态）、重点复核 | — |
 | [0xc04a8b68](0xc04a8b68.c) | `seq_path_root` | 向 seq\_file 输出相对给定根目录的路径：\_\_d\_path 生成路径字符串，mangle\_path 按转义表处理，成功追加并返回 0；特殊错误 -ENAMETOOLONG 时返回 0，其他失败置满 count 并返回错误 | 已确认（静态）、重点复核 | — |
 | [0xc04a8bdc](0xc04a8bdc.c) | `xattr_getsecurity` | 直接返回常量 0xffffffa1。 | 已注释 | — |
-| [0xc04a8be4](0xc04a8be4.c) | `vfs_listxattr` | 调用 inode 的 listxattr 处理函数：取 inode-&gt;i\_op-&gt;listxattr，若为空或超级块未挂载（S\_? 标志未置）则返回 0，否则间接调用并返回其结果 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04a8bf8） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc04a8be4](0xc04a8be4.c) | `vfs_listxattr` | 调用 inode 的 listxattr 处理函数：取 inode-&gt;i\_op-&gt;listxattr，若为空或超级块未挂载（S\_? 标志未置）则返回 0，否则间接调用并返回其结果 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04a8bf8） kallsyms vfs\_listxattr。0xc04a8bf8 的 bx r3 前经 0xc04a8bea ldr r4, \[r4, #0x3c\]；0xc04a8bf4 mov r3, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04a8c00](0xc04a8c00.c) | `xattr_resolve_name` | 按名称解析 xattr 处理器：遍历 inode-&gt;i\_op-&gt;xattr\_handlers 数组，匹配前缀（带或不带 '.' 后缀的特例）后调整名字指针并返回对应 handler；优先走前缀匹配，否则检查坏 inode，未匹配返回 -EOPNOTSUPP | 已确认（静态）、重点复核 | — |
 | [0xc04a8c7c](0xc04a8c7c.c) | `__vfs_setxattr` | 调用 xattr 的 set 处理函数：xattr\_resolve\_name 解析名称得到 handler，若 handler-&gt;set 为空返回 -EOPNOTSUPP，否则以 value/flags 调用（value 为空时用空串） | 已确认（静态）、重点复核 | — |
 | [0xc04a8cd0](0xc04a8cd0.c) | `__vfs_getxattr` | 调用 xattr 的 get 处理函数：解析 xattr 名称得到 handler，handler-&gt;get 为空返回 -EOPNOTSUPP，否则调用并返回结果 | 已确认（静态）、重点复核 | — |
@@ -5072,7 +5072,7 @@
 | [0xc04acbb4](0xc04acbb4.c) | `kernel_write` | 调用 DataSynchronizationBarrier 执行数据同步屏障；调用 InstructionSynchronizationBarrier 执行指令同步屏障。 | 已注释 | — |
 | [0xc04acbe8](0xc04acbe8.c) | `wakeup_pipe_writers` | 唤醒 pipe 写者：若 pipe-&gt;wr\_wait 等待队列(pipe+0xc)非空则 \_\_wake\_up(pipe+0xc, TASK\_NORMAL=1, nr=1, key=0)；随后 kill\_fasync(&amp;pipe-&gt;fasync\_writers(0x40), SIGIO(0x1d), POLL\_OUT 类事件 0x20002) 触发异步 IO 通知。 | 已确认（静态）、重点复核 | — |
 | [0xc04acc10](0xc04acc10.c) | `wakeup_pipe_readers` | 唤醒 pipe 读者：若 pipe-&gt;rd\_wait 等待队列(pipe+0xc)非空则 \_\_wake\_up 唤醒等待者；随后 kill\_fasync(&amp;pipe-&gt;fasync\_readers(pipe+0x3c), SIGIO(0x1d), 0x20001) 向异步读者发送可读通知。 | 已确认（静态）、重点复核 | — |
-| [0xc04acc3c](0xc04acc3c.c) | `do_splice_to` | splice 读取入口的核心辅助：检查文件可读(打开标志 bit0)并用 rw\_verify\_area 做读权限/区间校验，随后取 f\_op-&gt;splice\_read，缺失时回退到 default\_file\_splice\_read；把长度截断到 0x7ffff000 后调用该回调，不可读返回 -EBADF。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04acc92） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc04acc3c](0xc04acc3c.c) | `do_splice_to` | splice 读取入口的核心辅助：检查文件可读(打开标志 bit0)并用 rw\_verify\_area 做读权限/区间校验，随后取 f\_op-&gt;splice\_read，缺失时回退到 default\_file\_splice\_read；把长度截断到 0x7ffff000 后调用该回调，不可读返回 -EBADF。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04acc92） kallsyms do\_splice\_to。0xc04acc62 ldr r3,\[r5,#0x14\]；0xc04acc64 movw ip,#0xce6d、0xc04acc68 movt ip,#0xc04a 构造空回调回退 0xc04ace6d（default\_file\_splice\_read 0xc04ace6c）；0xc04acc72 ldr r4,\[r3,#0x5c\] 取 splice\_read 运行时回调；0xc04acc80 cmp r4,#0；0xc04acc84 moveq r4,ip（空时回退）；0xc04acc88 mov ip,r4；0xc04acc92 bx ip。目标为运行时回调或回退函数，依赖运行条件。 |
 | [0xc04acc9c](0xc04acc9c.c) | `splice_direct_to_actor` | splice 直写主循环：先校验输入为常规文件(S\_IFMT 判断，否则 -EINVAL)；从 current-&gt;splice\_pipe(0x43c) 取每任务私有 pipe，没有则 alloc\_pipe\_info 并置 pipe-&gt;?；循环调用 do\_splice\_to 读入数据、再回调 actor 把 pipe 数据写到目标，累计长度并维护 sd-&gt;pos/partial 标志；中途停止时遍历 pipe\_buffer 调用 ops-&gt;release 释放残余页并清空 pipe；最后按 O\_NOATIME 决定是否 touch\_atime，返回总字节数。 | 已确认（静态）、重点复核 | — |
 | [0xc04acdf4](0xc04acdf4.c) | `do_splice_direct` | do\_splice\_direct 的封装：构造 splice\_desc（偏移=param\_5、长度=param\_6、SPLICE\_F\_MORE），检查目标 inode 可写(O\_WRONLY 类标志，否则 -EBADF)及是否追加模式/不可写(-EINVAL)，rw\_verify\_area 验证写区间后调用 splice\_direct\_to\_actor，成功后仅更新输入偏移参数。 | 已确认（静态）、重点复核 | — |
 | [0xc04ace6c](0xc04ace6c.c) | `default_file_splice_read` | 默认文件 splice\_read 实现：在 pipe 上准备 iov\_iter，取得用户/页缓存页并组织成 bvec 描述后调用 vfs\_readv 把文件数据读入这些页，读到的字节数累加到 sd-&gt;pos；跳过页首 offset，释放临时页引用并 kvfree 页指针数组，返回读取字节数。 | 已确认（静态）、重点复核 | — |
@@ -5099,10 +5099,10 @@
 | [0xc04adfe8](0xc04adfe8.c) | `fdatawait_one_bdev` | 将调用转交给 filemap\_fdatawait\_keep\_errors。 | 已注释 | — |
 | [0xc04adff0](0xc04adff0.c) | `fdatawrite_one_bdev` | 将调用转交给 filemap\_fdatawrite。 | 已注释 | — |
 | [0xc04adff8](0xc04adff8.c) | `do_sync_work` | 紧急同步工作函数：通过 iterate\_supers 两次遍历执行 sync\_inodes\_one\_sb 与 sync\_fs\_one\_sb 同步各文件系统，再用 iterate\_bdevs 对块设备执行 \_\_sync\_blockdev(两轮)，打印字符串 "Emergency Sync complete"，最后 kfree 释放工作参数。 | 已确认（静态）、重点复核 | — |
-| [0xc04ae068](0xc04ae068.c) | `vfs_fsync_range` | vfs\_fsync\_range 实现：取 file-&gt;f\_op-&gt;fsync，缺失返回 -EINVAL；若 datasync=0 且 inode 有 I\_DIRTY\_TIME 标志则清除该位并以 I\_DIRTY\_SYNC 调用 \_\_mark\_inode\_dirty 标记需写元数据，再调用 fsync(file, start, end, datasync)。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04ae098） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc04ae068](0xc04ae068.c) | `vfs_fsync_range` | vfs\_fsync\_range 实现：取 file-&gt;f\_op-&gt;fsync，缺失返回 -EINVAL；若 datasync=0 且 inode 有 I\_DIRTY\_TIME 标志则清除该位并以 I\_DIRTY\_SYNC 调用 \_\_mark\_inode\_dirty 标记需写元数据，再调用 fsync(file, start, end, datasync)。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04ae098） kallsyms vfs\_fsync\_range。0xc04ae098 的 bx r1 可达多条运行时路径：路径1 0xc04ae076 ldr r1, \[r1, #0x3c\]（目标从运行时内存装载）；路径2 0xc04ae0ae ldr r1, \[r1, #0x3c\]（目标从运行时内存装载）；各路径目标均来自运行时内存，依赖运行条件，非静态跳转。 |
 | [0xc04ae0c0](0xc04ae0c0.c) | `vfs_fsync` | 将调用转交给 vfs\_fsync\_range。 | 已注释 | — |
 | [0xc04ae0e0](0xc04ae0e0.c) | `do_fsync` | fsync/fdatasync 系统调用实现：通过 \_\_fdget 由 fd 取 struct file，失败返回 -EBADF；以 start=0、end=0x7fffffff 和 datasync 参数调用 vfs\_fsync\_range，若取到的引用是唯一引用则 fput 释放，返回同步结果。 | 已确认（静态）、重点复核 | — |
-| [0xc04ae128](0xc04ae128.c) | `sync_fs_one_sb` | 超级块 sync\_fs 回调包装：sb 只读或 sb-&gt;s\_op-&gt;sync\_fs(偏移+0x1c)为空则跳过，否则以 wait 标志(\*param\_2)调用该文件系统回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04ae136） .text Thumb，入口 ldr r2, \[r0, #0x34\]。核对间接跳转目标及返回寄存器 |
+| [0xc04ae128](0xc04ae128.c) | `sync_fs_one_sb` | 超级块 sync\_fs 回调包装：sb 只读或 sb-&gt;s\_op-&gt;sync\_fs(偏移+0x1c)为空则跳过，否则以 wait 标志(\*param\_2)调用该文件系统回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04ae136） kallsyms sync\_fs\_one\_sb。0xc04ae136 的 bx r3 前经 0xc04ae130 ldr r3, \[r3, #0x1c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04ae13c](0xc04ae13c.c) | `sync_filesystem` | 同步整个文件系统：若 sb-&gt;s\_root 为空触发 warn\_slowpath\_null("fs/sync.c",0x37)；sb 非只读时先 writeback\_inodes\_sb(sb,WB\_SYNC\_ALL) 写回脏 inode，调用 s\_op-&gt;sync\_fs(sb,0)，再对主块设备 \_\_sync\_blockdev(sb-&gt;s\_bdev,0)；随后 sync\_inodes\_sb、s\_op-&gt;sync\_fs(sb,1)、\_\_sync\_blockdev(...,1)，返回块设备同步结果。 | 已确认（静态）、重点复核 | — |
 | [0xc04ae1a0](0xc04ae1a0.c) | `sys_sync` | 系统调用 36，发起全系统文件与缓存回写。 | 已确认（静态）、重点复核 | — |
 | [0xc04ae218](0xc04ae218.c) | `emergency_sync` | 紧急同步触发：从 kmem\_cache 分配 work 结构(kmem\_cache\_alloc(\_DAT\_c08424ac,0x2080020))，初始化工作项函数为 do\_sync\_work(0xc04adff9)并置 data=0xffffffe0，调用 queue\_work\_on(1,...) 排入工作队列执行；分配失败直接返回。 | 已确认（静态）、重点复核 | — |
@@ -5151,7 +5151,7 @@
 | [0xc04af020](0xc04af020.c) | `open_related_ns` | 打开 related\_ns。 | 已注释 | — |
 | [0xc04af0b0](0xc04af0b0.c) | `ns_ioctl` | nsfs ioctl 实现：NS\_GET\_USERNS(0xb701) 调 open\_related\_ns(ns, 0xc04aeec9) 打开属主用户命名空间；NS\_GET\_PARENT(0xb702) 先检查 ns-&gt;ops-&gt;parent? (ns+4→ops+0x18) 是否存在，缺失返回 -EINVAL，存在则调用 open\_related\_ns 打开父命名空间；其他命令返回 -ENOTTY。 | 已确认（静态）、重点复核 | — |
 | [0xc04af0e4](0xc04af0e4.c) | `nsfs_show_path` | nsfs 路径显示(show\_path)：从 inode-&gt;i\_private? 取命名空间描述结构，用 seq\_printf 输出 "&lt;ns\_ops 名&gt;:\[&lt;inum&gt;\]" 形式文本，名称取自 ns 结构首字段指向，编号取 inode+0x28 所指结构偏移 0x24 的字段，返回 0。 | 已确认（静态）、重点复核 | — |
-| [0xc04af100](0xc04af100.c) | `nsfs_evict` | nsfs inode 回收：取 inode-&gt;i\_private(inode+0x120) 的命名空间对象，先 clear\_inode 清理通用 inode，再调用 ns\_ops-&gt;put(ns)(ops+0xc) 递减/释放命名空间引用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04af114） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc04af100](0xc04af100.c) | `nsfs_evict` | nsfs inode 回收：取 inode-&gt;i\_private(inode+0x120) 的命名空间对象，先 clear\_inode 清理通用 inode，再调用 ns\_ops-&gt;put(ns)(ops+0xc) 递减/释放命名空间引用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04af114） kallsyms nsfs\_evict。0xc04af114 的 bx r3 前经 0xc04af10e ldr r3, \[r3, #0xc\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04af118](0xc04af118.c) | `nsfs_mount` | 将调用转交给 mount\_pseudo\_xattr。 | 已注释 | — |
 | [0xc04af14c](0xc04af14c.c) | `ns_get_path` | ns\_get\_path 带重试封装：循环调用 ns\_ops-&gt;get(param\_2) 取命名空间引用(返回 0 则 -ENOENT)，再调用 \_\_ns\_get\_path 生成 nsfs path；若返回 -EAGAIN(-0xb) 就重新取引用并重试，其他结果直接返回。 | 已确认（静态）、重点复核 | — |
 | [0xc04af184](0xc04af184.c) | `ns_get_name` | 生成命名空间显示名：调用 ns\_ops-&gt;get(param\_3) 取得 ns，失败返回 -ENOENT；成功用 snprintf 输出 "%s:\[%u\]"(类型名+ns-&gt;inum，inum 取 offset+8)，再调 ns\_ops-&gt;put 释放引用，返回字符串长度。 | 已确认（静态）、重点复核 | — |
@@ -5264,7 +5264,7 @@
 | [0xc04b2ef8](0xc04b2ef8.c) | `bdev_write_page` | 块设备按页写：声明页 writeback 并把页扇区加上 bdev 偏移后调用 write\_page 回调，成功时清理页 buffer 并解锁页，失败结束 writeback，随后退出请求队列 | 已确认（静态）、重点复核 | — |
 | [0xc04b2f74](0xc04b2f74.c) | `bdget` | 按设备号查找或分配块设备 inode：以 dev\_t 为哈希键调用 iget5\_locked，新 inode 时初始化 i\_rdev、块位图块大小、地址空间操作表并挂入 bdev inode 链表，最后 unlock\_new\_inode 返回 bdev 指针 | 已确认（静态）、重点复核 | — |
 | [0xc04b301c](0xc04b301c.c) | `blkdev_direct_IO` | 块设备直接 IO：调用 \_\_blockdev\_direct\_IO，传入 bdev inode、对应块设备、结束回调 0xc04b2add 以及 offset\_ok 标志 8 | 已确认（静态）、重点复核 | — |
-| [0xc04b304c](0xc04b304c.c) | `blkdev_releasepage` | 块设备页释放：取 bdev inode 的 bd\_holder，若 holder 文件系统提供 releasepage 回调则转发调用，否则用 try\_to\_free\_buffers 释放该页的缓冲区 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04b3068） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0xc04b304c](0xc04b304c.c) | `blkdev_releasepage` | 块设备页释放：取 bdev inode 的 bd\_holder，若 holder 文件系统提供 releasepage 回调则转发调用，否则用 try\_to\_free\_buffers 释放该页的缓冲区 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04b3068） kallsyms blkdev\_releasepage。0xc04b3068 的 bx r3 前经 0xc04b305a ldr r4, \[r2, #0x4c\]；0xc04b3064 mov r3, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04b3074](0xc04b3074.c) | `blkdev_write_end` | 块设备 write\_end：调用 block\_write\_end 提交写入，随后 unlock\_page 并递减页引用计数，引用归零时 \_\_put\_page | 已确认（静态）、重点复核 | — |
 | [0xc04b30cc](0xc04b30cc.c) | `blkdev_write_begin` | 块设备 write\_begin 封装：把块设备专用结束回调 0xc04b2add 放入栈参数后交给 block\_write\_begin 建立页缓冲区 | 已确认（静态）、重点复核 | — |
 | [0xc04b30e0](0xc04b30e0.c) | `blkdev_readpages` | 将调用转交给 mpage\_readpages。 | 已注释 | — |
@@ -5348,7 +5348,7 @@
 | [0xc04b8c2c](0xc04b8c2c.c) | `__fsnotify_update_child_dentry_flags` | 目录 inode 的 fsnotify 子 dentry 标志更新入口：判断 inode 为目录（S\_IFDIR）时调用 \_\_fsnotify\_update\_child\_dentry\_flags.part.0 遍历更新子 dentry 标志，否则直接返回 | 已确认（静态）、重点复核 | — |
 | [0xc04b8c3c](0xc04b8c3c.c) | `fsnotify_get_cookie` | 分配 fsnotify 事件唯一 cookie：在原子锁保护下递增全局计数 \_DAT\_c08448f0，返回新值用于关联 inode 事件 | 已确认（静态）、重点复核 | — |
 | [0xc04b8c5c](0xc04b8c5c.c) | `fsnotify_notify_queue_is_empty` | 返回表达式 (int \*)(param\_1 + 8) == \*(int \*\*)(param\_1 + 8) 的值。 | 已注释 | — |
-| [0xc04b8c6c](0xc04b8c6c.c) | `fsnotify_destroy_event` | 释放 fsnotify 事件：事件为空或为 FS\_EVENT\_ON\_CHILD 合并标记（+0xc==0x4000）时直接返回；校验事件未被仍链接后调用所属 group 的 free\_event 回调释放 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04b8c92） .text Thumb，入口 cbz r1, #0xc04b8c96。核对间接跳转目标及返回寄存器 |
+| [0xc04b8c6c](0xc04b8c6c.c) | `fsnotify_destroy_event` | 释放 fsnotify 事件：事件为空或为 FS\_EVENT\_ON\_CHILD 合并标记（+0xc==0x4000）时直接返回；校验事件未被仍链接后调用所属 group 的 free\_event 回调释放 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04b8c92） kallsyms fsnotify\_destroy\_event。0xc04b8c92 的 bx r3 前经 0xc04b8c90 ldr r3, \[r3, #0xc\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04b8ca8](0xc04b8ca8.c) | `fsnotify_add_event` | 向 fsnotify notification group 添加事件：group 已关闭返回 2；未超队列上限且 merge 回调存在时先尝试合并，队列满且无合并机会返回 2；否则把事件插入 group 的通知链表、递增计数、唤醒等待队列并 kill\_fasync 发送 SIGIO | 已确认（静态）、重点复核 | — |
 | [0xc04b8d24](0xc04b8d24.c) | `fsnotify_remove_first_event` | 从通知队列移除第一个事件：把链表头后的首个元素摘下并恢复哨兵自链接，事件计数减一，不负责释放事件内存 | 已确认（静态）、重点复核 | — |
 | [0xc04b8d3c](0xc04b8d3c.c) | `fsnotify_peek_first_event` | 读取并返回 param\_1 偏移 8 处的字段。 | 已注释 | — |
@@ -5370,7 +5370,7 @@
 | [0xc04b8fc4](0xc04b8fc4.c) | `__fsnotify_free_mark` | 释放 fsnotify mark（若挂起销毁标志）：清除 mark-&gt;flags 的 0x10 位，调用 group ops 的 free\_mark 回调，并把 mark 的销毁节点挂入全局延迟销毁链表 DAT\_c0819b2c，返回 1 表示已入队；无该标志返回 0 | 已确认（静态）、重点复核 | — |
 | [0xc04b9000](0xc04b9000.c) | `fsnotify_free_mark.part.0` | 将调用转交给 queue\_delayed\_work\_on。 | 已注释 | — |
 | [0xc04b9018](0xc04b9018.c) | `fsnotify_get_mark` | 增加 fsnotify mark 引用计数：在原子访问保护下把 mark-&gt;refcnt（偏移 4）加一 | 已确认（静态）、重点复核 | — |
-| [0xc04b9034](0xc04b9034.c) | `fsnotify_put_mark` | 减少 fsnotify mark 引用计数：计数归零时，若 mark 绑定了 group 则 fsnotify\_put\_group 释放 group 引用，随后调用 mark 的 free\_mark 回调（mark+0x28）释放 mark | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04b9062） .text Thumb，入口 adds r3, r0, #4。核对间接跳转目标及返回寄存器 |
+| [0xc04b9034](0xc04b9034.c) | `fsnotify_put_mark` | 减少 fsnotify mark 引用计数：计数归零时，若 mark 绑定了 group 则 fsnotify\_put\_group 释放 group 引用，随后调用 mark 的 free\_mark 回调（mark+0x28）释放 mark | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04b9062） kallsyms fsnotify\_put\_mark。0xc04b9062 的 bx r3 前经 0xc04b905a ldr r3, \[r4, #0x28\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04b9068](0xc04b9068.c) | `fsnotify_recalc_mask` | 计算 mark 链表的事件掩码总和：遍历 inode/vfsmount 对象上的 fsnotify mark 链表，把所有 mark-&gt;mask 做按位或后返回 | 已确认（静态）、重点复核 | — |
 | [0xc04b9088](0xc04b9088.c) | `fsnotify_detach_mark` | 摘除 fsnotify mark：若 mark 带挂载关系清除标志则直接返回；根据 inode/vfsmount 类型调用对应 destroy\_inode\_mark/destroy\_vfsmount\_mark 并摘链，inode mark 需 iput 释放锁定的 inode，最后递减 group-&gt;num\_marks | 已确认（静态）、重点复核 | — |
 | [0xc04b9104](0xc04b9104.c) | `fsnotify_free_mark` | 释放 fsnotify mark 的包装：调用 \_\_fsnotify\_free\_mark 将 mark 的销毁节点挂入全局销毁链表，若成功返回 1 则调用 fsnotify\_free\_mark.part.0 触发延迟销毁处理 | 已确认（静态）、重点复核 | — |
@@ -5484,7 +5484,7 @@
 | [0xc04bcb18](0xc04bcb18.c) | `kiocb_set_cancel_fn` | 为 kiocb 注册取消回调：关中断下若 kiocb 尚未加入取消链表（+0x38 为空），则把该链表节点插入 file-&gt;f\_kiocb\_list（file+0x80）头部，并把回调 param\_2 写入 kiocb-&gt;ki\_cancel（+0x24）；已链接时仅更新回调 | 已确认（静态）、重点复核 | — |
 | [0xc04bcb50](0xc04bcb50.c) | `aio_mount` | 挂载 aio 伪文件系统：调用 mount\_pseudo\_xattr 以类型名 DAT\_c075698c 和 aio 文件系统类型创建伪挂载（mount\_flags 0xa10a10a1）；成功时把返回的根对象 flags（+0x38）置位 0x2 | 已确认（静态）、重点复核 | — |
 | [0xc04bcb8c](0xc04bcb8c.c) | `aio_nr_sub` | 扣减全局 AIO 请求计数：若计数 \_DAT\_c0844998 小于 param\_1 则 warn\_slowpath\_null("fs/aio.c",0x2c4) 并把计数重置为 0，否则正常减去 param\_1 | 已确认（静态）、重点复核 | — |
-| [0xc04bcbbc](0xc04bcbbc.c) | `kiocb_cancel` | 取消一个 AIO 请求：读取 kiocb-&gt;ki\_cancel 回调（+0x24），用原子比较交换循环把该字段置为 -1 作为已取消标记；若取到的回调有效则调用它执行取消并返回其结果，回调无效（空/错误哨兵值）则返回 -EINVAL | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04bcbfe） .text Thumb，入口 mov r2, r0。核对间接跳转目标及返回寄存器 |
+| [0xc04bcbbc](0xc04bcbbc.c) | `kiocb_cancel` | 取消一个 AIO 请求：读取 kiocb-&gt;ki\_cancel 回调（+0x24），用原子比较交换循环把该字段置为 -1 作为已取消标记；若取到的回调有效则调用它执行取消并返回其结果，回调无效（空/错误哨兵值）则返回 -EINVAL | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04bcbfe） kallsyms kiocb\_cancel。0xc04bcbfe 的 bx r3 可达多条运行时路径：路径1 0xc04bcbc4 ldr r3, \[r2, #0x24\]!（目标从运行时内存装载）；路径2 0xc04bcbd2 ldrex r5, \[r2\]；0xc04bcbec mov r3, r5（目标由运行时内存原子装载）；各路径目标均来自运行时内存，依赖运行条件，非静态跳转。 |
 | [0xc04bcc00](0xc04bcc00.c) | `put_reqs_available` | 归还 AIO 请求配额：关中断把 param\_2 加到 ctx+0x40 指向的请求计数上，当计数达到 ctx+0x44 批次大小的两倍时，循环用原子加把一批配额转移到 ctx+0x7c 的全局可用请求计数并从本地计数中扣除，直到低于阈值 | 已确认（静态）、重点复核 | — |
 | [0xc04bcc4c](0xc04bcc4c.c) | `refill_reqs_available` | 回填 AIO 完成环的请求配额：用 param\_2 对环大小 ctx+0x4c 取模得到起始槽位，再按 param\_3 计算新的已回收位置，若小于当前记录 ctx+0xa0 则更新该记录并调用 put\_reqs\_available 归还差值配额 | 已确认（静态）、重点复核 | — |
 | [0xc04bcc7c](0xc04bcc7c.c) | `get_reqs_available` | 读取 reqs\_available。 | 已注释 | — |
@@ -5510,15 +5510,15 @@
 | [0xc04be2d4](0xc04be2d4.c) | `sys_io_cancel` | 系统调用 247，定位并请求取消异步 I/O 操作，向用户区回写事件。 | 已确认（静态）、重点复核 | — |
 | [0xc04be388](0xc04be388.c) | `sys_io_getevents` | 系统调用 245，从异步 I/O 上下文读取完成事件并处理可选超时。 | 已确认（静态）、重点复核 | — |
 | [0xc04be588](0xc04be588.c) | `locks_release_private` | 提交一批异步 IO：nr 小于 0 返回 -EINVAL，上限 0x1fffffff；校验用户 iocb 指针数组（CARRY4 溢出检查），lookup\_ioctx 取目标 ioctx，失败返回 -EINVAL；blk\_start\_plug 批量合并；循环用 \_\_get\_user\_4/arm\_copy\_from\_user 读取用户 iocb 指针，分配 kiocb（kmem\_cache\_alloc）并拷贝 aiocb，解析 aio\_fildes 取文件（fget）、按 opcode 调用 aio\_read/aio\_write，eventfd 字段用 eventfd\_ctx\_fdget，用 \_\_put\_user\_4 写回错误码；通过 get\_reqs\_available/put\_reqs\_available/refill\_reqs\_available 管理配额并在失败时回滚；blk\_finish\_plug 后递减 ioctx 引用，返回成功提交数或 -EFAULT | 已确认（静态）、重点复核 | — |
-| [0xc04be5b0](0xc04be5b0.c) | `locks_copy_conflock` | 复制文件锁的冲突字段：把源锁 param\_2 的 fl\_owner(+0x1c)、fl\_pid(+0x28)、fl\_flags(+0x20)、fl\_type 字节(+0x24)、fl\_start/fl\_end(+0x40/+0x48)、fl\_lmops(+0x60) 复制到目标锁，清目标 +0x3c 与 fl\_ops(+0x5c)；若源 fl\_lmops 有 +8 回调（get owner/lock 引用），以源 fl\_owner（+0x1c）调用 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04be5ec） .text Thumb，入口 ldr r3, \[r1, #0x1c\]。核对间接跳转目标及返回寄存器 |
+| [0xc04be5b0](0xc04be5b0.c) | `locks_copy_conflock` | 复制文件锁的冲突字段：把源锁 param\_2 的 fl\_owner(+0x1c)、fl\_pid(+0x28)、fl\_flags(+0x20)、fl\_type 字节(+0x24)、fl\_start/fl\_end(+0x40/+0x48)、fl\_lmops(+0x60) 复制到目标锁，清目标 +0x3c 与 fl\_ops(+0x5c)；若源 fl\_lmops 有 +8 回调（get owner/lock 引用），以源 fl\_owner（+0x1c）调用 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04be5ec） kallsyms locks\_copy\_conflock。0xc04be5ec 的 bx r3 前经 0xc04be5e4 ldr r3, \[r3, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04be5f4](0xc04be5f4.c) | `flock64_to_posix_lock` | 把用户态 flock64 转为内核 file\_lock：按 l\_whence(SEEK\_SET 0/SEEK\_CUR 1 基准 file\_pos +0x30/SEEK\_END 2 基准 inode i\_size) 计算起点，做 64 位溢出检查（失败 -EOVERFLOW）；按 l\_len 正/负/0 计算 fl\_start(+0x40) 与 fl\_end(+0x48)（len 0 表示到文件尾）；l\_type 须小于 3 否则 -EINVAL；填 fl\_file(+0x3c)、fl\_owner(+0x1c，取当前进程 +0x330)、fl\_pid(+0x28，取当前进程 +0x1ec)、fl\_flags(+0x20)=1、清 fl\_ops/fl\_lmops；返回 0 | 已确认（静态）、重点复核 | — |
 | [0xc04be730](0xc04be730.c) | `flock_to_posix_lock` | 传统 flock 结构转换适配：把 32 位 flock 的 l\_type、l\_whence、l\_start、l\_len 符号扩展为 64 位（l\_pid 置 0）构造 flock64 传给 flock64\_to\_posix\_lock，忽略返回值 | 已确认（静态）、重点复核 | — |
 | [0xc04be75c](0xc04be75c.c) | `posix_unblock_lock` | 解除 POSIX 锁等待者的阻塞：若 \*waiter 为 0 返回 -ENOENT；若 waiter\[4\] 非空则把 waiter\[3\] 的后续节点接回并清 waiter\[3\]/waiter\[4\]；再把 waiter\[5\]/\[6\] 链表节点摘除并重新自初始化，清 \*waiter，返回 0 | 已确认（静态）、重点复核 | — |
 | [0xc04be798](0xc04be798.c) | `check_conflicting_open` | 检查 conflicting\_open。 | 已注释 | — |
-| [0xc04be7dc](0xc04be7dc.c) | `vfs_cancel_lock` | 取消文件锁：若 file-&gt;f\_op-&gt;lock 回调存在且关联 inode 的状态位（inode+0x34 的 0x08000000 位）已设置，则以 (file, 0x405, fl) 调用 f\_op-&gt;lock 取消锁并返回结果，否则返回 0 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04be7f8） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc04be7dc](0xc04be7dc.c) | `vfs_cancel_lock` | 取消文件锁：若 file-&gt;f\_op-&gt;lock 回调存在且关联 inode 的状态位（inode+0x34 的 0x08000000 位）已设置，则以 (file, 0x405, fl) 调用 f\_op-&gt;lock 取消锁并返回结果，否则返回 0 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04be7f8） kallsyms vfs\_cancel\_lock。0xc04be7f8 的 bx r3 前经 0xc04be7e2 ldr r4, \[r1, #0x44\]；0xc04be7f0 mov r3, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04be800](0xc04be800.c) | `locks_alloc_lock` | 分配并初始化 file\_lock：从缓存 DAT\_c0800a24 分配（标志 0x24080c0），成功后把两组链表头（+4/+8、+0x14/+0x18）设为自指、清 +0xc/+0x10，并用 \_\_init\_waitqueue\_head 初始化 fl\_wait（+0x34，名 "&amp;fl-&gt;fl\_wait"）；返回指针或 NULL | 已确认（静态）、重点复核 | — |
 | [0xc04be84c](0xc04be84c.c) | `locks_init_lock` | 初始化栈上 file\_lock：用 \_\_memzero 清 0x78 字节，设置 +4/+8 与 +0x14/+0x18 两组自指链表头、清 +0xc/+0x10，初始化 fl\_wait 等待队列（+0x34，名 "&amp;fl-&gt;fl\_wait"） | 已确认（静态）、重点复核 | — |
-| [0xc04be888](0xc04be888.c) | `locks_copy_lock` | 复制完整文件锁：若目标 new-&gt;fl\_ops（+0x5c）非空则报告一次 warn\_slowpath\_null("fs/locks.c",0x17c)；调用 locks\_copy\_conflock 复制冲突字段；再复制 fl\_file(+0x3c) 与 fl\_ops(+0x5c)，若源 fl\_ops 首成员 fl\_copy\_lock 回调非空则以 (new, src) 调用 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04be8b0） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc04be888](0xc04be888.c) | `locks_copy_lock` | 复制完整文件锁：若目标 new-&gt;fl\_ops（+0x5c）非空则报告一次 warn\_slowpath\_null("fs/locks.c",0x17c)；调用 locks\_copy\_conflock 复制冲突字段；再复制 fl\_file(+0x3c) 与 fl\_ops(+0x5c)，若源 fl\_ops 首成员 fl\_copy\_lock 回调非空则以 (new, src) 调用 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04be8b0） kallsyms locks\_copy\_lock。0xc04be8b0 的 bx r3 前经 0xc04be8a4 ldr r3, \[r3\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04be8d8](0xc04be8d8.c) | `locks_insert_lock_ctx` | 插入文件锁到阻塞链并登记到全局锁链表：取当前进程相关结构（current→+0x208→+0x224）的 struct pid 引用计数加一并存入 fl+0x30（fl\_nspid）；把 fl-&gt;fl\_list（+4）插到 param\_2 链表头前；把 fl+0xc 头插到全局锁链表 DAT\_c0819ce4，清 +0x2c | 已确认（静态）、重点复核 | — |
 | [0xc04be934](0xc04be934.c) | `locks_wake_up_blocks` | 唤醒被该锁阻塞的所有等待锁：遍历 fl-&gt;fl\_blocked\_requests（+0x14）链表，逐个把等待锁从链表中摘除并清其阻塞标志（-5）；若等待锁的 fl\_lmops 提供 lm\_notify 回调（+0x10）则调用通知，否则调用 \_\_wake\_up 唤醒其等待队列 | 已确认（静态）、重点复核 | — |
 | [0xc04be9ac](0xc04be9ac.c) | `locks_unlink_lock_ctx` | 从全局与阻塞链表摘除文件锁并清理：若 fl+0x10 指向全局锁链表节点则从链表摘除并清 +0xc/+0x10；把 fl 的阻塞链节点（+4/+8）自链表摘除并重新自初始化；若 fl\_nspid（+0x30）非空则 put\_pid 并清零；最后 locks\_wake\_up\_blocks 唤醒被该锁阻塞的等待锁 | 已确认（静态）、重点复核 | — |
@@ -5533,7 +5533,7 @@
 | [0xc04beddc](0xc04beddc.c) | `locks_start` | /proc/locks 迭代器的 start 回调：把起始位置（param\_2\[0\]/\[1\]）保存到 seq private（+0x48）的 +8/+0xc，调用 percpu\_down\_write(&amp;DAT\_c0819ca0) 获取遍历保护锁，再用 seq\_hlist\_start\_percpu(&amp;DAT\_c0819ce4,...) 从全局锁哈希表定位起始节点 | 已确认（静态）、重点复核 | — |
 | [0xc04bee14](0xc04bee14.c) | `posix_locks_conflict` | 判断两个 POSIX/BSD 文件锁是否冲突：若两锁 fl\_lmops(+0x60) 相同且首成员 lm\_compare\_owner 回调非空，则用其判断是否同一 owner（返回非 0 则不冲突），否则比较 fl\_owner(+0x1c) 相同不冲突；再判断两锁区间 \[fl\_start,fl\_end\]（+0x40/+0x48 与 +0x44/+0x4c 64 位）是否重叠，重叠时只要任一方为写锁（fl\_type==1）即冲突，返回 bool | 已确认（静态）、重点复核 | — |
 | [0xc04bee74](0xc04bee74.c) | `posix_test_lock` | 测试文件上现有 POSIX 锁是否与新请求冲突：从 inode 的 file\_lock\_context（+0xc0，指针链）的 POSIX 锁链表取出每个锁，用 posix\_locks\_conflict 判断；无冲突则把请求 fl\_type 置 F\_UNLCK(2) 返回；找到冲突锁后 locks\_copy\_conflock 把其字段复制到请求中，并用 pid\_vnr 把 fl\_pid(+0x28) 转换后写回 | 已确认（静态）、重点复核 | — |
-| [0xc04beed8](0xc04beed8.c) | `vfs_test_lock` | VFS 层测试文件锁的入口：若 file-&gt;f\_op-&gt;lock(+0x44) 为空，或 inode 未设置 0x08000000 强制锁标志位（\*(inode+0x34)&lt;&lt;4&lt;0 判），则调用本地 posix\_test\_lock(file, fl) 处理并返回 0；否则调用 f\_op-&gt;lock(file, F\_GETLK(5), fl) 交由文件系统实现并返回其结果 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04beef6） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc04beed8](0xc04beed8.c) | `vfs_test_lock` | VFS 层测试文件锁的入口：若 file-&gt;f\_op-&gt;lock(+0x44) 为空，或 inode 未设置 0x08000000 强制锁标志位（\*(inode+0x34)&lt;&lt;4&lt;0 判），则调用本地 posix\_test\_lock(file, fl) 处理并返回 0；否则调用 f\_op-&gt;lock(file, F\_GETLK(5), fl) 交由文件系统实现并返回其结果 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04beef6） kallsyms vfs\_test\_lock。0xc04beef6 的 bx r3 前经 0xc04beede ldr r4, \[r2, #0x44\]；0xc04beeee mov r3, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04bef04](0xc04bef04.c) | `leases_conflict` | 判断两个租约是否冲突：若两锁 fl\_flags(+0x20) 的 0x800 位不同则不冲突；若两锁分别为 delegation（前者 0x4 位，&lt;&lt;0x1d 判）与 lease（后者 0x20 位，&lt;&lt;0x1a 判）也不冲突；否则仅在任一锁为写锁（fl\_type==1）时返回冲突 | 已确认（静态）、重点复核 | — |
 | [0xc04bef40](0xc04bef40.c) | `any_leases_conflict` | 检查 inode 上是否存在与指定锁冲突的租约：取 inode 的 file\_lock\_context（+0xc0）中 +0x10 的租约链表，遍历每个租约调用 leases\_conflict，若存在冲突立即返回该非 0 结果，否则返回 0 | 已确认（静态）、重点复核 | — |
 | [0xc04bef6c](0xc04bef6c.c) | `check_fmode_for_setlk` | 检查 fmode\_for\_setlk。 | 已注释 | — |
@@ -5545,13 +5545,13 @@
 | [0xc04bf164](0xc04bf164.c) | `lease_get_mtime` | 取 inode 的租约修改时间到 timespec 输出：若 inode-&gt;i\_flc\_ctx（+0xc0）存在且租约链表（+0x10）非空，取首个租约，若其为写锁（fl\_type==1）则用 current\_time(inode) 返回当前时间；否则返回 inode 的 i\_mtime（+0x40/+0x44） | 已确认（静态）、重点复核 | — |
 | [0xc04bf1bc](0xc04bf1bc.c) | `time_out_leases` | 处理已超时的租约：遍历 inode-&gt;i\_flc\_ctx（+0xc0）+0x10 的租约链表；若租约的破锁等待时间（+0x54）非 0 且已超时（+30000 判定），清其类型字节(+0x20)并清 fl\_flags 的 0x100 位，调用 locks\_wake\_up\_blocks 唤醒等待者；若租约自身超时（+0x50 非 0 且 +30000 判定）则调用 lease\_modify(fl, F\_UNLCK(2), list) 将其移除 | 已确认（静态）、重点复核 | — |
 | [0xc04bf22c](0xc04bf22c.c) | `generic_setlease` | 设置文件租约的主逻辑：校验权限（当前进程为 inode 属主或具备 capable(CAP\_LEASE=0x1c)，否则 -EACCES(0xfffffff3)）与 inode 类型（须为普通文件 S\_IFREG 0x8000，否则 -EINVAL）；cmd==F\_UNLCK(2) 时统计租约并遍历 inode 租约链表按 file/owner 匹配后调用 lmops-&gt;lm\_change/break 回调摘除并释放；加锁分支用 lease\_alloc 构造租约，调用 check\_conflicting\_open 检查冲突打开、time\_out\_leases 清理过期、检查已有租约冲突并通过 lmops 回调/阻塞等待处理，成功后返回冲突锁或 0，失败用 locks\_dispose\_list/locks\_free\_lock 回滚；全程用 DAT\_c0819ce8 计数与 down\_write/up\_write 串行化 | 已确认（静态）、重点复核 | — |
-| [0xc04bf520](0xc04bf520.c) | `vfs_setlease` | 设置文件租约的 VFS 分发入口：若 file-&gt;f\_op-&gt;setlease(+0x60) 非空且 inode 未置 0x08000000 标志位，则调用 f\_op-&gt;setlease(file, cmd, lease, fl) 交给文件系统处理；否则调用本地 generic\_setlease(...) 处理 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04bf546） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc04bf520](0xc04bf520.c) | `vfs_setlease` | 设置文件租约的 VFS 分发入口：若 file-&gt;f\_op-&gt;setlease(+0x60) 非空且 inode 未置 0x08000000 标志位，则调用 f\_op-&gt;setlease(file, cmd, lease, fl) 交给文件系统处理；否则调用本地 generic\_setlease(...) 处理 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04bf546） kallsyms vfs\_setlease。0xc04bf546 的 bx ip 前经 0xc04bf52c ldr.w lr, \[r6, #0x60\]；0xc04bf540 mov ip, lr，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04bf558](0xc04bf558.c) | `__locks_insert_block` | 把等待锁插入阻塞它的锁链并登记到全局等待哈希：先检查 waiter 的阻塞链节点（+0x14）为空（否则 software\_udf BUG 陷阱）；设 waiter 的 fl\_next（偏移 0）=blocker，把 waiter+0x14 节点链入 blocker+0x14 链表，并同步维护双向链接；若该锁满足 POSIX 阻塞入哈希条件，则按 fl\_pid 或 lm\_ops 的 +4 回调结果做哈希（乘 0x61c88647 右移 25 位）写入全局哈希桶指针（全局哈希表），并把 hlist 节点（waiter+0x0c/+0x10）插入对应桶 | 已确认（静态）、重点复核 | — |
 | [0xc04bf5c8](0xc04bf5c8.c) | `flock_lock_inode` | 在 inode 上执行 BSD flock 锁请求：取 inode-&gt;i\_flc\_ctx（+0xc0），需要时通过 locks\_get\_lock\_context.part.0 创建；F\_UNLCK(2) 时遍历 flock 锁链表查找同 file 的锁并摘除唤醒；加锁时按是否 FL\_SLEEP 决定用 locks\_alloc\_lock 分配新锁节点，遍历 inode 的锁链表检查与同 file/owner 的锁合并或与其他锁冲突（不同 file 时按 fl\_type 判定），冲突时若可等待则 \_\_locks\_insert\_block 挂入阻塞链并返回等待码，否则返回 -EAGAIN；成功则安装锁（locks\_insert\_lock\_ctx）并唤醒阻塞者；结束时 locks\_dispose\_list/locks\_free\_lock 释放临时锁并返回 0 或错误码 | 已确认（静态）、重点复核 | — |
 | [0xc04bf780](0xc04bf780.c) | `locks_remove_flock` | 关闭文件时移除该文件持有的 BSD flock 锁：若文件上的 flock 链表非空，用 mmioset 在栈上清零构造 F\_UNLCK 的临时 file\_lock（fl\_flags=2、fl\_type=2、fl\_owner=当前-&gt;files、区间 0..LLONG\_MAX、fl\_file=file），优先调用 f\_op-&gt;flock(file, 7, &amp;fl)，否则调用本地 flock\_lock\_inode(inode, &amp;fl) 解锁；若临时锁带 fl\_ops-&gt;fl\_release\_private 回调则调用 | 已确认（静态）、重点复核 | — |
 | [0xc04bf7f4](0xc04bf7f4.c) | `posix_lock_inode` | 对 inode 执行 POSIX 文件锁加锁/解锁（核心实现）：取/创建 inode-&gt;i\_flc\_ctx；按 fl\_type 区分加锁与 F\_UNLCK；加锁时分配两把临时锁（locks\_alloc\_lock）用于记录被分割/合并的区间，遍历 inode 上 POSIX 锁链表，用 posix\_locks\_conflict 判断冲突、对同 owner 且区间相接的锁做合并/截断（调整 fl\_start/fl\_end），无冲突时把请求锁锁入链表（locks\_insert\_lock\_ctx）并唤醒阻塞者；有冲突时若允许等待则 \_\_locks\_insert\_block 插入阻塞链返回等待，否则返回 -EAGAIN；解锁时遍历锁链表删除或缩短重叠锁区间并 locks\_wake\_up\_blocks 唤醒等待者；清理时 locks\_dispose\_list/locks\_free\_lock 释放临时锁，返回 0 或错误 | 已确认（静态）、重点复核 | — |
 | [0xc04bfd34](0xc04bfd34.c) | `posix_lock_file` | 将调用转交给 posix\_lock\_inode。 | 已注释 | — |
-| [0xc04bfd3c](0xc04bfd3c.c) | `vfs_lock_file` | 对文件加/解锁的 VFS 调用入口：若 file-&gt;f\_op-&gt;lock(+0x44) 为空或 inode 未置 0x08000000 强制锁标志位，则调用本地 posix\_lock\_inode(inode, fl, wait) 处理 POSIX 锁；否则调用 f\_op-&gt;lock(file, cmd, fl, pid) 交由文件系统实现 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04bfd54） .text Thumb，入口 push {r4, r5, r6, r7}。核对间接跳转目标及返回寄存器 |
+| [0xc04bfd3c](0xc04bfd3c.c) | `vfs_lock_file` | 对文件加/解锁的 VFS 调用入口：若 file-&gt;f\_op-&gt;lock(+0x44) 为空或 inode 未置 0x08000000 强制锁标志位，则调用本地 posix\_lock\_inode(inode, fl, wait) 处理 POSIX 锁；否则调用 f\_op-&gt;lock(file, cmd, fl, pid) 交由文件系统实现 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04bfd54） kallsyms vfs\_lock\_file。0xc04bfd54 的 bx r3 前经 0xc04bfd44 ldr r6, \[r6, #0x44\]；0xc04bfd50 mov r3, r6，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04bfd60](0xc04bfd60.c) | `do_lock_file_wait` | 阻塞等待获取文件锁：循环调用 vfs\_lock\_file(file, cmd, fl, NULL)，返回非 1（非冲突等待码）直接返回；若请求锁尚未处于阻塞（\*fl==0）也返回；初始化等待项 init\_wait\_entry，在 fl\_wait(+0x34) 上 prepare\_to\_wait\_event(...,TASK\_INTERRUPTIBLE)，若被信号唤醒或锁状态变化则把等待锁从阻塞链摘除（清 \*fl、解除 waiter 链）并返回，否则 schedule 重新检查；最后 finish\_wait | 已确认（静态）、重点复核 | — |
 | [0xc04bfdd8](0xc04bfdd8.c) | `locks_remove_posix.part.0` | 删除指定属主在某文件上的 POSIX 锁：在栈上清零构造 FL\_POSIX\|0x40（fl\_flags=0x41）、F\_UNLCK(2)、fl\_owner=param\_2、fl\_file=param\_1、区间 0..LLONG\_MAX 的临时锁，调用 vfs\_lock\_file(param\_1, F\_SETLK(6), &amp;fl)，并在临时锁 fl\_ops 带 fl\_release\_private 回调（+4）时调用之 | 已确认（静态）、重点复核 | — |
 | [0xc04bfe30](0xc04bfe30.c) | `locks_remove_posix` | 关闭文件时移除其 POSIX 锁：取文件 inode 的 file\_lock\_context（+0xc0），若存在且其 POSIX 锁链表（ctx+8）非空，则调用 locks\_remove\_posix.part.0(file, 当前进程相关属主) 删除锁；只按需处理 | 已确认（静态）、重点复核 | — |
@@ -5597,7 +5597,7 @@
 | [0xc04c2244](0xc04c2244.c) | `posix_acl_xattr_get` | 读取 inode 的 ACL 并转成 xattr 返回：仅当文件系统启用 POSIX ACL（inode+0x1c→+0x34 的 0x10000 位置位，&lt;&lt;0xf&lt;0 判）且 inode 不是符号链接（mode&amp;0xf000!=0xa000）时继续，否则返回 -EOPNOTSUPP(0xffffffa1)；调用 get\_acl(inode, ACL\_TYPE\_ACCESS=0x8000) 取访问 ACL，为 NULL 返回 -ENODATA(0xffffffc3)；用 posix\_acl\_to\_xattr 序列化到 param\_5/param\_6 缓冲区并返回大小或错误；最后释放 get\_acl 返回的 ACL 引用（计数归零 call\_rcu\_sched） | 已确认（静态）、重点复核 | — |
 | [0xc04c22b8](0xc04c22b8.c) | `posix_acl_chmod` | chmod 后更新 inode 的访问 ACL：若 inode 具备 POSIX ACL 支持标志（inode+0x1c→+0x34 的 0x10000 位）且 i\_op-&gt;set\_acl(+0x50) 存在，调用 get\_acl(inode, ACL\_TYPE\_ACCESS=0x8000) 取 ACL；返回 -EOPNOTSUPP(0xffffffa1) 时返回 0；调用 \_\_posix\_acl\_chmod 生成新 ACL，失败返回错误，成功则调用 i\_op-&gt;set\_acl(inode, 新ACL, 0x8000) 写回并释放旧 ACL 引用；返回 set\_acl 结果或错误码；不支持 ACL 时在无 i\_op 分支返回 -EOPNOTSUPP | 已确认（静态）、重点复核 | — |
 | [0xc04c2350](0xc04c2350.c) | `posix_acl_create` | 创建 inode 时依据默认 ACL 生成访问 ACL 并调整 mode：清零两个输出参数（\*param\_4=0,\*param\_3=0）；若 inode 为符号链接（mode&amp;0xf000==0xa000）或文件系统未启用 POSIX ACL（0x10000 位未置位）直接返回 0；get\_acl(inode, ACL\_TYPE\_DEFAULT=0x4000) 取默认 ACL：为空或 -EOPNOTSUPP 时调用 current\_umask() 清除 mode 中 umask 位返回 0；否则 posix\_acl\_clone 克隆默认 ACL，posix\_acl\_create\_masq 调整 mode 与克隆权限；masq 非 0 时把克隆存入 \*param\_4；目录（0x4000）把原默认 ACL 存入 \*param\_3 返回 0，非目录释放原默认 ACL；失败分支释放克隆并返回错误码或 0 | 已确认（静态）、重点复核 | — |
-| [0xc04c2468](0xc04c2468.c) | `set_posix_acl` | 设置 posix\_acl。 | 已注释 | unresolved 跳转目标未完全恢复（0xc04c24b6） .text Thumb，入口 ldr r3, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
+| [0xc04c2468](0xc04c2468.c) | `set_posix_acl` | 设置 posix\_acl。 | 已注释 | conditional 跳转目标未完全恢复（0xc04c24b6） kallsyms set\_posix\_acl。0xc04c24b6 的 bx r3 前经 0xc04c24b4 ldr r3, \[r3, #0x50\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04c24d8](0xc04c24d8.c) | `posix_acl_xattr_set` | 设置 inode 的 ACL xattr：value 为空时调用 set\_posix\_acl(inode, type, NULL) 删除 ACL；否则 posix\_acl\_from\_xattr 反序列化 value，失败返回其错误码；成功则 set\_posix\_acl(inode, type, acl) 安装，并在之后释放反序列化 ACL 引用（原子计数归零 call\_rcu\_sched）；返回 set\_posix\_acl 结果或解析错误 | 已确认（静态）、重点复核 | — |
 | [0xc04c2540](0xc04c2540.c) | `posix_acl_permission` | 按 POSIX ACL 判定访问权限：遍历条目（8 字节，e\_tag/e\_perm/e\_id），USER\_OBJ(1) 用 cred 的 fsuid 与 inode uid 比较，匹配则按 mask&amp;0x87&amp;\~e\_perm==0 判允许否则 -EACCES；NAMED\_USER(2) 继续匹配 uid；GROUP\_OBJ(4) 用 in\_group\_p(inode gid) 匹配；NAMED\_GROUP(8) 用 in\_group\_p(e\_id) 匹配；MASK(0x10) 记录并用于组权限检查；匹配到的组权限不足时置 denied 继续查找其他组条目；OTHER(0x20) 在无 denied 时按自身 perm 判定；找到匹配且权限足够返回 0，权限不足返回 -EACCES(0xfffffff3)，未找到合法条目返回 -EINVAL(0xfffffffb) | 已确认（静态）、重点复核 | — |
 | [0xc04c2638](0xc04c2638.c) | `posix_acl_fix_xattr_from_user` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -5896,10 +5896,10 @@
 | [0xc04cba4c](0xc04cba4c.c) | `kpagecount_read` | 读取 /proc/kpagecount：按 8 字节对齐解析 pos 为 PFN，逐页校验 pfn\_valid，定位 struct page 及其 compound head，用 \_\_page\_mapcount 或 page-&gt;\_mapcount+1 得到映射计数，\_\_put\_user\_8 写入用户缓冲；越界/畸形位置返回 -EINVAL，拷贝失败返回 -EFAULT(-14)，并更新 \*ppos。 | 已确认（静态）、重点复核 | — |
 | [0xc04cbb40](0xc04cbb40.c) | `stable_page_flags` | 构造 /proc/kpageflags 的 64 位页标志：处理空页返回 KPF\_NOPAGE 类占位值，识别复合页头/尾、PageSlab、PageMapped、PageSwapCache、PageHWPoison、PageReserved、伙伴空闲页等状态，并映射到 KPF\_LOCKED/ERROR/REFERENCED/UPTODATE/DIRTY/LRU/ACTIVE/SLAB/WRITEBACK/HEAD/TAIL/HWPOISON/NOPAGE/THP 等位。 | 已确认（静态）、重点复核 | — |
 | [0xc04cbc98](0xc04cbc98.c) | `kpageflags_read` | 读取 /proc/kpageflags：按 8 字节对齐把 pos 解析为 PFN，逐页 pfn\_valid 后取 struct page 调用 stable\_page\_flags，再 \_\_put\_user\_8 写入 64 位标志；更新 \*ppos，对齐错误返回 -EINVAL，用户拷贝失败返回 -EFAULT(-14)。 | 已确认（静态）、重点复核 | — |
-| [0xc04cbd58](0xc04cbd58.c) | `kernfs_sop_remount_fs` | kernfs 超级块 remount\_fs 回调：从 sb-&gt;s\_fs\_info 取 kernfs\_super\_info/root 的 super\_operations 钩子，若存在 remount\_fs 指针则转调，否则返回 0。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04cbd66） .text Thumb，入口 ldr.w r3, \[r0, #0x258\]。核对间接跳转目标及返回寄存器 |
-| [0xc04cbd6c](0xc04cbd6c.c) | `kernfs_sop_show_options` | kernfs show\_options 回调：由 dentry/superblock 取得 kernfs\_super\_info 的 super\_operations 指针，存在 show\_options 钩子时调用并返回其返回值，否则返回 0。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04cbd80） .text Thumb，入口 ldr r2, \[r1, #0x64\]。核对间接跳转目标及返回寄存器 |
+| [0xc04cbd58](0xc04cbd58.c) | `kernfs_sop_remount_fs` | kernfs 超级块 remount\_fs 回调：从 sb-&gt;s\_fs\_info 取 kernfs\_super\_info/root 的 super\_operations 钩子，若存在 remount\_fs 指针则转调，否则返回 0。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04cbd66） kallsyms kernfs\_sop\_remount\_fs。0xc04cbd66 的 bx r3 前经 0xc04cbd62 ldr r3, \[r3\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc04cbd6c](0xc04cbd6c.c) | `kernfs_sop_show_options` | kernfs show\_options 回调：由 dentry/superblock 取得 kernfs\_super\_info 的 super\_operations 指针，存在 show\_options 钩子时调用并返回其返回值，否则返回 0。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04cbd80） kallsyms kernfs\_sop\_show\_options。0xc04cbd80 的 bx r3 前经 0xc04cbd7c ldr r3, \[r3, #4\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04cbd88](0xc04cbd88.c) | `kernfs_test_super` | kernfs 超级块匹配函数（sget 的 test）：比较两个 kernfs\_super\_info 的 root 指针与 namespace 标识，二者都相等才返回 true，用于复用同一 kernfs 挂载实例。 | 已确认（静态）、重点复核 | — |
-| [0xc04cbda8](0xc04cbda8.c) | `kernfs_sop_show_path` | kernfs show\_path 回调：取 superblock 的 super\_operations，若存在 show\_path 钩子则调用；否则回退到 seq\_dentry 输出 dentry 路径，返回 0。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04cbdc6） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc04cbda8](0xc04cbda8.c) | `kernfs_sop_show_path` | kernfs show\_path 回调：取 superblock 的 super\_operations，若存在 show\_path 钩子则调用；否则回退到 seq\_dentry 输出 dentry 路径，返回 0。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04cbdc6） kallsyms kernfs\_sop\_show\_path。0xc04cbdc6 的 bx r3 前经 0xc04cbdbc ldr r3, \[r3, #0x14\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04cbddc](0xc04cbddc.c) | `kernfs_set_super` | 设置 kernfs 匿名超级块：调用 set\_anon\_super 注册匿名 super\_block，成功后把 kernfs\_super\_info 指针保存到 sb-&gt;s\_fs\_info(+600)。 | 已确认（静态）、重点复核 | — |
 | [0xc04cbdf0](0xc04cbdf0.c) | `kernfs_root_from_sb` | 从 super\_block 反查 kernfs\_root：仅当 sb-&gt;s\_op 等于 kernfs\_sops(DAT\_c06d6800) 时返回 sb-&gt;s\_fs\_info 中的 root 指针，否则返回 NULL。 | 已确认（静态）、重点复核 | — |
 | [0xc04cbe08](0xc04cbe08.c) | `kernfs_node_dentry` | 根据 kernfs 节点获取对应 dentry：校验 superblock 属于 kernfs；从根向上缓存根 dentry，沿节点父链逐级用 lookup\_one\_len\_unlocked 查找路径分量并 dput 旧 dentry；节点与父链不一致时 warn\_slowpath\_null 返回 -EINVAL(-22)，成功返回 dentry 或错误指针。 | 已确认（静态）、重点复核 | — |
@@ -5962,7 +5962,7 @@
 | [0xc04cd6ac](0xc04cd6ac.c) | `kernfs_remove_self` | kernfs\_remove\_self：在节点已有活动引用时尝试自行删除。先 put\_active 释放自身保护；若节点未处于移除态，则置 KERNFS\_REMOVING 标志并调用 \_\_kernfs\_remove\_part\_0 删除子树，再设置 REMOVED 标志并返回 1；若已在移除中，则等待移除流程完成（prepare\_to\_wait/schedule），检查 rb 状态后返回 0，最后重新增加 active\_ref 保持调用者保护。 | 已确认（静态）、重点复核 | — |
 | [0xc04cd7c4](0xc04cd7c4.c) | `kernfs_remove_by_name_ns` | 按名字和命名空间删除 kernfs 子节点：父节点为空打 warn 并返回 -ENOENT；持锁调用 kernfs\_find\_ns 查找，未找到返回 -ENOENT；找到且已挂入树或为根时调用 \_\_kernfs\_remove\_part\_0 摘除并返回 0。 | 已确认（静态）、重点复核 | — |
 | [0xc04cd83c](0xc04cd83c.c) | `kernfs_rename_ns` | 在 kernfs 树中重命名或移动节点：持锁并检查旧节点父存在、目标父节点有效且未移除；若父/名字/ns 均未变直接返回 0；目标父目录下同名/同 ns 已存在返回 -EEXIST；否则为新名字分配常量字符串，摘除旧 sibling，kernfs\_get 新父节点并更新 parent、ns、name 与 hash，重新插入目标父目录，最后释放旧父引用和旧名字；分配失败返回 -ENOMEM。 | 已确认（静态）、重点复核 | — |
-| [0xc04cd918](0xc04cd918.c) | `kernfs_seq_show` | kernfs seq\_file 的 show 回调：从 seq\_file-&gt;private 取 kernfs\_open\_file，再取 of-&gt;kn 及其 kernfs\_ops，把 of-&gt;seq\_file 指针更新后调用 ops-&gt;seq\_show(of, seq\_file) 输出内容。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04cd92a） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc04cd918](0xc04cd918.c) | `kernfs_seq_show` | kernfs seq\_file 的 show 回调：从 seq\_file-&gt;private 取 kernfs\_open\_file，再取 of-&gt;kn 及其 kernfs\_ops，把 of-&gt;seq\_file 指针更新后调用 ops-&gt;seq\_show(of, seq\_file) 输出内容。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04cd92a） kallsyms kernfs\_seq\_show。0xc04cd92a 的 bx r3 前经 0xc04cd928 ldr r3, \[r3\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04cd92c](0xc04cd92c.c) | `kernfs_put_open_node` | 释放 kernfs\_open\_node 打开计数：持 kernfs\_open\_file\_mutex 并关中断；若给定 open\_file 非空则把它从 open\_node 的打开文件链表摘除并重置链表指针；对 open\_node 的 open\_count 原子减一，计数归零时把 kn-&gt;open\_node 置 NULL 以释放节点缓存，解锁后 kfree(open\_node)。 | 已确认（静态）、重点复核 | — |
 | [0xc04cd994](0xc04cd994.c) | `kernfs_notify` | kernfs 文件内容变更通知：仅允许对 KERNFS\_FILE 类型节点调用，否则 warn\_slowpath\_null；关中断后若节点尚未加入全局通知链表(node+0x38 为 0)，则 kernfs\_get 固定节点、挂入 DAT\_c0819e50 链表并 queue\_work\_on(1, 通知工作队列) 投递 kernfs\_notify\_workfn。 | 已确认（静态）、重点复核 | — |
 | [0xc04cd9f0](0xc04cd9f0.c) | `kernfs_notify_workfn` | 处理 kernfs 文件变更通知的工作队列函数：关中断摘取全局通知链表的节点；对每个节点唤醒其 open\_node 的 poll 等待者(poll\_count 自增后 \_\_wake\_up)，再持 kernfs\_mutex 遍历所有挂载超级块，对节点 inode 及其父 inode 调用 ilookup 并发出 fsnotify 修改事件，随后 iput/kernfs\_put 释放引用；循环直到链表清空。 | 已确认（静态）、重点复核 | — |
@@ -5985,9 +5985,9 @@
 | [0xc04ce3a4](0xc04ce3a4.c) | `kernfs_iop_get_link` | kernfs 符号链接 inode 的 get\_link 回调：分配符号链接页缓冲，持 kernfs\_mutex 从链接节点的目标 kernfs\_node 与父节点计算公共祖先；先写若干 "/.." 片段，再按逆序 mmiocpy 拼接目标路径各级节点名，形成相对路径；把缓冲与延迟释放函数地址 0xc04aa6e9 写入 delayed\_call 并返回；路径长度达到 4096 返回 -ENAMETOOLONG(-36)，无有效相对路径返回 -EINVAL(-22)，分配失败返回 -ENOMEM。 | 已确认（静态）、重点复核 | — |
 | [0xc04ce4e4](0xc04ce4e4.c) | `kernfs_create_link` | 创建 kernfs 符号链接节点：kernfs\_new\_node(parent,name,0xa1ff,KERNFS\_LINK) 分配；设置 kn-&gt;symlink 指向目标节点，若父节点带命名空间标志则继承目标的 namespace 字段，kernfs\_get 增加目标引用；调用 kernfs\_add\_one 挂入父目录；成功返回节点，分配失败 -ENOMEM，挂接失败释放并返回错误。 | 已确认（静态）、重点复核 | — |
 | [0xc04ce52c](0xc04ce52c.c) | `sysfs_kf_bin_read` | sysfs 二进制属性 read 包装：count==0 直接返回 0；从 attr 的 bin\_attribute 读取 size 64 位字段，若 size 非零则检查 offset/count 是否越过 size，超出部分截断为剩余长度，若 offset 已超过则返回 0；取 bin\_attr-&gt;read 回调，缺失返回 -EIO(-5)，否则调用 read(kobj,attr,buf,off,count) 并返回结果。 | 已确认（静态）、重点复核 | — |
-| [0xc04ce594](0xc04ce594.c) | `sysfs_kf_write` | sysfs 普通文本属性 write 包装：从 kobj/attr 取得 store 回调，count==0 返回 0；否则通过函数指针调用 attr-&gt;store(kobj,attr,buf,count) 并返回其返回值。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04ce5b0） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0xc04ce594](0xc04ce594.c) | `sysfs_kf_write` | sysfs 普通文本属性 write 包装：从 kobj/attr 取得 store 回调，count==0 返回 0；否则通过函数指针调用 attr-&gt;store(kobj,attr,buf,count) 并返回其返回值。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04ce5b0） kallsyms sysfs\_kf\_write。0xc04ce5b0 的 bx ip 前经 0xc04ce5a8 ldr r4, \[r4, #4\]；0xc04ce5ac mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04ce5b8](0xc04ce5b8.c) | `sysfs_kf_bin_write` | sysfs 二进制属性 write 包装：读取 bin\_attribute 的 64 位 size，若 size 非零，offset+count 超出时把 count 截断到剩余大小，offset 越界返回 -EFBIG(-27)；count 为 0 返回 0；取 bin\_attr-&gt;write 回调，缺失返回 -EIO(-5)，否则调用 write(kobj,attr,buf,off,count) 并返回结果。 | 已确认（静态）、重点复核 | — |
-| [0xc04ce614](0xc04ce614.c) | `sysfs_kf_bin_mmap` | sysfs 二进制属性 mmap 包装：直接从 kobj 与 attr 取得 bin\_attr，调用其 mmap 回调(kobj, attr, vma) 将物理内存映射到用户空间，不检查返回值（调用者由 sysfs 层处理 vma 设置）。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04ce628） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc04ce614](0xc04ce614.c) | `sysfs_kf_bin_mmap` | sysfs 二进制属性 mmap 包装：直接从 kobj 与 attr 取得 bin\_attr，调用其 mmap 回调(kobj, attr, vma) 将物理内存映射到用户空间，不检查返回值（调用者由 sysfs 层处理 vma 设置）。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04ce628） kallsyms sysfs\_kf\_bin\_mmap。0xc04ce628 的 bx ip 前经 0xc04ce620 ldr r4, \[r2, #0x18\]；0xc04ce624 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04ce62c](0xc04ce62c.c) | `sysfs_notify` | sysfs 属性变更通知：取 kobject 的 kernfs 目录节点 sd；若给定 group 名则先按名字查找 group 节点，再按 attr 名查找目标节点；否则从 sd 直接查找 attr 名；路径构造成功后调用 kernfs\_notify 触发 poll 唤醒与 fsnotify，最后 kernfs\_put 释放节点引用。 | 已确认（静态）、重点复核 | — |
 | [0xc04ce694](0xc04ce694.c) | `sysfs_kf_seq_show` | sysfs 文本属性 seq\_file show：从 of-&gt;kn 取 kobject 与 sysfs\_attr，在 seq\_file 的 4KB 缓冲区中调用 attr-&gt;show(kobj,attr,buf)；校验 show 返回长度不超过 4096，超长时 \_\_print\_symbol 打印 fill\_read\_buffer 错误并钳为 4095；处理 seq 的游标位置与已填充长度，更新 count 后返回 0，非法位置触发 software\_udf。 | 已确认（静态）、重点复核 | — |
 | [0xc04ce730](0xc04ce730.c) | `sysfs_kf_read` | sysfs 属性读取包装（旧式单缓冲接口）：校验 of 的工作 buf 与传入用户缓冲一致，不一致时 warn\_slowpath\_null("fs/sysfs/file.c",0x75) 并返回 0；调用 attr-&gt;show(kobj,attr,buf) 得到长度，按 offset 做 memmove 丢弃前 offset 字节，并把结果截断到请求 count；回调返回负值直接透传。 | 已确认（静态）、重点复核 | — |
@@ -6077,8 +6077,8 @@
 | [0xc04d01bc](0xc04d01bc.c) | `configfs_readdir` | 读取 configfs 目录：先返回 "." 和 ".."，再遍历 dirent 链表，跳过未就绪项，用 configfs\_get\_name 取名并填写 dir\_context，必要时 iunique 分配 inode 号。 | 已确认（静态）、重点复核 | — |
 | [0xc04d0320](0xc04d0320.c) | `link_group.part.0` | link\_group 系列的断言陷阱：前置条件不满足时调用 software\_udf 触发未定义指令终止执行（反编译拆出的冷路径）。 | 已确认（静态）、重点复核 | — |
 | [0xc04d0324](0xc04d0324.c) | `configfs_undepend_item` | 解除 config\_item 依赖：递减父 dirent 的依赖计数，计数小于 1 时进入断言陷阱。 | 已确认（静态）、重点复核 | — |
-| [0xc04d033c](0xc04d033c.c) | `client_disconnect_notify` | 通知 config\_item 所属客户端断开：取 client 指针及其回调表，若存在 disconnect\_notify 回调则调用（模块卸载时通知）。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04d034e） .text Thumb，入口 ldr r3, \[r0, #0x2c\]。核对间接跳转目标及返回寄存器 |
-| [0xc04d0358](0xc04d0358.c) | `client_drop_item` | 通知 client 丢弃 config\_item：存在 drop\_item 回调时调用它，否则直接 config\_item\_put 释放引用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04d036c） .text Thumb，入口 ldr r2, \[r0, #0x2c\]。核对间接跳转目标及返回寄存器 |
+| [0xc04d033c](0xc04d033c.c) | `client_disconnect_notify` | 通知 config\_item 所属客户端断开：取 client 指针及其回调表，若存在 disconnect\_notify 回调则调用（模块卸载时通知）。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04d034e） kallsyms client\_disconnect\_notify。0xc04d034e 的 bx r3 前经 0xc04d0344 ldr r3, \[r3, #0xc\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc04d0358](0xc04d0358.c) | `client_drop_item` | 通知 client 丢弃 config\_item：存在 drop\_item 回调时调用它，否则直接 config\_item\_put 释放引用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04d036c） kallsyms client\_drop\_item。0xc04d036c 的 bx r2 前经 0xc04d0362 ldr r2, \[r2, #0x10\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04d037c](0xc04d037c.c) | `link_group` | 把 config\_group 挂到 config\_item 的默认组：link\_obj 登记子项，设置父指针（根项特殊处理），并递归 link\_group 所有子组。 | 已确认（静态）、重点复核 | — |
 | [0xc04d03c4](0xc04d03c4.c) | `put_fragment` | fragment 引用计数原子递减，计数变为 0 时 kfree 释放 fragment。 | 已确认（静态）、重点复核 | — |
 | [0xc04d03e4](0xc04d03e4.c) | `configfs_dir_close` | 关闭 configfs 目录：写锁下摘除并释放 dirent 链表，put\_fragment 释放 fragment，最后释放分配对象。 | 已确认（静态）、重点复核 | — |
@@ -6202,7 +6202,7 @@
 | [0xc04d5838](0xc04d5838.c) | `ramfs_create` | 将调用转交给 ramfs\_mknod。 | 已注释 | — |
 | [0xc04d5840](0xc04d5840.c) | `ramfs_symlink` | 创建 ramfs 符号链接：分配 inode，用 page\_symlink 写入目标字符串并 d\_instantiate，失败 iput 清理。 | 已确认（静态）、重点复核 | — |
 | [0xc04d58b8](0xc04d58b8.c) | `ramfs_fill_super` | 挂载 ramfs：分配 ramfs\_fs\_info，保存并解析 mount options（mode），创建根目录 inode 和 dentry。 | 已确认（静态）、重点复核 | — |
-| [0xc04d5994](0xc04d5994.c) | `ramfs_mmu_get_unmapped_area` | 获取 ramfs mmap 未映射区域：通过当前进程 mm-&gt;get\_unmapped\_area 的间接调用委托通用地址分配逻辑。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04d59ac） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc04d5994](0xc04d5994.c) | `ramfs_mmu_get_unmapped_area` | 获取 ramfs mmap 未映射区域：通过当前进程 mm-&gt;get\_unmapped\_area 的间接调用委托通用地址分配逻辑。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04d59ac） kallsyms ramfs\_mmu\_get\_unmapped\_area。0xc04d59ac 的 bx ip 前经 0xc04d59a6 ldr r4, \[r4, #0x10\]；0xc04d59a8 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04d59b0](0xc04d59b0.c) | `init_once` | 初始化 once。 | 已注释 | — |
 | [0xc04d59b8](0xc04d59b8.c) | `fat_cache_merge` | 合并 FAT 缓存项：遍历 inode 的 fat\_cache 链表按起始簇匹配，命中后校验簇并更新最大簇数。 | 已确认（静态）、重点复核 | — |
 | [0xc04d59f8](0xc04d59f8.c) | `fat_cache_add` | 为 inode 添加簇链缓存：先尝试 fat\_cache\_merge，未命中则分配新 fat\_cache 并插入链表，失败返回错误。 | 已确认（静态）、重点复核 | — |
@@ -6571,7 +6571,7 @@
 | [0xc04e7730](0xc04e7730.c) | `fuse_mount_blk` | 将调用转交给 mount\_bdev，不传入参数。 | 已注释 | — |
 | [0xc04e7748](0xc04e7748.c) | `fuse_inode_init_once` | 初始化 fuse\_inode slab 缓存对象：清零 inode 主体前 0x128 字节，初始化多个链表头、地址空间及锁，供 slab 构造函数调用。 | 已确认（静态）、重点复核 | — |
 | [0xc04e774c](0xc04e774c.c) | `set_global_limit` | 设置 global\_limit。 | 已注释 | — |
-| [0xc04e778c](0xc04e778c.c) | `fuse_conn_put` | 递减 FUSE 连接引用计数：归零时释放预留给 forget 队列的请求对象并调用连接 destroy 回调；此函数带跳转目标未完全恢复告警。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04e77bc） .text Thumb，入口 pld \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0xc04e778c](0xc04e778c.c) | `fuse_conn_put` | 递减 FUSE 连接引用计数：归零时释放预留给 forget 队列的请求对象并调用连接 destroy 回调；此函数带跳转目标未完全恢复告警。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04e77bc） kallsyms fuse\_conn\_put。0xc04e77bc 的 bx r3 前经 0xc04e77b2 ldr.w r3, \[r4, #0x238\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04e77c0](0xc04e77c0.c) | `fuse_dev_free` | 释放 fuse\_dev：若仍关联连接则从连接设备链表摘除并递减连接引用，最后 kfree 设备对象。 | 已确认（静态）、重点复核 | — |
 | [0xc04e77ec](0xc04e77ec.c) | `fuse_put_super` | FUSE put\_super 回调：加锁把连接从控制文件全局链表摘除并调用 fuse\_ctl\_remove\_conn，解锁后在 bdi 已创建时 bdi\_destroy，最后 fuse\_conn\_put。 | 已确认（静态）、重点复核 | — |
 | [0xc04e7848](0xc04e7848.c) | `fuse_destroy_inode` | 释放 fuse\_inode：检查写文件与写回请求链表应为空，释放预分配 forget 请求，并通过 call\_rcu\_sched 延迟释放 inode 内存。 | 已确认（静态）、重点复核 | — |
@@ -6713,7 +6713,7 @@
 | [0xc04ec398](0xc04ec398.c) | `ovl_set_attr` | 设置上层副本属性：对非符号链接先用 ATTR\_MODE 调 notify\_change 设置模式，再用 ATTR\_UID\|ATTR\_GID 设置属主，最后调用 ovl\_set\_timestamps 写入时间戳。 | 已确认（静态）、重点复核 | — |
 | [0xc04ec410](0xc04ec410.c) | `ovl_copy_up_one` | 复制单个下层对象到 upper：校验 workdir、锁住 workdir 与父目录，若 upper 不存在则创建同类型真实对象（普通文件复制数据、符号链接复制目标），复制 xattr/属性/时间戳并把新 dentry 实例化到 overlay。 | 已确认（静态）、重点复核 | — |
 | [0xc04ec784](0xc04ec784.c) | `ovl_copy_up` | 确保 overlay dentry 完成 copy-up：在覆盖凭证下检查路径类型，已在 upper 直接返回；否则向上寻找已有 upper 的祖先，从该层起逐级对下层对象调用 ovl\_copy\_up\_one 复制副本，最后重估状态并还原凭证。 | 已确认（静态）、重点复核 | — |
-| [0xc04ec82c](0xc04ec82c.c) | `debugfs_automount` | debugfs 自动挂载回调：取出 param\_1+4 处的对象与操作表 +0x64 的回调指针，以该对象及其 inode 私有数据调用，完成自动挂载分发；该函数带跳转目标未完全恢复告警。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04ec836） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0xc04ec82c](0xc04ec82c.c) | `debugfs_automount` | debugfs 自动挂载回调：取出 param\_1+4 处的对象与操作表 +0x64 的回调指针，以该对象及其 inode 私有数据调用，完成自动挂载分发；该函数带跳转目标未完全恢复告警。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04ec836） kallsyms debugfs\_automount。0xc04ec836 的 bx r3 前经 0xc04ec830 ldr r3, \[r0, #0x64\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04ec838](0xc04ec838.c) | `debugfs_initialized` | 返回全局数据 DAT\_c0845d5c。 | 已注释 | — |
 | [0xc04ec844](0xc04ec844.c) | `debug_mount` | 将调用转交给 mount\_single。 | 已注释 | — |
 | [0xc04ec854](0xc04ec854.c) | `debugfs_show_options` | 读取 debugfs 挂载 inode 的 i\_private 选项结构，向 seq\_file 依次输出非默认的 uid、gid 与 mode 字段，供挂载信息展示。 | 已确认（静态）、重点复核 | — |
@@ -7001,11 +7001,11 @@
 | [0xc04f620c](0xc04f620c.c) | `yaffs_unpack_tags2` | 解包 YAFFS2 完整标签并校验 ECC：若带 ECC 标志则计算并纠错标签 ECC，结果映射为 0/1/2/3 错误状态写入输出结构，再调用 tags\_only 解包并转储调试。 | 已确认（静态）、重点复核 | — |
 | [0xc04f6290](0xc04f6290.c) | `yaffs_rd_chunk_tags_nand` | 读取 NAND chunk 数据及标签：递增读取统计，调用 dev 的读回调，若返回标签错误计数大于 1 则按块号调用 yaffs\_handle\_chunk\_error 标记块错误。 | 已确认（静态）、重点复核 | — |
 | [0xc04f6310](0xc04f6310.c) | `yaffs_wr_chunk_tags_nand` | 写入 NAND chunk 数据与标签：递增写入统计，填充 tags 序号字段后调用 dev 的写回调，并把该 chunk 的标签加入 summary 缓存。 | 已确认（静态）、重点复核 | — |
-| [0xc04f6398](0xc04f6398.c) | `yaffs_mark_bad` | 标记坏块：递增坏块统计，若配置了 mtd\_mark\_bad 回调（dev+0x7c 为 0 表示走默认 markbad）则调用 dev+0xa8 回调标记块坏，否则返回 1。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04f63b4） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
-| [0xc04f63bc](0xc04f63bc.c) | `yaffs_query_init_block_state` | 通过表中偏移 0xa4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc04f63cc） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
-| [0xc04f63d0](0xc04f63d0.c) | `yaffs_erase_block` | 擦除 NAND 块：递增擦除统计后调用 dev+0x88 的擦除回调，块号按分区起始偏移 deviceStartBlock 换算。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04f63ea） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc04f63ec](0xc04f63ec.c) | `yaffs_init_nand` | 初始化 NAND：若 dev+0x94 注册了初始化回调则调用它并返回结果，否则返回 1 表示无需初始化。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04f63f2） .text Thumb，入口 ldr.w r3, \[r0, #0x94\]。核对间接跳转目标及返回寄存器 |
-| [0xc04f63f8](0xc04f63f8.c) | `yaffs_deinit_nand` | 反初始化 NAND：若 dev+0x98 注册了反初始化回调则调用它，否则返回 1。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04f63fe） .text Thumb，入口 ldr.w r3, \[r0, #0x98\]。核对间接跳转目标及返回寄存器 |
+| [0xc04f6398](0xc04f6398.c) | `yaffs_mark_bad` | 标记坏块：递增坏块统计，若配置了 mtd\_mark\_bad 回调（dev+0x7c 为 0 表示走默认 markbad）则调用 dev+0xa8 回调标记块坏，否则返回 1。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04f63b4） kallsyms yaffs\_mark\_bad。0xc04f63b4 的 bx r3 前经 0xc04f63ae ldr.w r3, \[r0, #0xa8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc04f63bc](0xc04f63bc.c) | `yaffs_query_init_block_state` | 通过表中偏移 0xa4 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc04f63cc） kallsyms yaffs\_query\_init\_block\_state。0xc04f63cc 的 bx ip 前经 0xc04f63be ldr.w r4, \[r0, #0xa4\]；0xc04f63c6 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc04f63d0](0xc04f63d0.c) | `yaffs_erase_block` | 擦除 NAND 块：递增擦除统计后调用 dev+0x88 的擦除回调，块号按分区起始偏移 deviceStartBlock 换算。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04f63ea） kallsyms yaffs\_erase\_block。0xc04f63ea 的 bx r3 前经 0xc04f63dc ldr.w r4, \[r0, #0x88\]；0xc04f63e6 mov r3, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc04f63ec](0xc04f63ec.c) | `yaffs_init_nand` | 初始化 NAND：若 dev+0x94 注册了初始化回调则调用它并返回结果，否则返回 1 表示无需初始化。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04f63f2） kallsyms yaffs\_init\_nand。0xc04f63f2 的 bx r3 前经 0xc04f63ec ldr.w r3, \[r0, #0x94\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc04f63f8](0xc04f63f8.c) | `yaffs_deinit_nand` | 反初始化 NAND：若 dev+0x98 注册了反初始化回调则调用它，否则返回 1。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04f63fe） kallsyms yaffs\_deinit\_nand。0xc04f63fe 的 bx r3 前经 0xc04f63f8 ldr.w r3, \[r0, #0x98\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04f6404](0xc04f6404.c) | `yaffs_tags_compat_mark_bad` | YAFFS1 tags 兼容方式标记坏块：构造 16 字节 OOB 标签（对象号 0xffffffff、chunkId 0xffff59ff），调用底层写 OOB 回调把坏块标记写入块首两个 chunk 的 spare 区。 | 已确认（静态）、重点复核 | — |
 | [0xc04f6460](0xc04f6460.c) | `yaffs_rd_chunk_nand` | 读取 NAND chunk 并做 YAFFS1 ECC 校验：调用底层读回调后对两段 256 字节数据计算/纠正 ECC，统计纠正与未纠正错误数，设置错误状态返回给调用者。 | 已确认（静态）、重点复核 | — |
 | [0xc04f6648](0xc04f6648.c) | `yaffs_tags_compat_query_block` | 查询 YAFFS1 块状态：读取块首两个 chunk 的 OOB 标签，若 0xff 与标签字节的汉明距离小于 7 视为空块，否则比较是否为上次查询到的标签（数据块）或新块。 | 已确认（静态）、重点复核 | — |
@@ -7014,7 +7014,7 @@
 | [0xc04f6870](0xc04f6870.c) | `yaffs_check_tags_ecc` | 校验并纠正 YAFFS1 标签 ECC：重新计算标签 ECC 与存储值比较，一致返回 1；差异为单比特可纠正则翻转对应标签位并重算返回 1；多比特差异返回 -1。 | 已确认（静态）、重点复核 | — |
 | [0xc04f6920](0xc04f6920.c) | `yaffs_tags_compat_rd` | 读取 YAFFS1 chunk 数据与 tags：调用 yaffs\_rd\_chunk\_nand 读数据，检查标签有效性（擦除检查），做端序转换与 tags ECC 校验，解出对象号、chunkId、chunkId 高位及有效标志。 | 已确认（静态）、重点复核 | — |
 | [0xc04f6a64](0xc04f6a64.c) | `yaffs_tags_compat_install` | 安装 YAFFS1 tags 兼容驱动回调：在 dev 的 +0x9c/+0xa0/+0xa4/+0xa8 未设置时分别填入写、读、查询块状态与标记坏块函数。 | 已确认（静态）、重点复核 | — |
-| [0xc04f6ad0](0xc04f6ad0.c) | `yaffs_tags_marshall_mark_bad` | 通过表中偏移 0x8c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc04f6ad4） .text Thumb，入口 ldr.w r3, \[r0, #0x8c\]。核对间接跳转目标及返回寄存器 |
+| [0xc04f6ad0](0xc04f6ad0.c) | `yaffs_tags_marshall_mark_bad` | 通过表中偏移 0x8c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc04f6ad4） kallsyms yaffs\_tags\_marshall\_mark\_bad。0xc04f6ad4 的 bx r3 前经 0xc04f6ad0 ldr.w r3, \[r0, #0x8c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04f6ad8](0xc04f6ad8.c) | `yaffs_tags_marshall_read` | YAFFS2 tags marshall 读取：按是否带 OOB 数据选择缓冲/临时缓冲，调用底层读回调，解包或解包+ECC 校验标签，汇总错误状态并更新统计，返回是否成功。 | 已确认（静态）、重点复核 | — |
 | [0xc04f6c20](0xc04f6c20.c) | `yaffs_tags_marshall_query_block` | 查询 YAFFS2 块状态：检查块是否坏，读取块首 chunk 标签，若标签为空则块为空(3)并返回，否则返回块为数据块及序列号。 | 已确认（静态）、重点复核 | — |
 | [0xc04f6ccc](0xc04f6ccc.c) | `yaffs_tags_marshall_write` | YAFFS2 tags marshall 写入：按是否带 OOB 将标签打包到缓冲或数据尾部 OOB 区，调用底层写回调把数据和标签一起写入 NAND。 | 已确认（静态）、重点复核 | — |
@@ -7080,7 +7080,7 @@
 | [0xc04f85ac](0xc04f85ac.c) | `yaffs2_checkpt_required` | checkpoint 需求判断入口：YAFFS1 设备直接返回 0，YAFFS2 时调用 yaffs2\_checkpt\_required\_part\_0 判断是否满足写入 checkpoint 条件。 | 已确认（静态）、重点复核 | — |
 | [0xc04f85b8](0xc04f85b8.c) | `yaffs_calc_checkpt_blocks_required` | 计算 checkpoint 所需块数：YAFFS2 下若缓存值 dev+0x138 为 0 且需要 checkpoint，则按块数、对象数、tnode 大小和每块可用容量估算块数加 3 写入缓存，最后返回所需块数减去已用 checkpoint 块数(不小于 0)。 | 已确认（静态）、重点复核 | — |
 | [0xc04f8624](0xc04f8624.c) | `yaffs2_do_endian_tnode_copy` | 需要端序转换时复制 tnode 到临时缓冲区：dev+0xf0 置位则 mmiocpy 到 dev+0xc8 缓冲并做端序转换后返回缓冲地址，否则原样返回输入指针。 | 已确认（静态）、重点复核 | — |
-| [0xc04f864c](0xc04f864c.c) | `yaffs2_checkpt_invalidate` | 作废 checkpoint：若存在旧 checkpoint 状态(dev+0xec)或已用 checkpoint 块(dev+0x118)，则清除状态标志并调用 yaffs2\_checkpt\_invalidate\_stream 擦除；最后调用 dev+0x58 的回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04f8666） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc04f864c](0xc04f864c.c) | `yaffs2_checkpt_invalidate` | 作废 checkpoint：若存在旧 checkpoint 状态(dev+0xec)或已用 checkpoint 块(dev+0x118)，则清除状态标志并调用 yaffs2\_checkpt\_invalidate\_stream 擦除；最后调用 dev+0x58 的回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04f8666） kallsyms yaffs2\_checkpt\_invalidate。0xc04f8666 的 bx r3 可达多条运行时路径：路径1 0xc04f8674 ldr r3, \[r4, #0x58\]（目标从运行时内存装载）；路径2 0xc04f865c ldr r3, \[r4, #0x58\]（目标从运行时内存装载）；各路径目标均来自运行时内存，依赖运行条件，非静态跳转。 |
 | [0xc04f867c](0xc04f867c.c) | `yaffs_checkpoint_save` | 保存 checkpoint：先校验对象/块/空闲 chunk，打开写入流并写起始标记，依次写出设备信息、块状态数组、chunk 位图、对象头与 tnode 树（含端序处理），写结束标记、校验和并关闭，成功时置 dev+0xec=1 返回 1，失败清理并返回 0。 | 已确认（静态）、重点复核 | — |
 | [0xc04f8a90](0xc04f8a90.c) | `yaffs2_checkpt_restore` | 恢复 checkpoint：打开读取流并读取有效性标记，读出设备信息、块状态数组与 chunk 位图，逐条读出对象头并重建对象/硬链接/文件 tnode 树与 chunk 位置，完成链接修正后读结束标记和校验和比对，成功置 dev+0xec=1 并校验结构，失败关闭流返回 false。 | 已确认（静态）、重点复核 | — |
 | [0xc04f8f40](0xc04f8f40.c) | `yaffs2_handle_hole` | 处理文件写入空洞：当写入偏移超过文件当前大小时，申请清零的临时缓冲并以 yaffs\_do\_file\_wr 分块写入零数据填满空洞，失败则用 yaffs\_resize\_file\_down 回滚并更新对象头，返回 1。 | 已确认（静态）、重点复核 | — |
@@ -7128,7 +7128,7 @@
 | [0xc04faf92](0xc04faf92.c) | `yaffs_dump_tags2.part.0` | 将调用转交给 printk。 | 已注释 | — |
 | [0xc04fafc8](0xc04fafc8.c) | `sysvipc_proc_release` | 释放 sysvipc proc 私有数据：按 seq\_file private 大小选择 kvfree/kfree 释放 ipc 索引数组。 | 已确认（静态）、重点复核 | — |
 | [0xc04fafcc](0xc04fafcc.c) | `sysvipc_proc_open` | 打开 sysvipc proc 文件：调用 \_\_seq\_open\_private 分配 seq 私有结构，并把 PDE\_DATA(inode) 关联的 ipc\_ids 存入其中。 | 已确认（静态）、重点复核 | — |
-| [0xc04fb00c](0xc04fb00c.c) | `sysvipc_proc_show` | sysvipc proc 的 show 回调：用 seq\_puts 输出对应 IPC 类型（msg/sem/shm）的列标题行。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04fb016） .text Thumb，入口 ldr r3, \[r0, #0x48\]。核对间接跳转目标及返回寄存器 |
+| [0xc04fb00c](0xc04fb00c.c) | `sysvipc_proc_show` | sysvipc proc 的 show 回调：用 seq\_puts 输出对应 IPC 类型（msg/sem/shm）的列标题行。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04fb016） kallsyms sysvipc\_proc\_show。0xc04fb016 的 bx r3 前经 0xc04fb014 ldr r3, \[r3, #0xc\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04fb024](0xc04fb024.c) | `sysvipc_proc_stop` | 将调用转交给 up\_read。 | 已注释 | — |
 | [0xc04fb040](0xc04fb040.c) | `sysvipc_find_ipc` | 在 ipc\_ids 的 idr 中按位置查找下一个 IPC 对象：从给定索引起逐项 idr\_find\_slowpath，返回找到的对象并把下一索引写回。 | 已确认（静态）、重点复核 | — |
 | [0xc04fb100](0xc04fb100.c) | `sysvipc_proc_next` | seq\_file next 回调：用当前 pos 调用 sysvipc\_find\_ipc 查找下一个 IPC 对象并更新位置。 | 已确认（静态）、重点复核 | — |
@@ -7200,11 +7200,11 @@
 | [0xc04fdf1c](0xc04fdf1c.c) | `sys_semop` | 将调用转交给 sys\_semtimedop，不传入参数。 | 已注释 | — |
 | [0xc04fdf24](0xc04fdf24.c) | `copy_semundo` | 复制 semundo。 | 已注释 | — |
 | [0xc04fdfa0](0xc04fdfa0.c) | `exit_sem` | 进程退出时回滚其 SEM\_UNDO 记录：遍历进程 undo 链表，按 semid 取集合，把每条 undo 调整加回 semval，移除对应 undo 项；对受影响集合执行 complexmode\_enter、do\_smart\_update、unmerge\_queues 并唤醒等待进程。 | 已确认（静态）、重点复核 | — |
-| [0xc04fe108](0xc04fe108.c) | `shm_fault` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc04fe110） .text Thumb，入口 ldr r3, \[r0, #0x50\]。核对间接跳转目标及返回寄存器 |
-| [0xc04fe114](0xc04fe114.c) | `shm_split` | 共享内存文件 split 回调：从 file-&gt;f\_path 取 shmem inode 的 address\_space，若 a\_ops-&gt;split 存在则转发，否则返回 0。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04fe120） .text Thumb，入口 ldr r3, \[r0, #0x50\]。核对间接跳转目标及返回寄存器 |
-| [0xc04fe128](0xc04fe128.c) | `shm_fsync` | 共享内存文件 fsync 回调：取 shmem inode 的 address\_space，若 a\_ops-&gt;fsync 存在则调用并返回其结果，否则返回 0。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04fe132） .text Thumb，入口 ldr r1, \[r0, #0x78\]。核对间接跳转目标及返回寄存器 |
-| [0xc04fe13c](0xc04fe13c.c) | `shm_fallocate` | 共享内存文件 fallocate 回调：取 shmem inode 的 a\_ops-&gt;fallocate，存在则转发其返回值，缺失返回 -EOPNOTSUPP。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc04fe14c） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc04fe158](0xc04fe158.c) | `shm_get_unmapped_area` | 通过表中偏移 0x4c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc04fe166） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc04fe108](0xc04fe108.c) | `shm_fault` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc04fe110） kallsyms shm\_fault。0xc04fe110 的 bx r3 前经 0xc04fe10e ldr r3, \[r3, #0x10\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc04fe114](0xc04fe114.c) | `shm_split` | 共享内存文件 split 回调：从 file-&gt;f\_path 取 shmem inode 的 address\_space，若 a\_ops-&gt;split 存在则转发，否则返回 0。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04fe120） kallsyms shm\_split。0xc04fe120 的 bx r3 前经 0xc04fe11c ldr r3, \[r3, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc04fe128](0xc04fe128.c) | `shm_fsync` | 共享内存文件 fsync 回调：取 shmem inode 的 address\_space，若 a\_ops-&gt;fsync 存在则调用并返回其结果，否则返回 0。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04fe132） kallsyms shm\_fsync。0xc04fe132 的 bx r1 前经 0xc04fe12e ldr r1, \[r1, #0x3c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc04fe13c](0xc04fe13c.c) | `shm_fallocate` | 共享内存文件 fallocate 回调：取 shmem inode 的 a\_ops-&gt;fallocate，存在则转发其返回值，缺失返回 -EOPNOTSUPP。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc04fe14c） kallsyms shm\_fallocate。0xc04fe14c 的 bx ip 前经 0xc04fe144 ldr r4, \[r4, #0x64\]；0xc04fe148 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc04fe158](0xc04fe158.c) | `shm_get_unmapped_area` | 通过表中偏移 0x4c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc04fe166） kallsyms shm\_get\_unmapped\_area。0xc04fe166 的 bx ip 前经 0xc04fe160 ldr r4, \[r4, #0x4c\]；0xc04fe162 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc04fe168](0xc04fe168.c) | `shm_security` | 直接返回常量 0。 | 已注释 | — |
 | [0xc04fe16c](0xc04fe16c.c) | `shm_more_checks` | shmget 的额外检查：请求的 size 与已有共享段 shm\_segsz 比较，超过则返回 -EINVAL。 | 已确认（静态）、重点复核 | — |
 | [0xc04fe17c](0xc04fe17c.c) | `sysvipc_shm_proc_show` | 在 /proc/sysvipc/shm 中输出一个共享内存段记录：关中断读取字段后 seq\_printf 打印 shmid、key、perms、size、cpid/lpid、nattch、uid/gid、atime/dtime/ctime。 | 已确认（静态）、重点复核 | — |
@@ -7417,7 +7417,7 @@
 | [0xc0504d28](0xc0504d28.c) | `devcgroup_seq_show` | devcgroup.access 的 seq show：behavior==1 时输出 “a rwm” 汇总行；否则遍历异常规则链表，按 type（c/b）、major:minor（含 \* 通配）和 rwm 权限位用 seq\_printf 逐条打印。 | 已确认（静态）、重点复核 | — |
 | [0xc0504e60](0xc0504e60.c) | `__devcgroup_inode_permission` | \_\_devcgroup\_inode\_permission 回调：由 inode 的 mode 判断字符/块设备类型，由 mask 转换出读/写访问位，用 inode 中保存的 dev 取出主次设备号并调用 \_\_devcgroup\_check\_permission 检查当前任务的设备 cgroup 权限。 | 已确认（静态）、重点复核 | — |
 | [0xc0504e94](0xc0504e94.c) | `devcgroup_inode_mknod` | devcgroup\_inode\_mknod 回调：仅在创建字符/块设备节点（S\_IFCHR/S\_IFBLK）时检查权限，从传入 dev 中解析主次设备号并调用 \_\_devcgroup\_check\_permission，非设备节点直接放行。 | 已确认（静态）、重点复核 | — |
-| [0xc0504ebc](0xc0504ebc.c) | `crypto_find_alg` | 按名称与类型/掩码查找加密算法：若传入前端类型则经其 mask 转换回调计算 type/mask，否则补全默认标志；随后调用 crypto\_larval\_lookup 得到算法，必要时通过 crypto\_probing\_notify/crypto\_larval\_wait 等待算法探测注册，并处理 larval kill 与引用释放。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0504ee6） .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
+| [0xc0504ebc](0xc0504ebc.c) | `crypto_find_alg` | 按名称与类型/掩码查找加密算法：若传入前端类型则经其 mask 转换回调计算 type/mask，否则补全默认标志；随后调用 crypto\_larval\_lookup 得到算法，必要时通过 crypto\_probing\_notify/crypto\_larval\_wait 等待算法探测注册，并处理 larval kill 与引用释放。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0504ee6） kallsyms crypto\_find\_alg。0xc0504ed6 ldr r3,\[r1,#0x18\] 取运行时指针；0xc0504edc cmp r3,#0；0xc0504ee0 moveq r3,r5，回退 0xc0505275（函数 0xc0505274）；0xc0504ee6 bx r3。目标为运行时指针或回退函数，依赖运行条件。 |
 | [0xc0504ef8](0xc0504ef8.c) | `crypto_mod_get` | 增加加密算法模块与算法引用：调用 try\_module\_get 确保算法所属模块常驻，成功则原子递增 cra\_refcnt 并返回 alg，失败返回 NULL。 | 已确认（静态）、重点复核 | — |
 | [0xc0504f24](0xc0504f24.c) | `crypto_mod_put` | 释放加密算法引用：原子递减 cra\_refcnt，若归零且设置了 cra\_destroy 回调则调用之，最后 module\_put 释放模块引用。 | 已确认（静态）、重点复核 | — |
 | [0xc0504f58](0xc0504f58.c) | `crypto_larval_alloc` | 分配一个 larval（占位）算法结构：从缓存分配，设置类型/掩码（带 CRYPTO\_ALG\_LARVAL 标志）、名称拷贝、初始化等待队列与完成量等字段，失败返回 -ENOMEM。 | 已确认（静态）、重点复核 | — |
@@ -7425,26 +7425,26 @@
 | [0xc050505c](0xc050505c.c) | `crypto_alg_lookup` | 在 crypto\_alg\_sem 读锁下调用 \_\_crypto\_alg\_lookup 查找算法，返回带引用的 crypto\_alg 或错误指针。 | 已确认（静态）、重点复核 | — |
 | [0xc0505088](0xc0505088.c) | `crypto_larval_wait` | 等待 larval 算法探测完成：wait\_for\_completion\_killable\_timeout 等待 6 秒，被信号中断返回 -EINTR、超时返回 -ETIMEDOUT；有结果时检查算法状态并 crypto\_mod\_get 取引用，最后 crypto\_mod\_put 释放 larval 自身引用。 | 已确认（静态）、重点复核 | — |
 | [0xc05050dc](0xc05050dc.c) | `crypto_larval_destroy` | 销毁 larval 算法：校验其类型确为 larval（否则 software\_udf），若已绑定算法则 crypto\_mod\_put 释放，最后 kfree larval 结构。 | 已确认（静态）、重点复核 | — |
-| [0xc05050fc](0xc05050fc.c) | `crypto_larval_kill` | 撤销 larval 算法：在写锁下从全局算法链表摘除、把链表项标记为 poison，complete\_all 唤醒等待者，原子递减引用计数并在归零时调用其 destroy 回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0505150） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc05050fc](0xc05050fc.c) | `crypto_larval_kill` | 撤销 larval 算法：在写锁下从全局算法链表摘除、把链表项标记为 poison，complete\_all 唤醒等待者，原子递减引用计数并在归零时调用其 destroy 回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0505150） kallsyms crypto\_larval\_kill。0xc0505150 的 bx r3 前经 0xc0505144 ldr.w r3, \[r4, #0xd8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0505158](0xc0505158.c) | `crypto_larval_lookup.part.0` | crypto\_larval\_lookup 核心实现：先 crypto\_alg\_lookup，未命中则请求模块（crypto-&lt;name&gt; 和 crypto-&lt;name&gt;-all），再查一次；仍缺失则分配 larval 并插入链表，最后等待完成。 | 已确认（静态）、重点复核 | — |
 | [0xc0505234](0xc0505234.c) | `crypto_larval_lookup` | crypto\_larval\_lookup 对外包装：名称为空时返回 -ENOENT，否则转调 crypto\_larval\_lookup.part.0 完成查找/等待流程。 | 已确认（静态）、重点复核 | — |
 | [0xc0505240](0xc0505240.c) | `crypto_probing_notify` | 通知加密算法探测事件：blocking\_notifier\_call\_chain 发送事件，若无监听者处理则 \_\_request\_module("cryptomgr") 并再次通知。 | 已确认（静态）、重点复核 | — |
 | [0xc0505274](0xc0505274.c) | `crypto_alg_mod_lookup` | 带模块加载等待的算法查找：类似 crypto\_find\_alg，但显式处理前端类型转换，调用 crypto\_larval\_lookup 后经 crypto\_probing\_notify/crypto\_larval\_wait 等待，失败释放引用并 kill larval。 | 已确认（静态）、重点复核 | — |
 | [0xc05052dc](0xc05052dc.c) | `crypto_has_alg` | 检查指定名称与类型/掩码的加密算法是否存在：调用 crypto\_alg\_mod\_lookup，找到则 crypto\_mod\_put 后返回 1，错误则返回 0。 | 已确认（静态）、重点复核 | — |
-| [0xc05052f4](0xc05052f4.c) | `crypto_exit_ops` | 退出加密 TFM 的算法操作包装：若算法提供自定义 exit 回调（+0xa8 非空）则调用它；否则按算法类型（cipher/compress）调用 crypto\_exit\_cipher\_ops 或 crypto\_exit\_compress\_ops。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0505300） .text Thumb，入口 ldr r2, \[r0, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0xc05052f4](0xc05052f4.c) | `crypto_exit_ops` | 退出加密 TFM 的算法操作包装：若算法提供自定义 exit 回调（+0xa8 非空）则调用它；否则按算法类型（cipher/compress）调用 crypto\_exit\_cipher\_ops 或 crypto\_exit\_compress\_ops。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0505300） kallsyms crypto\_exit\_ops。0xc0505300 的 bx r3 前经 0xc05052fc ldr r3, \[r0, #0x1c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc050531c](0xc050531c.c) | `__crypto_alloc_tfm` | \_\_crypto\_alloc\_tfm：按算法大小与对齐要求分配 TFM，调用算法 frontend 的 create 或内置 crypto\_init\_cipher\_ops/compress\_ops 初始化，设置 crt\_alg，并调用 alg-&gt;cra\_init 等可选初始化，失败时记录 CRYPTO\_ALG\_DEAD 标志（当返回 -EAGAIN）、清理并返回错误。 | 已确认（静态）、重点复核 | — |
 | [0xc05053e8](0xc05053e8.c) | `crypto_alloc_base` | 分配可由名称查找的基础 TFM：循环 crypto\_alg\_mod\_lookup 与 \_\_crypto\_alloc\_tfm，若返回 -EAGAIN 且进程可接收信号则转为 -EINTR，失败时释放 alg 引用并返回错误。 | 已确认（静态）、重点复核 | — |
 | [0xc0505450](0xc0505450.c) | `crypto_create_tfm` | 由算法直接创建 TFM：按前端类型分配 TFM 内存，设置 crt\_alg，调用前端 create 回调初始化 op，处理 -EAGAIN 时置算法 DEAD 标志，清理失败后返回错误。 | 已确认（静态）、重点复核 | — |
 | [0xc05054d4](0xc05054d4.c) | `crypto_alloc_tfm` | 按名称分配 TFM：循环 crypto\_alg\_mod\_lookup（或前端回调转换 type/mask）与 crypto\_create\_tfm，-EAGAIN 时在可接收信号条件下转 -EINTR，否则返回 tfm 或错误。 | 已确认（静态）、重点复核 | — |
 | [0xc0505574](0xc0505574.c) | `crypto_destroy_tfm` | 销毁并释放 TFM：若算法设置 cra\_exit 回调且 TFM 无自定义 exit 则先执行，随后 crypto\_exit\_ops 清理 op，crypto\_mod\_put 释放算法引用，kzfree 清零释放 TFM 内存。 | 已确认（静态）、重点复核 | — |
 | [0xc05055a8](0xc05055a8.c) | `cipher_crypt_unaligned` | cipher\_crypt\_unaligned 辅助：当源或目的地址未对齐时，在栈上分配对齐缓冲，mmiocpy 拷贝输入，调用加解密回调处理到临时缓冲，再 mmiocpy 写回输出。 | 已确认（静态）、重点复核 | — |
-| [0xc05055f4](0xc05055f4.c) | `cipher_decrypt_unaligned` | cipher\_decrypt 包装：若输入/输出地址按 alg-&gt;cra\_alignmask 对齐则直接调用底层 decrypt，否则调用 cipher\_crypt\_unaligned 经对齐缓冲完成解密。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc050560a） .text Thumb，入口 push {r4, r5, r6, r7}。核对间接跳转目标及返回寄存器 |
-| [0xc050561c](0xc050561c.c) | `cipher_encrypt_unaligned` | cipher\_encrypt 包装：若输入/输出地址符合对齐要求则直接调用底层 encrypt，否则通过 cipher\_crypt\_unaligned 完成对齐拷贝后加密。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0505632） .text Thumb，入口 push {r4, r5, r6, r7}。核对间接跳转目标及返回寄存器 |
-| [0xc0505644](0xc0505644.c) | `setkey` | cipher setkey 包装：清除并校验密钥长度（不在 \[cra\_keysize\_min, cra\_keysize\_max\] 时置 CRYPTO\_TFM\_RES\_BAD\_KEY\_LEN 0x200000），地址未对齐时用 \_\_kmalloc 分配对齐缓冲拷贝密钥后调用 cia\_setkey，最后清零并释放临时缓冲。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc050567a） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc05055f4](0xc05055f4.c) | `cipher_decrypt_unaligned` | cipher\_decrypt 包装：若输入/输出地址按 alg-&gt;cra\_alignmask 对齐则直接调用底层 decrypt，否则调用 cipher\_crypt\_unaligned 经对齐缓冲完成解密。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc050560a） kallsyms cipher\_decrypt\_unaligned。0xc050560a 的 bx r3 前经 0xc0505604 ldr.w r3, \[r6, #0xbc\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc050561c](0xc050561c.c) | `cipher_encrypt_unaligned` | cipher\_encrypt 包装：若输入/输出地址符合对齐要求则直接调用底层 encrypt，否则通过 cipher\_crypt\_unaligned 完成对齐拷贝后加密。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0505632） kallsyms cipher\_encrypt\_unaligned。0xc0505632 的 bx r3 前经 0xc050562c ldr.w r3, \[r6, #0xb8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0505644](0xc0505644.c) | `setkey` | cipher setkey 包装：清除并校验密钥长度（不在 \[cra\_keysize\_min, cra\_keysize\_max\] 时置 CRYPTO\_TFM\_RES\_BAD\_KEY\_LEN 0x200000），地址未对齐时用 \_\_kmalloc 分配对齐缓冲拷贝密钥后调用 cia\_setkey，最后清零并释放临时缓冲。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc050567a） kallsyms setkey。0xc050567a 的 bx r3 前经 0xc0505672 ldr.w r3, \[r6, #0xb4\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05056dc](0xc05056dc.c) | `crypto_init_cipher_ops` | 初始化 cipher TFM 的操作函数表：设置 setkey 为 cpu\_to\_le32 包装/底层 setkey，encrypt/decrypt 按 alignmask 选择直接函数或 \*\_unaligned 包装，写入 tfm 相应操作槽并返回 0。 | 已确认（静态）、重点复核 | — |
 | [0xc0505720](0xc0505720.c) | `crypto_exit_cipher_ops` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xc0505724](0xc0505724.c) | `crypto_compress` | 通过表中偏移 0xac 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc0505730） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc0505734](0xc0505734.c) | `crypto_decompress` | 通过表中偏移 0xb0 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc0505740） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc0505724](0xc0505724.c) | `crypto_compress` | 通过表中偏移 0xac 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc0505730） kallsyms crypto\_compress。0xc0505730 的 bx ip 前经 0xc0505728 ldr.w r4, \[r4, #0xac\]；0xc050572c mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0505734](0xc0505734.c) | `crypto_decompress` | 通过表中偏移 0xb0 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc0505740） kallsyms crypto\_decompress。0xc0505740 的 bx ip 前经 0xc0505738 ldr.w r4, \[r4, #0xb0\]；0xc050573c mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0505744](0xc0505744.c) | `crypto_init_compress_ops` | 初始化 compress TFM 的操作函数表：设置 compress 操作槽（0xc0505735）并返回 0。 | 已确认（静态）、重点复核 | — |
 | [0xc0505760](0xc0505760.c) | `crypto_exit_compress_ops` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xc0505764](0xc0505764.c) | `__crypto_memneq` | \_\_crypto\_memneq 恒定时间内存比较：按 16/4/1 字节分块做异或累积，返回 0 表示两段内存相同、非 0 表示不同，用于避免时序泄露。 | 已确认（静态）、重点复核 | — |
@@ -7476,7 +7476,7 @@
 | [0xc0505e08](0xc0505e08.c) | `crypto_alloc_instance2` | 按算法大小加 0x158 用 \_\_kmalloc 分配实例结构，成功后调用 crypto\_inst\_setname 设置名称，命名失败则 kfree 并返回错误码。 | 已确认（静态）、重点复核 | — |
 | [0xc0505e48](0xc0505e48.c) | `crypto_alloc_instance` | 调用 crypto\_alloc\_instance2 分配实例，成功后用 crypto\_init\_spawn 按掩码 0x8f 初始化内嵌 spawn，初始化失败则 kfree 并返回错误码。 | 已确认（静态）、重点复核 | — |
 | [0xc0505e7c](0xc0505e7c.c) | `crypto_inc` | 对给定长度的字节数组从末字节向前做加一运算，按大端序处理连续进位，直到某字节未溢出或到达数组起点。 | 已确认（静态）、重点复核 | — |
-| [0xc0505ee0](0xc0505ee0.c) | `crypto_free_instance` | 若算法实现提供了自定义实例释放回调（偏移 0x1c）则调用，否则回退调用算法对象上的默认释放入口。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0505ef0、0xc0505ee8） .text Thumb，入口 ldr.w r2, \[r0, #0xa8\]。核对间接跳转目标及返回寄存器 |
+| [0xc0505ee0](0xc0505ee0.c) | `crypto_free_instance` | 若算法实现提供了自定义实例释放回调（偏移 0x1c）则调用，否则回退调用算法对象上的默认释放入口。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0505ef0、0xc0505ee8） kallsyms crypto\_free\_instance。0xc0505ef0 的 bx r3 前经 0xc0505eee ldr r3, \[r3, #0x14\]，目标从运行时内存装载；0xc0505ee8 的 bx r2 前经 0xc0505ee4 ldr r2, \[r2, #0x1c\]，目标从运行时内存装载；各处目标均依赖运行条件，非静态跳转。 |
 | [0xc0505ef4](0xc0505ef4.c) | `crypto_destroy_instance` | 调用 crypto\_free\_instance 释放实例内存，并对实例绑定的算法模块调用 module\_put 释放模块引用。 | 已确认（静态）、重点复核 | — |
 | [0xc0505f08](0xc0505f08.c) | `crypto_attr_alg_name` | 校验 crypto 属性：类型值需在 4 至 0x43 之间且长度字段为 1，随后在属性尾部补 NUL 并返回算法名字符串指针，非法返回负错误码。 | 已确认（静态）、重点复核 | — |
 | [0xc0505f30](0xc0505f30.c) | `crypto_remove_instance` | 将实例从全局算法链表中摘除并标记移除标志，尝试持有算法模块、向 crypto 通知链发送移除事件（2），再遍历其 spawn 调用 crypto\_remove\_spawns 清理。 | 已确认（静态）、重点复核 | — |
@@ -7502,10 +7502,10 @@
 | [0xc05069b4](0xc05069b4.c) | `c_stop` | 将调用转交给 up\_read。 | 已注释 | — |
 | [0xc05069c0](0xc05069c0.c) | `c_start` | /proc/crypto 的 seq\_file start 回调：读锁下在全局算法链表上定位给定位置的条目并返回迭代游标。 | 已确认（静态）、重点复核 | — |
 | [0xc05069e4](0xc05069e4.c) | `crypto_aead_setauthsize` | 校验认证标签长度不超过算法 maxauthsize，若算法提供 setauthsize 回调则先调用，成功后将标签长度写入 tfm 状态。 | 已确认（静态）、重点复核 | — |
-| [0xc0506a0c](0xc0506a0c.c) | `crypto_aead_exit_tfm` | 调用底层 AEAD 算法的 exit 回调（tfm 相对偏移 -0x2c）清理 AEAD 转换私有上下文。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0506a16） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
-| [0xc0506a18](0xc0506a18.c) | `crypto_aead_init_tfm` | 初始化 AEAD tfm：记录底层算法指针，设置 exit 回调，若算法提供 init 回调则调用并返回其结果，否则返回 0。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0506a3a） .text Thumb，入口 ldr r3, \[r0, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0xc0506a0c](0xc0506a0c.c) | `crypto_aead_exit_tfm` | 调用底层 AEAD 算法的 exit 回调（tfm 相对偏移 -0x2c）清理 AEAD 转换私有上下文。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0506a16） kallsyms crypto\_aead\_exit\_tfm。0xc0506a16 的 bx r3 前经 0xc0506a12 ldr r3, \[r3, #-0x2c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0506a18](0xc0506a18.c) | `crypto_aead_init_tfm` | 初始化 AEAD tfm：记录底层算法指针，设置 exit 回调，若算法提供 init 回调则调用并返回其结果，否则返回 0。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0506a3a） kallsyms crypto\_aead\_init\_tfm。0xc0506a3a 的 bx r3 前经 0xc0506a32 ldr r3, \[r3, #-0x30\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0506a40](0xc0506a40.c) | `aead_geniv_setauthsize` | geniv 包装的 setauthsize：取内部 AEAD tfm，校验并设置其认证标签长度，成功后同步更新外层 tfm 的状态字段。 | 已确认（静态）、重点复核 | — |
-| [0xc0506a6c](0xc0506a6c.c) | `crypto_aead_setkey` | 若密钥地址不满足算法对齐要求，则 kmalloc 对齐缓冲并拷贝密钥后调用底层 setkey，完成后清零并 kfree；密钥已对齐时直接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0506a80） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0506a6c](0xc0506a6c.c) | `crypto_aead_setkey` | 若密钥地址不满足算法对齐要求，则 kmalloc 对齐缓冲并拷贝密钥后调用底层 setkey，完成后清零并 kfree；密钥已对齐时直接调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0506a80） kallsyms crypto\_aead\_setkey。0xc0506a80 的 bx r3 前经 0xc0506a7c ldr r3, \[r3, #-0x40\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0506ad8](0xc0506ad8.c) | `aead_geniv_setkey` | 将调用转交给 crypto\_aead\_setkey。 | 已注释 | — |
 | [0xc0506ae0](0xc0506ae0.c) | `aead_geniv_free` | 释放 geniv AEAD 实例：丢弃内嵌的 spawn 并 kfree 实例结构。 | 已确认（静态）、重点复核 | — |
 | [0xc0506af8](0xc0506af8.c) | `aead_init_geniv` | 初始化 geniv 包装：取默认 RNG 生成随机 IV/geniv 参数，再取得默认 null skcipher 供无加密算法使用，失败路径逐项回滚。 | 已确认（静态）、重点复核 | — |
@@ -7520,7 +7520,7 @@
 | [0xc0506e1c](0xc0506e1c.c) | `crypto_register_aeads` | 批量注册步长 0x140 的 AEAD 算法数组，任一项失败时逆序注销此前已注册的条目并返回错误码。 | 已确认（静态）、重点复核 | — |
 | [0xc0506e70](0xc0506e70.c) | `crypto_unregister_aeads` | 倒序注销 AEAD 算法数组：每项按 0x140 字节步进，实际算法位于元素偏移 0x40 处。 | 已确认（静态）、重点复核 | — |
 | [0xc0506e98](0xc0506e98.c) | `aead_register_instance` | 校验 AEAD 实例的认证相关长度并补默认值，设置实例类型指针与 flags 后调用 crypto\_register\_instance 注册。 | 已确认（静态）、重点复核 | — |
-| [0xc0506eec](0xc0506eec.c) | `crypto_aead_free_instance` | 释放 AEAD 实例：若实例带自定义 free 回调则调用，否则回退调用内部算法的实例释放回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0506f00、0xc0506ef8） .text Thumb，入口 ldr r2, \[r0, #-0x80\]。核对间接跳转目标及返回寄存器 |
+| [0xc0506eec](0xc0506eec.c) | `crypto_aead_free_instance` | 释放 AEAD 实例：若实例带自定义 free 回调则调用，否则回退调用内部算法的实例释放回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0506f00、0xc0506ef8） kallsyms crypto\_aead\_free\_instance。0xc0506f00 的 bx r3 前经 0xc0506efe ldr r3, \[r3, #0x14\]，目标从运行时内存装载；0xc0506ef8 的 bx r2 前经 0xc0506eec ldr r2, \[r0, #-0x80\]，目标从运行时内存装载；各处目标均依赖运行条件，非静态跳转。 |
 | [0xc0506f04](0xc0506f04.c) | `crypto_ablkcipher_ctxsize` | 读取并返回 param\_1 偏移 0x18 处的字段。 | 已注释 | — |
 | [0xc0506f08](0xc0506f08.c) | `crypto_init_ablkcipher_ops` | 初始化 ablkcipher tfm 的加解密操作表：校验 ivsize 不超过 512，填充 setkey/encrypt/decrypt 入口及 IV 处理函数。 | 已确认（静态）、重点复核 | — |
 | [0xc0506f40](0xc0506f40.c) | `crypto_init_givcipher_ops` | 初始化 givcipher 操作表：校验 ivsize 上限，根据算法异步标志选择 setkey 入口，填充加解密操作与 IV 回调。 | 已确认（静态）、重点复核 | — |
@@ -7532,7 +7532,7 @@
 | [0xc050741c](0xc050741c.c) | `crypto_givcipher_report` | 构造 givcipher 类型的 netlink 报告，填入生成 IV 相关参数与算法名（缺省 "&lt;built-in&gt;"）并上报。 | 已确认（静态）、重点复核 | — |
 | [0xc0507484](0xc0507484.c) | `crypto_ablkcipher_show` | 在 /proc/crypto 输出 ablkcipher 算法属性：类型、async 标志、blocksize、ivsize、min/max keysize。 | 已确认（静态）、重点复核 | — |
 | [0xc0507528](0xc0507528.c) | `crypto_givcipher_show` | 在 /proc/crypto 输出 givcipher 算法属性：类型、async 标志、blocksize、ivsize、min/max keysize。 | 已确认（静态）、重点复核 | — |
-| [0xc05075cc](0xc05075cc.c) | `setkey` | ablkcipher tfm 的 setkey 实现：校验密钥长度范围与地址对齐，必要时分配对齐缓冲拷贝密钥后调用底层 setkey 回调，最后清零并释放临时缓冲。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05075f6） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc05075cc](0xc05075cc.c) | `setkey` | ablkcipher tfm 的 setkey 实现：校验密钥长度范围与地址对齐，必要时分配对齐缓冲拷贝密钥后调用底层 setkey 回调，最后清零并释放临时缓冲。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05075f6） kallsyms setkey。0xc05075f6 的 bx r3 前经 0xc05075ee ldr.w r3, \[r6, #0xac\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0507654](0xc0507654.c) | `async_encrypt` | 异步 ablkcipher 加密包装：把请求参数整理到临时结构并转发到底层算法的 encrypt 回调（+0xb0）。 | 已确认（静态）、重点复核 | — |
 | [0xc050767c](0xc050767c.c) | `async_decrypt` | 异步 ablkcipher 解密包装：整理 IV、源与目的参数并调用底层算法的 decrypt 回调（+0xb4）。 | 已确认（静态）、重点复核 | — |
 | [0xc05076a4](0xc05076a4.c) | `crypto_blkcipher_ctxsize` | 计算 blkcipher tfm 所需上下文大小：基础大小加上按对齐要求对齐后的 IV/密钥空间（算法支持 geniv 时额外加 0xc4）。 | 已确认（静态）、重点复核 | — |
@@ -7546,23 +7546,23 @@
 | [0xc0507e00](0xc0507e00.c) | `blkcipher_aead_walk_virt_block` | 为 AEAD 场景启动 blkcipher walk：使用指定块大小，并从内部 AEAD tfm 读取 blocksize、ivsize 填充 walk 状态。 | 已确认（静态）、重点复核 | — |
 | [0xc0507e24](0xc0507e24.c) | `crypto_blkcipher_report` | 构造 blkcipher 类型（"blkcipher"）的 netlink 报告，包含 blocksize、min/max keysize、ivsize 与驱动名，缺省驱动名 "&lt;default&gt;"。 | 已确认（静态）、重点复核 | — |
 | [0xc0507e8c](0xc0507e8c.c) | `crypto_blkcipher_show` | 在 /proc/crypto 输出 blkcipher 算法属性：类型、blocksize、min/max keysize、ivsize。 | 已确认（静态）、重点复核 | — |
-| [0xc0507f08](0xc0507f08.c) | `setkey` | blkcipher 版本的 setkey：校验密钥长度范围与地址对齐，必要时分配对齐缓冲拷贝密钥后调用底层 setkey，最后清零并释放。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0507f32） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
-| [0xc0507f90](0xc0507f90.c) | `async_setkey` | 异步 blkcipher 的 setkey 入口：校验密钥长度与对齐，调用底层 setkey 并在失败或长度非法时设置 ERROR 标志。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0507f32） .text Thumb，入口 b #0xc0507f08。核对间接跳转目标及返回寄存器 |
+| [0xc0507f08](0xc0507f08.c) | `setkey` | blkcipher 版本的 setkey：校验密钥长度范围与地址对齐，必要时分配对齐缓冲拷贝密钥后调用底层 setkey，最后清零并释放。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0507f32） kallsyms setkey。0xc0507f32 的 bx r3 前经 0xc0507f2a ldr.w r3, \[r6, #0xac\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0507f90](0xc0507f90.c) | `async_setkey` | 异步 blkcipher 的 setkey 入口：校验密钥长度与对齐，调用底层 setkey 并在失败或长度非法时设置 ERROR 标志。 | 已确认（静态）、重点复核 | misidentified 跳转目标未完全恢复（0xc0507f32） kallsyms async\_setkey。0xc0507f90 是薄跳板：b.w setkey（0xc0507f08）；警告地址 0xc0507f32 位于跳板之前，不属于本函数。原函数控制流完整，警告为范围外误归属。 |
 | [0xc0507f94](0xc0507f94.c) | `skcipher_setkey_blkcipher` | skcipher 到旧 blkcipher 的 setkey 适配：保存 flags 并调用内部 blkcipher 的 setkey，回填密钥长度状态位。 | 已确认（静态）、重点复核 | — |
 | [0xc0507fc4](0xc0507fc4.c) | `skcipher_encrypt_blkcipher` | skcipher 到 blkcipher 的加密适配：把 skcipher\_request 参数转换成 blkcipher\_request 并调用底层 encrypt 回调。 | 已确认（静态）、重点复核 | — |
 | [0xc0507fec](0xc0507fec.c) | `skcipher_decrypt_blkcipher` | skcipher 到 blkcipher 的解密适配：把请求参数转换成 blkcipher\_request 并调用底层 decrypt 回调。 | 已确认（静态）、重点复核 | — |
 | [0xc0508014](0xc0508014.c) | `skcipher_setkey_ablkcipher` | skcipher 到 ablkcipher 的 setkey 适配：保存 flags 并调用内部 ablkcipher 的 setkey，回填密钥长度状态位。 | 已确认（静态）、重点复核 | — |
-| [0xc0508044](0xc0508044.c) | `skcipher_encrypt_ablkcipher` | skcipher 到 ablkcipher 的加密适配：填充 ablkcipher\_request（IV、源、目的、长度等）并调用底层 encrypt。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0508076） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
-| [0xc0508078](0xc0508078.c) | `skcipher_decrypt_ablkcipher` | skcipher 到 ablkcipher 的解密适配：填充 ablkcipher\_request 并调用底层 decrypt。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05080aa） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
-| [0xc05080ac](0xc05080ac.c) | `crypto_skcipher_exit_tfm` | 调用底层 skcipher 算法的 exit 回调（相对偏移 -0x30）释放 tfm 私有上下文。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05080b6） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
-| [0xc05080b8](0xc05080b8.c) | `crypto_skcipher_free_instance` | 调用 skcipher 实例内的自定义释放回调，释放整个实例结构。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05080c0） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
+| [0xc0508044](0xc0508044.c) | `skcipher_encrypt_ablkcipher` | skcipher 到 ablkcipher 的加密适配：填充 ablkcipher\_request（IV、源、目的、长度等）并调用底层 encrypt。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0508076） kallsyms skcipher\_encrypt\_ablkcipher。0xc0508076 的 bx r2 前经 0xc0508058 ldr.w r2, \[r2, #0xb0\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0508078](0xc0508078.c) | `skcipher_decrypt_ablkcipher` | skcipher 到 ablkcipher 的解密适配：填充 ablkcipher\_request 并调用底层 decrypt。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05080aa） kallsyms skcipher\_decrypt\_ablkcipher。0xc05080aa 的 bx r2 前经 0xc050808c ldr.w r2, \[r2, #0xb4\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05080ac](0xc05080ac.c) | `crypto_skcipher_exit_tfm` | 调用底层 skcipher 算法的 exit 回调（相对偏移 -0x30）释放 tfm 私有上下文。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05080b6） kallsyms crypto\_skcipher\_exit\_tfm。0xc05080b6 的 bx r3 前经 0xc05080b2 ldr r3, \[r3, #-0x30\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05080b8](0xc05080b8.c) | `crypto_skcipher_free_instance` | 调用 skcipher 实例内的自定义释放回调，释放整个实例结构。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05080c0） kallsyms crypto\_skcipher\_free\_instance。0xc05080c0 的 bx r3 前经 0xc05080bc ldr r3, \[r3, #-0x80\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05080c4](0xc05080c4.c) | `crypto_grab_skcipher` | 设置 spawn 的类型指针为 skcipher 类型（DAT\_c06dd758），再调用 crypto\_grab\_spawn 抓取算法。 | 已确认（静态）、重点复核 | — |
 | [0xc05080d8](0xc05080d8.c) | `crypto_skcipher_report` | 构造 skcipher 类型（"skcipher"）的 netlink 报告，填充 blocksize、ivsize、min/max keysize 等属性。 | 已确认（静态）、重点复核 | — |
 | [0xc0508130](0xc0508130.c) | `crypto_skcipher_show` | 在 /proc/crypto 输出 skcipher 算法信息：类型、async、blocksize、ivsize、min/max keysize。 | 已确认（静态）、重点复核 | — |
-| [0xc05081c8](0xc05081c8.c) | `skcipher_setkey` | 校验密钥长度范围，按对齐要求准备密钥缓冲后调用底层 setkey，失败时在 tfm flags 中设置 ERROR 位。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05081f2） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc05081c8](0xc05081c8.c) | `skcipher_setkey` | 校验密钥长度范围，按对齐要求准备密钥缓冲后调用底层 setkey，失败时在 tfm flags 中设置 ERROR 位。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05081f2） kallsyms skcipher\_setkey。0xc05081f2 的 bx r3 前经 0xc05081ea ldr r3, \[r6, #-0x40\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0508244](0xc0508244.c) | `crypto_exit_skcipher_ops_blkcipher` | 将调用转交给 crypto\_destroy\_tfm。 | 已注释 | — |
 | [0xc050824c](0xc050824c.c) | `crypto_exit_skcipher_ops_ablkcipher` | 将调用转交给 crypto\_destroy\_tfm。 | 已注释 | — |
-| [0xc0508254](0xc0508254.c) | `crypto_skcipher_init_tfm` | 初始化 skcipher tfm：若算法为模板类型则获取模块并创建底层算法实例，否则直接沿用；随后设置 exit 回调并返回。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05082cc） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0508254](0xc0508254.c) | `crypto_skcipher_init_tfm` | 初始化 skcipher tfm：若算法为模板类型则获取模块并创建底层算法实例，否则直接沿用；随后设置 exit 回调并返回。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05082cc） kallsyms crypto\_skcipher\_init\_tfm。0xc05082cc 的 bx r3 前经 0xc05082be ldr r3, \[r5, #-0x34\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05083a0](0xc05083a0.c) | `crypto_skcipher_extsize` | 计算 skcipher 算法扩展结构大小：三种模板类型返回 4，其余调用 crypto\_alg\_extsize。 | 已确认（静态）、重点复核 | — |
 | [0xc05083dc](0xc05083dc.c) | `crypto_alloc_skcipher` | 将调用转交给 crypto\_alloc\_tfm。 | 已注释 | — |
 | [0xc05083ec](0xc05083ec.c) | `crypto_has_skcipher2` | 将调用转交给 crypto\_type\_has\_alg。 | 已注释 | — |
@@ -7572,7 +7572,7 @@
 | [0xc0508494](0xc0508494.c) | `crypto_unregister_skciphers` | 倒序注销 skcipher 算法数组（每项 0x140 字节，算法位于 +0x40）。 | 已确认（静态）、重点复核 | — |
 | [0xc05084bc](0xc05084bc.c) | `skcipher_register_instance` | 注册 skcipher 实例：校验 blocksize/ivsize 上限、补全 ivsize 默认值并设置实例类型，然后调用 crypto\_register\_instance。 | 已确认（静态）、重点复核 | — |
 | [0xc0508504](0xc0508504.c) | `echainiv_free` | 将调用转交给 aead\_geniv\_free。 | 已注释 | — |
-| [0xc050850c](0xc050850c.c) | `echainiv_decrypt` | echainiv 模板的解密：校验密文长度不小于 IV，初始化请求状态并把 IV 写入链式位置，随后转交底层 skcipher 解密。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0508570） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc050850c](0xc050850c.c) | `echainiv_decrypt` | echainiv 模板的解密：校验密文长度不小于 IV，初始化请求状态并把 IV 写入链式位置，随后转交底层 skcipher 解密。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0508570） kallsyms echainiv\_decrypt。0xc0508570 的 bx r3 前经 0xc0508566 ldr r3, \[r3, #-0x34\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc050857c](0xc050857c.c) | `echainiv_encrypt` | echainiv 模板的加密：处理 IV 生成与前一块密文链接，调用底层 skcipher 加密并把认证信息写回输出尾部。 | 已确认（静态）、重点复核 | — |
 | [0xc05086c8](0xc05086c8.c) | `echainiv_aead_create` | 创建 echainiv AEAD 模板实例：解析并校验属性（ivsize 等），分配 geniv 结构、注册 AEAD 实例，参数非法时释放。 | 已确认（静态）、重点复核 | — |
 | [0xc050874c](0xc050874c.c) | `hash_walk_next` | 推进 hash walk 游标：按页边界计算本段长度，取得 scatterlist 页面地址并更新剩余字节与映射位置。 | 已确认（静态）、重点复核 | — |
@@ -7585,9 +7585,9 @@
 | [0xc0508944](0xc0508944.c) | `ahash_op_unaligned_done` | ahash 非对齐操作完成回调：若异步未完成、需要重试则重新执行操作，否则恢复原始请求并调用用户完成回调。 | 已确认（静态）、重点复核 | — |
 | [0xc0508974](0xc0508974.c) | `ahash_def_finup_finish1` | 默认 ahash finup 的收尾阶段：调用底层 final 回调并把结果通过 ahash\_restore\_req 返回给调用者。 | 已确认（静态）、重点复核 | — |
 | [0xc05089b4](0xc05089b4.c) | `ahash_def_finup_done1` | 默认 ahash finup 第一段完成回调：处理 -EINPROGRESS 等返回值，清除重试标志并进入收尾阶段。 | 已确认（静态）、重点复核 | — |
-| [0xc05089f4](0xc05089f4.c) | `ahash_def_finup_done2` | 默认 ahash finup 第二阶段完成回调：异步返回后恢复请求并调用用户保存的完成回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0508a10） .text Thumb，入口 cmn.w r1, #0x73。核对间接跳转目标及返回寄存器 |
+| [0xc05089f4](0xc05089f4.c) | `ahash_def_finup_done2` | 默认 ahash finup 第二阶段完成回调：异步返回后恢复请求并调用用户保存的完成回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0508a10） kallsyms ahash\_def\_finup\_done2。0xc0508a10 的 bx r3 前经 0xc0508a06 ldr r3, \[r5, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0508a14](0xc0508a14.c) | `ahash_save_req` | 为需要对齐的 ahash 请求保存副本：分配请求结构并复制输出缓冲、长度、标志和完成回调，供非对齐路径使用。 | 已确认（静态）、重点复核 | — |
-| [0xc0508a78](0xc0508a78.c) | `crypto_ahash_op` | 统一执行 ahash 操作：若数据满足算法对齐要求直接调用操作函数，否则先保存请求再执行并在失败时恢复。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0508a8c） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0508a78](0xc0508a78.c) | `crypto_ahash_op` | 统一执行 ahash 操作：若数据满足算法对齐要求直接调用操作函数，否则先保存请求再执行并在失败时恢复。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0508a8c） kallsyms crypto\_ahash\_op。0xc0508a8c 的 bx r1，目标寄存器由调用上下文（函数参数/调用方）提供，无静态地址定义，依赖运行条件，非静态跳转。 |
 | [0xc0508ac4](0xc0508ac4.c) | `crypto_ahash_final` | 将调用转交给 crypto\_ahash\_op。 | 已注释 | — |
 | [0xc0508acc](0xc0508acc.c) | `crypto_ahash_finup` | 将调用转交给 crypto\_ahash\_op。 | 已注释 | — |
 | [0xc0508ad4](0xc0508ad4.c) | `crypto_ahash_digest` | 检查算法是否支持 digest 标志后，调用 crypto\_ahash\_op 执行 digest 操作并返回结果。 | 已确认（静态）、重点复核 | — |
@@ -7609,9 +7609,9 @@
 | [0xc0508e14](0xc0508e14.c) | `crypto_ahash_walk_first` | 为 ahash 请求初始化 hash walk：复制请求的数据长度与 sg 信息并调用 hash\_walk\_new\_entry。 | 已确认（静态）、重点复核 | — |
 | [0xc0508e48](0xc0508e48.c) | `ahash_no_import` | 直接返回常量 0xffffffda。 | 已注释 | — |
 | [0xc0508e50](0xc0508e50.c) | `shash_no_setkey` | 直接返回常量 0xffffffda。 | 已注释 | — |
-| [0xc0508e58](0xc0508e58.c) | `shash_async_init` | shash 异步适配 init：复制 shash tfm 状态并调用底层 init 回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0508e72） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
-| [0xc0508e7c](0xc0508e7c.c) | `shash_async_export` | shash 异步适配 export：调用底层 shash 的 export 回调导出转换状态。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0508e88） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
-| [0xc0508e8c](0xc0508e8c.c) | `shash_async_import` | shash 异步适配 import：复制 tfm 状态并调用底层 shash 的 import 回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0508ea8） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc0508e58](0xc0508e58.c) | `shash_async_init` | shash 异步适配 init：复制 shash tfm 状态并调用底层 init 回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0508e72） kallsyms shash\_async\_init。0xc0508e72 的 bx r3 前经 0xc0508e6e ldr r3, \[r3, #-0x80\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0508e7c](0xc0508e7c.c) | `shash_async_export` | shash 异步适配 export：调用底层 shash 的 export 回调导出转换状态。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0508e88） kallsyms shash\_async\_export。0xc0508e88 的 bx r3 前经 0xc0508e84 ldr r3, \[r3, #-0x6c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0508e8c](0xc0508e8c.c) | `shash_async_import` | shash 异步适配 import：复制 tfm 状态并调用底层 shash 的 import 回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0508ea8） kallsyms shash\_async\_import。0xc0508ea8 的 bx r3 前经 0xc0508ea4 ldr r3, \[r3, #-0x68\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0508eb4](0xc0508eb4.c) | `crypto_shash_init_tfm` | 初始化 shash tfm：保存 descsize 字段并根据算法异步标志设置 tfm 的 async 位。 | 已确认（静态）、重点复核 | — |
 | [0xc0508ee0](0xc0508ee0.c) | `shash_prepare_alg` | 准备 shash 算法：校验 blocksize/digestsize 等参数上限，设置算法类型指针、flags（0xe）与默认 export/import 回调。 | 已确认（静态）、重点复核 | — |
 | [0xc0508f80](0xc0508f80.c) | `shash_default_import` | 默认 shash import：按 descsize 把输入缓冲复制到算法状态中。 | 已确认（静态）、重点复核 | — |
@@ -7621,9 +7621,9 @@
 | [0xc0509040](0xc0509040.c) | `crypto_shash_update` | shash update：检查数据地址对齐，未对齐时按块拷贝到对齐缓冲后调用底层 update，并清理临时数据。 | 已确认（静态）、重点复核 | — |
 | [0xc05090e8](0xc05090e8.c) | `crypto_shash_final` | shash final：检查输出缓冲对齐，未对齐时使用栈上临时缓冲调用底层 final 后再拷贝摘要结果。 | 已确认（静态）、重点复核 | — |
 | [0xc0509164](0xc0509164.c) | `shash_finup_unaligned` | finup 非对齐路径：先调用 crypto\_shash\_update 喂入数据，成功后再调用 crypto\_shash\_final 输出摘要。 | 已确认（静态）、重点复核 | — |
-| [0xc0509180](0xc0509180.c) | `crypto_shash_finup` | shash finup：若数据与输出缓冲都满足对齐要求直接调用底层 finup 回调，否则走 shash\_finup\_unaligned 先 update 再 final。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0509198） .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
+| [0xc0509180](0xc0509180.c) | `crypto_shash_finup` | shash finup：若数据与输出缓冲都满足对齐要求直接调用底层 finup 回调，否则走 shash\_finup\_unaligned 先 update 再 final。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0509198） kallsyms crypto\_shash\_finup。0xc0509198 的 bx ip 前经 0xc0509190 ldr r4, \[r5, #-0x74\]；0xc0509194 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05091a0](0xc05091a0.c) | `shash_digest_unaligned` | digest 非对齐路径：检查算法异步标志，先调用底层 init 回调，再通过 crypto\_shash\_finup 完成散列。 | 已确认（静态）、重点复核 | — |
-| [0xc05091d8](0xc05091d8.c) | `crypto_shash_digest` | shash digest：检查异步标志与地址对齐，直接调用底层 digest 回调或走 shash\_digest\_unaligned 初始化后 finup。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05091fa） .text Thumb，入口 push {r4, r5, r6, r7}。核对间接跳转目标及返回寄存器 |
+| [0xc05091d8](0xc05091d8.c) | `crypto_shash_digest` | shash digest：检查异步标志与地址对齐，直接调用底层 digest 回调或走 shash\_digest\_unaligned 初始化后 finup。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05091fa） kallsyms crypto\_shash\_digest。0xc05091fa 的 bx ip 前经 0xc05091f2 ldr r4, \[r7, #-0x70\]；0xc05091f6 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0509208](0xc0509208.c) | `shash_async_final` | 将调用转交给 crypto\_shash\_final。 | 已注释 | — |
 | [0xc0509214](0xc0509214.c) | `shash_ahash_update` | 把 ahash 散列表数据通过 hash walk 分段交给 crypto\_shash\_update 处理，并推进 walk 游标。 | 已确认（静态）、重点复核 | — |
 | [0xc0509240](0xc0509240.c) | `shash_async_update` | 将调用转交给 shash\_ahash\_update。 | 已注释 | — |
@@ -7644,9 +7644,9 @@
 | [0xc050946c](0xc050946c.c) | `shash_ahash_digest` | shash 实现 ahash 的 digest：处理输入 sg 可能非对齐或分散的情况，逐段 copy/update 后完成散列。 | 已确认（静态）、重点复核 | — |
 | [0xc050953c](0xc050953c.c) | `shash_async_digest` | shash 异步适配 digest：准备内部 tfm 并调用 shash\_ahash\_digest 完成摘要计算。 | 已确认（静态）、重点复核 | — |
 | [0xc0509554](0xc0509554.c) | `crypto_init_shash_ops_async` | 为 shash 模板初始化异步 ahash 操作：获取算法模块并创建内部 shash tfm，安装 update/final/digest 适配回调。 | 已确认（静态）、重点复核 | — |
-| [0xc0509624](0xc0509624.c) | `crypto_akcipher_exit_tfm` | 调用底层 akcipher 算法的 exit 回调（相对偏移 -0x20）清理 tfm 上下文。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc050962a） .text Thumb，入口 ldr r3, \[r0, #0x20\]。核对间接跳转目标及返回寄存器 |
-| [0xc050962c](0xc050962c.c) | `crypto_akcipher_init_tfm` | 初始化 akcipher tfm：若算法有 exit 回调则设置对应清理函数，并调用底层 init 回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0509644） .text Thumb，入口 ldr r3, \[r0, #0x20\]。核对间接跳转目标及返回寄存器 |
-| [0xc050964c](0xc050964c.c) | `crypto_akcipher_free_instance` | 调用 akcipher 实例的自定义释放回调（相对 -0x80）释放实例结构。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0509654） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
+| [0xc0509624](0xc0509624.c) | `crypto_akcipher_exit_tfm` | 调用底层 akcipher 算法的 exit 回调（相对偏移 -0x20）清理 tfm 上下文。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc050962a） kallsyms crypto\_akcipher\_exit\_tfm。0xc050962a 的 bx r3 前经 0xc0509626 ldr r3, \[r3, #-0x20\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc050962c](0xc050962c.c) | `crypto_akcipher_init_tfm` | 初始化 akcipher tfm：若算法有 exit 回调则设置对应清理函数，并调用底层 init 回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0509644） kallsyms crypto\_akcipher\_init\_tfm。0xc0509644 的 bx r3 前经 0xc050963e ldr r3, \[r3, #-0x24\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc050964c](0xc050964c.c) | `crypto_akcipher_free_instance` | 调用 akcipher 实例的自定义释放回调（相对 -0x80）释放实例结构。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0509654） kallsyms crypto\_akcipher\_free\_instance。0xc0509654 的 bx r3 前经 0xc0509650 ldr r3, \[r3, #-0x80\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0509658](0xc0509658.c) | `crypto_grab_akcipher` | 将 spawn 类型设为 akcipher（DAT\_c06dd7e8）并调用 crypto\_grab\_spawn 抓取算法。 | 已确认（静态）、重点复核 | — |
 | [0xc050966c](0xc050966c.c) | `crypto_akcipher_report` | 向 netlink 上报 akcipher 类型：属性编号 9，内容为 0x40 字节的 "akcipher" 字符串。 | 已确认（静态）、重点复核 | — |
 | [0xc050969c](0xc050969c.c) | `crypto_akcipher_show` | 将调用转交给 seq\_puts。 | 已注释 | — |
@@ -7654,8 +7654,8 @@
 | [0xc05096b8](0xc05096b8.c) | `crypto_register_akcipher` | 注册 akcipher 算法：设置类型指针与 flags（低4位 0xd）后调用 crypto\_register\_alg。 | 已确认（静态）、重点复核 | — |
 | [0xc05096d8](0xc05096d8.c) | `crypto_unregister_akcipher` | 将调用转交给 crypto\_unregister\_alg。 | 已注释 | — |
 | [0xc05096e0](0xc05096e0.c) | `akcipher_register_instance` | 注册 akcipher 实例：设置实例类型指针与 flags 后调用 crypto\_register\_instance。 | 已确认（静态）、重点复核 | — |
-| [0xc0509708](0xc0509708.c) | `crypto_kpp_exit_tfm` | 调用底层 kpp 算法的 exit 回调（相对偏移 -0x2c）清理 tfm 上下文。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc050970e） .text Thumb，入口 ldr r3, \[r0, #0x20\]。核对间接跳转目标及返回寄存器 |
-| [0xc0509710](0xc0509710.c) | `crypto_kpp_init_tfm` | 初始化 kpp tfm：若有 exit 回调则设置清理函数，并调用底层 init 回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0509728） .text Thumb，入口 ldr r3, \[r0, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0xc0509708](0xc0509708.c) | `crypto_kpp_exit_tfm` | 调用底层 kpp 算法的 exit 回调（相对偏移 -0x2c）清理 tfm 上下文。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc050970e） kallsyms crypto\_kpp\_exit\_tfm。0xc050970e 的 bx r3 前经 0xc050970a ldr r3, \[r3, #-0x2c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0509710](0xc0509710.c) | `crypto_kpp_init_tfm` | 初始化 kpp tfm：若有 exit 回调则设置清理函数，并调用底层 init 回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0509728） kallsyms crypto\_kpp\_init\_tfm。0xc0509728 的 bx r3 前经 0xc0509722 ldr r3, \[r3, #-0x30\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0509730](0xc0509730.c) | `crypto_alloc_kpp` | 将调用转交给 crypto\_alloc\_tfm。 | 已注释 | — |
 | [0xc0509740](0xc0509740.c) | `crypto_kpp_report` | 向 netlink 上报 kpp 类型：属性编号 10，内容为 "kpp" 字符串。 | 已确认（静态）、重点复核 | — |
 | [0xc0509770](0xc0509770.c) | `crypto_kpp_show` | 将调用转交给 seq\_puts。 | 已注释 | — |
@@ -7665,8 +7665,8 @@
 | [0xc0509af0](0xc0509af0.c) | `cryptomgr_probe` | 算法探测内核线程：查找模板并调用其 create 回调实例化算法，成功时注册实例并唤醒等待者，失败则将算法标记测试失败并释放资源。 | 已确认（静态）、重点复核 | — |
 | [0xc0509b9c](0xc0509b9c.c) | `cryptomgr_test` | 算法测试内核线程入口：调用 crypto\_alg\_tested 上报测试结果，释放参数内存并结束模块引用后退出线程。 | 已确认（静态）、重点复核 | — |
 | [0xc0509bb4](0xc0509bb4.c) | `alg_test` | 直接返回常量 0。 | 已注释 | — |
-| [0xc0509bb8](0xc0509bb8.c) | `hmac_export` | 导出 HMAC 状态：保存 tfm flags 位到请求状态，并调用底层 shash export 回调导出上下文。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0509bd0） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
-| [0xc0509bd4](0xc0509bd4.c) | `hmac_import` | 导入 HMAC 状态：根据 tfm 对齐计算内部 shash 指针，恢复 flags 并调用底层 shash import 回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0509c12） .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
+| [0xc0509bb8](0xc0509bb8.c) | `hmac_export` | 导出 HMAC 状态：保存 tfm flags 位到请求状态，并调用底层 shash export 回调导出上下文。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0509bd0） kallsyms hmac\_export。0xc0509bd0 的 bx r3 前经 0xc0509bcc ldr r3, \[r3, #-0x6c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0509bd4](0xc0509bd4.c) | `hmac_import` | 导入 HMAC 状态：根据 tfm 对齐计算内部 shash 指针，恢复 flags 并调用底层 shash import 回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0509c12） kallsyms hmac\_import。0xc0509c12 的 bx r3 前经 0xc0509c0e ldr r3, \[r3, #-0x68\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0509c1c](0xc0509c1c.c) | `hmac_init` | 初始化 HMAC 计算：调用 hmac\_import 以默认 ipad 状态作为初始中间状态。 | 已确认（静态）、重点复核 | — |
 | [0xc0509c30](0xc0509c30.c) | `hmac_update` | 更新 HMAC 中间状态：保存 flags 到请求并调用 crypto\_shash\_update 处理输入数据。 | 已确认（静态）、重点复核 | — |
 | [0xc0509c44](0xc0509c44.c) | `hmac_setkey` | HMAC 密钥设置：对超长密钥先做 shash 摘要，生成 ipad（0x36）与 opad（0x5c）块，重置内外层 shash 状态。 | 已确认（静态）、重点复核 | — |
@@ -7737,17 +7737,17 @@
 | [0xc050fd0c](0xc050fd0c.c) | `chksum_update` | T10 DIF CRC update：调用 crc\_t10dif\_generic 继续计算输入数据，并把新的 16 位校验和写回上下文 +0x40。 | 已确认（静态）、重点复核 | — |
 | [0xc050fd24](0xc050fd24.c) | `crypto_authenc_extractkeys` | 解析 authenc 复合密钥：校验总长度≥4、头部长度字段为 8 且类型为 1，读取大端 4 字节加密密钥长度，从数据区拆分出认证密钥与加密密钥的指针/长度，格式或长度非法返回 -EINVAL。 | 已确认（静态）、重点复核 | — |
 | [0xc050fd70](0xc050fd70.c) | `crypto_authenc_genicv` | authenc 生成认证标签：构造覆盖关联数据与密文的 ahash 请求并调用 crypto\_ahash\_digest，同步完成时把摘要标签写回输出尾部，否则返回 -EINPROGRESS 等待完成回调。 | 已确认（静态）、重点复核 | — |
-| [0xc050fddc](0xc050fddc.c) | `authenc_geniv_ahash_done` | authenc 认证摘要完成回调：摘要成功后用 scatterwalk\_map\_and\_copy 把认证标签写到请求输出缓冲区对应位置，然后调用请求完成回调返回状态。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc050fe14） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc050fddc](0xc050fddc.c) | `authenc_geniv_ahash_done` | authenc 认证摘要完成回调：摘要成功后用 scatterwalk\_map\_and\_copy 把认证标签写到请求输出缓冲区对应位置，然后调用请求完成回调返回状态。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc050fe14） kallsyms authenc\_geniv\_ahash\_done。0xc050fe14 的 bx r3 前经 0xc050fe08 ldr r3, \[r4, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc050fe18](0xc050fe18.c) | `crypto_authenc_encrypt` | authenc 加密入口：计算关联数据长度，设置 skcipher 请求的源/目标 scatterwalk 并调用底层加密；同步完成时调用 crypto\_authenc\_genicv 生成认证标签，返回 -EINPROGRESS 时等待异步完成。 | 已确认（静态）、重点复核 | — |
 | [0xc050fee8](0xc050fee8.c) | `crypto_authenc_setkey` | authenc 密钥设置：提取复合密钥，分别调用认证算法与加密算法的 setkey 回调，错误时用 memzero\_explicit 清除栈上密钥副本并返回错误码。 | 已确认（静态）、重点复核 | — |
 | [0xc050ff94](0xc050ff94.c) | `crypto_authenc_exit_tfm` | authenc 退出清理：销毁内部 ahash tfm（tfm+0x80）和 skcipher tfm（tfm+0x84），并归还默认 null skcipher 引用。 | 已确认（静态）、重点复核 | — |
 | [0xc050ffb8](0xc050ffb8.c) | `crypto_authenc_init_tfm` | authenc 初始化 tfm：从两个 spawn 分别派生 ahash 与 skcipher 变换对象，获取默认 null skcipher 并设置请求上下文大小/对齐信息，失败时销毁已创建的 tfm 并返回错误。 | 已确认（静态）、重点复核 | — |
 | [0xc051003c](0xc051003c.c) | `crypto_authenc_create` | 创建 authenc 模板实例：解析属性类型与认证/加密算法名，从缓存分配实例，初始化 ahash spawn 与 skcipher spawn，以 authenc(%s,%s) 命名并注册 AEAD 实例。 | 已确认（静态）、重点复核 | — |
 | [0xc0510244](0xc0510244.c) | `crypto_authenc_free` | 释放 authenc 实例：丢弃内嵌的 skcipher 与 ahash 两个 spawn（偏移 0x1d8 与 0x1c0），再 kfree 实例本身。 | 已确认（静态）、重点复核 | — |
-| [0xc0510264](0xc0510264.c) | `crypto_authenc_encrypt_done` | authenc 加密完成回调：底层加密成功时调用 crypto\_authenc\_genicv 继续生成认证标签，若返回 -EINPROGRESS 则保留等待，否则调用请求完成回调返回最终状态。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0510282） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
-| [0xc0510288](0xc0510288.c) | `crypto_authenc_decrypt_tail.constprop.0` | authenc 解密收尾：从输出尾部取出认证标签，用 \_\_crypto\_memneq 与计算出的摘要常量时间比较，不一致返回 -EBADMSG；一致则计算偏移后的 src/dst scatterwalk 并调用底层 skcipher 解密剩余数据。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0510324） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0510264](0xc0510264.c) | `crypto_authenc_encrypt_done` | authenc 加密完成回调：底层加密成功时调用 crypto\_authenc\_genicv 继续生成认证标签，若返回 -EINPROGRESS 则保留等待，否则调用请求完成回调返回最终状态。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0510282） kallsyms crypto\_authenc\_encrypt\_done。0xc0510282 的 bx r3 前经 0xc0510278 ldr r3, \[r4, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0510288](0xc0510288.c) | `crypto_authenc_decrypt_tail.constprop.0` | authenc 解密收尾：从输出尾部取出认证标签，用 \_\_crypto\_memneq 与计算出的摘要常量时间比较，不一致返回 -EBADMSG；一致则计算偏移后的 src/dst scatterwalk 并调用底层 skcipher 解密剩余数据。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0510324） kallsyms crypto\_authenc\_decrypt\_tail.constprop.0。0xc0510324 的 bx r3 前经 0xc051031c ldr r3, \[r1, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0510330](0xc0510330.c) | `crypto_authenc_decrypt` | authenc 解密入口：根据关联数据长度设置 ahash 请求的输入/认证上下文，调用 crypto\_ahash\_digest 计算摘要，异步时返回 -EINPROGRESS，完成后由 verify 回调执行标签校验与解密。 | 已确认（静态）、重点复核 | — |
-| [0xc0510388](0xc0510388.c) | `authenc_verify_ahash_done` | authenc 认证摘要完成回调：摘要计算成功后调用 crypto\_authenc\_decrypt\_tail 校验标签并解密数据，返回 -EINPROGRESS 时保持等待，否则调用用户完成回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05103a4） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0510388](0xc0510388.c) | `authenc_verify_ahash_done` | authenc 认证摘要完成回调：摘要计算成功后调用 crypto\_authenc\_decrypt\_tail 校验标签并解密数据，返回 -EINPROGRESS 时保持等待，否则调用用户完成回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05103a4） kallsyms authenc\_verify\_ahash\_done。0xc05103a4 的 bx r3 前经 0xc051039c ldr r3, \[r4, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05103a8](0xc05103a8.c) | `crypto_authenc_esn_setauthsize` | ESN 版本 setauthsize：拒绝 1 到 3 字节的认证标签长度并返回 -EINVAL，其余长度接受并返回 0。 | 已确认（静态）、重点复核 | — |
 | [0xc05103b8](0xc05103b8.c) | `crypto_authenc_esn_copy` | ESN 辅助变换：在 0x40 对齐的栈区组装携带 cryptlen、src/dst scatterlist 和底层 tfm 上下文（+0x4c 指向对象 +0x40）的 skcipher 请求结构，并调用其操作回调完成序列号区域的拷贝/加密转换。 | 已确认（静态）、重点复核 | — |
 | [0xc05103fc](0xc05103fc.c) | `crypto_authenc_esn_decrypt_tail` | ESN 解密收尾：通过 scatterwalk\_map\_and\_copy 取回 ESN 认证标签并用 \_\_crypto\_memneq 与计算摘要比较，不符返回 -EBADMSG；一致则用 sg\_init\_table/scatterwalk\_ffwd 重组源与目标后调用底层 skcipher 解密。 | 已确认（静态）、重点复核 | — |
@@ -7759,10 +7759,10 @@
 | [0xc0510928](0xc0510928.c) | `crypto_authenc_esn_free` | 释放 authencesn 实例：丢弃内嵌两个 spawn（偏移 0x1d8 与 0x1c0）后 kfree 实例内存。 | 已确认（静态）、重点复核 | — |
 | [0xc0510948](0xc0510948.c) | `crypto_authenc_esn_genicv_tail.constprop.0` | ESN 认证标签生成收尾：根据 assoclen 与偏移量用 scatterwalk\_map\_and\_copy 把 ahash 摘要写入输出 scatterlist 的 ESN 标签位置。 | 已确认（静态）、重点复核 | — |
 | [0xc05109b8](0xc05109b8.c) | `crypto_authenc_esn_genicv` | ESN 生成认证标签：当认证数据长度非 0 时，用 sg\_init\_table 和 scatterwalk\_ffwd 构造跳过 ESN 区段的输入，调用 crypto\_ahash\_digest 计算摘要，同步完成后经 genicv\_tail 写标签，异步则返回等待。 | 已确认（静态）、重点复核 | — |
-| [0xc0510a74](0xc0510a74.c) | `crypto_authenc_esn_encrypt_done` | ESN 加密完成回调：底层加密成功后调用 crypto\_authenc\_esn\_genicv 生成认证标签，返回 -EINPROGRESS 时保持等待，否则调用请求完成回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0510a8c） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0510a74](0xc0510a74.c) | `crypto_authenc_esn_encrypt_done` | ESN 加密完成回调：底层加密成功后调用 crypto\_authenc\_esn\_genicv 生成认证标签，返回 -EINPROGRESS 时保持等待，否则调用请求完成回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0510a8c） kallsyms crypto\_authenc\_esn\_encrypt\_done。0xc0510a8c 的 bx r3 前经 0xc0510a82 ldr r3, \[r4, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0510a98](0xc0510a98.c) | `crypto_authenc_esn_encrypt` | ESN 加密入口：保存原始 assoclen/cryptlen，用 sg\_init\_table 与 scatterwalk\_ffwd 构造偏移后的 scatterlist，调用 crypto\_authenc\_esn\_copy 复制 ESN 序列号区域并调用底层 skcipher 加密，完成后生成认证标签。 | 已确认（静态）、重点复核 | — |
-| [0xc0510b2c](0xc0510b2c.c) | `authenc_esn_geniv_ahash_done` | ESN geniv 认证摘要完成回调：摘要成功后调用 crypto\_authenc\_esn\_genicv\_tail 写入认证标签，并把该结果交给请求完成回调；失败时直接回调错误码。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0510b4c、0xc0510b3a） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
-| [0xc0510b50](0xc0510b50.c) | `authenc_esn_verify_ahash_done` | ESN 认证摘要完成回调：摘要成功后调用 crypto\_authenc\_esn\_decrypt\_tail 执行标签比较与解密，返回 -EINPROGRESS 时保持等待，否则调用请求完成回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0510b68） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0510b2c](0xc0510b2c.c) | `authenc_esn_geniv_ahash_done` | ESN geniv 认证摘要完成回调：摘要成功后调用 crypto\_authenc\_esn\_genicv\_tail 写入认证标签，并把该结果交给请求完成回调；失败时直接回调错误码。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0510b4c、0xc0510b3a） kallsyms authenc\_esn\_geniv\_ahash\_done。0xc0510b4c 的 bx r3 前经 0xc0510b42 ldr r3, \[r4, #8\]，目标从运行时内存装载；0xc0510b3a 的 bx r3 前经 0xc0510b32 ldr r3, \[r4, #8\]，目标从运行时内存装载；各处目标均依赖运行条件，非静态跳转。 |
+| [0xc0510b50](0xc0510b50.c) | `authenc_esn_verify_ahash_done` | ESN 认证摘要完成回调：摘要成功后调用 crypto\_authenc\_esn\_decrypt\_tail 执行标签比较与解密，返回 -EINPROGRESS 时保持等待，否则调用请求完成回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0510b68） kallsyms authenc\_esn\_verify\_ahash\_done。0xc0510b68 的 bx r3 前经 0xc0510b5e ldr r3, \[r4, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0510b74](0xc0510b74.c) | `lzo_exit` | 将调用转交给 kvfree。 | 已注释 | — |
 | [0xc0510b7c](0xc0510b7c.c) | `lzo_init` | LZO 压缩初始化：优先从 kmem\_cache 分配 0x4000 字节工作区，失败改用 vmalloc，均失败返回 -ENOMEM，成功保存到上下文 +0x40。 | 已确认（静态）、重点复核 | — |
 | [0xc0510bb4](0xc0510bb4.c) | `lzo_decompress` | LZO 解压：以调用者传入的输出长度上限调用 lzo1x\_decompress\_safe 安全解压，成功则回写实际输出长度并返回 0，失败返回 -EINVAL。 | 已确认（静态）、重点复核 | — |
@@ -7894,7 +7894,7 @@
 | [0xc0517dac](0xc0517dac.c) | `bio_reset` | 复位 bio 供复用：先解除任务/cgroup 关联，清零主体字段，保留 bi\_flags 的高位（如对象池标记），并恢复引用/剩余计数为 1。 | 已确认（静态）、重点复核 | — |
 | [0xc0517dcc](0xc0517dcc.c) | `bio_free` | 释放 bio 结构：无 bioset 时直接 kfree；有 bioset 时先按池索引释放 bvec 数组，再把 bio 头部归还对应 mempool。 | 已确认（静态）、重点复核 | — |
 | [0xc0517dfc](0xc0517dfc.c) | `bio_put` | 递减 bio 引用计数并在最后一个引用时释放：带 BIO\_REFFED 标志时原子递减 bi\_remaining（或引用计数），未带标志直接释放，计数归零调用 bio\_free。 | 已确认（静态）、重点复核 | — |
-| [0xc0517e30](0xc0517e30.c) | `bio_endio` | 完成 bio 并向上层传递状态：若带 BIO\_CHAIN 标志先递减链计数、归零时清标志；随后调用 bi\_end\_io 回调，或针对 bio\_chain\_endio 沿父链逐级合并状态并释放当前 bio。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0517e8e） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0517e30](0xc0517e30.c) | `bio_endio` | 完成 bio 并向上层传递状态：若带 BIO\_CHAIN 标志先递减链计数、归零时清标志；随后调用 bi\_end\_io 回调，或针对 bio\_chain\_endio 沿父链逐级合并状态并释放当前 bio。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0517e8e） kallsyms bio\_endio。0xc0517e8e 的 bx r3 前经 0xc0517e6c ldr r3, \[r0, #0x40\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0517e90](0xc0517e90.c) | `bio_chain_endio` | 链式子 bio 的完成回调：把子 bio 的状态传给父 bio（父状态为空时），释放子 bio，再调用父 bio 的 bio\_endio 推进链式完成。 | 已确认（静态）、重点复核 | — |
 | [0xc0517eac](0xc0517eac.c) | `bio_uncopy_user` | 结束拷贝式用户 bio：读方向把 bvec 页内容通过 copy\_page\_to\_iter 复制回用户 iovec，失败返回 -EFAULT；随后释放所有临时页、私有 map\_data 和 bio 引用。 | 已确认（静态）、重点复核 | — |
 | [0xc0517f7c](0xc0517f7c.c) | `bio_copy_user_iov` | 创建拷贝式用户缓冲 bio：统计 iovec 跨越的页数、保存迭代器副本并分配页，逐页把用户数据复制进页中，绑定到 bio 并设置 uncopy 完成回调，分配或拷贝失败时回滚释放。 | 已确认（静态）、重点复核 | — |
@@ -7938,27 +7938,27 @@
 | [0xc05193a0](0xc05193a0.c) | `elv_dispatch_sort` | 按调度顺序把请求插入队列派发链表：先移出哈希并递减排序计数，从尾部向前寻找首个扇区边界合适的请求，在保持读写方向与顺序约束的位置插入。 | 已确认（静态）、重点复核 | — |
 | [0xc0519454](0xc0519454.c) | `elv_unregister_queue` | 注销队列的调度器 sysfs 对象：删除 iosched kobject、发送删除 uevent，并清除队列上的已注册标记。 | 已确认（静态）、重点复核 | — |
 | [0xc051947c](0xc051947c.c) | `elv_rb_del` | 把请求从调度器红黑树删除：若节点未在树中触发陷阱，否则调用 rb\_erase 并重新初始化节点为自环，便于请求复用时再次插入。 | 已确认（静态）、重点复核 | — |
-| [0xc0519498](0xc0519498.c) | `elv_merge` | 尝试合并 bio：先判断队列禁止合并标志，再检查 bio 与 last\_merge 的可合并性并调用 blk\_try\_merge；失败时查哈希表寻找相同扇区的请求并再次校验，最后调用调度器的请求合并回调返回合并类型。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05194f6） .text Thumb，入口 ldr.w r3, \[r0, #0x204\]。核对间接跳转目标及返回寄存器 |
+| [0xc0519498](0xc0519498.c) | `elv_merge` | 尝试合并 bio：先判断队列禁止合并标志，再检查 bio 与 last\_merge 的可合并性并调用 blk\_try\_merge；失败时查哈希表寻找相同扇区的请求并再次校验，最后调用调度器的请求合并回调返回合并类型。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05194f6） kallsyms elv\_merge。0xc05194f6 的 bx r3 前经 0xc05194e8 ldr r3, \[r3, #4\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc051951c](0xc051951c.c) | `elv_merged_request` | 通知调度器请求已吸收 bio：调用调度器的 merged\_request 回调，若合并类型为哈希合并则重定位请求哈希并更新 last\_merge，否则只更新 last\_merge。 | 已确认（静态）、重点复核 | — |
 | [0xc0519544](0xc0519544.c) | `elv_merge_requests` | 合并两个队列请求时维护调度器状态：调用调度器的 merge\_requests 回调，更新 last\_merge 并重定位哈希；被合并请求若做过哈希还要摘除哈希项并递减排序计数。 | 已确认（静态）、重点复核 | — |
-| [0xc0519580](0xc0519580.c) | `elv_bio_merged` | 透传通知调度器 bio 已合并：读取调度器类型的 bio\_merged 回调，存在时限址调用，不维护额外状态。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0519588） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0xc0519580](0xc0519580.c) | `elv_bio_merged` | 透传通知调度器 bio 已合并：读取调度器类型的 bio\_merged 回调，存在时限址调用，不维护额外状态。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0519588） kallsyms elv\_bio\_merged。0xc0519588 的 bx r3 前经 0xc0519584 ldr r3, \[r3, #0x18\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc051958c](0xc051958c.c) | `elv_drain_elevator` | 排空调度器内部队列：循环调用调度器的 request 取出回调直到返回空，若排序队列仍有残留则递增告警计数并打印调度器名称。 | 已确认（静态）、重点复核 | — |
-| [0xc05195d4](0xc05195d4.c) | `__elv_add_request` | 向请求队列插入请求的共同路径：处理 runtime PM 挂起通知，设置 req-&gt;q，按插入类型分支把请求挂到派发链表、插入 flush 请求、尝试与队列尾部请求合并，或交给调度器回调入队并更新哈希/last\_merge，随后按需运行队列。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0519742） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc05195d4](0xc05195d4.c) | `__elv_add_request` | 向请求队列插入请求的共同路径：处理 runtime PM 挂起通知，设置 req-&gt;q，按插入类型分支把请求挂到派发链表、插入 flush 请求、尝试与队列尾部请求合并，或交给调度器回调入队并更新哈希/last\_merge，随后按需运行队列。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0519742） kallsyms \_\_elv\_add\_request。0xc0519732 ldr r3,\[r5,#0xc\]；0xc0519738 ldr r3,\[r3\]；0xc051973a ldr r3,\[r3,#0x20\] 取调度器回调，0xc051973e pop.w {r4,r5,r6,r7,lr} 后 0xc0519742 bx r3。目标由运行时调度器结构中的回调指针决定，依赖运行条件。 |
 | [0xc05197a0](0xc05197a0.c) | `elv_requeue_request` | 把已取出的请求重新放回队列：从当前派发上下文调整后调用 \_\_elv\_add\_request，以 requeue 类型重新加入调度器并恢复队列计数。 | 已确认（静态）、重点复核 | — |
 | [0xc0519830](0xc0519830.c) | `elv_add_request` | 调用 disableIRQinterrupts 关闭 IRQ 中断。 | 已注释 | — |
-| [0xc0519844](0xc0519844.c) | `elv_latter_request` | 查询请求在调度器中的后继：调用队列当前调度器类型的 latter\_request 回调并返回结果，无回调时返回空。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc051984c） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
-| [0xc0519854](0xc0519854.c) | `elv_former_request` | 查询请求在调度器中的前驱：调用队列当前调度器类型的 former\_request 回调并返回结果，无回调时返回空。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc051985c） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
-| [0xc0519864](0xc0519864.c) | `elv_set_request` | 为新请求调用调度器 set\_request 回调，允许调度器初始化请求私有数据并返回处理结果；无回调时返回空。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0519872） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc051987c](0xc051987c.c) | `elv_put_request` | 请求释放时调用调度器 put\_request 回调，清理调度器为该请求保存的私有数据；无回调时直接返回。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0519886） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
-| [0xc051988c](0xc051988c.c) | `elv_may_queue` | 询问调度器当前请求是否允许使用预留资源：调用 may\_queue 回调并返回其判断，无回调时返回非零允许。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0519894） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
-| [0xc051989c](0xc051989c.c) | `elv_completed_request` | 处理调度器请求完成：当请求已开始且完成计数有效时递减对应队列未完成数，并在请求标记需要回调时调用调度器的 completed\_req 回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05198e8） .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
+| [0xc0519844](0xc0519844.c) | `elv_latter_request` | 查询请求在调度器中的后继：调用队列当前调度器类型的 latter\_request 回调并返回结果，无回调时返回空。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc051984c） kallsyms elv\_latter\_request。0xc051984c 的 bx r3 前经 0xc0519848 ldr r3, \[r3, #0x34\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0519854](0xc0519854.c) | `elv_former_request` | 查询请求在调度器中的前驱：调用队列当前调度器类型的 former\_request 回调并返回结果，无回调时返回空。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc051985c） kallsyms elv\_former\_request。0xc051985c 的 bx r3 前经 0xc0519858 ldr r3, \[r3, #0x30\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0519864](0xc0519864.c) | `elv_set_request` | 为新请求调用调度器 set\_request 回调，允许调度器初始化请求私有数据并返回处理结果；无回调时返回空。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0519872） kallsyms elv\_set\_request。0xc0519872 的 bx ip 前经 0xc051986a ldr r4, \[r4, #0x40\]；0xc051986e mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc051987c](0xc051987c.c) | `elv_put_request` | 请求释放时调用调度器 put\_request 回调，清理调度器为该请求保存的私有数据；无回调时直接返回。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0519886） kallsyms elv\_put\_request。0xc0519886 的 bx r3 前经 0xc0519882 ldr r3, \[r3, #0x44\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc051988c](0xc051988c.c) | `elv_may_queue` | 询问调度器当前请求是否允许使用预留资源：调用 may\_queue 回调并返回其判断，无回调时返回非零允许。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0519894） kallsyms elv\_may\_queue。0xc0519894 的 bx r3 前经 0xc0519890 ldr r3, \[r3, #0x48\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc051989c](0xc051989c.c) | `elv_completed_request` | 处理调度器请求完成：当请求已开始且完成计数有效时递减对应队列未完成数，并在请求标记需要回调时调用调度器的 completed\_req 回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05198e8） kallsyms elv\_completed\_request。0xc05198e8 的 bx r3 前经 0xc05198e0 ldr r3, \[r3, #0x2c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05198ec](0xc05198ec.c) | `elv_iosched_store` | 处理调度器 sysfs 的写操作：把用户写入的调度器名称交给 \_\_elevator\_change 切换，失败时打印日志并返回错误码。 | 已确认（静态）、重点复核 | — |
 | [0xc0519914](0xc0519914.c) | `elv_iosched_show` | 生成调度器 sysfs 的读内容：没有调度器时输出 none，否则遍历全局调度器链表，把当前项用方括号标出、其余按空格分隔，末尾追加换行并返回长度。 | 已确认（静态）、重点复核 | — |
 | [0xc05199c8](0xc05199c8.c) | `blk_get_backing_dev_info` | 返回表达式 \*(int \*)(\*(int \*)(param\_1 + 0x48) + 0x20c) + 200 的值。 | 已注释 | — |
 | [0xc05199d4](0xc05199d4.c) | `__blk_run_queue_uncond` | 检查队列未处于冻结状态时递增队列运行计数，调用队列注册的 request\_fn 直接发起一次底层派发，返回后递减计数。 | 已确认（静态）、重点复核 | — |
 | [0xc05199fc](0xc05199fc.c) | `blk_add_request_payload` | 为克隆或复用的请求挂接临时 payload bio，填写单段 bvec 的页、页内偏移和长度，并同步更新请求的字节数与段数。 | 已确认（静态）、重点复核 | — |
-| [0xc0519a24](0xc0519a24.c) | `blk_unprep_request` | 清除请求上的预准备标志，并在队列提供 unprep\_rq\_fn 回调时调用它，撤销底层驱动为请求保存的私有准备状态。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0519a34） .text Thumb，入口 mov r1, r0。核对间接跳转目标及返回寄存器 |
-| [0xc0519a38](0xc0519a38.c) | `blk_lld_busy` | 查询底层驱动的忙碌状态：队列安装 lld\_busy\_fn 时返回该回调结果，否则返回 0 表示驱动空闲。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0519a3c） .text Thumb，入口 ldr r3, \[r0, #0x68\]。核对间接跳转目标及返回寄存器 |
+| [0xc0519a24](0xc0519a24.c) | `blk_unprep_request` | 清除请求上的预准备标志，并在队列提供 unprep\_rq\_fn 回调时调用它，撤销底层驱动为请求保存的私有准备状态。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0519a34） kallsyms blk\_unprep\_request。0xc0519a34 的 bx r3 前经 0xc0519a30 ldr r3, \[r0, #0x58\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0519a38](0xc0519a38.c) | `blk_lld_busy` | 查询底层驱动的忙碌状态：队列安装 lld\_busy\_fn 时返回该回调结果，否则返回 0 表示驱动空闲。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0519a3c） kallsyms blk\_lld\_busy。0xc0519a3c 的 bx r3 前经 0xc0519a38 ldr r3, \[r0, #0x68\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0519a44](0xc0519a44.c) | `blk_start_plug` | 为当前任务启用块层 plug：在当前任务尚无 plug 时初始化同步、异步和回调请求链表，并把 plug 指针挂到 task\_struct。 | 已确认（静态）、重点复核 | — |
 | [0xc0519a70](0xc0519a70.c) | `blk_pre_runtime_suspend` | 在队列进入运行时挂起前检查设备电源状态与挂起深度，设备仍忙时返回 -EBUSY 并同步 power 状态，否则把队列 rpm\_status 标为挂起中。 | 已确认（静态）、重点复核 | — |
 | [0xc0519aa4](0xc0519aa4.c) | `blk_post_runtime_suspend` | 在运行时挂起流程完成后更新队列 rpm\_status：成功标记为 SUSPENDED，失败恢复 ACTIVE 并记录设备运行时错误码。 | 已确认（静态）、重点复核 | — |
@@ -8026,7 +8026,7 @@
 | [0xc051b704](0xc051b704.c) | `blk_update_request` | 推进请求部分完成进度：记录错误、更新统计，循环 finished bio 并完成整块 bio，按完成字节减少 data\_len、前移扇区号并更新请求标志，最后重算段数并返回是否还有数据。 | 已确认（静态）、重点复核 | — |
 | [0xc051b938](0xc051b938.c) | `blk_update_bidi_request` | 更新双向请求：先推进数据方向请求的完成字节，再处理可选的 bidi 请求，二者全部完成后调用块层完成流程并补充磁盘随机性。 | 已确认（静态）、重点复核 | — |
 | [0xc051b978](0xc051b978.c) | `blk_account_io_done` | 结束请求的 I/O 统计：按耗时累加读写服务计数，更新分区分组 round 统计，递减磁盘及分区的 in\_flight 计数并释放 disk stats 引用。 | 已确认（静态）、重点复核 | — |
-| [0xc051baa8](0xc051baa8.c) | `blk_finish_request` | 请求最终收尾：结束标签、执行笔记本磁盘回调、删除定时器与 unprep 准备，完成 I/O 统计后调用驱动 end\_io 或释放请求。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc051bb02） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc051baa8](0xc051baa8.c) | `blk_finish_request` | 请求最终收尾：结束标签、执行笔记本磁盘回调、删除定时器与 unprep 准备，完成 I/O 统计后调用驱动 end\_io 或释放请求。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc051bb02） kallsyms blk\_finish\_request。0xc051bb02 的 bx r3 前经 0xc051baf4 ldr.w r3, \[r4, #0xdc\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc051bb3c](0xc051bb3c.c) | `blk_end_bidi_request` | 结束双向请求的指定字节数：关中断后更新数据请求和 bidi 请求，若全部完成则执行 blk\_finish\_request，返回尚未完成的字节数。 | 已确认（静态）、重点复核 | — |
 | [0xc051bb60](0xc051bb60.c) | `blk_end_request` | 将调用转交给 blk\_end\_bidi\_request，不传入参数。 | 已注释 | — |
 | [0xc051bb64](0xc051bb64.c) | `blk_end_request_cur` | 按当前 bio 的剩余长度结束请求的一部分，并转交 blk\_end\_bidi\_request 处理，返回剩余字节数。 | 已确认（静态）、重点复核 | — |
@@ -8205,7 +8205,7 @@
 | [0xc0520470](0xc0520470.c) | `blkdev_issue_discard` | 块设备 discard 上层封装：blk\_start\_plug 后调用 \_\_blkdev\_issue\_discard 生成 bio 链，submit\_bio\_wait 等待完成并 bio\_put，最后 blk\_finish\_plug 合并请求。 | 已确认（静态）、重点复核 | — |
 | [0xc05204d8](0xc05204d8.c) | `blkdev_issue_write_same` | 构造 write\_same 请求的 bio 链：校验对齐与设备能力，按上限拆分区间，循环 next\_bio 设置操作类型 WRITE\_SAME、源页和长度，最后同步等待完成。 | 已确认（静态）、重点复核 | — |
 | [0xc05205cc](0xc05205cc.c) | `blkdev_issue_zeroout` | 对块设备区间写零：按标志优先尝试 discard、再尝试 write\_same，若都不适用则用零页构造 bio 链循环提交并等待完成。 | 已确认（静态）、重点复核 | — |
-| [0xc0520714](0xc0520714.c) | `__blk_mq_end_request` | 结束 mq 请求：调用 blk\_account\_io\_done 记录 IO 完成，有 rq-&gt;end\_io 回调时交给回调，否则调用 blk\_mq\_free\_request 释放请求。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc052072c） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0520714](0xc0520714.c) | `__blk_mq_end_request` | 结束 mq 请求：调用 blk\_account\_io\_done 记录 IO 完成，有 rq-&gt;end\_io 回调时交给回调，否则调用 blk\_mq\_free\_request 释放请求。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc052072c） kallsyms \_\_blk\_mq\_end\_request。0xc052072c 的 bx r3 前经 0xc052071e ldr.w r3, \[r4, #0xdc\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0520744](0xc0520744.c) | `blk_mq_request_started` | 返回表达式 (\*(uint \*)(param\_1 + 0x30) &amp; 3) &gt;&gt; 1 的值。 | 已注释 | — |
 | [0xc052074c](0xc052074c.c) | `blk_mq_freeze_queue_wait` | 冻结队列后等待所有在途请求排空：在队列的 mq\_freeze\_wq 等待队列上以 TASK\_UNINTERRUPTIBLE 睡眠直到完成计数归零。 | 已确认（静态）、重点复核 | — |
 | [0xc052079c](0xc052079c.c) | `blk_mq_can_queue` | 将调用转交给 blk\_mq\_has\_free\_tags。 | 已注释 | — |
@@ -8237,11 +8237,11 @@
 | [0xc0521250](0xc0521250.c) | `blk_mq_alloc_request` | 对外分配 mq 请求接口：blk\_queue\_enter 获取队列活跃引用，设置当前 CPU 的 hctx/ctx 后调用 \_\_blk\_mq\_alloc\_request，失败时 blk\_queue\_exit 并返回 -ENOMEM。 | 已确认（静态）、重点复核 | — |
 | [0xc05212bc](0xc05212bc.c) | `blk_mq_alloc_request_hctx` | 在指定 hw\_ctx 上分配 mq 请求：获取队列引用并校验 hctx 编号/在线状态，调用 \_\_blk\_mq\_alloc\_request，失败释放队列引用。 | 已确认（静态）、重点复核 | — |
 | [0xc052135c](0xc052135c.c) | `blk_mq_requeue_request.part.0` | 仅包含 software\_udf 陷阱调用的不可达桩函数（blk\_mq\_requeue\_request 的分裂片段），用于处理非法重排队状态。 | 已确认（静态）、重点复核 | — |
-| [0xc0521360](0xc0521360.c) | `blk_mq_end_request` | 完成 mq 请求：用 blk\_update\_request 处理已传字节，记录 blk\_account\_io\_done，再交给 rq-&gt;end\_io 回调或 blk\_mq\_free\_request 释放。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0521382） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0521360](0xc0521360.c) | `blk_mq_end_request` | 完成 mq 请求：用 blk\_update\_request 处理已传字节，记录 blk\_account\_io\_done，再交给 rq-&gt;end\_io 回调或 blk\_mq\_free\_request 释放。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0521382） kallsyms blk\_mq\_end\_request。0xc0521382 的 bx r3 前经 0xc0521374 ldr.w r3, \[r4, #0xdc\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05213a0](0xc05213a0.c) | `blk_mq_abort_requeue_list` | 中止 requeue\_list 中的所有请求：关中断摘下队列重排队链表，逐个以 -EIO 调用 blk\_mq\_end\_request 结束请求。 | 已确认（静态）、重点复核 | — |
 | [0xc0521404](0xc0521404.c) | `blk_mq_add_to_requeue_list` | 将请求加入队列的 requeue\_list：按 param\_2 选择头插或尾插并设置 REQ\_MQ\_INFLIGHT 类标志位，全程关中断；非法状态触发 software\_udf。 | 已确认（静态）、重点复核 | — |
 | [0xc0521458](0xc0521458.c) | `blk_mq_requeue_request` | 重新排队请求：调用 \_\_blk\_mq\_requeue\_request 清理状态，确认请求未处于活动状态后加入队列的 requeue\_list。 | 已确认（静态）、重点复核 | — |
-| [0xc0521474](0xc0521474.c) | `__blk_mq_complete_request` | mq 请求软中断完成路径：队列存在 softirq\_done\_fn 时按标志调用该回调，否则以 rq-&gt;errors 调用 blk\_mq\_end\_request 直接结束请求。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0521490） .text Thumb，入口 ldr r2, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
+| [0xc0521474](0xc0521474.c) | `__blk_mq_complete_request` | mq 请求软中断完成路径：队列存在 softirq\_done\_fn 时按标志调用该回调，否则以 rq-&gt;errors 调用 blk\_mq\_end\_request 直接结束请求。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0521490） kallsyms \_\_blk\_mq\_complete\_request。0xc0521490 的 bx r1 前经 0xc0521476 ldr r1, \[r2, #0x5c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc052149c](0xc052149c.c) | `blk_mq_complete_request` | 标记 mq 请求完成：关中断原子置 COMPLETE 位，保存错误码到 rq-&gt;errors，若首次完成则进入 \_\_blk\_mq\_complete\_request。 | 已确认（静态）、重点复核 | — |
 | [0xc05214c0](0xc05214c0.c) | `blk_mq_exit_hctx.constprop.0` | 销毁单个 mq 硬件队列上下文：注销 CPU hotplug 实例、释放 CPU 调度状态与 flush\_queue，清空 ctx\_map 并释放 hctx 内部分配结构。 | 已确认（静态）、重点复核 | — |
 | [0xc0521524](0xc0521524.c) | `blk_mq_realloc_hw_ctxs` | 调整队列的硬件队列上下文数组：按新 nr\_hw\_queues 分配/扩展 hctx，初始化定时器、sbitmap、flush queue、cpu hotplug 和 kobject，销毁多余 hctx。 | 已确认（静态）、重点复核 | — |
@@ -8329,7 +8329,7 @@
 | [0xc05234c8](0xc05234c8.c) | `put_ushort` | 把 16 位值写入用户空间地址，基于 \_\_put\_user\_2 实现并返回错误码。 | 已确认（静态）、重点复核 | — |
 | [0xc05234e4](0xc05234e4.c) | `put_int` | 把 32 位 int 值写入用户空间地址，基于 \_\_put\_user\_4 实现。 | 已确认（静态）、重点复核 | — |
 | [0xc0523500](0xc0523500.c) | `put_uint` | 把 32 位 uint 值写入用户空间地址，基于 \_\_put\_user\_4 实现。 | 已确认（静态）、重点复核 | — |
-| [0xc052351c](0xc052351c.c) | `__blkdev_driver_ioctl` | 调用块设备驱动 fops-&gt;ioctl 回调处理 ioctl，回调为空时返回 -ENOTTY（0xffffffe7），跳转表未完全还原。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc052352c） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc052351c](0xc052351c.c) | `__blkdev_driver_ioctl` | 调用块设备驱动 fops-&gt;ioctl 回调处理 ioctl，回调为空时返回 -ENOTTY（0xffffffe7），跳转表未完全还原。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc052352c） kallsyms \_\_blkdev\_driver\_ioctl。0xc052352c 的 bx ip 前经 0xc0523524 ldr r4, \[r4, #0xc\]；0xc0523528 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0523538](0xc0523538.c) | `__blkdev_reread_part` | 重新读取分区的核心函数：检查 CAP\_SYS\_ADMIN 后调用 rescan\_partitions 重新扫描设备分区表。 | 已确认（静态）、重点复核 | — |
 | [0xc0523578](0xc0523578.c) | `blkdev_reread_part` | 带锁重读分区表：获取 bd\_mutex 后调用 \_\_blkdev\_reread\_part，最后解锁并返回结果。 | 已确认（静态）、重点复核 | — |
 | [0xc0523598](0xc0523598.c) | `blkdev_pr_preempt` | 处理持久预留 preempt：检查 CAP\_SYS\_ADMIN，从用户复制 0x18 字节 pr\_preempt 参数，校验后调用块设备驱动的 pr\_preempt 回调。 | 已确认（静态）、重点复核 | — |
@@ -8339,7 +8339,7 @@
 | [0xc05241d0](0xc05241d0.c) | `disk_part_iter_init` | 初始化磁盘分区迭代器：保存 disk 与 flags，按是否遍历整盘/part0 设置起始索引。 | 已确认（静态）、重点复核 | — |
 | [0xc05241fc](0xc05241fc.c) | `disk_map_sector_rcu` | 在 RCU 读锁保护下按扇区号查找所属分区：遍历磁盘分区表区间，返回命中的 partition 指针（含 part0）。 | 已确认（静态）、重点复核 | — |
 | [0xc052428c](0xc052428c.c) | `exact_match` | 返回表达式 param\_3 + 0x70 的值。 | 已注释 | — |
-| [0xc0524294](0xc0524294.c) | `block_devnode` | 块设备 class 的 devnode 回调：调用 disk-&gt;fops-&gt;devnode 生成设备节点名，回调为空返回 NULL。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc052429c） .text Thumb，入口 ldr r3, \[r0, #-0x3c\]。核对间接跳转目标及返回寄存器 |
+| [0xc0524294](0xc0524294.c) | `block_devnode` | 块设备 class 的 devnode 回调：调用 disk-&gt;fops-&gt;devnode 生成设备节点名，回调为空返回 NULL。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc052429c） kallsyms block\_devnode。0xc052429c 的 bx r3 前经 0xc0524294 ldr r3, \[r0, #-0x3c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05242a4](0xc05242a4.c) | `set_device_ro` | 设置 device\_ro。 | 已注释 | — |
 | [0xc05242ac](0xc05242ac.c) | `bdev_read_only` | 返回块设备的只读标志（bdev-&gt;bd\_read\_only）。 | 已确认（静态）、重点复核 | — |
 | [0xc05242b8](0xc05242b8.c) | `disk_get_part` | 按分区号获取分区的 block\_device：在 RCU 下查表并对命中的分区 get\_device，返回分区设备指针。 | 已确认（静态）、重点复核 | — |
@@ -8541,7 +8541,7 @@
 | [0xc052ba18](0xc052ba18.c) | `__ashrdi3` | 64 位有符号整数算术右移辅助例程：按移位量右移并保留符号位。 | 已确认（静态）、重点复核 | — |
 | [0xc052ba34](0xc052ba34.c) | `__bswapsi2` | 32 位字节序翻转辅助例程：返回按字节反转后的 32 位值。 | 已确认（静态）、重点复核 | — |
 | [0xc052ba38](0xc052ba38.c) | `__bswapdi2` | 64 位字节序翻转辅助例程：返回按字节反转后的 64 位值。 | 已确认（静态）、重点复核 | — |
-| [0xc052ba40](0xc052ba40.c) | `call_with_stack` | 切换栈调用辅助：把栈指针切到给定临时栈后调用目标函数并传入参数，返回后恢复（ARM 汇编辅助）。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc052ba52） .text Thumb，入口 str sp, \[r2, #-0x4\]!。核对间接跳转目标及返回寄存器 |
+| [0xc052ba40](0xc052ba40.c) | `call_with_stack` | 切换栈调用辅助：把栈指针切到给定临时栈后调用目标函数并传入参数，返回后恢复（ARM 汇编辅助）。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc052ba52） kallsyms call\_with\_stack。0xc052ba48 mov sp,r2 切换栈，0xc052ba4a mov r2,r0 把入口函数指针复制到 r2，0xc052ba4e addw lr,pc,#5 设置返回点，0xc052ba52 mov pc,r2 尾跳调用者传入的函数；目标依赖调用参数，属运行条件分支。 |
 | [0xc052ba60](0xc052ba60.c) | `_change_bit` | 原子翻转位图中的指定位：基于 ARM ldrex/strex 独占访问实现。 | 已确认（静态）、重点复核 | — |
 | [0xc052ba90](0xc052ba90.c) | `arm_clear_user` | 向用户空间地址清零指定字节数：按 4 字节/1 字节块清零，返回未能清零的剩余字节数。 | 已确认（静态）、重点复核 | — |
 | [0xc052bb08](0xc052bb08.c) | `_clear_bit` | 原子清零位图中的指定位：基于 ARM 独占访问循环实现。 | 已确认（静态）、重点复核 | — |
@@ -8667,8 +8667,8 @@
 | [0xc052f6e0](0xc052f6e0.c) | `int_sqrt` | 整数平方根，使用逐位逼近算法返回 floor(sqrt(x)) | 已确认（静态）、重点复核 | — |
 | [0xc052f714](0xc052f714.c) | `ioremap_page_range` | 建立一段内核虚拟地址到物理地址的 ioremap 页表映射，并同步缓存 | 已确认（静态）、重点复核 | — |
 | [0xc052f820](0xc052f820.c) | `current_is_single_threaded` | 判断当前进程是否只有一个线程（未被多线程共享地址空间） | 已确认（静态）、重点复核 | — |
-| [0xc052f8b0](0xc052f8b0.c) | `kobj_attr_show` | sysfs 属性读取包装：调用 kobj\_attribute 的 show 回调 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc052f8b4） .text Thumb，入口 ldr r3, \[r1, #8\]。核对间接跳转目标及返回寄存器 |
-| [0xc052f8bc](0xc052f8bc.c) | `kobj_attr_store` | sysfs 属性写入包装：调用 kobj\_attribute 的 store 回调 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc052f8c6） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc052f8b0](0xc052f8b0.c) | `kobj_attr_show` | sysfs 属性读取包装：调用 kobj\_attribute 的 show 回调 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc052f8b4） kallsyms kobj\_attr\_show。0xc052f8b4 的 bx r3 前经 0xc052f8b0 ldr r3, \[r1, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc052f8bc](0xc052f8bc.c) | `kobj_attr_store` | sysfs 属性写入包装：调用 kobj\_attribute 的 store 回调 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc052f8c6） kallsyms kobj\_attr\_store。0xc052f8c6 的 bx ip 前经 0xc052f8be ldr r4, \[r1, #0xc\]；0xc052f8c2 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc052f8d0](0xc052f8d0.c) | `kobject_get_path` | 构造 kobject 的完整路径字符串（沿 parent 拼接 kset 名称） | 已确认（静态）、重点复核 | — |
 | [0xc052f93c](0xc052f93c.c) | `kobject_init` | 初始化 kobject：设置 ktype、kref=1、entry 链表并检查参数 | 已确认（静态）、重点复核 | — |
 | [0xc052f9a8](0xc052f9a8.c) | `dynamic_kobj_release` | 动态创建的 kobject 的释放回调，释放其结构与名称内存 | 已确认（静态）、重点复核 | — |
@@ -8680,7 +8680,7 @@
 | [0xc052fad8](0xc052fad8.c) | `kobject_del` | 对外接口：删除 kobject 的 sysfs 目录与关联节点 | 已确认（静态）、重点复核 | — |
 | [0xc052fae0](0xc052fae0.c) | `kobject_put` | 释放 kobject 引用，计数归零时发送 uevent、移除 sysfs 并调用 release 回调 | 已确认（静态）、重点复核 | — |
 | [0xc052fb74](0xc052fb74.c) | `kset_unregister` | 注销 kset：删除其 sysfs 目录并释放核心引用 | 已确认（静态）、重点复核 | — |
-| [0xc052fb90](0xc052fb90.c) | `kobject_namespace` | 返回 kobject 所属的 namespace 标记（调用 ktype 的 namespace 回调） | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc052fbb2） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc052fb90](0xc052fb90.c) | `kobject_namespace` | 返回 kobject 所属的 namespace 标记（调用 ktype 的 namespace 回调） | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc052fbb2） kallsyms kobject\_namespace。0xc052fbb2 的 bx r3 前经 0xc052fbb0 ldr r3, \[r3, #0x10\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc052fbb8](0xc052fbb8.c) | `kobject_add_internal` | 把 kobject 注册进内核对象体系：插父链表、创建 sysfs 目录与属性文件 | 已确认（静态）、重点复核 | — |
 | [0xc052fd94](0xc052fd94.c) | `kset_register` | 注册 kset：初始化 kobject 并添加到父 kset 后发送 uevent | 已确认（静态）、重点复核 | — |
 | [0xc052fddc](0xc052fddc.c) | `kobject_rename` | 重命名 kobject 的 sysfs 目录并广播带旧路径的 uevent | 已确认（静态）、重点复核 | — |
@@ -8695,8 +8695,8 @@
 | [0xc053016c](0xc053016c.c) | `kset_init` | 初始化 kset：清零对象、设置 ktype 与链表头 | 已确认（静态）、重点复核 | — |
 | [0xc0530194](0xc0530194.c) | `kobj_ns_type_register` | 注册一种 kobject namespace 类型并返回其索引 | 已确认（静态）、重点复核 | — |
 | [0xc05301b8](0xc05301b8.c) | `kobj_ns_type_registered` | 检查指定 kobject namespace 类型是否已注册 | 已确认（静态）、重点复核 | — |
-| [0xc05301d4](0xc05301d4.c) | `kobj_child_ns_ops` | 获取子对象所属 kobject namespace 的操作表 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05301de） .text Thumb，入口 cbz r0, #0xc05301e0。核对间接跳转目标及返回寄存器 |
-| [0xc05301e4](0xc05301e4.c) | `kobj_ns_ops` | 返回指定 namespace 类型对应的操作表 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05301f0） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0xc05301d4](0xc05301d4.c) | `kobj_child_ns_ops` | 获取子对象所属 kobject namespace 的操作表 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05301de） kallsyms kobj\_child\_ns\_ops。0xc05301de 的 bx r3 前经 0xc05301da ldr r3, \[r3, #0xc\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05301e4](0xc05301e4.c) | `kobj_ns_ops` | 返回指定 namespace 类型对应的操作表 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05301f0） kallsyms kobj\_ns\_ops。0xc05301f0 的 bx r3 前经 0xc05301ec ldr r3, \[r3, #0xc\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05301f8](0xc05301f8.c) | `kobj_ns_current_may_mount` | 判断当前进程是否有权挂载该 kobject namespace | 已确认（静态）、重点复核 | — |
 | [0xc0530214](0xc0530214.c) | `kobj_ns_grab_current` | 获取当前任务所在 kobject namespace 并增加其引用 | 已确认（静态）、重点复核 | — |
 | [0xc0530230](0xc0530230.c) | `kobj_ns_netlink` | 按 netlink 协议与类型查找可用的 kobject namespace | 已确认（静态）、重点复核 | — |
@@ -8744,10 +8744,10 @@
 | [0xc0531f2c](0xc0531f2c.c) | `radix_tree_delete` | 将调用转交给 radix\_tree\_delete\_item。 | 已注释 | — |
 | [0xc0531f34](0xc0531f34.c) | `radix_tree_clear_tags` | 清除 radix 树某节点的所有 tag 标记 | 已确认（静态）、重点复核 | — |
 | [0xc0531f60](0xc0531f60.c) | `___ratelimit` | 限速打印接口：按时间间隔与突发计数决定是否输出日志 | 已确认（静态）、重点复核 | — |
-| [0xc0531fe8](0xc0531fe8.c) | `__rb_erase_color` | 红黑树删除后的颜色修复：通过旋转与重着色恢复平衡 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0532110） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0531fe8](0xc0531fe8.c) | `__rb_erase_color` | 红黑树删除后的颜色修复：通过旋转与重着色恢复平衡 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0532110） kallsyms \_\_rb\_erase\_color。0xc0532110 的 bx r3 前经 0xc0531ff2 mov r7, r2；0xc0532108 mov r3, r7，目标寄存器最终由调用上下文（函数参数/调用方）提供，无静态地址定义，依赖运行条件，非静态跳转。 |
 | [0xc0532154](0xc0532154.c) | `rb_insert_color` | 红黑树插入后的颜色修复：旋转并重着色直到满足红黑性质 | 已确认（静态）、重点复核 | — |
 | [0xc0532218](0xc0532218.c) | `rb_erase` | 从红黑树删除节点并重接子树，随后执行颜色修复 | 已确认（静态）、重点复核 | — |
-| [0xc0532430](0xc0532430.c) | `__rb_insert_augmented` | 带 augmented 回调的红黑树插入修复，旋转时回调更新子树信息 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc053248c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0532430](0xc0532430.c) | `__rb_insert_augmented` | 带 augmented 回调的红黑树插入修复，旋转时回调更新子树信息 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc053248c） kallsyms \_\_rb\_insert\_augmented。0xc053248c 的 bx r3 前经 0xc053243a mov r7, r2；0xc0532484 mov r3, r7，目标寄存器最终由调用上下文（函数参数/调用方）提供，无静态地址定义，依赖运行条件，非静态跳转。 |
 | [0xc0532504](0xc0532504.c) | `rb_first` | 返回红黑树中最左（最小）节点 | 已确认（静态）、重点复核 | — |
 | [0xc0532518](0xc0532518.c) | `rb_last` | 返回红黑树中最右（最大）节点 | 已确认（静态）、重点复核 | — |
 | [0xc053252c](0xc053252c.c) | `rb_replace_node` | 用新节点替换红黑树中的旧节点，继承父子关系与颜色 | 已确认（静态）、重点复核 | — |
@@ -9295,7 +9295,7 @@
 | [0xc05452b4](0xc05452b4.c) | `gic_irq_set_vcpu_affinity` | 设置 GIC 中断的 vCPU 亲和性标志：读取 irq\_data+0xc 指向的标志字，若其第二个字非 0 返回 -EINVAL；param\_2==0 清除位 0x100000，否则置位，返回 0。 | 已确认（静态）、重点复核 | — |
 | [0xc05452d8](0xc05452d8.c) | `gic_irq_domain_unmap` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xc05452dc](0xc05452dc.c) | `gic_irq_domain_translate` | 转译 GIC 中断域描述：校验参数类型为 5 且参数个数为 2，否则返回 -EINVAL；把第 1 个参数写入 \*param\_3（hwirq）、第 2 个写入 \*param\_4（中断类型），返回 0。 | 已确认（静态）、重点复核 | — |
-| [0xc0545304](0xc0545304.c) | `gic_handle_cascade_irq` | 处理级联 GIC 中断：先调用父中断 chip 的 ack/mask/eoi/unmask 回调，读取 GIC CPU 接口 +0xc 的中断确认寄存器（低 10 位），非 0x3ff 时经 irq\_find\_mapping 映射后 generic\_handle\_irq 分发，硬件号不在 0x20..0x3fc 范围时 handle\_bad\_irq，最后执行结束/解屏蔽回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0545364、0xc054534c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0545304](0xc0545304.c) | `gic_handle_cascade_irq` | 处理级联 GIC 中断：先调用父中断 chip 的 ack/mask/eoi/unmask 回调，读取 GIC CPU 接口 +0xc 的中断确认寄存器（低 10 位），非 0x3ff 时经 irq\_find\_mapping 映射后 generic\_handle\_irq 分发，硬件号不在 0x20..0x3fc 范围时 handle\_bad\_irq，最后执行结束/解屏蔽回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0545364、0xc054534c） kallsyms gic\_handle\_cascade\_irq。0xc0545364 的 bx r3 前经 0xc054535c ldr r3, \[r6, #0x24\]，目标从运行时内存装载；0xc054534c 的 bx r3 前经 0xc0545342 ldr r3, \[r6, #0x28\]，目标从运行时内存装载；各处目标均依赖运行条件，非静态跳转。 |
 | [0xc0545380](0xc0545380.c) | `gic_cpu_init` | 初始化 GIC CPU 接口：对主 GIC 扫描 ITARGETSR（+0x800..+0x81f）生成可用 CPU 位图保存到 DAT\_c0800b50；随后调用 gic\_cpu\_config 配置分发器/接口、设 GICC\_CTLR 为 0xf0、执行数据同步屏障，并向 CPU 接口控制寄存器写入（主 GIC 额外置位 0x200）返回 0。 | 已确认（静态）、重点复核 | — |
 | [0xc0545414](0xc0545414.c) | `gic_starting_cpu` | GIC CPU 启动回调：调用 gic\_cpu\_init(&amp;DAT\_c0800aac) 为当前 CPU 初始化主 GIC 接口，返回 0（NOTIFY\_OK）。 | 已确认（静态）、重点复核 | — |
 | [0xc0545428](0xc0545428.c) | `gic_set_type` | 设置 GIC 中断触发类型：hwirq&lt;0x10（SGI）直接返回 -EINVAL；hwirq&gt;0x1f（SPI）且类型不是 4 或 1 返回 -EINVAL；否则调用 gic\_configure\_irq 写 GICD\_ICFGR 并返回结果。 | 已确认（静态）、重点复核 | — |
@@ -9309,8 +9309,8 @@
 | [0xc05455f8](0xc05455f8.c) | `gic_set_kvm_info` | 登记 GIC 的 KVM 信息：若 \_DAT\_c0848110 已有值则调用 software\_udf(2) 触发异常，否则把传入的指针保存到 \_DAT\_c0848110。 | 已确认（静态）、重点复核 | — |
 | [0xc054560c](0xc054560c.c) | `gic_enable_quirks` | 按 GIC 硬件 quirks 位图启用对应修复：遍历 4 字条目表（名称、回调、匹配值、掩码），当 (mask &amp; quirks)==match 时调用回调(param\_3) 并 printk 条目名称，遇到空名称结束。 | 已确认（静态）、重点复核 | — |
 | [0xc054564c](0xc054564c.c) | `gic_configure_irq` | 配置 GIC 中断触发类型：关本地 IRQ 后读取 GICD\_ICFGR(+0xc00) 对应 2 位字段，类型高 2 位非零时清两位、低 2 位为 0 直接返回 0、否则置两位并写回；回读不生效时对 hwirq&lt;0x20 仅 printk、否则 warn\_slowpath\_null 并返回 -EINVAL；最后调用同步回调。 | 已确认（静态）、重点复核 | — |
-| [0xc05456d0](0xc05456d0.c) | `gic_dist_config` | 批量初始化 GIC 分发器：对 hwirq 0x20..count 清除 GICD\_ICFGR(+0xc00)，把 GICD\_IPRIORITYR(+0x400) 统一设为 0xa0a0a0a0，并把 ICENABLER(+0x180) 与 ICACTIVER(+0x380) 按 32 位一组写 0xffffffff，最后调用传入的同步回调；count&lt;=0x20 时仅调用回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0545726、0xc054571e） .text Thumb，入口 cmp r1, #0x20。核对间接跳转目标及返回寄存器 |
-| [0xc054572c](0xc054572c.c) | `gic_cpu_config` | 初始化 GIC CPU 接口寄存器：向 +0x380 写 0xffffffff、+0x180 写 0xffff0000、+0x100 写 0xffff，并把 +0x400 起 8 个寄存器设为 0xa0a0a0a0，最后调用传入的同步回调；回调为空直接返回。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0545760） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc05456d0](0xc05456d0.c) | `gic_dist_config` | 批量初始化 GIC 分发器：对 hwirq 0x20..count 清除 GICD\_ICFGR(+0xc00)，把 GICD\_IPRIORITYR(+0x400) 统一设为 0xa0a0a0a0，并把 ICENABLER(+0x180) 与 ICACTIVER(+0x380) 按 32 位一组写 0xffffffff，最后调用传入的同步回调；count&lt;=0x20 时仅调用回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0545726、0xc054571e） kallsyms gic\_dist\_config。0xc0545726 的 bx r2，目标寄存器由调用上下文（函数参数/调用方）提供，无静态地址定义；0xc054571e 的 bx r2，目标寄存器由调用上下文（函数参数/调用方）提供，无静态地址定义；各处目标均依赖运行条件，非静态跳转。 |
+| [0xc054572c](0xc054572c.c) | `gic_cpu_config` | 初始化 GIC CPU 接口寄存器：向 +0x380 写 0xffffffff、+0x180 写 0xffff0000、+0x100 写 0xffff，并把 +0x400 起 8 个寄存器设为 0xa0a0a0a0，最后调用传入的同步回调；回调为空直接返回。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0545760） kallsyms gic\_cpu\_config。0xc0545760 的 bx r1，目标寄存器由调用上下文（函数参数/调用方）提供，无静态地址定义，依赖运行条件，非静态跳转。 |
 | [0xc0545768](0xc0545768.c) | `devm_gpiod_match` | 返回表达式 \*param\_2 == \*param\_3 的值。 | 已注释 | — |
 | [0xc0545778](0xc0545778.c) | `devm_gpiod_match_array` | 返回表达式 \*param\_2 == \*param\_3 的值。 | 已注释 | — |
 | [0xc0545788](0xc0545788.c) | `devm_gpio_match` | 返回表达式 \*param\_2 == \*param\_3 的值。 | 已注释 | — |
@@ -9352,7 +9352,7 @@
 | [0xc0545f88](0xc0545f88.c) | `gpiodevice_release` | 释放 GPIO 设备结构：从全局 gpio\_chip 链表摘除节点，调用 ida\_simple\_remove(0xc0848114, 分配的 ID) 释放编号，依次 kfree 名称串、gpio\_desc 数组与芯片私有结构本身。 | 已确认（静态）、重点复核 | — |
 | [0xc0545fc8](0xc0545fc8.c) | `_gpio_set_open_drain_value` | 配置开漏输出的当前值：value==0 时调用 chip 回调（+0x20）驱动低电平，成功后置位 desc 方向标志（输出）；value!=0 时调用 +0x1c 回调（转为输入/高阻），成功后清除方向标志；回调返回负值时用 printk 打印 GPIO 编号、标签、函数名与错误码。 | 已确认（静态）、重点复核 | — |
 | [0xc0546058](0xc0546058.c) | `_gpio_set_open_source_value` | 配置开源源极输出（open source）的当前值：value==0 时调用 chip 回调（+0x1c）并清除 desc 方向标志；value!=0 时调用 +0x20 回调并置位方向标志（输出态）；回调返回负值时用 printk 打印 GPIO 编号、标签、函数名与错误码。 | 已确认（静态）、重点复核 | — |
-| [0xc05460ec](0xc05460ec.c) | `_gpiod_set_raw_value` | 设置 GPIO 原始输出值：根据 desc 标志位 0x80（开漏）转调 \_gpio\_set\_open\_drain\_value，位 0x100（开源）转调 \_gpio\_set\_open\_source\_value，否则直接调用 chip 的输出回调（+0x28）写电平。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc054610c） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc05460ec](0xc05460ec.c) | `_gpiod_set_raw_value` | 设置 GPIO 原始输出值：根据 desc 标志位 0x80（开漏）转调 \_gpio\_set\_open\_drain\_value，位 0x100（开源）转调 \_gpio\_set\_open\_source\_value，否则直接调用 chip 的输出回调（+0x28）写电平。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc054610c） kallsyms \_gpiod\_set\_raw\_value。0xc054610c 的 bx r3 前经 0xc0546108 ldr r3, \[r0, #0x28\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0546118](0xc0546118.c) | `gpiod_direction_input` | 把 GPIO 配置为输入：desc 为空返回 NULL；IS\_ERR 返回原错误并 printk；desc-&gt;chip 为空打印错误返回 -EINVAL；芯片已移除 dev\_warn 后返回 0；芯片缺少必要回调（+0x24 或 +0x1c 为空）时 printk 并返回 -EIO；否则调用 chip-&gt;direction\_input 回调（+0x1c），成功后清除 desc 的 IS\_OUT 标志位（bit1）。 | 已确认（静态）、重点复核 | — |
 | [0xc05461cc](0xc05461cc.c) | `_gpiod_direction_output_raw` | 把 GPIO 配置为原始输出：若 desc 标志位 9 置位则 printk 并返回 -EIO；开漏(bit7)/开源(bit8) 模式先调用芯片配置回调(+0x34) 设置模式并用返回值决定是否回退 gpiod\_direction\_input；普通模式调用 +0x34 后继续；随后检查芯片有 +0x28 与 +0x20 回调否则打印并返回 -EIO；调用 chip 输出回调（+0x20）写初始电平，成功置位 desc 的 IS\_OUT 标志并返回 0。 | 已确认（静态）、重点复核 | — |
 | [0xc05462d4](0xc05462d4.c) | `gpiod_get_value_cansleep` | 可睡眠地读取 GPIO 电平：desc 为空返回 0；IS\_ERR 返回原错误并 printk；desc-&gt;chip 为空打印返回 -EINVAL；芯片已移除 dev\_warn 返回 0；无 get 回调(+0x24) 返回 -EIO；调用回调读取后按 active-low 标志(bit6) 归一化为 0/1（置位时取反）。 | 已确认（静态）、重点复核 | — |
@@ -9382,7 +9382,7 @@
 | [0xc0546f9c](0xc0546f9c.c) | `gpio_to_desc` | 把全局 GPIO 编号转换为 gpio\_desc：关中断遍历 DAT\_c081d250 的 gpio\_chip 链表，若 gpio 落在某芯片 \[base, base+ngpio) 区间返回对应描述符指针（descs 数组 + (gpio-base)\*16）；未找到且编号 &gt;=0x200 时用 warn\_slowpath\_fmt 报告 "invalid GPIO %d"，返回 NULL。 | 已确认（静态）、重点复核 | — |
 | [0xc0547010](0xc0547010.c) | `gpiod_direction_output_raw` | 把 GPIO 设为原始输出（带合法性检查的包装）：desc 为空返回 NULL；IS\_ERR 返回原错误并 printk；desc-&gt;chip 为空打印并返回 -EINVAL；芯片已移除 dev\_warn 后返回 0；否则调用 \_gpiod\_direction\_output\_raw(desc, value) 并返回其结果。 | 已确认（静态）、重点复核 | — |
 | [0xc0547070](0xc0547070.c) | `gpiod_direction_output` | 配置 GPIO 为输出并设定逻辑电平：校验描述符与芯片，若为低有效则对电平取反，再调用 \_gpiod\_direction\_output\_raw 设置方向与初值。 | 已确认（静态）、重点复核 | — |
-| [0xc05470dc](0xc05470dc.c) | `gpiod_set_debounce` | 设置 GPIO 去抖时间：校验描述符与芯片，要求芯片实现 get(+0x28) 与 set\_debounce(+0x30) 回调并调用写入去抖值，未实现返回 -ENOTSUPP。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc054710a） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc05470dc](0xc05470dc.c) | `gpiod_set_debounce` | 设置 GPIO 去抖时间：校验描述符与芯片，要求芯片实现 get(+0x28) 与 set\_debounce(+0x30) 回调并调用写入去抖值，未实现返回 -ENOTSUPP。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc054710a） kallsyms gpiod\_set\_debounce。0xc054710a 的 bx r3 前经 0xc05470f6 ldr r3, \[r5, #0x30\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0547154](0xc0547154.c) | `gpiod_is_active_low` | 判断 GPIO 是否为低有效：校验描述符与芯片后返回 desc-&gt;flags 的第 6 位。 | 已确认（静态）、重点复核 | — |
 | [0xc05471b0](0xc05471b0.c) | `gpiod_cansleep` | 查询 GPIO 控制器能否在睡眠上下文操作：校验描述符与芯片后返回 chip 的 can\_sleep 字段。 | 已确认（静态）、重点复核 | — |
 | [0xc054720c](0xc054720c.c) | `gpiod_get_raw_value_cansleep` | 可睡眠上下文读取 GPIO 原始电平：校验描述符与芯片后调用 chip-&gt;get 回调，把非零结果归一为 1，失败返回负错误码。 | 已确认（静态）、重点复核 | — |
@@ -9478,11 +9478,11 @@
 | [0xc054a380](0xc054a380.c) | `fb_mmap` | 实现帧缓冲的 mmap：由 file-&gt;private\_data 取 fb\_info 并校验 fbops 存在；加 fb\_info-&gt;lock（+0x18）后若 fbops-&gt;fb\_mmap（+0x48）存在则调用它并返回；否则校验映射大小与 smem\_len（超限返回 -EINVAL），按需扣除偏移，设置 vma 保护为 uncached（vm\_get\_page\_prot &amp; \~0x3c \| 4）后调用 vm\_iomap\_memory 映射 smem 物理区域。 | 已确认（静态）、重点复核 | — |
 | [0xc054a438](0xc054a438.c) | `do_fb_ioctl` | 帧缓冲统一 ioctl 分发：0x4600 取 FBIOGET\_VSCREENINFO（拷贝 fb\_info-&gt;var 0xa0 字节到用户）；0x4601 FBIOPUT\_VSCREENINFO（拷入 var 后在 console\_lock 与 fb\_info-&gt;lock 下发起 fb\_set\_var）；0x4602 FBIOGET\_FSCREENINFO（拷贝 fix 0x44 字节）；0x4604/0x4605 取/设调色板（fb\_cmap\_to\_user/fb\_set\_user\_cmap）；0x4606 FBIOPAN\_DISPLAY；0x4611 FBIOBLANK；0x460f/0x4610 取/设控制台到 fb 映射（通知链事件 7/8）；其余命令在锁下转交 fbops-&gt;fb\_ioctl（+0x40）；用户拷贝失败返回 -EFAULT，fbops 为空返回 -ENODEV，0xc0484608 直接返回 -EINVAL。 | 已确认（静态）、重点复核 | — |
 | [0xc054a900](0xc054a900.c) | `fb_ioctl` | 帧缓冲 unlocked\_ioctl 入口：由 file-&gt;private\_data 校验其对应的 registered\_fb\[minor\] 非空且一致，条件满足则调用 do\_fb\_ioctl 分发各 FBIO 命令，否则返回 -ENODEV。 | 已确认（静态）、重点复核 | — |
-| [0xc054a934](0xc054a934.c) | `fb_write` | 实现帧缓冲 write：校验 fb\_info 与 screen\_base 非空（否则 -ENODEV），非阻塞标志(fb\_info+0x23c)置位时返回 -1；若 fbops-&gt;fb\_write（+0x10）存在则转交驱动回调；否则以 fb\_info-&gt;bufsize(+0x234，为 0 时用 screen\_size +0xd8) 为上限校验偏移与长度（越界返回 -EFBIG/-ENOSPC），按 4KB 分块 \_\_kmalloc 缓冲、调用 fbops-&gt;fb\_sync（+0x3c）、arm\_copy\_from\_user 从用户写入后 mmiocpy 到 screen\_base+offset，64 位递增 \*ppos 并累计已写字节，拷贝失败返回 -EFAULT，最后 kfree 并返回已写字节数或错误码。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc054a98c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
-| [0xc054aaf8](0xc054aaf8.c) | `fb_read` | 实现帧缓冲 read：校验 fb\_info 与 screen\_base 非空（否则 -ENODEV），非阻塞标志置位时返回 -1；若 fbops-&gt;fb\_read（+0xc）存在则转交驱动回调；否则以 +0x234（0 时用 screen\_size +0xd8）为上限裁剪读取长度、按 4KB 分块 \_\_kmalloc 缓冲、调用 fbops-&gt;fb\_sync(+0x3c)、mmiocpy 从显存拷贝再 arm\_copy\_to\_user 送回用户，累计并更新 64 位 \*ppos，最后 kfree 返回读取字节数或错误码（复制失败 -EFAULT，分配失败 -ENOMEM）。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc054ab4c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc054a934](0xc054a934.c) | `fb_write` | 实现帧缓冲 write：校验 fb\_info 与 screen\_base 非空（否则 -ENODEV），非阻塞标志(fb\_info+0x23c)置位时返回 -1；若 fbops-&gt;fb\_write（+0x10）存在则转交驱动回调；否则以 fb\_info-&gt;bufsize(+0x234，为 0 时用 screen\_size +0xd8) 为上限校验偏移与长度（越界返回 -EFBIG/-ENOSPC），按 4KB 分块 \_\_kmalloc 缓冲、调用 fbops-&gt;fb\_sync（+0x3c）、arm\_copy\_from\_user 从用户写入后 mmiocpy 到 screen\_base+offset，64 位递增 \*ppos 并累计已写字节，拷贝失败返回 -EFAULT，最后 kfree 并返回已写字节数或错误码。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc054a98c） kallsyms fb\_write。0xc054a98c 的 bx ip 前经 0xc054a97e ldr r5, \[r0, #0x10\]；0xc054a984 mov ip, r5，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc054aaf8](0xc054aaf8.c) | `fb_read` | 实现帧缓冲 read：校验 fb\_info 与 screen\_base 非空（否则 -ENODEV），非阻塞标志置位时返回 -1；若 fbops-&gt;fb\_read（+0xc）存在则转交驱动回调；否则以 +0x234（0 时用 screen\_size +0xd8）为上限裁剪读取长度、按 4KB 分块 \_\_kmalloc 缓冲、调用 fbops-&gt;fb\_sync(+0x3c)、mmiocpy 从显存拷贝再 arm\_copy\_to\_user 送回用户，累计并更新 64 位 \*ppos，最后 kfree 返回读取字节数或错误码（复制失败 -EFAULT，分配失败 -ENOMEM）。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc054ab4c） kallsyms fb\_read。0xc054ab4c 的 bx ip 前经 0xc054ab3e ldr r7, \[r0, #0xc\]；0xc054ab44 mov ip, r7，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc054ac4c](0xc054ac4c.c) | `proc_fb_open` | 将调用转交给 seq\_open。 | 已注释 | — |
 | [0xc054ac5c](0xc054ac5c.c) | `fb_seq_show` | 帧缓冲序列文件 show 回调：按 \*param\_2 从 registered\_fb\[\] 取 fb\_info，存在则 seq\_printf 输出 "%d %s\\n"（节点号 fb\_info-&gt;node 与 fix.id 设备名），始终返回 0。 | 已确认（静态）、重点复核 | — |
-| [0xc054ac84](0xc054ac84.c) | `put_fb_info` | 递减 fb\_info 引用计数并支持销毁：用原子比较交换循环（ldrex/strex 语义）把引用计数减 1，减到 0 且 fbops-&gt;fb\_destroy（+0x50）存在时调用该回调释放帧缓冲；否则仅完成计数递减返回。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc054aca4） .text Thumb，入口 pld \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0xc054ac84](0xc054ac84.c) | `put_fb_info` | 递减 fb\_info 引用计数并支持销毁：用原子比较交换循环（ldrex/strex 语义）把引用计数减 1，减到 0 且 fbops-&gt;fb\_destroy（+0x50）存在时调用该回调释放帧缓冲；否则仅完成计数递减返回。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc054aca4） kallsyms put\_fb\_info。0xc054aca4 的 bx r3 前经 0xc054aca0 ldr r3, \[r3, #0x50\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc054aca8](0xc054aca8.c) | `do_unregister_framebuffer` | 执行帧缓冲注销：先 unbind\_console 解绑控制台，成功则 \_\_unlink\_framebuffer 注销设备节点；若 screen\_base 存在且 fb\_info 标志（+0x1bc bit0）表示由框架分配则 kfree；销毁 modelist、清空 registered\_fb\[minor\]、递减注册计数 DAT\_c0800c5c、调用 fb\_cleanup\_device；在 console\_lock 下发通知链事件 6（FB\_EVENT\_FB\_UNREGISTERED），最后 put\_fb\_info 释放引用并返回 0；解绑失败返回 -EINVAL。 | 已确认（静态）、重点复核 | — |
 | [0xc054ad1c](0xc054ad1c.c) | `do_remove_conflicting_framebuffers` | 移除与新显示设备冲突的已注册帧缓冲：遍历 registered\_fb\[\] 中带固件框架标志（flags bit20）的 fb\_info，与传入的 aperture 区间表逐项比较（含 0xa0000 VGA 孔洞与 param\_3 的位 0 判定），一旦区间重叠或属于 VGA 冲突则 printk 输出设备名并调用 do\_unregister\_framebuffer 注销；任意注销失败立即返回错误，全部处理完返回 0。 | 已确认（静态）、重点复核 | — |
 | [0xc054ae20](0xc054ae20.c) | `remove_conflicting_framebuffers` | 移除 conflicting\_framebuffers。 | 已注释 | — |
@@ -9579,7 +9579,7 @@
 | [0xc054d280](0xc054d280.c) | `__clk_is_enabled` | 判断时钟是否处于启用状态：hw 为空返回 false；若 ops-&gt;is\_enabled（+0x18）回调存在则调用它（传入 core-&gt;hw）并返回结果非零；回调缺失时返回 core 的使能计数（+0x3c）是否非 0。 | 已确认（静态）、重点复核 | — |
 | [0xc054d2a4](0xc054d2a4.c) | `clk_core_get_boundaries` | 汇总时钟及其父链的频率上下界：初始化 min\_rate=core-&gt;min\_rate（+0x44）、max\_rate=core-&gt;max\_rate（+0x48），沿 core+0x60 起始、每项以 +0x14 连接的父链向上遍历，min\_rate 取所有祖先下限的最大值，max\_rate 取所有祖先上限的最小值，通过输出指针返回。 | 已确认（静态）、重点复核 | — |
 | [0xc054d2f4](0xc054d2f4.c) | `clk_hw_set_rate_range` | 设置硬件时钟允许的频率范围：把传入的 min、max 分别写入 hw-&gt;core 的 min\_rate（+0x44）与 max\_rate（+0x48）。 | 已确认（静态）、重点复核 | — |
-| [0xc054d300](0xc054d300.c) | `clk_core_round_rate_nolock` | 无锁计算时钟最接近请求频率的可达频率：core 为空返回 0；若 core 有父时钟（+0x10）则把父时钟 rate（+0x20）与 hw（+8）填入 rate\_request 的 best\_parent\_rate/best\_parent\_hw；若 ops-&gt;determine\_rate（+0x28）存在则调用并返回；否则若有 ops-&gt;round\_rate（+0x24）则调用它取整并把结果设回 req-&gt;rate、返回 0；两者都缺失时若 core 标志含 bit2（4）且允许向父传递则继续对父 core 计算，最终把 req-&gt;rate 设为 core-&gt;rate 并返回 0。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc054d342） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc054d300](0xc054d300.c) | `clk_core_round_rate_nolock` | 无锁计算时钟最接近请求频率的可达频率：core 为空返回 0；若 core 有父时钟（+0x10）则把父时钟 rate（+0x20）与 hw（+8）填入 rate\_request 的 best\_parent\_rate/best\_parent\_hw；若 ops-&gt;determine\_rate（+0x28）存在则调用并返回；否则若有 ops-&gt;round\_rate（+0x24）则调用它取整并把结果设回 req-&gt;rate、返回 0；两者都缺失时若 core 标志含 bit2（4）且允许向父传递则继续对父 core 计算，最终把 req-&gt;rate 设为 core-&gt;rate 并返回 0。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc054d342） kallsyms clk\_core\_round\_rate\_nolock。0xc054d342 的 bx r3 可达多条运行时路径：路径1 0xc054d332 ldr r5, \[r2, #0x28\]；0xc054d33a mov r3, r5（目标从运行时内存装载）；路径2 0xc054d314 ldr r5, \[r2, #0x28\]；0xc054d33a mov r3, r5（目标从运行时内存装载）；各路径目标均来自运行时内存，依赖运行条件，非静态跳转。 |
 | [0xc054d360](0xc054d360.c) | `clk_hw_round_rate` | 对硬件时钟做频率取整：调用 clk\_core\_get\_boundaries 取当前允许范围，构造 rate\_request 并填入目标频率，再调用 clk\_core\_round\_rate\_nolock 计算；成功返回取整后的频率值，失败返回 0。 | 已确认（静态）、重点复核 | — |
 | [0xc054d38c](0xc054d38c.c) | `__clk_recalc_accuracies` | 重新计算时钟精度：初始精度取父 core 的 accuracy（parent+0x4c，无父则为 0）；若 ops-&gt;recalc\_accuracy（+0x3c）存在则调用它（传 core-&gt;hw）并把返回值写入 core-&gt;accuracy（+0x4c）；随后递归对 children 链表（core+0x54 起始，节点偏移 -0x16 字）中每个子时钟调用本函数刷新精度。 | 已确认（静态）、重点复核 | — |
 | [0xc054d3bc](0xc054d3bc.c) | `clk_core_update_orphan_status` | 递归更新时钟核心卡及其所有子时钟的孤儿状态：先把当前 core+0x38 的孤儿标志字节写成 param\_2，再沿 core-&gt;children 链表（偏移 0x54）对每个子节点递归执行同样操作。 | 已确认（静态）、重点复核 | — |
@@ -9609,7 +9609,7 @@
 | [0xc054d9b0](0xc054d9b0.c) | `clk_summary_open` | 将调用转交给 single\_open。 | 已注释 | — |
 | [0xc054d9c4](0xc054d9c4.c) | `clk_debug_create_one` | 为单个时钟创建 debugfs 条目：以时钟名建立目录并保存到 core+0x68，依次创建 clk\_rate、clk\_accuracy、clk\_phase、clk\_flags、clk\_prepare\_count、clk\_enable\_count、clk\_notifier\_count 属性文件，再调用 clk\_hw\_ops-&gt;debug\_init 注册自定义调试项；参数无效返回 -0x16，内存/创建失败返回 -0xc，并递归删除已建目录。 | 已确认（静态）、重点复核 | — |
 | [0xc054dabc](0xc054dabc.c) | `__clk_release` | 时钟核心卡释放函数（kref 归零回调）：依次 kfree 时钟名、按父时钟数量循环 kfree\_const 每个父名称字符串、释放父名数组和父指针数组，最后 kfree 整个 clk\_core 结构（param\_1 为内嵌成员偏移）。 | 已确认（静态）、重点复核 | — |
-| [0xc054db00](0xc054db00.c) | `clk_unprepare_unused_subtree` | 清理未使用子树：先递归处理所有子时钟，再对 prepare\_count 为 0 且未设置 CLK\_IGNORE\_UNUSED（flags 位 3）的时钟，若 clk\_hw\_ops-&gt;is\_prepared 存在且返回已准备，则调用 ops+0xc（unprepare\_unused）或退化调用 ops+4（unprepare）关闭该时钟，避免开机遗留未用时钟保持准备态。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc054db3a） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc054db00](0xc054db00.c) | `clk_unprepare_unused_subtree` | 清理未使用子树：先递归处理所有子时钟，再对 prepare\_count 为 0 且未设置 CLK\_IGNORE\_UNUSED（flags 位 3）的时钟，若 clk\_hw\_ops-&gt;is\_prepared 存在且返回已准备，则调用 ops+0xc（unprepare\_unused）或退化调用 ops+4（unprepare）关闭该时钟，避免开机遗留未用时钟保持准备态。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc054db3a） kallsyms clk\_unprepare\_unused\_subtree。0xc054db3a 的 bx r3 可达多条运行时路径：路径1 0xc054db30 ldr r3, \[r2, #0xc\]（目标从运行时内存装载）；路径2 0xc054db3c ldr r3, \[r2, #4\]（目标从运行时内存装载）；各路径目标均来自运行时内存，依赖运行条件，非静态跳转。 |
 | [0xc054db44](0xc054db44.c) | `clk_is_match` | 比较两个 clk 句柄是否指向同一时钟：指针相同返回真；任一为空或属于错误指针区间返回假；否则比较两者解引用后的底层指针（\*clk1 == \*clk2）判断是否为同一核心对象。 | 已确认（静态）、重点复核 | — |
 | [0xc054db7c](0xc054db7c.c) | `__clk_lookup_subtree` | 在单棵时钟子树中按名称查找 core：先对当前 core 的名称（\*param\_2）做 strcmp，匹配则返回该 core；否则沿 children 链表递归搜索每个子节点，命中返回对应 core，未找到返回 NULL。 | 已确认（静态）、重点复核 | — |
 | [0xc054dbb0](0xc054dbb0.c) | `clk_core_lookup` | 全局按时钟名称查找核心对象：若名称非空，先遍历 clk\_root\_list 各顶层时钟并用 \_\_clk\_lookup\_subtree 在子树中匹配，再遍历 clk\_orphan\_list 孤儿时钟树搜索，返回首个命中的 core；空名或未找到返回 NULL。 | 已确认（静态）、重点复核 | — |
@@ -9727,15 +9727,15 @@
 | [0xc0550344](0xc0550344.c) | `clk_register_mux` | 传统 mux 注册接口（无 table）：调用 clk\_hw\_register\_mux\_table 并返回 clk 句柄 | 已确认（静态）、重点复核 | — |
 | [0xc0550380](0xc0550380.c) | `clk_unregister_mux` | 注销 mux 时钟：取 hw 后 clk\_unregister 并 kfree | 已确认（静态）、重点复核 | — |
 | [0xc05503a0](0xc05503a0.c) | `clk_hw_unregister_mux` | 注销 mux clk\_hw：clk\_hw\_unregister 后 kfree | 已确认（静态）、重点复核 | — |
-| [0xc05503b4](0xc05503b4.c) | `clk_composite_get_parent` | composite 时钟的 get\_parent 回调：用内部 mux hw 与 mux ops 组装临时 clk\_hw，间接调用 mux\_ops-&gt;get\_parent | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05503c4） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
-| [0xc05503c8](0xc05503c8.c) | `clk_composite_set_parent` | composite 时钟的 set\_parent 回调：组装 mux hw 后调用 mux\_ops-&gt;set\_parent 转发父时钟切换 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05503dc） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
-| [0xc05503e0](0xc05503e0.c) | `clk_composite_recalc_rate` | composite 时钟的 recalc\_rate 回调：组装 rate hw 后调用 rate\_ops-&gt;recalc\_rate 重算速率 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05503f4） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
-| [0xc05503f8](0xc05503f8.c) | `clk_composite_round_rate` | composite 时钟的 round\_rate 回调：组装 rate hw 后调用 rate\_ops-&gt;round\_rate 计算速率 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc055040c） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
-| [0xc0550410](0xc0550410.c) | `clk_composite_set_rate` | composite 时钟的 set\_rate 回调：组装 rate hw 后调用 rate\_ops-&gt;set\_rate 设置速率 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0550424） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
+| [0xc05503b4](0xc05503b4.c) | `clk_composite_get_parent` | composite 时钟的 get\_parent 回调：用内部 mux hw 与 mux ops 组装临时 clk\_hw，间接调用 mux\_ops-&gt;get\_parent | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05503c4） kallsyms clk\_composite\_get\_parent。0xc05503c4 的 bx r3 前经 0xc05503c2 ldr r3, \[r2, #0x30\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05503c8](0xc05503c8.c) | `clk_composite_set_parent` | composite 时钟的 set\_parent 回调：组装 mux hw 后调用 mux\_ops-&gt;set\_parent 转发父时钟切换 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05503dc） kallsyms clk\_composite\_set\_parent。0xc05503dc 的 bx r3 前经 0xc05503da ldr r3, \[r2, #0x2c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05503e0](0xc05503e0.c) | `clk_composite_recalc_rate` | composite 时钟的 recalc\_rate 回调：组装 rate hw 后调用 rate\_ops-&gt;recalc\_rate 重算速率 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05503f4） kallsyms clk\_composite\_recalc\_rate。0xc05503f4 的 bx r3 前经 0xc05503f2 ldr r3, \[r2, #0x20\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05503f8](0xc05503f8.c) | `clk_composite_round_rate` | composite 时钟的 round\_rate 回调：组装 rate hw 后调用 rate\_ops-&gt;round\_rate 计算速率 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc055040c） kallsyms clk\_composite\_round\_rate。0xc055040c 的 bx r3 前经 0xc0550408 ldr r3, \[r4, #0x24\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0550410](0xc0550410.c) | `clk_composite_set_rate` | composite 时钟的 set\_rate 回调：组装 rate hw 后调用 rate\_ops-&gt;set\_rate 设置速率 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0550424） kallsyms clk\_composite\_set\_rate。0xc0550424 的 bx r3 前经 0xc0550420 ldr r3, \[r4, #0x34\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0550428](0xc0550428.c) | `clk_composite_set_rate_and_parent` | composite 同时设置速率与父时钟：按当前 rate\_ops-&gt;recalc\_rate 结果比较目标速率，决定先 set\_rate 后 set\_parent 还是相反，返回 0 | 已确认（静态）、重点复核 | — |
-| [0xc05504a4](0xc05504a4.c) | `clk_composite_is_enabled` | composite 时钟的 is\_enabled 回调：组装 gate hw 后调用 gate\_ops-&gt;is\_enabled | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05504b4） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
-| [0xc05504b8](0xc05504b8.c) | `clk_composite_enable` | composite 时钟的 enable 回调：组装 gate hw 后调用 gate\_ops-&gt;enable | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05504c8） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
-| [0xc05504cc](0xc05504cc.c) | `clk_composite_disable` | composite 时钟的 disable 回调：组装 gate hw 后调用 gate\_ops-&gt;disable | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05504dc） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
+| [0xc05504a4](0xc05504a4.c) | `clk_composite_is_enabled` | composite 时钟的 is\_enabled 回调：组装 gate hw 后调用 gate\_ops-&gt;is\_enabled | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05504b4） kallsyms clk\_composite\_is\_enabled。0xc05504b4 的 bx r3 前经 0xc05504b2 ldr r3, \[r2, #0x18\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05504b8](0xc05504b8.c) | `clk_composite_enable` | composite 时钟的 enable 回调：组装 gate hw 后调用 gate\_ops-&gt;enable | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05504c8） kallsyms clk\_composite\_enable。0xc05504c8 的 bx r3 前经 0xc05504c6 ldr r3, \[r2, #0x10\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05504cc](0xc05504cc.c) | `clk_composite_disable` | composite 时钟的 disable 回调：组装 gate hw 后调用 gate\_ops-&gt;disable | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05504dc） kallsyms clk\_composite\_disable。0xc05504dc 的 bx r3 前经 0xc05504da ldr r3, \[r2, #0x14\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05504e0](0xc05504e0.c) | `clk_composite_determine_rate` | composite 时钟的 determine\_rate：优先调用 rate\_ops-&gt;determine\_rate，否则结合 mux 的 determine\_rate/round\_rate 与 rate\_ops-&gt;round\_rate 为各父时钟选最优速率 | 已确认（静态）、重点复核 | — |
 | [0xc055060c](0xc055060c.c) | `clk_hw_register_composite` | 注册 composite 时钟 hw：分配结构，按传入的 mux/rate/gate hw 与 ops 填 composite 回调和 ops 表，调用 clk\_hw\_register，失败释放 | 已确认（静态）、重点复核 | — |
 | [0xc05507e4](0xc05507e4.c) | `clk_register_composite` | 传统 composite 注册接口：调用 clk\_hw\_register\_composite 并返回 clk 句柄 | 已确认（静态）、重点复核 | — |
@@ -9817,7 +9817,7 @@
 | [0xc05521b4](0xc05521b4.c) | `tty_read` | tty 读入口：paranoia 校验并检查 hung up 状态，取 ldisc 引用调用其 read 回调，成功读取后更新进程 IO 时间戳 | 已确认（静态）、重点复核 | — |
 | [0xc055224c](0xc055224c.c) | `tty_write` | tty 写入口：校验 tty、驱动写方法与 hung 标志，取 ldisc 引用后按 ldisc write/write\_iter 回调写出用户数据并更新时间戳 | 已确认（静态）、重点复核 | — |
 | [0xc0552424](0xc0552424.c) | `__tty_alloc_driver` | 分配 tty\_driver 结构：校验 lines 与 flags，kmem\_cache\_alloc 分配并初始化 magic 0x5402、引用计数、name/ops，按需分配 ttys/termios/ports 数组 | 已确认（静态）、重点复核 | — |
-| [0xc0552520](0xc0552520.c) | `send_break` | 发送串口 break：检查 driver 的 break\_ctl 回调，按标志决定是否持写锁，调用 break\_ctl 控制 break 并等待 hold 时间后恢复 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc055253c） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0552520](0xc0552520.c) | `send_break` | 发送串口 break：检查 driver 的 break\_ctl 回调，按标志决定是否持写锁，调用 break\_ctl 控制 break 并等待 hold 时间后恢复 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc055253c） kallsyms send\_break。0xc055253c 的 bx r3 前经 0xc0552524 ldr r5, \[r3, #0x50\]；0xc0552536 mov r3, r5，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05525a4](0xc05525a4.c) | `tty_unregister_device` | 注销 tty 设备节点：device\_destroy 删除设备，若驱动非动态设备标志则 cdev\_del 并清 ttys 表项 | 已确认（静态）、重点复核 | — |
 | [0xc05525e0](0xc05525e0.c) | `tty_driver_kref_put` | 递减 tty\_driver 引用计数：归零时遍历 lines 释放 ttys/ports、注销 cdev 和 device，最后 kfree driver | 已确认（静态）、重点复核 | — |
 | [0xc0552674](0xc0552674.c) | `put_tty_driver` | 释放 tty\_driver 的旧式入口：与 tty\_driver\_kref\_put 相同的引用递减与归零资源清理逻辑 | 已确认（静态）、重点复核 | — |
@@ -9845,7 +9845,7 @@
 | [0xc0553060](0xc0553060.c) | `disassociate_ctty` | 进程退出/会话处理入口：若当前进程存在控制 tty 则调用 disassociate\_ctty\_part\_0 完成脱离 | 已确认（静态）、重点复核 | — |
 | [0xc055307c](0xc055307c.c) | `no_tty` | 无控制终端时的清理：若进程仍有控制 tty 则先 disassociate，再 proc\_clear\_tty 清除 | 已确认（静态）、重点复核 | — |
 | [0xc05530a4](0xc05530a4.c) | `tty_ioctl` | tty ioctl 通用分发：paranoia 校验后处理 TIOCEXCL/TIOCSCTTY/TIOCSETD/TIOCSBRK 等命令，其余转 tty\_mode\_ioctl、线路规程或驱动 ioctl 回调 | 已确认（静态）、重点复核 | — |
-| [0xc05539b4](0xc05539b4.c) | `__stop_tty` | 停止 tty 输出：若未处于停止状态则置 TTY\_STOPPED 标志并调用 driver-&gt;stop 回调 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05539ca） .text Thumb，入口 ldrb.w r2, \[r0, #0x124\]。核对间接跳转目标及返回寄存器 |
+| [0xc05539b4](0xc05539b4.c) | `__stop_tty` | 停止 tty 输出：若未处于停止状态则置 TTY\_STOPPED 标志并调用 driver-&gt;stop 回调 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05539ca） kallsyms \_\_stop\_tty。0xc05539ca 的 bx r3 前经 0xc05539c6 ldr r3, \[r1, #0x44\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05539d0](0xc05539d0.c) | `__start_tty` | 恢复 tty 输出：若 tty 处于停止状态则调用 \_\_start\_tty\_part\_0 执行启动流程 | 已确认（静态）、重点复核 | — |
 | [0xc05539e4](0xc05539e4.c) | `tty_write_message` | 内核消息写入 tty：加写锁和 tty 锁，若驱动有 write 回调且 tty 已打开则对消息 strlen 后调用 write 输出 | 已确认（静态）、重点复核 | — |
 | [0xc0553a28](0xc0553a28.c) | `tty_send_xchar` | 发送高优先级字符：优先调用 driver-&gt;send\_xchar 回调，否则加写锁并直接 write 一个字符，停止状态下先 start\_tty 再恢复 stop | 已确认（静态）、重点复核 | — |
@@ -9868,7 +9868,7 @@
 | [0xc0554990](0xc0554990.c) | `n_tty_receive_char_flagged` | 接收带状态标志的字符：按 flag 类型处理奇偶校验/break 错误，依据 IGNPAR、PARMRK、INPCK 决定丢弃、插入 0xff 0x00 标记或写入读缓冲 | 已确认（静态）、重点复核 | — |
 | [0xc0554ae0](0xc0554ae0.c) | `n_tty_close` | 关闭 n\_tty 线路规程：如有 packet 模式父 tty 则先 flush packet 队列，vfree 释放 n\_tty\_data 并清 tty-&gt;disc\_data | 已确认（静态）、重点复核 | — |
 | [0xc0554b18](0xc0554b18.c) | `copy_from_read_buf` | 复制 from\_read\_buf。 | 已注释 | — |
-| [0xc0554c0c](0xc0554c0c.c) | `process_echoes.part.0` | process\_echoes 的尾部辅助：直接调用 tty 驱动 write 回调把回显数据写出（无输出回调则返回） | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0554c12） .text Thumb，入口 ldr r3, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
+| [0xc0554c0c](0xc0554c0c.c) | `process_echoes.part.0` | process\_echoes 的尾部辅助：直接调用 tty 驱动 write 回调把回显数据写出（无输出回调则返回） | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0554c12） kallsyms process\_echoes.part.0。0xc0554c12 的 bx r3 前经 0xc0554c0e ldr r3, \[r3, #0x24\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0554c18](0xc0554c18.c) | `process_echoes` | 处理并提交 n\_tty 回显：比较 echo\_head 与 echo\_tail，持 output\_lock 调用 \_\_process\_echoes，必要时唤醒线路规程写任务 | 已确认（静态）、重点复核 | — |
 | [0xc0554c58](0xc0554c58.c) | `n_tty_set_termios` | termios 变更时重建 n\_tty 状态：按 ICANON/ECHO 等重新设置 ldata 标志，清空 read\_flags，校正 read\_head/tail 与回显列位置 | 已确认（静态）、重点复核 | — |
 | [0xc0554eb8](0xc0554eb8.c) | `n_tty_open` | 打开 n\_tty 线路规程：vzalloc 分配 n\_tty\_data，初始化 atomic\_read\_lock 与 output\_lock，绑定 tty-&gt;disc\_data 并调用 n\_tty\_set\_termios 初始化 | 已确认（静态）、重点复核 | — |
@@ -9883,9 +9883,9 @@
 | [0xc0556424](0xc0556424.c) | `n_tty_receive_buf2` | 将调用转交给 n\_tty\_receive\_buf\_common，不传入参数。 | 已注释 | — |
 | [0xc0556434](0xc0556434.c) | `n_tty_receive_buf` | 将调用转交给 n\_tty\_receive\_buf\_common，不传入参数。 | 已注释 | — |
 | [0xc0556444](0xc0556444.c) | `n_tty_read` | n\_tty 读实现：按规范/非规范模式等待数据，处理 VMIN/VTIME、信号与 EOF，将 read\_buf 环形缓冲内容拷到用户空间并返回读取字节数 | 已确认（静态）、重点复核 | — |
-| [0xc05569c4](0xc05569c4.c) | `tty_chars_in_buffer` | 返回 tty 驱动当前输出缓冲中的字节数：调用 driver-&gt;ops-&gt;chars\_in\_buffer，无回调返回 0 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05569ca） .text Thumb，入口 ldr r3, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
-| [0xc05569d0](0xc05569d0.c) | `tty_write_room` | 返回 tty 驱动当前可写空间：调用 ops-&gt;write\_room 回调，无回调返回默认值 2048 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05569d6） .text Thumb，入口 ldr r3, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
-| [0xc05569e0](0xc05569e0.c) | `tty_driver_flush_buffer` | 通知 tty 驱动清空输出缓冲：若驱动提供 flush\_buffer 回调则调用 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05569e6） .text Thumb，入口 ldr r3, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
+| [0xc05569c4](0xc05569c4.c) | `tty_chars_in_buffer` | 返回 tty 驱动当前输出缓冲中的字节数：调用 driver-&gt;ops-&gt;chars\_in\_buffer，无回调返回 0 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05569ca） kallsyms tty\_chars\_in\_buffer。0xc05569ca 的 bx r3 前经 0xc05569c6 ldr r3, \[r3, #0x2c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05569d0](0xc05569d0.c) | `tty_write_room` | 返回 tty 驱动当前可写空间：调用 ops-&gt;write\_room 回调，无回调返回默认值 2048 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05569d6） kallsyms tty\_write\_room。0xc05569d6 的 bx r3 前经 0xc05569d2 ldr r3, \[r3, #0x28\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05569e0](0xc05569e0.c) | `tty_driver_flush_buffer` | 通知 tty 驱动清空输出缓冲：若驱动提供 flush\_buffer 回调则调用 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05569e6） kallsyms tty\_driver\_flush\_buffer。0xc05569e6 的 bx r3 前经 0xc05569e2 ldr r3, \[r3, #0x54\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05569ec](0xc05569ec.c) | `tty_termios_baud_rate` | 解码 termios 输出波特率：根据 c\_cflag 的 CBAUD 位域查标准波特率表，BOTHER 时返回 c\_ospeed，非法值返回 0 | 已确认（静态）、重点复核 | — |
 | [0xc0556a38](0xc0556a38.c) | `tty_termios_input_baud_rate` | 解码 termios 输入波特率：检查 CIBAUD 位域，BOTHER 返回 c\_ispeed，未设置输入波特率时回退 tty\_termios\_baud\_rate | 已确认（静态）、重点复核 | — |
 | [0xc0556a94](0xc0556a94.c) | `tty_termios_encode_baud_rate` | 把实际输入/输出波特率编码进 termios：保存 c\_ispeed/c\_ospeed 并在标准波特率表中匹配，匹配不到时选近似值并按 5% 误差修正 | 已确认（静态）、重点复核 | — |
@@ -9920,7 +9920,7 @@
 | [0xc0557a38](0xc0557a38.c) | `tty_ldisc_deref` | 将调用转交给 ldsem\_up\_read。 | 已注释 | — |
 | [0xc0557a40](0xc0557a40.c) | `tty_ldisc_ref` | 非阻塞获取线路规程引用：trylock ldsem，成功且 ldisc 存在返回 ldisc，否则释放并返回 NULL | 已确认（静态）、重点复核 | — |
 | [0xc0557a64](0xc0557a64.c) | `tty_ldisc_flush` | 清空 tty 线路规程输入缓冲：取 ldisc 引用，调用 tty\_buffer\_flush，释放 ldsem 读锁 | 已确认（静态）、重点复核 | — |
-| [0xc0557a88](0xc0557a88.c) | `tty_ldisc_close` | 关闭线路规程：校验并清除 TTY\_LDISC\_OPEN 标志，调用 ldisc-&gt;ops-&gt;close 回调 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0557ab8） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0557a88](0xc0557a88.c) | `tty_ldisc_close` | 关闭线路规程：校验并清除 TTY\_LDISC\_OPEN 标志，调用 ldisc-&gt;ops-&gt;close 回调 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0557ab8） kallsyms tty\_ldisc\_close。0xc0557ab8 的 bx r3 前经 0xc0557aae ldr r3, \[r3, #0x14\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0557ad0](0xc0557ad0.c) | `tty_ldisc_open` | 打开线路规程：设置 TTY\_LDISC\_OPEN 标志，调用 ldisc-&gt;ops-&gt;open 回调，失败时清标志并返回错误码 | 已确认（静态）、重点复核 | — |
 | [0xc0557b28](0xc0557b28.c) | `tty_ldisc_put` | 释放 tty\_ldisc 结构：put\_ldops 减少模块引用并 kfree；空指针触发 WARN | 已确认（静态）、重点复核 | — |
 | [0xc0557b60](0xc0557b60.c) | `tty_ldisc_kill` | 销毁当前线路规程：若存在则调用 tty\_ldisc\_close，tty\_ldisc\_put 释放，并把 tty-&gt;ldisc 置 NULL | 已确认（静态）、重点复核 | — |
@@ -9957,9 +9957,9 @@
 | [0xc055852c](0xc055852c.c) | `tty_buffer_restart_work` | 将调用转交给 queue\_work\_on。 | 已注释 | — |
 | [0xc0558540](0xc0558540.c) | `tty_buffer_cancel_work` | 将调用转交给 cancel\_work\_sync。 | 已注释 | — |
 | [0xc0558548](0xc0558548.c) | `tty_buffer_flush_work` | 将调用转交给 flush\_work。 | 已注释 | — |
-| [0xc0558550](0xc0558550.c) | `tty_port_carrier_raised` | 查询 tty\_port 的载波检测状态：调用 port-&gt;ops-&gt;carrier\_raised 回调，无回调视为已连接返回 1 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0558556） .text Thumb，入口 ldr r3, \[r0, #0x54\]。核对间接跳转目标及返回寄存器 |
-| [0xc055855c](0xc055855c.c) | `tty_port_raise_dtr_rts` | 拉起 tty\_port 的 DTR/RTS 调制解调控制线：调用 port-&gt;ops-&gt;dtr\_rts(port,1) | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0558564） .text Thumb，入口 ldr r3, \[r0, #0x54\]。核对间接跳转目标及返回寄存器 |
-| [0xc0558568](0xc0558568.c) | `tty_port_lower_dtr_rts` | 拉低 tty\_port 的 DTR/RTS 控制线：调用 port-&gt;ops-&gt;dtr\_rts(port,0) | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0558570） .text Thumb，入口 ldr r3, \[r0, #0x54\]。核对间接跳转目标及返回寄存器 |
+| [0xc0558550](0xc0558550.c) | `tty_port_carrier_raised` | 查询 tty\_port 的载波检测状态：调用 port-&gt;ops-&gt;carrier\_raised 回调，无回调视为已连接返回 1 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0558556） kallsyms tty\_port\_carrier\_raised。0xc0558556 的 bx r3 前经 0xc0558552 ldr r3, \[r3\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc055855c](0xc055855c.c) | `tty_port_raise_dtr_rts` | 拉起 tty\_port 的 DTR/RTS 调制解调控制线：调用 port-&gt;ops-&gt;dtr\_rts(port,1) | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0558564） kallsyms tty\_port\_raise\_dtr\_rts。0xc0558564 的 bx r3 前经 0xc055855e ldr r3, \[r3, #4\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0558568](0xc0558568.c) | `tty_port_lower_dtr_rts` | 拉低 tty\_port 的 DTR/RTS 控制线：调用 port-&gt;ops-&gt;dtr\_rts(port,0) | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0558570） kallsyms tty\_port\_lower\_dtr\_rts。0xc0558570 的 bx r3 前经 0xc055856a ldr r3, \[r3, #4\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0558574](0xc0558574.c) | `tty_port_init` | 初始化 tty\_port：清零 0xa8 字节结构，初始化 tty\_buffer、open\_wait/delta\_msr\_wait 等待队列与 mutex，设置 close\_delay=50、closing\_wait=3000、引用计数=1 | 已确认（静态）、重点复核 | — |
 | [0xc05585e8](0xc05585e8.c) | `tty_port_link_device` | 把 tty\_port 绑定到 tty\_driver 的 ports 表指定索引，越界时 WARN | 已确认（静态）、重点复核 | — |
 | [0xc0558604](0xc0558604.c) | `tty_port_register_device` | 绑定 tty\_port 到驱动并注册对应 tty 设备节点 | 已确认（静态）、重点复核 | — |
@@ -9968,7 +9968,7 @@
 | [0xc0558684](0xc0558684.c) | `tty_port_shutdown` | 关闭 tty\_port：持 port-&gt;mutex，若已初始化且未挂断，清标志、拉低 DTR/RTS、调用 ops-&gt;shutdown 回调，唤醒 delta\_msr\_wait | 已确认（静态）、重点复核 | — |
 | [0xc05586e4](0xc05586e4.c) | `tty_port_free_xmit_buf` | 释放 tty\_port 的发送缓冲页并置空指针：持 buf\_mutex 调 free\_pages | 已确认（静态）、重点复核 | — |
 | [0xc0558710](0xc0558710.c) | `tty_port_destroy` | 销毁 tty\_port 的缓冲资源：取消 flip buffer 工作并释放全部 tty\_buffer | 已确认（静态）、重点复核 | — |
-| [0xc0558724](0xc0558724.c) | `tty_port_put` | 递减 tty\_port 引用计数：归零时释放 xmit\_buf、销毁 buffer、调用 ops-&gt;destruct 或 kfree 释放 port | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0558770） .text Thumb，入口 cbz r0, #0xc0558772。核对间接跳转目标及返回寄存器 |
+| [0xc0558724](0xc0558724.c) | `tty_port_put` | 递减 tty\_port 引用计数：归零时释放 xmit\_buf、销毁 buffer、调用 ops-&gt;destruct 或 kfree 释放 port | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0558770） kallsyms tty\_port\_put。0xc0558770 的 bx r3 前经 0xc0558768 ldr r3, \[r3, #0x10\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0558790](0xc0558790.c) | `tty_port_tty_get` | 获取 tty\_port 关联的 tty 并增加其 kref 引用，返回 tty 或 NULL | 已确认（静态）、重点复核 | — |
 | [0xc05587e4](0xc05587e4.c) | `tty_port_tty_set` | 设置 tty\_port 关联的 tty：先 tty\_kref\_put 旧 tty，再递增新 tty 引用并写入 port-&gt;tty | 已确认（静态）、重点复核 | — |
 | [0xc0558840](0xc0558840.c) | `tty_port_hangup` | 挂断 tty\_port：清 open 计数、置关联 tty 的 hung\_up 标志、清 TTY\_PORT\_ACTIVE，调用 tty\_port\_shutdown，唤醒 open\_wait 并释放 tty 引用 | 已确认（静态）、重点复核 | — |
@@ -10113,7 +10113,7 @@
 | [0xc055cb80](0xc055cb80.c) | `setkeycode_helper` | 键盘 keycode 设置辅助回调：调用 input\_set\_keycode 更新扫描码映射，把结果写入上下文并返回成功与否。 | 已确认（静态）、重点复核 | — |
 | [0xc055cb98](0xc055cb98.c) | `fn_caps_toggle` | CapsLock 切换：在非 raw 模式下异或当前键盘标志字节的 0x08 位。 | 已确认（静态）、重点复核 | — |
 | [0xc055cbbc](0xc055cbbc.c) | `fn_caps_on` | CapsLock 置位：在非 raw 模式下把当前键盘标志字节的 0x08 位置 1。 | 已确认（静态）、重点复核 | — |
-| [0xc055cbe0](0xc055cbe0.c) | `k_spec` | 特殊功能键分发：根据当前修饰键状态和键值范围，从 PTR\_fn\_null\_1\_c06ed1f4 函数表调用对应处理函数（如切换控制台、滚动等）。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc055cc1a） .text Thumb，入口 cmp r1, #0x13。核对间接跳转目标及返回寄存器 |
+| [0xc055cbe0](0xc055cbe0.c) | `k_spec` | 特殊功能键分发：根据当前修饰键状态和键值范围，从 PTR\_fn\_null\_1\_c06ed1f4 函数表调用对应处理函数（如切换控制台、滚动等）。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc055cc1a） kallsyms k\_spec。0xc055cc1a 的 bx r3 前经 0xc055cc16 ldr.w r3, \[r3, r1, lsl #2\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc055cc1c](0xc055cc1c.c) | `k_ascii` | 八进制字符输入状态机：按下数字 0-9 时分 8/10 进制累计到 DAT\_c081dc40，按其他字符时组合当前累计值。 | 已确认（静态）、重点复核 | — |
 | [0xc055cc44](0xc055cc44.c) | `k_lock` | 按锁键处理：在非 raw 模式且按下时，按 param\_2 异或当前键盘标志字节对应位（Num/Caps/Scroll 锁）。 | 已确认（静态）、重点复核 | — |
 | [0xc055cc6c](0xc055cc6c.c) | `kbd_match` | 键盘设备匹配：检查 input\_dev 的 EV\_KEY 事件位图与 EV\_LED 位图能力，判断设备是否为可用键盘。 | 已确认（静态）、重点复核 | — |
@@ -10187,7 +10187,7 @@
 | [0xc055f1a4](0xc055f1a4.c) | `scrdown` | 屏幕向下滚动：按偏移下移 vc\_screenbuf 区域并用空格属性填充顶部行。 | 已确认（静态）、重点复核 | — |
 | [0xc055f26c](0xc055f26c.c) | `do_update_region` | 刷新屏幕区域：把 vc 屏幕缓冲中指定行/列的字符与属性提交给 console 驱动的输出回调。 | 已确认（静态）、重点复核 | — |
 | [0xc055f35c](0xc055f35c.c) | `insert_char` | 在当前光标位置插入字符：右移当前行剩余内容，写入新字符并调用 do\_update\_region 刷新该行。 | 已确认（静态）、重点复核 | — |
-| [0xc055f3f8](0xc055f3f8.c) | `add_softcursor` | 添加 softcursor。 | 已注释 | unresolved 跳转目标未完全恢复（0xc055f476） .text Thumb，入口 ldr.w r2, \[r0, #0xe4\]。核对间接跳转目标及返回寄存器 |
+| [0xc055f3f8](0xc055f3f8.c) | `add_softcursor` | 添加 softcursor。 | 已注释 | conditional 跳转目标未完全恢复（0xc055f476） kallsyms add\_softcursor。0xc055f476 的 bx ip 前经 0xc055f470 ldr r4, \[r4, #0x14\]；0xc055f472 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc055f47c](0xc055f47c.c) | `gotoxy` | 定位控制台光标：钳制行列到 VC 范围，更新光标行列、缓冲区偏移及 origin 标志。 | 已确认（静态）、重点复核 | — |
 | [0xc055f4f0](0xc055f4f0.c) | `rgb_foreground` | 将 24 位 RGB 前景色量化为 16 色 SGR 调色板索引（并设置 bold/闪烁位）写入 VC 显示属性。 | 已确认（静态）、重点复核 | — |
 | [0xc055f56c](0xc055f56c.c) | `rgb_background` | 将 24 位 RGB 背景色量化为 3 位 ANSI 背景色写入 VC 属性字节。 | 已确认（静态）、重点复核 | — |
@@ -10199,15 +10199,15 @@
 | [0xc055f708](0xc055f708.c) | `con_open` | 直接返回常量 0。 | 已注释 | — |
 | [0xc055f70c](0xc055f70c.c) | `con_close` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xc055f710](0xc055f710.c) | `con_is_bound` | 遍历 con\_driver 注册表检查给定 console 驱动是否已绑定。 | 已确认（静态）、重点复核 | — |
-| [0xc055f730](0xc055f730.c) | `con_debug_enter` | 进入调试控制台：保存当前活动控制台、切换标记与消隐状态，清空当前状态后调用驱动的 debug\_enter 回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc055f776） .text Thumb，入口 movw r3, #0x8618。核对间接跳转目标及返回寄存器 |
-| [0xc055f780](0xc055f780.c) | `con_debug_leave` | 退出调试控制台：恢复活动控制台、切换标记、消隐状态和 display 状态，再调用驱动的 debug\_leave 回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc055f7cc） .text Thumb，入口 movw r3, #0x8618。核对间接跳转目标及返回寄存器 |
+| [0xc055f730](0xc055f730.c) | `con_debug_enter` | 进入调试控制台：保存当前活动控制台、切换标记与消隐状态，清空当前状态后调用驱动的 debug\_enter 回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc055f776） kallsyms con\_debug\_enter。0xc055f776 的 bx r2 前经 0xc055f762 ldr r2, \[r7, #0x60\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc055f780](0xc055f780.c) | `con_debug_leave` | 退出调试控制台：恢复活动控制台、切换标记、消隐状态和 display 状态，再调用驱动的 debug\_leave 回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc055f7cc） kallsyms con\_debug\_leave。0xc055f7cc 的 bx r3 前经 0xc055f7c6 ldr r3, \[r3, #0x64\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc055f7d4](0xc055f7d4.c) | `screen_glyph` | 读取屏幕指定位置的字形：按驱动 glyph 回调（或屏幕缓冲）取字符码，并结合属性位补上 0x100。 | 已确认（静态）、重点复核 | — |
-| [0xc055f7fc](0xc055f7fc.c) | `screen_pos` | 计算屏幕位置的缓冲地址：在当前屏幕缓冲或用驱动回调返回指定单元地址。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc055f810） .text Thumb，入口 lsls r1, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0xc055f7fc](0xc055f7fc.c) | `screen_pos` | 计算屏幕位置的缓冲地址：在当前屏幕缓冲或用驱动回调返回指定单元地址。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc055f810） kallsyms screen\_pos。0xc055f810 的 bx r2 前经 0xc055f80c ldr r2, \[r2, #0x58\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc055f81c](0xc055f81c.c) | `register_vt_notifier` | 注册 vt\_notifier。 | 已注释 | — |
 | [0xc055f828](0xc055f828.c) | `unregister_vt_notifier` | 注销 vt\_notifier。 | 已注释 | — |
 | [0xc055f834](0xc055f834.c) | `hide_cursor` | 隐藏 cursor。 | 已注释 | — |
 | [0xc055f8a8](0xc055f8a8.c) | `lf` | 换行处理：光标下移一行，在底部时调用 scrup 滚屏，清除 origin 标志并发送 VT\_EVENT\_COLORMAP?（换行通知链）。 | 已确认（静态）、重点复核 | — |
-| [0xc055f908](0xc055f908.c) | `save_screen` | 保存控制台屏幕：检查 console 锁后调用驱动的 save\_screen 回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc055f93c） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc055f908](0xc055f908.c) | `save_screen` | 保存控制台屏幕：检查 console 锁后调用驱动的 save\_screen 回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc055f93c） kallsyms save\_screen。0xc055f93c 的 bx r3 前经 0xc055f932 ldr r3, \[r3, #0x4c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc055f940](0xc055f940.c) | `set_origin` | 设置 origin。 | 已注释 | — |
 | [0xc055f9b8](0xc055f9b8.c) | `visual_init` | 初始化 VC 显示驱动：绑定 console 驱动、设置模块引用与 unimap，调用驱动的 con\_init 并计算字符宽度与屏幕缓冲大小。 | 已确认（静态）、重点复核 | — |
 | [0xc055fa78](0xc055fa78.c) | `show_tty_active` | 显示 tty\_active。 | 已注释 | — |
@@ -10218,16 +10218,16 @@
 | [0xc055fb40](0xc055fb40.c) | `con_driver_unregister_callback` | 控制台驱动注销回调：console\_lock 下销毁 vtconsole 设备、解除驱动绑定并调度清理工作。 | 已确认（静态）、重点复核 | — |
 | [0xc055fbe0](0xc055fbe0.c) | `show_name` | 显示 name。 | 已注释 | — |
 | [0xc055fc1c](0xc055fc1c.c) | `show_bind` | 显示 bind。 | 已注释 | — |
-| [0xc055fc58](0xc055fc58.c) | `do_blank_screen` | 执行屏幕消隐：检查锁，保存屏幕、隐藏光标、调用驱动的 blank 回调并启动消隐定时器，发送 VT\_EVENT\_BLANK 事件。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc055fcdc） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
-| [0xc055fd94](0xc055fd94.c) | `build_attr` | 根据字符颜色、bold、inverse、blink 等属性构造 console 硬件显示属性字。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc055fdc0） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc055fc58](0xc055fc58.c) | `do_blank_screen` | 执行屏幕消隐：检查锁，保存屏幕、隐藏光标、调用驱动的 blank 回调并启动消隐定时器，发送 VT\_EVENT\_BLANK 事件。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc055fcdc） kallsyms do\_blank\_screen。0xc055fcdc 的 bx r3 前经 0xc055fcd4 ldr r3, \[r3, #0x28\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc055fd94](0xc055fd94.c) | `build_attr` | 根据字符颜色、bold、inverse、blink 等属性构造 console 硬件显示属性字。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc055fdc0） kallsyms build\_attr。0xc055fdc0 的 bx ip 前经 0xc055fda4 ldr.w lr, \[r7, #0x50\]；0xc055fdb6 mov ip, lr，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc055fe58](0xc055fe58.c) | `update_attr` | 更新 attr。 | 已注释 | — |
 | [0xc055fec8](0xc055fec8.c) | `restore_cur` | 恢复控制台光标：按当前光标位置 gotoxy、设置翻译表并刷新属性。 | 已确认（静态）、重点复核 | — |
 | [0xc055ff60](0xc055ff60.c) | `do_unregister_con_driver` | 注销 console 驱动：从 con\_driver 列表中移除并排队 console\_callback 完成解绑。 | 已确认（静态）、重点复核 | — |
 | [0xc055ffe0](0xc055ffe0.c) | `give_up_console` | 放弃当前 console：console\_lock 下调用 do\_unregister\_con\_driver 解除驱动绑定。 | 已确认（静态）、重点复核 | — |
-| [0xc055fff8](0xc055fff8.c) | `set_cursor` | 设置 cursor。 | 已注释 | unresolved 跳转目标未完全恢复（0xc0560054） .text Thumb，入口 movw r3, #0x8618。核对间接跳转目标及返回寄存器 |
+| [0xc055fff8](0xc055fff8.c) | `set_cursor` | 设置 cursor。 | 已注释 | conditional 跳转目标未完全恢复（0xc0560054） kallsyms set\_cursor。0xc0560054 的 bx r3 前经 0xc0560052 ldr r3, \[r3, #0x1c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0560068](0xc0560068.c) | `vt_console_print` | 控制台 printk 输出：console\_lock 下把文本逐字符送入当前 VC，处理回车/换行/制表和响铃，底部滚屏，隐藏与恢复光标并通知更新。 | 已确认（静态）、重点复核 | — |
 | [0xc0560354](0xc0560354.c) | `update_region` | 更新 region。 | 已注释 | — |
-| [0xc05603b0](0xc05603b0.c) | `set_palette` | 设置控制台调色板：检查 console 锁后调用驱动 set\_palette 回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05603f4） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc05603b0](0xc05603b0.c) | `set_palette` | 设置控制台调色板：检查 console 锁后调用驱动 set\_palette 回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05603f4） kallsyms set\_palette。0xc05603f4 的 bx r3 前经 0xc05603e2 ldr r3, \[r3, #0x40\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05603f8](0xc05603f8.c) | `redraw_screen` | 重绘屏幕：更新活动控制台、消隐状态、光标与调色板，设置原点、刷新区域并调度 console 工作。 | 已确认（静态）、重点复核 | — |
 | [0xc0560584](0xc0560584.c) | `csi_J` | 处理 ANSI CSI J 清屏序列：按参数清除光标到末尾、开头或全屏区域并刷新显示。 | 已确认（静态）、重点复核 | — |
 | [0xc0560634](0xc0560634.c) | `reset_terminal` | 重置 terminal。 | 已注释 | — |
@@ -10275,7 +10275,7 @@
 | [0xc0563e84](0xc0563e84.c) | `vcs_scr_readw` | 读取 VC 屏幕缓冲指定单元的 16 位字符属性；若为光标位置且处于软件光标态则返回反显后的内容。 | 已确认（静态）、重点复核 | — |
 | [0xc0563ea4](0xc0563ea4.c) | `vcs_scr_writew` | 向 VC 屏幕缓冲指定单元写入 16 位字符属性，若写的是光标位置则重新添加软件光标。 | 已确认（静态）、重点复核 | — |
 | [0xc0563ec4](0xc0563ec4.c) | `vcs_scr_updated` | VC 屏幕内容更新后调用 VT notifier 链广播更新事件。 | 已确认（静态）、重点复核 | — |
-| [0xc0563ee4](0xc0563ee4.c) | `__uart_start` | 启动 UART 发送：检查端口激活与 tty 停止状态后调用驱动 start\_tx 回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0563f08） .text Thumb，入口 ldr.w r3, \[r0, #0x168\]。核对间接跳转目标及返回寄存器 |
+| [0xc0563ee4](0xc0563ee4.c) | `__uart_start` | 启动 UART 发送：检查端口激活与 tty 停止状态后调用驱动 start\_tx 回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0563f08） kallsyms \_\_uart\_start。0xc0563f08 的 bx r3 前经 0xc0563f06 ldr r3, \[r3, #0x10\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0563f0c](0xc0563f0c.c) | `uart_update_timeout` | 根据波特率与字长/停止位计算每字符超时并更新 uart\_port-&gt;timeout。 | 已确认（静态）、重点复核 | — |
 | [0xc0563f58](0xc0563f58.c) | `uart_get_divisor` | 根据 uartclk 与目标波特率计算 UART 时钟分频值。 | 已确认（静态）、重点复核 | — |
 | [0xc0563f84](0xc0563f84.c) | `uart_change_speed` | 切换 UART 速率：取 tty termios，调用驱动 set\_termios，并根据 CRTSCTS 设置自动 RTS 控制。 | 已确认（静态）、重点复核 | — |
@@ -10337,7 +10337,7 @@
 | [0xc0566300](0xc0566300.c) | `uart_handle_dcd_change` | 处理载波检测变化：更新状态并通知 tty ldisc，载波丢失时触发 tty\_hangup，唤醒 modem 等待者。 | 已确认（静态）、重点复核 | — |
 | [0xc0566360](0xc0566360.c) | `uart_insert_char` | 串口接收字符入队：根据端口标志处理帧/奇偶/溢出错误，将字符或 break/错误标记插入 tty flip 缓冲。 | 已确认（静态）、重点复核 | — |
 | [0xc0566418](0xc0566418.c) | `uart_match_port` | 比较两个 uart\_port 的 IOC 类型、地址、irq、iobase 等字段判断是否同一端口。 | 已确认（静态）、重点复核 | — |
-| [0xc0566470](0xc0566470.c) | `uart_handle_cts_change` | 处理 CTS 变化：更新计数，硬件流控下按 CTS 状态调用 stop\_tx/start\_tx 或唤醒 tty 写者。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05664bc） .text Thumb，入口 ldr.w r3, \[r0, #0x98\]。核对间接跳转目标及返回寄存器 |
+| [0xc0566470](0xc0566470.c) | `uart_handle_cts_change` | 处理 CTS 变化：更新计数，硬件流控下按 CTS 状态调用 stop\_tx/start\_tx 或唤醒 tty 写者。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05664bc） kallsyms uart\_handle\_cts\_change。0xc05664bc 的 bx r3 前经 0xc05664ba ldr r3, \[r2, #0xc\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05664c4](0xc05664c4.c) | `uart_startup.part.0` | 启动 UART 端口：分配页缓冲、初始化计数、调用驱动 startup，应用 termios 并配置发送/接收中断与定时器。 | 已确认（静态）、重点复核 | — |
 | [0xc0566674](0xc0566674.c) | `uart_port_activate` | tty\_port 激活回调：加锁根据端口标记调用 uart\_startup\_part\_0 启动端口。 | 已确认（静态）、重点复核 | — |
 | [0xc05666cc](0xc05666cc.c) | `uart_close` | 串口 tty 关闭：禁用中断相关状态并调用 tty\_port\_close 执行关闭流程。 | 已确认（静态）、重点复核 | — |
@@ -10376,7 +10376,7 @@
 | [0xc0567f08](0xc0567f08.c) | `pipe_to_null` | 读取并返回 param\_3 偏移 4 处的字段。 | 已注释 | — |
 | [0xc0567f0c](0xc0567f0c.c) | `write_full` | 当前伪代码仅见 return 0xffffffe4，未见其他操作，实际返回约定待核。 | 已注释 | — |
 | [0xc0567f14](0xc0567f14.c) | `null_lseek` | /dev/null 的 llseek 实现，调用 no\_llseek 返回错误码。 | 已确认（静态）、重点复核 | — |
-| [0xc0567f28](0xc0567f28.c) | `memory_open` | 打开 /dev/mem、/dev/kmem、/dev/port 等内存设备：按次设备号选择操作表并初始化 file 私有数据。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0567f54） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0xc0567f28](0xc0567f28.c) | `memory_open` | 打开 /dev/mem、/dev/kmem、/dev/port 等内存设备：按次设备号选择操作表并初始化 file 私有数据。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0567f54） kallsyms memory\_open。0xc0567f54 的 bx r3 前经 0xc0567f4e ldr r3, \[r4, #0x30\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0567f64](0xc0567f64.c) | `mem_devnode` | 内存字符设备 devnode 回调：从 miscdevice 取 nodename 或 name 设置 devnode 名称。 | 已确认（静态）、重点复核 | — |
 | [0xc0567f84](0xc0567f84.c) | `read_iter_zero` | 读取 iter\_zero。 | 已注释 | — |
 | [0xc0567fe8](0xc0567fe8.c) | `mmap_zero` | /dev/zero 的 mmap 实现：调用 shmem\_zero\_setup 建立零页共享映射。 | 已确认（静态）、重点复核 | — |
@@ -10386,7 +10386,7 @@
 | [0xc0568038](0xc0568038.c) | `write_mem` | 写入 mem。 | 已注释 | — |
 | [0xc0568144](0xc0568144.c) | `read_mem` | 读取 mem。 | 已注释 | — |
 | [0xc0568218](0xc0568218.c) | `memory_lseek` | /dev/mem 的 llseek：持锁校验物理地址范围并更新文件位置。 | 已确认（静态）、重点复核 | — |
-| [0xc0568278](0xc0568278.c) | `get_unmapped_area_zero` | /dev/zero 的地址空间分配回调：调用 shmem\_get\_unmapped\_area 获取未映射区域。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0568296） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc0568278](0xc0568278.c) | `get_unmapped_area_zero` | /dev/zero 的地址空间分配回调：调用 shmem\_get\_unmapped\_area 获取未映射区域。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0568296） kallsyms get\_unmapped\_area\_zero。0xc0568296 的 bx ip 前经 0xc0568290 ldr r4, \[r4, #0x10\]；0xc0568292 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05682a0](0xc05682a0.c) | `phys_mem_access_prot_allowed` | 直接返回常量 1。 | 已注释 | — |
 | [0xc05682a4](0xc05682a4.c) | `mmap_mem` | /dev/mem 的 mmap：校验物理地址范围与访问权限，调用 remap\_pfn\_range 映射物理内存到用户空间。 | 已确认（静态）、重点复核 | — |
 | [0xc0568310](0xc0568310.c) | `_mix_pool_bytes` | 将输入字节与零填充混入随机池：按输入/输出池大小，用 twist 表与循环移位做 endian 相关混合运算。 | 已确认（静态）、重点复核 | — |
@@ -10473,8 +10473,8 @@
 | [0xc056b138](0xc056b138.c) | `gckKERNEL_Notify` | 图形驱动内核接口通知类型为零时转交硬件中断入口，其他类型返回零。 | 已确认（静态）、重点复核 | — |
 | [0xc056b148](0xc056b148.c) | `gckKERNEL_QuerySettings` | 图形驱动内核接口从内核对象 +0x18 关联结构的 +0x104 字段取得设置值。 | 已确认（静态）、重点复核 | — |
 | [0xc056b15c](0xc056b15c.c) | `gckMATH_ModuloInt` | 图形驱动算术接口通过 \_\_aeabi\_idivmod 取整数余数，除数为零时直接返回零。 | 已确认（静态）、重点复核 | — |
-| [0xc056b170](0xc056b170.c) | `_TimerFunction` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc056b174） .text Thumb，入口 ldrd r3, r0, \[r0, #0x30\]。核对间接跳转目标及返回寄存器 |
-| [0xc056b178](0xc056b178.c) | `fd_release` | galcore 文件释放回调：取 file-&gt;private\_data，若非空则调用其首字段保存的释放函数；否则直接返回 0，间接跳转未完全还原。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc056b180） .text Thumb，入口 ldr r0, \[r1, #0x78\]。核对间接跳转目标及返回寄存器 |
+| [0xc056b170](0xc056b170.c) | `_TimerFunction` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc056b174） kallsyms \_TimerFunction。0xc056b174 的 bx r3 前经 0xc056b170 ldrd r3, r0, \[r0, #0x30\]，目标由运行时内存成对装载，依赖运行条件，非静态跳转。 |
+| [0xc056b178](0xc056b178.c) | `fd_release` | galcore 文件释放回调：取 file-&gt;private\_data，若非空则调用其首字段保存的释放函数；否则直接返回 0，间接跳转未完全还原。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc056b180） kallsyms fd\_release。0xc056b180 的 bx r3 前经 0xc056b17c ldr r3, \[r0\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc056b188](0xc056b188.c) | `FindMdlMap` | 在 galcore 进程的 MDL 映射链表（param\_1+0x20）中按键 param\_2 遍历匹配首字段，定位对应映射项。 | 已确认（静态）、重点复核 | — |
 | [0xc056b19c](0xc056b19c.c) | `_AllocateIntegerId` | 通过 IDR 分配递增整数 ID：idr\_preload 后从上次 ID+1 起 idr\_alloc，成功后记录新 ID 并返回 0，失败返回 -EBUSY。 | 已确认（静态）、重点复核 | — |
 | [0xc056b1e4](0xc056b1e4.c) | `_QueryIntegerId` | 查询整数 ID 对应对象：若高位缓存前缀匹配则直接从缓存数组取，否则走 idr\_find\_slowpath；未命中返回 -ENOENT。 | 已确认（静态）、重点复核 | — |
@@ -10565,7 +10565,7 @@
 | [0xc056de30](0xc056de30.c) | `gckOS_GetProcessID` | 图形驱动系统接口查询调用进程在 PID 命名空间中的进程号。 | 已确认（静态）、重点复核 | — |
 | [0xc056de54](0xc056de54.c) | `gckOS_GetThreadID` | 图形驱动系统接口查询调用线程在 PID 命名空间中的线程号。 | 已确认（静态）、重点复核 | — |
 | [0xc056de78](0xc056de78.c) | `gckOS_SetGPUPower` | 图形驱动系统接口在互斥锁保护下请求变更 GPU 供电或时钟状态。 | 已确认（静态）、重点复核 | — |
-| [0xc056df58](0xc056df58.c) | `gckOS_ResetGPU` | 图形驱动系统接口经平台操作回调分派 GPU 重置请求，实际回调目标待核实。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc056df64） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0xc056df58](0xc056df58.c) | `gckOS_ResetGPU` | 图形驱动系统接口经平台操作回调分派 GPU 重置请求，实际回调目标待核实。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc056df64） kallsyms gckOS\_ResetGPU。0xc056df64 的 bx r3 前经 0xc056df60 ldr r3, \[r3, #0x24\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc056df6c](0xc056df6c.c) | `gckOS_PrepareGPUFrequency` | 直接返回常量 0。 | 已注释 | — |
 | [0xc056df70](0xc056df70.c) | `gckOS_FinishGPUFrequency` | 直接返回常量 0。 | 已注释 | — |
 | [0xc056df74](0xc056df74.c) | `gckOS_QueryGPUFrequency` | 直接返回常量 0。 | 已注释 | — |
@@ -10594,7 +10594,7 @@
 | [0xc056e8e0](0xc056e8e0.c) | `gckOS_DetectProcessByName` | 图形驱动系统接口取得当前任务名称并匹配指定名称片段。 | 已确认（静态）、重点复核 | — |
 | [0xc056e92c](0xc056e92c.c) | `gckOS_CPUPhysicalToGPUPhysical` | 图形驱动系统接口从 CPU 物理地址计算设备侧地址并写回。 | 已确认（静态）、重点复核 | — |
 | [0xc056e958](0xc056e958.c) | `gckOS_GPUPhysicalToCPUPhysical` | 图形驱动系统接口把 GPU 物理地址原样写到 CPU 物理地址输出参数。 | 已确认（静态）、重点复核 | — |
-| [0xc056e960](0xc056e960.c) | `gckOS_PhysicalToPhysicalAddress` | 图形驱动系统接口将物理内存描述转换为接口使用的地址值。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc056e972） .text Thumb，入口 ldr r0, \[r1, #0x2c\]。核对间接跳转目标及返回寄存器 |
+| [0xc056e960](0xc056e960.c) | `gckOS_PhysicalToPhysicalAddress` | 图形驱动系统接口将物理内存描述转换为接口使用的地址值。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc056e972） kallsyms gckOS\_PhysicalToPhysicalAddress。0xc056e972 的 bx ip 前经 0xc056e96a ldr r4, \[r2, #0x20\]；0xc056e96e mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc056e97c](0xc056e97c.c) | `gckOS_QueryOption` | 图形驱动系统接口比较配置选项名并返回对应选项值。 | 已确认（静态）、重点复核 | — |
 | [0xc056e9e8](0xc056e9e8.c) | `gckOS_GetFd` | 图形驱动系统接口通过匿名 inode 建立图形对象的文件描述符。 | 已确认（静态）、重点复核 | — |
 | [0xc056ea0c](0xc056ea0c.c) | `gckOS_WrapMemory` | 图形驱动系统接口将已有内存绑定到图形驱动的内存描述符。 | 已确认（静态）、重点复核 | — |
@@ -10928,8 +10928,8 @@
 | [0xc0582a94](0xc0582a94.c) | `component_match_realloc.constprop.0` | 调整 component 匹配数组容量：按 0x14 字节/项重新分配并复制旧内容。 | 已确认（静态）、重点复核 | — |
 | [0xc0582af8](0xc0582af8.c) | `component_master_add_with_match` | 注册带匹配表的 component master：补齐匹配数组后分配 master、插入全局链表并尝试启动。 | 已确认（静态）、重点复核 | — |
 | [0xc0582b80](0xc0582b80.c) | `component_match_add_release` | 向 component 匹配表追加一项：必要时通过 devres 分配匹配容器、扩容数组并写入 comparator/release/data。 | 已确认（静态）、重点复核 | — |
-| [0xc0582c1c](0xc0582c1c.c) | `dev_attr_store` | 执行设备属性的 store 回调：取 attr-&gt;store 函数指针并以 device 指针为参数调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0582c28） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc0582c34](0xc0582c34.c) | `device_namespace` | 读取设备命名空间：若设备所属总线提供 namespace 回调则调用并返回其结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0582c42） .text Thumb，入口 ldr.w r3, \[r0, #0x118\]。核对间接跳转目标及返回寄存器 |
+| [0xc0582c1c](0xc0582c1c.c) | `dev_attr_store` | 执行设备属性的 store 回调：取 attr-&gt;store 函数指针并以 device 指针为参数调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0582c28） kallsyms dev\_attr\_store。0xc0582c28 的 bx ip 前经 0xc0582c1e ldr r4, \[r1, #0xc\]；0xc0582c22 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0582c34](0xc0582c34.c) | `device_namespace` | 读取设备命名空间：若设备所属总线提供 namespace 回调则调用并返回其结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0582c42） kallsyms device\_namespace。0xc0582c42 的 bx r3 前经 0xc0582c3e ldr r3, \[r3, #0x34\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0582c48](0xc0582c48.c) | `class_dir_child_ns_type` | 返回表达式 \*(undefined4 \*)(\*(int \*)(param\_1 + 0x24) + 0x30) 的值。 | 已注释 | — |
 | [0xc0582c50](0xc0582c50.c) | `__match_devt` | 返回表达式 \*(int \*)(param\_1 + 0x100) == \*param\_2 的值。 | 已注释 | — |
 | [0xc0582c60](0xc0582c60.c) | `device_store_ulong` | 解析并写入 unsigned long 设备属性：simple\_strtoul 转换字符串，非法输入返回 -EINVAL。 | 已确认（静态）、重点复核 | — |
@@ -11009,10 +11009,10 @@
 | [0xc05844d0](0xc05844d0.c) | `online_store` | sysfs online 属性写入：解析 0/1 后持有 hotplug 锁调用 device\_offline/device\_online。 | 已确认（静态）、重点复核 | — |
 | [0xc058451c](0xc058451c.c) | `device_shutdown` | 关机流程：停止新探测后遍历所有设备，按 driver/bus/class 的 shutdown 回调依次关闭电源。 | 已确认（静态）、重点复核 | — |
 | [0xc0584658](0xc0584658.c) | `set_secondary_fwnode` | 设置 secondary\_fwnode。 | 已注释 | — |
-| [0xc0584678](0xc0584678.c) | `drv_attr_show` | 驱动属性的 sysfs show 包装：取驱动对象的 show 回调，空则返回 -EIO，否则以驱动指针和缓冲区调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0584680） .text Thumb，入口 ldr r3, \[r1, #8\]。核对间接跳转目标及返回寄存器 |
-| [0xc0584688](0xc0584688.c) | `drv_attr_store` | 驱动属性的 sysfs store 包装：取驱动对象的 store 回调，空则返回 -EIO，否则转发用户缓冲区与长度。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0584698） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc05846a4](0xc05846a4.c) | `bus_attr_show` | 总线属性的 sysfs show 包装：取总线对象的 show 回调并以总线指针调用，缺回调返回 0。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05846ac） .text Thumb，入口 ldr r3, \[r1, #8\]。核对间接跳转目标及返回寄存器 |
-| [0xc05846b4](0xc05846b4.c) | `bus_attr_store` | 总线属性的 sysfs store 包装：取总线对象的 store 回调并转发缓冲区，缺回调返回 0。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05846c4） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc0584678](0xc0584678.c) | `drv_attr_show` | 驱动属性的 sysfs show 包装：取驱动对象的 show 回调，空则返回 -EIO，否则以驱动指针和缓冲区调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0584680） kallsyms drv\_attr\_show。0xc0584680 的 bx r3 前经 0xc0584678 ldr r3, \[r1, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0584688](0xc0584688.c) | `drv_attr_store` | 驱动属性的 sysfs store 包装：取驱动对象的 store 回调，空则返回 -EIO，否则转发用户缓冲区与长度。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0584698） kallsyms drv\_attr\_store。0xc0584698 的 bx r3 前经 0xc058468a ldr r4, \[r1, #0xc\]；0xc0584694 mov r3, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05846a4](0xc05846a4.c) | `bus_attr_show` | 总线属性的 sysfs show 包装：取总线对象的 show 回调并以总线指针调用，缺回调返回 0。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05846ac） kallsyms bus\_attr\_show。0xc05846ac 的 bx r3 前经 0xc05846a4 ldr r3, \[r1, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05846b4](0xc05846b4.c) | `bus_attr_store` | 总线属性的 sysfs store 包装：取总线对象的 store 回调并转发缓冲区，缺回调返回 0。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05846c4） kallsyms bus\_attr\_store。0xc05846c4 的 bx r3 前经 0xc05846b6 ldr r4, \[r1, #0xc\]；0xc05846c0 mov r3, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05846cc](0xc05846cc.c) | `bus_uevent_filter` | 返回表达式 \*(undefined \*\*)(param\_2 + 0x14) == &amp;DAT\_c082152c 的值。 | 已注释 | — |
 | [0xc05846e0](0xc05846e0.c) | `store_drivers_autoprobe` | 设置总线 drivers\_autoprobe 开关：按写入首字符是否为 '0' 清除或置位总线私有标志的 bit0。 | 已确认（静态）、重点复核 | — |
 | [0xc058470c](0xc058470c.c) | `bus_get_kset` | 读取并返回 param\_1 偏移 0x48 处的字段。 | 已注释 | — |
@@ -11103,8 +11103,8 @@
 | [0xc0585ea0](0xc0585ea0.c) | `driver_unregister` | 注销驱动：移除其属性组并调用 bus\_remove\_driver 清理总线/设备绑定。 | 已确认（静态）、重点复核 | — |
 | [0xc0585ed4](0xc0585ed4.c) | `driver_add_groups` | 将调用转交给 sysfs\_create\_groups。 | 已注释 | — |
 | [0xc0585edc](0xc0585edc.c) | `driver_remove_groups` | 将调用转交给 sysfs\_remove\_groups。 | 已注释 | — |
-| [0xc0585ee4](0xc0585ee4.c) | `class_attr_show` | 类属性的 sysfs show 包装：取 class 对象的 show 回调并以 class 指针调用，缺回调返回 -EIO。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0585eec） .text Thumb，入口 ldr r3, \[r1, #8\]。核对间接跳转目标及返回寄存器 |
-| [0xc0585ef4](0xc0585ef4.c) | `class_attr_store` | 类属性的 sysfs store 包装：取 class 的 store 回调并以 class 对象指针转发写入，缺回调返回 -EIO。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0585f02） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc0585ee4](0xc0585ee4.c) | `class_attr_show` | 类属性的 sysfs show 包装：取 class 对象的 show 回调并以 class 指针调用，缺回调返回 -EIO。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0585eec） kallsyms class\_attr\_show。0xc0585eec 的 bx r3 前经 0xc0585ee4 ldr r3, \[r1, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0585ef4](0xc0585ef4.c) | `class_attr_store` | 类属性的 sysfs store 包装：取 class 的 store 回调并以 class 对象指针转发写入，缺回调返回 -EIO。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0585f02） kallsyms class\_attr\_store。0xc0585f02 的 bx ip 前经 0xc0585ef6 ldr r4, \[r1, #0xc\]；0xc0585efa mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0585f0c](0xc0585f0c.c) | `class_child_ns_type` | 返回表达式 \*(undefined4 \*)(\*(int \*)(param\_1 + 0xac) + 0x30) 的值。 | 已注释 | — |
 | [0xc0585f14](0xc0585f14.c) | `class_create_file_ns` | 在类的 sysfs 目录创建属性文件，类指针为空时返回 -EINVAL。 | 已确认（静态）、重点复核 | — |
 | [0xc0585f24](0xc0585f24.c) | `class_remove_file_ns` | 从类的 sysfs 目录删除属性文件。 | 已确认（静态）、重点复核 | — |
@@ -11131,7 +11131,7 @@
 | [0xc05863b8](0xc05863b8.c) | `class_find_device` | 在某个 class 中按匹配回调查找设备：命中后增加设备引用计数并返回，否则返回 NULL。 | 已确认（静态）、重点复核 | — |
 | [0xc058642c](0xc058642c.c) | `platform_get_resource` | 按类型和序号读取平台设备资源：遍历 pdev-&gt;resource 数组，匹配 IORESOURCE 类型位（0x1f00）并按 index 定位，返回资源指针或 NULL。 | 已确认（静态）、重点复核 | — |
 | [0xc0586464](0xc0586464.c) | `platform_drv_probe_fail` | 直接返回常量 0xfffffffa。 | 已注释 | — |
-| [0xc058646c](0xc058646c.c) | `platform_drv_shutdown` | 平台驱动 shutdown 包装：取平台设备所绑定驱动的 shutdown 回调，以 platform\_device 起始指针调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0586476） .text Thumb，入口 ldr r3, \[r0, #0x44\]。核对间接跳转目标及返回寄存器 |
+| [0xc058646c](0xc058646c.c) | `platform_drv_shutdown` | 平台驱动 shutdown 包装：取平台设备所绑定驱动的 shutdown 回调，以 platform\_device 起始指针调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0586476） kallsyms platform\_drv\_shutdown。0xc0586476 的 bx r3 前经 0xc058646e ldr r3, \[r3, #-0xc\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc058647c](0xc058647c.c) | `platform_get_irq` | 获取平台设备指定序号的 IRQ 资源并规范触发类型：跳过非 IRQ 资源，匹配后从 irq\_data 设置 flags 的低 4 位触发类型并返回 IRQ 号。 | 已确认（静态）、重点复核 | — |
 | [0xc05864ec](0xc05864ec.c) | `platform_irq_count` | 统计平台设备的 IRQ 资源数量：循环调用 platform\_get\_irq 直到返回负值，遇 -EPROBE\_DEFER 原样返回。 | 已确认（静态）、重点复核 | — |
 | [0xc0586510](0xc0586510.c) | `platform_get_resource_byname` | 按名称和类型查找平台设备资源：遍历 resource 数组，比较 flags&amp;0x1f00 类型并 strcmp 资源名。 | 已确认（静态）、重点复核 | — |
@@ -11184,7 +11184,7 @@
 | [0xc05872d8](0xc05872d8.c) | `devres_find` | 查找设备 devres 资源：遍历 devres 链表返回首个类型匹配且通过可选过滤回调的 resource 指针。 | 已确认（静态）、重点复核 | — |
 | [0xc0587330](0xc0587330.c) | `devres_remove` | 从 devres 链表摘除并返回指定资源：按类型和可选过滤回调定位节点，解除链接但不释放内存。 | 已确认（静态）、重点复核 | — |
 | [0xc0587398](0xc0587398.c) | `devm_action_match` | devm action 匹配回调：比较两个 action 资源的函数指针与数据指针是否相同。 | 已确认（静态）、重点复核 | — |
-| [0xc05873b4](0xc05873b4.c) | `devm_action_release` | 通过函数指针 param\_2\[1\] 转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc05873b8） .text Thumb，入口 ldrd r0, r3, \[r1\]。核对间接跳转目标及返回寄存器 |
+| [0xc05873b4](0xc05873b4.c) | `devm_action_release` | 通过函数指针 param\_2\[1\] 转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc05873b8） kallsyms devm\_action\_release。0xc05873b8 的 bx r3 前经 0xc05873b4 ldrd r0, r3, \[r1\]，目标由运行时内存成对装载，依赖运行条件，非静态跳转。 |
 | [0xc05873bc](0xc05873bc.c) | `devm_kmalloc_match` | 返回表达式 param\_3 == param\_2 的值。 | 已注释 | — |
 | [0xc05873c8](0xc05873c8.c) | `devm_pages_match` | 返回表达式 \*param\_2 == \*param\_3 的值。 | 已注释 | — |
 | [0xc05873d8](0xc05873d8.c) | `devres_alloc_node` | 分配 devres 资源节点：申请 data 大小加 0x10 头部的内存，初始化链表头、类型并返回资源数据区。 | 已确认（静态）、重点复核 | — |
@@ -11252,7 +11252,7 @@
 | [0xc0587fe0](0xc0587fe0.c) | `core_id_show` | 导出 CPU core\_id：当前构建为单核/未启用拓扑，固定输出 0 并带换行。 | 已确认（静态）、重点复核 | — |
 | [0xc0587ff8](0xc0587ff8.c) | `physical_package_id_show` | 导出 CPU physical\_package\_id：当前构建固定输出 -1 并带换行。 | 已确认（静态）、重点复核 | — |
 | [0xc0588010](0xc0588010.c) | `trivial_online` | 直接返回常量 0。 | 已注释 | — |
-| [0xc0588014](0xc0588014.c) | `container_offline` | attribute container 的 offline 回调包装：若容器定义了 offline 钩子则调用并返回结果，否则返回 0。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc058801a） .text Thumb，入口 ldr.w r3, \[r0, #0x138\]。核对间接跳转目标及返回寄存器 |
+| [0xc0588014](0xc0588014.c) | `container_offline` | attribute container 的 offline 回调包装：若容器定义了 offline 钩子则调用并返回结果，否则返回 0。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc058801a） kallsyms container\_offline。0xc058801a 的 bx r3 前经 0xc0588014 ldr.w r3, \[r0, #0x138\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0588020](0xc0588020.c) | `dev_fwnode` | 读取并返回 param\_1 偏移 0xfc 处的字段。 | 已注释 | — |
 | [0xc0588028](0xc0588028.c) | `device_get_next_child_node` | 直接返回常量 0。 | 已注释 | — |
 | [0xc058802c](0xc058802c.c) | `fwnode_handle_put` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -11337,10 +11337,10 @@
 | [0xc058957c](0xc058957c.c) | `pm_qos_sysfs_remove_latency_tolerance` | 将调用转交给 sysfs\_unmerge\_group。 | 已注释 | — |
 | [0xc0589588](0xc0589588.c) | `rpm_sysfs_remove` | 将调用转交给 sysfs\_unmerge\_group。 | 已注释 | — |
 | [0xc0589594](0xc0589594.c) | `dpm_sysfs_remove` | 移除设备 PM sysfs：卸载属性组并销毁设备 PM QoS 约束。 | 已确认（静态）、重点复核 | — |
-| [0xc05895d4](0xc05895d4.c) | `pm_generic_runtime_suspend` | 通用 runtime suspend 回调：若驱动 pm 回调提供 runtime\_suspend 则调用并返回其结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05895e0） .text Thumb，入口 ldr r3, \[r0, #0x44\]。核对间接跳转目标及返回寄存器 |
-| [0xc05895e8](0xc05895e8.c) | `pm_generic_runtime_resume` | 通用 runtime resume 回调：若驱动 pm 回调提供 runtime\_resume 则调用并返回其结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05895f4） .text Thumb，入口 ldr r3, \[r0, #0x44\]。核对间接跳转目标及返回寄存器 |
+| [0xc05895d4](0xc05895d4.c) | `pm_generic_runtime_suspend` | 通用 runtime suspend 回调：若驱动 pm 回调提供 runtime\_suspend 则调用并返回其结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05895e0） kallsyms pm\_generic\_runtime\_suspend。0xc05895e0 的 bx r3 前经 0xc05895dc ldr r3, \[r3, #0x50\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05895e8](0xc05895e8.c) | `pm_generic_runtime_resume` | 通用 runtime resume 回调：若驱动 pm 回调提供 runtime\_resume 则调用并返回其结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05895f4） kallsyms pm\_generic\_runtime\_resume。0xc05895f4 的 bx r3 前经 0xc05895f0 ldr r3, \[r3, #0x54\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05895fc](0xc05895fc.c) | `dev_pm_domain_attach` | 直接返回常量 0xffffffed。 | 已注释 | — |
-| [0xc0589604](0xc0589604.c) | `dev_pm_domain_detach` | 分离设备 PM domain：若设备存在 PM domain 且实现 detach 回调则执行。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc058960e） .text Thumb，入口 ldr.w r3, \[r0, #0xc8\]。核对间接跳转目标及返回寄存器 |
+| [0xc0589604](0xc0589604.c) | `dev_pm_domain_detach` | 分离设备 PM domain：若设备存在 PM domain 且实现 detach 回调则执行。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc058960e） kallsyms dev\_pm\_domain\_detach。0xc058960e 的 bx r3 前经 0xc058960a ldr r3, \[r3, #0x5c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0589614](0xc0589614.c) | `dev_pm_put_subsys_data` | 释放设备子系统数据引用：递减 subsys\_data 引用计数，归零时释放其内容并 kfree。 | 已确认（静态）、重点复核 | — |
 | [0xc058963c](0xc058963c.c) | `dev_pm_get_subsys_data` | 获取或分配设备子系统数据：分配 subsys\_data、初始化 pm\_clk 并增加引用计数，返回指针。 | 已确认（静态）、重点复核 | — |
 | [0xc058968c](0xc058968c.c) | `dev_pm_domain_set` | 设置设备 PM domain：仅允许未绑定设备的 domain 变更，已绑定则告警。 | 已确认（静态）、重点复核 | — |
@@ -11479,8 +11479,8 @@
 | [0xc058c4f8](0xc058c4f8.c) | `regmap_can_raw_write` | 判断 regmap 是否支持 raw 写：要求 bus write、format 与 write 回调均存在。 | 已确认（静态）、重点复核 | — |
 | [0xc058c514](0xc058c514.c) | `regmap_get_raw_read_max` | 读取并返回 param\_1 偏移 0x11c 处的字段。 | 已注释 | — |
 | [0xc058c51c](0xc058c51c.c) | `regmap_get_raw_write_max` | 读取并返回 param\_1 偏移 0x120 处的字段。 | 已注释 | — |
-| [0xc058c524](0xc058c524.c) | `_regmap_bus_reg_write` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc058c52a） .text Thumb，入口 ldrd r3, r0, \[r0, #0x48\]。核对间接跳转目标及返回寄存器 |
-| [0xc058c52c](0xc058c52c.c) | `_regmap_bus_reg_read` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc058c532） .text Thumb，入口 ldrd r3, r0, \[r0, #0x48\]。核对间接跳转目标及返回寄存器 |
+| [0xc058c524](0xc058c524.c) | `_regmap_bus_reg_write` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc058c52a） kallsyms \_regmap\_bus\_reg\_write。0xc058c52a 的 bx r3 前经 0xc058c528 ldr r3, \[r3, #0x10\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc058c52c](0xc058c52c.c) | `_regmap_bus_reg_read` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc058c532） kallsyms \_regmap\_bus\_reg\_read。0xc058c532 的 bx r3 前经 0xc058c530 ldr r3, \[r3, #0x1c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc058c534](0xc058c534.c) | `regmap_get_val_bytes` | 返回 regmap 单个寄存器值占用的字节数（format.val\_bytes）；使用自定义值格式（无固定宽度）时返回 -EINVAL。 | 已确认（静态）、重点复核 | — |
 | [0xc058c544](0xc058c544.c) | `regmap_get_max_register` | 返回 regmap 支持的最大寄存器地址；未配置 max\_register 时返回 -EINVAL。 | 已确认（静态）、重点复核 | — |
 | [0xc058c554](0xc058c554.c) | `regmap_get_reg_stride` | 读取并返回 param\_1 偏移 0xdc 处的字段。 | 已注释 | — |
@@ -11520,16 +11520,16 @@
 | [0xc058d3a4](0xc058d3a4.c) | `regmap_parse_16_native` | 读取并返回 param\_1 指向的值。 | 已注释 | — |
 | [0xc058d3a8](0xc058d3a8.c) | `regmap_parse_32_le_inplace` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xc058d3ac](0xc058d3ac.c) | `regmap_get_val_endian` | 确定 regmap 寄存器值的字节序：优先取 config 的 val\_endian，其次 bus 的 val\_endian，均未设置时默认小端（返回值 1）。 | 已确认（静态）、重点复核 | — |
-| [0xc058d3c0](0xc058d3c0.c) | `regmap_writeable` | 判断寄存器是否可写：先检查是否超出 max\_register，若有 writeable\_reg 回调则调用，否则查 writeable range 表（无表则默认可写）。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc058d3d4） .text Thumb，入口 ldr.w r2, \[r0, #0x9c\]。核对间接跳转目标及返回寄存器 |
+| [0xc058d3c0](0xc058d3c0.c) | `regmap_writeable` | 判断寄存器是否可写：先检查是否超出 max\_register，若有 writeable\_reg 回调则调用，否则查 writeable range 表（无表则默认可写）。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc058d3d4） kallsyms regmap\_writeable。0xc058d3d4 的 bx r2 前经 0xc058d3cc ldr.w r2, \[r0, #0xa0\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc058d3e8](0xc058d3e8.c) | `regmap_cached` | 判断寄存器值是否已缓存：调用 regcache\_read 成功则返回 true。 | 已确认（静态）、重点复核 | — |
-| [0xc058d430](0xc058d430.c) | `regmap_readable` | 判断寄存器是否可读：查 readable range 表或依据可读回调判断。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc058d45e） .text Thumb，入口 ldr.w r3, \[r0, #0xc0\]。核对间接跳转目标及返回寄存器 |
+| [0xc058d430](0xc058d430.c) | `regmap_readable` | 判断寄存器是否可读：查 readable range 表或依据可读回调判断。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc058d45e） kallsyms regmap\_readable。0xc058d45e 的 bx r3 前经 0xc058d454 ldr.w r3, \[r0, #0xa4\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc058d47c](0xc058d47c.c) | `_regmap_read` | 读取寄存器内部实现：可读时先从 cache 取，未命中则调用 bus read 并回填 cache。 | 已确认（静态）、重点复核 | — |
 | [0xc058d4ec](0xc058d4ec.c) | `regmap_read` | 寄存器读取公开接口：加锁后调用 \_regmap\_read，解锁返回。 | 已确认（静态）、重点复核 | — |
 | [0xc058d520](0xc058d520.c) | `regmap_field_read` | 读取 regmap\_field 对应寄存器并提取字段位值。 | 已确认（静态）、重点复核 | — |
 | [0xc058d544](0xc058d544.c) | `regmap_fields_read` | 按 field id 读取 regmap\_fields 中的字段值，越界返回 -EINVAL。 | 已确认（静态）、重点复核 | — |
-| [0xc058d57c](0xc058d57c.c) | `regmap_volatile` | 判断寄存器是否易变（volatile）：查 volatile range 表、volatile\_reg 回调与 cache 设置。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc058d594） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0xc058d5c0](0xc058d5c0.c) | `regmap_precious` | 判断寄存器是否 precious（读操作会触发副作用而不可缓存）。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc058d5da） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0xc058d5f4](0xc058d5f4.c) | `_regmap_write` | 写入寄存器内部实现：可写时根据 cache\_bypass 更新缓存或调用底层 write。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc058d628） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc058d57c](0xc058d57c.c) | `regmap_volatile` | 判断寄存器是否易变（volatile）：查 volatile range 表、volatile\_reg 回调与 cache 设置。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc058d594） kallsyms regmap\_volatile。0xc058d594 的 bx r3 前经 0xc058d586 ldr.w r3, \[r4, #0xa8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc058d5c0](0xc058d5c0.c) | `regmap_precious` | 判断寄存器是否 precious（读操作会触发副作用而不可缓存）。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc058d5da） kallsyms regmap\_precious。0xc058d5da 的 bx r3 前经 0xc058d5cc ldr.w r3, \[r4, #0xac\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc058d5f4](0xc058d5f4.c) | `_regmap_write` | 写入寄存器内部实现：可写时根据 cache\_bypass 更新缓存或调用底层 write。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc058d628） kallsyms \_regmap\_write。0xc058d628 的 bx r3 前经 0xc058d61a ldr.w r3, \[r4, #0xc4\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc058d654](0xc058d654.c) | `_regmap_update_bits` | 寄存器位更新实现：读当前值，计算 (val^cur)&amp;mask 差异，按需写回并设置 changed。 | 已确认（静态）、重点复核 | — |
 | [0xc058d6ec](0xc058d6ec.c) | `_regmap_select_page` | 处理带 window\_len/page 的寄存器分页：计算页面索引并写 page 寄存器，转换访问地址。 | 已确认（静态）、重点复核 | — |
 | [0xc058d770](0xc058d770.c) | `_regmap_bus_formatted_write` | 格式化写路径：校验 bus write 回调后选择分页并调用 write 回调写入寄存器值。 | 已确认（静态）、重点复核 | — |
@@ -11552,15 +11552,15 @@
 | [0xc058e620](0xc058e620.c) | `regmap_multi_reg_write_bypassed` | 绕过缓存的批量多寄存器写接口。 | 已确认（静态）、重点复核 | — |
 | [0xc058e654](0xc058e654.c) | `regmap_register_patch` | 注册并应用寄存器补丁：krealloc 扩展补丁数组并用 mmiocpy 追加寄存器序列，加锁后置补丁模式调用 \_regmap\_multi\_reg\_write 应用，必要时等待异步完成。 | 已确认（静态）、重点复核 | — |
 | [0xc058e720](0xc058e720.c) | `regcache_drop_region` | 丢弃指定寄存器范围的缓存项：调用所属缓存类型的 drop 回调。 | 已确认（静态）、重点复核 | — |
-| [0xc058e758](0xc058e758.c) | `regcache_mark_dirty` | 标记整个 regcache 为脏，强制下次同步全部回写。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc058e772） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc058e758](0xc058e758.c) | `regcache_mark_dirty` | 标记整个 regcache 为脏，强制下次同步全部回写。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc058e772） kallsyms regcache\_mark\_dirty。0xc058e772 的 bx r3 前经 0xc058e762 ldr r3, \[r4, #0x10\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc058e774](0xc058e774.c) | `regcache_default_cmp` | 返回表达式 \*param\_1 - \*param\_2 的值。 | 已注释 | — |
-| [0xc058e77c](0xc058e77c.c) | `regcache_cache_only` | 切换 cache\_only 模式：为真时所有访问只走缓存，不访问硬件。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc058e79c、0xc058e7ba） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0xc058e7bc](0xc058e7bc.c) | `regcache_cache_bypass` | 切换 cache\_bypass 模式：为真时读写绕过缓存直接访问硬件。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc058e7dc、0xc058e7fa） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc058e77c](0xc058e77c.c) | `regcache_cache_only` | 切换 cache\_only 模式：为真时所有访问只走缓存，不访问硬件。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc058e79c、0xc058e7ba） kallsyms regcache\_cache\_only。0xc058e79c 的 bx r3 前经 0xc058e790 ldrd r3, r0, \[r4, #0x10\]，目标由运行时内存成对装载；0xc058e7ba 的 bx r3 前经 0xc058e7ae ldrd r3, r0, \[r4, #0x10\]，目标由运行时内存成对装载；各处目标均依赖运行条件，非静态跳转。 |
+| [0xc058e7bc](0xc058e7bc.c) | `regcache_cache_bypass` | 切换 cache\_bypass 模式：为真时读写绕过缓存直接访问硬件。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc058e7dc、0xc058e7fa） kallsyms regcache\_cache\_bypass。0xc058e7dc 的 bx r3 前经 0xc058e7d0 ldrd r3, r0, \[r4, #0x10\]，目标由运行时内存成对装载；0xc058e7fa 的 bx r3 前经 0xc058e7ee ldrd r3, r0, \[r4, #0x10\]，目标由运行时内存成对装载；各处目标均依赖运行条件，非静态跳转。 |
 | [0xc058e7fc](0xc058e7fc.c) | `regcache_sync_block_raw_flush` | 将 rbtree 缓存块中的脏寄存器打包成 raw 写回硬件并清除 dirty 位，失败报错。 | 已确认（静态）、重点复核 | — |
-| [0xc058e860](0xc058e860.c) | `regcache_exit` | 释放 regcache 数据：释放 regcache 内存、默认值数组及其他缓存字段，并调用缓存类型的 exit 回调清理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc058e88c） .text Thumb，入口 ldr.w r3, \[r0, #0xe8\]。核对间接跳转目标及返回寄存器 |
-| [0xc058e8a8](0xc058e8a8.c) | `regcache_read` | 读取缓存中的寄存器值：校验缓存可用后分派 cache\_ops 的 read 回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc058e8d2） .text Thumb，入口 ldr.w r3, \[r0, #0xe8\]。核对间接跳转目标及返回寄存器 |
-| [0xc058e8e4](0xc058e8e4.c) | `regcache_write` | 写入缓存中的寄存器值：分派 cache\_ops 的 write 回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc058e912） .text Thumb，入口 ldr.w r3, \[r0, #0xe8\]。核对间接跳转目标及返回寄存器 |
-| [0xc058e91c](0xc058e91c.c) | `regcache_get_val` | 从缓存原始字数组中提取指定索引的寄存器值，支持 1/2/4 字节宽度。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc058e92a） .text Thumb，入口 cbz r1, #0xc058e94e。核对间接跳转目标及返回寄存器 |
+| [0xc058e860](0xc058e860.c) | `regcache_exit` | 释放 regcache 数据：释放 regcache 内存、默认值数组及其他缓存字段，并调用缓存类型的 exit 回调清理。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc058e88c） kallsyms regcache\_exit。0xc058e88c 的 bx r3 可达多条运行时路径：路径1 0xc058e89c ldr r3, \[r3, #0xc\]（目标从运行时内存装载）；路径2 0xc058e882 ldr r3, \[r3, #0xc\]（目标从运行时内存装载）；各路径目标均来自运行时内存，依赖运行条件，非静态跳转。 |
+| [0xc058e8a8](0xc058e8a8.c) | `regcache_read` | 读取缓存中的寄存器值：校验缓存可用后分派 cache\_ops 的 read 回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc058e8d2） kallsyms regcache\_read。0xc058e8d2 的 bx r3 前经 0xc058e8d0 ldr r3, \[r3, #0x14\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc058e8e4](0xc058e8e4.c) | `regcache_write` | 写入缓存中的寄存器值：分派 cache\_ops 的 write 回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc058e912） kallsyms regcache\_write。0xc058e912 的 bx r3 前经 0xc058e910 ldr r3, \[r3, #0x18\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc058e91c](0xc058e91c.c) | `regcache_get_val` | 从缓存原始字数组中提取指定索引的寄存器值，支持 1/2/4 字节宽度。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc058e92a） kallsyms regcache\_get\_val。0xc058e92a 的 bx r3 前经 0xc058e91e ldr r3, \[r0, #0x40\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc058e954](0xc058e954.c) | `regcache_init` | 初始化 regcache：选择 flat/rbtree/lzo 类型，处理 defaults 与读写限制，必要时从硬件读回初始值。 | 已确认（静态）、重点复核 | — |
 | [0xc058ec5c](0xc058ec5c.c) | `regcache_set_val` | 把寄存器值写入缓存原始字数组对应位置，值未变化时返回 1。 | 已确认（静态）、重点复核 | — |
 | [0xc058ecb0](0xc058ecb0.c) | `regcache_lookup_reg` | 在默认值数组中用 bsearch 查找指定寄存器。 | 已确认（静态）、重点复核 | — |
@@ -11602,7 +11602,7 @@
 | [0xc05901bc](0xc05901bc.c) | `regmap_range_read_file` | debugfs range 文件读出回调：取出范围保存的起止寄存器并转调寄存器转储函数。 | 已确认（静态）、重点复核 | — |
 | [0xc05901dc](0xc05901dc.c) | `regmap_map_read_file` | 将调用转交给 regmap\_read\_debugfs。 | 已注释 | — |
 | [0xc05901fc](0xc05901fc.c) | `regmap_reg_ranges_read_file` | 输出 regmap 所有可访问区间列表，逐区间格式化为 "start-end" 行并按用户长度截断。 | 已确认（静态）、重点复核 | — |
-| [0xc05903d8](0xc05903d8.c) | `regmap_debugfs_init` | 为 regmap 创建 debugfs 目录及 name/range/registers/access/cache\_only/cache\_dirty/cache\_bypass 节点；debugfs 未就绪时挂入待建链表。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05904d0） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc05903d8](0xc05903d8.c) | `regmap_debugfs_init` | 为 regmap 创建 debugfs 目录及 name/range/registers/access/cache\_only/cache\_dirty/cache\_bypass 节点；debugfs 未就绪时挂入待建链表。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05904d0） kallsyms regmap\_debugfs\_init。0xc05904d0 的 bx r3 前经 0xc05904c2 ldr r3, \[r3, #0x10\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05905d4](0xc05905d4.c) | `regmap_debugfs_exit` | 移除该 regmap 的 debugfs 目录、释放转储缓存并释放名称缓冲；未建目录时从待建链表删除。 | 已确认（静态）、重点复核 | — |
 | [0xc0590664](0xc0590664.c) | `regmap_debugfs_initcall` | 初始化 regmap debugfs 根目录，并为此前登记的 pending regmap 补建调试节点。 | 已确认（静态）、重点复核 | — |
 | [0xc05906f4](0xc05906f4.c) | `regmap_smbus_byte_reg_read` | 通过 SMBus 字节读接口读取 8 位寄存器并检查寄存器地址越界。 | 已确认（静态）、重点复核 | — |
@@ -11810,7 +11810,7 @@
 | [0xc05985f8](0xc05985f8.c) | `scsi_eh_get_sense` | 对失败但未取得 sense 的命令发 REQUEST SENSE，补齐 sense 后重新决定处置。 | 已确认（静态）、重点复核 | — |
 | [0xc05986d0](0xc05986d0.c) | `scsi_error_handler` | SCSI 错误处理内核线程主循环：host 进入 recovering 时取队列命令、执行恢复流程并刷新完成队列，恢复 host 状态，可被停止。 | 已确认（静态）、重点复核 | — |
 | [0xc0598a34](0xc0598a34.c) | `__scsi_error_from_host_byte` | 把 SCSI host byte 错误码映射为对应的 Linux errno。 | 已确认（静态）、重点复核 | — |
-| [0xc0598aa0](0xc0598aa0.c) | `scsi_unprep_fn` | 请求预处理的反向清理，释放命令中未完成的 SCSI IO 资源。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0598abe） .text Thumb，入口 ldr.w r0, \[r1, #0x94\]。核对间接跳转目标及返回寄存器 |
+| [0xc0598aa0](0xc0598aa0.c) | `scsi_unprep_fn` | 请求预处理的反向清理，释放命令中未完成的 SCSI IO 资源。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0598abe） kallsyms scsi\_unprep\_fn。0xc0598abe 的 bx r3 前经 0xc0598ab8 ldr r3, \[r3, #0x48\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0598ac0](0xc0598ac0.c) | `scsi_lld_busy` | 查询底层 SCSI 驱动是否忙，用于块层节流。 | 已确认（静态）、重点复核 | — |
 | [0xc0598afc](0xc0598afc.c) | `scsi_block_requests` | 阻塞 host 的新请求：递增 block 计数并设置 host 标志位。 | 已确认（静态）、重点复核 | — |
 | [0xc0598b0c](0xc0598b0c.c) | `scsi_device_set_state` | 设置 sdev 状态，校验状态机允许的迁移路径（created/running/offline/quiesced 等）。 | 已确认（静态）、重点复核 | — |
@@ -11859,7 +11859,7 @@
 | [0xc0599eac](0xc0599eac.c) | `device_quiesce_fn` | 设备层 quiesce 回调：实现 SCSI 设备静默并等待未完成请求。 | 已确认（静态）、重点复核 | — |
 | [0xc0599eb0](0xc0599eb0.c) | `target_block` | 阻塞指定 target 下所有设备。 | 已确认（静态）、重点复核 | — |
 | [0xc0599ed4](0xc0599ed4.c) | `target_unblock` | 解除指定 target 下所有设备的阻塞。 | 已确认（静态）、重点复核 | — |
-| [0xc0599efc](0xc0599efc.c) | `scsi_setup_cmnd` | 为请求准备 SCSI CDB：按读写方向设置命令码，调用 host 的 init\_command/prep\_fn 及 scsi\_init\_io。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0599f7a） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0599efc](0xc0599efc.c) | `scsi_setup_cmnd` | 为请求准备 SCSI CDB：按读写方向设置命令码，调用 host 的 init\_command/prep\_fn 及 scsi\_init\_io。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0599f7a） kallsyms scsi\_setup\_cmnd。0xc0599f7a 的 bx r3 前经 0xc0599f74 ldr r3, \[r3, #0x44\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0599fa0](0xc0599fa0.c) | `scsi_prep_fn` | 旧式请求预处理：检查设备状态、分配命令、设置 CDB 与 IO；必要时延迟队列或标记 REQ\_DONTPREP。 | 已确认（静态）、重点复核 | — |
 | [0xc059a074](0xc059a074.c) | `scsi_queue_rq` | SCSI MQ 请求调度核心：检查状态/队列深度/host 忙和预算，启动请求、初始化命令、派发到底层驱动，资源不足时重排队。 | 已确认（静态）、重点复核 | — |
 | [0xc059a578](0xc059a578.c) | `device_resume_fn` | 设备层 resume 回调：把设备恢复运行并运行请求队列。 | 已确认（静态）、重点复核 | — |
@@ -12013,7 +12013,7 @@
 | [0xc059e948](0xc059e948.c) | `scsi_get_device_flags` | 将调用转交给 scsi\_get\_device\_flags\_keyed，不传入参数。 | 已注释 | — |
 | [0xc059e950](0xc059e950.c) | `scsi_exit_devinfo` | 退出时清理 scsi/device\_info proc 项并删除默认 devinfo 列表。 | 已确认（静态）、重点复核 | — |
 | [0xc059e96c](0xc059e96c.c) | `scsi_exit_sysctl` | 将调用转交给 unregister\_sysctl\_table。 | 已注释 | — |
-| [0xc059e97c](0xc059e97c.c) | `proc_scsi_show` | 通过表中偏移 0x58 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc059e982） .text Thumb，入口 ldr r1, \[r0, #0x48\]。核对间接跳转目标及返回寄存器 |
+| [0xc059e97c](0xc059e97c.c) | `proc_scsi_show` | 通过表中偏移 0x58 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc059e982） kallsyms proc\_scsi\_show。0xc059e982 的 bx r3 前经 0xc059e980 ldr r3, \[r3, #0x58\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc059e984](0xc059e984.c) | `always_match` | 直接返回常量 1。 | 已注释 | — |
 | [0xc059e988](0xc059e988.c) | `proc_scsi_host_open` | 打开主机 scsi proc 文件：取 PDE 数据作为主机指针，用 single\_open\_size 挂接 seq 显示函数并分配 16KB 缓冲。 | 已确认（静态）、重点复核 | — |
 | [0xc059e9a8](0xc059e9a8.c) | `proc_scsi_host_write` | 主机 proc 文件写处理：限制长度（&lt;0xc01），分配页并从用户态拷贝数据，转发给主机模板的 proc\_write 回调处理，并释放页缓冲。 | 已确认（静态）、重点复核 | — |
@@ -12051,7 +12051,7 @@
 | [0xc059f8ec](0xc059f8ec.c) | `scsi_autopm_get_host` | SCSI 主机自动电源管理引用：调用 \_\_pm\_runtime\_resume 恢复主机，失败且错误不是 -EACCES 时尝试 idle 并返回错误。 | 已确认（静态）、重点复核 | — |
 | [0xc059f920](0xc059f920.c) | `scsi_autopm_put_host` | 将调用转交给 \_\_pm\_runtime\_idle。 | 已注释 | — |
 | [0xc059f92c](0xc059f92c.c) | `sd_default_probe` | 直接返回常量 0。 | 已注释 | — |
-| [0xc059f930](0xc059f930.c) | `sd_unlock_native_capacity` | 磁盘解锁原生容量回调：取 sdev 所属主机模板的 unlock\_native\_capacity 操作（如有）并调用，让驱动在容量被限制时可重新暴露完整容量。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc059f93e） .text Thumb，入口 ldr.w r3, \[r0, #0x210\]。核对间接跳转目标及返回寄存器 |
+| [0xc059f930](0xc059f930.c) | `sd_unlock_native_capacity` | 磁盘解锁原生容量回调：取 sdev 所属主机模板的 unlock\_native\_capacity 操作（如有）并调用，让驱动在容量被限制时可重新暴露完整容量。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc059f93e） kallsyms sd\_unlock\_native\_capacity。0xc059f93e 的 bx r3 前经 0xc059f93a ldr r3, \[r3, #0x54\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc059f944](0xc059f944.c) | `scsi_disk_release` | 释放 scsi\_disk：归还磁盘号 ida，冻结/解冻请求队列以同步，断开主机的 scsi\_disk 指针，释放磁盘、设备与结构体内存。 | 已确认（静态）、重点复核 | — |
 | [0xc059f990](0xc059f990.c) | `max_medium_access_timeouts_store` | sysfs max\_medium\_access\_timeouts 写回调：需 CAP\_SYS\_ADMIN，解析十进制数写入 sdev 的介质访问超时次数上限。 | 已确认（静态）、重点复核 | — |
 | [0xc059f9bc](0xc059f9bc.c) | `protection_type_store` | sysfs protection\_type 写回调：需 CAP\_SYS\_ADMIN，解析 0..3 的数值并写入 scsi\_disk 的 protection\_type 字段。 | 已确认（静态）、重点复核 | — |
@@ -12197,26 +12197,26 @@
 | [0xc05a7748](0xc05a7748.c) | `sg_write.part.0` | sg 写公共实现：检查访问与设备阻塞状态，读取写请求头，兼容 v3 与旧格式，构造 sg 请求并调用 sg\_common\_write 提交，处理错误与速率限制日志，失败释放请求。 | 已确认（静态）、重点复核 | — |
 | [0xc05a7958](0xc05a7958.c) | `sg_write` | sg 字符设备写入口封装：校验文件访问权限后调用内部写实现 sg\_write.part.0。 | 已确认（静态）、重点复核 | — |
 | [0xc05a797c](0xc05a797c.c) | `mtd_reboot_notifier` | MTD 重启通知回调：从 notifier\_block 定位所属 mtd\_info 并调用其重启前处理回调，随后返回 NOTIFY\_DONE。 | 已确认（静态）、重点复核 | — |
-| [0xc05a798c](0xc05a798c.c) | `mtd_wunit_to_pairing_info` | MTD write unit 编号转配对信息：按配对方案对单元编号做除法取组号与组内单元号，填充 pairing\_info。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a79c6） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
-| [0xc05a79f8](0xc05a79f8.c) | `mtd_pairing_info_to_wunit` | MTD 配对信息转 write unit 编号：由组号与组内单元号按配对方案计算全局 write unit 编号。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a7a4e） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc05a798c](0xc05a798c.c) | `mtd_wunit_to_pairing_info` | MTD write unit 编号转配对信息：按配对方案对单元编号做除法取组号与组内单元号，填充 pairing\_info。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a79c6） kallsyms mtd\_wunit\_to\_pairing\_info。0xc05a79c6 的 bx r3 前经 0xc05a79b8 ldr r3, \[r7, #4\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a79f8](0xc05a79f8.c) | `mtd_pairing_info_to_wunit` | MTD 配对信息转 write unit 编号：由组号与组内单元号按配对方案计算全局 write unit 编号。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a7a4e） kallsyms mtd\_pairing\_info\_to\_wunit。0xc05a7a4e 的 bx r3 前经 0xc05a7a42 ldr r3, \[r7, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05a7a58](0xc05a7a58.c) | `mtd_pairing_groups` | 返回 MTD 设备的配对组数量：设备未配置 pairing 方案或方案组数为 0 时返回 1。 | 已确认（静态）、重点复核 | — |
-| [0xc05a7a6c](0xc05a7a6c.c) | `mtd_point` | MTD 点映射封装：校验偏移与长度范围，检查 mtd-&gt;\_point 回调，清零 oob 统计后调用底层点映射。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a7ad6） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
-| [0xc05a7aec](0xc05a7aec.c) | `mtd_get_unmapped_area` | MTD 获取未映射区域：校验偏移与长度并检查 mtd-&gt;\_get\_unmapped\_area 回调，返回可映射的地址范围。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a7b22） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
-| [0xc05a7b34](0xc05a7b34.c) | `mtd_write` | MTD 写封装：校验偏移/长度范围与 \_write 回调、只读状态，清零 oob 统计后调用底层写回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a7b82） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb}。核对间接跳转目标及返回寄存器 |
-| [0xc05a7b98](0xc05a7b98.c) | `mtd_panic_write` | MTD 恐慌写封装：清零 oob 统计后检查并调用 mtd-&gt;\_panic\_write 回调，缺少回调时返回 -ENOTSUPP。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a7bea） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
-| [0xc05a7c04](0xc05a7c04.c) | `mtd_write_oob` | MTD OOB 写封装：检测 \_write\_oob 回调与写允许标志，清零 oob 统计后转发底层 OOB 写。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a7c1c） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
-| [0xc05a7c2c](0xc05a7c2c.c) | `mtd_get_fact_prot_info` | 获取工厂保护区信息封装：转发到 mtd-&gt;\_get\_fact\_prot\_info 回调并返回结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a7c38） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
-| [0xc05a7c48](0xc05a7c48.c) | `mtd_read_fact_prot_reg` | 读取工厂保护寄存器区域封装：转发到 mtd-&gt;\_read\_fact\_prot\_reg 回调并返回结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a7c5e） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
-| [0xc05a7c6c](0xc05a7c6c.c) | `mtd_get_user_prot_info` | 获取用户保护区信息封装：转发到 mtd-&gt;\_get\_user\_prot\_info 回调并返回结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a7c7a） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
-| [0xc05a7c88](0xc05a7c88.c) | `mtd_read_user_prot_reg` | 读取用户保护寄存器区域封装：转发到 mtd-&gt;\_read\_user\_prot\_reg 回调并返回结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a7c9e） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0xc05a7a6c](0xc05a7a6c.c) | `mtd_point` | MTD 点映射封装：校验偏移与长度范围，检查 mtd-&gt;\_point 回调，清零 oob 统计后调用底层点映射。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a7ad6） kallsyms mtd\_point。0xc05a7ad6 的 bx r1 前经 0xc05a7a92 ldr.w sb, \[r0, #0x5c\]；0xc05a7ac8 mov r1, sb，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a7aec](0xc05a7aec.c) | `mtd_get_unmapped_area` | MTD 获取未映射区域：校验偏移与长度并检查 mtd-&gt;\_get\_unmapped\_area 回调，返回可映射的地址范围。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a7b22） kallsyms mtd\_get\_unmapped\_area。0xc05a7b22 的 bx ip 前经 0xc05a7af0 ldr.w lr, \[r0, #0x64\]；0xc05a7b1c mov ip, lr，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a7b34](0xc05a7b34.c) | `mtd_write` | MTD 写封装：校验偏移/长度范围与 \_write 回调、只读状态，清零 oob 统计后调用底层写回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a7b82） kallsyms mtd\_write。0xc05a7b82 的 bx r1 前经 0xc05a7b6c ldr r4, \[r0, #0x6c\]；0xc05a7b7c mov r1, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a7b98](0xc05a7b98.c) | `mtd_panic_write` | MTD 恐慌写封装：清零 oob 统计后检查并调用 mtd-&gt;\_panic\_write 回调，缺少回调时返回 -ENOTSUPP。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a7bea） kallsyms mtd\_panic\_write。0xc05a7bea 的 bx r1 前经 0xc05a7ba6 ldr.w lr, \[r0, #0x70\]；0xc05a7be4 mov r1, lr，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a7c04](0xc05a7c04.c) | `mtd_write_oob` | MTD OOB 写封装：检测 \_write\_oob 回调与写允许标志，清零 oob 统计后转发底层 OOB 写。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a7c1c） kallsyms mtd\_write\_oob。0xc05a7c1c 的 bx r1 前经 0xc05a7c0e ldr r4, \[r0, #0x78\]；0xc05a7c18 mov r1, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a7c2c](0xc05a7c2c.c) | `mtd_get_fact_prot_info` | 获取工厂保护区信息封装：转发到 mtd-&gt;\_get\_fact\_prot\_info 回调并返回结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a7c38） kallsyms mtd\_get\_fact\_prot\_info。0xc05a7c38 的 bx ip 前经 0xc05a7c2e ldr r5, \[r0, #0x7c\]；0xc05a7c34 mov ip, r5，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a7c48](0xc05a7c48.c) | `mtd_read_fact_prot_reg` | 读取工厂保护寄存器区域封装：转发到 mtd-&gt;\_read\_fact\_prot\_reg 回调并返回结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a7c5e） kallsyms mtd\_read\_fact\_prot\_reg。0xc05a7c5e 的 bx r1 前经 0xc05a7c52 ldr.w r4, \[r0, #0x80\]；0xc05a7c5a mov r1, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a7c6c](0xc05a7c6c.c) | `mtd_get_user_prot_info` | 获取用户保护区信息封装：转发到 mtd-&gt;\_get\_user\_prot\_info 回调并返回结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a7c7a） kallsyms mtd\_get\_user\_prot\_info。0xc05a7c7a 的 bx ip 前经 0xc05a7c6e ldr.w r5, \[r0, #0x84\]；0xc05a7c76 mov ip, r5，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a7c88](0xc05a7c88.c) | `mtd_read_user_prot_reg` | 读取用户保护寄存器区域封装：转发到 mtd-&gt;\_read\_user\_prot\_reg 回调并返回结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a7c9e） kallsyms mtd\_read\_user\_prot\_reg。0xc05a7c9e 的 bx r1 前经 0xc05a7c92 ldr.w r4, \[r0, #0x88\]；0xc05a7c9a mov r1, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05a7cac](0xc05a7cac.c) | `mtd_write_user_prot_reg` | 写入用户保护寄存器区域封装：转发到 mtd-&gt;\_write\_user\_prot\_reg 回调并返回结果。 | 已确认（静态）、重点复核 | — |
-| [0xc05a7ce0](0xc05a7ce0.c) | `mtd_lock_user_prot_reg` | 锁定用户保护寄存器区域封装：转发到 mtd-&gt;\_lock\_user\_prot\_reg 回调并返回结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a7cf0） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc05a7d00](0xc05a7d00.c) | `mtd_lock` | MTD 区域锁定封装：校验偏移/长度范围与 \_lock 回调后调用底层锁定操作。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a7d42） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
-| [0xc05a7d58](0xc05a7d58.c) | `mtd_unlock` | MTD 区域解锁封装：校验偏移/长度范围与 \_unlock 回调后调用底层解锁操作。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a7d9a） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
-| [0xc05a7db0](0xc05a7db0.c) | `mtd_is_locked` | MTD 锁定状态查询封装：校验范围后检查并调用 mtd-&gt;\_is\_locked 回调返回锁定状态。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a7df2） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
-| [0xc05a7e08](0xc05a7e08.c) | `mtd_block_isreserved` | 查询块是否保留封装：若实现 \_block\_isreserved 回调则调用并返回结果，否则返回 0。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a7e26） .text Thumb，入口 cmp r2, #0。核对间接跳转目标及返回寄存器 |
-| [0xc05a7e34](0xc05a7e34.c) | `mtd_block_isbad` | 查询块是否为坏块封装：有 \_block\_isbad 回调时调用并返回其值，否则按无坏块处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a7e52） .text Thumb，入口 cmp r2, #0。核对间接跳转目标及返回寄存器 |
-| [0xc05a7e60](0xc05a7e60.c) | `mtd_block_markbad` | 标记块为坏块封装：有 \_block\_markbad 回调时调用，否则返回 0。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a7e8a） .text Thumb，入口 push.w {r4, r6, r7, r8, sb}。核对间接跳转目标及返回寄存器 |
+| [0xc05a7ce0](0xc05a7ce0.c) | `mtd_lock_user_prot_reg` | 锁定用户保护寄存器区域封装：转发到 mtd-&gt;\_lock\_user\_prot\_reg 回调并返回结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a7cf0） kallsyms mtd\_lock\_user\_prot\_reg。0xc05a7cf0 的 bx r1 前经 0xc05a7ce2 ldr.w r4, \[r0, #0x90\]；0xc05a7cec mov r1, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a7d00](0xc05a7d00.c) | `mtd_lock` | MTD 区域锁定封装：校验偏移/长度范围与 \_lock 回调后调用底层锁定操作。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a7d42） kallsyms mtd\_lock。0xc05a7d42 的 bx r1 前经 0xc05a7d04 ldr.w lr, \[r0, #0x9c\]；0xc05a7d3c mov r1, lr，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a7d58](0xc05a7d58.c) | `mtd_unlock` | MTD 区域解锁封装：校验偏移/长度范围与 \_unlock 回调后调用底层解锁操作。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a7d9a） kallsyms mtd\_unlock。0xc05a7d9a 的 bx r1 前经 0xc05a7d5c ldr.w lr, \[r0, #0xa0\]；0xc05a7d94 mov r1, lr，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a7db0](0xc05a7db0.c) | `mtd_is_locked` | MTD 锁定状态查询封装：校验范围后检查并调用 mtd-&gt;\_is\_locked 回调返回锁定状态。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a7df2） kallsyms mtd\_is\_locked。0xc05a7df2 的 bx r1 前经 0xc05a7db4 ldr.w lr, \[r0, #0xa4\]；0xc05a7dec mov r1, lr，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a7e08](0xc05a7e08.c) | `mtd_block_isreserved` | 查询块是否保留封装：若实现 \_block\_isreserved 回调则调用并返回结果，否则返回 0。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a7e26） kallsyms mtd\_block\_isreserved。0xc05a7e26 的 bx r1 前经 0xc05a7e1e ldr.w r1, \[r0, #0xa8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a7e34](0xc05a7e34.c) | `mtd_block_isbad` | 查询块是否为坏块封装：有 \_block\_isbad 回调时调用并返回其值，否则按无坏块处理。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a7e52） kallsyms mtd\_block\_isbad。0xc05a7e52 的 bx r1 前经 0xc05a7e4a ldr.w r1, \[r0, #0xac\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a7e60](0xc05a7e60.c) | `mtd_block_markbad` | 标记块为坏块封装：有 \_block\_markbad 回调时调用，否则返回 0。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a7e8a） kallsyms mtd\_block\_markbad。0xc05a7e8a 的 bx r1 前经 0xc05a7e64 ldr.w r4, \[r0, #0xb0\]；0xc05a7e84 mov r1, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05a7ea4](0xc05a7ea4.c) | `mtd_writev` | MTD 向量写：遍历 kvec 数组逐个调用 mtd\_write 写入数据，累加实际写入长度，出现短写时返回 -EIO。 | 已确认（静态）、重点复核 | — |
 | [0xc05a7f38](0xc05a7f38.c) | `__mtd_next_device` | 遍历下一个 MTD 设备：调用 idr\_get\_next 从全局 mtd idr 中取出编号不小于指定值的设备并返回指针。 | 已确认（静态）、重点复核 | — |
 | [0xc05a7f54](0xc05a7f54.c) | `mtd_read_oob` | MTD OOB 读封装：清零 oob 统计并调用 \_read\_oob 回调，成功时检查 mtd 的 ECC 统计并处理返回值（达到阈值返回 -EBADMSG，否则归一化为 0）。 | 已确认（静态）、重点复核 | — |
@@ -12240,16 +12240,16 @@
 | [0xc05a81a8](0xc05a81a8.c) | `mtd_flags_show` | 向有长度限制的缓冲区写入格式化文本（snprintf）。 | 已注释 | — |
 | [0xc05a81c0](0xc05a81c0.c) | `mtd_type_show` | sysfs type 读回调：把 MTD 类型枚举转换为名称（如 nor/nand/ram/rom/absent/unknown）并补换行输出。 | 已确认（静态）、重点复核 | — |
 | [0xc05a81f0](0xc05a81f0.c) | `unregister_mtd_user` | 注销 mtd\_user。 | 已注释 | — |
-| [0xc05a8268](0xc05a8268.c) | `mtd_ooblayout_ecc` | 获取 OOB 布局中的 ECC 区域：校验设备与参数，清空 region 后调用 mtd-&gt;ooblayout 的 ecc 回调，缺少布局或回调时返回 -EOPNOTSUPP。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a8294） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc05a8268](0xc05a8268.c) | `mtd_ooblayout_ecc` | 获取 OOB 布局中的 ECC 区域：校验设备与参数，清空 region 后调用 mtd-&gt;ooblayout 的 ecc 回调，缺少布局或回调时返回 -EOPNOTSUPP。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a8294） kallsyms mtd\_ooblayout\_ecc。0xc05a8294 的 bx r3 前经 0xc05a8286 ldr r3, \[r3\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05a82a8](0xc05a82a8.c) | `mtd_ooblayout_count_eccbytes` | 统计 OOB 中 ECC 字节总数：循环调用 mtd\_ooblayout\_ecc 遍历各区域并累加区域长度，回调出错时返回错误码。 | 已确认（静态）、重点复核 | — |
-| [0xc05a82dc](0xc05a82dc.c) | `mtd_ooblayout_free` | 获取 OOB 布局中的空闲区域：校验设备与参数，清空 region 后调用 mtd-&gt;ooblayout 的 free 回调，缺少布局时返回 -EOPNOTSUPP。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a8308） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc05a82dc](0xc05a82dc.c) | `mtd_ooblayout_free` | 获取 OOB 布局中的空闲区域：校验设备与参数，清空 region 后调用 mtd-&gt;ooblayout 的 free 回调，缺少布局时返回 -EOPNOTSUPP。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a8308） kallsyms mtd\_ooblayout\_free。0xc05a8308 的 bx r3 前经 0xc05a82fa ldr r3, \[r3, #4\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05a831c](0xc05a831c.c) | `mtd_ooblayout_count_freebytes` | 统计 OOB 中空闲字节总数：循环调用 mtd\_ooblayout\_free 遍历空闲区域并累加长度。 | 已确认（静态）、重点复核 | — |
 | [0xc05a8350](0xc05a8350.c) | `mtd_ooblayout_find_region` | 定位包含指定 OOB 偏移的区域：从头循环调用区域回调累计长度，找到目标所在的区域后修正该区域的起始偏移与长度并返回区域编号。 | 已确认（静态）、重点复核 | — |
 | [0xc05a83a8](0xc05a83a8.c) | `mtd_ooblayout_find_eccregion` | 将调用转交给 mtd\_ooblayout\_find\_region，不传入参数。 | 已注释 | — |
 | [0xc05a83c0](0xc05a83c0.c) | `__get_mtd_device` | 获取 MTD 设备引用：尝试获取所属模块引用（try\_module\_get），为驱动调用获取设备回调并递增使用计数，失败时回滚模块引用返回空。 | 已确认（静态）、重点复核 | — |
 | [0xc05a8400](0xc05a8400.c) | `get_mtd_device` | 读取 mtd\_device。 | 已注释 | — |
 | [0xc05a84b8](0xc05a84b8.c) | `get_mtd_device_nm` | 读取 mtd\_device\_nm。 | 已注释 | — |
-| [0xc05a852c](0xc05a852c.c) | `mtd_erase` | MTD 擦除封装：校验 addr/len 不越界与可写标志、检查 \_erase 回调，清除 fail\_addr 并设置所属 mtd 后调用底层擦除，返回 -EINTR 时调用 mtd\_erase\_callback 完成同步处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a8576） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc05a852c](0xc05a852c.c) | `mtd_erase` | MTD 擦除封装：校验 addr/len 不越界与可写标志、检查 \_erase 回调，清除 fail\_addr 并设置所属 mtd 后调用底层擦除，返回 -EINTR 时调用 mtd\_erase\_callback 完成同步处理。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a8576） kallsyms mtd\_erase。0xc05a8576 的 bx r3 前经 0xc05a856e ldr r3, \[r0, #0x58\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05a8598](0xc05a8598.c) | `mtd_ooblayout_get_bytes` | 按 OOB 布局写字节：调用 mtd\_ooblayout\_find\_region 定位区域，逐区域用 mmiocpy 把数据拷入 OOB 缓冲，直到写完请求长度。 | 已确认（静态）、重点复核 | — |
 | [0xc05a85f4](0xc05a85f4.c) | `mtd_ooblayout_get_eccbytes` | 将调用转交给 mtd\_ooblayout\_get\_bytes，不传入参数。 | 已注释 | — |
 | [0xc05a8610](0xc05a8610.c) | `mtd_ooblayout_get_databytes` | 将调用转交给 mtd\_ooblayout\_get\_bytes，不传入参数。 | 已注释 | — |
@@ -12259,7 +12259,7 @@
 | [0xc05a86c0](0xc05a86c0.c) | `mtd_kmalloc_up_to` | 按 MTD 写入尺寸约束分配内存：把请求大小限制在 4MB 内，以 writesize（至少 4KB）为对齐粒度在分配失败时逐次减半重试，成功返回缓冲并更新请求大小。 | 已确认（静态）、重点复核 | — |
 | [0xc05a871c](0xc05a871c.c) | `mtd_proc_open` | 将调用转交给 single\_open。 | 已注释 | — |
 | [0xc05a872c](0xc05a872c.c) | `mtd_proc_show` | /proc/mtd 显示：输出表头 dev/size/erasesize/name，遍历 mtd idr 打印每个设备的编号、容量、擦除块大小与名称。 | 已确认（静态）、重点复核 | — |
-| [0xc05a87b4](0xc05a87b4.c) | `mtd_unpoint` | 解除 MTD 点映射封装：检查并调用 mtd-&gt;\_unpoint 回调释放点映射资源。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a87f4） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb}。核对间接跳转目标及返回寄存器 |
+| [0xc05a87b4](0xc05a87b4.c) | `mtd_unpoint` | 解除 MTD 点映射封装：检查并调用 mtd-&gt;\_unpoint 回调释放点映射资源。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a87f4） kallsyms mtd\_unpoint。0xc05a87f4 的 bx r1 前经 0xc05a87f2 ldr r1, \[r0, #0x60\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05a880c](0xc05a880c.c) | `mtd_read` | MTD 读封装：校验偏移/长度范围与 \_read 回调，清零 oob 统计后调用底层读，并根据 ECC 统计处理返回值（达到阈值返回 -EBADMSG，否则归一化为 0）。 | 已确认（静态）、重点复核 | — |
 | [0xc05a8884](0xc05a8884.c) | `__put_mtd_device` | 减少 MTD 使用计数并释放设备：计数递减到负数触发内核 BUG/警告，调用驱动的 \_put\_device 回调并 module\_put 释放模块引用。 | 已确认（静态）、重点复核 | — |
 | [0xc05a88ac](0xc05a88ac.c) | `put_mtd_device` | 释放 MTD 设备引用：持全局 mtd 锁调用 \_\_put\_mtd\_device 后解锁。 | 已确认（静态）、重点复核 | — |
@@ -12288,31 +12288,31 @@
 | [0xc05a9408](0xc05a9408.c) | `concat_read_oob` | 拼接设备 OOB 读：按子设备边界拆分 OOB 读请求，调整偏移后调用 mtd\_read\_oob。 | 已确认（静态）、重点复核 | — |
 | [0xc05a9524](0xc05a9524.c) | `concat_writev` | 拼接设备向量写：按子设备边界复制并调整 iovec，逐段调用 mtd\_writev，结束后释放临时 iovec。 | 已确认（静态）、重点复核 | — |
 | [0xc05a96cc](0xc05a96cc.c) | `concat_erase` | 拼接设备擦除：按子设备边界拆分擦除区间，为每段分配 erase\_info，调用 mtd\_erase 并使用等待队列等待异步擦除完成后回收。 | 已确认（静态）、重点复核 | — |
-| [0xc05a99f0](0xc05a99f0.c) | `part_point` | 分区点映射：把偏移加上分区起始偏移后调用主设备 mtd\_point。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a9a0a） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc05a9a0c](0xc05a9a0c.c) | `part_unpoint` | 分区解除点映射：减去分区偏移后转发主设备 mtd\_unpoint。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a9a26） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc05a9a28](0xc05a9a28.c) | `part_get_unmapped_area` | 分区获取未映射区域：调用主设备 mtd\_get\_unmapped\_area 并调整返回地址偏移。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a9a3c） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc05a9a40](0xc05a9a40.c) | `part_read_user_prot_reg` | 通过表中偏移 0x88 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc05a9a48） .text Thumb，入口 ldr.w r0, \[r0, #0x238\]。核对间接跳转目标及返回寄存器 |
-| [0xc05a9a4c](0xc05a9a4c.c) | `part_get_user_prot_info` | 通过表中偏移 0x84 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc05a9a5a） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc05a9a5c](0xc05a9a5c.c) | `part_read_fact_prot_reg` | 通过表中偏移 0x80 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc05a9a64） .text Thumb，入口 ldr.w r0, \[r0, #0x238\]。核对间接跳转目标及返回寄存器 |
-| [0xc05a9a68](0xc05a9a68.c) | `part_get_fact_prot_info` | 通过表中偏移 0x7c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc05a9a74） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc05a9a78](0xc05a9a78.c) | `part_write` | 分区写：把偏移加上分区起始地址后调用主设备 mtd\_write。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a9a92） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc05a9a94](0xc05a9a94.c) | `part_panic_write` | 分区恐慌写：把偏移加上分区起始地址后调用主设备 mtd\_panic\_write。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a9aae） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc05a9ab0](0xc05a9ab0.c) | `part_write_oob` | 分区 OOB 写：按分区偏移与 OOB 区偏移调整地址后转发主设备 mtd\_write\_oob。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a9afa） .text Thumb，入口 push {r4, r5, r6, r7}。核对间接跳转目标及返回寄存器 |
-| [0xc05a9b04](0xc05a9b04.c) | `part_write_user_prot_reg` | 通过表中偏移 0x8c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc05a9b0c） .text Thumb，入口 ldr.w r0, \[r0, #0x238\]。核对间接跳转目标及返回寄存器 |
-| [0xc05a9b10](0xc05a9b10.c) | `part_lock_user_prot_reg` | 通过表中偏移 0x90 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc05a9b18） .text Thumb，入口 ldr.w r0, \[r0, #0x238\]。核对间接跳转目标及返回寄存器 |
-| [0xc05a9b1c](0xc05a9b1c.c) | `part_writev` | 通过表中偏移 0x94 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc05a9b40） .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
-| [0xc05a9b44](0xc05a9b44.c) | `mtd_erase_callback` | 擦除完成回调：若设备是分区（\_erase 等于 part\_erase）则把 erase\_info 的地址和长度按分区偏移换算，再调用注册的完成回调通知上层。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a9b58、0xc05a9b92） .text Thumb，入口 ldr r2, \[r0\]。核对间接跳转目标及返回寄存器 |
-| [0xc05a9b98](0xc05a9b98.c) | `part_lock` | 分区加锁：把偏移加上分区起始地址后调用主设备 mtd\_lock。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a9bb4） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc05a9bb8](0xc05a9bb8.c) | `part_unlock` | 分区解锁：把偏移加上分区起始地址后调用主设备 mtd\_unlock。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a9bd4） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc05a9bd8](0xc05a9bd8.c) | `part_is_locked` | 分区锁定状态查询：调整偏移后调用主设备 mtd\_is\_locked。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a9bf4） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc05a9bf8](0xc05a9bf8.c) | `part_sync` | 通过表中偏移 0x98 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc05a9c00） .text Thumb，入口 ldr.w r0, \[r0, #0x238\]。核对间接跳转目标及返回寄存器 |
-| [0xc05a9c04](0xc05a9c04.c) | `part_suspend` | 通过表中偏移 0xb4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc05a9c0c） .text Thumb，入口 ldr.w r0, \[r0, #0x238\]。核对间接跳转目标及返回寄存器 |
-| [0xc05a9c10](0xc05a9c10.c) | `part_resume` | 通过表中偏移 0xb8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc05a9c18） .text Thumb，入口 ldr.w r0, \[r0, #0x238\]。核对间接跳转目标及返回寄存器 |
-| [0xc05a9c1c](0xc05a9c1c.c) | `part_block_isreserved` | 分区查询块是否保留：把块号换算为偏移并调用主设备 mtd\_block\_isreserved。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a9c38） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc05a9c3c](0xc05a9c3c.c) | `part_block_isbad` | 分区查询坏块：把块偏移按分区起始地址换算后调用主设备 mtd\_block\_isbad。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05a9c58） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc05a99f0](0xc05a99f0.c) | `part_point` | 分区点映射：把偏移加上分区起始偏移后调用主设备 mtd\_point。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a9a0a） kallsyms part\_point。0xc05a9a0a 的 bx r1 前经 0xc05a9a08 ldr r1, \[r0, #0x5c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a9a0c](0xc05a9a0c.c) | `part_unpoint` | 分区解除点映射：减去分区偏移后转发主设备 mtd\_unpoint。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a9a26） kallsyms part\_unpoint。0xc05a9a26 的 bx r1 前经 0xc05a9a24 ldr r1, \[r0, #0x60\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a9a28](0xc05a9a28.c) | `part_get_unmapped_area` | 分区获取未映射区域：调用主设备 mtd\_get\_unmapped\_area 并调整返回地址偏移。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a9a3c） kallsyms part\_get\_unmapped\_area。0xc05a9a3c 的 bx ip 前经 0xc05a9a36 ldr r4, \[r0, #0x64\]；0xc05a9a38 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a9a40](0xc05a9a40.c) | `part_read_user_prot_reg` | 通过表中偏移 0x88 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc05a9a48） kallsyms part\_read\_user\_prot\_reg。0xc05a9a48 的 bx r1 前经 0xc05a9a44 ldr.w r1, \[r0, #0x88\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a9a4c](0xc05a9a4c.c) | `part_get_user_prot_info` | 通过表中偏移 0x84 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc05a9a5a） kallsyms part\_get\_user\_prot\_info。0xc05a9a5a 的 bx ip 前经 0xc05a9a52 ldr.w r4, \[r0, #0x84\]；0xc05a9a56 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a9a5c](0xc05a9a5c.c) | `part_read_fact_prot_reg` | 通过表中偏移 0x80 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc05a9a64） kallsyms part\_read\_fact\_prot\_reg。0xc05a9a64 的 bx r1 前经 0xc05a9a60 ldr.w r1, \[r0, #0x80\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a9a68](0xc05a9a68.c) | `part_get_fact_prot_info` | 通过表中偏移 0x7c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc05a9a74） kallsyms part\_get\_fact\_prot\_info。0xc05a9a74 的 bx ip 前经 0xc05a9a6e ldr r4, \[r0, #0x7c\]；0xc05a9a70 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a9a78](0xc05a9a78.c) | `part_write` | 分区写：把偏移加上分区起始地址后调用主设备 mtd\_write。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a9a92） kallsyms part\_write。0xc05a9a92 的 bx r1 前经 0xc05a9a90 ldr r1, \[r0, #0x6c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a9a94](0xc05a9a94.c) | `part_panic_write` | 分区恐慌写：把偏移加上分区起始地址后调用主设备 mtd\_panic\_write。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a9aae） kallsyms part\_panic\_write。0xc05a9aae 的 bx r1 前经 0xc05a9aac ldr r1, \[r0, #0x70\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a9ab0](0xc05a9ab0.c) | `part_write_oob` | 分区 OOB 写：按分区偏移与 OOB 区偏移调整地址后转发主设备 mtd\_write\_oob。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a9afa） kallsyms part\_write\_oob。0xc05a9afa 的 bx r1 前经 0xc05a9af6 ldr r1, \[r0, #0x78\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a9b04](0xc05a9b04.c) | `part_write_user_prot_reg` | 通过表中偏移 0x8c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc05a9b0c） kallsyms part\_write\_user\_prot\_reg。0xc05a9b0c 的 bx r1 前经 0xc05a9b08 ldr.w r1, \[r0, #0x8c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a9b10](0xc05a9b10.c) | `part_lock_user_prot_reg` | 通过表中偏移 0x90 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc05a9b18） kallsyms part\_lock\_user\_prot\_reg。0xc05a9b18 的 bx r1 前经 0xc05a9b14 ldr.w r1, \[r0, #0x90\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a9b1c](0xc05a9b1c.c) | `part_writev` | 通过表中偏移 0x94 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc05a9b40） kallsyms part\_writev。0xc05a9b40 的 bx r3 前经 0xc05a9b3c ldr.w r3, \[r0, #0x94\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a9b44](0xc05a9b44.c) | `mtd_erase_callback` | 擦除完成回调：若设备是分区（\_erase 等于 part\_erase）则把 erase\_info 的地址和长度按分区偏移换算，再调用注册的完成回调通知上层。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a9b58、0xc05a9b92） kallsyms mtd\_erase\_callback。0xc05a9b58 的 bx r3 前经 0xc05a9b54 ldr r3, \[r0, #0x30\]，目标从运行时内存装载；0xc05a9b92 的 bx r3 前经 0xc05a9b86 ldr r3, \[r0, #0x30\]，目标从运行时内存装载；各处目标均依赖运行条件，非静态跳转。 |
+| [0xc05a9b98](0xc05a9b98.c) | `part_lock` | 分区加锁：把偏移加上分区起始地址后调用主设备 mtd\_lock。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a9bb4） kallsyms part\_lock。0xc05a9bb4 的 bx r1 前经 0xc05a9bb0 ldr.w r1, \[r0, #0x9c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a9bb8](0xc05a9bb8.c) | `part_unlock` | 分区解锁：把偏移加上分区起始地址后调用主设备 mtd\_unlock。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a9bd4） kallsyms part\_unlock。0xc05a9bd4 的 bx r1 前经 0xc05a9bd0 ldr.w r1, \[r0, #0xa0\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a9bd8](0xc05a9bd8.c) | `part_is_locked` | 分区锁定状态查询：调整偏移后调用主设备 mtd\_is\_locked。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a9bf4） kallsyms part\_is\_locked。0xc05a9bf4 的 bx r1 前经 0xc05a9bf0 ldr.w r1, \[r0, #0xa4\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a9bf8](0xc05a9bf8.c) | `part_sync` | 通过表中偏移 0x98 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc05a9c00） kallsyms part\_sync。0xc05a9c00 的 bx r3 前经 0xc05a9bfc ldr.w r3, \[r0, #0x98\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a9c04](0xc05a9c04.c) | `part_suspend` | 通过表中偏移 0xb4 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc05a9c0c） kallsyms part\_suspend。0xc05a9c0c 的 bx r3 前经 0xc05a9c08 ldr.w r3, \[r0, #0xb4\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a9c10](0xc05a9c10.c) | `part_resume` | 通过表中偏移 0xb8 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc05a9c18） kallsyms part\_resume。0xc05a9c18 的 bx r3 前经 0xc05a9c14 ldr.w r3, \[r0, #0xb8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a9c1c](0xc05a9c1c.c) | `part_block_isreserved` | 分区查询块是否保留：把块号换算为偏移并调用主设备 mtd\_block\_isreserved。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a9c38） kallsyms part\_block\_isreserved。0xc05a9c38 的 bx r1 前经 0xc05a9c34 ldr.w r1, \[r0, #0xa8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a9c3c](0xc05a9c3c.c) | `part_block_isbad` | 分区查询坏块：把块偏移按分区起始地址换算后调用主设备 mtd\_block\_isbad。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05a9c58） kallsyms part\_block\_isbad。0xc05a9c58 的 bx r1 前经 0xc05a9c54 ldr.w r1, \[r0, #0xac\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05a9c5c](0xc05a9c5c.c) | `part_block_markbad` | 分区标记坏块：把块偏移按分区起始地址换算后调用主设备 mtd\_block\_markbad。 | 已确认（静态）、重点复核 | — |
-| [0xc05a9c88](0xc05a9c88.c) | `part_get_device` | 通过表中偏移 0xc0 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc05a9c90） .text Thumb，入口 ldr.w r0, \[r0, #0x238\]。核对间接跳转目标及返回寄存器 |
-| [0xc05a9c94](0xc05a9c94.c) | `part_put_device` | 通过表中偏移 0xc4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc05a9c9c） .text Thumb，入口 ldr.w r0, \[r0, #0x238\]。核对间接跳转目标及返回寄存器 |
+| [0xc05a9c88](0xc05a9c88.c) | `part_get_device` | 通过表中偏移 0xc0 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc05a9c90） kallsyms part\_get\_device。0xc05a9c90 的 bx r3 前经 0xc05a9c8c ldr.w r3, \[r0, #0xc0\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05a9c94](0xc05a9c94.c) | `part_put_device` | 通过表中偏移 0xc4 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc05a9c9c） kallsyms part\_put\_device。0xc05a9c9c 的 bx r3 前经 0xc05a9c98 ldr.w r3, \[r0, #0xc4\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05a9ca0](0xc05a9ca0.c) | `__register_mtd_parser` | 注册 MTD 分区解析器：设置 parser 的 owner 并将解析器结构加入全局解析器链表。 | 已确认（静态）、重点复核 | — |
 | [0xc05a9cc8](0xc05a9cc8.c) | `deregister_mtd_parser` | 注销 MTD 分区解析器：从全局链表删除解析器并 module\_put 释放模块引用。 | 已确认（静态）、重点复核 | — |
 | [0xc05a9ce4](0xc05a9ce4.c) | `mtd_is_partition` | 判断 MTD 是否为分区：持全局锁比较设备的 \_erase 回调与 part\_erase，返回布尔结果后解锁。 | 已确认（静态）、重点复核 | — |
@@ -12399,7 +12399,7 @@
 | [0xc05ad518](0xc05ad518.c) | `nand_write_oob_syndrome` | 带 syndrome 的写 OOB 实现：按 ECC 布局先写主区数据，再生成并写入 ECC 字节，完成 OOB 写入。 | 已确认（静态）、重点复核 | — |
 | [0xc05ad628](0xc05ad628.c) | `nand_write_page_raw_syndrome` | 不使用纠错的写页回调：直接写主区数据，再按 ECC 布局把 OOB 数据写入芯片，不生成校验码。 | 已确认（静态）、重点复核 | — |
 | [0xc05ad6b8](0xc05ad6b8.c) | `nand_write_page_syndrome` | 带 syndrome 的写页回调：写入主区数据，按 oob 布局计算并填充 ECC 字节，再调用芯片 write\_page 完成编程。 | 已确认（静态）、重点复核 | — |
-| [0xc05ad75c](0xc05ad75c.c) | `single_erase` | MTD 单块擦除回调：发送块擦除命令并等待完成，返回擦除结果状态。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05ad78a） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc05ad75c](0xc05ad75c.c) | `single_erase` | MTD 单块擦除回调：发送块擦除命令并等待完成，返回擦除结果状态。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05ad78a） kallsyms single\_erase。0xc05ad78a 的 bx r3 前经 0xc05ad77e ldr.w r3, \[r4, #0x26c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05ad78c](0xc05ad78c.c) | `nand_setup_read_retry_micron` | Micron NAND 读重试配置：按重试模式选择对应寄存器值并写回芯片，返回执行结果。 | 已确认（静态）、重点复核 | — |
 | [0xc05ad7b0](0xc05ad7b0.c) | `nand_get_device` | 获取 NAND 芯片访问权：把控制器切换到请求模式，在等待队列上等待直到芯片空闲且无待处理操作，最后设置芯片状态。 | 已确认（静态）、重点复核 | — |
 | [0xc05ad834](0xc05ad834.c) | `nand_shutdown` | 将调用转交给 nand\_get\_device。 | 已注释 | — |
@@ -12418,7 +12418,7 @@
 | [0xc05adcbc](0xc05adcbc.c) | `nand_set_defaults` | 为 NAND 芯片设置默认回调：根据总线宽度和选项补齐 waitfunc、select\_chip、cmdfunc、read/write 等函数指针并初始化等待队列。 | 已确认（静态）、重点复核 | — |
 | [0xc05ade88](0xc05ade88.c) | `sanitize_string` | 清理字符串内容：调用 strim 去除首尾空白，并把控制/非可打印字符替换为空格。 | 已确认（静态）、重点复核 | — |
 | [0xc05adeb0](0xc05adeb0.c) | `nand_cleanup` | 清理 NAND 芯片资源：释放扫描过程中分配的缓冲并清空相关回调与状态。 | 已确认（静态）、重点复核 | — |
-| [0xc05adeec](0xc05adeec.c) | `nand_scan_tail` | 完成 NAND 扫描收尾：校验并配置 ECC 方案、页与 OOB 布局、读写页回调，填充 MTD 容量参数并初始化坏块相关设置。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05ae414） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc05adeec](0xc05adeec.c) | `nand_scan_tail` | 完成 NAND 扫描收尾：校验并配置 ECC 方案、页与 OOB 布局、读写页回调，填充 MTD 容量参数并初始化坏块相关设置。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05ae414） kallsyms nand\_scan\_tail。0xc05ae40a ldr.w r3,\[r4,#0x274\] 取运行时芯片回调，0xc05ae410 pop.w {r4,r5,r6,r7,r8,lr} 后 0xc05ae414 bx r3。目标由运行时 NAND 芯片结构中的回调指针决定，依赖运行条件。 |
 | [0xc05ae6a8](0xc05ae6a8.c) | `nand_block_isreserved` | 判断块是否保留：调用芯片 BBT 的 isreserved 回调并返回其结果。 | 已确认（静态）、重点复核 | — |
 | [0xc05ae6b8](0xc05ae6b8.c) | `nand_write_subpage_hwecc` | 硬件 ECC 子页写：按请求偏移和长度再次计算 ECC 并写入 OOB，修正 ECC 位置后调用芯片 write\_page 写子页。 | 已确认（静态）、重点复核 | — |
 | [0xc05ae7c4](0xc05ae7c4.c) | `nand_write_page_hwecc` | 硬件 ECC 整页写：逐段调用芯片 ecc.calculate，将校验字节写入 OOB，再调用 write\_page 写整页。 | 已确认（静态）、重点复核 | — |
@@ -12447,15 +12447,15 @@
 | [0xc05af644](0xc05af644.c) | `nand_do_read_ops` | NAND 读操作主循环：按页/列拆分读取请求，调用 chip 读页与 ECC 校正，处理坏块、擦除页与读取错误并累计读取长度。 | 已确认（静态）、重点复核 | — |
 | [0xc05afa4c](0xc05afa4c.c) | `nand_read_oob` | 读 OOB 用户接口：获取设备，处理页内偏移与 OOB 传输，调用 nand\_do\_read\_ops 读取并在结束后释放设备。 | 已确认（静态）、重点复核 | — |
 | [0xc05afc94](0xc05afc94.c) | `nand_read` | MTD 读入口：初始化 oob 参数，获取设备后调用 nand\_do\_read\_ops 读取数据并返回读取字节数。 | 已确认（静态）、重点复核 | — |
-| [0xc05afce0](0xc05afce0.c) | `nand_write_page_swecc` | 软件 ECC 写页：逐段计算 ECC 校验码并写入 OOB，再调用芯片 write\_page 完成整页编程。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05afd4c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc05afce0](0xc05afce0.c) | `nand_write_page_swecc` | 软件 ECC 写页：逐段计算 ECC 校验码并写入 OOB，再调用芯片 write\_page 完成整页编程。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05afd4c） kallsyms nand\_write\_page\_swecc。0xc05afd4c 的 bx ip 前经 0xc05afd40 ldr.w r4, \[r6, #0x534\]；0xc05afd44 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05afd54](0xc05afd54.c) | `panic_nand_wait.constprop.0` | panic 路径的 NAND 等待：忙等芯片就绪，超时或就绪后触发 panic 记录状态。 | 已确认（静态）、重点复核 | — |
 | [0xc05afd98](0xc05afd98.c) | `panic_nand_write` | panic 路径写 NAND：清零 OOB 后直接调用写操作路径，并在失败时触发 panic。 | 已确认（静态）、重点复核 | — |
 | [0xc05afe10](0xc05afe10.c) | `nand_wait` | 等待 NAND 命令完成：循环等待芯片就绪或超时，超时打印警告并触发重置/panic 路径。 | 已确认（静态）、重点复核 | — |
 | [0xc05afec4](0xc05afec4.c) | `nand_wait_status_ready.constprop.0` | 轮询 NAND 状态寄存器的就绪位直到芯片空闲，超时后返回超时错误。 | 已确认（静态）、重点复核 | — |
-| [0xc05afeec](0xc05afeec.c) | `nand_command_lp` | 大页 NAND 命令发送：写入命令字节、按大页格式发送列/页地址周期，并根据命令类型执行延时或等待就绪。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05b0112、0xc05b01bc） .text Thumb，入口 cmp r1, #0x50。核对间接跳转目标及返回寄存器 |
-| [0xc05b01c0](0xc05b01c0.c) | `nand_command` | 标准 NAND 命令发送：根据命令选择写列/行地址周期，处理读/编程/擦除等待与状态检查。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05b0322） .text Thumb，入口 cmp r1, #0x80。核对间接跳转目标及返回寄存器 |
+| [0xc05afeec](0xc05afeec.c) | `nand_command_lp` | 大页 NAND 命令发送：写入命令字节、按大页格式发送列/页地址周期，并根据命令类型执行延时或等待就绪。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05b0112、0xc05b01bc） kallsyms nand\_command\_lp。0xc05b0112 的 bx r3 前经 0xc05b0108 ldr.w r3, \[r5, #0x260\]，目标从运行时内存装载；0xc05b01bc 的 bx r3 前经 0xc05b01ae ldr.w r3, \[r5, #0x260\]，目标从运行时内存装载；各处目标均依赖运行条件，非静态跳转。 |
+| [0xc05b01c0](0xc05b01c0.c) | `nand_command` | 标准 NAND 命令发送：根据命令选择写列/行地址周期，处理读/编程/擦除等待与状态检查。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05b0322） kallsyms nand\_command。0xc05b0322 的 bx r3 前经 0xc05b031c ldr r3, \[r3, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05b0324](0xc05b0324.c) | `nand_block_isbad` | MTD 层坏块查询入口：获取 NAND 设备后调用 nand\_isbad\_bbt 判断指定块，结束时释放设备。 | 已确认（静态）、重点复核 | — |
-| [0xc05b039c](0xc05b039c.c) | `nand_select_chip` | 默认片选实现：片选号为 -1 时直接取消选择，否则向芯片发送空命令以切换片选。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05b03ac） .text Thumb，入口 cmp.w r1, #-1。核对间接跳转目标及返回寄存器 |
+| [0xc05b039c](0xc05b039c.c) | `nand_select_chip` | 默认片选实现：片选号为 -1 时直接取消选择，否则向芯片发送空命令以切换片选。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05b03ac） kallsyms nand\_select\_chip。0xc05b03ac 的 bx r3 前经 0xc05b03a6 ldr.w r3, \[r0, #0x260\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05b03b0](0xc05b03b0.c) | `nand_reset` | 复位 NAND 芯片：调用芯片 reset 回调或 RESET 命令，取默认数据接口并配置当前时序。 | 已确认（静态）、重点复核 | — |
 | [0xc05b0428](0xc05b0428.c) | `nand_unlock` | 解锁 NAND 指定区域：校验起始偏移/长度合法性并检查写保护，获取设备、调用 \_\_nand\_unlock，释放后复位芯片。 | 已确认（静态）、重点复核 | — |
 | [0xc05b051c](0xc05b051c.c) | `nand_lock` | 锁定 NAND 指定区域：校验参数与写保护状态，获取设备后发送锁命令并等待完成，最后复位并释放设备。 | 已确认（静态）、重点复核 | — |
@@ -12541,8 +12541,8 @@
 | [0xc05b5844](0xc05b5844.c) | `cdrom_count_tracks` | 统计光盘轨道信息：读取 TOC/轨道类型，分别累计数据、音频与混合轨道数量并记录最后轨道信息。 | 已确认（静态）、重点复核 | — |
 | [0xc05b58f8](0xc05b58f8.c) | `cdrom_check_events` | 检查光盘介质变更事件：调用 media\_changed 并根据结果返回变化标志。 | 已确认（静态）、重点复核 | — |
 | [0xc05b5918](0xc05b5918.c) | `sanitize_format` | 清理 CD 格式请求：过滤重复/无效的格式项并返回有效格式数量。 | 已确认（静态）、重点复核 | — |
-| [0xc05b5984](0xc05b5984.c) | `mmc_ioctl_cdrom_start_stop` | 处理 CDROMSTART/CDROMSTOP ioctl：向驱动器发送启动/停止命令并返回结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05b59a4） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
-| [0xc05b59a8](0xc05b59a8.c) | `mmc_ioctl_cdrom_pause_resume` | 处理 CDROMPAUSE/CDROMRESUME ioctl：发送暂停/恢复命令并返回结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05b59c6） .text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器 |
+| [0xc05b5984](0xc05b5984.c) | `mmc_ioctl_cdrom_start_stop` | 处理 CDROMSTART/CDROMSTOP ioctl：向驱动器发送启动/停止命令并返回结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05b59a4） kallsyms mmc\_ioctl\_cdrom\_start\_stop。0xc05b59a4 的 bx r3 前经 0xc05b59a0 ldr r3, \[r4, #0x3c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05b59a8](0xc05b59a8.c) | `mmc_ioctl_cdrom_pause_resume` | 处理 CDROMPAUSE/CDROMRESUME ioctl：发送暂停/恢复命令并返回结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05b59c6） kallsyms mmc\_ioctl\_cdrom\_pause\_resume。0xc05b59c6 的 bx r3 前经 0xc05b59c2 ldr r3, \[r4, #0x3c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05b59c8](0xc05b59c8.c) | `unregister_cdrom` | 注销 cdrom。 | 已注释 | — |
 | [0xc05b5a0c](0xc05b5a0c.c) | `media_changed` | 检测 CD 介质是否变化：向驱动器发送 TEST UNIT READY，解析 sense 数据判断介质状态。 | 已确认（静态）、重点复核 | — |
 | [0xc05b5a98](0xc05b5a98.c) | `init_cdrom_command` | 初始化 cdrom\_command。 | 已注释 | — |
@@ -12552,11 +12552,11 @@
 | [0xc05b5bec](0xc05b5bec.c) | `cdrom_ram_open_write` | 以随机可写模式打开 CD-RAM：查询随机可写能力并设置驱动器写参数。 | 已确认（静态）、重点复核 | — |
 | [0xc05b5c6c](0xc05b5c6c.c) | `cdrom_release` | 释放 CD 设备：递减独占计数/解锁门禁，处理托盘状态并唤醒等待者。 | 已确认（静态）、重点复核 | — |
 | [0xc05b5d98](0xc05b5d98.c) | `cdrom_load_unload` | 加载或弹出光盘：发送 LOAD/UNLOAD 介质命令并处理状态结果。 | 已确认（静态）、重点复核 | — |
-| [0xc05b5e50](0xc05b5e50.c) | `cdrom_mode_sense` | 读取驱动器 MODE SENSE 页：构造命令读取指定页并返回页数据。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05b5e8a） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc05b5e50](0xc05b5e50.c) | `cdrom_mode_sense` | 读取驱动器 MODE SENSE 页：构造命令读取指定页并返回页数据。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05b5e8a） kallsyms cdrom\_mode\_sense。0xc05b5e8a 的 bx r3 前经 0xc05b5e82 ldr.w r3, \[r8, #0x3c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05b5e8c](0xc05b5e8c.c) | `cdrom_mrw_probe_pc` | 探测 MRW 驱动器的 Power Condition 能力：读取 MRW 模式页并判断支持情况。 | 已确认（静态）、重点复核 | — |
 | [0xc05b5eec](0xc05b5eec.c) | `cdrom_is_mrw` | 判断设备是否为 MRW 驱动器：执行探测并依据结果返回标志。 | 已确认（静态）、重点复核 | — |
 | [0xc05b5f70](0xc05b5f70.c) | `mo_open_write` | 以写方式打开 MO 介质：读取驱动器模式页并切换写使能/写保护设置。 | 已确认（静态）、重点复核 | — |
-| [0xc05b5fe4](0xc05b5fe4.c) | `cdrom_mode_select` | 发送 MODE SELECT 命令：把模式页写入驱动器并返回执行状态。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05b6018） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc05b5fe4](0xc05b5fe4.c) | `cdrom_mode_select` | 发送 MODE SELECT 命令：把模式页写入驱动器并返回执行状态。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05b6018） kallsyms cdrom\_mode\_select。0xc05b6018 的 bx r3 前经 0xc05b6012 ldr r3, \[r6, #0x3c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05b601c](0xc05b601c.c) | `cdrom_switch_blocksize` | 切换 CD 块大小：构造模式页修改块长度并向驱动器发送 MODE SELECT。 | 已确认（静态）、重点复核 | — |
 | [0xc05b6084](0xc05b6084.c) | `mmc_ioctl_cdrom_play_msf` | 处理 CDROMPLAYMSF：从用户态拷贝分/秒/帧起始地址，向驱动器发送播放音频 MSF 命令并返回结果。 | 已确认（静态）、重点复核 | — |
 | [0xc05b6108](0xc05b6108.c) | `mmc_ioctl_cdrom_play_blk` | 处理 CDROMPLAYBLK：从用户态拷贝起始逻辑块地址与播放长度，发送播放音频块命令。 | 已确认（静态）、重点复核 | — |
@@ -12607,13 +12607,13 @@
 | [0xc05b9014](0xc05b9014.c) | `usb_get_dev` | 递增 USB 设备引用计数。 | 已确认（静态）、重点复核 | — |
 | [0xc05b9024](0xc05b9024.c) | `usb_get_intf` | 递增 USB 接口引用计数。 | 已确认（静态）、重点复核 | — |
 | [0xc05b9034](0xc05b9034.c) | `usb_lock_device_for_reset` | 为复位操作锁定 USB 设备：尝试获取设备锁与状态锁，必要时等待并重试，返回锁定结果。 | 已确认（静态）、重点复核 | — |
-| [0xc05b90b4](0xc05b90b4.c) | `usb_get_current_frame_number` | 通过 HCD 操作读取当前 USB 帧号。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05c0fac） .text Thumb，入口 b.w #0xc05c0f9c。核对间接跳转目标及返回寄存器 |
+| [0xc05b90b4](0xc05b90b4.c) | `usb_get_current_frame_number` | 通过 HCD 操作读取当前 USB 帧号。 | 已确认（静态）、重点复核 | misidentified 跳转目标未完全恢复（0xc05c0fac） kallsyms usb\_get\_current\_frame\_number。0xc05b90b4 是薄跳板：b.w usb\_hcd\_get\_frame\_number（0xc05c0f9c）；警告地址 0xc05c0fac 位于被跳转函数末尾，超出本函数范围。原函数控制流完整，警告为范围外误归属。 |
 | [0xc05b90b8](0xc05b90b8.c) | `usb_alloc_coherent` | 通过 HCD 为 USB 传输分配一致性 DMA 内存。 | 已确认（静态）、重点复核 | — |
 | [0xc05b90c8](0xc05b90c8.c) | `usb_free_coherent` | 释放 HCD 分配的一致性 DMA 内存。 | 已确认（静态）、重点复核 | — |
 | [0xc05b90e4](0xc05b90e4.c) | `usb_hub_level_proc_open` | 将调用转交给 single\_open。 | 已注释 | — |
 | [0xc05b90f4](0xc05b90f4.c) | `usb_specific_test_proc_open` | 将调用转交给 single\_open。 | 已注释 | — |
 | [0xc05b9104](0xc05b9104.c) | `__find_interface` | 在 USB 设备的接口数组里按接口号查找接口的内部辅助函数。 | 已确认（静态）、重点复核 | — |
-| [0xc05b9130](0xc05b9130.c) | `__each_dev` | USB 总线遍历辅助：对每个设备执行回调并处理返回值。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05b9142） .text Thumb，入口 ldr r3, \[pc, #0x10\]。核对间接跳转目标及返回寄存器 |
+| [0xc05b9130](0xc05b9130.c) | `__each_dev` | USB 总线遍历辅助：对每个设备执行回调并处理返回值。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05b9142） kallsyms \_\_each\_dev。0xc05b9142 的 bx r3 前经 0xc05b913c ldrd r1, r3, \[r1\]，目标由运行时内存成对装载，依赖运行条件，非静态跳转。 |
 | [0xc05b9148](0xc05b9148.c) | `usb_find_alt_setting` | 在 USB 设备配置中按接口号与 altsetting 号查找对应接口备用设置，找不到时打印调试信息。 | 已确认（静态）、重点复核 | — |
 | [0xc05b91ac](0xc05b91ac.c) | `usb_bus_notify` | USB 总线通知回调：在设备/接口加入或移除时创建/删除 sysfs 设备文件。 | 已确认（静态）、重点复核 | — |
 | [0xc05b9210](0xc05b9210.c) | `hub_ioctl` | USB hub 的 ioctl 处理：关中断读取/修改端口状态、所有者或端口特性。 | 已确认（静态）、重点复核 | — |
@@ -12646,7 +12646,7 @@
 | [0xc05b9cf0](0xc05b9cf0.c) | `usb_disable_ltm` | 通过控制请求禁用 USB3 LTM。 | 已确认（静态）、重点复核 | — |
 | [0xc05b9d58](0xc05b9d58.c) | `usb_enable_ltm` | 通过控制请求启用 USB3 LTM。 | 已确认（静态）、重点复核 | — |
 | [0xc05b9db8](0xc05b9db8.c) | `usb_disable_link_state` | 禁用指定 USB3 链路电源状态：设置 LPM 超时为 0 并关闭设备发起的该状态，失败时告警。 | 已确认（静态）、重点复核 | — |
-| [0xc05b9e28](0xc05b9e28.c) | `usb_enable_link_state` | 启用指定 USB3 链路电源状态：分配 SEL 结构，设置超时并通过控制请求下发状态使能。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05ba010） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc05b9e28](0xc05b9e28.c) | `usb_enable_link_state` | 启用指定 USB3 链路电源状态：分配 SEL 结构，设置超时并通过控制请求下发状态使能。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05ba010） kallsyms usb\_enable\_link\_state。0xc05ba010 的 bx r3 前经 0xc05ba006 ldr.w r3, \[r3, #0xa8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05ba078](0xc05ba078.c) | `usb_enable_lpm` | 启用 USB 设备的链路电源管理：根据设备支持的 U1/U2 能力逐项调用 usb\_enable\_link\_state。 | 已确认（静态）、重点复核 | — |
 | [0xc05ba114](0xc05ba114.c) | `usb_unlocked_enable_lpm` | 加锁启用 USB 设备 LPM：在 HCD bandwidth\_mutex 保护下调用 usb\_enable\_lpm，设备无 HCD 时直接返回。 | 已确认（静态）、重点复核 | — |
 | [0xc05ba138](0xc05ba138.c) | `usb_disable_lpm` | 禁用 USB 设备链路电源管理：检查 USB3 与 LPM 支持条件，递增禁用计数并关闭 U1/U2 链路状态，失败时回滚并返回错误。 | 已确认（静态）、重点复核 | — |
@@ -12703,14 +12703,14 @@
 | [0xc05beddc](0xc05beddc.c) | `usb_hcd_end_port_resume` | 标记 USB 端口恢复结束：清除恢复标志并递减计数。 | 已确认（静态）、重点复核 | — |
 | [0xc05bee24](0xc05bee24.c) | `usb_hcd_unmap_urb_setup_for_dma` | 解除 USB 控制 urb setup 包的 DMA 映射，必要时释放 bounce 缓冲。 | 已确认（静态）、重点复核 | — |
 | [0xc05bee94](0xc05bee94.c) | `usb_hcd_unmap_urb_for_dma` | 解除 USB urb 传输缓冲的 DMA 映射：处理输入/输出映射标志、释放一致性缓冲并清理 SG 映射。 | 已确认（静态）、重点复核 | — |
-| [0xc05bef68](0xc05bef68.c) | `unmap_urb_for_dma` | 按 HCD 的 DMA 能力选择是否调用 usb\_hcd\_unmap\_urb\_for\_dma。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05bef70） .text Thumb，入口 ldr.w r3, \[r0, #0x9c\]。核对间接跳转目标及返回寄存器 |
+| [0xc05bef68](0xc05bef68.c) | `unmap_urb_for_dma` | 按 HCD 的 DMA 能力选择是否调用 usb\_hcd\_unmap\_urb\_for\_dma。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05bef70） kallsyms unmap\_urb\_for\_dma。0xc05bef70 的 bx r3 前经 0xc05bef6c ldr r3, \[r3, #0x40\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05bef78](0xc05bef78.c) | `authorized_default_show` | 调用 snprintf 向有长度限制的缓冲区写入格式化文本。 | 已注释 | — |
 | [0xc05bef9c](0xc05bef9c.c) | `__usb_hcd_giveback_urb` | urb 完成归还处理：从锚点摘除 urb、递减引用并调用用户完成回调，唤醒锚点等待者。 | 已确认（静态）、重点复核 | — |
 | [0xc05bf03c](0xc05bf03c.c) | `usb_giveback_urb_bh` | 在 bottom-half 中处理 urb 完成队列：取出待归还 urb 并调用 \_\_usb\_hcd\_giveback\_urb。 | 已确认（静态）、重点复核 | — |
 | [0xc05bf09c](0xc05bf09c.c) | `usb_hcd_giveback_urb` | 安排 urb 完成处理：根据上下文将完成工作排入 tasklet 或直接归还 urb。 | 已确认（静态）、重点复核 | — |
 | [0xc05bf128](0xc05bf128.c) | `usb_hcd_poll_rh_status` | 轮询根 hub 状态：读取 RH 状态变化位、完成 root hub 状态 urb 并重新调度定时器。 | 已确认（静态）、重点复核 | — |
 | [0xc05bf22c](0xc05bf22c.c) | `rh_timer_func` | 根 hub 状态轮询定时器回调：内联执行状态读取、完成根 hub 状态 urb 并重新调度定时器。 | 已确认（静态）、重点复核 | — |
-| [0xc05bf230](0xc05bf230.c) | `unlink1` | 在 HCD 中执行一次 urb 取消链接：加锁检查并摘除端点队列，返回取消状态。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05bf24a） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc05bf230](0xc05bf230.c) | `unlink1` | 在 HCD 中执行一次 urb 取消链接：加锁检查并摘除端点队列，返回取消状态。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05bf24a） kallsyms unlink1。0xc05bf24a 的 bx r3 前经 0xc05bf242 ldr r3, \[r3, #0x38\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05bf2dc](0xc05bf2dc.c) | `Reset_usb_host_ctrler` | 复位 USB 主机控制器：置位标志、将控制器寄存器状态位置位并唤醒等待队列。 | 已确认（静态）、重点复核 | — |
 | [0xc05bf32c](0xc05bf32c.c) | `Usb_dev_power_reset` | 复位 USB 设备供电：若设备关联了控制器则调用 reset\_usb\_powerx 执行供电复位。 | 已确认（静态）、重点复核 | — |
 | [0xc05bf338](0xc05bf338.c) | `usb_hcd_resume_root_hub` | 调度根 hub 恢复：加锁置位恢复标志并将工作加入队列。 | 已确认（静态）、重点复核 | — |
@@ -12725,7 +12725,7 @@
 | [0xc05bf8e8](0xc05bf8e8.c) | `authorized_default_store` | 设置设备默认授权 sysfs 属性：解析整数并置位/清除设备 flags 的 0x100 位。 | 已确认（静态）、重点复核 | — |
 | [0xc05bf948](0xc05bf948.c) | `usb_deregister_bus` | 注销 USB 总线：从 IDR 中移除总线号、通知总线移除并打印 "USB bus %d deregistered"。 | 已确认（静态）、重点复核 | — |
 | [0xc05bf988](0xc05bf988.c) | `usb_add_hcd` | 注册 USB HCD：申请总线号与根 hub 设备、初始化根 hub 描述符、申请 IRQ 与任务队列、注册总线并启动状态轮询。 | 已确认（静态）、重点复核 | — |
-| [0xc05bffb4](0xc05bffb4.c) | `usb_hcd_platform_shutdown` | 平台 USB HCD 关闭回调：恢复运行时 PM 后调用控制器 shutdown 回调，停止 HCD。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05bffd0） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
+| [0xc05bffb4](0xc05bffb4.c) | `usb_hcd_platform_shutdown` | 平台 USB HCD 关闭回调：恢复运行时 PM 后调用控制器 shutdown 回调，停止 HCD。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05bffd0） kallsyms usb\_hcd\_platform\_shutdown。0xc05bffd0 的 bx r3 前经 0xc05bffc6 ldr r3, \[r3, #0x28\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05bffd4](0xc05bffd4.c) | `usb_get_hcd` | 递增 HCD 引用计数并返回该 HCD，空指针时告警。 | 已确认（静态）、重点复核 | — |
 | [0xc05c0020](0xc05c0020.c) | `hcd_alloc_coherent` | 为控制传输分配一致性 DMA 缓冲：调用 hcd\_buffer\_alloc 并把传输数据拷贝到 bounce 缓冲。 | 已确认（静态）、重点复核 | — |
 | [0xc05c0084](0xc05c0084.c) | `usb_hcd_map_urb_for_dma` | 为 USB urb 建立 DMA 映射：按传输方向和 HCD 能力处理控制 setup 缓冲、一致性分配、SG 表映射与 bounce buffer。 | 已确认（静态）、重点复核 | — |
@@ -12735,13 +12735,13 @@
 | [0xc05c0c84](0xc05c0c84.c) | `usb_hcd_unlink_urb` | 取消已提交到 HCD 的 urb：取得设备引用后调用 unlink1 摘除队列并触发归还，随后释放设备引用。 | 已确认（静态）、重点复核 | — |
 | [0xc05c0ccc](0xc05c0ccc.c) | `usb_hcd_flush_endpoint` | 冲刷 HCD 端点队列：关中断遍历端点 urb\_list，逐个取引用并以 -0x6c 状态调用 unlink1，再循环 usb\_kill\_urb 等待队列清空并释放引用。 | 已确认（静态）、重点复核 | — |
 | [0xc05c0d44](0xc05c0d44.c) | `usb_hcd_alloc_bandwidth` | USB 配置或接口变更时分配/释放带宽：检查 HCD 的 check\_bandwidth 回调，遍历接口并通过 usb\_find\_alt\_setting/usb\_altnum\_to\_altsetting 找到备用设置，调用端点分配与释放回调。 | 已确认（静态）、重点复核 | — |
-| [0xc05c0f34](0xc05c0f34.c) | `usb_hcd_disable_endpoint` | 禁用 HCD 端点：若驱动实现了 disable\_endpoint 回调则调用之，否则直接返回。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05c0f3e） .text Thumb，入口 ldr r0, \[r0, #0x34\]。核对间接跳转目标及返回寄存器 |
-| [0xc05c0f44](0xc05c0f44.c) | `usb_hcd_reset_endpoint` | 复位 HCD 端点：驱动提供 reset\_endpoint 时调用；否则按端点地址计算位掩码并清除 HCD 中的端点状态位。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05c0f56） .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
+| [0xc05c0f34](0xc05c0f34.c) | `usb_hcd_disable_endpoint` | 禁用 HCD 端点：若驱动实现了 disable\_endpoint 回调则调用之，否则直接返回。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05c0f3e） kallsyms usb\_hcd\_disable\_endpoint。0xc05c0f3e 的 bx r3 前经 0xc05c0f3a ldr r3, \[r3, #0x44\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05c0f44](0xc05c0f44.c) | `usb_hcd_reset_endpoint` | 复位 HCD 端点：驱动提供 reset\_endpoint 时调用；否则按端点地址计算位掩码并清除 HCD 中的端点状态位。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05c0f56） kallsyms usb\_hcd\_reset\_endpoint。0xc05c0f56 的 bx r3 前经 0xc05c0f4e ldr r4, \[r4, #0x48\]；0xc05c0f52 mov r3, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05c0f94](0xc05c0f94.c) | `usb_hcd_synchronize_unlinks` | 同步 HCD 未完成取消操作：本实现函数体仅执行 disableIRQinterrupts/enableIRQinterrupts 后返回，为空的同步接口。 | 已确认（静态）、重点复核 | — |
-| [0xc05c0f9c](0xc05c0f9c.c) | `usb_hcd_get_frame_number` | 读取 HCD 帧号：当 HCD 状态允许时调用驱动 get\_frame\_number 回调返回当前微帧/帧号，否则返回错误码 0xffffff94。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05c0fac） .text Thumb，入口 ldr r0, \[r0, #0x34\]。核对间接跳转目标及返回寄存器 |
+| [0xc05c0f9c](0xc05c0f9c.c) | `usb_hcd_get_frame_number` | 读取 HCD 帧号：当 HCD 状态允许时调用驱动 get\_frame\_number 回调返回当前微帧/帧号，否则返回错误码 0xffffff94。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05c0fac） kallsyms usb\_hcd\_get\_frame\_number。0xc05c0fac 的 bx r3 前经 0xc05c0faa ldr r3, \[r3, #0x30\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05c0fb4](0xc05c0fb4.c) | `hcd_bus_resume` | 恢复 USB 总线：检查 HCD 已挂起状态，调用驱动 bus\_resume 回调，清除挂起位并恢复根 hub/子设备状态；失败时调用 usb\_hc\_died 并返回错误。 | 已确认（静态）、重点复核 | — |
 | [0xc05c109c](0xc05c109c.c) | `hcd_bus_suspend` | 挂起 USB 总线：校验状态与 bus\_suspend 回调，清除运行位后调用驱动挂起，成功设置设备状态并处理根 hub 挂起失败的回滚恢复。 | 已确认（静态）、重点复核 | — |
-| [0xc05c1150](0xc05c1150.c) | `usb_hcd_find_raw_port_number` | 将 USB 端口号映射为硬件原始端口号：驱动提供 find\_raw\_port\_number 回调时调用，否则原样返回传入的端口号。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05c115a） .text Thumb，入口 ldr.w r2, \[r0, #0x9c\]。核对间接跳转目标及返回寄存器 |
+| [0xc05c1150](0xc05c1150.c) | `usb_hcd_find_raw_port_number` | 将 USB 端口号映射为硬件原始端口号：驱动提供 find\_raw\_port\_number 回调时调用，否则原样返回传入的端口号。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05c115a） kallsyms usb\_hcd\_find\_raw\_port\_number。0xc05c115a 的 bx r2 前经 0xc05c1154 ldr.w r2, \[r2, #0xac\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05c1160](0xc05c1160.c) | `usb_anchor_empty` | 返回表达式 param\_1 == (int \*)\*param\_1 的值。 | 已注释 | — |
 | [0xc05c116c](0xc05c116c.c) | `usb_free_urb` | 递减 urb 引用计数，计数归零时按 urb 标志释放传输缓冲并 kfree 整个 urb 结构。 | 已确认（静态）、重点复核 | — |
 | [0xc05c11a8](0xc05c11a8.c) | `usb_unpoison_urb` | 解除 urb 的阻断/毒化状态：对非空 urb 的原子计数执行递减。 | 已确认（静态）、重点复核 | — |
@@ -12843,7 +12843,7 @@
 | [0xc05c44e8](0xc05c44e8.c) | `usb_unbind_and_rebind_marked_interfaces` | 先解绑被标记的接口，再重新绑定这些接口。 | 已确认（静态）、重点复核 | — |
 | [0xc05c44f8](0xc05c44f8.c) | `usb_resume_complete` | resume 完成阶段回调：若设备仍有驱动，则重新绑定挂起期间被标记的接口。 | 已确认（静态）、重点复核 | — |
 | [0xc05c4510](0xc05c4510.c) | `usb_suspend` | 设备 suspend 回调：先解绑禁止自动挂起的接口，再根据 suspend 类型调用 usb\_suspend\_both 挂起设备与接口，autosuspend 时处理运行时 PM 状态。 | 已确认（静态）、重点复核 | — |
-| [0xc05c45dc](0xc05c45dc.c) | `usb_probe_device` | 设备 probe 回调：若驱动未禁用 autosuspend 则先 usb\_autoresume\_device，成功后再调用驱动的 probe 回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05c45f6） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc05c45dc](0xc05c45dc.c) | `usb_probe_device` | 设备 probe 回调：若驱动未禁用 autosuspend 则先 usb\_autoresume\_device，成功后再调用驱动的 probe 回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05c45f6） kallsyms usb\_probe\_device。0xc05c45f6 的 bx r3 前经 0xc05c45ec ldr r3, \[r4, #-0x10\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05c4604](0xc05c4604.c) | `usb_probe_interface` | 接口 probe 处理：检查设备/接口授权与 ID 匹配，自动恢复设备，设置 PM 与 LPM 状态，按需选择 altsetting，调用驱动 probe 并在失败时回滚。 | 已确认（静态）、重点复核 | — |
 | [0xc05c47c4](0xc05c47c4.c) | `usb_runtime_suspend` | 运行时挂起回调：autosuspend\_check 通过则 usb\_suspend\_both(RPM\_AUTO)，处理 -EBUSY/-EAGAIN 并返回结果。 | 已确认（静态）、重点复核 | — |
 | [0xc05c4810](0xc05c4810.c) | `usb_runtime_resume` | 将调用转交给 usb\_resume\_both。 | 已注释 | — |
@@ -12855,7 +12855,7 @@
 | [0xc05c49a0](0xc05c49a0.c) | `usb_get_configuration` | 读取并解析设备全部配置描述符：读取 9 字节头后按总长度重读，解析接口、altsetting、端点与 IAD 并校验长度/类型，构建 dev-&gt;config 数组。 | 已确认（静态）、重点复核 | — |
 | [0xc05c59f4](0xc05c59f4.c) | `usb_release_bos_descriptor` | 释放设备的 BOS 描述符缓存：释放内部描述符缓冲与容器结构并清空 dev-&gt;bos。 | 已确认（静态）、重点复核 | — |
 | [0xc05c5a18](0xc05c5a18.c) | `usb_get_bos_descriptor` | 读取并解析 BOS 描述符：先读 5 字节头，再按总长度读取，遍历 Device Capability/Container ID/USB2 扩展等描述符填充 dev-&gt;bos。 | 已确认（静态）、重点复核 | — |
-| [0xc05c5c14](0xc05c5c14.c) | `usb_devnode` | 生成 USB 字符设备的 devtmpfs 节点名：若设备类提供 devnode 回调则调用并返回，否则返回 NULL 使用默认命名。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05c5c1c） .text Thumb，入口 ldr r3, \[r0, #0x4c\]。核对间接跳转目标及返回寄存器 |
+| [0xc05c5c14](0xc05c5c14.c) | `usb_devnode` | 生成 USB 字符设备的 devtmpfs 节点名：若设备类提供 devnode 回调则调用并返回，否则返回 NULL 使用默认命名。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05c5c1c） kallsyms usb\_devnode。0xc05c5c1c 的 bx r3 前经 0xc05c5c18 ldr r3, \[r3, #4\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05c5c24](0xc05c5c24.c) | `usb_open` | 打开 USB 设备节点：按次设备号从 usb\_minors 表找到 usb\_driver 并 try\_module\_get，调用其 open 回调，替换 file-&gt;private\_data 中的归属模块。 | 已确认（静态）、重点复核 | — |
 | [0xc05c5c8c](0xc05c5c8c.c) | `usb_register_dev` | 为 USB 设备注册 usbmisc 字符设备：按需创建 usbmisc 类、分配空闲 minor 写入 usb\_minors，并 device\_create 生成设备节点。 | 已确认（静态）、重点复核 | — |
 | [0xc05c5e6c](0xc05c5e6c.c) | `usb_deregister_dev` | 注销 usbmisc 字符设备：销毁 device 节点、清空 usb\_minors 对应槽、置 minor 为 -1，类引用计数归零时销毁类。 | 已确认（静态）、重点复核 | — |
@@ -13095,7 +13095,7 @@
 | [0xc05ceb44](0xc05ceb44.c) | `usb_descriptor_fillbuf.part.0` | 按顺序把描述符数组中各描述符拷贝到连续缓冲区并返回总长度，空间不足返回 -ENOMEM。 | 已确认（静态）、重点复核 | — |
 | [0xc05ceb7c](0xc05ceb7c.c) | `usb_descriptor_fillbuf` | 包装入口：描述符数组为空指针时返回 -EINVAL，否则调用内部填充逻辑。 | 已确认（静态）、重点复核 | — |
 | [0xc05ceb88](0xc05ceb88.c) | `usb_gadget_config_buf` | 构造完整 USB 配置描述符缓冲：复制配置头并追加各描述符，回写 wTotalLength、bDescriptorType=2 并置 bmAttributes 位。 | 已确认（静态）、重点复核 | — |
-| [0xc05cebd8](0xc05cebd8.c) | `usb_remove_function` | 从 composite 配置中移除函数：调用函数释放回调、摘除函数链表并清零函数指针，最后调用 free\_func 释放。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05cec0a） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc05cebd8](0xc05cebd8.c) | `usb_remove_function` | 从 composite 配置中移除函数：调用函数释放回调、摘除函数链表并清零函数指针，最后调用 free\_func 释放。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05cec0a） kallsyms usb\_remove\_function。0xc05cec0a 的 bx r3 前经 0xc05cebfa ldr r3, \[r4, #0x28\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05cec10](0xc05cec10.c) | `usb_interface_id` | 为 gadget 函数分配接口号：检查 bNumInterfaces 小于 16，记录接口指针并递增计数，超限返回 -EBUSY。 | 已确认（静态）、重点复核 | — |
 | [0xc05cec34](0xc05cec34.c) | `count_configs` | 统计 composite 设备的配置数量：按 bDeviceClass 与设备速度遍历配置链表，过滤不符合条件的配置后计数。 | 已确认（静态）、重点复核 | — |
 | [0xc05cecb0](0xc05cecb0.c) | `usb_string_id` | 为 gadget 设备分配下一个字符串 ID，范围 1..0xfe，超限返回 -EBUSY。 | 已确认（静态）、重点复核 | — |
@@ -13119,7 +13119,7 @@
 | [0xc05cf534](0xc05cf534.c) | `composite_setup_complete` | ep0 控制请求完成回调：根据完成的请求指针判断属于 composite\_dev 的哪条内部请求并清除对应忙标志位，未知请求打印警告。 | 已确认（静态）、重点复核 | — |
 | [0xc05cf57c](0xc05cf57c.c) | `composite_ep0_queue.constprop.0` | 将 ep0 请求排队到 gadget 的 ep0 端点，成功后按请求属于 req/硬性请求之一置位 composite\_dev 的 ep0 忙标志，未知请求则告警。 | 已确认（静态）、重点复核 | — |
 | [0xc05cf5e0](0xc05cf5e0.c) | `usb_composite_setup_continue` | 继续被延迟的复合设备 setup 流程：递减 setup 挂起计数，归零时把延迟请求重新排入 ep0 队列，入队失败则清零状态并调用完成回调。 | 已确认（静态）、重点复核 | — |
-| [0xc05cf63c](0xc05cf63c.c) | `remove_config.constprop.0` | 移除配置并解绑其函数：遍历配置函数链表逐个调用 unbind 回调并摘链，再摘除配置自身节点并调用配置级 unbind 回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05cf688） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc05cf63c](0xc05cf63c.c) | `remove_config.constprop.0` | 移除配置并解绑其函数：遍历配置函数链表逐个调用 unbind 回调并摘链，再摘除配置自身节点并调用配置级 unbind 回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05cf688） kallsyms remove\_config.constprop.0。0xc05cf688 的 bx r3 前经 0xc05cf67a ldr r3, \[r4, #0xc\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05cf698](0xc05cf698.c) | `composite_setup` | 复合 Gadget 的 ep0 控制请求总入口：处理标准 GET\_DESCRIPTOR（设备/配置/字符串/设备限定/OS 描述符）、SET\_CONFIGURATION、SET\_INTERFACE、GET\_STATUS 等请求，并转发到各 function 的 setup/suspend 回调，管理延迟响应状态。 | 已确认（静态）、重点复核 | — |
 | [0xc05d08c0](0xc05d08c0.c) | `usb_remove_config` | 从复合设备移除指定配置：加锁后若其不是当前活动配置则直接解绑；否则先遍历函数调用 disable 回调、清除当前配置与速度状态，再执行配置移除。 | 已确认（静态）、重点复核 | — |
 | [0xc05d0920](0xc05d0920.c) | `composite_dev_prepare` | 准备复合设备 ep0 资源：分配 ep0 控制请求及其数据缓冲，设置完成回调与所属 composite\_dev，开启自供电并重置端点自动配置。 | 已确认（静态）、重点复核 | — |
@@ -13128,7 +13128,7 @@
 | [0xc05d0a84](0xc05d0a84.c) | `__composite_unbind` | 复合设备解绑内部流程：遍历移除所有配置，按参数决定是否调用 gadget 驱动的 unbind 回调，清理 composite\_dev 并释放。 | 已确认（静态）、重点复核 | — |
 | [0xc05d0b14](0xc05d0b14.c) | `composite_unbind` | 将调用转交给 \_\_composite\_unbind。 | 已注释 | — |
 | [0xc05d0b18](0xc05d0b18.c) | `composite_bind` | 复合设备绑定：分配 composite\_dev 并初始化函数/字符串链表，调用 composite\_dev\_prepare、驱动 bind 回调与描述符配置，失败时 \_\_composite\_unbind 回滚。 | 已确认（静态）、重点复核 | — |
-| [0xc05d0c50](0xc05d0c50.c) | `usb_put_function` | 释放 usb\_function 引用：空指针直接返回，否则通过函数结构偏移 0x2c 的释放回调回收。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05d0c54） .text Thumb，入口 cbz r0, #0xc05d0c56。核对间接跳转目标及返回寄存器 |
+| [0xc05d0c50](0xc05d0c50.c) | `usb_put_function` | 释放 usb\_function 引用：空指针直接返回，否则通过函数结构偏移 0x2c 的释放回调回收。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05d0c54） kallsyms usb\_put\_function。0xc05d0c54 的 bx r3 前经 0xc05d0c52 ldr r3, \[r0, #0x2c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05d0c58](0xc05d0c58.c) | `usb_get_function` | 获取 usb\_function 实例：调用 function\_instance 的 alloc 回调创建函数对象，成功时把所属 function\_instance 写回偏移 0x64。 | 已确认（静态）、重点复核 | — |
 | [0xc05d0c6c](0xc05d0c6c.c) | `usb_put_function_instance` | 释放 usb\_function\_instance：空指针直接返回，否则调用其 free 回调并 module\_put 释放符号所属模块引用。 | 已确认（静态）、重点复核 | — |
 | [0xc05d0c84](0xc05d0c84.c) | `try_get_usb_function_instance` | 按名称查找并获取 usb\_function\_instance：持全局互斥锁遍历 usbfunc 链表 strcmp 匹配，try\_module\_get 后调用 alloc 回调并回填所属注册项，失败返回 -ENODEV。 | 已确认（静态）、重点复核 | — |
@@ -13215,30 +13215,30 @@
 | [0xc05d2558](0xc05d2558.c) | `gadget_strings_strings_make` | 创建 strings configfs 组：分配 gadget\_strings 结构并校验用户传入名称符合 USB 字符串字符集，初始化 config\_group 并挂入 gadget 的字符串组链表。 | 已确认（静态）、重点复核 | — |
 | [0xc05d25fc](0xc05d25fc.c) | `gadget_config_name_strings_make` | 创建 gadget 配置名字符串组：分配结构并校验名称字符串字符合法，初始化 config\_group 后挂入 gadget 的配置字符串链表。 | 已确认（静态）、重点复核 | — |
 | [0xc05d269c](0xc05d269c.c) | `usb_ep_set_maxpacket_limit` | 设置 USB 端点的最大包长限制：同时写入 maxpacket\_limit 与 maxpacket 两个 16 位字段。 | 已确认（静态）、重点复核 | — |
-| [0xc05d26a4](0xc05d26a4.c) | `usb_ep_alloc_request` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc05d26a8） .text Thumb，入口 ldr r3, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
-| [0xc05d26ac](0xc05d26ac.c) | `usb_ep_free_request` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc05d26b0） .text Thumb，入口 ldr r3, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
-| [0xc05d26b4](0xc05d26b4.c) | `usb_ep_dequeue` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc05d26b8） .text Thumb，入口 ldr r3, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
-| [0xc05d26bc](0xc05d26bc.c) | `usb_ep_set_halt` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc05d26c2） .text Thumb，入口 ldr r3, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
-| [0xc05d26c4](0xc05d26c4.c) | `usb_ep_clear_halt` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc05d26ca） .text Thumb，入口 ldr r3, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
-| [0xc05d26cc](0xc05d26cc.c) | `usb_ep_set_wedge` | 向端点发送 wedge（stall 直至清除）请求：优先调用端点驱动的 set\_wedge 回调，回调缺失时回退调用 set\_halt(ep,1)。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05d26d8、0xc05d26d2） .text Thumb，入口 ldr r2, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
-| [0xc05d26dc](0xc05d26dc.c) | `usb_ep_fifo_status` | 读取端点 FIFO 状态：调用端点驱动的 fifo\_status 回调，未实现时返回 -ENOTSUPP（0xffffffa1）。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05d26e2） .text Thumb，入口 ldr r3, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
-| [0xc05d26ec](0xc05d26ec.c) | `usb_ep_fifo_flush` | 刷新端点 FIFO：调用端点驱动的 fifo\_flush 回调，未实现时直接返回。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05d26f2） .text Thumb，入口 ldr r3, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
-| [0xc05d26f8](0xc05d26f8.c) | `usb_gadget_frame_number` | 读取 Gadget 当前 USB 帧号：调用 gadget-&gt;ops 的 get\_frame\_number（偏移 0 回调）并返回。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05d26fc） .text Thumb，入口 ldr r3, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
-| [0xc05d2700](0xc05d2700.c) | `usb_gadget_wakeup` | 触发 USB Gadget 远程唤醒：调用 gadget-&gt;ops 的 wakeup 回调，未实现时返回 -ENOTSUPP。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05d2706） .text Thumb，入口 ldr r3, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
-| [0xc05d2710](0xc05d2710.c) | `usb_gadget_set_selfpowered` | 将 Gadget 设为自供电：调用 gadget-&gt;ops 的 set\_selfpowered(gadget,1)，未实现返回 -ENOTSUPP。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05d2718） .text Thumb，入口 ldr r3, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
-| [0xc05d2720](0xc05d2720.c) | `usb_gadget_clear_selfpowered` | 清除 Gadget 自供电标志：调用 gadget-&gt;ops 的 set\_selfpowered(gadget,0)，未实现返回 -ENOTSUPP。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05d2728） .text Thumb，入口 ldr r3, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
-| [0xc05d2730](0xc05d2730.c) | `usb_gadget_vbus_connect` | 通知 Gadget 驱动 VBUS 已接入：调用 gadget-&gt;ops 的 vbus\_session(gadget,1) 回调，未实现返回 -ENOTSUPP。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05d2738） .text Thumb，入口 ldr r3, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0xc05d26a4](0xc05d26a4.c) | `usb_ep_alloc_request` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc05d26a8） kallsyms usb\_ep\_alloc\_request。0xc05d26a8 的 bx r3 前经 0xc05d26a6 ldr r3, \[r3, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05d26ac](0xc05d26ac.c) | `usb_ep_free_request` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc05d26b0） kallsyms usb\_ep\_free\_request。0xc05d26b0 的 bx r3 前经 0xc05d26ae ldr r3, \[r3, #0xc\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05d26b4](0xc05d26b4.c) | `usb_ep_dequeue` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc05d26b8） kallsyms usb\_ep\_dequeue。0xc05d26b8 的 bx r3 前经 0xc05d26b6 ldr r3, \[r3, #0x14\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05d26bc](0xc05d26bc.c) | `usb_ep_set_halt` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc05d26c2） kallsyms usb\_ep\_set\_halt。0xc05d26c2 的 bx r3 前经 0xc05d26c0 ldr r3, \[r3, #0x18\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05d26c4](0xc05d26c4.c) | `usb_ep_clear_halt` | 通过表中偏移 0x18 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc05d26ca） kallsyms usb\_ep\_clear\_halt。0xc05d26ca 的 bx r3 前经 0xc05d26c8 ldr r3, \[r3, #0x18\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05d26cc](0xc05d26cc.c) | `usb_ep_set_wedge` | 向端点发送 wedge（stall 直至清除）请求：优先调用端点驱动的 set\_wedge 回调，回调缺失时回退调用 set\_halt(ep,1)。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05d26d8、0xc05d26d2） kallsyms usb\_ep\_set\_wedge。0xc05d26d8 的 bx r3 前经 0xc05d26d4 ldr r3, \[r2, #0x18\]，目标从运行时内存装载；0xc05d26d2 的 bx r3 前经 0xc05d26ce ldr r3, \[r2, #0x1c\]，目标从运行时内存装载；各处目标均依赖运行条件，非静态跳转。 |
+| [0xc05d26dc](0xc05d26dc.c) | `usb_ep_fifo_status` | 读取端点 FIFO 状态：调用端点驱动的 fifo\_status 回调，未实现时返回 -ENOTSUPP（0xffffffa1）。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05d26e2） kallsyms usb\_ep\_fifo\_status。0xc05d26e2 的 bx r3 前经 0xc05d26de ldr r3, \[r3, #0x20\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05d26ec](0xc05d26ec.c) | `usb_ep_fifo_flush` | 刷新端点 FIFO：调用端点驱动的 fifo\_flush 回调，未实现时直接返回。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05d26f2） kallsyms usb\_ep\_fifo\_flush。0xc05d26f2 的 bx r3 前经 0xc05d26ee ldr r3, \[r3, #0x24\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05d26f8](0xc05d26f8.c) | `usb_gadget_frame_number` | 读取 Gadget 当前 USB 帧号：调用 gadget-&gt;ops 的 get\_frame\_number（偏移 0 回调）并返回。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05d26fc） kallsyms usb\_gadget\_frame\_number。0xc05d26fc 的 bx r3 前经 0xc05d26fa ldr r3, \[r3\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05d2700](0xc05d2700.c) | `usb_gadget_wakeup` | 触发 USB Gadget 远程唤醒：调用 gadget-&gt;ops 的 wakeup 回调，未实现时返回 -ENOTSUPP。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05d2706） kallsyms usb\_gadget\_wakeup。0xc05d2706 的 bx r3 前经 0xc05d2702 ldr r3, \[r3, #4\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05d2710](0xc05d2710.c) | `usb_gadget_set_selfpowered` | 将 Gadget 设为自供电：调用 gadget-&gt;ops 的 set\_selfpowered(gadget,1)，未实现返回 -ENOTSUPP。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05d2718） kallsyms usb\_gadget\_set\_selfpowered。0xc05d2718 的 bx r3 前经 0xc05d2712 ldr r3, \[r3, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05d2720](0xc05d2720.c) | `usb_gadget_clear_selfpowered` | 清除 Gadget 自供电标志：调用 gadget-&gt;ops 的 set\_selfpowered(gadget,0)，未实现返回 -ENOTSUPP。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05d2728） kallsyms usb\_gadget\_clear\_selfpowered。0xc05d2728 的 bx r3 前经 0xc05d2722 ldr r3, \[r3, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05d2730](0xc05d2730.c) | `usb_gadget_vbus_connect` | 通知 Gadget 驱动 VBUS 已接入：调用 gadget-&gt;ops 的 vbus\_session(gadget,1) 回调，未实现返回 -ENOTSUPP。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05d2738） kallsyms usb\_gadget\_vbus\_connect。0xc05d2738 的 bx r3 前经 0xc05d2732 ldr r3, \[r3, #0xc\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05d2740](0xc05d2740.c) | `usb_gadget_vbus_draw` | 设置 Gadget VBUS 电流上限：调用 gadget-&gt;ops 的 vbus\_draw 回调，成功后缓存 mA 值到 gadget 偏移 0x178，未实现返回 -ENOTSUPP。 | 已确认（静态）、重点复核 | — |
-| [0xc05d275c](0xc05d275c.c) | `usb_gadget_vbus_disconnect` | 通知 Gadget 驱动 VBUS 已断开：调用 gadget-&gt;ops 的 vbus\_session(gadget,0) 回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05d2764） .text Thumb，入口 ldr r3, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0xc05d275c](0xc05d275c.c) | `usb_gadget_vbus_disconnect` | 通知 Gadget 驱动 VBUS 已断开：调用 gadget-&gt;ops 的 vbus\_session(gadget,0) 回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05d2764） kallsyms usb\_gadget\_vbus\_disconnect。0xc05d2764 的 bx r3 前经 0xc05d275e ldr r3, \[r3, #0xc\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05d276c](0xc05d276c.c) | `usb_gadget_connect` | 连接 USB Gadget：检查 pullup 回调存在，若已标记禁用则直接置位连接标志，否则调用 pullup(gadget,1) 成功后同步状态位。 | 已确认（静态）、重点复核 | — |
 | [0xc05d27a4](0xc05d27a4.c) | `usb_gadget_disconnect` | 断开 USB Gadget：调用 pullup(gadget,0) 对断开，已处于软连接状态时只清状态标志。 | 已确认（静态）、重点复核 | — |
 | [0xc05d27dc](0xc05d27dc.c) | `usb_gadget_deactivate` | 停用 USB Gadget：若处于断开状态直接返回，已连接时先 pullup(0) 再置软连接挂起标志，未连接只置标志。 | 已确认（静态）、重点复核 | — |
-| [0xc05d2830](0xc05d2830.c) | `usb_gadget_giveback_request` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc05d2832） .text Thumb，入口 ldr r3, \[r1, #0x1c\]。核对间接跳转目标及返回寄存器 |
+| [0xc05d2830](0xc05d2830.c) | `usb_gadget_giveback_request` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc05d2832） kallsyms usb\_gadget\_giveback\_request。0xc05d2832 的 bx r3 前经 0xc05d2830 ldr r3, \[r1, #0x1c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05d2834](0xc05d2834.c) | `usb_gadget_set_state` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xc05d2838](0xc05d2838.c) | `usb_udc_vbus_handler` | UDC 的 VBUS 状态通知处理：把 VBUS 状态写入 udc 偏移 0x148，并据此驱动 gadget 的 pullup 连接或断开逻辑。 | 已确认（静态）、重点复核 | — |
-| [0xc05d289c](0xc05d289c.c) | `usb_gadget_udc_reset` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc05d289e） .text Thumb，入口 ldr r3, \[r1, #0x20\]。核对间接跳转目标及返回寄存器 |
+| [0xc05d289c](0xc05d289c.c) | `usb_gadget_udc_reset` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc05d289e） kallsyms usb\_gadget\_udc\_reset。0xc05d289e 的 bx r3 前经 0xc05d289c ldr r3, \[r1, #0x20\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05d28a0](0xc05d28a0.c) | `usb_udc_nop_release` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xc05d28a4](0xc05d28a4.c) | `usb_ep_queue` | 把端点请求排入队列：检查端点已使能且未挂起后调用端点驱动 queue 回调；未使能时打印一次警告并返回 -ESHUTDOWN。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05d28c4） .text Thumb，入口 ldrb r3, \[r0, #0x19\]。核对间接跳转目标及返回寄存器 |
+| [0xc05d28a4](0xc05d28a4.c) | `usb_ep_queue` | 把端点请求排入队列：检查端点已使能且未挂起后调用端点驱动 queue 回调；未使能时打印一次警告并返回 -ESHUTDOWN。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05d28c4） kallsyms usb\_ep\_queue。0xc05d28c4 的 bx r3 前经 0xc05d28c2 ldr r3, \[r3, #0x10\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05d28e4](0xc05d28e4.c) | `usb_gadget_map_request_by_dev` | 为 usb\_request 建立 DMA 映射：处理带 DMA 缓冲的请求，按方向调用 dma\_map\_page/页映射并设置 request.dma；映射失败 dev\_err 返回 -EFAULT。 | 已确认（静态）、重点复核 | — |
 | [0xc05d2a44](0xc05d2a44.c) | `usb_gadget_map_request` | 将调用转交给 usb\_gadget\_map\_request\_by\_dev。 | 已注释 | — |
 | [0xc05d2a4c](0xc05d2a4c.c) | `gadget_find_ep_by_name` | 按名称查找 Gadget 的端点：遍历 gadget-&gt;ep\_list 用 strcmp 匹配端点名，找到返回端点结构指针，未找到返回 NULL。 | 已确认（静态）、重点复核 | — |
@@ -13301,7 +13301,7 @@
 | [0xc05d5878](0xc05d5878.c) | `sp_udc_ep9_work` | 在工作队列中调用 EP9 端点处理函数。 | 已确认（静态）、重点复核 | — |
 | [0xc05d5888](0xc05d5888.c) | `sp_udc_nuke.constprop.0` | 逐项结束并清理指定 USB 端点中的待处理请求。 | 已确认（静态）、重点复核 | — |
 | [0xc05d58d8](0xc05d58d8.c) | `usb_switch` | USB 主机/设备模式切换控制：参数非零时置模式寄存器并打印；参数为零时置软连接断开位、清理 pending 请求，并把 PHY 模式寄存器切回默认值。 | 已确认（静态）、重点复核 | — |
-| [0xc05d596c](0xc05d596c.c) | `release_usb_device_resource` | 释放 USB 设备资源：先切回断开状态，若平台设备存在且释放回调非空，则依次调用其两个清理回调注销资源。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05d599e） .text Thumb，入口 movw r3, #0xa708。核对间接跳转目标及返回寄存器 |
+| [0xc05d596c](0xc05d596c.c) | `release_usb_device_resource` | 释放 USB 设备资源：先切回断开状态，若平台设备存在且释放回调非空，则依次调用其两个清理回调注销资源。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05d599e） kallsyms release\_usb\_device\_resource。0xc05d599e 的 bx r3 前经 0xc05d5998 ldr r3, \[r3, #0x14\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05d59a4](0xc05d59a4.c) | `sp_udc_state_polling` | 轮询 USB 控制器状态，更新定时器并按状态通知等待者或切换 USB。 | 已确认（静态）、重点复核 | — |
 | [0xc05d5ae8](0xc05d5ae8.c) | `sp_sof_state_polling` | 轮询 USB 帧起始状态，按结果通知等待者并重排定时器。 | 已确认（静态）、重点复核 | — |
 | [0xc05d5c5c](0xc05d5c5c.c) | `store_usb_spd` | 处理 USB 速度/模式 sysfs 写入：解析用户输入字符（s=超级、h=高速等），加锁设置 PHY/控制器寄存器并触发 usb\_switch，失败时生成 USB\_STATE=CONNECT\_FAIL uevent。 | 已确认（静态）、重点复核 | — |
@@ -13816,8 +13816,8 @@
 | [0xc05eb410](0xc05eb410.c) | `hctosys_show` | sysfs hctosys 显示回调：比较 RTC 设备名是否为 rtc0，是则输出 1，否则输出 0。 | 已确认（静态）、重点复核 | — |
 | [0xc05eb470](0xc05eb470.c) | `rtc_get_dev_attribute_groups` | 返回表达式 &amp;DAT\_c082bc3c 的值。 | 已注释 | — |
 | [0xc05eb478](0xc05eb478.c) | `i2c_register_board_info` | 注册板级 I2C 设备信息：获取全局 board\_list 写锁，遍历传入的 i2c\_board\_info 数组，为每项分配节点并设置总线号，把节点挂入全局 board\_list，同时更新最大总线号；内核内存不足时返回 -ENOMEM。 | 已确认（静态）、重点复核 | — |
-| [0xc05eb520](0xc05eb520.c) | `i2c_recover_bus` | 恢复挂死的 I2C 总线：检查 adapter 是否实现 bus\_recovery\_info 及 recover\_bus 回调，未实现返回 -EOPNOTSUPP，否则调用恢复函数指针。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05eb528） .text Thumb，入口 ldr.w r3, \[r0, #0x1c4\]。核对间接跳转目标及返回寄存器 |
-| [0xc05eb530](0xc05eb530.c) | `i2c_device_shutdown` | I2C 设备关机回调：当 device 是 i2c\_client 且其 driver 实现了 shutdown 回调时调用该回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05eb550） .text Thumb，入口 ldr r2, \[r0, #0x30\]。核对间接跳转目标及返回寄存器 |
+| [0xc05eb520](0xc05eb520.c) | `i2c_recover_bus` | 恢复挂死的 I2C 总线：检查 adapter 是否实现 bus\_recovery\_info 及 recover\_bus 回调，未实现返回 -EOPNOTSUPP，否则调用恢复函数指针。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05eb528） kallsyms i2c\_recover\_bus。0xc05eb528 的 bx r3 前经 0xc05eb526 ldr r3, \[r3\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05eb530](0xc05eb530.c) | `i2c_device_shutdown` | I2C 设备关机回调：当 device 是 i2c\_client 且其 driver 实现了 shutdown 回调时调用该回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05eb550） kallsyms i2c\_device\_shutdown。0xc05eb550 的 bx r3 前经 0xc05eb548 ldr r3, \[r3, #-0xc\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05eb554](0xc05eb554.c) | `i2c_verify_client` | 验证 device 是否为 I2C client：比较 device 的 type 是否为 i2c\_client\_type，匹配则从内嵌 device 反推出 i2c\_client 指针返回，否则返回 NULL。 | 已确认（静态）、重点复核 | — |
 | [0xc05eb568](0xc05eb568.c) | `dummy_probe` | 直接返回常量 0。 | 已注释 | — |
 | [0xc05eb56c](0xc05eb56c.c) | `dummy_remove` | 直接返回常量 0。 | 已注释 | — |
@@ -13882,7 +13882,7 @@
 | [0xc05ec974](0xc05ec974.c) | `i2c_smbus_read_i2c_block_data` | 读取 I2C 块数据（I2C\_SMBUS\_I2C\_BLOCK\_DATA），把 length 字节从块缓冲拷回 values。 | 已确认（静态）、重点复核 | — |
 | [0xc05ec9bc](0xc05ec9bc.c) | `i2c_smbus_read_i2c_block_data_or_emulated` | 读取 I2C 块数据的兼容封装：适配器支持原生 I2C 块读时直接读取；否则先读首字节，再按字事务拼接剩余数据。 | 已确认（静态）、重点复核 | — |
 | [0xc05eca70](0xc05eca70.c) | `i2c_smbus_write_i2c_block_data` | 写入 I2C 块数据（I2C\_SMBUS\_I2C\_BLOCK\_DATA）：将 length 字节从 values 拷入块缓冲后发起写事务。 | 已确认（静态）、重点复核 | — |
-| [0xc05ecaa8](0xc05ecaa8.c) | `i2c_do_add_adapter.part.0` | 旧式 I2C 驱动兼容钩子：向适配器设备打印两条警告说明 attach\_adapter 已废弃，并直接调用驱动注册的 attach\_adapter 回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05ecad8） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc05ecaa8](0xc05ecaa8.c) | `i2c_do_add_adapter.part.0` | 旧式 I2C 驱动兼容钩子：向适配器设备打印两条警告说明 attach\_adapter 已废弃，并直接调用驱动注册的 attach\_adapter 回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05ecad8） kallsyms i2c\_do\_add\_adapter.part.0。0xc05ecad8 的 bx r3 前经 0xc05ecad0 ldr r3, \[r5, #4\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05ecadc](0xc05ecadc.c) | `i2c_put_adapter` | 释放 I2C 适配器引用：对适配器内嵌设备执行 put\_device，并释放其所属模块引用；空指针直接返回。 | 已确认（静态）、重点复核 | — |
 | [0xc05ecaf4](0xc05ecaf4.c) | `i2c_new_device` | 创建并注册 I2C 客户端设备：校验 7/10 位地址合法性与占用，分配 client、设置名称并 device\_register，失败时回滚释放并打印错误。 | 已确认（静态）、重点复核 | — |
 | [0xc05ecc10](0xc05ecc10.c) | `i2c_new_dummy` | 创建占位用 I2C 虚拟客户端：填充 board\_info 的地址与驱动类型后调用 i2c\_new\_device 完成注册。 | 已确认（静态）、重点复核 | — |
@@ -13914,15 +13914,15 @@
 | [0xc05edbf4](0xc05edbf4.c) | `i2cdev_attach_adapter` | I2C 适配器注册回调：仅对 i2c\_bus\_type 上的适配器调用内部实现创建 i2c-dev 实例。 | 已确认（静态）、重点复核 | — |
 | [0xc05edc08](0xc05edc08.c) | `i2cdev_notifier_call` | i2c 总线通知回调：收到 BUS\_NOTIFY\_ADD\_DEVICE 时为适配器挂载 i2c-dev 实例，收到 BUS\_NOTIFY\_DEL\_DEVICE 时卸载。 | 已确认（静态）、重点复核 | — |
 | [0xc05edc44](0xc05edc44.c) | `__i2c_mux_smbus_xfer` | mux 下的 SMBus 传输：先调用 mux 的 select 回调选择通道，成功后在父适配器上执行其内部 smbus\_xfer，最后调用 deselect 释放通道。 | 已确认（静态）、重点复核 | — |
-| [0xc05edc98](0xc05edc98.c) | `i2c_mux_functionality` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc05edca4） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0xc05edc98](0xc05edc98.c) | `i2c_mux_functionality` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc05edca4） kallsyms i2c\_mux\_functionality。0xc05edca4 的 bx r3 前经 0xc05edca2 ldr r3, \[r3, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05edca8](0xc05edca8.c) | `i2c_root_adapter` | 查找 I2C 设备最终所属的根适配器：沿 device 父链向上，以 bus\_type 判断是否为 i2c\_adapter 并继续回溯到顶层。 | 已确认（静态）、重点复核 | — |
 | [0xc05edcdc](0xc05edcdc.c) | `i2c_mux_alloc` | 分配 i2c\_mux\_priv 及通道数组：用 devm\_kmalloc 按通道数加 8 申请内存，设置父适配器、父设备、通道数与标志位。 | 已确认（静态）、重点复核 | — |
 | [0xc05edd48](0xc05edd48.c) | `i2c_parent_unlock_bus` | mux 父总线解锁回调：取父适配器并调用其 unlock\_bus 算法回调，然后释放父适配器的 rt\_mutex。 | 已确认（静态）、重点复核 | — |
 | [0xc05edd68](0xc05edd68.c) | `i2c_mux_unlock_bus` | mux 总线解锁回调：按标志位判断是否需要调用父适配器的 unlock\_bus 回调，然后解锁父适配器的 rt\_mutex。 | 已确认（静态）、重点复核 | — |
 | [0xc05edd8c](0xc05edd8c.c) | `i2c_parent_trylock_bus` | mux 父总线 trylock：尝试 rt\_mutex\_trylock 父适配器，成功后调用父适配器的 trylock\_bus 回调，失败则回滚解锁。 | 已确认（静态）、重点复核 | — |
 | [0xc05eddc4](0xc05eddc4.c) | `i2c_mux_trylock_bus` | mux 总线 trylock：尝试加锁父适配器互斥锁，若带分离段标志则再调用父适配器的 trylock\_bus 回调。 | 已确认（静态）、重点复核 | — |
-| [0xc05ede00](0xc05ede00.c) | `i2c_parent_lock_bus` | mux 父总线加锁：对父适配器 rt\_mutex\_lock 后调用其 lock\_bus 算法回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05ede20） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0xc05ede24](0xc05ede24.c) | `i2c_mux_lock_bus` | mux 总线加锁：先 rt\_mutex\_lock 父适配器互斥锁，若带分离段标志再调用父适配器的 lock\_bus 回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05ede48） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc05ede00](0xc05ede00.c) | `i2c_parent_lock_bus` | mux 父总线加锁：对父适配器 rt\_mutex\_lock 后调用其 lock\_bus 算法回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05ede20） kallsyms i2c\_parent\_lock\_bus。0xc05ede20 的 bx r3 前经 0xc05ede1a ldr r3, \[r3\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc05ede24](0xc05ede24.c) | `i2c_mux_lock_bus` | mux 总线加锁：先 rt\_mutex\_lock 父适配器互斥锁，若带分离段标志再调用父适配器的 lock\_bus 回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05ede48） kallsyms i2c\_mux\_lock\_bus。0xc05ede48 的 bx r3 前经 0xc05ede46 ldr r3, \[r3\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05ede4c](0xc05ede4c.c) | `i2c_mux_smbus_xfer` | mux 通道 SMBus 传输：先 select 通道，再调用父适配器 i2c\_smbus\_xfer 执行事务，最后 deselect。 | 已确认（静态）、重点复核 | — |
 | [0xc05edea0](0xc05edea0.c) | `__i2c_mux_master_xfer` | mux 通道 I2C 传输：先 select 通道，再对父适配器调用 \_\_i2c\_transfer 完成消息传输并 deselect。 | 已确认（静态）、重点复核 | — |
 | [0xc05ededc](0xc05ededc.c) | `i2c_mux_master_xfer` | mux 通道 I2C 传输封装：select 通道后对父适配器调用 i2c\_transfer，结束后 deselect。 | 已确认（静态）、重点复核 | — |
@@ -13982,7 +13982,7 @@
 | [0xc05ef584](0xc05ef584.c) | `hal_i2cm_active_mode_set` | 设置 I2CM 模块 1 的活动模式。 | 已确认（静态）、重点复核 | — |
 | [0xc05ef5ac](0xc05ef5ac.c) | `hal_i2cm_slave_addr_set` | 设置 I2CM 模块 1 的从机地址字段。 | 已确认（静态）、重点复核 | — |
 | [0xc05ef5d4](0xc05ef5d4.c) | `hal_i2cm_clock_freq_set` | 配置 I2CM 模块 1 的时钟分频：按 27000/param\_2 计算系数并写入位域，饱和到 0x7ff，同时清除时钟源选择位。 | 已确认（静态）、重点复核 | — |
-| [0xc05ef638](0xc05ef638.c) | `hal_i2cm_reset` | 复位 I2CM 模块 1 控制器。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05ef668） .text Thumb，入口 cbnz r0, #0xc05ef66a。核对间接跳转目标及返回寄存器 |
+| [0xc05ef638](0xc05ef638.c) | `hal_i2cm_reset` | 复位 I2CM 模块 1 控制器。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05ef668） kallsyms hal\_i2cm\_reset。0xc05ef668 的 bx r3 前经 0xc05ef666 ldr r3, \[r3, #4\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05ef66c](0xc05ef66c.c) | `hal_i2cm_enable` | 使能 I2CM 模块所用时钟与总线访问。 | 已确认（静态）、重点复核 | — |
 | [0xc05ef69c](0xc05ef69c.c) | `watchdog_reboot_notifier` | 内核重启通知回调：在 SYS\_DOWN/SYS\_RESTART 事件且看门狗启用、stop\_on\_reboot 已设置时调用驱动 stop，失败返回 NOTIFY\_BAD。 | 已确认（静态）、重点复核 | — |
 | [0xc05ef6c4](0xc05ef6c4.c) | `watchdog_restart_notifier` | 系统重启处理回调：调用看门狗驱动的 restart 回调执行硬件复位，失败返回 NOTIFY\_BAD。 | 已确认（静态）、重点复核 | — |
@@ -14018,7 +14018,7 @@
 | [0xc05f0714](0xc05f0714.c) | `cpufreq_cpu_get_raw` | 快速读取 CPU 对应的 cpufreq\_policy 指针：不增加引用计数，仅检查全局 policy 是否覆盖该 CPU 位，不覆盖时返回 NULL。 | 已确认（静态）、重点复核 | — |
 | [0xc05f0744](0xc05f0744.c) | `cpufreq_get_current_driver` | 返回全局数据 \_DAT\_c084af30。 | 已注释 | — |
 | [0xc05f0750](0xc05f0750.c) | `cpufreq_get_driver_data` | 返回已注册 cpufreq 驱动的 driver\_data 字段，未注册驱动时返回 NULL。 | 已确认（静态）、重点复核 | — |
-| [0xc05f0760](0xc05f0760.c) | `cpufreq_driver_fast_switch` | 调用驱动 fast\_switch 回调以无锁方式切换频率：先把目标频率夹到 policy 的 min/max 之间再调用驱动回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05f0780） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc05f0760](0xc05f0760.c) | `cpufreq_driver_fast_switch` | 调用驱动 fast\_switch 回调以无锁方式切换频率：先把目标频率夹到 policy 的 min/max 之间再调用驱动回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05f0780） kallsyms cpufreq\_driver\_fast\_switch。0xc05f0780 的 bx r3 前经 0xc05f077e ldr r3, \[r2, #0x2c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05f0784](0xc05f0784.c) | `cpufreq_boost_enabled` | 返回表达式 \*(undefined1 \*)(\_DAT\_c084af30 + 0x5c) 的值。 | 已注释 | — |
 | [0xc05f0794](0xc05f0794.c) | `cpufreq_generic_init` | cpufreq 驱动通用初始化：校验并展示频率表，成功时设置当前频率并标记 policy 的初始化状态，失败打印错误。 | 已确认（静态）、重点复核 | — |
 | [0xc05f07c4](0xc05f07c4.c) | `cpufreq_generic_get` | 默认频率查询回调：调用 clk\_get\_rate 读取 policy-&gt;clk 的时钟频率并返回。 | 已确认（静态）、重点复核 | — |
@@ -14027,7 +14027,7 @@
 | [0xc05f0894](0xc05f0894.c) | `cpufreq_quick_get` | 快速读取指定 CPU 当前频率：取得 policy 后调用驱动的 get 回调或直接返回 policy-&gt;cur，随后释放引用。 | 已确认（静态）、重点复核 | — |
 | [0xc05f08dc](0xc05f08dc.c) | `cpufreq_quick_get_max` | 快速读取指定 CPU 的最大允许频率：取得 policy 引用后返回 policy-&gt;max 并释放引用。 | 已确认（静态）、重点复核 | — |
 | [0xc05f08f4](0xc05f08f4.c) | `cpufreq_disable_fast_switch` | 禁用 fast\_switch 路径：加锁检查 policy 的 fast\_switch 标志，若已启用则清零并递减全局启用计数。 | 已确认（静态）、重点复核 | — |
-| [0xc05f0948](0xc05f0948.c) | `cpufreq_driver_resolve_freq` | 把目标频率解析为驱动可用频率：先夹在 policy 的 min/max 内并记录 cached\_target\_freq，再按驱动 target\_index 或 resolve\_freq 回调解析。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05f09da） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc05f0948](0xc05f0948.c) | `cpufreq_driver_resolve_freq` | 把目标频率解析为驱动可用频率：先夹在 policy 的 min/max 内并记录 cached\_target\_freq，再按驱动 target\_index 或 resolve\_freq 回调解析。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05f09da） kallsyms cpufreq\_driver\_resolve\_freq。0xc05f09da 的 bx r3 前经 0xc05f09d0 ldr r3, \[r2, #0x30\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05f0a70](0xc05f0a70.c) | `show_scaling_driver` | 显示 scaling\_driver。 | 已注释 | — |
 | [0xc05f0a8c](0xc05f0a8c.c) | `cpufreq_show_cpus` | 生成受 policy 影响的 CPU 列表字符串：遍历 policy 的 CPU 位掩码并逐个用 scnprintf 输出 CPU 编号。 | 已确认（静态）、重点复核 | — |
 | [0xc05f0ab8](0xc05f0ab8.c) | `show_related_cpus` | 显示 related\_cpus。 | 已注释 | — |
@@ -14057,7 +14057,7 @@
 | [0xc05f10c0](0xc05f10c0.c) | `cpufreq_enable_boost_support` | 为 cpufreq 驱动启用 boost 支持：若驱动未提供 boost 使能回调则填入默认回调，并创建 boost sysfs 文件。 | 已确认（静态）、重点复核 | — |
 | [0xc05f10e8](0xc05f10e8.c) | `cpufreq_register_driver` | 注册 cpufreq 驱动：校验 ops 组合、占位全局驱动指针、创建 boost 文件、注册 subsys 接口与 CPU 热插拔状态。 | 已确认（静态）、重点复核 | — |
 | [0xc05f121c](0xc05f121c.c) | `cpufreq_enable_fast_switch` | 启用 fast\_switch：若 policy 支持 fast\_switch 则加锁递增全局启用计数并置位 policy 标志，存在未就绪驱动时打印警告。 | 已确认（静态）、重点复核 | — |
-| [0xc05f12a4](0xc05f12a4.c) | `show_scaling_setspeed` | 读取 scaling\_setspeed 属性：若驱动提供 get 回调则调用返回当前设置频率，否则输出 unsupported 字符串。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05f12ae） .text Thumb，入口 ldr r2, \[r0, #0x40\]。核对间接跳转目标及返回寄存器 |
+| [0xc05f12a4](0xc05f12a4.c) | `show_scaling_setspeed` | 读取 scaling\_setspeed 属性：若驱动提供 get 回调则调用返回当前设置频率，否则输出 unsupported 字符串。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05f12ae） kallsyms show\_scaling\_setspeed。0xc05f12ae 的 bx r2 前经 0xc05f12aa ldr r2, \[r2, #0x24\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05f12d0](0xc05f12d0.c) | `show_scaling_governor` | 显示 scaling\_governor。 | 已注释 | — |
 | [0xc05f1334](0xc05f1334.c) | `show_scaling_cur_freq` | 显示 scaling\_cur\_freq。 | 已注释 | — |
 | [0xc05f1368](0xc05f1368.c) | `cpufreq_register_notifier` | 注册 cpufreq 通知器：按通知器类型分别注册到 SRCU 链或阻塞通知链，并校验注册前提。 | 已确认（静态）、重点复核 | — |
@@ -14089,7 +14089,7 @@
 | [0xc05f1f60](0xc05f1f60.c) | `cpufreq_suspend` | 系统挂起时暂停调频：遍历 policy 链表，对在线且未暂停的 policy 调用驱动 suspend 回调并标记 suspended。 | 已确认（静态）、重点复核 | — |
 | [0xc05f200c](0xc05f200c.c) | `cpufreq_resume` | 系统恢复时恢复调频：清除全局 suspend 标志，遍历 policy 调用驱动 resume 回调并重启调速器，失败打印日志。 | 已确认（静态）、重点复核 | — |
 | [0xc05f20e0](0xc05f20e0.c) | `cpufreq_init_governor` | 初始化 policy 的调速器：校验 governor 的 min/max 频率约束，必要时回退默认调速器，try\_module\_get 持有模块引用并调用其 init 回调。 | 已确认（静态）、重点复核 | — |
-| [0xc05f2148](0xc05f2148.c) | `cpufreq_set_policy` | 设置 policy 新参数：校验 min&lt;=max，切换 governor（exit 旧/init 新）、更新频率限制并调用驱动 verify、通知策略变化后启动调速器。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc05f21c6） .text Thumb，入口 mov r2, r0。核对间接跳转目标及返回寄存器 |
+| [0xc05f2148](0xc05f2148.c) | `cpufreq_set_policy` | 设置 policy 新参数：校验 min&lt;=max，切换 governor（exit 旧/init 新）、更新频率限制并调用驱动 verify、通知策略变化后启动调速器。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc05f21c6） kallsyms cpufreq\_set\_policy。0xc05f21c6 的 bx r3 前经 0xc05f21c4 ldr r3, \[r3, #0x20\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05f2278](0xc05f2278.c) | `cpufreq_update_policy` | 刷新指定 CPU 策略：取得 policy 写锁并复制当前策略，调用驱动 get 更新频率后再调用 cpufreq\_set\_policy 应用并释放引用。 | 已确认（静态）、重点复核 | — |
 | [0xc05f2308](0xc05f2308.c) | `handle_update` | 处理 update。 | 已注释 | — |
 | [0xc05f2310](0xc05f2310.c) | `store_scaling_governor` | sysfs 的 scaling\_governor 写接口：解析 governor 名称并转换参数，调用 cpufreq\_parse\_governor 与 cpufreq\_set\_policy 更新调速器。 | 已确认（静态）、重点复核 | — |
@@ -14147,7 +14147,7 @@
 | [0xc05f3a24](0xc05f3a24.c) | `dbs_update_util_handler` | 调度器利用率更新回调：比较上次采样时间与负载，判断是否需要触发 irq\_work 让 dbs 重新采样。 | 已确认（静态）、重点复核 | — |
 | [0xc05f3aa8](0xc05f3aa8.c) | `cpufreq_dbs_governor_stop` | dbs 调速器停止：移除调度器更新钩子，等待 RCU 宽限期，同步 irq\_work 与工作队列并清理运行标志。 | 已确认（静态）、重点复核 | — |
 | [0xc05f3ad4](0xc05f3ad4.c) | `cpufreq_dbs_governor_limits` | 调速器限制变化回调：加锁检查 policy 的新上下限，必要时将频率压到 new max 或抬升到 new min，并清零采样状态。 | 已确认（静态）、重点复核 | — |
-| [0xc05f3b18](0xc05f3b18.c) | `governor_show` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc05f3b1c） .text Thumb，入口 ldr r3, \[r1, #8\]。核对间接跳转目标及返回寄存器 |
+| [0xc05f3b18](0xc05f3b18.c) | `governor_show` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc05f3b1c） kallsyms governor\_show。0xc05f3b1c 的 bx r3 前经 0xc05f3b18 ldr r3, \[r1, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc05f3b20](0xc05f3b20.c) | `governor_store` | governor 属性统一写包装：加锁检查 gov\_attr\_set 引用计数非零，再调用具体属性的 store 回调。 | 已确认（静态）、重点复核 | — |
 | [0xc05f3b58](0xc05f3b58.c) | `gov_attr_set_get` | 增加 gov\_attr\_set 引用并把属性节点加入属性集合链表。 | 已确认（静态）、重点复核 | — |
 | [0xc05f3b88](0xc05f3b88.c) | `gov_attr_set_init` | 初始化 gov\_attr\_set：建立属性链表头与更新互斥锁，把首个属性节点加入链表并初始化引用计数。 | 已确认（静态）、重点复核 | — |
@@ -14306,7 +14306,7 @@
 | [0xc0605698](0xc0605698.c) | `hid_output_report` | 序列化输出报告：清零 report 缓冲后遍历字段调用 implement 把字段值写入报告数据。 | 已确认（静态）、重点复核 | — |
 | [0xc0605780](0xc0605780.c) | `hid_parser_main` | HID 描述符主项解析入口：处理 Input/Output/Feature/Collection/End Collection 等标签，调用 hid\_add\_field 建立字段与报告结构。 | 已确认（静态）、重点复核 | — |
 | [0xc060593c](0xc060593c.c) | `read_report_descriptor` | 读取 report\_descriptor。 | 已注释 | — |
-| [0xc0605984](0xc0605984.c) | `hid_process_event` | 分发 HID 输入事件：调用 hid\_dump\_input 记录调试信息，根据 report 类型交给 hidinput\_hid\_event 上报或驱动事件回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0605a6c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0605984](0xc0605984.c) | `hid_process_event` | 分发 HID 输入事件：调用 hid\_dump\_input 记录调试信息，根据 report 类型交给 hidinput\_hid\_event 上报或驱动事件回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0605a6c） kallsyms hid\_process\_event。0xc0605a6c 的 bx ip 前经 0xc0605a56 ldr.w r6, \[r4, #0xf00\]；0xc0605a66 mov ip, r6，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0605a70](0xc0605a70.c) | `show_country` | 显示 country。 | 已注释 | — |
 | [0xc0605a8c](0xc0605a8c.c) | `hid_connect` | 连接 HID 设备：匹配驱动 ID、检查忽略设备，初始化 input/hidraw 子设备并设置 LED、quirks 与名称，失败时清理并返回错误。 | 已确认（静态）、重点复核 | — |
 | [0xc0605d10](0xc0605d10.c) | `hid_disconnect` | 断开 HID 设备：移除 sysfs 属性文件，依次断开 input 与 hidraw 设备，释放调试资源并清连接标志。 | 已确认（静态）、重点复核 | — |
@@ -14344,11 +14344,11 @@
 | [0xc060729c](0xc060729c.c) | `hidinput_find_field` | 在 HID 设备报告中按字段类型与 usage 查找字段：遍历 report 链表与各报告字段，命中返回字段在报告中的索引并回传字段指针。 | 已确认（静态）、重点复核 | — |
 | [0xc06072f8](0xc06072f8.c) | `hidinput_get_led_field` | 查找 HID 设备中的 LED 输出字段：遍历 report 链表与字段 usage，命中 LED 类型字段返回该字段指针，未找到返回 0。 | 已确认（静态）、重点复核 | — |
 | [0xc0607344](0xc0607344.c) | `hidinput_count_leds` | 统计 HID 设备各输入报告中用途值为 0x11（LED）且带有效 usage 指针的字段数量。 | 已确认（静态）、重点复核 | — |
-| [0xc06073a0](0xc06073a0.c) | `hidinput_open` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc06073aa） .text Thumb，入口 ldr.w r0, \[r0, #0x1d4\]。核对间接跳转目标及返回寄存器 |
-| [0xc06073ac](0xc06073ac.c) | `hidinput_close` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc06073b6） .text Thumb，入口 ldr.w r0, \[r0, #0x1d4\]。核对间接跳转目标及返回寄存器 |
+| [0xc06073a0](0xc06073a0.c) | `hidinput_open` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc06073aa） kallsyms hidinput\_open。0xc06073aa 的 bx r3 前经 0xc06073a8 ldr r3, \[r3, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc06073ac](0xc06073ac.c) | `hidinput_close` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc06073b6） kallsyms hidinput\_close。0xc06073b6 的 bx r3 前经 0xc06073b4 ldr r3, \[r3, #0xc\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06073b8](0xc06073b8.c) | `hidinput_has_been_populated` | 检查 input\_dev 的事件位图区域是否全为零，判断该 HID 输入设备是否已经填充过按键、位轴或相对轴能力。 | 已确认（静态）、重点复核 | — |
 | [0xc060741c](0xc060741c.c) | `hidinput_report_event` | 向 HID 设备挂接的每个输入设备发送 EV\_SYN/SYN\_REPORT，完成一次输入事件的同步提交。 | 已确认（静态）、重点复核 | — |
-| [0xc0607448](0xc0607448.c) | `hidinput_led_worker` | HID LED 工作队列回调：找到含 LED 字段的报告，在没有 raw\_request 时分配并填充输出报告后通过驱动接口发送。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0607470） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0607448](0xc0607448.c) | `hidinput_led_worker` | HID LED 工作队列回调：找到含 LED 字段的报告，在没有 raw\_request 时分配并填充输出报告后通过驱动接口发送。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0607470） kallsyms hidinput\_led\_worker。0xc0607470 的 bx r3 前经 0xc0607460 ldr r3, \[r3, #0x18\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06074e4](0xc06074e4.c) | `hidinput_disconnect` | 断开 HID 输入设备：摘除并注销所有 input\_dev、释放 hidinput 结构，并取消 LED 工作队列。 | 已确认（静态）、重点复核 | — |
 | [0xc060752c](0xc060752c.c) | `hidinput_connect` | 解析 HID 报告描述符，为各应用集合分配并注册 input\_dev，建立 usage 到按键/轴/相对事件的映射，处理 LED、力反馈与设备 quirks，并在失败时回收资源。 | 已确认（静态）、重点复核 | — |
 | [0xc060b320](0xc060b320.c) | `hidinput_locate_usage` | 根据输入 scancode 的编码标志在 HID keymap 中定位对应的 usage 或键记录。 | 已确认（静态）、重点复核 | — |
@@ -14380,13 +14380,13 @@
 | [0xc060c80c](0xc060c80c.c) | `hidraw_send_report` | 通过 hidraw 发送报告：校验长度 2..8192，复制用户缓冲，再调用驱动的 raw\_request 或 output\_report。 | 已确认（静态）、重点复核 | — |
 | [0xc060c908](0xc060c908.c) | `hidraw_write` | hidraw 写入口：持全局 hidraw 互斥锁，把用户数据经 hidraw\_send\_report 按输出报告方式发出。 | 已确认（静态）、重点复核 | — |
 | [0xc060c938](0xc060c938.c) | `hidraw_read` | 从 hidraw 环形缓冲读取报告到用户空间：等待数据或断开，限制拷贝长度并更新读索引。 | 已确认（静态）、重点复核 | — |
-| [0xc060cab0](0xc060cab0.c) | `drop_ref.part.0` | hidraw\_dev 引用释放路径：引用计数归零时清空全局 minor 槽并释放结构，否则通知 HID 驱动关闭并释放剩余引用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc060cad2） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc060cab0](0xc060cab0.c) | `drop_ref.part.0` | hidraw\_dev 引用释放路径：引用计数归零时清空全局 minor 槽并释放结构，否则通知 HID 驱动关闭并释放剩余引用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc060cad2） kallsyms drop\_ref.part.0。0xc060cad2 的 bx r3 前经 0xc060cad0 ldr r3, \[r3, #0xc\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc060caec](0xc060caec.c) | `hidraw_disconnect` | 断开 hidraw：标记设备离线、通知已打开实例并唤醒等待者、销毁设备节点，若无打开实例则释放 hidraw\_dev。 | 已确认（静态）、重点复核 | — |
 | [0xc060cb50](0xc060cb50.c) | `hidraw_ioctl` | hidraw ioctl：处理 HIDIOCGRAWINFO、FEATURE 读写、报告描述符读取等命令，完成设备信息回填和用户态数据拷贝。 | 已确认（静态）、重点复核 | — |
 | [0xc060ce54](0xc060ce54.c) | `hidraw_release` | 关闭 hidraw 文件：从 hidraw\_dev 打开链表移除并释放 hidraw\_list，递减打开计数，归零后调用 drop\_ref。 | 已确认（静态）、重点复核 | — |
 | [0xc060cebc](0xc060cebc.c) | `hidraw_exit` | 注销 hidraw 驱动：删除 cdev、销毁设备类并释放 0..63 的字符设备号区。 | 已确认（静态）、重点复核 | — |
 | [0xc060cee8](0xc060cee8.c) | `ashmem_vmfile_mmap` | 直接返回常量 0xffffffff。 | 已注释 | — |
-| [0xc060cef0](0xc060cef0.c) | `ashmem_vmfile_get_unmapped_area` | ashmem 映射的 vm\_ops-&gt;get\_unmapped\_area 包装，将调用直接转发到后备 shmem 文件对应的回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc060cf08） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc060cef0](0xc060cef0.c) | `ashmem_vmfile_get_unmapped_area` | ashmem 映射的 vm\_ops-&gt;get\_unmapped\_area 包装，将调用直接转发到后备 shmem 文件对应的回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc060cf08） kallsyms ashmem\_vmfile\_get\_unmapped\_area。0xc060cf08 的 bx ip 前经 0xc060cf02 ldr r4, \[r4, #0x10\]；0xc060cf04 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc060cf0c](0xc060cf0c.c) | `ashmem_shrink_count` | 返回全局数据 \_DAT\_c084b1fc。 | 已注释 | — |
 | [0xc060cf18](0xc060cf18.c) | `range_del` | 删除一条 ashmem 区间记录：从所属 area 的区间链表摘除，未固定时同步移出全局 unpinned 链表并更新内存统计，然后释放对象。 | 已确认（静态）、重点复核 | — |
 | [0xc060cf68](0xc060cf68.c) | `ashmem_release` | 释放 ashmem\_area：删除其全部区间记录，关闭可能建立的 shmem 文件并把 area 对象归还缓存。 | 已确认（静态）、重点复核 | — |
@@ -14546,18 +14546,18 @@
 | [0xc0616268](0xc0616268.c) | `sockfs_security_xattr_set` | 直接返回常量 0xfffffff5。 | 已注释 | — |
 | [0xc0616270](0xc0616270.c) | `sock_from_file` | 从 file 结构取出对应 socket：仅当 f\_op 为 socket\_file\_ops 且 private\_data 有效时返回 socket 指针，否则设置 -ENOTSOCK 并返回空。 | 已确认（静态）、重点复核 | — |
 | [0xc061628c](0xc061628c.c) | `__sock_tx_timestamp` | 把 sendmsg 中的发送时间戳请求翻译为 skb 的 SKBTX\_\* 标志：按低位/位 1/位 8 分别置上硬件、软件和调度时间戳位。 | 已确认（静态）、重点复核 | — |
-| [0xc06162ac](0xc06162ac.c) | `sock_recvmsg_nosec` | 跳过安全检查的接收消息入口：按 msghdr 的数据长度(msg+0x10)和 flags 直接调用 socket 的 recvmsg 操作。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc06162ba） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc06162bc](0xc06162bc.c) | `sock_recvmsg` | 通用接收消息入口：调用 sock-&gt;ops-&gt;recvmsg 处理 msghdr 并返回实际接收长度或错误码。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc06162ca） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc06162ac](0xc06162ac.c) | `sock_recvmsg_nosec` | 跳过安全检查的接收消息入口：按 msghdr 的数据长度(msg+0x10)和 flags 直接调用 socket 的 recvmsg 操作。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc06162ba） kallsyms sock\_recvmsg\_nosec。0xc06162ba 的 bx ip 前经 0xc06162b4 ldr r4, \[r4, #0x3c\]；0xc06162b6 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc06162bc](0xc06162bc.c) | `sock_recvmsg` | 通用接收消息入口：调用 sock-&gt;ops-&gt;recvmsg 处理 msghdr 并返回实际接收长度或错误码。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc06162ca） kallsyms sock\_recvmsg。0xc06162ca 的 bx ip 前经 0xc06162c4 ldr r4, \[r4, #0x3c\]；0xc06162c6 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06162cc](0xc06162cc.c) | `sock_read_iter` | socket 文件读迭代：将 iov\_iter 拷贝进 msghdr，按 O\_NONBLOCK 设置 MSG\_DONTWAIT，在文件位置为 0 时调用 recvmsg 并回写迭代状态。 | 已确认（静态）、重点复核 | — |
-| [0xc0616340](0xc0616340.c) | `sock_mmap` | socket 文件 mmap 回调：转发到 sock-&gt;ops-&gt;mmap，把 file 与对应 socket 交给协议实现。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc061634c） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc0616350](0xc0616350.c) | `kernel_bind` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc0616354） .text Thumb，入口 ldr r3, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
-| [0xc0616358](0xc0616358.c) | `kernel_listen` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc061635c） .text Thumb，入口 ldr r3, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
-| [0xc0616360](0xc0616360.c) | `kernel_connect` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc061636a） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc061636c](0xc061636c.c) | `kernel_getsockname` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc0616378） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc061637c](0xc061637c.c) | `kernel_getpeername` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc0616388） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc0616340](0xc0616340.c) | `sock_mmap` | socket 文件 mmap 回调：转发到 sock-&gt;ops-&gt;mmap，把 file 与对应 socket 交给协议实现。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc061634c） kallsyms sock\_mmap。0xc061634c 的 bx r3 前经 0xc0616348 ldr r3, \[r4, #0x40\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0616350](0xc0616350.c) | `kernel_bind` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc0616354） kallsyms kernel\_bind。0xc0616354 的 bx r3 前经 0xc0616352 ldr r3, \[r3, #0xc\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0616358](0xc0616358.c) | `kernel_listen` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc061635c） kallsyms kernel\_listen。0xc061635c 的 bx r3 前经 0xc061635a ldr r3, \[r3, #0x28\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0616360](0xc0616360.c) | `kernel_connect` | 通过表中偏移 0x10 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc061636a） kallsyms kernel\_connect。0xc061636a 的 bx ip 前经 0xc0616364 ldr r4, \[r4, #0x10\]；0xc0616366 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc061636c](0xc061636c.c) | `kernel_getsockname` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc0616378） kallsyms kernel\_getsockname。0xc0616378 的 bx ip 前经 0xc0616372 ldr r4, \[r4, #0x1c\]；0xc0616374 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc061637c](0xc061637c.c) | `kernel_getpeername` | 通过表中偏移 0x1c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc0616388） kallsyms kernel\_getpeername。0xc0616388 的 bx ip 前经 0xc0616382 ldr r4, \[r4, #0x1c\]；0xc0616384 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc061638c](0xc061638c.c) | `kernel_sock_ioctl` | 内核态 socket ioctl：临时清空当前线程地址限制以允许内核指针，调用 sock-&gt;ops-&gt;ioctl(sock,cmd,arg)，随后恢复原地址限制。 | 已确认（静态）、重点复核 | — |
-| [0xc06163c0](0xc06163c0.c) | `kernel_sock_shutdown` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc06163c4） .text Thumb，入口 ldr r3, \[r0, #0x18\]。核对间接跳转目标及返回寄存器 |
-| [0xc06163c8](0xc06163c8.c) | `sock_splice_read` | socket splice 读取入口：检查 sock-&gt;ops-&gt;splice\_read 是否存在，缺失返回 -EINVAL，否则直接分派并返回其结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc06163d6） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc06163c0](0xc06163c0.c) | `kernel_sock_shutdown` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc06163c4） kallsyms kernel\_sock\_shutdown。0xc06163c4 的 bx r3 前经 0xc06163c2 ldr r3, \[r3, #0x2c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc06163c8](0xc06163c8.c) | `sock_splice_read` | socket splice 读取入口：检查 sock-&gt;ops-&gt;splice\_read 是否存在，缺失返回 -EINVAL，否则直接分派并返回其结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc06163d6） kallsyms sock\_splice\_read。0xc06163d6 的 bx ip 前经 0xc06163ce ldr r4, \[r4, #0x48\]；0xc06163d2 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06163e0](0xc06163e0.c) | `sock_alloc_file` | 为 socket 分配文件对象：创建伪 dentry、获取 socket 文件系统挂载、实例化连接 inode，调用 alloc\_file 并把 socket 挂到 file-&gt;private\_data。 | 已确认（静态）、重点复核 | — |
 | [0xc061648c](0xc061648c.c) | `sock_fasync` | 设置/清除 socket 的异步通知：持锁调用 fasync\_helper 管理 fasync\_list，并按队列是否非空设置 SOCK\_FASYNC 标志。 | 已确认（静态）、重点复核 | — |
 | [0xc06164e4](0xc06164e4.c) | `brioctl_set` | 注册 bridge ioctl 处理钩子：在 bridge 互斥锁保护下把 hook 写入全局 \_DAT\_c084bd80。 | 已确认（静态）、重点复核 | — |
@@ -14588,7 +14588,7 @@
 | [0xc0616cac](0xc0616cac.c) | `sock_destroy_inode` | 销毁 socket inode：通过 call\_rcu\_sched 延迟释放关联结构，并从 sock\_inode\_cache 释放 inode。 | 已确认（静态）、重点复核 | — |
 | [0xc0616cd4](0xc0616cd4.c) | `sock_alloc_inode` | 分配 socket inode：从 sock\_inode\_cache 取内存，再 kmem\_cache\_alloc 分配等待队列并初始化，设置引用计数/字段，返回 inode 指针。 | 已确认（静态）、重点复核 | — |
 | [0xc0616d48](0xc0616d48.c) | `init_once` | 初始化 once。 | 已注释 | — |
-| [0xc0616d50](0xc0616d50.c) | `kernel_sendpage` | 内核 sendpage 封装：若 socket ops 提供 sendpage 则调用，否则回退到 sock\_no\_sendpage 用 sendmsg 发送页数据。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0616d5c） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc0616d50](0xc0616d50.c) | `kernel_sendpage` | 内核 sendpage 封装：若 socket ops 提供 sendpage 则调用，否则回退到 sock\_no\_sendpage 用 sendmsg 发送页数据。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0616d5c） kallsyms kernel\_sendpage。0xc0616d5c 的 bx ip 前经 0xc0616d54 ldr r4, \[r4, #0x44\]；0xc0616d58 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0616d64](0xc0616d64.c) | `sock_sendpage` | socket 文件 sendpage 回调：根据 file 标志补充 MSG\_DONTWAIT/MSG\_NOSIGNAL 等标志后调用 kernel\_sendpage。 | 已确认（静态）、重点复核 | — |
 | [0xc0616d7c](0xc0616d7c.c) | `sock_sendmsg` | 通过 msghdr 发送数据：调用 sock-&gt;ops-&gt;sendmsg，传入 msg 长度和标志；若返回特定错误码则触发内核陷阱检查。 | 已确认（静态）、重点复核 | — |
 | [0xc0616d94](0xc0616d94.c) | `sock_write_iter` | socket 文件写迭代：将 iov\_iter 填入 msghdr，按 O\_NONBLOCK 设置 MSG\_DONTWAIT，SOCK\_SEQPACKET 时补 MSG\_EOR，调用 sendmsg 并回写迭代状态。 | 已确认（静态）、重点复核 | — |
@@ -14640,9 +14640,9 @@
 | [0xc0617f14](0xc0617f14.c) | `sock_no_recvmsg` | 直接返回常量 0xffffffa1。 | 已注释 | — |
 | [0xc0617f1c](0xc0617f1c.c) | `sock_no_mmap` | 直接返回常量 0xffffffed。 | 已注释 | — |
 | [0xc0617f24](0xc0617f24.c) | `sock_def_destruct` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xc0617f28](0xc0617f28.c) | `sock_common_getsockopt` | 通过表中偏移 0x24 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc0617f34） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc0617f28](0xc0617f28.c) | `sock_common_getsockopt` | 通过表中偏移 0x24 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc0617f34） kallsyms sock\_common\_getsockopt。0xc0617f34 的 bx ip 前经 0xc0617f2e ldr r4, \[r4, #0x24\]；0xc0617f30 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0617f38](0xc0617f38.c) | `sock_common_recvmsg` | 通用协议 recvmsg 回调：调用 sk\_prot-&gt;recvmsg(sk,msg,...)，成功时清零 msghdr 的名称长度字段。 | 已确认（静态）、重点复核 | — |
-| [0xc0617f64](0xc0617f64.c) | `sock_common_setsockopt` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc0617f70） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc0617f64](0xc0617f64.c) | `sock_common_setsockopt` | 通过表中偏移 0x20 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc0617f70） kallsyms sock\_common\_setsockopt。0xc0617f70 的 bx ip 前经 0xc0617f6a ldr r4, \[r4, #0x20\]；0xc0617f6c mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0617f74](0xc0617f74.c) | `sock_prot_inuse_add` | 按协议累加 inuse 计数：根据 sk\_prot-&gt;inuse\_idx 在全局表中加上增量。 | 已确认（静态）、重点复核 | — |
 | [0xc0617f8c](0xc0617f8c.c) | `sock_prot_inuse_get` | 读取协议 inuse 计数：返回全局表中对应索引的值，负值按 0 返回。 | 已确认（静态）、重点复核 | — |
 | [0xc0617fa0](0xc0617fa0.c) | `sk_ns_capable` | 判断 socket 所属网络命名空间内的权限：先检查关联文件的文件命名空间能力，再调用 ns\_capable(net-&gt;user\_ns, cap)。 | 已确认（静态）、重点复核 | — |
@@ -14749,7 +14749,7 @@
 | [0xc061b590](0xc061b590.c) | `skb_ts_get_next_block` | 将调用转交给 skb\_seq\_read。 | 已注释 | — |
 | [0xc061b598](0xc061b598.c) | `skb_abort_seq_read` | 中止 skb 序列读取并释放在遍历中持有的页引用：若状态中记录了页引用，则递减对应页的引用计数并清除状态，防止未读完时泄漏页面。 | 已确认（静态）、重点复核 | — |
 | [0xc061b5d0](0xc061b5d0.c) | `skb_ts_finish` | 将调用转交给 skb\_abort\_seq\_read。 | 已注释 | — |
-| [0xc061b5d8](0xc061b5d8.c) | `skb_release_head_state` | 释放 skb 头部关联状态：释放 dst 引用、递减 secpath 引用并在归零时销毁、清除 skb 标志，最后调用 skb 自带的 destructor 回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc061b620） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc061b5d8](0xc061b5d8.c) | `skb_release_head_state` | 释放 skb 头部关联状态：释放 dst 引用、递减 secpath 引用并在归零时销毁、清除 skb 标志，最后调用 skb 自带的 destructor 回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc061b620） kallsyms skb\_release\_head\_state。0xc061b620 的 bx r2 可达多条运行时路径：路径1 0xc061b604 ldr r2, \[r4, #0x4c\]（目标从运行时内存装载）；路径2 0xc061b626 ldr r2, \[r4, #0x4c\]（目标从运行时内存装载）；路径3 0xc061b648 ldr r2, \[r4, #0x4c\]（目标从运行时内存装载）；各路径目标均来自运行时内存，依赖运行条件，非静态跳转。 |
 | [0xc061b64c](0xc061b64c.c) | `sock_spd_release` | 释放 socket 分散/聚集缓存中第 param\_2 个页片段：减少该页的引用计数，计数归零时把页归还页分配器。 | 已确认（静态）、重点复核 | — |
 | [0xc061b680](0xc061b680.c) | `skb_free_head` | 释放 skb 的数据头缓冲区：若分片来自 page\_frag 则由 \_\_free\_page\_frag 归还，否则用 kfree 释放 head 指针。 | 已确认（静态）、重点复核 | — |
 | [0xc061b694](0xc061b694.c) | `skb_release_data` | 释放 skb 的数据区：先按 dataref 决定是否跳过共享数据，再遍历所有分片递减页引用并释放归零页，处理 ubuf\_info 回调与 frag\_list 中的 skb，最后释放 head 缓冲区。 | 已确认（静态）、重点复核 | — |
@@ -14878,7 +14878,7 @@
 | [0xc0621d3c](0xc0621d3c.c) | `gen_kill_estimator` | 销毁速率估计器：在全局红黑树中按 bstats/rate\_est 找到节点并 rb\_erase 摘除，通过 call\_rcu\_sched 延迟释放该节点。 | 已确认（静态）、重点复核 | — |
 | [0xc0621dcc](0xc0621dcc.c) | `gen_replace_estimator` | 替换速率估计器：先调用 gen\_kill\_estimator 删除旧的估计器（如存在），再 gen\_new\_estimator 创建新的估计器并返回其结果。 | 已确认（静态）、重点复核 | — |
 | [0xc0621df8](0xc0621df8.c) | `gen_estimator_active` | 检查指定 bstats/rate\_est 的估计器是否存在：先校验 rtnl 锁已持有（否则 printk+dump\_stack 告警），再在全局估计器树中查找，存在返回 true。 | 已确认（静态）、重点复核 | — |
-| [0xc0621e88](0xc0621e88.c) | `ops_exit_list` | 执行 pernet\_operations 的退出回调：遍历 net\_exit\_list 链表，对每个 net 调用 ops-&gt;exit(net)，最后若提供 exit\_batch 则调用之。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0621eb8） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0621e88](0xc0621e88.c) | `ops_exit_list` | 执行 pernet\_operations 的退出回调：遍历 net\_exit\_list 链表，对每个 net 调用 ops-&gt;exit(net)，最后若提供 exit\_batch 则调用之。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0621eb8） kallsyms ops\_exit\_list。0xc0621eb8 的 bx r3 前经 0xc0621eae ldr r3, \[r6, #0x10\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0621ebc](0xc0621ebc.c) | `net_eq_idr` | IDR 遍历比较回调：判断 IDR 中的网络命名空间是否等于目标对象，相等返回正值以便 idr\_for\_each 命中，不相等返回 0（内部将空指针归一化为 -1）。 | 已确认（静态）、重点复核 | — |
 | [0xc0621ec8](0xc0621ec8.c) | `get_net_ns_by_fd` | 读取 net\_ns\_by\_fd。 | 已注释 | — |
 | [0xc0621ed0](0xc0621ed0.c) | `rtnl_net_dumpid` | 调用 disableIRQinterrupts 关闭 IRQ 中断。 | 已注释 | — |
@@ -14925,7 +14925,7 @@
 | [0xc062383c](0xc062383c.c) | `set_default_qdisc` | 设置 default\_qdisc。 | 已注释 | — |
 | [0xc0623890](0xc0623890.c) | `proc_do_rss_key` | 调用 snprintf 向有长度限制的缓冲区写入格式化文本。 | 已注释 | — |
 | [0xc06238d4](0xc06238d4.c) | `dev_add_offload` | 注册链路层卸载协议：将 packet\_offload 按优先级插入全局 offload\_base 链表（冲突优先级/协议时会拒绝），供协议分层与 GSO 卸载查找。 | 已确认（静态）、重点复核 | — |
-| [0xc0623910](0xc0623910.c) | `dev_get_iflink` | 获取网络设备的 iflink 索引：若 netdev\_ops 定义了 ndo\_get\_iflink 则调用它，否则返回 dev-&gt;ifindex。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc062391e） .text Thumb，入口 ldr.w r2, \[r0, #0x130\]。核对间接跳转目标及返回寄存器 |
+| [0xc0623910](0xc0623910.c) | `dev_get_iflink` | 获取网络设备的 iflink 索引：若 netdev\_ops 定义了 ndo\_get\_iflink 则调用它，否则返回 dev-&gt;ifindex。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc062391e） kallsyms dev\_get\_iflink。0xc062391e 的 bx r2 前经 0xc0623918 ldr.w r2, \[r2, #0xe8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0623928](0xc0623928.c) | `__dev_get_by_index` | 按 ifindex 在指定网络命名空间的 dev\_index\_head 哈希桶中查找网络设备，返回未增加引用的 net\_device 指针（未找到为 NULL），调用方需持 rtnl 锁或 RCU。 | 已确认（静态）、重点复核 | — |
 | [0xc062394c](0xc062394c.c) | `dev_get_by_index_rcu` | 在 RCU 读侧按 ifindex 查找网络设备，通过 dev\_index\_head 哈希链表匹配后返回未取引用的 dev 指针，未找到返回 NULL。 | 已确认（静态）、重点复核 | — |
 | [0xc0623970](0xc0623970.c) | `dev_get_by_index` | 按 ifindex 查找网络设备并返回带引用的指针：查找成功后增加 dev 引用计数（dev\_hold），未找到返回 NULL。 | 已确认（静态）、重点复核 | — |
@@ -14949,10 +14949,10 @@
 | [0xc0623c28](0xc0623c28.c) | `netdev_default_l2upper_neigh_destroy` | 默认 L2 上层邻居销毁：遍历设备的 lower 邻接项并对每个 lower 设备调用其 ndo\_neigh\_destroy 回调，用于回滚或释放邻居对象。 | 已确认（静态）、重点复核 | — |
 | [0xc0623c5c](0xc0623c5c.c) | `dev_get_flags` | 计算设备的用户可见标志：合并 dev-&gt;flags 与 gflags 中的 PROMISC/ALLMULTI 位，若设备运行则根据 operstate 设置 IFF\_RUNNING，并按 carrier/dormant 状态补充 IFF\_LOWER\_UP、IFF\_DORMANT。 | 已确认（静态）、重点复核 | — |
 | [0xc0623ca0](0xc0623ca0.c) | `dev_set_group` | 将 param\_2 写入 param\_1 偏移 0xc4 处的字段。 | 已注释 | — |
-| [0xc0623ca8](0xc0623ca8.c) | `dev_change_carrier` | 修改设备载波（carrier）状态：校验 rtnl 锁、设备已注册且实现 ndo\_change\_carrier，调用回调设置载波后更新 carrier/operstate；条件不满足返回 -EOPNOTSUPP/-ENODEV，参数非法返回 -EINVAL。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0623cb8） .text Thumb，入口 ldr.w r2, \[r0, #0x130\]。核对间接跳转目标及返回寄存器 |
-| [0xc0623cc8](0xc0623cc8.c) | `dev_get_phys_port_id` | 获取设备的物理端口 ID：若 netdev\_ops 定义了 ndo\_get\_phys\_port\_id（偏移 0xc4）则调用并将 ID 写入输出结构，未实现返回 -EOPNOTSUPP。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0623cd2） .text Thumb，入口 ldr.w r3, \[r0, #0x130\]。核对间接跳转目标及返回寄存器 |
-| [0xc0623cdc](0xc0623cdc.c) | `dev_get_phys_port_name` | 获取设备的物理端口名：调用 ndo\_get\_phys\_port\_name 回调把名称写入缓冲区，未实现返回 -EOPNOTSUPP。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0623ce6） .text Thumb，入口 ldr.w r3, \[r0, #0x130\]。核对间接跳转目标及返回寄存器 |
-| [0xc0623cf0](0xc0623cf0.c) | `dev_change_proto_down` | 设置设备的 proto\_down 状态：校验 rtnl 锁、设备已注册并实现 ndo\_change\_proto\_down，调用回调修改协议 down 标志并同步状态；未实现返回 -EOPNOTSUPP，参数非法返回 -EINVAL。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0623d00） .text Thumb，入口 ldr.w r2, \[r0, #0x130\]。核对间接跳转目标及返回寄存器 |
+| [0xc0623ca8](0xc0623ca8.c) | `dev_change_carrier` | 修改设备载波（carrier）状态：校验 rtnl 锁、设备已注册且实现 ndo\_change\_carrier，调用回调设置载波后更新 carrier/operstate；条件不满足返回 -EOPNOTSUPP/-ENODEV，参数非法返回 -EINVAL。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0623cb8） kallsyms dev\_change\_carrier。0xc0623cb8 的 bx r2 前经 0xc0623cac ldr.w r2, \[r2, #0xc0\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0623cc8](0xc0623cc8.c) | `dev_get_phys_port_id` | 获取设备的物理端口 ID：若 netdev\_ops 定义了 ndo\_get\_phys\_port\_id（偏移 0xc4）则调用并将 ID 写入输出结构，未实现返回 -EOPNOTSUPP。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0623cd2） kallsyms dev\_get\_phys\_port\_id。0xc0623cd2 的 bx r3 前经 0xc0623ccc ldr.w r3, \[r3, #0xc4\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0623cdc](0xc0623cdc.c) | `dev_get_phys_port_name` | 获取设备的物理端口名：调用 ndo\_get\_phys\_port\_name 回调把名称写入缓冲区，未实现返回 -EOPNOTSUPP。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0623ce6） kallsyms dev\_get\_phys\_port\_name。0xc0623ce6 的 bx r3 前经 0xc0623ce0 ldr.w r3, \[r3, #0xc8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0623cf0](0xc0623cf0.c) | `dev_change_proto_down` | 设置设备的 proto\_down 状态：校验 rtnl 锁、设备已注册并实现 ndo\_change\_proto\_down，调用回调修改协议 down 标志并同步状态；未实现返回 -EOPNOTSUPP，参数非法返回 -EINVAL。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0623d00） kallsyms dev\_change\_proto\_down。0xc0623d00 的 bx r2 前经 0xc0623cf4 ldr.w r2, \[r2, #0xec\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0623d10](0xc0623d10.c) | `dev_change_xdp_fd` | 为设备安装/卸载 XDP 程序：校验 netdev\_ops 提供 ndo\_xdp 回调（偏移 0xf8）且设备已注册，调用驱动接口设置 fd 与标志；未实现返回 -EOPNOTSUPP。 | 已确认（静态）、重点复核 | — |
 | [0xc0623d44](0xc0623d44.c) | `netif_tx_stop_all_queues` | 停止设备的所有发送队列：关中断遍历 dev-&gt;\_tx 队列数组，对每个队列清除运行状态并挂起发送（设置 QUEUE\_STATE\_DRV\_XOFF 等状态位）。 | 已确认（静态）、重点复核 | — |
 | [0xc0623d7c](0xc0623d7c.c) | `netdev_refcnt_read` | 返回表达式 \*\*(undefined4 \*\*)(param\_1 + 0x29c) 的值。 | 已注释 | — |
@@ -14966,7 +14966,7 @@
 | [0xc0623f70](0xc0623f70.c) | `netdev_boot_setup_check` | 应用内核启动参数中的网络设备设置：遍历 dev\_boot\_setup 表，按名称 strcmp 匹配当前设备，将保存的 irq、base\_addr、mem\_start、mem\_end 写入 net\_device，命中返回 1，否则 0。 | 已确认（静态）、重点复核 | — |
 | [0xc0623fb0](0xc0623fb0.c) | `netdev_lower_get_first_private_rcu` | 获取设备 lower 邻接列表第一项的 private 私有数据指针（RCU 读侧，不增加引用），没有 lower 邻接时返回 NULL。 | 已确认（静态）、重点复核 | — |
 | [0xc0623fd0](0xc0623fd0.c) | `netdev_master_upper_dev_get_rcu` | RCU 下获取设备的 master 上层设备：遍历 upper 邻接链表，找到标记为 master 的邻接项并返回对应 net\_device 指针，找不到返回 NULL。 | 已确认（静态）、重点复核 | — |
-| [0xc0623ff8](0xc0623ff8.c) | `dev_fill_metadata_dst` | 为 skb 生成/刷新设备元数据目的缓存（metadata dst）：要求 netdev\_ops 提供 ndo\_fill\_metadata\_dst；若已有 metadata dst，则分配同尺寸新对象、复制其内容、替换 skb-&gt;\_skb\_refdst 并调用驱动回调完成填充；失败返回 -ENOMEM/-EINVAL。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0624088） .text Thumb，入口 ldr.w r3, \[r0, #0x130\]。核对间接跳转目标及返回寄存器 |
+| [0xc0623ff8](0xc0623ff8.c) | `dev_fill_metadata_dst` | 为 skb 生成/刷新设备元数据目的缓存（metadata dst）：要求 netdev\_ops 提供 ndo\_fill\_metadata\_dst；若已有 metadata dst，则分配同尺寸新对象、复制其内容、替换 skb-&gt;\_skb\_refdst 并调用驱动回调完成填充；失败返回 -ENOMEM/-EINVAL。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0624088） kallsyms dev\_fill\_metadata\_dst。0xc0624088 的 bx r3 前经 0xc0624084 ldr.w r3, \[r3, #0xf0\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06240b4](0xc06240b4.c) | `__dev_get_by_name` | 按名称在指定网络命名空间的 dev\_name\_head 哈希表中查找设备：用 full\_name\_hash 定位哈希桶，strncmp/strnlen 比较名称，返回未取引用的 dev 指针，未找到返回 NULL。 | 已确认（静态）、重点复核 | — |
 | [0xc0624100](0xc0624100.c) | `dev_get_by_name_rcu` | 在 RCU 读侧按名称查找网络设备：哈希桶定位后用名称比较，返回未取引用的 net\_device 指针，未找到返回 NULL。 | 已确认（静态）、重点复核 | — |
 | [0xc062414c](0xc062414c.c) | `dev_get_by_name` | 按名称查找网络设备并增加引用计数：调用 dev\_get\_by\_name\_rcu 后关中断递增引用（dev\_hold），返回带引用 dev 或 NULL。 | 已确认（静态）、重点复核 | — |
@@ -15113,7 +15113,7 @@
 | [0xc0628fd4](0xc0628fd4.c) | `dev_change_name` | 修改网络设备名称：校验新名字合法性与唯一性，调用 device\_rename 更新 sysfs 对象，维护邻接链接并向通知链发送 NETDEV\_CHANGENAME。 | 已确认（静态）、重点复核 | — |
 | [0xc0629208](0xc0629208.c) | `__dev_notify_flags` | 设备 flags 变更后统一通知：对比新旧 flags，需要时发送 rtnetlink 接口消息，并按 UP/DOWN 或 CHANGE 事件调用 NETDEV 通知链。 | 已确认（静态）、重点复核 | — |
 | [0xc0629268](0xc0629268.c) | `__dev_set_promiscuity` | 调整设备混合模式计数：按 inc 正负增减 dev-&gt;promiscuity，在计数跨 0 时置位/清除 IFF\_PROMISC，通知驱动 rx\_mode，并可选择触发 flags 通知。 | 已确认（静态）、重点复核 | — |
-| [0xc0629328](0xc0629328.c) | `__dev_set_rx_mode` | 根据 IFF\_PROMISC/IFF\_ALLMULTI 标志和设备多播地址数量决定接收过滤模式，并调用网卡驱动的 ndo\_set\_rx\_mode 下发给硬件。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc062935c） .text Thumb，入口 ldr.w r3, \[r0, #0x140\]。核对间接跳转目标及返回寄存器 |
+| [0xc0629328](0xc0629328.c) | `__dev_set_rx_mode` | 根据 IFF\_PROMISC/IFF\_ALLMULTI 标志和设备多播地址数量决定接收过滤模式，并调用网卡驱动的 ndo\_set\_rx\_mode 下发给硬件。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc062935c） kallsyms \_\_dev\_set\_rx\_mode。0xc062935c 的 bx r3 前经 0xc0629352 ldr r3, \[r5, #0x20\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0629388](0xc0629388.c) | `dev_set_rx_mode` | 在关 BH 保护下刷新设备接收模式：进入 BH 禁止区后调用 \_\_dev\_set\_rx\_mode 并恢复。 | 已确认（静态）、重点复核 | — |
 | [0xc06293b4](0xc06293b4.c) | `__dev_open` | 打开设备的内部实现：校验状态与 IFF\_UP、调用驱动 ndo\_open、设置 carrier 与随机池、刷新接收模式并激活 qdisc 队列。 | 已确认（静态）、重点复核 | — |
 | [0xc0629474](0xc0629474.c) | `dev_open` | 打开网络设备的对外入口：若已经 UP 直接成功返回，否则调用 \_\_dev\_open，成功后发送 rtnetlink 通知并触发 NETDEV\_UP 通知链。 | 已确认（静态）、重点复核 | — |
@@ -15135,8 +15135,8 @@
 | [0xc062a3a8](0xc062a3a8.c) | `ethtool_op_get_link` | 从参数相关的表达式中提取最低位。 | 已注释 | — |
 | [0xc062a3b4](0xc062a3b4.c) | `ethtool_op_get_ts_info` | 默认的时间戳信息回调：填写 SOF\_TIMESTAMPING 软件能力掩码（0x1a）并把硬件 PHC 索引置为 -1。 | 已确认（静态）、重点复核 | — |
 | [0xc062a3c4](0xc062a3c4.c) | `__ethtool_get_flags` | 从设备的 features 位提取旧式 ethtool 私有 flags（GSO、TSO、SG、CSUM 等），供 ETHTOOL\_GFLAGS 使用。 | 已确认（静态）、重点复核 | — |
-| [0xc062a420](0xc062a420.c) | `__ethtool_get_module_info` | 获取网卡模块信息：优先调用 PHY 设备的 get\_module\_info 回调，否则回退到网口 ethtool\_ops 的对应回调，未实现返回 -EOPNOTSUPP。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc062a458、0xc062a43c） .text Thumb，入口 ldr.w r2, \[r0, #0x470\]。核对间接跳转目标及返回寄存器 |
-| [0xc062a468](0xc062a468.c) | `__ethtool_get_module_eeprom` | 读取模块 EEPROM：优先通过 PHY 的 get\_module\_eeprom 回调，否则调用 ethtool\_ops 的 get\_module\_eeprom，缺少回调返回 -EOPNOTSUPP。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc062a486、0xc062a49a） .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
+| [0xc062a420](0xc062a420.c) | `__ethtool_get_module_info` | 获取网卡模块信息：优先调用 PHY 设备的 get\_module\_info 回调，否则回退到网口 ethtool\_ops 的对应回调，未实现返回 -EOPNOTSUPP。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc062a458、0xc062a43c） kallsyms \_\_ethtool\_get\_module\_info。0xc062a458 的 bx r2 前经 0xc062a452 ldr.w r2, \[r2, #0xac\]，目标从运行时内存装载；0xc062a43c 的 bx r3 前经 0xc062a430 ldr.w r4, \[r4, #0xb4\]；0xc062a436 mov r3, r4，目标从运行时内存装载；各处目标均依赖运行条件，非静态跳转。 |
+| [0xc062a468](0xc062a468.c) | `__ethtool_get_module_eeprom` | 读取模块 EEPROM：优先通过 PHY 的 get\_module\_eeprom 回调，否则调用 ethtool\_ops 的 get\_module\_eeprom，缺少回调返回 -EOPNOTSUPP。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc062a486、0xc062a49a） kallsyms \_\_ethtool\_get\_module\_eeprom。0xc062a486 的 bx r3 前经 0xc062a47a ldr.w r6, \[r6, #0xb8\]；0xc062a482 mov r3, r6，目标从运行时内存装载；0xc062a49a 的 bx r3 前经 0xc062a48c ldr.w r5, \[r2, #0xb0\]；0xc062a496 mov r3, r5，目标从运行时内存装载；各处目标均依赖运行条件，非静态跳转。 |
 | [0xc062a4a4](0xc062a4a4.c) | `ethtool_convert_legacy_u32_to_link_mode` | 把旧的 32 位 ethtool link\_mode 掩码转换为新的 bitmap 结构：清零 8 字节后写入首字。 | 已确认（静态）、重点复核 | — |
 | [0xc062a4b4](0xc062a4b4.c) | `convert_legacy_settings_to_link_ksettings` | 转换 legacy\_settings\_to\_link\_ksettings。 | 已注释 | — |
 | [0xc062a52c](0xc062a52c.c) | `ethtool_convert_link_mode_to_legacy_u32` | 把新的 link\_mode bitmap 转回旧的 32 位掩码，并通过检查高 17 位是否被置位来返回是否有信息丢失。 | 已确认（静态）、重点复核 | — |
@@ -15168,7 +15168,7 @@
 | [0xc062b9f8](0xc062b9f8.c) | `__ethtool_get_link_ksettings` | 获取新的 link\_ksettings：若驱动实现 get\_link\_ksettings 直接调用，否则调用旧 get\_settings 并转换结构，未实现返回 -EOPNOTSUPP。 | 已确认（静态）、重点复核 | — |
 | [0xc062ba80](0xc062ba80.c) | `ethtool_get_feature_mask` | 按 ethtool GFEATURES 特性块编号返回对应的 netdev\_features 掩码（GSO、GRO、TSO 等能力块）。 | 已确认（静态）、重点复核 | — |
 | [0xc062bad8](0xc062bad8.c) | `netdev_rss_key_fill` | 填充 RSS 哈希密钥：首次通过 get\_random\_bytes 生成 52 字节全局密钥（once 保护），再拷贝指定长度给调用者。 | 已确认（静态）、重点复核 | — |
-| [0xc062bb38](0xc062bb38.c) | `__ethtool_get_sset_count` | 返回指定 ethtool 字符串/统计集合的数量：测试类固定 48/2/3，PHY 统计走 phy\_get\_sset\_count，其他调用驱动 get\_sset\_count。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc062bb54） .text Thumb，入口 cmp r1, #4。核对间接跳转目标及返回寄存器 |
+| [0xc062bb38](0xc062bb38.c) | `__ethtool_get_sset_count` | 返回指定 ethtool 字符串/统计集合的数量：测试类固定 48/2/3，PHY 统计走 phy\_get\_sset\_count，其他调用驱动 get\_sset\_count。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc062bb54） kallsyms \_\_ethtool\_get\_sset\_count。0xc062bb54 的 bx r2 前经 0xc062bb4c ldr r2, \[r3, #0x70\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc062bb74](0xc062bb74.c) | `ethtool_get_sset_info` | 处理 ETHTOOL\_GSSET\_INFO：拷贝请求位图，对每个请求的集合类型调用 \_\_ethtool\_get\_sset\_count 取得数量，并把结果数组回写用户。 | 已确认（静态）、重点复核 | — |
 | [0xc062bcec](0xc062bcec.c) | `ethtool_get_strings` | 获取各类字符串集名称：按类型统计数量并分配 32 字节/项缓冲，调用驱动 get\_strings；测试与哈希类型在驱动无名称时使用内置名称（tx-scatter-gather、toeplitz、Unspec），最后拷回用户。 | 已确认（静态）、重点复核 | — |
 | [0xc062be58](0xc062be58.c) | `store_link_ksettings_for_user.constprop.0` | 把内核 link\_ksettings 转换为用户态结构：拷贝公共字段，调用 bitmap\_to\_u32array 输出 link\_modes，再 arm\_copy\_to\_user 回写。 | 已确认（静态）、重点复核 | — |
@@ -15451,7 +15451,7 @@
 | [0xc0639218](0xc0639218.c) | `sock_diag_unregister_inet_compat` | 注销 inet 兼容的 sock\_diag 处理回调：在全局互斥锁保护下把兼容处理入口指针清空。 | 已确认（静态）、重点复核 | — |
 | [0xc0639240](0xc0639240.c) | `sock_diag_register` | 注册指定协议的 sock\_diag 处理器：协议号需小于 43，在互斥锁下检查槽位并登记 handler，槽位已被占用返回 -EBUSY。 | 已确认（静态）、重点复核 | — |
 | [0xc0639288](0xc0639288.c) | `sock_diag_broadcast_destroy_work` | sock\_diag 销毁广播工作项回调：按 socket 地址族与协议确定 netlink 组播组，分配 skb 并持锁调用处理器生成销毁通知，用 netlink\_broadcast 广播后销毁 socket 与工作项。 | 已确认（静态）、重点复核 | — |
-| [0xc0639384](0xc0639384.c) | `sock_diag_destroy` | 销毁指定 socket（netlink diag 请求路径）：检查调用者 netns CAP\_NET\_ADMIN，调用 sock-&gt;ops-&gt;diag\_destroy 回调，无回调返回 -EOPNOTSUPP。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc06393ac） .text Thumb，入口 movw r3, #0xe2c8。核对间接跳转目标及返回寄存器 |
+| [0xc0639384](0xc0639384.c) | `sock_diag_destroy` | 销毁指定 socket（netlink diag 请求路径）：检查调用者 netns CAP\_NET\_ADMIN，调用 sock-&gt;ops-&gt;diag\_destroy 回调，无回调返回 -EOPNOTSUPP。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc06393ac） kallsyms sock\_diag\_destroy。0xc06393ac 的 bx r3 前经 0xc063939e ldr.w r3, \[r3, #0xc4\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06393bc](0xc06393bc.c) | `sock_diag_rcv` | sock\_diag netlink 接收入口：在全局互斥锁下调用 netlink\_rcv\_skb，以 sock\_diag\_rcv\_msg 处理消息。 | 已确认（静态）、重点复核 | — |
 | [0xc06393e4](0xc06393e4.c) | `sock_diag_unregister` | 注销指定协议的 sock\_diag 处理器：协议号合法时在互斥锁下核对并清空对应表项，表项不匹配触发 BUG。 | 已确认（静态）、重点复核 | — |
 | [0xc0639424](0xc0639424.c) | `sock_diag_bind` | 为缺失的 inet 诊断处理器自动加载模块：根据请求类型检查兼容回调或协议处理器是否存在，缺失时 request\_module 请求 net-pf-16-proto-4-type-2/10。 | 已确认（静态）、重点复核 | — |
@@ -15488,12 +15488,12 @@
 | [0xc063ac60](0xc063ac60.c) | `flow_cache_flush_task` | 将调用转交给 flow\_cache\_flush。 | 已注释 | — |
 | [0xc063ac68](0xc063ac68.c) | `flow_cache_flush_deferred` | 将调用转交给 queue\_work\_on。 | 已注释 | — |
 | [0xc063ac80](0xc063ac80.c) | `change_gro_flush_timeout` | 设置设备的 GRO flush 超时：把传入的 timeout 值写入 net\_device 对应字段并返回 0。 | 已确认（静态）、重点复核 | — |
-| [0xc063ac8c](0xc063ac8c.c) | `rx_queue_attr_show` | RX 队列 sysfs 属性读取通用入口：属性对象提供 show 回调时调用它，否则返回 -EIO。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc063ac90） .text Thumb，入口 ldr r3, \[r1, #8\]。核对间接跳转目标及返回寄存器 |
-| [0xc063ac98](0xc063ac98.c) | `rx_queue_attr_store` | RX 队列 sysfs 属性写入通用入口：属性对象提供 store 回调时调用它，否则返回 -EIO。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc063aca2） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc063acac](0xc063acac.c) | `rx_queue_namespace` | 获取 RX 队列所属网络命名空间：由 kobject 父对象定位 net\_device 与 netns，存在命名空间获取回调时调用返回结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc063acbe） .text Thumb，入口 ldr r0, \[r0, #0x24\]。核对间接跳转目标及返回寄存器 |
-| [0xc063acc4](0xc063acc4.c) | `netdev_queue_attr_show` | TX 队列 sysfs 属性读取通用入口：属性对象存在 show 回调时以 netdev\_queue 为参数调用，否则返回 -EIO。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc063acca） .text Thumb，入口 ldr r3, \[r1, #8\]。核对间接跳转目标及返回寄存器 |
-| [0xc063acd4](0xc063acd4.c) | `netdev_queue_attr_store` | TX 队列 sysfs 属性写入通用入口：属性对象存在 store 回调时以 netdev\_queue 为参数调用，否则返回 -EIO。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc063ace0） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc063acec](0xc063acec.c) | `netdev_queue_namespace` | 获取 TX 队列所属网络命名空间：从队列对象取 net\_device 与 netns，存在命名空间获取回调时调用返回结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc063ad00） .text Thumb，入口 ldr r0, \[r0, #-0xc\]。核对间接跳转目标及返回寄存器 |
+| [0xc063ac8c](0xc063ac8c.c) | `rx_queue_attr_show` | RX 队列 sysfs 属性读取通用入口：属性对象提供 show 回调时调用它，否则返回 -EIO。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc063ac90） kallsyms rx\_queue\_attr\_show。0xc063ac90 的 bx r3 前经 0xc063ac8c ldr r3, \[r1, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc063ac98](0xc063ac98.c) | `rx_queue_attr_store` | RX 队列 sysfs 属性写入通用入口：属性对象提供 store 回调时调用它，否则返回 -EIO。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc063aca2） kallsyms rx\_queue\_attr\_store。0xc063aca2 的 bx ip 前经 0xc063ac9a ldr r4, \[r1, #0xc\]；0xc063ac9e mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc063acac](0xc063acac.c) | `rx_queue_namespace` | 获取 RX 队列所属网络命名空间：由 kobject 父对象定位 net\_device 与 netns，存在命名空间获取回调时调用返回结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc063acbe） kallsyms rx\_queue\_namespace。0xc063acbe 的 bx r3 前经 0xc063acb8 ldr r3, \[r3, #0x34\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc063acc4](0xc063acc4.c) | `netdev_queue_attr_show` | TX 队列 sysfs 属性读取通用入口：属性对象存在 show 回调时以 netdev\_queue 为参数调用，否则返回 -EIO。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc063acca） kallsyms netdev\_queue\_attr\_show。0xc063acca 的 bx r3 前经 0xc063acc4 ldr r3, \[r1, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc063acd4](0xc063acd4.c) | `netdev_queue_attr_store` | TX 队列 sysfs 属性写入通用入口：属性对象存在 store 回调时以 netdev\_queue 为参数调用，否则返回 -EIO。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc063ace0） kallsyms netdev\_queue\_attr\_store。0xc063ace0 的 bx ip 前经 0xc063acd6 ldr r4, \[r1, #0xc\]；0xc063acda mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc063acec](0xc063acec.c) | `netdev_queue_namespace` | 获取 TX 队列所属网络命名空间：从队列对象取 net\_device 与 netns，存在命名空间获取回调时调用返回结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc063ad00） kallsyms netdev\_queue\_namespace。0xc063ad00 的 bx r3 前经 0xc063acfa ldr r3, \[r3, #0x34\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc063ad08](0xc063ad08.c) | `net_grab_current_ns` | 获取当前任务的网络命名空间引用：由当前任务上下文经 nsproxy 链定位 net 结构并返回其字段（+0x14），供 kobject 命名空间操作使用。 | 已确认（静态）、重点复核 | — |
 | [0xc063ad1c](0xc063ad1c.c) | `net_initial_ns` | 返回表达式 &amp;DAT\_c082e2c8 的值。 | 已注释 | — |
 | [0xc063ad28](0xc063ad28.c) | `net_netlink_ns` | 返回表达式 &amp;DAT\_c082e2c8 的值。 | 已注释 | — |
@@ -15777,7 +15777,7 @@
 | [0xc0641638](0xc0641638.c) | `__tcf_hash_release` | 释放动作引用并在计数归零时销毁：处理绑定/引用计数递减，计数为 0 时调用动作 ops-&gt;cleanup 回调、从哈希链摘除、销毁估算器并 call\_rcu\_sched 延迟释放；返回 1 表示已销毁、0 表示仍有引用、-1 表示因共享绑定计数为正而拒绝销毁。 | 已确认（静态）、重点复核 | — |
 | [0xc06416d0](0xc06416d0.c) | `tcf_hashinfo_destroy` | 销毁整个动作哈希表：遍历所有桶的链表对每个动作调用 \_\_tcf\_hash\_release 减少引用，释放成功时 module\_put 对应模块，若遇到忙引用则中止；最后 kfree 哈希桶数组。 | 已确认（静态）、重点复核 | — |
 | [0xc0641728](0xc0641728.c) | `tcf_action_destroy` | 销毁动作链表：沿链表逐项调用 \_\_tcf\_hash\_release 释放动作引用，释放成功时 module\_put 对应模块，遇到负返回值则中止并返回该错误码，否则返回最后结果。 | 已确认（静态）、重点复核 | — |
-| [0xc0641780](0xc0641780.c) | `tcf_action_dump_old` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc064178a） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc0641780](0xc0641780.c) | `tcf_action_dump_old` | 通过表中偏移 0x28 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc064178a） kallsyms tcf\_action\_dump\_old。0xc064178a 的 bx ip 前经 0xc0641784 ldr r4, \[r4, #0x28\]；0xc0641786 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc064178c](0xc064178c.c) | `tcf_action_init_1` | 创建单个 tcf 动作实例：从属性参数解析 TCA\_KIND 名称（或使用传入的 kind 字符串），用 tc\_lookup\_action\_n 查找动作 ops，调用 ops-&gt;init 回调（+0x34）创建动作并输出指针；找不到模块时解锁 RTNL 请求 act\_%s 模块后重试，非独占创建成功后 module\_put。 | 已确认（静态）、重点复核 | — |
 | [0xc064187c](0xc064187c.c) | `tcf_action_init` | 批量创建动作列表：解析动作属性数组（最多 32 个），逐个调用 tcf\_action\_init\_1 创建动作，设置 a-&gt;order 序号、按 flags 递增引用计数并链入链表；任一失败则销毁已建动作并返回错误，最后按独占标志递减引用计数，返回 0。 | 已确认（静态）、重点复核 | — |
 | [0xc0641924](0xc0641924.c) | `tcf_action_copy_stats` | 把动作统计信息拷贝到 netlink 消息：param\_3 为 0 时以属性类型 4 启动 TCA\_STATS2 拷贝，否则仅对类型 7（police）用兼容模式启动；依次拷贝 basic、rate\_est、queue 统计并结束，成功返回 0，失败返回 -1。 | 已确认（静态）、重点复核 | — |
@@ -16209,7 +16209,7 @@
 | [0xc0652e44](0xc0652e44.c) | `inet_del_protocol` | 注销 IPv4 协议处理函数：从 inet\_protos 清除对应表项并调用 synchronize\_net 等待读者退出。 | 已确认（静态）、重点复核 | — |
 | [0xc0652e7c](0xc0652e7c.c) | `inet_del_offload` | 注销 IPv4 分片卸载处理函数：从 inet\_offloads 中移除匹配项并执行 synchronize\_net。 | 已确认（静态）、重点复核 | — |
 | [0xc0652eb8](0xc0652eb8.c) | `ip_local_deliver_finish` | 把已到达本机的 IPv4 报文交给对应传输层协议：检查 xfrm 策略、查到 inet\_protocol 后经 raw\_local\_deliver 与 handler 投递，无处理者时发 ICMP 协议不可达。 | 已确认（静态）、重点复核 | — |
-| [0xc0653050](0xc0653050.c) | `ip_rcv_finish` | 接收路径的第二步：对未确定路由的 skb 调用 ip\_route\_input\_noref 查入站路由，必要时编译 IP 选项并处理源路由，再调用 dst\_input 继续投递。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc065310a） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0653050](0xc0653050.c) | `ip_rcv_finish` | 接收路径的第二步：对未确定路由的 skb 调用 ip\_route\_input\_noref 查入站路由，必要时编译 IP 选项并处理源路由，再调用 dst\_input 继续投递。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc065310a） kallsyms ip\_rcv\_finish。0xc065310a 的 bx r3 前经 0xc0653100 ldr r3, \[r3, #0x28\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06532e0](0xc06532e0.c) | `ip_call_ra_chain` | 把带 Router Alert 选项的报文交付给注册了 IP\_ROUTER\_ALERT 的原始套接字链：克隆 skb 并逐个 raw\_rcv，必要时先分片重组。 | 已确认（静态）、重点复核 | — |
 | [0xc065339c](0xc065339c.c) | `ip_local_deliver` | 本机交付入口：若 IP 报文带分片标志则先调用 ip\_defrag 重组，得到完整 skb 后进入 ip\_local\_deliver\_finish。 | 已确认（静态）、重点复核 | — |
 | [0xc0653430](0xc0653430.c) | `ip_rcv` | IPv4 接收主入口：校验首部长度、版本、校验和与报文长度，去除填充并解析选项，完成入口统计后经 NF\_HOOK 进入 ip\_rcv\_finish。 | 已确认（静态）、重点复核 | — |
@@ -16222,7 +16222,7 @@
 | [0xc0653fb4](0xc0653fb4.c) | `ip4_frag_free` | IPv4 分片队列销毁时的释放回调：释放队列持有的 inet\_peer 引用。 | 已确认（静态）、重点复核 | — |
 | [0xc0653fc0](0xc0653fc0.c) | `ip4_frag_init` | IPv4 分片队列初始化回调：为分片队列获取并绑定目的地址对应的 inet\_peer，返回获取状态供上层决定是否继续。 | 已确认（静态）、重点复核 | — |
 | [0xc0654010](0xc0654010.c) | `ip_check_defrag` | 供 AF\_PACKET 抓包路径使用的分片重组入口：解析 IP 头，直接返回完整报文或将克隆报文送入 ip\_defrag 重组后返回可读 skb。 | 已确认（静态）、重点复核 | — |
-| [0xc0654124](0xc0654124.c) | `ip_forward_finish` | IPv4 转发收尾：如报文带源路由选项则补齐转发选项，随后调用 dst\_output 发送。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0654188） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0654124](0xc0654124.c) | `ip_forward_finish` | IPv4 转发收尾：如报文带源路由选项则补齐转发选项，随后调用 dst\_output 发送。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0654188） kallsyms ip\_forward\_finish。0xc0654188 的 bx r3 前经 0xc0654186 ldr r3, \[r3, #0x2c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0654198](0xc0654198.c) | `ip_forward` | IPv4 转发处理：检查 TTL 并在耗尽时发 ICMP 超时，处理源路由与 router alert，必要时更新重定向并做 PMTU 处理，最后交给 ip\_forward\_finish。 | 已确认（静态）、重点复核 | — |
 | [0xc06544b8](0xc06544b8.c) | `ip_options_get_alloc` | 将调用转交给 \_\_kmalloc。 | 已注释 | — |
 | [0xc06544cc](0xc06544cc.c) | `ip_options_rcv_srr` | 处理收到的 IPv4 严格/宽松源路由选项：校验下一跳地址与路由方向，若指定了离开设备则重新查输入路由并更新 skb 目的项，异常时发 ICMP 参数错误。 | 已确认（静态）、重点复核 | — |
@@ -16236,7 +16236,7 @@
 | [0xc0654f84](0xc0654f84.c) | `ip_options_get_from_user` | 从用户态拷贝 IP 选项数据到内核临时缓冲，再调用 ip\_options\_get\_finish 完成校验并填充 ip\_options，失败时释放。 | 已确认（静态）、重点复核 | — |
 | [0xc0654ff8](0xc0654ff8.c) | `ip_options_get` | 从内核数据构造 IP 选项：分配选项缓冲、拷贝给定字节并调用 ip\_options\_get\_finish 校验，返回 ip\_options 指针或错误码。 | 已确认（静态）、重点复核 | — |
 | [0xc0655040](0xc0655040.c) | `ip_forward_options` | 转发报文时处理选项：对源路由选项按当前出接口改写下一跳地址，必要时记录源地址，并更新 IP 校验和。 | 已确认（静态）、重点复核 | — |
-| [0xc06551a8](0xc06551a8.c) | `dst_output` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc06551b0） .text Thumb，入口 ldr r3, \[r2, #0x48\]。核对间接跳转目标及返回寄存器 |
+| [0xc06551a8](0xc06551a8.c) | `dst_output` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc06551b0） kallsyms dst\_output。0xc06551b0 的 bx r3 前经 0xc06551ae ldr r3, \[r3, #0x2c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06551b4](0xc06551b4.c) | `ip_send_check` | 计算 IPv4 首部校验和并写回首部的 check 字段。 | 已确认（静态）、重点复核 | — |
 | [0xc0655200](0xc0655200.c) | `ip_finish_output2` | IPv4 输出链路层收尾：必要时重建 skb 头空间，查找或创建邻居项，对未解析邻居触发 neigh\_event\_send，解析后经 dev\_queue\_xmit 发出。 | 已确认（静态）、重点复核 | — |
 | [0xc06554e0](0xc06554e0.c) | `ip_copy_metadata` | 把旧 skb 的元数据（目的项、skb\_iif、优先级、mark、vlan 信息等）复制到新分片 skb，并释放旧 dst 引用。 | 已确认（静态）、重点复核 | — |
@@ -16247,10 +16247,10 @@
 | [0xc065632c](0xc065632c.c) | `ip_generic_getfrag` | IP getfrag 回调：从用户 iovec 迭代器读取一段数据写入 skb 片，按有无校验和分别调用普通拷贝或校验和拷贝。 | 已确认（静态）、重点复核 | — |
 | [0xc0656394](0xc0656394.c) | `ip_append_data.part.0` | ip\_append\_data 的主体：建立 cork 后调用 \_\_ip\_append\_data 把用户数据追加到发送队列，返回追加长度或错误码。 | 已确认（静态）、重点复核 | — |
 | [0xc065641c](0xc065641c.c) | `ip_fragment.constprop.0` | 发送前分片包装：若 skb 长度超过 MTU 则调用 ip\_do\_fragment 分片发送，失败时按情况发送 ICMP 不可达并释放 skb，未超长则直接发给输出函数。 | 已确认（静态）、重点复核 | — |
-| [0xc06564b0](0xc06564b0.c) | `ip_finish_output` | IPv4 输出完成路径：处理 GSO/TSO 报文分段，控制 MTU 与分片，最终交给 ip\_finish\_output2 发送到链路层。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc06564d2） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc06564b0](0xc06564b0.c) | `ip_finish_output` | IPv4 输出完成路径：处理 GSO/TSO 报文分段，控制 MTU 与分片，最终交给 ip\_finish\_output2 发送到链路层。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc06564d2） kallsyms ip\_finish\_output。0xc06564d2 的 bx r3 前经 0xc06564ca ldr r3, \[r3, #0x2c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06565e4](0xc06565e4.c) | `__ip_flush_pending_frames.constprop.0` | 丢弃 cork 上尚未组包的发送队列：释放缓存的 skb 列表、cork 结构和路由 dst 引用。 | 已确认（静态）、重点复核 | — |
 | [0xc0656634](0xc0656634.c) | `__ip_local_out` | IPv4 本地输出第一步：设置 IP 首部总长度与校验和，然后经 NF\_HOOK 进入 dst\_output。 | 已确认（静态）、重点复核 | — |
-| [0xc06566b0](0xc06566b0.c) | `ip_local_out` | 本地输出封装：调用 \_\_ip\_local\_out，若网络层过滤放行则回到 dst\_output 发送。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc06566d2） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc06566b0](0xc06566b0.c) | `ip_local_out` | 本地输出封装：调用 \_\_ip\_local\_out，若网络层过滤放行则回到 dst\_output 发送。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc06566d2） kallsyms ip\_local\_out。0xc06566d2 的 bx r3 前经 0xc06566d0 ldr r3, \[r3, #0x2c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06566d8](0xc06566d8.c) | `ip_build_and_send_pkt` | 为请求套接字构造并发送 IPv4 报文（如 SYN）：压入 IP 头，填写地址、选项与标识，计算校验和后调用 ip\_local\_out。 | 已确认（静态）、重点复核 | — |
 | [0xc06567ec](0xc06567ec.c) | `ip_queue_xmit` | TCP 发送主路径：检查 socket 路由缓存，必要时经 ip\_route\_output\_flow 重建并更新 caps，随后压入 IP 头、设置选项/标识/校验和并经 ip\_local\_out 发出。 | 已确认（静态）、重点复核 | — |
 | [0xc0656a94](0xc0656a94.c) | `ip_mc_output` | IPv4 组播输出：若发送回环则克隆报文经 dev\_loopback\_xmit 本地回送，否则按组播路由与设备进入 ip\_finish\_output。 | 已确认（静态）、重点复核 | — |
@@ -16352,10 +16352,10 @@
 | [0xc065cc70](0xc065cc70.c) | `tcp_enter_memory_pressure` | 进入 TCP 内存压力状态：设置协议内存压力标志，使后续 GFP 分配进入压力模式。 | 已确认（静态）、重点复核 | — |
 | [0xc065cca4](0xc065cca4.c) | `tcp_tx_timestamp.part.0` | 若套接字启用了发送时间戳选项，则调用 \_\_sock\_tx\_timestamp 把时间戳写入 skb 控制块。 | 已确认（静态）、重点复核 | — |
 | [0xc065ccec](0xc065ccec.c) | `tcp_shutdown` | 关闭 TCP 连接的一个方向：将状态切换到 FIN\_WAIT 或更新关闭标志，并在需要时发送 FIN。 | 已确认（静态）、重点复核 | — |
-| [0xc065cd28](0xc065cd28.c) | `tcp_done` | 将 TCP 连接置为 CLOSE 并清理定时器、请求与路由资源；在最后状态时调用 inet\_csk\_destroy\_sock 释放套接字。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc065cd6c） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc065cd28](0xc065cd28.c) | `tcp_done` | 将 TCP 连接置为 CLOSE 并清理定时器、请求与路由资源；在最后状态时调用 inet\_csk\_destroy\_sock 释放套接字。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc065cd6c） kallsyms tcp\_done。0xc065cd6c 的 bx r3 前经 0xc065cd62 ldr.w r3, \[r4, #0x1a4\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc065cd98](0xc065cd98.c) | `tcp_abort` | 中止监听或已连接 TCP 套接字：摘除排队请求、停止监听、发送 RST、重置状态并释放 sock。 | 已确认（静态）、重点复核 | — |
 | [0xc065ce5c](0xc065ce5c.c) | `do_tcp_getsockopt.constprop.0` | 实现 TCP getsockopt 各选项：读取 TCP\_INFO、拥塞算法名、最大段大小、发送/接收缓冲区、用户超时、快速打开等并拷贝回用户态。 | 已确认（静态）、重点复核 | — |
-| [0xc065d3bc](0xc065d3bc.c) | `tcp_getsockopt` | TCP getsockopt 入口：转调 do\_tcp\_getsockopt 处理所有 TCP 级别选项。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc065d3ce） .text Thumb，入口 cmp r1, #6。核对间接跳转目标及返回寄存器 |
+| [0xc065d3bc](0xc065d3bc.c) | `tcp_getsockopt` | TCP getsockopt 入口：转调 do\_tcp\_getsockopt 处理所有 TCP 级别选项。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc065d3ce） kallsyms tcp\_getsockopt。0xc065d3ce 的 bx ip 前经 0xc065d3c8 ldr r4, \[r4, #0x24\]；0xc065d3ca mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc065d3e0](0xc065d3e0.c) | `tcp_setsockopt` | 实现 TCP setsockopt：处理拥塞控制算法、NODELAY、keepalive、拥塞窗口、快速打开、重传/窗口参数等，必要时加锁或检查 CAP\_NET\_ADMIN。 | 已确认（静态）、重点复核 | — |
 | [0xc065da14](0xc065da14.c) | `tcp_recvmsg` | TCP recvmsg 主实现：加锁后从接收队列读取数据到用户 iovec，处理 MSG\_PEEK/OOB/WAITALL/DONTWAIT、窗口和紧急数据，循环等待并最终清理 rbuf。 | 已确认（静态）、重点复核 | — |
 | [0xc065e1e8](0xc065e1e8.c) | `sk_stream_alloc_skb` | 为 TCP 分配发送 skb：先尝试协议内存调度，内存不足时回收或强制记账，分配失败返回 NULL。 | 已确认（静态）、重点复核 | — |
@@ -16374,7 +16374,7 @@
 | [0xc065f6dc](0xc065f6dc.c) | `tcp_undo_cwnd_reduction` | 撤销一次拥塞窗口缩减：恢复之前保存的 snd\_cwnd/ssthresh 并按当前状态修正快速重传计数。 | 已确认（静态）、重点复核 | — |
 | [0xc065f774](0xc065f774.c) | `tcp_enter_recovery` | 让 TCP 进入快速恢复：保存恢复点 snd\_nxt/retransmit，初始化 snd\_ssthresh 与恢复标志并设置恢复窗口。 | 已确认（静态）、重点复核 | — |
 | [0xc065f84c](0xc065f84c.c) | `tcp_sndbuf_expand` | 根据路径 BDP 扩展发送缓冲区额度：估算带宽时延积并提高 sk\_sndbuf 上限。 | 已确认（静态）、重点复核 | — |
-| [0xc065f8c0](0xc065f8c0.c) | `tcp_check_space` | 检查发送缓冲区是否有空间可写，必要时扩展缓冲区并处理反向压力。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc065f93e） .text Thumb，入口 ldr r3, \[r0, #0x50\]。核对间接跳转目标及返回寄存器 |
+| [0xc065f8c0](0xc065f8c0.c) | `tcp_check_space` | 检查发送缓冲区是否有空间可写，必要时扩展缓冲区并处理反向压力。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc065f93e） kallsyms tcp\_check\_space。0xc065f93e 的 bx r3 前经 0xc065f934 ldr.w r3, \[r4, #0x1ac\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc065f940](0xc065f940.c) | `tcp_update_pacing_rate` | 按拥塞窗口、MSS 与 RTT 计算并更新 TCP pacing 速率。 | 已确认（静态）、重点复核 | — |
 | [0xc065f9dc](0xc065f9dc.c) | `tcp_update_rtt_min` | 更新最小 RTT 滑动窗口估计，将当前 RTT 样本纳入 minmax 运行统计。 | 已确认（静态）、重点复核 | — |
 | [0xc065fa28](0xc065fa28.c) | `tcp_rtt_estimator` | RTT 估计器：根据 ACK 携带的时间戳或测量样本更新 srtt/rttvar，进而设置 RTO。 | 已确认（静态）、重点复核 | — |
@@ -16612,7 +16612,7 @@
 | [0xc0670cc8](0xc0670cc8.c) | `ip4_datagram_release_cb` | IPv4 数据报 socket 路由释放回调：取出缓存的目的项并校验路由 genid 与 cookie，若不匹配或已失效则释放目的项并清空 sk\_dst\_cache。 | 已确认（静态）、重点复核 | — |
 | [0xc0670dac](0xc0670dac.c) | `__ip4_datagram_connect` | IPv4 数据报连接主体：校验地址长度与族，查找输出路由并选择源地址；未绑定端口时自动绑定，设置 daddr/dport、状态与路由缓存，并将套接字加入哈希，失败清理 dst。 | 已确认（静态）、重点复核 | — |
 | [0xc0670f94](0xc0670f94.c) | `ip4_datagram_connect` | IPv4 数据报连接锁包装：lock\_sock 后调用 \_\_ip4\_datagram\_connect 完成路由与地址绑定，再 release\_sock。 | 已确认（静态）、重点复核 | — |
-| [0xc0670fb8](0xc0670fb8.c) | `dst_output` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc0670fc0） .text Thumb，入口 ldr r3, \[r2, #0x48\]。核对间接跳转目标及返回寄存器 |
+| [0xc0670fb8](0xc0670fb8.c) | `dst_output` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc0670fc0） kallsyms dst\_output。0xc0670fc0 的 bx r3 前经 0xc0670fbe ldr r3, \[r3, #0x2c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0670fc4](0xc0670fc4.c) | `raw_seq_start` | /proc/net/raw 序列起始定位：锁定 raw 哈希信息并清零桶游标，按 pos 遍历 0x100 个协议桶及链表，定位目标原始套接字。 | 已确认（静态）、重点复核 | — |
 | [0xc067105c](0xc067105c.c) | `raw_seq_next` | /proc/net/raw 序列下一项：沿当前 sock 链表后继前进，桶结束则进入下一协议桶，均无结果返回 NULL。 | 已确认（静态）、重点复核 | — |
 | [0xc06710c4](0xc06710c4.c) | `raw_seq_stop` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -16685,7 +16685,7 @@
 | [0xc0674104](0xc0674104.c) | `udp_flush_pending_frames` | 冲刷 UDP cork 帧：仅当 cork pending 标志非零时清零 pending 与长度字段，并调用 ip\_flush\_pending\_frames 释放待发送分片。 | 已确认（静态）、重点复核 | — |
 | [0xc067411c](0xc067411c.c) | `udp_destroy_sock` | UDP destroy 回调：以 lock\_sock\_fast 加锁，存在 pending 数据时清零 cork 状态并调用 ip\_flush\_pending\_frames，随后按加锁方式释放套接字锁并恢复 bh。 | 已确认（静态）、重点复核 | — |
 | [0xc0674174](0xc0674174.c) | `udp_sendpage` | UDP sendpage：处理 MSG\_MORE，若尚未建立 cork 则先以零长 udp\_sendmsg 触发 cork，随后用 ip\_append\_page 追加页数据，空间不足时回退 sock\_no\_sendpage，非 MSG\_MORE 时提交 cork 帧并返回发送字节数。 | 已确认（静态）、重点复核 | — |
-| [0xc0674254](0xc0674254.c) | `__udp4_lib_err` | 处理 IPv4 UDP 错误：从原始 ICMP 载荷解析内层 UDP 头并查找对应套接字，按 ICMP 类型更新 PMTU/重定向或经 ip\_icmp\_error 投递错误，最后调用套接字错误回调唤醒等待者。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0674316） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0674254](0xc0674254.c) | `__udp4_lib_err` | 处理 IPv4 UDP 错误：从原始 ICMP 载荷解析内层 UDP 头并查找对应套接字，按 ICMP 类型更新 PMTU/重定向或经 ip\_icmp\_error 投递错误，最后调用套接字错误回调唤醒等待者。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0674316） kallsyms \_\_udp4\_lib\_err。0xc0674316 的 bx r3 前经 0xc0674306 ldr.w r3, \[r5, #0x1b0\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0674374](0xc0674374.c) | `udp_err` | 将调用转交给 \_\_udp4\_lib\_err。 | 已注释 | — |
 | [0xc0674380](0xc0674380.c) | `udp_queue_rcv_skb` | UDP 接收入队前处理：执行 xfrm 策略检查与 UDP-Lite 长度校验，按需完成校验和、运行 sk\_filter\_trim\_cap，剥离 8 字节 UDP 头并准备 pktinfo，然后投递给 \_\_udp\_queue\_rcv\_skb 或慢速接收队列，失败计丢弃并释放 skb。 | 已确认（静态）、重点复核 | — |
 | [0xc0674674](0xc0674674.c) | `udp_unicast_rcv_skb` | 单播 UDP 接收：当套接字启用校验和且报文为 CHECKSUM\_UNNECESSARY 时重新计算/写入部分校验和，调用 udp\_queue\_rcv\_skb 入队并把正返回值转换为负错误码返回。 | 已确认（静态）、重点复核 | — |
@@ -16729,7 +16729,7 @@
 | [0xc0676b34](0xc0676b34.c) | `arp_ifdown` | 将调用转交给 neigh\_ifdown。 | 已注释 | — |
 | [0xc0676b44](0xc0676b44.c) | `icmp_global_allow` | 实现 ICMP 全局令牌桶限速：按 jiffies 补充令牌（每秒最多 100 个、上限 50），有令牌则消耗一个并返回允许发送，否则返回 false。 | 已确认（静态）、重点复核 | — |
 | [0xc0676bb8](0xc0676bb8.c) | `icmp_discard` | 直接返回常量 1。 | 已注释 | — |
-| [0xc0676bbc](0xc0676bbc.c) | `icmp_socket_deliver` | 向 ICMP 套接字分发报文：确保拉取完整 ICMP 头与负载，调用 raw\_icmp\_error 通知原始套接字，再按 ICMP 类型查处理表并调用上层错误回调。 | 已确认（静态）、重点复核 | unresolved 间接跳转按调用表示 .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0676bbc](0xc0676bbc.c) | `icmp_socket_deliver` | 向 ICMP 套接字分发报文：确保拉取完整 ICMP 头与负载，调用 raw\_icmp\_error 通知原始套接字，再按 ICMP 类型查处理表并调用上层错误回调。 | 已确认（静态）、重点复核 | conditional 间接跳转按调用表示 kallsyms icmp\_socket\_deliver。0xc0676c06 bx r3；此前 0xc0676bec/0xc0676bf0 构造基址 0xc0802868，0xc0676bf4 ldr.w r3,\[r3,r5,lsl #2\] 取运行时表项，非零时 0xc0676bfa ldr r3,\[r3,#8\] 取处理回调；目标依赖运行时表内容，属运行条件分支。 |
 | [0xc0676c30](0xc0676c30.c) | `icmp_unreach` | 处理 ICMP 目的不可达：确认 IP/ICMP 头与内层传输层头完整，按内层协议解析端口，将报文交给 icmp\_socket\_deliver 分发，对广播地址限速打印诊断日志。 | 已确认（静态）、重点复核 | — |
 | [0xc0676d94](0xc0676d94.c) | `icmp_push_reply` | 构造并发送 ICMP 应答：调用 ip\_append\_data 把 ICMP 头及负载加入待发送队列，遍历 skb 累加计算 ICMP 校验和并回填，清除校验状态位后 ip\_push\_pending\_frames 发出。 | 已确认（静态）、重点复核 | — |
 | [0xc0676e54](0xc0676e54.c) | `icmp_glue_bits` | ICMP 数据拷贝回调：用 skb\_copy\_and\_csum\_bits 从源 skb 复制数据并累加校验和，按字节序调整后累加到目标 skb 校验和字段，供 ip\_append\_data 组装应答。 | 已确认（静态）、重点复核 | — |
@@ -16796,18 +16796,18 @@
 | [0xc067a00c](0xc067a00c.c) | `inet_shutdown` | 实现 shutdown 系统调用：校验 how 参数，加锁后处理 TCP 连接状态转换，调用协议 shutdown 关闭发送/接收方向，设置 sk\_shutdown 位并通知状态变化，释放锁返回错误码。 | 已确认（静态）、重点复核 | — |
 | [0xc067a0ac](0xc067a0ac.c) | `inet_release` | 释放 inet 套接字：丢弃该套接字加入的组播成员关系，清空 socket-&gt;sk 指针，并按协议 close 回调关闭底层套接字。 | 已确认（静态）、重点复核 | — |
 | [0xc067a0f0](0xc067a0f0.c) | `inet_autobind` | 自动绑定本地端口：加锁后若尚未绑定端口则调用协议 get\_port 分配，失败返回 -EADDRINUSE，成功后把端口按网络序写入套接字字段。 | 已确认（静态）、重点复核 | — |
-| [0xc067a128](0xc067a128.c) | `inet_dgram_connect` | 实现数据报 connect：校验地址长度，AF\_UNSPEC 时调用协议 disconnect，否则在未绑定端口时自动绑定，再调用协议 connect 设置对端。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc067a170、0xc067a14a） .text Thumb，入口 cmp r2, #1。核对间接跳转目标及返回寄存器 |
-| [0xc067a178](0xc067a178.c) | `inet_sendmsg` | 实现 inet sendmsg 包装：若未绑定端口且协议不禁止自动绑定则调用 inet\_autobind，随后转调协议 sendmsg。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc067a18e） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc067a128](0xc067a128.c) | `inet_dgram_connect` | 实现数据报 connect：校验地址长度，AF\_UNSPEC 时调用协议 disconnect，否则在未绑定端口时自动绑定，再调用协议 connect 设置对端。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc067a170、0xc067a14a） kallsyms inet\_dgram\_connect。0xc067a170 的 bx r3 前经 0xc067a168 ldr r3, \[r2, #8\]，目标从运行时内存装载；0xc067a14a 的 bx r3 前经 0xc067a142 ldr r3, \[r3, #4\]，目标从运行时内存装载；各处目标均依赖运行条件，非静态跳转。 |
+| [0xc067a178](0xc067a178.c) | `inet_sendmsg` | 实现 inet sendmsg 包装：若未绑定端口且协议不禁止自动绑定则调用 inet\_autobind，随后转调协议 sendmsg。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc067a18e） kallsyms inet\_sendmsg。0xc067a18e 的 bx r3 前经 0xc067a184 ldr r3, \[r3, #0x28\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc067a1b8](0xc067a1b8.c) | `inet_gro_complete` | 完成 IPv4 GRO 聚合：按聚合后总长度重写 IP 总长并更新 IP 校验和，按 GSO 标记设置 skb 的 gso\_size/gso\_header 信息，再按 IP 协议查 inet\_protos 并调用其 gro\_complete。 | 已确认（静态）、重点复核 | — |
 | [0xc067a248](0xc067a248.c) | `ipip_gro_complete` | IPIP 隧道 GRO 完成包装：设置封装 offload 标志位，调用 inet\_gro\_complete 完成内层 IPv4 聚合。 | 已确认（静态）、重点复核 | — |
-| [0xc067a268](0xc067a268.c) | `inet_bind` | 实现 IPv4 bind：调用协议自定义 bind（若有），校验地址族、地址类型与特权端口权限，加套接字锁检查状态，调用 get\_port 绑定端口，记录本地/对端地址与端口并清路由缓存，失败返回错误码。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc067a27c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc067a268](0xc067a268.c) | `inet_bind` | 实现 IPv4 bind：调用协议自定义 bind（若有），校验地址族、地址类型与特权端口权限，加套接字锁检查状态，调用 get\_port 绑定端口，记录本地/对端地址与端口并清路由缓存，失败返回错误码。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc067a27c） kallsyms inet\_bind。0xc067a27c 的 bx r3 前经 0xc067a270 ldr r6, \[r0, #0x34\]；0xc067a276 mov r3, r6，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc067a3c4](0xc067a3c4.c) | `__inet_stream_connect` | 实现流式套接字连接核心逻辑：处理 AF\_UNSPEC 断开、状态检查、调用协议 connect 并等待非阻塞/超时完成，处理信号中断，成功后置 TCP\_ESTABLISHED、清错误队列并返回 0 或错误码。 | 已确认（静态）、重点复核 | — |
 | [0xc067a5d8](0xc067a5d8.c) | `inet_stream_connect` | 流式套接字 connect 包装：对套接字加锁，调用 \_\_inet\_stream\_connect 完成连接流程，随后释放锁并返回结果。 | 已确认（静态）、重点复核 | — |
 | [0xc067a604](0xc067a604.c) | `inet_register_protosw` | 注册 inet 协议开关：按协议号找到 inet\_protosw 链表，检查非永久重复项并插入链表头，协议号越界或冲突时打印告警。 | 已确认（静态）、重点复核 | — |
 | [0xc067a690](0xc067a690.c) | `inet_accept` | 实现 accept：调用协议 accept 获取新连接套接字并初始化，加入等待队列、继承文件描述符/套接字标志，设置新 sk 的阻塞/异步字段，返回 0 或错误码。 | 已确认（静态）、重点复核 | — |
 | [0xc067a718](0xc067a718.c) | `inet_getname` | 实现 getsockname/getpeername：填充 sockaddr\_in 的 family、地址与端口；getsockname 优先本地地址或绑定地址，getpeername 要求已连接且非未连接状态，否则返回 -ENOTCONN，长度固定 16。 | 已确认（静态）、重点复核 | — |
-| [0xc067a76c](0xc067a76c.c) | `inet_sendpage` | 实现 sendpage 包装：未绑定且允许时自动绑定端口，若协议提供 sendpage 回调则调用，否则回退 sock\_no\_sendpage。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc067a78c） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
-| [0xc067a7cc](0xc067a7cc.c) | `inet_ioctl` | 实现 inet ioctl：分派 SIOCGSTAMP/SIOCGSTAMPNS 时间戳、SIOCADDRT/SIOCDELRT 路由操作、SIOCGIF\*/SIOCSIF\* 接口操作、SIOC\*ARP 操作到对应处理函数，其他请求转给协议 ioctl 回调，未支持返回 -EINVAL。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc067a832） .text Thumb，入口 sub.w r3, r1, #0x8900。核对间接跳转目标及返回寄存器 |
+| [0xc067a76c](0xc067a76c.c) | `inet_sendpage` | 实现 sendpage 包装：未绑定且允许时自动绑定端口，若协议提供 sendpage 回调则调用，否则回退 sock\_no\_sendpage。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc067a78c） kallsyms inet\_sendpage。0xc067a78c 的 bx ip 可达多条运行时路径：路径1 0xc067a77c ldr r6, \[r0, #0x30\]；0xc067a784 mov ip, r6（目标从运行时内存装载）；路径2 0xc067a7ae ldr r6, \[r0, #0x30\]；0xc067a784 mov ip, r6（目标从运行时内存装载）；各路径目标均来自运行时内存，依赖运行条件，非静态跳转。 |
+| [0xc067a7cc](0xc067a7cc.c) | `inet_ioctl` | 实现 inet ioctl：分派 SIOCGSTAMP/SIOCGSTAMPNS 时间戳、SIOCADDRT/SIOCDELRT 路由操作、SIOCGIF\*/SIOCSIF\* 接口操作、SIOC\*ARP 操作到对应处理函数，其他请求转给协议 ioctl 回调，未支持返回 -EINVAL。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc067a832） kallsyms inet\_ioctl。0xc067a832 的 bx r3 前经 0xc067a82e ldr r3, \[r3, #0x10\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc067a870](0xc067a870.c) | `inet_gso_segment` | 执行 IPv4 GSO 分段：解析 IP 头长度/协议/TTL/校验和，调整头偏移后按协议查 inet\_protos 的 gso\_segment 回调分段，逐段重建 IP 头（总长、ID、标志、校验和），返回分段 skb 链或错误码。 | 已确认（静态）、重点复核 | — |
 | [0xc067aad0](0xc067aad0.c) | `inet_gro_receive` | 执行 IPv4 GRO 聚合：拉取 IP 头并校验 IPv4 头与校验和，比对地址、协议、TOS、IP ID 等匹配同流 skb，合并长度并更新校验和与 ID，返回聚合结果、-EINPROGRESS 或 -EPROTO。 | 已确认（静态）、重点复核 | — |
 | [0xc067acc8](0xc067acc8.c) | `ipip_gro_receive` | IPIP 隧道 GRO 接收包装：若未设置封装标志则置位后调用 inet\_gro\_receive，已处理过的封装报文设置 flush 标记并返回 0。 | 已确认（静态）、重点复核 | — |
@@ -16816,7 +16816,7 @@
 | [0xc067ad94](0xc067ad94.c) | `inet_unregister_protosw` | 注销 inet 协议开关：永久协议（INET\_PROTOSW\_PERMANENT）打印警告并返回，否则将节点从协议链表摘除并调用 synchronize\_net 等待网络路径退出使用。 | 已确认（静态）、重点复核 | — |
 | [0xc067ade0](0xc067ade0.c) | `inet_sk_rebuild_header` | 重建已失效的IPv4套接字目标路由缓存：先用\_\_sk\_dst\_check检查现有dst，失效时按套接字目的地址经ip\_route\_output\_flow重新查路，成功后sk\_setup\_caps写入新dst并返回错误码。 | 已确认（静态）、重点复核 | — |
 | [0xc067afec](0xc067afec.c) | `inet_create` | 创建IPv4套接字核心：校验type/protocol组合，sk\_alloc分配sock并sock\_init\_data初始化，再按SOCK\_STREAM/DGRAM/RAW等协议选择proto ops并填充inet字段，协议未注册时以net-pf-2-proto-\*请求模块。 | 已确认（静态）、重点复核 | — |
-| [0xc067b1e8](0xc067b1e8.c) | `inet_recv_error` | IPv4套接字接收错误队列消息：转调ip\_recv\_error从sk\_error\_queue取错误并拷贝控制信息给用户。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc067b202） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc067b1e8](0xc067b1e8.c) | `inet_recv_error` | IPv4套接字接收错误队列消息：转调ip\_recv\_error从sk\_error\_queue取错误并拷贝控制信息给用户。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc067b202） kallsyms inet\_recv\_error。0xc067b202 的 bx ip 前经 0xc067b1fc ldr r4, \[r4\]；0xc067b1fe mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc067b214](0xc067b214.c) | `ip_mc_validate_checksum` | 校验IGMP组播报文skb的校验和：按需要调用\_\_skb\_checksum\_complete，返回校验和结果。 | 已确认（静态）、重点复核 | — |
 | [0xc067b2c0](0xc067b2c0.c) | `igmp_mc_seq_start` | /proc/net/igmp序列遍历起始：按seq位置定位网络设备，返回该设备mc\_list组播链表头（或首个ip\_mc\_list）。 | 已确认（静态）、重点复核 | — |
 | [0xc067b378](0xc067b378.c) | `igmp_mc_seq_next` | /proc/net/igmp遍历推进：在当前设备mc\_list上取下一个ip\_mc\_list，链表耗尽则切换下一个网络设备。 | 已确认（静态）、重点复核 | — |
@@ -17112,8 +17112,8 @@
 | [0xc0688cb0](0xc0688cb0.c) | `xfrm4_init_path` | 直接返回常量 0。 | 已注释 | — |
 | [0xc0688cb4](0xc0688cb4.c) | `xfrm4_fill_dst` | 填充xfrm4路由dst：设置rtable的rt\_gateway、源地址、rt\_type与路径MTU等字段，标记xfrm dst类型。 | 已确认（静态）、重点复核 | — |
 | [0xc0688d2c](0xc0688d2c.c) | `xfrm4_garbage_collect` | xfrm4 dst垃圾回收：检查路由缓存年龄并在需要时标记过期/释放，返回是否可回收。 | 已确认（静态）、重点复核 | — |
-| [0xc0688d70](0xc0688d70.c) | `xfrm4_update_pmtu` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc0688d7e） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc0688d80](0xc0688d80.c) | `xfrm4_redirect` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc0688d88） .text Thumb，入口 ldr.w r0, \[r0, #0xdc\]。核对间接跳转目标及返回寄存器 |
+| [0xc0688d70](0xc0688d70.c) | `xfrm4_update_pmtu` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc0688d7e） kallsyms xfrm4\_update\_pmtu。0xc0688d7e 的 bx ip 前经 0xc0688d78 ldr r4, \[r4, #0x2c\]；0xc0688d7a mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0688d80](0xc0688d80.c) | `xfrm4_redirect` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc0688d88） kallsyms xfrm4\_redirect。0xc0688d88 的 bx r3 前经 0xc0688d86 ldr r3, \[r3, #0x30\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0688d8c](0xc0688d8c.c) | `xfrm4_dst_ifdown` | xfrm dst设备down处理：清理关联的xfrm路由路径，转调通用xfrm\_dst\_ifdown。 | 已确认（静态）、重点复核 | — |
 | [0xc0688d94](0xc0688d94.c) | `xfrm4_dst_destroy` | 销毁xfrm4 dst：释放关联xfrm策略、xfrm\_state引用与metrics，最后dst\_release。 | 已确认（静态）、重点复核 | — |
 | [0xc0688e18](0xc0688e18.c) | `_decode_session4` | 解码IPv4会话：解析IP头与传输层（TCP/UDP/ICMP）端口/类型到flowi4，供xfrm策略匹配（含分片处理）。 | 已确认（静态）、重点复核 | — |
@@ -17123,13 +17123,13 @@
 | [0xc0689140](0xc0689140.c) | `xfrm4_init_temprop` | 初始化xfrm模板状态属性：设置family/address族、prefixlen、scope等初始值。 | 已确认（静态）、重点复核 | — |
 | [0xc0689194](0xc0689194.c) | `__xfrm4_init_tempsel` | 初始化xfrm模板选择器：设置saddr/daddr、spi、proto、端口等匹配字段及family。 | 已确认（静态）、重点复核 | — |
 | [0xc0689240](0xc0689240.c) | `xfrm4_extract_header` | 从IPv4头提取xfrm解码信息：设置flowi4的proto/tos及地址到skb secpath，供xfrm策略查找。 | 已确认（静态）、重点复核 | — |
-| [0xc0689284](0xc0689284.c) | `xfrm4_rcv_encap_finish` | xfrm4封装接收完成：重新查输入路由（ip\_route\_input\_noref），成功则设置skb路由并继续xfrm处理，失败释放skb。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc068929c） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0689284](0xc0689284.c) | `xfrm4_rcv_encap_finish` | xfrm4封装接收完成：重新查输入路由（ip\_route\_input\_noref），成功则设置skb路由并继续xfrm处理，失败释放skb。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc068929c） kallsyms xfrm4\_rcv\_encap\_finish。0xc068929c 的 bx r3 前经 0xc0689292 ldr r3, \[r3, #0x28\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06892d0](0xc06892d0.c) | `xfrm4_rcv` | IPv4 XFRM协议接收入口：直接调用xfrm\_input处理skb。 | 已确认（静态）、重点复核 | — |
 | [0xc06892f4](0xc06892f4.c) | `xfrm4_extract_input` | 将调用转交给 xfrm4\_extract\_header。 | 已注释 | — |
 | [0xc06892fc](0xc06892fc.c) | `xfrm4_transport_finish` | xfrm传输模式接收完成：重算IP校验和，恢复输入路由并继续xfrm处理。 | 已确认（静态）、重点复核 | — |
 | [0xc06893c4](0xc06893c4.c) | `xfrm4_udp_encap_rcv` | UDP封装的IPsec接收：解析UDP头并剥离，必要时扩展skb，调用xfrm4\_rcv\_encap交XFRM处理，失败释放。 | 已确认（静态）、重点复核 | — |
-| [0xc06894c4](0xc06894c4.c) | `__xfrm4_output` | IPv4 xfrm输出主入口：填充xfrm状态/模板链路后调用输出处理并返回。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc06894f2、0xc06894e4） .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
-| [0xc06894f4](0xc06894f4.c) | `xfrm4_prepare_output` | xfrm4输出准备：调用xfrm\_inner\_extract\_output取得内层信息并准备外层封装。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc068951c） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc06894c4](0xc06894c4.c) | `__xfrm4_output` | IPv4 xfrm输出主入口：填充xfrm状态/模板链路后调用输出处理并返回。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc06894f2、0xc06894e4） kallsyms \_\_xfrm4\_output。0xc06894f2 的 bx r3 前经 0xc06894ee ldr r3, \[r4, #0x2c\]，目标从运行时内存装载；0xc06894e4 的 bx r3 前经 0xc06894e0 ldr.w r3, \[r3, #0x43c\]，目标从运行时内存装载；各处目标均依赖运行条件，非静态跳转。 |
+| [0xc06894f4](0xc06894f4.c) | `xfrm4_prepare_output` | xfrm4输出准备：调用xfrm\_inner\_extract\_output取得内层信息并准备外层封装。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc068951c） kallsyms xfrm4\_prepare\_output。0xc068951c 的 bx r3 前经 0xc068951a ldr r3, \[r3, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0689520](0xc0689520.c) | `xfrm4_extract_output` | 提取xfrm4输出信息：从内层IP头提取tos/ttl/分片信息，必要时发送ICMP错误并xfrm\_local\_error。 | 已确认（静态）、重点复核 | — |
 | [0xc06895a4](0xc06895a4.c) | `xfrm4_output_finish` | xfrm4输出收尾：清零临时结构并调用xfrm\_output执行实际加密输出。 | 已确认（静态）、重点复核 | — |
 | [0xc06895c8](0xc06895c8.c) | `xfrm4_output` | 将调用转交给 \_\_xfrm4\_output。 | 已注释 | — |
@@ -17152,8 +17152,8 @@
 | [0xc0689ad0](0xc0689ad0.c) | `__xfrm_policy_unlink` | 引用并摘除xfrm策略：从策略walker链表解除并递减引用计数，返回策略指针。 | 已确认（静态）、重点复核 | — |
 | [0xc0689b3c](0xc0689b3c.c) | `xfrm_dst_ifdown` | 处理xfrm dst设备down：清理路径中的xfrm dst引用并检查当前dst，暂时停工。 | 已确认（静态）、重点复核 | — |
 | [0xc0689b90](0xc0689b90.c) | `xfrm_link_failure` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xc0689b94](0xc0689b94.c) | `xfrm_default_advmss` | 计算xfrm路径默认advmss：按设备MTU与封装开销得出可用MSS写回dst。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0689ba6） .text Thumb，入口 ldr r2, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
-| [0xc0689bac](0xc0689bac.c) | `xfrm_neigh_lookup` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc0689bb2） .text Thumb，入口 ldr r3, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
+| [0xc0689b94](0xc0689b94.c) | `xfrm_default_advmss` | 计算xfrm路径默认advmss：按设备MTU与封装开销得出可用MSS写回dst。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0689ba6） kallsyms xfrm\_default\_advmss。0xc0689ba6 的 bx r3 前经 0xc0689ba4 ldr r3, \[r3, #0x10\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0689bac](0xc0689bac.c) | `xfrm_neigh_lookup` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc0689bb2） kallsyms xfrm\_neigh\_lookup。0xc0689bb2 的 bx r3 前经 0xc0689bb0 ldr r3, \[r3, #0x38\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0689bb4](0xc0689bb4.c) | `policy_hash_bysel` | 按xfrm selector计算策略哈希：组合地址族、saddr/daddr、端口、协议与方向生成哈希值，用于SPD查找。 | 已确认（静态）、重点复核 | — |
 | [0xc0689f00](0xc0689f00.c) | `xfrm_policy_flo_get` | 检查策略flow状态并获取策略引用：字段0xbc为0时原子递增策略引用计数后返回该指针。 | 已确认（静态）、重点复核 | — |
 | [0xc0689f30](0xc0689f30.c) | `__xfrm_decode_session` | 按地址族解码xfrm会话：查afinfo数组并按family调用对应decode\_session回调，不支持family返回-EAFNOSUPPORT。 | 已确认（静态）、重点复核 | — |
@@ -17173,7 +17173,7 @@
 | [0xc068aae8](0xc068aae8.c) | `xfrm_garbage_collect_deferred` | 将调用转交给 queue\_work\_on。 | 已注释 | — |
 | [0xc068aaec](0xc068aaec.c) | `xfrm_policy_unregister_afinfo` | 注销地址族策略操作表：清空 afinfo 槽并同步等待旧读者退出。 | 已确认（静态）、重点复核 | — |
 | [0xc068ab40](0xc068ab40.c) | `xfrm_hash_rebuild` | 重建策略哈希：持锁重新计算各策略哈希并把所有策略迁移到新桶。 | 已确认（静态）、重点复核 | — |
-| [0xc068ac8c](0xc068ac8c.c) | `xfrm_mtu` | 读取 xfrm dst 的 MTU：检查关联对象状态后通过操作表回调取得 MTU 值。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc068ac9e） .text Thumb，入口 ldr r2, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0xc068ac8c](0xc068ac8c.c) | `xfrm_mtu` | 读取 xfrm dst 的 MTU：检查关联对象状态后通过操作表回调取得 MTU 值。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc068ac9e） kallsyms xfrm\_mtu。0xc068ac9e 的 bx r3 前经 0xc068ac9c ldr r3, \[r3, #0x14\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc068aca4](0xc068aca4.c) | `xfrm_policy_destroy` | 销毁策略：核对两个定时器均已停止，再通过 RCU 回调延迟释放策略内存。 | 已确认（静态）、重点复核 | — |
 | [0xc068acd8](0xc068acd8.c) | `xfrm_policy_flo_delete` | 策略 flow 对象释放回调：原子递减策略引用，归零时调用 xfrm\_policy\_destroy。 | 已确认（静态）、重点复核 | — |
 | [0xc068ad04](0xc068ad04.c) | `xfrm_policy_requeue` | 将旧策略的排队报文迁移到新策略：搬运 skb 队列并重启队列超时定时器。 | 已确认（静态）、重点复核 | — |
@@ -17265,7 +17265,7 @@
 | [0xc0690344](0xc0690344.c) | `xfrm_state_fini` | xfrm\_state 子系统退出：等待工作队列、刷新所有 SA、释放哈希表并告警残留。 | 已确认（静态）、重点复核 | — |
 | [0xc0690420](0xc0690420.c) | `xfrm_hash_alloc` | 为 xfrm 哈希表分配桶数组：按大小选择 kmalloc 或 get\_free\_pages。 | 已确认（静态）、重点复核 | — |
 | [0xc069044c](0xc069044c.c) | `xfrm_hash_free` | 释放 xfrm 哈希表：小内存 kfree，大页分配用 free\_pages。 | 已确认（静态）、重点复核 | — |
-| [0xc0690468](0xc0690468.c) | `xfrm_prepare_input` | 准备输入处理：调用 afinfo 的 extract\_input 回调恢复内层 IP 头，再按模式选择 ipv4/ipv6 输入头处理回调。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc06904b2） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0690468](0xc0690468.c) | `xfrm_prepare_input` | 准备输入处理：调用 afinfo 的 extract\_input 回调恢复内层 IP 头，再按模式选择 ipv4/ipv6 输入头处理回调。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc06904b2） kallsyms xfrm\_prepare\_input。0xc06904b2 的 bx r3 前经 0xc06904ac ldr r3, \[r6\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06904cc](0xc06904cc.c) | `xfrm_input_register_afinfo` | 注册 xfrm 输入地址族操作表：写入全局 xfrm\_input\_afinfo 数组。 | 已确认（静态）、重点复核 | — |
 | [0xc0690524](0xc0690524.c) | `xfrm_input_unregister_afinfo` | 注销 xfrm 输入操作表：清空槽位并用 synchronize\_sched 等待读者。 | 已确认（静态）、重点复核 | — |
 | [0xc0690584](0xc0690584.c) | `__secpath_destroy` | 销毁 secpath：逐个释放其中 xfrm\_state 引用，再用 kmem\_cache\_free 归还 secpath。 | 已确认（静态）、重点复核 | — |
@@ -17273,7 +17273,7 @@
 | [0xc0690654](0xc0690654.c) | `xfrm_parse_spi` | 解析入站报文中的 SPI：用 \_\_pskb\_pull\_tail 确保线性头，取出 SPI 与序列号并推进 skb。 | 已确认（静态）、重点复核 | — |
 | [0xc069070c](0xc069070c.c) | `xfrm_input` | xfrm 入站处理：解析 SPI 查 SA、重放检查、解密/校验并解封装，更新 secpath 后交给上层协议。 | 已确认（静态）、重点复核 | — |
 | [0xc0690a6c](0xc0690a6c.c) | `xfrm_input_resume` | 将调用转交给 xfrm\_input。 | 已注释 | — |
-| [0xc0690a78](0xc0690a78.c) | `xfrm_inner_extract_output` | 提取输出内层头信息：按 SA 模式/协议选择 afinfo 的 extract\_output 回调写入 skb 内部头。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0690a9c） .text Thumb，入口 ldrh.w r3, \[r0, #0x5c\]。核对间接跳转目标及返回寄存器 |
+| [0xc0690a78](0xc0690a78.c) | `xfrm_inner_extract_output` | 提取输出内层头信息：按 SA 模式/协议选择 afinfo 的 extract\_output 回调写入 skb 内部头。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0690a9c） kallsyms xfrm\_inner\_extract\_output。0xc0690a9c 的 bx r3 前经 0xc0690a98 ldr.w r3, \[r3, #0x444\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0690ac0](0xc0690ac0.c) | `xfrm_output_resume` | 恢复 xfrm 输出：取状态执行 transform、检查过期、必要时扩容 skb，循环处理多层 SA 并最终交给 dst\_output。 | 已确认（静态）、重点复核 | — |
 | [0xc0690d30](0xc0690d30.c) | `xfrm_output2` | 将调用转交给 xfrm\_output\_resume。 | 已注释 | — |
 | [0xc0690d38](0xc0690d38.c) | `xfrm_local_error` | 向本地套接字报告 xfrm 输出错误：按 SA 地址族取 afinfo 调用 local\_error 回调后释放 afinfo。 | 已确认（静态）、重点复核 | — |
@@ -17397,7 +17397,7 @@
 | [0xc06962c0](0xc06962c0.c) | `maybe_add_creds` | 按需在 skb 上附加发送方凭证（SO\_PASSCRED/SCM\_CREDENTIALS），填写 pid、uid/gid。 | 已确认（静态）、重点复核 | — |
 | [0xc0696324](0xc0696324.c) | `unix_stream_sendmsg` | unix 流发送：处理 SCM 凭证/fds，检查对端并分配 skb 链，逐段拷贝数据排队，处理阻塞与错误/信号。 | 已确认（静态）、重点复核 | — |
 | [0xc0696558](0xc0696558.c) | `unix_mkname` | 构造 unix sockaddr 名称：校验长度，抽象地址计算校验和，返回地址长度/错误码。 | 已确认（静态）、重点复核 | — |
-| [0xc06965a8](0xc06965a8.c) | `unix_dgram_disconnected` | 处理 unix 数据报对端断开：清空发送队列并唤醒等待者。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc06965e8） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc06965a8](0xc06965a8.c) | `unix_dgram_disconnected` | 处理 unix 数据报对端断开：清空发送队列并唤醒等待者。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc06965e8） kallsyms unix\_dgram\_disconnected。0xc06965e8 的 bx r3 前经 0xc06965d8 ldr.w r3, \[r5, #0x1b0\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06965ec](0xc06965ec.c) | `unix_next_socket.constprop.0` | 遍历全局 unix 套接字：按哈希桶/序号取下一个 socket 并处理并发移除。 | 已确认（静态）、重点复核 | — |
 | [0xc0696668](0xc0696668.c) | `unix_seq_next` | seq\_file 下一个 unix socket 回调：调用遍历辅助取得下一项并递增位置。 | 已确认（静态）、重点复核 | — |
 | [0xc0696680](0xc0696680.c) | `unix_seq_start` | seq\_file 起始回调：按位置定位 unix socket 表项并返回起始 socket。 | 已确认（静态）、重点复核 | — |
@@ -17425,10 +17425,10 @@
 | [0xc0697a98](0xc0697a98.c) | `ipv6_mod_enabled` | 返回表达式 \_DAT\_c084ead4 == 0 的值。 | 已注释 | — |
 | [0xc0697aac](0xc0697aac.c) | `ipv6_opt_accepted` | 判断 IPv6 套接字是否接受报文携带的扩展选项：比较接收选项缓存与 skb 标志/掩码。 | 已确认（静态）、重点复核 | — |
 | [0xc0697b18](0xc0697b18.c) | `inet6_getname` | 获取 IPv6 套接字本地/对端地址：判断地址类型，填充 sockaddr\_in6 的 addr、port、scope\_id。 | 已确认（静态）、重点复核 | — |
-| [0xc0697bd8](0xc0697bd8.c) | `inet6_bind` | IPv6 绑定：校验地址类型/权限与设备绑定，选择地址并调用 inet\_bind 完成端口绑定。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0697c04） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0697bd8](0xc0697bd8.c) | `inet6_bind` | IPv6 绑定：校验地址类型/权限与设备绑定，选择地址并调用 inet\_bind 完成端口绑定。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0697c04） kallsyms inet6\_bind。0xc0697c04 的 bx r3 前经 0xc0697bf2 ldr r3, \[r3, #0x34\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0697ebc](0xc0697ebc.c) | `inet6_release` | 关闭 IPv6 套接字：清理组播/任播成员关系后调用 inet\_release。 | 已确认（静态）、重点复核 | — |
 | [0xc0697ee0](0xc0697ee0.c) | `inet6_destroy_sock` | 销毁 IPv6 套接字附加资源：释放 IPv6 选项/流量标签/组播列表等并调用原 destroy。 | 已确认（静态）、重点复核 | — |
-| [0xc0697f98](0xc0697f98.c) | `inet6_ioctl` | IPv6 套接字 ioctl：分发时间戳查询、路由配置、增删地址、DS 字段等请求。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0697fe0） .text Thumb，入口 sub.w r3, r1, #0x8900。核对间接跳转目标及返回寄存器 |
+| [0xc0697f98](0xc0697f98.c) | `inet6_ioctl` | IPv6 套接字 ioctl：分发时间戳查询、路由配置、增删地址、DS 字段等请求。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0697fe0） kallsyms inet6\_ioctl。0xc0697fe0 的 bx r3 前经 0xc0697fdc ldr r3, \[r3, #0x10\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0698030](0xc0698030.c) | `inet6_register_protosw` | 注册 IPv6 协议处理表：检查并链接到 inet6\_protosw 列表。 | 已确认（静态）、重点复核 | — |
 | [0xc06980c0](0xc06980c0.c) | `inet6_sk_rebuild_header` | 重建 IPv6 传输头：校验/刷新目的缓存，重新解析路由并把结果写回 sk 的 flow。 | 已确认（静态）、重点复核 | — |
 | [0xc06981ac](0xc06981ac.c) | `ipv6_cleanup_mibs` | 释放 IPv6 MIB 统计的 per-cpu 计数器和内存。 | 已确认（静态）、重点复核 | — |
@@ -17451,8 +17451,8 @@
 | [0xc0698c08](0xc0698c08.c) | `ipv6_chk_acast_addr` | 检查地址是否属于某网络命名空间任一设备的任播地址：遍历设备调用 ipv6\_chk\_acast\_dev。 | 已确认（静态）、重点复核 | — |
 | [0xc0698c44](0xc0698c44.c) | `ipv6_chk_acast_addr_src` | 检查源地址是否为设备的任播地址：先按地址类型过滤，再调用 ipv6\_chk\_acast\_addr。 | 已确认（静态）、重点复核 | — |
 | [0xc0698c68](0xc0698c68.c) | `ac6_proc_exit` | 将调用转交给 remove\_proc\_entry。 | 已注释 | — |
-| [0xc0698c78](0xc0698c78.c) | `dst_output` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc0698c80） .text Thumb，入口 ldr r3, \[r2, #0x48\]。核对间接跳转目标及返回寄存器 |
-| [0xc0698c84](0xc0698c84.c) | `ip6_forward_finish` | IPv6 转发完成：累加收发/转发 MIB 计数与字节数，更新统计。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc0698d3e） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc0698c78](0xc0698c78.c) | `dst_output` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc0698c80） kallsyms dst\_output。0xc0698c80 的 bx r3 前经 0xc0698c7e ldr r3, \[r3, #0x2c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc0698c84](0xc0698c84.c) | `ip6_forward_finish` | IPv6 转发完成：累加收发/转发 MIB 计数与字节数，更新统计。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc0698d3e） kallsyms ip6\_forward\_finish。0xc0698d3e 的 bx r3 前经 0xc0698d3c ldr r3, \[r3, #0x2c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc0698d48](0xc0698d48.c) | `ip6_finish_output2` | IPv6 输出第二段：解析目的邻居、必要时组播回环，构造二层帧并通过邻居输出/发送。 | 已确认（静态）、重点复核 | — |
 | [0xc06991ac](0xc06991ac.c) | `ip6_copy_metadata` | 复制 IPv6 skb 元数据：克隆 dst、secpath、标记、优先级等并管理引用。 | 已确认（静态）、重点复核 | — |
 | [0xc0699250](0xc0699250.c) | `ip6_cork_release` | 释放 IPv6 cork 发送缓存：释放 frag 列表、dst 引用和 options。 | 已确认（静态）、重点复核 | — |
@@ -17476,7 +17476,7 @@
 | [0xc069be70](0xc069be70.c) | `ip6_send_skb` | 发送已构造的 IPv6 skb：关 BH 调 ip6\_local\_out 并返回结果。 | 已确认（静态）、重点复核 | — |
 | [0xc069bf10](0xc069bf10.c) | `ip6_push_pending_frames` | 推送 IPv6 挂起帧：取 cork 生成 skb 并发送，失败时清空待发队列。 | 已确认（静态）、重点复核 | — |
 | [0xc069bf3c](0xc069bf3c.c) | `ip6_make_skb` | 由用户数据构造 IPv6 skb 的对外接口：建立临时 cork、追加数据、生成 skb 后清理。 | 已确认（静态）、重点复核 | — |
-| [0xc069c03c](0xc069c03c.c) | `ip6_rcv_finish` | IPv6 接入路由收尾：根据丢包/转发标志确定路由输入并调用 ip6\_route\_input。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc069c066） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc069c03c](0xc069c03c.c) | `ip6_rcv_finish` | IPv6 接入路由收尾：根据丢包/转发标志确定路由输入并调用 ip6\_route\_input。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc069c066） kallsyms ip6\_rcv\_finish。0xc069c066 的 bx r3 前经 0xc069c064 ldr r3, \[r3, #0x28\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc069c0ac](0xc069c0ac.c) | `ip6_input_finish` | IPv6 输入处理：校验路由/策略、提取上层头、分发 raw/icmp/tcp/udp 或本地交付。 | 已确认（静态）、重点复核 | — |
 | [0xc069c4cc](0xc069c4cc.c) | `ip6_input` | 将调用转交给 ip6\_input\_finish。 | 已注释 | — |
 | [0xc069c534](0xc069c534.c) | `ipv6_rcv` | IPv6 报文接收入口：校验版本/长度、解析 hop-by-hop、统计并交给 ip6\_rcv\_finish。 | 已确认（静态）、重点复核 | — |
@@ -17617,7 +17617,7 @@
 | [0xc06a3f84](0xc06a3f84.c) | `ip6_rt_copy_init` | 从模板复制 IPv6 路由目的项并初始化其 dst 操作、metrics、nexthop 与缓存相关字段。 | 已确认（静态）、重点复核 | — |
 | [0xc06a4048](0xc06a4048.c) | `ip6_route_input_lookup` | 为接收报文查找输入路由：依据 skb 的源/目的地址与入接口类型生成 flowi6，并调用 fib6\_rule\_lookup。 | 已确认（静态）、重点复核 | — |
 | [0xc06a4088](0xc06a4088.c) | `ip6_route_output_flags` | 为发送路径解析 IPv6 输出路由：按 flags 与 socket 补全 flowi6，查 FIB 并返回目的项或错误码。 | 已确认（静态）、重点复核 | — |
-| [0xc06a410c](0xc06a410c.c) | `ipv6_cow_metrics` | IPv6 目的项的 metrics 写时复制：调用 dst\_cow\_metrics\_generic 分配新指标块并返回副本。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc06a413e） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0xc06a410c](0xc06a410c.c) | `ipv6_cow_metrics` | IPv6 目的项的 metrics 写时复制：调用 dst\_cow\_metrics\_generic 分配新指标块并返回副本。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc06a413e） kallsyms ipv6\_cow\_metrics。0xc06a413e 的 bx r3 前经 0xc06a413c ldr r3, \[r3, #0x18\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06a4144](0xc06a4144.c) | `ip6_neigh_lookup` | 为 IPv6 网关查找或创建邻居项：按设备与目标地址查询 neigh 表，不存在时创建。 | 已确认（静态）、重点复核 | — |
 | [0xc06a425c](0xc06a425c.c) | `ip6_dst_ifdown` | 设备下线时清理 IPv6 目的项持有的 inet6\_dev 引用，比较后释放并重置指针。 | 已确认（静态）、重点复核 | — |
 | [0xc06a42d0](0xc06a42d0.c) | `ip6_dst_destroy` | 销毁 IPv6 目的项：释放 metrics 与每 CPU 指标、递减 inet6\_dev 引用并清理嵌套目的项。 | 已确认（静态）、重点复核 | — |
@@ -17693,7 +17693,7 @@
 | [0xc06a736c](0xc06a736c.c) | `fib6_repair_tree` | FIB6 树修复：节点变化后重连子树父子关系，回收不再使用的路由项并维护树结构。 | 已确认（静态）、重点复核 | — |
 | [0xc06a7508](0xc06a7508.c) | `fib6_walker_unlink.constprop.0` | 将 FIB6 遍历器从命名空间遍历链表中摘除。 | 已确认（静态）、重点复核 | — |
 | [0xc06a7540](0xc06a7540.c) | `fib6_dump_end` | 结束 FIB6 dump：摘除遍历器并释放分配的 walker 对象。 | 已确认（静态）、重点复核 | — |
-| [0xc06a756c](0xc06a756c.c) | `fib6_dump_done` | FIB6 dump 完成回调，调用 fib6\_dump\_end 释放遍历状态。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc06a757e） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc06a756c](0xc06a756c.c) | `fib6_dump_done` | FIB6 dump 完成回调，调用 fib6\_dump\_end 释放遍历状态。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc06a757e） kallsyms fib6\_dump\_done。0xc06a757e 的 bx r3 前经 0xc06a7574 ldr r3, \[r4, #0x10\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06a7584](0xc06a7584.c) | `ipv6_route_seq_stop` | 停止 /proc/net/ipv6\_route 的 seq\_file 遍历：两次摘除 walker 并恢复锁状态。 | 已确认（静态）、重点复核 | — |
 | [0xc06a75b4](0xc06a75b4.c) | `fib6_walk` | 启动或继续 FIB6 树遍历：挂接 walker 后调用 fib6\_walk\_continue，遍历结束时摘除。 | 已确认（静态）、重点复核 | — |
 | [0xc06a75dc](0xc06a75dc.c) | `fib6_prune_clones` | FIB6 清理回调：修剪指向已失效路由的克隆缓存项，经 fib6\_walk 遍历触发。 | 已确认（静态）、重点复核 | — |
@@ -17723,7 +17723,7 @@
 | [0xc06a8fdc](0xc06a8fdc.c) | `ipv6_update_options` | 更新 socket 的 IPv6 发送选项：替换 txoptions，处理扩展头/分片相关字段并释放旧选项。 | 已确认（静态）、重点复核 | — |
 | [0xc06a9068](0xc06a9068.c) | `do_ipv6_setsockopt.constprop.0` | 实现 IPv6 setsockopt 主逻辑：处理组播成员、单播跳数、流量标签、接收控制消息、组播源过滤与 PMTU 等选项并更新 socket 状态。 | 已确认（静态）、重点复核 | — |
 | [0xc06aa210](0xc06aa210.c) | `ipv6_setsockopt` | IPv6 setsockopt 分发入口：先处理 IP 通用选项，再调用 do\_ipv6\_setsockopt 与 netfilter。 | 已确认（静态）、重点复核 | — |
-| [0xc06aa27c](0xc06aa27c.c) | `dst_output` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc06aa284） .text Thumb，入口 ldr r3, \[r2, #0x48\]。核对间接跳转目标及返回寄存器 |
+| [0xc06aa27c](0xc06aa27c.c) | `dst_output` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc06aa284） kallsyms dst\_output。0xc06aa284 的 bx r3 前经 0xc06aa282 ldr r3, \[r3, #0x2c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06aa288](0xc06aa288.c) | `ndisc_hash` | NDISC 邻居表哈希函数：对 IPv6 目标地址与相关字段计算哈希索引。 | 已确认（静态）、重点复核 | — |
 | [0xc06aa2b0](0xc06aa2b0.c) | `ndisc_key_eq` | NDISC 邻居键比较：比较目标 IPv6 地址与设备索引是否相同。 | 已确认（静态）、重点复核 | — |
 | [0xc06aa2e4](0xc06aa2e4.c) | `ndisc_error_report` | NDISC 错误报告回调：释放构造邻居请求时余下的 skb。 | 已确认（静态）、重点复核 | — |
@@ -17743,7 +17743,7 @@
 | [0xc06aaf98](0xc06aaf98.c) | `ndisc_send_ns` | 发送 NDP 邻居请求（NS）：构造 ICMPv6 NS 报文、填写源链路层地址选项并发送。 | 已确认（静态）、重点复核 | — |
 | [0xc06ab0dc](0xc06ab0dc.c) | `ndisc_solicit` | 邻居解析触发：根据邻居状态决定是否发送邻居请求，并通知邻居应用层。 | 已确认（静态）、重点复核 | — |
 | [0xc06ab180](0xc06ab180.c) | `ndisc_send_rs` | 发送路由器请求（RS）：构造 ICMPv6 RS 报文，可选填写源链路层地址选项后发送。 | 已确认（静态）、重点复核 | — |
-| [0xc06ab2a8](0xc06ab2a8.c) | `ndisc_update` | 更新 NDISC 邻居状态：调用 neigh\_update 并触发 ndisc\_ops 的 update 回调（如有）。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc06ab2e2） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc06ab2a8](0xc06ab2a8.c) | `ndisc_update` | 更新 NDISC 邻居状态：调用 neigh\_update 并触发 ndisc\_ops 的 update 回调（如有）。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc06ab2e2） kallsyms ndisc\_update。0xc06ab2e2 的 bx ip 前经 0xc06ab2cc ldr r7, \[r3, #8\]；0xc06ab2d8 mov ip, r7，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06ab2e8](0xc06ab2e8.c) | `ndisc_recv_ns` | 处理收到的 NDP 邻居请求：校验目标地址，判断本机是否应回复 NA、更新邻居表并处理代理/转发路径。 | 已确认（静态）、重点复核 | — |
 | [0xc06ab728](0xc06ab728.c) | `pndisc_redo` | 代理 NDISC 邻居请求的重做处理：重新调用 ndisc\_recv\_ns 处理并释放 skb。 | 已确认（静态）、重点复核 | — |
 | [0xc06ab73c](0xc06ab73c.c) | `ndisc_send_redirect` | 发送 NDP 重定向：校验收包接口与地址、构造含目标链路层地址选项的 ICMPv6 Redirect 并发送。 | 已确认（静态）、重点复核 | — |
@@ -17786,7 +17786,7 @@
 | [0xc06ae6b4](0xc06ae6b4.c) | `udplitev6_rcv` | 将调用转交给 \_\_udp6\_lib\_rcv。 | 已注释 | — |
 | [0xc06ae6c4](0xc06ae6c4.c) | `udplitev6_exit` | UDP-Lite IPv6 协议注销：注销 protosw 与 inet6 协议处理程序。 | 已确认（静态）、重点复核 | — |
 | [0xc06ae6e4](0xc06ae6e4.c) | `udplite6_proc_exit` | 将调用转交给 unregister\_pernet\_subsys。 | 已注释 | — |
-| [0xc06ae6f0](0xc06ae6f0.c) | `dst_output` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc06ae6f8） .text Thumb，入口 ldr r3, \[r2, #0x48\]。核对间接跳转目标及返回寄存器 |
+| [0xc06ae6f0](0xc06ae6f0.c) | `dst_output` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc06ae6f8） kallsyms dst\_output。0xc06ae6f8 的 bx r3 前经 0xc06ae6f6 ldr r3, \[r3, #0x2c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06ae6fc](0xc06ae6fc.c) | `rawv6_rcv_skb` | RAWv6 socket 接收单个 skb：必要时校验和检查，将报文排入 socket 接收队列，失败则释放。 | 已确认（静态）、重点复核 | — |
 | [0xc06ae794](0xc06ae794.c) | `rawv6_init_sk` | 初始化 raw IPv6 socket 的校验和与偏移参数：对 ICMPv6 协议置 checksum=1、offset=2，对 0x87 协议置 checksum=1、offset=4。 | 已确认（静态）、重点复核 | — |
 | [0xc06ae7b8](0xc06ae7b8.c) | `rawv6_bind` | 绑定 raw IPv6 socket 到本地地址与设备：校验地址类型和设备，设置源地址并更新 raw 哈希链。 | 已确认（静态）、重点复核 | — |
@@ -17819,7 +17819,7 @@
 | [0xc06b0900](0xc06b0900.c) | `icmpv6_rcv` | ICMPv6 报文主接收：校验长度与校验和，按类型分发给 echo、MLD、NDISC、错误通知和 ping 处理逻辑。 | 已确认（静态）、重点复核 | — |
 | [0xc06b0c7c](0xc06b0c7c.c) | `icmpv6_flow_init` | 初始化 ICMPv6 发送使用的 flowi6：清零结构并填入源/目的地址与协议等字段。 | 已确认（静态）、重点复核 | — |
 | [0xc06b0cc4](0xc06b0cc4.c) | `icmpv6_cleanup` | ICMPv6 子系统退出：注销 ICMP 发送器、pernet 子系统和协议处理程序。 | 已确认（静态）、重点复核 | — |
-| [0xc06b0cf0](0xc06b0cf0.c) | `dst_output` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc06b0cf8） .text Thumb，入口 ldr r3, \[r2, #0x48\]。核对间接跳转目标及返回寄存器 |
+| [0xc06b0cf0](0xc06b0cf0.c) | `dst_output` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc06b0cf8） kallsyms dst\_output。0xc06b0cf8 的 bx r3 前经 0xc06b0cf6 ldr r3, \[r3, #0x2c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06b0cfc](0xc06b0cfc.c) | `is_in` | 判断是否为 in。 | 已注释 | — |
 | [0xc06b0dbc](0xc06b0dbc.c) | `sf_markstate` | 更新组播源过滤项的标记状态：遍历源链表，按当前接口索引与源计数设置每个源的标记字节。 | 已确认（静态）、重点复核 | — |
 | [0xc06b0df8](0xc06b0df8.c) | `igmp6_mcf_get_next` | igmp6\_mcf 序列遍历推进：在设备、inet6\_dev 与组播组链表中游走，返回下一个带源过滤信息的组播组地址项。 | 已确认（静态）、重点复核 | — |
@@ -17998,8 +17998,8 @@
 | [0xc06bae30](0xc06bae30.c) | `xfrm6_get_tos` | 直接返回常量 0。 | 已注释 | — |
 | [0xc06bae34](0xc06bae34.c) | `_decode_session6` | XFRM IPv6会话解码：解析IPv6扩展头与L4端口，填充xfrm解码会话的地址、协议与端口字段。 | 已确认（静态）、重点复核 | — |
 | [0xc06bb038](0xc06bb038.c) | `xfrm6_garbage_collect` | XFRM IPv6垃圾回收回调：经函数指针调用状态或策略GC清理过期项。 | 已确认（静态）、重点复核 | — |
-| [0xc06bb05c](0xc06bb05c.c) | `xfrm6_update_pmtu` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc06bb06a） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
-| [0xc06bb06c](0xc06bb06c.c) | `xfrm6_redirect` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc06bb074） .text Thumb，入口 ldr.w r0, \[r0, #0xdc\]。核对间接跳转目标及返回寄存器 |
+| [0xc06bb05c](0xc06bb05c.c) | `xfrm6_update_pmtu` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc06bb06a） kallsyms xfrm6\_update\_pmtu。0xc06bb06a 的 bx ip 前经 0xc06bb064 ldr r4, \[r4, #0x2c\]；0xc06bb066 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
+| [0xc06bb06c](0xc06bb06c.c) | `xfrm6_redirect` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc06bb074） kallsyms xfrm6\_redirect。0xc06bb074 的 bx r3 前经 0xc06bb072 ldr r3, \[r3, #0x30\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06bb078](0xc06bb078.c) | `xfrm6_init_path` | 初始化IPv6 xfrm\_dst路径：设置afinfo、路径MTU与错误/过时标志。 | 已确认（静态）、重点复核 | — |
 | [0xc06bb0b8](0xc06bb0b8.c) | `xfrm6_fill_dst` | 用IPv6路由信息填充xfrm\_dst：设置邻居、源地址、设备、pmtu与路由标志等字段。 | 已确认（静态）、重点复核 | — |
 | [0xc06bb190](0xc06bb190.c) | `xfrm6_dst_destroy` | 销毁IPv6 xfrm\_dst：释放inet6\_dev引用，清理metrics、policy与路由缓存并销毁xfrm状态。 | 已确认（静态）、重点复核 | — |
@@ -18023,11 +18023,11 @@
 | [0xc06bb854](0xc06bb854.c) | `xfrm6_extract_input` | 将调用转交给 xfrm6\_extract\_header。 | 已注释 | — |
 | [0xc06bb85c](0xc06bb85c.c) | `xfrm6_transport_finish` | 传输模式xfrm处理完成后调用ip6\_rcv\_finish完成IPv6接收。 | 已确认（静态）、重点复核 | — |
 | [0xc06bb904](0xc06bb904.c) | `xfrm6_local_dontfrag` | 判断IPv6出站报文是否禁止分片：检查skb与路由df标志并返回布尔。 | 已确认（静态）、重点复核 | — |
-| [0xc06bb944](0xc06bb944.c) | `__xfrm6_output_finish` | 通过表中偏移 0x43c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc06bb95a） .text Thumb，入口 ldr r3, \[r2, #0x48\]。核对间接跳转目标及返回寄存器 |
+| [0xc06bb944](0xc06bb944.c) | `__xfrm6_output_finish` | 通过表中偏移 0x43c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc06bb95a） kallsyms \_\_xfrm6\_output\_finish。0xc06bb95a 的 bx r3 前经 0xc06bb956 ldr.w r3, \[r3, #0x43c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06bb95c](0xc06bb95c.c) | `xfrm6_find_1stfragopt` | 将调用转交给 ip6\_find\_1stfragopt。 | 已注释 | — |
 | [0xc06bb964](0xc06bb964.c) | `xfrm6_local_rxpmtu` | 向本地上报路径MTU：调用ipv6\_local\_rxpmtu并传递xfrm相关信息。 | 已确认（静态）、重点复核 | — |
-| [0xc06bb994](0xc06bb994.c) | `__xfrm6_output` | IPv6 xfrm输出核心：检查df与分片需求，必要时ip6\_fragment分片；按结果调用xfrm\_local\_error或xfrm6\_local\_rxpmtu。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc06bba38、0xc06bba28） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
-| [0xc06bbaa4](0xc06bbaa4.c) | `xfrm6_prepare_output` | 为IPv6输出准备xfrm模板：调用xfrm\_inner\_extract\_output提取内层头并计算封装参数。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc06bbad2） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc06bb994](0xc06bb994.c) | `__xfrm6_output` | IPv6 xfrm输出核心：检查df与分片需求，必要时ip6\_fragment分片；按结果调用xfrm\_local\_error或xfrm6\_local\_rxpmtu。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc06bba38、0xc06bba28） kallsyms \_\_xfrm6\_output。0xc06bba38 的 bx r3 前经 0xc06bba36 ldr r3, \[r3, #0x2c\]，目标从运行时内存装载；0xc06bba28 的 bx r3 前经 0xc06bba24 ldr.w r3, \[r3, #0x43c\]，目标从运行时内存装载；各处目标均依赖运行条件，非静态跳转。 |
+| [0xc06bbaa4](0xc06bbaa4.c) | `xfrm6_prepare_output` | 为IPv6输出准备xfrm模板：调用xfrm\_inner\_extract\_output提取内层头并计算封装参数。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc06bbad2） kallsyms xfrm6\_prepare\_output。0xc06bbad2 的 bx r3 前经 0xc06bbad0 ldr r3, \[r3, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06bbad8](0xc06bbad8.c) | `xfrm6_local_error` | 把IPv6本地错误上报给套接字：调用ipv6\_local\_error传xfrm错误信息。 | 已确认（静态）、重点复核 | — |
 | [0xc06bbb18](0xc06bbb18.c) | `xfrm6_extract_output` | 提取IPv6出站头信息：按dontfrag与错误处理调用xfrm6\_extract\_header填充xfrm字段。 | 已确认（静态）、重点复核 | — |
 | [0xc06bbb98](0xc06bbb98.c) | `xfrm6_output_finish` | XFRM IPv6输出收尾：清零必要字段后调用xfrm\_output继续封装与发送。 | 已确认（静态）、重点复核 | — |
@@ -18117,13 +18117,13 @@
 | [0xc06beca4](0xc06beca4.c) | `icmpv6_send` | 经全局icmpv6\_send函数指针发送ICMPv6报文，先确认回调已注册。 | 已确认（静态）、重点复核 | — |
 | [0xc06becc0](0xc06becc0.c) | `inet6_register_icmp_sender` | 注册ICMPv6发送回调：独占写\_icmpv6\_send函数指针。 | 已确认（静态）、重点复核 | — |
 | [0xc06becf0](0xc06becf0.c) | `inet6_unregister_icmp_sender` | 注销ICMPv6发送回调：清空指针并synchronize\_net等待读侧完成。 | 已确认（静态）、重点复核 | — |
-| [0xc06bed28](0xc06bed28.c) | `dst_output` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0xc06bed30） .text Thumb，入口 ldr r3, \[r2, #0x48\]。核对间接跳转目标及返回寄存器 |
+| [0xc06bed28](0xc06bed28.c) | `dst_output` | 通过表中偏移 0x2c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0xc06bed30） kallsyms dst\_output。0xc06bed30 的 bx r3 前经 0xc06bed2e ldr r3, \[r3, #0x2c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06bed34](0xc06bed34.c) | `ip6_find_1stfragopt` | 查找IPv6报文中第一个分片头位置：遍历扩展头累加偏移并返回分片头起点。 | 已确认（静态）、重点复核 | — |
 | [0xc06bed9c](0xc06bed9c.c) | `__ipv6_select_ident` | 生成IPv6分片ID：get\_random\_bytes与siphash\_4u64混合地址密钥，经ip\_idents\_reserve分配并写回ID。 | 已确认（静态）、重点复核 | — |
 | [0xc06bee10](0xc06bee10.c) | `ipv6_proxy_select_ident` | 为代理/转发报文选择IPv6分片ID：用skb\_copy\_bits取地址后调用\_\_ipv6\_select\_ident。 | 已确认（静态）、重点复核 | — |
 | [0xc06bee64](0xc06bee64.c) | `ipv6_select_ident` | 用skb中的源目的地址调用\_\_ipv6\_select\_ident生成IPv6分片ID。 | 已确认（静态）、重点复核 | — |
 | [0xc06bee70](0xc06bee70.c) | `__ip6_local_out` | IPv6本地输出收尾：设置skb协议为IPv6、更新统计与必要字段后进入发送路径。 | 已确认（静态）、重点复核 | — |
-| [0xc06beefc](0xc06beefc.c) | `ip6_local_out` | IPv6本地上层输出入口：调用\_\_ip6\_local\_out并经dst\_output发送。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc06bef1e） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc06beefc](0xc06beefc.c) | `ip6_local_out` | IPv6本地上层输出入口：调用\_\_ip6\_local\_out并经dst\_output发送。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc06bef1e） kallsyms ip6\_local\_out。0xc06bef1e 的 bx r3 前经 0xc06bef1c ldr r3, \[r3, #0x2c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06bef24](0xc06bef24.c) | `ip6_dst_hoplimit` | 取IPv6路由dst的hoplimit：存在dst时读入其hoplimit，否则返回默认值。 | 已确认（静态）、重点复核 | — |
 | [0xc06bef50](0xc06bef50.c) | `inet6_add_protocol` | 注册IPv6 L4协议处理器：独占写inet6\_protos\[protocol\]，冲突返回-EBUSY。 | 已确认（静态）、重点复核 | — |
 | [0xc06bef80](0xc06bef80.c) | `inet6_add_offload` | 注册IPv6 offload处理器：独占写inet6\_offloads\[proto\]。 | 已确认（静态）、重点复核 | — |
@@ -18177,7 +18177,7 @@
 | [0xc06c0d30](0xc06c0d30.c) | `packet_lookup_frame` | 按帧序号定位TPACKET环形缓冲帧：计算块号与帧偏移并调用\_\_packet\_get\_status。 | 已确认（静态）、重点复核 | — |
 | [0xc06c0d60](0xc06c0d60.c) | `__packet_set_status` | 修改TPACKET帧状态：按版本写tp\_status并flush dcache。 | 已确认（静态）、重点复核 | — |
 | [0xc06c0dd4](0xc06c0dd4.c) | `packet_sendmsg_spkt` | 传统SOCK\_PACKET发送：按设备名查dev，分配skb复制数据并填协议，支持cmsg时间戳，最终dev\_queue\_xmit。 | 已确认（静态）、重点复核 | — |
-| [0xc06c1090](0xc06c1090.c) | `packet_ioctl` | AF\_PACKET套接字ioctl：分派SNDBUF/RCVBUF、时间戳、统计、设备绑定、promisc、路由等命令处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc067a832） .text Thumb，入口 movw r3, #0x891c。核对间接跳转目标及返回寄存器 |
+| [0xc06c1090](0xc06c1090.c) | `packet_ioctl` | AF\_PACKET套接字ioctl：分派SNDBUF/RCVBUF、时间戳、统计、设备绑定、promisc、路由等命令处理。 | 已确认（静态）、重点复核 | misidentified 跳转目标未完全恢复（0xc067a832） kallsyms packet\_ioctl。0xc06c1090 尾部先经 0xc06f9f18 的全局槽（指向 inet\_ioctl 0xc067a7cc+1）尾调 inet\_ioctl，警告 0xc067a832 属于 inet\_ioctl 的 bx r3；packet\_ioctl 自身 0xc06c1126 ldr.w pc,\[r5,r3,lsl #2\] 指向 0xc06c112c 的 23 项静态跳转表（目标 0xc06c119e/0xc06c11ac/0xc06c110c/0xc06c1188），无未知间接跳转。 |
 | [0xc06c11dc](0xc06c11dc.c) | `packet_getname_spkt` | SOCK\_PACKET getname：把绑定设备名与协议填入sockaddr\_pkt返回。 | 已确认（静态）、重点复核 | — |
 | [0xc06c1220](0xc06c1220.c) | `packet_getname` | AF\_PACKET getname：填充sockaddr\_ll的协议、接口索引、硬件类型、地址长度与设备MAC。 | 已确认（静态）、重点复核 | — |
 | [0xc06c1280](0xc06c1280.c) | `packet_pick_tx_queue` | 为packet发送选择发送队列：读取skb记录的队列映射，异常时限速告警。 | 已确认（静态）、重点复核 | — |
@@ -18204,7 +18204,7 @@
 | [0xc06c42a8](0xc06c42a8.c) | `packet_rcv_has_room` | 包接收空间检查封装：local\_bh\_disable 后调用 \_\_packet\_rcv\_has\_room，并把结果与套接字压力标志(偏移0x300)同步翻转（结果非2与标志不一致时改写），最后 \_\_local\_bh\_enable\_ip 恢复并返回检查结果。 | 已确认（静态）、重点复核 | — |
 | [0xc06c42f4](0xc06c42f4.c) | `packet_recvmsg` | 用户态读取 AF\_PACKET 数据包：校验 recvmsg 标志，MSG\_ERRQUEUE 走 sock\_recv\_errqueue；skb\_recv\_datagram 从队列取包，按需调用 packet\_rcv\_has\_room 刷新压力状态，拷贝 sockaddr\_ll（含 vnet 头信息）、载荷与时间戳，用户缓冲不足时置 MSG\_TRUNC，最后 skb\_free\_datagram。 | 已确认（静态）、重点复核 | — |
 | [0xc06c451c](0xc06c451c.c) | `fanout_demux_rollover` | fanout 组成员重选(rollover)：若当前成员有空间且哈希桶统计正常则保留，哈希冲突过多时用 prandom\_u32 更换哈希槽；否则从给定起点循环探测其他成员，跳过原成员，选中有空间的(packet\_rcv\_has\_room==2)成员并更新 rollover 计数/指针，返回新成员索引。 | 已确认（静态）、重点复核 | — |
-| [0xc06c4654](0xc06c4654.c) | `packet_rcv_fanout` | fanout 组接收分发：组存在时按需 ip\_check\_defrag 重组，按 fanout 模式选择成员(轮询/负载均衡/rollover/随机/prandom/按 cpu/按端口/skbed 过滤函数取模)，再调用成员 prot\_hook 的接收函数处理；组为空或重组失败时释放 skb。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc06c472e） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc06c4654](0xc06c4654.c) | `packet_rcv_fanout` | fanout 组接收分发：组存在时按需 ip\_check\_defrag 重组，按 fanout 模式选择成员(轮询/负载均衡/rollover/随机/prandom/按 cpu/按端口/skbed 过滤函数取模)，再调用成员 prot\_hook 的接收函数处理；组为空或重组失败时释放 skb。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc06c472e） kallsyms packet\_rcv\_fanout。0xc06c472e 的 bx ip 前经 0xc06c4722 ldr.w r4, \[r4, #0x344\]；0xc06c4726 mov ip, r4，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06c4780](0xc06c4780.c) | `packet_poll` | AF\_PACKET 套接字的 poll：先 datagram\_poll 取基础事件，RX ring 有可读帧时追加 EPOLLIN\|EPOLLRDNORM，TX ring 有可写帧时追加 0x104 事件，并用 \_\_packet\_rcv\_has\_room 更新压力标志；环状态访问在 local\_bh\_disable 保护下进行。 | 已确认（静态）、重点复核 | — |
 | [0xc06c4858](0xc06c4858.c) | `pfkey_reserved` | 直接返回常量 0xffffffa1。 | 已注释 | — |
 | [0xc06c4860](0xc06c4860.c) | `check_reqid` | 检查 reqid。 | 已注释 | — |
@@ -18267,7 +18267,7 @@
 | [0xc06c8160](0xc06c8160.c) | `wireless_nlevent_process` | 无线事件处理工作项：获取 rtnl\_lock 后调用 wireless\_nlevent\_flush 把排队的无线 netlink 事件发出，然后解锁返回，保证事件发送在 RTNL 保护下进行。 | 已确认（静态）、重点复核 | — |
 | [0xc06c8174](0xc06c8174.c) | `wireless_send_event` | 发送无线扩展事件(netlink)：校验事件号在 0x8b00-0x8bff/0x8c00-0x8c09 范围并按事件表取数据长度与是否固定长度，非法事件用 netdev\_err 打印 Invalid/Unknown Wireless Event；分配 skb 后用 \_\_nlmsg\_put 建 nlmsghdr、nla\_put 填设备名与事件数据，长度不符时打印 too big/too small 告警，最后入队到 per-net 事件链表并 queue\_work\_on 调度发送。 | 已确认（静态）、重点复核 | — |
 | [0xc06c83d0](0xc06c83d0.c) | `ioctl_standard_call` | 处理标准无线扩展 ioctl：按命令号(0x8b00-0x8b36)查 iw\_handler 描述表，对无固定结构命令直接调用 handler(param\_5)；否则按表项 size 用 \_\_kmalloc 分配缓冲并由 arm\_copy\_from\_user 拷入用户参数，调用 handler 后在需回写时 arm\_copy\_to\_user 拷回；若命令带事件标志且 handler 返回成功或-EOPNOTSUPP，则调 wireless\_send\_event 广播事件；未知命令返回-EOPNOTSUPP。 | 已确认（静态）、重点复核 | — |
-| [0xc06c86ec](0xc06c86ec.c) | `get_wireless_stats` | 获取无线设备的 iw\_statistics：检查 netdev 的 wireless\_handlers 与 get\_stats 回调存在后跳转调用该回调，返回其统计指针；无无线处理或回调时返回NULL。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc06c8700） .text Thumb，入口 ldr.w r3, \[r0, #0x1cc\]。核对间接跳转目标及返回寄存器 |
+| [0xc06c86ec](0xc06c86ec.c) | `get_wireless_stats` | 获取无线设备的 iw\_statistics：检查 netdev 的 wireless\_handlers 与 get\_stats 回调存在后跳转调用该回调，返回其统计指针；无无线处理或回调时返回NULL。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc06c8700） kallsyms get\_wireless\_stats。0xc06c8700 的 bx r3 前经 0xc06c86fc ldr r3, \[r3, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06c8708](0xc06c8708.c) | `call_commit_handler` | 直接返回常量 0。 | 已注释 | — |
 | [0xc06c870c](0xc06c870c.c) | `wext_handle_ioctl` | 无线扩展 ioctl 入口：先按命令位(需写权限的命令)检查 capable(CAP\_NET\_ADMIN)，调 dev\_load 按需加载驱动；rtnl\_lock 下用 \_\_dev\_get\_by\_name 取 netdev，对 SIOCGIWNAME 或命令落在设备 iw\_handler 表范围时用 ioctl\_standard\_call 分派，否则走私有 handler(dev-&gt;netdev\_ops-&gt;ndo\_do\_ioctl)，未找到设备返回-ENODEV；成功且需回写时用 arm\_copy\_to\_user 拷回 0x20 字节 ifreq，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0xc06c8848](0xc06c8848.c) | `seq_open_wireless` | 将调用转交给 seq\_open\_net。 | 已注释 | — |
@@ -18294,14 +18294,14 @@
 | [0xc06c8dec](0xc06c8dec.c) | `klist_node_attached` | 返回表达式 \*param\_1 != 0 的值。 | 已注释 | — |
 | [0xc06c8df8](0xc06c8df8.c) | `klist_iter_init` | 初始化 klist 迭代器：记录所属 klist 头指针，当前节点置NULL。 | 已确认（静态）、重点复核 | — |
 | [0xc06c8e00](0xc06c8e00.c) | `klist_dec_and_del` | klist 节点引用计数递减并在归零时删除：原子递减 kref(+0xc)，未归零返回0；归零时检查 kref 状态(异常告警)后把节点从链表摘除，遍历全局 klist\_remove\_waiters 唤醒等待该节点的 klist\_remove 调用者，清 \*param\_1 返回1。 | 已确认（静态）、重点复核 | — |
-| [0xc06c8ea8](0xc06c8ea8.c) | `klist_put` | 释放 klist 节点引用：need\_put 且节点未标记删除时先置删除标志(告警检查)，调用 klist\_dec\_and\_del 递减引用；若引用归零且节点有 release 回调则调用它释放节点对象。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc06c8eda） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc06c8ea8](0xc06c8ea8.c) | `klist_put` | 释放 klist 节点引用：need\_put 且节点未标记删除时先置删除标志(告警检查)，调用 klist\_dec\_and\_del 递减引用；若引用归零且节点有 release 回调则调用它释放节点对象。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc06c8eda） kallsyms klist\_put。0xc06c8eda 的 bx r3 前经 0xc06c8eb2 ldr r5, \[r3, #0xc\]；0xc06c8ed4 mov r3, r5，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06c8eec](0xc06c8eec.c) | `klist_del` | 将调用转交给 klist\_put。 | 已注释 | — |
 | [0xc06c8ef0](0xc06c8ef0.c) | `klist_iter_exit` | 结束 klist 迭代：若迭代器当前持有节点则调用 klist\_put(node, 0) 释放引用，并把当前节点清空为NULL。 | 已确认（静态）、重点复核 | — |
 | [0xc06c8f04](0xc06c8f04.c) | `klist_iter_init_node` | 从指定节点初始化 klist 迭代器：保存列表头、当前节点清空；若给定节点非空则对其 kref 做“非零才递增”的原子引用获取，成功才把该节点设为当前节点。 | 已确认（静态）、重点复核 | — |
 | [0xc06c8f38](0xc06c8f38.c) | `klist_prev` | klist 反向迭代取前一个节点：无当前节点时取链表尾节点，否则取当前节点前驱并调用 klist\_dec\_and\_del 释放旧节点引用；跳过带删除标记(最低位)的节点，对新节点递增 kref，必要时调用节点的 release 回调释放旧节点，返回新节点或NULL。 | 已确认（静态）、重点复核 | — |
 | [0xc06c8fe4](0xc06c8fe4.c) | `klist_next` | klist 正向迭代取下一个节点：无当前节点时取链表首节点，否则取当前节点后继并调用 klist\_dec\_and\_del 释放旧节点引用；跳过带删除标记的节点，对新节点取 kref 引用，必要时调用旧节点的 release 回调，返回新节点或NULL。 | 已确认（静态）、重点复核 | — |
 | [0xc06c9090](0xc06c9090.c) | `klist_remove` | 从 klist 中移除节点并同步等待完成：在栈上注册 klist\_remove 等待项挂入全局等待链表，调用 klist\_put(node,1) 标记删除并递减引用，然后循环 schedule() 直到被 klist\_dec\_and\_del 唤醒(标志置1)，最后清除等待标志返回。 | 已确认（静态）、重点复核 | — |
-| [0xc06c90f8](0xc06c90f8.c) | `klist_node_init` | 初始化单个 klist 节点：节点 next/prev 指向自身、kref 置1、记录所属 klist 头；若 klist 头注册了 get 回调则调用它以获取对所属对象的引用，klist 头带删除标记时告警。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc06c9118） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc06c90f8](0xc06c90f8.c) | `klist_node_init` | 初始化单个 klist 节点：节点 next/prev 指向自身、kref 置1、记录所属 klist 头；若 klist 头注册了 get 回调则调用它以获取对所属对象的引用，klist 头带删除标记时告警。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc06c9118） kallsyms klist\_node\_init。0xc06c9118 的 bx r3 前经 0xc06c910e ldr r3, \[r5, #8\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc06c912c](0xc06c912c.c) | `klist_add_head` | 把节点插入 klist 头部：先 klist\_node\_init 初始化节点，再把节点链接到链表头之后、原首节点之前，更新哨兵与相邻节点的双向指针。 | 已确认（静态）、重点复核 | — |
 | [0xc06c9148](0xc06c9148.c) | `klist_add_tail` | 把节点插入 klist 尾部：klist\_node\_init 初始化后，把节点放到链表哨兵之前、原尾节点之后，更新尾节点与哨兵的链接。 | 已确认（静态）、重点复核 | — |
 | [0xc06c9164](0xc06c9164.c) | `klist_add_behind` | 在指定 klist 节点之后插入新节点：从目标节点指针低位的 klist 头标记还原所属 klist 头做初始化，再把新节点插到目标节点与其后继之间。 | 已确认（静态）、重点复核 | — |
@@ -18527,8 +18527,8 @@
 | [0xc07deff0](0xc07deff0.c) | `default_rootfs` | 创建默认根文件系统(default\_rootfs)：sys\_mkdir 创建 /dev(0755)，sys\_mknod 创建字符设备 /dev/console(设备号5:1，权限0600)，sys\_mkdir 创建 /root(0700)；任一步失败打印错误信息并返回负错误码，全部成功返回0。 | 已确认（静态）、重点复核 | — |
 | [0xc07df046](0xc07df046.c) | `lpj_setup` | 解析启动参数 lpj：用 simple\_strtoul 解析每 jiffies 的 BogoMIPS 循环数，保存到全局 \_DAT\_c0836034(loops\_per\_jiffy 预设值)，返回1。 | 已确认（静态）、重点复核 | — |
 | [0xc07df060](0xc07df060.c) | `vfp_init` | 探测浮点硬件能力并注册 CPU 热插拔与线程状态通知。 | 已确认（静态）、重点复核 | — |
-| [0xc07df1d0](0xc07df1d0.c) | `vfp_testing_entry` | 从 0xc07df1d8 取 0xc0836044 并把该地址写入自身，然后跳回 r9。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc07df1d4） .text Thumb，入口 ldr r0, \[pc, #4\]。核对间接跳转目标及返回寄存器 |
-| [0xc07df1e0](0xc07df1e0.c) | `init_IRQ` | 初始化 IRQ。 | 已注释 | unresolved 跳转目标未完全恢复（0xc07df1ec） .text Thumb，入口 movw r3, #0x60ac。核对间接跳转目标及返回寄存器 |
+| [0xc07df1d0](0xc07df1d0.c) | `vfp_testing_entry` | 从 0xc07df1d8 取 0xc0836044 并把该地址写入自身，然后跳回 r9。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc07df1d4） kallsyms vfp\_testing\_entry。0xc07df1d0 ldr r0,\[pc,#4\] 从 0xc07df1d8 取 0xc0836044；0xc07df1d2 str r0,\[r0\]；0xc07df1d4 mov pc,sb 返回平台寄存器 sb(r9) 指定的续体；目标依赖运行平台寄存器，属运行条件分支。 |
+| [0xc07df1e0](0xc07df1e0.c) | `init_IRQ` | 初始化 IRQ。 | 已注释 | conditional 跳转目标未完全恢复（0xc07df1ec） kallsyms init\_IRQ。0xc07df1ec 的 bx r3 前经 0xc07df1ea ldr r3, \[r3, #0x50\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc07df1ee](0xc07df1ee.c) | `set_handle_irq` | 设置 handle\_irq。 | 已注释 | — |
 | [0xc07df1fe](0xc07df1fe.c) | `gate_vma_init` | 初始化 gate\_vma(门页虚拟内存区)：把全局 vma 模板标志位 \_DAT\_c0836214 按位或 0x180(VM\_READ\|VM\_EXEC 类标志)后写入 DAT\_c0804cf4，返回0；该 VMA 供异常返回时访问内核页。 | 已确认（静态）、重点复核 | — |
 | [0xc07df21a](0xc07df21a.c) | `ptrace_break_init` | 初始化 ptrace 断点支持：向 ARM undef 指令异常钩子表注册三个处理钩子(register\_undef\_hook 三次，分别覆盖不同编码的 BKPT/断点指令)，返回0。 | 已确认（静态）、重点复核 | — |
@@ -18542,9 +18542,9 @@
 | [0xc07df352](0xc07df352.c) | `arm_add_memory` | 校验并登记一块物理内存(arm\_add\_memory)：把起始地址向上按页(4KB)对齐，计算结束地址并检查 64 位范围合法性(不溢出、起始在4GB以内、结束&gt;=起始)，非法时 printk 对应错误(如内存范围超出/初始地址太高)并返回 -EINVAL(-22)；若被截断打印告警；长度页对齐非0则 memblock\_add(对齐起始, 页对齐长度) 并返回0，否则返回 -EINVAL。 | 已确认（静态）、重点复核 | — |
 | [0xc07df46a](0xc07df46a.c) | `early_mem` | 解析 mem= 启动参数(early\_mem)：首次调用时先 memblock\_remove 清空现有 DRAM 范围，再记标志；用 memparse 解析大小，若后跟 '@' 解析自定义起始地址，否则起始地址取0；调用 arm\_add\_memory 登记这段保留/可用内存，返回0。 | 已确认（静态）、重点复核 | — |
 | [0xc07df4d4](0xc07df4d4.c) | `hyp_mode_check` | 虚拟化模式检测(hyp\_mode\_check)：刷新缓存行后读取机器状态/ID 寄存器值 DAT\_c0804ff4，检查是否处于非安全 Hyp 模式(值低5位为0x1a)或 NS 位：分别 printk 输出对应提示(如在 Hyp 模式下引导、非安全模式提示)或安全模式提示，返回。 | 已确认（静态）、重点复核 | — |
-| [0xc07df540](0xc07df540.c) | `setup_arch` | ARM 内核启动架构初始化主流程(setup\_arch)：读 CP15 主 ID 并 lookup\_processor\_type 查找处理器描述(找不到 printk 后死循环)，保存处理器回调；根据架构设置 cache 类型与内存策略；初始化 early fixmap/ioremap、early\_paging、解析早期启动参数；设置 DMA zone、校验 memblock、建立页表映射、初始化内存管理与页表；分配并填充 meminfo 结构、请求 RAM 资源、初始化 CPU(cpu\_init)；最后调用处理器描述中的 init 回调(间接跳转)。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc07dfbac） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc07df540](0xc07df540.c) | `setup_arch` | ARM 内核启动架构初始化主流程(setup\_arch)：读 CP15 主 ID 并 lookup\_processor\_type 查找处理器描述(找不到 printk 后死循环)，保存处理器回调；根据架构设置 cache 类型与内存策略；初始化 early fixmap/ioremap、early\_paging、解析早期启动参数；设置 DMA zone、校验 memblock、建立页表映射、初始化内存管理与页表；分配并填充 meminfo 结构、请求 RAM 资源、初始化 CPU(cpu\_init)；最后调用处理器描述中的 init 回调(间接跳转)。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc07dfbac） kallsyms setup\_arch。0xc07dfbac 的 bx r0 前经 0xc07dfb86 ldr r0, \[r4, #0x4c\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc07dfbd4](0xc07dfbd4.c) | `register_persistent_clock` | 注册 persistent\_clock。 | 已注释 | — |
-| [0xc07dfc0a](0xc07dfc0a.c) | `time_init` | 平台时钟初始化(time\_init)：若板级 machine\_desc(DAT\_c07f60ac) 的 +0x54 处注册了 timer 初始化回调则直接调用它(通常用于注册定时器中断)，否则直接返回。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0xc07dfc18） .text Thumb，入口 movw r3, #0x60ac。核对间接跳转目标及返回寄存器 |
+| [0xc07dfc0a](0xc07dfc0a.c) | `time_init` | 平台时钟初始化(time\_init)：若板级 machine\_desc(DAT\_c07f60ac) 的 +0x54 处注册了 timer 初始化回调则直接调用它(通常用于注册定时器中断)，否则直接返回。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0xc07dfc18） kallsyms time\_init。0xc07dfc18 的 bx r3 前经 0xc07dfc14 ldr r3, \[r3, #0x54\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc07dfc1c](0xc07dfc1c.c) | `early_trap_init` | 早期异常向量与 kuser 辅助页初始化(early\_trap\_init)：将向量页 0x1000 字节用未定义指令 0xe7fddef1 填满，然后用 mmiocpy 拷贝 0x20 字节异常向量代码、0x2ac 字节 kuser helper 代码与 0xa0 字节 \_\_kuser\_cmpxchg64 到偏移 0xf60，并复制 0xfe0 偏移处字；最后 v7\_coherent\_user\_range 使向量页指令缓存对用户一致。 | 已确认（静态）、重点复核 | — |
 | [0xc07dfca4](0xc07dfca4.c) | `trap_init` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xc07dfca8](0xc07dfca8.c) | `parse_tag_core` | 解析 tag\_core。 | 已注释 | — |
@@ -18558,7 +18558,7 @@
 | [0xc07dff00](0xc07dff00.c) | `__kuser_memory_barrier` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xc07dff20](0xc07dff20.c) | `__kuser_cmpxchg` | 用户态 32 位原子比较交换(\_\_kuser\_cmpxchg)：循环比较 \*param\_3 与 param\_1(期望值)，相等时检查独占访问 hasExclusiveAccess(\*param\_3) 并写入 param\_2(新值)；成功返回0，否则返回 -1 供用户态重试。 | 已确认（静态）、重点复核 | — |
 | [0xc07dff40](0xc07dff40.c) | `__kuser_get_tls` | 直接返回常量 0。 | 已注释 | — |
-| [0xc07dff60](0xc07dff60.c) | `check_bugs` | 检查 bugs。 | 已注释 | unresolved 跳转目标未完全恢复（0xc07dff76） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0xc07dff60](0xc07dff60.c) | `check_bugs` | 检查 bugs。 | 已注释 | conditional 跳转目标未完全恢复（0xc07dff76） kallsyms check\_bugs。0xc07dff76 的 bx r3 前经 0xc07dff6e ldr r3, \[r3, #0xc\]，目标从运行时内存装载，依赖运行条件，非静态跳转。 |
 | [0xc07dff7a](0xc07dff7a.c) | `arch_timer_arch_init` | 注册架构定时器作为内核延时(udelay)时钟源：arch\_timer\_get\_rate 读取计数频率，为0返回 -ENODEV(-6=0xfffffffa)；否则把读计数器函数指针 0xc0410fe5 与频率写入全局延时源结构(\_DAT\_c08361e8/\_DAT\_c08361ec) 并 register\_current\_timer\_delay 注册，返回0。 | 已确认（静态）、重点复核 | — |
 | [0xc07dffac](0xc07dffac.c) | `find_section` | 查找 section。 | 已注释 | — |
 | [0xc07e0012](0xc07e0012.c) | `find_symbol` | 查找 symbol。 | 已注释 | — |

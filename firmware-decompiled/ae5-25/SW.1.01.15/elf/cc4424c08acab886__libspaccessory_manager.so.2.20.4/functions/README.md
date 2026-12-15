@@ -39,8 +39,8 @@
 | [0x10fb0](0x10fb0.c) | `FUN_00010fb0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10fe4](0x10fe4.c) | `_FINI_0` | ELF 退出清理，0x22078 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x10f54 调用 \_\_cxa\_finalize，再调用 0x10f84 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x11024](0x11024.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x11028](0x11028.c) | `spaccessorymanager::SPAccessoryManagerImpl::getDeviceCount` | 实现 getDeviceCount：检查条件或比较数据并返回判断结果；调用 spaccessorymanager::SPAccessoryManagerImpl::getDeviceCount，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001102e） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
-| [0x11030](0x11030.c) | `spaccessorymanager::SPAccessoryManagerImpl::getFeature` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00011036） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x11028](0x11028.c) | `spaccessorymanager::SPAccessoryManagerImpl::getDeviceCount` | 实现 getDeviceCount：检查条件或比较数据并返回判断结果；调用 spaccessorymanager::SPAccessoryManagerImpl::getDeviceCount，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001102e） 按原厂 ELF（Thumb）反汇编至警告点：0x1102e: 0x102c ldr r3, \[r3\]；0x102e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x11030](0x11030.c) | `spaccessorymanager::SPAccessoryManagerImpl::getFeature` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00011036） 按原厂 ELF（Thumb）反汇编至警告点：0x11036: 0x1034 ldr r3, \[r3, #4\]；0x1036 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x11038](0x11038.c) | `spaccessorymanager::SPAccessoryManager::ReleaseInstance` | 实现 ReleaseInstance：中止执行流程或报告断言失败；调用 spaccessorymanager::SPAccessoryManager::ReleaseInstance、\_\_dynamic\_cast、\_\_android\_log\_print、\_\_assert\_fail，使用字符串 "instance"，并访问全局量 DAT\_0001134f，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x110f8](0x110f8.c) | `android::sp<android::ProcessState>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x11112](0x11112.c) | `android::sp<accessory::AccessoryManagerItf>::~sp` | 析构 sp 对象。 | 已注释 | — |

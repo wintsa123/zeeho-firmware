@@ -7918,8 +7918,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0003ed88）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r0, r1, r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x3ed88: 0x2ed7c ldr r7, [r3, #4]；0x2ed80 mov ip, r7；0x2ed88 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::BtPhoneCallStatus::BTConnectionCbk、__android_log_print、abort、BTPhone_destroy、BTPhone_create；使用字符串 \"[%s %s:%d] AssertNotNull is not successfully.…\"；根据条件分支处理"
     },
@@ -8000,8 +8000,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0003f2ec）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r0, r1, r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x3f2ec: 0x2f2e0 ldr r4, [r3, #0x24]；0x2f2e4 mov ip, r4；0x2f2ec bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::BtPhoneCallStatus::BTPhoneDataCbk、__android_log_print、BTPhone_updateCievCallStatusChange、BTPhone_updateCievCallSetupStatusChange、BTPhone_updateCievCallHeldStatusChange；使用字符串 \"error %s event:%d addr is null \"；并访问全局量 LAB_0003f2d0"
     },
@@ -8158,8 +8158,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0003f926）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x3f926: 0x2f91c ldr r7, [r3]；0x2f920 mov ip, r7；0x2f926 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::BtPhoneCallStatus::BTServiceCbk、BTPhone_init、BTPhone_deinit；根据条件分支处理；读写参数对象字段"
     },
@@ -8943,8 +8943,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00041ab4）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x41ab4: 0x31aa8 ldr r4, [r3]；0x31aac mov ip, r4；0x31ab4 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::BtRemoveBond::BTServiceCbk、FUN_00041960、memcmp、__android_log_print、abort；使用字符串 \"delDeviceAddress\"；并访问全局量 DAT_0006ba70"
     },
@@ -9001,8 +9001,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00041da2）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x41da2: 0x31d96 ldr r7, [r3, #4]；0x31d9a mov ip, r7；0x31da2 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::BtRemoveBond::BTConnectionCbk、FUN_00041960、ProfileConnectManager::getInstance、ProfileConnectManager::isNoneProfileConnected、__android_log_print；使用字符串 \"[%s %s:%d] AssertNotNull is not successfully.…\"；并访问全局量 LAB_00041d88"
     },
@@ -9017,8 +9017,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00041e6a）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x41e6a: 0x31e5e ldr r7, [r3, #0x1c]；0x31e62 mov ip, r7；0x31e6a bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::BtRemoveBond::BTRfcommCbk、FUN_00041960、ProfileConnectManager::getInstance、ProfileConnectManager::isNoneProfileConnected、__android_log_print；使用字符串 \"[%s %s:%d] AssertNotNull is not successfully.…\"；并访问全局量 LAB_00041e50"
     },
@@ -9091,8 +9091,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000423e4）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x423e4: 0x323d8 ldr r7, [r3]；0x323dc mov ip, r7；0x323e4 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::BtDenyListEventHadnlder::BTServiceCbk、FUN_00042020、__android_log_print、abort、BlueTooth::AddTimer；使用字符串 \"BtDenyListEventHadnlder\"；根据条件分支处理"
     },
@@ -9293,8 +9293,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00042fd2）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x42fd2: 0x32fc6 ldr r7, [r3]；0x32fca mov ip, r7；0x32fd2 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::BtScanTimeout::BTServiceCbk、BlueTooth::DeleteTimer、BlueTooth::AddTimer、__android_log_print、abort；使用字符串 \"[%s %s:%d] AssertNotNull is not successfully.…\"；并访问全局量 DAT_0006ba7c"
     },
@@ -9476,8 +9476,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00043f7c）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x43f7c: 0x33f6c ldr r4, [r3]；0x33f70 mov ip, r4；0x33f7c bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::AutoConnectDevice::BTServiceCbk、btSrv_startAutoConnection、memcmp；操作全局量 DAT_0006ba80、DAT_0006ba84；根据条件分支处理"
     },
@@ -9514,8 +9514,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00044248）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x44248: 0x3423c ldr r4, [r3, #4]；0x34240 mov ip, r4；0x34248 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::AutoConnectDevice::BTConnectionCbk、memcmp、_M_realloc_insert<spbt::_BTAddr_const&>、isDeviceConnectNumberFull、connectFisrtDevice；使用字符串 \"No next device profile to auto connect.So sto…\"；并访问全局量 LAB_00044206"
     },
@@ -10104,8 +10104,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000460be）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r0, r1, r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x460be: 0x360b6 ldr r3, [r3, #0x2c]；0x360be bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。"
     },
     {
       "address": "0x460f0",
@@ -10563,8 +10563,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00047710）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r0, r1, r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x47710: 0x37704 ldr r7, [r3]；0x37708 mov ip, r7；0x37710 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::BlueToothCallBackHandle::BTServiceCbk、__android_log_print、abort、BTServiceCbkHandle；使用字符串 \"BlueToothCallBackHandle\"；根据条件分支处理"
     },
@@ -10631,8 +10631,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00047924）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x47924: 0x37918 ldr r4, [r3, #0x10]；0x3791c mov ip, r4；0x37924 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::BTUTF8CharCheck::BTAudioCbk、__android_log_print、abort、changeUTF8CharEndToValid；使用字符串 \"BtUtf8CharCheck\"；并访问全局量 LAB_000478c8"
     },
@@ -13643,8 +13643,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0004db00）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x4db00: 0x3daf4 ldr r4, [r2, #8]；0x3daf8 mov ip, r4；0x3db00 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::BlueToothRfcommDataReceiver::processRfcommConnect、__dynamic_cast、__android_log_print；使用字符串 \"[%s,%d] param err,data process fail \"；并访问全局量 LAB_0004daca"
     },
@@ -13659,8 +13659,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0004db94）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器",
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x4db94: 0x3db88 ldr r4, [r2, #8]；0x3db8c mov ip, r4；0x3db94 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::BlueToothRfcommDataReceiver::processRfcommDisconnect、__dynamic_cast、__android_log_print；使用字符串 \"[%s,%d] param err,data process fail \"；并访问全局量 LAB_0004db5e"
     },
@@ -13755,8 +13755,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0004dd04）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #4]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "按原厂 ELF（Thumb）反汇编至警告点：0x4dd04: 0x3dd00 ldr.w r3, [r3, #0x2a0]；0x3dd04 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。"
     },
     {
       "address": "0x4dd06",

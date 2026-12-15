@@ -95,7 +95,7 @@
 | [0x162a0](0x162a0.c) | `network::VendorSpecificConfig::toString[abi:cxx11]` | 实现 toString\[abi:cxx11\]：处理相关业务逻辑；调用 network::VendorSpecificConfig::toString\_abi\_cxx11\_、std::\_\_cxx11::string::\_S\_copy\_chars、sprintf、std::\_\_cxx11::string::append，使用字符串 "%02X"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x163d0](0x163d0.c) | `network::WMSItemCommon::type` | 直接返回常量 2。 | 已注释 | — |
 | [0x163d4](0x163d4.c) | `network::WMSItemConfig::type` | 直接返回常量 3。 | 已注释 | — |
-| [0x163d8](0x163d8.c) | `network::WMSItemCommon::serialization` | 实现 serialization：处理相关业务逻辑；调用 network::WMSItemCommon::serialization，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00016434） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x163d8](0x163d8.c) | `network::WMSItemCommon::serialization` | 实现 serialization：处理相关业务逻辑；调用 network::WMSItemCommon::serialization，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00016434） 按原厂 ELF（Thumb）反汇编至警告点：0x16434: 0x6432 ldr r3, \[r3, #0x1c\]；0x6434 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16436](0x16436.c) | `network::WMSItemConfig::serialization` | 实现 serialization：处理相关业务逻辑；调用 network::WMSItemConfig::serialization，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1657c](0x1657c.c) | `network::WMSItemCommon::deserialization` | 实现 deserialization：处理相关业务逻辑；调用 network::WMSItemCommon::deserialization，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1665c](0x1665c.c) | `accessory::ServiceItem::~ServiceItem` | 析构 ServiceItem 对象。 | 已注释 | — |
@@ -122,8 +122,8 @@
 | [0x16c0c](0x16c0c.c) | `network::WMSItemCommon::~WMSItemCommon` | 析构 WMSItemCommon 对象。 | 已注释 | — |
 | [0x16c14](0x16c14.c) | `network::WMSNotifyCommon::type` | 直接返回常量 2。 | 已注释 | — |
 | [0x16c18](0x16c18.c) | `network::WMSNotifyP2pDevice::type` | 直接返回常量 3。 | 已注释 | — |
-| [0x16c1c](0x16c1c.c) | `network::WMSNotifyCommon::serialization` | 实现 serialization：处理相关业务逻辑；调用 network::WMSNotifyCommon::serialization，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00016c6c） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x16c6e](0x16c6e.c) | `network::WMSNotifyP2pDevice::serialization` | 实现 serialization：处理相关业务逻辑；调用 network::WMSNotifyP2pDevice::serialization，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00016cf8） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x16c1c](0x16c1c.c) | `network::WMSNotifyCommon::serialization` | 实现 serialization：处理相关业务逻辑；调用 network::WMSNotifyCommon::serialization，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00016c6c） 按原厂 ELF（Thumb）反汇编至警告点：0x16c6c: 0x6c6a ldr r3, \[r3, #0x1c\]；0x6c6c bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x16c6e](0x16c6e.c) | `network::WMSNotifyP2pDevice::serialization` | 实现 serialization：处理相关业务逻辑；调用 network::WMSNotifyP2pDevice::serialization，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00016cf8） 按原厂 ELF（Thumb）反汇编至警告点：0x16cf8: 0x6cf6 ldr r3, \[r3, #0xc\]；0x6cf8 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16cfa](0x16cfa.c) | `network::WMSNotifyCommon::deserialization` | 实现 deserialization：处理相关业务逻辑；调用 network::WMSNotifyCommon::deserialization、std::\_\_cxx11::string::assign，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x16d72](0x16d72.c) | `network::WMSNotifyP2pDevice::deserialization` | 实现 deserialization：处理相关业务逻辑；调用 network::WMSNotifyP2pDevice::deserialization、std::\_\_cxx11::string::assign，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x16e88](0x16e88.c) | `accessory::ServiceNotify::~ServiceNotify` | 析构 ServiceNotify 对象。 | 已注释 | — |
@@ -225,7 +225,7 @@
 | [0x17f68](0x17f68.c) | `network::WMServiceNotifyFactory::~WMServiceNotifyFactory` | 析构 WMServiceNotifyFactory 对象。 | 已注释 | — |
 | [0x17f78](0x17f78.c) | `network::WMServiceNotifyFactory::~WMServiceNotifyFactory` | 析构 WMServiceNotifyFactory 对象。 | 已注释 | — |
 | [0x17f80](0x17f80.c) | `network::WMSReplyCommon::type` | 直接返回常量 2。 | 已注释 | — |
-| [0x17f84](0x17f84.c) | `network::WMSReplyCommon::serialization` | 实现 serialization：处理相关业务逻辑；调用 network::WMSReplyCommon::serialization，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00017fc0） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x17f84](0x17f84.c) | `network::WMSReplyCommon::serialization` | 实现 serialization：处理相关业务逻辑；调用 network::WMSReplyCommon::serialization，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00017fc0） 按原厂 ELF（Thumb）反汇编至警告点：0x17fc0: 0x7fbe ldr r3, \[r3, #0x1c\]；0x7fc0 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x17fc2](0x17fc2.c) | `network::WMSReplyCommon::deserialization` | 实现 deserialization：处理相关业务逻辑；调用 network::WMSReplyCommon::deserialization，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x18084](0x18084.c) | `network::WMSReplyCommon::~WMSReplyCommon` | 析构 WMSReplyCommon 对象。 | 已注释 | — |
 | [0x1808c](0x1808c.c) | `network::WMSReplyCommon::~WMSReplyCommon` | 析构 WMSReplyCommon 对象。 | 已注释 | — |

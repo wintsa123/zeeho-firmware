@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 167 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 167 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 2 · 剩余疑点 0
 
 建议从 0x12518 → 0x12534 → 0x1269c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -180,6 +180,6 @@
 | [0x17eec](0x17eec.c) | `FUN_00017eec` | 内部函数：作为内部辅助例程执行数据处理；调用 gcoHAL\_GetHardwareType、gcoHAL\_SetHardwareType、\_FlushPendingPrimitives、gco2D\_Flush、gco2D\_Commit，操作全局量 LAB\_00017f2a，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x17f88](0x17f88.c) | `FUN_00017f88` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gcoHAL\_GetHardwareType、gcoHAL\_SetHardwareType、gcoHAL\_QueryChipIdentity、gcoOS\_GetBaseAddress、memset，使用字符串 "Failed to get the configuration file. "，并访问全局量 LAB\_00018074，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x181c4](0x181c4.c) | `FUN_000181c4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dfb\_core\_is\_master、gcoHAL\_GetHardwareType、gcoHAL\_SetHardwareType、gcoOS\_Construct、gcoHAL\_Construct，操作全局量 LAB\_00018202、DAT\_0002a384，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x18600](0x18600.c) | `FUN_00018600` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00018638，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00018630） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
-| [0x18878](0x18878.c) | `FUN_00018878` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000188c0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000188b8） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
+| [0x18600](0x18600.c) | `FUN_00018600` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00018638，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x00018630） 按原厂 ELF（Thumb）由 0x18626 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x18638+k\*0x10（k=0..31，首 0x18638、末 0x18828）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
+| [0x18878](0x18878.c) | `FUN_00018878` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000188c0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x000188b8） 按原厂 ELF（Thumb）由 0x188ae 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x188c0+k\*0x10（k=0..31，首 0x188c0、末 0x18ab0）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0x18b34](0x18b34.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

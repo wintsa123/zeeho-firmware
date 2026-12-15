@@ -55,9 +55,9 @@
 | [0x12100](0x12100.c) | `spchannel::SPChannelManagerImpl::RegisterCallback` | 直接返回常量 0。 | 已注释 | — |
 | [0x12104](0x12104.c) | `spchannel::SPChannelManagerImpl::UnregisterCallback` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x12106](0x12106.c) | `spchannel::SPChannelManagerImpl::UnregisterCallback` | 原样返回传入的 this。 | 已注释 | — |
-| [0x12108](0x12108.c) | `spchannel::SPChannelImpl::read` | 实现 read：查询、读取或获取所需数据；调用 spchannel::SPChannelImpl::read，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001210e） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
-| [0x12110](0x12110.c) | `spchannel::SPChannelImpl::write` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00012116） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
-| [0x12118](0x12118.c) | `spchannel::SPChannelImpl::getChannelId` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001211e） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x12108](0x12108.c) | `spchannel::SPChannelImpl::read` | 实现 read：查询、读取或获取所需数据；调用 spchannel::SPChannelImpl::read，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001210e） 按原厂 ELF（Thumb）反汇编至警告点：0x1210e: 0x210c ldr r3, \[r3\]；0x210e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x12110](0x12110.c) | `spchannel::SPChannelImpl::write` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00012116） 按原厂 ELF（Thumb）反汇编至警告点：0x12116: 0x2114 ldr r3, \[r3, #4\]；0x2116 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x12118](0x12118.c) | `spchannel::SPChannelImpl::getChannelId` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x0001211e） 按原厂 ELF（Thumb）反汇编至警告点：0x1211e: 0x211c ldr r3, \[r3, #8\]；0x211e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x12120](0x12120.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_construct` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x12122](0x12122.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_destroy` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x12124](0x12124.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |

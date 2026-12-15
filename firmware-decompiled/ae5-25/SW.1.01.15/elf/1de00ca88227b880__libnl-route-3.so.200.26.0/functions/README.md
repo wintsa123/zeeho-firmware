@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 1,910 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
+正文 1,910 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 3 · 剩余疑点 4
 
 建议从 0x26d70 → 0x26e24 → 0x27030 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -952,7 +952,7 @@
 | [0x2f780](0x2f780.c) | `rtnl_link_af_register` | 实现 rtnl\_link\_af\_register：初始化、分配或创建对象并建立所需关联；调用 pthread\_rwlock\_wrlock、\_\_errno\_location、fprintf、pthread\_rwlock\_unlock，使用字符串 "DBG&lt;1&gt;%20s:%-4u %s: Registered link address f…"，并访问全局量 DAT\_000733c0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x2f820](0x2f820.c) | `rtnl_link_af_unregister` | 实现 rtnl\_link\_af\_unregister：清理、释放相关资源或注销对象；调用 pthread\_rwlock\_wrlock、\_\_errno\_location、fprintf、pthread\_rwlock\_unlock，使用字符串 "DBG&lt;1&gt;%20s:%-4u %s: Unregistered link address…"，并访问全局量 DAT\_000733c0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x2f8d8](0x2f8d8.c) | `rtnl_link_af_data_compare` | 实现 rtnl\_link\_af\_data\_compare：检查条件或比较数据并返回判断结果；调用 rtnl\_link\_af\_ops\_lookup、rtnl\_link\_af\_ops\_put，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x2f948](0x2f948.c) | `FUN_0002f948` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x2c4、0x0002f960、0xffffffff，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0002f960） .text Thumb，入口 ldr.w r3, \[r0, #0x2c4\]。核对间接跳转目标及返回寄存器 |
+| [0x2f948](0x2f948.c) | `FUN_0002f948` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x2c4、0x0002f960、0xffffffff，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0002f960） 按原厂 ELF（Thumb）反汇编至警告点：0x2f960: 0x1f958 ldr r3, \[r3, #0x28\]；0x1f960 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x2f970](0x2f970.c) | `rtnl_link_bond_alloc` | 实现 rtnl\_link\_bond\_alloc：初始化、分配或创建对象并建立所需关联；调用 rtnl\_link\_alloc、rtnl\_link\_set\_type、rtnl\_link\_put，操作全局量 DAT\_00052848，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2f998](0x2f998.c) | `rtnl_link_bond_add` | 实现 rtnl\_link\_bond\_add：设置、写入或发送数据；调用 rtnl\_link\_bond\_alloc、rtnl\_link\_get\_name、rtnl\_link\_set\_name、rtnl\_link\_add、rtnl\_link\_put，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2f9ec](0x2f9ec.c) | `rtnl_link_bond_enslave_ifindex` | 实现 rtnl\_link\_bond\_enslave\_ifindex：处理相关业务逻辑；调用 rtnl\_link\_bond\_alloc、rtnl\_link\_set\_ifindex、rtnl\_link\_set\_master、rtnl\_link\_change、rtnl\_link\_put，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -1539,10 +1539,10 @@
 | [0x43054](0x43054.c) | `rtnl_route_nh_flags2str` | 将调用转交给 \_\_flags2str，不传入参数。 | 已注释 | — |
 | [0x4306c](0x4306c.c) | `rtnl_route_nh_dump` | 实现 rtnl\_route\_nh\_dump：输出日志或调试信息；调用 nl\_cache\_mngt\_require\_safe、FUN\_000432d4、nl\_addr2str、nl\_dump、rtnl\_link\_i2name，使用字符串 "route/link"，并访问全局量 DAT\_000587d4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x432c4](0x432c4.c) | `rtnl_route_nh_str2flags` | 实现 rtnl\_route\_nh\_str2flags：处理相关业务逻辑；操作全局量 LAB\_0002519c、DAT\_0006f7a0。 | 已确认（静态）、重点复核 | — |
-| [0x432d4](0x432d4.c) | `FUN_000432d4` | 内部函数：作为内部辅助例程执行数据处理；调用 nl\_dump，使用字符串 "unknown"，并访问全局量 DAT\_0006fea8，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00043306） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x432d4](0x432d4.c) | `FUN_000432d4` | 内部函数：作为内部辅助例程执行数据处理；调用 nl\_dump，使用字符串 "unknown"，并访问全局量 DAT\_0006fea8，根据条件分支处理。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00043306） 按原厂 ELF（Thumb）反汇编至警告点：0x43306: 0x332fa ldr r3, \[r3, #0x10\]；0x33306 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x43328](0x43328.c) | `FUN_00043328` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 \_\_errno\_location、fprintf、nla\_put、nla\_nest\_start、nla\_nest\_end，使用字符串 "DBG&lt;2&gt;%20s:%-4u %s: Nexthop encap type not im…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x433d8](0x433d8.c) | `FUN_000433d8` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 nla\_get\_u16、\_\_errno\_location、fprintf，使用字符串 "DBG&lt;2&gt;%20s:%-4u %s: RTA\_ENCAP\_TYPE should not…"，并访问全局量 DAT\_0006feac，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 间接跳转按调用表示 .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
-| [0x43500](0x43500.c) | `FUN_00043500` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，使用常量 0x0004352c，返回处理结果，反编译提示：通过 iVar2 + 0xc 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0004352c） .text Thumb，入口 orrs.w r3, r0, r1。核对间接跳转目标及返回寄存器 |
+| [0x433d8](0x433d8.c) | `FUN_000433d8` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 nla\_get\_u16、\_\_errno\_location、fprintf，使用字符串 "DBG&lt;2&gt;%20s:%-4u %s: RTA\_ENCAP\_TYPE should not…"，并访问全局量 DAT\_0006feac，根据条件分支处理。 | 已确认（静态）、重点复核 | resolved 间接跳转按调用表示 按原厂 ELF 核对：函数在 param5=1 时读取静态表 0x6fea8 第 1 项的名称 0x48954 与处理器结构指针 0x6210c，再取结构 +8 的 0x33675（Thumb），尾跳目标为 0x43674，反汇编为有效 Thumb 入口（ldr/mov/push 序言）；目标由静态表唯一确定，不是缺失跳转表。 |
+| [0x43500](0x43500.c) | `FUN_00043500` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，使用常量 0x0004352c，返回处理结果，反编译提示：通过 iVar2 + 0xc 处的函数指针间接调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0004352c） 按原厂 ELF（Thumb）反汇编至警告点：0x4352c: 0x33524 ldr r3, \[r3, #0xc\]；0x3352c bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x4353c](0x4353c.c) | `FUN_0004353c` | 内部函数：作为内部辅助例程执行数据处理；调用 nl\_addr2str、nl\_dump，使用字符串 "ttl %u"，并访问全局量 DAT\_00059ff4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x43594](0x43594.c) | `FUN_00043594` | 内部函数：作为内部辅助例程执行数据处理；调用 nl\_addr\_get\_len、nl\_addr\_get\_binary\_addr、nla\_put，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x435ec](0x435ec.c) | `rtnl_route_nh_encap_mpls` | 实现 rtnl\_route\_nh\_encap\_mpls：处理相关业务逻辑；调用 nl\_addr\_get\_binary\_addr、nl\_addr\_get\_len、nl\_addr\_valid、calloc、free，操作全局量 DAT\_0007210c，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
@@ -1867,7 +1867,7 @@
 | [0x4c014](0x4c014.c) | `rtnl_tc_msg_build` | 实现 rtnl\_tc\_msg\_build：处理相关业务逻辑；调用 nlmsg\_alloc\_simple、nlmsg\_append、nla\_put、rtnl\_tc\_get\_ops、rtnl\_tc\_data，使用字符串 "cgroup"，并访问全局量 LAB\_0004c108，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x4c140](0x4c140.c) | `rtnl_tc_set_kind` | 实现 rtnl\_tc\_set\_kind：设置、写入或发送数据；调用 strlen、strncpy、rtnl\_tc\_data，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4c190](0x4c190.c) | `rtnl_tc_msg_parse` | 实现 rtnl\_tc\_msg\_parse：解析输入并执行相应处理流程；调用 nlmsg\_parse、nla\_strlcpy、rtnl\_tc\_set\_kind、nla\_get\_u32、rtnl\_tc\_set\_chain，使用字符串 "route/link"，并访问全局量 DAT\_00072b1c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x4c388](0x4c388.c) | `rtnl_tc_clone` | 实现 rtnl\_tc\_clone：复制、移动或整理数据；调用 nl\_object\_get、nl\_data\_clone、rtnl\_tc\_get\_ops、rtnl\_tc\_data，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0004c422） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x4c388](0x4c388.c) | `rtnl_tc_clone` | 实现 rtnl\_tc\_clone：复制、移动或整理数据；调用 nl\_object\_get、nl\_data\_clone、rtnl\_tc\_get\_ops、rtnl\_tc\_data，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0004c422） 按原厂 ELF（Thumb）反汇编至警告点：0x4c422: 0x3c41a ldr r3, \[r6, #0x28\]；0x3c422 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x4c430](0x4c430.c) | `FUN_0004c430` | 内部函数：作为内部辅助例程执行数据处理；调用 rtnl\_tc\_data、rtnl\_tc\_get\_ops，操作全局量 DAT\_00073cbc，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x4c480](0x4c480.c) | `rtnl_tc_dump_line` | 实现 rtnl\_tc\_dump\_line：输出日志或调试信息；调用 nl\_new\_line、nl\_dump、nl\_cache\_mngt\_require\_safe、rtnl\_tc\_handle2str、FUN\_0004c430，使用字符串 "route/link"，并访问全局量 DAT\_00073cbc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x4c5ac](0x4c5ac.c) | `rtnl_tc_dump_details` | 实现 rtnl\_tc\_dump\_details：输出日志或调试信息；调用 rtnl\_tc\_dump\_line、nl\_dump\_line、nl\_dump、FUN\_0004c430，使用字符串 "mtu %u"，并访问全局量 DAT\_00053aa4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
@@ -1923,9 +1923,9 @@
 | [0x4f700](0x4f700.c) | `FUN_0004f700` | 内部函数：作为内部辅助例程执行数据处理；调用 strlen、stpcpy，操作全局量 LAB\_0004f74a，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x4f758](0x4f758.c) | `FUN_0004f758` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0004f700、CARRY4、strlen，使用字符串 "syntax error"，并访问全局量 DAT\_0006fe64，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
 | [0x4f92c](0x4f92c.c) | `FUN_0004f92c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 rtnl\_pktloc\_alloc、\_\_errno\_location、fprintf、rtnl\_pktloc\_add、FUN\_0004eef0，使用字符串 "DBG&lt;1&gt;%20s:%-4u %s: Allocating a packet locat…"，并访问全局量 LAB\_0004f9be，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
-| [0x50020](0x50020.c) | `FUN_00050020` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00050058，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00050050） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0x50020](0x50020.c) | `FUN_00050020` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00050058，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x00050050） 按原厂 ELF（Thumb）由 0x50046 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x50058+k\*0x10（k=0..31，首 0x50058、末 0x50248）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0x5027c](0x5027c.c) | `FUN_0005027c` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_00050020，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x50298](0x50298.c) | `FUN_00050298` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000502e0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000502d8） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
+| [0x50298](0x50298.c) | `FUN_00050298` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000502e0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x000502d8） 按原厂 ELF（Thumb）由 0x502ce 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x502e0+k\*0x10（k=0..31，首 0x502e0、末 0x504d0）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0x50854](0x50854.c) | `FUN_00050854` | 内部函数：作为内部辅助例程执行数据处理；调用 CARRY4、LZCOUNT、SBORROW4、SCARRY4，操作全局量 LAB\_00050660、LAB\_000506d8，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x508c0](0x508c0.c) | `FUN_000508c0` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_00050948，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x50900](0x50900.c) | `FUN_00050900` | 内部函数：作为内部辅助例程执行数据处理；调用 VectorUnsignedToFloat，返回处理结果。 | 已确认（静态）、重点复核 | — |

@@ -323,7 +323,8 @@ def generate():
                   '从目录表进入组件，先读推荐入口，再查函数表的状态和控制流。统计按组件内地址去重，注释中的推断仍需复核。',
                   '用 `rg -n "待确认|截断|unresolved" -g README.md .` 找到待复核项。']
         if folder == ROOT:
-            lines += ['[版本导航](firmware-decompiled/ae5-25/README.md) · [生成与校验工具](index_readmes.py)',
+            lines += ['[Agent 索引与查询方法](AGENT_README.md) · [端口与接口清单](PORTS_AND_INTERFACES.md)',
+                      '[版本导航](firmware-decompiled/ae5-25/README.md) · [生成与校验工具](index_readmes.py)',
                       '[主固件入口复核](firmware-decompiled/ae5-25/SW.1.01.15/firmware/recovery.md) · [诊断表](firmware-decompiled/function-diagnostics.tsv)',
                       '[蓝牙内嵌载荷](firmware-decompiled/ae5-25/SW.1.01.15/elf/embedded-review.md) · [Realtek 无线载荷](firmware-decompiled/ae5-25/SW.1.01.15/wireless/realtek/realtek-review.md)',
                       '[ELF 截断复核](firmware-decompiled/ae5-25/SW.1.01.15/elf/recovery.md) · [libnl 归档](firmware-decompiled/ae5-25/SW.1.01.15/archives/libnl-review.md) · [AIC 蓝牙与闪存驱动](firmware-decompiled/ae5-25/SW.1.01.15/wireless/aicbt/aicbt-review.md)',
@@ -335,8 +336,8 @@ def generate():
                           for group, counts in sorted(groups.items(), key=lambda item: -item[1]['unconfirmed'])
                           if counts['unconfirmed']
                       ]),
-                      f"- **控制流**。还需复核 {flow['unresolved']:,} 条未解析、{flow['partial']:,} 条部分解析和 {flow['conditional']:,} 条依赖运行条件的警告。控制流和功能注释可能落在同一个入口，数量不相加。",
-                      f"- **代码归属与验证**。{total['candidates']:,} 处只读段候选仍需核实装载地址和调用来源。无正文和截断计数仅覆盖已索引入口。未发现的入口、间接调用的运行时目标及真机行为仍需验证。",
+                      f"- **控制流**。未解析 {flow['unresolved']:,} 条、部分解析 {flow['partial']:,} 条；另有 {flow['conditional']:,} 条依赖运行条件的警告（conditional）。{total['flow_warnings']:,} 条原始警告的静态判定与证据已写入索引，conditional 依赖运行时分支、对象或寄存器，未做实机验证。控制流和功能注释可能落在同一个入口，数量不相加。",
+                      f"- **代码归属与验证**。{total['candidates']:,} 处只读段候选已按静态证据标注为内嵌蓝牙驱动/补丁载荷，逐项 `reviewed` 与 `analysis_evidence` 见对应组件索引和[蓝牙内嵌载荷](firmware-decompiled/ae5-25/SW.1.01.15/elf/embedded-review.md)；尚未做实机装载和运行时验证。无正文和截断计数仅覆盖已索引入口，未发现的入口、间接调用的运行时目标及真机行为仍需验证。",
                       '逐项复核可按组件 SHA-256 前缀和地址查找。误识别地址及判定依据保留在组件页和诊断表中。',
                       '[本轮复核结果](firmware-decompiled/review.md) · [电量链路](firmware-decompiled/battery-review.md) · [逐入口复查](firmware-decompiled/entry-review.tsv)',
                       '更新正文、组件索引、复查记录和总清单的摘要与计数后，在仓库根运行 `python3 index_readmes.py` 更新变化的页面，再运行 `python3 index_readmes.py --check`。']

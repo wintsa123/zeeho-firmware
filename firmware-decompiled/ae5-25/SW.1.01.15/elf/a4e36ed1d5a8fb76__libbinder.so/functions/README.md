@@ -514,7 +514,7 @@
 | [0x29f6e](0x29f6e.c) | `android::sp<android::IBinder::DeathRecipient>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x29f88](0x29f88.c) | `android::wp<android::IBinder>::wp<android::BpBinder>` | 构造 wp 对象。 | 已注释 | — |
 | [0x29faa](0x29faa.c) | `android::BpBinder::reportOneDeath` | 实现 reportOneDeath：处理相关业务逻辑；调用 android::BpBinder::reportOneDeath、android::RefBase::weakref\_type::attemptIncStrong、wp&lt;android::IBinder&gt;::wp&lt;android::BpBinder&gt;、android::RefBase::weakref\_type::decWeak、sp，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x2a01c](0x2a01c.c) | `android::BpBinder::sendObituary` | BpBinder：发送 Obituary。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002a084） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x2a01c](0x2a01c.c) | `android::BpBinder::sendObituary` | BpBinder：发送 Obituary。 | 已注释 | conditional 跳转目标未完全恢复（0x0002a084） 按原厂 ELF（Thumb）反汇编至警告点：0x2a084: 0x1a082 ldr r3, \[r3, #4\]；0x1a084 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x2a08a](0x2a08a.c) | `android::wp<android::IBinder::DeathRecipient>::wp` | 构造 wp 对象。 | 已注释 | — |
 | [0x2a0a2](0x2a0a2.c) | `android::Vector<android::BpBinder::Obituary>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；调用 wp，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2a0d0](0x2a0d0.c) | `android::Vector<android::BpBinder::Obituary>::do_splat` | 实现 do\_splat：处理相关业务逻辑；调用 wp，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -810,7 +810,7 @@
 | [0x2e642](0x2e642.c) | `android::BpServiceManager::~BpServiceManager` | 析构 BpServiceManager 对象。 | 已注释 | — |
 | [0x2e648](0x2e648.c) | `android::BpServiceManager::~BpServiceManager` | 析构 BpServiceManager 对象。 | 已注释 | — |
 | [0x2e658](0x2e658.c) | `android::BpServiceManager::~BpServiceManager` | 析构 BpServiceManager 对象。 | 已注释 | — |
-| [0x2e660](0x2e660.c) | `FUN_0002e660` | 调用 strlen 计算字符串长度。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002e67a） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x2e660](0x2e660.c) | `FUN_0002e660` | 调用 strlen 计算字符串长度。 | 已注释 | conditional 跳转目标未完全恢复（0x0002e67a） 按原厂 ELF（Thumb）反汇编至警告点：0x2e67a: 0x1e670 ldr r3, \[r3, #8\]；0x1e67a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x2e67c](0x2e67c.c) | `FUN_0002e67c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 sprintf、strchr、strcat、strlen，使用字符串 "%g"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2e6dc](0x2e6dc.c) | `android::TextOutput::TextOutput` | 构造 TextOutput 对象。 | 已注释 | — |
 | [0x2e6f4](0x2e6f4.c) | `android::TextOutput::~TextOutput` | 析构 TextOutput 对象。 | 已注释 | — |

@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 54 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 54 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 1 · 剩余疑点 0
 
 建议从 0x1125c → 0x113b4 → 0x114f0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -66,7 +66,7 @@
 | [0x114f0](0x114f0.c) | `FUN_000114f0` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 gettimeofday、puts、dbus\_message\_get\_type、FUN\_000113b4、printf，使用字符串 "un"，并访问全局量 DAT\_00011f64，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
 | [0x115c0](0x115c0.c) | `FUN_000115c0` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 dbus\_message\_iter\_get\_arg\_type、printf、dbus\_message\_iter\_recurse、malloc、dbus\_message\_iter\_get\_basic，使用字符串 "array of bytes "%s" "，并访问全局量 LAB\_00011724，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
 | [0x11a94](0x11a94.c) | `FUN_00011a94` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 dbus\_message\_get\_type、dbus\_message\_get\_sender、dbus\_message\_get\_destination、printf、dbus\_message\_get\_serial，使用字符串 "(unknown message type)"，并访问全局量 PTR\_s\_method\_call\_00012300，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
-| [0x11ba0](0x11ba0.c) | `FUN_00011ba0` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00011bd8，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00011bd0） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0x11ba0](0x11ba0.c) | `FUN_00011ba0` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00011bd8，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x00011bd0） 按原厂 ELF（Thumb）由 0x11bc6 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x11bd8+k\*0x10（k=0..31，首 0x11bd8、末 0x11dc8）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0x11dfc](0x11dfc.c) | `FUN_00011dfc` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_00011ba0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x11e24](0x11e24.c) | `FUN_00011e24` | 内部函数：作为内部辅助例程执行数据处理；调用 \_DT\_INIT，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x11e68](0x11e68.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

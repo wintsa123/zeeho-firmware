@@ -73,7 +73,7 @@
 | [0x14f64](0x14f64.c) | `_FINI_0` | ELF 退出清理，0x28158 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x14ebc 调用 \_\_cxa\_finalize，再调用 0x14f04 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x14fa4](0x14fa4.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x14fa8](0x14fa8.c) | `network::NMSItemManagerCommon::type` | 直接返回常量 2。 | 已注释 | — |
-| [0x14fac](0x14fac.c) | `network::NMSItemManagerCommon::serialization` | 实现 serialization：处理相关业务逻辑；调用 network::NMSItemManagerCommon::serialization，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00014ff4） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x14fac](0x14fac.c) | `network::NMSItemManagerCommon::serialization` | 实现 serialization：处理相关业务逻辑；调用 network::NMSItemManagerCommon::serialization，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00014ff4） 按原厂 ELF（Thumb）反汇编至警告点：0x14ff4: 0x4ff2 ldr r3, \[r3, #0x1c\]；0x4ff4 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x14ff6](0x14ff6.c) | `network::NMSItemManagerCommon::deserialization` | 实现 deserialization：处理相关业务逻辑；调用 network::NMSItemManagerCommon::deserialization，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x150ac](0x150ac.c) | `accessory::ServiceItem::~ServiceItem` | 析构 ServiceItem 对象。 | 已注释 | — |
 | [0x150b4](0x150b4.c) | `accessory::ServiceItem::~ServiceItem` | 析构 ServiceItem 对象。 | 已注释 | — |
@@ -91,7 +91,7 @@
 | [0x15218](0x15218.c) | `network::NMSItemManagerCommon::~NMSItemManagerCommon` | 析构 NMSItemManagerCommon 对象。 | 已注释 | — |
 | [0x15228](0x15228.c) | `network::NMSItemManagerCommon::~NMSItemManagerCommon` | 析构 NMSItemManagerCommon 对象。 | 已注释 | — |
 | [0x15230](0x15230.c) | `network::NMSNotifyManagerCommon::type` | 直接返回常量 0x82。 | 已注释 | — |
-| [0x15234](0x15234.c) | `network::NMSNotifyManagerCommon::serialization` | 实现 serialization：处理相关业务逻辑；调用 network::NMSNotifyManagerCommon::serialization，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00015264） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15234](0x15234.c) | `network::NMSNotifyManagerCommon::serialization` | 实现 serialization：处理相关业务逻辑；调用 network::NMSNotifyManagerCommon::serialization，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00015264） 按原厂 ELF（Thumb）反汇编至警告点：0x15264: 0x5262 ldr r3, \[r3, #0xc\]；0x5264 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x15266](0x15266.c) | `network::NMSNotifyManagerCommon::deserialization` | 实现 deserialization：处理相关业务逻辑；调用 network::NMSNotifyManagerCommon::deserialization、std::\_\_cxx11::string::assign，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x152f8](0x152f8.c) | `accessory::ServiceNotify::~ServiceNotify` | 析构 ServiceNotify 对象。 | 已注释 | — |
 | [0x15300](0x15300.c) | `accessory::ServiceNotify::~ServiceNotify` | 析构 ServiceNotify 对象。 | 已注释 | — |
@@ -179,7 +179,7 @@
 | [0x15ff8](0x15ff8.c) | `network::NMServiceNotifyFactory::~NMServiceNotifyFactory` | 析构 NMServiceNotifyFactory 对象。 | 已注释 | — |
 | [0x16008](0x16008.c) | `network::NMServiceNotifyFactory::~NMServiceNotifyFactory` | 析构 NMServiceNotifyFactory 对象。 | 已注释 | — |
 | [0x16010](0x16010.c) | `network::NMSReplyCommon::type` | 直接返回常量 1。 | 已注释 | — |
-| [0x16014](0x16014.c) | `network::NMSReplyCommon::serialization` | 实现 serialization：处理相关业务逻辑；调用 network::NMSReplyCommon::serialization，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00016050） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x16014](0x16014.c) | `network::NMSReplyCommon::serialization` | 实现 serialization：处理相关业务逻辑；调用 network::NMSReplyCommon::serialization，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00016050） 按原厂 ELF（Thumb）反汇编至警告点：0x16050: 0x604e ldr r3, \[r3, #0x1c\]；0x6050 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x16054](0x16054.c) | `network::NMSReplyCommon::deserialization` | 实现 deserialization：处理相关业务逻辑；调用 network::NMSReplyCommon::deserialization，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x16124](0x16124.c) | `network::NMSReplyCommon::~NMSReplyCommon` | 析构 NMSReplyCommon 对象。 | 已注释 | — |
 | [0x1612c](0x1612c.c) | `network::NMSReplyCommon::~NMSReplyCommon` | 析构 NMSReplyCommon 对象。 | 已注释 | — |

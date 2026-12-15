@@ -97,7 +97,7 @@
 | [0x13498](0x13498.c) | `ASyncTransformor::dequeue` | 实现 dequeue：处理相关业务逻辑；调用 ASyncTransformor::dequeue、XOSAL::Mutex::lock、std::\_\_detail::\_List\_node\_base::\_M\_unhook、operator\_delete、XOSAL::Mutex::unlock，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x134f0](0x134f0.c) | `ASyncTransformor::threadLoop` | 实现 threadLoop：处理相关业务逻辑；调用 ASyncTransformor::threadLoop、XOSAL::Semaphore::wait、XOSAL::Thread::exitPending、dequeue、TransCaller::processRecv，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x13540](0x13540.c) | `Callee::~Callee` | 析构 Callee 对象。 | 已注释 | — |
-| [0x13544](0x13544.c) | `Callee::transform` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00013550） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x13544](0x13544.c) | `Callee::transform` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00013550） 按原厂 ELF（Thumb）反汇编至警告点：0x13550: 0x3548 ldr r4, \[r4, #8\]；0x354a mov ip, r4；0x3550 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x13554](0x13554.c) | `Callee::transform` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x135a0](0x135a0.c) | `Callee::~Callee` | 析构 Callee 对象。 | 已注释 | — |
 | [0x135b0](0x135b0.c) | `Callee::transform` | 实现 transform：转换、编码或序列化数据；调用 Callee::transform、malloc、LogPrint、exit，使用字符串 "&lt;4&gt;\[xxxxxxxxxx\]\[%s %s %s %d\] BUG:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -151,7 +151,7 @@
 | [0x14e04](0x14e04.c) | `XOSAL::RemoteCall::callFuncId` | 实现 callFuncId：处理相关业务逻辑；调用 XOSAL::RemoteCall::callFuncId、rcalloc、call、rcfree、LogPrint，使用字符串 "&lt;3&gt;\[xrpc-clien\]\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x14e98](0x14e98.c) | `XOSAL::RemoteCall::allocParameter` | 实现 allocParameter：初始化、分配或创建对象并建立所需关联；调用 XOSAL::RemoteCall::allocParameter、XOSAL::Mutex::lock、operator\_new、Parameter::Parameter、Parameter::writeUint，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x14f1c](0x14f1c.c) | `XOSAL::RemoteCall::trigger` | 实现 trigger：处理相关业务逻辑；调用 XOSAL::RemoteCall::trigger、LogPrint、Parameter::data、Parameter::memory、XOSAL::Mutex::lock，使用字符串 "&lt;3&gt;\[xrpc-clien\]\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x1511c](0x1511c.c) | `XOSAL::RemoteCall::freeParameter` | 实现 freeParameter：清理、释放相关资源或注销对象；调用 XOSAL::RemoteCall::freeParameter、Parameter::memory、memset、XOSAL::Mutex::unlock，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00015146） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1511c](0x1511c.c) | `XOSAL::RemoteCall::freeParameter` | 实现 freeParameter：清理、释放相关资源或注销对象；调用 XOSAL::RemoteCall::freeParameter、Parameter::memory、memset、XOSAL::Mutex::unlock，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00015146） 按原厂 ELF（Thumb）反汇编至警告点：0x15146: 0x5144 ldr r3, \[r3, #4\]；0x5146 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x15170](0x15170.c) | `TransCaller::TransCaller` | 构造 TransCaller 对象。 | 已注释 | — |
 | [0x15298](0x15298.c) | `TransCaller::run` | 实现 run：解析输入并执行相应处理流程；调用 TransCaller::run，操作全局量 LAB\_0001306c，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x152a0](0x152a0.c) | `TransCaller::stall` | 实现 stall：处理相关业务逻辑；调用 TransCaller::stall，操作全局量 LAB\_00012e78，返回处理结果。 | 已确认（静态）、重点复核 | — |

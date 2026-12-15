@@ -60,9 +60,9 @@
 | [0x1169c](0x1169c.c) | `FUN_0001169c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 audio::SPAudioSetting::createVolume、printf、audio::SPAudioSetting::destroy，使用字符串 "create volume setting failed"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x11700](0x11700.c) | `FUN_00011700` | 内部函数：作为内部辅助例程执行数据处理；调用 audio::SPAudioSetting::createSource、audio::SPAudioSetting::destroy、puts，使用字符串 "Set MyAudio seat audio stream success"，并访问全局量 DAT\_00011b14，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x11748](0x11748.c) | `std::_Sp_counted_ptr<decltype(nullptr),(__gnu_cxx::_Lock_policy)2>::_M_dispose` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x11754](0x11754.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_destroy` | \_Sp\_counted\_base：销毁受管理的对象或存储。 | 已注释 | unresolved 跳转目标未完全恢复（0x00011758） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x11754](0x11754.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_destroy` | \_Sp\_counted\_base：销毁受管理的对象或存储。 | 已注释 | conditional 跳转目标未完全恢复（0x00011758） 按原厂 ELF（Thumb）反汇编至警告点：0x11758: 0x11756 ldr r3, \[r3, #4\]；0x11758 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x117d4](0x117d4.c) | `FUN_000117d4` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
 | [0x117e4](0x117e4.c) | `FUN_000117e4` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x117f4](0x117f4.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release` | 实现 \_M\_release：清理、释放相关资源或注销对象；调用 block、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、decltype，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00011870、0x0001188c） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
+| [0x117f4](0x117f4.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release` | 实现 \_M\_release：清理、释放相关资源或注销对象；调用 block、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、decltype，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00011870、0x0001188c） 按原厂 ELF（Thumb）反汇编至警告点：0x11870: 0x11868 ldr r3, \[r2, #4\]；0x11870 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表；0x1188c: 0x1188c bx r1；目标寄存器 r1 在函数内未被赋值，来自调用方传入的函数指针，属运行时间接尾跳。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x118a0](0x118a0.c) | `FUN_000118a0` | 内部函数：作为内部辅助例程执行数据处理；调用 \_DT\_INIT，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x118e4](0x118e4.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

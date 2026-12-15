@@ -212,8 +212,8 @@
 | [0x216a0](0x216a0.c) | `android::sp<accessory::ServiceAnnouncer>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x216ba](0x216ba.c) | `android::Mutex::~Mutex` | 析构 Mutex 对象。 | 已注释 | — |
 | [0x216c6](0x216c6.c) | `FUN_000216c6` | 内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::incStrong、android::RefBase::decStrong，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x216f4](0x216f4.c) | `accessory::ServiceAnnouncer::publish` | 实现 publish：设置、写入或发送数据；调用 accessory::ServiceAnnouncer::publish，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000216fc） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
-| [0x21700](0x21700.c) | `accessory::ServiceAnnouncer::startServices` | ServiceAnnouncer：启动 Services。 | 已注释 | unresolved 跳转目标未完全恢复（0x00021708） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x216f4](0x216f4.c) | `accessory::ServiceAnnouncer::publish` | 实现 publish：设置、写入或发送数据；调用 accessory::ServiceAnnouncer::publish，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000216fc） 按原厂 ELF（Thumb）反汇编至警告点：0x216fc: 0x116fa ldr r3, \[r3, #8\]；0x116fc bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x21700](0x21700.c) | `accessory::ServiceAnnouncer::startServices` | ServiceAnnouncer：启动 Services。 | 已注释 | conditional 跳转目标未完全恢复（0x00021708） 按原厂 ELF（Thumb）反汇编至警告点：0x21708: 0x11706 ldr r3, \[r3, #0xc\]；0x11708 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x2170c](0x2170c.c) | `android::sp<accessory::ServiceAnnouncerBase>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x21728](0x21728.c) | `accessory::ServiceAnnouncer::ServiceAnnouncer` | 构造 ServiceAnnouncer 对象。 | 已注释 | — |
 | [0x2178c](0x2178c.c) | `accessory::ServiceAnnouncer::self` | 实现 self：处理相关业务逻辑；调用 accessory::ServiceAnnouncer::self、pthread\_mutex\_lock、operator\_new、ServiceAnnouncer、android::RefBase::incStrong，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -251,7 +251,7 @@
 | [0x21ca0](0x21ca0.c) | `accessory::DeserializationContentUtilBinder::~DeserializationContentUtilBinder` | 析构 DeserializationContentUtilBinder 对象。 | 已注释 | — |
 | [0x21cb0](0x21cb0.c) | `accessory::DeserializationContentUtilBinder::~DeserializationContentUtilBinder` | 析构 DeserializationContentUtilBinder 对象。 | 已注释 | — |
 | [0x21cb8](0x21cb8.c) | `accessory::INotifierShell::getInterfaceDescriptor` | INotifierShell：读取 InterfaceDescriptor。 | 已注释 | — |
-| [0x21cd4](0x21cd4.c) | `accessory::BnNotifierShell::sendNotify` | BnNotifierShell：发送 Notify。 | 已注释 | unresolved 跳转目标未完全恢复（0x00021cdc） .text Thumb，入口 ldr r0, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x21cd4](0x21cd4.c) | `accessory::BnNotifierShell::sendNotify` | BnNotifierShell：发送 Notify。 | 已注释 | conditional 跳转目标未完全恢复（0x00021cdc） 按原厂 ELF（Thumb）反汇编至警告点：0x21cdc: 0x11cda ldr r3, \[r3, #8\]；0x11cdc bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x21ce0](0x21ce0.c) | `accessory::BnNotifierShell::sendNotify` | BnNotifierShell：发送 Notify。 | 已注释 | — |
 | [0x21ce8](0x21ce8.c) | `android::BnInterface<accessory::INotifierShell>::onAsBinder` | BnInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x21cec](0x21cec.c) | `android::BnInterface<accessory::INotifierShell>::getInterfaceDescriptor` | 将调用转交给 accessory::INotifierShell::getInterfaceDescriptor，不传入参数。 | 已注释 | — |

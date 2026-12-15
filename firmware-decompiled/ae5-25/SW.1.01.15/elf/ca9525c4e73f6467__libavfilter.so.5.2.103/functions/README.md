@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 676 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 6 · 已解释 1 · 剩余疑点 5
+正文 676 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 6 · 已解释 4 · 剩余疑点 2
 
 建议从 0x33c84 → 0x3466c → 0x3474c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -366,7 +366,7 @@
 | [0x38a5c](0x38a5c.c) | `avfilter_insert_filter` | 实现 avfilter\_insert\_filter：设置、写入或发送数据；调用 av\_log、avfilter\_link、FUN\_0004015c、FUN\_00040130，使用字符串 "auto-inserting filter \\'%s\\' between the filt…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x38b1c](0x38b1c.c) | `avfilter_config_links` | 实现 avfilter\_config\_links：处理相关业务逻辑；调用 av\_log、linked、config\_props，使用字符串 "Not all input and output are properly linked …"，并访问全局量 LAB\_00038cb6，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x38d34](0x38d34.c) | `FUN_00038d34` | 内部函数：作为内部辅助例程执行数据处理；调用 av\_get\_channel\_layout\_string，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x38d58](0x38d58.c) | `FUN_00038d58` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，使用常量 0x00038d66、0x7fffffff，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00038d66） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x38d58](0x38d58.c) | `FUN_00038d58` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，使用常量 0x00038d66、0x7fffffff，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00038d66） 按原厂 ELF（Thumb）反汇编至警告点：0x38d66: 0x28d5c ldr r4, \[r3, #0x28\]；0x28d60 mov r3, r4；0x28d66 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x38d9c](0x38d9c.c) | `FUN_00038d9c` | 内部函数：作为内部辅助例程执行数据处理；调用 av\_rescale\_q、SBORROW4、FUN\_00039b88，操作全局量 LAB\_0003b7ac，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x38df4](0x38df4.c) | `avfilter_process_command` | 实现 avfilter\_process\_command：解析输入并执行相应处理流程；调用 strcmp、memset、av\_strlcatf、av\_log、FUN\_00038480，使用字符串 "ping"，并访问全局量 DAT\_0008348c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x38ec0](0x38ec0.c) | `FUN_00038ec0` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av\_frame\_free、av\_frame\_is\_writable、VectorSignedToFloat、FUN\_0007d5ac、av\_log，使用字符串 "Processing command time:%f command:%s arg:%s "，并访问全局量 LAB\_000390d0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
@@ -381,7 +381,7 @@
 | [0x39410](0x39410.c) | `FUN_00039410` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av\_mallocz、av\_strdup、av\_opt\_set\_defaults、avfilter\_pad\_count、av\_malloc，操作全局量 PTR\_s\_AVFilter\_000a5618、LAB\_00039520，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x39570](0x39570.c) | `avfilter_open` | 实现 avfilter\_open：初始化、分配或创建对象并建立所需关联；调用 FUN\_00039410，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x3958c](0x3958c.c) | `avfilter_free` | 实现 avfilter\_free：清理、释放相关资源或注销对象；调用 FUN\_0003a0d0、FUN\_000389c4、av\_opt\_free、av\_freep、FUN\_00038784，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x39650](0x39650.c) | `avfilter_init_dict` | 实现 avfilter\_init\_dict：初始化、分配或创建对象并建立所需关联；调用 av\_opt\_set\_dict、av\_log，使用字符串 "Error applying generic filter options. "，并访问全局量 LAB\_00039684，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0003969e、0x000396ba） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x39650](0x39650.c) | `avfilter_init_dict` | 实现 avfilter\_init\_dict：初始化、分配或创建对象并建立所需关联；调用 av\_opt\_set\_dict、av\_log，使用字符串 "Error applying generic filter options. "，并访问全局量 LAB\_00039684，根据条件分支处理。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0003969e、0x000396ba） 按原厂 ELF（Thumb）反汇编至警告点：0x3969e: 0x29692 ldr r2, \[r3, #0x34\]；0x2969e bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表；0x396ba: 0x296b0 ldr r2, \[r3, #0x18\]；0x296ba bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x396f0](0x396f0.c) | `avfilter_init_str` | 实现 avfilter\_init\_str：初始化、分配或创建对象并建立所需关联；调用 av\_log、strcmp、av\_strdup、strchr、strlen，使用字符串 "This filter does not take any options, but op…"，并访问全局量 LAB\_000397fc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x39994](0x39994.c) | `avfilter_init_filter` | 实现 avfilter\_init\_filter：初始化、分配或创建对象并建立所需关联；调用 av\_log、strcmp、av\_strdup、strchr、strlen，使用字符串 "This filter does not take any options, but op…"，并访问全局量 LAB\_000397fc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x39998](0x39998.c) | `avfilter_pad_get_name` | 返回表达式 \*(undefined4 \*)(param\_1 + param\_2 \* 0x3c) 的值。 | 已注释 | — |
@@ -678,10 +678,10 @@
 | [0x7a524](0x7a524.c) | `FUN_0007a524` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_0007a5b2，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x7ba78](0x7ba78.c) | `FUN_0007ba78` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0003d86c，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x7bc50](0x7bc50.c) | `FUN_0007bc50` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0003fd80、FUN\_000402b8，操作全局量 DAT\_0008efb4，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x7cd68](0x7cd68.c) | `FUN_0007cd68` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_0007cda0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0007cd98） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0x7cd68](0x7cd68.c) | `FUN_0007cd68` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_0007cda0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x0007cd98） 按原厂 ELF（Thumb）由 0x7cd8e 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x7cda0+k\*0x10（k=0..31，首 0x7cda0、末 0x7cf90）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0x7cfc4](0x7cfc4.c) | `FUN_0007cfc4` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_0007cd68，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x7cfe0](0x7cfe0.c) | `FUN_0007cfe0` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_0007d028，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0007d020） .text Thumb，入口 cmp r1, #0。核对非连续块和共享尾段 |
-| [0x7cfe6](0x7cfe6.c) | `FUN_0007cfe6` | 内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT，操作全局量 UNK\_0007d028，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0007d020） .text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器 |
+| [0x7cfe0](0x7cfe0.c) | `FUN_0007cfe0` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_0007d028，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | misidentified 跳转目标未完全恢复（0x0007d020） 警告地址 0x7d020 不在本函数范围 \[0x7cfe0, 0x7cfe6) 内，位于相邻/被调函数；该 WARNING 是 Ghidra 的跨函数回显，本入口无可对应的指令。 |
+| [0x7cfe6](0x7cfe6.c) | `FUN_0007cfe6` | 内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT，操作全局量 UNK\_0007d028，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x0007d020） 按原厂 ELF（Thumb）由 0x7d016 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x7d028+k\*0x10（k=0..31，首 0x7d028、末 0x7d218）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0x7d274](0x7d274.c) | `FUN_0007d274` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_0007cfe6，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x7d59c](0x7d59c.c) | `FUN_0007d59c` | 内部函数：作为内部辅助例程执行数据处理；调用 CARRY4、LZCOUNT、SBORROW4、SCARRY4，操作全局量 LAB\_0007d3a8、LAB\_0007d420，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x7d5ac](0x7d5ac.c) | `FUN_0007d5ac` | 内部函数：作为内部辅助例程执行数据处理；调用 CARRY4、LZCOUNT、SBORROW4、SCARRY4，操作全局量 LAB\_0007d3a8、LAB\_0007d420，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |

@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 114 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 114 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 1 · 剩余疑点 0
 
 建议从 0x11924 → 0x11b40 → 0x12000 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -127,6 +127,6 @@
 | [0x129dc](0x129dc.c) | `getTimeStamp` | 实现 getTimeStamp：查询、读取或获取所需数据；调用 gettimeofday、localtime、FUN\_00012b60、sprintf，使用字符串 "%04d-%02d-%02d %02d:%02d:%02d.%03d"。 | 已确认（静态）、重点复核 | — |
 | [0x12a40](0x12a40.c) | `__android_log_print` | 实现 \_\_android\_log\_print：输出日志或调试信息；调用 memset、vsnprintf、getTimeStamp、is\_linux\_log\_enable、fprintf，使用字符串 "\[GOC-E\]"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x12ae4](0x12ae4.c) | `__android_log_vprint` | 实现 \_\_android\_log\_vprint：输出日志或调试信息；调用 is\_linux\_log\_enable、memset、vsnprintf、getTimeStamp、fprintf，使用字符串 "\[GOC-E\]"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x12b60](0x12b60.c) | `FUN_00012b60` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00012ba8，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00012ba0） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
+| [0x12b60](0x12b60.c) | `FUN_00012b60` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00012ba8，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x00012ba0） 按原厂 ELF（Thumb）由 0x12b96 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x12ba8+k\*0x10（k=0..31，首 0x12ba8、末 0x12d98）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0x12e1c](0x12e1c.c) | `FUN_00012e1c` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_0001172c。 | 已确认（静态）、重点复核 | — |
 | [0x12e28](0x12e28.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

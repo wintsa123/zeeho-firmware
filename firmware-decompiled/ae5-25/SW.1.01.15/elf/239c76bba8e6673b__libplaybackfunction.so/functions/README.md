@@ -197,7 +197,7 @@
 | [0x161a4](0x161a4.c) | `playback::PePlayer::setSpeed` | PePlayer：设置 速度。 | 已注释 | — |
 | [0x163b4](0x163b4.c) | `playback::PePlayer::setStream` | PePlayer：设置 Stream。 | 已注释 | — |
 | [0x16560](0x16560.c) | `playback::PePlayer::setProperty` | PePlayer：设置 Property。 | 已注释 | — |
-| [0x16634](0x16634.c) | `playback::PePlayer::ProgressQueueCbk` | 实现 ProgressQueueCbk：处理相关业务逻辑；调用 playback::PePlayer::ProgressQueueCbk、LogPrint，使用字符串 "&lt;0&gt;\[xxxxxxxxxx\]\[%s %s %s %d\]"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00016680） .text Thumb，入口 ldrh r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x16634](0x16634.c) | `playback::PePlayer::ProgressQueueCbk` | 实现 ProgressQueueCbk：处理相关业务逻辑；调用 playback::PePlayer::ProgressQueueCbk、LogPrint，使用字符串 "&lt;0&gt;\[xxxxxxxxxx\]\[%s %s %s %d\]"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00016680） 按原厂 ELF（Thumb）反汇编至警告点：0x16680: 0x6678 ldr r3, \[r3, #0x10\]；0x6680 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x166a0](0x166a0.c) | `playback::PePlayer::getProperty` | PePlayer：读取 Property。 | 已注释 | — |
 | [0x166e8](0x166e8.c) | `IPC_INIT_ALL` | 实现 IPC\_INIT\_ALL：初始化、分配或创建对象并建立所需关联；调用 IPC\_RegFunc、SOBJ\_Initialize、pthread\_create、LogPrint，使用字符串 "&lt;3&gt;\[xxxxxxxxxx\]\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x16770](0x16770.c) | `MCF_IPCInit` | 实现 MCF\_IPCInit：初始化、分配或创建对象并建立所需关联；调用 IPC\_FunctionCall、LogPrint，使用字符串 "&lt;3&gt;\[xxxxxxxxxx\]\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -214,5 +214,5 @@
 | [0x171d4](0x171d4.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_realloc_insert<std::__cxx11::string_const&>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
 | [0x173b0](0x173b0.c) | `playback::PePlayer::setSubUrl` | PePlayer：设置 SubUrl。 | 已注释 | — |
 | [0x17d30](0x17d30.c) | `playback::SPMetaData::create` | 实现 create：初始化、分配或创建对象并建立所需关联；调用 playback::SPMetaData::create、LogPrint、name、type、operator\_new，使用字符串 "&lt;3&gt;\[playerfunc\]\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x17dcc](0x17dcc.c) | `playback::SPMetaData::destroy` | 实现 destroy：清理、释放相关资源或注销对象；调用 playback::SPMetaData::destroy、LogPrint，使用字符串 "&lt;1&gt;\[playerfunc\]\[%s %s %s %d\] INF:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00017e08） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x17dcc](0x17dcc.c) | `playback::SPMetaData::destroy` | 实现 destroy：清理、释放相关资源或注销对象；调用 playback::SPMetaData::destroy、LogPrint，使用字符串 "&lt;1&gt;\[playerfunc\]\[%s %s %s %d\] INF:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00017e08） 按原厂 ELF（Thumb）反汇编至警告点：0x17e08: 0x7e00 ldr r3, \[r3, #0x40\]；0x7e08 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x17e44](0x17e44.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

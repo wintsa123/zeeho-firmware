@@ -76,8 +76,8 @@
 | [0x126bc](0x126bc.c) | `_FINI_0` | ELF 退出清理，0x24104 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x12614 调用 \_\_cxa\_finalize，再调用 0x1265c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x126fc](0x126fc.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x12700](0x12700.c) | `splus_detector::DeviceDetectorImpl::SubscriberNotifier::~SubscriberNotifier` | 析构 SubscriberNotifier 对象。 | 已注释 | — |
-| [0x12702](0x12702.c) | `splus_detector::DeviceDetectorImpl::stop` | 实现 stop：清理、释放相关资源或注销对象；调用 splus\_detector::DeviceDetectorImpl::stop、splus\_pps::Subscriber::self，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00012710） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
-| [0x12712](0x12712.c) | `splus_detector::DeviceDetectorImpl::start` | 实现 start：初始化、分配或创建对象并建立所需关联；调用 splus\_detector::DeviceDetectorImpl::start、splus\_pps::Subscriber::self，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00012720） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x12702](0x12702.c) | `splus_detector::DeviceDetectorImpl::stop` | 实现 stop：清理、释放相关资源或注销对象；调用 splus\_detector::DeviceDetectorImpl::stop、splus\_pps::Subscriber::self，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00012710） 按原厂 ELF（Thumb）反汇编至警告点：0x12710: 0x270e ldr r3, \[r3, #4\]；0x2710 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x12712](0x12712.c) | `splus_detector::DeviceDetectorImpl::start` | 实现 start：初始化、分配或创建对象并建立所需关联；调用 splus\_detector::DeviceDetectorImpl::start、splus\_pps::Subscriber::self，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00012720） 按原厂 ELF（Thumb）反汇编至警告点：0x12720: 0x271e ldr r3, \[r3\]；0x2720 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x12722](0x12722.c) | `splus_detector::DeviceDetectorImpl::SubscriberNotifier::~SubscriberNotifier` | 析构 SubscriberNotifier 对象。 | 已注释 | — |
 | [0x12730](0x12730.c) | `FUN_00012730` | 内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x12744](0x12744.c) | `splus_shared_ptr::reference_count::dec` | 实现 dec：处理相关业务逻辑；调用 splus\_shared\_ptr::reference\_count::dec、ExclusiveAccess、hasExclusiveAccess，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |

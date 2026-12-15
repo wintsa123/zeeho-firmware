@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 189 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 189 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 2 · 剩余疑点 0
 
 建议从 0x15f1c → 0x1604c → 0x16358 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -201,7 +201,7 @@
 | [0x19a84](0x19a84.c) | `FUN_00019a84` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strchr、\_\_res\_context\_hostalias、\_\_ctype\_b\_loc、inet\_pton、strncpy，操作全局量 DAT\_0002c6f4、DAT\_0002c6f8，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x19cc4](0x19cc4.c) | `res_gethostbyname2` | 实现 res\_gethostbyname2：处理相关业务逻辑；调用 \_\_resolv\_context\_get、coprocessor\_movefromRt、FUN\_00019a84、\_\_resolv\_context\_put，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x19cfc](0x19cfc.c) | `res_gethostbyname` | 实现 res\_gethostbyname：处理相关业务逻辑；调用 \_\_resolv\_context\_get、coprocessor\_movefromRt、FUN\_00019a84、\_\_resolv\_context\_put，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x19d38](0x19d38.c) | `FUN_00019d38` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00019d70，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00019d68） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0x19d38](0x19d38.c) | `FUN_00019d38` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00019d70，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x00019d68） 按原厂 ELF（Thumb）由 0x19d5e 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x19d70+k\*0x10（k=0..31，首 0x19d70、末 0x19f60）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0x19f94](0x19f94.c) | `FUN_00019f94` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_00019d38，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x19fb0](0x19fb0.c) | `FUN_00019fb0` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00019ff8，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00019ff0） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
+| [0x19fb0](0x19fb0.c) | `FUN_00019fb0` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00019ff8，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x00019ff0） 按原厂 ELF（Thumb）由 0x19fe6 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x19ff8+k\*0x10（k=0..31，首 0x19ff8、末 0x1a1e8）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0x1a26c](0x1a26c.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

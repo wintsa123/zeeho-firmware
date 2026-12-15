@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 280 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 280 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 1 · 剩余疑点 2
 
 建议从 0x12dd8 → 0x12df8 → 0x12e20 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -192,7 +192,7 @@
 | [0x15768](0x15768.c) | `libusb_get_container_id_descriptor` | 实现 libusb\_get\_container\_id\_descriptor：查询、读取或获取所需数据；调用 FUN\_00013230、malloc、FUN\_00014654、x，使用字符串 "libusb\_get\_container\_id\_descriptor"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x157f4](0x157f4.c) | `libusb_free_container_id_descriptor` | 释放堆内存（free）。 | 已注释 | — |
 | [0x157f8](0x157f8.c) | `libusb_get_string_descriptor_ascii` | 实现 libusb\_get\_string\_descriptor\_ascii：查询、读取或获取所需数据；调用 libusb\_control\_transfer，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x158e4](0x158e4.c) | `FUN_000158e4` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x0001592a，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001592a） .text Thumb，入口 push {r4, r5, r6}。核对间接跳转目标及返回寄存器 |
+| [0x158e4](0x158e4.c) | `FUN_000158e4` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x0001592a，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001592a） 按原厂 ELF（Thumb）反汇编至警告点：0x1592a: 0x5922 ldr r4, \[r3, #8\]；0x5926 mov ip, r4；0x592a bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1592c](0x1592c.c) | `FUN_0001592c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 pthread\_mutex\_lock、pthread\_mutex\_unlock、FUN\_000158e4、free，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x15a14](0x15a14.c) | `libusb_hotplug_deregister_callback` | 实现 libusb\_hotplug\_deregister\_callback：处理相关业务逻辑；调用 libusb\_has\_capability、FUN\_00013230、pthread\_mutex\_lock、pthread\_mutex\_unlock、FUN\_0001365c，使用字符串 "libusb\_hotplug\_deregister\_callback"，并访问全局量 DAT\_000301f8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x15af8](0x15af8.c) | `libusb_hotplug_register_callback` | 实现 libusb\_hotplug\_register\_callback：初始化、分配或创建对象并建立所需关联；调用 libusb\_has\_capability、calloc、pthread\_mutex\_lock、pthread\_mutex\_unlock、FUN\_00013230，使用字符串 "libusb\_hotplug\_register\_callback"，并访问全局量 DAT\_000301f8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
@@ -229,7 +229,7 @@
 | [0x16ee0](0x16ee0.c) | `libusb_set_pollfd_notifiers` | 实现 libusb\_set\_pollfd\_notifiers：设置、写入或发送数据；操作全局量 DAT\_000301f8，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x16f14](0x16f14.c) | `FUN_00016f14` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 malloc、FUN\_00013230、pthread\_mutex\_lock、FUN\_00015d40、pthread\_mutex\_unlock，使用字符串 "usbi\_add\_pollfd"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x16fa8](0x16fa8.c) | `FUN_00016fa8` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread\_mutex\_init、pthread\_cond\_init、pthread\_key\_create、FUN\_00017654、FUN\_00016f14，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x1707c](0x1707c.c) | `FUN_0001707c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_00013230、pthread\_mutex\_lock、pthread\_mutex\_unlock、FUN\_00015d40、free，使用字符串 "usbi\_remove\_pollfd"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00017108） .text Thumb，入口 ldr r2, \[pc, #0xb0\]。核对间接跳转目标及返回寄存器 |
+| [0x1707c](0x1707c.c) | `FUN_0001707c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_00013230、pthread\_mutex\_lock、pthread\_mutex\_unlock、FUN\_00015d40、free，使用字符串 "usbi\_remove\_pollfd"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00017108） 按原厂 ELF（Thumb）反汇编至警告点：0x17108: 0x70f6 ldr.w r3, \[r6, #0x98\]；0x7108 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x17140](0x17140.c) | `FUN_00017140` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_0001707c、close、pthread\_mutex\_destroy、pthread\_cond\_destroy、pthread\_key\_delete，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x17198](0x17198.c) | `libusb_get_pollfds` | 实现 libusb\_get\_pollfds：查询、读取或获取所需数据；调用 pthread\_mutex\_lock、calloc、pthread\_mutex\_unlock，操作全局量 DAT\_000301f8，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x171fc](0x171fc.c) | `libusb_free_pollfds` | 实现 libusb\_free\_pollfds：清理、释放相关资源或注销对象；调用 free，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
@@ -293,6 +293,6 @@
 | [0x1b0f8](0x1b0f8.c) | `FUN_0001b0f8` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 socket、\_\_errno\_location、FUN\_00013230、fcntl、flags，使用字符串 "linux\_netlink\_start\_event\_monitor"，并访问全局量 DAT\_000301e8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1b354](0x1b354.c) | `FUN_0001b354` | 内部函数：中止执行流程或报告断言失败；调用 \_\_assert\_fail、write、FUN\_00013230、pthread\_join、close，使用字符串 "linux\_netlink\_socket != -1"，并访问全局量 DAT\_000301e8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1b3f0](0x1b3f0.c) | `FUN_0001b3f0` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread\_mutex\_lock、FUN\_0001acc0、pthread\_mutex\_unlock，操作全局量 DAT\_00030268，包含循环遍历。 | 已确认（静态）、重点复核 | — |
-| [0x1b426](0x1b426.c) | `FUN_0001b426` | 内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT，操作全局量 UNK\_0001b468，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001b460） .text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器 |
+| [0x1b426](0x1b426.c) | `FUN_0001b426` | 内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT，操作全局量 UNK\_0001b468，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x0001b460） 按原厂 ELF（Thumb）由 0x1b456 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x1b468+k\*0x10（k=0..31，首 0x1b468、末 0x1b658）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0x1b6b4](0x1b6b4.c) | `FUN_0001b6b4` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_0001b426，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1b6dc](0x1b6dc.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

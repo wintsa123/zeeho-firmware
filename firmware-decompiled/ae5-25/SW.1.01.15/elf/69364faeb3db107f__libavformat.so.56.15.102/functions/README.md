@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 1,321 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 13 · 已解释 0 · 剩余疑点 13
+正文 1,321 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 13 · 已解释 3 · 剩余疑点 10
 
 建议从 0x234d8 → 0x2d22c → 0x2d508 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -403,7 +403,7 @@
 | [0x2d22c](0x2d22c.c) | `avio_enum_protocols` | 实现 avio\_enum\_protocols：处理相关业务逻辑；调用 FUN\_0002d138，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2d25c](0x2d25c.c) | `FUN_0002d25c` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 DAT\_000ec274，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2d27c](0x2d27c.c) | `FUN_0002d27c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av\_log、av\_register\_all、FUN\_0002d17c、av\_strstart、FUN\_00070240，使用字符串 "No URL Protocols are registered. Missing call…"，并访问全局量 DAT\_000ec274，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x2d508](0x2d508.c) | `ffurl_seek` | 实现 ffurl\_seek：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x0002d51e，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0002d51e） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x2d508](0x2d508.c) | `ffurl_seek` | 实现 ffurl\_seek：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x0002d51e，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0002d51e） 按原厂 ELF（Thumb）反汇编至警告点：0x2d51e: 0x1d50e ldr r4, \[r4, #0x14\]；0x1d518 mov r1, r4；0x1d51e bx r1；目标寄存器 r1 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x2d530](0x2d530.c) | `FUN_0002d530` | 内部函数：作为内部辅助例程执行数据处理；调用 strcmp、ffurl\_seek，使用字符串 "file"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2d5a8](0x2d5a8.c) | `FUN_0002d5a8` | 关闭有效的 URL 协议对象，按标记清理网络资源和私有选项，释放并清空调用方指针。 | 已确认（静态）、重点复核 | — |
 | [0x2d5f4](0x2d5f4.c) | `ffurl_close` | 用临时指针转交 URL 关闭逻辑，将底层状态原样返回。 | 已确认（静态）、重点复核 | — |
@@ -411,9 +411,9 @@
 | [0x2d654](0x2d654.c) | `avio_find_protocol_name` | 实现 avio\_find\_protocol\_name：查询、读取或获取所需数据；调用 FUN\_0002d17c，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2d660](0x2d660.c) | `avio_check` | 实现 avio\_check：检查条件或比较数据并返回判断结果；调用 FUN\_0002d27c、FUN\_0002d530、ffurl\_close，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2d6a0](0x2d6a0.c) | `ffurl_size` | 实现 ffurl\_size：检查条件或比较数据并返回判断结果；调用 ffurl\_seek，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x2d71c](0x2d71c.c) | `FUN_0002d71c` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0xffffffff、0x0002d722，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0002d722） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
-| [0x2d72c](0x2d72c.c) | `FUN_0002d72c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av\_malloc，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0002d73c） .text Thumb，入口 ldr r3, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
-| [0x2d788](0x2d788.c) | `FUN_0002d788` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x0002d790，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0002d790） .text Thumb，入口 cbz r0, #0x2d792。核对间接跳转目标及返回寄存器 |
+| [0x2d71c](0x2d71c.c) | `FUN_0002d71c` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0xffffffff、0x0002d722，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0002d722） 按原厂 ELF（Thumb）反汇编至警告点：0x2d722: 0x1d71e ldr r3, \[r3, #0x28\]；0x1d722 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x2d72c](0x2d72c.c) | `FUN_0002d72c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av\_malloc，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0002d73c） 按原厂 ELF（Thumb）反汇编至警告点：0x2d73c: 0x1d732 ldr r5, \[r3, #0x2c\]；0x1d736 mov r3, r5；0x1d73c bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x2d788](0x2d788.c) | `FUN_0002d788` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x0002d790，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0002d790） 按原厂 ELF（Thumb）反汇编至警告点：0x2d790: 0x1d78a ldr r3, \[r0\]；0x1d790 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x2d798](0x2d798.c) | `ffurl_write` | 实现 ffurl\_write：设置、写入或发送数据；调用 SBORROW4、FUN\_0002d788、av\_gettime\_relative、CARRY4、av\_usleep，操作全局量 LAB\_0002d812、LAB\_0002d85c，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x2d894](0x2d894.c) | `FUN_0002d894` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0002d788、av\_gettime\_relative、SBORROW4、av\_usleep，操作全局量 LAB\_0002d8b4，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x2d948](0x2d948.c) | `ffurl_read_complete` | 实现 ffurl\_read\_complete：查询、读取或获取所需数据；调用 FUN\_0002d788、av\_gettime\_relative、CARRY4、SBORROW4、av\_usleep，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
@@ -471,7 +471,7 @@
 | [0x2f434](0x2f434.c) | `avio_close` | 实现 avio\_close：清理、释放相关资源或注销对象；调用 avio\_flush、av\_freep、av\_log、av\_free、ffurl\_close，使用字符串 "Statistics: %lld bytes read, %d seeks "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2f494](0x2f494.c) | `avio_closep` | 实现 avio\_closep：处理相关业务逻辑；调用 avio\_close，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2f4a4](0x2f4a4.c) | `avio_printf` | 调用 strlen 计算字符串长度。 | 已注释 | — |
-| [0x2f4ec](0x2f4ec.c) | `avio_pause` | 实现 avio\_pause：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xffffffda、0x0002f4f2，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0002f4f2） .text Thumb，入口 ldr r3, \[r0, #0x50\]。核对间接跳转目标及返回寄存器 |
+| [0x2f4ec](0x2f4ec.c) | `avio_pause` | 实现 avio\_pause：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xffffffda、0x0002f4f2，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0002f4f2） 按原厂 ELF（Thumb）反汇编至警告点：0x2f4f2: 0x1f4ec ldr r3, \[r0, #0x50\]；0x1f4f2 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x2f4fc](0x2f4fc.c) | `avio_seek_time` | 实现 avio\_seek\_time：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，返回处理结果，反编译提示：通过 param\_1 + 0x54 处的函数指针间接调用。 | 已确认（静态）、重点复核 | — |
 | [0x2f578](0x2f578.c) | `avio_read_to_bprint` | 实现 avio\_read\_to\_bprint：查询、读取或获取所需数据；调用 avio\_read、av\_bprint\_append\_data，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2f5e4](0x2f5e4.c) | `avio_open_dyn_buf` | 实现 avio\_open\_dyn\_buf：初始化、分配或创建对象并建立所需关联；调用 av\_mallocz、avio\_alloc\_context、av\_free，操作全局量 LAB\_0002dab4\_1、LAB\_0002da5c\_1，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
@@ -764,7 +764,7 @@
 | [0x62b28](0x62b28.c) | `FUN_00062b28` | 内部函数：中止执行流程或报告断言失败；调用 av\_log、abort、SBORROW4、FUN\_00097b00、avio\_size，使用字符串 "Assertion %s failed at %s:%d "，并访问全局量 LAB\_00062bee，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x62d10](0x62d10.c) | `FUN_00062d10` | 内部函数：作为内部辅助例程执行数据处理；调用 av\_init\_packet、av\_log、av\_buffer\_unref，使用字符串 "PES packet size mismatch "，并访问全局量 DAT\_00032000，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x62ef4](0x62ef4.c) | `FUN_00062ef4` | 内部函数：作为内部辅助例程执行数据处理；调用 VectorShiftRight、FUN\_0002f26c、avio\_seek、av\_log、avio\_r8，使用字符串 "max resync size reached, could not find sync …"，并访问全局量 LAB\_00062faa，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x6309c](0x6309c.c) | `FUN_0006309c` | 内部函数：作为内部辅助例程执行数据处理；调用 av\_crc\_get\_table、av\_crc，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000630d0） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x6309c](0x6309c.c) | `FUN_0006309c` | 内部函数：作为内部辅助例程执行数据处理；调用 av\_crc\_get\_table、av\_crc，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000630d0） 按原厂 ELF（Thumb）反汇编至警告点：0x630d0: 0x530c4 ldr r3, \[r4, #0x2c\]；0x530d0 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x63138](0x63138.c) | `FUN_00063138` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset，操作全局量 LAB\_000631b2，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x631e4](0x631e4.c) | `FUN_000631e4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset，操作全局量 LAB\_0006325e，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x63290](0x63290.c) | `FUN_00063290` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset，操作全局量 LAB\_0006330a，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
@@ -805,7 +805,7 @@
 | [0x69794](0x69794.c) | `FUN_00069794` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcpy、av\_rescale\_q、av\_write\_frame、av\_interleaved\_write\_frame，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x69868](0x69868.c) | `av_write_uncoded_frame` | 实现 av\_write\_uncoded\_frame：中止执行流程或报告断言失败；调用 av\_log、abort、av\_init\_packet、av\_frame\_get\_pkt\_duration、av\_write\_frame，使用字符串 "Assertion %s failed at %s:%d "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x698f0](0x698f0.c) | `av_interleaved_write_uncoded_frame` | 实现 av\_interleaved\_write\_uncoded\_frame：中止执行流程或报告断言失败；调用 av\_log、abort、av\_init\_packet、av\_frame\_get\_pkt\_duration、av\_interleaved\_write\_frame，使用字符串 "Assertion %s failed at %s:%d "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x69978](0x69978.c) | `av_write_uncoded_frame_query` | 实现 av\_write\_uncoded\_frame\_query：中止执行流程或报告断言失败；调用 av\_log、abort，使用字符串 "Assertion %s failed at %s:%d "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00069990） .text Thumb，入口 ldr r2, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x69978](0x69978.c) | `av_write_uncoded_frame_query` | 实现 av\_write\_uncoded\_frame\_query：中止执行流程或报告断言失败；调用 av\_log、abort，使用字符串 "Assertion %s failed at %s:%d "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00069990） 按原厂 ELF（Thumb）反汇编至警告点：0x69990: 0x59980 ldr r4, \[r2, #0x4c\]；0x59988 mov ip, r4；0x59990 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x699f0](0x699f0.c) | `FUN_000699f0` | 内部函数：作为内部辅助例程执行数据处理；调用 av\_index\_search\_timestamp，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x69a40](0x69a40.c) | `FUN_00069a40` | 内部函数：作为内部辅助例程执行数据处理；调用 avio\_seek、avio\_skip、av\_get\_packet，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x69b28](0x69b28.c) | `FUN_00069b28` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av\_malloc、avio\_get\_str、avio\_skip、av\_strtod、av\_d2q，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -1254,8 +1254,8 @@
 | [0xa1878](0xa1878.c) | `FUN_000a1878` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_000a1534、av\_rescale\_q，操作全局量 LAB\_000a18b4，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0xa1928](0xa1928.c) | `avformat_find_stream_info` | 实现 avformat\_find\_stream\_info：查询、读取或获取所需数据；调用 avio\_seek、VectorShiftRight、av\_opt\_set、strcmp、av\_log，使用字符串 "skip\_clear"，并访问全局量 LAB\_000a1984，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
 | [0xa32e8](0xa32e8.c) | `av_find_best_stream` | 实现 av\_find\_best\_stream：查询、读取或获取所需数据；调用 av\_find\_program\_from\_stream、avcodec\_find\_decoder，操作全局量 LAB\_000a341c、LAB\_000a338a，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
-| [0xa34b0](0xa34b0.c) | `av_read_play` | 实现 av\_read\_play：查询、读取或获取所需数据；调用 avio\_pause，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000a34b6） .text Thumb，入口 ldr r2, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
-| [0xa34c8](0xa34c8.c) | `av_read_pause` | 实现 av\_read\_pause：查询、读取或获取所需数据；调用 avio\_pause，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000a34ce） .text Thumb，入口 ldr r2, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0xa34b0](0xa34b0.c) | `av_read_play` | 实现 av\_read\_play：查询、读取或获取所需数据；调用 avio\_pause，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000a34b6） 按原厂 ELF（Thumb）反汇编至警告点：0xa34b6: 0x934b2 ldr r1, \[r2, #0x40\]；0x934b6 bx r1；目标寄存器 r1 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0xa34c8](0xa34c8.c) | `av_read_pause` | 实现 av\_read\_pause：查询、读取或获取所需数据；调用 avio\_pause，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000a34ce） 按原厂 ELF（Thumb）反汇编至警告点：0xa34ce: 0x934ca ldr r2, \[r2, #0x44\]；0x934ce bx r2；目标寄存器 r2 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0xa34e0](0xa34e0.c) | `FUN_000a34e0` | 内部函数：中止执行流程或报告断言失败；调用 av\_log、abort、av\_freep、av\_parser\_close、av\_free\_packet，使用字符串 "Assertion %s failed at %s:%d "，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0xa360c](0xa360c.c) | `avformat_free_context` | 实现 avformat\_free\_context：清理、释放相关资源或注销对象；调用 av\_opt\_free、FUN\_000a34e0、av\_dict\_free、av\_freep、av\_free\_packet，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0xa3774](0xa3774.c) | `avformat_close_input` | 实现 avformat\_close\_input：清理、释放相关资源或注销对象；调用 strcmp、av\_free\_packet、av\_freep、avformat\_free\_context、avio\_close，使用字符串 "image2"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
@@ -1273,7 +1273,7 @@
 | [0xa4360](0xa4360.c) | `FUN_000a4360` | 内部函数：作为内部辅助例程执行数据处理；调用 av\_isspace、strchr，操作全局量 LAB\_000a4444、LAB\_000a4424，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0xa4474](0xa4474.c) | `FUN_000a4474` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0xa44a4](0xa44a4.c) | `FUN_000a44a4` | 内部函数：作为内部辅助例程执行数据处理；调用 av\_small\_strptime、av\_timegm，使用字符串 "%Y - %m - %d %H:%M:%S"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0xa4524](0xa4524.c) | `avformat_query_codec` | 实现 avformat\_query\_codec：查询、读取或获取所需数据；调用 av\_codec\_get\_tag，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000a4538） .text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器 |
+| [0xa4524](0xa4524.c) | `avformat_query_codec` | 实现 avformat\_query\_codec：查询、读取或获取所需数据；调用 av\_codec\_get\_tag，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000a4538） 按原厂 ELF（Thumb）反汇编至警告点：0xa4538: 0x9452c ldr r4, \[r3, #0x40\]；0x94530 mov r3, r4；0x94538 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0xa457c](0xa457c.c) | `avformat_network_init` | 实现 avformat\_network\_init：初始化、分配或创建对象并建立所需关联；调用 FUN\_00070240、FUN\_00070220，操作全局量 DAT\_000ec288，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0xa45a4](0xa45a4.c) | `avformat_network_deinit` | 实现 avformat\_network\_deinit：清理、释放相关资源或注销对象；调用 FUN\_00070344、FUN\_00070230，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0xa45b4](0xa45b4.c) | `FUN_000a45b4` | 内部函数：作为内部辅助例程执行数据处理；调用 av\_packet\_new\_side\_data，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
@@ -1325,10 +1325,10 @@
 | [0xac4e4](0xac4e4.c) | `FUN_000ac4e4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av\_new\_packet、avio\_seek、avio\_read、av\_get\_packet、avio\_skip，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0xac5d0](0xac5d0.c) | `FUN_000ac5d0` | 内部函数：作为内部辅助例程执行数据处理；调用 avformat\_new\_stream、FUN\_0009f3a4、avio\_skip、avio\_r8、avio\_rl16，使用字符串 "YOP has invalid header "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0xac7f8](0xac7f8.c) | `FUN_000ac7f8` | 内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 avio\_r8、\_\_isoc99\_sscanf、strncmp、av\_log、strtol，使用字符串 "%d:%d"，并访问全局量 LAB\_000ace7c，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
-| [0xad060](0xad060.c) | `FUN_000ad060` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000ad098，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000ad090） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0xad060](0xad060.c) | `FUN_000ad060` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000ad098，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x000ad090） 按原厂 ELF（Thumb）由 0xad086 的 ADR 和索引移位公式恢复 32 个静态分派目标：0xad098+k\*0x10（k=0..31，首 0xad098、末 0xad288）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0xad2bc](0xad2bc.c) | `FUN_000ad2bc` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_000ad060，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0xad2d8](0xad2d8.c) | `FUN_000ad2d8` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000ad320，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000ad318） .text Thumb，入口 cmp r1, #0。核对非连续块和共享尾段 |
-| [0xad2de](0xad2de.c) | `FUN_000ad2de` | 内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT，操作全局量 UNK\_000ad320，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000ad318） .text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器 |
+| [0xad2d8](0xad2d8.c) | `FUN_000ad2d8` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000ad320，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | misidentified 跳转目标未完全恢复（0x000ad318） 警告地址 0xad318 不在本函数范围 \[0xad2d8, 0xad2de) 内，位于相邻/被调函数；该 WARNING 是 Ghidra 的跨函数回显，本入口无可对应的指令。 |
+| [0xad2de](0xad2de.c) | `FUN_000ad2de` | 内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT，操作全局量 UNK\_000ad320，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x000ad318） 按原厂 ELF（Thumb）由 0xad30e 的 ADR 和索引移位公式恢复 32 个静态分派目标：0xad320+k\*0x10（k=0..31，首 0xad320、末 0xad510）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0xad56c](0xad56c.c) | `FUN_000ad56c` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_000ad2de，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0xad894](0xad894.c) | `FUN_000ad894` | 内部函数：作为内部辅助例程执行数据处理；调用 CARRY4、LZCOUNT、SBORROW4、SCARRY4，操作全局量 LAB\_000ad6a0、LAB\_000ad718，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0xad8a4](0xad8a4.c) | `FUN_000ad8a4` | 内部函数：作为内部辅助例程执行数据处理；调用 CARRY4、LZCOUNT、SBORROW4、SCARRY4，操作全局量 LAB\_000ad6a0、LAB\_000ad718，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |

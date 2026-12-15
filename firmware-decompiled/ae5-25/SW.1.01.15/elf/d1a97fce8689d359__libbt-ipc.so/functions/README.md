@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 459 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 459 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 1 · 剩余疑点 1
 
 建议从 0x161a8 → 0x16278 → 0x16314 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -323,7 +323,7 @@
 | [0x1b7d4](0x1b7d4.c) | `start_initing` | 启动 initing。 | 已注释 | — |
 | [0x1b8b4](0x1b8b4.c) | `str_hex` | 实现 str\_hex：处理相关业务逻辑；调用 \_\_stack\_chk\_fail，操作全局量 LAB\_0001b8ca、LAB\_0001b8ce，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x1b968](0x1b968.c) | `printf_filter` | 实现 printf\_filter：处理相关业务逻辑；调用 start\_with、strstr、strncpy、is\_log\_enable、get\_log\_level，使用字符串 "LP"，并访问全局量 LAB\_0001b9b6，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x1ba0c](0x1ba0c.c) | `send_discover_callback` | 发送 discover\_callback。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001ba3c） .text Thumb，入口 ldr r1, \[pc, #0x6c\]。核对间接跳转目标及返回寄存器 |
+| [0x1ba0c](0x1ba0c.c) | `send_discover_callback` | 发送 discover\_callback。 | 已注释 | conditional 跳转目标未完全恢复（0x0001ba3c） 按原厂 ELF（Thumb）反汇编至警告点：0x1ba3c: 0xba3c bx r3；目标寄存器 r3 在函数内未被赋值，来自调用方传入的函数指针，属运行时间接尾跳。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1ba90](0x1ba90.c) | `bt_serial_open` | 实现 bt\_serial\_open：初始化、分配或创建对象并建立所需关联；调用 is\_log\_enable、get\_log\_level、\_\_android\_log\_print、open、sleep，使用字符串 "goc-ipc"，并访问全局量 DAT\_00048ff4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1bc4c](0x1bc4c.c) | `command_start` | 实现 command\_start：初始化、分配或创建对象并建立所需关联；调用 bt\_serial\_open、pthread\_create、is\_log\_enable、get\_log\_level、\_\_android\_log\_print，使用字符串 "goc-ipc"，并访问全局量 DAT\_00048ffc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1bd1c](0x1bd1c.c) | `command_stop` | 实现 command\_stop：清理、释放相关资源或注销对象；调用 is\_log\_enable、get\_log\_level、\_\_android\_log\_print、pthread\_join、close，使用字符串 "goc-ipc"，并访问全局量 DAT\_00048ffc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
@@ -473,5 +473,5 @@
 | [0x292e8](0x292e8.c) | `ble_add_service` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x29314](0x29314.c) | `gatt_command_callback_register` | 实现 gatt\_command\_callback\_register：初始化、分配或创建对象并建立所需关联；调用 strtok、strtol、str\_to\_uuid、ble\_add\_service、\_\_stack\_chk\_fail，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x293b4](0x293b4.c) | `gatt_command_callback_cmd` | 实现 gatt\_command\_callback\_cmd：处理相关业务逻辑；调用 strchr、memcpy、strtol、gatt\_command\_callback\_register、gatt\_command\_callback\_connected，按多分支选择处理路径，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x29478](0x29478.c) | `FUN_00029478` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000294b0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000294a8） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0x29478](0x29478.c) | `FUN_00029478` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000294b0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x000294a8） 按原厂 ELF（Thumb）由 0x2949e 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x294b0+k\*0x10（k=0..31，首 0x294b0、末 0x296a0）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0x296fc](0x296fc.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

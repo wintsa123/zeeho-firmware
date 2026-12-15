@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 988 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 40 · 已解释 0 · 剩余疑点 40
+正文 988 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 40 · 已解释 4 · 剩余疑点 36
 
 建议从 0x181d0 → 0x18240 → 0x18280 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -283,39 +283,39 @@
 | [0x18d78](0x18d78.c) | `ft_synthesize_vertical_metrics` | 实现 ft\_synthesize\_vertical\_metrics：处理相关业务逻辑；根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x18dc8](0x18dc8.c) | `FT_Select_Metrics` | 实现 FT\_Select\_Metrics：查询、读取或获取所需数据；调用 FT\_DivFix、FT\_MulFix，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x18e34](0x18e34.c) | `FT_Request_Metrics` | 实现 FT\_Request\_Metrics：处理相关业务逻辑；调用 FT\_DivFix、FT\_MulDiv、FT\_MulFix，操作全局量 LAB\_00018e88、LAB\_00018ee6，按多分支选择处理路径，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x19000](0x19000.c) | `FT_Select_Size` | 实现 FT\_Select\_Size：查询、读取或获取所需数据；调用 FT\_Select\_Metrics，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00019024） .text Thumb，入口 cbz r0, #0x19036。核对间接跳转目标及返回寄存器 |
+| [0x19000](0x19000.c) | `FT_Select_Size` | 实现 FT\_Select\_Size：查询、读取或获取所需数据；调用 FT\_Select\_Metrics，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00019024） 按原厂 ELF（Thumb）反汇编至警告点：0x19024: 0x9018 ldr r4, \[r2, #0x5c\]；0x901c mov r3, r4；0x9024 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1903c](0x1903c.c) | `FT_Request_Size` | 实现 FT\_Request\_Size：检查条件或比较数据并返回判断结果；调用 FT\_Request\_Metrics、FT\_Match\_Size、FT\_Select\_Size，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1909c](0x1909c.c) | `FT_Set_Char_Size` | 实现 FT\_Set\_Char\_Size：检查条件或比较数据并返回判断结果；调用 FT\_Request\_Size，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x190f8](0x190f8.c) | `FT_Set_Pixel_Sizes` | 实现 FT\_Set\_Pixel\_Sizes：设置、写入或发送数据；调用 FT\_Request\_Size，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x19144](0x19144.c) | `FT_Get_Kerning` | 实现 FT\_Get\_Kerning：查询、读取或获取所需数据；调用 FT\_MulFix、FT\_MulDiv，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x191d8](0x191d8.c) | `FT_Get_Track_Kerning` | 实现 FT\_Get\_Track\_Kerning：查询、读取或获取所需数据；使用字符串 "kerning"，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001920a） .text Thumb，入口 cbz r0, #0x19212。核对间接跳转目标及返回寄存器 |
+| [0x191d8](0x191d8.c) | `FT_Get_Track_Kerning` | 实现 FT\_Get\_Track\_Kerning：查询、读取或获取所需数据；使用字符串 "kerning"，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001920a） 按原厂 ELF（Thumb）反汇编至警告点：0x1920a: 0x9204 mov ip, lr；0x920a bx ip；目标寄存器 ip 经寄存器传递自 lr，属运行时间接尾跳。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x19220](0x19220.c) | `FT_Select_Charmap` | 实现 FT\_Select\_Charmap：查询、读取或获取所需数据；调用 FUN\_000182f0，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x19270](0x19270.c) | `FT_Get_Charmap_Index` | 实现 FT\_Get\_Charmap\_Index：查询、读取或获取所需数据；根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x192a8](0x192a8.c) | `FT_Get_Char_Index` | 实现 FT\_Get\_Char\_Index：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，使用常量 0x000192b2，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000192b2） .text Thumb，入口 cbz r0, #0x192b4。核对间接跳转目标及返回寄存器 |
+| [0x192a8](0x192a8.c) | `FT_Get_Char_Index` | 实现 FT\_Get\_Char\_Index：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，使用常量 0x000192b2，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000192b2） 按原厂 ELF（Thumb）反汇编至警告点：0x192b2: 0x92b0 ldr r3, \[r3, #0xc\]；0x92b2 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x192b8](0x192b8.c) | `FT_Get_Next_Char` | 实现 FT\_Get\_Next\_Char：查询、读取或获取所需数据；操作全局量 LAB\_000192e4，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x192fc](0x192fc.c) | `FT_Get_First_Char` | 实现 FT\_Get\_First\_Char：查询、读取或获取所需数据；调用 FT\_Get\_Char\_Index、FT\_Get\_Next\_Char，操作全局量 LAB\_00019314，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x19338](0x19338.c) | `FT_Get_Name_Index` | 实现 FT\_Get\_Name\_Index：查询、读取或获取所需数据；使用字符串 "glyph-dict"，并访问全局量 LAB\_00019352，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001935e） .text Thumb，入口 cbz r0, #0x1937e。核对间接跳转目标及返回寄存器 |
-| [0x19390](0x19390.c) | `FT_Get_Glyph_Name` | 实现 FT\_Get\_Glyph\_Name：查询、读取或获取所需数据；使用字符串 "glyph-dict"，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000193d0） .text Thumb，入口 cmp r2, #0。核对间接跳转目标及返回寄存器 |
-| [0x19410](0x19410.c) | `FT_Get_Postscript_Name` | 实现 FT\_Get\_Postscript\_Name：查询、读取或获取所需数据；使用字符串 "postscript-font-name"，并访问全局量 LAB\_00019422，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001942c） .text Thumb，入口 cbz r0, #0x19458。核对间接跳转目标及返回寄存器 |
-| [0x19460](0x19460.c) | `FT_Get_Sfnt_Table` | 实现 FT\_Get\_Sfnt\_Table：查询、读取或获取所需数据；使用字符串 "sfnt-table"，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00019488） .text Thumb，入口 cbz r0, #0x1948e。核对间接跳转目标及返回寄存器 |
-| [0x19498](0x19498.c) | `FT_Load_Sfnt_Table` | 实现 FT\_Load\_Sfnt\_Table：查询、读取或获取所需数据；使用字符串 "sfnt-table"，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000194d4） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
+| [0x19338](0x19338.c) | `FT_Get_Name_Index` | 实现 FT\_Get\_Name\_Index：查询、读取或获取所需数据；使用字符串 "glyph-dict"，并访问全局量 LAB\_00019352，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001935e） 按原厂 ELF（Thumb）反汇编至警告点：0x1935e: 0x9352 ldr r3, \[r0, #4\]；0x935e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x19390](0x19390.c) | `FT_Get_Glyph_Name` | 实现 FT\_Get\_Glyph\_Name：查询、读取或获取所需数据；使用字符串 "glyph-dict"，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000193d0） 按原厂 ELF（Thumb）反汇编至警告点：0x193d0: 0x93c0 ldr r6, \[r0\]；0x93c8 mov ip, r6；0x93d0 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x19410](0x19410.c) | `FT_Get_Postscript_Name` | 实现 FT\_Get\_Postscript\_Name：查询、读取或获取所需数据；使用字符串 "postscript-font-name"，并访问全局量 LAB\_00019422，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001942c） 按原厂 ELF（Thumb）反汇编至警告点：0x1942c: 0x9422 ldr r3, \[r0\]；0x942c bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x19460](0x19460.c) | `FT_Get_Sfnt_Table` | 实现 FT\_Get\_Sfnt\_Table：查询、读取或获取所需数据；使用字符串 "sfnt-table"，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00019488） 按原厂 ELF（Thumb）反汇编至警告点：0x19488: 0x947e ldr r3, \[r0, #4\]；0x9488 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x19498](0x19498.c) | `FT_Load_Sfnt_Table` | 实现 FT\_Load\_Sfnt\_Table：查询、读取或获取所需数据；使用字符串 "sfnt-table"，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000194d4） 按原厂 ELF（Thumb）反汇编至警告点：0x194d4: 0x94c6 ldr r5, \[r0\]；0x94ce mov ip, r5；0x94d4 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x194e8](0x194e8.c) | `FT_Sfnt_Table_Info` | 实现 FT\_Sfnt\_Table\_Info：处理相关业务逻辑；使用字符串 "sfnt-table"，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x19538](0x19538.c) | `FT_Get_CMap_Language_ID` | 实现 FT\_Get\_CMap\_Language\_ID：查询、读取或获取所需数据；使用字符串 "tt-cmaps"，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x19574](0x19574.c) | `FT_Get_CMap_Format` | 实现 FT\_Get\_CMap\_Format：转换、编码或序列化数据；使用字符串 "tt-cmaps"，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x195b0](0x195b0.c) | `FT_Set_Charmap` | 实现 FT\_Set\_Charmap：设置、写入或发送数据；调用 FT\_Get\_CMap\_Format，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x195f0](0x195f0.c) | `FUN_000195f0` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_Get\_CMap\_Format，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x19620](0x19620.c) | `FT_Face_GetCharVariantIndex` | 实现 FT\_Face\_GetCharVariantIndex：查询、读取或获取所需数据；调用 FUN\_000195f0，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00019668） .text Thumb，入口 cbz r0, #0x19642。核对间接跳转目标及返回寄存器 |
+| [0x19620](0x19620.c) | `FT_Face_GetCharVariantIndex` | 实现 FT\_Face\_GetCharVariantIndex：查询、读取或获取所需数据；调用 FUN\_000195f0，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00019668） 按原厂 ELF（Thumb）反汇编至警告点：0x19668: 0x965a ldr r4, \[r6, #0x14\]；0x9660 mov ip, r4；0x9668 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1966c](0x1966c.c) | `FT_Face_GetCharVariantIsDefault` | 实现 FT\_Face\_GetCharVariantIsDefault：查询、读取或获取所需数据；调用 FUN\_000195f0，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x19698](0x19698.c) | `FT_Face_GetVariantSelectors` | 实现 FT\_Face\_GetVariantSelectors：查询、读取或获取所需数据；调用 FUN\_000195f0，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000196b2） .text Thumb，入口 cbz r0, #0x196b8。核对间接跳转目标及返回寄存器 |
-| [0x196bc](0x196bc.c) | `FT_Face_GetVariantsOfChar` | 实现 FT\_Face\_GetVariantsOfChar：查询、读取或获取所需数据；调用 FUN\_000195f0，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000196da） .text Thumb，入口 cbz r0, #0x196e0。核对间接跳转目标及返回寄存器 |
-| [0x196e4](0x196e4.c) | `FT_Face_GetCharsOfVariant` | 实现 FT\_Face\_GetCharsOfVariant：查询、读取或获取所需数据；调用 FUN\_000195f0，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00019702） .text Thumb，入口 cbz r0, #0x19708。核对间接跳转目标及返回寄存器 |
+| [0x19698](0x19698.c) | `FT_Face_GetVariantSelectors` | 实现 FT\_Face\_GetVariantSelectors：查询、读取或获取所需数据；调用 FUN\_000195f0，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000196b2） 按原厂 ELF（Thumb）反汇编至警告点：0x196b2: 0x96b0 ldr r3, \[r3, #0x1c\]；0x96b2 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x196bc](0x196bc.c) | `FT_Face_GetVariantsOfChar` | 实现 FT\_Face\_GetVariantsOfChar：查询、读取或获取所需数据；调用 FUN\_000195f0，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000196da） 按原厂 ELF（Thumb）反汇编至警告点：0x196da: 0x96d8 ldr r3, \[r3, #0x20\]；0x96da bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x196e4](0x196e4.c) | `FT_Face_GetCharsOfVariant` | 实现 FT\_Face\_GetCharsOfVariant：查询、读取或获取所需数据；调用 FUN\_000195f0，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00019702） 按原厂 ELF（Thumb）反汇编至警告点：0x19702: 0x9700 ldr r3, \[r3, #0x24\]；0x9702 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1970c](0x1970c.c) | `FT_Activate_Size` | 实现 FT\_Activate\_Size：检查条件或比较数据并返回判断结果；根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x19720](0x19720.c) | `FT_Lookup_Renderer` | 实现 FT\_Lookup\_Renderer：查询、读取或获取所需数据；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1975c](0x1975c.c) | `FT_Get_Renderer` | 将调用转交给 FT\_Lookup\_Renderer。 | 已注释 | — |
 | [0x19764](0x19764.c) | `FT_Get_Module` | 实现 FT\_Get\_Module：查询、读取或获取所需数据；调用 strcmp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x197a8](0x197a8.c) | `FT_Get_Module_Interface` | 实现 FT\_Get\_Module\_Interface：查询、读取或获取所需数据；调用 FT\_Get\_Module，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x197b8](0x197b8.c) | `ft_module_get_service` | 实现 ft\_module\_get\_service：查询、读取或获取所需数据；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x19800](0x19800.c) | `ft_property_do` | 实现 ft\_property\_do：处理相关业务逻辑；调用 strcmp，使用字符串 "properties"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001987c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
+| [0x19800](0x19800.c) | `ft_property_do` | 实现 ft\_property\_do：处理相关业务逻辑；调用 strcmp，使用字符串 "properties"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001987c） 按原厂 ELF（Thumb）反汇编至警告点：0x1987c: 0x986e ldr r3, \[r0\]；0x987c bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x198a0](0x198a0.c) | `FT_Property_Set` | 将调用转交给 ft\_property\_do，不传入参数。 | 已注释 | — |
 | [0x198b0](0x198b0.c) | `FT_Property_Get` | 将调用转交给 ft\_property\_do，不传入参数。 | 已注释 | — |
 | [0x198c0](0x198c0.c) | `FT_Reference_Library` | 实现 FT\_Reference\_Library：处理相关业务逻辑；读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -334,7 +334,7 @@
 | [0x19ec8](0x19ec8.c) | `FT_Outline_Get_Orientation` | 实现 FT\_Outline\_Get\_Orientation：查询、读取或获取所需数据；调用 FT\_Outline\_Get\_CBox、FT\_MSB，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x19f94](0x19f94.c) | `FT_Get_Sfnt_Name_Count` | 实现 FT\_Get\_Sfnt\_Name\_Count：检查条件或比较数据并返回判断结果；根据条件分支处理，读写参数对象字段，使用常量 0x154，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x19fa8](0x19fa8.c) | `FT_Stream_OpenMemory` | 实现 FT\_Stream\_OpenMemory：初始化、分配或创建对象并建立所需关联；读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x19fb8](0x19fb8.c) | `FT_Stream_Close` | 实现 FT\_Stream\_Close：清理、释放相关资源或注销对象；根据条件分支处理，读写参数对象字段，使用常量 0x00019fbe，反编译提示：通过 param\_1 + 0x18 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00019fbe） .text Thumb，入口 cbz r0, #0x19fc0。核对间接跳转目标及返回寄存器 |
+| [0x19fb8](0x19fb8.c) | `FT_Stream_Close` | 实现 FT\_Stream\_Close：清理、释放相关资源或注销对象；根据条件分支处理，读写参数对象字段，使用常量 0x00019fbe，反编译提示：通过 param\_1 + 0x18 处的函数指针间接调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00019fbe） 按原厂 ELF（Thumb）反汇编至警告点：0x19fbe: 0x9fba ldr r3, \[r0, #0x18\]；0x9fbe bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x19fc4](0x19fc4.c) | `FT_Stream_Seek` | 实现 FT\_Stream\_Seek：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x19fe8](0x19fe8.c) | `FT_Raccess_Guess` | 实现 FT\_Raccess\_Guess：处理相关业务逻辑；调用 FT\_Stream\_Seek，操作全局量 LAB\_0001a026，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x1a05c](0x1a05c.c) | `FT_Stream_Skip` | 实现 FT\_Stream\_Skip：处理相关业务逻辑；调用 FT\_Stream\_Seek，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -375,7 +375,7 @@
 | [0x1aa00](0x1aa00.c) | `ft_mem_alloc` | 实现 ft\_mem\_alloc：初始化、分配或创建对象并建立所需关联；调用 ft\_mem\_qalloc、memset，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1aa3c](0x1aa3c.c) | `FT_GlyphLoader_New` | 实现 FT\_GlyphLoader\_New：初始化、分配或创建对象并建立所需关联；调用 ft\_mem\_alloc，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1aa5c](0x1aa5c.c) | `FUN_0001aa5c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strlen、ft\_mem\_alloc、strrchr、strncpy、strcat，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x1abd8](0x1abd8.c) | `ft_mem_free` | 实现 ft\_mem\_free：清理、释放相关资源或注销对象；根据条件分支处理，读写参数对象字段，使用常量 0x0001abdc。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001abdc） .text Thumb，入口 cbz r1, #0x1abde。核对间接跳转目标及返回寄存器 |
+| [0x1abd8](0x1abd8.c) | `ft_mem_free` | 实现 ft\_mem\_free：清理、释放相关资源或注销对象；根据条件分支处理，读写参数对象字段，使用常量 0x0001abdc。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001abdc） 按原厂 ELF（Thumb）反汇编至警告点：0x1abdc: 0xabda ldr r3, \[r0, #8\]；0xabdc bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1abe0](0x1abe0.c) | `FT_GlyphLoader_Reset` | 实现 FT\_GlyphLoader\_Reset：清理、释放相关资源或注销对象；调用 ft\_mem\_free、FT\_GlyphLoader\_Rewind。 | 已确认（静态）、重点复核 | — |
 | [0x1ac2c](0x1ac2c.c) | `FT_GlyphLoader_Done` | 实现 FT\_GlyphLoader\_Done：处理相关业务逻辑；调用 FT\_GlyphLoader\_Reset、ft\_mem\_free，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1ac48](0x1ac48.c) | `FT_Stream_New` | 实现 FT\_Stream\_New：初始化、分配或创建对象并建立所需关联；调用 ft\_mem\_alloc、FT\_Stream\_OpenMemory、FT\_Stream\_Open、ft\_mem\_free，操作全局量 LAB\_0001aca8、LAB\_0001ac8e，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
@@ -454,7 +454,7 @@
 | [0x1d814](0x1d814.c) | `FUN_0001d814` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_MulDiv，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1d888](0x1d888.c) | `FT_Outline_Get_BBox` | 实现 FT\_Outline\_Get\_BBox：查询、读取或获取所需数据；调用 FT\_Outline\_Decompose，操作全局量 PTR\_LAB\_0001d5cc\_1\_00073288，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x1d9c0](0x1d9c0.c) | `FT_Get_BDF_Charset_ID` | 实现 FT\_Get\_BDF\_Charset\_ID：查询、读取或获取所需数据；操作全局量 DAT\_000508f4、LAB\_0001d9ee，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x1da08](0x1da08.c) | `FT_Get_BDF_Property` | 实现 FT\_Get\_BDF\_Property：查询、读取或获取所需数据；操作全局量 DAT\_000508f4，根据条件分支处理，读写参数对象字段，使用常量 0x0001da34。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001da34） .text Thumb，入口 movs r3, #0。核对间接跳转目标及返回寄存器 |
+| [0x1da08](0x1da08.c) | `FT_Get_BDF_Property` | 实现 FT\_Get\_BDF\_Property：查询、读取或获取所需数据；操作全局量 DAT\_000508f4，根据条件分支处理，读写参数对象字段，使用常量 0x0001da34。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001da34） 按原厂 ELF（Thumb）反汇编至警告点：0x1da34: 0xda26 ldr r3, \[r0, #4\]；0xda34 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1da44](0x1da44.c) | `FT_Bitmap_New` | 实现 FT\_Bitmap\_New：初始化、分配或创建对象并建立所需关联；读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1da54](0x1da54.c) | `FT_Bitmap_Copy` | 实现 FT\_Bitmap\_Copy：复制、移动或整理数据；调用 ft\_mem\_qalloc、ft\_mem\_qrealloc、memcpy，操作全局量 LAB\_0001da94，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1daf4](0x1daf4.c) | `ft_gray_for_premultiplied_srgb_bgra` | 实现 ft\_gray\_for\_premultiplied\_srgb\_bgra：处理相关业务逻辑；调用 FT\_MulDiv，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
@@ -477,9 +477,9 @@
 | [0x1e750](0x1e750.c) | `FT_Glyph_Copy` | 实现 FT\_Glyph\_Copy：复制、移动或整理数据；调用 FUN\_0001e640、FT\_Done\_Glyph，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1e7b4](0x1e7b4.c) | `FT_Get_Glyph` | 实现 FT\_Get\_Glyph：查询、读取或获取所需数据；调用 FT\_Lookup\_Renderer、FUN\_0001e640、FT\_Done\_Glyph，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1e858](0x1e858.c) | `FT_Glyph_To_Bitmap` | 实现 FT\_Glyph\_To\_Bitmap：处理相关业务逻辑；调用 memset、FUN\_0001e640、FT\_Render\_Glyph\_Internal、FT\_Glyph\_Transform、FUN\_0001e550，操作全局量 LAB\_0001e966、LAB\_0001e91e，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x1e9b4](0x1e9b4.c) | `FT_TrueTypeGX_Validate` | 实现 FT\_TrueTypeGX\_Validate：检查条件或比较数据并返回判断结果；调用 ft\_module\_get\_service，使用字符串 "truetypegx-validate"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001e9e2） .text Thumb，入口 cbz r0, #0x1e9f0。核对间接跳转目标及返回寄存器 |
+| [0x1e9b4](0x1e9b4.c) | `FT_TrueTypeGX_Validate` | 实现 FT\_TrueTypeGX\_Validate：检查条件或比较数据并返回判断结果；调用 ft\_module\_get\_service，使用字符串 "truetypegx-validate"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001e9e2） 按原厂 ELF（Thumb）反汇编至警告点：0x1e9e2: 0xe9dc mov ip, lr；0xe9e2 bx ip；目标寄存器 ip 经寄存器传递自 lr，属运行时间接尾跳。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1e9f8](0x1e9f8.c) | `FT_TrueTypeGX_Free` | 实现 FT\_TrueTypeGX\_Free：清理、释放相关资源或注销对象；调用 ft\_mem\_free，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x1ea04](0x1ea04.c) | `FT_ClassicKern_Validate` | 实现 FT\_ClassicKern\_Validate：检查条件或比较数据并返回判断结果；调用 ft\_module\_get\_service，使用字符串 "classickern-validate"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001ea28） .text Thumb，入口 cbz r0, #0x1ea32。核对间接跳转目标及返回寄存器 |
+| [0x1ea04](0x1ea04.c) | `FT_ClassicKern_Validate` | 实现 FT\_ClassicKern\_Validate：检查条件或比较数据并返回判断结果；调用 ft\_module\_get\_service，使用字符串 "classickern-validate"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001ea28） 按原厂 ELF（Thumb）反汇编至警告点：0x1ea28: 0xea1c ldr r3, \[r0\]；0xea28 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1ea3c](0x1ea3c.c) | `FT_ClassicKern_Free` | 实现 FT\_ClassicKern\_Free：清理、释放相关资源或注销对象；调用 ft\_mem\_free，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1ea40](0x1ea40.c) | `FT_Library_SetLcdFilterWeights` | 直接返回常量 7。 | 已注释 | — |
 | [0x1ea44](0x1ea44.c) | `FT_Library_SetLcdFilter` | 直接返回常量 7。 | 已注释 | — |
@@ -490,16 +490,16 @@
 | [0x1eb54](0x1eb54.c) | `FT_Set_Var_Design_Coordinates` | 实现 FT\_Set\_Var\_Design\_Coordinates：设置、写入或发送数据；调用 FUN\_0001ea48，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1eb90](0x1eb90.c) | `FT_Set_MM_Blend_Coordinates` | 实现 FT\_Set\_MM\_Blend\_Coordinates：设置、写入或发送数据；调用 FUN\_0001ea48，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1ebcc](0x1ebcc.c) | `FT_Set_Var_Blend_Coordinates` | 实现 FT\_Set\_Var\_Blend\_Coordinates：设置、写入或发送数据；调用 FUN\_0001ea48，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x1ebd0](0x1ebd0.c) | `FT_OpenType_Validate` | 实现 FT\_OpenType\_Validate：检查条件或比较数据并返回判断结果；调用 ft\_module\_get\_service，使用字符串 "opentype-validate"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001ec32） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1ebd0](0x1ebd0.c) | `FT_OpenType_Validate` | 实现 FT\_OpenType\_Validate：检查条件或比较数据并返回判断结果；调用 ft\_module\_get\_service，使用字符串 "opentype-validate"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001ec32） 按原厂 ELF（Thumb）反汇编至警告点：0x1ec32: 0xec26 ldr r4, \[r0\]；0xec2a mov ip, r4；0xec32 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1ec4c](0x1ec4c.c) | `FT_OpenType_Free` | 实现 FT\_OpenType\_Free：清理、释放相关资源或注销对象；调用 ft\_mem\_free，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1ec58](0x1ec58.c) | `FUN_0001ec58` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_Stream\_EnterFrame、FT\_Stream\_ExitFrame，操作全局量 LAB\_0001ec96、LAB\_0001eccc，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1ecf4](0x1ecf4.c) | `FUN_0001ecf4` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_Stream\_Seek、FUN\_0001ec58，使用字符串 "sfnt-table"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x1ed7c](0x1ed7c.c) | `FT_Face_CheckTrueTypePatents` | 实现 FT\_Face\_CheckTrueTypePatents：检查条件或比较数据并返回判断结果；调用 FUN\_0001ecf4、FT\_Stream\_Seek、FT\_Stream\_ReadUShort、FT\_Stream\_Skip、FUN\_0001ec58，使用字符串 "tt-glyf"，并访问全局量 LAB\_0001ee0e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1eebc](0x1eebc.c) | `FT_Face_SetUnpatentedHinting` | 直接返回常量 0。 | 已注释 | — |
 | [0x1eec0](0x1eec0.c) | `FUN_0001eec0` | 内部函数：作为内部辅助例程执行数据处理；使用字符串 "pfr-metrics"，并访问全局量 LAB\_0001eeec，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x1ef00](0x1ef00.c) | `FT_Get_PFR_Metrics` | 实现 FT\_Get\_PFR\_Metrics：查询、读取或获取所需数据；调用 FUN\_0001eec0，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001ef2c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
-| [0x1ef6c](0x1ef6c.c) | `FT_Get_PFR_Kerning` | 实现 FT\_Get\_PFR\_Kerning：查询、读取或获取所需数据；调用 FUN\_0001eec0、FT\_Get\_Kerning，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001ef94） .text Thumb，入口 cbz r0, #0x1ef96。核对间接跳转目标及返回寄存器 |
-| [0x1efac](0x1efac.c) | `FT_Get_PFR_Advance` | 实现 FT\_Get\_PFR\_Advance：查询、读取或获取所需数据；调用 FUN\_0001eec0，根据条件分支处理，返回处理结果，反编译提示：通过 iVar1 + 8 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001efc6） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1ef00](0x1ef00.c) | `FT_Get_PFR_Metrics` | 实现 FT\_Get\_PFR\_Metrics：查询、读取或获取所需数据；调用 FUN\_0001eec0，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001ef2c） 按原厂 ELF（Thumb）反汇编至警告点：0x1ef2c: 0xef1e ldr r5, \[r0\]；0xef26 mov ip, r5；0xef2c bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x1ef6c](0x1ef6c.c) | `FT_Get_PFR_Kerning` | 实现 FT\_Get\_PFR\_Kerning：查询、读取或获取所需数据；调用 FUN\_0001eec0、FT\_Get\_Kerning，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001ef94） 按原厂 ELF（Thumb）反汇编至警告点：0x1ef94: 0xef8c mov ip, lr；0xef94 bx ip；目标寄存器 ip 经寄存器传递自 lr，属运行时间接尾跳。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x1efac](0x1efac.c) | `FT_Get_PFR_Advance` | 实现 FT\_Get\_PFR\_Advance：查询、读取或获取所需数据；调用 FUN\_0001eec0，根据条件分支处理，返回处理结果，反编译提示：通过 iVar1 + 8 处的函数指针间接调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001efc6） 按原厂 ELF（Thumb）反汇编至警告点：0x1efc6: 0xefba ldr r3, \[r0, #8\]；0xefc6 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1efcc](0x1efcc.c) | `FUN_0001efcc` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0x1ffffffe、0xffffffff。 | 已确认（静态）、重点复核 | — |
 | [0x1f084](0x1f084.c) | `FUN_0001f084` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_0001f0ca，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1f0f0](0x1f0f0.c) | `FUN_0001f0f0` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ft\_mem\_realloc，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
@@ -532,12 +532,12 @@
 | [0x20ac0](0x20ac0.c) | `FT_Glyph_StrokeBorder` | 实现 FT\_Glyph\_StrokeBorder：处理相关业务逻辑；调用 FT\_Glyph\_Copy、FT\_Outline\_GetOutsideBorder、FT\_Stroker\_ParseOutline、FT\_Stroker\_GetBorderCounts、FT\_Outline\_Done，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x20b88](0x20b88.c) | `FT_GlyphSlot_Oblique` | 实现 FT\_GlyphSlot\_Oblique：处理相关业务逻辑；调用 FT\_Outline\_Transform，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x20bbc](0x20bbc.c) | `FT_GlyphSlot_Embolden` | 实现 FT\_GlyphSlot\_Embolden：处理相关业务逻辑；调用 FT\_Outline\_EmboldenXY、FT\_GlyphSlot\_Own\_Bitmap、FT\_Bitmap\_Embolden，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x20c98](0x20c98.c) | `FT_Get_PS_Font_Info` | 实现 FT\_Get\_PS\_Font\_Info：查询、读取或获取所需数据；使用字符串 "postscript-info"，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00020cbc） .text Thumb，入口 cbz r0, #0x20cc2。核对间接跳转目标及返回寄存器 |
-| [0x20ccc](0x20ccc.c) | `FT_Has_PS_Glyph_Names` | 实现 FT\_Has\_PS\_Glyph\_Names：检查条件或比较数据并返回判断结果；使用字符串 "postscript-info"，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00020cec） .text Thumb，入口 cbz r0, #0x20cf2。核对间接跳转目标及返回寄存器 |
-| [0x20cfc](0x20cfc.c) | `FT_Get_PS_Font_Private` | 实现 FT\_Get\_PS\_Font\_Private：查询、读取或获取所需数据；使用字符串 "postscript-info"，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00020d20） .text Thumb，入口 cbz r0, #0x20d26。核对间接跳转目标及返回寄存器 |
-| [0x20d30](0x20d30.c) | `FT_Get_PS_Font_Value` | 实现 FT\_Get\_PS\_Font\_Value：查询、读取或获取所需数据；使用字符串 "postscript-info"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00020d6e） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
-| [0x20d7c](0x20d7c.c) | `FT_Get_WinFNT_Header` | 实现 FT\_Get\_WinFNT\_Header：查询、读取或获取所需数据；使用字符串 "winfonts"，并访问全局量 LAB\_00020d90，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00020d9a） .text Thumb，入口 cbz r0, #0x20dc6。核对间接跳转目标及返回寄存器 |
-| [0x20dd0](0x20dd0.c) | `FT_Get_X11_Font_Format` | 实现 FT\_Get\_X11\_Font\_Format：转换、编码或序列化数据；使用字符串 "xf86-driver-name"，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00020dde） .text Thumb，入口 cbz r0, #0x20de0。核对间接跳转目标及返回寄存器 |
+| [0x20c98](0x20c98.c) | `FT_Get_PS_Font_Info` | 实现 FT\_Get\_PS\_Font\_Info：查询、读取或获取所需数据；使用字符串 "postscript-info"，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00020cbc） 按原厂 ELF（Thumb）反汇编至警告点：0x20cbc: 0x10cb0 ldr r3, \[r0\]；0x10cbc bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x20ccc](0x20ccc.c) | `FT_Has_PS_Glyph_Names` | 实现 FT\_Has\_PS\_Glyph\_Names：检查条件或比较数据并返回判断结果；使用字符串 "postscript-info"，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00020cec） 按原厂 ELF（Thumb）反汇编至警告点：0x20cec: 0x10ce2 ldr r3, \[r0, #8\]；0x10cec bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x20cfc](0x20cfc.c) | `FT_Get_PS_Font_Private` | 实现 FT\_Get\_PS\_Font\_Private：查询、读取或获取所需数据；使用字符串 "postscript-info"，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00020d20） 按原厂 ELF（Thumb）反汇编至警告点：0x20d20: 0x10d14 ldr r3, \[r0, #0xc\]；0x10d20 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x20d30](0x20d30.c) | `FT_Get_PS_Font_Value` | 实现 FT\_Get\_PS\_Font\_Value：查询、读取或获取所需数据；使用字符串 "postscript-info"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00020d6e） 按原厂 ELF（Thumb）反汇编至警告点：0x20d6e: 0x10d64 mov ip, lr；0x10d6e bx ip；目标寄存器 ip 经寄存器传递自 lr，属运行时间接尾跳。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x20d7c](0x20d7c.c) | `FT_Get_WinFNT_Header` | 实现 FT\_Get\_WinFNT\_Header：查询、读取或获取所需数据；使用字符串 "winfonts"，并访问全局量 LAB\_00020d90，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00020d9a） 按原厂 ELF（Thumb）反汇编至警告点：0x20d9a: 0x10d90 ldr r3, \[r0\]；0x10d9a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x20dd0](0x20dd0.c) | `FT_Get_X11_Font_Format` | 实现 FT\_Get\_X11\_Font\_Format：转换、编码或序列化数据；使用字符串 "xf86-driver-name"，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00020dde） 按原厂 ELF（Thumb）反汇编至警告点：0x20dde: 0x10dd6 ldr r3, \[r3, #0x20\]；0x10dde bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x20e04](0x20e04.c) | `FUN_00020e04` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_00020e54、LAB\_00020e40，根据条件分支处理，读写参数对象字段，使用常量 0x2b8、0x29c。 | 已确认（静态）、重点复核 | — |
 | [0x20e98](0x20e98.c) | `FUN_00020e98` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x20fe0](0x20fe0.c) | `FUN_00020fe0` | 内部函数：作为内部辅助例程执行数据处理；调用 block，操作全局量 LAB\_0002107c、LAB\_00021016，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
@@ -567,7 +567,7 @@
 | [0x2214c](0x2214c.c) | `FUN_0002214c` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_GlyphLoader\_CheckSubGlyphs、FT\_Stream\_Pos，操作全局量 LAB\_00022258、LAB\_000221fe，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x222f4](0x222f4.c) | `FUN_000222f4` | 内部函数：作为内部辅助例程执行数据处理；调用 strcmp，使用字符串 "interpreter-version"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2233c](0x2233c.c) | `FUN_0002233c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FT\_Stream\_Pos、FT\_Stream\_ReadFields、ft\_mem\_alloc、FT\_Stream\_Seek、FT\_Stream\_EnterFrame，使用字符串 "Weight"，并访问全局量 DAT\_00050adc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x226d4](0x226d4.c) | `FUN_000226d4` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x124、0x000226ec、0x214。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000226ec） .text Thumb，入口 push {r4, r5, r6, r7}。核对间接跳转目标及返回寄存器 |
+| [0x226d4](0x226d4.c) | `FUN_000226d4` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x124、0x000226ec、0x214。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000226ec） 按原厂 ELF（Thumb）反汇编至警告点：0x226ec: 0x126e6 ldr r4, \[r4, #0x70\]；0x126e8 mov ip, r4；0x126ec bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x2272c](0x2272c.c) | `FUN_0002272c` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_Stream\_Pos、FUN\_000226d4、FT\_Stream\_Seek，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2283c](0x2283c.c) | `FUN_0002283c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcpy，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x22a9c](0x22a9c.c) | `FUN_00022a9c` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x1b4、0x1b8、0x164，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -587,7 +587,7 @@
 | [0x25134](0x25134.c) | `FUN_00025134` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00021d4c、FUN\_00050500，操作全局量 LAB\_000251a4、LAB\_000251d2，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x251f0](0x251f0.c) | `FUN_000251f0` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_Hypot、FT\_DivFix，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x25240](0x25240.c) | `FUN_00025240` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_000251f0，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x252a8](0x252a8.c) | `FUN_000252a8` | 内部函数：作为内部辅助例程执行数据处理；调用 ft\_service\_list\_lookup、FT\_Get\_Module，操作全局量 PTR\_s\_xf86\_driver\_name\_000732e0、DAT\_000509c0，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000252e6） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x252a8](0x252a8.c) | `FUN_000252a8` | 内部函数：作为内部辅助例程执行数据处理；调用 ft\_service\_list\_lookup、FT\_Get\_Module，操作全局量 PTR\_s\_xf86\_driver\_name\_000732e0、DAT\_000509c0，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000252e6） 按原厂 ELF（Thumb）反汇编至警告点：0x252e6: 0x152e0 ldr r3, \[r3, #0x10\]；0x152e6 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x252f0](0x252f0.c) | `FUN_000252f0` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、ft\_mem\_realloc、FUN\_0002174c、memcpy、FUN\_0002146c，操作全局量 LAB\_00025330、LAB\_0002557a，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x25c54](0x25c54.c) | `FUN_00025c54` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_00025d3c、LAB\_00025cf6，根据条件分支处理，读写参数对象字段，使用常量 0x11c、0x231、0x134。 | 已确认（静态）、重点复核 | — |
 | [0x25e50](0x25e50.c) | `FUN_00025e50` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_00025fd2、LAB\_00025ec4，根据条件分支处理，读写参数对象字段，使用常量 0xffff、0x17c、0x11c。 | 已确认（静态）、重点复核 | — |
@@ -619,7 +619,7 @@
 | [0x2a6b0](0x2a6b0.c) | `FUN_0002a6b0` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_MulDiv、FUN\_00028170，操作全局量 LAB\_0002a76a、LAB\_0002a71c，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x2a778](0x2a778.c) | `FUN_0002a778` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_MulDiv，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2a7f4](0x2a7f4.c) | `FUN_0002a7f4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ft\_mem\_strcpyn，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x2a86c](0x2a86c.c) | `FUN_0002a86c` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_Get\_Module，使用字符串 "pshinter"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0002a88e） .text Thumb，入口 ldr r3, \[r0, #0x60\]。核对间接跳转目标及返回寄存器 |
+| [0x2a86c](0x2a86c.c) | `FUN_0002a86c` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_Get\_Module，使用字符串 "pshinter"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0002a88e） 按原厂 ELF（Thumb）反汇编至警告点：0x2a88e: 0x1a886 ldr r3, \[r4\]；0x1a88e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x2a898](0x2a898.c) | `FUN_0002a898` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0002a86c、FT\_Request\_Metrics，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2a8c8](0x2a8c8.c) | `FUN_0002a8c8` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0002a86c，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2a970](0x2a970.c) | `FUN_0002a970` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ft\_mem\_alloc、FT\_Stream\_EnterFrame、FT\_Stream\_ExitFrame、ft\_mem\_realloc、FT\_Set\_Charmap，操作全局量 LAB\_0002aa08、LAB\_0002aa62，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
@@ -638,7 +638,7 @@
 | [0x2c3bc](0x2c3bc.c) | `FUN_0002c3bc` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ft\_mem\_realloc，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2c440](0x2c440.c) | `FUN_0002c440` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_0002c348、memcpy，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2c48c](0x2c48c.c) | `FUN_0002c48c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FT\_Stream\_ReleaseFrame、ft\_mem\_free，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x2c4b8](0x2c4b8.c) | `FUN_0002c4b8` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_Get\_Module、ft\_module\_get\_service，使用字符串 "tt-cmaps"，并访问全局量 DAT\_000509c0，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0002c50a） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x2c4b8](0x2c4b8.c) | `FUN_0002c4b8` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_Get\_Module、ft\_module\_get\_service，使用字符串 "tt-cmaps"，并访问全局量 DAT\_000509c0，根据条件分支处理。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0002c50a） 按原厂 ELF（Thumb）反汇编至警告点：0x2c50a: 0x1c4fc ldr r3, \[r0\]；0x1c50a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x2c520](0x2c520.c) | `FUN_0002c520` | 内部函数：作为内部辅助例程执行数据处理；调用 ft\_module\_get\_service、strcmp，使用字符串 "postscript-cmaps"，并访问全局量 LAB\_0002c554，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x2c590](0x2c590.c) | `FUN_0002c590` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ft\_mem\_realloc、FT\_Stream\_Seek、FT\_Stream\_EnterFrame、FT\_Stream\_ExitFrame、ft\_mem\_free，操作全局量 LAB\_0002c5b0、LAB\_0002c690，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x2c7cc](0x2c7cc.c) | `FUN_0002c7cc` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0xf694、0x100，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -646,7 +646,7 @@
 | [0x2c8e4](0x2c8e4.c) | `FUN_0002c8e4` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0002c088、FUN\_0002c7cc，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2c908](0x2c908.c) | `FUN_0002c908` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0002c8e4、FUN\_0002c834，操作全局量 UNK\_00073afc、LAB\_0002c9e2，按多分支选择处理路径，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x2cb34](0x2cb34.c) | `FUN_0002cb34` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0002c088、FUN\_0002c7cc、FT\_DivFix、FUN\_00050500、FUN\_0002c834，操作全局量 LAB\_0002cbf6、LAB\_0002cc6e，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x2ccb0](0x2ccb0.c) | `FUN_0002ccb0` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0xffff、0x187、0xb8c，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0002ccc8） .text Thumb，入口 movw r3, #0xffff。核对间接跳转目标及返回寄存器 |
+| [0x2ccb0](0x2ccb0.c) | `FUN_0002ccb0` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0xffff、0x187、0xb8c，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0002ccc8） 按原厂 ELF（Thumb）反汇编至警告点：0x2ccc8: 0x1ccc4 ldr r3, \[r0, #0x14\]；0x1ccc8 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x2cd58](0x2cd58.c) | `FUN_0002cd58` | 内部函数：作为内部辅助例程执行数据处理；调用 ft\_mem\_alloc、FUN\_0002ccb0，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2ce30](0x2ce30.c) | `FUN_0002ce30` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2ce94](0x2ce94.c) | `FUN_0002ce94` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_0002ceba、LAB\_0002ceee，根据条件分支处理，读写参数对象字段，使用常量 0x7ffffffe、0x1fffffff、0x7fffffff。 | 已确认（静态）、重点复核 | — |
@@ -656,7 +656,7 @@
 | [0x2d03c](0x2d03c.c) | `FUN_0002d03c` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2d04c](0x2d04c.c) | `FUN_0002d04c` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x188、0x2000，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2d0a0](0x2d0a0.c) | `FUN_0002d0a0` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x188、0x2000，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x2d0f0](0x2d0f0.c) | `FUN_0002d0f0` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_Get\_Module，使用字符串 "pshinter"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0002d116） .text Thumb，入口 ldr r3, \[r0, #0x60\]。核对间接跳转目标及返回寄存器 |
+| [0x2d0f0](0x2d0f0.c) | `FUN_0002d0f0` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_Get\_Module，使用字符串 "pshinter"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0002d116） 按原厂 ELF（Thumb）反汇编至警告点：0x2d116: 0x1d10e ldr r3, \[r4\]；0x1d116 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x2d120](0x2d120.c) | `FUN_0002d120` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_Select\_Metrics、FUN\_0002d0f0、FT\_MulDiv，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2d2d0](0x2d2d0.c) | `FUN_0002d2d0` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0002d0f0、ft\_mem\_alloc、FUN\_0002bf84，操作全局量 LAB\_0002d368，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x2d378](0x2d378.c) | `FUN_0002d378` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_0002d44a、LAB\_0002d3fa，根据条件分支处理，读写参数对象字段，使用常量 0x150000、0x140000、0x8000。 | 已确认（静态）、重点复核 | — |
@@ -698,7 +698,7 @@
 | [0x326d4](0x326d4.c) | `FUN_000326d4` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00032454、FT\_RoundFix、FT\_Outline\_Transform、FT\_Outline\_Translate、FT\_Vector\_Transform，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x32a98](0x32a98.c) | `FUN_00032a98` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_DivFix，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x32b48](0x32b48.c) | `FUN_00032b48` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ft\_mem\_realloc，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x32bac](0x32bac.c) | `FUN_00032bac` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_Get\_Module，使用字符串 "pshinter"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00032bce） .text Thumb，入口 ldr r3, \[r0, #0x60\]。核对间接跳转目标及返回寄存器 |
+| [0x32bac](0x32bac.c) | `FUN_00032bac` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_Get\_Module，使用字符串 "pshinter"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00032bce） 按原厂 ELF（Thumb）反汇编至警告点：0x32bce: 0x22bc6 ldr r3, \[r4\]；0x22bce bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x32bd8](0x32bd8.c) | `FUN_00032bd8` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_Request\_Metrics、FUN\_00032bac，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x32c00](0x32c00.c) | `FUN_00032c00` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00032bac，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x33824](0x33824.c) | `FUN_00033824` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_Stream\_Seek、FT\_Stream\_EnterFrame、ft\_highpow2、FT\_Stream\_ExitFrame，操作全局量 LAB\_00033836、LAB\_0003391c，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
@@ -814,7 +814,7 @@
 | [0x40118](0x40118.c) | `FUN_00040118` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FT\_Stream\_OpenMemory、png\_create\_read\_struct、png\_create\_info\_struct、png\_destroy\_read\_struct、png\_set\_longjmp\_fn，使用字符串 "1.6.37"，并访问全局量 DAT\_0003c425，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x403b8](0x403b8.c) | `FUN_000403b8` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00040118，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x40404](0x40404.c) | `FUN_00040404` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_Stream\_Pos、FUN\_0003e524、FT\_Bitmap\_New、FT\_Bitmap\_Convert、ft\_glyphslot\_set\_bitmap，操作全局量 LAB\_00040502、LAB\_00040678，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
-| [0x40760](0x40760.c) | `FUN_00040760` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 png\_get\_io\_ptr、FT\_Stream\_EnterFrame、memcpy、FT\_Stream\_ExitFrame、png\_get\_error\_ptr，使用字符串 "postscript-cmaps"，并访问全局量 DAT\_000509c0，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00040b72、0x00040922） .text Thumb，入口 push {r3, r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
+| [0x40760](0x40760.c) | `FUN_00040760` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 png\_get\_io\_ptr、FT\_Stream\_EnterFrame、memcpy、FT\_Stream\_ExitFrame、png\_get\_error\_ptr，使用字符串 "postscript-cmaps"，并访问全局量 DAT\_000509c0，根据条件分支处理。 | 已确认（静态）、重点复核 | misidentified 跳转目标未完全恢复（0x00040b72、0x00040922） 按原厂 ELF（Thumb）反汇编至警告点：0x40b72: 0x30b72 pop.w {r4, r5, r6, r7, r8, sb, sl, fp, pc} 为函数返回弹栈（pop 含 pc）；0x40922: 0x30922 pop.w {r4, r5, r6, r7, r8, sb, sl, fp, pc} 为函数返回弹栈（pop 含 pc）。这是函数返回指令，Ghidra 误判为间接跳转。 |
 | [0x40e6c](0x40e6c.c) | `FUN_00040e6c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00050288，操作全局量 LAB\_00040ef6、LAB\_00040f10，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x40fbc](0x40fbc.c) | `FUN_00040fbc` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00050500，操作全局量 LAB\_00041024、LAB\_000410a2，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x41128](0x41128.c) | `FUN_00041128` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0xffffffc0。 | 已确认（静态）、重点复核 | — |
@@ -896,7 +896,7 @@
 | [0x4aaec](0x4aaec.c) | `FUN_0004aaec` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0004aaac，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x4abdc](0x4abdc.c) | `FUN_0004abdc` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0004aaec、FT\_Done\_Face，操作全局量 LAB\_0004a7fc\_1，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x4ac00](0x4ac00.c) | `FUN_0004ac00` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ft\_mem\_realloc，操作全局量 LAB\_0004ac86、LAB\_0004acb6，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
-| [0x4ad38](0x4ad38.c) | `FUN_0004ad38` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0004ac00，操作全局量 LAB\_0004adbc，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0004adc6） .text Thumb，入口 ldrh r3, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
+| [0x4ad38](0x4ad38.c) | `FUN_0004ad38` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0004ac00，操作全局量 LAB\_0004adbc，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0004adc6） 按原厂 ELF（Thumb）反汇编至警告点：0x4adc6: 0x3adbc ldr r3, \[r6, #0x20\]；0x3adc6 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x4adc8](0x4adc8.c) | `FUN_0004adc8` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0004ad38，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x4ae10](0x4ae10.c) | `FUN_0004ae10` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_0004ac00、ft\_mem\_free，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x4aecc](0x4aecc.c) | `FUN_0004aecc` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0004ae10、FUN\_0004aaac，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
@@ -998,9 +998,9 @@
 | [0x4ff08](0x4ff08.c) | `FUN_0004ff08` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 UNK\_000544d2、UNK\_000544d0，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x4ffc8](0x4ffc8.c) | `FUN_0004ffc8` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0004ff08，操作全局量 LAB\_0005005e、LAB\_000500a2，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x500b4](0x500b4.c) | `FUN_000500b4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ft\_mem\_realloc、strcmp、FUN\_0004ffc8、ft\_mem\_free、qsort，使用字符串 "Delta"，并访问全局量 DAT\_0005442c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x50288](0x50288.c) | `FUN_00050288` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000502c0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000502b8） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0x50288](0x50288.c) | `FUN_00050288` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000502c0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x000502b8） 按原厂 ELF（Thumb）由 0x502ae 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x502c0+k\*0x10（k=0..31，首 0x502c0、末 0x504b0）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0x504e4](0x504e4.c) | `FUN_000504e4` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_00050288，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x50500](0x50500.c) | `FUN_00050500` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00050548，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00050540） .text Thumb，入口 cmp r1, #0。核对非连续块和共享尾段 |
-| [0x50506](0x50506.c) | `FUN_00050506` | 内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT，操作全局量 UNK\_00050548，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00050540） .text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器 |
+| [0x50500](0x50500.c) | `FUN_00050500` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00050548，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | misidentified 跳转目标未完全恢复（0x00050540） 警告地址 0x50540 不在本函数范围 \[0x50500, 0x50506) 内，位于相邻/被调函数；该 WARNING 是 Ghidra 的跨函数回显，本入口无可对应的指令。 |
+| [0x50506](0x50506.c) | `FUN_00050506` | 内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT，操作全局量 UNK\_00050548，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x00050540） 按原厂 ELF（Thumb）由 0x50536 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x50548+k\*0x10（k=0..31，首 0x50548、末 0x50738）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0x50794](0x50794.c) | `FUN_00050794` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_00050506，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x507bc](0x507bc.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

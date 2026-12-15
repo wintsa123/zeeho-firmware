@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 2,524 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 26 · 已解释 0 · 剩余疑点 26
+正文 2,524 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 26 · 已解释 3 · 剩余疑点 23
 
 建议从 0x2d7a8 → 0x2d8ac → 0x2d960 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -204,7 +204,7 @@
 | [0x30370](0x30370.c) | `initGenericErrorDefaultFunc` | 初始化 GenericErrorDefaultFunc。 | 已注释 | — |
 | [0x30398](0x30398.c) | `xmlSetGenericErrorFunc` | 实现 xmlSetGenericErrorFunc：输出日志或调试信息；调用 \_\_xmlGenericErrorContext、\_\_xmlGenericError，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x303c8](0x303c8.c) | `xmlSetStructuredErrorFunc` | 实现 xmlSetStructuredErrorFunc：输出日志或调试信息；调用 \_\_xmlStructuredErrorContext、\_\_xmlStructuredError。 | 已确认（静态）、重点复核 | — |
-| [0x303dc](0x303dc.c) | `xmlParserPrintFileInfo` | 实现 xmlParserPrintFileInfo：输出日志或调试信息；调用 \_\_xmlGenericError、\_\_xmlGenericErrorContext，使用字符串 "Entity: line %d:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0003041a、0x00030400） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x303dc](0x303dc.c) | `xmlParserPrintFileInfo` | 实现 xmlParserPrintFileInfo：输出日志或调试信息；调用 \_\_xmlGenericError、\_\_xmlGenericErrorContext，使用字符串 "Entity: line %d:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0003041a、0x00030400） 按原厂 ELF（Thumb）反汇编至警告点：0x3041a: 0x20406 ldr r5, \[r0\]；0x20410 mov r3, r5；0x2041a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表；0x30400: 0x203ea ldr r5, \[r0\]；0x203f6 mov ip, r5；0x20400 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x30428](0x30428.c) | `xmlParserPrintFileContext` | 实现 xmlParserPrintFileContext：输出日志或调试信息；调用 \_\_xmlGenericError、\_\_xmlGenericErrorContext、FUN\_0002ff38。 | 已确认（静态）、重点复核 | — |
 | [0x30442](0x30442.c) | `xmlParserError` | 实现 xmlParserError：输出日志或调试信息；调用 xmlParserPrintFileInfo、\_\_xmlGenericError、\_\_xmlGenericErrorContext、xmlParserPrintFileContext、vsnprintf，使用字符串 "error:"，并访问全局量 LAB\_000304f2，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x30564](0x30564.c) | `xmlParserWarning` | 实现 xmlParserWarning：输出日志或调试信息；调用 xmlParserPrintFileInfo、\_\_xmlGenericError、\_\_xmlGenericErrorContext、xmlParserPrintFileContext、vsnprintf，使用字符串 "warning:"，并访问全局量 LAB\_00030614，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
@@ -221,7 +221,7 @@
 | [0x30eb0](0x30eb0.c) | `FUN_00030eb0` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_xmlRaiseError，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x30f08](0x30f08.c) | `FUN_00030f08` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00030eb0、strcmp、xmlBufferShrink、xmlBufferCreate、xmlCharEncFirstLineInt，使用字符串 "switching encoding : no input "，并访问全局量 LAB\_00031006，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x31060](0x31060.c) | `FUN_00031060` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_xmlRaiseError，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x310ba](0x310ba.c) | `xmlCheckVersion` | 实现 xmlCheckVersion：检查条件或比较数据并返回判断结果；调用 xmlInitParser、\_\_xmlGenericError、\_\_xmlGenericErrorContext、fprintf，使用字符串 "Fatal: program compiled against libxml %d usi…"，根据条件分支处理，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00031138） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x310ba](0x310ba.c) | `xmlCheckVersion` | 实现 xmlCheckVersion：检查条件或比较数据并返回判断结果；调用 xmlInitParser、\_\_xmlGenericError、\_\_xmlGenericErrorContext、fprintf，使用字符串 "Fatal: program compiled against libxml %d usi…"，根据条件分支处理，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00031138） 按原厂 ELF（Thumb）反汇编至警告点：0x31138: 0x2111e ldr r5, \[r0\]；0x2112e mov ip, r5；0x21138 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x31158](0x31158.c) | `xmlErrMemory` | 实现 xmlErrMemory：处理相关业务逻辑；调用 \_\_xmlRaiseError，使用字符串 "Memory allocation failed "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x311ec](0x311ec.c) | `__xmlErrEncoding` | 实现 \_\_xmlErrEncoding：处理相关业务逻辑；调用 \_\_xmlRaiseError，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x31246](0x31246.c) | `xmlIsLetter` | 实现 xmlIsLetter：检查条件或比较数据并返回判断结果；调用 xmlCharInRange，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -258,7 +258,7 @@
 | [0x325b4](0x325b4.c) | `FUN_000325b4` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x3ffffffe、0xffffffff，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x32600](0x32600.c) | `FUN_00032600` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0x138、0x140、0x148。 | 已确认（静态）、重点复核 | — |
 | [0x3263e](0x3263e.c) | `FUN_0003263e` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_0003268c、LAB\_000326a2，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x326b2](0x326b2.c) | `FUN_000326b2` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 DAT\_000d6e0c，根据条件分支处理，使用常量 0x000326ba。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000326ba） .text Thumb，入口 ldr r3, \[pc, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x326b2](0x326b2.c) | `FUN_000326b2` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 DAT\_000d6e0c，根据条件分支处理，使用常量 0x000326ba。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000326ba） 按原厂 ELF（Thumb）反汇编至警告点：0x326ba: 0x226b6 ldr r3, \[r3\]；0x226ba bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x326c4](0x326c4.c) | `FUN_000326c4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlErrMemory，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x32798](0x32798.c) | `FUN_00032798` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlErrMemory，操作全局量 LAB\_000327c8，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x3282c](0x3282c.c) | `FUN_0003282c` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_xmlRaiseError，使用字符串 "internal error"，按多分支选择处理路径，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
@@ -275,7 +275,7 @@
 | [0x33704](0x33704.c) | `FUN_00033704` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlErrMemory，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x33774](0x33774.c) | `FUN_00033774` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_xmlRaiseError，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x337d2](0x337d2.c) | `FUN_000337d2` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0003282c，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x33858](0x33858.c) | `FUN_00033858` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_xmlGenericError、\_\_xmlGenericErrorContext，使用字符串 "Internal error: xmlParseGetLasts "，并访问全局量 LAB\_000338bc，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00033872） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x33858](0x33858.c) | `FUN_00033858` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_xmlGenericError、\_\_xmlGenericErrorContext，使用字符串 "Internal error: xmlParseGetLasts "，并访问全局量 LAB\_000338bc，根据条件分支处理。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00033872） 按原厂 ELF（Thumb）反汇编至警告点：0x33872: 0x23860 ldr r4, \[r0\]；0x23868 mov r3, r4；0x23872 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x338f4](0x338f4.c) | `FUN_000338f4` | 内部函数：作为内部辅助例程执行数据处理；调用 xmlCharInRange，操作全局量 LAB\_000339fe，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x33a14](0x33a14.c) | `FUN_00033a14` | 内部函数：作为内部辅助例程执行数据处理；调用 xmlCharInRange，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x33b9c](0x33b9c.c) | `FUN_00033b9c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlStringCurrentChar、FUN\_000338f4、xmlCopyCharMultiByte、FUN\_00033a14、xmlStrndup，操作全局量 LAB\_00033c4c，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
@@ -326,7 +326,7 @@
 | [0x3756a](0x3756a.c) | `xmlParseAttribute` | 实现 xmlParseAttribute：解析输入并执行相应处理流程；调用 FUN\_00034440、xmlParseName、FUN\_00033ec8、xmlSkipBlankChars、FUN\_00033f7e，使用字符串 "error parsing attribute name "，并访问全局量 LAB\_00037616，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x37670](0x37670.c) | `xmlParseStartTag` | 实现 xmlParseStartTag：初始化、分配或创建对象并建立所需关联；调用 xmlParserInputGrow、xmlParseName、FUN\_00033ec8、xmlSkipBlankChars、FUN\_00034440，使用字符串 "xmlParseStartTag: invalid element name "，并访问全局量 LAB\_00037822，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x3791c](0x3791c.c) | `xmlParseSystemLiteral` | 实现 xmlParseSystemLiteral：解析输入并执行相应处理流程；调用 FUN\_0003446a、FUN\_0003282c、xmlNextChar、xmlErrMemory、xmlCurrentChar，操作全局量 LAB\_000379d2、LAB\_000379fc，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
-| [0x37e24](0x37e24.c) | `xmlParseCharData` | 实现 xmlParseCharData：解析输入并执行相应处理流程；调用 FUN\_0003446a、FUN\_00034440、FUN\_00033cf0、FUN\_0003282c、xmlCurrentChar，使用字符串 "PCDATA invalid Char value %d "，并访问全局量 DAT\_000a90b7，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00037ee8） .text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对非连续块和共享尾段 |
+| [0x37e24](0x37e24.c) | `xmlParseCharData` | 实现 xmlParseCharData：解析输入并执行相应处理流程；调用 FUN\_0003446a、FUN\_00034440、FUN\_00033cf0、FUN\_0003282c、xmlCurrentChar，使用字符串 "PCDATA invalid Char value %d "，并访问全局量 DAT\_000a90b7，根据条件分支处理。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00037ee8） 按原厂 ELF（Thumb）反汇编至警告点：0x37ee8: 0x27ed8 ldr r3, \[r3, #0x48\]；0x27ee8 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x38078](0x38078.c) | `xmlParseExternalID` | 实现 xmlParseExternalID：解析输入并执行相应处理流程；调用 FUN\_0003446a、xmlParserHandlePEReference、xmlParserInputGrow、xmlPopInput、FUN\_00033ec8，使用字符串 "Space required after \\'SYSTEM\\' "，并访问全局量 LAB\_00038130，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x38270](0x38270.c) | `xmlParseComment` | 实现 xmlParseComment：解析输入并执行相应处理流程；调用 xmlParserHandlePEReference、xmlParserInputGrow、xmlPopInput、FUN\_0003446a、FUN\_00034440，使用字符串 "Comment not terminated "，并访问全局量 LAB\_000383e0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x38948](0x38948.c) | `xmlParsePI` | 实现 xmlParsePI：解析输入并执行相应处理流程；调用 xmlParserHandlePEReference、xmlParserInputGrow、xmlPopInput、FUN\_0003446a、xmlParsePITarget，使用字符串 "PI declaration doesn\\'t start and stop in the…"，并访问全局量 LAB\_00038abc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
@@ -662,8 +662,8 @@
 | [0x484cc](0x484cc.c) | `xmlAllocOutputBufferInternal` | 实现 xmlAllocOutputBufferInternal：初始化、分配或创建对象并建立所需关联；调用 FUN\_00047966、xmlBufferCreate、xmlBufferCreateSize、xmlCharEncOutFunc，使用字符串 "creating output buffer"，并访问全局量 LAB\_00048506，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x4855c](0x4855c.c) | `__xmlOutputBufferCreateFilename` | 实现 \_\_xmlOutputBufferCreateFilename：初始化、分配或创建对象并建立所需关联；调用 xmlRegisterDefaultOutputCallbacks、xmlParseURI、xmlStrEqual、xmlURIUnescapeString、xmlFreeURI，使用字符串 "file"，并访问全局量 DAT\_000d6f14，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x48680](0x48680.c) | `xmlFreeParserInputBuffer` | 实现 xmlFreeParserInputBuffer：清理、释放相关资源或注销对象；调用 xmlBufferFree、xmlCharEncCloseFunc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x486cc](0x486cc.c) | `xmlParserInputBufferCreateFilename` | 实现 xmlParserInputBufferCreateFilename：初始化、分配或创建对象并建立所需关联；调用 \_\_xmlParserInputBufferCreateFilenameValue、xmlRegisterDefaultInputCallbacks、xmlAllocParserInputBuffer，操作全局量 DAT\_000d6e1c、DAT\_000d6e24，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000486e8） .text Thumb，入口 push {r4, r5, r6, lr}。核对非连续块和共享尾段 |
-| [0x486f6](0x486f6.c) | `xmlOutputBufferCreateFilename` | 实现 xmlOutputBufferCreateFilename：初始化、分配或创建对象并建立所需关联；调用 \_\_xmlOutputBufferCreateFilenameValue、xmlRegisterDefaultOutputCallbacks、xmlParseURI、xmlStrEqual、xmlURIUnescapeString，使用字符串 "file"，并访问全局量 DAT\_000d6f14，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00048716） .text Thumb，入口 push {r4, r5, r6, lr}。核对非连续块和共享尾段 |
+| [0x486cc](0x486cc.c) | `xmlParserInputBufferCreateFilename` | 实现 xmlParserInputBufferCreateFilename：初始化、分配或创建对象并建立所需关联；调用 \_\_xmlParserInputBufferCreateFilenameValue、xmlRegisterDefaultInputCallbacks、xmlAllocParserInputBuffer，操作全局量 DAT\_000d6e1c、DAT\_000d6e24，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000486e8） 按原厂 ELF（Thumb）反汇编至警告点：0x486e8: 0x386e0 ldr r3, \[r0\]；0x386e8 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x486f6](0x486f6.c) | `xmlOutputBufferCreateFilename` | 实现 xmlOutputBufferCreateFilename：初始化、分配或创建对象并建立所需关联；调用 \_\_xmlOutputBufferCreateFilenameValue、xmlRegisterDefaultOutputCallbacks、xmlParseURI、xmlStrEqual、xmlURIUnescapeString，使用字符串 "file"，并访问全局量 DAT\_000d6f14，根据条件分支处理。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00048716） 按原厂 ELF（Thumb）反汇编至警告点：0x48716: 0x3870e ldr r3, \[r0\]；0x38716 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x48726](0x48726.c) | `xmlParserInputBufferCreateFile` | 实现 xmlParserInputBufferCreateFile：初始化、分配或创建对象并建立所需关联；调用 xmlRegisterDefaultInputCallbacks、xmlAllocParserInputBuffer，操作全局量 DAT\_000d6e1c、LAB\_00047dec\_1，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x48764](0x48764.c) | `xmlOutputBufferCreateFile` | 实现 xmlOutputBufferCreateFile：初始化、分配或创建对象并建立所需关联；调用 xmlRegisterDefaultOutputCallbacks、xmlAllocOutputBufferInternal，操作全局量 DAT\_000d6f14、LAB\_00047dec\_1，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x487a4](0x487a4.c) | `xmlParserInputBufferCreateFd` | 实现 xmlParserInputBufferCreateFd：初始化、分配或创建对象并建立所需关联；调用 xmlAllocParserInputBuffer，操作全局量 LAB\_00047e34\_1、LAB\_00047e18\_1，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -690,11 +690,11 @@
 | [0x4918c](0x4918c.c) | `xmlCheckHTTPInput` | 实现 xmlCheckHTTPInput：检查条件或比较数据并返回判断结果；调用 xmlNanoHTTPReturnCode、xmlNanoHTTPMimeType、xmlStrstr、xmlNanoHTTPEncoding、xmlFindCharEncodingHandler，使用字符串 "/xml"，并访问全局量 DAT\_000a97da，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x4928c](0x4928c.c) | `xmlSetExternalEntityLoader` | 将 param\_1 写入 DAT\_000d64d8。 | 已注释 | — |
 | [0x49298](0x49298.c) | `xmlGetExternalEntityLoader` | 返回全局数据 DAT\_000d64d8。 | 已注释 | — |
-| [0x492a4](0x492a4.c) | `xmlLoadExternalEntity` | 实现 xmlLoadExternalEntity：查询、读取或获取所需数据；调用 FUN\_00048094、xmlCanonicPath、FUN\_00047966，使用字符串 "building canonical path "，并访问全局量 DAT\_000d64d8，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000492fe） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x492a4](0x492a4.c) | `xmlLoadExternalEntity` | 实现 xmlLoadExternalEntity：查询、读取或获取所需数据；调用 FUN\_00048094、xmlCanonicPath、FUN\_00047966，使用字符串 "building canonical path "，并访问全局量 DAT\_000d64d8，根据条件分支处理。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000492fe） 按原厂 ELF（Thumb）反汇编至警告点：0x492fe: 0x392fc ldr r3, \[r3\]；0x392fe bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x49314](0x49314.c) | `xmlNoNetExternalEntityLoader` | 实现 xmlNoNetExternalEntityLoader：处理相关业务逻辑；调用 FUN\_000480cc、xmlStrncasecmp、FUN\_0004939c、FUN\_00047c90，使用字符串 "http://"，并访问全局量 DAT\_000a946d，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x4939c](0x4939c.c) | `FUN_0004939c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlNoNetExternalEntityLoader、FUN\_000480cc、\_\_xmlLoaderErr、xmlNewInputFromFile，使用字符串 "NULL"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x49424](0x49424.c) | `FUN_00049424` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_xmlGenericError、\_\_xmlGenericErrorContext，使用字符串 "Memory tag error occurs :%p \\t bye "，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00049440） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x49448](0x49448.c) | `xmlMallocBreakpoint` | 实现 xmlMallocBreakpoint：初始化、分配或创建对象并建立所需关联；调用 \_\_xmlGenericError、\_\_xmlGenericErrorContext，使用字符串 "xmlMallocBreakpoint reached on block %d "，并访问全局量 DAT\_000d700c，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00049466） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x49424](0x49424.c) | `FUN_00049424` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_xmlGenericError、\_\_xmlGenericErrorContext，使用字符串 "Memory tag error occurs :%p \\t bye "，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00049440） 按原厂 ELF（Thumb）反汇编至警告点：0x49440: 0x3942c ldr r5, \[r0\]；0x39436 mov r3, r5；0x39440 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x49448](0x49448.c) | `xmlMallocBreakpoint` | 实现 xmlMallocBreakpoint：初始化、分配或创建对象并建立所需关联；调用 \_\_xmlGenericError、\_\_xmlGenericErrorContext，使用字符串 "xmlMallocBreakpoint reached on block %d "，并访问全局量 DAT\_000d700c，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00049466） 按原厂 ELF（Thumb）反汇编至警告点：0x49466: 0x3944e ldr r4, \[r0\]；0x3945e mov r3, r4；0x39466 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x49470](0x49470.c) | `xmlMemFree` | 实现 xmlMemFree：清理、释放相关资源或注销对象；调用 \_\_xmlGenericError、\_\_xmlGenericErrorContext、Freed、xmlMallocBreakpoint、memset，使用字符串 "trying to free pointer from freed area "，并访问全局量 DAT\_000d7010，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x49554](0x49554.c) | `xmlMemUsed` | 返回全局数据 DAT\_000d7018。 | 已注释 | — |
 | [0x49560](0x49560.c) | `xmlMemBlocks` | 返回全局数据 DAT\_000d701c。 | 已注释 | — |
@@ -853,7 +853,7 @@
 | [0x50ea4](0x50ea4.c) | `FUN_00050ea4` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_xmlRaiseError，使用字符串 "Memory allocation failed "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x50f38](0x50f38.c) | `FUN_00050f38` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlStrEqual、FUN\_00050ea4，使用字符串 "head"，并访问全局量 LAB\_00050f70，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x50fc8](0x50fc8.c) | `FUN_00050fc8` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_00050ea4，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x51040](0x51040.c) | `FUN_00051040` | 内部函数：作为内部辅助例程执行数据处理；调用 xmlStrEqual、FUN\_00050f38，使用字符串 "html"，并访问全局量 DAT\_000d64dc，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000510ea） .text Thumb，入口 ldr.w r3, \[r0, #0x168\]。核对间接跳转目标及返回寄存器 |
+| [0x51040](0x51040.c) | `FUN_00051040` | 内部函数：作为内部辅助例程执行数据处理；调用 xmlStrEqual、FUN\_00050f38，使用字符串 "html"，并访问全局量 DAT\_000d64dc，根据条件分支处理。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000510ea） 按原厂 ELF（Thumb）反汇编至警告点：0x510ea: 0x410da ldr r3, \[r3, #0x38\]；0x410ea bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x511e0](0x511e0.c) | `FUN_000511e0` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlStrcasestr、xmlStrdup、xmlParseCharEncoding、xmlFindCharEncodingHandler、xmlSwitchToEncoding，使用字符串 "charset="，并访问全局量 LAB\_00051264，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x51304](0x51304.c) | `FUN_00051304` | 内部函数：作为内部辅助例程执行数据处理；调用 xmlStrEqual、xmlGetIntSubset、xmlStrcasecmp、xmlGetLastChild、xmlNodeIsText，使用字符串 "html"，并访问全局量 DAT\_000aede0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x51430](0x51430.c) | `FUN_00051430` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_xmlRaiseError，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
@@ -963,7 +963,7 @@
 | [0x57c38](0x57c38.c) | `xmlLsCountNode` | 实现 xmlLsCountNode：检查条件或比较数据并返回判断结果；调用 xmlStrlen，操作全局量 LAB\_00057c62，按多分支选择处理路径，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x57c86](0x57c86.c) | `xmlLsOneNode` | 实现 xmlLsOneNode：处理相关业务逻辑；调用 fputs、fputc、xmlLsCountNode、fprintf、xmlDebugDumpString，使用字符串 "NULL "，按多分支选择处理路径，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x57db0](0x57db0.c) | `xmlBoolToText` | 实现 xmlBoolToText：处理相关业务逻辑；使用字符串 "False"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x57dc8](0x57dc8.c) | `xmlShellPrintXPathError` | 实现 xmlShellPrintXPathError：输出日志或调试信息；调用 \_\_xmlGenericError、\_\_xmlGenericErrorContext，使用字符串 "Result"，按多分支选择处理路径，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00057dfc） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x57dc8](0x57dc8.c) | `xmlShellPrintXPathError` | 实现 xmlShellPrintXPathError：输出日志或调试信息；调用 \_\_xmlGenericError、\_\_xmlGenericErrorContext，使用字符串 "Result"，按多分支选择处理路径，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00057dfc） 按原厂 ELF（Thumb）反汇编至警告点：0x57dfc: 0x47de8 ldr r5, \[r0\]；0x47df4 mov r3, r5；0x47dfc bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x57eb8](0x57eb8.c) | `xmlShellPrintNode` | 实现 xmlShellPrintNode：输出日志或调试信息；调用 xmlDocDump、xmlDebugDumpAttrList、xmlElemDump、fputc，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x57f04](0x57f04.c) | `xmlShellPrintXPathResult` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x57f06](0x57f06.c) | `xmlShellList` | 实现 xmlShellList：处理相关业务逻辑；调用 fputs、xmlLsOneNode，使用字符串 "NULL "，并访问全局量 LAB\_00057f40，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
@@ -1012,7 +1012,7 @@
 | [0x5a3a0](0x5a3a0.c) | `xmlXPathInit` | 实现 xmlXPathInit：初始化、分配或创建对象并建立所需关联；操作全局量 DAT\_000d71c8、DAT\_000d71d0，根据条件分支处理，包含循环遍历，使用常量 0x7ff00000、0x7ff80000。 | 已确认（静态）、重点复核 | — |
 | [0x5a49c](0x5a49c.c) | `xmlXPathIsNaN` | 实现 xmlXPathIsNaN：检查条件或比较数据并返回判断结果；调用 NAN，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x5a4ac](0x5a4ac.c) | `xmlXPathIsInf` | 实现 xmlXPathIsInf：检查条件或比较数据并返回判断结果；调用 ABS，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x5a4b0](0x5a4b0.c) | `xmlXPathErr` | 实现 xmlXPathErr：处理相关业务逻辑；调用 xmlResetError、xmlStrdup、\_\_xmlRaiseError，使用字符串 "%s"，并访问全局量 DAT\_000d5d98，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0005a58a） .text Thumb，入口 cmp r1, #0x17。核对间接跳转目标及返回寄存器 |
+| [0x5a4b0](0x5a4b0.c) | `xmlXPathErr` | 实现 xmlXPathErr：处理相关业务逻辑；调用 xmlResetError、xmlStrdup、\_\_xmlRaiseError，使用字符串 "%s"，并访问全局量 DAT\_000d5d98，根据条件分支处理。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0005a58a） 按原厂 ELF（Thumb）反汇编至警告点：0x5a58a: 0x4a58a bx r3；目标寄存器 r3 在函数内未被赋值，来自调用方传入的函数指针，属运行时间接尾跳。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x5a5cc](0x5a5cc.c) | `FUN_0005a5cc` | 内部函数：作为内部辅助例程执行数据处理；调用 xmlXPathErr，操作全局量 LAB\_0005a6c2、LAB\_0005a676，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x5aa32](0x5aa32.c) | `xmlXPatherror` | 将调用转交给 xmlXPathErr。 | 已注释 | — |
 | [0x5aa36](0x5aa36.c) | `xmlXPathDebugDumpObject` | 实现 xmlXPathDebugDumpObject：输出日志或调试信息；调用 fputs、empty、fprintf、FUN\_000595b8、FUN\_00059130，使用字符串 "Object is empty (NULL) "，并访问全局量 LAB\_0005aa76，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
@@ -1104,7 +1104,7 @@
 | [0x5d18c](0x5d18c.c) | `xmlXPathObjectCopy` | 实现 xmlXPathObjectCopy：复制、移动或整理数据；调用 FUN\_00059b1a、\_\_xmlGenericError、\_\_xmlGenericErrorContext、xmlXPathNodeSetMerge、xmlStrdup，使用字符串 "copying object "，按多分支选择处理路径，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x5d258](0x5d258.c) | `FUN_0005d258` | 内部函数：作为内部辅助例程执行数据处理；调用 xmlXPathNodeSetMerge、FUN\_0005c5f0、FUN\_0005ccd0、FUN\_0005cb40、FUN\_0005cdb8，按多分支选择处理路径，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x5d2b4](0x5d2b4.c) | `xmlXPathVariableLookupNS` | 实现 xmlXPathVariableLookupNS：查询、读取或获取所需数据；调用 xmlHashLookup2、FUN\_0005d258，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x5d2ec](0x5d2ec.c) | `xmlXPathVariableLookup` | 实现 xmlXPathVariableLookup：查询、读取或获取所需数据；调用 xmlXPathVariableLookupNS，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0005d2fe） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x5d2ec](0x5d2ec.c) | `xmlXPathVariableLookup` | 实现 xmlXPathVariableLookup：查询、读取或获取所需数据；调用 xmlXPathVariableLookupNS，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0005d2fe） 按原厂 ELF（Thumb）反汇编至警告点：0x5d2fe: 0x4d2f0 ldr r4, \[r0, #0x5c\]；0x4d2f4 mov r3, r4；0x4d2fe bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x5d30e](0x5d30e.c) | `xmlXPathCastBooleanToString` | 实现 xmlXPathCastBooleanToString：处理相关业务逻辑；调用 xmlStrdup，使用字符串 "false"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x5d328](0x5d328.c) | `xmlXPathCastNumberToString` | 实现 xmlXPathCastNumberToString：处理相关业务逻辑；调用 FUN\_00059130、NAN、FUN\_000595a8、VectorSignedToFloat、snprintf，使用字符串 "-Infinity"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x5d4c4](0x5d4c4.c) | `xmlXPathCastNodeToString` | 实现 xmlXPathCastNodeToString：处理相关业务逻辑；调用 xmlNodeGetContent、xmlStrdup，操作全局量 DAT\_000befd6，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
@@ -1204,7 +1204,7 @@
 | [0x63b94](0x63b94.c) | `FUN_00063b94` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0xfffffff7。 | 已确认（静态）、重点复核 | — |
 | [0x63bbe](0x63bbe.c) | `FUN_00063bbe` | 将调用转交给 \_\_xmlRaiseError。 | 已注释 | — |
 | [0x63bfc](0x63bfc.c) | `FUN_00063bfc` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_00063bbe，使用字符串 "allocating point"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x63c5c](0x63c5c.c) | `FUN_00063c5c` | 内部函数：作为内部辅助例程执行数据处理；调用 xmlStrdup、\_\_xmlRaiseError，操作全局量 LAB\_00063c8c，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00063ce6） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
+| [0x63c5c](0x63c5c.c) | `FUN_00063c5c` | 内部函数：作为内部辅助例程执行数据处理；调用 xmlStrdup、\_\_xmlRaiseError，操作全局量 LAB\_00063c8c，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00063ce6） 按原厂 ELF（Thumb）反汇编至警告点：0x63ce6: 0x53cca ldr.w r3, \[r0, #0x84\]；0x53ce6 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x63d04](0x63d04.c) | `FUN_00063d04` | 内部函数：作为内部辅助例程执行数据处理；调用 xmlXPathCmpNodes，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x63d40](0x63d40.c) | `FUN_00063d40` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_00063c5c、xmlXPathNewString、valuePush、xmlXPathIdFunction、xmlXPathErr，使用字符串 "warning: ChildSeq not starting by /1 "，并访问全局量 LAB\_00063dbe，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x63e24](0x63e24.c) | `xmlXPtrNewRange` | 实现 xmlXPtrNewRange：初始化、分配或创建对象并建立所需关联；调用 FUN\_00063bbe、FUN\_00063d04，使用字符串 "allocating range"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -1458,7 +1458,7 @@
 | [0x6e2b4](0x6e2b4.c) | `FUN_0006e2b4` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0006dee8、xmlOutputBufferWriteString，使用字符串 "writing namespaces"，并访问全局量 DAT\_000b3034，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x6e31c](0x6e31c.c) | `FUN_0006e31c` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x6e350](0x6e350.c) | `FUN_0006e350` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0006dee8、stack、FUN\_0006e31c，使用字符串 "searching namespaces stack (c14n)"，并访问全局量 DAT\_000befd6，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x6e3f8](0x6e3f8.c) | `FUN_0006e3f8` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0006dee8、stack、FUN\_0006e31c，使用字符串 "searching namespaces stack (exc c14n)"，并访问全局量 DAT\_000befd6，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0006e4a8） .text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x6e3f8](0x6e3f8.c) | `FUN_0006e3f8` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0006dee8、stack、FUN\_0006e31c，使用字符串 "searching namespaces stack (exc c14n)"，并访问全局量 DAT\_000befd6，根据条件分支处理。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0006e4a8） 按原厂 ELF（Thumb）反汇编至警告点：0x6e4a8: 0x5e494 ldr r3, \[r7, #4\]；0x5e4a8 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x6e534](0x6e534.c) | `FUN_0006e534` | 内部函数：作为内部辅助例程执行数据处理；调用 xmlStrEqual，使用字符串 "http://www.w3.org/XML/1998/namespace"，并访问全局量 DAT\_000a97db，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x6e628](0x6e628.c) | `FUN_0006e628` | 内部函数：作为内部辅助例程执行数据处理；调用 xmlXPathNodeSetContains，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x6e674](0x6e674.c) | `FUN_0006e674` | 内部函数：作为内部辅助例程执行数据处理；调用 xmlHasNsProp，使用字符串 "http://www.w3.org/XML/1998/namespace"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
@@ -1633,7 +1633,7 @@
 | [0x7679c](0x7679c.c) | `FUN_0007679c` | 内部函数：作为内部辅助例程执行数据处理；调用 xmlStrEqual、xmlHashLookup、xmlHashSize，操作全局量 DAT\_000b422f，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x767f8](0x767f8.c) | `FUN_000767f8` | 内部函数：作为内部辅助例程执行数据处理；调用 xmlStrEqual、xmlHashLookup、xmlHashSize，操作全局量 DAT\_000b422f，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x76854](0x76854.c) | `FUN_00076854` | 内部函数：作为内部辅助例程执行数据处理；调用 xmlSchemaGetValType、xmlSchemaGetBuiltInType、FUN\_00075cb8、xmlSchemaValueGetAsString、xmlStrEqual，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x768f6](0x768f6.c) | `FUN_000768f6` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_xmlGenericError、\_\_xmlGenericErrorContext、\_\_xmlRaiseError，使用字符串 "Unimplemented block at %s:%d "，并访问全局量 LAB\_000769a8，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00076a48） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x768f6](0x768f6.c) | `FUN_000768f6` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_xmlGenericError、\_\_xmlGenericErrorContext、\_\_xmlRaiseError，使用字符串 "Unimplemented block at %s:%d "，并访问全局量 LAB\_000769a8，根据条件分支处理。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00076a48） 按原厂 ELF（Thumb）反汇编至警告点：0x76a48: 0x66a2c ldr r4, \[r0\]；0x66a3c mov ip, r4；0x66a48 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x76a54](0x76a54.c) | `FUN_00076a54` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_xmlRaiseError，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x76aa4](0x76aa4.c) | `FUN_00076aa4` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00076a54，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x76abc](0x76abc.c) | `FUN_00076abc` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlSchemaValueGetNext、xmlSchemaGetValType、xmlSchemaGetCanonValue、xmlSchemaValueGetAsString、xmlSchemaCollapseString，操作全局量 LAB\_00076ad2、LAB\_00076b02，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
@@ -2030,12 +2030,12 @@
 | [0x8ea28](0x8ea28.c) | `xmlUCSIsCatZs` | 实现 xmlUCSIsCatZs：检查条件或比较数据并返回判断结果；根据条件分支处理，使用常量 0xffffff7f、0x1680、0x180e，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x8ea64](0x8ea64.c) | `xmlUCSIsGreekandCoptic` | 返回表达式 param\_1 - 0x370U &lt; 0x90 的值。 | 已注释 | — |
 | [0x8ea72](0x8ea72.c) | `xmlUCSIsCombiningMarksforSymbols` | 返回表达式 param\_1 - 0x20d0U &lt; 0x30 的值。 | 已注释 | — |
-| [0x8ea82](0x8ea82.c) | `xmlUCSIsBlock` | 实现 xmlUCSIsBlock：检查条件或比较数据并返回判断结果；调用 FUN\_0008e768，操作全局量 DAT\_000d6894，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0008ea9c） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
-| [0x8eaa8](0x8eaa8.c) | `xmlUCSIsCat` | 实现 xmlUCSIsCat：检查条件或比较数据并返回判断结果；调用 FUN\_0008e768，操作全局量 DAT\_000d689c，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0008eac2） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x8ea82](0x8ea82.c) | `xmlUCSIsBlock` | 实现 xmlUCSIsBlock：检查条件或比较数据并返回判断结果；调用 FUN\_0008e768，操作全局量 DAT\_000d6894，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0008ea9c） 按原厂 ELF（Thumb）反汇编至警告点：0x8ea9c: 0x7ea8a add.w r0, r0, #0x190；0x7ea92 mov r3, r0；0x7ea9c bx r3；目标寄存器 r3 由运行期计算/装载，属运行时间接尾跳。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x8eaa8](0x8eaa8.c) | `xmlUCSIsCat` | 实现 xmlUCSIsCat：检查条件或比较数据并返回判断结果；调用 FUN\_0008e768，操作全局量 DAT\_000d689c，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0008eac2） 按原厂 ELF（Thumb）反汇编至警告点：0x8eac2: 0x7eab0 add.w r0, r0, #0x198；0x7eab8 mov r3, r0；0x7eac2 bx r3；目标寄存器 r3 由运行期计算/装载，属运行时间接尾跳。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x8ead0](0x8ead0.c) | `FUN_0008ead0` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x3ffffffe，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x8eafe](0x8eafe.c) | `FUN_0008eafe` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x110。 | 已确认（静态）、重点复核 | — |
 | [0x8eb3e](0x8eb3e.c) | `FUN_0008eb3e` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x110。 | 已确认（静态）、重点复核 | — |
-| [0x8eb88](0x8eb88.c) | `FUN_0008eb88` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x110、0x0008eb9a，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0008eb9a） .text Thumb，入口 push {r4}。核对间接跳转目标及返回寄存器 |
+| [0x8eb88](0x8eb88.c) | `FUN_0008eb88` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x110、0x0008eb9a，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0008eb9a） 按原厂 ELF（Thumb）反汇编至警告点：0x8eb9a: 0x7eb90 ldr r4, \[r4, #0x2c\]；0x7eb94 mov ip, r4；0x7eb9a bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x8ebdc](0x8ebdc.c) | `FUN_0008ebdc` | 内部函数：作为内部辅助例程执行数据处理；调用 xmlParserInputBufferRead、xmlParseChunk、xmlBufferShrink，操作全局量 LAB\_0008ebe6，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x8ed0e](0x8ed0e.c) | `FUN_0008ed0e` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlValidatePopElement、xmlStrdup、xmlStrcat、xmlRelaxNGValidatePopElement，操作全局量 DAT\_000b1476，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x8ee00](0x8ee00.c) | `FUN_0008ee00` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 \_\_xmlGenericError、\_\_xmlGenericErrorContext，使用字符串 "xmlMalloc failed ! "，并访问全局量 LAB\_0008ee3a，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
@@ -2161,7 +2161,7 @@
 | [0x928bc](0x928bc.c) | `FUN_000928bc` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 snprintf、xmlCharStrdup、xmlStrdup，使用字符串 "out of memory "，并访问全局量 DAT\_000befd6，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
 | [0x92ac0](0x92ac0.c) | `FUN_00092ac0` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、xmlAutomataNewEpsilon、xmlAutomataNewTransition、xmlAutomataNewTransition2、FUN\_00092e44，使用字符串 "except"，并访问全局量 LAB\_00092acc，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
 | [0x92e44](0x92e44.c) | `FUN_00092e44` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00091e80、FUN\_00092ac0，操作全局量 LAB\_00092ea0，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
-| [0x92ec4](0x92ec4.c) | `FUN_00092ec4` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 \_\_xmlGenericError、\_\_xmlGenericErrorContext、fputs、fprintf、FUN\_000931dc，使用字符串 "&lt;empty/&gt; "，并访问全局量 LAB\_00093108，按多分支选择处理路径。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00093110） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x92ec4](0x92ec4.c) | `FUN_00092ec4` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 \_\_xmlGenericError、\_\_xmlGenericErrorContext、fputs、fprintf、FUN\_000931dc，使用字符串 "&lt;empty/&gt; "，并访问全局量 LAB\_00093108，按多分支选择处理路径。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00093110） 按原厂 ELF（Thumb）反汇编至警告点：0x93110: 0x830f6 ldr r4, \[r0\]；0x83108 mov ip, r4；0x83110 bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x931dc](0x931dc.c) | `FUN_000931dc` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00092ec4，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x931f2](0x931f2.c) | `FUN_000931f2` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlDocGetRootElement、FUN\_00092240、memcpy，使用字符串 "allocating states "，并访问全局量 LAB\_0009322c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x93324](0x93324.c) | `FUN_00093324` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_00092240、memcpy，使用字符串 "allocating states "，并访问全局量 LAB\_00093386，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
@@ -2288,8 +2288,8 @@
 | [0x9c7d6](0x9c7d6.c) | `xmlSAX2NotationDecl` | 实现 xmlSAX2NotationDecl：处理相关业务逻辑；调用 FUN\_0009c77c、xmlAddNotationDecl、xmlValidateNotationDecl，使用字符串 "SAX.xmlSAX2NotationDecl(%s) externalID or Pub…"，并访问全局量 LAB\_0009c7ec，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x9c854](0x9c854.c) | `xmlSAX2ElementDecl` | 实现 xmlSAX2ElementDecl：处理相关业务逻辑；调用 FUN\_0009c77c、xmlAddElementDecl、xmlValidateElementDecl，使用字符串 "SAX.xmlSAX2ElementDecl(%s) called while not i…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x9c8c0](0x9c8c0.c) | `xmlSAX2AttributeDecl` | 实现 xmlSAX2AttributeDecl：处理相关业务逻辑；调用 xmlStrEqual、FUN\_0009af10、xmlSplitQName、FUN\_0009c77c、xmlFreeEnumeration，使用字符串 "xml:id : attribute type should be ID "，并访问全局量 DAT\_000c01cc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x9c9e4](0x9c9e4.c) | `xmlSAX2UnparsedEntityDecl` | 实现 xmlSAX2UnparsedEntityDecl：处理相关业务逻辑；调用 xmlAddDocEntity、Entity、FUN\_0009c77c、xmlAddDtdEntity、xmlBuildURI，使用字符串 "Entity(%s) already defined in the internal su…"，并访问全局量 LAB\_0009ca28，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0009ca30） .text Thumb，入口 push {r0, r1, r2, r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
-| [0x9ca98](0x9ca98.c) | `xmlSAX2EntityDecl` | 实现 xmlSAX2EntityDecl：处理相关业务逻辑；调用 xmlAddDocEntity、\_\_xmlRaiseError、Entity、FUN\_0009c77c、xmlAddDtdEntity，使用字符串 "Entity(%s) already defined in the internal su…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0009cb3e） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
+| [0x9c9e4](0x9c9e4.c) | `xmlSAX2UnparsedEntityDecl` | 实现 xmlSAX2UnparsedEntityDecl：处理相关业务逻辑；调用 xmlAddDocEntity、Entity、FUN\_0009c77c、xmlAddDtdEntity、xmlBuildURI，使用字符串 "Entity(%s) already defined in the internal su…"，并访问全局量 LAB\_0009ca28，根据条件分支处理。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0009ca30） 按原厂 ELF（Thumb）反汇编至警告点：0x9ca30: 0x8ca30 bx r3；目标寄存器 r3 在函数内未被赋值，来自调用方传入的函数指针，属运行时间接尾跳。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x9ca98](0x9ca98.c) | `xmlSAX2EntityDecl` | 实现 xmlSAX2EntityDecl：处理相关业务逻辑；调用 xmlAddDocEntity、\_\_xmlRaiseError、Entity、FUN\_0009c77c、xmlAddDtdEntity，使用字符串 "Entity(%s) already defined in the internal su…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0009cb3e） 按原厂 ELF（Thumb）反汇编至警告点：0x9cb3e: 0x8cb3e bx r3；目标寄存器 r3 在函数内未被赋值，来自调用方传入的函数指针，属运行时间接尾跳。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x9cb7c](0x9cb7c.c) | `xmlSAX2GetEntity` | 实现 xmlSAX2GetEntity：查询、读取或获取所需数据；调用 xmlGetPredefinedEntity、xmlGetDocEntity、FUN\_0009c77c、Entity、xmlParseCtxtExternalEntity，使用字符串 "Entity(%s) document marked standalone but req…"，并访问全局量 LAB\_0009cbd0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x9cc54](0x9cc54.c) | `xmlSAX2GetPublicId` | 直接返回常量 0。 | 已注释 | — |
 | [0x9cc58](0x9cc58.c) | `xmlSAX2GetSystemId` | 实现 xmlSAX2GetSystemId：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -2543,10 +2543,10 @@
 | [0xa5f5a](0xa5f5a.c) | `xmlSchematronFreeValidCtxt` | 实现 xmlSchematronFreeValidCtxt：清理、释放相关资源或注销对象；调用 xmlXPathFreeContext、xmlDictFree，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0xa5f8c](0xa5f8c.c) | `xmlSchematronNewValidCtxt` | 实现 xmlSchematronNewValidCtxt：初始化、分配或创建对象并建立所需关联；调用 \_\_xmlSimpleError、memset、xmlXPathNewContext、FUN\_000a4d50、xmlSchematronFreeValidCtxt，使用字符串 "allocating validation context"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0xa6028](0xa6028.c) | `xmlSchematronValidateDoc` | 实现 xmlSchematronValidateDoc：检查条件或比较数据并返回判断结果；调用 xmlDocGetRootElement、\_\_xmlGenericError、\_\_xmlGenericErrorContext、xmlPatternMatch、FUN\_000a5028，使用字符串 "Unimplemented block at %s:%d "，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
-| [0xa6130](0xa6130.c) | `FUN_000a6130` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000a6168，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000a6160） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0xa6130](0xa6130.c) | `FUN_000a6130` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000a6168，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x000a6160） 按原厂 ELF（Thumb）由 0xa6156 的 ADR 和索引移位公式恢复 32 个静态分派目标：0xa6168+k\*0x10（k=0..31，首 0xa6168、末 0xa6358）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0xa638c](0xa638c.c) | `FUN_000a638c` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_000a6130，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0xa63a8](0xa63a8.c) | `FUN_000a63a8` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000a63f0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000a63e8） .text Thumb，入口 cmp r1, #0。核对非连续块和共享尾段 |
-| [0xa63ae](0xa63ae.c) | `FUN_000a63ae` | 内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT，操作全局量 UNK\_000a63f0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000a63e8） .text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器 |
+| [0xa63a8](0xa63a8.c) | `FUN_000a63a8` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000a63f0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | misidentified 跳转目标未完全恢复（0x000a63e8） 警告地址 0xa63e8 不在本函数范围 \[0xa63a8, 0xa63ae) 内，位于相邻/被调函数；该 WARNING 是 Ghidra 的跨函数回显，本入口无可对应的指令。 |
+| [0xa63ae](0xa63ae.c) | `FUN_000a63ae` | 内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT，操作全局量 UNK\_000a63f0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x000a63e8） 按原厂 ELF（Thumb）由 0xa63de 的 ADR 和索引移位公式恢复 32 个静态分派目标：0xa63f0+k\*0x10（k=0..31，首 0xa63f0、末 0xa65e0）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0xa663c](0xa663c.c) | `FUN_000a663c` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_000a63ae，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0xa6664](0xa6664.c) | `FUN_000a6664` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_0002d4a0。 | 已确认（静态）、重点复核 | — |
 | [0xa6670](0xa6670.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

@@ -90,17 +90,17 @@
 | [0x13cbc](0x13cbc.c) | `VideoDecoderService::name` | 实现 name：处理相关业务逻辑；调用 VideoDecoderService::name，使用字符串 "VideoDecoderService"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x13cc8](0x13cc8.c) | `VideoDecoderService::~VideoDecoderService` | 析构 VideoDecoderService 对象。 | 已注释 | — |
 | [0x13cf4](0x13cf4.c) | `VideoDecoderService::~VideoDecoderService` | 析构 VideoDecoderService 对象。 | 已注释 | — |
-| [0x13d08](0x13d08.c) | `VideoDecoderService::destroyCallee` | VideoDecoderService：销毁 Callee。 | 已注释 | unresolved 跳转目标未完全恢复（0x00013d3a） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x13d08](0x13d08.c) | `VideoDecoderService::destroyCallee` | VideoDecoderService：销毁 Callee。 | 已注释 | conditional 跳转目标未完全恢复（0x00013d3a） 按原厂 ELF（Thumb）反汇编至警告点：0x13d3a: 0x3d32 ldr r3, \[r3, #4\]；0x3d3a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x13d54](0x13d54.c) | `VideoDecoderService::createCallee` | VideoDecoderService：创建 Callee。 | 已注释 | — |
 | [0x13e6c](0x13e6c.c) | `VideoDecoderService::VideoDecoderService` | 构造 VideoDecoderService 对象。 | 已注释 | — |
 | [0x13eb4](0x13eb4.c) | `VideoRenderService::name` | 实现 name：处理相关业务逻辑；调用 VideoRenderService::name，使用字符串 "VideoRenderService"，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x13ec0](0x13ec0.c) | `VideoRenderService::destroyCallee` | VideoRenderService：销毁 Callee。 | 已注释 | unresolved 跳转目标未完全恢复（0x00013ec8） .text Thumb，入口 mov r0, r1。核对间接跳转目标及返回寄存器 |
+| [0x13ec0](0x13ec0.c) | `VideoRenderService::destroyCallee` | VideoRenderService：销毁 Callee。 | 已注释 | conditional 跳转目标未完全恢复（0x00013ec8） 按原厂 ELF（Thumb）反汇编至警告点：0x13ec8: 0x3ec6 ldr r3, \[r3, #4\]；0x3ec8 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x13ecc](0x13ecc.c) | `VideoRenderService::~VideoRenderService` | 析构 VideoRenderService 对象。 | 已注释 | — |
 | [0x13efc](0x13efc.c) | `VideoRenderService::~VideoRenderService` | 析构 VideoRenderService 对象。 | 已注释 | — |
 | [0x13f10](0x13f10.c) | `VideoRenderService::createCallee` | VideoRenderService：创建 Callee。 | 已注释 | — |
 | [0x14074](0x14074.c) | `VideoRenderService::VideoRenderService` | 构造 VideoRenderService 对象。 | 已注释 | — |
 | [0x140bc](0x140bc.c) | `VideoUiRenderService::name` | 实现 name：处理相关业务逻辑；调用 VideoUiRenderService::name，使用字符串 "VideoUiRenderService"，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x140c8](0x140c8.c) | `VideoUiRenderService::destroyCallee` | VideoUiRenderService：销毁 Callee。 | 已注释 | unresolved 跳转目标未完全恢复（0x000140d0） .text Thumb，入口 mov r0, r1。核对间接跳转目标及返回寄存器 |
+| [0x140c8](0x140c8.c) | `VideoUiRenderService::destroyCallee` | VideoUiRenderService：销毁 Callee。 | 已注释 | conditional 跳转目标未完全恢复（0x000140d0） 按原厂 ELF（Thumb）反汇编至警告点：0x140d0: 0x40ce ldr r3, \[r3, #4\]；0x40d0 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x140d4](0x140d4.c) | `VideoUiRenderService::~VideoUiRenderService` | 析构 VideoUiRenderService 对象。 | 已注释 | — |
 | [0x14100](0x14100.c) | `VideoUiRenderService::~VideoUiRenderService` | 析构 VideoUiRenderService 对象。 | 已注释 | — |
 | [0x14114](0x14114.c) | `VideoUiRenderService::createCallee` | VideoUiRenderService：创建 Callee。 | 已注释 | — |

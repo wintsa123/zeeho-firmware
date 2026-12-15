@@ -271,7 +271,7 @@
 | [0x18f62](0x18f62.c) | `QMagicsoundAudioOutput::close` | 实现 close：清理、释放相关资源或注销对象；调用 QMagicsoundAudioOutput::close、timerStop、audio::SPAudioTrack::destroy、operator\_delete\_\_，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x18fa0](0x18fa0.c) | `QMagicsoundAudioOutput::~QMagicsoundAudioOutput` | 析构 QMagicsoundAudioOutput 对象。 | 已注释 | — |
 | [0x19028](0x19028.c) | `QMagicsoundAudioOutput::~QMagicsoundAudioOutput` | 析构 QMagicsoundAudioOutput 对象。 | 已注释 | — |
-| [0x1903c](0x1903c.c) | `QMagicsoundAudioOutput::bytesFree` | 实现 bytesFree：清理、释放相关资源或注销对象；调用 QMagicsoundAudioOutput::bytesFree，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001904a） .text Thumb，入口 ldr r3, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x1903c](0x1903c.c) | `QMagicsoundAudioOutput::bytesFree` | 实现 bytesFree：清理、释放相关资源或注销对象；调用 QMagicsoundAudioOutput::bytesFree，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001904a） 按原厂 ELF（Thumb）反汇编至警告点：0x1904a: 0x9048 ldr r3, \[r3, #0x20\]；0x904a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x19050](0x19050.c) | `QMagicsoundAudioOutput::periodSize` | 读取并返回 this 偏移 0x28 处的字段。 | 已注释 | — |
 | [0x19054](0x19054.c) | `QMagicsoundAudioOutput::setBufferSize` | QMagicsoundAudioOutput：设置 BufferSize。 | 已注释 | — |
 | [0x1905e](0x1905e.c) | `QMagicsoundAudioOutput::bufferSize` | 读取并返回 this 偏移 0x24 处的字段。 | 已注释 | — |
@@ -281,7 +281,7 @@
 | [0x190c4](0x190c4.c) | `QMagicsoundAudioOutput::setFormat` | QMagicsoundAudioOutput：设置 格式。 | 已注释 | — |
 | [0x190d2](0x190d2.c) | `QMagicsoundAudioOutput::format` | 实现 format：转换、编码或序列化数据；调用 QMagicsoundAudioOutput::format、QAudioFormat::QAudioFormat，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x190e0](0x190e0.c) | `QMagicsoundAudioOutput::elapsedUSecs` | 实现 elapsedUSecs：处理相关业务逻辑；调用 QMagicsoundAudioOutput::elapsedUSecs、QTime::elapsed，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x190fe](0x190fe.c) | `QMagicsoundAudioOutput::reset` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00019102） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x190fe](0x190fe.c) | `QMagicsoundAudioOutput::reset` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00019102） 按原厂 ELF（Thumb）反汇编至警告点：0x19102: 0x9100 ldr r3, \[r3, #0x38\]；0x9102 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x19104](0x19104.c) | `QMagicsoundAudioOutput::setError` | QMagicsoundAudioOutput：设置 Error。 | 已注释 | — |
 | [0x1911c](0x1911c.c) | `QMagicsoundAudioOutput::setState` | QMagicsoundAudioOutput：设置 状态。 | 已注释 | — |
 | [0x19134](0x19134.c) | `QMagicsoundAudioOutput::stop` | 实现 stop：清理、释放相关资源或注销对象；调用 QMagicsoundAudioOutput::stop、QMutexLocker::QMutexLocker、close、setError、setState，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -308,7 +308,7 @@
 | [0x199a6](0x199a6.c) | `QMagicsoundAudioInput::close` | 实现 close：清理、释放相关资源或注销对象；调用 QMagicsoundAudioInput::close、QTimer::stop、audio::SPAudioRecord::destroy，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x199d8](0x199d8.c) | `QMagicsoundAudioInput::~QMagicsoundAudioInput` | 析构 QMagicsoundAudioInput 对象。 | 已注释 | — |
 | [0x19a44](0x19a44.c) | `QMagicsoundAudioInput::~QMagicsoundAudioInput` | 析构 QMagicsoundAudioInput 对象。 | 已注释 | — |
-| [0x19a58](0x19a58.c) | `QMagicsoundAudioInput::checkBytesReady` | QMagicsoundAudioInput：检查 BytesReady。 | 已注释 | unresolved 跳转目标未完全恢复（0x00019a66） .text Thumb，入口 ldr r3, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x19a58](0x19a58.c) | `QMagicsoundAudioInput::checkBytesReady` | QMagicsoundAudioInput：检查 BytesReady。 | 已注释 | conditional 跳转目标未完全恢复（0x00019a66） 按原厂 ELF（Thumb）反汇编至警告点：0x19a66: 0x9a64 ldr r3, \[r3, #0x20\]；0x9a66 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x19a6c](0x19a6c.c) | `QMagicsoundAudioInput::bytesReady` | 实现 bytesReady：处理相关业务逻辑；调用 QMagicsoundAudioInput::bytesReady，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x19a74](0x19a74.c) | `QMagicsoundAudioInput::setBufferSize` | QMagicsoundAudioInput：设置 BufferSize。 | 已注释 | — |
 | [0x19a78](0x19a78.c) | `QMagicsoundAudioInput::bufferSize` | 读取并返回 this 偏移 0x2c 处的字段。 | 已注释 | — |
@@ -317,7 +317,7 @@
 | [0x19a88](0x19a88.c) | `QMagicsoundAudioInput::notifyInterval` | QMagicsoundAudioInput：通知 Interval。 | 已注释 | — |
 | [0x19a8c](0x19a8c.c) | `QMagicsoundAudioInput::processedUSecs` | 实现 processedUSecs：处理相关业务逻辑；调用 QMagicsoundAudioInput::processedUSecs、QAudioFormat::channelCount、QAudioFormat::sampleSize、\_\_aeabi\_ldivmod、QAudioFormat::sampleRate，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x19ae0](0x19ae0.c) | `QMagicsoundAudioInput::elapsedUSecs` | 实现 elapsedUSecs：处理相关业务逻辑；调用 QMagicsoundAudioInput::elapsedUSecs、QTime::elapsed，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x19afe](0x19afe.c) | `QMagicsoundAudioInput::reset` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00019b02） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x19afe](0x19afe.c) | `QMagicsoundAudioInput::reset` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00019b02） 按原厂 ELF（Thumb）反汇编至警告点：0x19b02: 0x9b00 ldr r3, \[r3, #0x38\]；0x9b02 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x19b04](0x19b04.c) | `QMagicsoundAudioInput::setError` | QMagicsoundAudioInput：设置 Error。 | 已注释 | — |
 | [0x19b1c](0x19b1c.c) | `QMagicsoundAudioInput::setState` | QMagicsoundAudioInput：设置 状态。 | 已注释 | — |
 | [0x19b34](0x19b34.c) | `QMagicsoundAudioInput::stop` | 实现 stop：清理、释放相关资源或注销对象；调用 QMagicsoundAudioInput::stop、close、setError、setState，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |

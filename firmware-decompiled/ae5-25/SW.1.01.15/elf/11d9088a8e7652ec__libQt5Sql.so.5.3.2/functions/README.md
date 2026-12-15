@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 1,014 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 26 · 已解释 0 · 剩余疑点 26
+正文 1,014 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 26 · 已解释 1 · 剩余疑点 25
 
 建议从 0x1e366 → 0x1e384 → 0x1e3a4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -373,7 +373,7 @@
 | [0x1e2ec](0x1e2ec.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1e2f0](0x1e2f0.c) | `FUN_0001e2f0` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001f348，操作全局量 DAT\_0003d6c0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1e310](0x1e310.c) | `FUN_0001e310` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001f37c，操作全局量 DAT\_0003d6c4，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x1e330](0x1e330.c) | `QSqlQuery::isNull` | QSqlQuery：判断是否为 Null。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e358） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x1e330](0x1e330.c) | `QSqlQuery::isNull` | QSqlQuery：判断是否为 Null。 | 已注释 | conditional 跳转目标未完全恢复（0x0001e358） 按原厂 ELF（Thumb）反汇编至警告点：0x1e358: 0xe356 ldr r3, \[r3, #0x3c\]；0xe358 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1e35e](0x1e35e.c) | `QSqlQuery::at` | 将调用转交给 QSqlResult::at。 | 已注释 | — |
 | [0x1e366](0x1e366.c) | `QSqlQuery::lastQuery` | 实现 lastQuery：查询、读取或获取所需数据；调用 QSqlQuery::lastQuery、QSqlResult::lastQuery，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1e376](0x1e376.c) | `QSqlQuery::driver` | 将调用转交给 QSqlResult::driver。 | 已注释 | — |
@@ -382,28 +382,28 @@
 | [0x1e394](0x1e394.c) | `QSqlQuery::isValid` | 将调用转交给 QSqlResult::isValid。 | 已注释 | — |
 | [0x1e39c](0x1e39c.c) | `QSqlQuery::isActive` | 将调用转交给 QSqlResult::isActive。 | 已注释 | — |
 | [0x1e3a4](0x1e3a4.c) | `QSqlQuery::value` | 实现 value：处理相关业务逻辑；调用 QSqlQuery::value、isActive、isValid、QMessageLogger::warning，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x1e418](0x1e418.c) | `QSqlQuery::size` | 读取 QSqlQuery 的尺寸。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e440） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
-| [0x1e448](0x1e448.c) | `QSqlQuery::numRowsAffected` | 实现 numRowsAffected：处理相关业务逻辑；调用 QSqlQuery::numRowsAffected、isActive，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001e45e） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1e418](0x1e418.c) | `QSqlQuery::size` | 读取 QSqlQuery 的尺寸。 | 已注释 | conditional 跳转目标未完全恢复（0x0001e440） 按原厂 ELF（Thumb）反汇编至警告点：0x1e440: 0xe43e ldr r3, \[r3, #0x58\]；0xe440 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x1e448](0x1e448.c) | `QSqlQuery::numRowsAffected` | 实现 numRowsAffected：处理相关业务逻辑；调用 QSqlQuery::numRowsAffected、isActive，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001e45e） 按原厂 ELF（Thumb）反汇编至警告点：0x1e45e: 0xe45c ldr r3, \[r3, #0x5c\]；0xe45e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1e466](0x1e466.c) | `QSqlQuery::isSelect` | 实现 isSelect：查询、读取或获取所需数据；调用 QSqlQuery::isSelect，操作全局量 LAB\_0001daec，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x1e46e](0x1e46e.c) | `QSqlQuery::next` | 实现 next：处理相关业务逻辑；调用 QSqlQuery::next、isSelect、isActive、at，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001e4a0） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x1e4bc](0x1e4bc.c) | `QSqlQuery::last` | 实现 last：处理相关业务逻辑；调用 QSqlQuery::last、isSelect、isActive，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001e4da） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1e46e](0x1e46e.c) | `QSqlQuery::next` | 实现 next：处理相关业务逻辑；调用 QSqlQuery::next、isSelect、isActive、at，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001e4a0） 按原厂 ELF（Thumb）反汇编至警告点：0x1e4a0: 0xe49e ldr r3, \[r3, #0x50\]；0xe4a0 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x1e4bc](0x1e4bc.c) | `QSqlQuery::last` | 实现 last：处理相关业务逻辑；调用 QSqlQuery::last、isSelect、isActive，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001e4da） 按原厂 ELF（Thumb）反汇编至警告点：0x1e4da: 0xe4d8 ldr r3, \[r3, #0x54\]；0xe4da bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1e4e0](0x1e4e0.c) | `QSqlQuery::isForwardOnly` | 实现 isForwardOnly：检查条件或比较数据并返回判断结果；调用 QSqlQuery::isForwardOnly、QSqlResult::isForwardOnly，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1e4e8](0x1e4e8.c) | `QSqlQuery::seek` | 实现 seek：处理相关业务逻辑；调用 QSqlQuery::seek、isSelect、isActive、at、isForwardOnly，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，并访问全局量 LAB\_0001e536，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1e624](0x1e624.c) | `QSqlQuery::previous` | 实现 previous：处理相关业务逻辑；调用 QSqlQuery::previous、isSelect、isActive、isForwardOnly、at，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1e6c0](0x1e6c0.c) | `QSqlQuery::first` | 实现 first：处理相关业务逻辑；调用 QSqlQuery::first、isSelect、isActive、isForwardOnly、at，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x1e734](0x1e734.c) | `QSqlQuery::setForwardOnly` | QSqlQuery：设置 ForwardOnly。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e73c） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x1e734](0x1e734.c) | `QSqlQuery::setForwardOnly` | QSqlQuery：设置 ForwardOnly。 | 已注释 | conditional 跳转目标未完全恢复（0x0001e73c） 按原厂 ELF（Thumb）反汇编至警告点：0x1e73c: 0xe73a ldr r3, \[r3, #0x20\]；0xe73c bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1e73e](0x1e73e.c) | `QSqlQuery::record` | 实现 record：处理相关业务逻辑；调用 QSqlQuery::record、isValid、QSqlRecord::count、value、QSqlRecord::setValue，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x1e78a](0x1e78a.c) | `QSqlQuery::execBatch` | 通过表中偏移 0x6c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e798） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
-| [0x1e79a](0x1e79a.c) | `QSqlQuery::bindValue` | 通过表中偏移 0x34 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e7aa） .text Thumb，入口 ldr r0, \[r0\]。核对间接跳转目标及返回寄存器 |
-| [0x1e7ac](0x1e7ac.c) | `QSqlQuery::bindValue` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e7bc） .text Thumb，入口 ldr r0, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x1e78a](0x1e78a.c) | `QSqlQuery::execBatch` | 通过表中偏移 0x6c 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x0001e798） 按原厂 ELF（Thumb）反汇编至警告点：0x1e798: 0xe796 ldr r3, \[r3, #0x6c\]；0xe798 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x1e79a](0x1e79a.c) | `QSqlQuery::bindValue` | 通过表中偏移 0x34 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x0001e7aa） 按原厂 ELF（Thumb）反汇编至警告点：0x1e7aa: 0xe7a2 ldr r4, \[r4, #0x34\]；0xe7a4 mov ip, r4；0xe7aa bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x1e7ac](0x1e7ac.c) | `QSqlQuery::bindValue` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x0001e7bc） 按原厂 ELF（Thumb）反汇编至警告点：0x1e7bc: 0xe7b4 ldr r4, \[r4, #0x30\]；0xe7b6 mov ip, r4；0xe7bc bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1e7be](0x1e7be.c) | `QSqlQuery::addBindValue` | QSqlQuery：添加 BindValue。 | 已注释 | — |
 | [0x1e7c6](0x1e7c6.c) | `QSqlQuery::boundValue` | 实现 boundValue：处理相关业务逻辑；调用 QSqlQuery::boundValue、QSqlResult::boundValue，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1e7d6](0x1e7d6.c) | `QSqlQuery::boundValue` | 实现 boundValue：处理相关业务逻辑；调用 QSqlQuery::boundValue、QSqlResult::boundValue，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1e7e6](0x1e7e6.c) | `QSqlQuery::executedQuery` | 实现 executedQuery：查询、读取或获取所需数据；调用 QSqlQuery::executedQuery、QSqlResult::executedQuery，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1e7f6](0x1e7f6.c) | `QSqlQuery::lastInsertId` | 实现 lastInsertId：设置、写入或发送数据；调用 QSqlQuery::lastInsertId，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x1e808](0x1e808.c) | `QSqlQuery::setNumericalPrecisionPolicy` | QSqlQuery：设置 NumericalPrecisionPolicy。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e810） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x1e808](0x1e808.c) | `QSqlQuery::setNumericalPrecisionPolicy` | QSqlQuery：设置 NumericalPrecisionPolicy。 | 已注释 | conditional 跳转目标未完全恢复（0x0001e810） 按原厂 ELF（Thumb）反汇编至警告点：0x1e810: 0xe80e ldr r3, \[r3, #0x74\]；0xe810 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1e812](0x1e812.c) | `QSqlQuery::numericalPrecisionPolicy` | 实现 numericalPrecisionPolicy：处理相关业务逻辑；调用 QSqlQuery::numericalPrecisionPolicy、QSqlResult::numericalPrecisionPolicy，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x1e81a](0x1e81a.c) | `QSqlQuery::nextResult` | 实现 nextResult：处理相关业务逻辑；调用 QSqlQuery::nextResult、isActive，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001e830） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1e81a](0x1e81a.c) | `QSqlQuery::nextResult` | 实现 nextResult：处理相关业务逻辑；调用 QSqlQuery::nextResult、isActive，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001e830） 按原厂 ELF（Thumb）反汇编至警告点：0x1e830: 0xe82e ldr r3, \[r3, #0x78\]；0xe830 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1e834](0x1e834.c) | `QSqlQuery::QSqlQuery` | 构造 QSqlQuery 对象。 | 已注释 | — |
 | [0x1e844](0x1e844.c) | `QSqlQuery::exec` | 实现 exec：处理相关业务逻辑；调用 QSqlQuery::exec、QSqlResult::resetBindCount、QSqlResult::lastError、QSqlError::isValid、QSqlError::\~QSqlError，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1e8dc](0x1e8dc.c) | `QSqlQuery::finish` | 实现 finish：处理相关业务逻辑；调用 QSqlQuery::finish、isActive、QSqlError::QSqlError、QSqlError::\~QSqlError、FUN\_0001f4a6，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -451,12 +451,12 @@
 | [0x1f94a](0x1f94a.c) | `QSqlDatabase::QSqlDatabase` | 构造 QSqlDatabase 对象。 | 已注释 | — |
 | [0x1f98c](0x1f98c.c) | `QSqlDatabase::exec` | 实现 exec：处理相关业务逻辑；调用 QSqlDatabase::exec、QSqlQuery::QSqlQuery、QSqlQuery::exec、QSqlQuery::lastError、QSqlError::\~QSqlError，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1f9dc](0x1f9dc.c) | `QSqlDatabase::open` | 实现 open：初始化、分配或创建对象并建立所需关联；调用 QSqlDatabase::open，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x1fa06](0x1fa06.c) | `QSqlDatabase::close` | 通过表中偏移 0x60 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001fa0e） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
-| [0x1fa10](0x1fa10.c) | `QSqlDatabase::isOpen` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001fa18） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x1fa06](0x1fa06.c) | `QSqlDatabase::close` | 通过表中偏移 0x60 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x0001fa0e） 按原厂 ELF（Thumb）反汇编至警告点：0x1fa0e: 0xfa0c ldr r3, \[r3, #0x60\]；0xfa0e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x1fa10](0x1fa10.c) | `QSqlDatabase::isOpen` | 通过表中偏移 0x30 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x0001fa18） 按原厂 ELF（Thumb）反汇编至警告点：0x1fa18: 0xfa16 ldr r3, \[r3, #0x30\]；0xfa18 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1fa1a](0x1fa1a.c) | `QSqlDatabase::isOpenError` | 实现 isOpenError：输出日志或调试信息；调用 QSqlDatabase::isOpenError、QSqlDriver::isOpenError，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x1fa22](0x1fa22.c) | `QSqlDatabase::transaction` | 实现 transaction：处理相关业务逻辑；调用 QSqlDatabase::transaction，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001fa40） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
-| [0x1fa44](0x1fa44.c) | `QSqlDatabase::commit` | 实现 commit：处理相关业务逻辑；调用 QSqlDatabase::commit，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001fa62） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
-| [0x1fa66](0x1fa66.c) | `QSqlDatabase::rollback` | 实现 rollback：处理相关业务逻辑；调用 QSqlDatabase::rollback，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001fa84） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x1fa22](0x1fa22.c) | `QSqlDatabase::transaction` | 实现 transaction：处理相关业务逻辑；调用 QSqlDatabase::transaction，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001fa40） 按原厂 ELF（Thumb）反汇编至警告点：0x1fa40: 0xfa3e ldr r3, \[r3, #0x34\]；0xfa40 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x1fa44](0x1fa44.c) | `QSqlDatabase::commit` | 实现 commit：处理相关业务逻辑；调用 QSqlDatabase::commit，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001fa62） 按原厂 ELF（Thumb）反汇编至警告点：0x1fa62: 0xfa60 ldr r3, \[r3, #0x38\]；0xfa62 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x1fa66](0x1fa66.c) | `QSqlDatabase::rollback` | 实现 rollback：处理相关业务逻辑；调用 QSqlDatabase::rollback，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001fa84） 按原厂 ELF（Thumb）反汇编至警告点：0x1fa84: 0xfa82 ldr r3, \[r3, #0x3c\]；0xfa84 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1fa88](0x1fa88.c) | `QSqlDatabase::port` | 返回表达式 \*(undefined4 \*)(\*(int \*)this + 0x20) 的值。 | 已注释 | — |
 | [0x1fa8e](0x1fa8e.c) | `QSqlDatabase::driver` | 返回表达式 \*(undefined4 \*)(\*(int \*)this + 8) 的值。 | 已注释 | — |
 | [0x1fa94](0x1fa94.c) | `QSqlDatabase::lastError` | 实现 lastError：输出日志或调试信息；调用 QSqlDatabase::lastError、QSqlDriver::lastError，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -689,8 +689,8 @@
 | [0x232ca](0x232ca.c) | `QSqlResult::~QSqlResult` | 析构 QSqlResult 对象。 | 已注释 | — |
 | [0x232f0](0x232f0.c) | `QSqlResult::~QSqlResult` | 析构 QSqlResult 对象。 | 已注释 | — |
 | [0x23302](0x23302.c) | `QSqlResult::at` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x10) 的值。 | 已注释 | — |
-| [0x23308](0x23308.c) | `QSqlResult::fetchNext` | 实现 fetchNext：查询、读取或获取所需数据；调用 QSqlResult::fetchNext、at，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0002331e） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
-| [0x23320](0x23320.c) | `QSqlResult::fetchPrevious` | 实现 fetchPrevious：查询、读取或获取所需数据；调用 QSqlResult::fetchPrevious、at，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00023336） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x23308](0x23308.c) | `QSqlResult::fetchNext` | 实现 fetchNext：查询、读取或获取所需数据；调用 QSqlResult::fetchNext、at，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0002331e） 按原厂 ELF（Thumb）反汇编至警告点：0x2331e: 0x1330e ldr r5, \[r3, #0x44\]；0x13314 mov r3, r5；0x1331e bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
+| [0x23320](0x23320.c) | `QSqlResult::fetchPrevious` | 实现 fetchPrevious：查询、读取或获取所需数据；调用 QSqlResult::fetchPrevious、at，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00023336） 按原厂 ELF（Thumb）反汇编至警告点：0x23336: 0x13326 ldr r5, \[r3, #0x44\]；0x1332c mov r3, r5；0x13336 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x23338](0x23338.c) | `QSqlResult::isValid` | QSqlResult：判断是否为 Valid。 | 已注释 | — |
 | [0x23346](0x23346.c) | `QSqlResult::isActive` | QSqlResult：判断是否为 Active。 | 已注释 | — |
 | [0x2334c](0x2334c.c) | `QSqlResult::isSelect` | QSqlResult：判断是否为 Select。 | 已注释 | — |
@@ -776,10 +776,10 @@
 | [0x24c12](0x24c12.c) | `FUN_00024c12` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_0001f3dc、QListData::detach、FUN\_00024930，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x24c52](0x24c52.c) | `FUN_00024c52` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::detach\_grow、FUN\_00024930、FUN\_0001f492、QListData::dispose，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x24cca](0x24cca.c) | `FUN_00024cca` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::detach、FUN\_00024930、FUN\_0001f492、QListData::dispose，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x24d10](0x24d10.c) | `QSqlCachedResult::fetchPrevious` | 实现 fetchPrevious：查询、读取或获取所需数据；调用 QSqlCachedResult::fetchPrevious、QSqlResult::at，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00024d26） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x24d10](0x24d10.c) | `QSqlCachedResult::fetchPrevious` | 实现 fetchPrevious：查询、读取或获取所需数据；调用 QSqlCachedResult::fetchPrevious、QSqlResult::at，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00024d26） 按原厂 ELF（Thumb）反汇编至警告点：0x24d26: 0x14d16 ldr r5, \[r3, #0x44\]；0x14d1c mov r3, r5；0x14d26 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x24d28](0x24d28.c) | `QSqlCachedResult::data` | 实现 data：处理相关业务逻辑；调用 QSqlCachedResult::data、QSqlResult::at、QVariant::QVariant，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x24d86](0x24d86.c) | `QSqlCachedResult::isNull` | QSqlCachedResult：判断是否为 Null。 | 已注释 | — |
-| [0x24dd6](0x24dd6.c) | `QSqlCachedResult::fetchLast` | 实现 fetchLast：查询、读取或获取所需数据；调用 QSqlCachedResult::fetchLast、QSqlResult::at、\_\_aeabi\_idiv，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00024df8） .text Thumb，入口 ldr r3, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x24dd6](0x24dd6.c) | `QSqlCachedResult::fetchLast` | 实现 fetchLast：查询、读取或获取所需数据；调用 QSqlCachedResult::fetchLast、QSqlResult::at、\_\_aeabi\_idiv，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00024df8） 按原厂 ELF（Thumb）反汇编至警告点：0x24df8: 0x14dee ldr r3, \[r3, #0x44\]；0x14df8 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x24e38](0x24e38.c) | `FUN_00024e38` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QVariant::\~QVariant、QArrayData::deallocate，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x24e66](0x24e66.c) | `FUN_00024e66` | 内部函数：作为内部辅助例程执行数据处理；读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x24e84](0x24e84.c) | `FUN_00024e84` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -876,17 +876,17 @@
 | [0x26836](0x26836.c) | `QSqlTableModel::select` | 实现 select：查询、读取或获取所需数据；调用 QSqlTableModel::select、QSqlQueryModel::beginResetModel、QSqlDatabase::QSqlDatabase、QSqlQuery::QSqlQuery、QSqlDatabase::\~QSqlDatabase，操作全局量 LAB\_000268c6、LAB\_000268b2，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x268dc](0x268dc.c) | `QSqlTableModel::insertRowIntoTable` | 实现 insertRowIntoTable：设置、写入或发送数据；调用 QSqlTableModel::insertRowIntoTable、QSqlRecord::QSqlRecord、beforeInsert、QSqlDatabase::driver、FUN\_00022d2e，使用字符串 "No Fields to update"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x269d4](0x269d4.c) | `QSqlTableModel::editStrategy` | 返回表达式 \*(undefined4 \*)(\*(int \*)(this + 4) + 0x188) 的值。 | 已注释 | — |
-| [0x269dc](0x269dc.c) | `QSqlTableModel::revertRow` | 实现 revertRow：处理相关业务逻辑；调用 QSqlTableModel::revertRow，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000269e6） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
+| [0x269dc](0x269dc.c) | `QSqlTableModel::revertRow` | 实现 revertRow：处理相关业务逻辑；调用 QSqlTableModel::revertRow，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000269e6） 按原厂 ELF（Thumb）反汇编至警告点：0x269e6: 0x169e4 ldr r3, \[r3, #0xc\]；0x169e6 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x269ea](0x269ea.c) | `QSqlTableModel::primaryKey` | 实现 primaryKey：处理相关业务逻辑；调用 QSqlTableModel::primaryKey、QSqlIndex::QSqlIndex，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x269fc](0x269fc.c) | `QSqlTableModel::setPrimaryKey` | QSqlTableModel：设置 PrimaryKey。 | 已注释 | — |
 | [0x26a06](0x26a06.c) | `QSqlTableModel::database` | 实现 database：处理相关业务逻辑；调用 QSqlTableModel::database、QSqlDatabase::QSqlDatabase，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x26a18](0x26a18.c) | `QSqlTableModel::sort` | 实现 sort：复制、移动或整理数据；调用 QSqlTableModel::sort，读写参数对象字段，返回处理结果，反编译提示：通过 \*param\_1 + 0xcc 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00026a30） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x26a18](0x26a18.c) | `QSqlTableModel::sort` | 实现 sort：复制、移动或整理数据；调用 QSqlTableModel::sort，读写参数对象字段，返回处理结果，反编译提示：通过 \*param\_1 + 0xcc 处的函数指针间接调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00026a30） 按原厂 ELF（Thumb）反汇编至警告点：0x26a30: 0x16a2c ldr.w r3, \[r3, #0xd8\]；0x16a30 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x26a32](0x26a32.c) | `QSqlTableModel::setSort` | QSqlTableModel：设置 Sort。 | 已注释 | — |
 | [0x26a3a](0x26a3a.c) | `QSqlTableModel::orderByClause` | 实现 orderByClause：处理相关业务逻辑；调用 QSqlTableModel::orderByClause、QSqlRecord::field、QSqlField::isValid、QSqlDatabase::driver、QSqlField::name，使用字符串 "ORDER BY"，并访问全局量 DAT\_0002b787，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x26b54](0x26b54.c) | `QSqlTableModel::fieldIndex` | 将调用转交给 QSqlRecord::indexOf。 | 已注释 | — |
-| [0x26b5c](0x26b5c.c) | `QSqlTableModel::removeColumns` | QSqlTableModel：移除 Columns。 | 已注释 | unresolved 跳转目标未完全恢复（0x00026bb6） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器 |
+| [0x26b5c](0x26b5c.c) | `QSqlTableModel::removeColumns` | QSqlTableModel：移除 Columns。 | 已注释 | conditional 跳转目标未完全恢复（0x00026bb6） 按原厂 ELF（Thumb）反汇编至警告点：0x26bb6: 0x16bb2 ldr.w r3, \[r3, #0xd8\]；0x16bb6 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x26bbc](0x26bbc.c) | `QSqlTableModel::filter` | 实现 filter：处理相关业务逻辑；调用 QSqlTableModel::filter、FUN\_0001f3dc，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x26bd0](0x26bd0.c) | `QSqlTableModel::setFilter` | QSqlTableModel：设置 Filter。 | 已注释 | unresolved 跳转目标未完全恢复（0x00026bf4） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x26bd0](0x26bd0.c) | `QSqlTableModel::setFilter` | QSqlTableModel：设置 Filter。 | 已注释 | conditional 跳转目标未完全恢复（0x00026bf4） 按原厂 ELF（Thumb）反汇编至警告点：0x26bf4: 0x16bf0 ldr.w r3, \[r3, #0xd8\]；0x16bf4 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x26bf8](0x26bf8.c) | `QSqlTableModel::record` | 实现 record：处理相关业务逻辑；调用 QSqlTableModel::record、QSqlQueryModel::record，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x26c04](0x26c04.c) | `QSqlTableModel::primaryValues` | 实现 primaryValues：处理相关业务逻辑；调用 QSqlTableModel::primaryValues、QSqlRecord::isEmpty、QSqlRecord::QSqlRecord、FUN\_00028704、FUN\_000287b2，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x26ca8](0x26ca8.c) | `QSqlTableModel::updateRowInTable` | QSqlTableModel：更新 RowInTable。 | 已注释 | — |
@@ -970,7 +970,7 @@
 | [0x29e92](0x29e92.c) | `QSqlRelationalTableModel::setData` | QSqlRelationalTableModel：设置 数据。 | 已注释 | — |
 | [0x29f1e](0x29f1e.c) | `QSqlRelationalTableModel::setRelation` | QSqlRelationalTableModel：设置 Relation。 | 已注释 | — |
 | [0x29f7e](0x29f7e.c) | `QSqlRelationalTableModel::relationModel` | 实现 relationModel：处理相关业务逻辑；调用 QSqlRelationalTableModel::relationModel、FUN\_0002a910、FUN\_00028cf8、FUN\_00028d48，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x29fb4](0x29fb4.c) | `QSqlRelationalTableModel::removeColumns` | QSqlRelationalTableModel：移除 Columns。 | 已注释 | unresolved 跳转目标未完全恢复（0x00026bb6） .text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对非连续块和共享尾段 |
+| [0x29fb4](0x29fb4.c) | `QSqlRelationalTableModel::removeColumns` | QSqlRelationalTableModel：移除 Columns。 | 已注释 | misidentified 跳转目标未完全恢复（0x00026bb6） 警告地址 0x26bb6 不在本函数范围 \[0x29fb4, 0x2a04e) 内，位于相邻/被调函数；该 WARNING 是 Ghidra 的跨函数回显，本入口无可对应的指令。 |
 | [0x2a04e](0x2a04e.c) | `FUN_0002a04e` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0002a8e0、FUN\_00028fe0，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2a080](0x2a080.c) | `FUN_0002a080` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_0002a8e0、FUN\_00028fb6、FUN\_00028870，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2a0ba](0x2a0ba.c) | `QSqlRelationalTableModel::clear` | 实现 clear：清理、释放相关资源或注销对象；调用 QSqlRelationalTableModel::clear、FUN\_0002a04e、FUN\_0002a9f0、FUN\_0002a364、QSqlTableModel::clear，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -1028,7 +1028,7 @@
 | [0x2ace4](0x2ace4.c) | `QSqlTableModel::beforeInsert` | 发出 QSqlTableModel 的 beforeInsert 信号。 | 已注释 | — |
 | [0x2ad10](0x2ad10.c) | `QSqlTableModel::beforeUpdate` | 发出 QSqlTableModel 的 beforeUpdate 信号。 | 已注释 | — |
 | [0x2ad40](0x2ad40.c) | `QSqlTableModel::beforeDelete` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | — |
-| [0x2ad70](0x2ad70.c) | `FUN_0002ad70` | 由 QSqlTableModel::qt\_metacall（0x2ae94）转入，按元方法编号分派调用，支持按信号指针反查编号。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002adf0） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x2ad70](0x2ad70.c) | `FUN_0002ad70` | 由 QSqlTableModel::qt\_metacall（0x2ae94）转入，按元方法编号分派调用，支持按信号指针反查编号。 | 已注释 | conditional 跳转目标未完全恢复（0x0002adf0） 按原厂 ELF（Thumb）反汇编至警告点：0x2adf0: 0x1adec ldr.w r3, \[r3, #0xb4\]；0x1adf0 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x2ae68](0x2ae68.c) | `QSqlTableModel::qt_metacast` | QSqlTableModel：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x2ae94](0x2ae94.c) | `QSqlTableModel::qt_metacall` | QSqlTableModel：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x2aed0](0x2aed0.c) | `QSqlRelationalTableModel::metaObject` | QSqlRelationalTableModel：返回 Qt 元对象信息。 | 已注释 | — |

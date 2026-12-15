@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 195 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 195 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 1 · 剩余疑点 2
 
 建议从 0x120d4 → 0x12110 → 0x12138 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -117,7 +117,7 @@
 | [0x120c4](0x120c4.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x120c8](0x120c8.c) | `nmea_property` | 返回表达式 &amp;DAT\_000261cc 的值。 | 已注释 | — |
 | [0x120d4](0x120d4.c) | `nmea_trace` | 实现 nmea\_trace：输出日志或调试信息；调用 nmea\_property、vsnprintf，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x12110](0x12110.c) | `nmea_trace_buff` | 实现 nmea\_trace\_buff：输出日志或调试信息；调用 nmea\_property，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00012132） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
+| [0x12110](0x12110.c) | `nmea_trace_buff` | 实现 nmea\_trace\_buff：输出日志或调试信息；调用 nmea\_property，根据条件分支处理。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00012132） 按原厂 ELF（Thumb）反汇编至警告点：0x12132: 0x2132 bx r3；目标寄存器 r3 在函数内未被赋值，来自调用方传入的函数指针，属运行时间接尾跳。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x12138](0x12138.c) | `nmea_error` | 实现 nmea\_error：输出日志或调试信息；调用 nmea\_property、vsnprintf，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x12178](0x12178.c) | `nmea_gen_GPGGA` | 将调用转交给 nmea\_printf。 | 已注释 | — |
 | [0x121f0](0x121f0.c) | `nmea_gen_GPGGA_CP` | 将调用转交给 nmea\_printf。 | 已注释 | — |
@@ -149,7 +149,7 @@
 | [0x12c80](0x12c80.c) | `nmea_igen_pos_rmove_loop` | 实现 nmea\_igen\_pos\_rmove\_loop：处理相关业务逻辑；调用 nmea\_random、nmea\_info2pos、nmea\_move\_horz、nmea\_pos2info，操作全局量 LAB\_00012d0a，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x12d60](0x12d60.c) | `nmea_gen_init` | 实现 nmea\_gen\_init：初始化、分配或创建对象并建立所需关联；调用 nmea\_zero\_INFO，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x12db8](0x12db8.c) | `nmea_gen_loop` | 实现 nmea\_gen\_loop：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x12ddc](0x12ddc.c) | `nmea_gen_reset` | 实现 nmea\_gen\_reset：清理、释放相关资源或注销对象；根据条件分支处理，读写参数对象字段，使用常量 0x00012de0，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00012de0） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x12ddc](0x12ddc.c) | `nmea_gen_reset` | 实现 nmea\_gen\_reset：清理、释放相关资源或注销对象；根据条件分支处理，读写参数对象字段，使用常量 0x00012de0，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00012de0） 按原厂 ELF（Thumb）反汇编至警告点：0x12de0: 0x2ddc ldr r3, \[r0, #0xc\]；0x2de0 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x12de8](0x12de8.c) | `nmea_gen_destroy` | 实现 nmea\_gen\_destroy：清理、释放相关资源或注销对象；调用 free，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x12e0c](0x12e0c.c) | `nmea_gen_add` | 实现 nmea\_gen\_add：设置、写入或发送数据；包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x12e18](0x12e18.c) | `nmea_generate_from` | 实现 nmea\_generate\_from：处理相关业务逻辑；调用 nmea\_gen\_loop、nmea\_info2GPGGA、nmea\_gen\_GPGGA、nmea\_gsv\_npack、nmea\_info2GPGSV，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
@@ -208,6 +208,6 @@
 | [0x14a48](0x14a48.c) | `nmea_atof` | 实现 nmea\_atof：处理相关业务逻辑；调用 memcpy、strtod，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x14a54](0x14a54.c) | `nmea_printf` | 实现 nmea\_printf：处理相关业务逻辑；调用 vsnprintf、nmea\_calc\_crc、snprintf、memset，使用字符串 "\*%02X\\r "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x14abc](0x14abc.c) | `nmea_scanf` | 实现 nmea\_scanf：处理相关业务逻辑；调用 \_\_ctype\_b\_loc、nmea\_atoi、memchr、nmea\_atof、memcpy，操作全局量 LAB\_00014aea、LAB\_00014cc8，按多分支选择处理路径，包含循环遍历。 | 已确认（静态）、重点复核 | — |
-| [0x14d8e](0x14d8e.c) | `FUN_00014d8e` | 内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT，操作全局量 UNK\_00014dd0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00014dc8） .text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器 |
+| [0x14d8e](0x14d8e.c) | `FUN_00014d8e` | 内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT，操作全局量 UNK\_00014dd0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x00014dc8） 按原厂 ELF（Thumb）由 0x14dbe 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x14dd0+k\*0x10（k=0..31，首 0x14dd0、末 0x14fc0）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0x1501c](0x1501c.c) | `FUN_0001501c` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_00014d8e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x15044](0x15044.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

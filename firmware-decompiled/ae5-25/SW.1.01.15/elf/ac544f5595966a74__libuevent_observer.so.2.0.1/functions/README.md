@@ -115,7 +115,7 @@
 | [0x13862](0x13862.c) | `service_utils::EventLooper::threadLoop` | 将调用转交给 threadLoop。 | 已注释 | — |
 | [0x13874](0x13874.c) | `service_utils::EventLooper::EventLooper` | 构造 EventLooper 对象。 | 已注释 | — |
 | [0x138a4](0x138a4.c) | `service_utils::EventLooper::EventLooper` | 构造 EventLooper 对象。 | 已注释 | — |
-| [0x13924](0x13924.c) | `service_utils::EventLooper::start` | 实现 start：初始化、分配或创建对象并建立所需关联；调用 service\_utils::EventLooper::start，使用字符串 "EventLooper"，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001393e） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x13924](0x13924.c) | `service_utils::EventLooper::start` | 实现 start：初始化、分配或创建对象并建立所需关联；调用 service\_utils::EventLooper::start，使用字符串 "EventLooper"，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001393e） 按原厂 ELF（Thumb）反汇编至警告点：0x1393e: 0x3934 ldr r5, \[r3, #8\]；0x393a mov ip, r5；0x393e bx ip；目标寄存器 ip 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x13944](0x13944.c) | `service_utils::EventLooper::stop` | 实现 stop：清理、释放相关资源或注销对象；调用 service\_utils::EventLooper::stop、android::Looper::wake、android::Thread::join，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x139f0](0x139f0.c) | `service_utils::EventLooper::~EventLooper` | 析构 EventLooper 对象。 | 已注释 | — |
 | [0x139f8](0x139f8.c) | `service_utils::EventLooper::~EventLooper` | 析构 EventLooper 对象。 | 已注释 | — |

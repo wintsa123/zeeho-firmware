@@ -48203,8 +48203,8 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "存在坏指令警告，无显式停止",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器",
+      "flow_status": "resolved",
+      "flow_evidence": "先修正 ET_REL 映射（Ghidra image_base+0x28 对应 .text 文件偏移 0x58，地址换算为 file=addr-image_base+0x30）再核对：函数内 2 个 TBB（0x1102e8、0x110332）、1 个 TBH（0x110742）及 1 个绝对地址表（0x1125dc，R_ARM_ABS32 槽）均逐项恢复，所有目标在 0x110130–0x1126c6 内且可解码；可达 2,998 条指令无非法解码，最大地址 0x1126c2 紧邻下一函数；0xbf00f024 在模块外，属误报。",
       "reviewed": true,
       "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、snprintf、s、printk、FUN_0010d8d6；使用字符串 \"[BTCoex], %s(): reason = %d \"；并访问全局量 LAB_001103e6"
     },

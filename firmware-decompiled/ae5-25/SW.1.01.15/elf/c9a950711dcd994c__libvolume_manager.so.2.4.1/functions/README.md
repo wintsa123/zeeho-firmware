@@ -64,13 +64,13 @@
 | [0x12f98](0x12f98.c) | `FUN_00012f98` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x12fcc](0x12fcc.c) | `_FINI_0` | ELF 退出清理，0x250e4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x12f3c 调用 \_\_cxa\_finalize，再调用 0x12f6c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1300c](0x1300c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x13010](0x13010.c) | `sp_volume::SPVolumeManagerImpl::startup` | 实现 startup：处理相关业务逻辑；调用 sp\_volume::SPVolumeManagerImpl::startup，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00013016） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x13010](0x13010.c) | `sp_volume::SPVolumeManagerImpl::startup` | 实现 startup：处理相关业务逻辑；调用 sp\_volume::SPVolumeManagerImpl::startup，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00013016） 按原厂 ELF（Thumb）反汇编至警告点：0x13016: 0x3014 ldr r3, \[r3\]；0x3016 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x13018](0x13018.c) | `sp_volume::SPVolumeManagerImpl::startup` | 将调用转交给 startup。 | 已注释 | — |
-| [0x1302a](0x1302a.c) | `sp_volume::SPVolumeManagerImpl::shutdown` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00013030） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x1302a](0x1302a.c) | `sp_volume::SPVolumeManagerImpl::shutdown` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x00013030） 按原厂 ELF（Thumb）反汇编至警告点：0x13030: 0x302e ldr r3, \[r3, #4\]；0x3030 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x13032](0x13032.c) | `sp_volume::SPVolumeManagerImpl::shutdown` | 将调用转交给 shutdown。 | 已注释 | — |
-| [0x13044](0x13044.c) | `sp_volume::SPVolumeManagerImpl::getVolumeCount` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001304a） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x13044](0x13044.c) | `sp_volume::SPVolumeManagerImpl::getVolumeCount` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x0001304a） 按原厂 ELF（Thumb）反汇编至警告点：0x1304a: 0x3048 ldr r3, \[r3, #0xc\]；0x304a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1304c](0x1304c.c) | `sp_volume::SPVolumeManagerImpl::getVolumeCount` | 将调用转交给 getVolumeCount。 | 已注释 | — |
-| [0x1305e](0x1305e.c) | `sp_volume::SPVolumeManagerImpl::setConfigFile` | SPVolumeManagerImpl：设置 ConfigFile。 | 已注释 | unresolved 跳转目标未完全恢复（0x00013064） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x1305e](0x1305e.c) | `sp_volume::SPVolumeManagerImpl::setConfigFile` | SPVolumeManagerImpl：设置 ConfigFile。 | 已注释 | conditional 跳转目标未完全恢复（0x00013064） 按原厂 ELF（Thumb）反汇编至警告点：0x13064: 0x3062 ldr r3, \[r3, #0x14\]；0x3064 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x13066](0x13066.c) | `sp_volume::SPVolumeManagerImpl::setConfigFile` | SPVolumeManagerImpl：设置 ConfigFile。 | 已注释 | — |
 | [0x13078](0x13078.c) | `sp_volume::SPVolumeManagerImpl::getVersion` | 实现 getVersion：查询、读取或获取所需数据；调用 sp\_volume::SPVolumeManagerImpl::getVersion、android::String8::\~String8，使用字符串 "2.4"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x130b4](0x130b4.c) | `sp_volume::SPVolumeManagerImpl::getVersion` | 将调用转交给 getVersion。 | 已注释 | — |
@@ -82,7 +82,7 @@
 | [0x131cc](0x131cc.c) | `sp_volume::SPVolumeManagerCallback::SPVolumeManagerCallback` | 构造 SPVolumeManagerCallback 对象。 | 已注释 | — |
 | [0x131e4](0x131e4.c) | `sp_volume::SPVolumeManagerCallback::~SPVolumeManagerCallback` | 析构 SPVolumeManagerCallback 对象。 | 已注释 | — |
 | [0x131e6](0x131e6.c) | `sp_volume::SPVolumeManagerCallback::~SPVolumeManagerCallback` | 析构 SPVolumeManagerCallback 对象。 | 已注释 | — |
-| [0x131fc](0x131fc.c) | `sp_volume::SPVolumeManager::ReleaseInstance` | 实现 ReleaseInstance：中止执行流程或报告断言失败；调用 sp\_volume::SPVolumeManager::ReleaseInstance、\_\_dynamic\_cast、\_\_assert\_fail，使用字符串 "instance"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001324a） .text Thumb，入口 ldr r3, \[pc, #0x4c\]。核对间接跳转目标及返回寄存器 |
+| [0x131fc](0x131fc.c) | `sp_volume::SPVolumeManager::ReleaseInstance` | 实现 ReleaseInstance：中止执行流程或报告断言失败；调用 sp\_volume::SPVolumeManager::ReleaseInstance、\_\_dynamic\_cast、\_\_assert\_fail，使用字符串 "instance"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001324a） 按原厂 ELF（Thumb）反汇编至警告点：0x1324a: 0x3242 ldr r3, \[r3, #0x28\]；0x324a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x13270](0x13270.c) | `android::sp<volume::VolumeManagerNotifierItf>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x1328c](0x1328c.c) | `sp_volume::SPVolumeManagerImpl::RegisterCallback` | 实现 RegisterCallback：中止执行流程或报告断言失败；调用 sp\_volume::SPVolumeManagerImpl::RegisterCallback、\_\_assert\_fail、operator\_new、SPVolumeManagerCallbackWapper::SPVolumeManagerCallbackWapper、android::RefBase::incStrong，使用字符串 "cbObj"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1335c](0x1335c.c) | `sp_volume::SPVolumeManagerImpl::RegisterCallback` | 将调用转交给 RegisterCallback。 | 已注释 | — |

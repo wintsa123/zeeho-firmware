@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 2,209 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 1,423 · 原始警告 22 · 已解释 11 · 剩余疑点 11
+正文 2,209 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 1,423 · 原始警告 22 · 已解释 13 · 剩余疑点 9
 
 建议从 0x170ac → 0x176d8 → 0x17d84 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -326,9 +326,9 @@
 | [0x16f88](0x16f88.c) | `CsrH4Initialize` | 通过过程链接表转发对 CsrH4Initialize 的调用。 | 已注释 | — |
 | [0x16f98](0x16f98.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x16fbc](0x16fbc.c) | `FUN_00016fbc` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x16ffc](0x16ffc.c) | `FUN_00016ffc` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x590、0x0001700a，反编译提示：通过 param\_4 + 0x590 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001700a） .text Thumb，入口 add.w r1, r1, r1, lsr #31。核对间接跳转目标及返回寄存器 |
+| [0x16ffc](0x16ffc.c) | `FUN_00016ffc` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x590、0x0001700a，反编译提示：通过 param\_4 + 0x590 处的函数指针间接调用。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001700a） 按原厂 ELF（Thumb）反汇编至警告点：0x1700a: 0x7006 ldr r3, \[r3, r2\]；0x700a bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x17020](0x17020.c) | `_FINI_0` | ELF 退出清理，0x13144c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x16f40 调用 \_\_cxa\_finalize，再调用 0x16fbc 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
-| [0x17060](0x17060.c) | `_INIT_0` | 实现 \_INIT\_0：初始化、分配或创建对象并建立所需关联；调用 block、\_Jv\_RegisterClasses，操作全局量 DAT\_00130a00，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 存在坏指令警告，无显式停止 .text Thumb，入口 ldr r0, \[pc, #0x1c\]。核对非连续块和共享尾段 |
+| [0x17060](0x17060.c) | `_INIT_0` | 实现 \_INIT\_0：初始化、分配或创建对象并建立所需关联；调用 block、\_Jv\_RegisterClasses，操作全局量 DAT\_00130a00，根据条件分支处理。 | 已确认（静态）、重点复核 | conditional 存在坏指令警告，无显式停止 按原厂 ELF 核对：入口 0x17060 正常，0x1707c 的 blx r3 和共享尾段 0x16fec→0x1700a 的 bx r3 均取自弱 GOT 槽 0x1310f4（R\_ARM\_GLOB\_DAT \_ITM\_registerTMCloneTable）；槽为空时跳过、非空时调用动态绑定函数，目标依赖装载期弱符号绑定。0x1700a 所在共享尾段已在 FUN\_00016ffc 标 conditional；0x147098 为函数范围外误报，其余坏指令来自字面量池。 |
 | [0x1708c](0x1708c.c) | `get_check_suc` | 读取 check\_suc。 | 已注释 | — |
 | [0x17098](0x17098.c) | `set_check_type` | 设置 check\_type。 | 已注释 | — |
 | [0x170ac](0x170ac.c) | `driver_onHciEvt` | 实现 driver\_onHciEvt：处理相关业务逻辑；调用 driver\_get\_module、onHciEvtBrcm、driver\_onHciEvtBtVendor、onHciEvtQcom、onHciEvtRtl，操作全局量 LAB\_00017236、LAB\_00017256，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
@@ -799,8 +799,8 @@
 | [0x357a8](0x357a8.c) | `download_patch_rtl` | 实现 download\_patch\_rtl：处理相关业务逻辑；调用 driver\_get\_log\_level、driver\_get\_module、fprintf、driver\_get\_pcm\_type、driver\_CsrPmemAlloc，使用字符串 "\[GOC-E\] download\_patch\_rtl:%x%s"，并访问全局量 DAT\_00145bb4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x35f48](0x35f48.c) | `FUN_00035f48` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、driver\_get\_module、driver\_get\_log\_level、get\_enc\_pwdtype、get\_server\_addr，使用字符串 "\[GOC-E\] error:cannot find btaddr config%s"，并访问全局量 DAT\_00145ba8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x35f7a](0x35f7a.c) | `FUN_00035f7a` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、driver\_get\_module、driver\_get\_log\_level、get\_enc\_pwdtype、get\_server\_addr，使用字符串 "\[GOC-E\] not find pcm if setting%s"，并访问全局量 DAT\_00145ba8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
-| [0x36378](0x36378.c) | `FUN_00036378` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000363b0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000363a8） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
-| [0x365f0](0x365f0.c) | `FUN_000365f0` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00036638，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00036630） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
+| [0x36378](0x36378.c) | `FUN_00036378` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000363b0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x000363a8） 按原厂 ELF（Thumb）由 0x3639e 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x363b0+k\*0x10（k=0..31，首 0x363b0、末 0x365a0）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
+| [0x365f0](0x365f0.c) | `FUN_000365f0` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00036638，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | resolved 跳转目标未完全恢复（0x00036630） 按原厂 ELF（Thumb）由 0x36626 的 ADR 和索引移位公式恢复 32 个静态分派目标：0x36638+k\*0x10（k=0..31，首 0x36638、末 0x36828）；均在本函数范围内且每个 16 字节块可独立解码为 cmp/nop/adc/it/subhs 的移位除法步进体。 |
 | [0x368ac](0x368ac.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x468fc](0x468fc.c) | `FUN_000468fc` | RTL8703B 第 2 片 MIPS16 入口 0x801033d0，仅当 0x8011787c 的值为全 1 时先调用回调，再提交同一回调并用更新后的槽值和参数 2000 发起后续调用。 | 内层指令已复核、重点复核、只读候选 | — |
 | [0x783f2](0x783f2.c) | `FUN_000783f2` | bcm20704 补丁 0xd0d36，按两个维度遍历采样缓冲，更新 +0x88 起的分道索引，越过 +0x90 界限时搬移历史样本并重置索引，对乘加结果作有符号饱和后交错写出半字。 | 内层指令已复核、重点复核、只读候选 | — |

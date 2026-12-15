@@ -339,7 +339,7 @@
 | [0x193e0](0x193e0.c) | `FUN_000193e0` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_000193cc，操作全局量 PTR\_FUN\_0001969c\_1\_0002c938、PTR\_FUN\_00019650\_1\_0002c870，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1942e](0x1942e.c) | `FUN_0001942e` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_000165cc，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x19464](0x19464.c) | `FUN_00019464` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001942e，操作全局量 PTR\_FUN\_0001885c\_1\_0002c998，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
-| [0x194f4](0x194f4.c) | `FUN_000194f4` | 内部函数：作为内部辅助例程执行数据处理；使用常量 0x000194f8。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000194f8） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x194f4](0x194f4.c) | `FUN_000194f4` | 内部函数：作为内部辅助例程执行数据处理；使用常量 0x000194f8。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000194f8） 按原厂 ELF（Thumb）反汇编至警告点：0x194f8: 0x94f6 ldr r3, \[r3\]；0x94f8 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x19650](0x19650.c) | `FUN_00019650` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_000194f4、operator\_delete，操作全局量 PTR\_FUN\_00019650\_1\_0002c870，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x19688](0x19688.c) | `FUN_00019688` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
 | [0x1969c](0x1969c.c) | `FUN_0001969c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00012d8e、FUN\_00019650，操作全局量 PTR\_FUN\_0001969c\_1\_0002c938，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -381,7 +381,7 @@
 | [0x1a100](0x1a100.c) | `FUN_0001a100` | 内部函数：初始化全局对象并登记析构回调；调用 FUN\_00019d30、FUN\_00019e10、FUN\_00019f60、FUN\_00019fea，操作全局量 PTR\_FUN\_0001ab64\_1\_0002cb30，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1a3d8](0x1a3d8.c) | `std::vector<service_framework::IPCInt32,std::allocator<service_framework::IPCInt32>>::_M_realloc_insert<service_framework::IPCInt32_const&>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
 | [0x1a4d8](0x1a4d8.c) | `std::vector<service_framework::IPCInt32,std::allocator<service_framework::IPCInt32>>::push_back` | vector：在末尾添加元素。 | 已注释 | — |
-| [0x1a698](0x1a698.c) | `std::_Destroy<service_framework::IPCInt32>` | 实现 \_Destroy&lt;service\_framework::IPCInt32&gt;：清理、释放相关资源或注销对象；调用 std::\_Destroy&lt;service\_framework::IPCInt32&gt;，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001a69c） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x1a698](0x1a698.c) | `std::_Destroy<service_framework::IPCInt32>` | 实现 \_Destroy&lt;service\_framework::IPCInt32&gt;：清理、释放相关资源或注销对象；调用 std::\_Destroy&lt;service\_framework::IPCInt32&gt;，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x0001a69c） 按原厂 ELF（Thumb）反汇编至警告点：0x1a69c: 0xa69a ldr r3, \[r3\]；0xa69c bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x1a6a0](0x1a6a0.c) | `std::vector<service_framework::IPCInt32,std::allocator<service_framework::IPCInt32>>::operator=` | vector：执行赋值操作。 | 已注释 | — |
 | [0x1aa7c](0x1aa7c.c) | `FUN_0001aa7c` | 内部函数：作为内部辅助例程执行数据处理；调用 std::\_Destroy&lt;service\_framework::IPCInt32&gt;、operator\_delete，操作全局量 PTR\_FUN\_0001aa7c\_1\_0002caf8，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x1aab4](0x1aab4.c) | `FUN_0001aab4` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |

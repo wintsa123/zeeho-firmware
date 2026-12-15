@@ -70,7 +70,7 @@
 | [0x11358](0x11358.c) | `TXTRecordGetValuePtr` | 实现 TXTRecordGetValuePtr：查询、读取或获取所需数据；调用 FUN\_0001106c，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1137e](0x1137e.c) | `TXTRecordGetCount` | 实现 TXTRecordGetCount：检查条件或比较数据并返回判断结果；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1139a](0x1139a.c) | `TXTRecordGetItemAtIndex` | 实现 TXTRecordGetItemAtIndex：查询、读取或获取所需数据；调用 memcpy，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
-| [0x11430](0x11430.c) | `FUN_00011430` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 syslog，使用字符串 "SleepKeepaliveCallback context mismatch"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00011456） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x11430](0x11430.c) | `FUN_00011430` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 syslog，使用字符串 "SleepKeepaliveCallback context mismatch"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00011456） 按原厂 ELF（Thumb）反汇编至警告点：0x11456: 0x1448 ldr r3, \[r6\]；0x1456 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x11460](0x11460.c) | `FUN_00011460` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 get\_uint32、syslog，使用字符串 "dnssd\_clientstub handle\_port\_mapping\_response…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x11510](0x11510.c) | `FUN_00011510` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 recv、\_\_errno\_location、syslog，使用字符串 "dnssd\_clientstub read\_all: EINTR continue"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x11568](0x11568.c) | `FUN_00011568` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 malloc、syslog、memset、put\_string，使用字符串 "dnssd\_clientstub create\_hdr: malloc failed"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |

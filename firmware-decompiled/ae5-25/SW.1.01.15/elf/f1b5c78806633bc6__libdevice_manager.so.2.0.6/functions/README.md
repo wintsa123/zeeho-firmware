@@ -86,9 +86,9 @@
 | [0x14538](0x14538.c) | `FUN_00014538` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1456c](0x1456c.c) | `_FINI_0` | ELF 退出清理，0x27150 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x144dc 调用 \_\_cxa\_finalize，再调用 0x1450c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x145ac](0x145ac.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x145b0](0x145b0.c) | `sp_device::SPDeviceManagerImpl::startup` | 实现 startup：处理相关业务逻辑；调用 sp\_device::SPDeviceManagerImpl::startup，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000145b6） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x145b0](0x145b0.c) | `sp_device::SPDeviceManagerImpl::startup` | 实现 startup：处理相关业务逻辑；调用 sp\_device::SPDeviceManagerImpl::startup，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x000145b6） 按原厂 ELF（Thumb）反汇编至警告点：0x145b6: 0x45b4 ldr r3, \[r3\]；0x45b6 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x145b8](0x145b8.c) | `sp_device::SPDeviceManagerImpl::startup` | 将调用转交给 startup。 | 已注释 | — |
-| [0x145ca](0x145ca.c) | `sp_device::SPDeviceManagerImpl::shutdown` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000145d0） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x145ca](0x145ca.c) | `sp_device::SPDeviceManagerImpl::shutdown` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | conditional 跳转目标未完全恢复（0x000145d0） 按原厂 ELF（Thumb）反汇编至警告点：0x145d0: 0x45ce ldr r3, \[r3, #4\]；0x45d0 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x145d2](0x145d2.c) | `sp_device::SPDeviceManagerImpl::shutdown` | 将调用转交给 shutdown。 | 已注释 | — |
 | [0x145e4](0x145e4.c) | `android::Vector<android::sp<device::DeviceItf>>::do_construct` | 实现 do\_construct：处理相关业务逻辑；包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x145f4](0x145f4.c) | `sp_device::SPDeviceManagerImpl::getVersion` | 实现 getVersion：查询、读取或获取所需数据；调用 sp\_device::SPDeviceManagerImpl::getVersion、android::String8::\~String8，使用字符串 "2.0"，返回处理结果。 | 已确认（静态）、重点复核 | — |
@@ -106,7 +106,7 @@
 | [0x147e4](0x147e4.c) | `sp_device::SPDeviceManagerCallback::SPDeviceManagerCallback` | 构造 SPDeviceManagerCallback 对象。 | 已注释 | — |
 | [0x147fc](0x147fc.c) | `sp_device::SPDeviceManagerCallback::~SPDeviceManagerCallback` | 析构 SPDeviceManagerCallback 对象。 | 已注释 | — |
 | [0x147fe](0x147fe.c) | `sp_device::SPDeviceManagerCallback::~SPDeviceManagerCallback` | 析构 SPDeviceManagerCallback 对象。 | 已注释 | — |
-| [0x14814](0x14814.c) | `sp_device::SPDeviceManager::ReleaseInstance` | 实现 ReleaseInstance：中止执行流程或报告断言失败；调用 sp\_device::SPDeviceManager::ReleaseInstance、\_\_dynamic\_cast、\_\_assert\_fail，使用字符串 "instance"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00014862） .text Thumb，入口 ldr r3, \[pc, #0x4c\]。核对间接跳转目标及返回寄存器 |
+| [0x14814](0x14814.c) | `sp_device::SPDeviceManager::ReleaseInstance` | 实现 ReleaseInstance：中止执行流程或报告断言失败；调用 sp\_device::SPDeviceManager::ReleaseInstance、\_\_dynamic\_cast、\_\_assert\_fail，使用字符串 "instance"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x00014862） 按原厂 ELF（Thumb）反汇编至警告点：0x14862: 0x485a ldr r3, \[r3, #0x28\]；0x4862 bx r3；目标寄存器 r3 由内存装载，属运行时间接函数指针尾跳（虚表/回调/函数指针），不是缺失跳转表。目标取决于运行期对象/数据，已定性为运行时间接跳转，保留静态疑点计数口径。 |
 | [0x14888](0x14888.c) | `android::sp<device::DeviceManagerNotifierItf>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x148a4](0x148a4.c) | `sp_device::SPDeviceManagerImpl::RegisterCallback` | 实现 RegisterCallback：中止执行流程或报告断言失败；调用 sp\_device::SPDeviceManagerImpl::RegisterCallback、\_\_assert\_fail、operator\_new、SPDeviceManagerCallbackWapper::SPDeviceManagerCallbackWapper、android::RefBase::incStrong，使用字符串 "cbObj"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x14974](0x14974.c) | `sp_device::SPDeviceManagerImpl::RegisterCallback` | 将调用转交给 RegisterCallback。 | 已注释 | — |
