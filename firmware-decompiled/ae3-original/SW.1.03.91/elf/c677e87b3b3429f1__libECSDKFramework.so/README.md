@@ -8,12 +8,12 @@
 
 - 分类：共享库
 - 目录：\`c677e87b3b3429f1__libECSDKFramework.so/functions/\`，共 2363 个伪代码文件
-- 职责：CarbitECSDK：手机互联 SDK（WiFi/USB/蓝牙传输、mDNS 发布）
+- 职责：CarbitECSDK 框架层
 - 组件目录：\`firmware-decompiled/ae3-original/SW.1.03.91/elf/c677e87b3b3429f1__libECSDKFramework.so\`
 
 ## 建议阅读顺序
 
-> c677e87b3b3429f1__libECSDKFramework.so 的角色：CarbitECSDK：手机互联 SDK（WiFi/USB/蓝牙传输、mDNS 发布）；本目录共 2363 个函数，建议先读下列入口。
+> c677e87b3b3429f1__libECSDKFramework.so 的角色：CarbitECSDK 框架层；本目录共 2363 个函数，建议先读下列入口。
 
 - [0x135770](functions/0x135770.c) \`ECAsyncEventBase::stopThread\` — ECAsyncEventBase：停止 Thread。
 - [0x135b90](functions/0x135b90.c) \`ECSDKFrameWork::CallBackEventManager::start\` — 将调用转交给 start。

@@ -9,7 +9,7 @@
 | 组件 | 类型 | 职责或入口线索 | 函数 | 正文 | 未确认 | 截断正文 | 无正文 | 外部符号 | 控制流预警 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [503e00680a423092\_\_libmali.so.0.20.0](503e00680a423092__libmali.so.0.20.0/README.md) | 共享库 | Mali GPU 用户态驱动 | 25025 | 24413 | 22124 | 283 | 75 | 537 | 4892 |
-| [f20fb876fd1e9b84\_\_libGbtsTaskSink.so](f20fb876fd1e9b84__libGbtsTaskSink.so/README.md) | 共享库 | GOC 蓝牙协议栈任务层 | 19317 | 19025 | 8472 | 145 | 5 | 287 | 1934 |
+| [f20fb876fd1e9b84\_\_libGbtsTaskSink.so](f20fb876fd1e9b84__libGbtsTaskSink.so/README.md) | 共享库 | GOC 蓝牙协议栈任务汇聚层 | 19317 | 19025 | 8472 | 145 | 5 | 287 | 1934 |
 | [1eca5ba86dd130dd\_\_libGbtsTask.so](1eca5ba86dd130dd__libGbtsTask.so/README.md) | 共享库 | GOC 蓝牙协议栈任务层 | 19274 | 18986 | 8454 | 143 | 5 | 283 | 1909 |
 | [71c69647da1541b5\_\_libQt5Quick.so.5.12.5](71c69647da1541b5__libQt5Quick.so.5.12.5/README.md) | 共享库 | Qt 5 框架库 | 17773 | 13657 | 8557 | 2071 | 7 | 4109 | 3710 |
 | [0d31e85fb68100de\_\_libQt5Gui.so.5.12.5](0d31e85fb68100de__libQt5Gui.so.5.12.5/README.md) | 共享库 | Qt 5 框架库 | 17254 | 15371 | 8751 | 941 | 7 | 1876 | 2234 |
@@ -53,7 +53,7 @@
 | [665369a942bd0b96\_\_gocsdk\_sink](665369a942bd0b96__gocsdk_sink/README.md) | 用户态程序 | — | 2626 | 1635 | 1880 | 499 | 3 | 988 | 1330 |
 | [7a79dab095084039\_\_gocsdk](7a79dab095084039__gocsdk/README.md) | 用户态程序 | — | 2589 | 1618 | 1865 | 489 | 3 | 968 | 1310 |
 | [770ea260e111e136\_\_busybox](770ea260e111e136__busybox/README.md) | 用户态程序 | BusyBox 多合一工具箱 | 2492 | 1788 | 1993 | 350 | 2 | 702 | 1120 |
-| [c677e87b3b3429f1\_\_libECSDKFramework.so](c677e87b3b3429f1__libECSDKFramework.so/README.md) | 共享库 | CarbitECSDK：手机互联 SDK（WiFi/USB/蓝牙传输、mDNS 发布） | 2363 | 2135 | 817 | 117 | 1 | 227 | 669 |
+| [c677e87b3b3429f1\_\_libECSDKFramework.so](c677e87b3b3429f1__libECSDKFramework.so/README.md) | 共享库 | CarbitECSDK 框架层 | 2363 | 2135 | 817 | 117 | 1 | 227 | 669 |
 | [6bca62ba7a98d525\_\_libcfvehiclecontroller.so.1.0.0](6bca62ba7a98d525__libcfvehiclecontroller.so.1.0.0/README.md) | 共享库 | 整车控制器信号交互 | 2330 | 2167 | 490 | 84 | 1 | 162 | 680 |
 | [1a3138be84df0cbb\_\_libqminimalegl.so](1a3138be84df0cbb__libqminimalegl.so/README.md) | 共享库 | — | 2310 | 1461 | 1763 | 425 | 1 | 848 | 866 |
 | [30c0b6b6d69b459b\_\_libcfpassword.so.1.0.0](30c0b6b6d69b459b__libcfpassword.so.1.0.0/README.md) | 共享库 | 口令与加解密工具 | 2268 | 2143 | 412 | 64 | 1 | 124 | 469 |
@@ -73,7 +73,7 @@
 | [b906536081ee3a08\_\_libcdx\_parser.so](b906536081ee3a08__libcdx_parser.so/README.md) | 共享库 | — | 1827 | 1638 | 1259 | 95 | 1 | 188 | 727 |
 | [215d23e9684b5d27\_\_libqtquickcontrolsplugin.so](215d23e9684b5d27__libqtquickcontrolsplugin.so/README.md) | 共享库 | — | 1795 | 855 | 1139 | 453 | 38 | 902 | 767 |
 | [ef06f1cb60609abc\_\_libcfhttp.so.1.0.0](ef06f1cb60609abc__libcfhttp.so.1.0.0/README.md) | 共享库 | HTTP 客户端封装 | 1792 | 1648 | 359 | 74 | 1 | 143 | 382 |
-| [26ce6690ac95d325\_\_hostapd](26ce6690ac95d325__hostapd/README.md) | 用户态程序 | WiFi AP 守护进程（nl80211、DPP） | 1779 | 1270 | 1436 | 250 | 6 | 503 | 503 |
+| [26ce6690ac95d325\_\_hostapd](26ce6690ac95d325__hostapd/README.md) | 用户态程序 | WiFi AP 守护进程（nl80211；AE3 上 DPP/IAPP/RADIUS 均未编入） | 1779 | 1270 | 1436 | 250 | 6 | 503 | 503 |
 | [8c2e28cdc407a712\_\_libsdk\_camera.so](8c2e28cdc407a712__libsdk_camera.so/README.md) | 共享库 | — | 1655 | 1234 | 586 | 223 | 1 | 420 | 392 |
 | [cfdbee447e0b330d\_\_libcfeasyconnect.so.1.0.0](cfdbee447e0b330d__libcfeasyconnect.so.1.0.0/README.md) | 共享库 | EasyConnect 手机互联 | 1637 | 1557 | 312 | 41 | 1 | 79 | 319 |
 | [8b9ac0621d20b4ef\_\_lmcry\_gcry.so](8b9ac0621d20b4ef__lmcry_gcry.so/README.md) | 共享库 | — | 1595 | 1106 | 925 | 244 | 2 | 487 | 477 |
@@ -178,11 +178,11 @@
 | [ff5b31cf51a1d3fe\_\_libaw\_oggdec.so](ff5b31cf51a1d3fe__libaw_oggdec.so/README.md) | 共享库 | — | 339 | 311 | 210 | 15 | 1 | 27 | 30 |
 | [07cf16404dc5021d\_\_libqminimal.so](07cf16404dc5021d__libqminimal.so/README.md) | 共享库 | — | 328 | 41 | 180 | 144 | 1 | 286 | 252 |
 | [851089781d47b617\_\_libawh264.so](851089781d47b617__libawh264.so/README.md) | 共享库 | — | 326 | 271 | 207 | 28 | 1 | 54 | 95 |
-| [312c0338bde1a03d\_\_hostapd\_cli](312c0338bde1a03d__hostapd_cli/README.md) | 用户态程序 | WiFi AP 守护进程（nl80211、DPP） | 325 | 164 | 218 | 79 | 3 | 158 | 166 |
+| [312c0338bde1a03d\_\_hostapd\_cli](312c0338bde1a03d__hostapd_cli/README.md) | 用户态程序 | hostapd 控制接口客户端 | 325 | 164 | 218 | 79 | 3 | 158 | 166 |
 | [52f01611b0f1d0a3\_\_libdialogsprivateplugin.so](52f01611b0f1d0a3__libdialogsprivateplugin.so/README.md) | 共享库 | — | 324 | 91 | 187 | 115 | 5 | 228 | 196 |
 | [16d57fb099e6117c\_\_libform.so.6.1](16d57fb099e6117c__libform.so.6.1/README.md) | 共享库 | — | 320 | 227 | 223 | 47 | 1 | 92 | 91 |
 | [f204c16f264d6b03\_\_top](f204c16f264d6b03__top/README.md) | 用户态程序 | — | 316 | 95 | 187 | 110 | 1 | 220 | 211 |
-| [20e7cf01a0f12d72\_\_cf\_em](20e7cf01a0f12d72__cf_em/README.md) | 用户态程序 | 事件管理器服务端 | 311 | 120 | 158 | 95 | 1 | 190 | 198 |
+| [20e7cf01a0f12d72\_\_cf\_em](20e7cf01a0f12d72__cf_em/README.md) | 用户态程序 | 事件管理器服务端（解析 /app/etc/cfem/system/\*.service） | 311 | 120 | 158 | 95 | 1 | 190 | 198 |
 | [03a048d3b8859ab8\_\_libqevdevkeyboardplugin.so](03a048d3b8859ab8__libqevdevkeyboardplugin.so/README.md) | 共享库 | — | 308 | 83 | 194 | 114 | 1 | 224 | 183 |
 | [e0e4b1234bc1c3e6\_\_libaencoder.so](e0e4b1234bc1c3e6__libaencoder.so/README.md) | 共享库 | — | 307 | 259 | 160 | 23 | 4 | 44 | 59 |
 | [90efc51aa4ef6bd1\_\_libsdk\_sound.so](90efc51aa4ef6bd1__libsdk_sound.so/README.md) | 共享库 | — | 306 | 174 | 178 | 70 | 1 | 131 | 115 |
@@ -449,7 +449,7 @@
 | [155bf2be4b709637\_\_libipt\_SNAT.so](155bf2be4b709637__libipt_SNAT.so/README.md) | 共享库 | — | 49 | 14 | 26 | 18 | 1 | 34 | 32 |
 | [18203e4007694487\_\_lmtcpclt.so](18203e4007694487__lmtcpclt.so/README.md) | 共享库 | — | 49 | 18 | 27 | 16 | 1 | 30 | 32 |
 | [5e9a4ecadc6bdc1f\_\_omruleset.so](5e9a4ecadc6bdc1f__omruleset.so/README.md) | 共享库 | — | 49 | 18 | 25 | 16 | 1 | 30 | 27 |
-| [82ca20260c88e597\_\_cf\_emctl](82ca20260c88e597__cf_emctl/README.md) | 用户态程序 | 事件管理器服务端 | 49 | 12 | 24 | 18 | 1 | 36 | 39 |
+| [82ca20260c88e597\_\_cf\_emctl](82ca20260c88e597__cf_emctl/README.md) | 用户态程序 | 事件管理器客户端（连接 /var/run/cfem/ctl.sock） | 49 | 12 | 24 | 18 | 1 | 36 | 39 |
 | [0fcaf6a5efaa83a2\_\_libxt\_policy.so](0fcaf6a5efaa83a2__libxt_policy.so/README.md) | 共享库 | — | 48 | 17 | 27 | 16 | 1 | 30 | 27 |
 | [a870956d5f6d6690\_\_ln](a870956d5f6d6690__ln/README.md) | 用户态程序 | — | 48 | 11 | 24 | 20 | 1 | 36 | 34 |
 | [85aee977f4068def\_\_libip6t\_SNAT.so](85aee977f4068def__libip6t_SNAT.so/README.md) | 共享库 | — | 46 | 13 | 24 | 17 | 1 | 32 | 30 |

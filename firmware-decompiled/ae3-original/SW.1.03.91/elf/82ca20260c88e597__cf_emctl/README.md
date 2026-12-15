@@ -8,12 +8,12 @@
 
 - 分类：用户态程序
 - 目录：\`82ca20260c88e597__cf_emctl/functions/\`，共 49 个伪代码文件
-- 职责：事件管理器服务端
+- 职责：事件管理器客户端（连接 /var/run/cfem/ctl.sock）
 - 组件目录：\`firmware-decompiled/ae3-original/SW.1.03.91/elf/82ca20260c88e597__cf_emctl\`
 
 ## 建议阅读顺序
 
-> 82ca20260c88e597__cf_emctl 的角色：事件管理器服务端；本目录共 49 个函数，建议先读下列入口。
+> 82ca20260c88e597__cf_emctl 的角色：事件管理器客户端（连接 /var/run/cfem/ctl.sock）；本目录共 49 个函数，建议先读下列入口。
 
 - [0x400c20](functions/0x400c20.c) \`_DT_INIT\` — 将调用转交给 FUN_00400dc8，不传入参数。
 - [0x400d80](functions/0x400d80.c) \`entry\` — 调用 __libc_start_main 启动 C 运行时并传入主函数入口。

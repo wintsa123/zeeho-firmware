@@ -6,6 +6,21 @@
 
 启动链与配置文件另有来源：同版本原厂分区的 carve 解包 `app` / `rootfs`（SquashFS，构建时间戳与反编译树同批）位于仓库外的 `/vol1/1000/project/ae3pro/extract-audit/firmware.bin_extract/`，含 `etc/inittab`、`etc/init.d/rcS`、`etc/late_init.sh`、`etc/adb_start.sh`、`etc/hostapd.conf`、`etc/rsyslog.conf`、`etc/cfem/system/*.service`、`usr/bin/udhcpd-p2p.conf` 等。凡涉及「谁在什么时候拉起某个服务/监听端口」的结论，都以这些脚本原文为准，并在 [PORTS_AND_INTERFACES.md](PORTS_AND_INTERFACES.md) 的「启动链与服务开关」一节逐条给出。
 
+## 本页归属：AE3，不是 AE5
+
+本仓库的 `main`/`stock` 与 `ae5-25-stock` 分支保存的是 **AE5i（`SW.1.01.15`，ARM 32 位混合架构）** 的反编译树与它自己的 `PORTS_AND_INTERFACES.md`、`AGENT_README.md`、`index_readmes.py`。本分支（`dsh-13a04da3-ce03`，基于 `ae3pro-stock`）保存的是 **AE3 Pro（`SW.1.03.91`，AArch64）**，两者是**不同的固件、不同的组件集、不同的端口结论**，文档不可互换：
+
+| 维度 | AE5i（`ae5-25-stock`） | AE3 Pro（本分支） |
+| --- | --- | --- |
+| 固件版本 | `SW.1.01.15` | `SW.1.03.91` |
+| 架构 | `ARM:LE:32:Cortex` / `v7` / `v8`、MIPS、NDS32 | **AArch64**（`raw/ble.img`、`ble2`、`mcu` 为 ARM Thumb） |
+| 反编译树根 | `firmware-decompiled/ae5-25/SW.1.01.15/{archives,elf,firmware,wireless}` | `firmware-decompiled/ae3-original/SW.1.03.91/{cf_dash,elf,raw}` |
+| 组件数 | 与 AE3 完全不同的一批（含 `archives`、`firmware`、`wireless` 分类） | 598（`elf` 593、`cf_dash` 1、`raw` 4） |
+| 机器索引 | `decompile-index.json`、`external-symbols.json`、`decompile-manifest.json`、`entry-review.tsv` | **无**；索引由 `build_index.py` 现算到 `.index-cache/functions.json` |
+| 生成脚本 | `index_readmes.py`（依赖 manifest） | `index_readmes.py`（依赖 `.index-cache`），两者不是同一个文件 |
+| 端口基线 | 10086 绑 `0.0.0.0`、10950 LinkPhoneManager、独立 `mdnsd`、UDP 30000/30001/8872 蓝牙环回、TCP 8908 DPP | 10086 绑 `192.168.49.1`、无 10950、`libECSDK` 内嵌 mDNSResponder、无蓝牙环回 UDP、无 DPP |
+
+因此：本分支的任何 README / 端口结论，**不要与 AE5i 分支的同名文件混用**；引用端口行为时以本分支 `PORTS_AND_INTERFACES.md` 与 `firmware-decompiled/ae3-original/SW.1.03.91/` 下的证据为准。跨固件对比只在「与 AE5（SW.1.01.15）基线的差异」一节里出现，且已逐条标注 AE3 侧实测结果。
 ## 当前状态
 
 | 项目 | 数量 | 说明 |

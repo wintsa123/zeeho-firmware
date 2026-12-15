@@ -8,12 +8,12 @@
 
 - 分类：用户态程序
 - 目录：\`26ce6690ac95d325__hostapd/functions/\`，共 1779 个伪代码文件
-- 职责：WiFi AP 守护进程（nl80211、DPP）
+- 职责：WiFi AP 守护进程（nl80211；AE3 上 DPP/IAPP/RADIUS 均未编入）
 - 组件目录：\`firmware-decompiled/ae3-original/SW.1.03.91/elf/26ce6690ac95d325__hostapd\`
 
 ## 建议阅读顺序
 
-> 26ce6690ac95d325__hostapd 的角色：WiFi AP 守护进程（nl80211、DPP）；本目录共 1779 个函数，建议先读下列入口。
+> 26ce6690ac95d325__hostapd 的角色：WiFi AP 守护进程（nl80211；AE3 上 DPP/IAPP/RADIUS 均未编入）；本目录共 1779 个函数，建议先读下列入口。
 
 - [0x4047e8](functions/0x4047e8.c) \`_DT_INIT\` — 将调用转交给 FUN_00406a98，不传入参数。
 - [0x406a50](functions/0x406a50.c) \`entry\` — 调用 __libc_start_main 启动 C 运行时并传入主函数入口。

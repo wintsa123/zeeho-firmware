@@ -80,18 +80,20 @@ ROLES = {
     "cf_audio": "音频服务",
     "cf_cp": "CarPlay/互联通路",
     "cf_upgrade": "升级服务",
-    "cf_em": "事件管理器服务端",
-    "cf_emctl": "事件管理器客户端",
+    "cf_emctl": "事件管理器客户端（连接 /var/run/cfem/ctl.sock）",
+    "cf_em": "事件管理器服务端（解析 /app/etc/cfem/system/*.service）",
     "cf_net": "网络服务",
     "cf_log": "日志服务",
     "cf_bootanim": "开机动画服务",
     "cf_wifi": "WiFi 服务",
+    "libECSDKFramework": "CarbitECSDK 框架层",
     "libECSDK": "CarbitECSDK：手机互联 SDK（WiFi/USB/蓝牙传输、mDNS 发布）",
     "libiMuxEC": "iMux 多路复用互联传输层",
     "libGbtsDriver": "GOC 蓝牙协议栈驱动层",
-    "libGbtsTask": "GOC 蓝牙协议栈任务层",
     "libGbtsTaskSink": "GOC 蓝牙协议栈任务汇聚层",
-    "hostapd": "WiFi AP 守护进程（nl80211、DPP）",
+    "libGbtsTask": "GOC 蓝牙协议栈任务层",
+    "hostapd_cli": "hostapd 控制接口客户端",
+    "hostapd": "WiFi AP 守护进程（nl80211；AE3 上 DPP/IAPP/RADIUS 均未编入）",
     "wpa_supplicant": "WiFi 客户端与 wpa_ctrl 控制接口",
     "adbd": "Android 调试桥守护进程",
     "gdbserver": "GDB 远程调试服务",
@@ -180,7 +182,11 @@ def arch_of(key):
 
 def role_of(key, comp):
     base = comp.split("__", 1)[1] if "__" in comp else comp
-    for k, v in ROLES.items():
+    stem = base.split(".so")[0] if ".so" in base else base
+    for k, v in sorted(ROLES.items(), key=lambda kv: -len(kv[0])):
+        if base == k or stem == k:
+            return v
+    for k, v in sorted(ROLES.items(), key=lambda kv: -len(kv[0])):
         if k in base:
             return v
     for p, v in PREFIX_ROLES:
@@ -323,6 +329,7 @@ TOP_ROLES = {
 ARCH_LINE = "AArch64（cf_dash、elf、raw/swu-kernel） · ARM:LE:32:Cortex Thumb（raw/ble.img、raw/ble2、raw/mcu）"
 
 ROOT_TITLE = "# AE3 Pro 原厂固件，仅供学习，不做任何买卖。"
+BRANCH_NOTE = ("本目录树是 **AE3 Pro `SW.1.03.91`（AArch64）**；同一仓库的 `ae5-25-stock` 分支是 **AE5i `SW.1.01.15`（ARM 32 位）**，其 `README.md`、`AGENT_README.md`、`PORTS_AND_INTERFACES.md`、`index_readmes.py` 与本分支的同名文件不是同一份，切勿混用。归属与逐项差异见 [Agent 使用指南](AGENT_README.md) 的「本页归属：AE3，不是 AE5」。")
 
 # SW.1.03.91 层 README 里插在统计行之后的「已确证对外监听」速查表，供 agent 直接落地。
 NL = chr(10)
@@ -474,6 +481,7 @@ def main():
         "用 `rg -n \"待确认|截断|未确认\" -g README.md .` 找到待复核项。",
     ])
     root_md = render_tree(ROOT_TITLE, "", stats_line(orig_agg) + "\n\n" + ARCH_LINE + "\n\n" +
+                          BRANCH_NOTE + "\n\n" +
                           "固件本体不在本仓库，反编译正文与索引位于 `firmware-decompiled/`。", root_rows, root_tail)
     if not check:
         (ROOT / "README.md").write_text(root_md, encoding="utf-8")

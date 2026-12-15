@@ -8,12 +8,12 @@
 
 - 分类：用户态程序
 - 目录：\`312c0338bde1a03d__hostapd_cli/functions/\`，共 325 个伪代码文件
-- 职责：WiFi AP 守护进程（nl80211、DPP）
+- 职责：hostapd 控制接口客户端
 - 组件目录：\`firmware-decompiled/ae3-original/SW.1.03.91/elf/312c0338bde1a03d__hostapd_cli\`
 
 ## 建议阅读顺序
 
-> 312c0338bde1a03d__hostapd_cli 的角色：WiFi AP 守护进程（nl80211、DPP）；本目录共 325 个函数，建议先读下列入口。
+> 312c0338bde1a03d__hostapd_cli 的角色：hostapd 控制接口客户端；本目录共 325 个函数，建议先读下列入口。
 
 - [0x401840](functions/0x401840.c) \`_DT_INIT\` — 将调用转交给 FUN_00402200，不传入参数。
 - [0x4021b8](functions/0x4021b8.c) \`entry\` — 调用 __libc_start_main 启动 C 运行时并传入主函数入口。

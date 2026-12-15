@@ -8,12 +8,12 @@
 
 - 分类：用户态程序
 - 目录：\`20e7cf01a0f12d72__cf_em/functions/\`，共 311 个伪代码文件
-- 职责：事件管理器服务端
+- 职责：事件管理器服务端（解析 /app/etc/cfem/system/*.service）
 - 组件目录：\`firmware-decompiled/ae3-original/SW.1.03.91/elf/20e7cf01a0f12d72__cf_em\`
 
 ## 建议阅读顺序
 
-> 20e7cf01a0f12d72__cf_em 的角色：事件管理器服务端；本目录共 311 个函数，建议先读下列入口。
+> 20e7cf01a0f12d72__cf_em 的角色：事件管理器服务端（解析 /app/etc/cfem/system/*.service）；本目录共 311 个函数，建议先读下列入口。
 
 - [0x405244](functions/0x405244.c) \`std::__shared_ptr<mmi::cfmonitor::MonitorManager,(__gnu_cxx::_Lock_policy)2>::~__shared_ptr\` — 析构 __shared_ptr 对象。
 - [0x405268](functions/0x405268.c) \`std::shared_ptr<mmi::cfmonitor::MonitorManager>::~shared_ptr\` — 析构 shared_ptr 对象。

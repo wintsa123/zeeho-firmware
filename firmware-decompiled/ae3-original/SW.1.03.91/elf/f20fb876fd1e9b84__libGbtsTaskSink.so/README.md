@@ -8,12 +8,12 @@
 
 - 分类：共享库
 - 目录：\`f20fb876fd1e9b84__libGbtsTaskSink.so/functions/\`，共 19317 个伪代码文件
-- 职责：GOC 蓝牙协议栈任务层
+- 职责：GOC 蓝牙协议栈任务汇聚层
 - 组件目录：\`firmware-decompiled/ae3-original/SW.1.03.91/elf/f20fb876fd1e9b84__libGbtsTaskSink.so\`
 
 ## 建议阅读顺序
 
-> f20fb876fd1e9b84__libGbtsTaskSink.so 的角色：GOC 蓝牙协议栈任务层；本目录共 19317 个函数，建议先读下列入口。
+> f20fb876fd1e9b84__libGbtsTaskSink.so 的角色：GOC 蓝牙协议栈任务汇聚层；本目录共 19317 个函数，建议先读下列入口。
 
 - [0x235df0](functions/0x235df0.c) \`_init\` — 调用 FUN_002472c8 并返回其结果。
 - [0x235ef0](functions/0x235ef0.c) \`CsrBtHfgSendHfgServiceConnectInd\` — 将调用转交给 CsrBtHfgSendHfgServiceConnectInd，不传入参数。
