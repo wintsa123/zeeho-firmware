@@ -16,6 +16,7 @@
 | TCP **10086** | `0.0.0.0` | `cfmoto_P2p_server`：[0x11dfe.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/7df5ce55c1ddc611__cfmoto_P2p_server/functions/0x11dfe.c) | init.rc 中 `p2ptoolserver` 为 disabled/oneshot，由属性 `p2ptoolserver.start=1` 触发。**条件启动** |
 | TCP **10086** | `0.0.0.0` | `libapis.so.1.0.0`：`SocketManager::initConnect` [0x48a64.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x48a64.c) | 与 cfmoto P2P 服务同协议的库内实现；未发现 `SocketManager` 构造器（0x389e8）的静态调用/引用。**未确认启用** |
 | TCP **10930** | `0.0.0.0` | `libECSDK.so`：`WifiManager::openWifiService` [0x1457bc.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/b0708b8d70f296d4__libECSDK.so/functions/0x1457bc.c) → `createWifiSocket` [0x144d10.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/b0708b8d70f296d4__libECSDK.so/functions/0x144d10.c) | EasyConnect/EasyConn 打开 WiFi 服务时监听，并发布 mDNS `_EasyConn._tcp.local.`。**条件启动** |
+| TCP **10950** | `0.0.0.0` | `libapis.so.1.0.0`：`LinkPhoneManager::initPhoneService` [0x4fba8.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4fba8.c) → `SocketClient::phoneService` [0x492a0.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x492a0.c) → `initPhoneService` [0x49fe8.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x49fe8.c)；发起方 `libotamodule.so` `OTAModulePlugin::startup` [0x18438.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/beb2dd53c05d497a__libotamodule.so/functions/0x18438.c)（端口常量 `0x2ac6`，对端地址 `192.168.0.1`） | 界面框架加载 OTA 模块插件时随 `LinkPhoneManager` 构造启动；手机 App 经 SoftAP 链路用该端口下发**壁纸与 OTA 数据**。**条件启动（随 UI/OtaModule 加载）** |
 | UDP **5353** | 默认通配 | `mdnsd`：[0x29bf8.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/ea2963047f03c1b8__mdnsd/functions/0x29bf8.c)（默认端口）、[0x12020.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/ea2963047f03c1b8__mdnsd/functions/0x12020.c)（bind）；`libECSDK.so` 内嵌 mDNSResponder：[0x147ae4.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/b0708b8d70f296d4__libECSDK.so/functions/0x147ae4.c)、[0x146cf8.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/b0708b8d70f296d4__libECSDK.so/functions/0x146cf8.c) | `mdnsd_daemon` 由属性 `mdnsd_daemon.start=1` 启动；EasyConnect 库内另有嵌入式 mDNSResponder。**条件启动，两套实现** |
 | UDP **67** | wlan0（由 `udhcpd` 绑定） | `networkmanager` 的 DhcpController：[0x23944.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/17b9863902276a52__networkmanager/functions/0x23944.c)、[0x23e00.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/17b9863902276a52__networkmanager/functions/0x23e00.c)；配置文件 `spsdk/etc/wifimanager/udhcpd.conf` | SoftAP/DHCP server 启用时由 DhcpController 启动 `/usr/sbin/udhcpd`。**条件启动** |
 | UDP **30000 / 30001** | `127.0.0.1` | `libbt-vendor.so` [0x1dac8.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/b764c16a61c513d2__libbt-vendor.so/functions/0x1dac8.c)、`librtkvnd.so` [0x22a5c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/da030de40894a185__librtkvnd.so/functions/0x22a5c.c) | Realtek BT vendor 共存/通知通道；绑定 30001、向 30000 发送。**仅本机环回，非对外业务端口** |
@@ -68,6 +69,40 @@
 - `rootfs/sbin/adbd_start.sh` 只写 `android_usb` gadget 的 `idVendor=18d1`、`idProduct=4e12`、`functions=adb` 并启动 `/sbin/adbd`，没有传入 `tcp:` 监听地址，所以出厂启动路径默认只有 USB ADB，不打开 TCP 端口。
 - 如需启用，`adb` 的 `service.adb.listen_addrs` 等方式（取决于该版本 adbd 支持的启动参数）可以在运行时配置 `tcp:<port>`，但仍只在 loopback 上监听。
 
+## 离线壁纸与主题资源
+
+没有独立的“壁纸应用”可执行文件：壁纸是**编译进界面插件与库里的资源**，由设置页、OTA 模块和手机 App 三条路径共同驱动。文件系统里找不到图片文件是正常现象，因为内置壁纸属于 Qt 资源而非普通文件。
+
+### 内置壁纸：Qt 资源 `://AE4i/`
+
+内置壁纸打包在 `libdashclustoractivity.so`（`platformtheme`，即仪表/主题插件）的 Qt 资源里，资源根为 `://AE4i/`，由 `qInitResources_ae4i` 注册。资源名表列出 13 张编号壁纸 `1.png`…`13.png`，均为 **1024×600**、全屏铺底图；资源目录同时包含叠加层与主题素材：
+
+- 默认壁纸编号来自系统属性 `persist.sys.wallpapername`，[0xd965c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/7863a53e7c30405d__libdashclustoractivity.so/functions/0xd965c.c) 中 `property_get("persist.sys.wallpapername", buf, "7")`，即出厂默认第 7 张；切换后写回该属性。
+- 叠加层素材（同一资源树）：`://AE4i/时速底.png`、`://AE4i/时速顶.png`、`://AE4i/自定义壁纸/两侧蒙版.png`、`自定义壁纸P.png`、`自定义壁纸H.png`、`地图已连接.png`、`来电中.png`、`设置插图.png`、`通讯话记录.png`、`未连接手机.png`、`无通话记录.png`、`默认专辑封面.png`。
+- 壁纸更新入口：`platformtheme::slots_Wallpaper_update` [0xd965c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/7863a53e7c30405d__libdashclustoractivity.so/functions/0xd965c.c)、`platformtheme::slots_useWallpaper` [0xdb674.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/7863a53e7c30405d__libdashclustoractivity.so/functions/0xdb674.c)；设置页经 `platformtheme::slots_slot_setItem6_updata` [0xdb11c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/7863a53e7c30405d__libdashclustoractivity.so/functions/0xdb11c.c) 取入参高字节调用。
+
+### 自定义壁纸：`/media/flash/userdata/wallpaper`
+
+- 目录由 [0x4cc0c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4cc0c.c) 用 `mkdir(..., 0700)` 创建；底层分区由 `rootfs/init.platform.rc` 的 `mount yaffs2 mtd@userdata /media/flash/userdata noatime` 挂载，属于可写用户数据区。
+- 手机端下发的壁纸包命名为 `<编号>.zip`（[0x4a93c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4a93c.c) `getWallpaperPath` 用 `snprintf(buf, 0x100, "%s/%d.zip", 目录, stoi(编号))`），解压后为 `1_top.png`、`1_bot.png`、`1.png`、`2_1024_600.png`、`2.png` 这一组文件名（[0xd965c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/7863a53e7c30405d__libdashclustoractivity.so/functions/0xd965c.c) 按 `%1/%2` 逐级拼接）。
+- 解压在 [0x4cfd8.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4cfd8.c) 中 `fork` + `execl("/usr/bin/unzip", ...)` 完成并 `waitpid` 回收；包缺失或 `QPixmap` 加载失败时回落到内置资源（`://AE4i/...`）。
+- 存储与生命周期：`checkWallpaperStorage` [0x4bc24.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4bc24.c) 统计目录占用、`checkWallpaperSetRequirements` [0x4c138.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4c138.c) 做前置校验；App 解绑 [0x4c5e8.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4c5e8.c)（状态=2）与恢复出厂 [0x4c4c8.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4c4c8.c) 都会递归删除该目录。
+
+### 下发通道：TCP 10950
+
+- 接收侧：`OTAModulePlugin::startup` [0x18438.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/beb2dd53c05d497a__libotamodule.so/functions/0x18438.c) 与 `OTAModule::initial` [0x17ddc.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/beb2dd53c05d497a__libotamodule.so/functions/0x17ddc.c) 都用 `LinkPhoneManager(0x2ac6, "192.168.0.1")` 构造连接；`0x2ac6` = **10950**，`192.168.0.1` 是 SoftAP 网段的网关地址（`spsdk/etc/wifimanager/udhcpd.conf` 地址池为 `192.168.0.2`–`192.168.0.244`、DNS `192.168.0.1`）。
+- `CmdSocketClient`/`SocketClient` 构造把端口存 `this+0x10`、地址字符串存 `this+0x14`（[0x4c78c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4c78c.c)、[0x49390.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x49390.c)）；被动监听路径 `initPhoneService` 把端口按网络序写入 `sa_data`、地址清零后 `bind(0.0.0.0:10950)`、`listen(10)`、进入 `accept` 循环（[0x49fe8.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x49fe8.c)）；主动连接路径 `initClient` [0x4980c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4980c.c) 用 `inet_pton` + 非阻塞 `connect` 连 `192.168.0.1:10950`。
+- 壁纸传输协议（[0x4eb04.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4eb04.c)、[0x4ce54.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4ce54.c)、[0x4f418.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4f418.c)、[0x4f28c.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/a6b11597dfca3778__libapis.so.1.0.0/functions/0x4f28c.c)）：`wallpaperStartMessage` 解析 `fileName`/`wallpaperNum`/`md5`/`fileSize`/`displayWallpaperSet` 并以类型 `0x80000043` 应答；数据块按 5% 步进回进度；`wallpaperEndMessage` 校验 MD5 后删旧目录、解压、发出“使用壁纸”信号并起校验定时器；`wallpaperVerifyMessage` 用类型 `0x10000046` 发校验询问，超时重试上限 11 次。
+- 相关符号（`libapis.so.1.0.0` 导出）：`CmdSocketClient::wallpaperStartMessage`、`wirtewallpaperData`、`wallpaperEndMessage`、`wallpaperVerifyMessage`、`wallpaperVerifyMessageAck`、`endWallpaperByIndex`、`startWallpaperByIndex`、`unZIPWallPaperFile`、`getWallpaperPath`、`checkWallpaperStorage`、`checkWallpaperSetRequirements`、`slots_recvWallPaperVerifyAckTimeout`、`signalStartWallpaper`、`signalUseWallpaper`、`sendCustomWallpaperTransferResp`、`stopWallPaperVerifyAckTimer`。
+- 该端口同时承载 OTA 包传输（`signalStartOta`/`signalDownloadProgress`/`signalPrepareTransferData` 等信号挂在同一 `LinkPhoneManager` 上），所以“壁纸”与“OTA 升级”共用一条 TCP 连接通道，不是两个独立服务。
+
+### 相关但不同的路径
+
+- EasyConnect 投屏侧：`libECSDK.so` 的 `P2CService::handleWallpaperAction` [0x10a564.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/b0708b8d70f296d4__libECSDK.so/functions/0x10a564.c) 与 `handleQueryWallpaperInfo` [0x10a4e4.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/b0708b8d70f296d4__libECSDK.so/functions/0x10a4e4.c) 分别用命令字 `0x20521`、`0x20511` 走 P2C 命令通道，回调为 `IECCallback::onECWallPaperAction`、`onECQueryWallPaperInfo`（同族实现见 `libECSDKFramework.so`、`libeasyconnectmodule.so`）；这条路径复用 EasyConnect 的既有连接，不新开端口。
+- 车机 MCU 联动：`libmcucommodule.so` 的 `MCUCOM_SIGNAL_CUSTOM_WALLPAPER_TRANSFER_REQUEST`、`sendCustomWallpaperUsedStatusResp`，用于把自定义壁纸的传输/使用状态同步给 MCU。
+- iOS 镜像路径：`libimobiledevice*.so` 的 `getHomeScreenWallpaperPNGData` 读取手机侧主屏壁纸用于投屏背景，属于 App 侧接口而非本机监听端口。
+- 设置项通道：`libnipcmodule.so`（`spapp/lib/module/default/`）的 `m_vehsetitem6` 表里含 `wallpaper_index_set`（同表还有 `festival_egg_enable`、驾驶模式 TC 设置等），`IpcModule::ipc_set_setItem6`/`mcucom_tx_setItem6` 把该索引经 IPC/MCU 通道下发，与 `slots_slot_setItem6_updata` 取入参高字节的路径对应。
+
 ## 本地 IPC 与 Binder 线索
 
 - **Unix socket**：`mdnsd` 控制 socket `/var/run/mdnsd`；`as_server` 的 `linux/AudioListener.cpp` 监听函数 [0x39770.c](firmware-decompiled/ae5-25/SW.1.01.15/elf/0e89b531df2dc926__as_server/functions/0x39770.c) 使用 `socket(1,1,0)`（AF_UNIX、SOCK_STREAM），把传入 socket 名称 `bind` 后 `listen(128)`，名称由上层参数/配置决定；`hostapd`/`wpa_supplicant` 的控制接口分别使用 `/var/run/hostapd`、`/var/run/wpa_supplicant`；`adbd` 使用 `local:` 抽象命名空间。
@@ -107,6 +142,7 @@
 - **未见实现或解包缺失**：`init.rc` 中 `aa_manager_service`、`apple_carplay_server`、`apple_iap_server`、`carlife_server`、`autolink_server`、`iosmirror_server`、`airplay_server`、`airplay_accessory` 对应的二进制在解包目录中未找到；它们由属性控制且 `disabled`/`oneshot`，因此不列为“已有端口”。相关配置 XML 只说明功能配置存在。
 - **BusyBox 网络工具**：rootfs 中可找到 `httpd`、`telnetd`、`ftpd`、`tftpd` 等 applet，但未发现 init 服务、启动脚本或配置开启它们，不列为默认监听端口。
 - **通用网络库**：`libcurl`、`libaws-cpp`、`libaiot` 等提供客户端/协议能力；本仓库没有找到它们作为本机固定监听服务的证据。未发现可确认的 HTTP/REST、MQTT、AWS IoT 本机监听端口。
+- **壁纸资源不在文件系统**：内置壁纸与主题素材编译在 `libdashclustoractivity.so` 的 Qt 资源里（`://AE4i/`），因此对解包文件系统做 `find -name "*.png"` 不会看到它们；只有手机下发的自定义壁纸才以文件形式落在 `/media/flash/userdata/wallpaper`。
 - **条件性**：`mdnsd_daemon`、`ecserver`、`p2ptoolserver`、`nwserver`（初始启动被注释）、SoftAP、DPP、RADIUS DAS、adbd TCP 都依赖运行时属性/配置/调用链；上表的“条件启动/可选”是静态判定，不是实机端口扫描结果。
 
 ## 实机确认建议
@@ -119,7 +155,14 @@ ss -lntup
 ps
 ```
 
-用十六进制端口对照 `/proc/net`（10086=`0x2766`、10930=`0x2AB2`、5353=`0x14E9`、67=`0x0043`、30001=`0x7531`、8872=`0x22A8`、8908=`0x22CC`），再用 `ss -lntup` 关联进程。已知静态入口与源码/索引的对应关系见上表。
+用十六进制端口对照 `/proc/net`（10086=`0x2766`、10930=`0x2AB2`、10950=`0x2AC6`、5353=`0x14E9`、67=`0x0043`、30001=`0x7531`、8872=`0x22A8`、8908=`0x22CC`），再用 `ss -lntup` 关联进程。已知静态入口与源码/索引的对应关系见上表。
+
+壁纸相关的额外确认命令：
+
+```sh
+getprop persist.sys.wallpapername            # 当前壁纸编号，出厂默认 7
+ls -l /media/flash/userdata/wallpaper        # 自定义壁纸目录（手机下发后才有内容）
+```
 
 ## 证据路径
 
