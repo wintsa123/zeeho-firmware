@@ -486,6 +486,7 @@ hostapd 的其余 IP socket 全部只用于 ioctl 与协议探测（[0x43fd70.c:
 | busybox httpd/telnetd/ftpd/tftpd | **applet 表确有 `telnetd`**（AE5 侧结论是「无 applet」，此处更正）；但 `/usr/sbin/telnetd` 可执行**不存在**、`S50telnet` **不在启动链上** → **不会启动**。`httpd`/`ftpd`/`tftpd` 确无 applet |
 | `/dev/ttyS2` 1500000 蓝牙 | AE3 为 **`/dev/ttyS1`**（`check_bt_module`，gn340/FR1010） |
 | btDefSetting.json `virtual_serial_port` | 一致：AE3 也有 `goc_serial` AF_UNIX 端点，目录 `/userdata/goc` |
+| 蓝牙 BT960/BT936（AE5i 专节）：`/dev/ttyS4` 115200 串口 AT 命令、`AT#TE` ATE 产测、CFCP 属性 `0x21709501` 至 `0x21709503`、`GocBT960.bin` DFU | **零命中** —— AE3 全树无 `bt960`/`bt936`/`BT936Module`/`GocBT960`，也无 `/dev/ttyS4` 与 `AT#XX` 命令表；蓝牙为 gn340/FR1010（`check_bt_module`，`/dev/ttyS1`）与 CSR 栈（`libGbtsTaskSink` 的 `CsrBtCm*`）+ `gocsdk` |
 
 ### AE3 独有、且已确证的 IP 监听
 
