@@ -1047,10 +1047,11 @@ def main():
     assert settings[:7] == b'\x7fELF\x01\x01\x01' and struct.unpack_from('<HH', settings, 16) == (3, 40)
     assert '魔改版本：'.encode() + version in settings
     menu_source = Path(__file__).with_name('settings-menu.cpp').read_text('utf-8')
-    assert 'const int next = current < 0 ? 0 : (current + 1) % 2;' in menu_source
+    assert 'const int next = current < 0 ? 0 : (current + 1) % 3;' in menu_source
     vehicle_page = menu_source.split('void open_vehicle(QWidget *menu)', 1)[1].split('void refresh_moto(QWidget *moto)', 1)[0]
     assert 'menu_entry(QString::fromUtf8("速度卡"), QString::fromLatin1(vehicle_route))' in vehicle_page
     assert 'menu_entry(QString::fromUtf8("透明度"), QString::fromLatin1(vehicle_route))' in vehicle_page
+    assert 'menu_entry(QString::fromUtf8("实时功率"), QString::fromLatin1(vehicle_route))' in vehicle_page
     assert '电池参数' not in vehicle_page and '精准续航' not in vehicle_page
     assert 'void open_battery_page(QWidget *host)' in menu_source
     assert 'new QWidget(host->parentWidget())' in menu_source
@@ -1071,6 +1072,11 @@ def main():
     assert 'QString::fromUtf8("自定义")' in menu_source
     assert 'QString::fromUtf8("默认")' in menu_source
     assert 'QString::fromUtf8("开启")' in menu_source and 'QString::fromUtf8("关闭")' in menu_source
+    assert 'ae5PowerBadge' in menu_source
+    assert 'QString::fromUtf8("实时功率")' in menu_source
+    assert 'QStringLiteral("kW")' in menu_source
+    assert '.zeehomb-power-display' in menu_source
+    assert 'update_power_badge' in menu_source
     assert 'range > 999' in menu_source
     assert 'ae5VehicleScooter' in menu_source and 'LongMotoPic/che.png' in menu_source
     assert 'ae5MotoBadge' in menu_source
