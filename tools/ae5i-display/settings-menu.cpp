@@ -870,7 +870,7 @@ public:
         painter->save();
         painter->setFont(font);
         painter->setPen(QColor(255, 255, 255));
-        painter->drawText(option.rect.adjusted(0, 0, -64, 0),
+        painter->drawText(option.rect.adjusted(0, -4, -64, -4),
                           Qt::AlignRight | Qt::AlignVCenter, value);
         painter->restore();
     }
