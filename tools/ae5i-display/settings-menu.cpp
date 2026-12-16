@@ -1,15 +1,15 @@
 #include <QCoreApplication>
+#include <QAbstractItemDelegate>
+#include <QColor>
 #include <QByteArray>
 #include <QKeyEvent>
 #include <QLabel>
 #include <QList>
-#include <QComboBox>
 #include <QHBoxLayout>
-#include <QIntValidator>
-#include <QLineEdit>
 #include <QPainter>
 #include <QPointer>
 #include <QSharedPointer>
+#include <QStyleOptionViewItem>
 #include <QTableView>
 #include <QTimer>
 #include <QVariant>
@@ -20,8 +20,10 @@
 #include <cstddef>
 #include <cstdint>
 #include <cstdio>
+#include <cstring>
 #include <dlfcn.h>
 #include <fcntl.h>
+#include <link.h>
 #include <sys/file.h>
 #include <sys/stat.h>
 #include <unistd.h>
@@ -35,7 +37,6 @@ using OperatorPtr = QSharedPointer<OperatorWidget>;
 using RightOperator = void (*)(QWidget *, OperatorPtr);
 constexpr char card_path[] = "/media/flash/userdata/.zeehomb-speed-card";
 constexpr char battery_path[] = "/media/flash/userdata/.zeehomb-battery";
-constexpr char precise_path[] = "/media/flash/userdata/.zeehomb-precise-range";
 constexpr char vehicle_route[] = "AE5VehicleSettings";
 constexpr int single_card = 128;
 constexpr unsigned mcu_instance_plt = 0x94284;
@@ -181,22 +182,88 @@ bool restore_battery() {
     return saved;
 }
 
+struct SetItem6Data {
+    unsigned char bytes[12];
+};
+
+struct LoadedSymbolQuery {
+    const char *library;
+    const char *symbol;
+    void *result;
+};
+
+int loaded_symbol_callback(struct dl_phdr_info *info, size_t, void *data) {
+    auto *query = static_cast<LoadedSymbolQuery *>(data);
+    if (!info->dlpi_name || !info->dlpi_name[0]) return 0;
+    const char *slash = std::strrchr(info->dlpi_name, '/');
+    const char *base = slash ? slash + 1 : info->dlpi_name;
+    if (std::strcmp(base, query->library)) return 0;
+    void *library = dlopen(info->dlpi_name, RTLD_LAZY | RTLD_NOLOAD);
+    if (!library) return 0;
+    query->result = dlsym(library, query->symbol);
+    dlclose(library);
+    return 1;
+}
+
+void *loaded_library_symbol(const char *library, const char *symbol) {
+    void *handle = dlopen(library, RTLD_LAZY | RTLD_NOLOAD);
+    void *result = handle ? dlsym(handle, symbol) : nullptr;
+    if (handle) dlclose(handle);
+    if (result) return result;
+    LoadedSymbolQuery query{library, symbol, nullptr};
+    dl_iterate_phdr(loaded_symbol_callback, &query);
+    return query.result;
+}
+
+void *ipc_module_instance() {
+    using GetInstance = void *(*)();
+    auto get_instance = reinterpret_cast<GetInstance>(
+        loaded_library_symbol("libnipcmodule.so", "_ZN9IpcModule11getInstanceEv"));
+    return get_instance ? get_instance() : nullptr;
+}
+
+bool read_set_item6(SetItem6Data &data) {
+    using GetItem = SetItem6Data (*)(void *);
+    auto get_item = reinterpret_cast<GetItem>(
+        loaded_library_symbol("libnipcmodule.so", "_ZN9IpcModule16get_ipc_setItem6Ev"));
+    void *instance = ipc_module_instance();
+    if (!get_item || !instance) return false;
+    data = get_item(instance);
+    return true;
+}
+
+bool write_set_item6(const SetItem6Data &data) {
+    using SetItem = bool (*)(void *, uint32_t, uint32_t, uint32_t);
+    auto set_item = reinterpret_cast<SetItem>(
+        loaded_library_symbol("libnipcmodule.so", "_ZN9IpcModule16ipc_set_setItem6E16_tStrInfo_SetIt6"));
+    void *instance = ipc_module_instance();
+    if (!set_item || !instance) return false;
+    const uint32_t word0 = static_cast<uint32_t>(data.bytes[0])
+        | (static_cast<uint32_t>(data.bytes[1]) << 8)
+        | (static_cast<uint32_t>(data.bytes[2]) << 16)
+        | (static_cast<uint32_t>(data.bytes[3]) << 24);
+    const uint32_t word1 = static_cast<uint32_t>(data.bytes[4])
+        | (static_cast<uint32_t>(data.bytes[5]) << 8)
+        | (static_cast<uint32_t>(data.bytes[6]) << 16)
+        | (static_cast<uint32_t>(data.bytes[7]) << 24);
+    const uint32_t word2 = static_cast<uint32_t>(data.bytes[8])
+        | (static_cast<uint32_t>(data.bytes[9]) << 8)
+        | (static_cast<uint32_t>(data.bytes[10]) << 16)
+        | (static_cast<uint32_t>(data.bytes[11]) << 24);
+    return set_item(instance, word0, word1, word2);
+}
+
 bool precise_range_enabled() {
-    int fd = open(precise_path, O_RDONLY | O_NOFOLLOW | O_CLOEXEC);
-    if (fd < 0) return false;
-    char value = '0';
-    const int count = read(fd, &value, 1);
-    close(fd);
-    return count == 1 && value == '1';
+    SetItem6Data data{};
+    if (!read_set_item6(data)) return false;
+    return (data.bytes[0] & 0x03) == 0x01;
 }
 
 bool save_precise_range(bool enabled) {
-    int fd = open(precise_path, O_CREAT | O_TRUNC | O_WRONLY | O_NOFOLLOW | O_CLOEXEC, 0600);
-    if (fd < 0) return false;
-    const char value = enabled ? '1' : '0';
-    const bool saved = write(fd, &value, 1) == 1 && fsync(fd) == 0;
-    close(fd);
-    return saved;
+    SetItem6Data data{};
+    if (!read_set_item6(data)) return false;
+    data.bytes[0] = static_cast<unsigned char>((data.bytes[0] & ~0x03u) | (enabled ? 0x01u : 0x00u));
+    return write_set_item6(data);
 }
 
 QByteArray current_battery() {
@@ -245,6 +312,8 @@ bool send_battery_config(QWidget *widget, unsigned config) {
     payload[5] = static_cast<unsigned char>(config >> 24);
     return common_send(module, payload) == 1;
 }
+
+void install_moto_delegate(QWidget *moto);
 
 class Settings final : public QObject {
 public:
@@ -309,25 +378,14 @@ public:
         vehicle->setFocus();
     }
 
-    QString battery_value_text() const {
-        const QByteArray battery = current_battery();
-        if (battery.isEmpty()) return QString::fromUtf8("原车数据");
-        QString value = QString::fromLatin1(battery.constData(), 2) + QString::fromUtf8(" V / ")
-            + QString::fromLatin1(battery.constData() + 2, 3) + QString::fromUtf8(" Ah");
-        if (battery.size() == 8 && QByteArray(battery.constData() + 5, 3) != "000")
-            value += QString::fromUtf8(" / 满电 ")
-                + QString::fromLatin1(battery.constData() + 5, 3) + QString::fromUtf8(" km");
-        return value;
-    }
-
     void refresh_moto(QWidget *moto) {
         if (!moto || !moto->inherits("MotoSet")) return;
         auto title = native_symbol<void (*)(QWidget *, int, QString, bool)>(
             moto, "_ZN15FirstBaseWidget12SetTitleDataEi7QStringb");
         if (!title) return;
-        title(moto, 0, QString::fromUtf8("电池参数　") + battery_value_text(), true);
-        title(moto, 1, QString::fromUtf8("精准续航　")
-              + (precise_range_enabled() ? QString::fromUtf8("开") : QString::fromUtf8("关")), true);
+        title(moto, 0, QString::fromUtf8("电池参数"), true);
+        title(moto, 1, QString::fromUtf8("精准续航"), true);
+        install_moto_delegate(moto);
         auto select = native_symbol<void (*)(QWidget *)>(
             moto, "_ZN15FirstBaseWidget15UpdateSelectRowEv");
         if (select) select(moto);
@@ -363,6 +421,49 @@ protected:
             }
             version_label_->show();
         }
+        if (battery_edit_page_ && battery_edit_page_->isVisible()) {
+            if (event->type() == QEvent::KeyRelease &&
+                static_cast<QKeyEvent *>(event)->key() == consumed_key) {
+                consumed_key = 0;
+                return true;
+            }
+            if (event->type() != QEvent::KeyPress) return false;
+            auto *key = static_cast<QKeyEvent *>(event);
+            const int code = key->key();
+            const bool up = code == 0x1100227 || code == Qt::Key_Up;
+            const bool down = code == 0x110022b || code == Qt::Key_Down;
+            const bool confirm = code == 0x1100226 || code == 0x1100236 ||
+                                 code == Qt::Key_Return || code == Qt::Key_Enter ||
+                                 code == Qt::Key_Right;
+            const bool back = code == 0x110022e || code == Qt::Key_Back ||
+                              code == Qt::Key_Left;
+            const bool digit = code >= Qt::Key_0 && code <= Qt::Key_9;
+            if (!up && !down && !confirm && !back && !digit) return false;
+            consumed_key = code;
+            if (back) {
+                close_battery_editor();
+                return true;
+            }
+            if (digit) {
+                if (battery_edit_cursor_ >= 0 && battery_edit_cursor_ < 3) {
+                    battery_edit_value_[battery_edit_cursor_] = code - Qt::Key_0;
+                    if (battery_edit_cursor_ < 2) ++battery_edit_cursor_;
+                }
+            } else if (up || down) {
+                if (battery_edit_cursor_ >= 0 && battery_edit_cursor_ < 3) {
+                    int &value = battery_edit_value_[battery_edit_cursor_];
+                    value = (value + (up ? 1 : 9)) % 10;
+                }
+            } else if (confirm) {
+                if (battery_edit_cursor_ < 2) ++battery_edit_cursor_;
+                else {
+                    commit_battery_editor();
+                    return true;
+                }
+            }
+            refresh_battery_editor();
+            return true;
+        }
         if (battery_page_ && battery_page_->isVisible()) {
             if (event->type() == QEvent::KeyRelease &&
                 static_cast<QKeyEvent *>(event)->key() == consumed_key) {
@@ -379,66 +480,38 @@ protected:
             const bool right = code == Qt::Key_Right;
             const bool left = code == Qt::Key_Left;
             const bool back = code == 0x110022e || code == Qt::Key_Back;
-            const bool digit = code >= Qt::Key_0 && code <= Qt::Key_9;
-            const bool editing = battery_input_editing_;
-            if (editing && code == Qt::Key_Backspace) {
-                QLineEdit *field = battery_page_row_ == 1 ? battery_capacity_.data() : battery_range_.data();
-                if (field) field->clear();
-                return true;
-            }
-            if (editing && digit) {
-                QLineEdit *field = battery_page_row_ == 1 ? battery_capacity_.data() : battery_range_.data();
-                if (field) {
-                    const QString text = QString::number(code - Qt::Key_0);
-                    if (field->selectedText().size()) field->setText(text);
-                    else if (field->text().size() < field->maxLength()) field->setText(field->text() + text);
-                }
-                return true;
-            }
             if (!up && !down && !confirm && !right && !left && !back) return false;
             consumed_key = code;
-            if (back) close_battery_page();
-            else if (editing && confirm) {
-                battery_input_editing_ = false;
-                battery_page_->setFocus();
-            } else if (editing && (up || down || left || right)) {
-                auto *field = battery_page_row_ == 1 ? battery_capacity_.data() : battery_range_.data();
-                const int max = field == battery_capacity_ ? 999 : 254;
-                const int step = left || right ? 10 : 1;
-                bool valid = false;
-                const int current = field->text().toInt(&valid);
-                const int next = qBound(field == battery_capacity_ ? 1 : 0,
-                    (valid ? current : 0) + ((up || right) ? step : -step), max);
-                field->setText(next ? QString::number(next) : QString());
+            if (back) {
+                close_battery_page();
             } else if (up || down) {
-                battery_input_editing_ = false;
                 battery_page_row_ = (battery_page_row_ + (down ? 1 : 4)) % 5;
-            }
-            else if (battery_page_row_ == 0 && (confirm || left || right))
-                battery_voltage_->setCurrentIndex((battery_voltage_->currentIndex() + (left ? 2 : 1)) % 3);
-            else if (battery_page_row_ == 1 && (confirm || left || right)) {
-                battery_input_editing_ = true;
-                battery_page_->setFocus();
-                battery_capacity_->selectAll();
-            } else if (battery_page_row_ == 2 && (confirm || left || right)) {
-                battery_input_editing_ = true;
-                battery_page_->setFocus();
-                battery_range_->selectAll();
+            } else if (battery_page_row_ == 0) {
+                battery_volts_ = battery_volts_ == 48 ? 60 : battery_volts_ == 60 ? 72 : 48;
+            } else if (battery_page_row_ == 1) {
+                open_battery_editor(1);
+            } else if (battery_page_row_ == 2) {
+                open_battery_editor(2);
             } else if (confirm && battery_page_row_ == 3) {
-                bool valid_capacity = false, valid_range = false;
-                const int capacity = battery_capacity_->text().toInt(&valid_capacity);
-                const int range = battery_range_->text().isEmpty() ? 0 : battery_range_->text().toInt(&valid_range);
-                const int volts = battery_voltage_->currentIndex() == 0 ? 48 : battery_voltage_->currentIndex() == 1 ? 60 : 72;
-                const QByteArray setting = QByteArray::number(volts)
+                bool valid_capacity = false;
+                const int capacity = battery_capacity_text_.toInt(&valid_capacity);
+                const int range = battery_range_text_.isEmpty() ? 0 : battery_range_text_.toInt();
+                const QByteArray setting = QByteArray::number(battery_volts_)
                     + QByteArray::number(capacity).rightJustified(3, '0')
                     + QByteArray::number(range).rightJustified(3, '0');
-                feedback = valid_capacity && capacity > 0 && (range == 0 || (valid_range && range <= 254)) && save_battery(setting)
-                    ? QString::fromUtf8("电池参数已保存")
-                    : QString::fromUtf8("输入无效或保存失败");
+                const bool valid = valid_capacity && capacity > 0 && capacity <= 999
+                    && range >= 0 && range <= 254;
+                const bool saved = valid && save_battery(setting);
+                feedback = saved ? QString::fromUtf8("电池参数已保存")
+                    : valid ? QString::fromUtf8("保存失败，请重试")
+                            : QString::fromUtf8("输入无效");
+                if (saved) sync_battery();
                 close_battery_page();
             } else if (confirm && battery_page_row_ == 4) {
-                feedback = restore_battery() ? QString::fromUtf8("已恢复原车电池数据")
-                                             : QString::fromUtf8("恢复失败，请重试");
+                const bool restored = restore_battery();
+                feedback = restored ? QString::fromUtf8("已恢复原车电池数据")
+                                    : QString::fromUtf8("恢复失败，请重试");
+                if (restored) sync_battery();
                 close_battery_page();
             }
             if (battery_page_ && battery_page_->isVisible()) refresh_battery_page();
@@ -516,12 +589,16 @@ private:
     QPointer<QWidget> vehicle, battery_host_, ota_dialog;
     QPointer<QLabel> hint;
     QPointer<QLabel> version_label_;
-    QPointer<QWidget> battery_page_;
+    QPointer<QWidget> battery_page_, battery_edit_page_;
     QPointer<QLabel> battery_page_rows_[5];
-    QPointer<QComboBox> battery_voltage_;
-    QPointer<QLineEdit> battery_capacity_, battery_range_;
+    QPointer<QLabel> battery_voltage_, battery_capacity_, battery_range_;
+    QPointer<QLabel> battery_edit_title_, battery_edit_hint_, battery_edit_digits_[3];
     int battery_page_row_ = 0;
-    bool battery_input_editing_ = false;
+    int battery_volts_ = 72;
+    QString battery_capacity_text_, battery_range_text_;
+    int battery_edit_row_ = 0;
+    int battery_edit_cursor_ = 0;
+    int battery_edit_value_[3] = {0, 0, 0};
     bool editing_opacity = false;
     int opacity = 100;
     int consumed_key = 0;
@@ -552,16 +629,15 @@ private:
             auto *title = new QLabel(QString::fromUtf8("电池参数"), battery_page_);
             title->setGeometry(16, 54, 900, 68);
             title->setStyleSheet(QStringLiteral("font-size:54px;font-weight:bold;color:#fff;background:transparent"));
-            battery_voltage_ = new QComboBox(battery_page_);
-            battery_voltage_->addItems({QStringLiteral("48 V"), QStringLiteral("60 V"), QStringLiteral("72 V")});
-            battery_capacity_ = new QLineEdit(battery_page_);
-            battery_capacity_->setValidator(new QIntValidator(1, 999, battery_capacity_));
-            battery_capacity_->setMaxLength(3);
-            battery_capacity_->setPlaceholderText(QString::fromUtf8("输入容量 Ah"));
-            battery_range_ = new QLineEdit(battery_page_);
-            battery_range_->setValidator(new QIntValidator(0, 254, battery_range_));
-            battery_range_->setMaxLength(3);
-            battery_range_->setPlaceholderText(QString::fromUtf8("留空自动估算"));
+            battery_voltage_ = new QLabel(battery_page_);
+            battery_voltage_->setAlignment(Qt::AlignLeft | Qt::AlignVCenter);
+            battery_voltage_->setMargin(12);
+            battery_capacity_ = new QLabel(battery_page_);
+            battery_capacity_->setAlignment(Qt::AlignLeft | Qt::AlignVCenter);
+            battery_capacity_->setMargin(12);
+            battery_range_ = new QLabel(battery_page_);
+            battery_range_->setAlignment(Qt::AlignLeft | Qt::AlignVCenter);
+            battery_range_->setMargin(12);
             QWidget *controls[] = {battery_voltage_, battery_capacity_, battery_range_, nullptr, nullptr};
             const QString labels[] = {QString::fromUtf8("电压"), QString::fromUtf8("容量 Ah"),
                                       QString::fromUtf8("预设续航 km"), QString::fromUtf8("保存并返回"),
@@ -589,17 +665,16 @@ private:
         }
         const QByteArray previous = current_battery();
         if (!previous.isEmpty()) {
-            const int volts = (previous[0] - '0') * 10 + previous[1] - '0';
-            battery_voltage_->setCurrentIndex(volts == 48 ? 0 : volts == 60 ? 1 : 2);
-            battery_capacity_->setText(QString::fromLatin1(previous.constData() + 2, 3));
-            battery_range_->setText(previous.size() == 8 && QByteArray(previous.constData() + 5, 3) != "000"
-                ? QString::fromLatin1(previous.constData() + 5, 3) : QString());
+            battery_volts_ = (previous[0] - '0') * 10 + previous[1] - '0';
+            const int capacity = previous.mid(2, 3).toInt();
+            const int range = previous.size() == 8 ? previous.mid(5, 3).toInt() : 0;
+            battery_capacity_text_ = QString::number(capacity);
+            battery_range_text_ = range > 0 ? QString::number(range) : QString();
         } else {
-            battery_voltage_->setCurrentIndex(2);
-            battery_capacity_->clear();
-            battery_range_->clear();
+            battery_volts_ = 72;
+            battery_capacity_text_.clear();
+            battery_range_text_.clear();
         }
-        battery_input_editing_ = false;
         battery_page_row_ = 0;
         battery_host_ = host;
         if (!battery_page_->parentWidget()) battery_page_->setParent(host->parentWidget());
@@ -613,6 +688,7 @@ private:
     }
 
     void close_battery_page() {
+        if (battery_edit_page_) battery_edit_page_->hide();
         if (battery_page_) battery_page_->hide();
         QWidget *host = battery_host_.data();
         battery_host_.clear();
@@ -633,6 +709,11 @@ private:
     void refresh_battery_page() {
         if (!battery_page_) return;
         battery_page_->setFocusPolicy(Qt::StrongFocus);
+        battery_voltage_->setText(QString::number(battery_volts_) + QStringLiteral(" V"));
+        battery_capacity_->setText(battery_capacity_text_.isEmpty()
+            ? QString::fromUtf8("输入容量 Ah") : battery_capacity_text_);
+        battery_range_->setText(battery_range_text_.isEmpty()
+            ? QString::fromUtf8("留空自动估算") : battery_range_text_);
         for (int i = 0; i < 5; ++i) {
             const QString style = i == battery_page_row_
                 ? QStringLiteral("font-size:28px;font-weight:bold;color:#000;background:#faef51")
@@ -641,10 +722,97 @@ private:
             QWidget *control = i == 0 ? static_cast<QWidget *>(battery_voltage_.data())
                 : i == 1 ? static_cast<QWidget *>(battery_capacity_.data())
                 : i == 2 ? static_cast<QWidget *>(battery_range_.data()) : nullptr;
-            if (control) control->setStyleSheet(i == battery_page_row_
-                ? QStringLiteral("font-size:28px;color:#000;background:#faef51")
-                : QStringLiteral("font-size:28px;color:#fff;background:#202020"));
+            if (!control) continue;
+            const bool empty = (i == 1 && battery_capacity_text_.isEmpty())
+                || (i == 2 && battery_range_text_.isEmpty());
+            control->setStyleSheet(i == battery_page_row_
+                ? QStringLiteral("font-size:28px;font-weight:bold;color:#000;background:#faef51")
+                : empty ? QStringLiteral("font-size:28px;color:#888;background:#202020")
+                        : QStringLiteral("font-size:28px;color:#fff;background:#202020"));
         }
+    }
+
+    int battery_edit_value() const {
+        return battery_edit_value_[0] * 100 + battery_edit_value_[1] * 10 + battery_edit_value_[2];
+    }
+
+    void open_battery_editor(int row) {
+        if (!battery_page_) return;
+        battery_edit_row_ = row;
+        const int value = qBound(0, (row == 1 ? battery_capacity_text_ : battery_range_text_).toInt(),
+            row == 1 ? 999 : 254);
+        battery_edit_value_[0] = value / 100;
+        battery_edit_value_[1] = (value / 10) % 10;
+        battery_edit_value_[2] = value % 10;
+        battery_edit_cursor_ = 0;
+        if (!battery_edit_page_) {
+            battery_edit_page_ = new QWidget(battery_page_);
+            battery_edit_page_->setObjectName(QStringLiteral("ae5BatteryEditor"));
+            battery_edit_page_->setFocusPolicy(Qt::StrongFocus);
+            battery_edit_page_->setStyleSheet(QStringLiteral("background:#000;color:#fff"));
+            battery_edit_title_ = new QLabel(battery_edit_page_);
+            battery_edit_title_->setAlignment(Qt::AlignHCenter | Qt::AlignVCenter);
+            battery_edit_title_->setGeometry(16, 78, 992, 76);
+            battery_edit_title_->setStyleSheet(
+                QStringLiteral("font-size:48px;font-weight:bold;color:#fff;background:transparent"));
+            const int box_width = 168;
+            const int gap = 28;
+            const int left = (1024 - box_width * 3 - gap * 2) / 2;
+            for (int i = 0; i < 3; ++i) {
+                auto *digit = new QLabel(battery_edit_page_);
+                battery_edit_digits_[i] = digit;
+                digit->setAlignment(Qt::AlignCenter);
+                digit->setGeometry(left + i * (box_width + gap), 200, box_width, 180);
+            }
+            battery_edit_hint_ = new QLabel(
+                QString::fromUtf8("上下调整数字，SET 下一位/确认，BACK 返回"), battery_edit_page_);
+            battery_edit_hint_->setGeometry(16, 518, 1000, 38);
+            battery_edit_hint_->setStyleSheet(
+                QStringLiteral("font-size:22px;color:#fff;background:transparent"));
+        }
+        battery_edit_page_->setGeometry(battery_page_->rect());
+        battery_edit_title_->setText(row == 1
+            ? QString::fromUtf8("容量 Ah") : QString::fromUtf8("预设续航 km"));
+        battery_edit_hint_->setText(QString::fromUtf8("上下调整数字，SET 下一位/确认，BACK 返回"));
+        refresh_battery_editor();
+        battery_edit_page_->show();
+        battery_edit_page_->raise();
+        battery_edit_page_->setFocus();
+    }
+
+    void close_battery_editor() {
+        if (battery_edit_page_) battery_edit_page_->hide();
+        if (battery_page_) battery_page_->setFocus();
+    }
+
+    void refresh_battery_editor() {
+        if (!battery_edit_page_) return;
+        for (int i = 0; i < 3; ++i) {
+            if (!battery_edit_digits_[i]) continue;
+            battery_edit_digits_[i]->setText(QString::number(battery_edit_value_[i]));
+            battery_edit_digits_[i]->setStyleSheet(i == battery_edit_cursor_
+                ? QStringLiteral("font-size:120px;font-weight:bold;color:#000;background:#faef51")
+                : QStringLiteral("font-size:120px;font-weight:bold;color:#fff;background:#202020"));
+        }
+    }
+
+    void commit_battery_editor() {
+        const int value = battery_edit_value();
+        if (battery_edit_row_ == 1) {
+            if (value < 1 || value > 999) {
+                if (battery_edit_hint_) battery_edit_hint_->setText(QString::fromUtf8("容量范围 1-999 Ah"));
+                return;
+            }
+            battery_capacity_text_ = QString::number(value);
+        } else {
+            if (value < 0 || value > 254) {
+                if (battery_edit_hint_) battery_edit_hint_->setText(QString::fromUtf8("续航范围 0-254 km"));
+                return;
+            }
+            battery_range_text_ = value == 0 ? QString() : QString::number(value);
+        }
+        close_battery_editor();
+        refresh_battery_page();
     }
 
     void refresh() {
@@ -672,6 +840,47 @@ private:
 };
 
 Settings *settings;
+
+class MotoValueDelegate final : public QAbstractItemDelegate {
+public:
+    MotoValueDelegate(QAbstractItemDelegate *base, QObject *parent)
+        : QAbstractItemDelegate(parent), base_(base) {}
+
+    void paint(QPainter *painter, const QStyleOptionViewItem &option,
+               const QModelIndex &index) const override {
+        if (base_) base_->paint(painter, option, index);
+        const int row = index.row();
+        if (row > 1) return;
+        const QString value = row == 0 ? QString::fromUtf8("自定义")
+            : precise_range_enabled() ? QString::fromUtf8("开") : QString::fromUtf8("关");
+        QFont font = option.font;
+        font.setFamily(QStringLiteral("Alibaba PuHuiTi"));
+        font.setPixelSize(30);
+        painter->save();
+        painter->setFont(font);
+        painter->setPen(QColor(255, 255, 255));
+        painter->drawText(option.rect.adjusted(0, 0, -64, 0),
+                          Qt::AlignRight | Qt::AlignVCenter, value);
+        painter->restore();
+    }
+
+    QSize sizeHint(const QStyleOptionViewItem &option,
+                   const QModelIndex &index) const override {
+        return base_ ? base_->sizeHint(option, index) : QSize();
+    }
+
+private:
+    QAbstractItemDelegate *base_;
+};
+
+void install_moto_delegate(QWidget *moto) {
+    auto *view = table(moto);
+    if (!view || view->property("ae5MotoDelegate").toBool()) return;
+    auto *base = view->itemDelegate();
+    if (!base) return;
+    view->setItemDelegate(new MotoValueDelegate(base, view));
+    view->setProperty("ae5MotoDelegate", true);
+}
 
 void install_settings() { settings = new Settings(QCoreApplication::instance()); }
 Q_COREAPP_STARTUP_FUNCTION(install_settings)
@@ -721,8 +930,14 @@ void ae5_settings_list(QWidget *widget, QWidget *parent) {
         if (!added_vehicle) list.prepend(vehicle);
     } else if (widget->inherits("MotoSet")) {
         if (!widget->property("ae5MotoRows").toBool()) {
-            list.prepend(menu_entry(QString::fromUtf8("精准续航")));
-            list.prepend(menu_entry(QString::fromUtf8("电池参数")));
+            auto battery = menu_entry(QString::fromUtf8("电池参数"));
+            battery.style = 2;
+            battery.state = 0;
+            auto precise = menu_entry(QString::fromUtf8("精准续航"));
+            precise.style = 2;
+            precise.state = 0;
+            list.prepend(precise);
+            list.prepend(battery);
             widget->setProperty("ae5MotoRows", true);
         }
     } else if (widget->inherits("SystemSet") && widget->objectName() != QStringLiteral("ae5VehicleSettings")) {

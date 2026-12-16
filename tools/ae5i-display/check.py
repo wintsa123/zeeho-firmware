@@ -22,7 +22,7 @@ TAG = 0x5a485350
 ACTIVITY = 0x10000000
 MCU = 0x20000000
 FLAG = b'/media/flash/userdata/.zeehomb-raw-speed\0'
-VERSION = b'WS.2.45'
+VERSION = b'WS.2.46'
 BASE_HASH = '6b57a8bc24e6bf05854d1b1bef457c6df8aa3b4f44fce00060edfb8351555909'
 AUDIO_TEMP = b'/media/flash/userdata/.zeehomb-audio.tmp\0'
 AUDIO_ZIP = b'/media/flash/userdata/cfmoto_audio.zip\0'
@@ -1022,7 +1022,7 @@ def main():
     elif report['source_sha256'] == 'a4598bba7975f3fe5040a6bd5470c00e84aff5697249adc30dfd6264a82cb7e1':
         expected_partitions = {'rootfs.', 'spsdk.', 'spapp.', 'GD32_APP', 'version_info'}
     else:
-        raise AssertionError('Unexpected WS.2.45 source image')
+        raise AssertionError('Unexpected WS.2.46 source image')
     assert report['network_startup'] == {
         'nwserver_started_by_sdk_boot': False, 'loopback_configured_in_sdk_step0': True,
         'launcher_waits_for_nwserver': False,
@@ -1048,7 +1048,7 @@ def main():
     assert '魔改版本：'.encode() + version in settings
     menu_source = Path(__file__).with_name('settings-menu.cpp').read_text('utf-8')
     assert 'const int next = current < 0 ? 0 : (current + 1) % 2;' in menu_source
-    vehicle_page = menu_source.split('void open_vehicle(QWidget *menu)', 1)[1].split('QString battery_value_text()', 1)[0]
+    vehicle_page = menu_source.split('void open_vehicle(QWidget *menu)', 1)[1].split('void refresh_moto(QWidget *moto)', 1)[0]
     assert 'menu_entry(QString::fromUtf8("速度卡"))' in vehicle_page
     assert 'menu_entry(QString::fromUtf8("透明度"))' in vehicle_page
     assert '电池参数' not in vehicle_page and '精准续航' not in vehicle_page
@@ -1057,13 +1057,22 @@ def main():
     assert 'battery_page_->setGeometry(host->geometry())' in menu_source
     assert 'battery_host_' in menu_source and 'void refresh_moto(QWidget *moto)' in menu_source
     assert 'void activate_moto(QWidget *moto, int row)' in menu_source
-    assert 'list.prepend(menu_entry(QString::fromUtf8("精准续航")))' in menu_source
-    assert 'list.prepend(menu_entry(QString::fromUtf8("电池参数")))' in menu_source
+    assert 'auto battery = menu_entry(QString::fromUtf8("电池参数"));' in menu_source
+    assert 'auto precise = menu_entry(QString::fromUtf8("精准续航"));' in menu_source
+    assert 'list.prepend(precise);' in menu_source and 'list.prepend(battery);' in menu_source
+    assert 'battery.style = 2;' in menu_source and 'precise.style = 2;' in menu_source
     assert '_ZN7MotoSet13RightOperatorE14QSharedPointerI14OperatorWidgetE' in menu_source
     assert 'void close_battery_page()' in menu_source and '保存并返回' in menu_source
     assert 'battery_page_->hide()' in menu_source and '恢复原车数据' in menu_source
-    assert 'battery_input_editing_' in menu_source
-    assert '精准续航' in menu_source and 'new QIntValidator(1, 999' in menu_source
+    assert 'battery_edit_page_' in menu_source and '上下调整数字' in menu_source
+    assert 'new QComboBox' not in menu_source and 'new QLineEdit' not in menu_source
+    assert 'battery_input_editing_' not in menu_source
+    assert 'class MotoValueDelegate final : public QAbstractItemDelegate' in menu_source
+    assert 'QString::fromUtf8("自定义")' in menu_source
+    assert '.ae5delegate' not in menu_source
+    assert '_ZN9IpcModule16ipc_set_setItem6E16_tStrInfo_SetIt6' in menu_source
+    assert '.zeehomb-precise-range' not in menu_source
+    assert '精准续航' in menu_source and 'battery_edit_value_' in menu_source
     for label in ('电压', '容量', '预设续航'):
         assert label.encode() in settings
     gd32 = firmware.payload('GD32_APP')

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the AE5I WS.2.45 firmware from the exact supported OEM image."""
+"""Build the AE5I WS.2.46 firmware from the exact supported OEM image."""
 import argparse
 import hashlib
 import io
@@ -13,7 +13,7 @@ import tempfile
 
 BASE_HASH = 'a4598bba7975f3fe5040a6bd5470c00e84aff5697249adc30dfd6264a82cb7e1'
 OLD = b'SW.1.01.15'
-VERSION = b'WS.2.45'
+VERSION = b'WS.2.46'
 HERE = Path(__file__).resolve().parent
 
 
@@ -182,7 +182,7 @@ class Builder:
             '-isystem', self.qt_headers, '-isystem', self.qt_headers / 'QtWidgets',
             '-isystem', self.qt_headers / 'QtGui', '-isystem', self.qt_headers / 'QtCore',
             '-c', source, '-o', obj)
-        run(self.ld, '-shared', '-z', 'defs', '-soname', 'libae5settings.so',
+        run(self.ld, '-shared', '-z', 'defs', '-s', '-soname', 'libae5settings.so',
             f'-rpath-link={qtlib}:{sdklib}:{syslib}', '-o', output, obj,
             qtlib / 'libQt5Widgets.so.5', qtlib / 'libQt5Gui.so.5', qtlib / 'libQt5Core.so.5',
             syslib / 'libdl.so.2', syslib / 'libpthread.so.0', syslib / 'libstdc++.so.6',
