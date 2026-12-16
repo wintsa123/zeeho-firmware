@@ -8,6 +8,7 @@
 #include <QHBoxLayout>
 #include <QPainter>
 #include <QPointer>
+#include <QItemSelectionModel>
 #include <QSharedPointer>
 #include <QStyleOptionViewItem>
 #include <QTableView>
@@ -136,7 +137,7 @@ bool valid_battery(const QByteArray &setting) {
             if (setting[i] < '0' || setting[i] > '9') return false;
             range = range * 10 + setting[i] - '0';
         }
-        if (range > 254) return false;
+        if (range > 999) return false;
     }
     return true;
 }
@@ -314,6 +315,10 @@ bool send_battery_config(QWidget *widget, unsigned config) {
 }
 
 void install_moto_delegate(QWidget *moto);
+QLabel *vehicle_image_label(QWidget *parent, const char *name, const QRect &geometry,
+                            const QString &resource);
+void update_moto_art(QWidget *moto, int row);
+void connect_moto_art(QWidget *moto);
 
 class Settings final : public QObject {
 public:
@@ -357,8 +362,8 @@ public:
                 QString::fromUtf8("车机");
             *reinterpret_cast<int *>(reinterpret_cast<char *>(vehicle.data()) + 0x90) = 4;
             *reinterpret_cast<int *>(reinterpret_cast<char *>(vehicle.data()) + 0x18) = 1;
-            entries(vehicle).append(menu_entry(QString::fromUtf8("速度卡")));
-            entries(vehicle).append(menu_entry(QString::fromUtf8("透明度")));
+            entries(vehicle).append(menu_entry(QString::fromUtf8("速度卡"), QString::fromLatin1(vehicle_route)));
+            entries(vehicle).append(menu_entry(QString::fromUtf8("透明度"), QString::fromLatin1(vehicle_route)));
             vehicle->setGeometry(menu->rect());
             initialize(vehicle, vehicle);
             auto update = native_symbol<void (*)(QWidget *)>(
@@ -367,6 +372,9 @@ public:
             hint = new QLabel(vehicle);
             hint->setGeometry(16, 518, 1000, 38);
             hint->setStyleSheet(QStringLiteral("background:#000;color:#fff;font-size:22px;border:0"));
+            vehicle_image_label(vehicle, "ae5VehicleScooter", QRect(556, 132, 512, 412),
+                                QStringLiteral(":/res/AE4iMenu/LongMotoPic/che.png"));
+            hint->raise();
         }
         editing_opacity = false;
         auto select = native_symbol<void (*)(QWidget *, int)>(
@@ -386,6 +394,8 @@ public:
         title(moto, 0, QString::fromUtf8("电池参数"), true);
         title(moto, 1, QString::fromUtf8("精准续航"), true);
         install_moto_delegate(moto);
+        connect_moto_art(moto);
+        update_moto_art(moto, table(moto) ? table(moto)->currentIndex().row() : -1);
         auto select = native_symbol<void (*)(QWidget *)>(
             moto, "_ZN15FirstBaseWidget15UpdateSelectRowEv");
         if (select) select(moto);
@@ -500,7 +510,7 @@ protected:
                     + QByteArray::number(capacity).rightJustified(3, '0')
                     + QByteArray::number(range).rightJustified(3, '0');
                 const bool valid = valid_capacity && capacity > 0 && capacity <= 999
-                    && range >= 0 && range <= 254;
+                    && range >= 0 && range <= 999;
                 const bool saved = valid && save_battery(setting);
                 feedback = saved ? QString::fromUtf8("电池参数已保存")
                     : valid ? QString::fromUtf8("保存失败，请重试")
@@ -740,7 +750,7 @@ private:
         if (!battery_page_) return;
         battery_edit_row_ = row;
         const int value = qBound(0, (row == 1 ? battery_capacity_text_ : battery_range_text_).toInt(),
-            row == 1 ? 999 : 254);
+            999);
         battery_edit_value_[0] = value / 100;
         battery_edit_value_[1] = (value / 10) % 10;
         battery_edit_value_[2] = value % 10;
@@ -805,8 +815,8 @@ private:
             }
             battery_capacity_text_ = QString::number(value);
         } else {
-            if (value < 0 || value > 254) {
-                if (battery_edit_hint_) battery_edit_hint_->setText(QString::fromUtf8("续航范围 0-254 km"));
+            if (value < 0 || value > 999) {
+                if (battery_edit_hint_) battery_edit_hint_->setText(QString::fromUtf8("续航范围 0-999 km"));
                 return;
             }
             battery_range_text_ = value == 0 ? QString() : QString::number(value);
@@ -851,8 +861,9 @@ public:
         if (base_) base_->paint(painter, option, index);
         const int row = index.row();
         if (row > 1) return;
-        const QString value = row == 0 ? QString::fromUtf8("自定义")
-            : precise_range_enabled() ? QString::fromUtf8("开") : QString::fromUtf8("关");
+        const QString value = row == 0
+            ? (current_battery().isEmpty() ? QString::fromUtf8("默认") : QString::fromUtf8("自定义"))
+            : precise_range_enabled() ? QString::fromUtf8("开启") : QString::fromUtf8("关闭");
         QFont font = option.font;
         font.setFamily(QStringLiteral("Alibaba PuHuiTi"));
         font.setPixelSize(30);
@@ -882,6 +893,52 @@ void install_moto_delegate(QWidget *moto) {
     view->setProperty("ae5MotoDelegate", true);
 }
 
+QLabel *vehicle_image_label(QWidget *parent, const char *name, const QRect &geometry,
+                            const QString &resource) {
+    auto *label = parent->findChild<QLabel *>(QString::fromLatin1(name));
+    if (!label) {
+        label = new QLabel(parent);
+        label->setObjectName(QString::fromLatin1(name));
+        label->setAttribute(Qt::WA_TransparentForMouseEvents);
+    }
+    label->setFixedSize(geometry.size());
+    label->move(geometry.topLeft());
+    label->setAlignment(Qt::AlignCenter);
+    label->setStyleSheet(QStringLiteral("background:transparent;border:0;image:url(%1)")
+                             .arg(resource));
+    label->clearMask();
+    label->show();
+    label->raise();
+    return label;
+}
+
+void update_moto_art(QWidget *moto, int row) {
+    if (!moto) return;
+    const bool show = row == 0 || row == 1;
+    if (!show && !moto->property("ae5MotoArtCreated").toBool()) return;
+    auto *scooter = vehicle_image_label(moto, "ae5MotoScooter", QRect(556, 132, 512, 412),
+                                        QStringLiteral(":/res/AE4iMenu/LongMotoPic/che.png"));
+    auto *badge = vehicle_image_label(moto, "ae5MotoBadge", QRect(824, 140, 72, 72),
+                                      row == 0
+                                          ? QStringLiteral(":/res/AE4iMenu/ic_energy_nor.png")
+                                          : QStringLiteral(":/res/AE4iMenu/ic_energy_sel.png"));
+    scooter->setVisible(show);
+    badge->setVisible(show);
+    moto->setProperty("ae5MotoArtCreated", true);
+}
+
+void connect_moto_art(QWidget *moto) {
+    if (!moto || moto->property("ae5MotoArtConnected").toBool()) return;
+    auto *view = table(moto);
+    if (!view || !view->selectionModel()) return;
+    QPointer<QWidget> page(moto);
+    QObject::connect(view->selectionModel(), &QItemSelectionModel::currentRowChanged,
+                     moto, [page](const QModelIndex &current, const QModelIndex &) {
+                         if (page) update_moto_art(page, current.row());
+                     });
+    moto->setProperty("ae5MotoArtConnected", true);
+}
+
 void install_settings() { settings = new Settings(QCoreApplication::instance()); }
 Q_COREAPP_STARTUP_FUNCTION(install_settings)
 
@@ -890,7 +947,8 @@ Q_COREAPP_STARTUP_FUNCTION(install_settings)
 extern "C" void ae5_settings_paint(QWidget *, QPaintEvent *)
     asm("_ZN15FirstBaseWidget10paintEventEP11QPaintEvent");
 void ae5_settings_paint(QWidget *widget, QPaintEvent *event) {
-    if (widget->objectName() == QStringLiteral("ae5VehicleSettings")) {
+    const bool is_vehicle_page = widget->objectName() == QStringLiteral("ae5VehicleSettings");
+    if (is_vehicle_page) {
         QPainter painter(widget);
         painter.fillRect(widget->rect(), Qt::black);
     }
