@@ -10,8 +10,9 @@ import re
 from collections import Counter, defaultdict
 
 ROOT = Path(__file__).resolve().parent
-DATA = ROOT / 'firmware-decompiled'
+DATA = ROOT  # 扁平化：反编译正文（elf/archives/firmware/wireless）与元数据就在分支根，不再有中间层
 MARK = '<!-- index_readmes.py -->'
+HAND = {ROOT / 'notes', ROOT / 'notes' / 'tools'}  # 手写页：生成器不覆盖，只校验链接
 FLOW = ('resolved', 'conditional', 'partial', 'unresolved', 'misidentified')
 ROLES = {
     'GD32_APP': ('采集输入、调度任务、处理车辆信号', '0x80112dc 0x8020204 0x8041988'),
@@ -265,7 +266,7 @@ def component(c, diag, pages, review):
     review_path = os.path.relpath(DATA / 'entry-review.tsv', base)
     pages[base].append(f"在 [入口复查表]({review_path}) 用组件摘要前缀 `{c['target_sha256'][:16]}` 和地址查找待复核项。")
     if name in ('GD32_APP','libmcucommodule.so','libvehiclesignalmodule.so','libdashclustoractivity.so'):
-        pages[base].append('[跨组件电量链路与待验证项](../../../../battery-review.md)')
+        pages[base].append('[跨组件电量链路与待验证项](../../battery-review.md)')
     if missing:
         pages[base].append(table(['无正文地址','名称','诊断依据'], missing))
     if rejected:
@@ -310,11 +311,11 @@ def generate():
     total.update(annotated=total['written'], valid_non_candidate=total['written']-total['candidates'], annotation_coverage_percent=100)
     verify(total, m['counts'])
     for folder, dirs in children.items():
+        if folder in HAND:
+            continue
         title = GROUP.get(folder.name, folder.name)
         if folder == ROOT:
             title = 'AE5i 原厂固件，仅供学习，不做任何买卖。'
-        if folder == DATA:
-            title = 'AE5i 原厂反编译索引'
         lines = [f'# {title}', summary(stats[folder])]
         if folder != ROOT:
             lines.insert(1, '[上级目录](../README.md)')
@@ -323,24 +324,26 @@ def generate():
                   '从目录表进入组件，先读推荐入口，再查函数表的状态和控制流。统计按组件内地址去重，注释中的推断仍需复核。',
                   '用 `rg -n "待确认|截断|unresolved" -g README.md .` 找到待复核项。']
         if folder == ROOT:
-            lines += ['[Agent 索引与查询方法](AGENT_README.md) · [端口与接口清单](PORTS_AND_INTERFACES.md)',
-                      '[版本导航](firmware-decompiled/ae5-25/README.md) · [生成与校验工具](index_readmes.py)',
-                      '[主固件入口复核](firmware-decompiled/ae5-25/SW.1.01.15/firmware/recovery.md) · [诊断表](firmware-decompiled/function-diagnostics.tsv)',
-                      '[蓝牙内嵌载荷](firmware-decompiled/ae5-25/SW.1.01.15/elf/embedded-review.md) · [Realtek 无线载荷](firmware-decompiled/ae5-25/SW.1.01.15/wireless/realtek/realtek-review.md)',
-                      '[ELF 截断复核](firmware-decompiled/ae5-25/SW.1.01.15/elf/recovery.md) · [libnl 归档](firmware-decompiled/ae5-25/SW.1.01.15/archives/libnl-review.md) · [AIC 蓝牙与闪存驱动](firmware-decompiled/ae5-25/SW.1.01.15/wireless/aicbt/aicbt-review.md)',
+            lines += ['[Agent 索引与查询方法](AGENT_README.md) · [端口与接口清单](PORTS_AND_INTERFACES.md) · [生成与校验工具](index_readmes.py)',
+                      '[组件与摘要清单](decompile-manifest.json) · [逐项诊断](function-diagnostics.tsv) · [入口复查](entry-review.tsv)',
+                      '[主固件入口复核](firmware/recovery.md) · [蓝牙内嵌载荷](elf/embedded-review.md) · [Realtek 无线载荷](wireless/realtek/realtek-review.md)',
+                      '[ELF 截断复核](elf/recovery.md) · [libnl 归档](archives/libnl-review.md) · [AIC 蓝牙与闪存驱动](wireless/aicbt/aicbt-review.md)',
                       '基线 `7e2cfc87037` 的 165 个无正文地址中，29 个恢复、136 个证实误识别。397 份截断正文中，209 份补全、188 处证实误识别。以上统计只覆盖原有索引，未验证实机行为。',
                       '## 未完成项',
-                      f"- **功能注释**。还有 {total['unconfirmed']:,} 份正文的职责待确认，应结合原始指令、调用方和数据结构补注。按范围统计如下。",
-                      table(['范围', '功能待确认'], [
-                          [GROUP[group.rsplit('/', 1)[-1]], f"{counts['unconfirmed']:,}"]
-                          for group, counts in sorted(groups.items(), key=lambda item: -item[1]['unconfirmed'])
-                          if counts['unconfirmed']
-                      ]),
-                      f"- **控制流**。{total['flow_warnings']:,} 条控制流预警已全部静态判定：{flow['resolved']:,} 条 resolved、{flow['misidentified']:,} 条 misidentified，合计已判定 {total['explained']:,} 条；{flow['conditional']:,} 条 conditional 的证据已写入索引（未解析 {flow['unresolved']:,} 条、部分解析 {flow['partial']:,} 条，当前均为 0）。静态可定向的都已在索引中定向，包括 .rel.plt 指向本件具名函数的 PLT 槽、.rel.dyn 的 RELATIVE 槽、静态跳转表与归档成员重定位符号；剩余 conditional 的目标来自运行时对象字段、调用方传入寄存器或栈内容，只在真机上才能确定。控制流和功能注释可能落在同一个入口，数量不相加。",
-                      f"- **代码归属与验证**。{total['candidates']:,} 处内嵌载荷候选已按静态证据归属完成，逐项 `reviewed`、`analysis_evidence`、`embedded_image` 和 `embedded_address` 齐全，见对应组件索引和[蓝牙内嵌载荷](firmware-decompiled/ae5-25/SW.1.01.15/elf/embedded-review.md)；候选身份是避免把内嵌载荷当作独立宿主函数的结构性标记，不是“待确认”。剩余工作只是实机装载与运行时验证。无正文和截断计数仅覆盖已索引入口，未发现的入口、间接调用的运行时目标及真机行为仍需验证。",
+                      f"- **功能注释**。还有 {total['unconfirmed']:,} 份正文的职责待确认，应结合原始指令、调用方和数据结构补注。"]
+            if total['unconfirmed']:
+                lines.append(table(['范围', '功能待确认'], [
+                    [GROUP[group.rsplit('/', 1)[-1]], f"{counts['unconfirmed']:,}"]
+                    for group, counts in sorted(groups.items(), key=lambda item: -item[1]['unconfirmed'])
+                    if counts['unconfirmed']]))
+            lines += [f"- **控制流**。{total['flow_warnings']:,} 条控制流预警已全部静态判定：{flow['resolved']:,} 条 resolved、{flow['misidentified']:,} 条 misidentified，合计已判定 {total['explained']:,} 条；{flow['conditional']:,} 条 conditional 的证据已写入索引（未解析 {flow['unresolved']:,} 条、部分解析 {flow['partial']:,} 条，当前均为 0）。静态可定向的都已在索引中定向，包括 .rel.plt 指向本件具名函数的 PLT 槽、.rel.dyn 的 RELATIVE 槽、静态跳转表与归档成员重定位符号；剩余 conditional 的目标来自运行时对象字段、调用方传入寄存器或栈内容，只在真机上才能确定。控制流和功能注释可能落在同一个入口，数量不相加。",
+                      f"- **代码归属与验证**。{total['candidates']:,} 处内嵌载荷候选已按静态证据归属完成，逐项 `reviewed`、`analysis_evidence`、`embedded_image` 和 `embedded_address` 齐全，见对应组件索引和[蓝牙内嵌载荷](elf/embedded-review.md)；候选身份是避免把内嵌载荷当作独立宿主函数的结构性标记，不是“待确认”。剩余工作只是实机装载与运行时验证。无正文和截断计数仅覆盖已索引入口，未发现的入口、间接调用的运行时目标及真机行为仍需验证。",
                       '逐项复核可按组件 SHA-256 前缀和地址查找。误识别地址及判定依据保留在组件页和诊断表中。',
-                      '[本轮复核结果](firmware-decompiled/review.md) · [电量链路](firmware-decompiled/battery-review.md) · [逐入口复查](firmware-decompiled/entry-review.tsv)',
-                      '更新正文、组件索引、复查记录和总清单的摘要与计数后，在仓库根运行 `python3 index_readmes.py` 更新变化的页面，再运行 `python3 index_readmes.py --check`。']
+                      ' · '.join(f'`{k}` {flow[k]:,}' for k in FLOW),
+                      '已判定包括 resolved（目标及行为有证据）与 misidentified（证实误识别）。待运行验证包括 conditional（静态证据已记录，目标依赖运行条件）、partial（部分恢复）、unresolved（证据不足，含未标状态）。原始预警文本保留在正文中。',
+                      '[本轮复核结果](review.md) · [电量链路](battery-review.md) · [逐入口复查](entry-review.tsv)',
+                      '更新正文、组件索引、复查记录和总清单的摘要与计数后，在仓库根运行 `python3 index_readmes.py` 更新变化的页面，再运行 `python3 index_readmes.py --check`。',
+                      '## 历史分析记录', '下文保留基线 `04a09b08142` 的分析方法、示例及当时统计。当前数量见页首。']
         if folder.name == 'firmware':
             lines += ['[主固件入口复核与 DSP 载荷范围](recovery.md)']
         if folder.name == 'archives':
@@ -351,13 +354,14 @@ def generate():
             lines += ['[AIC 蓝牙补丁与闪存驱动复核](aicbt-review.md)']
         if folder.name == 'elf':
             lines += ['[截断正文与调用边界](recovery.md) · [蓝牙内嵌载荷与只读候选说明](embedded-review.md)']
-        if folder == DATA:
-            lines += ['[电量链路复核](battery-review.md) · [静态复核说明](review.md) · [入口和调用线索](entry-review.tsv)']
-            lines += ['[组件清单](decompile-manifest.json) · [逐项诊断](function-diagnostics.tsv)',
-                      ' · '.join(f'`{k}` {flow[k]:,}' for k in FLOW),
-                      '已判定包括 resolved（目标及行为有证据）与 misidentified（证实误识别）。待运行验证包括 conditional（静态证据已记录，目标依赖运行条件）、partial（部分恢复）、unresolved（证据不足，含未标状态）。原始预警文本保留在正文中。',
-                      '## 历史分析记录', '下文保留基线 `04a09b08142` 的分析方法、示例及当时统计。当前数量见页首。']
         rows = []
+        if folder == ROOT:
+            # 手写笔记目录由人维护，不生成页面，只在这里挂一个入口
+            for extra in (ROOT / 'notes', ROOT / 'notes' / 'tools'):
+                if extra.is_dir():
+                    rows.append([f'[`{extra.relative_to(ROOT)}/`]({extra.relative_to(ROOT)}/)',
+                                 '手写笔记与一次性分析脚本（不在生成器覆盖范围内）',
+                                 *['—'] * len(FIELDS)])
         for d in sorted(dirs):
             label = d.name.split('__',1)[-1] + (' · ' + d.name[:12] if '__' in d.name else '')
             rows.append([f'[{cell(label)}]({d.name}/README.md)',cell(roles.get(d, GROUP.get(d.name, '原厂反编译'))),
@@ -367,6 +371,22 @@ def generate():
     return pages
 
 
+def scan_links(text):
+    """取 markdown 链接目标，先去掉反引号内的代码片段。"""
+    return re.findall(r'(?<!\\)\[[^\[\]\n]*\]\(([^)]+)\)', re.sub(r'`[^`\n]*`', '', text))
+
+
+def anchors(text):
+    """页面可用锚点：显式 id= 加上 GitHub 由标题推导的 slug。"""
+    ids = set(re.findall(r'id="([^"]+)"', text))
+    for line in text.splitlines():
+        m = re.match(r'#{1,6}\s+(.*?)\s*#*\s*$', line)
+        if m:
+            slug = re.sub(r'[^0-9a-z\u4e00-\u9fff\-_ ]', '', m.group(1).lower())
+            ids.add(slug.replace(' ', '-'))
+    return ids
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true')
@@ -374,7 +394,7 @@ def main():
     pages = generate()
     dirs = set()
     for path, sub, files in os.walk(ROOT):
-        sub[:] = [d for d in sub if d not in ('.git','__pycache__')]
+        sub[:] = [d for d in sub if d not in ('.git','__pycache__') and Path(path)/d not in HAND]
         dirs.add(Path(path))
     require(dirs == pages.keys(), dirs ^ pages.keys())
     changes = {}
@@ -391,7 +411,7 @@ def main():
             text = MARK + '\n\n' + text
         if old != text:
             changes[dest] = text
-        links = re.findall(r'(?<!\\)\[[^\[\]\n]*\]\(([^)]+)\)', re.sub(r'`[^`\n]*`', '', text))
+        links = scan_links(text)
         for extra in folder.glob('*.md'):
             if extra != dest:
                 links.extend(re.findall(r'\]\(([^)]+)\)', extra.read_text()))
@@ -405,6 +425,20 @@ def main():
             else:
                 target = (folder/href).resolve()
                 require(target.is_relative_to(ROOT) and (target.exists() or (target.name=='README.md' and target.parent in pages)), (dest,href))
+    # 手写笔记目录不生成页面，但同样校验其中的相对链接和锚点
+    for hand in sorted(HAND):
+        if not hand.is_dir():
+            continue
+        for extra in sorted(hand.glob('*.md')):
+            text = extra.read_text()
+            ids = anchors(text)
+            for href in scan_links(text):
+                if href.startswith('#'):
+                    require(href[1:] in ids, (extra,href))
+                elif href.startswith(('http://','https://')):
+                    continue
+                else:
+                    require((extra.parent/href).resolve().exists(), (extra,href))
     if check:
         require(not changes, f'需要更新 {len(changes)} 页 {list(changes)[:3]}')
     for dest, text in changes.items():
