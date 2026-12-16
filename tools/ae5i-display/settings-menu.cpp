@@ -600,6 +600,7 @@ private:
     QPointer<QLabel> hint;
     QPointer<QLabel> version_label_;
     QPointer<QWidget> battery_page_, battery_edit_page_;
+    QPointer<QWidget> battery_page_lines_[5];
     QPointer<QLabel> battery_page_rows_[5];
     QPointer<QLabel> battery_voltage_, battery_capacity_, battery_range_;
     QPointer<QLabel> battery_edit_title_, battery_edit_hint_, battery_edit_unit_, battery_edit_digits_[3];
@@ -640,33 +641,32 @@ private:
             title->setGeometry(16, 54, 900, 68);
             title->setStyleSheet(QStringLiteral("font-size:54px;font-weight:bold;color:#fff;background:transparent"));
             battery_voltage_ = new QLabel(battery_page_);
-            battery_voltage_->setAlignment(Qt::AlignLeft | Qt::AlignVCenter);
-            battery_voltage_->setMargin(12);
+            battery_voltage_->setAlignment(Qt::AlignCenter);
             battery_capacity_ = new QLabel(battery_page_);
-            battery_capacity_->setAlignment(Qt::AlignLeft | Qt::AlignVCenter);
-            battery_capacity_->setMargin(12);
+            battery_capacity_->setAlignment(Qt::AlignCenter);
             battery_range_ = new QLabel(battery_page_);
-            battery_range_->setAlignment(Qt::AlignLeft | Qt::AlignVCenter);
-            battery_range_->setMargin(12);
+            battery_range_->setAlignment(Qt::AlignCenter);
             QWidget *controls[] = {battery_voltage_, battery_capacity_, battery_range_, nullptr, nullptr};
             const QString labels[] = {QString::fromUtf8("电压"), QString::fromUtf8("容量"),
                                       QString::fromUtf8("预设续航 km"), QString::fromUtf8("保存并返回"),
                                       QString::fromUtf8("恢复原车数据")};
             for (int i = 0; i < 5; ++i) {
                 auto *line = new QWidget(battery_page_);
-                line->setGeometry(16, 120 + i * 64, 524, 64);
+                battery_page_lines_[i] = line;
+                line->setAttribute(Qt::WA_StyledBackground, true);
+                line->setGeometry(16, 120 + i * 64, 540, 54);
                 auto *line_layout = new QHBoxLayout(line);
-                line_layout->setContentsMargins(0, 0, 0, 0);
+                line_layout->setContentsMargins(12, 0, 8, 0);
+                line_layout->setSpacing(0);
                 auto *row = new QLabel(line);
                 battery_page_rows_[i] = row;
-                row->setFixedHeight(54);
                 row->setText(labels[i]);
-                row->setMargin(12);
+                row->setAlignment(Qt::AlignLeft | Qt::AlignVCenter);
                 row->setStyleSheet(QStringLiteral("font-size:28px;color:#fff;background:transparent"));
                 line_layout->addWidget(row, 1);
                 if (controls[i]) {
-                    controls[i]->setFixedHeight(54);
-                    line_layout->addWidget(controls[i], 1);
+                    controls[i]->setFixedSize(180, 40);
+                    line_layout->addWidget(controls[i], 0, Qt::AlignVCenter);
                 }
             }
             vehicle_image_label(battery_page_, "ae5BatteryScooter", QRect(556, 132, 512, 412),
@@ -731,8 +731,15 @@ private:
         battery_range_->setText(battery_range_text_.isEmpty()
             ? QString::fromUtf8("留空自动估算") : battery_range_text_);
         for (int i = 0; i < 5; ++i) {
-            const QString style = i == battery_page_row_
-                ? QStringLiteral("font-size:28px;font-weight:bold;color:#000;background:#faef51")
+            const bool selected = i == battery_page_row_;
+            QWidget *line = battery_page_lines_[i];
+            if (line) {
+                line->setStyleSheet(selected
+                    ? QStringLiteral("background:#faef51;border-radius:8px")
+                    : QStringLiteral("background:transparent;border-radius:8px"));
+            }
+            const QString style = selected
+                ? QStringLiteral("font-size:28px;font-weight:bold;color:#000;background:transparent")
                 : QStringLiteral("font-size:28px;color:#fff;background:transparent");
             battery_page_rows_[i]->setStyleSheet(style);
             QWidget *control = i == 0 ? static_cast<QWidget *>(battery_voltage_.data())
@@ -741,10 +748,10 @@ private:
             if (!control) continue;
             const bool empty = (i == 1 && battery_capacity_text_.isEmpty())
                 || (i == 2 && battery_range_text_.isEmpty());
-            control->setStyleSheet(i == battery_page_row_
-                ? QStringLiteral("font-size:28px;font-weight:bold;color:#000;background:#faef51")
-                : empty ? QStringLiteral("font-size:28px;color:#888;background:#202020")
-                        : QStringLiteral("font-size:28px;color:#fff;background:#202020"));
+            control->setStyleSheet(selected
+                ? QStringLiteral("font-size:28px;color:#fff;background:#00141b;border-radius:8px")
+                : empty ? QStringLiteral("font-size:28px;color:#888;background:transparent")
+                        : QStringLiteral("font-size:28px;color:#fff;background:transparent"));
         }
     }
 
@@ -905,8 +912,8 @@ public:
         painter->save();
         painter->setFont(font);
         painter->setPen(QColor(255, 255, 255));
-        painter->drawText(option.rect.adjusted(0, -4, -64, -4),
-                          Qt::AlignRight | Qt::AlignVCenter, value);
+        painter->drawText(option.rect.adjusted(352, 8, -8, -8),
+                          Qt::AlignCenter, value);
         painter->restore();
     }
 
