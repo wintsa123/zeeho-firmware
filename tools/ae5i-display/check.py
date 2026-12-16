@@ -1084,7 +1084,7 @@ def main():
     assert 'ae5BatteryScooter' in menu_source and 'battery_capacity_text_ + QStringLiteral(" Ah")' in menu_source
     assert 'battery_page_lines_' in menu_source
     assert 'controls[i]->setFixedSize(180, 40);' in menu_source
-    assert 'option.rect.adjusted(352, 8, -8, -8)' in menu_source
+    assert 'option.rect.adjusted(352, -4, -8, -4)' in menu_source
     assert 'Qt::AlignCenter, value);' in menu_source
     assert 'QString::fromUtf8("容量")' in menu_source
     for label in ('电压', '容量', '预设续航'):

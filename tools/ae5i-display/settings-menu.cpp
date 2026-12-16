@@ -912,7 +912,7 @@ public:
         painter->save();
         painter->setFont(font);
         painter->setPen(QColor(255, 255, 255));
-        painter->drawText(option.rect.adjusted(352, 8, -8, -8),
+        painter->drawText(option.rect.adjusted(352, -4, -8, -4),
                           Qt::AlignCenter, value);
         painter->restore();
     }
