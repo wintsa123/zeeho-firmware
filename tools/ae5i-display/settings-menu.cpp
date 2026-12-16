@@ -602,7 +602,7 @@ private:
     QPointer<QWidget> battery_page_, battery_edit_page_;
     QPointer<QLabel> battery_page_rows_[5];
     QPointer<QLabel> battery_voltage_, battery_capacity_, battery_range_;
-    QPointer<QLabel> battery_edit_title_, battery_edit_hint_, battery_edit_digits_[3];
+    QPointer<QLabel> battery_edit_title_, battery_edit_hint_, battery_edit_unit_, battery_edit_digits_[3];
     int battery_page_row_ = 0;
     int battery_volts_ = 72;
     QString battery_capacity_text_, battery_range_text_;
@@ -649,7 +649,7 @@ private:
             battery_range_->setAlignment(Qt::AlignLeft | Qt::AlignVCenter);
             battery_range_->setMargin(12);
             QWidget *controls[] = {battery_voltage_, battery_capacity_, battery_range_, nullptr, nullptr};
-            const QString labels[] = {QString::fromUtf8("电压"), QString::fromUtf8("容量 Ah"),
+            const QString labels[] = {QString::fromUtf8("电压"), QString::fromUtf8("容量"),
                                       QString::fromUtf8("预设续航 km"), QString::fromUtf8("保存并返回"),
                                       QString::fromUtf8("恢复原车数据")};
             for (int i = 0; i < 5; ++i) {
@@ -669,6 +669,8 @@ private:
                     line_layout->addWidget(controls[i], 1);
                 }
             }
+            vehicle_image_label(battery_page_, "ae5BatteryScooter", QRect(556, 132, 512, 412),
+                                QStringLiteral(":/res/AE4iMenu/LongMotoPic/che.png"));
             auto *hint = new QLabel(QString::fromUtf8("上下选择，SET 编辑/保存，BACK 返回"), battery_page_);
             hint->setGeometry(16, 518, 1000, 38);
             hint->setStyleSheet(QStringLiteral("font-size:22px;color:#fff;background:#000"));
@@ -680,6 +682,10 @@ private:
             const int range = previous.size() == 8 ? previous.mid(5, 3).toInt() : 0;
             battery_capacity_text_ = QString::number(capacity);
             battery_range_text_ = range > 0 ? QString::number(range) : QString();
+            if (battery_range_text_.isEmpty()) {
+                const int preset = preset_range_for_capacity(capacity);
+                if (preset > 0) battery_range_text_ = QString::number(preset);
+            }
         } else {
             battery_volts_ = 72;
             battery_capacity_text_.clear();
@@ -721,7 +727,7 @@ private:
         battery_page_->setFocusPolicy(Qt::StrongFocus);
         battery_voltage_->setText(QString::number(battery_volts_) + QStringLiteral(" V"));
         battery_capacity_->setText(battery_capacity_text_.isEmpty()
-            ? QString::fromUtf8("输入容量 Ah") : battery_capacity_text_);
+            ? QString::fromUtf8("输入容量 Ah") : battery_capacity_text_ + QStringLiteral(" Ah"));
         battery_range_->setText(battery_range_text_.isEmpty()
             ? QString::fromUtf8("留空自动估算") : battery_range_text_);
         for (int i = 0; i < 5; ++i) {
@@ -774,6 +780,11 @@ private:
                 digit->setAlignment(Qt::AlignCenter);
                 digit->setGeometry(left + i * (box_width + gap), 200, box_width, 180);
             }
+            battery_edit_unit_ = new QLabel(battery_edit_page_);
+            battery_edit_unit_->setAlignment(Qt::AlignLeft | Qt::AlignVCenter);
+            battery_edit_unit_->setGeometry(left + 3 * (box_width + gap), 200, 60, 180);
+            battery_edit_unit_->setStyleSheet(
+                QStringLiteral("font-size:48px;color:#fff;background:transparent"));
             battery_edit_hint_ = new QLabel(
                 QString::fromUtf8("上下调整数字，SET 下一位/确认，BACK 返回"), battery_edit_page_);
             battery_edit_hint_->setGeometry(16, 518, 1000, 38);
@@ -782,7 +793,8 @@ private:
         }
         battery_edit_page_->setGeometry(battery_page_->rect());
         battery_edit_title_->setText(row == 1
-            ? QString::fromUtf8("容量 Ah") : QString::fromUtf8("预设续航 km"));
+            ? QString::fromUtf8("容量") : QString::fromUtf8("预设续航 km"));
+        battery_edit_unit_->setText(row == 1 ? QString::fromUtf8("Ah") : QString::fromUtf8("km"));
         battery_edit_hint_->setText(QString::fromUtf8("上下调整数字，SET 下一位/确认，BACK 返回"));
         refresh_battery_editor();
         battery_edit_page_->show();
@@ -814,15 +826,38 @@ private:
                 return;
             }
             battery_capacity_text_ = QString::number(value);
+            if (battery_range_text_.isEmpty()) {
+                const int preset = preset_range_for_capacity(value);
+                if (preset > 0) battery_range_text_ = QString::number(preset);
+            }
         } else {
             if (value < 0 || value > 999) {
                 if (battery_edit_hint_) battery_edit_hint_->setText(QString::fromUtf8("续航范围 0-999 km"));
                 return;
             }
-            battery_range_text_ = value == 0 ? QString() : QString::number(value);
+            if (value == 0) {
+                const int capacity = battery_capacity_text_.toInt();
+                const int preset = preset_range_for_capacity(capacity);
+                battery_range_text_ = preset > 0 ? QString::number(preset) : QString();
+            } else {
+                battery_range_text_ = QString::number(value);
+            }
         }
         close_battery_editor();
         refresh_battery_page();
+    }
+
+    static int preset_range_for_capacity(int capacity) {
+        static const int presets[][2] = {
+            {23, 70},
+            {60, 80},
+            {100, 120},
+            {140, 180},
+        };
+        for (const auto &preset : presets) {
+            if (preset[0] == capacity) return preset[1];
+        }
+        return 0;
     }
 
     void refresh() {

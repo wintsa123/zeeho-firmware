@@ -1078,6 +1078,11 @@ def main():
     assert '_ZN9IpcModule16ipc_set_setItem6E16_tStrInfo_SetIt6' in menu_source
     assert '.zeehomb-precise-range' not in menu_source
     assert '精准续航' in menu_source and 'battery_edit_value_' in menu_source
+    assert 'preset_range_for_capacity' in menu_source
+    for capacity, preset in (('60', '80'), ('100', '120'), ('140', '180')):
+        assert '{%s, %s}' % (capacity, preset) in menu_source
+    assert 'ae5BatteryScooter' in menu_source and 'battery_capacity_text_ + QStringLiteral(" Ah")' in menu_source
+    assert 'QString::fromUtf8("容量")' in menu_source
     for label in ('电压', '容量', '预设续航'):
         assert label.encode() in settings
     gd32 = firmware.payload('GD32_APP')
