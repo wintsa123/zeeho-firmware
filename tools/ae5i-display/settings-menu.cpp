@@ -10,6 +10,7 @@
 #include <QPointer>
 #include <QItemSelectionModel>
 #include <QSharedPointer>
+#include <QStyle>
 #include <QStyleOptionViewItem>
 #include <QTableView>
 #include <QTimer>
@@ -338,6 +339,7 @@ bool send_battery_config(QWidget *widget, unsigned config) {
 }
 
 void install_moto_delegate(QWidget *moto);
+void install_car_delegate(QWidget *car);
 QLabel *vehicle_image_label(QWidget *parent, const char *name, const QRect &geometry,
                             const QString &resource);
 void update_moto_art(QWidget *moto, int row);
@@ -418,6 +420,7 @@ public:
             entries(vehicle).append(menu_entry(QString::fromUtf8("实时功率"), QString::fromLatin1(vehicle_route)));
             vehicle->setGeometry(menu->rect());
             initialize(vehicle, vehicle);
+            install_car_delegate(vehicle);
             auto update = native_symbol<void (*)(QWidget *)>(
                 vehicle, "_ZN15FirstBaseWidget12UpdateWidgetEv");
             if (update) update(vehicle);
@@ -691,34 +694,16 @@ private:
         auto *badge = new QWidget(host);
         badge->setObjectName(QStringLiteral("ae5PowerBadge"));
         badge->setAttribute(Qt::WA_TransparentForMouseEvents);
-        badge->setAttribute(Qt::WA_StyledBackground, true);
         badge->setFocusPolicy(Qt::NoFocus);
-        badge->setStyleSheet(QStringLiteral(
-            "background:qlineargradient(x1:0,y1:0,x2:0,y2:1,"
-            "stop:0 rgba(13,42,36,232),stop:1 rgba(4,13,11,232));"
-            "border:1px solid rgba(0,255,174,170);border-radius:12px"));
+        badge->setStyleSheet(QStringLiteral("background:transparent;border:0"));
         auto *layout = new QHBoxLayout(badge);
-        layout->setContentsMargins(14, 0, 12, 0);
-        layout->setSpacing(4);
-        auto *caption = new QLabel(QString::fromUtf8("实时功率"), badge);
-        caption->setAlignment(Qt::AlignLeft | Qt::AlignVCenter);
-        caption->setStyleSheet(QStringLiteral(
-            "font-family:'Alibaba PuHuiTi';font-size:18px;font-weight:bold;"
-            "color:#b4ded4;background:transparent;border:0"));
-        layout->addWidget(caption);
-        layout->addStretch(1);
+        layout->setContentsMargins(0, 0, 0, 0);
         power_value_ = new QLabel(QStringLiteral("--"), badge);
-        power_value_->setAlignment(Qt::AlignRight | Qt::AlignVCenter);
+        power_value_->setAlignment(Qt::AlignCenter);
         power_value_->setStyleSheet(QStringLiteral(
-            "font-family:'Alibaba PuHuiTi';font-size:27px;font-weight:bold;"
+            "font-family:'Alibaba PuHuiTi';font-size:30px;font-weight:bold;"
             "color:#ffffff;background:transparent;border:0"));
         layout->addWidget(power_value_);
-        auto *unit = new QLabel(QStringLiteral("kW"), badge);
-        unit->setAlignment(Qt::AlignRight | Qt::AlignVCenter);
-        unit->setStyleSheet(QStringLiteral(
-            "font-family:'Alibaba PuHuiTi';font-size:17px;font-weight:bold;"
-            "color:#00ffae;background:transparent;border:0"));
-        layout->addWidget(unit);
         badge->setGeometry(742, 250, 243, 42);
         badge->hide();
         power_badge_ = badge;
@@ -1009,10 +994,17 @@ private:
             : setting & single_card ? QString::fromUtf8("单卡") : QString::fromUtf8("双卡");
         const QString percent = setting < 0 ? QString::fromUtf8("读取失败")
             : QString::number(editing_opacity ? opacity : (setting & 127) - 1) + '%';
-        title(vehicle, 0, QString::fromUtf8("速度卡　") + count, true);
-        title(vehicle, 1, QString::fromUtf8("透明度　") + percent, true);
-        title(vehicle, 2, QString::fromUtf8("实时功率　")
-            + (power_display_enabled() ? QString::fromUtf8("开启") : QString::fromUtf8("关闭")), true);
+        const QString power = power_display_enabled()
+            ? QString::fromUtf8("开启") : QString::fromUtf8("关闭");
+        title(vehicle, 0, QString::fromUtf8("速度卡"), true);
+        title(vehicle, 1, QString::fromUtf8("透明度"), true);
+        title(vehicle, 2, QString::fromUtf8("实时功率"), true);
+        if (auto *view = table(vehicle)) {
+            view->setProperty("ae5CarValue0", count);
+            view->setProperty("ae5CarValue1", percent);
+            view->setProperty("ae5CarValue2", power);
+            view->viewport()->update();
+        }
         auto select = native_symbol<void (*)(QWidget *)>(
             vehicle, "_ZN15FirstBaseWidget15UpdateSelectRowEv");
         if (select) select(vehicle);
@@ -1068,6 +1060,51 @@ void install_moto_delegate(QWidget *moto) {
     if (!base) return;
     view->setItemDelegate(new MotoValueDelegate(base, view));
     view->setProperty("ae5MotoDelegate", true);
+}
+
+class CarValueDelegate final : public QAbstractItemDelegate {
+public:
+    CarValueDelegate(QAbstractItemDelegate *base, QTableView *view)
+        : QAbstractItemDelegate(view), base_(base), view_(view) {}
+
+    void paint(QPainter *painter, const QStyleOptionViewItem &option,
+               const QModelIndex &index) const override {
+        if (base_) base_->paint(painter, option, index);
+        const int row = index.row();
+        if (row < 0 || row > 2 || !view_) return;
+        const char *property = row == 0 ? "ae5CarValue0"
+            : row == 1 ? "ae5CarValue1" : "ae5CarValue2";
+        const QString value = view_->property(property).toString();
+        if (value.isEmpty()) return;
+        QFont font = option.font;
+        font.setFamily(QStringLiteral("Alibaba PuHuiTi"));
+        font.setPixelSize(30);
+        painter->save();
+        painter->setFont(font);
+        painter->setPen((option.state & QStyle::State_Selected)
+                            ? QColor(0, 0, 0) : QColor(255, 255, 255));
+        painter->drawText(option.rect.adjusted(352, -4, -8, -4),
+                          Qt::AlignCenter, value);
+        painter->restore();
+    }
+
+    QSize sizeHint(const QStyleOptionViewItem &option,
+                   const QModelIndex &index) const override {
+        return base_ ? base_->sizeHint(option, index) : QSize();
+    }
+
+private:
+    QAbstractItemDelegate *base_;
+    QPointer<QTableView> view_;
+};
+
+void install_car_delegate(QWidget *car) {
+    auto *view = table(car);
+    if (!view || view->property("ae5CarDelegate").toBool()) return;
+    auto *base = view->itemDelegate();
+    if (!base) return;
+    view->setItemDelegate(new CarValueDelegate(base, view));
+    view->setProperty("ae5CarDelegate", true);
 }
 
 QLabel *vehicle_image_label(QWidget *parent, const char *name, const QRect &geometry,

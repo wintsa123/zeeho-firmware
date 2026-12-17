@@ -1074,7 +1074,15 @@ def main():
     assert 'QString::fromUtf8("开启")' in menu_source and 'QString::fromUtf8("关闭")' in menu_source
     assert 'ae5PowerBadge' in menu_source
     assert 'QString::fromUtf8("实时功率")' in menu_source
-    assert 'QStringLiteral("kW")' in menu_source
+    assert 'class CarValueDelegate final : public QAbstractItemDelegate' in menu_source
+    assert 'install_car_delegate(vehicle);' in menu_source
+    assert 'title(vehicle, 0, QString::fromUtf8("速度卡"), true);' in menu_source
+    assert 'title(vehicle, 1, QString::fromUtf8("透明度"), true);' in menu_source
+    assert 'title(vehicle, 2, QString::fromUtf8("实时功率"), true);' in menu_source
+    assert 'view->setProperty("ae5CarValue0", count);' in menu_source
+    assert 'view->setProperty("ae5CarValue1", percent);' in menu_source
+    assert 'view->setProperty("ae5CarValue2", power);' in menu_source
+    assert 'QStringLiteral("kW")' not in menu_source
     assert '.zeehomb-power-display' in menu_source
     assert 'update_power_badge' in menu_source
     assert 'range > 999' in menu_source
