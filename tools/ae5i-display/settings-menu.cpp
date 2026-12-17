@@ -3,6 +3,8 @@
 #include <QColor>
 #include <QByteArray>
 #include <QKeyEvent>
+#include <QGraphicsProxyWidget>
+#include <QGraphicsOpacityEffect>
 #include <QLabel>
 #include <QList>
 #include <QHBoxLayout>
@@ -10,8 +12,10 @@
 #include <QPointer>
 #include <QItemSelectionModel>
 #include <QSharedPointer>
+#include <QSaveFile>
 #include <QStyle>
 #include <QStyleOptionViewItem>
+#include <QStyleOptionGraphicsItem>
 #include <QTableView>
 #include <QTimer>
 #include <QVariant>
@@ -40,6 +44,9 @@ using RightOperator = void (*)(QWidget *, OperatorPtr);
 constexpr char card_path[] = "/media/flash/userdata/.zeehomb-speed-card";
 constexpr char battery_path[] = "/media/flash/userdata/.zeehomb-battery";
 constexpr char power_path[] = "/media/flash/userdata/.zeehomb-power-display";
+constexpr char power_position_path[] = "/media/flash/userdata/.zeehomb-power-position";
+// Translate legacy saved offsets to the numeral center's distance above the y=300..301 midline.
+constexpr int power_position_midline_offset = 94;
 constexpr char vehicle_route[] = "AE5VehicleSettings";
 constexpr int single_card = 128;
 constexpr unsigned mcu_instance_plt = 0x94284;
@@ -114,24 +121,45 @@ bool save_card(bool count, int value) {
 
 bool sync_userdata_directory();
 
-bool power_display_enabled() {
+// Bit 0 keeps the legacy display switch, bit 1 selects kW instead of W.
+unsigned char power_setting() {
     int fd = open(power_path, O_RDONLY | O_NOFOLLOW | O_CLOEXEC);
-    if (fd < 0) return errno == ENOENT;
+    if (fd < 0) return errno == ENOENT ? 1 : 0;
     unsigned char value = 1;
     const auto size = read(fd, &value, 1);
     close(fd);
-    return size < 0 || size != 1 || value != 0;
+    return size == 1 && value <= 3 ? value : 1;
 }
 
-bool save_power_display(bool enabled) {
+bool save_power_setting(unsigned char value) {
     int fd = open(power_path, O_CREAT | O_WRONLY | O_TRUNC | O_NOFOLLOW | O_CLOEXEC, 0600);
     if (fd < 0) return false;
-    const unsigned char value = enabled ? 1 : 0;
     bool saved = write(fd, &value, 1) == 1;
     if (saved) saved = fsync(fd) == 0;
     close(fd);
     if (saved) saved = sync_userdata_directory();
     return saved;
+}
+
+int power_position() {
+    int fd = open(power_position_path, O_RDONLY | O_NOFOLLOW | O_CLOEXEC);
+    if (fd < 0) return 10;
+    char data[16];
+    const auto size = read(fd, data, sizeof(data));
+    close(fd);
+    if (size <= 0 || size > 4) return 10;
+    bool valid = false;
+    const int value = QByteArray(data, size).toInt(&valid);
+    return valid && value >= -999 && value <= 999 ? value : 10;
+}
+
+bool save_power_position(int value) {
+    if (value < -999 || value > 999) return false;
+    QSaveFile file(QString::fromLatin1(power_position_path));
+    if (!file.open(QIODevice::WriteOnly)) return false;
+    const QByteArray data = QByteArray::number(value);
+    if (file.write(data) != data.size() || !file.commit()) return false;
+    return sync_userdata_directory();
 }
 
 bool sync_userdata_directory() {
@@ -370,6 +398,42 @@ PowerState read_power_state(QWidget *widget) {
     return state;
 }
 
+QWidget *create_power_badge(QWidget *parent, QPointer<QLabel> &value, QPointer<QLabel> &unit) {
+    auto *badge = new QWidget(parent);
+    badge->setObjectName(QStringLiteral("ae5PowerBadge"));
+    badge->setAttribute(Qt::WA_TransparentForMouseEvents);
+    badge->setFocusPolicy(Qt::NoFocus);
+    badge->setStyleSheet(QStringLiteral("background:transparent;border:0"));
+    auto *layout = new QHBoxLayout(badge);
+    layout->setContentsMargins(0, 0, 0, 0);
+    layout->setSpacing(4);
+    value = new QLabel(QStringLiteral("--"), badge);
+    value->setAlignment(Qt::AlignRight | Qt::AlignBottom);
+    value->setStyleSheet(QStringLiteral(
+        "font-family:'Alibaba PuHuiTi';font-size:30px;font-weight:bold;"
+        "color:#ffffff;background:transparent;border:0"));
+    unit = new QLabel(QStringLiteral("W"), badge);
+    unit->setAlignment(Qt::AlignLeft | Qt::AlignBottom);
+    unit->setStyleSheet(QStringLiteral(
+        "font-family:'Alibaba PuHuiTi';font-size:18px;font-weight:bold;"
+        "color:#00ffae;background:transparent;border:0"));
+    unit->setContentsMargins(0, 0, 0, 3);
+    layout->addStretch(1);
+    layout->addWidget(value);
+    layout->addWidget(unit);
+    layout->addStretch(1);
+    badge->setFixedSize(243, 42);
+    return badge;
+}
+
+QString power_text(unsigned short raw, unsigned char setting) {
+    if (raw == 0xffff) return QStringLiteral("--");
+    return setting & 2 ? QString::number(static_cast<double>(raw) / 10.0, 'f', 1)
+                       : QString::number(static_cast<unsigned>(raw) * 100);
+}
+
+void sync_mirror_bars();
+
 class Settings final : public QObject {
 public:
     explicit Settings(QCoreApplication *app) : QObject(app) {
@@ -377,7 +441,9 @@ public:
         auto *timer = new QTimer(this);
         QObject::connect(timer, &QTimer::timeout, this, [this] {
             sync_battery();
+            sync_mirror_bars();
             update_power_badge();
+            update_power_preview();
         });
         timer->start(250);
     }
@@ -413,11 +479,13 @@ public:
             vehicle->setObjectName(QStringLiteral("ae5VehicleSettings"));
             *reinterpret_cast<QString *>(reinterpret_cast<char *>(vehicle.data()) + 0x68) =
                 QString::fromUtf8("车机");
-            *reinterpret_cast<int *>(reinterpret_cast<char *>(vehicle.data()) + 0x90) = 4;
+            *reinterpret_cast<int *>(reinterpret_cast<char *>(vehicle.data()) + 0x90) = 5;
             *reinterpret_cast<int *>(reinterpret_cast<char *>(vehicle.data()) + 0x18) = 1;
             entries(vehicle).append(menu_entry(QString::fromUtf8("速度卡"), QString::fromLatin1(vehicle_route)));
             entries(vehicle).append(menu_entry(QString::fromUtf8("透明度"), QString::fromLatin1(vehicle_route)));
-            entries(vehicle).append(menu_entry(QString::fromUtf8("实时功率"), QString::fromLatin1(vehicle_route)));
+            entries(vehicle).append(menu_entry(QString::fromUtf8("实时功率数字"), QString::fromLatin1(vehicle_route)));
+            entries(vehicle).append(menu_entry(QString::fromUtf8("功率单位"), QString::fromLatin1(vehicle_route)));
+            entries(vehicle).append(menu_entry(QString::fromUtf8("功率位置"), QString::fromLatin1(vehicle_route)));
             vehicle->setGeometry(menu->rect());
             initialize(vehicle, vehicle);
             install_car_delegate(vehicle);
@@ -427,11 +495,10 @@ public:
             hint = new QLabel(vehicle);
             hint->setGeometry(16, 518, 1000, 38);
             hint->setStyleSheet(QStringLiteral("background:#000;color:#fff;font-size:22px;border:0"));
-            vehicle_image_label(vehicle, "ae5VehicleScooter", QRect(556, 132, 512, 412),
-                                QStringLiteral(":/res/AE4iMenu/LongMotoPic/che.png"));
             hint->raise();
         }
         editing_opacity = false;
+        editing_power_position = false;
         auto select = native_symbol<void (*)(QWidget *, int)>(
             vehicle, "_ZN15FirstBaseWidget12SetSelectRowEi");
         if (select) select(vehicle, 0);
@@ -439,6 +506,7 @@ public:
         vehicle->show();
         vehicle->raise();
         vehicle->setFocus();
+        update_power_preview();
     }
 
     void refresh_moto(QWidget *moto) {
@@ -470,6 +538,17 @@ public:
 
 protected:
     bool eventFilter(QObject *object, QEvent *event) override {
+        if (power_preview_graph_ && object == power_preview_graph_ && event->type() == QEvent::Paint) {
+            if (power_proxy_ && power_proxy_->parentItem()) {
+                auto *graph = power_proxy_->parentItem();
+                QPainter painter(power_preview_graph_);
+                painter.translate(-732, -110);
+                painter.setWorldTransform(graph->sceneTransform(), true);
+                QStyleOptionGraphicsItem option;
+                graph->paint(&painter, &option, nullptr);
+            }
+            return true;
+        }
         if (event->type() == QEvent::Show && object->inherits("BaseWidget")) {
             meter = static_cast<QWidget *>(object);
             ensure_power_badge();
@@ -606,13 +685,27 @@ protected:
         if (event->type() == QEvent::KeyRelease) return true;
         consumed_key = code;
         if (back) {
-            if (editing_opacity) {
+            if (editing_power_position) {
+                editing_power_position = false;
+                refresh();
+            } else if (editing_opacity) {
                 editing_opacity = false;
                 refresh();
             } else {
                 vehicle->hide();
                 if (vehicle->parentWidget()) vehicle->parentWidget()->setFocus();
             }
+        } else if (editing_power_position) {
+            if (up) position = qMin(999, position + 1);
+            if (down) position = qMax(-999, position - 1);
+            if (confirm) {
+                if (!save_power_position(position)) {
+                    hint->setText(QString::fromUtf8("保存失败，请重试"));
+                    return true;
+                }
+                editing_power_position = false;
+            }
+            refresh();
         } else if (editing_opacity) {
             if (up) opacity = qMin(100, opacity + 5);
             if (down) opacity = qMax(0, opacity - 5);
@@ -628,7 +721,7 @@ protected:
             auto select = native_symbol<void (*)(QWidget *, int)>(
                 vehicle, "_ZN15FirstBaseWidget12SetSelectRowEi");
             const int current = table(vehicle)->currentIndex().row();
-            const int next = current < 0 ? 0 : (current + 1) % 3;
+            const int next = current < 0 ? 0 : (current + (up ? 4 : 1)) % 5;
             if (select) select(vehicle, next);
             refresh();
         } else {
@@ -646,14 +739,18 @@ protected:
             } else if (row == 1) {
                 opacity = (setting & 127) - 1;
                 editing_opacity = true;
+            } else if (row == 4) {
+                position = power_position();
+                editing_power_position = true;
             } else {
-                const bool enabled = power_display_enabled();
-                if (!save_power_display(!enabled)) {
+                const unsigned char value = power_setting() ^ (row == 2 ? 1 : 2);
+                if (!save_power_setting(value)) {
                     hint->setText(QString::fromUtf8("保存失败，请重试"));
                     return true;
                 }
-                feedback = enabled ? QString::fromUtf8("实时功率已关闭")
-                                   : QString::fromUtf8("实时功率已开启");
+                feedback = row == 2
+                    ? (value & 1 ? QString::fromUtf8("实时功率数字已开启") : QString::fromUtf8("实时功率数字已关闭"))
+                    : (value & 2 ? QString::fromUtf8("功率单位已设为 kW") : QString::fromUtf8("功率单位已设为 W"));
                 update_power_badge();
             }
             refresh();
@@ -664,8 +761,16 @@ protected:
 private:
     QPointer<QWidget> vehicle, battery_host_, ota_dialog;
     QPointer<QLabel> hint;
+    QPointer<QGraphicsProxyWidget> power_proxy_;
     QPointer<QWidget> power_badge_;
     QPointer<QLabel> power_value_;
+    QPointer<QLabel> power_unit_;
+    QPointer<QWidget> power_preview_, power_preview_badge_;
+    QPointer<QWidget> power_preview_graph_;
+    QPointer<QWidget> card_preview_;
+    QPointer<QLabel> card_preview_rear_;
+    QPointer<QGraphicsOpacityEffect> card_preview_opacity_;
+    QPointer<QLabel> power_preview_value_, power_preview_unit_;
     QPointer<QLabel> version_label_;
     QPointer<QWidget> battery_page_, battery_edit_page_;
     QPointer<QWidget> battery_page_lines_[5];
@@ -678,6 +783,8 @@ private:
     int battery_edit_row_ = 0;
     int battery_edit_cursor_ = 0;
     int battery_edit_value_[3] = {0, 0, 0};
+    bool editing_power_position = false;
+    int position = 10;
     bool editing_opacity = false;
     int opacity = 100;
     int consumed_key = 0;
@@ -687,25 +794,22 @@ private:
 
     void ensure_power_badge() {
         if (!meter) return;
-        QWidget *host = meter->window();
-        if (!host) return;
-        if (power_badge_ && power_badge_->parentWidget() == host) return;
-        if (power_badge_) power_badge_->deleteLater();
-        auto *badge = new QWidget(host);
-        badge->setObjectName(QStringLiteral("ae5PowerBadge"));
-        badge->setAttribute(Qt::WA_TransparentForMouseEvents);
-        badge->setFocusPolicy(Qt::NoFocus);
-        badge->setStyleSheet(QStringLiteral("background:transparent;border:0"));
-        auto *layout = new QHBoxLayout(badge);
-        layout->setContentsMargins(0, 0, 0, 0);
-        power_value_ = new QLabel(QStringLiteral("--"), badge);
-        power_value_->setAlignment(Qt::AlignCenter);
-        power_value_->setStyleSheet(QStringLiteral(
-            "font-family:'Alibaba PuHuiTi';font-size:30px;font-weight:bold;"
-            "color:#ffffff;background:transparent;border:0"));
-        layout->addWidget(power_value_);
-        badge->setGeometry(742, 250, 243, 42);
+        auto *theme = *reinterpret_cast<QWidget **>(reinterpret_cast<char *>(meter.data()) + 0x44);
+        if (!theme || !theme->inherits("DashTheme01")) return;
+        // SW.1.01.15 stores DrawSportMode here, with its QGraphicsItem base at +8.
+        auto *object = *reinterpret_cast<QObject **>(reinterpret_cast<char *>(theme) + 0x688);
+        if (!object) return;
+        auto *graph = reinterpret_cast<QGraphicsItem *>(reinterpret_cast<char *>(object) + 8);
+        if (power_proxy_ && power_proxy_->parentItem() == graph) return;
+        if (power_proxy_) delete power_proxy_.data();
+        auto *proxy = new QGraphicsProxyWidget(graph);
+        proxy->setAcceptedMouseButtons(Qt::NoButton);
+        proxy->setFlag(QGraphicsItem::ItemIsFocusable, false);
+        auto *badge = create_power_badge(nullptr, power_value_, power_unit_);
         badge->hide();
+        proxy->setWidget(badge);
+        proxy->setPos(graph->mapFromScene(QPointF(742, 184 - power_position())));
+        power_proxy_ = proxy;
         power_badge_ = badge;
     }
 
@@ -713,26 +817,61 @@ private:
         if (!meter) return;
         ensure_power_badge();
         if (!power_badge_) return;
+        power_proxy_->setPos(power_proxy_->parentItem()->mapFromScene(QPointF(742, 184 - power_position())));
         const PowerState state = read_power_state(meter);
-        const bool page_open = (vehicle && vehicle->isVisible())
-            || (battery_page_ && battery_page_->isVisible())
-            || (battery_edit_page_ && battery_edit_page_->isVisible())
-            || (ota_dialog && ota_dialog->isVisible());
         const bool riding = state.valid && state.gear >= 2 && state.gear <= 6;
-        if (!power_display_enabled() || !riding || page_open || !meter->isVisible()) {
+        const unsigned char setting = power_setting();
+        if (!(setting & 1) || !riding) {
             power_badge_->hide();
             return;
         }
-        if (power_value_) {
-            power_value_->setText(state.raw == 0xffff
-                ? QStringLiteral("--")
-                : QString::number(static_cast<double>(state.raw) / 10.0, 'f', 1));
+        if (power_value_) power_value_->setText(power_text(state.raw, setting));
+        if (power_unit_) power_unit_->setText(setting & 2 ? QStringLiteral("kW") : QStringLiteral("W"));
+        power_badge_->show();
+    }
+
+    void update_power_preview() {
+        if (!vehicle || !vehicle->isVisible()) return;
+        const int row = table(vehicle)->currentIndex().row();
+        const bool show = row >= 2 && row <= 4;
+        if (!card_preview_) {
+            card_preview_ = new QWidget(vehicle);
+            card_preview_->setGeometry(556, 110, 468, 400);
+            card_preview_->setAttribute(Qt::WA_TransparentForMouseEvents);
+            card_preview_rear_ = vehicle_image_label(card_preview_, "ae5CardRear", QRect(18, 40, 400, 300),
+                QString::fromUtf8(":/AE4i/卡片1.png"));
+            vehicle_image_label(card_preview_, "ae5CardFront", QRect(50, 60, 400, 300),
+                QString::fromUtf8(":/AE4i/卡片2.png"));
+            card_preview_opacity_ = new QGraphicsOpacityEffect(card_preview_);
+            card_preview_->setGraphicsEffect(card_preview_opacity_);
         }
-        power_badge_->setGeometry(742, 250, 243, 42);
-        if (!power_badge_->isVisible()) {
-            power_badge_->show();
-            power_badge_->raise();
+        const int card = card_setting();
+        card_preview_rear_->setVisible(!(card & single_card));
+        card_preview_opacity_->setOpacity((editing_opacity ? opacity : (card & 127) - 1) / 100.0);
+        card_preview_->setVisible(!show);
+        if (!show) {
+            if (power_preview_) power_preview_->hide();
+            return;
         }
+        if (!power_preview_) {
+            power_preview_ = new QWidget(vehicle);
+            power_preview_->setGeometry(556, 110, 468, 400);
+            power_preview_->setAttribute(Qt::WA_TransparentForMouseEvents);
+            power_preview_->setStyleSheet(QStringLiteral("background:#000;border:0"));
+            power_preview_graph_ = new QWidget(power_preview_);
+            power_preview_graph_->setGeometry(176, 0, 272, 400);
+            power_preview_badge_ = create_power_badge(power_preview_, power_preview_value_, power_preview_unit_);
+        }
+        power_preview_graph_->update();
+        const unsigned char setting = power_setting();
+        const int offset = editing_power_position ? position : power_position();
+        power_preview_value_->setText(power_text(123, setting));
+        power_preview_unit_->setText(setting & 2 ? QStringLiteral("kW") : QStringLiteral("W"));
+        // Match the two-pixel inset of the badge embedded in the instrument scene.
+        power_preview_badge_->move(188, 76 - offset);
+        power_preview_badge_->setVisible(setting & 1);
+        power_preview_->show();
+        power_preview_->raise();
     }
 
     void sync_battery() {
@@ -994,15 +1133,23 @@ private:
             : setting & single_card ? QString::fromUtf8("单卡") : QString::fromUtf8("双卡");
         const QString percent = setting < 0 ? QString::fromUtf8("读取失败")
             : QString::number(editing_opacity ? opacity : (setting & 127) - 1) + '%';
-        const QString power = power_display_enabled()
+        const unsigned char power_config = power_setting();
+        const QString power = power_config & 1
             ? QString::fromUtf8("开启") : QString::fromUtf8("关闭");
         title(vehicle, 0, QString::fromUtf8("速度卡"), true);
         title(vehicle, 1, QString::fromUtf8("透明度"), true);
-        title(vehicle, 2, QString::fromUtf8("实时功率"), true);
+        title(vehicle, 2, QString::fromUtf8("实时功率数字"), true);
+        title(vehicle, 3, QString::fromUtf8("功率单位"), true);
+        title(vehicle, 4, QString::fromUtf8("功率位置"), true);
         if (auto *view = table(vehicle)) {
             view->setProperty("ae5CarValue0", count);
             view->setProperty("ae5CarValue1", percent);
             view->setProperty("ae5CarValue2", power);
+            view->setProperty("ae5CarValue3", power_config & 2 ? QStringLiteral("kW") : QStringLiteral("W"));
+            const int position = (editing_power_position ? this->position : power_position())
+                + power_position_midline_offset;
+            view->setProperty("ae5CarValue4", (position > 0 ? QStringLiteral("+") : QString())
+                              + QString::number(position));
             view->viewport()->update();
         }
         auto select = native_symbol<void (*)(QWidget *)>(
@@ -1010,10 +1157,12 @@ private:
         if (select) select(vehicle);
         hint->setText(!feedback.isEmpty() ? feedback : setting < 0
             ? QString::fromUtf8("读取失败，请重试")
+            : editing_power_position ? QString::fromUtf8("横线为 0，正数向上，负数向下，SET 保存，BACK 取消")
             : editing_opacity ? QString::fromUtf8("上下调节透明度，SET 保存，BACK 取消")
                               : QString::fromUtf8("上下选择，SET 修改，BACK 返回"));
         feedback.clear();
         hint->show();
+        update_power_preview();
     }
 
 };
@@ -1071,10 +1220,9 @@ public:
                const QModelIndex &index) const override {
         if (base_) base_->paint(painter, option, index);
         const int row = index.row();
-        if (row < 0 || row > 2 || !view_) return;
-        const char *property = row == 0 ? "ae5CarValue0"
-            : row == 1 ? "ae5CarValue1" : "ae5CarValue2";
-        const QString value = view_->property(property).toString();
+        if (row < 0 || row > 4 || !view_) return;
+        const QByteArray property = QByteArray("ae5CarValue") + QByteArray::number(row);
+        const QString value = view_->property(property.constData()).toString();
         if (value.isEmpty()) return;
         QFont font = option.font;
         font.setFamily(QStringLiteral("Alibaba PuHuiTi"));
@@ -1287,3 +1435,5 @@ void ae5_moto_confirm(QWidget *widget, OperatorPtr previous) {
         widget, "_ZN7MotoSet13RightOperatorE14QSharedPointerI14OperatorWidgetE");
     if (original) original(widget, previous);
 }
+
+#include "mirror-mode.inc"

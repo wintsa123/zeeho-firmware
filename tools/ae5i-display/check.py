@@ -13,7 +13,7 @@ import sys
 from unicorn import Uc, UC_ARCH_ARM, UC_MODE_THUMB, UC_HOOK_CODE, UC_HOOK_INTR
 from unicorn.arm_const import (UC_ARM_REG_SP, UC_ARM_REG_PC, UC_ARM_REG_LR, UC_ARM_REG_R0, UC_ARM_REG_R1,
                                UC_ARM_REG_R2, UC_ARM_REG_R3, UC_ARM_REG_R4, UC_ARM_REG_R5, UC_ARM_REG_R7,
-                               UC_ARM_REG_FPEXC, UC_ARM_REG_S0)
+                               UC_ARM_REG_FPEXC, UC_ARM_REG_S0, UC_ARM_REG_D0, UC_ARM_REG_R11, UC_ARM_REG_CPSR)
 from dissect.squashfs import SquashFS
 from gd32_range import BatteryRange, load_gd32
 
@@ -22,7 +22,7 @@ TAG = 0x5a485350
 ACTIVITY = 0x10000000
 MCU = 0x20000000
 FLAG = b'/media/flash/userdata/.zeehomb-raw-speed\0'
-VERSION = b'WS.2.46'
+VERSION = b'WS.2.56'
 BASE_HASH = '6b57a8bc24e6bf05854d1b1bef457c6df8aa3b4f44fce00060edfb8351555909'
 AUDIO_TEMP = b'/media/flash/userdata/.zeehomb-audio.tmp\0'
 AUDIO_ZIP = b'/media/flash/userdata/cfmoto_audio.zip\0'
@@ -64,6 +64,45 @@ def stop_at(cpu, addresses):
         if address in addresses:
             emu.emu_stop()
     return cpu.hook_add(UC_HOOK_CODE, stop)
+
+
+def energy_limits(activity):
+    for start, end, trip in ((0xf316c, 0xf319e, False), (0xf336c, 0xf339e, False),
+                             (0xf3570, 0xf35a6, True), (0xf3768, 0xf379e, True)):
+        for sample in (0, 1, 998, 999, 1000, 1234, 199999, 200000, 200001, 655350, 2147483647):
+            for units in (0, 1):
+                cpu = arm()
+                load_elf(cpu, activity, ACTIVITY)
+                obj = STACK + 0x2000
+                word(cpu, obj + 0x11c, units)
+                cpu.mem_write(obj + 10, b'\x1b')
+                cpu.reg_write(UC_ARM_REG_R11, obj)
+                cpu.reg_write(UC_ARM_REG_R4, sample)
+                word(cpu, cpu.reg_read(UC_ARM_REG_SP) + 12, sample)
+
+                def config(emu, address, _size, _data):
+                    if address == ACTIVITY + 0x99bc0:
+                        emu.reg_write(UC_ARM_REG_R0, obj)
+                        emu.reg_write(UC_ARM_REG_PC, emu.reg_read(UC_ARM_REG_LR))
+
+                cpu.hook_add(UC_HOOK_CODE, config)
+                stop_at(cpu, {ACTIVITY + end})
+                cpu.emu_start((ACTIVITY + start) | 1, 0, count=100)
+                assert cpu.reg_read(UC_ARM_REG_PC) == ACTIVITY + end
+                value, = struct.unpack('<d', struct.pack('<Q', cpu.reg_read(UC_ARM_REG_D0)))
+                expected = sample * 0.1 / (0.621 if units and not trip else 1)
+                assert abs(value - expected) <= max(1, abs(expected)) * 1e-12, (start, sample, value, expected)
+    for sample in (-1, 0, 1, 999, 1000, 655350, 2147483647):
+        cpu = arm()
+        load_elf(cpu, activity, ACTIVITY)
+        obj = STACK + 0x2000
+        cpu.reg_write(UC_ARM_REG_R4, obj)
+        word(cpu, cpu.reg_read(UC_ARM_REG_SP) + 8, sample & 0xffffffff)
+        stop_at(cpu, {ACTIVITY + 0x1208e6})
+        cpu.emu_start((ACTIVITY + 0x1208be) | 1, 0, count=50)
+        assert cpu.reg_read(UC_ARM_REG_PC) == ACTIVITY + 0x1208e6
+        assert word(cpu, obj + 0xd4) == max(0, sample)
+        assert word(cpu, obj + 0xb8) == (1 if sample > 0 else 2)
 
 
 def wheel_packet(records, original_speed, raw_speed, valid=True):
@@ -227,9 +266,11 @@ def display(mcucom, activity, packed, flag, expected):
 
     def imported(emu, address, _size, _data):
         if address == ACTIVITY + 0x94284:
+            assert not emu.reg_read(UC_ARM_REG_CPSR) & 0x20, 'MCU instance PLT requires ARM mode'
             emu.reg_write(UC_ARM_REG_R0, STACK + 0x800)
             emu.reg_write(UC_ARM_REG_PC, emu.reg_read(UC_ARM_REG_LR))
         elif address == ACTIVITY + 0x97bc0:
+            assert not emu.reg_read(UC_ARM_REG_CPSR) & 0x20, 'MCU info PLT requires ARM mode'
             assert emu.reg_read(UC_ARM_REG_R2) == TAG
             assert emu.reg_read(UC_ARM_REG_R3) == (~TAG & 0xffffffff)
             emu.reg_write(UC_ARM_REG_PC, MCU + 0x315a5)
@@ -826,9 +867,11 @@ def tier3_run(cpu, activity, mcucom, packed, widget, flag, start):
 
     def imported(emu, address, _size, _data):
         if address == ACTIVITY + 0x94284:
+            assert not emu.reg_read(UC_ARM_REG_CPSR) & 0x20, 'MCU instance PLT requires ARM mode'
             emu.reg_write(UC_ARM_REG_R0, STACK + 0x800)
             emu.reg_write(UC_ARM_REG_PC, emu.reg_read(UC_ARM_REG_LR))
         elif address == ACTIVITY + 0x97bc0:
+            assert not emu.reg_read(UC_ARM_REG_CPSR) & 0x20, 'MCU info PLT requires ARM mode'
             assert emu.reg_read(UC_ARM_REG_R2) == TAG
             emu.reg_write(UC_ARM_REG_PC, MCU + 0x315a5)
         else:
@@ -1005,6 +1048,81 @@ def verify_network_startup(init):
             in launcher)
 
 
+def mirror_keys(ui, module):
+    for offset, key, code in ((0x296dc, 0x1100226, 0x1070),
+                              (0x296e4, 0x110022e, 0x2012),
+                              (0x296ec, 0x1100236, 0x1030)):
+        assert struct.unpack_from('<II', module, offset) == (key, code)
+    for entry, resume, pressed in ((0x5a27c, 0x5a280, True), (0x6a1da, 0x6a1de, False)):
+        for blocked in ('none', 'flag', 'first', 'second', 'third', 'state', 'module'):
+            cpu = arm()
+            load_elf(cpu, ui, ACTIVITY)
+            obj, event = STACK + 0x2000, STACK + 0x3000
+            first, second, third, target, vtable = [STACK + n for n in (0x4000, 0x5000, 0x6000, 0x7000, 0x8000)]
+            callback = STACK + 0x9000
+            cpu.mem_write(callback, bytes.fromhex('7047'))
+            cpu.mem_write(obj + 0x21c, bytes([blocked == 'flag']))
+            for address, value, name in ((obj + 4, first, 'first'), (first + 8, second, 'second'),
+                    (second + 0x30, third, 'third'), (third + 0x18, target, 'module')):
+                word(cpu, address, 0 if blocked == name else value)
+            word(cpu, third + 0x20, 3 if blocked == 'state' else 4)
+            word(cpu, target, vtable)
+            word(cpu, vtable + 0x44, callback | 1)
+            word(cpu, event + 24, 0x1100226)
+            cpu.reg_write(UC_ARM_REG_R0, obj)
+            cpu.reg_write(UC_ARM_REG_R1, event)
+            cpu.reg_write(UC_ARM_REG_R2, 0x1234)
+            cpu.reg_write(UC_ARM_REG_R4, 0x5678)
+            cpu.reg_write(UC_ARM_REG_LR, 0x12345679)
+            original_sp = cpu.reg_read(UC_ARM_REG_SP)
+            calls = []
+
+            def forwarded(emu, address, _size, _data):
+                if address == callback:
+                    calls.append(tuple(emu.reg_read(reg) for reg in
+                                       (UC_ARM_REG_R0, UC_ARM_REG_R1, UC_ARM_REG_R2)))
+                    for reg in (UC_ARM_REG_R0, UC_ARM_REG_R1, UC_ARM_REG_R2, UC_ARM_REG_R3):
+                        emu.reg_write(reg, 0xdeadbeef)
+                    emu.reg_write(UC_ARM_REG_PC, emu.reg_read(UC_ARM_REG_LR))
+
+            cpu.hook_add(UC_HOOK_CODE, forwarded)
+            stop_at(cpu, {ACTIVITY + resume})
+            cpu.emu_start((ACTIVITY + entry) | 1, 0, count=100)
+            assert cpu.reg_read(UC_ARM_REG_PC) == ACTIVITY + resume, (hex(entry), blocked, hex(cpu.reg_read(UC_ARM_REG_PC)), calls)
+            assert cpu.reg_read(UC_ARM_REG_CPSR) & 0x20
+            assert calls == ([(target, 0x1100226, int(pressed))] if blocked == 'none' else [])
+            assert cpu.reg_read(UC_ARM_REG_R0) == obj and cpu.reg_read(UC_ARM_REG_R1) == event
+            assert cpu.reg_read(UC_ARM_REG_R2) == 0x1234 and cpu.reg_read(UC_ARM_REG_R4) == 0x5678
+            assert cpu.reg_read(UC_ARM_REG_LR) == 0x12345679
+            assert cpu.reg_read(UC_ARM_REG_SP) == original_sp - (0 if pressed else 36)
+    assert ui[0x3cb86:0x3cb88] == bytes.fromhex('0bd1')
+    assert ui[0x3cb90:0x3cb92] == bytes.fromhex('30b9')
+    for state, flag in ((0, 0), (1, 0), (3, 0), (3, 1)):
+        cpu = arm()
+        load_elf(cpu, ui, ACTIVITY)
+        cpu.reg_write(UC_ARM_REG_R0, state)
+        hidden = []
+
+        def phone(emu, address, _size, _data):
+            if address == ACTIVITY + 0x3744c:
+                emu.reg_write(UC_ARM_REG_R0, flag)
+                emu.reg_write(UC_ARM_REG_PC, emu.reg_read(UC_ARM_REG_LR))
+            elif address == ACTIVITY + 0x37700:
+                hidden.append(True)
+                emu.reg_write(UC_ARM_REG_PC, emu.reg_read(UC_ARM_REG_LR))
+
+        cpu.hook_add(UC_HOOK_CODE, phone)
+        stop_at(cpu, {ACTIVITY + 0x3cba0, ACTIVITY + 0x3cba4})
+        cpu.emu_start((ACTIVITY + 0x3cb84) | 1, 0, count=30)
+        assert cpu.reg_read(UC_ARM_REG_PC) == ACTIVITY + 0x3cba0
+        assert bool(hidden) == (state == 3 and flag == 0)
+    cpu = arm()
+    load_elf(cpu, ui, ACTIVITY)
+    stop_at(cpu, {ACTIVITY + 0x41078})
+    cpu.emu_start((ACTIVITY + 0x70860) | 1, 0, count=2)
+    assert cpu.reg_read(UC_ARM_REG_PC) == ACTIVITY + 0x41078
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('image', type=Path)
@@ -1017,19 +1135,25 @@ def main():
     report = json.loads(Path(str(args.image) + '.report.json').read_text('utf-8'))
     assert report['version'] == VERSION.decode()
     assert report['sha256'] == hashlib.sha256(raw_image).hexdigest()
-    if report['source_sha256'] == BASE_HASH:
+    assert report['mirror_bitrate_bps'] == 0x600000
+    if report['source_sha256'] == '3dfcbf8c07852efaea1d1d77d7dff1aaf591ff33e2e58fcaa56a0406314fed30':
+        expected_partitions = {'spsdk.'}
+    elif report['source_sha256'] == BASE_HASH:
         expected_partitions = {'spsdk.', 'version_info'}
     elif report['source_sha256'] == 'a4598bba7975f3fe5040a6bd5470c00e84aff5697249adc30dfd6264a82cb7e1':
-        expected_partitions = {'rootfs.', 'spsdk.', 'spapp.', 'GD32_APP', 'version_info'}
+        expected_partitions = {'rootfs.', 'spsdk.', 'spapp.', 'GD32_APP'}
+    elif report['source_sha256'] == 'd2422ba17b6840bcf58560c7c477f26f3d41c9512c61b7ff0a5c557806f80e35':
+        expected_partitions = {'spsdk.', 'spapp.'}
     else:
-        raise AssertionError('Unexpected WS.2.46 source image')
+        raise AssertionError('Unexpected WS.2.56 source image')
     assert report['network_startup'] == {
         'nwserver_started_by_sdk_boot': False, 'loopback_configured_in_sdk_step0': True,
         'launcher_waits_for_nwserver': False,
     }
     assert set(report['changed_partitions']) == expected_partitions
     version = raw_image[0x40:0x80].rstrip(b'\0')
-    assert version == VERSION
+    assert raw_image[0x40:0x80] == b'SW.1.01.15'.ljust(64, b'\0')
+    assert report['instrument_software_version'] == version.decode()
     firmware = Firmware(raw_image)
     assert firmware.verify(deep=True)['ok']
     unsupported = bytearray(raw_image)
@@ -1039,19 +1163,20 @@ def main():
     assert b'CustomerPcode="AE5I"' in firmware.payload('version_info')
     app = SquashFS(io.BytesIO(firmware.payload('spapp.')))
     sdk = SquashFS(io.BytesIO(firmware.payload('spsdk.')))
-    assert b'VERSION ' + version in sdk.get('sdkinfo.rc').open().read()
+    assert b'export SP_CONFIG_MODEL_CUSTOMER_VERSION SW.1.01.15\n' in sdk.get('sdkinfo.rc').open().read()
     init = SquashFS(io.BytesIO(firmware.payload('rootfs.'))).get('init.rc').open().read()
     assert init.count(b'setenv LD_PRELOAD /usr/local/lib/libae5settings.so') == 1
     verify_network_startup(init)
     settings = sdk.get('lib/libae5settings.so').open().read()
     assert settings[:7] == b'\x7fELF\x01\x01\x01' and struct.unpack_from('<HH', settings, 16) == (3, 40)
-    assert '魔改版本：'.encode() + version in settings
+    assert '魔改版本：'.encode() + VERSION in settings
     menu_source = Path(__file__).with_name('settings-menu.cpp').read_text('utf-8')
-    assert 'const int next = current < 0 ? 0 : (current + 1) % 3;' in menu_source
+    assert 'const int next = current < 0 ? 0 : (current + (up ? 4 : 1)) % 5;' in menu_source
     vehicle_page = menu_source.split('void open_vehicle(QWidget *menu)', 1)[1].split('void refresh_moto(QWidget *moto)', 1)[0]
     assert 'menu_entry(QString::fromUtf8("速度卡"), QString::fromLatin1(vehicle_route))' in vehicle_page
     assert 'menu_entry(QString::fromUtf8("透明度"), QString::fromLatin1(vehicle_route))' in vehicle_page
-    assert 'menu_entry(QString::fromUtf8("实时功率"), QString::fromLatin1(vehicle_route))' in vehicle_page
+    assert 'menu_entry(QString::fromUtf8("实时功率数字"), QString::fromLatin1(vehicle_route))' in vehicle_page
+    assert 'menu_entry(QString::fromUtf8("功率单位"), QString::fromLatin1(vehicle_route))' in vehicle_page
     assert '电池参数' not in vehicle_page and '精准续航' not in vehicle_page
     assert 'void open_battery_page(QWidget *host)' in menu_source
     assert 'new QWidget(host->parentWidget())' in menu_source
@@ -1073,20 +1198,24 @@ def main():
     assert 'QString::fromUtf8("默认")' in menu_source
     assert 'QString::fromUtf8("开启")' in menu_source and 'QString::fromUtf8("关闭")' in menu_source
     assert 'ae5PowerBadge' in menu_source
-    assert 'QString::fromUtf8("实时功率")' in menu_source
+    assert 'QString::fromUtf8("实时功率数字")' in menu_source
     assert 'class CarValueDelegate final : public QAbstractItemDelegate' in menu_source
     assert 'install_car_delegate(vehicle);' in menu_source
     assert 'title(vehicle, 0, QString::fromUtf8("速度卡"), true);' in menu_source
     assert 'title(vehicle, 1, QString::fromUtf8("透明度"), true);' in menu_source
-    assert 'title(vehicle, 2, QString::fromUtf8("实时功率"), true);' in menu_source
+    assert 'title(vehicle, 2, QString::fromUtf8("实时功率数字"), true);' in menu_source
     assert 'view->setProperty("ae5CarValue0", count);' in menu_source
     assert 'view->setProperty("ae5CarValue1", percent);' in menu_source
     assert 'view->setProperty("ae5CarValue2", power);' in menu_source
-    assert 'QStringLiteral("kW")' not in menu_source
+    assert 'ae5CarValue3' in menu_source
+    assert 'ae5CarValue4' in menu_source
+    assert 'title(vehicle, 4, QString::fromUtf8("功率位置"), true);' in menu_source
+    assert 'QStringLiteral("kW")' in menu_source
     assert '.zeehomb-power-display' in menu_source
     assert 'update_power_badge' in menu_source
     assert 'range > 999' in menu_source
-    assert 'ae5VehicleScooter' in menu_source and 'LongMotoPic/che.png' in menu_source
+    assert 'ae5CardRear' in menu_source and 'ae5CardFront' in menu_source
+    assert 'power_position_midline_offset = 94' in menu_source
     assert 'ae5MotoBadge' in menu_source
     assert '.ae5delegate' not in menu_source
     assert '_ZN9IpcModule16ipc_set_setItem6E16_tStrInfo_SetIt6' in menu_source
@@ -1106,6 +1235,7 @@ def main():
     gd32 = firmware.payload('GD32_APP')
     mcucom = app.get('lib/module/default/libmcucommodule.so').open().read()
     activity = app.get('lib/activity/default/libdashclustoractivity.so').open().read()
+    energy_limits(activity)
     for limited, raw, valid, actual, expected in [(230, 230, True, True, 23), (250, 412, True, False, 25),
             (250, 412, True, True, 41), (250, 65535, True, True, 25), (250, 400, False, True, 25)]:
         packet = wheel_packet(gd32, limited, raw, valid)
@@ -1117,8 +1247,10 @@ def main():
     card_paint(activity)
     default_gestures(activity)
     custom_key(activity)
+    mirror_keys(app.get('lib/activity/libcfeasyconnect.so').open().read(),
+                app.get('lib/module/libeasyconnectmodule.so').open().read())
     print('GEMINI, speed tiers, MCU/GD32 battery priority and restore, Wi-Fi, cards, '
-          'default gestures and repeated custom-key toggles: PASS')
+          'default gestures, energy limits, custom-key toggles and projection keys: PASS')
 
 
 if __name__ == '__main__':

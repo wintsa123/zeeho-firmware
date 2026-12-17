@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the AE5I WS.2.46 firmware from the exact supported OEM image."""
+"""Build the AE5I WS.2.54 firmware from the exact supported OEM image."""
 import argparse
 import hashlib
 import io
@@ -13,7 +13,7 @@ import tempfile
 
 BASE_HASH = 'a4598bba7975f3fe5040a6bd5470c00e84aff5697249adc30dfd6264a82cb7e1'
 OLD = b'SW.1.01.15'
-VERSION = b'WS.2.46'
+VERSION = b'WS.2.56'
 HERE = Path(__file__).resolve().parent
 
 
@@ -25,6 +25,17 @@ def patch(data, offset, expected, replacement):
     if len(expected) != len(replacement) or data[offset:offset + len(expected)] != expected:
         raise ValueError(f'Unexpected bytes at {offset:#x}')
     data[offset:offset + len(replacement)] = replacement
+
+
+def remove_energy_limits(path):
+    data = bytearray(path.read_bytes())
+    # Remove the conditional saturation moves in the shared average/day/trip slots.
+    for address, expected in ((0xf318c, 'c8bfb0ee600b'), (0xf338c, 'c8bfb0ee600b'),
+                              (0xf3596, 'c8bfb0ee608b'), (0xf378e, 'c8bfb0ee608b')):
+        patch(data, address, bytes.fromhex(expected), b'\x00\xbf' * 3)
+    # Always use the existing sign/validity path when opening the energy details.
+    patch(data, 0x1208c8, bytes.fromhex('05db'), bytes.fromhex('05e0'))
+    path.write_bytes(data)
 
 
 def thumb_branch(source, target, link=False):
@@ -186,7 +197,8 @@ class Builder:
             f'-rpath-link={qtlib}:{sdklib}:{syslib}', '-o', output, obj,
             qtlib / 'libQt5Widgets.so.5', qtlib / 'libQt5Gui.so.5', qtlib / 'libQt5Core.so.5',
             syslib / 'libdl.so.2', syslib / 'libpthread.so.0', syslib / 'libstdc++.so.6',
-            syslib / 'libm.so.6', syslib / 'libgcc_s.so.1', syslib / 'libc.so.6')
+            syslib / 'libm.so.6', syslib / 'libgcc_s.so.1', syslib / 'libc.so.6',
+            syslib / 'ld-linux-armhf.so.3')
         output.chmod(0o755)
 
     def entries(self, linked):
@@ -305,7 +317,7 @@ class Builder:
 def squash_settings(source):
     image = source.read_bytes()
     stamp, block_size = struct.unpack_from('<II', image, 8)
-    if image[:4] != b'hsqs' or block_size != 32768 or struct.unpack_from('<H', image, 20)[0] != 3:
+    if image[:4] != b'hsqs' or block_size not in (32768, 65536) or struct.unpack_from('<H', image, 20)[0] != 3:
         raise ValueError('Unexpected original SquashFS format')
     return str(stamp)
 
@@ -356,7 +368,6 @@ def main():
                 contents = rc.read_bytes()
                 if contents.count(OLD) != 1 or b'PROJECT_CODE AE5I' not in contents:
                     raise ValueError('Unexpected runtime version file')
-                rc.write_bytes(contents.replace(OLD, VERSION))
                 builder.elf(tree / 'bin/cfmoto_P2p_server', ['p2p.S', 'p2p.c', 'audio.c'], {
                     'original_recv_continue': 0x12089, 'finish_display_request': 0x13397,
                 }, [(0x12082, '034607f54012', 'display_request_hook')], extend_file_gap=True,
@@ -369,27 +380,26 @@ def main():
                     'original_compare': 0x89b28,
                 }, [(0x36cee, 'b14b7b44', 'store_wheel_sample'), (0x315a4, '70b501f10c04', 'read_vehicle_info')], writable=True)
                 builder.elf(tree / 'lib/activity/default/libdashclustoractivity.so', ['activity.S', 'speed-display-50.S', 'cards.S', 'cards.c', 'key-activity.c'], {
-                    'mcu_instance_plt': 0x94285, 'mcu_info_plt': 0x97bc1,
+                    'mcu_instance_plt': 0x94284, 'mcu_info_plt': 0x97bc0,
                     'use_display_units': 0xe7773, 'use_stock_conversion': 0xe775b,
                     'original_blink': 0xe7091, 'activity_base': 0, 'original_widget_event_continue': 0x16c999,
                     'tier3_divide': 0xe77c9, 'tier3_high': 0xe781d, 'tier3_zero': 0xe7851,
                 }, [(0x16c98c, '0b8970b5082b86b006460c46', 'custom_key_event')], display_jump=True, card_state_size=348,
                     speed_tier=True)
+                remove_energy_limits(tree / 'lib/activity/default/libdashclustoractivity.so')
             image = temp / (part + 'patched')
             run(args.squashfs_bin / 'mksquashfs', tree, image, '-comp', 'lzo', '-Xalgorithm', 'lzo1x_999',
-                '-Xcompression-level', '9', '-b', '32768', '-no-exports', '-all-root', '-no-xattrs', '-noappend',
+                '-Xcompression-level', '9', '-b', '65536' if part == 'spsdk.' else '32768',
+                '-no-exports', '-all-root', '-no-xattrs', '-noappend',
                 '-always-use-fragments', '-nopad',
                 '-mkfs-time', squash_settings(source), '-processors', '4', '-no-progress', '-exit-on-error')
             replacements[part] = image
         gd32 = temp / 'gd32'
         gd32.write_bytes(builder.gd32(base.payload('GD32_APP')))
         replacements['GD32_APP'] = gd32
-        metadata = temp / 'version_info'
         old_metadata = base.payload('version_info').rstrip(b'\0')
         if old_metadata.count(OLD) != 1 or b'CustomerPcode="AE5I"' not in old_metadata:
             raise ValueError('Unexpected version_info')
-        metadata.write_bytes(old_metadata.replace(OLD, VERSION))
-        replacements['version_info'] = metadata
         rootfs = temp / 'rootfs.patched'
         run(args.squashfs_bin / 'mksquashfs', rootfs_tree, rootfs, '-comp', 'lzo',
             '-Xalgorithm', 'lzo1x_999', '-Xcompression-level', '9', '-b', '32768', '-no-exports',
@@ -406,7 +416,7 @@ def main():
         checked = Firmware(output)
         expected_members = {
             'rootfs.': {'/init.rc'},
-            'spsdk.': {'/sdkinfo.rc', '/bin/cfmoto_P2p_server', '/lib/libae5settings.so'},
+            'spsdk.': {'/bin/cfmoto_P2p_server', '/lib/libae5settings.so'},
             'spapp.': {'/lib/module/default/libmcucommodule.so', '/lib/activity/default/libdashclustoractivity.so'},
         }
         for part, expected in expected_members.items():
@@ -422,13 +432,15 @@ def main():
         changed = {name for name in checked.by_name if checked.payload(name) != base.payload(name)}
         if changed != set(replacements) or not checked.verify(deep=True)['ok']:
             raise ValueError(f'Unexpected repack result: {changed}')
-        patch(output, 0x40, OLD.ljust(64, b'\0'), VERSION.ljust(64, b'\0'))
+        if output[0x40:0x80].rstrip(b'\0') != OLD:
+            raise ValueError('Unexpected OEM software version in package header')
         atomic_bytes(args.output, output)
         sha = digest(output, 'sha256')
         if digest(args.output.read_bytes(), 'sha256') != sha:
             raise ValueError('Output hash mismatch on readback')
         write_json(str(args.output) + '.report.json', {
             'model': 'AE5I', 'version': VERSION.decode(), 'sha256': sha,
+            'instrument_software_version': OLD.decode(),
             'source_sha256': BASE_HASH, 'changed_partitions': sorted(changed),
             'network_startup': {'nwserver_started_by_sdk_boot': False,
                                 'loopback_configured_in_sdk_step0': True,
