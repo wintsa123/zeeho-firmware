@@ -36,6 +36,20 @@ def patch_projection(tree, builder):
     ui.write_bytes(data)
     dash = tree / DASH
     data = bytearray(dash.read_bytes())
+    hooks = [(offset, data[offset:offset + length].hex(), entry) for offset, length, entry in (
+        (0x16c98c, 12, 'custom_key_event'), (0xe77be, 10, 'speed_cap_50'))]
+    timer_hook = data[0x2114eb8:0x2114ebc]
+    # Rebuild the existing helper in place so its key guard is included in the BIN.
+    builder.elf(dash, ['activity.S', 'speed-display-50.S', 'cards.S', 'cards.c', 'key-activity.c'], {
+        'mcu_instance_plt': 0x94284, 'mcu_info_plt': 0x97bc0,
+        'use_display_units': 0xe7773, 'use_stock_conversion': 0xe775b,
+        'original_blink': 0xe7091, 'activity_base': 0, 'original_widget_event_continue': 0x16c999,
+        'tier3_divide': 0xe77c9, 'tier3_high': 0xe781d, 'tier3_zero': 0xe7851,
+        'card_state': 0x212759c,
+    }, hooks, replace_payload_at=0x2105b1c)
+    entries = builder.entries(builder.scratch / 'payload.elf')
+    data = bytearray(dash.read_bytes())
+    patch(data, 0x2114eb8, timer_hook, struct.pack('<I', entries['speed_card_timer_hook'] | 1))
     # Only the six verified DashTheme04 bar calls, preserving existing WS patches.
     for offset, before, after in (
         (0x15bdc0, '3cf7caed', '3ef7a6e9'),
@@ -124,6 +138,7 @@ def main():
             'partition_permissions_match_source': report['permissions_match_source'],
             'mirror_display_modes': ['original', 'fullscreen'], 'mirror_default': 'original',
             'mirror_bitrate_bps': 0x600000,
+            'mirror_suppresses_local_custom_keys': True,
             'verification': verification, 'vehicle_tested': False,
         })
         print(f'{args.output} SHA-256 {sha}')

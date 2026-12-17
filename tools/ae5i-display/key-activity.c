@@ -3,7 +3,7 @@
 #include "key-gesture.h"
 
 enum { QT_TIMER = 1, QT_KEY_PRESS = 6, QT_KEY_RELEASE = 7, QT_FOCUS_OUT = 9,
-    QT_HIDE = 18, QT_WINDOW_DEACTIVATE = 25, QT_CUSTOM_LEFT = 0x1100236 };
+    QT_HIDE = 18, QT_WINDOW_DEACTIVATE = 25, QT_CUSTOM_LEFT = 0x1100236, QT_CUSTOM_RIGHT = 0x1100238 };
 enum { QT_METAOBJECT_RELOC = 0x2117188, QT_START_TIMER_DELTA = 0x305a,
     QT_KILL_TIMER_DELTA = 0x3164, OEM_ACTION = 0xfa269, MCU_INSTANCE_PLT = 0x94284,
     SOUND_PLAY_PLT = 0x95f4c, KEY_TONE = 0x12, WIDGET_MODULE = 0x54 };
@@ -58,8 +58,9 @@ static int can_remap(const unsigned *widget) {
 int custom_key_event(void *widget, const unsigned char *event) {
     struct KeyActivity *state = get_key_activity();
     unsigned type = *(const unsigned short *)(event + 8);
-    int key = (type == QT_KEY_PRESS || type == QT_KEY_RELEASE)
-        && *(const unsigned *)(event + 24) == QT_CUSTOM_LEFT;
+    unsigned button = (type == QT_KEY_PRESS || type == QT_KEY_RELEASE)
+        ? *(const unsigned *)(event + 24) : 0;
+    int key = button == QT_CUSTOM_LEFT;
     int timer = type == QT_TIMER && state->widget == widget && state->timer
         && *(const int *)(event + 12) == state->timer;
     int cancel = state->widget == widget && (type == QT_FOCUS_OUT || type == QT_HIDE || type == QT_WINDOW_DEACTIVATE);
@@ -67,6 +68,13 @@ int custom_key_event(void *widget, const unsigned char *event) {
         cancel_timer(state);
         state->gesture.phase = KEY_IDLE;
         state->widget = 0;
+    }
+    // BaseWidget page 3 is projection, including the OEM key-owner path.
+    if ((key || button == QT_CUSTOM_RIGHT || timer)
+        && *(const unsigned *)((const unsigned char *)widget + 0x198) == 3) {
+        cancel_timer(state);
+        state->gesture.phase = KEY_IDLE;
+        return 1;
     }
     if (!key && !timer) return original_widget_event(widget, event);
 

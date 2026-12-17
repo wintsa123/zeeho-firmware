@@ -22,7 +22,7 @@ TAG = 0x5a485350
 ACTIVITY = 0x10000000
 MCU = 0x20000000
 FLAG = b'/media/flash/userdata/.zeehomb-raw-speed\0'
-VERSION = b'WS.2.56'
+VERSION = b'WS.2.57'
 BASE_HASH = '6b57a8bc24e6bf05854d1b1bef457c6df8aa3b4f44fce00060edfb8351555909'
 AUDIO_TEMP = b'/media/flash/userdata/.zeehomb-audio.tmp\0'
 AUDIO_ZIP = b'/media/flash/userdata/cfmoto_audio.zip\0'
@@ -753,13 +753,13 @@ def custom_key(activity):
     cpu.hook_add(UC_HOOK_CODE, imported)
     stop_at(cpu, {sentinel, ACTIVITY + 0x16c998})
 
-    def emit(time, event_type, repeat=False, consumed=True):
+    def emit(time, event_type, repeat=False, consumed=True, button=0x1100236):
         nonlocal now
         now = time
         cpu.mem_write(event, bytes(44))
         word(cpu, event + 8, event_type)
         word(cpu, event + 12, timer_id)
-        word(cpu, event + 24, 0x1100236)
+        word(cpu, event + 24, button)
         if repeat: cpu.mem_write(event + 42, b'\x01')
         cpu.reg_write(UC_ARM_REG_SP, STACK + 0x100000)
         cpu.reg_write(UC_ARM_REG_R0, widget)
@@ -834,6 +834,42 @@ def custom_key(activity):
     emit(5700, 6)
     emit(5740, 7)
     assert action[-1] == (5740, 3) and len(tone) == 10
+
+    before = (list(action), list(tone), raw_speed)
+    for owner in (b'G', b'O'):
+        for code in range(7):
+            setting = b'1' + str(code).encode() * 3 + b'03500800' + owner
+            word(cpu, widget + 0x198, 3)
+            for time, kind in ((6000, 6), (6040, 7), (6100, 6), (6140, 7),
+                               (7000, 6), (8000, 6), (8050, 7)):
+                emit(time, kind)
+                assert due is None
+            assert (action, tone, raw_speed) == before
+        emit(8100, 6, button=0x1100238)
+        emit(8140, 7, button=0x1100238)
+        emit(8200, 6, consumed=False, button=0x110022e)
+        assert due is None and (action, tone, raw_speed) == before
+
+    setting = b'114603500800G'
+    for release_first in (False, True):
+        word(cpu, widget + 0x198, 1)
+        emit(9000, 6)
+        if release_first:
+            emit(9040, 7)
+        assert due is not None
+        word(cpu, widget + 0x198, 3)
+        emit(10000, 1)
+        assert due is None and (action, tone, raw_speed) == before
+        word(cpu, widget + 0x198, 1)
+        emit(10040, 7)
+        assert due is None and (action, tone, raw_speed) == before
+    emit(11000, 6)
+    emit(11040, 7)
+    emit(11390, 1)
+    assert action[-1] == (11390, 7) and len(tone) == len(before[1]) + 1
+    emit(12000, 6, consumed=False, button=0x1100238)
+    emit(12040, 7, consumed=False, button=0x1100238)
+    print('  projection suppresses local custom keys, default/gesture/OEM owners and pending timers: PASS')
 
 
 def tier3_stock(speed):
@@ -1032,6 +1068,10 @@ def default_gestures(activity):
     assert action[-1] == (2100, 3) and len(action) == 2 and tone[-1] == (2100, 0x12) and due is None
     emit(2150, 7)
     assert len(action) == 2 and len(tone) == 4
+    word(cpu, widget + 0x198, 3)
+    for time, kind in ((2200, 6), (2240, 7), (2300, 6), (2340, 7), (2500, 6), (3500, 7)):
+        emit(time, kind)
+        assert due is None and not raw_speed and len(action) == 2 and len(tone) == 4
 
 
 def verify_network_startup(init):
@@ -1054,7 +1094,8 @@ def mirror_keys(ui, module):
                               (0x296ec, 0x1100236, 0x1030)):
         assert struct.unpack_from('<II', module, offset) == (key, code)
     for entry, resume, pressed in ((0x5a27c, 0x5a280, True), (0x6a1da, 0x6a1de, False)):
-        for blocked in ('none', 'flag', 'first', 'second', 'third', 'state', 'module'):
+        for key, blocked in ((key, blocked) for key in (0x1100226, 0x110022e, 0x1100236, 0x1100238)
+                             for blocked in ('none', 'flag', 'first', 'second', 'third', 'state', 'module')):
             cpu = arm()
             load_elf(cpu, ui, ACTIVITY)
             obj, event = STACK + 0x2000, STACK + 0x3000
@@ -1068,12 +1109,13 @@ def mirror_keys(ui, module):
             word(cpu, third + 0x20, 3 if blocked == 'state' else 4)
             word(cpu, target, vtable)
             word(cpu, vtable + 0x44, callback | 1)
-            word(cpu, event + 24, 0x1100226)
+            word(cpu, event + 24, key)
             cpu.reg_write(UC_ARM_REG_R0, obj)
             cpu.reg_write(UC_ARM_REG_R1, event)
             cpu.reg_write(UC_ARM_REG_R2, 0x1234)
             cpu.reg_write(UC_ARM_REG_R4, 0x5678)
-            cpu.reg_write(UC_ARM_REG_LR, 0x12345679)
+            sentinel = STACK + 0xa000
+            cpu.reg_write(UC_ARM_REG_LR, sentinel | 1)
             original_sp = cpu.reg_read(UC_ARM_REG_SP)
             calls = []
 
@@ -1086,15 +1128,17 @@ def mirror_keys(ui, module):
                     emu.reg_write(UC_ARM_REG_PC, emu.reg_read(UC_ARM_REG_LR))
 
             cpu.hook_add(UC_HOOK_CODE, forwarded)
-            stop_at(cpu, {ACTIVITY + resume})
+            consumed = key in (0x1100236, 0x1100238) and blocked in ('none', 'module')
+            destination = sentinel if consumed else ACTIVITY + resume
+            stop_at(cpu, {sentinel, ACTIVITY + resume})
             cpu.emu_start((ACTIVITY + entry) | 1, 0, count=100)
-            assert cpu.reg_read(UC_ARM_REG_PC) == ACTIVITY + resume, (hex(entry), blocked, hex(cpu.reg_read(UC_ARM_REG_PC)), calls)
+            assert cpu.reg_read(UC_ARM_REG_PC) == destination, (hex(entry), hex(key), blocked, hex(cpu.reg_read(UC_ARM_REG_PC)), calls)
             assert cpu.reg_read(UC_ARM_REG_CPSR) & 0x20
-            assert calls == ([(target, 0x1100226, int(pressed))] if blocked == 'none' else [])
+            assert calls == ([(target, key, int(pressed))] if blocked == 'none' else [])
             assert cpu.reg_read(UC_ARM_REG_R0) == obj and cpu.reg_read(UC_ARM_REG_R1) == event
             assert cpu.reg_read(UC_ARM_REG_R2) == 0x1234 and cpu.reg_read(UC_ARM_REG_R4) == 0x5678
-            assert cpu.reg_read(UC_ARM_REG_LR) == 0x12345679
-            assert cpu.reg_read(UC_ARM_REG_SP) == original_sp - (0 if pressed else 36)
+            assert cpu.reg_read(UC_ARM_REG_LR) == sentinel | 1
+            assert cpu.reg_read(UC_ARM_REG_SP) == original_sp - (0 if pressed or consumed else 36)
     assert ui[0x3cb86:0x3cb88] == bytes.fromhex('0bd1')
     assert ui[0x3cb90:0x3cb92] == bytes.fromhex('30b9')
     for state, flag in ((0, 0), (1, 0), (3, 0), (3, 1)):
@@ -1136,6 +1180,7 @@ def main():
     assert report['version'] == VERSION.decode()
     assert report['sha256'] == hashlib.sha256(raw_image).hexdigest()
     assert report['mirror_bitrate_bps'] == 0x600000
+    assert report['mirror_suppresses_local_custom_keys'] is True
     if report['source_sha256'] == '3dfcbf8c07852efaea1d1d77d7dff1aaf591ff33e2e58fcaa56a0406314fed30':
         expected_partitions = {'spsdk.'}
     elif report['source_sha256'] == BASE_HASH:
@@ -1145,7 +1190,7 @@ def main():
     elif report['source_sha256'] == 'd2422ba17b6840bcf58560c7c477f26f3d41c9512c61b7ff0a5c557806f80e35':
         expected_partitions = {'spsdk.', 'spapp.'}
     else:
-        raise AssertionError('Unexpected WS.2.56 source image')
+        raise AssertionError('Unexpected WS.2.57 source image')
     assert report['network_startup'] == {
         'nwserver_started_by_sdk_boot': False, 'loopback_configured_in_sdk_step0': True,
         'launcher_waits_for_nwserver': False,
