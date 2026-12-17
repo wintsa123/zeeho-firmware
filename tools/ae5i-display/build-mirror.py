@@ -83,7 +83,7 @@ def main():
     menu = projection['check_arm'](args.menu, 3)
     if '魔改版本：'.encode() + VERSION not in menu:
         raise ValueError('Settings version mismatch')
-    expected = {'spsdk.': {'/bin/cfmoto_P2p_server', '/lib/libae5settings.so'},
+    expected = {'spsdk.': {'/bin/cfmoto_P2p_server', '/lib/libae5settings.so', '/lib/libECSDK.so'},
                 'spapp.': {'/' + MODULE, '/' + UI, '/' + DASH}}
     with tempfile.TemporaryDirectory(prefix='ae5-mirror-') as directory:
         scratch = Path(directory)
@@ -98,6 +98,8 @@ def main():
             run(tools / 'unsquashfs', '-processors', '2', '-no-progress', '-no-xattrs', '-d', tree, source, umask=0)
             if part == 'spsdk.':
                 (tree / 'lib/libae5settings.so').write_bytes(menu)
+                builder.elf(tree / 'lib/libECSDK.so', ['mirror-config.S'], {},
+                            [(0xea5be, 'c4e90321', 'mirror_capture_rate', True)], extend_file_gap=True)
                 if b'export SP_CONFIG_MODEL_CUSTOMER_VERSION ' + SOFTWARE_VERSION + b'\n' not in (tree / 'sdkinfo.rc').read_bytes():
                     raise ValueError('Unexpected instrument software version')
                 server = tree / 'bin/cfmoto_P2p_server'
@@ -138,6 +140,7 @@ def main():
             'partition_permissions_match_source': report['permissions_match_source'],
             'mirror_display_modes': ['original', 'fullscreen'], 'mirror_default': 'original',
             'mirror_bitrate_bps': 0x600000,
+            'mirror_fps': 60,
             'mirror_suppresses_local_custom_keys': True,
             'verification': verification, 'vehicle_tested': False,
         })

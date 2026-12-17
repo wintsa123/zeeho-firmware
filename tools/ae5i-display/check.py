@@ -22,7 +22,7 @@ TAG = 0x5a485350
 ACTIVITY = 0x10000000
 MCU = 0x20000000
 FLAG = b'/media/flash/userdata/.zeehomb-raw-speed\0'
-VERSION = b'WS.2.57'
+VERSION = b'WS.2.58'
 BASE_HASH = '6b57a8bc24e6bf05854d1b1bef457c6df8aa3b4f44fce00060edfb8351555909'
 AUDIO_TEMP = b'/media/flash/userdata/.zeehomb-audio.tmp\0'
 AUDIO_ZIP = b'/media/flash/userdata/cfmoto_audio.zip\0'
@@ -1167,6 +1167,26 @@ def mirror_keys(ui, module):
     assert cpu.reg_read(UC_ARM_REG_PC) == ACTIVITY + 0x41078
 
 
+def mirror_capture_rate(sdk):
+    for encoder in (1, 2, 4):
+        cpu = arm()
+        load_elf(cpu, sdk, ACTIVITY)
+        packet = STACK + 0x2000
+        cpu.reg_write(UC_ARM_REG_R0, 16)
+        cpu.reg_write(UC_ARM_REG_R1, encoder)
+        cpu.reg_write(UC_ARM_REG_R2, 0)
+        cpu.reg_write(UC_ARM_REG_R4, packet)
+        sp = cpu.reg_read(UC_ARM_REG_SP)
+        stop_at(cpu, {ACTIVITY + 0xea5c2})
+        cpu.emu_start(ACTIVITY + 0xea5bf, 0, count=20)
+        assert cpu.reg_read(UC_ARM_REG_PC) == ACTIVITY + 0xea5c2
+        assert word(cpu, packet + 12) == (60 if encoder == 2 else 0)
+        assert word(cpu, packet + 16) == encoder
+        assert cpu.reg_read(UC_ARM_REG_R0) == 16 and cpu.reg_read(UC_ARM_REG_R2) == 0
+        assert cpu.reg_read(UC_ARM_REG_SP) == sp
+    print('  real SDK H.264 capture configuration requests 60 FPS: PASS')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('image', type=Path)
@@ -1180,6 +1200,7 @@ def main():
     assert report['version'] == VERSION.decode()
     assert report['sha256'] == hashlib.sha256(raw_image).hexdigest()
     assert report['mirror_bitrate_bps'] == 0x600000
+    assert report['mirror_fps'] == 60
     assert report['mirror_suppresses_local_custom_keys'] is True
     if report['source_sha256'] == '3dfcbf8c07852efaea1d1d77d7dff1aaf591ff33e2e58fcaa56a0406314fed30':
         expected_partitions = {'spsdk.'}
@@ -1190,7 +1211,7 @@ def main():
     elif report['source_sha256'] == 'd2422ba17b6840bcf58560c7c477f26f3d41c9512c61b7ff0a5c557806f80e35':
         expected_partitions = {'spsdk.', 'spapp.'}
     else:
-        raise AssertionError('Unexpected WS.2.57 source image')
+        raise AssertionError('Unexpected WS.2.58 source image')
     assert report['network_startup'] == {
         'nwserver_started_by_sdk_boot': False, 'loopback_configured_in_sdk_step0': True,
         'launcher_waits_for_nwserver': False,
@@ -1294,6 +1315,7 @@ def main():
     custom_key(activity)
     mirror_keys(app.get('lib/activity/libcfeasyconnect.so').open().read(),
                 app.get('lib/module/libeasyconnectmodule.so').open().read())
+    mirror_capture_rate(sdk.get('lib/libECSDK.so').open().read())
     print('GEMINI, speed tiers, MCU/GD32 battery priority and restore, Wi-Fi, cards, '
           'default gestures, energy limits, custom-key toggles and projection keys: PASS')
 
