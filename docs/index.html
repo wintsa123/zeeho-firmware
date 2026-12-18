@@ -4,10 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101419">
-  <title>AE3 / AE5 仪表固件</title>
-  <script>
-    document.documentElement.dataset.model = new URLSearchParams(location.search).get('model')?.toLowerCase() === 'ae3' ? 'ae3' : 'ae5';
-  </script>
+  <title>AE5 仪表固件</title>
   <style>
     :root { color-scheme: dark; font-family: Inter, "Noto Sans SC", system-ui, sans-serif; background: #101419; color: #eef3f6; }
     * { box-sizing: border-box; }
@@ -15,72 +12,76 @@
     main { width: min(100%, 760px); margin: 0 auto; }
     h1 { margin: 0; font-size: clamp(24px, 6vw, 34px); letter-spacing: -.03em; }
     .intro { margin: 8px 0 24px; color: #a9b5bd; font-size: 14px; line-height: 1.6; }
-    nav { display: flex; gap: 10px; margin-bottom: 18px; }
-    nav a { padding: 10px 16px; border: 1px solid #35414a; border-radius: 10px; color: #c1cbd1; text-decoration: none; }
-    nav a[aria-current="page"] { border-color: #6ce0bd; background: #18352f; color: #8ff2d4; }
-    section { display: none; }
-    html[data-model="ae3"] #ae3, html[data-model="ae5"] #ae5 { display: block; }
-    html[data-model="ae3"] .ae5-notice { display: none; }
-    .card { padding: 18px; border: 1px solid #303b44; border-radius: 16px; background: #171e24; }
-    .card h2 { margin: 0 0 14px; font-size: 18px; }
-    .package { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 14px; align-items: center; padding: 14px 0; border-top: 1px solid #2a343c; }
-    .version { font-size: 16px; font-weight: 650; }
-    .filename, .size { color: #9eabb4; font-size: 12px; overflow-wrap: anywhere; }
-    .size { grid-column: 1; }
-    .download { grid-column: 2; grid-row: 1 / span 3; padding: 10px 14px; border-radius: 9px; background: #6ce0bd; color: #10211d; font-size: 14px; font-weight: 700; text-decoration: none; white-space: nowrap; }
-    .notice { margin-top: 18px; color: #a9b5bd; font-size: 12px; line-height: 1.7; }
-    .fallback { grid-column: 2; color: #8ff2d4; font-size: 12px; text-align: center; }
-    .checksum { color: #9eabb4; font-size: 12px; overflow-wrap: anywhere; line-height: 1.6; }
-    .release { display: inline-block; margin-top: 12px; color: #8ff2d4; }
-    @media (max-width: 420px) { .card { padding: 14px; } .package { gap: 7px 10px; } .download { padding: 9px 11px; } }
+    .package { margin-top: 18px; padding: 18px; border: 1px solid #303b44; border-radius: 16px; background: #171e24; }
+    h2 { margin: 0 0 8px; font-size: 20px; }
+    .filename, .size { margin: 6px 0; color: #9eabb4; font-size: 12px; overflow-wrap: anywhere; }
+    .status { margin: 12px 0; color: #eef3f6; font-size: 14px; }
+    .changes { padding-left: 22px; color: #c1cbd1; font-size: 14px; line-height: 1.8; }
+    .changes li { margin: 10px 0; }
+    .changes p { margin: 4px 0; }
+    .notice { color: #a9b5bd; font-size: 13px; line-height: 1.8; }
+    .downloads { display: flex; align-items: center; flex-wrap: wrap; gap: 14px; margin-top: 18px; }
+    .download { padding: 10px 14px; border-radius: 9px; background: #6ce0bd; color: #10211d; font-size: 14px; font-weight: 700; text-decoration: none; }
+    .fallback, .release { color: #8ff2d4; font-size: 13px; }
+    .checksum { margin: 16px 0 0; color: #9eabb4; font-size: 12px; overflow-wrap: anywhere; line-height: 1.6; }
+    @media (max-width: 420px) { .package { padding: 16px; } }
   </style>
 </head>
 <body>
   <main>
-    <h1>仪表固件</h1>
-    <p class="intro">选择车型后下载对应固件，支持 Cloudflare 和 GitHub 下载。</p>
-    <nav aria-label="选择车型">
-      <a href="?model=ae3" data-model-link="ae3">AE3 系列</a>
-      <a href="?model=ae5" data-model-link="ae5">AE5 系列</a>
-    </nav>
-    <section id="ae3" aria-labelledby="ae3-title">
-      <div class="card">
-        <h2 id="ae3-title">AE3、AE3 Pro、AE3i</h2>
-        <article class="package">
-          <div class="version">SW.1.03.91</div>
-          <div class="filename">AE3_SW.1.03.91_DASH.zip</div>
-          <div class="size">101.8 MiB</div>
-          <a class="download" href="https://zeeho-firmware.pages.dev/download/AE3_SW.1.03.91_DASH.zip" target="_blank" rel="noopener">Cloudflare 下载</a>
-          <a class="fallback" href="https://github.com/wintsa123/zeeho-firmware/releases/download/instrument-firmware-baselines/AE3_SW.1.03.91_DASH.zip" target="_blank" rel="noopener">GitHub 下载</a>
-        </article>
+    <h1>AE5 仪表固件</h1>
+    <p class="intro">AE5、AE5i、AE5 Pro · 支持 Cloudflare 和 GitHub 下载。</p>
+    <article class="package" id="ws266" aria-labelledby="ws266-title">
+      <h2 id="ws266-title">WS.2.66</h2>
+      <p class="filename">GEMINI_PACK_WS.2.66.BIN</p>
+      <p class="size">122.2 MiB · 原厂软件基线 SW.1.01.15</p>
+      <p class="status">QEMU 虚拟机已测，实车未测。</p>
+      <ol class="changes">
+        <li>设置里面添加更多自定义选项。</li>
+        <li>按键映射，以及投屏全局优化，与几何面板联动。<br>CarPlay / CarLife 可以全屏。</li>
+        <li>详情页面加入压弯倾角（待实车测试）。</li>
+        <li>速度更新采集加快，从 360 ms 缩短到 150 ms。</li>
+        <li>自定义按键功能<p>单击切换信息组<br>长按打开座桶<br>双击解放交警追查模式</p></li>
+        <li>车机壁纸功能尝试修复重启恢复默认。<br>在「设置 → 车机」里面打开，尝试修复。</li>
+      </ol>
+      <div class="downloads">
+        <a class="download" href="https://zeeho-firmware.pages.dev/download/GEMINI_PACK_WS.2.66.BIN" target="_blank" rel="noopener">Cloudflare 下载</a>
+        <a class="fallback" href="https://github.com/wintsa123/zeeho-firmware/releases/download/ae5-ws-2.66/GEMINI_PACK_WS.2.66.BIN" target="_blank" rel="noopener">GitHub 下载</a>
+        <a class="release" href="https://github.com/wintsa123/zeeho-firmware/releases/tag/ae5-ws-2.66" target="_blank" rel="noopener">发布说明与校验报告</a>
       </div>
-    </section>
-    <section id="ae5" aria-labelledby="ae5-title">
-      <div class="card">
-        <h2 id="ae5-title">AE5、AE5i、AE5 Pro</h2>
-        <article class="package">
-          <div class="version">WS.2.66 · 150 ms 车速刷新</div>
-          <div class="filename">GEMINI_PACK_WS.2.66.BIN</div>
-          <div class="size">122.2 MiB · 离线台架已验证，实车未验证</div>
-          <a class="download" href="https://zeeho-firmware.pages.dev/download/GEMINI_PACK_WS.2.66.BIN" target="_blank" rel="noopener">Cloudflare 下载</a>
-          <a class="fallback" href="https://github.com/wintsa123/zeeho-firmware/releases/download/ae5-ws-2.66/GEMINI_PACK_WS.2.66.BIN" target="_blank" rel="noopener">GitHub 下载</a>
-        </article>
-        <article class="package">
-          <div class="version">原厂 SW.1.01.15</div>
-          <div class="filename">GEMINI_PACK_SW.1.01.15.BIN</div>
-          <div class="size">122.2 MiB · 原始基线包</div>
-          <a class="download" href="https://zeeho-firmware.pages.dev/download/GEMINI_PACK_SW.1.01.15.BIN" target="_blank" rel="noopener">Cloudflare 下载</a>
-          <a class="fallback" href="https://github.com/wintsa123/zeeho-firmware/releases/download/instrument-firmware-baselines/GEMINI_PACK_SW.1.01.15.BIN" target="_blank" rel="noopener">GitHub 下载</a>
-        </article>
+      <p class="checksum">SHA-256<br><code>c1325286236ed2c6f1788fd53e68a781fda5761957f917f1ffe246296ac601af</code></p>
+    </article>
+    <article class="package" id="ws237" aria-labelledby="ws237-title">
+      <h2 id="ws237-title">WS.2.37</h2>
+      <p class="filename">GEMINI_PACK_WS.2.37.BIN</p>
+      <p class="size">122.2 MiB · 原厂软件基线 SW.1.01.15</p>
+      <p class="status">QEMU 虚拟机已测，实车未测。</p>
+      <ul class="changes">
+        <li>保留原厂车机互联程序与配置。</li>
+        <li>支持 GD32 自定义电池容量、普通／精准续航。</li>
+        <li>支持 25／50 km/h 双档速度显示、速度卡单／双卡和透明度设置。</li>
+        <li>保留原厂 Wi-Fi 与 OTA Update 入口。</li>
+      </ul>
+      <p class="notice">已通过包结构、指令仿真及 QEMU 设置菜单、OTA、电池设置和续航回归。关机后电机继续转动的问题尚未确认解决。</p>
+      <div class="downloads">
+        <a class="download" href="https://zeeho-firmware.pages.dev/download/GEMINI_PACK_WS.2.37.BIN" target="_blank" rel="noopener">Cloudflare 下载</a>
+        <a class="fallback" href="https://github.com/wintsa123/zeeho-firmware/releases/download/ae5-ws-2.37/GEMINI_PACK_WS.2.37.BIN" target="_blank" rel="noopener">GitHub 下载</a>
+        <a class="release" href="https://github.com/wintsa123/zeeho-firmware/releases/tag/ae5-ws-2.37" target="_blank" rel="noopener">发布说明与校验报告</a>
       </div>
-    </section>
-    <p class="notice ae5-notice">WS.2.66 将基础车速定时刷新从 360 ms 缩短为 150 ms，沿用 SW.1.01.15 软件基线，包含骑行分析、单次骑行指标、本地最大压弯角度记录、离线壁纸、车辆与电池菜单及原版／全屏投屏。已通过固件回归、ARM 指令仿真、完整性校验及离线台架启动检查。实车刷新效果、骑行数据准确性和投屏稳定性待验证，关机后电机仍转的问题尚未实车确认修复。原厂包可恢复 SW.1.01.15 基线。</p>
-    <p class="checksum ae5-notice">WS.2.66 SHA-256<br><code>c1325286236ed2c6f1788fd53e68a781fda5761957f917f1ffe246296ac601af</code></p>
-    <a class="release" href="https://github.com/wintsa123/zeeho-firmware/releases/tag/ae5-ws-2.66" target="_blank" rel="noopener">查看 Release 说明与 SHA-256 校验信息</a>
+      <p class="checksum">SHA-256<br><code>bcd68c9fa344bf13498f9945a58bce36dd9f4a365be3a482d643dbc00d87fcbf</code></p>
+    </article>
+    <article class="package" id="stock" aria-labelledby="stock-title">
+      <h2 id="stock-title">原厂 SW.1.01.15</h2>
+      <p class="filename">GEMINI_PACK_SW.1.01.15.BIN</p>
+      <p class="size">122.2 MiB · 原始基线包</p>
+      <p class="notice">未修改的原厂基线包，可用于恢复 SW.1.01.15。</p>
+      <div class="downloads">
+        <a class="download" href="https://zeeho-firmware.pages.dev/download/GEMINI_PACK_SW.1.01.15.BIN" target="_blank" rel="noopener">Cloudflare 下载</a>
+        <a class="fallback" href="https://github.com/wintsa123/zeeho-firmware/releases/download/instrument-firmware-baselines/GEMINI_PACK_SW.1.01.15.BIN" target="_blank" rel="noopener">GitHub 下载</a>
+        <a class="release" href="https://github.com/wintsa123/zeeho-firmware/releases/tag/instrument-firmware-baselines" target="_blank" rel="noopener">发布说明与校验报告</a>
+      </div>
+      <p class="checksum">SHA-256<br><code>a4598bba7975f3fe5040a6bd5470c00e84aff5697249adc30dfd6264a82cb7e1</code></p>
+    </article>
   </main>
-  <script>
-    const model = document.documentElement.dataset.model;
-    document.querySelector(`[data-model-link="${model}"]`)?.setAttribute('aria-current', 'page');
-  </script>
 </body>
 </html>
