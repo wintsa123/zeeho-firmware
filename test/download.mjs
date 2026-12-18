@@ -1,0 +1,45 @@
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+
+const source = await readFile(new URL('../functions/download/[file].js', import.meta.url), 'utf8');
+const { onRequest } = await import(`data:text/javascript;base64,${Buffer.from(source).toString('base64')}`);
+const file = 'GEMINI_PACK_WS.2.66.BIN';
+const invoke = (name = file, options = {}) => onRequest({
+  request: new Request(`https://zeeho-firmware.pages.dev/download/${name}`, options),
+  params: { file: name },
+});
+let calls = 0;
+globalThis.fetch = async (url, options) => {
+  calls++;
+  assert.equal(url, `https://github.com/wintsa123/zeeho-firmware/releases/download/ae5-ws-2.66/${file}`);
+  assert.equal(options.redirect, 'follow');
+  assert.equal(options.headers.get('Authorization'), null);
+  if (options.method === 'HEAD') return new Response(null, { headers: { 'Content-Length': '128094208' } });
+  if (options.headers.has('Range')) {
+    assert.equal(options.headers.get('Range'), 'bytes=0-3');
+    assert.equal(options.headers.get('If-Range'), '"firmware"');
+    return new Response('GEMI', { status: 206, headers: { 'Content-Range': 'bytes 0-3/128094208' } });
+  }
+  return new Response('firmware');
+};
+assert.equal((await invoke('unknown.BIN')).status, 404);
+assert.equal((await invoke(file, { method: 'POST' })).status, 405);
+assert.equal(calls, 0);
+assert.equal(await (await invoke()).text(), 'firmware');
+const range = await invoke(file, { headers: { Range: 'bytes=0-3', 'If-Range': '"firmware"', Authorization: 'private' } });
+assert.equal(range.status, 206);
+assert.equal(range.headers.get('Content-Range'), 'bytes 0-3/128094208');
+assert.equal(await range.text(), 'GEMI');
+assert.equal((await invoke(file, { method: 'HEAD' })).headers.get('Content-Length'), '128094208');
+globalThis.fetch = async () => new Response(null, { status: 304 });
+assert.equal((await invoke()).status, 304);
+globalThis.fetch = async () => new Response('error', { status: 503 });
+assert.equal((await invoke()).status, 502);
+globalThis.fetch = async () => { throw new Error('connection failed'); };
+assert.equal((await invoke()).status, 502);
+const html = await readFile(new URL('../docs/index.html', import.meta.url), 'utf8');
+assert(!html.includes('zeeho-3d-models'));
+assert(html.includes('WS.2.66') && html.includes('150 ms'));
+assert.equal((html.match(/class="download"/g) || []).length, 3);
+assert.equal((html.match(/class="fallback"/g) || []).length, 3);
+console.log('Download allowlist, methods, streaming, range, errors and page links: PASS');

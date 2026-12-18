@@ -1,0 +1,33 @@
+const assets = new Map([
+  ['GEMINI_PACK_WS.2.66.BIN', 'ae5-ws-2.66'],
+  ['GEMINI_PACK_WS.2.66.BIN.report.json', 'ae5-ws-2.66'],
+  ['GEMINI_PACK_WS.2.66.BIN.sha256', 'ae5-ws-2.66'],
+  ['AE3_SW.1.03.91_DASH.zip', 'instrument-firmware-baselines'],
+  ['GEMINI_PACK_SW.1.01.15.BIN', 'instrument-firmware-baselines'],
+  ['GEMINI_PACK_SW.1.01.15.BIN.report.json', 'instrument-firmware-baselines'],
+  ['GEMINI_PACK_SW.1.01.15.BIN.sha256', 'instrument-firmware-baselines'],
+]);
+
+export async function onRequest({ request, params }) {
+  if (request.method !== 'GET' && request.method !== 'HEAD') {
+    return new Response('Method not allowed', { status: 405, headers: { Allow: 'GET, HEAD' } });
+  }
+  const tag = assets.get(params.file);
+  if (!tag) return new Response('File not found', { status: 404 });
+  const headers = new Headers();
+  for (const name of ['Range', 'If-Range', 'If-None-Match', 'If-Modified-Since']) {
+    if (request.headers.has(name)) headers.set(name, request.headers.get(name));
+  }
+  try {
+    const response = await fetch(
+      `https://github.com/wintsa123/zeeho-firmware/releases/download/${tag}/${params.file}`,
+      { method: request.method, headers, redirect: 'follow' },
+    );
+    if (response.status >= 500) {
+      return new Response('Download temporarily unavailable. Please use GitHub download.', { status: 502 });
+    }
+    return new Response(response.body, response);
+  } catch {
+    return new Response('Download temporarily unavailable. Please use GitHub download.', { status: 502 });
+  }
+}
