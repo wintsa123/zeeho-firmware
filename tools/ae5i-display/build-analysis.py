@@ -1,0 +1,114 @@
+#!/usr/bin/env python3
+"""Build WS.2.66 from WS.2.65 with a 150 ms base speed refresh timer."""
+import argparse
+from pathlib import Path
+import runpy
+import tempfile
+
+from build import HERE, OLD as SOFTWARE_VERSION, VERSION, run, speed_refresh, squash_settings
+from firmware import Firmware, atomic_bytes, digest, read_source, write_json
+
+BASELINE = 'd9889d04f9ba48b008dc74abf634e67d0571b89d7d7be02bfb51df6f54437502'
+OLD = b'WS.2.65'
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('source', type=Path)
+    parser.add_argument('output', type=Path)
+    parser.add_argument('--menu', required=True, type=Path)
+    parser.add_argument('--squashfs-bin', required=True, type=Path)
+    args = parser.parse_args()
+    if (args.output.suffix != '.BIN' or args.output.exists()
+            or Path(str(args.output) + '.report.json').exists()):
+        parser.error('Output must be a new .BIN with no existing report')
+    base = read_source(args.source)
+    if digest(base.data, 'sha256') != BASELINE or base.data[0x40:0x80] != SOFTWARE_VERSION.ljust(64, b'\0'):
+        parser.error('Source does not match the archived WS.2.65 firmware')
+    if not base.verify(deep=True)['ok']:
+        raise ValueError('WS.2.65 verification failed')
+    if b'CustomerVersion="' + SOFTWARE_VERSION + b'"' not in base.payload('version_info'):
+        raise ValueError('Unexpected package software version')
+    projection = runpy.run_path(str(HERE / 'build-projection.py'))
+    menu = projection['check_arm'](args.menu, 3)
+    if '魔改版本：'.encode() + VERSION not in menu:
+        raise ValueError('Settings library version mismatch')
+    expected_files = {
+        'spsdk.': {'/lib/libae5settings.so'},
+        'spapp.': {'/lib/activity/default/libdashclustoractivity.so'},
+    }
+    with tempfile.TemporaryDirectory(prefix='ae5-energy-') as directory:
+        scratch = Path(directory)
+        replacements = {}
+        for part in expected_files:
+            source = scratch / (part + 'source')
+            source.write_bytes(base.payload(part))
+            tree = scratch / part.rstrip('.')
+            run(args.squashfs_bin / 'unsquashfs', '-processors', '2', '-no-progress',
+                '-no-xattrs', '-d', tree, source, umask=0)
+            if part == 'spsdk.':
+                (tree / 'lib/libae5settings.so').write_bytes(menu)
+                if b'export SP_CONFIG_MODEL_CUSTOMER_VERSION ' + SOFTWARE_VERSION + b'\n' not in (tree / 'sdkinfo.rc').read_bytes():
+                    raise ValueError('Unexpected instrument software version')
+            else:
+                speed_refresh(tree / 'lib/activity/default/libdashclustoractivity.so')
+            image = scratch / (part + 'updated')
+            run(args.squashfs_bin / 'mksquashfs', tree, image, '-comp', 'lzo',
+                '-Xalgorithm', 'lzo1x_999', '-Xcompression-level', '9', '-b', '65536',
+                '-no-exports', '-all-root', '-no-xattrs', '-noappend', '-always-use-fragments',
+                '-nopad', '-mkfs-time', squash_settings(source), '-processors', '4',
+                '-no-progress', '-exit-on-error')
+            replacements[part] = image
+        candidate = scratch / 'candidate.BIN'
+        report = base.build({name: {'path': str(path), 'sha256': digest(path.read_bytes(), 'sha256')}
+                             for name, path in replacements.items()}, candidate, expected_sha=BASELINE)
+        output = bytearray(candidate.read_bytes())
+        if output[0x40:0x80] != SOFTWARE_VERSION.ljust(64, b'\0'):
+            raise ValueError('Package software version changed')
+        built = Firmware(output)
+        changed = {name for name in built.by_name if built.payload(name) != base.payload(name)}
+        files = {part: projection['changed_files'](base, built, part) for part in expected_files}
+        verification = built.verify(deep=True)
+        if changed != set(replacements) or files != expected_files or not verification['ok']:
+            raise ValueError(f'Unexpected firmware changes: {changed}, {files}')
+        atomic_bytes(args.output, output)
+        sha = digest(output, 'sha256')
+        if digest(args.output.read_bytes(), 'sha256') != sha:
+            raise ValueError('Output hash mismatch on readback')
+        import json
+        previous = json.loads(Path(str(args.source) + '.report.json').read_text())
+        inherited = {key: previous[key] for key in (
+            'mirror_bitrate_bps', 'mirror_fps', 'p2p_interface', 'p2p_server_sha256',
+            'p2p_startup', 'mirror_suppresses_local_custom_keys', 'offline_wallpaper',
+            'removed_interfaces', 'compatibility_note')}
+        write_json(str(args.output) + '.report.json', {**inherited,
+            'model': 'AE5I', 'version': VERSION.decode(), 'sha256': sha,
+            'instrument_software_version': SOFTWARE_VERSION.decode(),
+            'base_speed_refresh_ms': 150,
+            'source_sha256': BASELINE, 'source_version': OLD.decode(),
+            'changed_partitions': sorted(changed),
+            'changed_files': {part: sorted(paths) for part, paths in files.items()},
+            'network_startup': {'nwserver_started_by_sdk_boot': False,
+                                'loopback_configured_in_sdk_step0': True,
+                                'launcher_waits_for_nwserver': False},
+            'partition_permissions_match_source': report['permissions_match_source'],
+            'verification': verification, 'vehicle_tested': False,
+            'ride_analysis': {'cloud_cache': '/media/flash/userdata/rideData.txt',
+                              'local_lean': '/media/flash/userdata/.zeehomb-ride-analysis.json',
+                              'sample_interval_ms': 250, 'maximum_angle_degrees': 70,
+                              'scales': [1000, 200, 30, 30, 70],
+                              'radar_center': [302, 280],
+                              'idle_preview': True,
+                              'month_neighbors_with_arrows': True,
+                              'month_arrows_position': 'right',
+                              'month_arrow_center_x': 554,
+                              'neighbor_month_color': '#b5c3be',
+                              'trip_metrics': ['local_max_lean_degrees', 'speed', 'acceleration', 'deceleration'],
+                              'trip_lean_journal': '/media/flash/userdata/.zeehomb-trip-lean.bin',
+                              'vehicle_accuracy_verified': False},
+        })
+        print(f'{args.output}  SHA-256 {sha}')
+
+
+if __name__ == '__main__':
+    main()

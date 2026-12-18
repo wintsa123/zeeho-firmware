@@ -6,7 +6,7 @@ import runpy
 import struct
 import tempfile
 
-from build import Builder, HERE, OLD as SOFTWARE_VERSION, VERSION, patch, run, squash_settings, thumb_branch
+from build import Builder, HERE, OLD as SOFTWARE_VERSION, VERSION, patch, v2_p2p_server, run, squash_settings, thumb_branch
 from firmware import Firmware, atomic_bytes, digest, read_source, write_json
 
 BASELINE = 'd2422ba17b6840bcf58560c7c477f26f3d41c9512c61b7ff0a5c557806f80e35'
@@ -67,6 +67,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('source', type=Path)
     parser.add_argument('output', type=Path)
+    parser.add_argument('--p2p-server', required=True, type=Path)
     parser.add_argument('--menu', required=True, type=Path)
     parser.add_argument('--runtime', required=True, type=Path)
     args = parser.parse_args()
@@ -83,7 +84,7 @@ def main():
     menu = projection['check_arm'](args.menu, 3)
     if '魔改版本：'.encode() + VERSION not in menu:
         raise ValueError('Settings version mismatch')
-    expected = {'spsdk.': {'/bin/cfmoto_P2p_server', '/lib/libae5settings.so', '/lib/libECSDK.so'},
+    expected = {'spsdk.': {'/bin/cfmoto_P2p_server', '/lib/libae5settings.so'},
                 'spapp.': {'/' + MODULE, '/' + UI, '/' + DASH}}
     with tempfile.TemporaryDirectory(prefix='ae5-mirror-') as directory:
         scratch = Path(directory)
@@ -98,12 +99,10 @@ def main():
             run(tools / 'unsquashfs', '-processors', '2', '-no-progress', '-no-xattrs', '-d', tree, source, umask=0)
             if part == 'spsdk.':
                 (tree / 'lib/libae5settings.so').write_bytes(menu)
-                builder.elf(tree / 'lib/libECSDK.so', ['mirror-config.S'], {},
-                            [(0xea5be, 'c4e90321', 'mirror_capture_rate', True)], extend_file_gap=True)
                 if b'export SP_CONFIG_MODEL_CUSTOMER_VERSION ' + SOFTWARE_VERSION + b'\n' not in (tree / 'sdkinfo.rc').read_bytes():
                     raise ValueError('Unexpected instrument software version')
                 server = tree / 'bin/cfmoto_P2p_server'
-                server.write_bytes(projection['substitute'](server.read_bytes(), b'AE5I ' + OLD, b'AE5I ' + VERSION, 8))
+                server.write_bytes(v2_p2p_server(args.p2p_server))
             else:
                 patch_projection(tree, builder)
             image = scratch / (part + 'updated')
@@ -140,8 +139,15 @@ def main():
             'partition_permissions_match_source': report['permissions_match_source'],
             'mirror_display_modes': ['original', 'fullscreen'], 'mirror_default': 'original',
             'mirror_bitrate_bps': 0x600000,
-            'mirror_fps': 60,
+            'mirror_fps': 0,
+            'p2p_interface': 'AE5i V2 ZEEHO',
+            'p2p_server_sha256': digest(v2_p2p_server(args.p2p_server), 'sha256'),
+            'p2p_startup': {'system_manages_wifi': True, 'direct_receiver_thread': True,
+                            'listen_address_reuse': True},
             'mirror_suppresses_local_custom_keys': True,
+            'offline_wallpaper': {'default': False, 'persistent': True,
+                                  'ignores_mcu_slot_including_boot': True,
+                                  'suppresses_wallpaper_used_status_to_mcu': True},
             'verification': verification, 'vehicle_tested': False,
         })
         print(f'{args.output} SHA-256 {sha}')

@@ -16,12 +16,21 @@ ROOT_INTRO = '''仅供学习，不做任何买卖。
 
 # AE5i-25
 
-当前修改版 **WS.2.58**，原厂软件基线 **SW.1.01.15**。包头、版本分区及仪表系统信息均使用原厂软件版本，WS 版本用于修改版标识和投屏回执。
+当前修改版 **WS.2.66**，原厂软件基线 **SW.1.01.15**。包头、版本分区及仪表系统信息均使用原厂软件版本，WS 版本用于包名、构建报告和魔改版本标识。
+
+固件与校验报告下载：https://github.com/wintsa123/zeeho-firmware/releases/tag/ae5-ws-2.66
+
+下载页面：https://wintsa123.github.io/zeeho-firmware/?model=ae5
 
 ## 版本与更改功能
 
 | 版本 | 更改功能 |
 | --- | --- |
+| WS.2.66 | 基础车速定时刷新从 360 ms 缩短为 150 ms。 |
+| WS.2.62–WS.2.65 | 新增骑行分析页面、月份切换、雷达图及单次骑行指标，记录本地最大压弯角度并持久保存。 |
+| WS.2.61 | P2P 服务使用 V2 原文件，移除 WS 回执和自定义接口。H.264 帧率字段恢复为 0，由前端 App 选择编码帧率。 |
+| WS.2.60 | P2P 升级服务使用系统已配置网络，直接启动接收线程，并启用监听地址复用。 |
+| WS.2.59 | 设置 → 车机新增离线壁纸开关，默认关闭。开启后 Wi-Fi 壁纸使用车机保存的槽位，不向 MCU 回报壁纸使用状态，MCU 下发槽位和开机同步均不覆盖车机选择。 |
 | WS.2.58 | H.264 采集配置明确下发 60 FPS，目标码率 6,291,456 bit/s，由 App 设置与失败回退决定实际编码档位。 |
 | WS.2.57 | 投屏期间屏蔽自定义按键的本地动作与提示音，包括原始速度显示切换、开座桶及原厂自定义功能，同时取消进入投屏前待触发的双击和长按计时。 |
 | WS.2.56 | 投屏目标码率由 2,097,152 bit/s（约 2.10 Mbps）提高到 6,291,456 bit/s（约 6.29 Mbps），原版与全屏模式均生效。 |
@@ -39,11 +48,15 @@ ROOT_INTRO = '''仅供学习，不做任何买卖。
 
 ## 构建与验证
 
-WS.2.58 增量构建入口为 `tools/ae5i-display/build-mirror.py`，依赖已归档 WS.2.54 基线及 ARM/Qt 构建环境。基线 SHA-256 为 `d2422ba17b6840bcf58560c7c477f26f3d41c9512c61b7ff0a5c557806f80e35`，运行参数见脚本 `--help`。
+WS.2.66 增量构建入口为 `tools/ae5i-display/build-analysis.py`，依赖已归档 WS.2.65 基线、对应构建报告和 ARM/Qt 构建环境。基线 SHA-256 为 `d9889d04f9ba48b008dc74abf634e67d0571b89d7d7be02bfb51df6f54437502`。通过 `--menu` 指定当前版本设置库，通过 `--squashfs-bin` 指定 SquashFS 工具目录。运行参数见脚本 `--help`。
 
-已通过真实 ARM SDK 的 QEMU 握手与尺寸/码率测试、H.264 60 FPS 配置指令回归、固件结构校验、ARM/MCU/GD32 回归及离线台架菜单验证。实车投屏、实体按键、实际帧率和 6.29 Mbps 链路稳定性待验证。
+此次增量仅更新设置库中的魔改版本及仪表库中的基础车速刷新定时器。原厂完整构建入口 `tools/ae5i-display/build.py` 同步应用 150 ms 补丁，P2P 服务使用经 SHA-256 校验的 V2 原文件。
 
-## 原厂固件分析索引'''
+依赖旧 `/zeehomb-display/` 接口的 App 设置与诊断功能将不可用。P2P 服务启动前需由系统完成网络配置。
+
+已通过真实 ARM SDK 的 QEMU 握手与尺寸/码率测试、H.264 帧率字段为 0 的指令回归、固件结构校验、ARM/MCU/GD32 回归及离线台架菜单验证。离线壁纸已通过 Wi-Fi 换槽、MCU 槽位隔离、开机保留和关闭后恢复同步的台架回归。P2P 已通过接收线程和地址复用指令回归，以及台架完整传包、OTA 重启和刷写内容核对。实车投屏、实体按键、实际帧率和 6.29 Mbps 链路稳定性待验证。
+
+WS.2.66 已通过 150 ms 定时器的 ARM 指令仿真、现有固件回归、包与分区完整性校验及离线台架启动检查。台架包头版本为 `SW.1.01.15`，系统信息显示 `V1.01.15` 和魔改版本 `WS.2.66`。实车刷新效果及骑行行为待验证。'''
 HAND = {ROOT / 'notes', ROOT / 'notes' / 'tools'}  # 手写页：生成器不覆盖，只校验链接
 FLOW = ('resolved', 'conditional', 'partial', 'unresolved', 'misidentified')
 ROLES = {
@@ -345,37 +358,15 @@ def generate():
     for folder, dirs in children.items():
         if folder in HAND:
             continue
+        if folder == ROOT:
+            pages[folder] = [ROOT_INTRO]
+            continue
         title = GROUP.get(folder.name, folder.name)
-        if folder == ROOT:
-            title = 'AE5i 原厂固件，仅供学习，不做任何买卖。'
-        lines = [f'# {title}', summary(stats[folder])]
-        if folder != ROOT:
-            lines.insert(1, '[上级目录](../README.md)')
-        lines += [f"AE5i · {m['version']} · " + '、'.join(sorted(arches[folder])),
-                  f"原厂包 SHA-256 `{m['package_sha256']}`",
-                  '从目录表进入组件，先读推荐入口，再查函数表的状态和控制流。统计按组件内地址去重，注释中的推断仍需复核。',
-                  '用 `rg -n "待确认|截断|unresolved" -g README.md .` 找到待复核项。']
-        if folder == ROOT:
-            lines += ['[Agent 索引与查询方法](AGENT_README.md) · [端口与接口清单](PORTS_AND_INTERFACES.md) · [生成与校验工具](index_readmes.py)',
-                      '[组件与摘要清单](decompile-manifest.json) · [逐项诊断](function-diagnostics.tsv) · [入口复查](entry-review.tsv)',
-                      '[主固件入口复核](firmware/recovery.md) · [蓝牙内嵌载荷](elf/embedded-review.md) · [Realtek 无线载荷](wireless/realtek/realtek-review.md)',
-                      '[ELF 截断复核](elf/recovery.md) · [libnl 归档](archives/libnl-review.md) · [AIC 蓝牙与闪存驱动](wireless/aicbt/aicbt-review.md)',
-                      '基线 `7e2cfc87037` 的 165 个无正文地址中，29 个恢复、136 个证实误识别。397 份截断正文中，209 份补全、188 处证实误识别。以上统计只覆盖原有索引，未验证实机行为。',
-                      '## 未完成项',
-                      f"- **功能注释**。还有 {total['unconfirmed']:,} 份正文的职责待确认，应结合原始指令、调用方和数据结构补注。"]
-            if total['unconfirmed']:
-                lines.append(table(['范围', '功能待确认'], [
-                    [GROUP[group.rsplit('/', 1)[-1]], f"{counts['unconfirmed']:,}"]
-                    for group, counts in sorted(groups.items(), key=lambda item: -item[1]['unconfirmed'])
-                    if counts['unconfirmed']]))
-            lines += [f"- **控制流**。{total['flow_warnings']:,} 条控制流预警已全部静态判定：{flow['resolved']:,} 条 resolved、{flow['misidentified']:,} 条 misidentified，合计已判定 {total['explained']:,} 条；{flow['conditional']:,} 条 conditional 的证据已写入索引（未解析 {flow['unresolved']:,} 条、部分解析 {flow['partial']:,} 条，当前均为 0）。静态可定向的都已在索引中定向，包括 .rel.plt 指向本件具名函数的 PLT 槽、.rel.dyn 的 RELATIVE 槽、静态跳转表与归档成员重定位符号；剩余 conditional 的目标来自运行时对象字段、调用方传入寄存器或栈内容，只在真机上才能确定。控制流和功能注释可能落在同一个入口，数量不相加。",
-                      f"- **代码归属与验证**。{total['candidates']:,} 处内嵌载荷候选已按静态证据归属完成，逐项 `reviewed`、`analysis_evidence`、`embedded_image` 和 `embedded_address` 齐全，见对应组件索引和[蓝牙内嵌载荷](elf/embedded-review.md)；候选身份是避免把内嵌载荷当作独立宿主函数的结构性标记，不是“待确认”。剩余工作只是实机装载与运行时验证。无正文和截断计数仅覆盖已索引入口，未发现的入口、间接调用的运行时目标及真机行为仍需验证。",
-                      '逐项复核可按组件 SHA-256 前缀和地址查找。误识别地址及判定依据保留在组件页和诊断表中。',
-                      ' · '.join(f'`{k}` {flow[k]:,}' for k in FLOW),
-                      '已判定包括 resolved（目标及行为有证据）与 misidentified（证实误识别）。待运行验证包括 conditional（静态证据已记录，目标依赖运行条件）、partial（部分恢复）、unresolved（证据不足，含未标状态）。原始预警文本保留在正文中。',
-                      '[本轮复核结果](review.md) · [电量链路](battery-review.md) · [逐入口复查](entry-review.tsv)',
-                      '更新正文、组件索引、复查记录和总清单的摘要与计数后，在仓库根运行 `python3 index_readmes.py` 更新变化的页面，再运行 `python3 index_readmes.py --check`。',
-                      '## 历史分析记录', '下文保留基线 `04a09b08142` 的分析方法、示例及当时统计。当前数量见页首。']
+        lines = [f'# {title}', '[上级目录](../README.md)', summary(stats[folder]),
+                 f"AE5i · {m['version']} · " + '、'.join(sorted(arches[folder])),
+                 f"原厂包 SHA-256 `{m['package_sha256']}`",
+                 '从目录表进入组件，先读推荐入口，再查函数表的状态和控制流。统计按组件内地址去重，注释中的推断仍需复核。',
+                 '用 `rg -n "待确认|截断|unresolved" -g README.md .` 找到待复核项。']
         if folder.name == 'firmware':
             lines += ['[主固件入口复核与 DSP 载荷范围](recovery.md)']
         if folder.name == 'archives':
@@ -387,20 +378,11 @@ def generate():
         if folder.name == 'elf':
             lines += ['[截断正文与调用边界](recovery.md) · [蓝牙内嵌载荷与只读候选说明](embedded-review.md)']
         rows = []
-        if folder == ROOT:
-            # 手写笔记目录由人维护，不生成页面，只在这里挂一个入口
-            for extra in (ROOT / 'notes', ROOT / 'notes' / 'tools'):
-                if extra.is_dir():
-                    rows.append([f'[`{extra.relative_to(ROOT)}/`]({extra.relative_to(ROOT)}/)',
-                                 '手写笔记与一次性分析脚本（不在生成器覆盖范围内）',
-                                 *['—'] * len(FIELDS)])
         for d in sorted(dirs):
             label = d.name.split('__',1)[-1] + (' · ' + d.name[:12] if '__' in d.name else '')
             rows.append([f'[{cell(label)}]({d.name}/README.md)',cell(roles.get(d, GROUP.get(d.name, '原厂反编译'))),
                          *[str(stats[d][key]) for key in FIELDS]])
         lines.insert(5,table(['目录','职责或入口线索',*LABELS],rows))
-        if folder == ROOT:
-            lines[0] = ROOT_INTRO
         pages[folder] = lines
     return pages
 
@@ -435,11 +417,8 @@ def main():
     for folder, lines in pages.items():
         dest = folder/'README.md'
         old = dest.read_text() if dest.exists() else ''
-        if folder == DATA:
-            require(old and old.count(MARK) <= 1, dest)
-            lines.extend([MARK, old.split(MARK)[-1].strip()])
-        elif old and MARK not in old:
-            require(folder == ROOT and old.strip() == lines[0][2:], f'保留手写文件 {dest}')
+        if folder != ROOT and old and MARK not in old:
+            require(False, f'保留手写文件 {dest}')
         text = '\n\n'.join(lines) + '\n'
         if folder != DATA:
             text = MARK + '\n\n' + text

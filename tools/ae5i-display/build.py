@@ -13,7 +13,7 @@ import tempfile
 
 BASE_HASH = 'a4598bba7975f3fe5040a6bd5470c00e84aff5697249adc30dfd6264a82cb7e1'
 OLD = b'SW.1.01.15'
-VERSION = b'WS.2.58'
+VERSION = b'WS.2.66'
 HERE = Path(__file__).resolve().parent
 
 
@@ -27,6 +27,13 @@ def patch(data, offset, expected, replacement):
     data[offset:offset + len(replacement)] = replacement
 
 
+def v2_p2p_server(path):
+    data = path.read_bytes()
+    if hashlib.sha256(data).hexdigest() != '0fc13d046c74a9acd9acc06d8ad4cf98b2baa547e5f85ef20bcdff6132cd84eb':
+        raise ValueError('P2P server must match AE5i V2 ZEEHO')
+    return data
+
+
 def remove_energy_limits(path):
     data = bytearray(path.read_bytes())
     # Remove the conditional saturation moves in the shared average/day/trip slots.
@@ -35,6 +42,13 @@ def remove_energy_limits(path):
         patch(data, address, bytes.fromhex(expected), b'\x00\xbf' * 3)
     # Always use the existing sign/validity path when opening the energy details.
     patch(data, 0x1208c8, bytes.fromhex('05db'), bytes.fromhex('05e0'))
+    path.write_bytes(data)
+
+
+def speed_refresh(path):
+    data = bytearray(path.read_bytes())
+    # BaseWidget::initTimer starts the shared speed timer at this instruction.
+    patch(data, 0xe82be, bytes.fromhex('4ff4b471'), bytes.fromhex('4ff09601'))
     path.write_bytes(data)
 
 
@@ -312,6 +326,8 @@ class Builder:
             patch(data, 0xe77aa, bytes.fromhex('9fed530ae0e7'), bytes.fromhex('534b7b441847'))
             patch(data, 0xe78f8, struct.pack('<I', 25), struct.pack('<I', address + 1 - 0xe77b0))
         path.write_bytes(data)
+        if speed_tier:
+            speed_refresh(path)
 
 
 def squash_settings(source):
@@ -327,6 +343,7 @@ def main():
     parser.add_argument('source', type=Path)
     parser.add_argument('output', type=Path)
     parser.add_argument('--studio', type=Path, default=HERE, help='Directory containing firmware.py')
+    parser.add_argument('--p2p-server', required=True, type=Path)
     parser.add_argument('--toolchain', required=True, type=Path, help='Directory containing the ARM GCC binutils')
     parser.add_argument('--squashfs-bin', required=True, type=Path)
     parser.add_argument('--cross-cxx', required=True, type=Path)
@@ -368,10 +385,7 @@ def main():
                 contents = rc.read_bytes()
                 if contents.count(OLD) != 1 or b'PROJECT_CODE AE5I' not in contents:
                     raise ValueError('Unexpected runtime version file')
-                builder.elf(tree / 'bin/cfmoto_P2p_server', ['p2p.S', 'p2p.c', 'audio.c'], {
-                    'original_recv_continue': 0x12089, 'finish_display_request': 0x13397,
-                }, [(0x12082, '034607f54012', 'display_request_hook')], extend_file_gap=True,
-                    defines=['-DMETER_BATTERY_SETTINGS'])
+                (tree / 'bin/cfmoto_P2p_server').write_bytes(v2_p2p_server(args.p2p_server))
                 builder.settings_menu(HERE / 'settings-menu.cpp', tree / 'lib/libae5settings.so',
                                       tree / 'qt/lib', tree / 'lib', rootfs_tree / 'lib')
             else:
@@ -441,6 +455,7 @@ def main():
         write_json(str(args.output) + '.report.json', {
             'model': 'AE5I', 'version': VERSION.decode(), 'sha256': sha,
             'instrument_software_version': OLD.decode(),
+            'base_speed_refresh_ms': 150,
             'source_sha256': BASE_HASH, 'changed_partitions': sorted(changed),
             'network_startup': {'nwserver_started_by_sdk_boot': False,
                                 'loopback_configured_in_sdk_step0': True,

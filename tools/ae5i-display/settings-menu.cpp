@@ -1,3 +1,4 @@
+#include "ride-analysis.h"
 #include <QCoreApplication>
 #include <QAbstractItemDelegate>
 #include <QColor>
@@ -25,6 +26,7 @@
 #include <cerrno>
 #include <cstddef>
 #include <cstdint>
+#include <ctime>
 #include <cstdio>
 #include <cstring>
 #include <dlfcn.h>
@@ -45,6 +47,7 @@ constexpr char card_path[] = "/media/flash/userdata/.zeehomb-speed-card";
 constexpr char battery_path[] = "/media/flash/userdata/.zeehomb-battery";
 constexpr char power_path[] = "/media/flash/userdata/.zeehomb-power-display";
 constexpr char power_position_path[] = "/media/flash/userdata/.zeehomb-power-position";
+constexpr char offline_wallpaper_path[] = "/media/flash/userdata/.zeehomb-offline-wallpaper";
 // Translate legacy saved offsets to the numeral center's distance above the y=300..301 midline.
 constexpr int power_position_midline_offset = 94;
 constexpr char vehicle_route[] = "AE5VehicleSettings";
@@ -169,6 +172,22 @@ bool sync_userdata_directory() {
     close(fd);
     if (!saved) sync();
     return true;
+}
+
+bool offline_wallpaper_enabled() {
+    int fd = open(offline_wallpaper_path, O_RDONLY | O_NOFOLLOW | O_CLOEXEC);
+    if (fd < 0) return false;
+    char value[2];
+    const auto size = read(fd, value, sizeof(value));
+    close(fd);
+    return size == 1 && value[0] == '1';
+}
+
+bool save_offline_wallpaper(bool enabled) {
+    QSaveFile file(QString::fromLatin1(offline_wallpaper_path));
+    if (!file.open(QIODevice::WriteOnly)) return false;
+    if (file.write(enabled ? "1" : "0", 1) != 1 || !file.commit()) return false;
+    return sync_userdata_directory();
 }
 
 bool valid_battery(const QByteArray &setting) {
@@ -377,23 +396,31 @@ struct PowerState {
     bool valid = false;
     unsigned short raw = 0xffff;
     int gear = -1;
+    unsigned short speed = 0xffff;
 };
 
-PowerState read_power_state(QWidget *widget) {
-    PowerState state;
-    if (!widget) return state;
+const char *mcu_module(QWidget *widget) {
+    if (!widget) return nullptr;
     Dl_info info;
-    if (!dladdr(*reinterpret_cast<void **>(widget), &info)) return state;
+    if (!dladdr(*reinterpret_cast<void **>(widget), &info)) return nullptr;
     using GetModule = void *(*)(void);
     auto get_module = reinterpret_cast<GetModule>(
         reinterpret_cast<uintptr_t>(info.dli_fbase) + mcu_instance_plt);
     void *module = get_module();
     if (!module || !*reinterpret_cast<void **>(static_cast<char *>(module) + mcu_cfcp_offset)) {
-        return state;
+        return nullptr;
     }
-    const auto *bytes = static_cast<const unsigned char *>(module);
+    return static_cast<const char *>(module);
+}
+
+PowerState read_power_state(QWidget *widget) {
+    PowerState state;
+    const auto *bytes = mcu_module(widget);
+    if (!bytes) return state;
     std::memcpy(&state.raw, bytes + 0x46, sizeof(state.raw));
-    state.gear = bytes[0x2c];
+    state.gear = static_cast<unsigned char>(bytes[0x2c]);
+    // WS wheel reports carry a raw-sample marker in the upper half of this word.
+    std::memcpy(&state.speed, bytes + 0xc, sizeof(state.speed));
     state.valid = true;
     return state;
 }
@@ -433,13 +460,19 @@ QString power_text(unsigned short raw, unsigned char setting) {
 }
 
 void sync_mirror_bars();
+void read_ride_cache(QWidget *widget);
 
 class Settings final : public QObject {
 public:
     explicit Settings(QCoreApplication *app) : QObject(app) {
+        lean_history.load();
+        trip_lean_history.load();
+        QObject::connect(app, &QCoreApplication::aboutToQuit, this, [this] { trip_lean_history.save(); });
         app->installEventFilter(this);
         auto *timer = new QTimer(this);
         QObject::connect(timer, &QTimer::timeout, this, [this] {
+            sample_lean();
+            if (analysis_canvas && analysis_canvas->isVisible()) analysis_canvas->update();
             sync_battery();
             sync_mirror_bars();
             update_power_badge();
@@ -449,6 +482,192 @@ public:
     }
 
     QPointer<QWidget> meter, wifi_page;
+
+    void sample_lean() {
+        if (lean_history.dirty && lean_history.save()) sync_userdata_directory();
+        const unsigned now = std::time(nullptr);
+        if (now != trip_flush_second) {
+            const auto *module = mcu_module(meter);
+            if (module && module[0x270] == 1 && module[0x271] == 1
+                    && static_cast<unsigned char>(module[0x27a]) == 0xcf
+                    && static_cast<unsigned char>(module[0x27b]) == 0xcf) {
+                const unsigned current_start = RideAnalysis::field<unsigned>(module, 0x280 + 0x12c);
+                const unsigned previous_start = RideAnalysis::field<unsigned>(module, 0x3c4 + 0x12c);
+                if (previous_start <= current_start) trip_lean_history.retain_from(previous_start);
+            }
+            if (trip_lean_history.save()) trip_flush_second = now;
+        }
+        const auto state = read_power_state(meter);
+        if (!state.valid || state.gear < 2 || state.gear > 6 || !state.speed || state.speed == 0xffff) return;
+        QFile sensor(QString::fromLatin1(RideAnalysis::sensor_path));
+        if (!sensor.open(QIODevice::ReadOnly)) return;
+        const auto bytes = sensor.read(256);
+        if (bytes.size() == 256) return;
+        using PropertyGet = int (*)(const char *, char *, const char *);
+        auto property_get = reinterpret_cast<PropertyGet>(dlsym(RTLD_DEFAULT, "property_get"));
+        if (!property_get) return;
+        char offset_text[128] = {};
+        property_get("persist.sys.qmi8658_angle_offset", offset_text, "0");
+        bool ok = false;
+        const int offset = QByteArray(offset_text).toInt(&ok);
+        if (!ok) return;
+        const int angle = RideAnalysis::sensor_angle(bytes, offset);
+        lean_history.sample(QDate::currentDate(), angle, true, state.speed);
+        trip_lean_history.sample(now, angle);
+        if (lean_history.dirty && lean_history.save()) sync_userdata_directory();
+    }
+
+    enum class RideInfoType { Distance, Speed, Deceleration, Acceleration, Lean };
+
+    void open_analysis(QWidget *menu) {
+        if (!analysis_native) {
+            auto create = native_symbol<QWidget *(*)(const QByteArray &, QWidget *)>(
+                menu, "_ZN14ReflectFactory11newInstanceERK10QByteArrayP7QWidget");
+            if (!create) return;
+            analysis_native = create(QByteArray("RideDataInfo"), menu);
+            if (!analysis_native) return;
+            analysis_native->hide();
+            auto *memory = reinterpret_cast<char *>(analysis_native.data());
+            // OEM QList<InfoType> stores enum values indirectly, unlike QList<int>.
+            *reinterpret_cast<QList<RideInfoType> *>(memory + 0x6c) = {
+                RideInfoType::Distance, RideInfoType::Speed, RideInfoType::Acceleration,
+                RideInfoType::Deceleration, RideInfoType::Lean};
+            auto init = native_symbol<void (*)(QWidget *)>(menu, "_ZN12RideDataInfo4InitEv");
+            if (!init) { delete analysis_native.data(); return; }
+            init(analysis_native);
+            analysis_canvas = new QWidget(menu);
+            analysis_canvas->setObjectName(QStringLiteral("ae5RideAnalysis"));
+            analysis_canvas->setGeometry(420, 0, 604, 514);
+            analysis_canvas->setAttribute(Qt::WA_TransparentForMouseEvents);
+        }
+        analysis_month = QDate::currentDate().toString(QStringLiteral("yyyy.MM"));
+        read_ride_cache(analysis_native);
+        auto request = native_symbol<void (*)(QWidget *)>(menu, "_ZN12RideDataInfo11requestDataEv");
+        auto refresh_binding = native_symbol<void (*)()>(menu, "_ZN12RideDataInfo13getNoBindFlagEv");
+        auto refresh_expiry = native_symbol<void (*)()>(menu, "_ZN12RideDataInfo20getserviceExpireFlagEv");
+        if (refresh_binding) refresh_binding();
+        if (refresh_expiry) refresh_expiry();
+        const auto *no_bind = native_symbol<const bool *>(menu, "_ZN15CurrentDataInfo13m_noBoundFlagE");
+        const auto *expired = native_symbol<const bool *>(menu, "_ZN15CurrentDataInfo19m_serviceExpireFlagE");
+        if (request && no_bind && expired && !*no_bind && !*expired) request(analysis_native);
+        analysis_canvas->show();
+        analysis_canvas->raise();
+        menu->update();
+    }
+
+    struct MonthlyRide {
+        int status, distance, duration, speed, acceleration, deceleration, lean, unused;
+        QString start, end, month;
+    };
+    static_assert(sizeof(MonthlyRide) == 0x2c, "native monthly record layout");
+
+    const QList<MonthlyRide> &analysis_records() const {
+        return *reinterpret_cast<const QList<MonthlyRide> *>(
+            reinterpret_cast<const char *>(analysis_native.data()) + 0x88);
+    }
+
+    QStringList analysis_months() const {
+        auto months = lean_history.months.keys();
+        months.append(QDate::currentDate().toString(QStringLiteral("yyyy.MM")));
+        for (const auto &record : analysis_records()) months.append(record.month);
+        months.removeDuplicates();
+        months.sort();
+        return months;
+    }
+
+    void paint_analysis(QPainter &painter, bool active) {
+        painter.fillRect(QRect(0, 0, 604, 514), Qt::black);
+        painter.setRenderHint(QPainter::Antialiasing);
+        QFont font(QStringLiteral("Alibaba PuHuiTi"));
+        font.setPixelSize(22);
+        painter.setFont(font);
+        const QColor green(QStringLiteral("#16FBAD"));
+        if (active) {
+            const auto months = analysis_months();
+            painter.setPen(QColor(QStringLiteral("#b5c3be")));
+            painter.drawText(QRect(430, 12, 138, 28), Qt::AlignCenter,
+                             RideAnalysis::adjacent_month(months, analysis_month, false));
+            painter.drawText(QRect(430, 76, 138, 28), Qt::AlignCenter,
+                             RideAnalysis::adjacent_month(months, analysis_month, true));
+            painter.setPen(QPen(green, 2));
+            painter.drawLine(554, 32, 554, 20);
+            painter.drawLine(554, 20, 548, 26);
+            painter.drawLine(554, 20, 560, 26);
+            painter.drawLine(554, 84, 554, 96);
+            painter.drawLine(554, 96, 548, 90);
+            painter.drawLine(554, 96, 560, 90);
+            painter.setPen(green);
+            painter.drawText(QRect(430, 44, 138, 28), Qt::AlignCenter, analysis_month);
+        }
+        const MonthlyRide *record = nullptr;
+        if (active) {
+            for (const auto &item : analysis_records()) if (item.month == analysis_month) record = &item;
+        }
+        const int values[5] = {record ? record->distance : -1, record ? record->speed : -1,
+            record ? record->acceleration : -1, record ? record->deceleration : -1,
+            active ? lean_history.months.value(analysis_month, -1) : -1};
+        const int scales[5] = {10000, 200, 30, 30, 70};
+        const QString names[5] = {QString::fromUtf8("总里程"), QString::fromUtf8("极速"),
+            QString::fromUtf8("急加速"), QString::fromUtf8("急减速"), QString::fromUtf8("机械压弯")};
+        const QString units[5] = {QStringLiteral(" km"), QStringLiteral(" km/h"),
+            QString::fromUtf8(" 次"), QString::fromUtf8(" 次"), QString::fromUtf8("°")};
+        const QPoint center(302, 280);
+        // The OEM Init generates the five radial vectors at +0x78 using its radar geometry.
+        QList<QPoint> vectors;
+        if (analysis_native) {
+            vectors = *reinterpret_cast<const QList<QPoint> *>(
+                reinterpret_cast<const char *>(analysis_native.data()) + 0x78);
+        } else {
+            for (int i = 0; i < 5; ++i) {
+                const double angle = (-90 - 72 * i) * std::acos(-1.0) / 180;
+                vectors.append(QPoint(qRound(115 * std::cos(angle)), qRound(115 * std::sin(angle))));
+            }
+        }
+        if (vectors.size() != 5) return;
+        QPoint vertices[5];
+        for (int ring = 1; ring <= 4; ++ring) {
+            QPolygon polygon;
+            for (const auto &v : vectors) polygon.append(center + v * ring / 4);
+            painter.setPen(QColor(QStringLiteral("#35534a")));
+            painter.drawPolygon(polygon);
+        }
+        for (int i = 0; i < 5; ++i) {
+            painter.setPen(QColor(QStringLiteral("#35534a")));
+            painter.drawLine(center, center + vectors[i]);
+            vertices[i] = center + vectors[i] * qBound(0, values[i], scales[i]) / scales[i];
+            const QPoint label = center + vectors[i] * 17 / 10;
+            painter.setPen(Qt::white);
+            painter.drawText(QRect(label.x() - 100, label.y() - 25, 200, 28), Qt::AlignCenter, names[i]);
+            const auto text = values[i] < 0 ? QStringLiteral("--") :
+                (i == 0 ? QString::number(values[i] / 10.0, 'f', 1) : QString::number(values[i])) + units[i];
+            painter.setPen(green);
+            painter.drawText(QRect(label.x() - 100, label.y() + 4, 200, 28), Qt::AlignCenter, text);
+        }
+        painter.setPen(QPen(green, 2));
+        painter.setBrush(QColor(22, 251, 173, 45));
+        QPolygon polygon;
+        for (int i = 0; i < 5; ++i) polygon.append(vertices[i]);
+        if (active) painter.drawPolygon(polygon);
+        painter.setBrush(green);
+        for (int i = 0; i < 5; ++i) {
+            if (values[i] < 0) continue;
+            painter.drawEllipse(vertices[i], 3, 3);
+        }
+        painter.setPen(Qt::white);
+        if (!active) {
+            painter.drawText(QRect(0, 480, 604, 32), Qt::AlignCenter, QString::fromUtf8("按 SET 生成"));
+            return;
+        }
+        auto *memory = reinterpret_cast<const unsigned char *>(analysis_native.data());
+        QString status;
+        const auto *no_bind = native_symbol<const bool *>(analysis_native, "_ZN15CurrentDataInfo13m_noBoundFlagE");
+        const auto *expired = native_symbol<const bool *>(analysis_native, "_ZN15CurrentDataInfo19m_serviceExpireFlagE");
+        if (no_bind && *no_bind) status = QString::fromUtf8("车辆未绑定");
+        else if (expired && *expired) status = QString::fromUtf8("服务已到期");
+        else if (memory[0xd8]) status = QString::fromUtf8("正在刷新");
+        else if (!record) status = QString::fromUtf8("暂无月度云端数据");
+        painter.drawText(QRect(0, 480, 604, 32), Qt::AlignCenter, status);
+    }
 
     void open_ota() {
         if (!meter || !meter->isVisible()) return;
@@ -486,6 +705,7 @@ public:
             entries(vehicle).append(menu_entry(QString::fromUtf8("实时功率数字"), QString::fromLatin1(vehicle_route)));
             entries(vehicle).append(menu_entry(QString::fromUtf8("功率单位"), QString::fromLatin1(vehicle_route)));
             entries(vehicle).append(menu_entry(QString::fromUtf8("功率位置"), QString::fromLatin1(vehicle_route)));
+            entries(vehicle).append(menu_entry(QString::fromUtf8("离线壁纸"), QString::fromLatin1(vehicle_route)));
             vehicle->setGeometry(menu->rect());
             initialize(vehicle, vehicle);
             install_car_delegate(vehicle);
@@ -538,6 +758,48 @@ public:
 
 protected:
     bool eventFilter(QObject *object, QEvent *event) override {
+        if (object == analysis_canvas && event->type() == QEvent::Paint) {
+            QPainter painter(analysis_canvas);
+            paint_analysis(painter, true);
+            return true;
+        }
+        if (analysis_canvas && analysis_canvas->isVisible()) {
+            if (event->type() == QEvent::KeyRelease && static_cast<QKeyEvent *>(event)->key() == consumed_key) {
+                consumed_key = 0;
+                return true;
+            }
+            if (event->type() == QEvent::KeyPress) {
+                const int key = static_cast<QKeyEvent *>(event)->key();
+                const bool up = key == Qt::Key_Up || key == 0x1100227;
+                const bool down = key == Qt::Key_Down || key == 0x110022b;
+                const bool back = key == Qt::Key_Left || key == Qt::Key_Back || key == 0x110022e;
+                const bool set = key == Qt::Key_Right || key == Qt::Key_Return || key == Qt::Key_Enter
+                    || key == 0x1100226 || key == 0x1100236;
+                if (up || down || back || set) {
+                    consumed_key = key;
+                    if (back) { analysis_canvas->hide(); analysis_menu->update(); }
+                    if (up || down) {
+                        const auto months = analysis_months();
+                        analysis_month = RideAnalysis::adjacent_month(months, analysis_month, down);
+                        analysis_canvas->update();
+                    }
+                    return true;
+                }
+            }
+        }
+        if (event->type() == QEvent::KeyPress) {
+            auto *page = analysis_menu.data();
+            if (page && page->isVisible() && table(page)
+                    && table(page)->currentIndex().row() == page->property("ae5AnalysisRow").toInt()) {
+                const int key = static_cast<QKeyEvent *>(event)->key();
+                if (key == Qt::Key_Right || key == Qt::Key_Return || key == Qt::Key_Enter
+                        || key == 0x1100226 || key == 0x1100236) {
+                    consumed_key = key;
+                    open_analysis(page);
+                    return true;
+                }
+            }
+        }
         if (power_preview_graph_ && object == power_preview_graph_ && event->type() == QEvent::Paint) {
             if (power_proxy_ && power_proxy_->parentItem()) {
                 auto *graph = power_proxy_->parentItem();
@@ -721,13 +983,14 @@ protected:
             auto select = native_symbol<void (*)(QWidget *, int)>(
                 vehicle, "_ZN15FirstBaseWidget12SetSelectRowEi");
             const int current = table(vehicle)->currentIndex().row();
-            const int next = current < 0 ? 0 : (current + (up ? 4 : 1)) % 5;
+            const int count = entries(vehicle).size();
+            const int next = current < 0 ? 0 : (current + (up ? count - 1 : 1)) % count;
             if (select) select(vehicle, next);
             refresh();
         } else {
             const int row = table(vehicle)->currentIndex().row();
             const int setting = card_setting();
-            if (setting < 0) {
+            if (setting < 0 && row <= 1) {
                 hint->setText(QString::fromUtf8("读取失败，请重试"));
                 return true;
             }
@@ -742,6 +1005,14 @@ protected:
             } else if (row == 4) {
                 position = power_position();
                 editing_power_position = true;
+            } else if (row == 5) {
+                const bool enabled = !offline_wallpaper_enabled();
+                if (!save_offline_wallpaper(enabled)) {
+                    hint->setText(QString::fromUtf8("保存失败，请重试"));
+                    return true;
+                }
+                feedback = enabled ? QString::fromUtf8("离线壁纸已开启，壁纸槽位由车机保存")
+                                   : QString::fromUtf8("离线壁纸已关闭");
             } else {
                 const unsigned char value = power_setting() ^ (row == 2 ? 1 : 2);
                 if (!save_power_setting(value)) {
@@ -788,6 +1059,16 @@ private:
     bool editing_opacity = false;
     int opacity = 100;
     int consumed_key = 0;
+    RideAnalysis::LeanHistory lean_history;
+public:
+    RideAnalysis::TripLeanHistory trip_lean_history;
+private:
+    unsigned trip_flush_second = 0;
+    QPointer<QWidget> analysis_native, analysis_canvas;
+public:
+    QPointer<QWidget> analysis_menu;
+private:
+    QString analysis_month;
     QString feedback;
     unsigned last_battery_config = ~0u;
     unsigned battery_sync_ticks = 0;
@@ -1141,6 +1422,7 @@ private:
         title(vehicle, 2, QString::fromUtf8("实时功率数字"), true);
         title(vehicle, 3, QString::fromUtf8("功率单位"), true);
         title(vehicle, 4, QString::fromUtf8("功率位置"), true);
+        title(vehicle, 5, QString::fromUtf8("离线壁纸"), true);
         if (auto *view = table(vehicle)) {
             view->setProperty("ae5CarValue0", count);
             view->setProperty("ae5CarValue1", percent);
@@ -1150,6 +1432,8 @@ private:
                 + power_position_midline_offset;
             view->setProperty("ae5CarValue4", (position > 0 ? QStringLiteral("+") : QString())
                               + QString::number(position));
+            view->setProperty("ae5CarValue5", offline_wallpaper_enabled()
+                              ? QString::fromUtf8("开启") : QString::fromUtf8("关闭"));
             view->viewport()->update();
         }
         auto select = native_symbol<void (*)(QWidget *)>(
@@ -1220,7 +1504,7 @@ public:
                const QModelIndex &index) const override {
         if (base_) base_->paint(painter, option, index);
         const int row = index.row();
-        if (row < 0 || row > 4 || !view_) return;
+        if (row < 0 || row > 5 || !view_) return;
         const QByteArray property = QByteArray("ae5CarValue") + QByteArray::number(row);
         const QString value = view_->property(property.constData()).toString();
         if (value.isEmpty()) return;
@@ -1301,14 +1585,100 @@ void connect_moto_art(QWidget *moto) {
     moto->setProperty("ae5MotoArtConnected", true);
 }
 
+void read_ride_cache(QWidget *widget) {
+    QFile file(QString::fromLatin1(RideAnalysis::cache_path));
+    if (!file.open(QIODevice::ReadOnly) || file.size() > 12 * RideAnalysis::record_size) return;
+    const auto bytes = file.readAll();
+    if (!RideAnalysis::valid_records(bytes)) return;
+    auto set = native_symbol<void (*)(QWidget *, const char *, int)>(
+        widget, "_ZN12RideDataInfo11SetRideInfoEP9RIDE_INFOi");
+    if (!set) return;
+    auto *memory = reinterpret_cast<char *>(widget);
+    reinterpret_cast<QList<Settings::MonthlyRide> *>(memory + 0x88)->clear();
+    set(widget, bytes.constData(), bytes.size() / RideAnalysis::record_size);
+}
+
 void install_settings() { settings = new Settings(QCoreApplication::instance()); }
 Q_COREAPP_STARTUP_FUNCTION(install_settings)
 
 }  // namespace
 
+extern "C" void ae5_trip_data(QWidget *, QPainter *)
+    asm("_ZN15CurrentDataInfo8drawDataEP8QPainter");
+void ae5_trip_data(QWidget *widget, QPainter *painter) {
+    auto original = native_symbol<void (*)(QWidget *, QPainter *)>(
+        widget, "_ZN15CurrentDataInfo8drawDataEP8QPainter");
+    if (original) original(widget, painter);
+    const auto *memory = reinterpret_cast<const char *>(widget);
+    int angle = -1;
+    const auto *module = mcu_module(widget);
+    if (module && settings) {
+        const int offset = widget->inherits("LastDataInfo") ? 0x3c4 : 0x280;
+        const unsigned start = RideAnalysis::field<unsigned>(module, offset + 0x12c);
+        const unsigned end = RideAnalysis::field<unsigned>(module, offset + 0x130);
+        angle = settings->trip_lean_history.maximum(start, end);
+    }
+    const int speed = RideAnalysis::field<int>(memory, 0x74);
+    const int acceleration = RideAnalysis::field<int>(memory, 0x78);
+    const int deceleration = RideAnalysis::field<int>(memory, 0x7c);
+    const bool miles = memory[0xac];
+    const QString values[] = {
+        angle < 0 ? QStringLiteral("--") : QString::number(angle) + QString::fromUtf8("°"),
+        speed < 0 || speed >= 255 ? QStringLiteral("--")
+            : QString::number(miles ? int(speed * 0.621) : speed)
+                + (miles ? QStringLiteral(" mph") : QStringLiteral(" km/h")),
+        acceleration < 0 || acceleration >= 65535 ? QStringLiteral("--")
+            : QString::number(acceleration) + QString::fromUtf8(" 次"),
+        deceleration < 0 || deceleration >= 65535 ? QStringLiteral("--")
+            : QString::number(deceleration) + QString::fromUtf8(" 次"),
+    };
+    const QString labels[] = {QString::fromUtf8("压弯角度"), QString::fromUtf8("极速"),
+        QString::fromUtf8("急加速"), QString::fromUtf8("急减速")};
+    painter->save();
+    QFont font(QStringLiteral("Alibaba PuHuiTi"));
+    for (int i = 0; i < 4; ++i) {
+        const int x = 738 + i % 2 * 145;
+        const int y = 380 + i / 2 * 68;
+        font.setPixelSize(25);
+        painter->setFont(font);
+        painter->setPen(QColor(QStringLiteral("#16FBAD")));
+        painter->drawText(QRect(x, y, 138, 32), Qt::AlignLeft | Qt::AlignVCenter, values[i]);
+        font.setPixelSize(20);
+        painter->setFont(font);
+        painter->setPen(Qt::white);
+        painter->drawText(QRect(x, y + 32, 138, 26), Qt::AlignLeft | Qt::AlignVCenter, labels[i]);
+    }
+    painter->restore();
+}
+
 extern "C" void ae5_settings_paint(QWidget *, QPaintEvent *)
     asm("_ZN15FirstBaseWidget10paintEventEP11QPaintEvent");
 void ae5_settings_paint(QWidget *widget, QPaintEvent *event) {
+    if (widget->inherits("ZeehoSet") && table(widget)
+            && widget->property("ae5AnalysisRow").isValid()
+            && table(widget)->currentIndex().row() == widget->property("ae5AnalysisRow").toInt()) {
+        // The OEM footer dereferences a Menu-registered RideDataInfo for this exact title.
+        QPainter painter(widget);
+        auto title = native_symbol<void (*)(QWidget *, QPainter *, QString)>(
+            widget, "_ZN15FirstBaseWidget10paintTitleEP8QPainter7QString");
+        if (title) title(widget, &painter, *reinterpret_cast<QString *>(reinterpret_cast<char *>(widget) + 0x68));
+        QFont font(QStringLiteral("Alibaba PuHuiTi"));
+        font.setPixelSize(22);
+        painter.setFont(font);
+        painter.setPen(Qt::white);
+        const auto *canvas = widget->findChild<QWidget *>(QStringLiteral("ae5RideAnalysis"));
+        if ((!canvas || !canvas->isVisible()) && settings) {
+            painter.save();
+            painter.translate(420, 0);
+            settings->paint_analysis(painter, false);
+            painter.restore();
+        }
+        const auto hint = canvas && canvas->isVisible()
+            ? QString::fromUtf8("按「↑ ↓」切换月份  按「BACK」返回")
+            : QString::fromUtf8("按「BACK」返回  按「SET」生成");
+        painter.drawText(QRect(16, 514, 600, 36), Qt::AlignVCenter, hint);
+        return;
+    }
     const bool is_vehicle_page = widget->objectName() == QStringLiteral("ae5VehicleSettings");
     if (is_vehicle_page) {
         QPainter painter(widget);
@@ -1348,6 +1718,18 @@ void ae5_settings_list(QWidget *widget, QWidget *parent) {
             }
         }
         if (!added_vehicle) list.prepend(vehicle);
+    } else if (widget->inherits("ZeehoSet") && !widget->property("ae5AnalysisRow").isValid()) {
+        for (int row = 0; row < list.size(); ++row) {
+            if (list[row].next != QStringLiteral("PkwhDataInfo")) continue;
+            auto analysis = list[row];
+            analysis.title = QString::fromUtf8("骑行分析");
+            analysis.next.clear();
+            analysis.page.clear();
+            list.insert(row, analysis);
+            widget->setProperty("ae5AnalysisRow", row);
+            if (settings) settings->analysis_menu = widget;
+            break;
+        }
     } else if (widget->inherits("MotoSet")) {
         if (!widget->property("ae5MotoRows").toBool()) {
             auto battery = menu_entry(QString::fromUtf8("电池参数"));
@@ -1437,3 +1819,47 @@ void ae5_moto_confirm(QWidget *widget, OperatorPtr previous) {
 }
 
 #include "mirror-mode.inc"
+
+extern "C" void ae5_wallpaper_update(void *, int, bool)
+    asm("_ZN13platformtheme22slots_Wallpaper_updateEib");
+void ae5_wallpaper_update(void *theme, int slot, bool from_wifi) {
+    auto original = reinterpret_cast<void (*)(void *, int, bool)>(loaded_library_symbol(
+        "libdashclustoractivity.so", "_ZN13platformtheme22slots_Wallpaper_updateEib"));
+    // Slot zero restores the persisted selection, including the first MCU report at boot.
+    if (original) original(theme, offline_wallpaper_enabled() && !from_wifi ? 0 : slot, from_wifi);
+}
+
+extern "C" void ae5_wallpaper_status(void *, int)
+    asm("_ZN12MCUCOMModule33sendCustomWallpaperUsedStatusRespEi");
+void ae5_wallpaper_status(void *module, int status) {
+    if (offline_wallpaper_enabled()) return;
+    auto original = reinterpret_cast<void (*)(void *, int)>(loaded_library_symbol(
+        "libmcucommodule.so", "_ZN12MCUCOMModule33sendCustomWallpaperUsedStatusRespEi"));
+    if (original) original(module, status);
+}
+
+extern "C" void ae5_ride_cache(QWidget *) asm("_ZN12RideDataInfo16readDataFromFileEv");
+void ae5_ride_cache(QWidget *widget) {
+    read_ride_cache(widget);
+}
+
+extern "C" void ae5_ride_records(QWidget *, const char *, int)
+    asm("_ZN12RideDataInfo11SetRideInfoEP9RIDE_INFOi");
+void ae5_ride_records(QWidget *widget, const char *records, int count) {
+    if (!records || count <= 0 || count > 12
+            || !RideAnalysis::valid_records(QByteArray(records, count * RideAnalysis::record_size))) return;
+    auto original = native_symbol<void (*)(QWidget *, const char *, int)>(
+        widget, "_ZN12RideDataInfo11SetRideInfoEP9RIDE_INFOi");
+    if (original) original(widget, records, count);
+}
+
+extern "C" void ae5_ride_write(QWidget *, const char *, int)
+    asm("_ZN12RideDataInfo15writeDataToFileEPci");
+void ae5_ride_write(QWidget *, const char *records, int size) {
+    if (!records || size <= 0 || size > 12 * RideAnalysis::record_size) return;
+    const QByteArray bytes(records, size);
+    if (!RideAnalysis::valid_records(bytes)) return;
+    QSaveFile file(QString::fromLatin1(RideAnalysis::cache_path));
+    if (file.open(QIODevice::WriteOnly) && file.write(bytes) == bytes.size() && file.commit())
+        sync_userdata_directory();
+}

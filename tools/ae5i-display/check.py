@@ -22,7 +22,7 @@ TAG = 0x5a485350
 ACTIVITY = 0x10000000
 MCU = 0x20000000
 FLAG = b'/media/flash/userdata/.zeehomb-raw-speed\0'
-VERSION = b'WS.2.58'
+VERSION = b'WS.2.66'
 BASE_HASH = '6b57a8bc24e6bf05854d1b1bef457c6df8aa3b4f44fce00060edfb8351555909'
 AUDIO_TEMP = b'/media/flash/userdata/.zeehomb-audio.tmp\0'
 AUDIO_ZIP = b'/media/flash/userdata/cfmoto_audio.zip\0'
@@ -103,6 +103,20 @@ def energy_limits(activity):
         assert cpu.reg_read(UC_ARM_REG_PC) == ACTIVITY + 0x1208e6
         assert word(cpu, obj + 0xd4) == max(0, sample)
         assert word(cpu, obj + 0xb8) == (1 if sample > 0 else 2)
+
+
+def speed_refresh(activity):
+    cpu = arm()
+    load_elf(cpu, activity, ACTIVITY)
+    widget, timer = STACK + 0x2000, STACK + 0x3000
+    word(cpu, widget + 0x68, timer)
+    cpu.reg_write(UC_ARM_REG_R4, widget)
+    stop_at(cpu, {ACTIVITY + 0x97f50})
+    cpu.emu_start((ACTIVITY + 0xe82be) | 1, 0, count=10)
+    assert cpu.reg_read(UC_ARM_REG_PC) == ACTIVITY + 0x97f50
+    assert cpu.reg_read(UC_ARM_REG_R0) == timer
+    assert cpu.reg_read(UC_ARM_REG_R1) == 150
+    print('  base speed timer starts at 150 ms: PASS')
 
 
 def wheel_packet(records, original_speed, raw_speed, valid=True):
@@ -285,6 +299,86 @@ def display(mcucom, activity, packed, flag, expected):
     cpu.emu_start(ACTIVITY + 0xe7755, 0, count=250)
     assert cpu.reg_read(UC_ARM_REG_PC) == ACTIVITY + 0xe7772
     assert cpu.reg_read(UC_ARM_REG_S0) == expected
+
+
+def p2p_startup(server):
+    for create_result in (0, 11):
+        cpu = arm()
+        load_elf(cpu, server, 0)
+        instance, vtable = STACK + 0x100, STACK + 0x200
+        word(cpu, instance, vtable)
+        word(cpu, vtable + 0x30, STACK + 0x301)
+        word(cpu, vtable + 0x34, STACK + 0x305)
+        calls = []
+        cpu.reg_write(UC_ARM_REG_LR, STACK + 0x401)
+
+        def call(emu, address, _size, _data):
+            assert not 0x13488 <= address < 0x1395c, hex(address)
+            assert not 0x139b8 <= address < 0x13b20, hex(address)
+            assert not 0x13b34 <= address < 0x13bc4, hex(address)
+            result = 0
+            if address == 0x118f0:
+                result = instance
+            elif address in (STACK + 0x300, STACK + 0x304):
+                result = STACK + 0x500
+            elif address == 0x119f8:
+                assert emu.reg_read(UC_ARM_REG_R2) == 0x11dff
+                assert emu.reg_read(UC_ARM_REG_R1) == emu.reg_read(UC_ARM_REG_R3) == 0
+                word(emu, emu.reg_read(UC_ARM_REG_R0), 42)
+                calls.append('create')
+                result = create_result
+            elif address == 0x11bc0:
+                assert emu.reg_read(UC_ARM_REG_R0) == 42
+                calls.append('join')
+            elif address == 0x11a7c:
+                assert emu.reg_read(UC_ARM_REG_R0) == instance
+                calls.append('release')
+            elif address == 0x11c8c:
+                calls.append('ipc')
+            elif address not in (0x11998, 0x11b0c):
+                return
+            emu.reg_write(UC_ARM_REG_R0, result)
+            emu.reg_write(UC_ARM_REG_PC, emu.reg_read(UC_ARM_REG_LR))
+
+        cpu.hook_add(UC_HOOK_CODE, call)
+        stop_at(cpu, {STACK + 0x400})
+        cpu.emu_start(0x133a9, 0, count=500)
+        assert cpu.reg_read(UC_ARM_REG_PC) == STACK + 0x400
+        assert cpu.reg_read(UC_ARM_REG_R0) == 0
+        assert calls == ['ipc', 'create', 'join', 'release']
+
+    for result in (0, -1):
+        cpu = arm()
+        load_elf(cpu, server, 0)
+        word(cpu, 0x26168, 19)
+        original_sp = cpu.reg_read(UC_ARM_REG_SP)
+        for reg, value in ((UC_ARM_REG_R4, 44), (UC_ARM_REG_R5, 55), (UC_ARM_REG_R7, 77)):
+            cpu.reg_write(reg, value)
+        cpu.reg_write(UC_ARM_REG_R0, 3)
+        observed = []
+
+        def log(emu, address, _size, _data):
+            if address == 0x11998:
+                assert emu.reg_read(UC_ARM_REG_R0) == 3
+                observed.append('log')
+                emu.reg_write(UC_ARM_REG_PC, emu.reg_read(UC_ARM_REG_LR))
+
+        def setsockopt(emu, _interrupt, _data):
+            assert emu.reg_read(UC_ARM_REG_R7) == 294
+            assert [emu.reg_read(reg) for reg in (UC_ARM_REG_R0, UC_ARM_REG_R1, UC_ARM_REG_R2, UC_ARM_REG_R4)] == [19, 1, 2, 4]
+            assert word(emu, emu.reg_read(UC_ARM_REG_R3)) == 1
+            observed.append('reuseaddr')
+            emu.reg_write(UC_ARM_REG_R0, result & 0xffffffff)
+
+        cpu.hook_add(UC_HOOK_CODE, log)
+        cpu.hook_add(UC_HOOK_INTR, setsockopt)
+        stop_at(cpu, {0x11ec2})
+        cpu.emu_start(0x11ebf, 0, count=100)
+        assert cpu.reg_read(UC_ARM_REG_PC) == 0x11ec2
+        assert observed == ['log', 'reuseaddr']
+        assert cpu.reg_read(UC_ARM_REG_SP) == original_sp
+        assert [cpu.reg_read(reg) for reg in (UC_ARM_REG_R4, UC_ARM_REG_R5, UC_ARM_REG_R7)] == [44, 55, 77]
+    print('  P2P direct receiver startup, cleanup and SO_REUSEADDR: PASS')
 
 
 def requests(server, version=VERSION):
@@ -1180,11 +1274,11 @@ def mirror_capture_rate(sdk):
         stop_at(cpu, {ACTIVITY + 0xea5c2})
         cpu.emu_start(ACTIVITY + 0xea5bf, 0, count=20)
         assert cpu.reg_read(UC_ARM_REG_PC) == ACTIVITY + 0xea5c2
-        assert word(cpu, packet + 12) == (60 if encoder == 2 else 0)
+        assert word(cpu, packet + 12) == 0
         assert word(cpu, packet + 16) == encoder
         assert cpu.reg_read(UC_ARM_REG_R0) == 16 and cpu.reg_read(UC_ARM_REG_R2) == 0
         assert cpu.reg_read(UC_ARM_REG_SP) == sp
-    print('  real SDK H.264 capture configuration requests 60 FPS: PASS')
+    print('  SDK capture configuration leaves FPS unspecified: PASS')
 
 
 def main():
@@ -1200,18 +1294,27 @@ def main():
     assert report['version'] == VERSION.decode()
     assert report['sha256'] == hashlib.sha256(raw_image).hexdigest()
     assert report['mirror_bitrate_bps'] == 0x600000
-    assert report['mirror_fps'] == 60
+    assert report['mirror_fps'] == 0
+    assert report['p2p_interface'] == 'AE5i V2 ZEEHO'
+    assert report['p2p_startup'] == {'system_manages_wifi': True,
+                                     'direct_receiver_thread': True, 'listen_address_reuse': True}
     assert report['mirror_suppresses_local_custom_keys'] is True
     if report['source_sha256'] == '3dfcbf8c07852efaea1d1d77d7dff1aaf591ff33e2e58fcaa56a0406314fed30':
+        expected_partitions = {'spsdk.'}
+    elif report['source_sha256'] in ('2960957ecb322a89bd8c83a9affa88c4e5113b4f7d7672d1ccbe24ddd27d502f',
+                                      'e864ac9806bafab27b22c6f4c807869119a4ff2285be7cbe66a7137c7ccf2309',
+                                      '5213e0f95364fbe4d9dfbaff0257863ca70a28b861000a0d69b41f6f10f31893',
+                                      '9ab17bc311ed5351202ad1d35b54113318c5f82e998d7913d9d7059abd99cf83'):
         expected_partitions = {'spsdk.'}
     elif report['source_sha256'] == BASE_HASH:
         expected_partitions = {'spsdk.', 'version_info'}
     elif report['source_sha256'] == 'a4598bba7975f3fe5040a6bd5470c00e84aff5697249adc30dfd6264a82cb7e1':
         expected_partitions = {'rootfs.', 'spsdk.', 'spapp.', 'GD32_APP'}
-    elif report['source_sha256'] == 'd2422ba17b6840bcf58560c7c477f26f3d41c9512c61b7ff0a5c557806f80e35':
+    elif report['source_sha256'] in ('d2422ba17b6840bcf58560c7c477f26f3d41c9512c61b7ff0a5c557806f80e35',
+                                    'd9889d04f9ba48b008dc74abf634e67d0571b89d7d7be02bfb51df6f54437502'):
         expected_partitions = {'spsdk.', 'spapp.'}
     else:
-        raise AssertionError('Unexpected WS.2.58 source image')
+        raise AssertionError('Unexpected source image')
     assert report['network_startup'] == {
         'nwserver_started_by_sdk_boot': False, 'loopback_configured_in_sdk_step0': True,
         'launcher_waits_for_nwserver': False,
@@ -1237,7 +1340,7 @@ def main():
     assert settings[:7] == b'\x7fELF\x01\x01\x01' and struct.unpack_from('<HH', settings, 16) == (3, 40)
     assert '魔改版本：'.encode() + VERSION in settings
     menu_source = Path(__file__).with_name('settings-menu.cpp').read_text('utf-8')
-    assert 'const int next = current < 0 ? 0 : (current + (up ? 4 : 1)) % 5;' in menu_source
+    assert 'const int next = current < 0 ? 0 : (current + (up ? count - 1 : 1)) % count;' in menu_source
     vehicle_page = menu_source.split('void open_vehicle(QWidget *menu)', 1)[1].split('void refresh_moto(QWidget *moto)', 1)[0]
     assert 'menu_entry(QString::fromUtf8("速度卡"), QString::fromLatin1(vehicle_route))' in vehicle_page
     assert 'menu_entry(QString::fromUtf8("透明度"), QString::fromLatin1(vehicle_route))' in vehicle_page
@@ -1275,6 +1378,15 @@ def main():
     assert 'view->setProperty("ae5CarValue2", power);' in menu_source
     assert 'ae5CarValue3' in menu_source
     assert 'ae5CarValue4' in menu_source
+    assert 'ae5CarValue5' in menu_source
+    assert 'menu_entry(QString::fromUtf8("离线壁纸"), QString::fromLatin1(vehicle_route))' in vehicle_page
+    assert '.zeehomb-offline-wallpaper' in menu_source
+    for symbol in (b'_ZN13platformtheme22slots_Wallpaper_updateEib',
+                   b'_ZN12MCUCOMModule33sendCustomWallpaperUsedStatusRespEi'):
+        assert symbol in settings
+    assert report['offline_wallpaper'] == {
+        'default': False, 'persistent': True, 'ignores_mcu_slot_including_boot': True,
+        'suppresses_wallpaper_used_status_to_mcu': True}
     assert 'title(vehicle, 4, QString::fromUtf8("功率位置"), true);' in menu_source
     assert 'QStringLiteral("kW")' in menu_source
     assert '.zeehomb-power-display' in menu_source
@@ -1301,13 +1413,19 @@ def main():
     gd32 = firmware.payload('GD32_APP')
     mcucom = app.get('lib/module/default/libmcucommodule.so').open().read()
     activity = app.get('lib/activity/default/libdashclustoractivity.so').open().read()
+    assert report['base_speed_refresh_ms'] == 150
+    speed_refresh(activity)
     energy_limits(activity)
     for limited, raw, valid, actual, expected in [(230, 230, True, True, 23), (250, 412, True, False, 25),
             (250, 412, True, True, 41), (250, 65535, True, True, 25), (250, 400, False, True, 25)]:
         packet = wheel_packet(gd32, limited, raw, valid)
         assert packet & 0xffff == limited
         display(mcucom, activity, packet, actual, expected)
-    requests(sdk.get('bin/cfmoto_P2p_server').open().read())
+    server = sdk.get('bin/cfmoto_P2p_server').open().read()
+    p2p_startup(server)
+    assert hashlib.sha256(server).hexdigest() == report['p2p_server_sha256'] == \
+        '0fc13d046c74a9acd9acc06d8ad4cf98b2baa547e5f85ef20bcdff6132cd84eb'
+    assert b'/zeehomb-display/' not in server and b'AE5I WS.' not in server
     speed_tiers(mcucom, activity, gd32)
     battery_range(gd32)
     card_paint(activity)
