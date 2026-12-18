@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises';
 
 const source = await readFile(new URL('../functions/download/[file].js', import.meta.url), 'utf8');
 const { onRequest } = await import(`data:text/javascript;base64,${Buffer.from(source).toString('base64')}`);
-const file = 'GEMINI_PACK_WS.2.66.BIN';
+const file = 'GEMINI_PACK_WS.2.37.BIN';
 const invoke = (name = file, options = {}) => onRequest({
   request: new Request(`https://zeeho-firmware.pages.dev/download/${name}`, options),
   params: { file: name },
@@ -11,7 +11,7 @@ const invoke = (name = file, options = {}) => onRequest({
 let calls = 0;
 globalThis.fetch = async (url, options) => {
   calls++;
-  assert.equal(url, `https://github.com/wintsa123/zeeho-firmware/releases/download/ae5-ws-2.66/${file}`);
+  assert.equal(url, `https://github.com/wintsa123/zeeho-firmware/releases/download/ae5-ws-2.37/${file}`);
   assert.equal(options.redirect, 'follow');
   assert.equal(options.headers.get('Authorization'), null);
   if (options.method === 'HEAD') return new Response(null, { headers: { 'Content-Length': '128094208' } });
@@ -23,6 +23,9 @@ globalThis.fetch = async (url, options) => {
   return new Response('firmware');
 };
 assert.equal((await invoke('unknown.BIN')).status, 404);
+for (const suffix of ['', '.report.json', '.sha256']) {
+  assert.equal((await invoke(`GEMINI_PACK_WS.2.66.BIN${suffix}`)).status, 404);
+}
 assert.equal((await invoke('AE3_SW.1.03.91_DASH.zip')).status, 404);
 assert.equal((await invoke(file, { method: 'POST' })).status, 405);
 assert.equal(calls, 0);
@@ -40,18 +43,14 @@ globalThis.fetch = async () => { throw new Error('connection failed'); };
 assert.equal((await invoke()).status, 502);
 const html = await readFile(new URL('../docs/index.html', import.meta.url), 'utf8');
 assert(!html.includes('zeeho-3d-models'));
-assert(html.includes('WS.2.66') && html.includes('150 ms'));
+assert(html.includes('WS.2.66 已下架'));
+assert(!html.includes('GEMINI_PACK_WS.2.66.BIN') && !html.includes('ae5-ws-2.66'));
 assert(html.includes('WS.2.37'));
 assert(!html.includes('AE3') && !html.includes('<nav'));
-const latestCard = html.split('id="ws266"')[1].split('</article>')[0];
-assert.equal((latestCard.match(/<li>/g) || []).length, 6);
-assert(latestCard.includes('QEMU 虚拟机已测，实车未测。'));
-assert(latestCard.includes('双击解放交警追查模式'));
-assert(latestCard.includes('设置 → 车机'));
 let previousUrl;
 globalThis.fetch = async url => { previousUrl = url; return new Response('previous firmware'); };
 assert.equal(await (await invoke('GEMINI_PACK_WS.2.37.BIN')).text(), 'previous firmware');
 assert.equal(previousUrl, 'https://github.com/wintsa123/zeeho-firmware/releases/download/ae5-ws-2.37/GEMINI_PACK_WS.2.37.BIN');
-assert.equal((html.match(/class="download"/g) || []).length, 3);
-assert.equal((html.match(/class="fallback"/g) || []).length, 3);
+assert.equal((html.match(/class="download"/g) || []).length, 2);
+assert.equal((html.match(/class="fallback"/g) || []).length, 2);
 console.log('Download allowlist, methods, streaming, range, errors and page links: PASS');
