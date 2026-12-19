@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Build WS.2.66 from WS.2.65 with a 150 ms base speed refresh timer."""
+"""Build WS.2.67 from WS.2.66 with the MCU MOT format fix."""
 import argparse
 from pathlib import Path
 import runpy
 import tempfile
 
-from build import HERE, OLD as SOFTWARE_VERSION, VERSION, run, speed_refresh, squash_settings
+from build import HERE, OLD as SOFTWARE_VERSION, VERSION, fit_srecords, run, squash_settings
 from firmware import Firmware, atomic_bytes, digest, read_source, write_json
 
-BASELINE = 'd9889d04f9ba48b008dc74abf634e67d0571b89d7d7be02bfb51df6f54437502'
-OLD = b'WS.2.65'
+BASELINE = 'c1325286236ed2c6f1788fd53e68a781fda5761957f917f1ffe246296ac601af'
+OLD = b'WS.2.66'
 
 
 def main():
@@ -24,9 +24,9 @@ def main():
         parser.error('Output must be a new .BIN with no existing report')
     base = read_source(args.source)
     if digest(base.data, 'sha256') != BASELINE or base.data[0x40:0x80] != SOFTWARE_VERSION.ljust(64, b'\0'):
-        parser.error('Source does not match the archived WS.2.65 firmware')
+        parser.error('Source does not match the archived WS.2.66 firmware')
     if not base.verify(deep=True)['ok']:
-        raise ValueError('WS.2.65 verification failed')
+        raise ValueError('WS.2.66 verification failed')
     if b'CustomerVersion="' + SOFTWARE_VERSION + b'"' not in base.payload('version_info'):
         raise ValueError('Unexpected package software version')
     projection = runpy.run_path(str(HERE / 'build-projection.py'))
@@ -35,9 +35,8 @@ def main():
         raise ValueError('Settings library version mismatch')
     expected_files = {
         'spsdk.': {'/lib/libae5settings.so'},
-        'spapp.': {'/lib/activity/default/libdashclustoractivity.so'},
     }
-    with tempfile.TemporaryDirectory(prefix='ae5-energy-') as directory:
+    with tempfile.TemporaryDirectory(prefix='ae5-mcu-power-') as directory:
         scratch = Path(directory)
         replacements = {}
         for part in expected_files:
@@ -50,8 +49,6 @@ def main():
                 (tree / 'lib/libae5settings.so').write_bytes(menu)
                 if b'export SP_CONFIG_MODEL_CUSTOMER_VERSION ' + SOFTWARE_VERSION + b'\n' not in (tree / 'sdkinfo.rc').read_bytes():
                     raise ValueError('Unexpected instrument software version')
-            else:
-                speed_refresh(tree / 'lib/activity/default/libdashclustoractivity.so')
             image = scratch / (part + 'updated')
             run(args.squashfs_bin / 'mksquashfs', tree, image, '-comp', 'lzo',
                 '-Xalgorithm', 'lzo1x_999', '-Xcompression-level', '9', '-b', '65536',
@@ -59,6 +56,13 @@ def main():
                 '-nopad', '-mkfs-time', squash_settings(source), '-processors', '4',
                 '-no-progress', '-exit-on-error')
             replacements[part] = image
+        records = base.payload('GD32_APP').rstrip(b'\0')
+        records = fit_srecords(records, len(base.payload('GD32_APP')))
+        if not records.endswith(b'\r\n'):
+            raise ValueError('GD32 MOT is missing its final newline')
+        mcu = scratch / 'GD32_APP.mot'
+        mcu.write_bytes(records)
+        replacements['GD32_APP'] = mcu
         candidate = scratch / 'candidate.BIN'
         report = base.build({name: {'path': str(path), 'sha256': digest(path.read_bytes(), 'sha256')}
                              for name, path in replacements.items()}, candidate, expected_sha=BASELINE)
@@ -85,6 +89,7 @@ def main():
             'model': 'AE5I', 'version': VERSION.decode(), 'sha256': sha,
             'instrument_software_version': SOFTWARE_VERSION.decode(),
             'base_speed_refresh_ms': 150,
+            'mcu_mot_line_ending': 'CRLF',
             'source_sha256': BASELINE, 'source_version': OLD.decode(),
             'changed_partitions': sorted(changed),
             'changed_files': {part: sorted(paths) for part, paths in files.items()},

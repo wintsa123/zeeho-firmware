@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the AE5I WS.2.54 firmware from the exact supported OEM image."""
+"""Build the AE5I WS.2.67 firmware from the exact supported OEM image."""
 import argparse
 import hashlib
 import io
@@ -13,7 +13,7 @@ import tempfile
 
 BASE_HASH = 'a4598bba7975f3fe5040a6bd5470c00e84aff5697249adc30dfd6264a82cb7e1'
 OLD = b'SW.1.01.15'
-VERSION = b'WS.2.66'
+VERSION = b'WS.2.67'
 HERE = Path(__file__).resolve().parent
 
 
@@ -96,14 +96,15 @@ def srecord_line(kind, address, data):
 def append_s3_record(records, address, data):
     if address < 0 or address + len(data) > 0x100000000:
         raise ValueError('GD32 payload exceeds S3 address space')
-    records = records.replace(b'\r\n', b'\n')
+    # The stock MCU updater requires two trailing bytes on every MOT line.
+    records = records.replace(b'\r\n', b'\n').replace(b'\n', b'\r\n')
     count = sum(1 for match in re.finditer(rb'S[0-9][0-9A-F]+', records)
                 if match[0][1:2] in (b'1', b'2', b'3'))
     count_matches = list(re.finditer(rb'S([56])[0-9A-F]+', records))
     if len(count_matches) > 1:
         raise ValueError('GD32 S-record has multiple count records')
-    additions = [srecord_line(3, address + offset, data[offset:offset + 250])
-                 for offset in range(0, len(data), 250)]
+    additions = [srecord_line(3, address + offset, data[offset:offset + 248])
+                 for offset in range(0, len(data), 248)]
     new_count = count + len(additions)
     if count_matches:
         count_match = count_matches[0]
@@ -126,7 +127,33 @@ def append_s3_record(records, address, data):
         elif kind in (5, 6, 7, 8, 9):
             insert_at = match.start()
             break
-    return records[:insert_at] + b'\n'.join(additions) + b'\n' + records[insert_at:]
+    return records[:insert_at] + b'\r\n'.join(additions) + b'\r\n' + records[insert_at:]
+
+
+def fit_srecords(records, maximum_size):
+    """Merge contiguous records only as needed to fit the original package slot."""
+    rows = records.rstrip(b'\0').splitlines()
+    excess = len(b'\r\n'.join(rows) + b'\r\n') - maximum_size
+    output = []
+    for row in rows:
+        if excess > 0 and output and row[:2] == output[-1][:2] == b'S3':
+            previous = bytes.fromhex(output[-1][2:].decode())
+            current = bytes.fromhex(row[2:].decode())
+            address = int.from_bytes(previous[1:5], 'big')
+            data = previous[5:-1] + current[5:-1]
+            if address + len(previous[5:-1]) == int.from_bytes(current[1:5], 'big') and len(data) <= 248:
+                output[-1] = srecord_line(3, address, data)
+                excess -= 16
+                continue
+        output.append(row)
+    count = sum(row[:2] in (b'S1', b'S2', b'S3') for row in output)
+    for index, row in enumerate(output):
+        if row[:2] in (b'S5', b'S6'):
+            output[index] = srecord_line(int(chr(row[1])), count, b'')
+    packed = b'\r\n'.join(output) + b'\r\n'
+    if len(packed) > maximum_size:
+        raise ValueError('CRLF S-records exceed the original package slot')
+    return packed
 
 
 class Builder:
@@ -198,7 +225,7 @@ class Builder:
             0x08011344: (struct.pack('<I', state), struct.pack('<I', state + 4)),
             0x0804ca84: (struct.pack('<I', state), struct.pack('<I', state + 4)),
         })
-        return append_s3_record(updated, start, payload)
+        return fit_srecords(append_s3_record(updated, start, payload), len(records))
 
     def settings_menu(self, source, output, qtlib, sdklib, syslib):
         obj = self.scratch / 'settings-menu.o'

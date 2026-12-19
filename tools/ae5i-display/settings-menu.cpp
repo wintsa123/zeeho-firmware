@@ -394,7 +394,7 @@ void connect_moto_art(QWidget *moto);
 
 struct PowerState {
     bool valid = false;
-    unsigned short raw = 0xffff;
+    std::int32_t raw = -1;
     int gear = -1;
     unsigned short speed = 0xffff;
 };
@@ -417,7 +417,7 @@ PowerState read_power_state(QWidget *widget) {
     PowerState state;
     const auto *bytes = mcu_module(widget);
     if (!bytes) return state;
-    std::memcpy(&state.raw, bytes + 0x46, sizeof(state.raw));
+    std::memcpy(&state.raw, bytes + 0x10, sizeof(state.raw));
     state.gear = static_cast<unsigned char>(bytes[0x2c]);
     // WS wheel reports carry a raw-sample marker in the upper half of this word.
     std::memcpy(&state.speed, bytes + 0xc, sizeof(state.speed));
@@ -453,10 +453,11 @@ QWidget *create_power_badge(QWidget *parent, QPointer<QLabel> &value, QPointer<Q
     return badge;
 }
 
-QString power_text(unsigned short raw, unsigned char setting) {
-    if (raw == 0xffff) return QStringLiteral("--");
-    return setting & 2 ? QString::number(static_cast<double>(raw) / 10.0, 'f', 1)
-                       : QString::number(static_cast<unsigned>(raw) * 100);
+QString power_text(std::int32_t raw, unsigned char setting) {
+    // Match the AE5I stock instantaneous-consumption conversion, including its invalid value.
+    const double watts = raw == -1 ? 0.0 : static_cast<double>(raw) * 0.1 - 30000.0;
+    return setting & 2 ? QString::number(watts / 1000.0, 'f', 1)
+                       : QString::number(watts, 'f', 0);
 }
 
 void sync_mirror_bars();
@@ -1146,7 +1147,7 @@ private:
         power_preview_graph_->update();
         const unsigned char setting = power_setting();
         const int offset = editing_power_position ? position : power_position();
-        power_preview_value_->setText(power_text(123, setting));
+        power_preview_value_->setText(power_text(423000, setting));
         power_preview_unit_->setText(setting & 2 ? QStringLiteral("kW") : QStringLiteral("W"));
         // Match the two-pixel inset of the badge embedded in the instrument scene.
         power_preview_badge_->move(188, 76 - offset);

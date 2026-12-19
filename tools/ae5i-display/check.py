@@ -22,7 +22,7 @@ TAG = 0x5a485350
 ACTIVITY = 0x10000000
 MCU = 0x20000000
 FLAG = b'/media/flash/userdata/.zeehomb-raw-speed\0'
-VERSION = b'WS.2.66'
+VERSION = b'WS.2.67'
 BASE_HASH = '6b57a8bc24e6bf05854d1b1bef457c6df8aa3b4f44fce00060edfb8351555909'
 AUDIO_TEMP = b'/media/flash/userdata/.zeehomb-audio.tmp\0'
 AUDIO_ZIP = b'/media/flash/userdata/cfmoto_audio.zip\0'
@@ -213,7 +213,7 @@ def battery_range(records):
 
 
 def srecord_extension_checks():
-    from build import append_s3_record, srecord_line
+    from build import append_s3_record, fit_srecords, srecord_line
     from firmware import srecord_extensions_allowed, srecords
 
     lines = [srecord_line(0, 0, b'WS.2.38'), srecord_line(1, 0x1000, b'aa'),
@@ -221,7 +221,9 @@ def srecord_extension_checks():
              srecord_line(5, 3, b''), srecord_line(7, 0x20000, b'')]
     mixed = b'\r\n'.join(lines) + b'\r\n'
     inserted = append_s3_record(mixed, 0x8000, b'new')
-    assert b'\r' not in inserted
+    assert inserted.endswith(b'\r\n')
+    assert b'\n' not in inserted.replace(b'\r\n', b'')
+    assert append_s3_record(mixed.replace(b'\r\n', b'\n'), 0x8000, b'new') == inserted
     assert srecords(inserted)[2] == 0
     addresses = []
     sizes = {1: 2, 2: 3, 3: 4}
@@ -237,7 +239,7 @@ def srecord_extension_checks():
     long_records = [match[0] for match in re.finditer(rb'S3[0-9A-F]+', long_inserted)
                     if int.from_bytes(bytes.fromhex(match[0][2:].decode())[1:5], 'big') >= 0x8000
                     and int.from_bytes(bytes.fromhex(match[0][2:].decode())[1:5], 'big') < 0x8200]
-    assert [len(bytes.fromhex(line[2:].decode())) - 6 for line in long_records] == [250, 250, 12]
+    assert [len(bytes.fromhex(line[2:].decode())) - 6 for line in long_records] == [248, 248, 16]
 
     original = b'\r\n'.join([srecord_line(0, 0, b'WS.2.38'), srecord_line(3, 0x0805c900, b'base'),
                               srecord_line(5, 1, b''), srecord_line(7, 0x0805c900, b'')]) + b'\r\n'
@@ -249,6 +251,26 @@ def srecord_extension_checks():
     no_count_added = append_s3_record(no_count, 0x0805c930, b'helper')
     assert srecord_extensions_allowed(no_count, no_count_added, allowed)
     assert not re.search(rb'S[56][0-9A-F]+', no_count_added)
+
+    compact_source = b'\r\n'.join([srecord_line(3, 0x1000, b'a' * 16),
+                                         srecord_line(3, 0x1010, b'b' * 16),
+                                         srecord_line(5, 2, b''),
+                                         srecord_line(7, 0x1000, b'')]) + b'\r\n'
+    compacted = fit_srecords(compact_source, len(compact_source) - 16)
+    assert srecords(compacted)[2] == 0
+    assert max(map(len, compacted.splitlines())) + 2 <= 512
+    assert srecord_extensions_allowed(compact_source, compacted, [])
+    assert srecord_line(3, 0x1000, b'a' * 16 + b'b' * 16) in compacted
+    assert srecord_line(5, 1, b'') in compacted
+    missing_byte = compacted.replace(srecord_line(3, 0x1000, b'a' * 16 + b'b' * 16),
+                                     srecord_line(3, 0x1000, b'a' * 16 + b'b' * 15))
+    assert not srecord_extensions_allowed(compact_source, missing_byte, [])
+    try:
+        fit_srecords(mixed, 1)
+    except ValueError:
+        pass
+    else:
+        raise AssertionError('Oversized MOT must be rejected')
 
     outside = append_s3_record(original, 0x08070000, b'helper')
     overlap = append_s3_record(original, 0x0805c902, b'helper')
@@ -1313,6 +1335,8 @@ def main():
     elif report['source_sha256'] in ('d2422ba17b6840bcf58560c7c477f26f3d41c9512c61b7ff0a5c557806f80e35',
                                     'd9889d04f9ba48b008dc74abf634e67d0571b89d7d7be02bfb51df6f54437502'):
         expected_partitions = {'spsdk.', 'spapp.'}
+    elif report['source_sha256'] == 'c1325286236ed2c6f1788fd53e68a781fda5761957f917f1ffe246296ac601af':
+        expected_partitions = {'spsdk.', 'GD32_APP'}
     else:
         raise AssertionError('Unexpected source image')
     assert report['network_startup'] == {
@@ -1411,6 +1435,11 @@ def main():
     for label in ('电压', '容量', '预设续航'):
         assert label.encode() in settings
     gd32 = firmware.payload('GD32_APP')
+    for name in ('GD32_APP', 'FLASH_DRIVER'):
+        records = firmware.payload(name).rstrip(b'\0')
+        assert records.endswith(b'\r\n'), name
+        assert b'\n' not in records.replace(b'\r\n', b''), name
+        assert b'\r' not in records.replace(b'\r\n', b''), name
     mcucom = app.get('lib/module/default/libmcucommodule.so').open().read()
     activity = app.get('lib/activity/default/libdashclustoractivity.so').open().read()
     assert report['base_speed_refresh_ms'] == 150

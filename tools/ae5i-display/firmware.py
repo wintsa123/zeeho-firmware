@@ -470,7 +470,6 @@ def srecord_extensions_allowed(original,updated,allowed_ranges):
                 return False
             if any(start<other_end and other_start<end for other_start,other_end in ranges):return False
             ranges.append((start,end))
-        if not ranges:return False
         old_data=[row for row in before if row[0] in [1,2,3]]
         new_data=[row for row in after if row[0] in [1,2,3]]
         old_other=[row for row in before if row[0] not in [1,2,3]]
@@ -480,19 +479,20 @@ def srecord_extensions_allowed(original,updated,allowed_ranges):
             if old[0] in [5,6]:
                 if new[1]!=len(new_data) or old[2]!=new[2]:return False
             elif old!=new:return False
-        cursor=0;additions=[]
-        for row in new_data:
-            if (cursor<len(old_data) and row[0]==old_data[cursor][0]
-                    and row[1]==old_data[cursor][1] and len(row[2])==len(old_data[cursor][2])):
-                cursor+=1
-            else:additions.append(row)
-        if cursor!=len(old_data) or not additions:return False
-        occupied=[(row[1],row[1]+len(row[2])) for row in old_data]
-        for kind,address,payload in additions:
-            end=address+len(payload)
-            if kind!=3 or not any(start<=address and end<=limit for start,limit in ranges):return False
-            if any(address<other_end and other_start<end for other_start,other_end in occupied):return False
-            occupied.append((address,end))
+        # Record grouping may change to fit CRLF text without changing flash coverage.
+        def coverage(rows):
+            result={}
+            for kind,address,payload in rows:
+                for offset in range(len(payload)):
+                    target=address+offset
+                    if target in result:raise ValueError('Overlapping S-record data')
+                    result[target]=kind
+            return result
+        old_coverage=coverage(old_data);new_coverage=coverage(new_data)
+        if any(new_coverage.get(address)!=kind for address,kind in old_coverage.items()):return False
+        for address,kind in new_coverage.items():
+            if address not in old_coverage:
+                if kind!=3 or not any(start<=address<end for start,end in ranges):return False
         return True
     except (TypeError,ValueError,OverflowError):
         return False
