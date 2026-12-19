@@ -31,7 +31,31 @@
   <main>
     <h1>AE5 仪表固件</h1>
     <p class="intro">AE5、AE5i、AE5 Pro · 支持 Cloudflare 和 GitHub 下载。</p>
-    <p class="notice" role="alert">WS.2.66 已下架，收到刷写中途重启、变砖反馈，请勿继续刷入该版本。</p>
+    <article class="package" id="ws267" aria-labelledby="ws267-title">
+      <h2 id="ws267-title">WS.2.67</h2>
+      <p class="filename">GEMINI_PACK_WS.2.67.BIN</p>
+      <p class="size">122.2 MiB · 原厂软件基线 SW.1.01.15</p>
+      <p class="status">QEMU 虚拟机已测，实车未测。</p>
+      <ol class="changes">
+        <li>修复实时功率显示异常，调整 MCU 固件记录格式。</li>
+        <li>设置里面添加更多自定义选项。</li>
+        <li>按键映射，以及投屏全局优化，与几何面板联动。<br>CarPlay / CarLife 可以全屏。</li>
+        <li>详情页面加入压弯倾角（待实车测试）。</li>
+        <li>速度更新采集加快，从 360 ms 缩短到 150 ms。</li>
+        <li>自定义按键功能<p>单击切换信息组<br>长按打开座桶<br>双击解放交警追查模式</p></li>
+        <li>车机壁纸功能尝试修复重启恢复默认。<br>在「设置 → 车机」里面打开，尝试修复。</li>
+      </ol>
+      <div class="downloads">
+        <a class="download" href="https://zeeho-firmware.pages.dev/download/GEMINI_PACK_WS.2.67.BIN" target="_blank" rel="noopener">Cloudflare 下载</a>
+        <a class="fallback" href="https://github.com/wintsa123/zeeho-firmware/releases/download/ae5-ws-2.67/GEMINI_PACK_WS.2.67.BIN" target="_blank" rel="noopener">GitHub 下载</a>
+        <a class="release" href="https://github.com/wintsa123/zeeho-firmware/releases/tag/ae5-ws-2.67" target="_blank" rel="noopener">发布说明与校验报告</a>
+      </div>
+      <p class="checksum">SHA-256<br><code>b47fae6d49d8bc37eb2b3b16a23f5a11a5472db293191b365a4c46d23d2b47e7</code></p>
+    </article>
+    <article class="package" id="ws266" aria-labelledby="ws266-title">
+      <h2 id="ws266-title">WS.2.66 已下架 · 黑屏恢复方法</h2>
+      <p class="notice">刷写到 MCU 之前，仪表未能识别固件，自动关机后出现黑屏。此时仪表没有变砖。请断开电池供电，等待 10 分钟，让电容充分放电，再重新接通电池并开机。</p>
+    </article>
     <article class="package" id="ws237" aria-labelledby="ws237-title">
       <h2 id="ws237-title">WS.2.37</h2>
       <p class="filename">GEMINI_PACK_WS.2.37.BIN</p>
