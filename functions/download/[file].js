@@ -1,4 +1,7 @@
 const assets = new Map([
+  ['GEMINI_PACK_WS.2.75.BIN', 'ae5-ws-2.75'],
+  ['GEMINI_PACK_WS.2.75.BIN.report.json', 'ae5-ws-2.75'],
+  ['GEMINI_PACK_WS.2.75.BIN.sha256', 'ae5-ws-2.75'],
   ['GEMINI_PACK_WS.2.67.BIN', 'ae5-ws-2.67'],
   ['GEMINI_PACK_WS.2.67.BIN.report.json', 'ae5-ws-2.67'],
   ['GEMINI_PACK_WS.2.67.BIN.sha256', 'ae5-ws-2.67'],

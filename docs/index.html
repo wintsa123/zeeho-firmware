@@ -31,6 +31,23 @@
   <main>
     <h1>AE5 仪表固件</h1>
     <p class="intro">AE5、AE5i、AE5 Pro · 支持 Cloudflare 和 GitHub 下载。</p>
+    <article class="package" id="ws275" aria-labelledby="ws275-title">
+      <h2 id="ws275-title">WS.2.75</h2>
+      <p class="filename">GEMINI_PACK_WS.2.75.BIN</p>
+      <p class="size">122.2 MiB · 原厂软件基线 SW.1.01.15</p>
+      <p class="status">已通过固件校验和离线台架测试，尚未实车验证。</p>
+      <ol class="changes">
+        <li>尝试解决停车后方向、确认、返回键偶发无响应的问题。减少倾角读取和闪存写入次数，行驶时每秒读取两次，停车后每秒一次。</li>
+        <li>尝试解决投屏连接失败或连接后不出画面的问题<strong>（待测试）</strong>。投屏服务启动失败时增加一次重试，并延长等待首帧的时间。</li>
+      </ol>
+      <p class="notice">六轴传感器读取卡住时，画面刷新和按键响应仍可能暂停。</p>
+      <div class="downloads">
+        <a class="download" href="https://zeeho-firmware.pages.dev/download/GEMINI_PACK_WS.2.75.BIN" target="_blank" rel="noopener">Cloudflare 下载</a>
+        <a class="fallback" href="https://github.com/wintsa123/zeeho-firmware/releases/download/ae5-ws-2.75/GEMINI_PACK_WS.2.75.BIN" target="_blank" rel="noopener">GitHub 下载</a>
+        <a class="release" href="https://github.com/wintsa123/zeeho-firmware/releases/tag/ae5-ws-2.75" target="_blank" rel="noopener">发布说明与校验报告</a>
+      </div>
+      <p class="checksum">SHA-256<br><code>75d4785354d32ca51c6d5e25764a18ee0a148f1592df4278751877abb54eddf0</code></p>
+    </article>
     <article class="package" id="ws267" aria-labelledby="ws267-title">
       <h2 id="ws267-title">WS.2.67</h2>
       <p class="filename">GEMINI_PACK_WS.2.67.BIN</p>
