@@ -1,5 +1,6 @@
 #include "ride-analysis.h"
 #include <QCoreApplication>
+#include <QDateTime>
 #include <QAbstractItemDelegate>
 #include <QColor>
 #include <QByteArray>
@@ -19,6 +20,9 @@
 #include <QStyleOptionGraphicsItem>
 #include <QTableView>
 #include <QTimer>
+#include <QElapsedTimer>
+#include <QThread>
+#include <climits>
 #include <QVariant>
 #include <QVBoxLayout>
 #include <QWidget>
@@ -463,16 +467,51 @@ QString power_text(std::int32_t raw, unsigned char setting) {
 void sync_mirror_bars();
 void read_ride_cache(QWidget *widget);
 
+using AngleReader = RideAnalysis::OemAngles (*)(const char *);
+AngleReader angle_reader() {
+    static const auto original = reinterpret_cast<AngleReader>(loaded_library_symbol(
+        "libmcucommodule.so", "_ZN12MCUCOMModule23qmi8658_read_sensordataEv"));
+    return original;
+}
+
+qint64 monotonic_ms() {
+    QElapsedTimer now;
+    now.start();
+    return now.msecsSinceReference();
+}
+
+class RideWriter final : public QThread {
+public:
+    RideAnalysis::LeanHistory monthly;
+    RideAnalysis::TripLeanHistory trip;
+
+    void run() override {
+        if (monthly.dirty && monthly.save()) sync_userdata_directory();
+        trip.save();
+    }
+};
+
+class Settings;
+Settings *settings;
+
 class Settings final : public QObject {
 public:
     explicit Settings(QCoreApplication *app) : QObject(app) {
         lean_history.load();
         trip_lean_history.load();
-        QObject::connect(app, &QCoreApplication::aboutToQuit, this, [this] { trip_lean_history.save(); });
+        QObject::connect(app, &QCoreApplication::aboutToQuit, this, [this] { flush_history(false, true); });
+        midpoint.setSingleShot(true);
+        midpoint.setTimerType(Qt::PreciseTimer);
+        QObject::connect(&midpoint, &QTimer::timeout, this, [this] {
+            if (RideAnalysis::midpoint_on_time(midpoint_due, monotonic_ms()))
+                read_lean(mcu_module(meter), false);
+        });
         app->installEventFilter(this);
         auto *timer = new QTimer(this);
         QObject::connect(timer, &QTimer::timeout, this, [this] {
-            sample_lean();
+            const auto state = read_power_state(meter);
+            trim_trip_history();
+            flush_history(state.valid && state.gear == 1);
             if (analysis_canvas && analysis_canvas->isVisible()) analysis_canvas->update();
             sync_battery();
             sync_mirror_bars();
@@ -484,10 +523,56 @@ public:
 
     QPointer<QWidget> meter, wifi_page;
 
-    void sample_lean() {
-        if (lean_history.dirty && lean_history.save()) sync_userdata_directory();
+    ~Settings() override { settings = nullptr; writer.wait(ULONG_MAX); }
+
+    RideAnalysis::OemAngles read_lean(const char *module, bool primary) {
+        const auto state = RideAnalysis::ride_state(module);
+        const auto reader = angle_reader();
+        if (!reader || (!primary && !state.speed)) return RideAnalysis::unavailable;
+        if (primary) midpoint_due = monotonic_ms() + RideAnalysis::midpoint_ms;
+        const unsigned timestamp = std::time(nullptr);
+        const auto angles = reader(module);
+        if (primary) {
+            // Never queue a catch-up read if the OEM read already ran past the midpoint.
+            const auto delay = midpoint_due - monotonic_ms();
+            if (delay > 0) midpoint.start(int(delay));
+            else midpoint.stop();
+        }
+        record_lean(RideAnalysis::ride_sample(angles, state, timestamp));
+        return angles;
+    }
+
+    void record_lean(const RideAnalysis::LeanSample &sample) {
+        if (!sample.timestamp) return;
+        lean_history.sample(QDateTime::fromTime_t(sample.timestamp).date(), sample.angle, true, sample.speed);
+        trip_lean_history.sample(sample.timestamp, sample.angle);
+    }
+
+    void flush_history(bool parked, bool quitting = false) {
+        if (writing) {
+            if (!writer.wait(quitting ? ULONG_MAX : 0UL)) return;
+            trip_lean_history.finish_batch(writer.trip);
+            lean_history.dirty |= writer.monthly.dirty;
+            writing = false;
+        }
+        const bool entered_park = parked && !was_parked;
+        was_parked = parked;
+        if (!lean_history.dirty && !trip_lean_history.dirty()) return;
+        if (!flush_age.isValid()) flush_age.start();
+        if (!quitting && !entered_park && flush_age.elapsed() < 60000) return;
+        flush_age.invalidate();
+        writer.monthly = lean_history;
+        lean_history.dirty = false;
+        writer.trip = trip_lean_history.take_batch();
+        writing = true;
+        writer.start();
+        if (quitting) writer.wait(ULONG_MAX);
+    }
+
+    void trim_trip_history() {
         const unsigned now = std::time(nullptr);
-        if (now != trip_flush_second) {
+        if (now != last_trip_check) {
+            last_trip_check = now;
             const auto *module = mcu_module(meter);
             if (module && module[0x270] == 1 && module[0x271] == 1
                     && static_cast<unsigned char>(module[0x27a]) == 0xcf
@@ -496,26 +581,7 @@ public:
                 const unsigned previous_start = RideAnalysis::field<unsigned>(module, 0x3c4 + 0x12c);
                 if (previous_start <= current_start) trip_lean_history.retain_from(previous_start);
             }
-            if (trip_lean_history.save()) trip_flush_second = now;
         }
-        const auto state = read_power_state(meter);
-        if (!state.valid || state.gear < 2 || state.gear > 6 || !state.speed || state.speed == 0xffff) return;
-        QFile sensor(QString::fromLatin1(RideAnalysis::sensor_path));
-        if (!sensor.open(QIODevice::ReadOnly)) return;
-        const auto bytes = sensor.read(256);
-        if (bytes.size() == 256) return;
-        using PropertyGet = int (*)(const char *, char *, const char *);
-        auto property_get = reinterpret_cast<PropertyGet>(dlsym(RTLD_DEFAULT, "property_get"));
-        if (!property_get) return;
-        char offset_text[128] = {};
-        property_get("persist.sys.qmi8658_angle_offset", offset_text, "0");
-        bool ok = false;
-        const int offset = QByteArray(offset_text).toInt(&ok);
-        if (!ok) return;
-        const int angle = RideAnalysis::sensor_angle(bytes, offset);
-        lean_history.sample(QDate::currentDate(), angle, true, state.speed);
-        trip_lean_history.sample(now, angle);
-        if (lean_history.dirty && lean_history.save()) sync_userdata_directory();
     }
 
     enum class RideInfoType { Distance, Speed, Deceleration, Acceleration, Lean };
@@ -1064,7 +1130,13 @@ private:
 public:
     RideAnalysis::TripLeanHistory trip_lean_history;
 private:
-    unsigned trip_flush_second = 0;
+    unsigned last_trip_check = 0;
+    QTimer midpoint;
+    qint64 midpoint_due = 0;
+    RideWriter writer;
+    QElapsedTimer flush_age;
+    bool writing = false;
+    bool was_parked = false;
     QPointer<QWidget> analysis_native, analysis_canvas;
 public:
     QPointer<QWidget> analysis_menu;
@@ -1452,7 +1524,6 @@ private:
 
 };
 
-Settings *settings;
 
 class MotoValueDelegate final : public QAbstractItemDelegate {
 public:
@@ -1837,6 +1908,20 @@ void ae5_wallpaper_status(void *module, int status) {
     auto original = reinterpret_cast<void (*)(void *, int)>(loaded_library_symbol(
         "libmcucommodule.so", "_ZN12MCUCOMModule33sendCustomWallpaperUsedStatusRespEi"));
     if (original) original(module, status);
+}
+
+extern "C" RideAnalysis::OemAngles ae5_read_angles(const char *)
+    asm("_ZN12MCUCOMModule23qmi8658_read_sensordataEv");
+RideAnalysis::OemAngles ae5_read_angles(const char *module) {
+    const auto original = angle_reader();
+    if (!original) return RideAnalysis::unavailable;
+    // Only the SW15 periodic call site participates in ride statistics. Leave calibration alone.
+    const auto caller = reinterpret_cast<uintptr_t>(__builtin_return_address(0)) & ~uintptr_t(1);
+    const auto reader = reinterpret_cast<uintptr_t>(original) & ~uintptr_t(1);
+    if (caller - reader == 0x4dc1a - 0x31ba8 && settings
+            && QThread::currentThread() == settings->thread())
+        return settings->read_lean(module, true);
+    return original(module);
 }
 
 extern "C" void ae5_ride_cache(QWidget *) asm("_ZN12RideDataInfo16readDataFromFileEv");

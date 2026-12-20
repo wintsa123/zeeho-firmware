@@ -17,7 +17,7 @@ static void *loaded_library_symbol(const char *library, const char *symbol) {
 }
 #include "mirror-mode.inc"
 
-static void handshake(const char *body, int expected, bool fullscreen, bool fragmented = false) {
+static void handshake(const char *body, int expected, bool fullscreen, bool fragmented = false, bool legacy = false) {
     int sockets[2];
     assert(socketpair(AF_UNIX, SOCK_STREAM, 0, sockets) == 0);
     const unsigned size = std::strlen(body);
@@ -52,19 +52,85 @@ static void handshake(const char *body, int expected, bool fullscreen, bool frag
     assert(read(sockets[0], response.data(), response.size()) == response.size());
     const auto object = QJsonDocument::fromJson(response).object();
     assert(object.value("status").toBool() == (expected == 0));
-    assert(object.value("displayMode").toString(QString()) == (fullscreen ? "fullscreen" : "original"));
+    if (legacy || expected != 0)
+        assert(response == (expected == 0 ? "{\"status\":true}\n" : "{\"status\":false}\n"));
+    else
+        assert(object.value("displayMode").toString(QString()) == (fullscreen ? "fullscreen" : "original"));
     phone->~basic_string();
     close(sockets[0]);
     close(sockets[1]);
 }
 
+// Keep the SDK loops enabled without a connected phone.
+extern "C" bool transport_on(void *) asm("_ZN11CarbitECSDK9ECContext16getTransportLoopEv");
+extern "C" bool mirror_on(void *) asm("_ZN11CarbitECSDK9ECContext13getMirrorLoopEv");
+bool transport_on(void *) { return true; }
+bool mirror_on(void *) { return true; }
+
+static bool delayed_frame(void (*loop)(void *), int port = 10920, int retries = 3, int delay_us = 5900000) {
+    int pair[2];
+    assert(socketpair(AF_UNIX, SOCK_STREAM, 0, pair) == 0);
+    struct Listener {
+        int fd;
+        bool received = false;
+        virtual int read_frame() {
+            char frame[5];
+            received = read(fd, frame, sizeof(frame)) == 5 && !std::memcmp(frame, "frame", 5);
+            return 1;
+        }
+    } listener;
+    void *methods[10] = {};
+    methods[8] = reinterpret_cast<void *>(+[](void *, int) {});
+    methods[9] = reinterpret_cast<void *>(+[](void *) { return "DataSocket"; });
+    struct Socket {
+        void **vtable;
+        uint32_t padding[6];
+        int port, retries, fd, mode;
+        void *thread;
+        int active;
+        Listener *callback;
+    } socket{methods, {}, port, retries, pair[1], 1, nullptr, 1, &listener};
+    listener.fd = pair[1];
+    struct Writer { int fd, delay; } input{pair[0], delay_us};
+    pthread_t writer;
+    assert(pthread_create(&writer, nullptr, [](void *arg) -> void * {
+        auto *input = static_cast<Writer *>(arg);
+        usleep(input->delay);
+        assert(write(input->fd, "frame", 5) == 5);
+        return nullptr;
+    }, &input) == 0);
+    loop(&socket);
+    pthread_join(writer, nullptr);
+    close(pair[0]);
+    close(pair[1]);
+    return listener.received;
+}
+
+// Exercise the SDK open path without listening on any network interface.
+static int attempts;
+extern "C" int fail_listener(void *, unsigned short &) asm("_ZN11CarbitECSDK11WifiManager16createWifiSocketERt");
+int fail_listener(void *, unsigned short &port) {
+    assert(port == 10930);
+    ++attempts;
+    return -3;
+}
+
 int main() {
+    alignas(8) unsigned char wifi[128] = {};
+    assert(ae5_open_wifi(wifi) == -3 && attempts == 2);
+    std::puts("PASS projection service startup failure retries only once");
+    auto sdk_loop = reinterpret_cast<void (*)(void *)>(loaded_library_symbol(
+        "libECSDK.so", "_ZN11CarbitECSDK6Socket10selectLoopEPv"));
+    assert(sdk_loop && !delayed_frame(sdk_loop));
+    assert(delayed_frame(ae5_socket_loop));
+    assert(!delayed_frame(ae5_socket_loop, 10921, 0, 1500000));
+    std::puts("PASS 5900 ms first frame: SDK timeout reproduced, video callback reached with fix");
     handshake("{\"phoneType\":\"Android\",\"displayMode\":\"fullscreen\"}", 0, true, true);
-    handshake("{\"phoneType\":\"Android\"}", 0, false);
+    handshake("{\"phoneType\":\"Android\"}", 0, false, false, true);
     handshake("{\"phoneType\":\"Android\",\"displayMode\":\"fullscreen\"}", 0, true);
     handshake("{\"phoneType\":\"Android\",\"displayMode\":\"original\"}", 0, false);
-    handshake("{\"phoneType\":\"Android\",\"displayMode\":\"bad\"}", -2, false);
-    handshake("{\"phoneType\":\"Android\",\"displayMode\":true}", -2, false);
+    handshake("{\"phoneType\":\"Android\",\"displayMode\":\"auto\"}", 0, false, true, true);
+    handshake("{\"phoneType\":\"Android\",\"displayMode\":true}", 0, false, false, true);
     handshake("{bad", -2, false);
     handshake("{\"displayMode\":\"fullscreen\"}", -2, false);
     alignas(8) unsigned char manager[128] = {};

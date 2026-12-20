@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Build WS.2.67 from WS.2.66 with the MCU MOT format fix."""
+"""Build WS.2.75 from WS.2.74 with synchronous roll sampling at 2 Hz while moving."""
 import argparse
 from pathlib import Path
 import runpy
 import tempfile
 
-from build import HERE, OLD as SOFTWARE_VERSION, VERSION, fit_srecords, run, squash_settings
+from build import HERE, OLD as SOFTWARE_VERSION, VERSION, run, squash_settings
 from firmware import Firmware, atomic_bytes, digest, read_source, write_json
 
-BASELINE = 'c1325286236ed2c6f1788fd53e68a781fda5761957f917f1ffe246296ac601af'
-OLD = b'WS.2.66'
+BASELINE = 'e788f3a4bb497e61571bb31d9b55f8237c2053c1476067516a909cd33a61e033'
+OLD = b'WS.2.74'
 
 
 def main():
@@ -24,19 +24,27 @@ def main():
         parser.error('Output must be a new .BIN with no existing report')
     base = read_source(args.source)
     if digest(base.data, 'sha256') != BASELINE or base.data[0x40:0x80] != SOFTWARE_VERSION.ljust(64, b'\0'):
-        parser.error('Source does not match the archived WS.2.66 firmware')
+        parser.error('Source does not match the archived WS.2.74 firmware')
     if not base.verify(deep=True)['ok']:
-        raise ValueError('WS.2.66 verification failed')
+        raise ValueError('WS.2.74 verification failed')
     if b'CustomerVersion="' + SOFTWARE_VERSION + b'"' not in base.payload('version_info'):
         raise ValueError('Unexpected package software version')
     projection = runpy.run_path(str(HERE / 'build-projection.py'))
     menu = projection['check_arm'](args.menu, 3)
     if '魔改版本：'.encode() + VERSION not in menu:
         raise ValueError('Settings library version mismatch')
+    if b'_ZN11CarbitECSDK6Socket10selectLoopEPv' not in menu:
+        raise ValueError('Missing first-frame wait')
+    if b'_ZN11CarbitECSDK11WifiManager15openWifiServiceEv' not in menu:
+        raise ValueError('Missing projection service retry')
+    if b'_ZN12MCUCOMModule23qmi8658_read_sensordataEv' not in menu or b'/qmi8610/sensordata' in menu:
+        raise ValueError('Settings must reuse the OEM roll readings')
+    if b'_ZN12MCUCOMModule12peridic_taskEv' in menu:
+        raise ValueError('The original synchronous periodic task must remain in control')
     expected_files = {
         'spsdk.': {'/lib/libae5settings.so'},
     }
-    with tempfile.TemporaryDirectory(prefix='ae5-mcu-power-') as directory:
+    with tempfile.TemporaryDirectory(prefix='ae5-ride-') as directory:
         scratch = Path(directory)
         replacements = {}
         for part in expected_files:
@@ -56,13 +64,6 @@ def main():
                 '-nopad', '-mkfs-time', squash_settings(source), '-processors', '4',
                 '-no-progress', '-exit-on-error')
             replacements[part] = image
-        records = base.payload('GD32_APP').rstrip(b'\0')
-        records = fit_srecords(records, len(base.payload('GD32_APP')))
-        if not records.endswith(b'\r\n'):
-            raise ValueError('GD32 MOT is missing its final newline')
-        mcu = scratch / 'GD32_APP.mot'
-        mcu.write_bytes(records)
-        replacements['GD32_APP'] = mcu
         candidate = scratch / 'candidate.BIN'
         report = base.build({name: {'path': str(path), 'sha256': digest(path.read_bytes(), 'sha256')}
                              for name, path in replacements.items()}, candidate, expected_sha=BASELINE)
@@ -88,6 +89,8 @@ def main():
         write_json(str(args.output) + '.report.json', {**inherited,
             'model': 'AE5I', 'version': VERSION.decode(), 'sha256': sha,
             'instrument_software_version': SOFTWARE_VERSION.decode(),
+            'mirror_first_data_timeout_s': 12,
+            'mirror_legacy_status_reply': True, 'mirror_wifi_retry_ms': 250,
             'base_speed_refresh_ms': 150,
             'mcu_mot_line_ending': 'CRLF',
             'source_sha256': BASELINE, 'source_version': OLD.decode(),
@@ -100,7 +103,13 @@ def main():
             'verification': verification, 'vehicle_tested': False,
             'ride_analysis': {'cloud_cache': '/media/flash/userdata/rideData.txt',
                               'local_lean': '/media/flash/userdata/.zeehomb-ride-analysis.json',
-                              'sample_interval_ms': 250, 'maximum_angle_degrees': 70,
+                              'sample_source': 'MCUCOMModule::peridic_task',
+                              'extra_sensor_reads': True,
+                              'oem_interval_ms': 1000, 'midpoint_while_moving': True,
+                              'background_midpoint_while_moving': False, 'background_primary': False,
+                              'midpoint_start_slack_ms': 250, 'ride_state_at_read_start': True,
+                              'sample_interval_ms': 500, 'maximum_angle_degrees': 70,
+                              'flush_interval_s': 60, 'flush_on_park': True, 'background_writes': True,
                               'scales': [1000, 200, 30, 30, 70],
                               'radar_center': [302, 280],
                               'idle_preview': True,

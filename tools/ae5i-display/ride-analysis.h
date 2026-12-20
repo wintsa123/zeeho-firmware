@@ -10,9 +10,6 @@
 #include <QSaveFile>
 #include <QStringList>
 #include <cmath>
-#include <cstdlib>
-#include <cctype>
-#include <cerrno>
 #include <cstring>
 #include <unistd.h>
 
@@ -21,7 +18,6 @@ constexpr int record_size = 0x144;
 constexpr char cache_path[] = "/media/flash/userdata/rideData.txt";
 constexpr char lean_path[] = "/media/flash/userdata/.zeehomb-ride-analysis.json";
 constexpr char trip_lean_path[] = "/media/flash/userdata/.zeehomb-trip-lean.bin";
-constexpr char sensor_path[] = "/sys/devices/virtual/misc/qmi8658/qmi8610/sensordata";
 
 QString adjacent_month(const QStringList &months, const QString &current, bool newer) {
     if (months.isEmpty()) return current;
@@ -57,25 +53,46 @@ int lean_angle(double roll, int offset) {
     return angle <= 70.0 ? static_cast<int>(angle) : -1;
 }
 
-int sensor_angle(const QByteArray &bytes, int offset) {
-    if (bytes.contains('\0')) return -1;
-    const char *cursor = bytes.constData();
-    int axes[6];
-    for (int i = 0; i < 6; ++i) {
-        char *end = nullptr;
-        errno = 0;
-        const long value = std::strtol(cursor, &end, 10);
-        if (end == cursor || errno || value < -32768 || value > 32767
-                || (*end && !std::isspace(static_cast<unsigned char>(*end)))) return -1;
-        axes[i] = static_cast<int>(value);
-        cursor = end;
-    }
-    while (std::isspace(static_cast<unsigned char>(*cursor))) ++cursor;
-    if (*cursor) return -1;
-    if (!axes[0] && !axes[2]) return -1;
-    // Retain the OEM roll scale, but reject angles above 70 before integer truncation.
-    const double roll = std::atan2(axes[0], axes[2]) * 180.0 / 3.140000104904175;
-    return lean_angle(roll, offset);
+// SW15 returns these seven words by value. An empty read can also return all zeroes.
+struct OemAngles {
+    int pitch, roll, yaw, reserved[3], status;
+};
+static_assert(sizeof(OemAngles) == 28, "SW15 QMI8658 result layout");
+
+struct LeanSample {
+    unsigned timestamp;
+    unsigned short speed;
+    short angle;
+};
+
+struct RideState {
+    unsigned short speed;
+    int offset;
+};
+
+// Capture the riding conditions before a synchronous read can span a stop or shift to P.
+RideState ride_state(const char *module) {
+    if (!module) return {};
+    const auto gear = static_cast<unsigned char>(module[0x2c]);
+    const auto speed = field<unsigned short>(module, 0xc);
+    if (gear < 2 || gear > 6 || !speed || speed == 0xffff) return {};
+    return {speed, module[0x148c] & 2 ? field<short>(module, 0x148e) : 0};
+}
+
+constexpr int midpoint_ms = 500;
+constexpr int midpoint_slack_ms = 250;
+constexpr OemAngles unavailable = {0, 0, 0, {}, -1};
+
+bool midpoint_on_time(qint64 due, qint64 now) {
+    return due > 0 && now >= due && now - due < midpoint_slack_ms;
+}
+
+LeanSample ride_sample(const OemAngles &result, RideState state, unsigned timestamp) {
+    if (!state.speed || result.status || (!result.pitch && !result.roll && !result.yaw)
+            || result.roll < -180 || result.roll > 180) return {};
+    const int angle = lean_angle(result.roll, state.offset);
+    if (angle < 0) return {};
+    return {timestamp, state.speed, static_cast<short>(angle)};
 }
 
 class LeanHistory {
@@ -169,6 +186,26 @@ public:
         while (it != seconds.end() && it.key() < start) {
             it = seconds.erase(it);
             rewrite = true;
+        }
+    }
+
+    bool dirty() const { return writable && (rewrite || !pending.isEmpty()); }
+
+    // Only compaction needs a snapshot of older seconds. New samples stay on the UI thread.
+    TripLeanHistory take_batch() {
+        TripLeanHistory batch = *this;
+        if (!rewrite) batch.seconds.clear();
+        pending.clear();
+        rewrite = false;
+        return batch;
+    }
+
+    void finish_batch(const TripLeanHistory &batch) {
+        saved_bytes = batch.saved_bytes;
+        rewrite |= batch.rewrite;
+        if (!rewrite) {
+            for (auto it = batch.pending.cbegin(); it != batch.pending.cend(); ++it)
+                pending[it.key()] = seconds.value(it.key());
         }
     }
 

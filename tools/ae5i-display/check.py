@@ -22,7 +22,7 @@ TAG = 0x5a485350
 ACTIVITY = 0x10000000
 MCU = 0x20000000
 FLAG = b'/media/flash/userdata/.zeehomb-raw-speed\0'
-VERSION = b'WS.2.67'
+VERSION = b'WS.2.75'
 BASE_HASH = '6b57a8bc24e6bf05854d1b1bef457c6df8aa3b4f44fce00060edfb8351555909'
 AUDIO_TEMP = b'/media/flash/userdata/.zeehomb-audio.tmp\0'
 AUDIO_ZIP = b'/media/flash/userdata/cfmoto_audio.zip\0'
@@ -1321,7 +1321,23 @@ def main():
     assert report['p2p_startup'] == {'system_manages_wifi': True,
                                      'direct_receiver_thread': True, 'listen_address_reuse': True}
     assert report['mirror_suppresses_local_custom_keys'] is True
-    if report['source_sha256'] == '3dfcbf8c07852efaea1d1d77d7dff1aaf591ff33e2e58fcaa56a0406314fed30':
+    if report['source_sha256'] == 'e788f3a4bb497e61571bb31d9b55f8237c2053c1476067516a909cd33a61e033':
+        assert report['mirror_first_data_timeout_s'] == 12
+        assert report['mirror_legacy_status_reply'] and report['mirror_wifi_retry_ms'] == 250
+        assert report["source_version"] == "WS.2.74"
+        assert report["changed_files"] == {"spsdk.": ["/lib/libae5settings.so"]}
+        assert report["ride_analysis"]["sample_interval_ms"] == 500
+        assert report["ride_analysis"]["extra_sensor_reads"] is True
+        assert report["ride_analysis"]["oem_interval_ms"] == 1000
+        assert report["ride_analysis"]["midpoint_while_moving"] is True
+        assert report["ride_analysis"]["background_midpoint_while_moving"] is False
+        assert report["ride_analysis"]["background_primary"] is False
+        assert report["ride_analysis"]["midpoint_start_slack_ms"] == 250
+        assert report["ride_analysis"]["ride_state_at_read_start"] is True
+        assert report["ride_analysis"]["flush_interval_s"] == 60
+        assert report["ride_analysis"]["background_writes"] and report["ride_analysis"]["flush_on_park"]
+        expected_partitions = {'spsdk.'}
+    elif report['source_sha256'] == '3dfcbf8c07852efaea1d1d77d7dff1aaf591ff33e2e58fcaa56a0406314fed30':
         expected_partitions = {'spsdk.'}
     elif report['source_sha256'] in ('2960957ecb322a89bd8c83a9affa88c4e5113b4f7d7672d1ccbe24ddd27d502f',
                                       'e864ac9806bafab27b22c6f4c807869119a4ff2285be7cbe66a7137c7ccf2309',
@@ -1363,6 +1379,9 @@ def main():
     settings = sdk.get('lib/libae5settings.so').open().read()
     assert settings[:7] == b'\x7fELF\x01\x01\x01' and struct.unpack_from('<HH', settings, 16) == (3, 40)
     assert '魔改版本：'.encode() + VERSION in settings
+    assert b'_ZN12MCUCOMModule23qmi8658_read_sensordataEv' in settings
+    assert b'_ZN12MCUCOMModule12peridic_taskEv' not in settings
+    assert b'/qmi8610/sensordata' not in settings and b'persist.sys.qmi8658_angle_offset' not in settings
     menu_source = Path(__file__).with_name('settings-menu.cpp').read_text('utf-8')
     assert 'const int next = current < 0 ? 0 : (current + (up ? count - 1 : 1)) % count;' in menu_source
     vehicle_page = menu_source.split('void open_vehicle(QWidget *menu)', 1)[1].split('void refresh_moto(QWidget *moto)', 1)[0]
@@ -1441,6 +1460,8 @@ def main():
         assert b'\n' not in records.replace(b'\r\n', b''), name
         assert b'\r' not in records.replace(b'\r\n', b''), name
     mcucom = app.get('lib/module/default/libmcucommodule.so').open().read()
+    # The roll reader ABI, periodic call site and calibration offsets are specific to this module.
+    assert hashlib.sha256(mcucom).hexdigest() == '73e32cd165343ff1cc5846ab0c90cb0f4df6e30b78591f70d6e82a143cafc2f6'
     activity = app.get('lib/activity/default/libdashclustoractivity.so').open().read()
     assert report['base_speed_refresh_ms'] == 150
     speed_refresh(activity)
