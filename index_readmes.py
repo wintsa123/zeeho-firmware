@@ -12,52 +12,7 @@ from collections import Counter, defaultdict
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT  # 扁平化：反编译正文（elf/archives/firmware/wireless）与元数据就在分支根，不再有中间层
 MARK = '<!-- index_readmes.py -->'
-ROOT_INTRO = '''仅供学习，不做任何买卖。
-
-# AE5i-25
-
-当前修改版 **WS.2.66**，原厂软件基线 **SW.1.01.15**。包头、版本分区及仪表系统信息均使用原厂软件版本，WS 版本用于包名、构建报告和魔改版本标识。
-
-固件与校验报告下载：https://github.com/wintsa123/zeeho-firmware/releases/tag/ae5-ws-2.66
-
-下载页面：https://wintsa123.github.io/zeeho-firmware/?model=ae5
-
-## 版本与更改功能
-
-| 版本 | 更改功能 |
-| --- | --- |
-| WS.2.66 | 基础车速定时刷新从 360 ms 缩短为 150 ms。 |
-| WS.2.62–WS.2.65 | 新增骑行分析页面、月份切换、雷达图及单次骑行指标，记录本地最大压弯角度并持久保存。 |
-| WS.2.61 | P2P 服务使用 V2 原文件，移除 WS 回执和自定义接口。H.264 帧率字段恢复为 0，由前端 App 选择编码帧率。 |
-| WS.2.60 | P2P 升级服务使用系统已配置网络，直接启动接收线程，并启用监听地址复用。 |
-| WS.2.59 | 设置 → 车机新增离线壁纸开关，默认关闭。开启后 Wi-Fi 壁纸使用车机保存的槽位，不向 MCU 回报壁纸使用状态，MCU 下发槽位和开机同步均不覆盖车机选择。 |
-| WS.2.58 | H.264 采集配置明确下发 60 FPS，目标码率 6,291,456 bit/s，由 App 设置与失败回退决定实际编码档位。 |
-| WS.2.57 | 投屏期间屏蔽自定义按键的本地动作与提示音，包括原始速度显示切换、开座桶及原厂自定义功能，同时取消进入投屏前待触发的双击和长按计时。 |
-| WS.2.56 | 投屏目标码率由 2,097,152 bit/s（约 2.10 Mbps）提高到 6,291,456 bit/s（约 6.29 Mbps），原版与全屏模式均生效。 |
-| WS.2.55 | 新增原版与全屏投屏协商、投屏上下栏隐藏、DashTheme04 仪表主题上下栏隐藏、投屏按键转发及返回键行为调整。 |
-
-- App 投屏页可选择“原版投屏”或“全屏投屏”，默认原版。握手新增 `displayMode`，取值为 `original` 或 `fullscreen`，省略时使用原版。
-- 原版投屏保持 1024 × 488、纵向偏移 52。全屏投屏使用 1024 × 600、纵向偏移 0，并隐藏投屏上下栏。
-- DashTheme04 仪表主题隐藏上下栏。
-- 固件转发三组投屏按键的按下与松开事件。配套 Android App 的 CarLife 已接入按键映射与短按返回、长按退出，普通投屏的手机端操作映射待接入。
-- 投屏普通短按返回保持投屏，长按返回退出投屏。来电状态下保留原有电话隐藏分支。
-- 投屏期间自定义按键继续转发给 App，同时屏蔽仪表本地单击、双击、长按及原厂自定义功能。退出投屏后恢复本地自定义按键。
-- 沿用自定义车辆与电池菜单、实时功率显示及能耗显示范围修正。
-
-配套 App 为 `zeeho-dashboard-next`。右上角设置保存显示模式、帧率与画质。普通投屏默认原版，CarLife 默认优先全屏并在拒绝或握手失败时回退原版。默认优先 60 FPS，启动或编码失败后重试 30 FPS。原版模式兼容旧固件握手，全屏模式要求固件支持。iOS CarPlay 当前提供本机接收预览，仪表输出与按键链路待接入。
-
-## 构建与验证
-
-WS.2.66 增量构建入口为 `tools/ae5i-display/build-analysis.py`，依赖已归档 WS.2.65 基线、对应构建报告和 ARM/Qt 构建环境。基线 SHA-256 为 `d9889d04f9ba48b008dc74abf634e67d0571b89d7d7be02bfb51df6f54437502`。通过 `--menu` 指定当前版本设置库，通过 `--squashfs-bin` 指定 SquashFS 工具目录。运行参数见脚本 `--help`。
-
-此次增量仅更新设置库中的魔改版本及仪表库中的基础车速刷新定时器。原厂完整构建入口 `tools/ae5i-display/build.py` 同步应用 150 ms 补丁，P2P 服务使用经 SHA-256 校验的 V2 原文件。
-
-依赖旧 `/zeehomb-display/` 接口的 App 设置与诊断功能将不可用。P2P 服务启动前需由系统完成网络配置。
-
-已通过真实 ARM SDK 的 QEMU 握手与尺寸/码率测试、H.264 帧率字段为 0 的指令回归、固件结构校验、ARM/MCU/GD32 回归及离线台架菜单验证。离线壁纸已通过 Wi-Fi 换槽、MCU 槽位隔离、开机保留和关闭后恢复同步的台架回归。P2P 已通过接收线程和地址复用指令回归，以及台架完整传包、OTA 重启和刷写内容核对。实车投屏、实体按键、实际帧率和 6.29 Mbps 链路稳定性待验证。
-
-WS.2.66 已通过 150 ms 定时器的 ARM 指令仿真、现有固件回归、包与分区完整性校验及离线台架启动检查。台架包头版本为 `SW.1.01.15`，系统信息显示 `V1.01.15` 和魔改版本 `WS.2.66`。实车刷新效果及骑行行为待验证。'''
-HAND = {ROOT / 'notes', ROOT / 'notes' / 'tools'}  # 手写页：生成器不覆盖，只校验链接
+HAND = {ROOT / 'notes', ROOT / 'notes' / 'tools', ROOT / 'tools'}  # 手写页：生成器不覆盖，只校验链接
 FLOW = ('resolved', 'conditional', 'partial', 'unresolved', 'misidentified')
 ROLES = {
     'GD32_APP': ('采集输入、调度任务、处理车辆信号', '0x80112dc 0x8020204 0x8041988'),
@@ -359,7 +314,7 @@ def generate():
         if folder in HAND:
             continue
         if folder == ROOT:
-            pages[folder] = [ROOT_INTRO]
+            pages[folder] = [(ROOT / 'README.md').read_text().rstrip('\n')]
             continue
         title = GROUP.get(folder.name, folder.name)
         lines = [f'# {title}', '[上级目录](../README.md)', summary(stats[folder]),
@@ -410,6 +365,8 @@ def main():
     pages = generate()
     dirs = set()
     for path, sub, files in os.walk(ROOT):
+        if Path(path) == ROOT:
+            sub[:] = [d for d in sub if d not in ('build', 'images', '.runtime', '.gitnexus', '.serena', 'tests')]
         sub[:] = [d for d in sub if d not in ('.git','__pycache__') and Path(path)/d not in HAND]
         dirs.add(Path(path))
     require(dirs == pages.keys(), dirs ^ pages.keys())
@@ -433,6 +390,8 @@ def main():
             require([x for x in links if x.endswith('.c')] == sorted((x for x in os.listdir(folder) if x.endswith('.c')),key=lambda x:int(x[:-2],16)), dest)
             links = [x for x in links if not x.endswith('.c')]
         for href in links:
+            if href.startswith(('http://', 'https://')):
+                continue
             if href.startswith('#'):
                 require(f'id="{href[1:]}"' in text, (dest,href))
             else:

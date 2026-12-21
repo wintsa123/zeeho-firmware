@@ -47,6 +47,8 @@
 
 ## 构建与验证
 
+[原厂基线工具](tools/README.md) 提供 `./tools/build.sh`，可交叉编译示例、解包、重打包和校验 SW.1.01.15。下方为独立的 WS 增量构建流程。
+
 WS.2.76 增量构建入口为 `tools/ae5i-display/build-analysis.py`，依赖已归档 WS.2.75 基线、对应构建报告和 ARM/Qt 构建环境。基线 SHA-256 为 `75d4785354d32ca51c6d5e25764a18ee0a148f1592df4278751877abb54eddf0`。通过 `--menu` 指定当前版本设置库，通过 `--squashfs-bin` 指定 SquashFS 工具目录。运行参数见脚本 `--help`。
 
 WS.2.76 仅替换 `spsdk.` 的 `/lib/libae5settings.so`。仪表主页和投屏窗口都有 `BaseWidget` 和 `DashTheme01`。WS.2.75 在投屏窗口显示后误用该窗口的库基址，每 250 ms 的刷新会跳到投屏库的只读数据区。新版按所属库区分窗口和主题，直接从 MCU 模块查找读取与发送函数。
