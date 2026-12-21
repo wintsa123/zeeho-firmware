@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-root=$(cd -- "$(dirname -- "$0")" && pwd)
+root=$(cd -- "$(dirname -- "$0")/.." && pwd)
 runtime="$root/build/toolchain"
 if [[ ! -d "$runtime" ]]; then
     if [[ $(uname -m) != x86_64 ]] || ! grep -qs '^VERSION_CODENAME=bookworm$' /etc/os-release; then
@@ -26,4 +26,4 @@ fi
 export PATH="$runtime/usr/bin:$PATH"
 export LD_LIBRARY_PATH="$runtime/lib/x86_64-linux-gnu:$runtime/usr/lib/x86_64-linux-gnu${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 export PYTHONPATH="$runtime/python"
-python3 "$root/tools/ae5.py" "$@"
+python3 -u "$root/tools/ae5.py" "$@"

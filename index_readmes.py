@@ -368,7 +368,7 @@ def generate():
                          *[str(stats[d][key]) for key in FIELDS]])
         lines.insert(5,table(['目录','职责或入口线索',*LABELS],rows))
         if folder == ROOT:
-            lines.insert(4, '**[一键构建](tools/README.md)** 在 Debian 12 x86_64 上运行 `./build.sh`，交叉编译只读版本模块并打入原厂镜像。支持独立解包、重打包和完整性校验。')
+            lines.insert(4, '**[一键构建](tools/README.md)** 在 Debian 12 x86_64 上运行 `./tools/build.sh`，交叉编译只读版本模块并打入原厂镜像。支持独立解包、重打包和完整性校验。')
         pages[folder] = lines
     return pages
 

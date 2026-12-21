@@ -1,13 +1,13 @@
 # AE5i 原厂 SW.1.01.15 构建
 
-[返回分支首页](../README.md) · [构建入口](../build.sh) · [ARM 示例源码](ae5-info.c) · [打包和校验](ae5.py)
+[返回分支首页](../README.md) · [构建入口](build.sh) · [ARM 示例源码](ae5-info.c) · [打包和校验](ae5.py)
 
 在 Debian 12 x86_64 上从仓库根目录运行以下命令。首次运行需要可用的 APT 软件包索引、Python 3.11、pip、curl、CA 证书和网络。使用支持 Linux 权限和符号链接的文件系统，预留约 2 GiB 磁盘空间和 2 GiB 内存。
 
 ```sh
 git clone --depth 1 --single-branch --branch ae5-25-stock https://github.com/wintsa123/zeeho-firmware.git
 cd zeeho-firmware
-./build.sh
+./tools/build.sh
 ```
 
 极简 Debian 环境可先用管理员权限执行 `apt-get update` 和 `apt-get install -y git ca-certificates curl python3 python3-pip`，后续用普通用户构建。Windows 可用 WSL2 中的 Debian 12，并把仓库放在 Linux 文件系统内。
@@ -17,12 +17,12 @@ cd zeeho-firmware
 原厂包从[下载站](https://zeeho-firmware.pages.dev/download/GEMINI_PACK_SW.1.01.15.BIN)或 [GitHub Releases](https://github.com/wintsa123/zeeho-firmware/releases/tag/instrument-firmware-baselines) 获取。使用前必须匹配 128,094,208 字节和 SHA-256 `a4598bba7975f3fe5040a6bd5470c00e84aff5697249adc30dfd6264a82cb7e1`。已缓存的包校验不符时停止，保留原文件。已有原厂 BIN 时可指定本地路径。
 
 ```sh
-AE5_STOCK_BIN=/path/to/GEMINI_PACK.BIN ./build.sh
+AE5_STOCK_BIN=/path/to/GEMINI_PACK.BIN ./tools/build.sh
 ```
 
 ## 修改模块
 
-修改 [ae5-info.c](ae5-info.c) 后重新执行 `./build.sh`。它将示例静态编译为 ARMv7-A hard-float 程序，只在 `spsdk.` 的 `/bin/ae5-info` 增加这一个文件，仪表挂载路径为 `/usr/local/bin/ae5-info`。程序默认读取 `/usr/local/sdkinfo.rc`，也接受一个配置文件路径。构建时 QEMU 使用成品中的配置检查 `model=AE5I` 和 `software=SW.1.01.15` 两行输出。
+修改 [ae5-info.c](ae5-info.c) 后重新执行 `./tools/build.sh`。它将示例静态编译为 ARMv7-A hard-float 程序，只在 `spsdk.` 的 `/bin/ae5-info` 增加这一个文件，仪表挂载路径为 `/usr/local/bin/ae5-info`。程序默认读取 `/usr/local/sdkinfo.rc`，也接受一个配置文件路径。构建时 QEMU 使用成品中的配置检查 `model=AE5I` 和 `software=SW.1.01.15` 两行输出。
 
 示例不自动启动，不改变仪表界面或车辆控制。原厂程序继续使用基线二进制，仓库的反编译伪代码只用于查阅。
 
@@ -39,10 +39,10 @@ AE5_STOCK_BIN=/path/to/GEMINI_PACK.BIN ./build.sh
 ## 独立命令
 
 ```sh
-./build.sh unpack build/work
+./tools/build.sh unpack build/work
 build/toolchain/usr/bin/qemu-arm build/ae5-info build/work/spsdk/sdkinfo.rc
-./build.sh repack build/work
-./build.sh verify build/GEMINI_PACK_AE5I_REPACK.BIN
+./tools/build.sh repack build/work
+./tools/build.sh verify build/GEMINI_PACK_AE5I_REPACK.BIN
 (cd build && sha256sum -c GEMINI_PACK_AE5I_REPACK.BIN.sha256)
 ```
 

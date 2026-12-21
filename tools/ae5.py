@@ -40,6 +40,10 @@ def check_versions(fw):
     config = sdk.get('/sdkinfo.rc').open().read()
     versions = [line.split()[2:] for line in config.splitlines()
                 if line.split()[:2] == [b'export', b'SP_CONFIG_MODEL_CUSTOMER_VERSION']]
+    models = [line.split()[2:] for line in config.splitlines()
+              if line.split()[:2] == [b'export', b'SP_CONFIG_MODEL_GEMINI_PROJECT_CODE']]
+    if models != [[b'AE5I']]:
+        raise ValueError('sdkinfo.rc 车型不匹配')
     if versions != [[version]]:
         raise ValueError('sdkinfo.rc 软件版本不匹配')
     return config
