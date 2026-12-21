@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101419">
-  <title>AE5 仪表固件</title>
+  <title>极核仪表固件</title>
   <style>
     :root { color-scheme: dark; font-family: Inter, "Noto Sans SC", system-ui, sans-serif; background: #101419; color: #eef3f6; }
     * { box-sizing: border-box; }
@@ -30,8 +30,8 @@
 </head>
 <body>
   <main>
-    <h1>AE5 仪表固件</h1>
-    <p class="intro">AE5、AE5i、AE5 Pro · 支持 Cloudflare 和 GitHub 下载。</p>
+    <h1>极核仪表固件</h1>
+    <p class="intro">原厂存档按车型区分。WS 固件仅适用于原有 AE5 系列，请核对仪表型号和年款，切勿跨车型刷写。</p>
     <div class="downloads" aria-label="几何面板订阅">
       <button class="download" type="button" data-subscription="stock">复制原厂订阅地址</button>
       <button class="download" type="button" data-subscription="ws">复制 WS 订阅地址</button>
@@ -99,7 +99,7 @@
       <p class="checksum">SHA-256<br><code>bcd68c9fa344bf13498f9945a58bce36dd9f4a365be3a482d643dbc00d87fcbf</code></p>
     </article>
     <article class="package" id="stock" aria-labelledby="stock-title">
-      <h2 id="stock-title">原厂 SW.1.01.15</h2>
+      <h2 id="stock-title">AE5 系列 · 原厂 SW.1.01.15</h2>
       <p class="filename">GEMINI_PACK_SW.1.01.15.BIN</p>
       <p class="size">122.2 MiB · 原始基线包</p>
       <p class="notice">未修改的原厂基线包，可用于恢复 SW.1.01.15。</p>
@@ -109,6 +109,30 @@
         <a class="release" href="https://github.com/wintsa123/zeeho-firmware/releases/tag/instrument-firmware-baselines" target="_blank" rel="noopener">发布说明与校验报告</a>
       </div>
       <p class="checksum">SHA-256<br><code>a4598bba7975f3fe5040a6bd5470c00e84aff5697249adc30dfd6264a82cb7e1</code></p>
+    </article>
+    <article class="package" id="ae4max-my25-sw-1.00.65" aria-labelledby="ae4max-my25-sw-1.00.65-title">
+      <h2 id="ae4max-my25-sw-1.00.65-title">AE4 Max MY25 · 原厂 SW.1.00.65</h2>
+      <p class="filename">GEMINI_PACK_SW.1.00.65.BIN</p>
+      <p class="size">116.1 MiB · 已核对上游 SHA-256，未实车验证。</p>
+      <p class="notice">仅适用于 AE4 Max MY25。上游原版 GEMINI 包，未修改文件内容。</p>
+      <div class="downloads">
+        <a class="download" href="https://zeeho-firmware.pages.dev/download/GEMINI_PACK_SW.1.00.65.BIN" target="_blank" rel="noopener">Cloudflare 下载</a>
+        <a class="fallback" href="https://github.com/wintsa123/zeeho-firmware/releases/download/ae4max-my25-sw-1.00.65/GEMINI_PACK_SW.1.00.65.BIN" target="_blank" rel="noopener">GitHub 下载</a>
+        <a class="release" href="https://github.com/wintsa123/zeeho-firmware/releases/tag/ae4max-my25-sw-1.00.65" target="_blank" rel="noopener">发布说明与校验值</a>
+      </div>
+      <p class="checksum">SHA-256<br><code>bf76e8c3afed43f5f997e8e62dd748c1b3c95803869724b5c791d53d489caaa6</code></p>
+    </article>
+    <article class="package" id="ae3-sw-1.03.91" aria-labelledby="ae3-sw-1.03.91-title">
+      <h2 id="ae3-sw-1.03.91-title">AE3 系列 · T507 · 原厂 SW.1.03.91</h2>
+      <p class="filename">AE3_SW.1.03.91_DASH.zip</p>
+      <p class="size">101.8 MiB · 仅供下载与本地校验，未验证实车刷写。</p>
+      <p class="notice">由 AE3 Pro 原厂清单和五个模块整理成 DASH.zip，仅适用于同款 T507 仪表。</p>
+      <div class="downloads">
+        <a class="download" href="https://zeeho-firmware.pages.dev/download/AE3_SW.1.03.91_DASH.zip" target="_blank" rel="noopener">Cloudflare 下载</a>
+        <a class="fallback" href="https://github.com/wintsa123/zeeho-firmware/releases/download/ae3-sw-1.03.91/AE3_SW.1.03.91_DASH.zip" target="_blank" rel="noopener">GitHub 下载</a>
+        <a class="release" href="https://github.com/wintsa123/zeeho-firmware/releases/tag/ae3-sw-1.03.91" target="_blank" rel="noopener">发布说明与校验值</a>
+      </div>
+      <p class="checksum">SHA-256<br><code>3c05ecea53cd522cb61bb9c02751e46d6a39fecf378059fe02388ad68a3313df</code></p>
     </article>
   </main>
   <script>

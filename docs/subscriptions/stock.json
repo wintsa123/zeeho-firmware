@@ -14,6 +14,34 @@
       "url": "https://zeeho-firmware.pages.dev/download/GEMINI_PACK_SW.1.01.15.BIN",
       "notes": "未修改的原厂基线包，可用于恢复 SW.1.01.15。",
       "testStatus": "原厂存档"
+    },
+    {
+      "models": [
+        "AE4MAXMY25",
+        "AE4MAXMY2025"
+      ],
+      "version": "SW.1.00.65",
+      "name": "GEMINI_PACK_SW.1.00.65.BIN",
+      "size": 121705472,
+      "sha256": "bf76e8c3afed43f5f997e8e62dd748c1b3c95803869724b5c791d53d489caaa6",
+      "url": "https://zeeho-firmware.pages.dev/download/GEMINI_PACK_SW.1.00.65.BIN",
+      "notes": "仅适用于 AE4 Max MY25。上游原版 GEMINI 包，未修改文件内容。",
+      "testStatus": "已核对上游 SHA-256，未实车验证。"
+    },
+    {
+      "models": [
+        "AE3",
+        "AE3PRO",
+        "AE3I"
+      ],
+      "version": "SW.1.03.91",
+      "name": "AE3_SW.1.03.91_DASH.zip",
+      "size": 106783094,
+      "localOnly": true,
+      "sha256": "3c05ecea53cd522cb61bb9c02751e46d6a39fecf378059fe02388ad68a3313df",
+      "url": "https://zeeho-firmware.pages.dev/download/AE3_SW.1.03.91_DASH.zip",
+      "notes": "由 AE3 Pro 原厂清单和五个模块整理成 DASH.zip，仅适用于同款 T507 仪表。",
+      "testStatus": "仅供下载与本地校验，未验证实车刷写。"
     }
   ]
 }

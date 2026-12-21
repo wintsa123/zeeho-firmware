@@ -26,7 +26,7 @@ assert.equal((await invoke('unknown.BIN')).status, 404);
 for (const suffix of ['', '.report.json', '.sha256']) {
   assert.equal((await invoke(`GEMINI_PACK_WS.2.66.BIN${suffix}`)).status, 404);
 }
-assert.equal((await invoke('AE3_SW.1.03.91_DASH.zip')).status, 404);
+assert.equal((await invoke('DASH.zip')).status, 404);
 assert.equal((await invoke(file, { method: 'POST' })).status, 405);
 assert.equal(calls, 0);
 assert.equal(await (await invoke()).text(), 'firmware');
@@ -52,7 +52,7 @@ assert.match(current, /尝试解决投屏[^。]*待测试/);
 assert(html.indexOf('id="ws275"') < html.indexOf('id="ws267"'));
 const recovery = html.split('id="ws266"')[1].split('</article>')[0];
 assert(recovery.includes('10 分钟') && !recovery.includes('href='));
-assert(!html.includes('AE3') && !html.includes('<nav'));
+assert(html.includes('AE3 系列 · T507') && html.includes('AE4 Max MY25') && !html.includes('<nav'));
 let assetUrl;
 globalThis.fetch = async url => { assetUrl = url; return new Response('asset'); };
 for (const version of ['2.75', '2.67', '2.37']) {
@@ -65,21 +65,35 @@ for (const version of ['2.75', '2.67', '2.37']) {
     if (!suffix) assert(html.includes(assetUrl));
   }
 }
-assert.equal((html.match(/<a class="download"/g) || []).length, 4);
-assert.equal((html.match(/class="fallback"/g) || []).length, 4);
-for (const [source, versions] of [['stock', ['SW.1.01.15']], ['ws', ['WS.2.75', 'WS.2.67', 'WS.2.37']]]) {
+assert.equal((html.match(/<a class="download"/g) || []).length, 6);
+assert.equal((html.match(/class="fallback"/g) || []).length, 6);
+const stock = {
+  'SW.1.01.15': [['AE5', 'AE5I', 'AE5IPRO'], 128094208, 'instrument-firmware-baselines'],
+  'SW.1.00.65': [['AE4MAXMY25', 'AE4MAXMY2025'], 121705472, 'ae4max-my25-sw-1.00.65'],
+  'SW.1.03.91': [['AE3', 'AE3PRO', 'AE3I'], 106783094, 'ae3-sw-1.03.91'],
+};
+for (const [source, versions] of [['stock', Object.keys(stock)], ['ws', ['WS.2.75', 'WS.2.67', 'WS.2.37']]]) {
   const feed = JSON.parse(await readFile(new URL(`../docs/subscriptions/${source}.json`, import.meta.url), 'utf8'));
   assert.ok(feed.name);
   assert.ok(html.includes(`data-subscription="${source}"`));
   assert.deepEqual(feed.packages.map(pkg => pkg.version), versions);
   for (const pkg of feed.packages) {
-    assert.deepEqual(pkg.models, ['AE5', 'AE5I', 'AE5IPRO']);
-    assert.equal(pkg.size, 128094208);
+    const [models, size, tag] = stock[pkg.version] ?? stock['SW.1.01.15'];
+    assert.deepEqual(pkg.models, models);
+    assert.equal(pkg.size, size);
+    assert.equal(pkg.localOnly ?? false, pkg.version === 'SW.1.03.91');
     assert.ok(pkg.notes && pkg.testStatus);
     assert.match(pkg.sha256, /^[a-f0-9]{64}$/);
     assert.ok(html.includes(pkg.sha256));
     assert.equal(pkg.url, `https://zeeho-firmware.pages.dev/download/${pkg.name}`);
     assert.equal(await (await invoke(pkg.name)).text(), 'asset');
+    assert(html.includes(pkg.url) && html.includes(assetUrl));
+    if (source === 'stock') {
+      assert.equal(assetUrl, `https://github.com/wintsa123/zeeho-firmware/releases/download/${tag}/${pkg.name}`);
+      const checksum = assetUrl + '.sha256';
+      assert.equal(await (await invoke(pkg.name + '.sha256')).text(), 'asset');
+      assert.equal(assetUrl, checksum);
+    }
   }
 }
 console.log('Download allowlist, methods, streaming, range, errors and page links: PASS');
