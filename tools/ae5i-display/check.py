@@ -22,7 +22,7 @@ TAG = 0x5a485350
 ACTIVITY = 0x10000000
 MCU = 0x20000000
 FLAG = b'/media/flash/userdata/.zeehomb-raw-speed\0'
-VERSION = b'WS.2.77'
+VERSION = b'WS.2.78'
 BASE_HASH = '6b57a8bc24e6bf05854d1b1bef457c6df8aa3b4f44fce00060edfb8351555909'
 AUDIO_TEMP = b'/media/flash/userdata/.zeehomb-audio.tmp\0'
 AUDIO_ZIP = b'/media/flash/userdata/cfmoto_audio.zip\0'
@@ -239,7 +239,7 @@ def srecord_extension_checks():
     long_records = [match[0] for match in re.finditer(rb'S3[0-9A-F]+', long_inserted)
                     if int.from_bytes(bytes.fromhex(match[0][2:].decode())[1:5], 'big') >= 0x8000
                     and int.from_bytes(bytes.fromhex(match[0][2:].decode())[1:5], 'big') < 0x8200]
-    assert [len(bytes.fromhex(line[2:].decode())) - 6 for line in long_records] == [248, 248, 16]
+    assert [len(bytes.fromhex(line[2:].decode())) - 6 for line in long_records] == [240, 240, 32]
 
     original = b'\r\n'.join([srecord_line(0, 0, b'WS.2.38'), srecord_line(3, 0x0805c900, b'base'),
                               srecord_line(5, 1, b''), srecord_line(7, 0x0805c900, b'')]) + b'\r\n'
@@ -258,7 +258,7 @@ def srecord_extension_checks():
                                          srecord_line(7, 0x1000, b'')]) + b'\r\n'
     compacted = fit_srecords(compact_source, len(compact_source) - 16)
     assert srecords(compacted)[2] == 0
-    assert max(map(len, compacted.splitlines())) + 2 <= 512
+    assert max(map(len, compacted.splitlines())) + 2 <= 496
     assert srecord_extensions_allowed(compact_source, compacted, [])
     assert srecord_line(3, 0x1000, b'a' * 16 + b'b' * 16) in compacted
     assert srecord_line(5, 1, b'') in compacted
@@ -795,6 +795,126 @@ def card_paint(activity):
     tick(False)
 
 
+def seat_messages(cpu):
+    messages = []
+    word(cpu, ACTIVITY + 0x2122c60, MCU + 0x33119)
+    cpu.mem_map(MCU + 0x3f000, 0x1000)
+
+    def send(emu, _address, _size, _data):
+        assert emu.reg_read(UC_ARM_REG_R0) == STACK + 0x2000
+        vec = emu.reg_read(UC_ARM_REG_R1)
+        begin = word(emu, vec)
+        assert word(emu, vec + 4) == word(emu, vec + 8) == begin + 6
+        messages.append(bytes(emu.mem_read(begin, 6)))
+        emu.reg_write(UC_ARM_REG_R0, 1)
+        emu.reg_write(UC_ARM_REG_PC, emu.reg_read(UC_ARM_REG_LR))
+
+    cpu.hook_add(UC_HOOK_CODE, send, begin=MCU + 0x3f4d4, end=MCU + 0x3f4d4)
+    return messages
+
+
+def seat_latch(records, request):
+    board = BatteryRange(records)
+    cpu = board.cpu
+    assert board.receive and board.word(0x08011344) == 0x2000e8c8
+    assert board.word(0x0805be08) == 0x08045665
+    outputs = []
+
+    def observe(emu, address, size, data):
+        if address == 0x0803c61e:
+            value = emu.reg_read(UC_ARM_REG_R0)
+            if not outputs or outputs[-1] != value:
+                outputs.append(value)
+        else:
+            assert emu.reg_read(UC_ARM_REG_R0) == 0x43010100
+            assert emu.mem_read(emu.reg_read(UC_ARM_REG_R1), 8) == struct.pack('<II', 0xd8, 1)
+        board.skip_board_io(emu, address, size, data)
+
+    for address in (0x0803c61e, 0x0802af56):
+        cpu.hook_add(UC_HOOK_CODE, observe, begin=address, end=address)
+
+    def put(address, value):
+        cpu.mem_write(address, bytes([value]))
+
+    def tick(ms):
+        word(cpu, 0x2000e498, ms & 0xffffffff)
+
+    def start(code=3, time=0):
+        cpu.mem_write(0x20000000, bytes(0x10000))
+        outputs.clear()
+        put(0x20007ee8, code << 2)
+        put(0x200004ac, 1)
+        put(0x20005550, 9)
+        put(0x200004a9, 1)
+        put(0x200012d8, 1)
+        tick(time)
+        board.call(board.word(0x080560b8))
+        word(cpu, 0x20007674, 0x10)
+
+    def reason():
+        return board.call(0x080455bc)
+
+    for code in (0, 3, 7, 8, 31):
+        start(code)
+        assert reason() == 0
+        tick(100)
+        assert reason() == 0
+        tick(810)
+        assert reason() == 0
+        board.configure(request)
+        for ms in range(810, 3101, 10):
+            tick(ms)
+            board.call(0x08045664)
+        assert outputs == [1, 0, 2, 0], (code, outputs)
+        start(code)
+        tick(30)
+        board.configure(b'WKO1\0\0')
+        assert reason() == (5 if code in (0, 3) else 0)
+
+    for address, value in ((0x200004ad, 1), (0x20007674, 0), (0x200012d6, 1),
+                           (0x200012d8, 0), (0x2000695c, 1), (0x200004a9, 0),
+                           (0x20005550, 0), (0x2000e72a, 1), (0x20007676, 0x10)):
+        start()
+        tick(810)
+        old = bytes(cpu.mem_read(address, 1))
+        put(address, value)
+        board.configure(request)
+        cpu.mem_write(address, old)
+        assert reason() == 0, hex(address)
+    for ms, packet in ((799, request), (1301, request), (810, request[:-1]),
+                       (810, b'WKL5\x20\x03'), (810, b'WKL6\0\0'), (810, b'WKO1\0\0')):
+        start()
+        tick(ms)
+        board.configure(packet)
+        assert reason() == 0
+    for hold in (400, 800, 4000):
+        start(time=0xffffff00)
+        tick(hold - 256)
+        packet = struct.pack('<4sH', b'WKL6', hold)
+        board.configure(packet)
+        assert reason() == 5
+        board.configure(packet)
+        assert reason() == 0
+    for change in ('released', 'expired', 'moving', 'next'):
+        start()
+        tick(810)
+        board.configure(request)
+        if change == 'released': put(0x200004ad, 1)
+        if change == 'expired': tick(861)
+        if change == 'moving': put(0x200012d6, 1)
+        if change == 'next': board.call(board.word(0x080560b8))
+        assert reason() == 0
+    for address, expected in ((0x2000132a, 1), (0x2000e808, 2), (0x2000e622, 3)):
+        start()
+        put(address, 1)
+        assert reason() == expected
+    start()
+    put(0x20007ee7, 3 << 2)
+    put(0x200004ac, 0)
+    assert reason() == 6
+    print('  physical seat key, OEM mode, latch sequence, interlocks and stale requests: PASS')
+
+
 def custom_key(activity):
     cpu = arm()
     load_elf(cpu, activity, ACTIVITY)
@@ -802,6 +922,7 @@ def custom_key(activity):
     sentinel = STACK + 0xb00
     word(cpu, widget + 0x44, theme)
     word(cpu, widget + 0x50, STACK + 0xc00)
+    messages = seat_messages(cpu)
     fake_qt = STACK + 0x3000
     word(cpu, ACTIVITY + 0x2117188, fake_qt + 1)
     now = 0
@@ -949,7 +1070,8 @@ def custom_key(activity):
     emit(5540, 7)
     emit(5700, 6)
     emit(5740, 7)
-    assert action[-1] == (5740, 3) and len(tone) == 10
+    assert action[-1] == (5390, 1) and len(tone) == 9
+    assert messages == [b'WKO1\0\0']
 
     before = (list(action), list(tone), raw_speed)
     for owner in (b'G', b'O'):
@@ -985,6 +1107,14 @@ def custom_key(activity):
     assert action[-1] == (11390, 7) and len(tone) == len(before[1]) + 1
     emit(12000, 6, consumed=False, button=0x1100238)
     emit(12040, 7, consumed=False, button=0x1100238)
+    assert messages == [b'WKO1\0\0']
+    emit(13000, 6)
+    emit(13900, 7)
+    assert messages == [b'WKO1\0\0']  # Late release without a timer.
+    emit(14000, 6)
+    emit(14800, 1)
+    emit(14810, 7)
+    assert messages == [b'WKO1\0\0', b'WKL6\x20\x03']
     print('  projection suppresses local custom keys, default/gesture/OEM owners and pending timers: PASS')
 
 
@@ -1083,6 +1213,7 @@ def default_gestures(activity):
     sentinel = STACK + 0xb00
     word(cpu, widget + 0x44, theme)
     word(cpu, widget + 0x50, STACK + 0xc00)
+    messages = seat_messages(cpu)
     fake_qt = STACK + 0x3000
     word(cpu, ACTIVITY + 0x2117188, fake_qt + 1)
     now = 0
@@ -1188,6 +1319,8 @@ def default_gestures(activity):
     for time, kind in ((2200, 6), (2240, 7), (2300, 6), (2340, 7), (2500, 6), (3500, 7)):
         emit(time, kind)
         assert due is None and not raw_speed and len(action) == 2 and len(tone) == 4
+    assert messages == [b'WKL6\x20\x03']
+    return messages[0]
 
 
 def verify_network_startup(init):
@@ -1321,13 +1454,16 @@ def main():
     assert report['p2p_startup'] == {'system_manages_wifi': True,
                                      'direct_receiver_thread': True, 'listen_address_reuse': True}
     assert report['mirror_suppresses_local_custom_keys'] is True
-    if report['source_sha256'] == '84acd6fe5bc593b76ad9f968292e920fe3e3337abe6a2c3bde6f3eb3528b40ee':
+    if report['source_sha256'] == 'efe4b3efa965866ba6fa69d3af33d4db018527e31421ec70070f2e227d14251d':
         assert report['mirror_first_data_timeout_s'] == 12
         assert report['mirror_legacy_status_reply'] and report['mirror_wifi_retry_ms'] == 250
-        assert report["source_version"] == "WS.2.76"
+        assert report["source_version"] == "WS.2.77"
         assert report["mirror_widget_isolation"] is True
         assert report["windowless_power_display"] is True
-        assert report["changed_files"] == {"spsdk.": ["/lib/libae5settings.so"]}
+        assert report['changed_files'] == {
+            'spsdk.': ['/lib/libae5settings.so'],
+            'spapp.': ['/lib/activity/default/libdashclustoractivity.so']}
+        assert report['seat_long_press']['physical_key_required']
         assert report["ride_analysis"]["sample_interval_ms"] == 500
         assert report["ride_analysis"]["extra_sensor_reads"] is True
         assert report["ride_analysis"]["oem_interval_ms"] == 1000
@@ -1338,7 +1474,7 @@ def main():
         assert report["ride_analysis"]["ride_state_at_read_start"] is True
         assert report["ride_analysis"]["flush_interval_s"] == 60
         assert report["ride_analysis"]["background_writes"] and report["ride_analysis"]["flush_on_park"]
-        expected_partitions = {'spsdk.'}
+        expected_partitions = {'spsdk.', 'spapp.', 'GD32_APP'}
     elif report['source_sha256'] == '3dfcbf8c07852efaea1d1d77d7dff1aaf591ff33e2e58fcaa56a0406314fed30':
         expected_partitions = {'spsdk.'}
     elif report['source_sha256'] in ('2960957ecb322a89bd8c83a9affa88c4e5113b4f7d7672d1ccbe24ddd27d502f',
@@ -1460,6 +1596,7 @@ def main():
     for name in ('GD32_APP', 'FLASH_DRIVER'):
         records = firmware.payload(name).rstrip(b'\0')
         assert records.endswith(b'\r\n'), name
+        assert max(map(len, records.splitlines())) + 2 <= 496, name
         assert b'\n' not in records.replace(b'\r\n', b''), name
         assert b'\r' not in records.replace(b'\r\n', b''), name
     mcucom = app.get('lib/module/default/libmcucommodule.so').open().read()
@@ -1482,7 +1619,7 @@ def main():
     speed_tiers(mcucom, activity, gd32)
     battery_range(gd32)
     card_paint(activity)
-    default_gestures(activity)
+    seat_latch(gd32, default_gestures(activity))
     custom_key(activity)
     mirror_keys(app.get('lib/activity/libcfeasyconnect.so').open().read(),
                 app.get('lib/module/libeasyconnectmodule.so').open().read())

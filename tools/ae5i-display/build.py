@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the AE5I WS.2.77 firmware from the exact supported OEM image."""
+"""Build the AE5I WS.2.78 firmware from the exact supported OEM image."""
 import argparse
 import hashlib
 import io
@@ -13,7 +13,7 @@ import tempfile
 
 BASE_HASH = 'a4598bba7975f3fe5040a6bd5470c00e84aff5697249adc30dfd6264a82cb7e1'
 OLD = b'SW.1.01.15'
-VERSION = b'WS.2.77'
+VERSION = b'WS.2.78'
 HERE = Path(__file__).resolve().parent
 
 
@@ -93,6 +93,10 @@ def srecord_line(kind, address, data):
     return f'S{kind}'.encode() + raw.hex().upper().encode()
 
 
+# A 512-byte MOT line including CRLF fails SW15 U-Boot's str2bytes conversion.
+MAX_S3_DATA = 240
+
+
 def append_s3_record(records, address, data):
     if address < 0 or address + len(data) > 0x100000000:
         raise ValueError('GD32 payload exceeds S3 address space')
@@ -103,8 +107,8 @@ def append_s3_record(records, address, data):
     count_matches = list(re.finditer(rb'S([56])[0-9A-F]+', records))
     if len(count_matches) > 1:
         raise ValueError('GD32 S-record has multiple count records')
-    additions = [srecord_line(3, address + offset, data[offset:offset + 248])
-                 for offset in range(0, len(data), 248)]
+    additions = [srecord_line(3, address + offset, data[offset:offset + MAX_S3_DATA])
+                 for offset in range(0, len(data), MAX_S3_DATA)]
     new_count = count + len(additions)
     if count_matches:
         count_match = count_matches[0]
@@ -141,7 +145,7 @@ def fit_srecords(records, maximum_size):
             current = bytes.fromhex(row[2:].decode())
             address = int.from_bytes(previous[1:5], 'big')
             data = previous[5:-1] + current[5:-1]
-            if address + len(previous[5:-1]) == int.from_bytes(current[1:5], 'big') and len(data) <= 248:
+            if address + len(previous[5:-1]) == int.from_bytes(current[1:5], 'big') and len(data) <= MAX_S3_DATA:
                 output[-1] = srecord_line(3, address, data)
                 excess -= 16
                 continue
@@ -210,10 +214,9 @@ class Builder:
         }, mcu=True)
         if helper_address + len(speed_payload) > start:
             raise ValueError('Wheel-speed helper overlaps the battery helper')
-        if start + len(payload) > 0x08064930:
-            raise ValueError(f'Battery payload exceeds the verified GD32 address gap ({len(payload)} bytes)')
         entries = self.entries(elf)
-        self.gd32_addition = (start, start + len(payload))
+        if start + len(payload) != 0x0805ca18:
+            raise ValueError('Unexpected GD32 battery layout')
         updated = self.gd32_records(records, {
             0x08028904: (bytes.fromhex('d5f89030'), thumb_branch(0x08028904, helper_address, link=True)),
             helper_address: (bytes(len(speed_payload)), speed_payload),
@@ -225,7 +228,29 @@ class Builder:
             0x08011344: (struct.pack('<I', state), struct.pack('<I', state + 4)),
             0x0804ca84: (struct.pack('<I', state), struct.pack('<I', state + 4)),
         })
-        return fit_srecords(append_s3_record(updated, start, payload), len(records))
+        return self.gd32_seat(append_s3_record(updated, start, payload), len(records))
+
+    def gd32_seat(self, records, maximum_size=None):
+        start = 0x0805ca18  # Immediately after the WS battery helper.
+        state = 0x2000e8c0
+        payload, elf = self.compile(['gd32-seat.c'], start, {
+            'seat': state, 'battery_rx': 0x0805c931, 'original_down': 0x08033f11,
+            'original_left_seat': 0x080454f9,
+        }, mcu=True, defines=('-fno-pie', '-mno-unaligned-access'))
+        if start + len(payload) > 0x08064930:
+            raise ValueError('GD32 seat helper overlaps the factory trailer')
+        entries = self.entries(elf)
+        def pointer(old, new):
+            return struct.pack('<I', old), struct.pack('<I', new)
+        updated = self.gd32_records(records, {
+            0x080560b8: pointer(0x08033f11, entries['seat_down'] | 1),
+            0x08053970: pointer(0x0805c931, entries['seat_rx'] | 1),
+            0x08045624: (bytes.fromhex('fff768ff'), thumb_branch(0x08045624, entries['left_seat'], link=True)),
+            0x08011344: pointer(state, state + 8),
+            0x0804ca84: pointer(state, state + 8),
+        })
+        self.gd32_addition = (0x0805c930, start + len(payload))
+        return fit_srecords(append_s3_record(updated, start, payload), maximum_size or len(records))
 
     def settings_menu(self, source, output, qtlib, sdklib, syslib):
         obj = self.scratch / 'settings-menu.o'

@@ -34,6 +34,23 @@ def patch_projection(tree, builder):
     patch(data, 0x3cb90, bytes.fromhex('40b9'), bytes.fromhex('30b9'))
     patch(data, 0x70860, bytes.fromhex('00207047'), thumb_branch(0x70860, 0x41078))
     ui.write_bytes(data)
+    rebuild_dashboard(tree, builder)
+    dash = tree / DASH
+    data = bytearray(dash.read_bytes())
+    # Only the six verified DashTheme04 bar calls, preserving existing WS patches.
+    for offset, before, after in (
+        (0x15bdc0, '3cf7caed', '3ef7a6e9'),
+        (0x15bdf4, '3cf7b0ed', '3ef78ce9'),
+        (0x15c262, '3cf77aeb', '3df756ef'),
+        (0x15c29c, '3cf75ceb', '3df738ef'),
+        (0x15c268, '36f7b8ec', '00bf00bf'),
+        (0x15c2a2, '36f79cec', '00bf00bf'),
+    ):
+        patch(data, offset, bytes.fromhex(before), bytes.fromhex(after))
+    dash.write_bytes(data)
+
+
+def rebuild_dashboard(tree, builder):
     dash = tree / DASH
     data = bytearray(dash.read_bytes())
     hooks = [(offset, data[offset:offset + length].hex(), entry) for offset, length, entry in (
@@ -50,16 +67,6 @@ def patch_projection(tree, builder):
     entries = builder.entries(builder.scratch / 'payload.elf')
     data = bytearray(dash.read_bytes())
     patch(data, 0x2114eb8, timer_hook, struct.pack('<I', entries['speed_card_timer_hook'] | 1))
-    # Only the six verified DashTheme04 bar calls, preserving existing WS patches.
-    for offset, before, after in (
-        (0x15bdc0, '3cf7caed', '3ef7a6e9'),
-        (0x15bdf4, '3cf7b0ed', '3ef78ce9'),
-        (0x15c262, '3cf77aeb', '3df756ef'),
-        (0x15c29c, '3cf75ceb', '3df738ef'),
-        (0x15c268, '36f7b8ec', '00bf00bf'),
-        (0x15c2a2, '36f79cec', '00bf00bf'),
-    ):
-        patch(data, offset, bytes.fromhex(before), bytes.fromhex(after))
     dash.write_bytes(data)
 
 

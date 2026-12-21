@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Build WS.2.77 from WS.2.76 with a windowless dashboard power readout."""
+"""Build WS.2.78 from WS.2.77 with coordinated dashboard and MCU seat handling."""
 import argparse
 from pathlib import Path
 import runpy
 import tempfile
 
-from build import HERE, OLD as SOFTWARE_VERSION, VERSION, run, squash_settings
+from build import Builder, HERE, OLD as SOFTWARE_VERSION, VERSION, run, squash_settings
 from firmware import Firmware, atomic_bytes, digest, read_source, write_json
 
-BASELINE = '84acd6fe5bc593b76ad9f968292e920fe3e3337abe6a2c3bde6f3eb3528b40ee'
-OLD = b'WS.2.76'
+BASELINE = 'efe4b3efa965866ba6fa69d3af33d4db018527e31421ec70070f2e227d14251d'
+OLD = b'WS.2.77'
 
 
 def main():
@@ -24,9 +24,9 @@ def main():
         parser.error('Output must be a new .BIN with no existing report')
     base = read_source(args.source)
     if digest(base.data, 'sha256') != BASELINE or base.data[0x40:0x80] != SOFTWARE_VERSION.ljust(64, b'\0'):
-        parser.error('Source does not match the archived WS.2.76 firmware')
+        parser.error('Source does not match the archived WS.2.77 firmware')
     if not base.verify(deep=True)['ok']:
-        raise ValueError('WS.2.76 verification failed')
+        raise ValueError('WS.2.77 verification failed')
     if b'CustomerVersion="' + SOFTWARE_VERSION + b'"' not in base.payload('version_info'):
         raise ValueError('Unexpected package software version')
     projection = runpy.run_path(str(HERE / 'build-projection.py'))
@@ -45,12 +45,17 @@ def main():
         raise ValueError('Settings must reuse the OEM roll readings')
     if b'_ZN12MCUCOMModule12peridic_taskEv' in menu:
         raise ValueError('The original synchronous periodic task must remain in control')
+    mirror = runpy.run_path(str(HERE / 'build-mirror.py'))
     expected_files = {
+        'spapp.': {'/' + mirror['DASH']},
         'spsdk.': {'/lib/libae5settings.so'},
     }
     with tempfile.TemporaryDirectory(prefix='ae5-ride-') as directory:
         scratch = Path(directory)
-        replacements = {}
+        builder = Builder(args.squashfs_bin, scratch, None, None)
+        gd32 = scratch / 'gd32'
+        gd32.write_bytes(builder.gd32_seat(base.payload('GD32_APP')))
+        replacements = {'GD32_APP': gd32}
         for part in expected_files:
             source = scratch / (part + 'source')
             source.write_bytes(base.payload(part))
@@ -61,6 +66,8 @@ def main():
                 (tree / 'lib/libae5settings.so').write_bytes(menu)
                 if b'export SP_CONFIG_MODEL_CUSTOMER_VERSION ' + SOFTWARE_VERSION + b'\n' not in (tree / 'sdkinfo.rc').read_bytes():
                     raise ValueError('Unexpected instrument software version')
+            else:
+                mirror['rebuild_dashboard'](tree, builder)
             image = scratch / (part + 'updated')
             run(args.squashfs_bin / 'mksquashfs', tree, image, '-comp', 'lzo',
                 '-Xalgorithm', 'lzo1x_999', '-Xcompression-level', '9', '-b', '65536',
@@ -70,7 +77,8 @@ def main():
             replacements[part] = image
         candidate = scratch / 'candidate.BIN'
         report = base.build({name: {'path': str(path), 'sha256': digest(path.read_bytes(), 'sha256')}
-                             for name, path in replacements.items()}, candidate, expected_sha=BASELINE)
+                             for name, path in replacements.items()}, candidate, expected_sha=BASELINE,
+                            allowed_srecord_additions={'GD32_APP': [builder.gd32_addition]})
         output = bytearray(candidate.read_bytes())
         if output[0x40:0x80] != SOFTWARE_VERSION.ljust(64, b'\0'):
             raise ValueError('Package software version changed')
@@ -97,6 +105,8 @@ def main():
             'mirror_legacy_status_reply': True, 'mirror_wifi_retry_ms': 250,
             'mirror_widget_isolation': True,
             'windowless_power_display': True,
+            'seat_long_press': {'physical_key_required': True, 'default_hold_ms': 800,
+                                'stationary_only': True, 'oem_owner_preserved': True},
             'base_speed_refresh_ms': 150,
             'mcu_mot_line_ending': 'CRLF',
             'source_sha256': BASELINE, 'source_version': OLD.decode(),

@@ -42,6 +42,17 @@ static void key_tone(void *widget) {
     ((void (*)(unsigned, int))(get_activity_base() + SOUND_PLAY_PLT))(module, KEY_TONE);
 }
 
+// SW15 resolves getInstance through this PLT slot. The common sender copies the vector.
+static void seat_key(unsigned hold) {
+    unsigned base = get_activity_base();
+    unsigned module = ((unsigned (*)(void))(base + MCU_INSTANCE_PLT))();
+    unsigned mcu = *(const unsigned *)(base + 0x2122c60) - 0x33119;
+    if (!module || (mcu & 0xfff)) return;
+    unsigned char data[] = {'W', 'K', hold ? 'L' : 'O', hold ? '6' : '1', hold, hold >> 8};
+    unsigned char *message[] = {data, data + sizeof(data), data + sizeof(data)};
+    ((int (*)(unsigned, void *))(mcu + 0x3f4d5))(module, message);
+}
+
 static void cancel_timer(struct KeyActivity *state) {
     if (!state->timer) return;
     ((void (*)(void *, int))(qt_metaobject() + QT_KILL_TIMER_DELTA))(state->widget, state->timer);
@@ -91,6 +102,7 @@ int custom_key_event(void *widget, const unsigned char *event) {
         state->widget = widget;
         for (int i = 0; i < KEY_SETTING_LENGTH; ++i) state->settings[i] = settings[i];
         if (!gesture_owner) {
+            if (type == QT_KEY_PRESS && !(event[42] & 1)) seat_key(0);
             if (!timer && !(in_progress && type == QT_KEY_RELEASE)) return original_widget_event(widget, event);
             return 1;
         }
@@ -108,6 +120,11 @@ int custom_key_event(void *widget, const unsigned char *event) {
         state->timer = ((int (*)(void *, int, int))(qt_metaobject() + QT_START_TIMER_DELTA))
             (widget, duration > 0 ? duration : 1, 0); // Qt::PreciseTimer
         if (!state->timer) state->gesture.phase = KEY_IDLE;
+    }
+    if (code == 6) {
+        // A late release must never authorize a later physical press.
+        if (action != KEY_LONG || !timer) return 1;
+        seat_key(key_number(settings + 8));
     }
     // The OEM button handler rings the tone first and then runs the action.
     if (code) key_tone(widget);
