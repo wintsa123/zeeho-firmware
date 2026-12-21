@@ -7,6 +7,20 @@
         "AE5I",
         "AE5IPRO"
       ],
+      "version": "WS.2.81",
+      "name": "GEMINI_PACK_WS.2.81.BIN",
+      "size": 128094208,
+      "sha256": "1d161a655140092e18c0d6be3773045d86bbcffe69d880919ff1cbd125f87c68",
+      "url": "https://zeeho-firmware.pages.dev/download/GEMINI_PACK_WS.2.81.BIN",
+      "notes": "修复开启原始速度显示后，巡航设定速度和投屏顶部车速仍被限制在 25 km/h 的问题。车辆实际限速不变。\n\n已知问题\n1. CarWithin 投屏动态测试正常，但正式投屏失败。\n2. 部分用户可以正常使用骑行分析，另有用户点击后无法生成分析结果。还有用户反馈，信息组中的“今日里程”和“今日电耗”数据异常，“今日平均”和“行驶时间”一直显示“骑行获得数据”。这些情况可能只影响少数用户，具体范围尚未确认。",
+      "testStatus": "已通过离线台架和模拟升级测试，尚未实车验证。行驶中请勿长按 BACK，刷写期间请保持供电。"
+    },
+    {
+      "models": [
+        "AE5",
+        "AE5I",
+        "AE5IPRO"
+      ],
       "version": "WS.2.80",
       "name": "GEMINI_PACK_WS.2.80.BIN",
       "size": 128094208,
