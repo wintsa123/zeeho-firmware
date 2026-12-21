@@ -8,6 +8,8 @@ AE4 Max MY25 · SW.1.00.65 · ARM:LE:32:Cortex、ARM:LE:32:v7、ARM:LE:32:v8、M
 
 [原始文件 GEMINI_PACK.BIN](https://github.com/playercc-cn/ZEEHO-AE4MaxMy25-BIN/blob/main/GEMINI_PACK.BIN) · 121,705,472 字节 · 产品代码 `FE41` · 构建时间 `2025/09/11 18:47`
 
+**[一键构建](tools/README.md)** 运行 `./tools/build.sh` 交叉编译只读版本模块并打入 AE4 Max MY25 原厂镜像。支持独立解包、重打包和完整性校验。
+
 本分支 `ae4-25-stock` 收录 **463 个组件**的无注释反编译伪代码，每个组件对应一个 `.c` 文件。从目录表进入分类索引，或直接跳到下方的常用函数。
 
 | 目录 | 职责或入口线索 | 组件 | 正文 | 截断正文 | 无正文 | 外部符号 |
