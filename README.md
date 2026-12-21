@@ -2,21 +2,21 @@
 
 # AE5i-25
 
-当前发布版 **WS.2.76**，原厂软件基线 **SW.1.01.15**。包头、版本分区及仪表系统信息均使用原厂软件版本，WS 版本用于包名、构建报告和魔改版本标识。
+当前发布版 **WS.2.77**，原厂软件基线 **SW.1.01.15**。包头、版本分区及仪表系统信息均使用原厂软件版本，WS 版本用于包名、构建报告和魔改版本标识。
 
-[下载 WS.2.76 固件与校验报告](https://github.com/wintsa123/zeeho-firmware/releases/tag/ae5-ws-2.76)
+[下载 WS.2.77 固件与校验报告](https://github.com/wintsa123/zeeho-firmware/releases/tag/ae5-ws-2.77)
 
-- 修复停车后方向、确认和返回键偶发无响应的问题。
-- 修复进入投屏后仪表短暂黑屏、随即退出的问题。
+已解决解除 P 挡后方向键、确认键和返回键无响应的问题。可继续使用实时功率显示。
 
-固件校验和离线台架测试通过。使用反馈已确认投屏和按键恢复正常。
+固件校验和离线台架测试通过，尚未实车验证。
 
-[固件下载页](https://wintsa123.github.io/zeeho-firmware/#ws276) · [Cloudflare 下载页](https://zeeho-firmware.pages.dev/#ws276)
+[固件下载页](https://wintsa123.github.io/zeeho-firmware/#ws277) · [Cloudflare 下载页](https://zeeho-firmware.pages.dev/#ws277)
 
 ## 版本与更改功能
 
 | 版本 | 更改功能 |
 | --- | --- |
+| WS.2.77 | 实时功率数字改为直接绘制在仪表场景中，解除 P 挡时不再创建接收按键的独立窗口。保留功率开关、单位、位置预览和原厂按键逻辑。 |
 | WS.2.76 | 修复进入投屏时功率刷新误用投屏窗口导致的崩溃。保留原版、全屏、投屏按键和骑行统计。 |
 | WS.2.75 | 行驶时每秒同步读取两次倾角，停车后仅保留原厂每秒一次。按读取开始时的车况记录峰值。按键沿用原厂分发，闪存继续批量写入。 |
 | WS.2.74 | 原厂周期倾角读取和行驶中补读都在后台执行，按键和画面刷新无需等待传感器。正常行驶每秒读两次，停车停止补读。 |
@@ -49,7 +49,11 @@
 
 [原厂基线工具](tools/README.md) 提供 `./tools/build.sh`，可交叉编译示例、解包、重打包和校验 SW.1.01.15。下方为独立的 WS 增量构建流程。
 
-WS.2.76 增量构建入口为 `tools/ae5i-display/build-analysis.py`，依赖已归档 WS.2.75 基线、对应构建报告和 ARM/Qt 构建环境。基线 SHA-256 为 `75d4785354d32ca51c6d5e25764a18ee0a148f1592df4278751877abb54eddf0`。通过 `--menu` 指定当前版本设置库，通过 `--squashfs-bin` 指定 SquashFS 工具目录。运行参数见脚本 `--help`。
+WS.2.77 增量构建入口为 `tools/ae5i-display/build-analysis.py`，依赖已归档 WS.2.76 基线、对应构建报告和 ARM/Qt 构建环境。基线 SHA-256 为 `84acd6fe5bc593b76ad9f968292e920fe3e3337abe6a2c3bde6f3eb3528b40ee`。通过 `--menu` 指定当前版本设置库，通过 `--squashfs-bin` 指定 SquashFS 工具目录。运行参数见脚本 `--help`。
+
+WS.2.77 仅替换 `spsdk.` 中的 `/lib/libae5settings.so`。WS.2.76 解除 P 挡后首次显示实时功率，DirectFB 将键盘焦点交给 `ae5PowerBadgeWindow`。即使控件设置了 `Qt::NoFocus`，按键仍会发往该窗口，挂回 P 挡隐藏数字后也未恢复。WS.2.77 使用 `QGraphicsObject` 绘制功率和预览，避免创建该窗口。
+
+按键回归需覆盖固件自带的 DirectFB 插件。ARM QEMU 使用 DirectFB 虚拟显示、模拟车况和 evdev 输入，开启按键音，从 P 挡开始交替切换 P 挡和前进挡，每次依次按下、上、确认、返回。WS.2.76 只处理了首次解除 P 挡之前的 4 次，关闭实时功率数字后 24 次均正常。默认 LinuxFB 台架未复现。WS.2.77 开启实时功率后，10 轮往返的 84 次按下、松开、点击和提示音指令逐一对应，包括 4 次按住方向键跨挡切换。提示音统计来自 MCU 指令，未验证实物扬声器。
 
 WS.2.76 仅替换 `spsdk.` 的 `/lib/libae5settings.so`。仪表主页和投屏窗口都有 `BaseWidget` 和 `DashTheme01`。WS.2.75 在投屏窗口显示后误用该窗口的库基址，每 250 ms 的刷新会跳到投屏库的只读数据区。新版按所属库区分窗口和主题，直接从 MCU 模块查找读取与发送函数。
 

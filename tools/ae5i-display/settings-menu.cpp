@@ -5,7 +5,7 @@
 #include <QColor>
 #include <QByteArray>
 #include <QKeyEvent>
-#include <QGraphicsProxyWidget>
+#include <QGraphicsObject>
 #include <QGraphicsOpacityEffect>
 #include <QLabel>
 #include <QList>
@@ -427,40 +427,52 @@ PowerState read_power_state(QWidget *widget) {
     return state;
 }
 
-QWidget *create_power_badge(QWidget *parent, QPointer<QLabel> &value, QPointer<QLabel> &unit) {
-    auto *badge = new QWidget(parent);
-    badge->setObjectName(QStringLiteral("ae5PowerBadge"));
-    badge->setAttribute(Qt::WA_TransparentForMouseEvents);
-    badge->setFocusPolicy(Qt::NoFocus);
-    badge->setStyleSheet(QStringLiteral("background:transparent;border:0"));
-    auto *layout = new QHBoxLayout(badge);
-    layout->setContentsMargins(0, 0, 0, 0);
-    layout->setSpacing(4);
-    value = new QLabel(QStringLiteral("--"), badge);
-    value->setAlignment(Qt::AlignRight | Qt::AlignBottom);
-    value->setStyleSheet(QStringLiteral(
-        "font-family:'Alibaba PuHuiTi';font-size:30px;font-weight:bold;"
-        "color:#ffffff;background:transparent;border:0"));
-    unit = new QLabel(QStringLiteral("W"), badge);
-    unit->setAlignment(Qt::AlignLeft | Qt::AlignBottom);
-    unit->setStyleSheet(QStringLiteral(
-        "font-family:'Alibaba PuHuiTi';font-size:18px;font-weight:bold;"
-        "color:#00ffae;background:transparent;border:0"));
-    unit->setContentsMargins(0, 0, 0, 3);
-    layout->addStretch(1);
-    layout->addWidget(value);
-    layout->addWidget(unit);
-    layout->addStretch(1);
-    badge->setFixedSize(243, 42);
-    return badge;
-}
-
 QString power_text(std::int32_t raw, unsigned char setting) {
     // Match the AE5I stock instantaneous-consumption conversion, including its invalid value.
     const double watts = raw == -1 ? 0.0 : static_cast<double>(raw) * 0.1 - 30000.0;
     return setting & 2 ? QString::number(watts / 1000.0, 'f', 1)
                        : QString::number(watts, 'f', 0);
 }
+
+// On DirectFB a shown proxy QWidget takes the dashboard's keyboard focus even with NoFocus.
+class PowerBadge final : public QGraphicsObject {
+public:
+    explicit PowerBadge(QGraphicsItem *graph) : QGraphicsObject(graph) {
+        setObjectName(QStringLiteral("ae5PowerBadge"));
+        setAcceptedMouseButtons(Qt::NoButton);
+    }
+
+    QRectF boundingRect() const override { return QRectF(0, 0, 243, 42); }
+
+    void setPower(std::int32_t raw, unsigned char setting) {
+        const auto text = power_text(raw, setting);
+        const auto suffix = setting & 2 ? QStringLiteral("kW") : QStringLiteral("W");
+        if (value == text && unit == suffix) return;
+        value = text;
+        unit = suffix;
+        update();
+    }
+
+    void paint(QPainter *painter, const QStyleOptionGraphicsItem *, QWidget *) override {
+        QFont font(QStringLiteral("Alibaba PuHuiTi"));
+        font.setBold(true);
+        font.setPixelSize(30);
+        painter->setFont(font);
+        const int width = painter->fontMetrics().boundingRect(value).width();
+        font.setPixelSize(18);
+        const int unit_width = QFontMetrics(font).boundingRect(unit).width();
+        const int x = (243 - width - 4 - unit_width) / 2;
+        painter->setPen(Qt::white);
+        painter->drawText(QRect(x, 0, width, 42), Qt::AlignRight | Qt::AlignBottom | Qt::TextDontClip, value);
+        painter->setFont(font);
+        painter->setPen(QColor(QStringLiteral("#00ffae")));
+        painter->drawText(QRect(x + width + 4, 0, unit_width, 39),
+                          Qt::AlignLeft | Qt::AlignBottom | Qt::TextDontClip, unit);
+    }
+
+private:
+    QString value, unit;
+};
 
 void sync_mirror_bars();
 void read_ride_cache(QWidget *widget);
@@ -866,19 +878,24 @@ protected:
             }
         }
         if (power_preview_graph_ && object == power_preview_graph_ && event->type() == QEvent::Paint) {
-            if (power_proxy_ && power_proxy_->parentItem()) {
-                auto *graph = power_proxy_->parentItem();
-                QPainter painter(power_preview_graph_);
+            QPainter painter(power_preview_graph_);
+            if (power_badge_ && power_badge_->parentItem()) {
+                auto *graph = power_badge_->parentItem();
+                painter.save();
                 painter.translate(-732, -110);
                 painter.setWorldTransform(graph->sceneTransform(), true);
                 QStyleOptionGraphicsItem option;
                 graph->paint(&painter, &option, nullptr);
+                painter.restore();
+            }
+            if (power_preview_badge_.isVisible()) {
+                painter.translate(power_preview_badge_.pos());
+                power_preview_badge_.paint(&painter, nullptr, nullptr);
             }
             return true;
         }
         if (event->type() == QEvent::Show && dashboard_widget(object, "BaseWidget")) {
             meter = static_cast<QWidget *>(object);
-            ensure_power_badge();
             update_power_badge();
             sync_battery();
         }
@@ -1097,16 +1114,13 @@ protected:
 private:
     QPointer<QWidget> vehicle, battery_host_, ota_dialog;
     QPointer<QLabel> hint;
-    QPointer<QGraphicsProxyWidget> power_proxy_;
-    QPointer<QWidget> power_badge_;
-    QPointer<QLabel> power_value_;
-    QPointer<QLabel> power_unit_;
-    QPointer<QWidget> power_preview_, power_preview_badge_;
+    QPointer<PowerBadge> power_badge_;
+    QPointer<QWidget> power_preview_;
+    PowerBadge power_preview_badge_{nullptr};
     QPointer<QWidget> power_preview_graph_;
     QPointer<QWidget> card_preview_;
     QPointer<QLabel> card_preview_rear_;
     QPointer<QGraphicsOpacityEffect> card_preview_opacity_;
-    QPointer<QLabel> power_preview_value_, power_preview_unit_;
     QPointer<QLabel> version_label_;
     QPointer<QWidget> battery_page_, battery_edit_page_;
     QPointer<QWidget> battery_page_lines_[5];
@@ -1144,7 +1158,7 @@ private:
     unsigned last_battery_config = ~0u;
     unsigned battery_sync_ticks = 0;
 
-    void ensure_power_badge() {
+    void update_power_badge() {
         if (!meter) return;
         auto *theme = *reinterpret_cast<QWidget **>(reinterpret_cast<char *>(meter.data()) + 0x44);
         if (!dashboard_widget(theme, "DashTheme01")) return;
@@ -1152,24 +1166,10 @@ private:
         auto *object = *reinterpret_cast<QObject **>(reinterpret_cast<char *>(theme) + 0x688);
         if (!object) return;
         auto *graph = reinterpret_cast<QGraphicsItem *>(reinterpret_cast<char *>(object) + 8);
-        if (power_proxy_ && power_proxy_->parentItem() == graph) return;
-        if (power_proxy_) delete power_proxy_.data();
-        auto *proxy = new QGraphicsProxyWidget(graph);
-        proxy->setAcceptedMouseButtons(Qt::NoButton);
-        proxy->setFlag(QGraphicsItem::ItemIsFocusable, false);
-        auto *badge = create_power_badge(nullptr, power_value_, power_unit_);
-        badge->hide();
-        proxy->setWidget(badge);
-        proxy->setPos(graph->mapFromScene(QPointF(742, 184 - power_position())));
-        power_proxy_ = proxy;
-        power_badge_ = badge;
-    }
-
-    void update_power_badge() {
-        if (!meter) return;
-        ensure_power_badge();
-        if (!power_badge_) return;
-        power_proxy_->setPos(power_proxy_->parentItem()->mapFromScene(QPointF(742, 184 - power_position())));
+        if (!power_badge_ || power_badge_->parentItem() != graph) {
+            delete power_badge_.data();
+            power_badge_ = new PowerBadge(graph);
+        }
         const PowerState state = read_power_state(meter);
         const bool riding = state.valid && state.gear >= 2 && state.gear <= 6;
         const unsigned char setting = power_setting();
@@ -1177,8 +1177,8 @@ private:
             power_badge_->hide();
             return;
         }
-        if (power_value_) power_value_->setText(power_text(state.raw, setting));
-        if (power_unit_) power_unit_->setText(setting & 2 ? QStringLiteral("kW") : QStringLiteral("W"));
+        power_badge_->setPos(graph->mapFromScene(QPointF(742, 184 - power_position())));
+        power_badge_->setPower(state.raw, setting);
         power_badge_->show();
     }
 
@@ -1212,16 +1212,13 @@ private:
             power_preview_->setStyleSheet(QStringLiteral("background:#000;border:0"));
             power_preview_graph_ = new QWidget(power_preview_);
             power_preview_graph_->setGeometry(176, 0, 272, 400);
-            power_preview_badge_ = create_power_badge(power_preview_, power_preview_value_, power_preview_unit_);
         }
         power_preview_graph_->update();
         const unsigned char setting = power_setting();
         const int offset = editing_power_position ? position : power_position();
-        power_preview_value_->setText(power_text(423000, setting));
-        power_preview_unit_->setText(setting & 2 ? QStringLiteral("kW") : QStringLiteral("W"));
-        // Match the two-pixel inset of the badge embedded in the instrument scene.
-        power_preview_badge_->move(188, 76 - offset);
-        power_preview_badge_->setVisible(setting & 1);
+        power_preview_badge_.setPower(423000, setting);
+        power_preview_badge_.setPos(12, 76 - offset);
+        power_preview_badge_.setVisible(setting & 1);
         power_preview_->show();
         power_preview_->raise();
     }

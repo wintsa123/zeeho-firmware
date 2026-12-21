@@ -22,7 +22,7 @@ TAG = 0x5a485350
 ACTIVITY = 0x10000000
 MCU = 0x20000000
 FLAG = b'/media/flash/userdata/.zeehomb-raw-speed\0'
-VERSION = b'WS.2.76'
+VERSION = b'WS.2.77'
 BASE_HASH = '6b57a8bc24e6bf05854d1b1bef457c6df8aa3b4f44fce00060edfb8351555909'
 AUDIO_TEMP = b'/media/flash/userdata/.zeehomb-audio.tmp\0'
 AUDIO_ZIP = b'/media/flash/userdata/cfmoto_audio.zip\0'
@@ -1321,11 +1321,12 @@ def main():
     assert report['p2p_startup'] == {'system_manages_wifi': True,
                                      'direct_receiver_thread': True, 'listen_address_reuse': True}
     assert report['mirror_suppresses_local_custom_keys'] is True
-    if report['source_sha256'] == '75d4785354d32ca51c6d5e25764a18ee0a148f1592df4278751877abb54eddf0':
+    if report['source_sha256'] == '84acd6fe5bc593b76ad9f968292e920fe3e3337abe6a2c3bde6f3eb3528b40ee':
         assert report['mirror_first_data_timeout_s'] == 12
         assert report['mirror_legacy_status_reply'] and report['mirror_wifi_retry_ms'] == 250
-        assert report["source_version"] == "WS.2.75"
+        assert report["source_version"] == "WS.2.76"
         assert report["mirror_widget_isolation"] is True
+        assert report["windowless_power_display"] is True
         assert report["changed_files"] == {"spsdk.": ["/lib/libae5settings.so"]}
         assert report["ride_analysis"]["sample_interval_ms"] == 500
         assert report["ride_analysis"]["extra_sensor_reads"] is True
@@ -1380,6 +1381,7 @@ def main():
     settings = sdk.get('lib/libae5settings.so').open().read()
     assert settings[:7] == b'\x7fELF\x01\x01\x01' and struct.unpack_from('<HH', settings, 16) == (3, 40)
     assert '魔改版本：'.encode() + VERSION in settings
+    assert b'QGraphicsObject' in settings and b'QGraphicsProxyWidget' not in settings
     assert b'_ZN12MCUCOMModule23qmi8658_read_sensordataEv' in settings
     assert b'_ZN12MCUCOMModule12peridic_taskEv' not in settings
     assert b'/qmi8610/sensordata' not in settings and b'persist.sys.qmi8658_angle_offset' not in settings

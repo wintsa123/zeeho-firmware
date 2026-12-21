@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build WS.2.76 from WS.2.75 with separate dashboard and projection widgets."""
+"""Build WS.2.77 from WS.2.76 with a windowless dashboard power readout."""
 import argparse
 from pathlib import Path
 import runpy
@@ -8,8 +8,8 @@ import tempfile
 from build import HERE, OLD as SOFTWARE_VERSION, VERSION, run, squash_settings
 from firmware import Firmware, atomic_bytes, digest, read_source, write_json
 
-BASELINE = '75d4785354d32ca51c6d5e25764a18ee0a148f1592df4278751877abb54eddf0'
-OLD = b'WS.2.75'
+BASELINE = '84acd6fe5bc593b76ad9f968292e920fe3e3337abe6a2c3bde6f3eb3528b40ee'
+OLD = b'WS.2.76'
 
 
 def main():
@@ -24,9 +24,9 @@ def main():
         parser.error('Output must be a new .BIN with no existing report')
     base = read_source(args.source)
     if digest(base.data, 'sha256') != BASELINE or base.data[0x40:0x80] != SOFTWARE_VERSION.ljust(64, b'\0'):
-        parser.error('Source does not match the archived WS.2.75 firmware')
+        parser.error('Source does not match the archived WS.2.76 firmware')
     if not base.verify(deep=True)['ok']:
-        raise ValueError('WS.2.75 verification failed')
+        raise ValueError('WS.2.76 verification failed')
     if b'CustomerVersion="' + SOFTWARE_VERSION + b'"' not in base.payload('version_info'):
         raise ValueError('Unexpected package software version')
     projection = runpy.run_path(str(HERE / 'build-projection.py'))
@@ -39,6 +39,8 @@ def main():
         raise ValueError('Missing projection service retry')
     if b'_ZN12MCUCOMModule11getInstanceEv' not in menu or b'libdashclustoractivity.so' not in menu:
         raise ValueError('Missing dashboard widget isolation or MCU lookup')
+    if b'QGraphicsObject' not in menu or b'QGraphicsProxyWidget' in menu:
+        raise ValueError('The dashboard power display must not create a proxy window')
     if b'_ZN12MCUCOMModule23qmi8658_read_sensordataEv' not in menu or b'/qmi8610/sensordata' in menu:
         raise ValueError('Settings must reuse the OEM roll readings')
     if b'_ZN12MCUCOMModule12peridic_taskEv' in menu:
@@ -94,6 +96,7 @@ def main():
             'mirror_first_data_timeout_s': 12,
             'mirror_legacy_status_reply': True, 'mirror_wifi_retry_ms': 250,
             'mirror_widget_isolation': True,
+            'windowless_power_display': True,
             'base_speed_refresh_ms': 150,
             'mcu_mot_line_ending': 'CRLF',
             'source_sha256': BASELINE, 'source_version': OLD.decode(),
