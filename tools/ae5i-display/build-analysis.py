@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Build WS.2.80 from WS.2.78 with 800 ms BACK and 400 ms brake + BACK."""
+"""Build WS.2.81 from WS.2.80 with matching cruise and projection speed displays."""
 import argparse
 from pathlib import Path
 import runpy
 import tempfile
 
-from build import Builder, HERE, OLD as SOFTWARE_VERSION, VERSION, run, squash_settings
+from build import Builder, DASH, HERE, MIRROR, OLD as SOFTWARE_VERSION, VERSION, run, squash_settings
 from firmware import Firmware, atomic_bytes, digest, read_source, write_json
 
-BASELINE = 'f0a3d1044d8ee19023581283f4086cb8e2ddc69fa2051e2ad30ad6a71ce7852e'
-OLD = b'WS.2.78'
+BASELINE = '6b18b4a61ef0d8d1f4a594382fe59958ad0fca8f87bdfc7f61279eec09c846ce'
+OLD = b'WS.2.80'
 
 
 def main():
@@ -24,9 +24,9 @@ def main():
         parser.error('Output must be a new .BIN with no existing report')
     base = read_source(args.source)
     if digest(base.data, 'sha256') != BASELINE or base.data[0x40:0x80] != SOFTWARE_VERSION.ljust(64, b'\0'):
-        parser.error('Source does not match the archived WS.2.78 firmware')
+        parser.error('Source does not match the archived WS.2.80 firmware')
     if not base.verify(deep=True)['ok']:
-        raise ValueError('WS.2.78 verification failed')
+        raise ValueError('WS.2.80 verification failed')
     if b'CustomerVersion="' + SOFTWARE_VERSION + b'"' not in base.payload('version_info'):
         raise ValueError('Unexpected package software version')
     projection = runpy.run_path(str(HERE / 'build-projection.py'))
@@ -45,22 +45,23 @@ def main():
         raise ValueError('Settings must reuse the OEM roll readings')
     if b'_ZN12MCUCOMModule12peridic_taskEv' in menu:
         raise ValueError('The original synchronous periodic task must remain in control')
-    expected_files = {'spsdk.': {'/lib/libae5settings.so'}}
+    expected_files = {'spsdk.': {'/lib/libae5settings.so'}, 'spapp.': {'/' + DASH, '/' + MIRROR}}
     with tempfile.TemporaryDirectory(prefix='ae5-ride-') as directory:
         scratch = Path(directory)
         builder = Builder(args.squashfs_bin, scratch, None, None)
-        gd32 = scratch / 'gd32'
-        gd32.write_bytes(builder.gd32_reverse(base.payload('GD32_APP')))
-        replacements = {'GD32_APP': gd32}
+        replacements = {}
         for part in expected_files:
             source = scratch / (part + 'source')
             source.write_bytes(base.payload(part))
             tree = scratch / part.rstrip('.')
             run(args.squashfs_bin / 'unsquashfs', '-processors', '2', '-no-progress',
                 '-no-xattrs', '-d', tree, source, umask=0)
-            (tree / 'lib/libae5settings.so').write_bytes(menu)
-            if b'export SP_CONFIG_MODEL_CUSTOMER_VERSION ' + SOFTWARE_VERSION + b'\n' not in (tree / 'sdkinfo.rc').read_bytes():
-                raise ValueError('Unexpected instrument software version')
+            if part == 'spsdk.':
+                (tree / 'lib/libae5settings.so').write_bytes(menu)
+                if b'export SP_CONFIG_MODEL_CUSTOMER_VERSION ' + SOFTWARE_VERSION + b'\n' not in (tree / 'sdkinfo.rc').read_bytes():
+                    raise ValueError('Unexpected instrument software version')
+            else:
+                runpy.run_path(str(HERE / 'build-mirror.py'))['rebuild_displays'](tree, builder)
             image = scratch / (part + 'updated')
             run(args.squashfs_bin / 'mksquashfs', tree, image, '-comp', 'lzo',
                 '-Xalgorithm', 'lzo1x_999', '-Xcompression-level', '9', '-b', '65536',
@@ -70,8 +71,7 @@ def main():
             replacements[part] = image
         candidate = scratch / 'candidate.BIN'
         report = base.build({name: {'path': str(path), 'sha256': digest(path.read_bytes(), 'sha256')}
-                             for name, path in replacements.items()}, candidate, expected_sha=BASELINE,
-                            allowed_srecord_additions={'GD32_APP': [builder.gd32_addition]})
+                             for name, path in replacements.items()}, candidate, expected_sha=BASELINE)
         output = bytearray(candidate.read_bytes())
         if output[0x40:0x80] != SOFTWARE_VERSION.ljust(64, b'\0'):
             raise ValueError('Package software version changed')
@@ -102,6 +102,7 @@ def main():
                                 'stationary_only': True, 'oem_owner_preserved': True},
             'brake_back': {'hold_ms': 400, 'back_only_ms': 800, 'brake_signal_verified_on_vehicle': False},
             'base_speed_refresh_ms': 150,
+            'raw_speed_displays': ['dashboard', 'projection', 'ccs_target', 'acc_target'],
             'mcu_mot_line_ending': 'CRLF',
             'source_sha256': BASELINE, 'source_version': OLD.decode(),
             'changed_partitions': sorted(changed),

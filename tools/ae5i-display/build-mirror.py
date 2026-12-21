@@ -6,14 +6,13 @@ import runpy
 import struct
 import tempfile
 
-from build import Builder, HERE, OLD as SOFTWARE_VERSION, VERSION, patch, v2_p2p_server, run, squash_settings, thumb_branch
+from build import (Builder, DASH, HERE, MIRROR as UI, OLD as SOFTWARE_VERSION, VERSION,
+                   patch, v2_p2p_server, run, squash_settings, thumb_branch)
 from firmware import Firmware, atomic_bytes, digest, read_source, write_json
 
 BASELINE = 'd2422ba17b6840bcf58560c7c477f26f3d41c9512c61b7ff0a5c557806f80e35'
 OLD = b'WS.2.54'
 MODULE = 'lib/module/libeasyconnectmodule.so'
-UI = 'lib/activity/libcfeasyconnect.so'
-DASH = 'lib/activity/default/libdashclustoractivity.so'
 
 
 def patch_projection(tree, builder):
@@ -34,7 +33,7 @@ def patch_projection(tree, builder):
     patch(data, 0x3cb90, bytes.fromhex('40b9'), bytes.fromhex('30b9'))
     patch(data, 0x70860, bytes.fromhex('00207047'), thumb_branch(0x70860, 0x41078))
     ui.write_bytes(data)
-    rebuild_dashboard(tree, builder)
+    rebuild_displays(tree, builder)
     dash = tree / DASH
     data = bytearray(dash.read_bytes())
     # Only the six verified DashTheme04 bar calls, preserving existing WS patches.
@@ -50,7 +49,7 @@ def patch_projection(tree, builder):
     dash.write_bytes(data)
 
 
-def rebuild_dashboard(tree, builder):
+def rebuild_displays(tree, builder):
     dash = tree / DASH
     data = bytearray(dash.read_bytes())
     hooks = [(offset, data[offset:offset + length].hex(), entry) for offset, length, entry in (
@@ -68,6 +67,7 @@ def rebuild_dashboard(tree, builder):
     data = bytearray(dash.read_bytes())
     patch(data, 0x2114eb8, timer_hook, struct.pack('<I', entries['speed_card_timer_hook'] | 1))
     dash.write_bytes(data)
+    builder.speed_displays(tree)
 
 
 def main():

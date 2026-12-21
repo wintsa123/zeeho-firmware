@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the AE5I WS.2.80 firmware from the exact supported OEM image."""
+"""Build the AE5I WS.2.81 firmware from the exact supported OEM image."""
 import argparse
 import hashlib
 import io
@@ -13,8 +13,10 @@ import tempfile
 
 BASE_HASH = 'a4598bba7975f3fe5040a6bd5470c00e84aff5697249adc30dfd6264a82cb7e1'
 OLD = b'SW.1.01.15'
-VERSION = b'WS.2.80'
+VERSION = b'WS.2.81'
 HERE = Path(__file__).resolve().parent
+DASH = 'lib/activity/default/libdashclustoractivity.so'
+MIRROR = 'lib/activity/libcfeasyconnect.so'
 
 
 def run(*command, umask=-1):
@@ -396,6 +398,22 @@ class Builder:
         if speed_tier:
             speed_refresh(path)
 
+    def speed_displays(self, tree):
+        # Both libraries have their own BaseWidget. Resume at the original unit conversion.
+        clamp = 'c37ac3f3c103022b1dd1192ca8bf1924'
+        for path, ccs, acc in ((DASH, 0xf5e9a, 0xf95e6), (MIRROR, 0x624aa, 0x65bf6)):
+            symbols = {'ccs_units': ccs + 0x11, 'acc_units': acc + 0x11}
+            hooks = [(ccs, clamp, 'ccs_speed'), (acc, clamp, 'acc_speed')]
+            sources = ['cruise-speed.S']
+            if path == MIRROR:
+                sources = ['activity.S', 'speed-display-50.S', *sources]
+                symbols.update(mcu_instance_plt=0x35ffc, mcu_info_plt=0x375b4,
+                               use_display_units=0x53af3, use_stock_conversion=0x53adb,
+                               tier3_divide=0x53b49, tier3_high=0x53b9d, tier3_zero=0x53bd1)
+                hooks.extend([(0x53b2a, '9fed530ae0e7', 'start'),
+                              (0x53b3e, '032d46dd2b1f562b29d8', 'speed_cap_50')])
+            self.elf(tree / path, sources, symbols, hooks, extend_file_gap=True)
+
 
 def squash_settings(source):
     image = source.read_bytes()
@@ -460,14 +478,15 @@ def main():
                     'original_rx_continue': 0x36cf3, 'original_getter_continue': 0x315ab,
                     'original_compare': 0x89b28,
                 }, [(0x36cee, 'b14b7b44', 'store_wheel_sample'), (0x315a4, '70b501f10c04', 'read_vehicle_info')], writable=True)
-                builder.elf(tree / 'lib/activity/default/libdashclustoractivity.so', ['activity.S', 'speed-display-50.S', 'cards.S', 'cards.c', 'key-activity.c'], {
+                builder.elf(tree / DASH, ['activity.S', 'speed-display-50.S', 'cards.S', 'cards.c', 'key-activity.c'], {
                     'mcu_instance_plt': 0x94284, 'mcu_info_plt': 0x97bc0,
                     'use_display_units': 0xe7773, 'use_stock_conversion': 0xe775b,
                     'original_blink': 0xe7091, 'activity_base': 0, 'original_widget_event_continue': 0x16c999,
                     'tier3_divide': 0xe77c9, 'tier3_high': 0xe781d, 'tier3_zero': 0xe7851,
                 }, [(0x16c98c, '0b8970b5082b86b006460c46', 'custom_key_event')], display_jump=True, card_state_size=348,
                     speed_tier=True)
-                remove_energy_limits(tree / 'lib/activity/default/libdashclustoractivity.so')
+                remove_energy_limits(tree / DASH)
+                builder.speed_displays(tree)
             image = temp / (part + 'patched')
             run(args.squashfs_bin / 'mksquashfs', tree, image, '-comp', 'lzo', '-Xalgorithm', 'lzo1x_999',
                 '-Xcompression-level', '9', '-b', '65536' if part == 'spsdk.' else '32768',
@@ -498,7 +517,7 @@ def main():
         expected_members = {
             'rootfs.': {'/init.rc'},
             'spsdk.': {'/bin/cfmoto_P2p_server', '/lib/libae5settings.so'},
-            'spapp.': {'/lib/module/default/libmcucommodule.so', '/lib/activity/default/libdashclustoractivity.so'},
+            'spapp.': {'/lib/module/default/libmcucommodule.so', '/' + DASH, '/' + MIRROR},
         }
         for part, expected in expected_members.items():
             old_fs = SquashFS(io.BytesIO(base.payload(part)))

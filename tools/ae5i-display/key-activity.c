@@ -42,6 +42,18 @@ static void key_tone(void *widget) {
     ((void (*)(unsigned, int))(get_activity_base() + SOUND_PLAY_PLT))(module, KEY_TONE);
 }
 
+// The MCU only signals a new cruise target when it changes, even if the display mode changed.
+static void refresh_cruise(void *widget) {
+    unsigned module = ((const unsigned *)widget)[WIDGET_MODULE / 4];
+    if (!module) return;
+    unsigned base = get_activity_base();
+    int acc = ((const unsigned char *)widget)[0x1d8];
+    unsigned info[2];
+    ((void (*)(unsigned *, unsigned))(base + (acc ? 0x94008 : 0x96334)))(info, module);
+    ((void (*)(void *, int))(base + (acc ? 0x99a90 : 0x958a8)))
+        (widget, acc ? info[0] >> 24 : info[0] & 0xffff);
+}
+
 // SW15 resolves getInstance through this PLT slot. The common sender copies the vector.
 static void seat_key(unsigned hold) {
     unsigned base = get_activity_base();
@@ -130,6 +142,7 @@ int custom_key_event(void *widget, const unsigned char *event) {
     if (code) key_tone(widget);
     if (code == 4) {
         if (syscall4(10, (long)SPEED_FLAG_PATH, 0, 0, 0) == -2) enable_raw_speed(); // ENOENT
+        refresh_cruise(widget);
     } else if (code) {
         unsigned oem = code == 1 ? 7 : code == 2 ? 10 : code == 3 ? 20 : code == 5 ? 1 : 3;
         oem_action(widget, oem);

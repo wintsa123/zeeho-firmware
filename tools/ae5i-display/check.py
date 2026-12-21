@@ -22,7 +22,7 @@ TAG = 0x5a485350
 ACTIVITY = 0x10000000
 MCU = 0x20000000
 FLAG = b'/media/flash/userdata/.zeehomb-raw-speed\0'
-VERSION = b'WS.2.80'
+VERSION = b'WS.2.81'
 BASE_HASH = '6b57a8bc24e6bf05854d1b1bef457c6df8aa3b4f44fce00060edfb8351555909'
 AUDIO_TEMP = b'/media/flash/userdata/.zeehomb-audio.tmp\0'
 AUDIO_ZIP = b'/media/flash/userdata/cfmoto_audio.zip\0'
@@ -283,7 +283,13 @@ def srecord_extension_checks():
     assert not srecord_extensions_allowed(original, missing_original, allowed)
 
 
-def display(mcucom, activity, packed, flag, expected):
+def speed_flag(emu, _interrupt, enabled):
+    assert emu.reg_read(UC_ARM_REG_R7) == 33
+    assert emu.mem_read(emu.reg_read(UC_ARM_REG_R0), len(FLAG)) == FLAG
+    emu.reg_write(UC_ARM_REG_R0, 0 if enabled else 0xffffffff)
+
+
+def display(mcucom, activity, packed, flag, expected, *, mirror=False, tier=2):
     cpu = arm()
     load_elf(cpu, mcucom, MCU)
     load_elf(cpu, activity, ACTIVITY)
@@ -295,32 +301,66 @@ def display(mcucom, activity, packed, flag, expected):
     assert cpu.reg_read(UC_ARM_REG_R3) == MCU + 0x89b28
     cpu.hook_del(hook)
 
-    def access(emu, _interrupt, _data):
-        assert emu.reg_read(UC_ARM_REG_R7) == 33
-        assert emu.mem_read(emu.reg_read(UC_ARM_REG_R0), len(FLAG)) == FLAG
-        emu.reg_write(UC_ARM_REG_R0, 0 if flag else 0xffffffff)
+    refresh, config, instance, info = ((0x53ab0, 0x38184, 0x35ffc, 0x375b4) if mirror else
+                                       (0xe7730, 0x99bc0, 0x94284, 0x97bc0))
+    widget, theme, vtable, model = (STACK + n for n in (0x800, 0x1000, 0x1800, 0x2000))
+    paint, skip = STACK + 0x3000, STACK + 0x3100
+    word(cpu, widget + 0x1c0, packed & 0xffff)
+    word(cpu, widget + 0x44, theme)
+    word(cpu, theme, vtable)
+    word(cpu, vtable + 0x194, paint | 1)
+    cpu.mem_write(model + 11, bytes([tier << 3]))
 
     def imported(emu, address, _size, _data):
-        if address == ACTIVITY + 0x94284:
+        if address == ACTIVITY + config:
+            emu.reg_write(UC_ARM_REG_R0, model)
+            emu.reg_write(UC_ARM_REG_PC, emu.reg_read(UC_ARM_REG_LR))
+        elif address == ACTIVITY + instance:
             assert not emu.reg_read(UC_ARM_REG_CPSR) & 0x20, 'MCU instance PLT requires ARM mode'
             emu.reg_write(UC_ARM_REG_R0, STACK + 0x800)
             emu.reg_write(UC_ARM_REG_PC, emu.reg_read(UC_ARM_REG_LR))
-        elif address == ACTIVITY + 0x97bc0:
+        elif address == ACTIVITY + info:
             assert not emu.reg_read(UC_ARM_REG_CPSR) & 0x20, 'MCU info PLT requires ARM mode'
             assert emu.reg_read(UC_ARM_REG_R2) == TAG
             assert emu.reg_read(UC_ARM_REG_R3) == (~TAG & 0xffffffff)
             emu.reg_write(UC_ARM_REG_PC, MCU + 0x315a5)
 
-    cpu.hook_add(UC_HOOK_INTR, access)
+    cpu.hook_add(UC_HOOK_INTR, speed_flag, flag)
     cpu.hook_add(UC_HOOK_CODE, imported)
-    cpu.reg_write(UC_ARM_REG_R5, packed & 0xffff)
-    widget = STACK + 0x800
-    word(cpu, widget + 284, 0)
-    cpu.reg_write(UC_ARM_REG_R4, widget)
-    stop_at(cpu, {ACTIVITY + 0xe7772})
-    cpu.emu_start(ACTIVITY + 0xe7755, 0, count=250)
-    assert cpu.reg_read(UC_ARM_REG_PC) == ACTIVITY + 0xe7772
-    assert cpu.reg_read(UC_ARM_REG_S0) == expected
+    cpu.reg_write(UC_ARM_REG_R0, widget)
+    cpu.reg_write(UC_ARM_REG_LR, skip | 1)
+    stop_at(cpu, {paint, skip})
+    cpu.emu_start(ACTIVITY + refresh + 1, 0, count=300)
+    assert cpu.reg_read(UC_ARM_REG_PC) == (skip if expected is None else paint)
+    if expected is not None:
+        assert cpu.reg_read(UC_ARM_REG_R1) == expected, (mirror, tier, packed, flag, expected)
+
+
+def cruise_display(activity, ccs, acc):
+    for site in (ccs, acc):
+        cpu = arm()
+        load_elf(cpu, activity, ACTIVITY)
+        widget, config, theme = STACK + 0x800, STACK + 0x1000, STACK + 0x2000
+        word(cpu, widget + 0x44, theme)
+        word(cpu, theme, STACK + 0x3000)
+        cpu.reg_write(UC_ARM_REG_R5, widget)
+        paint = ACTIVITY + site + 0x42
+        hide = ACTIVITY + site - (0x12 if site == ccs else 0x2c)
+        stop_at(cpu, {paint, hide})
+        for tier, target, enabled, expected in (
+                (2, 24, True, 24), (2, 25, True, 25), (2, 26, True, 26),
+                (2, 37, False, 25), (2, 37, True, 37), (2, 255, True, None),
+                (3, 63, False, 50), (3, 63, True, 63), (1, 300, True, 299), (0, 37, False, 37)):
+            cpu.mem_write(config + 11, bytes([tier << 3]))
+            cpu.reg_write(UC_ARM_REG_R0, config)
+            cpu.reg_write(UC_ARM_REG_R4, target)
+            hook = cpu.hook_add(UC_HOOK_INTR, speed_flag, enabled)
+            start = hide - 12 if target == 255 else ACTIVITY + site
+            cpu.emu_start(start | 1, 0, count=100)
+            cpu.hook_del(hook)
+            assert cpu.reg_read(UC_ARM_REG_PC) == (hide if expected is None else paint)
+            if expected is not None:
+                assert cpu.reg_read(UC_ARM_REG_R1) == expected, (hex(site), tier, target, enabled)
 
 
 def p2p_startup(server):
@@ -1202,11 +1242,6 @@ def tier3_run(cpu, activity, mcucom, packed, widget, flag, start):
     cpu.hook_del(hook)
     stops = {ACTIVITY + 0xe77e4: 'r1', ACTIVITY + 0xe7772: 's0'}
 
-    def access(emu, _interrupt, _data):
-        assert emu.reg_read(UC_ARM_REG_R7) == 33
-        assert emu.mem_read(emu.reg_read(UC_ARM_REG_R0), len(FLAG)) == FLAG
-        emu.reg_write(UC_ARM_REG_R0, 0 if flag else 0xffffffff)
-
     def imported(emu, address, _size, _data):
         if address == ACTIVITY + 0x94284:
             assert not emu.reg_read(UC_ARM_REG_CPSR) & 0x20, 'MCU instance PLT requires ARM mode'
@@ -1218,7 +1253,7 @@ def tier3_run(cpu, activity, mcucom, packed, widget, flag, start):
             emu.reg_write(UC_ARM_REG_PC, MCU + 0x315a5)
         else:
             return
-    cpu.hook_add(UC_HOOK_INTR, access)
+    cpu.hook_add(UC_HOOK_INTR, speed_flag, flag)
     cpu.hook_add(UC_HOOK_CODE, imported)
     stop_at(cpu, set(stops))
     cpu.reg_write(UC_ARM_REG_R4, widget)
@@ -1282,6 +1317,7 @@ def default_gestures(activity):
     action = []
     tone = []
     raw_speed = False
+    cruise = []
 
     def syscall(emu, _interrupt, _data):
         call = emu.reg_read(UC_ARM_REG_R7)
@@ -1325,6 +1361,12 @@ def default_gestures(activity):
         elif address == ACTIVITY + 0x95f4c:
             assert arg0 == STACK + 0x2000 and arg1 == 0x12
             tone.append((now, arg1))
+        elif address in (ACTIVITY + 0x96334, ACTIVITY + 0x94008):
+            assert arg1 == STACK + 0x2000
+            word(emu, arg0, 37 if address == ACTIVITY + 0x96334 else 42 << 24)
+        elif address in (ACTIVITY + 0x958a8, ACTIVITY + 0x99a90):
+            assert arg0 == widget
+            cruise.append((address - ACTIVITY, arg1, raw_speed))
         elif address == ACTIVITY + 0xfa268:
             assert arg0 == widget and emu.reg_read(UC_ARM_REG_R2) == 1
             action.append((now, arg1))
@@ -1357,16 +1399,19 @@ def default_gestures(activity):
     assert not action and not tone and due == 500
     emit(500, 1)
     assert action == [(500, 7)] and tone == [(500, 0x12)] and due is None
+    word(cpu, widget + 0x54, STACK + 0x2000)
     emit(600, 6)
     emit(640, 7)
     emit(700, 6)
     emit(740, 7)
     assert raw_speed and len(action) == 1 and tone[-1] == (740, 0x12) and len(tone) == 2
+    cpu.mem_write(widget + 0x1d8, b'\x01')
     emit(900, 6)
     emit(940, 7)
     emit(1000, 6)
     emit(1040, 7)
     assert not raw_speed and len(action) == 1 and tone[-1] == (1040, 0x12) and len(tone) == 3
+    assert cruise == [(0x958a8, 37, True), (0x99a90, 42, False)]
     emit(1200, 6)
     emit(1240, 7)
     emit(1300, 6)
@@ -1514,13 +1559,16 @@ def main():
     assert report['p2p_startup'] == {'system_manages_wifi': True,
                                      'direct_receiver_thread': True, 'listen_address_reuse': True}
     assert report['mirror_suppresses_local_custom_keys'] is True
-    if report['source_sha256'] == 'f0a3d1044d8ee19023581283f4086cb8e2ddc69fa2051e2ad30ad6a71ce7852e':
+    if report['source_sha256'] == '6b18b4a61ef0d8d1f4a594382fe59958ad0fca8f87bdfc7f61279eec09c846ce':
         assert report['mirror_first_data_timeout_s'] == 12
         assert report['mirror_legacy_status_reply'] and report['mirror_wifi_retry_ms'] == 250
-        assert report["source_version"] == "WS.2.78"
+        assert report["source_version"] == "WS.2.80"
         assert report["mirror_widget_isolation"] is True
         assert report["windowless_power_display"] is True
-        assert report['changed_files'] == {'spsdk.': ['/lib/libae5settings.so']}
+        assert report['changed_files'] == {
+            'spsdk.': ['/lib/libae5settings.so'],
+            'spapp.': ['/lib/activity/default/libdashclustoractivity.so', '/lib/activity/libcfeasyconnect.so']}
+        assert report['raw_speed_displays'] == ['dashboard', 'projection', 'ccs_target', 'acc_target']
         assert report['brake_back']['hold_ms'] == 400 and report['brake_back']['back_only_ms'] == 800
         assert report['seat_long_press']['physical_key_required']
         assert report["ride_analysis"]["sample_interval_ms"] == 500
@@ -1533,7 +1581,7 @@ def main():
         assert report["ride_analysis"]["ride_state_at_read_start"] is True
         assert report["ride_analysis"]["flush_interval_s"] == 60
         assert report["ride_analysis"]["background_writes"] and report["ride_analysis"]["flush_on_park"]
-        expected_partitions = {'spsdk.', 'GD32_APP'}
+        expected_partitions = {'spsdk.', 'spapp.'}
     elif report['source_sha256'] == '3dfcbf8c07852efaea1d1d77d7dff1aaf591ff33e2e58fcaa56a0406314fed30':
         expected_partitions = {'spsdk.'}
     elif report['source_sha256'] in ('2960957ecb322a89bd8c83a9affa88c4e5113b4f7d7672d1ccbe24ddd27d502f',
@@ -1662,14 +1710,22 @@ def main():
     # The roll reader ABI, periodic call site and calibration offsets are specific to this module.
     assert hashlib.sha256(mcucom).hexdigest() == '73e32cd165343ff1cc5846ab0c90cb0f4df6e30b78591f70d6e82a143cafc2f6'
     activity = app.get('lib/activity/default/libdashclustoractivity.so').open().read()
+    mirror = app.get('lib/activity/libcfeasyconnect.so').open().read()
     assert report['base_speed_refresh_ms'] == 150
     speed_refresh(activity)
     energy_limits(activity)
     for limited, raw, valid, actual, expected in [(230, 230, True, True, 23), (250, 412, True, False, 25),
-            (250, 412, True, True, 41), (250, 65535, True, True, 25), (250, 400, False, True, 25)]:
+            (249, 412, True, True, 24), (250, 412, True, True, 41), (250, 65535, True, True, 25),
+            (250, 400, False, True, 25), (65535, 412, True, True, None)]:
         packet = wheel_packet(gd32, limited, raw, valid)
         assert packet & 0xffff == limited
         display(mcucom, activity, packet, actual, expected)
+        display(mcucom, mirror, packet, actual, expected, mirror=True)
+    for enabled, expected in ((False, 50), (True, 63)):
+        display(mcucom, mirror, wheel_packet(gd32, 500, 637), enabled, expected, mirror=True, tier=3)
+    cruise_display(activity, 0xf5e9a, 0xf95e6)
+    cruise_display(mirror, 0x624aa, 0x65bf6)
+    print('  dashboard and projection wheel speed, CCS and ACC targets: PASS')
     server = sdk.get('bin/cfmoto_P2p_server').open().read()
     p2p_startup(server)
     assert hashlib.sha256(server).hexdigest() == report['p2p_server_sha256'] == \
@@ -1681,8 +1737,7 @@ def main():
     card_paint(activity)
     seat_latch(gd32, default_gestures(activity))
     custom_key(activity)
-    mirror_keys(app.get('lib/activity/libcfeasyconnect.so').open().read(),
-                app.get('lib/module/libeasyconnectmodule.so').open().read())
+    mirror_keys(mirror, app.get('lib/module/libeasyconnectmodule.so').open().read())
     mirror_capture_rate(sdk.get('lib/libECSDK.so').open().read())
     print('GEMINI, speed tiers, MCU/GD32 battery priority and restore, Wi-Fi, cards, '
           'default gestures, energy limits, custom-key toggles and projection keys: PASS')
