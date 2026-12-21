@@ -472,6 +472,7 @@ def main():
     intro_root = "\n\n".join([
         stats_line(ver_agg),
         ARCH_LINE,
+        "**[一键构建](tools/README.md)** 运行 `./tools/build.sh` 交叉编译 AArch64 示例，支持 T507 原厂 DASH.zip 解包、重打包和离线校验。",
         BRANCH_NOTE,
         "固件本体不在本仓库。反编译正文与分层索引直铺本分支根目录：`cf_dash`、`elf`、`raw` 三类共 %d 个组件，不再有 `firmware-decompiled/<车型>/<固件版本>/` 中间层。" % comps_n,
     ]) + INTERFACE_HINT

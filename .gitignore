@@ -3,3 +3,6 @@
 
 # 生成器日志
 readmes.log
+
+/build/
+__pycache__/
