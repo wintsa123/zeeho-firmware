@@ -37,6 +37,23 @@
       <button class="download" type="button" data-subscription="ws">复制 WS 订阅地址</button>
       <span class="notice" id="subscription-status" role="status"></span>
     </div>
+    <article class="package" id="ws280" aria-labelledby="ws280-title">
+      <h2 id="ws280-title">WS.2.80</h2>
+      <p class="filename">GEMINI_PACK_WS.2.80.BIN</p>
+      <p class="size">122.2 MiB · 原厂软件基线 SW.1.01.15</p>
+      <p class="status">仅通过离线台架和模拟升级测试，尚未实车验证。投屏和设置页也会响应，行驶中请勿长按 BACK。本版含 MCU 更新，刷写期间请保持供电。</p>
+      <ol class="changes">
+        <li>车辆停稳并进入 READY 后，单独长按 BACK 约 0.8 秒即可发出倒车请求，原来需约 1.5 秒。新增捏住刹车再按住 BACK 约 0.4 秒请求倒车。实际倒车车速不变。</li>
+        <li>等仪表显示 R 再倒车。保持按住 BACK，松开刹车后请求仍会维持。松开 BACK 撤销请求，实际挡位以控制器反馈为准。</li>
+        <li>仪表没有按车速或页面限制倒车请求。刹车信号和控制器的行驶中换挡保护尚未实车确认。</li>
+      </ol>
+      <div class="downloads">
+        <a class="download" href="https://zeeho-firmware.pages.dev/download/GEMINI_PACK_WS.2.80.BIN" target="_blank" rel="noopener">Cloudflare 下载</a>
+        <a class="fallback" href="https://github.com/wintsa123/zeeho-firmware/releases/download/ae5-ws-2.80/GEMINI_PACK_WS.2.80.BIN" target="_blank" rel="noopener">GitHub 下载</a>
+        <a class="release" href="https://github.com/wintsa123/zeeho-firmware/releases/tag/ae5-ws-2.80" target="_blank" rel="noopener">发布说明与校验报告</a>
+      </div>
+      <p class="checksum">SHA-256<br><code>6b18b4a61ef0d8d1f4a594382fe59958ad0fca8f87bdfc7f61279eec09c846ce</code></p>
+    </article>
     <article class="package" id="ws278" aria-labelledby="ws278-title">
       <h2 id="ws278-title">WS.2.78</h2>
       <p class="filename">GEMINI_PACK_WS.2.78.BIN</p>

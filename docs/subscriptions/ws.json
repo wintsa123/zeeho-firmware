@@ -7,6 +7,20 @@
         "AE5I",
         "AE5IPRO"
       ],
+      "version": "WS.2.80",
+      "name": "GEMINI_PACK_WS.2.80.BIN",
+      "size": 128094208,
+      "sha256": "6b18b4a61ef0d8d1f4a594382fe59958ad0fca8f87bdfc7f61279eec09c846ce",
+      "url": "https://zeeho-firmware.pages.dev/download/GEMINI_PACK_WS.2.80.BIN",
+      "notes": "车辆停稳并进入 READY 后，单独长按 BACK 约 0.8 秒即可发出倒车请求，原来需约 1.5 秒。新增捏住刹车再按住 BACK 约 0.4 秒请求倒车。实际倒车车速不变。",
+      "testStatus": "仅通过离线台架和模拟升级测试，尚未实车验证。投屏和设置页也会响应，行驶中请勿长按 BACK。本版含 MCU 更新，刷写期间请保持供电。"
+    },
+    {
+      "models": [
+        "AE5",
+        "AE5I",
+        "AE5IPRO"
+      ],
       "version": "WS.2.78",
       "name": "GEMINI_PACK_WS.2.78.BIN",
       "size": 128094208,
