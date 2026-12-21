@@ -22,6 +22,7 @@
     .notice { color: #a9b5bd; font-size: 13px; line-height: 1.8; }
     .downloads { display: flex; align-items: center; flex-wrap: wrap; gap: 14px; margin-top: 18px; }
     .download { padding: 10px 14px; border-radius: 9px; background: #6ce0bd; color: #10211d; font-size: 14px; font-weight: 700; text-decoration: none; }
+    button.download { border: 0; cursor: pointer; }
     .fallback, .release { color: #8ff2d4; font-size: 13px; }
     .checksum { margin: 16px 0 0; color: #9eabb4; font-size: 12px; overflow-wrap: anywhere; line-height: 1.6; }
     @media (max-width: 420px) { .package { padding: 16px; } }
@@ -31,6 +32,11 @@
   <main>
     <h1>AE5 仪表固件</h1>
     <p class="intro">AE5、AE5i、AE5 Pro · 支持 Cloudflare 和 GitHub 下载。</p>
+    <div class="downloads" aria-label="几何面板订阅">
+      <button class="download" type="button" data-subscription="stock">复制原厂订阅地址</button>
+      <button class="download" type="button" data-subscription="ws">复制 WS 订阅地址</button>
+      <span class="notice" id="subscription-status" role="status"></span>
+    </div>
     <article class="package" id="ws275" aria-labelledby="ws275-title">
       <h2 id="ws275-title">WS.2.75</h2>
       <p class="filename">GEMINI_PACK_WS.2.75.BIN</p>
@@ -105,5 +111,19 @@
       <p class="checksum">SHA-256<br><code>a4598bba7975f3fe5040a6bd5470c00e84aff5697249adc30dfd6264a82cb7e1</code></p>
     </article>
   </main>
+  <script>
+    const status = document.getElementById('subscription-status');
+    for (const button of document.querySelectorAll('[data-subscription]')) {
+      button.addEventListener('click', async () => {
+        const url = `https://zeeho-firmware.pages.dev/subscriptions/${button.dataset.subscription}.json`;
+        try {
+          await navigator.clipboard.writeText(url);
+          status.textContent = '已复制订阅地址';
+        } catch {
+          status.textContent = url;
+        }
+      });
+    }
+  </script>
 </body>
 </html>

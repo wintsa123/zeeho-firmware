@@ -1,0 +1,47 @@
+{
+  "name": "WS 固件",
+  "packages": [
+    {
+      "models": [
+        "AE5",
+        "AE5I",
+        "AE5IPRO"
+      ],
+      "version": "WS.2.75",
+      "name": "GEMINI_PACK_WS.2.75.BIN",
+      "size": 128094208,
+      "sha256": "75d4785354d32ca51c6d5e25764a18ee0a148f1592df4278751877abb54eddf0",
+      "url": "https://zeeho-firmware.pages.dev/download/GEMINI_PACK_WS.2.75.BIN",
+      "notes": "尝试改善停车后按键偶发无响应及投屏连接后不出画面的问题。投屏改动待测试。",
+      "testStatus": "已通过固件校验和离线台架测试，尚未实车验证。"
+    },
+    {
+      "models": [
+        "AE5",
+        "AE5I",
+        "AE5IPRO"
+      ],
+      "version": "WS.2.67",
+      "name": "GEMINI_PACK_WS.2.67.BIN",
+      "size": 128094208,
+      "sha256": "b47fae6d49d8bc37eb2b3b16a23f5a11a5472db293191b365a4c46d23d2b47e7",
+      "url": "https://zeeho-firmware.pages.dev/download/GEMINI_PACK_WS.2.67.BIN",
+      "notes": "修复实时功率显示，加入压弯倾角和更多设置，优化按键和投屏。",
+      "testStatus": "QEMU 与实车已测，运行正常。"
+    },
+    {
+      "models": [
+        "AE5",
+        "AE5I",
+        "AE5IPRO"
+      ],
+      "version": "WS.2.37",
+      "name": "GEMINI_PACK_WS.2.37.BIN",
+      "size": 128094208,
+      "sha256": "bcd68c9fa344bf13498f9945a58bce36dd9f4a365be3a482d643dbc00d87fcbf",
+      "url": "https://zeeho-firmware.pages.dev/download/GEMINI_PACK_WS.2.37.BIN",
+      "notes": "支持自定义电池容量、普通与精准续航及速度卡显示设置。保留原厂互联、Wi-Fi 和 OTA 入口。关机后电机继续转动的问题尚未确认解决。",
+      "testStatus": "QEMU 与实车已测。"
+    }
+  ]
+}

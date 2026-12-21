@@ -65,6 +65,21 @@ for (const version of ['2.75', '2.67', '2.37']) {
     if (!suffix) assert(html.includes(assetUrl));
   }
 }
-assert.equal((html.match(/class="download"/g) || []).length, 4);
+assert.equal((html.match(/<a class="download"/g) || []).length, 4);
 assert.equal((html.match(/class="fallback"/g) || []).length, 4);
+for (const [source, versions] of [['stock', ['SW.1.01.15']], ['ws', ['WS.2.75', 'WS.2.67', 'WS.2.37']]]) {
+  const feed = JSON.parse(await readFile(new URL(`../docs/subscriptions/${source}.json`, import.meta.url), 'utf8'));
+  assert.ok(feed.name);
+  assert.ok(html.includes(`data-subscription="${source}"`));
+  assert.deepEqual(feed.packages.map(pkg => pkg.version), versions);
+  for (const pkg of feed.packages) {
+    assert.deepEqual(pkg.models, ['AE5', 'AE5I', 'AE5IPRO']);
+    assert.equal(pkg.size, 128094208);
+    assert.ok(pkg.notes && pkg.testStatus);
+    assert.match(pkg.sha256, /^[a-f0-9]{64}$/);
+    assert.ok(html.includes(pkg.sha256));
+    assert.equal(pkg.url, `https://zeeho-firmware.pages.dev/download/${pkg.name}`);
+    assert.equal(await (await invoke(pkg.name)).text(), 'asset');
+  }
+}
 console.log('Download allowlist, methods, streaming, range, errors and page links: PASS');

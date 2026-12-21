@@ -1,0 +1,19 @@
+{
+  "name": "原厂固件存档",
+  "packages": [
+    {
+      "models": [
+        "AE5",
+        "AE5I",
+        "AE5IPRO"
+      ],
+      "version": "SW.1.01.15",
+      "name": "GEMINI_PACK_SW.1.01.15.BIN",
+      "size": 128094208,
+      "sha256": "a4598bba7975f3fe5040a6bd5470c00e84aff5697249adc30dfd6264a82cb7e1",
+      "url": "https://zeeho-firmware.pages.dev/download/GEMINI_PACK_SW.1.01.15.BIN",
+      "notes": "未修改的原厂基线包，可用于恢复 SW.1.01.15。",
+      "testStatus": "原厂存档"
+    }
+  ]
+}
