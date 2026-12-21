@@ -12,7 +12,7 @@ extern volatile struct SeatKey {
     unsigned started;
     unsigned short received;
     unsigned char phase;
-    unsigned char reserved;
+    unsigned char reserved;  // 0x2000e8c7 is used by gd32-reverse.c.
 } seat;
 _Static_assert(sizeof(seat) == 8, "keep the GD32 BSS extension in sync");
 

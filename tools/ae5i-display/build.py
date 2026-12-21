@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the AE5I WS.2.78 firmware from the exact supported OEM image."""
+"""Build the AE5I WS.2.80 firmware from the exact supported OEM image."""
 import argparse
 import hashlib
 import io
@@ -13,7 +13,7 @@ import tempfile
 
 BASE_HASH = 'a4598bba7975f3fe5040a6bd5470c00e84aff5697249adc30dfd6264a82cb7e1'
 OLD = b'SW.1.01.15'
-VERSION = b'WS.2.78'
+VERSION = b'WS.2.80'
 HERE = Path(__file__).resolve().parent
 
 
@@ -237,8 +237,8 @@ class Builder:
             'seat': state, 'battery_rx': 0x0805c931, 'original_down': 0x08033f11,
             'original_left_seat': 0x080454f9,
         }, mcu=True, defines=('-fno-pie', '-mno-unaligned-access'))
-        if start + len(payload) > 0x08064930:
-            raise ValueError('GD32 seat helper overlaps the factory trailer')
+        if start + len(payload) != 0x0805cbd0:
+            raise ValueError('Unexpected GD32 seat layout')
         entries = self.entries(elf)
         def pointer(old, new):
             return struct.pack('<I', old), struct.pack('<I', new)
@@ -249,7 +249,22 @@ class Builder:
             0x08011344: pointer(state, state + 8),
             0x0804ca84: pointer(state, state + 8),
         })
-        self.gd32_addition = (0x0805c930, start + len(payload))
+        return self.gd32_reverse(append_s3_record(updated, start, payload), maximum_size or len(records))
+
+    def gd32_reverse(self, records, maximum_size=None):
+        start = 0x0805cbd0  # End of the WS.2.78 seat helper.
+        payload, elf = self.compile(['gd32-reverse.c'], start, {
+            'vehicle_frame_invalid': 0x0801b629, 'brake_a': 0x0801b6d9, 'brake_b': 0x0801b6e5,
+            'back_ticks': 0x2000e6fc, 'brake_samples': 0x2000e8c7,
+        }, mcu=True, defines=('-fno-pie', '-mno-unaligned-access'))
+        if start + len(payload) > 0x08064930:
+            raise ValueError('GD32 reverse helper overlaps the factory trailer')
+        entry = self.entries(elf)['reverse_frame_invalid']
+        site = 0x08041dc8
+        updated = self.gd32_records(records, {
+            site: (thumb_branch(site, 0x0801b628, link=True), thumb_branch(site, entry, link=True)),
+        })
+        self.gd32_addition = (0x0805c930 if maximum_size else start, start + len(payload))
         return fit_srecords(append_s3_record(updated, start, payload), maximum_size or len(records))
 
     def settings_menu(self, source, output, qtlib, sdklib, syslib):

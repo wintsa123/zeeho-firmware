@@ -22,7 +22,7 @@ TAG = 0x5a485350
 ACTIVITY = 0x10000000
 MCU = 0x20000000
 FLAG = b'/media/flash/userdata/.zeehomb-raw-speed\0'
-VERSION = b'WS.2.78'
+VERSION = b'WS.2.80'
 BASE_HASH = '6b57a8bc24e6bf05854d1b1bef457c6df8aa3b4f44fce00060edfb8351555909'
 AUDIO_TEMP = b'/media/flash/userdata/.zeehomb-audio.tmp\0'
 AUDIO_ZIP = b'/media/flash/userdata/cfmoto_audio.zip\0'
@@ -795,6 +795,66 @@ def card_paint(activity):
     tick(False)
 
 
+def brake_back(records):
+    board = BatteryRange(records)
+    cpu = board.cpu
+    cpu.mem_map(0x40011000, 0x1000)
+    cpu.mem_write(0x20005550, b'\x09')
+    assert board.word(0x0805bdf8) == 50 << 16 and board.word(0x0805bdfc) == 0x08047d55
+    rx, tx = board.word(0x0805bf30), board.word(0x0805bea8)
+
+    def feedback(brakes, invalid=False, reverse=False):
+        frame = bytearray(64)
+        frame[0x1a] = brakes
+        frame[0x1e] = 6 if reverse else 14
+        cpu.mem_write(board.buffer, bytes(frame))
+        board.call(rx, board.buffer, len(frame), invalid)
+
+    def samples(n, expected, down=True):
+        word(cpu, 0x40011c08, 0 if down else 0x8000)
+        for _ in range(n):
+            board.call(0x08041db0)
+            board.call(tx, board.buffer)
+            assert ((cpu.mem_read(board.buffer + 14, 1)[0] >> 1) & 3) == expected
+            assert (cpu.mem_read(0x20006a46, 1)[0] & 12) == 0  # Wait for controller feedback.
+
+    for brakes in (0, 1, 2, 3):
+        feedback(brakes)
+        samples(1, 0, down=False)
+        samples(8 if brakes else 16, 0)
+        samples(1, 2)
+        feedback(0)
+        samples(2, 2)
+        samples(1, 0, down=False)
+    feedback(1)
+    samples(8, 0)
+    samples(1, 0, down=False)
+    samples(7, 0)
+    feedback(0)
+    samples(1, 0)
+    feedback(2)
+    samples(8, 0)
+    feedback(2, invalid=True)
+    samples(10, 0)
+    feedback(2)
+    samples(8, 0)
+    samples(1, 2)
+    feedback(0, invalid=True)
+    samples(1, 0)
+    feedback(1)
+    samples(7, 0)
+    feedback(0)
+    samples(9, 0)
+    samples(1, 2)
+    cpu.hook_add(UC_HOOK_CODE, board.skip_board_io, begin=0x080308ac, end=0x080308ac)
+    feedback(0, reverse=True)
+    board.call(0x08041db0)
+    assert (cpu.mem_read(0x20006a46, 1)[0] & 12) == 4
+    feedback(0)
+    samples(1, 0, down=False)
+    print('  brake + BACK 400 ms, BACK alone 800 ms, release and timeout: PASS')
+
+
 def seat_messages(cpu):
     messages = []
     word(cpu, ACTIVITY + 0x2122c60, MCU + 0x33119)
@@ -1454,15 +1514,14 @@ def main():
     assert report['p2p_startup'] == {'system_manages_wifi': True,
                                      'direct_receiver_thread': True, 'listen_address_reuse': True}
     assert report['mirror_suppresses_local_custom_keys'] is True
-    if report['source_sha256'] == 'efe4b3efa965866ba6fa69d3af33d4db018527e31421ec70070f2e227d14251d':
+    if report['source_sha256'] == 'f0a3d1044d8ee19023581283f4086cb8e2ddc69fa2051e2ad30ad6a71ce7852e':
         assert report['mirror_first_data_timeout_s'] == 12
         assert report['mirror_legacy_status_reply'] and report['mirror_wifi_retry_ms'] == 250
-        assert report["source_version"] == "WS.2.77"
+        assert report["source_version"] == "WS.2.78"
         assert report["mirror_widget_isolation"] is True
         assert report["windowless_power_display"] is True
-        assert report['changed_files'] == {
-            'spsdk.': ['/lib/libae5settings.so'],
-            'spapp.': ['/lib/activity/default/libdashclustoractivity.so']}
+        assert report['changed_files'] == {'spsdk.': ['/lib/libae5settings.so']}
+        assert report['brake_back']['hold_ms'] == 400 and report['brake_back']['back_only_ms'] == 800
         assert report['seat_long_press']['physical_key_required']
         assert report["ride_analysis"]["sample_interval_ms"] == 500
         assert report["ride_analysis"]["extra_sensor_reads"] is True
@@ -1474,7 +1533,7 @@ def main():
         assert report["ride_analysis"]["ride_state_at_read_start"] is True
         assert report["ride_analysis"]["flush_interval_s"] == 60
         assert report["ride_analysis"]["background_writes"] and report["ride_analysis"]["flush_on_park"]
-        expected_partitions = {'spsdk.', 'spapp.', 'GD32_APP'}
+        expected_partitions = {'spsdk.', 'GD32_APP'}
     elif report['source_sha256'] == '3dfcbf8c07852efaea1d1d77d7dff1aaf591ff33e2e58fcaa56a0406314fed30':
         expected_partitions = {'spsdk.'}
     elif report['source_sha256'] in ('2960957ecb322a89bd8c83a9affa88c4e5113b4f7d7672d1ccbe24ddd27d502f',
@@ -1618,6 +1677,7 @@ def main():
     assert b'/zeehomb-display/' not in server and b'AE5I WS.' not in server
     speed_tiers(mcucom, activity, gd32)
     battery_range(gd32)
+    brake_back(gd32)
     card_paint(activity)
     seat_latch(gd32, default_gestures(activity))
     custom_key(activity)
