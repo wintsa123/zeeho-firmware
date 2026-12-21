@@ -7,6 +7,20 @@
         "AE5I",
         "AE5IPRO"
       ],
+      "version": "WS.2.78",
+      "name": "GEMINI_PACK_WS.2.78.BIN",
+      "size": 128094208,
+      "sha256": "f0a3d1044d8ee19023581283f4086cb8e2ddc69fa2051e2ad30ad6a71ce7852e",
+      "url": "https://zeeho-firmware.pages.dev/download/GEMINI_PACK_WS.2.78.BIN",
+      "notes": "修复自定义键长按无法打开座桶的问题。默认在仪表主页停车长按 0.8 秒开座桶，单击、双击和投屏期间不触发座桶。",
+      "testStatus": "已通过模拟升级和离线台架测试，尚未实车验证。本版包含 MCU 更新，刷写期间请保持供电。"
+    },
+    {
+      "models": [
+        "AE5",
+        "AE5I",
+        "AE5IPRO"
+      ],
       "version": "WS.2.77",
       "name": "GEMINI_PACK_WS.2.77.BIN",
       "size": 128094208,
