@@ -1,0 +1,16657 @@
+int _init(EVP_PKEY_CTX *ctx)
+
+{
+  int iVar1;
+
+  iVar1 = FUN_00016084();
+  return iVar1;
+}
+
+int open(char *__file,int __oflag,...)
+
+{
+  int iVar1;
+
+  iVar1 = open(__file,__oflag);
+  return iVar1;
+}
+
+char * strerror(int __errnum)
+
+{
+  char *pcVar1;
+
+  pcVar1 = strerror(__errnum);
+  return pcVar1;
+}
+
+void get_time(void)
+
+{
+  get_time();
+  return;
+}
+
+void gatt_command_callback_serviceind(char *param_1)
+
+{
+  gatt_command_callback_serviceind(param_1);
+  return;
+}
+
+int connect(int __fd,sockaddr *__addr,socklen_t __len)
+
+{
+  int iVar1;
+
+  iVar1 = connect(__fd,__addr,__len);
+  return iVar1;
+}
+
+void get_discover_info_by_addr(BTAddr_ *param_1)
+
+{
+  get_discover_info_by_addr(param_1);
+  return;
+}
+
+void clear_uuid_to_uuidlist_by_addr(BTAddr_ *param_1)
+
+{
+  clear_uuid_to_uuidlist_by_addr(param_1);
+  return;
+}
+
+DIR * opendir(char *__name)
+
+{
+  DIR *pDVar1;
+
+  pDVar1 = opendir(__name);
+  return pDVar1;
+}
+
+int memcmp(void *__s1,void *__s2,size_t __n)
+
+{
+  int iVar1;
+
+  iVar1 = memcmp(__s1,__s2,__n);
+  return iVar1;
+}
+
+void cmd_write(BTAddr_ *param_1,char *param_2,char *param_3)
+
+{
+  cmd_write(param_1,param_2,param_3);
+  return;
+}
+
+void bt_serial_open(void)
+
+{
+  bt_serial_open();
+  return;
+}
+
+void clear_dev_uuid_list(void)
+
+{
+  clear_dev_uuid_list();
+  return;
+}
+
+int __xstat(int __ver,char *__filename,stat *__stat_buf)
+
+{
+  int iVar1;
+
+  iVar1 = __xstat(__ver,__filename,__stat_buf);
+  return iVar1;
+}
+
+void spp_socket_open(void)
+
+{
+  spp_socket_open();
+  return;
+}
+
+void sendAdvdata(int param_1,char *param_2,int param_3,char *param_4,int param_5)
+
+{
+  sendAdvdata(param_1,param_2,param_3,param_4,param_5);
+  return;
+}
+
+int clock_gettime(clockid_t __clock_id,timespec *__tp)
+
+{
+  int iVar1;
+
+  iVar1 = clock_gettime(__clock_id,__tp);
+  return iVar1;
+}
+
+void str_to_int(char *param_1,int param_2)
+
+{
+  str_to_int(param_1,param_2);
+  return;
+}
+
+void little_endian_read_16(uchar *param_1,int param_2)
+
+{
+  little_endian_read_16(param_1,param_2);
+  return;
+}
+
+void str_to_BTAddr_t(char *param_1,BTAddr_ *param_2)
+
+{
+  str_to_BTAddr_t(param_1,param_2);
+  return;
+}
+
+void ad_iterator_get_data_len(ad_context *param_1)
+
+{
+  ad_iterator_get_data_len(param_1);
+  return;
+}
+
+void little_endian_read_32(uchar *param_1,int param_2)
+
+{
+  little_endian_read_32(param_1,param_2);
+  return;
+}
+
+char * strncpy(char *__dest,char *__src,size_t __n)
+
+{
+  char *pcVar1;
+
+  pcVar1 = strncpy(__dest,__src,__n);
+  return pcVar1;
+}
+
+int fclose(FILE *__stream)
+
+{
+  int iVar1;
+
+  iVar1 = fclose(__stream);
+  return iVar1;
+}
+
+char * fgets(char *__s,int __n,FILE *__stream)
+
+{
+  char *pcVar1;
+
+  pcVar1 = fgets(__s,__n,__stream);
+  return pcVar1;
+}
+
+int system(char *__command)
+
+{
+  int iVar1;
+
+  iVar1 = system(__command);
+  return iVar1;
+}
+
+char * strchr(char *__s,int __c)
+
+{
+  char *pcVar1;
+
+  pcVar1 = strchr(__s,__c);
+  return pcVar1;
+}
+
+void black_list_clear_by_addr(BTAddr_ *param_1)
+
+{
+  black_list_clear_by_addr(param_1);
+  return;
+}
+
+void BTAddr_t_to_str(BTAddr_ *param_1,char *param_2)
+
+{
+  BTAddr_t_to_str(param_1,param_2);
+  return;
+}
+
+void get_log_level(void)
+
+{
+  get_log_level();
+  return;
+}
+
+void gatt_command_callback_disconnected(char *param_1)
+
+{
+  gatt_command_callback_disconnected(param_1);
+  return;
+}
+
+FILE * fopen(char *__filename,char *__modes)
+
+{
+  FILE *pFVar1;
+
+  pFVar1 = fopen(__filename,__modes);
+  return pFVar1;
+}
+
+void gatt_command_callback_dataind(char *param_1)
+
+{
+  gatt_command_callback_dataind(param_1);
+  return;
+}
+
+void gatt_command_callback_ancs_dataind(char *param_1)
+
+{
+  gatt_command_callback_ancs_dataind(param_1);
+  return;
+}
+
+void * memset(void *__s,int __c,size_t __n)
+
+{
+  void *pvVar1;
+
+  pvVar1 = memset(__s,__c,__n);
+  return pvVar1;
+}
+
+void gatt_command_callback_cmd(char *param_1)
+
+{
+  gatt_command_callback_cmd(param_1);
+  return;
+}
+
+int pthread_cond_timedwait(pthread_cond_t *__cond,pthread_mutex_t *__mutex,timespec *__abstime)
+
+{
+  int iVar1;
+
+  iVar1 = pthread_cond_timedwait(__cond,__mutex,__abstime);
+  return iVar1;
+}
+
+void sendAdvCmd(int param_1,void *param_2)
+
+{
+  sendAdvCmd(param_1,param_2);
+  return;
+}
+
+void spb_print_hex(char *param_1,uchar *param_2,int param_3)
+
+{
+  spb_print_hex(param_1,param_2,param_3);
+  return;
+}
+
+void gatt_command_callback_unregister_ancs(char *param_1)
+
+{
+  gatt_command_callback_unregister_ancs(param_1);
+  return;
+}
+
+void str_to_uuid(uchar *param_1,char *param_2)
+
+{
+  str_to_uuid(param_1,param_2);
+  return;
+}
+
+void BTSrv_getRemoteDevice(void)
+
+{
+  BTSrv_getRemoteDevice();
+  return;
+}
+
+void update_uuid_into_uuidlist(void)
+
+{
+  update_uuid_into_uuidlist();
+  return;
+}
+
+void black_list_add(BTAddr_ *param_1,uint param_2,char param_3)
+
+{
+  black_list_add(param_1,param_2,param_3);
+  return;
+}
+
+void str_to_uuid_full(uchar *param_1,char *param_2)
+
+{
+  str_to_uuid_full(param_1,param_2);
+  return;
+}
+
+int usleep(__useconds_t __useconds)
+
+{
+  int iVar1;
+
+  iVar1 = usleep(__useconds);
+  return iVar1;
+}
+
+void cfmakeraw(termios *__termios_p)
+
+{
+  cfmakeraw(__termios_p);
+  return;
+}
+
+void is_device_connected_by_addr(BTAddr_ *param_1)
+
+{
+  is_device_connected_by_addr(param_1);
+  return;
+}
+
+void update_discover_info_to_list(BTDeviceInfo_ *param_1)
+
+{
+  update_discover_info_to_list(param_1);
+  return;
+}
+
+void gocsdk_esxit(void)
+
+{
+  gocsdk_esxit();
+  return;
+}
+
+void free(void *__ptr)
+
+{
+  free(__ptr);
+  return;
+}
+
+void gatt_command_callback_register(char *param_1)
+
+{
+  gatt_command_callback_register(param_1);
+  return;
+}
+
+ssize_t read(int __fd,void *__buf,size_t __nbytes)
+
+{
+  ssize_t sVar1;
+
+  sVar1 = read(__fd,__buf,__nbytes);
+  return sVar1;
+}
+
+ssize_t write(int __fd,void *__buf,size_t __n)
+
+{
+  ssize_t sVar1;
+
+  sVar1 = write(__fd,__buf,__n);
+  return sVar1;
+}
+
+void set_Sco_status(BTAddr_ *param_1,uchar param_2)
+
+{
+  set_Sco_status(param_1,param_2);
+  return;
+}
+
+int access(char *__name,int __type)
+
+{
+  int iVar1;
+
+  iVar1 = access(__name,__type);
+  return iVar1;
+}
+
+int gettimeofday(timeval *__tv,__timezone_ptr_t __tz)
+
+{
+  int iVar1;
+
+  iVar1 = gettimeofday(__tv,__tz);
+  return iVar1;
+}
+
+void __android_log_print(void)
+
+{
+  __android_log_print();
+  return;
+}
+
+int tcgetattr(int __fd,termios *__termios_p)
+
+{
+  int iVar1;
+
+  iVar1 = tcgetattr(__fd,__termios_p);
+  return iVar1;
+}
+
+int pthread_mutex_unlock(pthread_mutex_t *__mutex)
+
+{
+  int iVar1;
+
+  iVar1 = pthread_mutex_unlock(__mutex);
+  return iVar1;
+}
+
+void gatt_command_searchresault_callback(char *param_1)
+
+{
+  gatt_command_searchresault_callback(param_1);
+  return;
+}
+
+int socket(int __domain,int __type,int __protocol)
+
+{
+  int iVar1;
+
+  iVar1 = socket(__domain,__type,__protocol);
+  return iVar1;
+}
+
+void is_log_enable(void)
+
+{
+  is_log_enable();
+  return;
+}
+
+void gatt_command_callback_connected_ancs(char *param_1)
+
+{
+  gatt_command_callback_connected_ancs(param_1);
+  return;
+}
+
+int fflush(FILE *__stream)
+
+{
+  int iVar1;
+
+  iVar1 = fflush(__stream);
+  return iVar1;
+}
+
+void addr_is_zero(BTAddr_ *param_1)
+
+{
+  addr_is_zero(param_1);
+  return;
+}
+
+void uuid_to_str(uchar *param_1,char *param_2)
+
+{
+  uuid_to_str(param_1,param_2);
+  return;
+}
+
+void command_start(void)
+
+{
+  command_start();
+  return;
+}
+
+void gatt_command_callback_remote_gatt_mtu(char *param_1)
+
+{
+  gatt_command_callback_remote_gatt_mtu(param_1);
+  return;
+}
+
+void getsubstringlen(void)
+
+{
+  getsubstringlen();
+  return;
+}
+
+void spp_socket_write(BTAddr_ *param_1,uint param_2,void *param_3,int param_4)
+
+{
+  spp_socket_write(param_1,param_2,param_3,param_4);
+  return;
+}
+
+int pthread_mutex_lock(pthread_mutex_t *__mutex)
+
+{
+  int iVar1;
+
+  iVar1 = pthread_mutex_lock(__mutex);
+  return iVar1;
+}
+
+size_t strlen(char *__s)
+
+{
+  size_t sVar1;
+
+  sVar1 = strlen(__s);
+  return sVar1;
+}
+
+int sscanf(char *__s,char *__format,...)
+
+{
+  int iVar1;
+
+  iVar1 = sscanf(__s,__format);
+  return iVar1;
+}
+
+void gatt_command_callback_connected(char *param_1)
+
+{
+  gatt_command_callback_connected(param_1);
+  return;
+}
+
+int pthread_create(pthread_t *__newthread,pthread_attr_t *__attr,__start_routine *__start_routine,
+                  void *__arg)
+
+{
+  int iVar1;
+
+  iVar1 = pthread_create(__newthread,__attr,__start_routine,__arg);
+  return iVar1;
+}
+
+void * memcpy(void *__dest,void *__src,size_t __n)
+
+{
+  void *pvVar1;
+
+  pvVar1 = memcpy(__dest,__src,__n);
+  return pvVar1;
+}
+
+void ad_iterator_get_data_type(ad_context *param_1)
+
+{
+  ad_iterator_get_data_type(param_1);
+  return;
+}
+
+int pthread_cond_signal(pthread_cond_t *__cond)
+
+{
+  int iVar1;
+
+  iVar1 = pthread_cond_signal(__cond);
+  return iVar1;
+}
+
+void printf_filter(char *param_1,bool param_2)
+
+{
+  printf_filter(param_1,param_2);
+  return;
+}
+
+void get_discover_info_by_index(int param_1)
+
+{
+  get_discover_info_by_index(param_1);
+  return;
+}
+
+long strtol(char *__nptr,char **__endptr,int __base)
+
+{
+  long lVar1;
+
+  lVar1 = strtol(__nptr,__endptr,__base);
+  return lVar1;
+}
+
+char * strcpy(char *__dest,char *__src)
+
+{
+  char *pcVar1;
+
+  pcVar1 = strcpy(__dest,__src);
+  return pcVar1;
+}
+
+void is_snd_acl_disconnect_by_addr(BTAddr_ *param_1)
+
+{
+  is_snd_acl_disconnect_by_addr(param_1);
+  return;
+}
+
+void read_uuid_from_uuidlist(BTAddr_ *param_1,BTSrvEirUuid_ *param_2)
+
+{
+  read_uuid_from_uuidlist(param_1,param_2);
+  return;
+}
+
+void gatt_command_callback_disconnected_ancs(char *param_1)
+
+{
+  gatt_command_callback_disconnected_ancs(param_1);
+  return;
+}
+
+void set_snd_acl_disconnect_by_addr(BTAddr_ *param_1,bool param_2)
+
+{
+  set_snd_acl_disconnect_by_addr(param_1,param_2);
+  return;
+}
+
+char * ctime(time_t *__timer)
+
+{
+  char *pcVar1;
+
+  pcVar1 = ctime(__timer);
+  return pcVar1;
+}
+
+int raise(int __sig)
+
+{
+  int iVar1;
+
+  iVar1 = raise(__sig);
+  return iVar1;
+}
+
+void is_Sco_Connect_By_addr(BTAddr_ *param_1)
+
+{
+  is_Sco_Connect_By_addr(param_1);
+  return;
+}
+
+int pthread_mutex_init(pthread_mutex_t *__mutex,pthread_mutexattr_t *__mutexattr)
+
+{
+  int iVar1;
+
+  iVar1 = pthread_mutex_init(__mutex,__mutexattr);
+  return iVar1;
+}
+
+void start_success(void)
+
+{
+  start_success();
+  return;
+}
+
+char * strstr(char *__haystack,char *__needle)
+
+{
+  char *pcVar1;
+
+  pcVar1 = strstr(__haystack,__needle);
+  return pcVar1;
+}
+
+int select(int __nfds,fd_set *__readfds,fd_set *__writefds,fd_set *__exceptfds,timeval *__timeout)
+
+{
+  int iVar1;
+
+  iVar1 = select(__nfds,__readfds,__writefds,__exceptfds,__timeout);
+  return iVar1;
+}
+
+int close(int __fd)
+
+{
+  int iVar1;
+
+  iVar1 = close(__fd);
+  return iVar1;
+}
+
+void is_Sco_COnnected(void)
+
+{
+  is_Sco_COnnected();
+  return;
+}
+
+size_t fwrite(void *__ptr,size_t __size,size_t __n,FILE *__s)
+
+{
+  size_t sVar1;
+
+  sVar1 = fwrite(__ptr,__size,__n,__s);
+  return sVar1;
+}
+
+int closedir(DIR *__dirp)
+
+{
+  int iVar1;
+
+  iVar1 = closedir(__dirp);
+  return iVar1;
+}
+
+void clear_pairlist(void)
+
+{
+  clear_pairlist();
+  return;
+}
+
+time_t time(time_t *__timer)
+
+{
+  time_t tVar1;
+
+  tVar1 = time(__timer);
+  return tVar1;
+}
+
+void clear_discover_info_list(void)
+
+{
+  clear_discover_info_list();
+  return;
+}
+
+void command_stop(void)
+
+{
+  command_stop();
+  return;
+}
+
+void * malloc(size_t __size)
+
+{
+  void *pvVar1;
+
+  pvVar1 = malloc(__size);
+  return pvVar1;
+}
+
+void __stack_chk_fail(void)
+
+{
+
+  __stack_chk_fail();
+}
+
+int cfsetospeed(termios *__termios_p,speed_t __speed)
+
+{
+  int iVar1;
+
+  iVar1 = cfsetospeed(__termios_p,__speed);
+  return iVar1;
+}
+
+void start_initing(void)
+
+{
+  start_initing();
+  return;
+}
+
+void BleStartAdv(void)
+
+{
+  BleStartAdv();
+  return;
+}
+
+void start_with(char *param_1,char *param_2)
+
+{
+  start_with(param_1,param_2);
+  return;
+}
+
+void addr_equal(BTAddr_ *param_1,BTAddr_ *param_2)
+
+{
+  addr_equal(param_1,param_2);
+  return;
+}
+
+void get_file_size(char *param_1)
+
+{
+  get_file_size(param_1);
+  return;
+}
+
+char * strtok(char *__s,char *__delim)
+
+{
+  char *pcVar1;
+
+  pcVar1 = strtok(__s,__delim);
+  return pcVar1;
+}
+
+uint sleep(uint __seconds)
+
+{
+  uint uVar1;
+
+  uVar1 = sleep(__seconds);
+  return uVar1;
+}
+
+void ad_iterator_has_more(ad_context *param_1)
+
+{
+  ad_iterator_has_more(param_1);
+  return;
+}
+
+void create_start_gocsdk_sh(void)
+
+{
+  create_start_gocsdk_sh();
+  return;
+}
+
+void set_log_level(void)
+
+{
+  set_log_level();
+  return;
+}
+
+void gatt_command_callback_unregister(char *param_1)
+
+{
+  gatt_command_callback_unregister(param_1);
+  return;
+}
+
+void print_uuid(void)
+
+{
+  print_uuid();
+  return;
+}
+
+void black_list_clear_all(void)
+
+{
+  black_list_clear_all();
+  return;
+}
+
+int tcsetattr(int __fd,int __optional_actions,termios *__termios_p)
+
+{
+  int iVar1;
+
+  iVar1 = tcsetattr(__fd,__optional_actions,__termios_p);
+  return iVar1;
+}
+
+int prctl(int __option,...)
+
+{
+  int iVar1;
+
+  iVar1 = prctl(__option);
+  return iVar1;
+}
+
+void IsHaveSubMem(char *param_1,int param_2,char *param_3,int param_4)
+
+{
+  IsHaveSubMem(param_1,param_2,param_3,param_4);
+  return;
+}
+
+void BTSrv_getDeviceUuid(void)
+
+{
+  BTSrv_getDeviceUuid();
+  return;
+}
+
+int fcntl(int __fd,int __cmd,...)
+
+{
+  int iVar1;
+
+  iVar1 = fcntl(__fd,__cmd);
+  return iVar1;
+}
+
+void on_char(char param_1)
+
+{
+  on_char(param_1);
+  return;
+}
+
+void printf_call_list(char *param_1,Goc_Device_Info *param_2)
+
+{
+  printf_call_list(param_1,param_2);
+  return;
+}
+
+longlong strtoq(char *__nptr,char **__endptr,int __base)
+
+{
+  longlong lVar1;
+
+  lVar1 = strtoq(__nptr,__endptr,__base);
+  return lVar1;
+}
+
+int snprintf(char *__s,size_t __maxlen,char *__format,...)
+
+{
+  int iVar1;
+
+  iVar1 = snprintf(__s,__maxlen,__format);
+  return iVar1;
+}
+
+int pthread_cond_init(pthread_cond_t *__cond,pthread_condattr_t *__cond_attr)
+
+{
+  int iVar1;
+
+  iVar1 = pthread_cond_init(__cond,__cond_attr);
+  return iVar1;
+}
+
+void ad_iterator_get_data(ad_context *param_1)
+
+{
+  ad_iterator_get_data(param_1);
+  return;
+}
+
+long syscall(long __sysno,...)
+
+{
+  long lVar1;
+
+  lVar1 = syscall(__sysno);
+  return lVar1;
+}
+
+void spp_socket_stop(int param_1)
+
+{
+  spp_socket_stop(param_1);
+  return;
+}
+
+dirent * readdir(DIR *__dirp)
+
+{
+  dirent *pdVar1;
+
+  pdVar1 = readdir(__dirp);
+  return pdVar1;
+}
+
+void ble_add_service(int param_1)
+
+{
+  ble_add_service(param_1);
+  return;
+}
+
+void is_disconnected_by_addr_and_profile(BTAddr_ *param_1,uint param_2)
+
+{
+  is_disconnected_by_addr_and_profile(param_1,param_2);
+  return;
+}
+
+int strcmp(char *__s1,char *__s2)
+
+{
+  int iVar1;
+
+  iVar1 = strcmp(__s1,__s2);
+  return iVar1;
+}
+
+void sync_call_list_to_device_info(Goc_Device_Info *param_1,Goc_Device_Info *param_2)
+
+{
+  sync_call_list_to_device_info(param_1,param_2);
+  return;
+}
+
+int cfsetispeed(termios *__termios_p,speed_t __speed)
+
+{
+  int iVar1;
+
+  iVar1 = cfsetispeed(__termios_p,__speed);
+  return iVar1;
+}
+
+int * __errno_location(void)
+
+{
+  int *piVar1;
+
+  piVar1 = __errno_location();
+  return piVar1;
+}
+
+void gatt_command_callback_register_ancs(char *param_1)
+
+{
+  gatt_command_callback_register_ancs(param_1);
+  return;
+}
+
+void ad_iterator_next(ad_context *param_1)
+
+{
+  ad_iterator_next(param_1);
+  return;
+}
+
+void __cxa_finalize(void)
+
+{
+  __cxa_finalize();
+  return;
+}
+
+void BleInit(void)
+
+{
+  BleInit();
+  return;
+}
+
+int sprintf(char *__s,char *__format,...)
+
+{
+  int iVar1;
+
+  iVar1 = sprintf(__s,__format);
+  return iVar1;
+}
+
+int pthread_join(pthread_t __th,void **__thread_return)
+
+{
+  int iVar1;
+
+  iVar1 = pthread_join(__th,__thread_return);
+  return iVar1;
+}
+
+void ad_iterator_init(ad_context *param_1,uchar param_2,uchar *param_3)
+
+{
+  ad_iterator_init(param_1,param_2,param_3);
+  return;
+}
+
+void processEntry __soLoad(void)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 0 < iVar2)) {
+    __android_log_print(6,"goc-ipc","::::start gocsdk build_info:%s %s\t\n","Jul  1 2025","19:11:59"
+                       );
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void FUN_00016084(void)
+
+{
+  __gmon_start__();
+  return;
+}
+
+void FUN_000160a8(void)
+
+{
+  return;
+}
+
+void _FINI_0(void)
+
+{
+  if (__bss_start__ == '\0') {
+    __cxa_finalize(DAT_0003e450);
+    FUN_000160a8();
+    __bss_start__ = '\x01';
+  }
+  return;
+}
+
+void _INIT_0(void)
+
+{
+  if (DAT_0003e00c != 0) {
+    _Jv_RegisterClasses();
+  }
+  return;
+}
+
+void is_log_enable(void)
+
+{
+  return;
+}
+
+void print_uuid(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  size_t sVar1;
+  int iVar2;
+  byte *__dest;
+  byte *pbVar3;
+  byte local_52c [248];
+  char local_434 [1024];
+  int local_34;
+  undefined4 local_10;
+  undefined4 uStack_c;
+  undefined4 uStack_8;
+  undefined4 uStack_4;
+
+  __dest = local_52c;
+  local_10 = param_1;
+  uStack_c = param_2;
+  uStack_8 = param_3;
+  uStack_4 = param_4;
+  memcpy(__dest,&local_10,0xf1);
+  local_34 = __stack_chk_guard;
+  memset(local_434,0,0x400);
+  builtin_strncpy(local_434,"print_uuid",0xb);
+  if (local_52c[0] != 0) {
+    pbVar3 = __dest + local_52c[0];
+    do {
+      sVar1 = strlen(local_434);
+      __dest = __dest + 1;
+      sprintf(local_434 + sVar1,":%02x",(uint)*__dest);
+    } while (__dest != pbVar3);
+  }
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s",local_434);
+  }
+  if (local_34 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void IsHaveSubMem(char *param_1,int param_2,char *param_3,int param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  char *pcVar3;
+  char *pcVar4;
+  int iVar5;
+  int iVar6;
+  bool bVar7;
+  bool bVar8;
+
+  if (param_3 != (char *)0x0 && param_1 != (char *)0x0) {
+    iVar2 = param_2;
+    if (0 < param_2) {
+      iVar2 = param_4;
+    }
+    iVar5 = 0;
+    if (param_4 <= param_2 && 0 < iVar2) {
+      while (param_4 <= param_2 - iVar5) {
+        pcVar3 = param_3 + -1;
+        iVar2 = 0;
+        pcVar4 = param_1 + iVar5;
+        while( true ) {
+          iVar6 = iVar5 + iVar2;
+          bVar8 = SBORROW4(param_2,iVar6);
+          iVar1 = param_2 - iVar6;
+          bVar7 = param_2 == iVar6;
+          if (iVar6 < param_2) {
+            bVar8 = SBORROW4(param_4,iVar2);
+            iVar1 = param_4 - iVar2;
+            bVar7 = param_4 == iVar2;
+          }
+          if (bVar7 || iVar1 < 0 != bVar8) break;
+          pcVar3 = pcVar3 + 1;
+          if (*pcVar3 != *pcVar4) break;
+          iVar2 = iVar2 + 1;
+          pcVar4 = pcVar4 + 1;
+          if (param_4 == iVar2) {
+            return;
+          }
+        }
+        iVar5 = iVar5 + 1;
+        if (param_2 <= iVar5) {
+          return;
+        }
+      }
+    }
+  }
+  return;
+}
+
+void is_device_connected_by_addr(BTAddr_ *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 uVar4;
+  undefined1 *__s2;
+  undefined1 *puVar5;
+  int iVar6;
+
+  iVar2 = __stack_chk_guard;
+  iVar1 = bt_paired_devices_num;
+  iVar6 = 0;
+  __s2 = paired_devices;
+  do {
+    puVar5 = __s2;
+    __s2 = puVar5 + 0x2c8;
+    if ((iVar1 < 1) || (iVar1 < iVar6)) {
+      uVar4 = 0;
+      goto LAB_00016366;
+    }
+    iVar6 = iVar6 + 1;
+    iVar3 = memcmp(param_1,__s2,6);
+  } while ((iVar3 != 0) || ((*(uint *)(puVar5 + 0x2f8) & 0x1a3) == 0));
+  uVar4 = 1;
+LAB_00016366:
+  if (iVar2 != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar4);
+  }
+  return;
+}
+
+void is_snd_acl_disconnect_by_addr(BTAddr_ *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined1 uVar3;
+  int iVar4;
+  undefined1 *__s2;
+  int iVar5;
+
+  iVar2 = __stack_chk_guard;
+  iVar1 = bt_paired_devices_num;
+  iVar5 = 0;
+  __s2 = paired_devices;
+  while ((__s2 = __s2 + 0x2c8, 0 < iVar1 && (iVar5 <= iVar1))) {
+    iVar5 = iVar5 + 1;
+    iVar4 = memcmp(param_1,__s2,6);
+    if (iVar4 == 0) {
+      uVar3 = paired_devices[iVar5 * 0x2c8 + 0x3d];
+LAB_000163e6:
+      if (iVar2 != __stack_chk_guard) {
+
+        __stack_chk_fail(uVar3);
+      }
+      return;
+    }
+  }
+  uVar3 = 0;
+  goto LAB_000163e6;
+}
+
+void set_snd_acl_disconnect_by_addr(BTAddr_ *param_1,bool param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  undefined1 *__s2;
+  undefined1 *puVar4;
+  int iVar5;
+
+  iVar2 = __stack_chk_guard;
+  iVar1 = bt_paired_devices_num;
+  iVar5 = 0;
+  __s2 = paired_devices;
+  while ((puVar4 = __s2, __s2 = puVar4 + 0x2c8, 0 < iVar1 && (iVar5 <= iVar1))) {
+    iVar5 = iVar5 + 1;
+    iVar3 = memcmp(param_1,__s2,6);
+    if (iVar3 == 0) {
+      puVar4[0x305] = param_2;
+    }
+  }
+  if (iVar2 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void is_Sco_COnnected(void)
+
+{
+  return;
+}
+
+void is_Sco_Connect_By_addr(BTAddr_ *param_1)
+
+{
+  int iVar1;
+  undefined1 uVar2;
+  int iVar3;
+  int iVar4;
+  undefined1 *puVar5;
+
+  iVar1 = __stack_chk_guard;
+  if (0 < bt_paired_devices_num) {
+    iVar4 = 1;
+    puVar5 = paired_devices;
+    do {
+      puVar5 = puVar5 + 0x2c8;
+      iVar3 = addr_equal(param_1,(BTAddr_ *)puVar5);
+      if (iVar3 != 0) {
+        uVar2 = paired_devices[iVar4 * 0x2c8 + 0x3c];
+        goto LAB_00016528;
+      }
+      iVar4 = iVar4 + 1;
+    } while (iVar4 < 0x15 && iVar4 <= bt_paired_devices_num);
+  }
+  uVar2 = 0;
+LAB_00016528:
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar2);
+  }
+  return;
+}
+
+void set_Sco_status(BTAddr_ *param_1,uchar param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  BTAddr_ *pBVar4;
+
+  iVar1 = __stack_chk_guard;
+  if (0 < bt_paired_devices_num) {
+    iVar3 = 1;
+    pBVar4 = (BTAddr_ *)paired_devices;
+    do {
+      iVar2 = addr_equal(param_1,pBVar4 + 0x2c8);
+      if (iVar2 != 0) {
+        pBVar4[0x304] = (BTAddr_)param_2;
+      }
+      iVar3 = iVar3 + 1;
+      pBVar4 = pBVar4 + 0x2c8;
+    } while (iVar3 < 0x15 && iVar3 <= bt_paired_devices_num);
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void is_in_pairlist(BTAddr_ *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  undefined1 *puVar4;
+
+  iVar1 = __stack_chk_guard;
+  if (0 < bt_paired_devices_num) {
+    iVar3 = 1;
+    puVar4 = paired_devices;
+    do {
+      puVar4 = puVar4 + 0x2c8;
+      iVar2 = addr_equal(param_1,(BTAddr_ *)puVar4);
+      if (iVar2 != 0) goto LAB_00016638;
+      iVar3 = iVar3 + 1;
+    } while (iVar3 < 0x15 && iVar3 <= bt_paired_devices_num);
+  }
+  iVar3 = -1;
+LAB_00016638:
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(iVar3);
+  }
+  return;
+}
+
+void clear_pairlist(void)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined1 *puVar3;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","clear_pairlist");
+  }
+  bt_paired_devices_num = 0;
+  puVar3 = paired_devices;
+  memset(paired_devices,0,0x3a68);
+  do {
+    *(undefined4 *)puVar3 = 0;
+    *(undefined4 *)((int)puVar3 + 4) = 0;
+    *(undefined4 *)((int)puVar3 + 8) = 0;
+    *(undefined4 *)((int)puVar3 + 0xc) = 0;
+    *(undefined4 *)((int)puVar3 + 0x10) = 0;
+    *(undefined4 *)((int)puVar3 + 0x14) = 0;
+    *(undefined4 *)((int)puVar3 + 0x18) = 0;
+    *(undefined4 *)((int)puVar3 + 0x1c) = 0;
+    *(undefined4 *)((int)puVar3 + 0x20) = 0;
+    *(undefined4 *)((int)puVar3 + 0x24) = 0;
+    *(undefined4 *)((int)puVar3 + 0x28) = 0;
+    *(undefined4 *)((int)puVar3 + 0x2c) = 0;
+    *(undefined4 *)((int)puVar3 + 0x228) = 0xffffffff;
+    *(undefined4 *)((int)puVar3 + 0x30) = 0;
+    *(undefined4 *)((int)puVar3 + 0x48) = 0xffffffff;
+    *(undefined4 *)((int)puVar3 + 0xe8) = 0xffffffff;
+    *(undefined4 *)((int)puVar3 + 0x188) = 0xffffffff;
+    puVar3 = (undefined1 *)((int)puVar3 + 0x2c8);
+  } while ((undefined4 *)puVar3 != &bt_paired_devices_num);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void printf_call_list(char *param_1,Goc_Device_Info *param_2)
+
+{
+  return;
+}
+
+void sync_call_list_to_device_info(Goc_Device_Info *param_1,Goc_Device_Info *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  Goc_Device_Info *pGVar4;
+  Goc_Device_Info *pGVar5;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","sync_call_list_to_device_info");
+  }
+  pGVar4 = param_1 + 0x3a68;
+  do {
+    pGVar5 = param_2;
+    do {
+      iVar2 = addr_equal((BTAddr_ *)param_1,(BTAddr_ *)pGVar5);
+      if ((iVar2 != 0) && (iVar2 = addr_is_zero((BTAddr_ *)param_1), iVar2 == 0)) {
+        iVar2 = is_log_enable();
+        if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+          __android_log_print(4,"goc-ipc","found this device in list");
+        }
+        *(undefined4 *)(param_1 + 0x34) = *(undefined4 *)(pGVar5 + 0x34);
+        *(undefined4 *)(param_1 + 0x38) = *(undefined4 *)(pGVar5 + 0x38);
+        *(BTAddr_ *)(param_1 + 0x3c) = *(BTAddr_ *)(pGVar5 + 0x3c);
+        uVar3 = *(undefined4 *)(pGVar5 + 0x40);
+        *(BTAddr_ *)(param_1 + 0x3d) = *(BTAddr_ *)(pGVar5 + 0x3d);
+        *(undefined4 *)(param_1 + 0x40) = uVar3;
+        memcpy((BTAddr_ *)(param_1 + 0x48),(BTAddr_ *)(pGVar5 + 0x48),0x280);
+        break;
+      }
+      pGVar5 = pGVar5 + 0x2c8;
+    } while (pGVar5 != param_2 + 0x3a68);
+    param_1 = param_1 + 0x2c8;
+    if (param_1 == pGVar4) {
+      if (iVar1 != __stack_chk_guard) {
+
+        __stack_chk_fail();
+      }
+      return;
+    }
+  } while( true );
+}
+
+void get_uuid_in_pairlist_by_addr(BTAddr_ *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  int iVar4;
+  undefined1 *puVar5;
+
+  iVar1 = __stack_chk_guard;
+  if (0 < bt_discover_devices_num) {
+    iVar4 = 0;
+    puVar5 = paired_devices;
+    do {
+      iVar2 = addr_equal(param_1,(BTAddr_ *)puVar5);
+      if (iVar2 != 0) {
+        uVar3 = *(undefined4 *)(paired_devices + iVar4 * 0x2c8 + 0x24);
+        goto LAB_000168ba;
+      }
+      iVar4 = iVar4 + 1;
+      puVar5 = puVar5 + 0x2c8;
+    } while (iVar4 < 0x15 && iVar4 < bt_discover_devices_num);
+  }
+  uVar3 = 0;
+LAB_000168ba:
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar3);
+  }
+  return;
+}
+
+void has_uuid_in_pairlist_by_addr(BTAddr_ *param_1,char *param_2,int param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  int iVar4;
+  undefined1 *puVar5;
+
+  iVar1 = __stack_chk_guard;
+  pthread_mutex_lock((pthread_mutex_t *)&DAT_0003e470);
+  if (0 < bt_discover_devices_num) {
+    iVar4 = 0;
+    puVar5 = dev_uuid_info;
+    do {
+      iVar2 = addr_equal(param_1,(BTAddr_ *)puVar5);
+      if (((iVar2 != 0) && ((byte)*(BTAddr_ *)(puVar5 + 6) != 0)) &&
+         (iVar2 = IsHaveSubMem((char *)(puVar5 + 7),(uint)(byte)*(BTAddr_ *)(puVar5 + 6),param_2,
+                               param_3), iVar2 != 0)) {
+        pthread_mutex_unlock((pthread_mutex_t *)&DAT_0003e470);
+        uVar3 = 1;
+        goto LAB_0001696a;
+      }
+      iVar4 = iVar4 + 1;
+    } while ((iVar4 < bt_discover_devices_num) && (puVar5 = puVar5 + 0xf7, iVar4 != 100));
+  }
+  pthread_mutex_unlock((pthread_mutex_t *)&DAT_0003e470);
+  uVar3 = 0;
+LAB_0001696a:
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar3);
+  }
+  return;
+}
+
+void clear_dev_uuid_list(void)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  pthread_mutex_lock((pthread_mutex_t *)&DAT_0003e470);
+  memset(dev_uuid_info,0,0x607c);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  pthread_mutex_unlock((pthread_mutex_t *)&DAT_0003e470);
+  return;
+}
+
+void update_uuid_into_uuidlist
+               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  undefined1 *puVar5;
+  int iVar6;
+  uint local_220;
+  uint local_21c;
+  uint local_218;
+  uint local_214;
+  uint local_210;
+  uint local_20c;
+  BTAddr_ aBStack_138 [6];
+  uint local_132;
+  undefined4 local_12e;
+  undefined4 local_12a;
+  undefined4 local_126;
+  undefined1 auStack_122 [230];
+  int local_3c;
+  undefined4 local_10;
+  undefined4 uStack_c;
+  undefined4 uStack_8;
+  undefined4 uStack_4;
+
+  local_10 = param_1;
+  uStack_c = param_2;
+  uStack_8 = param_3;
+  uStack_4 = param_4;
+  memcpy(aBStack_138,&local_10,0xf7);
+  uVar1 = local_132;
+  local_3c = __stack_chk_guard;
+  memcpy(&local_220,auStack_122,0xe1);
+  print_uuid(uVar1,local_12e,local_12a,local_126);
+  pthread_mutex_lock((pthread_mutex_t *)&DAT_0003e470);
+  if (0 < (int)dev_uuid_cnt) {
+    puVar5 = dev_uuid_info;
+    iVar3 = 0;
+    do {
+      iVar2 = addr_equal(aBStack_138,(BTAddr_ *)puVar5);
+      if (iVar2 != 0) {
+        iVar2 = is_log_enable();
+        if (iVar2 == 0) {
+          iVar4 = iVar3 << 3;
+          iVar6 = iVar3 << 8;
+        }
+        else {
+          iVar2 = get_log_level();
+          iVar4 = iVar3 * 8;
+          iVar6 = iVar3 * 0x100;
+          if (1 < iVar2) {
+            local_21c = dev_uuid_cnt;
+            local_220 = (uint)(byte)dev_uuid_info[iVar3 * 0xf7 + 6];
+            __android_log_print(4,"goc-ipc","the same addr in dev list i:%d,len:%d,cnt:%d",iVar3);
+          }
+        }
+        iVar3 = (iVar6 - iVar4) - iVar3;
+        if ((uint)(byte)dev_uuid_info[iVar3 + 6] < (local_132 & 0xff)) {
+          memcpy(dev_uuid_info + iVar3,aBStack_138,0xf7);
+        }
+        goto LAB_00016ab0;
+      }
+      iVar3 = iVar3 + 1;
+      puVar5 = puVar5 + 0xf7;
+    } while (iVar3 < (int)dev_uuid_cnt);
+    if (99 < (int)dev_uuid_cnt) {
+      iVar3 = is_log_enable();
+      if ((iVar3 != 0) && (iVar3 = get_log_level(), 1 < iVar3)) {
+        __android_log_print(4,"goc-ipc","---->err dev uuid list full<-----");
+      }
+LAB_00016ab0:
+      pthread_mutex_unlock((pthread_mutex_t *)&DAT_0003e470);
+      goto LAB_00016ab8;
+    }
+  }
+  iVar3 = is_log_enable();
+  if ((iVar3 != 0) && (iVar3 = get_log_level(), 1 < iVar3)) {
+    local_220 = dev_uuid_cnt;
+    __android_log_print(4,"goc-ipc","inster new uuidlen:%d total:%d",local_132 & 0xff);
+  }
+  memcpy(dev_uuid_info + dev_uuid_cnt * 0xf7,aBStack_138,0xf7);
+  iVar3 = is_log_enable();
+  if ((iVar3 != 0) && (iVar3 = get_log_level(), 1 < iVar3)) {
+    iVar3 = dev_uuid_cnt * 0xf7;
+    local_20c = (uint)(byte)dev_uuid_info[iVar3 + 6];
+    local_210 = (uint)(byte)dev_uuid_info[iVar3 + 5];
+    local_214 = (uint)(byte)dev_uuid_info[iVar3 + 4];
+    local_218 = (uint)(byte)dev_uuid_info[iVar3 + 3];
+    local_21c = (uint)(byte)dev_uuid_info[iVar3 + 2];
+    local_220 = (uint)(byte)dev_uuid_info[iVar3 + 1];
+    __android_log_print(4,"goc-ipc","pstBtAddr:%02X:%02X:%02X:%02X:%02X:%02X,len:%d",
+                        dev_uuid_info[iVar3]);
+  }
+  dev_uuid_cnt = dev_uuid_cnt + 1;
+  pthread_mutex_unlock((pthread_mutex_t *)&DAT_0003e470);
+LAB_00016ab8:
+  if (local_3c != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void clear_uuid_to_uuidlist_by_addr(BTAddr_ *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  undefined1 *puVar7;
+
+  iVar1 = __stack_chk_guard;
+  pthread_mutex_lock((pthread_mutex_t *)&DAT_0003e470);
+  if (0 < dev_uuid_cnt) {
+    iVar4 = 0;
+    puVar7 = dev_uuid_info;
+    do {
+      iVar2 = addr_equal(param_1,(BTAddr_ *)puVar7);
+      if (iVar2 != 0) {
+        iVar3 = is_log_enable();
+        if (iVar3 == 0) {
+          iVar5 = iVar4 << 3;
+          iVar6 = iVar4 << 8;
+        }
+        else {
+          iVar3 = get_log_level();
+          iVar5 = iVar4 * 8;
+          iVar6 = iVar4 * 0x100;
+          if (1 < iVar3) {
+            __android_log_print(4,"goc-ipc","the same addr in dev list i:%d,len:%d,cnt:%d",iVar4,
+                                dev_uuid_info[iVar4 * 0xf7 + 6],dev_uuid_cnt);
+          }
+        }
+        iVar4 = (iVar6 - iVar5) - iVar4;
+        memset(dev_uuid_info + iVar4 + 7,0,0xf0);
+        dev_uuid_info[iVar4 + 6] = 0;
+        pthread_mutex_unlock((pthread_mutex_t *)&DAT_0003e470);
+        goto LAB_00016ca0;
+      }
+      iVar4 = iVar4 + 1;
+      puVar7 = puVar7 + 0xf7;
+    } while (iVar4 < dev_uuid_cnt);
+  }
+  iVar2 = 0;
+  pthread_mutex_unlock((pthread_mutex_t *)&DAT_0003e470);
+LAB_00016ca0:
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(iVar2);
+  }
+  return;
+}
+
+void read_uuid_from_uuidlist(BTAddr_ *param_1,BTSrvEirUuid_ *param_2)
+
+{
+  int iVar1;
+  undefined1 *__s2;
+  undefined4 uVar2;
+  int iVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  undefined4 uVar6;
+  uint local_120;
+  uint local_11c;
+  uint local_118;
+  uint local_114;
+  uint local_110;
+  uint local_10c;
+  uint local_108;
+  undefined1 *local_38;
+  int *local_34;
+  int local_2c;
+
+  local_34 = &__stack_chk_guard;
+  local_2c = __stack_chk_guard;
+  pthread_mutex_lock((pthread_mutex_t *)&DAT_0003e470);
+  if (0 < dev_uuid_cnt) {
+    iVar3 = 0;
+    __s2 = dev_uuid_info;
+    local_38 = dev_uuid_info;
+    do {
+      iVar1 = is_log_enable();
+      if ((iVar1 == 0) || (iVar1 = get_log_level(), iVar1 < 2)) {
+        iVar1 = memcmp(param_1,__s2,6);
+      }
+      else {
+        local_108 = (uint)(byte)__s2[6];
+        local_10c = (uint)(byte)__s2[5];
+        local_110 = (uint)(byte)__s2[4];
+        local_114 = (uint)(byte)__s2[3];
+        local_118 = (uint)(byte)__s2[2];
+        local_11c = (uint)(byte)__s2[1];
+        local_120 = (uint)(byte)*__s2;
+        __android_log_print(4,"goc-ipc","index:%d,pstBtAddr:%02X:%02X:%02X:%02X:%02X:%02X,len:%d",
+                            iVar3);
+        iVar1 = memcmp(param_1,__s2,6);
+      }
+      if (iVar1 == 0) {
+        memcpy(param_2,local_38 + iVar3 * 0xf7 + 6,0xf1);
+        pthread_mutex_unlock((pthread_mutex_t *)&DAT_0003e470);
+        uVar6 = *(undefined4 *)param_2;
+        uVar5 = *(undefined4 *)(param_2 + 4);
+        uVar4 = *(undefined4 *)(param_2 + 8);
+        uVar2 = *(undefined4 *)(param_2 + 0xc);
+        memcpy(&local_120,param_2 + 0x10,0xe1);
+        print_uuid(uVar6,uVar5,uVar4,uVar2);
+        if (local_2c == *local_34) {
+          return;
+        }
+        goto LAB_00016e4a;
+      }
+      iVar3 = iVar3 + 1;
+      __s2 = __s2 + 0xf7;
+    } while (iVar3 < dev_uuid_cnt);
+  }
+  *param_2 = 0;
+  if (local_2c == *local_34) {
+    pthread_mutex_unlock((pthread_mutex_t *)&DAT_0003e470);
+    return;
+  }
+LAB_00016e4a:
+
+  __stack_chk_fail();
+}
+
+void black_list_clear_all(void)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 *puVar3;
+
+  iVar1 = __stack_chk_guard;
+  pthread_mutex_lock((pthread_mutex_t *)&DAT_0003e488);
+  memset(&DAT_0003e4a0,0,0x37b8);
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","black_list_clear_all list head:%x",DAT_0003e4a0);
+  }
+  puVar3 = &DAT_0003e4a0;
+  DAT_0003e4a0 = 0x123456;
+  do {
+    puVar3[0xe] = 0xffffffff;
+    puVar3 = puVar3 + 0xb2;
+  } while (puVar3 != (undefined4 *)0x41c40);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  pthread_mutex_unlock((pthread_mutex_t *)&DAT_0003e488);
+  return;
+}
+
+void black_list_clear_by_addr(BTAddr_ *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 uVar4;
+  BTAddr_ *__s;
+  int iVar5;
+
+  iVar1 = __stack_chk_guard;
+  pthread_mutex_lock((pthread_mutex_t *)&DAT_0003e488);
+  iVar5 = DAT_00041c50;
+  pthread_mutex_unlock((pthread_mutex_t *)&DAT_0003e488);
+  iVar2 = is_log_enable();
+  if ((iVar2 == 0) || (iVar2 = get_log_level(), iVar2 < 2)) {
+    if (iVar5 != 0) goto LAB_00016f62;
+LAB_00017068:
+    iVar5 = is_log_enable();
+    if ((iVar5 != 0) && (iVar5 = get_log_level(), 1 < iVar5)) {
+      __android_log_print(4,"goc-ipc","black list is empty");
+    }
+  }
+  else {
+    __android_log_print(4,"goc-ipc","black_list_clear_by_addr black list head:%x",DAT_0003e4a0);
+    if (iVar5 == 0) goto LAB_00017068;
+LAB_00016f62:
+    if (((((*param_1 != (BTAddr_)0xff) || (param_1[1] != (BTAddr_)0xff)) ||
+         (param_1[2] != (BTAddr_)0xff)) ||
+        ((param_1[3] != (BTAddr_)0xff || (param_1[4] != (BTAddr_)0xff)))) ||
+       (param_1[5] != (BTAddr_)0xff)) {
+      pthread_mutex_lock((pthread_mutex_t *)&DAT_0003e488);
+      if (0 < iVar5) {
+        __s = (BTAddr_ *)&DAT_0003e4a8;
+        iVar2 = 0;
+        do {
+          iVar3 = addr_equal(param_1,__s);
+          if (iVar3 != 0) {
+            iVar3 = is_log_enable();
+            if ((iVar3 != 0) && (iVar3 = get_log_level(), 1 < iVar3)) {
+              __android_log_print(4,"goc-ipc","find clear addr:%d",iVar2);
+            }
+            iVar5 = iVar5 + -1;
+            if (iVar5 == iVar2) {
+              memset(__s,0,0x2c8);
+              (&DAT_0003e4d8)[iVar2 * 0xb2] = 0xffffffff;
+            }
+            else {
+              memcpy(&DAT_0003e4a8 + iVar2 * 0x2c8,&DAT_0003e4a8 + iVar5 * 0x2c8,0x2c8);
+              memset(&DAT_0003e4a8 + iVar5 * 0x2c8,0,0x2c8);
+              (&DAT_0003e4d8)[iVar5 * 0xb2] = 0xffffffff;
+            }
+            DAT_00041c50 = DAT_00041c50 + -1;
+            pthread_mutex_unlock((pthread_mutex_t *)&DAT_0003e488);
+            uVar4 = 1;
+            goto LAB_00016ff2;
+          }
+          iVar2 = iVar2 + 1;
+          __s = __s + 0x2c8;
+        } while (iVar2 != iVar5);
+      }
+      pthread_mutex_unlock((pthread_mutex_t *)&DAT_0003e488);
+      uVar4 = 0;
+      goto LAB_00016ff2;
+    }
+    iVar5 = is_log_enable();
+    if ((iVar5 != 0) && (iVar5 = get_log_level(), 1 < iVar5)) {
+      __android_log_print(4,"goc-ipc","clear all rule");
+    }
+  }
+  black_list_clear_all();
+  uVar4 = 1;
+LAB_00016ff2:
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar4);
+  }
+  return;
+}
+
+void black_list_add(BTAddr_ *param_1,uint param_2,char param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  undefined4 uVar5;
+  int iVar6;
+  BTAddr_ *pBVar7;
+
+  iVar1 = __stack_chk_guard;
+  iVar6 = (int)param_3;
+  pthread_mutex_lock((pthread_mutex_t *)&DAT_0003e488);
+  iVar4 = DAT_00041c50;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","black list bit head:%x",DAT_0003e4a0);
+  }
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","black_list_add bit profile_list:0x%x,isInclude:%d",param_2,
+                        iVar6);
+  }
+  DAT_0003e4a0 = 0x123456;
+  if (iVar4 < 0x14) {
+    if ((((param_2 & 2) != 0) && (iVar2 = is_log_enable(), iVar2 != 0)) &&
+       (iVar2 = get_log_level(), 1 < iVar2)) {
+      __android_log_print(4,"goc-ipc","set PROFILE_A2DP");
+    }
+    if ((((param_2 & 4) != 0) && (iVar2 = is_log_enable(), iVar2 != 0)) &&
+       (iVar2 = get_log_level(), 1 < iVar2)) {
+      __android_log_print(4,"goc-ipc","set PROFILE_AVRCP");
+    }
+    if ((((param_2 & 0x20) != 0) && (iVar2 = is_log_enable(), iVar2 != 0)) &&
+       (iVar2 = get_log_level(), 1 < iVar2)) {
+      __android_log_print(4,"goc-ipc","set PROFILE_PBAP");
+    }
+    if ((((param_2 & 0x80) != 0) && (iVar2 = is_log_enable(), iVar2 != 0)) &&
+       (iVar2 = get_log_level(), 1 < iVar2)) {
+      __android_log_print(4,"goc-ipc","set PROFILE_SPP");
+    }
+    if ((((param_2 & 1) != 0) && (iVar2 = is_log_enable(), iVar2 != 0)) &&
+       (iVar2 = get_log_level(), 1 < iVar2)) {
+      __android_log_print(4,"goc-ipc","set PROFILE_HFP");
+    }
+    if ((((param_2 & 0x100) != 0) && (iVar2 = is_log_enable(), iVar2 != 0)) &&
+       (iVar2 = get_log_level(), 1 < iVar2)) {
+      __android_log_print(4,"goc-ipc","set PROFILE_HID");
+    }
+    if (((((*param_1 == (BTAddr_)0xff) && (param_1[1] == (BTAddr_)0xff)) &&
+         (param_1[2] == (BTAddr_)0xff)) &&
+        ((param_1[3] == (BTAddr_)0xff && (param_1[4] == (BTAddr_)0xff)))) &&
+       (param_1[5] == (BTAddr_)0xff)) {
+      DAT_00041c48 = 1;
+      DAT_00041c4c = param_2;
+      iVar4 = is_log_enable();
+      if ((iVar4 != 0) && (iVar4 = get_log_level(), 1 < iVar4)) {
+        __android_log_print(4,"goc-ipc","black_list_add set rule3");
+      }
+    }
+    else {
+      if (0 < iVar4) {
+        iVar2 = 0;
+        pBVar7 = (BTAddr_ *)&DAT_0003e4a8;
+        do {
+          iVar3 = addr_equal(param_1,pBVar7);
+          if (iVar3 != 0) {
+            if (iVar6 == 1) {
+              iVar4 = is_log_enable();
+              if ((iVar4 != 0) && (iVar4 = get_log_level(), 1 < iVar4)) {
+                __android_log_print(4,"goc-ipc","black_list_add set rule1");
+              }
+              (&DAT_0003e4d8)[iVar2 * 0xb2] = (&DAT_0003e4d8)[iVar2 * 0xb2] & ~param_2;
+            }
+            else {
+              iVar4 = is_log_enable();
+              if ((iVar4 != 0) && (iVar4 = get_log_level(), 1 < iVar4)) {
+                __android_log_print(4,"goc-ipc","black_list_add set rule2");
+              }
+              (&DAT_0003e4d8)[iVar2 * 0xb2] = param_2;
+            }
+            iVar4 = is_log_enable();
+            if ((iVar4 != 0) && (iVar4 = get_log_level(), 1 < iVar4)) {
+              __android_log_print(4,"goc-ipc","update black list index:%d,profile_list:0x%x",iVar2,
+                                  (&DAT_0003e4d8)[iVar2 * 0xb2]);
+            }
+            goto LAB_000171fa;
+          }
+          iVar2 = iVar2 + 1;
+          pBVar7 = pBVar7 + 0x2c8;
+        } while (iVar2 != iVar4);
+      }
+      *(undefined4 *)(&DAT_0003e4a8 + iVar4 * 0x2c8) = *(undefined4 *)param_1;
+      *(undefined2 *)(&DAT_0003e4ac + iVar4 * 0x2c8) = *(undefined2 *)(param_1 + 4);
+      if (iVar6 == 1) {
+        iVar2 = is_log_enable();
+        if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+          __android_log_print(4,"goc-ipc","black_list_add set rule1");
+        }
+        (&DAT_0003e4d8)[iVar4 * 0xb2] = (&DAT_0003e4d8)[iVar4 * 0xb2] & ~param_2;
+      }
+      else {
+        iVar2 = is_log_enable();
+        if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+          __android_log_print(4,"goc-ipc","black_list_add set rule2");
+        }
+        (&DAT_0003e4d8)[iVar4 * 0xb2] = param_2;
+      }
+      DAT_00041c50 = DAT_00041c50 + 1;
+      iVar2 = is_log_enable();
+      if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+        __android_log_print(4,"goc-ipc","add new black list,total:%d,prifile_list:0x%x",DAT_00041c50
+                            ,(&DAT_0003e4d8)[iVar4 * 0xb2]);
+      }
+    }
+LAB_000171fa:
+    pthread_mutex_unlock((pthread_mutex_t *)&DAT_0003e488);
+    uVar5 = 1;
+  }
+  else {
+    pthread_mutex_unlock((pthread_mutex_t *)&DAT_0003e488);
+    iVar4 = is_log_enable();
+    if ((iVar4 == 0) || (iVar4 = get_log_level(), iVar4 < 1)) {
+      uVar5 = 0;
+    }
+    else {
+      __android_log_print(6,"goc-ipc","xxxxxxxxx current black list is full,return err xxxxxxxxx");
+      uVar5 = 0;
+    }
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar5);
+  }
+  return;
+}
+
+void is_disconnected_by_addr_and_profile(BTAddr_ *param_1,uint param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 uVar4;
+  int iVar5;
+  BTAddr_ *pBVar6;
+
+  iVar1 = __stack_chk_guard;
+  pthread_mutex_lock((pthread_mutex_t *)&DAT_0003e488);
+  iVar5 = DAT_00041c50;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","black list head:%x,max_count:%d,profile_id:0x%x",DAT_0003e4a0,
+                        iVar5,param_2);
+  }
+  if ((DAT_00041c48 == '\0') || ((param_2 & DAT_00041c4c) == 0)) {
+    if (0 < iVar5) {
+      iVar2 = 0;
+      pBVar6 = (BTAddr_ *)&DAT_0003e4a8;
+      do {
+        iVar3 = addr_equal(param_1,pBVar6);
+        if ((iVar3 != 0) && ((param_2 & *(uint *)(pBVar6 + 0x30)) == 0)) {
+          iVar5 = is_log_enable();
+          if ((iVar5 != 0) && (iVar5 = get_log_level(), 1 < iVar5)) {
+            __android_log_print(4,"goc-ipc","disconnect by black list");
+          }
+          goto LAB_0001767e;
+        }
+        iVar2 = iVar2 + 1;
+        pBVar6 = pBVar6 + 0x2c8;
+      } while (iVar2 != iVar5);
+    }
+    pthread_mutex_unlock((pthread_mutex_t *)&DAT_0003e488);
+    uVar4 = 0;
+  }
+  else {
+    iVar5 = is_log_enable();
+    if ((iVar5 != 0) && (iVar5 = get_log_level(), 1 < iVar5)) {
+      __android_log_print(4,"goc-ipc","disconnect by rule3");
+    }
+LAB_0001767e:
+    pthread_mutex_unlock((pthread_mutex_t *)&DAT_0003e488);
+    uVar4 = 1;
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar4);
+  }
+  return;
+}
+
+void clear_discover_info_list(void)
+
+{
+  bt_discover_devices_num = 0;
+  memset(discovered_devices,0,0x12c0);
+  return;
+}
+
+void update_discover_info_to_list(BTDeviceInfo_ *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  char *pcVar5;
+  undefined4 uVar6;
+  int iVar7;
+  undefined1 *puVar8;
+
+  iVar1 = __stack_chk_guard;
+  if (bt_discover_devices_num < 2) {
+LAB_000177ee:
+    bt_discover_devices_num = bt_discover_devices_num + 1;
+    iVar7 = bt_discover_devices_num * 0x30;
+    *(undefined4 *)(discovered_devices + iVar7) = 0;
+    *(undefined4 *)(discovered_devices + iVar7 + 4) = 0;
+    *(undefined4 *)(discovered_devices + iVar7 + 8) = 0;
+    *(undefined4 *)(discovered_devices + iVar7 + 0xc) = 0;
+    *(undefined4 *)(discovered_devices + iVar7 + 0x10) = 0;
+    *(undefined4 *)(discovered_devices + iVar7 + 0x14) = 0;
+    *(undefined4 *)(discovered_devices + iVar7 + 0x18) = 0;
+    *(undefined4 *)(discovered_devices + iVar7 + 0x1c) = 0;
+    *(undefined4 *)(discovered_devices + iVar7 + 0x20) = 0;
+    *(undefined4 *)(discovered_devices + iVar7 + 0x24) = 0;
+    *(undefined4 *)(discovered_devices + iVar7 + 0x28) = 0;
+    *(undefined4 *)(discovered_devices + iVar7 + 0x2c) = 0;
+    uVar3 = *(undefined4 *)(param_1 + 4);
+    uVar4 = *(undefined4 *)(param_1 + 8);
+    uVar6 = *(undefined4 *)(param_1 + 0xc);
+    *(undefined4 *)(discovered_devices + iVar7) = *(undefined4 *)param_1;
+    *(undefined4 *)(discovered_devices + iVar7 + 4) = uVar3;
+    *(undefined4 *)(discovered_devices + iVar7 + 8) = uVar4;
+    *(undefined4 *)(discovered_devices + iVar7 + 0xc) = uVar6;
+    uVar3 = *(undefined4 *)(param_1 + 0x14);
+    uVar4 = *(undefined4 *)(param_1 + 0x18);
+    uVar6 = *(undefined4 *)(param_1 + 0x1c);
+    *(undefined4 *)(discovered_devices + iVar7 + 0x10) = *(undefined4 *)(param_1 + 0x10);
+    *(undefined4 *)(discovered_devices + iVar7 + 0x14) = uVar3;
+    *(undefined4 *)(discovered_devices + iVar7 + 0x18) = uVar4;
+    *(undefined4 *)(discovered_devices + iVar7 + 0x1c) = uVar6;
+    uVar3 = *(undefined4 *)(param_1 + 0x24);
+    uVar4 = *(undefined4 *)(param_1 + 0x28);
+    uVar6 = *(undefined4 *)(param_1 + 0x2c);
+    *(undefined4 *)(discovered_devices + iVar7 + 0x20) = *(undefined4 *)(param_1 + 0x20);
+    *(undefined4 *)(discovered_devices + iVar7 + 0x24) = uVar3;
+    *(undefined4 *)(discovered_devices + iVar7 + 0x28) = uVar4;
+    *(undefined4 *)(discovered_devices + iVar7 + 0x2c) = uVar6;
+  }
+  else {
+    iVar7 = 1;
+    puVar8 = discovered_devices;
+    do {
+      puVar8 = puVar8 + 0x30;
+      iVar2 = addr_equal((BTAddr_ *)param_1,(BTAddr_ *)puVar8);
+      if (iVar2 != 0) {
+        iVar2 = is_log_enable();
+        if ((iVar2 == 0) || (iVar2 = get_log_level(), iVar2 < 2)) goto LAB_000177a2;
+        if (iVar1 != __stack_chk_guard) goto LAB_0001786c;
+        pcVar5 = "the same addr not callback repeat i:%d";
+        goto LAB_00015b90;
+      }
+      iVar7 = iVar7 + 1;
+    } while (iVar7 < bt_discover_devices_num);
+    if (bt_discover_devices_num < 99) goto LAB_000177ee;
+    iVar7 = is_log_enable();
+    if ((iVar7 != 0) && (iVar7 = get_log_level(), 1 < iVar7)) {
+      if (iVar1 == __stack_chk_guard) {
+        pcVar5 = "----->err:discover list is full<---------";
+        iVar7 = __stack_chk_guard;
+LAB_00015b90:
+        __android_log_print(4,"goc-ipc",pcVar5,iVar7);
+        return;
+      }
+      goto LAB_0001786c;
+    }
+  }
+LAB_000177a2:
+  if (iVar1 == __stack_chk_guard) {
+    return;
+  }
+LAB_0001786c:
+
+  __stack_chk_fail();
+}
+
+void get_discover_info_by_addr(BTAddr_ *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  undefined1 *__s2;
+  int iVar5;
+  int iVar4;
+
+  iVar1 = __stack_chk_guard;
+  iVar3 = bt_discover_devices_num;
+  __s2 = discovered_devices;
+  iVar5 = 0;
+  do {
+    __s2 = __s2 + 0x30;
+    iVar4 = iVar5 + 1;
+    if (iVar3 < iVar5) {
+      __s2 = (undefined1 *)0x0;
+      goto LAB_000178d8;
+    }
+    iVar2 = memcmp(param_1,__s2,6);
+    iVar5 = iVar4;
+  } while (iVar2 != 0);
+  iVar3 = is_log_enable();
+  if ((iVar3 != 0) && (iVar3 = get_log_level(), 1 < iVar3)) {
+    __android_log_print(4,"goc-ipc","%s,name:%s","get_discover_info_by_addr",iVar4 * 0x30 + 0x47cde)
+    ;
+  }
+LAB_000178d8:
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(__s2);
+  }
+  return;
+}
+
+void get_discover_info_by_index(int param_1)
+
+{
+  return;
+}
+
+void file_esxit(char *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+
+  iVar1 = __stack_chk_guard;
+  if (param_1 == (char *)0x0) {
+    uVar3 = 0;
+  }
+  else {
+    iVar2 = access(param_1,1);
+    uVar3 = 0;
+    if (iVar2 != -1) {
+      uVar3 = 1;
+    }
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar3);
+  }
+  return;
+}
+
+void addr_equal(BTAddr_ *param_1,BTAddr_ *param_2)
+
+{
+  return;
+}
+
+void addr_is_zero(BTAddr_ *param_1)
+
+{
+  BTAddr_ *pBVar1;
+
+  if (param_1 != (BTAddr_ *)0x0) {
+    pBVar1 = param_1 + -1;
+    do {
+      pBVar1 = pBVar1 + 1;
+      if (*pBVar1 != (BTAddr_)0x0) {
+        return;
+      }
+    } while (pBVar1 != param_1 + 5);
+  }
+  return;
+}
+
+void str_to_int(char *param_1,int param_2)
+
+{
+  char *pcVar1;
+
+  if (0 < param_2) {
+    pcVar1 = param_1 + param_2;
+    do {
+      param_1 = param_1 + 1;
+    } while (param_1 != pcVar1);
+  }
+  return;
+}
+
+void getsubstringlen(byte *param_1,int param_2)
+
+{
+  byte bVar1;
+  int iVar2;
+  int iVar3;
+
+  iVar2 = 0;
+  if (param_2 < 0) {
+    return;
+  }
+  bVar1 = *param_1;
+  do {
+    if ((bVar1 & 0xfc) == 0xfc) {
+      iVar2 = iVar2 + 6;
+      if (param_2 < iVar2) {
+        return;
+      }
+      param_1 = param_1 + 6;
+    }
+    else {
+      if ((bVar1 & 0xf8) == 0xf8) {
+        iVar3 = 5;
+      }
+      else if ((bVar1 & 0xf0) == 0xf0) {
+        iVar3 = 4;
+      }
+      else if ((bVar1 & 0xe0) == 0xe0) {
+        iVar3 = 3;
+      }
+      else if ((bVar1 & 0xc0) == 0xc0) {
+        iVar3 = 2;
+      }
+      else {
+        iVar3 = 1;
+      }
+      iVar2 = iVar2 + iVar3;
+      if (param_2 < iVar2) {
+        return;
+      }
+      param_1 = param_1 + iVar3;
+    }
+    bVar1 = *param_1;
+  } while( true );
+}
+
+void decode_cod(uint param_1)
+
+{
+  return;
+}
+
+void BTAudioMgr_regAudioCallback(undefined4 *param_1)
+
+{
+  if (param_1 != (undefined4 *)0x0) {
+    DAT_00048fa0 = *param_1;
+  }
+  return;
+}
+
+void BTAudioMgr_getAudioStatus(undefined4 param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  *param_2 = DAT_00048fa4;
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTAudioMgr_isDeviceAudioOccupied(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  *(bool *)param_2 = DAT_00048fa4 == 1;
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTAudioMgr_getAvrcpVersion(undefined4 param_1,undefined2 *param_2)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  *param_2 = 0x104;
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTAudioMgr_SendCmd_doNextGroup(void)
+
+{
+  return;
+}
+
+void BTAudioMgr_SendCmd_doPreviousGroup(void)
+
+{
+  return;
+}
+
+void BTAudioMgr_SendCmd_doAddMediaToNowPlayingList(void)
+
+{
+  return;
+}
+
+void BTAudioMgr_SendCmd_doSearchSong(void)
+
+{
+  return;
+}
+
+void BTAudioMgr_SendCmd_getNowPlayingInfo(void)
+
+{
+  return;
+}
+
+void BTAudioMgr_SendCmd_setAbsoluteVolume(void)
+
+{
+  return;
+}
+
+void BTHidMgr_regHidDataCallback(undefined4 *param_1)
+
+{
+  if (param_1 != (undefined4 *)0x0) {
+    DAT_00048fa8 = *param_1;
+  }
+  return;
+}
+
+void BTHidMgr_unregHidDataCallback(int param_1)
+
+{
+  if (param_1 != 0) {
+    DAT_00048fa8 = 0;
+  }
+  return;
+}
+
+void BTPhoneMgr_dumpPhone(void)
+
+{
+  return;
+}
+
+void BTPhoneMgr_isPhonebookDownloading(undefined4 param_1)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  *(bool *)param_1 = DAT_00048fac - 1U < 2;
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTPhoneMgr_isHistoryDownloading(undefined4 param_1)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  *(bool *)param_1 = DAT_00048fac - 3U < 4;
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTPhoneMgr_BTPhone_regPhoneDataCallback(BTPhoneMgr_callbacks_t *param_1)
+
+{
+  return;
+}
+
+void BTPhoneMgr_BTPhone_regPhoneCallback(undefined4 *param_1)
+
+{
+  if (param_1 != (undefined4 *)0x0) {
+    DAT_00048fb0 = *param_1;
+  }
+  return;
+}
+
+void BTPhoneMgr_BTPhone_getVRStatus(undefined4 param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  *param_2 = 0x2002;
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTPhoneMgr_isMicMute(undefined1 *param_1)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  *param_1 = DAT_00048fb4;
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTPhoneMgr_BTPhonebook_regPhonebookCallback(undefined4 *param_1)
+
+{
+  if (param_1 != (undefined4 *)0x0) {
+    DAT_00048fb8 = *param_1;
+  }
+  return;
+}
+
+void BTPhoneMgr_BTPhonebook_unregPhonebookCallback(int *param_1)
+
+{
+  if ((param_1 != (int *)0x0) && (*param_1 != 0)) {
+    DAT_00048fb8 = 0;
+  }
+  return;
+}
+
+void BTPhoneMgr_BTPhonebook_loadPhonebookVcardData(void)
+
+{
+  return;
+}
+
+void BTPhoneMgr_BTPhonebook_loadHistoryVcardData(void)
+
+{
+  return;
+}
+
+void BTPhoneMgr_pbap_test_init(void)
+
+{
+  return;
+}
+
+void BTPhoneMgr_pbap_test_deinit(void)
+
+{
+  return;
+}
+
+void BTPhoneMgr_pbap_test_connect(void)
+
+{
+  return;
+}
+
+void BTPhoneMgr_pbap_test_disconnect(void)
+
+{
+  return;
+}
+
+void BTPhoneMgr_pbap_test_getPhoneBook(void)
+
+{
+  return;
+}
+
+void BTPhoneMgr_pbap_test_setFeature(void)
+
+{
+  return;
+}
+
+void BTRfcommMgr_regRfcommCallback(undefined4 *param_1)
+
+{
+  if (param_1 != (undefined4 *)0x0) {
+    DAT_00048fbc = *param_1;
+  }
+  return;
+}
+
+void BTRfcommMgr_regService(void)
+
+{
+  return;
+}
+
+void BTRfcommMgr_unregService(void)
+
+{
+  return;
+}
+
+void BleGattMgr_regGattCallback(undefined4 *param_1)
+
+{
+  gatt_callback = *param_1;
+  return;
+}
+
+void get_time(void)
+
+{
+  timespec local_2c;
+  int local_24;
+
+  local_2c.tv_sec = 0;
+  local_2c.tv_nsec = 0;
+  local_24 = __stack_chk_guard;
+  clock_gettime(1,&local_2c);
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail((local_2c.tv_sec % 0x10c2) * 1000000 + local_2c.tv_nsec / 1000);
+  }
+  return;
+}
+
+void get_file_size(char *param_1)
+
+{
+  int iVar1;
+  stat sStack_70;
+  int local_14;
+
+  local_14 = __stack_chk_guard;
+  iVar1 = __xstat(3,param_1,&sStack_70);
+  if (iVar1 < 0) {
+    sStack_70.st_size = 0;
+  }
+  if (local_14 != __stack_chk_guard) {
+
+    __stack_chk_fail(sStack_70.st_size);
+  }
+  return;
+}
+
+void get_log_level(void)
+
+{
+  return;
+}
+
+void spb_print_hex(char *param_1,uchar *param_2,int param_3)
+
+{
+  size_t sVar1;
+  int iVar2;
+  byte *pbVar4;
+  byte *pbVar3;
+  int iVar5;
+  char acStack_1024 [4096];
+  int local_24;
+
+  local_24 = __stack_chk_guard;
+  memset(acStack_1024,0,0x1000);
+  if (param_3 != 0) {
+    sVar1 = strlen(param_1);
+    iVar5 = 0x554 - sVar1;
+    if (iVar5 < param_3) {
+      iVar2 = is_log_enable();
+      param_3 = iVar5;
+      if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+        __android_log_print(4,"goc-ipc","data %d over 4096",iVar5);
+      }
+    }
+    iVar5 = snprintf(acStack_1024,0x1000,"%s",param_1);
+    if (0 < param_3) {
+      pbVar4 = param_2;
+      do {
+        pbVar3 = pbVar4 + 1;
+        iVar2 = snprintf(acStack_1024 + iVar5,0x1000 - iVar5,"%02X ",(uint)*pbVar4);
+        iVar5 = iVar5 + iVar2;
+        pbVar4 = pbVar3;
+      } while (pbVar3 != param_2 + param_3);
+    }
+    iVar5 = is_log_enable();
+    if ((iVar5 != 0) && (iVar5 = get_log_level(), 1 < iVar5)) {
+      __android_log_print(4,"goc-ipc","%s",acStack_1024);
+    }
+  }
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void gocsdk_esxit(void)
+
+{
+  DIR *__dirp;
+  dirent *pdVar1;
+  int iVar2;
+  FILE *__stream;
+  char *pcVar3;
+  undefined4 uVar4;
+  char acStack_c2c [1024];
+  char acStack_82c [1024];
+  char acStack_42c [1024];
+  int local_2c;
+
+  local_2c = __stack_chk_guard;
+  memset(acStack_c2c,0,0x400);
+  memset(acStack_82c,0,0x400);
+  memset(acStack_42c,0,0x400);
+  __dirp = opendir("/proc");
+  if (__dirp == (DIR *)0x0) {
+    iVar2 = is_log_enable();
+    if ((iVar2 == 0) || (iVar2 = get_log_level(), iVar2 < 1)) {
+      uVar4 = 0;
+    }
+    else {
+      __android_log_print(6,"goc-ipc","dir == NULL");
+      uVar4 = 0;
+    }
+  }
+  else {
+    do {
+      while( true ) {
+        do {
+          do {
+            pdVar1 = readdir(__dirp);
+            if (pdVar1 == (dirent *)0x0) {
+              closedir(__dirp);
+              uVar4 = 0;
+              goto LAB_00018586;
+            }
+            iVar2 = strcmp(pdVar1->d_name,"..");
+          } while ((iVar2 == 0) || (9 < (byte)pdVar1->d_name[0] - 0x30));
+          snprintf(acStack_c2c,0x400,"/proc/%s/status",pdVar1->d_name);
+          __stream = fopen(acStack_c2c,"r");
+        } while (__stream == (FILE *)0x0);
+        pcVar3 = fgets(acStack_82c,0x3ff,__stream);
+        if (pcVar3 != (char *)0x0) break;
+        fclose(__stream);
+      }
+      fclose(__stream);
+      sscanf(acStack_82c,"%*s %s",acStack_42c);
+      iVar2 = strcmp(acStack_42c,"gocsdk");
+    } while (iVar2 != 0);
+    closedir(__dirp);
+    uVar4 = 1;
+  }
+LAB_00018586:
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar4);
+  }
+  return;
+}
+
+void killall_gocsdkt(void)
+
+{
+  DIR *__dirp;
+  dirent *pdVar1;
+  int iVar2;
+  FILE *__stream;
+  char *pcVar3;
+  char *__s1;
+  char acStack_d58 [300];
+  char acStack_c2c [1024];
+  char acStack_82c [1024];
+  char acStack_42c [1024];
+  int local_2c;
+
+  local_2c = __stack_chk_guard;
+  __dirp = opendir("/proc");
+  if (__dirp == (DIR *)0x0) {
+    iVar2 = is_log_enable();
+    if ((iVar2 != 0) && (iVar2 = get_log_level(), 0 < iVar2)) {
+      __android_log_print(6,"goc-ipc","dir == NULL");
+    }
+  }
+  else {
+LAB_0001863e:
+    pdVar1 = readdir(__dirp);
+    if (pdVar1 != (dirent *)0x0) {
+      while( true ) {
+        __s1 = pdVar1->d_name;
+        iVar2 = strcmp(__s1,"..");
+        if ((iVar2 == 0) || (9 < (byte)pdVar1->d_name[0] - 0x30)) goto LAB_0001863e;
+        snprintf(acStack_c2c,0x400,"/proc/%s/status",__s1);
+        __stream = fopen(acStack_c2c,"r");
+        if (__stream == (FILE *)0x0) goto LAB_0001863e;
+        pcVar3 = fgets(acStack_82c,0x3ff,__stream);
+        if (pcVar3 == (char *)0x0) break;
+        fclose(__stream);
+        sscanf(acStack_82c,"%*s %s",acStack_42c);
+        iVar2 = strcmp(acStack_42c,"gocsdk");
+        if (iVar2 != 0) goto LAB_0001863e;
+        memset(acStack_d58,0,300);
+        snprintf(acStack_d58,300,"kill %s",__s1);
+        system(acStack_d58);
+        usleep(100);
+        pdVar1 = readdir(__dirp);
+        if (pdVar1 == (dirent *)0x0) goto LAB_000186ec;
+      }
+      fclose(__stream);
+      goto LAB_0001863e;
+    }
+LAB_000186ec:
+    closedir(__dirp);
+  }
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void str_to_hex(char *param_1,uchar *param_2)
+
+{
+  int iVar1;
+  uchar uVar2;
+  size_t sVar3;
+  int iVar4;
+  undefined4 uVar5;
+
+  iVar1 = __stack_chk_guard;
+  if (param_2 == (uchar *)0x0) {
+    iVar4 = is_log_enable();
+    if ((iVar4 != 0) && (iVar4 = get_log_level(), 0 < iVar4)) {
+      __android_log_print(6,"goc-ipc","hex_str:addr==NULL\n");
+      uVar5 = 0;
+      goto LAB_00018792;
+    }
+  }
+  else if (param_1 == (char *)0x0) {
+    iVar4 = is_log_enable();
+    if ((iVar4 != 0) && (iVar4 = get_log_level(), 0 < iVar4)) {
+      __android_log_print(6,"goc-ipc","str:addr==NULL\n");
+      uVar5 = 0;
+      goto LAB_00018792;
+    }
+  }
+  else {
+    sVar3 = strlen(param_1);
+    if (sVar3 == 0xc) {
+      uVar2 = str_to_int(param_1,2);
+      *param_2 = uVar2;
+      uVar2 = str_to_int(param_1 + 2,2);
+      param_2[1] = uVar2;
+      uVar2 = str_to_int(param_1 + 4,2);
+      param_2[2] = uVar2;
+      uVar2 = str_to_int(param_1 + 6,2);
+      param_2[3] = uVar2;
+      uVar2 = str_to_int(param_1 + 8,2);
+      param_2[4] = uVar2;
+      uVar5 = 1;
+      uVar2 = str_to_int(param_1 + 10,2);
+      param_2[5] = uVar2;
+      goto LAB_00018792;
+    }
+    iVar4 = is_log_enable();
+    if ((iVar4 != 0) && (iVar4 = get_log_level(), 0 < iVar4)) {
+      __android_log_print(6,"goc-ipc","str_to_hex:str:%s invalid",param_1);
+    }
+  }
+  uVar5 = 0;
+LAB_00018792:
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar5);
+  }
+  return;
+}
+
+void BTAddr_t_to_str(BTAddr_ *param_1,char *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+
+  iVar1 = __stack_chk_guard;
+  if (param_1 == (BTAddr_ *)0x0) {
+    iVar3 = is_log_enable();
+    if ((iVar3 != 0) && (iVar3 = get_log_level(), 0 < iVar3)) {
+      __android_log_print(6,"goc-ipc","RawAddress:addr==NULL\n");
+      uVar2 = 0;
+      goto LAB_000188a2;
+    }
+  }
+  else {
+    if (param_2 != (char *)0x0) {
+      sprintf(param_2,"%02X%02X%02X%02X%02X%02X",(uint)(byte)param_1[5],(uint)(byte)param_1[4],
+              (uint)(byte)param_1[3],(uint)(byte)param_1[2],(uint)(byte)param_1[1],
+              (uint)(byte)*param_1);
+      uVar2 = 1;
+      goto LAB_000188a2;
+    }
+    iVar3 = is_log_enable();
+    if ((iVar3 != 0) && (iVar3 = get_log_level(), 0 < iVar3)) {
+      __android_log_print(6,"goc-ipc","str:addr==NULL\n");
+      uVar2 = 0;
+      goto LAB_000188a2;
+    }
+  }
+  uVar2 = 0;
+LAB_000188a2:
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar2);
+  }
+  return;
+}
+
+void str_to_BTAddr_t(char *param_1,BTAddr_ *param_2)
+
+{
+  int iVar1;
+  BTAddr_ BVar2;
+  int iVar3;
+  undefined4 uVar4;
+
+  iVar1 = __stack_chk_guard;
+  if (param_2 == (BTAddr_ *)0x0) {
+    iVar3 = is_log_enable();
+    if ((iVar3 != 0) && (iVar3 = get_log_level(), 0 < iVar3)) {
+      __android_log_print(6,"goc-ipc","str_to_RawAddress :addr==NULL\n");
+      uVar4 = 0;
+      goto LAB_00018972;
+    }
+  }
+  else {
+    if (param_1 != (char *)0x0) {
+      BVar2 = (BTAddr_)str_to_int(param_1,2);
+      param_2[5] = BVar2;
+      BVar2 = (BTAddr_)str_to_int(param_1 + 2,2);
+      param_2[4] = BVar2;
+      BVar2 = (BTAddr_)str_to_int(param_1 + 4,2);
+      param_2[3] = BVar2;
+      BVar2 = (BTAddr_)str_to_int(param_1 + 6,2);
+      param_2[2] = BVar2;
+      BVar2 = (BTAddr_)str_to_int(param_1 + 8,2);
+      param_2[1] = BVar2;
+      uVar4 = 1;
+      BVar2 = (BTAddr_)str_to_int(param_1 + 10,2);
+      *param_2 = BVar2;
+      goto LAB_00018972;
+    }
+    iVar3 = is_log_enable();
+    if ((iVar3 != 0) && (iVar3 = get_log_level(), 0 < iVar3)) {
+      __android_log_print(6,"goc-ipc","str_to_RawAddress str:addr==NULL\n");
+      uVar4 = 0;
+      goto LAB_00018972;
+    }
+  }
+  uVar4 = 0;
+LAB_00018972:
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar4);
+  }
+  return;
+}
+
+void local_str_to_BTAddr_t(char *param_1,BTAddr_ *param_2)
+
+{
+  int iVar1;
+  BTAddr_ BVar2;
+  int iVar3;
+  undefined4 uVar4;
+
+  iVar1 = __stack_chk_guard;
+  if (param_2 == (BTAddr_ *)0x0) {
+    iVar3 = is_log_enable();
+    if ((iVar3 != 0) && (iVar3 = get_log_level(), 0 < iVar3)) {
+      __android_log_print(6,"goc-ipc","str_to_RawAddress :addr==NULL\n");
+      uVar4 = 0;
+      goto LAB_00018a3e;
+    }
+  }
+  else {
+    if (param_1 != (char *)0x0) {
+      BVar2 = (BTAddr_)str_to_int(param_1,2);
+      *param_2 = BVar2;
+      BVar2 = (BTAddr_)str_to_int(param_1 + 2,2);
+      param_2[1] = BVar2;
+      BVar2 = (BTAddr_)str_to_int(param_1 + 4,2);
+      param_2[2] = BVar2;
+      BVar2 = (BTAddr_)str_to_int(param_1 + 6,2);
+      param_2[3] = BVar2;
+      BVar2 = (BTAddr_)str_to_int(param_1 + 8,2);
+      param_2[4] = BVar2;
+      uVar4 = 1;
+      BVar2 = (BTAddr_)str_to_int(param_1 + 10,2);
+      param_2[5] = BVar2;
+      goto LAB_00018a3e;
+    }
+    iVar3 = is_log_enable();
+    if ((iVar3 != 0) && (iVar3 = get_log_level(), 0 < iVar3)) {
+      __android_log_print(6,"goc-ipc","str_to_RawAddress str:addr==NULL\n");
+      uVar4 = 0;
+      goto LAB_00018a3e;
+    }
+  }
+  uVar4 = 0;
+LAB_00018a3e:
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar4);
+  }
+  return;
+}
+
+void local_BTAddr_t_to_str(BTAddr_ *param_1,char *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+
+  iVar1 = __stack_chk_guard;
+  if (param_1 == (BTAddr_ *)0x0) {
+    iVar3 = is_log_enable();
+    if ((iVar3 != 0) && (iVar3 = get_log_level(), 0 < iVar3)) {
+      __android_log_print(6,"goc-ipc","RawAddress:addr==NULL\n");
+      uVar2 = 0;
+      goto LAB_00018aea;
+    }
+  }
+  else {
+    if (param_2 != (char *)0x0) {
+      sprintf(param_2,"%02X%02X%02X%02X%02X%02X",(uint)(byte)*param_1,(uint)(byte)param_1[1],
+              (uint)(byte)param_1[2],(uint)(byte)param_1[3],(uint)(byte)param_1[4],
+              (uint)(byte)param_1[5]);
+      uVar2 = 1;
+      goto LAB_00018aea;
+    }
+    iVar3 = is_log_enable();
+    if ((iVar3 != 0) && (iVar3 = get_log_level(), 0 < iVar3)) {
+      __android_log_print(6,"goc-ipc","str:addr==NULL\n");
+      uVar2 = 0;
+      goto LAB_00018aea;
+    }
+  }
+  uVar2 = 0;
+LAB_00018aea:
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar2);
+  }
+  return;
+}
+
+void BTAudioMgr_unregAudioCallback(int *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","BTAudioMgr_unregAudioCallback");
+  }
+  if ((param_1 != (int *)0x0) && (*param_1 != 0)) {
+    DAT_00048fa0 = 0;
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTAudioMgr_getA2dpSampleRate(undefined4 param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","BTAudioMgr_getA2dpSampleRate");
+  }
+  iVar2 = __stack_chk_guard;
+  *param_2 = 2;
+  if (iVar1 != iVar2) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTAudioMgr_isAvrcp14BrowsingChanelSupported(undefined4 param_1,undefined1 *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","BTAudioMgr_isAvrcp14BrowsingChanelSupported");
+  }
+  *param_2 = 1;
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTAudioMgr_listPlayerSettingValidValues(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s:%d","BTAudioMgr_listPlayerSettingValidValues",param_2);
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTHidMgr_regSpDesc(uint *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable(param_1);
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","BTHidMgr_regSpDesc");
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTPhoneMgr_isCallProgressing(undefined1 *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  *param_1 = 3 < DAT_00048fc0;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s isTrue=%d","BTPhoneMgr_isCallProgressing",*param_1);
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTPhoneMgr_getIncomingCallPhone(BTAddr_ *param_1)
+
+{
+  bool bVar1;
+  int iVar2;
+  BTAddr_ *pBVar3;
+  undefined1 *puVar4;
+  int iVar5;
+  char acStack_3c [16];
+  int local_2c;
+
+  local_2c = __stack_chk_guard;
+  if (-1 < bt_paired_devices_num) {
+    iVar5 = 0;
+    bVar1 = false;
+    puVar4 = paired_devices;
+    do {
+      iVar2 = addr_equal(param_1,(BTAddr_ *)puVar4);
+      if (iVar2 != 0) {
+        pBVar3 = (BTAddr_ *)puVar4;
+        do {
+          pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+          if ((pBVar3[0xe2] != (BTAddr_)0x0) && (*(int *)(pBVar3 + 0x48) - 4U < 2)) {
+            *(undefined4 *)param_1 = *(undefined4 *)puVar4;
+            *(undefined2 *)(param_1 + 4) = *(undefined2 *)(puVar4 + 4);
+            BTAddr_t_to_str(param_1,acStack_3c);
+            iVar2 = is_log_enable();
+            if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+              __android_log_print(4,"goc-ipc","%s addr:%s","BTPhoneMgr_getIncomingCallPhone",
+                                  acStack_3c);
+            }
+          }
+          pBVar3 = pBVar3 + 0xa0;
+          pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+        } while (pBVar3 != (BTAddr_ *)(puVar4 + 0x280));
+        bVar1 = true;
+      }
+      iVar5 = iVar5 + 1;
+      puVar4 = puVar4 + 0x2c8;
+    } while (iVar5 <= bt_paired_devices_num);
+    param_1 = (BTAddr_ *)0x0;
+    if (bVar1) goto LAB_00018e72;
+  }
+  iVar5 = is_log_enable(param_1);
+  if ((iVar5 == 0) || (iVar5 = get_log_level(), iVar5 < 2)) {
+    param_1 = (BTAddr_ *)0x1;
+  }
+  else {
+    __android_log_print(4,"goc-ipc","%s not find current device in pairlist",
+                        "BTPhoneMgr_getIncomingCallPhone");
+    param_1 = (BTAddr_ *)0x1;
+  }
+LAB_00018e72:
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(param_1);
+  }
+  return;
+}
+
+void BTPhoneMgr_getOutgoingCallPhone(BTAddr_ *param_1)
+
+{
+  bool bVar1;
+  int iVar2;
+  BTAddr_ *pBVar3;
+  undefined1 *puVar4;
+  int iVar5;
+  char acStack_3c [16];
+  int local_2c;
+
+  local_2c = __stack_chk_guard;
+  if (-1 < bt_paired_devices_num) {
+    iVar5 = 0;
+    bVar1 = false;
+    puVar4 = paired_devices;
+    do {
+      iVar2 = addr_equal(param_1,(BTAddr_ *)puVar4);
+      if (iVar2 != 0) {
+        pBVar3 = (BTAddr_ *)puVar4;
+        do {
+          pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+          if ((pBVar3[0xe2] != (BTAddr_)0x0) && (*(int *)(pBVar3 + 0x48) - 2U < 2)) {
+            *(undefined4 *)param_1 = *(undefined4 *)puVar4;
+            *(undefined2 *)(param_1 + 4) = *(undefined2 *)(puVar4 + 4);
+            BTAddr_t_to_str(param_1,acStack_3c);
+            iVar2 = is_log_enable();
+            if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+              __android_log_print(4,"goc-ipc","%s addr:%s","BTPhoneMgr_getOutgoingCallPhone",
+                                  acStack_3c);
+            }
+          }
+          pBVar3 = pBVar3 + 0xa0;
+          pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+        } while (pBVar3 != (BTAddr_ *)(puVar4 + 0x280));
+        bVar1 = true;
+      }
+      iVar5 = iVar5 + 1;
+      puVar4 = puVar4 + 0x2c8;
+    } while (iVar5 <= bt_paired_devices_num);
+    param_1 = (BTAddr_ *)0x0;
+    if (bVar1) goto LAB_00018fbc;
+  }
+  iVar5 = is_log_enable(param_1);
+  if ((iVar5 == 0) || (iVar5 = get_log_level(), iVar5 < 2)) {
+    param_1 = (BTAddr_ *)0x1;
+  }
+  else {
+    __android_log_print(4,"goc-ipc","%s not find current device in pairlist",
+                        "BTPhoneMgr_getOutgoingCallPhone");
+    param_1 = (BTAddr_ *)0x1;
+  }
+LAB_00018fbc:
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(param_1);
+  }
+  return;
+}
+
+void BTPhoneMgr_getProgressCallPhone(BTAddr_ *param_1)
+
+{
+  bool bVar1;
+  int iVar2;
+  BTAddr_ *pBVar3;
+  undefined1 *puVar4;
+  int iVar5;
+  char acStack_3c [16];
+  int local_2c;
+
+  local_2c = __stack_chk_guard;
+  if (-1 < bt_paired_devices_num) {
+    iVar5 = 0;
+    bVar1 = false;
+    puVar4 = paired_devices;
+    do {
+      iVar2 = addr_equal(param_1,(BTAddr_ *)puVar4);
+      if (iVar2 != 0) {
+        pBVar3 = (BTAddr_ *)puVar4;
+        do {
+          pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+          if ((pBVar3[0xe2] != (BTAddr_)0x0) && (*(int *)(pBVar3 + 0x48) == 0)) {
+            *(undefined4 *)param_1 = *(undefined4 *)puVar4;
+            *(undefined2 *)(param_1 + 4) = *(undefined2 *)(puVar4 + 4);
+            BTAddr_t_to_str(param_1,acStack_3c);
+            iVar2 = is_log_enable();
+            if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+              __android_log_print(4,"goc-ipc","%s addr:%s","BTPhoneMgr_getProgressCallPhone",
+                                  acStack_3c);
+            }
+          }
+          pBVar3 = pBVar3 + 0xa0;
+          pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+        } while (pBVar3 != (BTAddr_ *)(puVar4 + 0x280));
+        bVar1 = true;
+      }
+      iVar5 = iVar5 + 1;
+      puVar4 = puVar4 + 0x2c8;
+    } while (iVar5 <= bt_paired_devices_num);
+    param_1 = (BTAddr_ *)0x0;
+    if (bVar1) goto LAB_00019100;
+  }
+  iVar5 = is_log_enable(param_1);
+  if ((iVar5 == 0) || (iVar5 = get_log_level(), iVar5 < 2)) {
+    param_1 = (BTAddr_ *)0x1;
+  }
+  else {
+    __android_log_print(4,"goc-ipc","%s not find current device in pairlist",
+                        "BTPhoneMgr_getProgressCallPhone");
+    param_1 = (BTAddr_ *)0x1;
+  }
+LAB_00019100:
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(param_1);
+  }
+  return;
+}
+
+void BTPhoneMgr_getIncomingCallNum(BTAddr_ *param_1,void *param_2,size_t param_3)
+
+{
+  bool bVar1;
+  int iVar2;
+  int iVar3;
+  size_t __n;
+  BTAddr_ *__src;
+  undefined1 *puVar4;
+  int iVar5;
+  char local_3c [16];
+  int local_2c;
+
+  local_3c[0] = '\0';
+  local_3c[1] = '\0';
+  local_3c[2] = '\0';
+  local_3c[3] = '\0';
+  local_3c[4] = '\0';
+  local_3c[5] = '\0';
+  local_3c[6] = '\0';
+  local_3c[7] = '\0';
+  local_2c = __stack_chk_guard;
+  local_3c[8] = '\0';
+  local_3c[9] = '\0';
+  local_3c[10] = '\0';
+  local_3c[0xb] = '\0';
+  local_3c[0xc] = '\0';
+  local_3c[0xd] = '\0';
+  BTAddr_t_to_str(param_1,local_3c);
+  iVar2 = is_log_enable();
+  iVar5 = 0;
+  if ((iVar2 != 0) && (iVar5 = get_log_level(), 1 < iVar5)) {
+    iVar5 = __android_log_print(4,"goc-ipc","%s addr:%s","BTPhoneMgr_getIncomingCallNum",local_3c);
+  }
+  if (-1 < bt_paired_devices_num) {
+    iVar5 = 0;
+    bVar1 = false;
+    puVar4 = paired_devices;
+    do {
+      iVar2 = addr_equal(param_1,(BTAddr_ *)puVar4);
+      if (iVar2 != 0) {
+        __src = (BTAddr_ *)(puVar4 + 0x60);
+        iVar2 = 4;
+        __n = param_3;
+        if (0x7f < (int)param_3) {
+          __n = 0x80;
+        }
+        do {
+          pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+          if ((__src[0x82] != (BTAddr_)0x0) && (*(int *)(__src + -0x18) - 4U < 2)) {
+            memcpy(param_2,__src,__n);
+            iVar3 = is_log_enable();
+            if ((iVar3 != 0) && (iVar3 = get_log_level(), 1 < iVar3)) {
+              __android_log_print(4,"goc-ipc","BTPhoneMgr_getIncomingCallNum number:%s",__src);
+            }
+          }
+          __src = __src + 0xa0;
+          pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+          iVar2 = iVar2 + -1;
+        } while (iVar2 != 0);
+        bVar1 = true;
+      }
+      iVar5 = iVar5 + 1;
+      puVar4 = puVar4 + 0x2c8;
+    } while (iVar5 <= bt_paired_devices_num);
+    iVar5 = 0;
+    if (bVar1) goto LAB_0001926a;
+  }
+  iVar5 = is_log_enable(iVar5);
+  if ((iVar5 == 0) || (iVar5 = get_log_level(), iVar5 < 2)) {
+    iVar5 = 1;
+  }
+  else {
+    __android_log_print(4,"goc-ipc","%s not find current device in pairlist",
+                        "BTPhoneMgr_getIncomingCallNum");
+    iVar5 = 1;
+  }
+LAB_0001926a:
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(iVar5);
+  }
+  return;
+}
+
+void BTPhoneMgr_getOutgoingCallNum(BTAddr_ *param_1,void *param_2,size_t param_3)
+
+{
+  bool bVar1;
+  int iVar2;
+  int iVar3;
+  size_t __n;
+  BTAddr_ *__src;
+  undefined1 *puVar4;
+  int iVar5;
+  char local_3c [16];
+  int local_2c;
+
+  local_3c[0] = '\0';
+  local_3c[1] = '\0';
+  local_3c[2] = '\0';
+  local_3c[3] = '\0';
+  local_3c[4] = '\0';
+  local_3c[5] = '\0';
+  local_3c[6] = '\0';
+  local_3c[7] = '\0';
+  local_2c = __stack_chk_guard;
+  local_3c[8] = '\0';
+  local_3c[9] = '\0';
+  local_3c[10] = '\0';
+  local_3c[0xb] = '\0';
+  local_3c[0xc] = '\0';
+  local_3c[0xd] = '\0';
+  BTAddr_t_to_str(param_1,local_3c);
+  iVar2 = is_log_enable();
+  iVar5 = 0;
+  if ((iVar2 != 0) && (iVar5 = get_log_level(), 1 < iVar5)) {
+    iVar5 = __android_log_print(4,"goc-ipc","%s addr:%s","BTPhoneMgr_getOutgoingCallNum",local_3c);
+  }
+  if (-1 < bt_paired_devices_num) {
+    iVar5 = 0;
+    bVar1 = false;
+    puVar4 = paired_devices;
+    do {
+      iVar2 = addr_equal(param_1,(BTAddr_ *)puVar4);
+      if (iVar2 != 0) {
+        __src = (BTAddr_ *)(puVar4 + 0x60);
+        iVar2 = 4;
+        __n = param_3;
+        if (0x7f < (int)param_3) {
+          __n = 0x80;
+        }
+        do {
+          pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+          if ((__src[0x82] != (BTAddr_)0x0) && (*(int *)(__src + -0x18) - 2U < 2)) {
+            memcpy(param_2,__src,__n);
+            iVar3 = is_log_enable();
+            if ((iVar3 != 0) && (iVar3 = get_log_level(), 1 < iVar3)) {
+              __android_log_print(4,"goc-ipc","BTPhoneMgr_getOutgoingCallNum number:%s",__src);
+            }
+          }
+          __src = __src + 0xa0;
+          pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+          iVar2 = iVar2 + -1;
+        } while (iVar2 != 0);
+        bVar1 = true;
+      }
+      iVar5 = iVar5 + 1;
+      puVar4 = puVar4 + 0x2c8;
+    } while (iVar5 <= bt_paired_devices_num);
+    iVar5 = 0;
+    if (bVar1) goto LAB_000193ee;
+  }
+  iVar5 = is_log_enable(iVar5);
+  if ((iVar5 == 0) || (iVar5 = get_log_level(), iVar5 < 2)) {
+    iVar5 = 1;
+  }
+  else {
+    __android_log_print(4,"goc-ipc","%s not find current device in pairlist",
+                        "BTPhoneMgr_getOutgoingCallNum");
+    iVar5 = 1;
+  }
+LAB_000193ee:
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(iVar5);
+  }
+  return;
+}
+
+void BTPhoneMgr_BTPhone_unregPhoneCallback(int *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","BTPhoneMgr_BTPhone_unregPhoneCallback");
+  }
+  if ((param_1 != (int *)0x0) && (*param_1 != 0)) {
+    DAT_00048fb0 = 0;
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTPhoneMgr_BTPhone_getScoSamplingRate(BTAddr_ *param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+
+  iVar1 = __stack_chk_guard;
+  *param_2 = 0x4001;
+  iVar2 = is_Sco_Connect_By_addr(param_1);
+  if (iVar2 == 0) {
+    iVar2 = is_log_enable();
+    if ((iVar2 == 0) || (iVar2 = get_log_level(), iVar2 < 1)) {
+      uVar3 = 1;
+    }
+    else {
+      __android_log_print(6,"goc-ipc","this dev sco not connected");
+      uVar3 = 1;
+    }
+  }
+  else {
+    uVar3 = 0;
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar3);
+  }
+  return;
+}
+
+void BTPhoneMgr_BTPhone_getProgressingCall(BTAddr_ *param_1,void *param_2)
+
+{
+  bool bVar1;
+  int iVar2;
+  undefined4 uVar3;
+  int iVar4;
+  int iVar5;
+  BTAddr_ *pBVar6;
+  undefined1 *puVar7;
+  char local_3c [16];
+  int local_2c;
+
+  local_3c[0] = '\0';
+  local_3c[1] = '\0';
+  local_3c[2] = '\0';
+  local_3c[3] = '\0';
+  local_3c[4] = '\0';
+  local_3c[5] = '\0';
+  local_3c[6] = '\0';
+  local_3c[7] = '\0';
+  local_2c = __stack_chk_guard;
+  local_3c[8] = '\0';
+  local_3c[9] = '\0';
+  local_3c[10] = '\0';
+  local_3c[0xb] = '\0';
+  local_3c[0xc] = '\0';
+  local_3c[0xd] = '\0';
+  BTAddr_t_to_str(param_1,local_3c);
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s addr:%s","BTPhoneMgr_BTPhone_getProgressingCall",local_3c);
+  }
+  puVar7 = paired_devices;
+  uVar3 = printf_call_list("paired_devices",(Goc_Device_Info *)paired_devices);
+  if (-1 < bt_paired_devices_num) {
+    bVar1 = false;
+    iVar2 = 0;
+LAB_000195fe:
+    do {
+      iVar4 = addr_equal(param_1,(BTAddr_ *)puVar7);
+      if (iVar4 == 0) {
+        iVar4 = is_log_enable();
+        if ((iVar4 != 0) && (iVar4 = get_log_level(), 0 < iVar4)) {
+          puVar7 = puVar7 + 0x2c8;
+          iVar4 = iVar2 + 1;
+          __android_log_print(6,"goc-ipc","%s %d not this addr",
+                              "BTPhoneMgr_BTPhone_getProgressingCall",iVar2);
+          iVar2 = iVar4;
+          if (bt_paired_devices_num < iVar4) break;
+          goto LAB_000195fe;
+        }
+      }
+      else if (param_2 != (void *)0x0) {
+        pBVar6 = (BTAddr_ *)(puVar7 + 0x60);
+        iVar4 = 4;
+        do {
+          pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+          if ((pBVar6[0x82] != (BTAddr_)0x0) && (*(int *)(pBVar6 + -0x18) == 0)) {
+            memcpy(param_2,pBVar6 + -0x18,0x98);
+            iVar5 = is_log_enable();
+            if ((iVar5 == 0) || (iVar5 = get_log_level(), iVar5 < 2)) {
+              bVar1 = true;
+            }
+            else {
+              __android_log_print(4,"goc-ipc","BTPhoneMgr_BTPhone_getProgressingCall number:%s",
+                                  pBVar6);
+              bVar1 = true;
+            }
+          }
+          pBVar6 = pBVar6 + 0xa0;
+          pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+          iVar4 = iVar4 + -1;
+        } while (iVar4 != 0);
+      }
+      iVar2 = iVar2 + 1;
+      puVar7 = puVar7 + 0x2c8;
+    } while (iVar2 <= bt_paired_devices_num);
+    uVar3 = 0;
+    if (bVar1) goto LAB_00019656;
+  }
+  iVar2 = is_log_enable(uVar3);
+  if ((iVar2 == 0) || (iVar2 = get_log_level(), iVar2 < 2)) {
+    uVar3 = 1;
+  }
+  else {
+    __android_log_print(4,"goc-ipc","%s not find current device in pairlist",
+                        "BTPhoneMgr_BTPhone_getProgressingCall");
+    uVar3 = 1;
+  }
+LAB_00019656:
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar3);
+  }
+  return;
+}
+
+void BTPhoneMgr_BTPhone_getHoldCall(BTAddr_ *param_1,void *param_2)
+
+{
+  bool bVar1;
+  byte bVar2;
+  int iVar3;
+  int iVar4;
+  BTAddr_ *pBVar5;
+  undefined1 *puVar6;
+  int iVar7;
+  char local_3c [16];
+  int local_2c;
+
+  local_3c[0] = '\0';
+  local_3c[1] = '\0';
+  local_3c[2] = '\0';
+  local_3c[3] = '\0';
+  local_3c[4] = '\0';
+  local_3c[5] = '\0';
+  local_3c[6] = '\0';
+  local_3c[7] = '\0';
+  local_2c = __stack_chk_guard;
+  local_3c[8] = '\0';
+  local_3c[9] = '\0';
+  local_3c[10] = '\0';
+  local_3c[0xb] = '\0';
+  local_3c[0xc] = '\0';
+  local_3c[0xd] = '\0';
+  BTAddr_t_to_str(param_1,local_3c);
+  iVar3 = is_log_enable();
+  iVar7 = 0;
+  if ((iVar3 != 0) && (iVar7 = get_log_level(), 1 < iVar7)) {
+    iVar7 = __android_log_print(4,"goc-ipc","%s addr:%s","BTPhoneMgr_BTPhone_getHoldCall",local_3c);
+  }
+  if (-1 < bt_paired_devices_num) {
+    iVar7 = 0;
+    bVar1 = false;
+    puVar6 = paired_devices;
+    do {
+      bVar2 = addr_equal(param_1,(BTAddr_ *)puVar6);
+      if ((bVar2 & param_2 != (void *)0x0) != 0) {
+        pBVar5 = (BTAddr_ *)(puVar6 + 0x60);
+        iVar3 = 4;
+        do {
+          pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+          if ((pBVar5[0x82] != (BTAddr_)0x0) &&
+             (*(int *)(pBVar5 + -0x18) == 1 || *(int *)(pBVar5 + -0x18) == 6)) {
+            memcpy(param_2,pBVar5 + -0x18,0x98);
+            iVar4 = is_log_enable();
+            if ((iVar4 == 0) || (iVar4 = get_log_level(), iVar4 < 2)) {
+              bVar1 = true;
+            }
+            else {
+              __android_log_print(4,"goc-ipc","BTPhoneMgr_BTPhone_getHoldCall number:%s",pBVar5);
+              bVar1 = true;
+            }
+          }
+          pBVar5 = pBVar5 + 0xa0;
+          pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+          iVar3 = iVar3 + -1;
+        } while (iVar3 != 0);
+      }
+      iVar7 = iVar7 + 1;
+      puVar6 = puVar6 + 0x2c8;
+    } while (iVar7 <= bt_paired_devices_num);
+    iVar7 = 0;
+    if (bVar1) goto LAB_00019850;
+  }
+  iVar7 = is_log_enable(iVar7);
+  if ((iVar7 == 0) || (iVar7 = get_log_level(), iVar7 < 2)) {
+    iVar7 = 1;
+  }
+  else {
+    __android_log_print(4,"goc-ipc","%s not find current device in pairlist",
+                        "BTPhoneMgr_BTPhone_getHoldCall");
+    iVar7 = 1;
+  }
+LAB_00019850:
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(iVar7);
+  }
+  return;
+}
+
+void BTPhoneMgr_BTPhone_getIncomingCall(BTAddr_ *param_1,void *param_2)
+
+{
+  bool bVar1;
+  byte bVar2;
+  int iVar3;
+  int iVar4;
+  BTAddr_ *pBVar5;
+  undefined1 *puVar6;
+  int iVar7;
+  char local_3c [16];
+  int local_2c;
+
+  local_3c[0] = '\0';
+  local_3c[1] = '\0';
+  local_3c[2] = '\0';
+  local_3c[3] = '\0';
+  local_3c[4] = '\0';
+  local_3c[5] = '\0';
+  local_3c[6] = '\0';
+  local_3c[7] = '\0';
+  local_2c = __stack_chk_guard;
+  local_3c[8] = '\0';
+  local_3c[9] = '\0';
+  local_3c[10] = '\0';
+  local_3c[0xb] = '\0';
+  local_3c[0xc] = '\0';
+  local_3c[0xd] = '\0';
+  BTAddr_t_to_str(param_1,local_3c);
+  iVar3 = is_log_enable();
+  iVar7 = 0;
+  if ((iVar3 != 0) && (iVar7 = get_log_level(), 1 < iVar7)) {
+    iVar7 = __android_log_print(4,"goc-ipc","%s addr:%s","BTPhoneMgr_BTPhone_getIncomingCall",
+                                local_3c);
+  }
+  if (-1 < bt_paired_devices_num) {
+    iVar7 = 0;
+    bVar1 = false;
+    puVar6 = paired_devices;
+    do {
+      bVar2 = addr_equal(param_1,(BTAddr_ *)puVar6);
+      if ((bVar2 & param_2 != (void *)0x0) != 0) {
+        pBVar5 = (BTAddr_ *)(puVar6 + 0x60);
+        iVar3 = 4;
+        do {
+          pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+          if ((pBVar5[0x82] != (BTAddr_)0x0) && (*(int *)(pBVar5 + -0x18) - 4U < 2)) {
+            memcpy(param_2,pBVar5 + -0x18,0x98);
+            iVar4 = is_log_enable();
+            if ((iVar4 == 0) || (iVar4 = get_log_level(), iVar4 < 2)) {
+              bVar1 = true;
+            }
+            else {
+              __android_log_print(4,"goc-ipc","BTPhoneMgr_BTPhone_getIncomingCall number:%s",pBVar5)
+              ;
+              bVar1 = true;
+            }
+          }
+          pBVar5 = pBVar5 + 0xa0;
+          pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+          iVar3 = iVar3 + -1;
+        } while (iVar3 != 0);
+      }
+      iVar7 = iVar7 + 1;
+      puVar6 = puVar6 + 0x2c8;
+    } while (iVar7 <= bt_paired_devices_num);
+    iVar7 = 0;
+    if (bVar1) goto LAB_000199cc;
+  }
+  iVar7 = is_log_enable(iVar7);
+  if ((iVar7 == 0) || (iVar7 = get_log_level(), iVar7 < 2)) {
+    iVar7 = 1;
+  }
+  else {
+    __android_log_print(4,"goc-ipc","%s not find current device in pairlist",
+                        "BTPhoneMgr_BTPhone_getIncomingCall");
+    iVar7 = 1;
+  }
+LAB_000199cc:
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(iVar7);
+  }
+  return;
+}
+
+void BTPhoneMgr_BTPhone_getOutgoingCall(BTAddr_ *param_1,void *param_2)
+
+{
+  bool bVar1;
+  int iVar2;
+  int iVar3;
+  BTAddr_ *pBVar4;
+  undefined1 *puVar5;
+  int iVar6;
+  char local_4c [16];
+  char local_3c [16];
+  int local_2c;
+
+  local_4c[0] = '\0';
+  local_4c[1] = '\0';
+  local_4c[2] = '\0';
+  local_4c[3] = '\0';
+  local_4c[4] = '\0';
+  local_4c[5] = '\0';
+  local_4c[6] = '\0';
+  local_4c[7] = '\0';
+  local_2c = __stack_chk_guard;
+  local_4c[8] = '\0';
+  local_4c[9] = '\0';
+  local_4c[10] = '\0';
+  local_4c[0xb] = '\0';
+  local_4c[0xc] = '\0';
+  local_4c[0xd] = '\0';
+  BTAddr_t_to_str(param_1,local_4c);
+  iVar2 = is_log_enable();
+  iVar6 = 0;
+  if ((iVar2 != 0) && (iVar6 = get_log_level(), 1 < iVar6)) {
+    iVar6 = __android_log_print(4,"goc-ipc","%s addr:%s,bt_paired_devices_num:%d",
+                                "BTPhoneMgr_BTPhone_getOutgoingCall",local_4c,bt_paired_devices_num)
+    ;
+  }
+  if (-1 < bt_paired_devices_num) {
+    iVar6 = 0;
+    bVar1 = false;
+    puVar5 = paired_devices;
+    do {
+      local_3c[0] = '\0';
+      local_3c[1] = '\0';
+      local_3c[2] = '\0';
+      local_3c[3] = '\0';
+      local_3c[4] = '\0';
+      local_3c[5] = '\0';
+      local_3c[6] = '\0';
+      local_3c[7] = '\0';
+      local_3c[8] = '\0';
+      local_3c[9] = '\0';
+      local_3c[10] = '\0';
+      local_3c[0xb] = '\0';
+      local_3c[0xc] = '\0';
+      local_3c[0xd] = '\0';
+      BTAddr_t_to_str((BTAddr_ *)puVar5,local_3c);
+      iVar2 = is_log_enable();
+      if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+        __android_log_print(4,"goc-ipc","[j=%d] addr:%s",iVar6,local_3c);
+      }
+      iVar2 = addr_equal(param_1,(BTAddr_ *)puVar5);
+      if (iVar2 != 0) {
+        if (param_2 == (void *)0x0) {
+          iVar2 = is_log_enable();
+          if ((iVar2 != 0) && (iVar2 = get_log_level(), 0 < iVar2)) {
+            __android_log_print(6,"goc-ipc","%s pstBtCall is null",
+                                "BTPhoneMgr_BTPhone_getOutgoingCall");
+          }
+        }
+        else {
+          pBVar4 = (BTAddr_ *)(puVar5 + 0x60);
+          iVar2 = 0;
+          do {
+            pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+            if ((pBVar4[0x82] == (BTAddr_)0x0) || (1 < *(int *)(pBVar4 + -0x18) - 2U)) {
+              iVar3 = is_log_enable();
+              if ((iVar3 != 0) && (iVar3 = get_log_level(), 0 < iVar3)) {
+                __android_log_print(6,"goc-ipc","i=%d last_call_list_exsit:%d,callState:%d",iVar2,
+                                    pBVar4[0x82],*(undefined4 *)(pBVar4 + -0x18));
+              }
+            }
+            else {
+              memcpy(param_2,pBVar4 + -0x18,0x98);
+              iVar3 = is_log_enable();
+              if ((iVar3 == 0) || (iVar3 = get_log_level(), iVar3 < 2)) {
+                bVar1 = true;
+              }
+              else {
+                __android_log_print(4,"goc-ipc","BTPhoneMgr_BTPhone_getOutgoingCall number:%s",
+                                    pBVar4);
+                bVar1 = true;
+              }
+            }
+            iVar2 = iVar2 + 1;
+            pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+            pBVar4 = pBVar4 + 0xa0;
+          } while (iVar2 != 4);
+        }
+      }
+      iVar6 = iVar6 + 1;
+      puVar5 = puVar5 + 0x2c8;
+    } while (iVar6 <= bt_paired_devices_num);
+    iVar6 = 0;
+    if (bVar1) goto LAB_00019bb4;
+  }
+  iVar6 = is_log_enable(iVar6);
+  if ((iVar6 != 0) && (iVar6 = get_log_level(), 1 < iVar6)) {
+    __android_log_print(4,"goc-ipc","%s not find current device in pairlist",
+                        "BTPhoneMgr_BTPhone_getOutgoingCall");
+  }
+  iVar6 = 1;
+LAB_00019bb4:
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(iVar6);
+  }
+  return;
+}
+
+void BTRfcommMgr_unregRfcommCallback(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","BTRfcommMgr_unregRfcommCallback");
+  }
+  if (param_1 != 0) {
+    DAT_00048fbc = 0;
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTGattMgr_regGattCallback(undefined4 *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","BTGattMgr_regGattCallback");
+  }
+  gatt_callback = *param_1;
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void create_start_gocsdk_sh(void)
+
+{
+  FILE *__s;
+  int iVar1;
+  undefined4 uVar2;
+  int *piVar3;
+  char *pcVar4;
+  char *pcVar5;
+
+  pcVar5 = __stack_chk_guard;
+  __s = fopen("/media/flash/nvm/start_gocsdk.sh","wb");
+  if (__s == (FILE *)0x0) {
+    iVar1 = is_log_enable();
+    if ((iVar1 != 0) && (iVar1 = get_log_level(), 0 < iVar1)) {
+      piVar3 = __errno_location();
+      pcVar4 = strerror(*piVar3);
+      if (pcVar5 == __stack_chk_guard) {
+        uVar2 = 6;
+        pcVar5 = "create start_gocsdk.sh fail:%s";
+        goto LAB_00015b90;
+      }
+      goto LAB_00019f02;
+    }
+  }
+  else {
+    fwrite("#!/bin/bash\n",1,0xc,__s);
+    fwrite("while true\n",1,0xb,__s);
+    fwrite(&DAT_0002aaa4,1,3,__s);
+    fwrite("echo \"#########start gocsdk#########\"\n",1,0x26,__s);
+    fwrite("/usr/local/bin/gocsdk\n",1,0x16,__s);
+    fwrite("echo \"#########end gocsdk#########\"\n",1,0x24,__s);
+    fwrite("done\n",1,5,__s);
+    fflush(__s);
+    fclose(__s);
+    system("chmod 777 /media/flash/nvm/start_gocsdk.sh");
+    iVar1 = is_log_enable();
+    if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+      if (pcVar5 == __stack_chk_guard) {
+        uVar2 = 4;
+        pcVar5 = "create start_gocsdk.sh suc";
+        pcVar4 = __stack_chk_guard;
+LAB_00015b90:
+        __android_log_print(uVar2,"goc-ipc",pcVar5,pcVar4);
+        return;
+      }
+      goto LAB_00019f02;
+    }
+  }
+  if (pcVar5 == __stack_chk_guard) {
+    return;
+  }
+LAB_00019f02:
+
+  __stack_chk_fail();
+}
+
+void write_start_gocsdk_sh(void)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = access("/media/flash/nvm/start_gocsdk.sh",0);
+  if (iVar2 != 0) {
+    create_start_gocsdk_sh();
+  }
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    uVar3 = get_file_size("/media/flash/nvm/start_gocsdk.sh");
+    __android_log_print(4,"goc-ipc","start_gocsdk.sh size:%d",uVar3);
+  }
+  iVar2 = get_file_size("/media/flash/nvm/start_gocsdk.sh");
+  if (iVar2 == 0x7f) {
+    if (iVar1 == __stack_chk_guard) {
+      return;
+    }
+  }
+  else if (iVar1 == __stack_chk_guard) {
+    create_start_gocsdk_sh();
+    return;
+  }
+
+  __stack_chk_fail();
+}
+
+void set_log_level(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  if (param_1 < 0) {
+    iVar2 = is_log_enable();
+    if ((iVar2 != 0) && (iVar2 = get_log_level(), 0 < iVar2)) {
+      __android_log_print(6,"goc-ipc","%s err value:%d,current is :%d","set_log_level",param_1,
+                          DAT_0003e454);
+    }
+  }
+  else {
+    DAT_0003e454 = param_1;
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void BTSrv_getScanMode(undefined4 *param_1)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+  *param_1 = DAT_00048fdc;
+  pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_isEnabled(undefined1 *param_1)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  *param_1 = DAT_0003e458;
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_isDiscovering(undefined1 *param_1)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+  *param_1 = DAT_00048fe0;
+  pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_getState(undefined4 *param_1)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  *param_1 = DAT_0003e45c;
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_getRemoteDevicesNum(undefined4 *param_1)
+
+{
+  *param_1 = bt_discover_devices_num;
+  return;
+}
+
+void BTSrv_getRemoteDevice(BTAddr_ *param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  undefined4 *puVar3;
+  undefined4 *puVar4;
+  int iVar5;
+  int iVar6;
+  undefined4 uVar7;
+  undefined4 uVar8;
+  undefined4 uVar9;
+  undefined4 uVar10;
+  int iVar12;
+  int iVar11;
+
+  iVar1 = __stack_chk_guard;
+  memset(param_2,0,0x30);
+  puVar2 = (undefined4 *)get_discover_info_by_addr(param_1);
+  if (puVar2 == (undefined4 *)0x0) {
+    pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+    iVar6 = bt_paired_devices_num;
+    iVar12 = 0;
+    puVar2 = (undefined4 *)paired_devices;
+    do {
+      puVar3 = puVar2;
+      puVar2 = puVar3 + 0xb2;
+      iVar11 = iVar12 + 1;
+      if (iVar6 < iVar12) {
+        pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+        uVar7 = 1;
+        goto LAB_0001a212;
+      }
+      iVar5 = memcmp(param_1,puVar2,6);
+      iVar12 = iVar11;
+    } while (iVar5 != 0);
+    do {
+      uVar7 = *puVar2;
+      uVar8 = puVar2[1];
+      uVar10 = puVar2[2];
+      uVar9 = puVar2[3];
+      puVar4 = puVar2 + 4;
+      puVar2 = puVar2 + 4;
+      *param_2 = uVar7;
+      param_2[1] = uVar8;
+      param_2[2] = uVar10;
+      param_2[3] = uVar9;
+      param_2 = param_2 + 4;
+    } while (puVar4 != puVar3 + 0xbe);
+    iVar6 = is_log_enable();
+    if ((iVar6 != 0) && (iVar6 = get_log_level(), 1 < iVar6)) {
+      __android_log_print(4,"goc-ipc","%s,name:%s","BTSrv_getRemoteDevice",iVar11 * 0x2c8 + 0x4d3b6)
+      ;
+    }
+    pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+  }
+  else {
+    puVar3 = puVar2;
+    do {
+      puVar4 = puVar3 + 4;
+      uVar10 = puVar3[1];
+      uVar7 = puVar3[2];
+      uVar8 = puVar3[3];
+      *param_2 = *puVar3;
+      param_2[1] = uVar10;
+      param_2[2] = uVar7;
+      param_2[3] = uVar8;
+      puVar3 = puVar4;
+      param_2 = param_2 + 4;
+    } while (puVar4 != puVar2 + 0xc);
+  }
+  uVar7 = 0;
+LAB_0001a212:
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar7);
+  }
+  return;
+}
+
+void BTSrv_getRemoteDeviceByIndex(int param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  undefined4 *puVar3;
+  undefined4 *puVar4;
+  int iVar5;
+  undefined4 uVar6;
+  undefined4 *puVar7;
+  undefined4 uVar8;
+  undefined4 uVar9;
+
+  iVar1 = __stack_chk_guard;
+  puVar2 = (undefined4 *)get_discover_info_by_index(param_1);
+  puVar3 = puVar2;
+  puVar7 = param_2;
+  do {
+    puVar4 = puVar3 + 4;
+    uVar8 = puVar3[1];
+    uVar9 = puVar3[2];
+    uVar6 = puVar3[3];
+    *puVar7 = *puVar3;
+    puVar7[1] = uVar8;
+    puVar7[2] = uVar9;
+    puVar7[3] = uVar6;
+    puVar3 = puVar4;
+    puVar7 = puVar7 + 4;
+  } while (puVar4 != puVar2 + 0xc);
+  iVar5 = is_log_enable();
+  if ((iVar5 != 0) && (iVar5 = get_log_level(), 1 < iVar5)) {
+    __android_log_print(4,"goc-ipc","%s sdIndex:%d,addr:%02X:%02X:%02X:%02X:%02X:%02X,name:%s",
+                        "BTSrv_getRemoteDeviceByIndex",param_1,*(undefined1 *)param_2,
+                        *(undefined1 *)((int)param_2 + 1),*(undefined1 *)((int)param_2 + 2),
+                        *(undefined1 *)((int)param_2 + 3),*(undefined1 *)(param_2 + 1),
+                        *(undefined1 *)((int)param_2 + 5),(undefined1 *)((int)param_2 + 6));
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_getBondedDevicesNum(undefined4 *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+  *param_1 = bt_paired_devices_num;
+  pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s size= %d bt_paired_devices_num=%d",
+                        "BTSrv_getBondedDevicesNum",*param_1,bt_paired_devices_num);
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_getBondedDeviceByIndex(int param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  undefined4 uVar6;
+  undefined4 *puVar7;
+  undefined4 *puVar8;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 == 0) || (iVar2 = get_log_level(), iVar2 < 2)) {
+    if (0x14 < param_1) {
+      uVar3 = 3;
+      goto LAB_0001a480;
+    }
+  }
+  else {
+    __android_log_print(4,"goc-ipc","%s idx=%d ","BTSrv_getBondedDeviceByIndex",param_1);
+    if (0x14 < param_1) {
+      uVar3 = 3;
+      goto LAB_0001a480;
+    }
+  }
+  pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    iVar2 = param_1 * 0x2c8;
+    __android_log_print(4,"goc-ipc","%s-%02X:%02X:%02X:%02X:%02X:%02X connState:%x",iVar2 + 0x4d3b6,
+                        paired_devices[iVar2],paired_devices[iVar2 + 1],paired_devices[iVar2 + 2],
+                        paired_devices[iVar2 + 3],paired_devices[iVar2 + 4],
+                        paired_devices[iVar2 + 5],*(undefined4 *)(paired_devices + iVar2 + 0x2c));
+  }
+  if (param_2 == (undefined4 *)0x0) {
+    iVar2 = is_log_enable();
+    if ((iVar2 != 0) && (iVar2 = get_log_level(), 0 < iVar2)) {
+      __android_log_print(6,"goc-ipc","%s input para is null","BTSrv_getBondedDeviceByIndex");
+    }
+  }
+  else {
+    puVar7 = (undefined4 *)(paired_devices + param_1 * 0x2c8);
+    do {
+      uVar3 = *puVar7;
+      uVar4 = puVar7[1];
+      uVar5 = puVar7[2];
+      uVar6 = puVar7[3];
+      puVar8 = puVar7 + 4;
+      puVar7 = puVar7 + 4;
+      *param_2 = uVar3;
+      param_2[1] = uVar4;
+      param_2[2] = uVar5;
+      param_2[3] = uVar6;
+      param_2 = param_2 + 4;
+    } while (puVar8 != (undefined4 *)(paired_devices + param_1 * 0x2c8 + 0x30));
+  }
+  pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+  uVar3 = 0;
+LAB_0001a480:
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar3);
+  }
+  return;
+}
+
+void BTSrv_getDeviceState(BTAddr_ *param_1,int *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar4;
+  int iVar3;
+  undefined1 *__s2;
+  char acStack_3c [16];
+  int local_2c;
+
+  local_2c = __stack_chk_guard;
+  BTAddr_t_to_str(param_1,acStack_3c);
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s ,pstBtAddr:%s","BTSrv_getDeviceState",acStack_3c);
+  }
+  pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+  iVar1 = bt_paired_devices_num;
+  __s2 = paired_devices;
+  iVar4 = 0;
+  do {
+    __s2 = __s2 + 0x2c8;
+    iVar3 = iVar4 + 1;
+    if (iVar1 < iVar4) goto LAB_0001a62e;
+    iVar2 = memcmp(param_1,__s2,6);
+    iVar4 = iVar3;
+  } while (iVar2 != 0);
+  if (*(int *)(paired_devices + iVar3 * 0x2c8 + 0x28) < 2) {
+    *param_2 = 0;
+  }
+  else {
+    iVar1 = *(int *)(paired_devices + iVar3 * 0x2c8 + 0x2c);
+    if (iVar1 != 2) {
+      iVar1 = 1;
+    }
+    *param_2 = iVar1;
+  }
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    iVar3 = iVar3 * 0x2c8;
+    __android_log_print(4,"goc-ipc","%s bonded state=%d connect state=%d,name:%s",
+                        "BTSrv_getDeviceState",*(undefined4 *)(paired_devices + iVar3 + 0x28),
+                        *(undefined4 *)(paired_devices + iVar3 + 0x2c),iVar3 + 0x4d3b6);
+  }
+LAB_0001a62e:
+  pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_getLocalBtName(void *param_1,size_t param_2)
+
+{
+  int iVar1;
+  size_t sVar2;
+  int iVar3;
+
+  iVar1 = __stack_chk_guard;
+  memset(param_1,0,param_2);
+  pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+  sVar2 = strlen(local_name);
+  if (sVar2 <= param_2) {
+    param_2 = sVar2;
+  }
+  memcpy(param_1,local_name,param_2);
+  iVar3 = is_log_enable();
+  if ((iVar3 != 0) && (iVar3 = get_log_level(), 1 < iVar3)) {
+    __android_log_print(4,"goc-ipc","local_name:%s",local_name);
+  }
+  pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+  iVar3 = is_log_enable();
+  if ((iVar3 != 0) && (iVar3 = get_log_level(), 1 < iVar3)) {
+    __android_log_print(4,"goc-ipc","local pszName :%s",param_1);
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_getLocalBtAddr(BTAddr_ *param_1)
+
+{
+  int iVar1;
+  char acStack_2c [16];
+  int local_1c;
+
+  local_1c = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s","BTSrv_getLocalBtAddr");
+  }
+  if (param_1 != (BTAddr_ *)0x0) {
+    *(undefined4 *)param_1 = (undefined4)local_addr;
+    *(undefined2 *)(param_1 + 4) = local_addr._4_2_;
+  }
+  BTAddr_t_to_str(param_1,acStack_2c);
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s ,pstBtAddr:%s","BTSrv_getLocalBtAddr",acStack_2c);
+  }
+  if (local_1c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_setLocalBtAddr(void)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","not surpported");
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(1);
+  }
+  return;
+}
+
+void BTSrv_getPhoneinfo(BTAddr_ *param_1,char *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable(param_1);
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","BTSrv_getPhoneinfo");
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_getDiscoverableTimeout(undefined4 *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  bool bVar3;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","BTSrv_getDiscoverableTimeout");
+  }
+  bVar3 = iVar1 != __stack_chk_guard;
+  *param_1 = discoverable_time;
+  if (bVar3) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_setDiscoverableTimeout(undefined4 param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","BTSrv_setDiscoverableTimeout");
+  }
+  discoverable_time = param_1;
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_isScoAudioOn(undefined1 *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_Sco_COnnected();
+  if (iVar2 == 0) {
+    *param_1 = 0;
+  }
+  else {
+    *param_1 = 1;
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_isA2dpInOn(void)
+
+{
+  return;
+}
+
+void BTSrv_isA2dpOutOn(void)
+
+{
+  return;
+}
+
+void BTSrv_setPinReply(void)
+
+{
+  return;
+}
+
+void BTSrv_getLocalPin(void *param_1,size_t param_2)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  memcpy(param_1,&local_pincode,param_2);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_regBTServiceCallback(int param_1)
+
+{
+  if (param_1 != 0) {
+    DAT_00048fe4 = param_1;
+  }
+  return;
+}
+
+void BTSrv_regBTConnectionCallback(int param_1)
+
+{
+  if (param_1 != 0) {
+    DAT_00048fe8 = param_1;
+  }
+  return;
+}
+
+void BTSrv_unregBTServiceCallback(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","BTSrv_unregBTServiceCallback");
+  }
+  if (param_1 != 0) {
+    DAT_00048fe4 = 0;
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_unregBTConnectionCallback(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","BTSrv_unregBTConnectionCallback");
+  }
+  if (param_1 != 0) {
+    DAT_00048fe8 = 0;
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_getConnectionState(BTAddr_ *param_1,undefined4 param_2,int *param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  char *pcVar3;
+  undefined1 *__s2;
+  int iVar4;
+  char acStack_3c [16];
+  int local_2c;
+
+  iVar4 = 0;
+  local_2c = __stack_chk_guard;
+  BTAddr_t_to_str(param_1,acStack_3c);
+  *param_3 = 0;
+  pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+  iVar1 = bt_paired_devices_num;
+  __s2 = paired_devices;
+  do {
+    __s2 = __s2 + 0x2c8;
+    if ((iVar1 < 1) || (iVar1 < iVar4)) goto switchD_0001acfc_default;
+    iVar4 = iVar4 + 1;
+    iVar2 = memcmp(param_1,__s2,6);
+  } while (iVar2 != 0);
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","find addr");
+  }
+  switch(param_2) {
+  case 0:
+    iVar1 = *(int *)(paired_devices + iVar4 * 0x2c8 + 0x30) << 0x1f;
+    break;
+  case 1:
+    iVar1 = *(int *)(paired_devices + iVar4 * 0x2c8 + 0x30) << 0x1a;
+    break;
+  case 2:
+    iVar1 = *(int *)(paired_devices + iVar4 * 0x2c8 + 0x30) << 0x1e;
+    break;
+  case 3:
+  case 5:
+    iVar1 = *(int *)(paired_devices + iVar4 * 0x2c8 + 0x30) << 0x18;
+    break;
+  case 4:
+    iVar1 = *(int *)(paired_devices + iVar4 * 0x2c8 + 0x30) << 0x17;
+    break;
+  default:
+    goto switchD_0001acfc_default;
+  }
+  if (iVar1 < 0) {
+    *param_3 = 2;
+  }
+  else {
+    *param_3 = 0;
+  }
+switchD_0001acfc_default:
+  pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    if (*param_3 == 2) {
+      pcVar3 = "CONNECTED";
+    }
+    else {
+      pcVar3 = "DISCONNECTED";
+    }
+    __android_log_print(4,"goc-ipc","%s %s eProfile %d is %s","BTSrv_getConnectionState",acStack_3c,
+                        param_2,pcVar3);
+  }
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_setDenyConnection(BTAddr_ *param_1,uint param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s %02x%02x%02x%02x%02x%02x prifles:%x isInclude:%d",
+                        "BTSrv_setDenyConnection",*param_1,param_1[1],param_1[2],param_1[3],
+                        param_1[4],param_1[5],param_2,param_3);
+  }
+  uVar3 = param_2 & 1;
+  if ((int)(param_2 << 0x1d) < 0) {
+    uVar3 = uVar3 | 2;
+  }
+  if ((int)(param_2 << 0x1e) < 0) {
+    uVar3 = uVar3 | 0x20;
+  }
+  if ((int)(param_2 << 0x1c) < 0) {
+    uVar3 = uVar3 | 0x80;
+  }
+  if ((int)(param_2 << 0x1b) < 0) {
+    uVar3 = uVar3 | 0x100;
+  }
+  if ((int)(param_2 << 0x19) < 0) {
+    uVar3 = uVar3 | 0x2c3;
+  }
+  black_list_add(param_1,uVar3,(char)param_3);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_clearDenyConnection(BTAddr_ *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","BTSrv_clearDenyConnection");
+  }
+  black_list_clear_by_addr(param_1);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_setLocalUuid(undefined4 param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  byte *pbVar4;
+  char local_12c [256];
+  int local_2c;
+
+  local_2c = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s","BTSrv_setLocalUuid");
+  }
+  memset(local_12c,0,0x100);
+  pbVar4 = (byte *)(param_3 + -1);
+  iVar3 = 0;
+  iVar1 = 5;
+  builtin_strncpy(local_12c,"uuid ",6);
+  do {
+    iVar3 = iVar3 + 1;
+    pbVar4 = pbVar4 + 1;
+    iVar2 = sprintf(local_12c + iVar1,":%02X",(uint)*pbVar4);
+    iVar1 = iVar1 + iVar2;
+  } while (iVar3 <= param_2);
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s",local_12c);
+  }
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_getDeviceUuid(BTAddr_ *param_1,BTSrvEirUuid_ *param_2)
+
+{
+  int iVar1;
+  undefined4 local_34;
+  undefined4 local_30;
+  undefined4 local_2c;
+  undefined2 local_28;
+  int local_24;
+
+  local_34 = 0;
+  local_30 = 0;
+  local_24 = __stack_chk_guard;
+  local_2c = 0;
+  local_28 = 0;
+  BTAddr_t_to_str(param_1,(char *)&local_34);
+  iVar1 = is_log_enable();
+  if ((iVar1 == 0) || (iVar1 = get_log_level(), iVar1 < 2)) {
+    iVar1 = is_log_enable();
+  }
+  else {
+    __android_log_print(4,"goc-ipc","%s ,pstBtAddr:%s,bt_discover_devices_num:%d",
+                        "BTSrv_getDeviceUuid",&local_34,bt_discover_devices_num);
+    iVar1 = is_log_enable();
+  }
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","pstBtAddr:%02X:%02X:%02X:%02X:%02X:%02X",*param_1,param_1[1],
+                        param_1[2],param_1[3],param_1[4],param_1[5]);
+  }
+  read_uuid_from_uuidlist(param_1,param_2);
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_getVersion(void *param_1,size_t param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  size_t sVar3;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s @@ %s %s","BTSrv_getVersion","Jul  1 2025","19:11:59");
+  }
+  if (param_1 != (void *)0x0) {
+    pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+    memset(param_1,0,param_2);
+    sVar3 = strlen(bt_version);
+    if (sVar3 < param_2) {
+      sVar3 = sVar3 + 1;
+    }
+    else {
+      sVar3 = param_2 - 1;
+    }
+    memcpy(param_1,bt_version,sVar3);
+    pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTModeMgr_setHop(void)
+
+{
+  return;
+}
+
+void BTModeMgr_setEdrMode(void)
+
+{
+  return;
+}
+
+void BTModeMgr_setTransMode(void)
+
+{
+  return;
+}
+
+void BTModeMgr_sendPackagedCmd(void)
+
+{
+  return;
+}
+
+void BTModeMgr_txInit(void)
+
+{
+  return;
+}
+
+void BTModeMgr_rxInit(void)
+
+{
+  return;
+}
+
+void BTModeMgr_setDataPattern(void)
+
+{
+  return;
+}
+
+void BTModeMgr_setTxPackageType(void)
+
+{
+  return;
+}
+
+void BTModeMgr_reset(void)
+
+{
+  return;
+}
+
+void BTModeMgr_vcoInit(void)
+
+{
+  return;
+}
+
+void BTModeMgr_vcoSwitchHop(void)
+
+{
+  return;
+}
+
+void BTModeMgr_setTxPowerLeavel(void)
+
+{
+  return;
+}
+
+void BTModeMgr_pcInit(void)
+
+{
+  return;
+}
+
+void BTModeMgr_outTest(void)
+
+{
+  return;
+}
+
+void BTModeMgr_setPowerLevel(void)
+
+{
+  return;
+}
+
+void BTModeMgr_micLoopback(void)
+
+{
+  return;
+}
+
+void BTSrv_setPairMode(undefined4 param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s mode:%d","BTSrv_setPairMode",param_1);
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSppMgr_regSppCallback(int *param_1)
+
+{
+  if (*param_1 != 0) {
+    DAT_00048fec = *param_1;
+  }
+  return;
+}
+
+void BTSppMgr_unregSppCallback(int *param_1)
+
+{
+  if (*param_1 != 0) {
+    DAT_00048fec = 0;
+  }
+  return;
+}
+
+void BleGattMgr_getConnectionState(undefined4 param_1,undefined4 param_2,undefined4 *param_3)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  if (ble_connected == '\0') {
+    *param_3 = 0;
+  }
+  else {
+    *param_3 = 2;
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BleInit(void)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","BleInit");
+  }
+  ble_param._0_4_ = 0;
+  ble_param._4_4_ = 0;
+  ble_param._8_4_ = 0;
+  ble_param._12_4_ = 0;
+  ble_param._16_4_ = 0;
+  ble_param._20_4_ = 0;
+  ble_param._24_4_ = 0;
+  ble_param._28_4_ = 0;
+  ble_param._32_4_ = 0;
+  ble_param._36_4_ = 0;
+  ble_param._40_4_ = 0;
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void BleDeinit(void)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","BleDeinit");
+  }
+  if (ble_param._36_4_ != 0) {
+    free((void *)ble_param._36_4_);
+  }
+  ble_param._0_4_ = 0;
+  ble_param._4_4_ = 0;
+  ble_param._8_4_ = 0;
+  ble_param._12_4_ = 0;
+  ble_param._16_4_ = 0;
+  ble_param._20_4_ = 0;
+  ble_param._24_4_ = 0;
+  ble_param._28_4_ = 0;
+  ble_param._32_4_ = 0;
+  ble_param._36_4_ = 0;
+  ble_param._40_4_ = 0;
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BleGetAdvPower(undefined1 *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  *param_1 = DAT_00048ff0;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s local_adv_power:%d","BleGetAdvPower",*param_1);
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void start_with(char *param_1,char *param_2)
+
+{
+  if ((*param_2 != '\0') && (*param_1 == *param_2)) {
+    do {
+      param_1 = param_1 + 1;
+      param_2 = param_2 + 1;
+      if (*param_1 != *param_2) {
+        return;
+      }
+    } while (*param_1 != '\0');
+  }
+  return;
+}
+
+void start_initing(void)
+
+{
+  int iVar1;
+  undefined1 *__s;
+
+  iVar1 = __stack_chk_guard;
+  pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+  bt_paired_devices_num = 0;
+  __s = paired_devices;
+  do {
+    memset(__s,0,0x2c8);
+    *(undefined4 *)((int)__s + 0x228) = 0xffffffff;
+    *(undefined4 *)((int)__s + 0x48) = 0xffffffff;
+    *(undefined4 *)((int)__s + 0xe8) = 0xffffffff;
+    *(undefined4 *)((int)__s + 0x188) = 0xffffffff;
+    __s = (undefined1 *)((int)__s + 0x2c8);
+  } while ((undefined4 *)__s != &bt_paired_devices_num);
+  current_remote_addr._0_1_ = 0;
+  current_remote_addr._1_1_ = 0;
+  current_remote_addr._2_1_ = 0;
+  current_remote_addr._3_1_ = 0;
+  current_remote_addr._4_1_ = 0;
+  current_remote_addr._5_1_ = 0;
+  current_device_addr._0_1_ = 0;
+  current_device_addr._1_1_ = 0;
+  current_device_addr._2_1_ = 0;
+  current_device_addr._3_1_ = 0;
+  current_device_addr._4_1_ = 0;
+  current_device_addr._5_1_ = 0;
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+  return;
+}
+
+void str_hex(uchar *param_1,uchar *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  byte bVar3;
+  uint uVar4;
+  uint uVar5;
+  char cVar6;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = 0;
+LAB_0001b8ca:
+  do {
+    bVar3 = *param_1;
+    uVar4 = (uint)bVar3;
+    if (uVar4 == 0) {
+LAB_0001b8ce:
+      if (iVar1 != __stack_chk_guard) {
+
+        __stack_chk_fail(iVar2);
+      }
+      return;
+    }
+    if (!(uVar4 == 9 || (uVar4 == 0x20 || uVar4 == 0x2c))) {
+      if (uVar4 < 0x61) {
+        if (uVar4 < 0x41) {
+          bVar3 = bVar3 - 0x30;
+        }
+        else {
+          bVar3 = bVar3 - 0x37;
+        }
+        uVar4 = (uint)bVar3;
+      }
+      else {
+        uVar4 = uVar4 - 0x57 & 0xff;
+      }
+      bVar3 = param_1[1];
+      uVar5 = (uVar4 & 0xf) << 4;
+      if (bVar3 == 0) {
+        iVar2 = iVar2 + 1;
+        *param_2 = (uchar)((int)uVar5 >> 4);
+        goto LAB_0001b8ce;
+      }
+      param_1 = param_1 + 2;
+      if (bVar3 == 9 || (bVar3 == 0x20 || bVar3 == 0x2c)) {
+        uVar5 = uVar4 & 0xf;
+        cVar6 = '\0';
+      }
+      else if (bVar3 < 0x61) {
+        if (bVar3 < 0x41) {
+          cVar6 = bVar3 - 0x30;
+        }
+        else {
+          cVar6 = bVar3 - 0x37;
+        }
+      }
+      else {
+        cVar6 = bVar3 + 0xa9;
+      }
+      *param_2 = (char)uVar5 + cVar6;
+      iVar2 = iVar2 + 1;
+      param_2 = param_2 + 1;
+      goto LAB_0001b8ca;
+    }
+    param_1 = param_1 + 1;
+  } while( true );
+}
+
+void printf_filter(char *param_1,bool param_2)
+
+{
+  char *pcVar1;
+  int iVar2;
+  undefined4 uVar3;
+  char local_28 [12];
+  int local_1c;
+
+  local_28[0] = '\0';
+  local_28[1] = '\0';
+  local_28[2] = '\0';
+  local_28[3] = '\0';
+  local_28[4] = '\0';
+  local_28[5] = '\0';
+  local_28[6] = '\0';
+  local_28[7] = '\0';
+  local_1c = __stack_chk_guard;
+  local_28[8] = '\0';
+  local_28[9] = '\0';
+  if (param_1 != (char *)0x0) {
+    pcVar1 = (char *)start_with(param_1,"LP");
+    if (pcVar1 == (char *)0x0) {
+      uVar3 = 1;
+      goto LAB_0001b9b6;
+    }
+    if (param_2) {
+      pcVar1 = strstr(param_1,pcVar1);
+      if (pcVar1 != (char *)0x0) {
+        strncpy(local_28,param_1,(int)pcVar1 - (int)param_1);
+      }
+      iVar2 = is_log_enable();
+      if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+        __android_log_print(4,"goc-ipc","APRev: [%s] ,version: %s",param_1,bt_version);
+      }
+    }
+  }
+  uVar3 = 0;
+LAB_0001b9b6:
+  if (local_1c != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar3);
+  }
+  return;
+}
+
+void send_discover_callback(BTDeviceInfo_ *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  if (DAT_00048fe4 != (code *)0x0) {
+
+
+    (*DAT_00048fe4)(param_1,0x10b,0);
+    return;
+  }
+  iVar2 = is_log_enable(param_1);
+  if ((iVar2 == 0) || (iVar2 = get_log_level(), iVar2 < 1)) {
+    if (iVar1 == __stack_chk_guard) {
+      return;
+    }
+  }
+  else if (iVar1 == __stack_chk_guard) {
+    __android_log_print(6,"goc-ipc","unkown server_callback");
+    return;
+  }
+
+  __stack_chk_fail();
+}
+
+void bt_serial_open(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  termios tStack_60;
+  int local_24;
+
+  local_24 = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s","bt_serial_open");
+  }
+  while (DAT_00048ff4 = open("/dev/goc_serial",2), DAT_00048ff4 < 1) {
+    if (9 < DAT_00048ff8) {
+      DAT_00048ff8 = 0;
+      if (DAT_00048ff4 < 0) {
+        iVar1 = is_log_enable();
+        if ((iVar1 == 0) || (iVar1 = get_log_level(), iVar1 < 1)) goto LAB_0001baf2;
+        __android_log_print(6,"goc-ipc","%s:open /dev/goc_serial error","bt_serial_open");
+        uVar2 = 0;
+        goto LAB_0001baf4;
+      }
+      break;
+    }
+    DAT_00048ff8 = DAT_00048ff8 + 1;
+    iVar1 = is_log_enable();
+    if ((iVar1 != 0) && (iVar1 = get_log_level(), 0 < iVar1)) {
+      __android_log_print(6,"goc-ipc","open goc_serial fail open times=%d open it again!",
+                          DAT_00048ff8);
+    }
+    sleep(1);
+  }
+  DAT_00048ff8 = 0;
+  iVar1 = tcgetattr(DAT_00048ff4,&tStack_60);
+  if (iVar1 == 0) {
+    cfmakeraw(&tStack_60);
+    cfsetispeed(&tStack_60,0x100a);
+    cfsetospeed(&tStack_60,0x100a);
+    iVar1 = tcsetattr(DAT_00048ff4,0,&tStack_60);
+    if (iVar1 == 0) {
+      uVar2 = 1;
+      DAT_00048ffc = 1;
+      goto LAB_0001baf4;
+    }
+    iVar1 = is_log_enable();
+    if ((iVar1 != 0) && (iVar1 = get_log_level(), 0 < iVar1)) {
+      __android_log_print(6,"goc-ipc","tcsetattr() failed");
+    }
+    close(DAT_00048ff4);
+  }
+  else {
+    iVar1 = is_log_enable();
+    if ((iVar1 != 0) && (iVar1 = get_log_level(), 0 < iVar1)) {
+      __android_log_print(6,"goc-ipc","tcgetattr() failed");
+    }
+    close(DAT_00048ff4);
+  }
+LAB_0001baf2:
+  uVar2 = 0;
+LAB_0001baf4:
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar2);
+  }
+  return;
+}
+
+void command_start(void)
+
+{
+  int iVar1;
+  int iVar2;
+  char cVar3;
+
+  iVar1 = __stack_chk_guard;
+  cVar3 = DAT_00048ffc;
+  if (DAT_00048ffc == '\0') {
+    bt_serial_open();
+    iVar2 = pthread_create(&DAT_00049000,(pthread_attr_t *)0x0,(__start_routine *)&DAT_00027025,
+                           DAT_00048ff4);
+    if (iVar2 == 0) {
+      cVar3 = '\x01';
+    }
+    else {
+      iVar2 = is_log_enable();
+      if ((iVar2 != 0) && (iVar2 = get_log_level(), 0 < iVar2)) {
+        __android_log_print(6,"goc-ipc","%s create command_reader error","command_start");
+      }
+      DAT_00048ffc = '\0';
+    }
+  }
+  else {
+    iVar2 = is_log_enable();
+    if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+      __android_log_print(4,"goc-ipc","%s already start","command_start");
+    }
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(cVar3);
+  }
+  return;
+}
+
+void command_stop(void)
+
+{
+  int iVar1;
+  void *pvStack_18;
+  int local_14;
+
+  local_14 = __stack_chk_guard;
+  DAT_00048ffc = 0;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","command_stop:%d",DAT_00049000);
+  }
+  if (DAT_00049000 != 0) {
+    iVar1 = is_log_enable();
+    if ((iVar1 != 0) && (iVar1 = get_log_level(), 0 < iVar1)) {
+      __android_log_print(6,"goc-ipc","command reader:%d",DAT_00049000);
+    }
+    pthread_join(DAT_00049000,&pvStack_18);
+    DAT_00049000 = 0;
+  }
+  close(DAT_00048ff4);
+  DAT_00048ff4 = 0xffffffff;
+  if (local_14 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void cmd_write(BTAddr_ *param_1,char *param_2,char *param_3)
+
+{
+  int iVar1;
+  size_t sVar2;
+  size_t sVar3;
+  int *piVar4;
+  char *pcVar5;
+  undefined4 local_43c;
+  undefined4 local_438;
+  undefined4 local_434;
+  undefined2 local_430;
+  char acStack_42c [1024];
+  int local_2c;
+
+  local_2c = __stack_chk_guard;
+  memset(acStack_42c,0,0x400);
+  local_43c = 0;
+  local_438 = 0;
+  local_434 = 0;
+  local_430 = 0;
+  if (DAT_00048ff4 < 0) {
+    iVar1 = is_log_enable();
+    if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+      __android_log_print(4,"goc-ipc","%s failed","cmd_write");
+    }
+  }
+  else {
+    pthread_mutex_lock((pthread_mutex_t *)&DAT_00049004);
+    if (param_1 == (BTAddr_ *)0x0) {
+      iVar1 = is_log_enable();
+      if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+        __android_log_print(4,"goc-ipc","cmd write addr is null");
+      }
+    }
+    else {
+      iVar1 = is_log_enable();
+      if ((iVar1 == 0) || (iVar1 = get_log_level(), iVar1 < 2)) {
+        iVar1 = is_log_enable();
+      }
+      else {
+        __android_log_print(4,"goc-ipc","pstBtAddr:%02X:%02X:%02X:%02X:%02X:%02X",*param_1,
+                            param_1[1],param_1[2],param_1[3],param_1[4],param_1[5]);
+        iVar1 = is_log_enable();
+      }
+      if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+        __android_log_print(4,"goc-ipc","current_device_addr:%02X:%02X:%02X:%02X:%02X:%02X",
+                            (undefined1)current_device_addr,current_device_addr._1_1_,
+                            current_device_addr._2_1_,current_device_addr._3_1_,
+                            current_device_addr._4_1_,current_device_addr._5_1_);
+      }
+      iVar1 = addr_equal(param_1,(BTAddr_ *)&current_device_addr);
+      if ((iVar1 == 0) && (iVar1 = addr_is_zero(param_1), iVar1 == 0)) {
+        current_device_addr._0_4_ = *(undefined4 *)param_1;
+        current_device_addr._4_2_ = *(undefined2 *)(param_1 + 4);
+        BTAddr_t_to_str(param_1,(char *)&local_43c);
+        snprintf(acStack_42c,0x400,"%s%s%s\r\n",&DAT_0002af2c,&DAT_0002af7c,&local_43c);
+        sVar2 = strlen(acStack_42c);
+        write(DAT_00048ff4,acStack_42c,sVar2);
+      }
+    }
+    if (param_3 == (char *)0x0) {
+      param_3 = "";
+    }
+    snprintf(acStack_42c,0x400,"%s%s%s\r\n",&DAT_0002af2c,param_2,param_3);
+    sVar2 = strlen(acStack_42c);
+    sVar3 = write(DAT_00048ff4,acStack_42c,sVar2);
+    if (((sVar2 != sVar3) && (iVar1 = is_log_enable(), iVar1 != 0)) &&
+       (iVar1 = get_log_level(), 0 < iVar1)) {
+      piVar4 = __errno_location();
+      pcVar5 = strerror(*piVar4);
+      __android_log_print(6,"goc-ipc","@@ write error %s",pcVar5);
+    }
+    pthread_mutex_unlock((pthread_mutex_t *)&DAT_00049004);
+    iVar1 = is_log_enable();
+    if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+      __android_log_print(4,"goc-ipc","AP-CMD:[%s]",acStack_42c);
+    }
+  }
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void BTAudioMgr_allowAudioIn(void)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  cmd_write((BTAddr_ *)0x0,"VB",(char *)0x0);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTAudioMgr_disallowAudioIn(void)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  cmd_write((BTAddr_ *)0x0,"VB",(char *)0x0);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTAudioMgr_SendCmd_sendAvrcpPassThroughCommand(BTAddr_ *param_1,undefined4 param_2,int param_3)
+
+{
+  int iVar1;
+  char acStack_68 [68];
+  int local_24;
+
+  local_24 = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s:%x,%d","BTAudioMgr_SendCmd_sendAvrcpPassThroughCommand",
+                        param_2,param_3);
+  }
+  memset(acStack_68,0,0x41);
+  switch(param_2) {
+  case 0x44:
+    if (param_3 != 0) {
+      cmd_write(param_1,"MS",(char *)0x0);
+    }
+    break;
+  case 0x45:
+    if (param_3 != 0) {
+      cmd_write(param_1,"MC",(char *)0x0);
+    }
+    break;
+  case 0x46:
+    if (param_3 != 0) {
+      cmd_write(param_1,"MB",(char *)0x0);
+    }
+    break;
+  case 0x48:
+    snprintf(acStack_68,0x41,"%d,%d",0x48,param_3);
+    cmd_write(param_1,"MW",acStack_68);
+    break;
+  case 0x49:
+    snprintf(acStack_68,0x41,"%d,%d",0x49,param_3);
+    cmd_write(param_1,"MR",acStack_68);
+    break;
+  case 0x4b:
+    if (param_3 != 0) {
+      cmd_write(param_1,"MD",(char *)0x0);
+    }
+    break;
+  case 0x4c:
+    if (param_3 != 0) {
+      cmd_write(param_1,"ME",(char *)0x0);
+    }
+  }
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTAudioMgr_SendCmd_getAvrcpPlayStatus(BTAddr_ *param_1)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  cmd_write(param_1,"VI",(char *)0x0);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTAudioMgr_SendCmd_getAvrcpPlayerAppSettingValue(BTAddr_ *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s addr:%02X-%02X-%02X-%02X-%02X-%02X",
+                        "BTAudioMgr_SendCmd_getAvrcpPlayerAppSettingValue",*param_1,param_1[1],
+                        param_1[2],param_1[3],param_1[4],param_1[5]);
+  }
+  cmd_write(param_1,"MJ",(char *)0x0);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTAudioMgr_SendCmd_setAvrcpPlayerAppSettingValue
+               (BTAddr_ *param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  char acStack_68 [68];
+  int local_24;
+
+  local_24 = __stack_chk_guard;
+  memset(acStack_68,0,0x41);
+  snprintf(acStack_68,0x41,"%d%d",param_2,param_3);
+  cmd_write(param_1,"MI",acStack_68);
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTAudioMgr_SendCmd_getAvrcpMusicInfo(BTAddr_ *param_1)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  cmd_write(param_1,"MK",(char *)0x0);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTAudioMgr_SendCmd_getPlayerInfo(BTAddr_ *param_1,uint param_2,uint param_3)
+
+{
+  int iVar1;
+  char acStack_68 [68];
+  int local_24;
+
+  local_24 = __stack_chk_guard;
+  memset(acStack_68,0,0x41);
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc",&DAT_0002b028,"BTAudioMgr_SendCmd_getPlayerInfo");
+  }
+  if (((param_1 != (BTAddr_ *)0x0) && (iVar1 = is_log_enable(), iVar1 != 0)) &&
+     (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","addr %02X:%02X:%02X:%02X:%02X:%02X",*param_1,param_1[1],
+                        param_1[2],param_1[3],param_1[4],param_1[5]);
+  }
+  snprintf(acStack_68,0x41,"%02X%02X",param_2,param_3);
+  cmd_write(param_1,"FQ",acStack_68);
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTAudioMgr_SendCmd_setCurrentPlayer(BTAddr_ *param_1,uint param_2)
+
+{
+  int iVar1;
+  char local_40 [36];
+  int local_1c;
+
+  local_1c = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s player ID=%d","BTAudioMgr_SendCmd_setCurrentPlayer",param_2)
+    ;
+  }
+  local_40[0] = '\0';
+  local_40[1] = '\0';
+  local_40[2] = '\0';
+  local_40[3] = '\0';
+  local_40[4] = '\0';
+  local_40[5] = '\0';
+  local_40[6] = '\0';
+  local_40[7] = '\0';
+  local_40[8] = '\0';
+  local_40[9] = '\0';
+  local_40[10] = '\0';
+  local_40[0xb] = '\0';
+  local_40[0xc] = '\0';
+  local_40[0xd] = '\0';
+  local_40[0xe] = '\0';
+  local_40[0xf] = '\0';
+  local_40[0x10] = '\0';
+  local_40[0x11] = '\0';
+  local_40[0x12] = '\0';
+  local_40[0x13] = '\0';
+  local_40[0x14] = '\0';
+  local_40[0x15] = '\0';
+  local_40[0x16] = '\0';
+  local_40[0x17] = '\0';
+  local_40[0x18] = '\0';
+  local_40[0x19] = '\0';
+  local_40[0x1a] = '\0';
+  local_40[0x1b] = '\0';
+  local_40[0x1c] = '\0';
+  local_40[0x1d] = '\0';
+  local_40[0x1e] = '\0';
+  local_40[0x1f] = '\0';
+  local_40[0x20] = 0;
+  snprintf(local_40,0x21,"%02X",param_2);
+  cmd_write(param_1,"FS",local_40);
+  if (local_1c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTAudioMgr_SendCmd_doFolderUp(BTAddr_ *param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s wFolderUidCounter=%04X","BTAudioMgr_SendCmd_doFolderUp",
+                        param_2);
+  }
+  cmd_write(param_1,"FU",(char *)0x0);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTAudioMgr_SendCmd_doFolderDown(BTAddr_ *param_1,uint param_2,uint param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  char local_38 [20];
+  int local_24;
+
+  local_24 = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc",
+                        "%s dFolderUidHigh=%08X,dFolderUidLow=%08X,wFolderUidCounter=%04X",
+                        "BTAudioMgr_SendCmd_doFolderDown",param_2,param_3,param_4);
+  }
+  local_38[0] = '\0';
+  local_38[1] = '\0';
+  local_38[2] = '\0';
+  local_38[3] = '\0';
+  local_38[4] = '\0';
+  local_38[5] = '\0';
+  local_38[6] = '\0';
+  local_38[7] = '\0';
+  local_38[8] = '\0';
+  local_38[9] = '\0';
+  local_38[10] = '\0';
+  local_38[0xb] = '\0';
+  local_38[0xc] = '\0';
+  local_38[0xd] = '\0';
+  local_38[0xe] = '\0';
+  local_38[0xf] = '\0';
+  local_38[0x10] = 0;
+  snprintf(local_38,0x11,"%08X%08X",param_2,param_3);
+  cmd_write(param_1,"FD",local_38);
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTAudioMgr_SendCmd_getFolderInfo(BTAddr_ *param_1,int param_2,int param_3)
+
+{
+  char acStack_68 [68];
+  int local_24;
+
+  local_24 = __stack_chk_guard;
+  memset(acStack_68,0,0x41);
+  snprintf(acStack_68,0x41,"%d,%d",param_2,param_3);
+  cmd_write(param_1,"FR",acStack_68);
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTAudioMgr_SendCmd_doPlayMedia
+               (BTAddr_ *param_1,undefined4 param_2,uint param_3,uint param_4,undefined2 param_5)
+
+{
+  int iVar1;
+  char local_4c [32];
+  int local_2c;
+
+  local_4c[0] = '\0';
+  local_4c[1] = '\0';
+  local_4c[2] = '\0';
+  local_4c[3] = '\0';
+  local_2c = __stack_chk_guard;
+  local_4c[4] = '\0';
+  local_4c[5] = '\0';
+  local_4c[6] = '\0';
+  local_4c[7] = '\0';
+  local_4c[8] = '\0';
+  local_4c[9] = '\0';
+  local_4c[10] = '\0';
+  local_4c[0xb] = '\0';
+  local_4c[0xc] = '\0';
+  local_4c[0xd] = '\0';
+  local_4c[0xe] = '\0';
+  local_4c[0xf] = '\0';
+  local_4c[0x10] = '\0';
+  local_4c[0x11] = '\0';
+  local_4c[0x12] = '\0';
+  local_4c[0x13] = '\0';
+  local_4c[0x14] = '\0';
+  local_4c[0x15] = '\0';
+  local_4c[0x16] = '\0';
+  local_4c[0x17] = '\0';
+  local_4c[0x18] = '\0';
+  local_4c[0x19] = '\0';
+  local_4c[0x1a] = '\0';
+  local_4c[0x1b] = '\0';
+  local_4c[0x1c] = '\0';
+  local_4c[0x1d] = '\0';
+  local_4c[0x1e] = '\0';
+  local_4c[0x1f] = '\0';
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","eScope:%02X \twMediaUidCounter:%04X",param_2,param_5);
+  }
+  snprintf(local_4c,0x20,"%08X%08X",param_3,param_4);
+  cmd_write(param_1,"FP",local_4c);
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTAudioMgr_SendRsp_notifyAbsoluteVolumeChanged(BTAddr_ *param_1,int param_2)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  if (param_2 == 0) {
+    cmd_write(param_1,"HK","06000110");
+  }
+  else {
+    cmd_write(param_1,"HK","06000108");
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTAudioMgr_SetAVRCPCoverPath(char *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s path:%s","BTAudioMgr_SetAVRCPCoverPath",param_1);
+  }
+  cmd_write((BTAddr_ *)0x0,"PF",param_1);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTHidMgr_regDesc(uint param_1,byte *param_2,int param_3,undefined4 *param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  char *param0;
+  int iVar3;
+  byte *pbVar5;
+  byte *pbVar4;
+  size_t __size;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s type:%d,sdDataLen:%d","BTHidMgr_regDesc",param_1,param_3);
+  }
+  __size = param_3 * 2 + 3;
+  param0 = malloc(__size);
+  memset(param0,0,__size);
+  iVar2 = sprintf(param0,"%02X",param_1);
+  if (0 < param_3) {
+    pbVar5 = param_2;
+    do {
+      pbVar4 = pbVar5 + 1;
+      iVar3 = sprintf(param0 + iVar2,"%02X",(uint)*pbVar5);
+      iVar2 = iVar2 + iVar3;
+      pbVar5 = pbVar4;
+    } while (pbVar4 != param_2 + param_3);
+  }
+  cmd_write((BTAddr_ *)0x0,"HG",param0);
+  free(param0);
+  iVar2 = __stack_chk_guard;
+  *param_4 = 1;
+  if (iVar1 != iVar2) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTHidMgr_unregDesc(void)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","BTHidMgr_unregDesc");
+  }
+  cmd_write((BTAddr_ *)0x0,"HU","");
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTHidMgr_sendHidData(BTAddr_ *param_1,byte *param_2,int param_3)
+
+{
+  int iVar1;
+  char *__s;
+  int iVar2;
+  byte *pbVar4;
+  byte *pbVar3;
+  int iVar5;
+
+  iVar1 = __stack_chk_guard;
+  __s = malloc(param_3 * 2 + 1);
+  memset(__s,0,param_3 * 2);
+  if (0 < param_3) {
+    iVar5 = 0;
+    pbVar4 = param_2;
+    do {
+      pbVar3 = pbVar4 + 1;
+      iVar2 = sprintf(__s + iVar5,"%02X",(uint)*pbVar4);
+      iVar5 = iVar5 + iVar2;
+      pbVar4 = pbVar3;
+    } while (pbVar3 != param_2 + param_3);
+  }
+  cmd_write(param_1,"HD",__s);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTPhoneMgr_BTPhone_dial(BTAddr_ *param_1,char *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  if ((param_2 == (char *)0x0) || (*param_2 == '\0')) {
+    iVar2 = is_log_enable();
+    if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+      __android_log_print(4,"goc-ipc","%s redial as the number is empty","BTPhoneMgr_BTPhone_dial");
+    }
+    cmd_write(param_1,"CH",(char *)0x0);
+  }
+  else {
+    iVar2 = is_log_enable();
+    if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+      __android_log_print(4,"goc-ipc","%s number:%s","BTPhoneMgr_BTPhone_dial",param_2);
+    }
+    cmd_write(param_1,"CW",param_2);
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTPhoneMgr_BTPhone_PressDtmf(BTAddr_ *param_1,char *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s number:%s","BTPhoneMgr_BTPhone_PressDtmf",param_2);
+  }
+  cmd_write(param_1,"CX",param_2);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTPhoneMgr_BTPhone_acceptCall(BTAddr_ *param_1)
+
+{
+  bool bVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 uVar4;
+  undefined1 *puVar5;
+  int iVar6;
+  int iVar7;
+
+  iVar2 = __stack_chk_guard;
+  pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+  if (bt_paired_devices_num < 0) {
+    pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+  }
+  else {
+    iVar6 = 0;
+    bVar1 = false;
+    iVar7 = 0;
+    puVar5 = paired_devices;
+    do {
+      iVar3 = addr_equal(param_1,(BTAddr_ *)puVar5);
+      if (iVar3 != 0) {
+        iVar7 = *(int *)(puVar5 + 0x40);
+        bVar1 = true;
+      }
+      iVar6 = iVar6 + 1;
+      puVar5 = puVar5 + 0x2c8;
+    } while (iVar6 <= bt_paired_devices_num);
+    pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+    if (bVar1) {
+      iVar6 = is_log_enable();
+      if ((iVar6 != 0) && (iVar6 = get_log_level(), 1 < iVar6)) {
+        __android_log_print(4,"goc-ipc","%s current_call_list=%d","BTPhoneMgr_BTPhone_acceptCall",
+                            iVar7);
+      }
+      if (iVar7 == 1) {
+        cmd_write(param_1,"CE",(char *)0x0);
+        uVar4 = 0;
+      }
+      else {
+        cmd_write(param_1,"CS",(char *)0x0);
+        uVar4 = 0;
+      }
+      goto LAB_0001cc32;
+    }
+  }
+  iVar6 = is_log_enable();
+  if ((iVar6 != 0) && (iVar6 = get_log_level(), 1 < iVar6)) {
+    __android_log_print(4,"goc-ipc","%s not find current device in pairlist",
+                        "BTPhoneMgr_BTPhone_acceptCall");
+  }
+  uVar4 = 1;
+LAB_0001cc32:
+  if (iVar2 != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar4);
+  }
+  return;
+}
+
+void BTPhoneMgr_BTPhone_rejectCall(BTAddr_ *param_1)
+
+{
+  bool bVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 uVar4;
+  undefined1 *puVar5;
+  int iVar6;
+  int iVar7;
+
+  iVar2 = __stack_chk_guard;
+  pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+  if (bt_paired_devices_num < 0) {
+    pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+  }
+  else {
+    iVar6 = 0;
+    bVar1 = false;
+    iVar7 = 0;
+    puVar5 = paired_devices;
+    do {
+      iVar3 = addr_equal(param_1,(BTAddr_ *)puVar5);
+      if (iVar3 != 0) {
+        iVar7 = *(int *)(puVar5 + 0x40);
+        bVar1 = true;
+      }
+      iVar6 = iVar6 + 1;
+      puVar5 = puVar5 + 0x2c8;
+    } while (iVar6 <= bt_paired_devices_num);
+    pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+    if (bVar1) {
+      iVar6 = is_log_enable();
+      if ((iVar6 != 0) && (iVar6 = get_log_level(), 1 < iVar6)) {
+        __android_log_print(4,"goc-ipc","%s current_call_list=%d","BTPhoneMgr_BTPhone_rejectCall",
+                            iVar7);
+      }
+      if (iVar7 == 1) {
+        cmd_write(param_1,"CF",(char *)0x0);
+        uVar4 = 0;
+      }
+      else if (iVar7 == 2) {
+        cmd_write(param_1,"CQ",(char *)0x0);
+        uVar4 = 0;
+      }
+      else {
+        uVar4 = 0;
+      }
+      goto LAB_0001cd82;
+    }
+  }
+  iVar6 = is_log_enable();
+  if ((iVar6 != 0) && (iVar6 = get_log_level(), 1 < iVar6)) {
+    __android_log_print(4,"goc-ipc","%s not find current device in pairlist",
+                        "BTPhoneMgr_BTPhone_rejectCall");
+  }
+  uVar4 = 1;
+LAB_0001cd82:
+  if (iVar2 != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar4);
+  }
+  return;
+}
+
+void BTPhoneMgr_BTPhone_hangupCall(BTAddr_ *param_1)
+
+{
+  bool bVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 uVar4;
+  undefined1 *puVar5;
+  int iVar6;
+  int iVar7;
+
+  iVar2 = __stack_chk_guard;
+  pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+  if (bt_paired_devices_num < 0) {
+    pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+  }
+  else {
+    iVar6 = 0;
+    bVar1 = false;
+    iVar7 = 0;
+    puVar5 = paired_devices;
+    do {
+      iVar3 = addr_equal(param_1,(BTAddr_ *)puVar5);
+      if (iVar3 != 0) {
+        iVar7 = *(int *)(puVar5 + 0x40);
+        bVar1 = true;
+      }
+      iVar6 = iVar6 + 1;
+      puVar5 = puVar5 + 0x2c8;
+    } while (iVar6 <= bt_paired_devices_num);
+    pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+    if (bVar1) {
+      pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+      iVar6 = vr_activate_flag;
+      pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+      iVar3 = is_log_enable();
+      if ((iVar3 != 0) && (iVar3 = get_log_level(), 1 < iVar3)) {
+        __android_log_print(4,"goc-ipc","%s current_call_list=%d,vr_active_flag=%d",
+                            "BTPhoneMgr_BTPhone_hangupCall",iVar7,iVar6);
+      }
+      if (iVar7 != 1) {
+        if (iVar7 == 2) {
+          cmd_write(param_1,"CR",(char *)0x0);
+          uVar4 = 0;
+          goto LAB_0001cee8;
+        }
+        if (iVar6 == 1) {
+          cmd_write(param_1,"CJ",(char *)0x0);
+          uVar4 = 0;
+          goto LAB_0001cee8;
+        }
+      }
+      cmd_write(param_1,"CG",(char *)0x0);
+      uVar4 = 0;
+      goto LAB_0001cee8;
+    }
+  }
+  iVar6 = is_log_enable();
+  if ((iVar6 != 0) && (iVar6 = get_log_level(), 1 < iVar6)) {
+    __android_log_print(4,"goc-ipc","%s not find current device in pairlist",
+                        "BTPhoneMgr_BTPhone_hangupCall");
+  }
+  uVar4 = 1;
+LAB_0001cee8:
+  if (iVar2 != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar4);
+  }
+  return;
+}
+
+void BTPhoneMgr_BTPhone_holdCall(BTAddr_ *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc",&DAT_0002b028,"BTPhoneMgr_BTPhone_holdCall");
+  }
+  cmd_write(param_1,"CS",(char *)0x0);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTPhoneMgr_BTPhone_activateVoiceRecognition(BTAddr_ *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc",&DAT_0002b028,"BTPhoneMgr_BTPhone_activateVoiceRecognition");
+  }
+  cmd_write(param_1,"CI",(char *)0x0);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTPhoneMgr_BTPhone_deactivateVoiceRecognition(BTAddr_ *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc",&DAT_0002b028,"BTPhoneMgr_BTPhone_deactivateVoiceRecognition");
+  }
+  cmd_write(param_1,"CJ",(char *)0x0);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTPhoneMgr_BTPhone_toggleHandsfree(BTAddr_ *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc",&DAT_0002b028,"BTPhoneMgr_BTPhone_toggleHandsfree");
+  }
+  cmd_write(param_1,"CO",(char *)0x0);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTPhoneMgr_allowHfpAudio(void)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc",&DAT_0002b028,"BTPhoneMgr_allowHfpAudio");
+  }
+  cmd_write((BTAddr_ *)0x0,"DM","0");
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTPhoneMgr_disallowHfpAudio(void)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc",&DAT_0002b028,"BTPhoneMgr_disallowHfpAudio");
+  }
+  cmd_write((BTAddr_ *)0x0,"DM","1");
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTPhoneMgr_muteMic(int param_1)
+
+{
+  int iVar1;
+  char *pcVar2;
+
+  iVar1 = __stack_chk_guard;
+  if (param_1 == 0) {
+    pcVar2 = "0";
+  }
+  else {
+    pcVar2 = "1";
+  }
+  cmd_write((BTAddr_ *)0x0,"CM",pcVar2);
+  pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+  DAT_00048fb4 = param_1 != 0;
+  pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTPhoneMgr_setRingtone(void *param_1,uint param_2,uint param_3)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s pRingAddress:%s dOffset:%d,dOffset:%d",
+                        "BTPhoneMgr_setRingtone",param_1,param_2,param_3);
+  }
+  if ((param_1 != (void *)0x0) && (*(char *)param_1 != '\0')) {
+    cmd_write((BTAddr_ *)0x0,"RP",param_1);
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTPhoneMgr_clearRingtone(void)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  cmd_write((BTAddr_ *)0x0,"RP","");
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTPhoneMgr_BTPhonebook_loadHistoryLogData
+               (BTAddr_ *param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  size_t __size;
+  int iVar1;
+  undefined4 uVar2;
+  char local_60 [52];
+  int local_2c;
+
+  local_2c = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s sdEndIdx=%d sdStartId=%d type=%d",
+                        "BTPhoneMgr_BTPhonebook_loadHistoryLogData",param_4,param_3,param_2);
+  }
+  if (g_calllog_record != (void *)0x0) {
+    free(g_calllog_record);
+  }
+  iVar1 = param_4;
+  if (0 < param_4) {
+    iVar1 = param_3;
+  }
+  if (iVar1 < 1) {
+    uVar2 = 1;
+  }
+  else {
+    allow_max_down_num = (param_4 - param_3) + 1;
+    __size = allow_max_down_num * 0x144;
+    g_calllog_record = malloc(__size);
+    memset(g_calllog_record,0,__size);
+    local_60[0] = '\0';
+    local_60[1] = '\0';
+    local_60[2] = '\0';
+    local_60[3] = '\0';
+    local_60[4] = '\0';
+    local_60[5] = '\0';
+    local_60[6] = '\0';
+    local_60[7] = '\0';
+    local_60[8] = '\0';
+    local_60[9] = '\0';
+    local_60[10] = '\0';
+    local_60[0xb] = '\0';
+    local_60[0xc] = '\0';
+    local_60[0xd] = '\0';
+    local_60[0xe] = '\0';
+    local_60[0xf] = '\0';
+    local_60[0x10] = '\0';
+    local_60[0x11] = '\0';
+    local_60[0x12] = '\0';
+    local_60[0x13] = '\0';
+    local_60[0x14] = '\0';
+    local_60[0x15] = '\0';
+    local_60[0x16] = '\0';
+    local_60[0x17] = '\0';
+    local_60[0x18] = '\0';
+    local_60[0x19] = '\0';
+    local_60[0x1a] = '\0';
+    local_60[0x1b] = '\0';
+    local_60[0x1c] = '\0';
+    local_60[0x1d] = '\0';
+    local_60[0x1e] = '\0';
+    local_60[0x1f] = '\0';
+    local_60[0x20] = '\0';
+    local_60[0x21] = '\0';
+    local_60[0x22] = '\0';
+    local_60[0x23] = '\0';
+    local_60[0x24] = '\0';
+    local_60[0x25] = '\0';
+    local_60[0x26] = '\0';
+    local_60[0x27] = '\0';
+    local_60[0x28] = '\0';
+    local_60[0x29] = '\0';
+    local_60[0x2a] = '\0';
+    local_60[0x2b] = '\0';
+    local_60[0x2c] = '\0';
+    local_60[0x2d] = '\0';
+    local_60[0x2e] = '\0';
+    local_60[0x2f] = '\0';
+    local_60[0x30] = '\0';
+    local_60[0x31] = '\0';
+    sprintf(local_60,"%d,%d",param_3 + -1,param_4 + -1);
+    switch(param_2) {
+    case 1:
+      cmd_write(param_1,"PI",local_60);
+      break;
+    case 2:
+      cmd_write(param_1,"PH",local_60);
+      break;
+    case 3:
+      cmd_write(param_1,"PJ",local_60);
+      break;
+    case 4:
+      cmd_write(param_1,"PK",local_60);
+    }
+    uVar2 = 0;
+  }
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar2);
+  }
+  return;
+}
+
+void BTPhoneMgr_BTPhonebook_reloadPhonebookDataDirectly(BTAddr_ *param_1,int param_2)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  if (param_2 == 1) {
+    cmd_write(param_1,"PA",(char *)0x0);
+  }
+  else if (param_2 == 2) {
+    cmd_write(param_1,"PB",(char *)0x0);
+  }
+  else if (param_2 == 0) {
+    cmd_write(param_1,"PB",(char *)0x0);
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTPhoneMgr_setSpkVol(BTAddr_ *param_1,int param_2)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  if (param_2 == 0) {
+    cmd_write(param_1,"HK","06000110");
+  }
+  else {
+    cmd_write(param_1,"HK","06000108");
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTPhoneMgr_BTPhonebook_cancelReloadPhonebook(BTAddr_ *param_1)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  cmd_write(param_1,"PS",(char *)0x0);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTRfcommMgr_connect(BTAddr_ *param_1,byte *param_2,int param_3)
+
+{
+  int iVar1;
+  char local_64 [16];
+  char local_54 [48];
+  int local_24;
+
+  local_54[0] = '\0';
+  local_54[1] = '\0';
+  local_54[2] = '\0';
+  local_54[3] = '\0';
+  local_54[4] = '\0';
+  local_54[5] = '\0';
+  local_54[6] = '\0';
+  local_54[7] = '\0';
+  local_24 = __stack_chk_guard;
+  local_54[8] = '\0';
+  local_54[9] = '\0';
+  local_54[10] = '\0';
+  local_54[0xb] = '\0';
+  local_54[0xc] = '\0';
+  local_54[0xd] = '\0';
+  local_54[0xe] = '\0';
+  local_54[0xf] = '\0';
+  local_54[0x10] = '\0';
+  local_54[0x11] = '\0';
+  local_54[0x12] = '\0';
+  local_54[0x13] = '\0';
+  local_54[0x14] = '\0';
+  local_54[0x15] = '\0';
+  local_54[0x16] = '\0';
+  local_54[0x17] = '\0';
+  local_54[0x18] = '\0';
+  local_54[0x19] = '\0';
+  local_54[0x1a] = '\0';
+  local_54[0x1b] = '\0';
+  local_54[0x1c] = '\0';
+  local_54[0x1d] = '\0';
+  local_54[0x1e] = '\0';
+  local_54[0x1f] = '\0';
+  local_54[0x20] = '\0';
+  local_54[0x21] = '\0';
+  local_54[0x22] = '\0';
+  local_54[0x23] = '\0';
+  local_54[0x24] = '\0';
+  local_54[0x25] = '\0';
+  local_54[0x26] = '\0';
+  local_54[0x27] = '\0';
+  local_54[0x28] = '\0';
+  local_54[0x29] = '\0';
+  local_54[0x2a] = '\0';
+  local_54[0x2b] = '\0';
+  local_54[0x2c] = '\0';
+  local_54[0x2d] = '\0';
+  local_54[0x2e] = 0;
+  local_64[0] = '\0';
+  local_64[1] = '\0';
+  local_64[2] = '\0';
+  local_64[3] = '\0';
+  local_64[4] = '\0';
+  local_64[5] = '\0';
+  local_64[6] = '\0';
+  local_64[7] = '\0';
+  local_64[8] = '\0';
+  local_64[9] = '\0';
+  local_64[10] = '\0';
+  local_64[0xb] = '\0';
+  local_64[0xc] = '\0';
+  local_64[0xd] = '\0';
+  BTAddr_t_to_str(param_1,local_64);
+  if (param_3 == 0x10) {
+    snprintf(local_54,0x2f,"%s%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x",
+             local_64,(uint)*param_2,(uint)param_2[1],(uint)param_2[2],(uint)param_2[3],
+             (uint)param_2[4],(uint)param_2[5],(uint)param_2[6],(uint)param_2[7],(uint)param_2[8],
+             (uint)param_2[9],(uint)param_2[10],(uint)param_2[0xb],(uint)param_2[0xc],
+             (uint)param_2[0xd],(uint)param_2[0xe],(uint)param_2[0xf]);
+  }
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s addr:%s uuid:%s","BTRfcommMgr_connect",local_64,local_54);
+  }
+  cmd_write((BTAddr_ *)0x0,"SP",local_54);
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTRfcommMgr_disconnect(undefined4 param_1,uint param_2)
+
+{
+  int iVar1;
+  char local_38 [36];
+  int local_14;
+
+  local_38[0] = '\0';
+  local_38[1] = '\0';
+  local_38[2] = '\0';
+  local_38[3] = '\0';
+  local_38[4] = '\0';
+  local_38[5] = '\0';
+  local_38[6] = '\0';
+  local_38[7] = '\0';
+  local_14 = __stack_chk_guard;
+  local_38[8] = '\0';
+  local_38[9] = '\0';
+  local_38[10] = '\0';
+  local_38[0xb] = '\0';
+  local_38[0xc] = '\0';
+  local_38[0xd] = '\0';
+  local_38[0xe] = '\0';
+  local_38[0xf] = '\0';
+  local_38[0x10] = '\0';
+  local_38[0x11] = '\0';
+  local_38[0x12] = '\0';
+  local_38[0x13] = '\0';
+  local_38[0x14] = '\0';
+  local_38[0x15] = '\0';
+  local_38[0x16] = '\0';
+  local_38[0x17] = '\0';
+  local_38[0x18] = '\0';
+  local_38[0x19] = '\0';
+  local_38[0x1a] = '\0';
+  local_38[0x1b] = '\0';
+  local_38[0x1c] = '\0';
+  local_38[0x1d] = '\0';
+  local_38[0x1e] = '\0';
+  local_38[0x1f] = '\0';
+  local_38[0x20] = 0;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s","BTRfcommMgr_disconnect");
+  }
+  sprintf(local_38,"%02x",param_2);
+  cmd_write((BTAddr_ *)0x0,"SH",local_38);
+  if (local_14 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_initBTService(void)
+
+{
+  int iVar1;
+  uint uVar2;
+  undefined1 *puVar3;
+  undefined1 *puVar4;
+  pthread_t pStack_38;
+  timeval local_34;
+  timespec local_2c;
+  int local_24;
+
+  local_24 = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 0 < iVar1)) {
+    __android_log_print(6,"goc-ipc","@@ %s %s %s","BTSrv_initBTService","Jul  1 2025","19:11:59");
+  }
+  memset(g_local_oob_data,0,0x40);
+  puVar3 = spp_device + 9;
+  do {
+    *(undefined4 *)(puVar3 + -9) = 0xffffffff;
+    *(undefined4 *)(puVar3 + -5) = 0xffffffff;
+    puVar3[-1] = 0;
+    *puVar3 = 0;
+    puVar3[1] = 0;
+    puVar4 = puVar3 + 0x104;
+    puVar3[2] = 0;
+    puVar3[3] = 0;
+    puVar3[4] = 0;
+    puVar3[5] = 0;
+    puVar3 = puVar4;
+  } while (puVar4 != (undefined1 *)((int)&number_result + 1));
+  pthread_create(&pStack_38,(pthread_attr_t *)0x0,spp_app_socket_thread,(void *)0x0);
+  pthread_mutex_init((pthread_mutex_t *)mutex,(pthread_mutexattr_t *)0x0);
+  pthread_cond_init((pthread_cond_t *)cond,(pthread_condattr_t *)0x0);
+  black_list_clear_all();
+  BleInit();
+  while (iVar1 = gocsdk_esxit(), iVar1 == 0) {
+    iVar1 = command_start();
+    if (iVar1 != 0) goto LAB_0001d8dc;
+    iVar1 = is_log_enable();
+    if ((iVar1 != 0) && (iVar1 = get_log_level(), 0 < iVar1)) {
+      __android_log_print(6,"goc-ipc","app open serial fail,must restart gocsdk");
+    }
+    usleep(1000000);
+  }
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","gocsdk server is already start");
+  }
+  command_start();
+  if (DAT_0003e45c == 0) {
+    DAT_0003e45c = 1;
+    cmd_write((BTAddr_ *)0x0,"CZ","9");
+  }
+LAB_0001d8dc:
+  pthread_mutex_lock((pthread_mutex_t *)mutex);
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    uVar2 = get_time();
+    __android_log_print(4,"goc-ipc","wait for bt started...%d",uVar2 / 1000);
+  }
+  gettimeofday(&local_34,(__timezone_ptr_t)0x0);
+  local_2c.tv_sec = local_34.tv_sec + 10;
+  local_2c.tv_nsec = local_34.tv_usec * 1000;
+  pthread_cond_timedwait((pthread_cond_t *)cond,(pthread_mutex_t *)mutex,&local_2c);
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    uVar2 = get_time();
+    __android_log_print(4,"goc-ipc","wait for bt end...%d",uVar2 / 1000);
+  }
+  pthread_mutex_unlock((pthread_mutex_t *)mutex);
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_deinitBTService(void)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  DAT_0003e45c = 2;
+  cmd_write((BTAddr_ *)0x0,"P0",(char *)0x0);
+  command_stop();
+  DAT_0003e45c = 3;
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_startAutoConnection(void)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","BTSrv_startAutoConnection");
+  }
+  cmd_write((BTAddr_ *)0x0,"MG",(char *)0x0);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_startAutoConnectionAddr(BTAddr_ *param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  char local_2c [16];
+  int local_1c;
+
+  local_2c[0] = '\0';
+  local_2c[1] = '\0';
+  local_2c[2] = '\0';
+  local_2c[3] = '\0';
+  local_2c[4] = '\0';
+  local_2c[5] = '\0';
+  local_2c[6] = '\0';
+  local_2c[7] = '\0';
+  local_1c = __stack_chk_guard;
+  local_2c[8] = '\0';
+  local_2c[9] = '\0';
+  local_2c[10] = '\0';
+  local_2c[0xb] = '\0';
+  local_2c[0xc] = '\0';
+  local_2c[0xd] = '\0';
+  iVar1 = addr_is_zero(param_1);
+  if (iVar1 == 0) {
+    BTAddr_t_to_str(param_1,local_2c);
+    iVar1 = is_log_enable();
+    if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+      __android_log_print(4,"goc-ipc","%s %s","BTSrv_startAutoConnectionAddr",local_2c);
+    }
+    cmd_write((BTAddr_ *)0x0,"SL",local_2c);
+    uVar2 = 0;
+  }
+  else {
+    iVar1 = is_log_enable();
+    if ((iVar1 == 0) || (iVar1 = get_log_level(), iVar1 < 1)) {
+      uVar2 = 1;
+    }
+    else {
+      __android_log_print(6,"goc-ipc","addr is zero");
+      uVar2 = 1;
+    }
+  }
+  if (local_1c != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar2);
+  }
+  return;
+}
+
+void BTSrv_stopAutoConnection(void)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","BTSrv_stopAutoConnection");
+  }
+  cmd_write((BTAddr_ *)0x0,"MH",(char *)0x0);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_setDropAutoConnectionSwitch(int param_1)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  if (param_1 == 0) {
+    cmd_write((BTAddr_ *)0x0,"MH",(char *)0x0);
+  }
+  else {
+    cmd_write((BTAddr_ *)0x0,"MG",(char *)0x0);
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+undefined4 BTSrv_setScanMode(int param_1)
+
+{
+  char local_48 [36];
+  int local_24;
+
+  local_48[0] = '\0';
+  local_48[1] = '\0';
+  local_48[2] = '\0';
+  local_48[3] = '\0';
+  local_24 = __stack_chk_guard;
+  local_48[4] = '\0';
+  local_48[5] = '\0';
+  local_48[6] = '\0';
+  local_48[7] = '\0';
+  local_48[8] = '\0';
+  local_48[9] = '\0';
+  local_48[10] = '\0';
+  local_48[0xb] = '\0';
+  local_48[0xc] = '\0';
+  local_48[0xd] = '\0';
+  local_48[0xe] = '\0';
+  local_48[0xf] = '\0';
+  local_48[0x10] = '\0';
+  local_48[0x11] = '\0';
+  local_48[0x12] = '\0';
+  local_48[0x13] = '\0';
+  local_48[0x14] = '\0';
+  local_48[0x15] = '\0';
+  local_48[0x16] = '\0';
+  local_48[0x17] = '\0';
+  local_48[0x18] = '\0';
+  local_48[0x19] = '\0';
+  local_48[0x1a] = '\0';
+  local_48[0x1b] = '\0';
+  local_48[0x1c] = '\0';
+  local_48[0x1d] = '\0';
+  local_48[0x1e] = '\0';
+  local_48[0x1f] = '\0';
+  local_48[0x20] = 0;
+  snprintf(local_48,0x21,"%d",param_1);
+  cmd_write((BTAddr_ *)0x0,"PR",local_48);
+  pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+  DAT_00048fdc = param_1;
+  pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return 0;
+}
+
+void BTSrv_cancelDiscovery(void)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  cmd_write((BTAddr_ *)0x0,"ST",(char *)0x0);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_startDiscovery(void)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  cmd_write((BTAddr_ *)0x0,"SD",(char *)0x0);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_createBond(BTAddr_ *param_1)
+
+{
+  int iVar1;
+  undefined1 auStack_5c [36];
+  int local_38;
+  char local_2c [16];
+  int local_1c;
+
+  local_2c[0] = '\0';
+  local_2c[1] = '\0';
+  local_2c[2] = '\0';
+  local_2c[3] = '\0';
+  local_2c[4] = '\0';
+  local_2c[5] = '\0';
+  local_2c[6] = '\0';
+  local_2c[7] = '\0';
+  local_1c = __stack_chk_guard;
+  local_2c[8] = '\0';
+  local_2c[9] = '\0';
+  local_2c[10] = '\0';
+  local_2c[0xb] = '\0';
+  local_2c[0xc] = '\0';
+  local_2c[0xd] = '\0';
+  BTAddr_t_to_str(param_1,local_2c);
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s %s","BTSrv_createBond",local_2c);
+  }
+  iVar1 = BTSrv_getRemoteDevice(param_1,auStack_5c);
+  if ((iVar1 == 0) && (local_38 == 0x54c)) {
+    cmd_write((BTAddr_ *)0x0,"BH",local_2c);
+  }
+  else {
+    cmd_write((BTAddr_ *)0x0,"DB",local_2c);
+  }
+  if (local_1c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_setBondedDevice(BTAddr_ *param_1,int param_2,byte *param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  size_t sVar3;
+  byte *pbVar4;
+  byte *pbVar5;
+  char local_9c [16];
+  char local_8c [32];
+  char acStack_6c [64];
+  int local_2c;
+
+  local_2c = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s","BTSrv_setBondedDevice");
+  }
+  memset(acStack_6c,0,0x40);
+  if ((uint)(param_2 * 2) < 0x3f) {
+    local_9c[0] = '\0';
+    local_9c[1] = '\0';
+    local_9c[2] = '\0';
+    local_9c[3] = '\0';
+    local_9c[4] = '\0';
+    local_9c[5] = '\0';
+    local_9c[6] = '\0';
+    local_9c[7] = '\0';
+    local_9c[8] = '\0';
+    local_9c[9] = '\0';
+    local_9c[10] = '\0';
+    local_9c[0xb] = '\0';
+    local_9c[0xc] = 0;
+    BTAddr_t_to_str(param_1,local_9c);
+    strcpy(acStack_6c,local_9c);
+    if (0 < param_2) {
+      pbVar4 = param_3;
+      do {
+        sVar3 = strlen(acStack_6c);
+        pbVar5 = pbVar4 + 1;
+        sprintf(acStack_6c + sVar3,"%02X",(uint)*pbVar4);
+        pbVar4 = pbVar5;
+      } while (pbVar5 != param_3 + param_2);
+    }
+    iVar1 = is_log_enable();
+    if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+      __android_log_print(4,"goc-ipc","set linkkey:%s",acStack_6c);
+    }
+    cmd_write((BTAddr_ *)0x0,"LK",acStack_6c);
+    local_8c[0] = '\0';
+    local_8c[1] = '\0';
+    local_8c[2] = '\0';
+    local_8c[3] = '\0';
+    local_8c[4] = '\0';
+    local_8c[5] = '\0';
+    local_8c[6] = '\0';
+    local_8c[7] = '\0';
+    local_8c[8] = '\0';
+    local_8c[9] = '\0';
+    local_8c[10] = '\0';
+    local_8c[0xb] = '\0';
+    local_8c[0xc] = '\0';
+    local_8c[0xd] = '\0';
+    local_8c[0xe] = '\0';
+    local_8c[0xf] = '\0';
+    local_8c[0x10] = '\0';
+    local_8c[0x11] = '\0';
+    local_8c[0x12] = '\0';
+    local_8c[0x13] = '\0';
+    local_8c[0x14] = '\0';
+    local_8c[0x15] = '\0';
+    local_8c[0x16] = '\0';
+    local_8c[0x17] = '\0';
+    local_8c[0x18] = '\0';
+    local_8c[0x19] = '\0';
+    local_8c[0x1a] = '\0';
+    local_8c[0x1b] = '\0';
+    local_8c[0x1c] = '\0';
+    local_8c[0x1d] = '\0';
+    snprintf(local_8c,0x1e,"%s%s",local_9c,&DAT_0002b3b8);
+    cmd_write(param_1,"RI",local_8c);
+    uVar2 = 0;
+  }
+  else {
+    iVar1 = is_log_enable();
+    if ((iVar1 != 0) && (iVar1 = get_log_level(), 0 < iVar1)) {
+      __android_log_print(6,"goc-ipc","set linkkey too long");
+    }
+    uVar2 = 3;
+  }
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar2);
+  }
+  return;
+}
+
+void BTSrv_setLocalBtName(char *param_1)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  cmd_write((BTAddr_ *)0x0,"MM",param_1);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_enable(undefined4 param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","BTSrv_enable");
+  }
+  cmd_write((BTAddr_ *)0x0,"P1",(char *)0x0);
+  if (param_2 == 0) {
+    iVar2 = is_log_enable();
+    if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+      __android_log_print(4,"goc-ipc","enable server_callback is null");
+    }
+  }
+  else {
+    DAT_00048fe4 = param_2;
+  }
+  if (param_3 == 0) {
+    iVar2 = is_log_enable();
+    if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+      __android_log_print(4,"goc-ipc","enable connection_callback is null");
+    }
+  }
+  else {
+    DAT_00048fe8 = param_3;
+  }
+  DAT_0003e458 = 1;
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_disable(void)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","BTSrv_disable");
+  }
+  cmd_write((BTAddr_ *)0x0,"P0",(char *)0x0);
+  DAT_0003e458 = 0;
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_removeBond(BTAddr_ *param_1)
+
+{
+  int iVar1;
+  undefined1 auStack_78 [36];
+  int local_54;
+  char local_48 [16];
+  char local_38 [20];
+  int local_24;
+
+  local_24 = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s","BTSrv_removeBond");
+  }
+  local_48[0] = '\0';
+  local_48[1] = '\0';
+  local_48[2] = '\0';
+  local_48[3] = '\0';
+  local_48[4] = '\0';
+  local_48[5] = '\0';
+  local_48[6] = '\0';
+  local_48[7] = '\0';
+  local_48[8] = '\0';
+  local_48[9] = '\0';
+  local_48[10] = '\0';
+  local_48[0xb] = '\0';
+  local_48[0xc] = '\0';
+  local_48[0xd] = '\0';
+  BTAddr_t_to_str(param_1,local_48);
+  iVar1 = BTSrv_getRemoteDevice(param_1,auStack_78);
+  if ((iVar1 == 0) && (local_54 == 0x54c)) {
+    cmd_write((BTAddr_ *)0x0,"BD",local_48);
+  }
+  else {
+    local_38[0] = '\0';
+    local_38[1] = '\0';
+    local_38[2] = '\0';
+    local_38[3] = '\0';
+    local_38[4] = '\0';
+    local_38[5] = '\0';
+    local_38[6] = '\0';
+    local_38[7] = '\0';
+    local_38[8] = '\0';
+    local_38[9] = '\0';
+    local_38[10] = '\0';
+    local_38[0xb] = '\0';
+    local_38[0xc] = '\0';
+    local_38[0xd] = '\0';
+    local_38[0xe] = '\0';
+    local_38[0xf] = '\0';
+    local_38[0x10] = '\0';
+    local_38[0x11] = '\0';
+    local_38[0x12] = '\0';
+    local_38[0x13] = '\0';
+    BTAddr_t_to_str(param_1,local_38);
+    clear_uuid_to_uuidlist_by_addr(param_1);
+    cmd_write(param_1,"RI",local_38);
+    cmd_write((BTAddr_ *)0x0,"CV",local_48);
+  }
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_setLocalPin(char *param_1)
+
+{
+  int iVar1;
+
+  iVar1 = __stack_chk_guard;
+  cmd_write((BTAddr_ *)0x0,"MN",param_1);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_setPairingConfirmation(BTAddr_ *param_1,int param_2)
+
+{
+  int iVar1;
+  char local_64 [16];
+  char local_54 [48];
+  int local_24;
+
+  local_54[0] = '\0';
+  local_54[1] = '\0';
+  local_54[2] = '\0';
+  local_54[3] = '\0';
+  local_54[4] = '\0';
+  local_54[5] = '\0';
+  local_54[6] = '\0';
+  local_54[7] = '\0';
+  local_24 = __stack_chk_guard;
+  local_54[8] = '\0';
+  local_54[9] = '\0';
+  local_54[10] = '\0';
+  local_54[0xb] = '\0';
+  local_54[0xc] = '\0';
+  local_54[0xd] = '\0';
+  local_54[0xe] = '\0';
+  local_54[0xf] = '\0';
+  local_54[0x10] = '\0';
+  local_54[0x11] = '\0';
+  local_54[0x12] = '\0';
+  local_54[0x13] = '\0';
+  local_54[0x14] = '\0';
+  local_54[0x15] = '\0';
+  local_54[0x16] = '\0';
+  local_54[0x17] = '\0';
+  local_54[0x18] = '\0';
+  local_54[0x19] = '\0';
+  local_54[0x1a] = '\0';
+  local_54[0x1b] = '\0';
+  local_54[0x1c] = '\0';
+  local_54[0x1d] = '\0';
+  local_54[0x1e] = '\0';
+  local_54[0x1f] = '\0';
+  local_54[0x20] = '\0';
+  local_54[0x21] = '\0';
+  local_54[0x22] = '\0';
+  local_54[0x23] = '\0';
+  local_54[0x24] = '\0';
+  local_54[0x25] = '\0';
+  local_54[0x26] = '\0';
+  local_54[0x27] = '\0';
+  local_54[0x28] = '\0';
+  local_54[0x29] = '\0';
+  local_54[0x2a] = '\0';
+  local_54[0x2b] = '\0';
+  local_54[0x2c] = 0;
+  local_64[0] = '\0';
+  local_64[1] = '\0';
+  local_64[2] = '\0';
+  local_64[3] = '\0';
+  local_64[4] = '\0';
+  local_64[5] = '\0';
+  local_64[6] = '\0';
+  local_64[7] = '\0';
+  local_64[8] = '\0';
+  local_64[9] = '\0';
+  local_64[10] = '\0';
+  local_64[0xb] = '\0';
+  local_64[0xc] = 0;
+  BTAddr_t_to_str(param_1,local_64);
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s addr:%s op:%d","BTSrv_setPairingConfirmation",local_64,
+                        param_2);
+  }
+  sprintf(local_54,"%d%s",(uint)(param_2 == 1),local_64);
+  cmd_write(param_1,"AP",local_54);
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_connect(BTAddr_ *param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined1 *puVar2;
+  byte *__s;
+  byte *pbVar3;
+  char *local_1cc;
+  int local_19c;
+  byte local_194;
+  byte local_193 [35];
+  int local_170;
+  undefined4 local_a0;
+  undefined4 local_9c;
+  undefined4 local_98;
+  undefined2 local_94;
+  undefined4 local_90;
+  undefined4 local_8c;
+  undefined4 local_88;
+  undefined4 local_84;
+  undefined4 local_80;
+  undefined4 local_7c;
+  undefined4 local_78;
+  undefined4 local_74;
+  undefined4 local_70;
+  undefined4 local_6c;
+  undefined4 local_68;
+  undefined2 local_64;
+  undefined1 local_62;
+  undefined4 local_60;
+  undefined4 local_5c;
+  undefined4 local_58;
+  undefined4 local_54;
+  undefined4 local_50;
+  undefined4 local_4c;
+  undefined4 local_48;
+  undefined4 local_44;
+  undefined4 local_40;
+  undefined4 local_3c;
+  undefined4 local_38;
+  undefined4 local_34;
+  undefined2 local_30;
+  int local_2c;
+
+  local_a0 = 0;
+  local_9c = 0;
+  local_2c = __stack_chk_guard;
+  local_98 = 0;
+  local_94 = 0;
+  BTAddr_t_to_str(param_1,(char *)&local_a0);
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s addr:%s profile:%d","BTSrv_connect",&local_a0,param_2);
+  }
+  switch(param_2) {
+  case 0:
+    pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+    set_snd_acl_disconnect_by_addr(param_1,false);
+    pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+    cmd_write((BTAddr_ *)0x0,"SC",(char *)&local_a0);
+    break;
+  case 1:
+    cmd_write((BTAddr_ *)0x0,"PC",(char *)&local_a0);
+    break;
+  case 2:
+    cmd_write((BTAddr_ *)0x0,"DC",(char *)&local_a0);
+    break;
+  case 3:
+  case 5:
+    __s = &local_194;
+    local_90 = 0;
+    local_8c = 0;
+    local_88 = 0;
+    local_84 = 0;
+    local_80 = 0;
+    local_7c = 0;
+    local_78 = 0;
+    local_74 = 0;
+    local_70 = 0;
+    local_6c = 0;
+    local_68 = 0;
+    local_64 = 0;
+    local_62 = 0;
+    memset(__s,0,0xf1);
+    BTSrv_getDeviceUuid(param_1,__s);
+    if (local_194 < 0x10) {
+      pbVar3 = (byte *)&local_50;
+      local_60 = 0;
+      local_5c = 0xdefacade;
+      local_58 = 0xafdecade;
+      local_54 = 0xfecacade;
+      do {
+        pbVar3 = pbVar3 + -1;
+        __s = __s + 1;
+        *__s = *pbVar3;
+      } while (__s != local_193 + 0xf);
+      local_194 = 0x10;
+      snprintf((char *)&local_90,0x2f,
+               "%s%02X%02X%02X%02X%02X%02X%02X%02X%02X%02X%02X%02X%02X%02X%02X%02X",
+               (char *)&local_a0,0,0,0,0,0xde,0xca,0xfa,0xde,0xde,0xca,0xde,0xaf,0xde,0xca,0xca,0xfe
+              );
+    }
+    else {
+      snprintf((char *)&local_90,0x2f,
+               "%s%02X%02X%02X%02X%02X%02X%02X%02X%02X%02X%02X%02X%02X%02X%02X%02X",
+               (char *)&local_a0,(uint)local_193[0xf],(uint)local_193[0xe],(uint)local_193[0xd],
+               (uint)local_193[0xc],(uint)local_193[0xb],(uint)local_193[10],(uint)local_193[9],
+               (uint)local_193[8],(uint)local_193[7],(uint)local_193[6],(uint)local_193[5],
+               (uint)local_193[4],(uint)local_193[3],(uint)local_193[2],(uint)local_193[1],
+               (uint)local_193[0]);
+    }
+    local_1cc = (char *)&local_90;
+    puVar2 = spp_device;
+    local_19c = 0;
+    do {
+      iVar1 = is_log_enable();
+      if ((iVar1 == 0) || (iVar1 = get_log_level(), iVar1 < 2)) {
+        iVar1 = is_log_enable();
+      }
+      else {
+        __android_log_print(4,"goc-ipc","pstBtAddr:%02x:%02x:%02x:%02x:%02x:%02x",*param_1,
+                            param_1[1],param_1[2],param_1[3],param_1[4],param_1[5]);
+        iVar1 = is_log_enable();
+      }
+      if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+        __android_log_print(4,"goc-ipc","spp_addr:%02x:%02x:%02x:%02x:%02x:%02x",puVar2[9],
+                            puVar2[10],puVar2[0xb],puVar2[0xc],puVar2[0xd],puVar2[0xe]);
+      }
+      local_60 = 0;
+      local_5c = 0;
+      local_58 = 0;
+      local_54 = 0;
+      local_4c = 0;
+      local_50 = 0;
+      local_48 = 0;
+      local_44 = 0;
+      local_40 = 0;
+      local_3c = 0;
+      local_38 = 0;
+      local_34 = 0;
+      local_30 = 0;
+      sprintf((char *)&local_60,"%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x",
+              (uint)(byte)puVar2[0x10],(uint)(byte)puVar2[0x11],(uint)(byte)puVar2[0x12],
+              (uint)(byte)puVar2[0x13],(uint)(byte)puVar2[0x14],(uint)(byte)puVar2[0x15],
+              (uint)(byte)puVar2[0x16],(uint)(byte)puVar2[0x17],(uint)(byte)puVar2[0x18],
+              (uint)(byte)puVar2[0x19],(uint)(byte)puVar2[0x1a],(uint)(byte)puVar2[0x1b],
+              (uint)(byte)puVar2[0x1c],(uint)(byte)puVar2[0x1d],(uint)(byte)puVar2[0x1e],
+              (uint)(byte)puVar2[0x1f]);
+      iVar1 = is_log_enable();
+      if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+        __android_log_print(4,"goc-ipc","connect str_uuid:%s,spp_uuid:%s",local_1cc,&local_60);
+      }
+      if (((puVar2[8] != '\0') && (iVar1 = addr_equal(param_1,(BTAddr_ *)(puVar2 + 9)), iVar1 != 0))
+         && (iVar1 = memcmp(local_193 + 1,puVar2 + 0x11,0xf), iVar1 == 0)) {
+        iVar1 = is_log_enable();
+        if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+          __android_log_print(4,"goc-ipc","this uuid already connected");
+        }
+        break;
+      }
+      puVar2 = puVar2 + 0x104;
+      local_19c = local_19c + 1;
+    } while (local_19c != 8);
+    cmd_write((BTAddr_ *)0x0,"SP",local_1cc);
+    break;
+  case 4:
+    iVar1 = BTSrv_getRemoteDevice(param_1,&local_194);
+    if ((iVar1 == 0) && (local_170 == 0x54c)) {
+      cmd_write((BTAddr_ *)0x0,"BH",(char *)&local_a0);
+    }
+    else {
+      cmd_write((BTAddr_ *)0x0,"HC",(char *)&local_a0);
+    }
+  }
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_disconnect(BTAddr_ *param_1,undefined4 param_2)
+
+{
+  BTAddr_ BVar1;
+  int iVar2;
+  BTAddr_ *pBVar3;
+  undefined1 auStack_6c [36];
+  int local_48;
+  undefined4 local_3c;
+  undefined4 local_38;
+  undefined4 local_34;
+  undefined2 local_30;
+  int local_2c;
+
+  local_3c = 0;
+  local_38 = 0;
+  local_2c = __stack_chk_guard;
+  local_34 = 0;
+  local_30 = 0;
+  BTAddr_t_to_str(param_1,(char *)&local_3c);
+  iVar2 = is_log_enable();
+  if ((iVar2 == 0) || (iVar2 = get_log_level(), iVar2 < 2)) {
+    BVar1 = *param_1;
+  }
+  else {
+    __android_log_print(4,"goc-ipc","%s addr:%s profile:%d,bt_paired_devices_num:%d",
+                        "BTSrv_disconnect",&local_3c,param_2,bt_paired_devices_num);
+    BVar1 = *param_1;
+  }
+  if (((((BVar1 == (BTAddr_)0xff) && (param_1[1] == (BTAddr_)0xff)) && (param_1[2] == (BTAddr_)0xff)
+       ) && ((param_1[3] == (BTAddr_)0xff && (param_1[4] == (BTAddr_)0xff)))) &&
+     (param_1[5] == (BTAddr_)0xff)) {
+    memset(&local_3c,0,0xe);
+    pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+    if (0 < bt_paired_devices_num) {
+      iVar2 = 1;
+LAB_0001e98e:
+      BTAddr_t_to_str((BTAddr_ *)(paired_devices + iVar2 * 0x2c8),(char *)&local_3c);
+      switch(param_2) {
+      case 0:
+        while( true ) {
+          pBVar3 = (BTAddr_ *)(paired_devices + iVar2 * 0x2c8);
+          while (*(int *)(pBVar3 + 0x30) << 0x1f < 0) {
+            iVar2 = iVar2 + 1;
+            cmd_write((BTAddr_ *)0x0,"SE",(char *)&local_3c);
+            pBVar3 = pBVar3 + 0x2c8;
+            if (bt_paired_devices_num < iVar2) goto LAB_0001e8da;
+            BTAddr_t_to_str(pBVar3,(char *)&local_3c);
+          }
+          iVar2 = iVar2 + 1;
+          if (bt_paired_devices_num < iVar2) break;
+          BTAddr_t_to_str((BTAddr_ *)(paired_devices + iVar2 * 0x2c8),(char *)&local_3c);
+        }
+        break;
+      case 1:
+        while( true ) {
+          pBVar3 = (BTAddr_ *)(paired_devices + iVar2 * 0x2c8);
+          while (*(int *)(pBVar3 + 0x30) << 0x1a < 0) {
+            iVar2 = iVar2 + 1;
+            cmd_write((BTAddr_ *)0x0,"PD",(char *)&local_3c);
+            pBVar3 = pBVar3 + 0x2c8;
+            if (bt_paired_devices_num < iVar2) goto LAB_0001e8da;
+            BTAddr_t_to_str(pBVar3,(char *)&local_3c);
+          }
+          iVar2 = iVar2 + 1;
+          if (bt_paired_devices_num < iVar2) break;
+          BTAddr_t_to_str((BTAddr_ *)(paired_devices + iVar2 * 0x2c8),(char *)&local_3c);
+        }
+        break;
+      case 2:
+        while( true ) {
+          pBVar3 = (BTAddr_ *)(paired_devices + iVar2 * 0x2c8);
+          while (*(int *)(pBVar3 + 0x30) << 0x1e < 0) {
+            iVar2 = iVar2 + 1;
+            cmd_write((BTAddr_ *)0x0,"DA",(char *)&local_3c);
+            pBVar3 = pBVar3 + 0x2c8;
+            if (bt_paired_devices_num < iVar2) goto LAB_0001e8da;
+            BTAddr_t_to_str(pBVar3,(char *)&local_3c);
+          }
+          iVar2 = iVar2 + 1;
+          if (bt_paired_devices_num < iVar2) break;
+          BTAddr_t_to_str((BTAddr_ *)(paired_devices + iVar2 * 0x2c8),(char *)&local_3c);
+        }
+        break;
+      case 3:
+      case 5:
+        if (*(int *)(paired_devices + iVar2 * 0x2c8 + 0x30) << 0x18 < 0) {
+          cmd_write((BTAddr_ *)0x0,"SH",(char *)&local_3c);
+        }
+      default:
+        goto switchD_0001e9a4_caseD_4;
+      case 6:
+        cmd_write((BTAddr_ *)0x0,"CD",(char *)&local_3c);
+switchD_0001e9a4_caseD_4:
+        iVar2 = iVar2 + 1;
+        if (bt_paired_devices_num < iVar2) break;
+        goto LAB_0001e98e;
+      }
+    }
+LAB_0001e8da:
+    pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+  }
+  else {
+    switch(param_2) {
+    case 0:
+      cmd_write((BTAddr_ *)0x0,"SE",(char *)&local_3c);
+      break;
+    case 1:
+      cmd_write((BTAddr_ *)0x0,"PD",(char *)&local_3c);
+      break;
+    case 2:
+      cmd_write((BTAddr_ *)0x0,"DA",(char *)&local_3c);
+      break;
+    case 3:
+    case 5:
+      cmd_write((BTAddr_ *)0x0,"SH",(char *)&local_3c);
+      break;
+    case 4:
+      iVar2 = BTSrv_getRemoteDevice(param_1,auStack_6c);
+      if ((iVar2 == 0) && (local_48 == 0x54c)) {
+        cmd_write((BTAddr_ *)0x0,"BD",(char *)&local_3c);
+      }
+      else {
+        cmd_write((BTAddr_ *)0x0,"HA",(char *)&local_3c);
+      }
+      break;
+    case 6:
+      cmd_write((BTAddr_ *)0x0,"CD",(char *)&local_3c);
+    }
+  }
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_userReset(void)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","BTSrv_userReset");
+  }
+  cmd_write((BTAddr_ *)0x0,"CZ","1");
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_factoryReset(void)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","BTSrv_factoryReset");
+  }
+  cmd_write((BTAddr_ *)0x0,"CZ",(char *)0x0);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_setDutMode(void)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","BTSrv_setDutMode");
+  }
+  cmd_write((BTAddr_ *)0x0,"DUT",(char *)0x0);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_regSdpRfcommUuid(byte *param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  byte *pbVar4;
+  byte *pbVar3;
+  char acStack_124 [256];
+  int local_24;
+
+  local_24 = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s uuid len = %d","BTSrv_regSdpRfcommUuid",param_2);
+  }
+  memset(acStack_124,0,0xff);
+  if (0 < param_2) {
+    iVar1 = 0;
+    pbVar4 = param_1;
+    do {
+      pbVar3 = pbVar4 + 1;
+      iVar2 = sprintf(acStack_124 + iVar1,"%02X",(uint)*pbVar4);
+      iVar1 = iVar1 + iVar2;
+      pbVar4 = pbVar3;
+    } while (pbVar3 != param_1 + param_2);
+  }
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","uuid:%s",acStack_124);
+  }
+  cmd_write((BTAddr_ *)0x0,"SR",acStack_124);
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_unregSdpRfcommUuid(byte *param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  byte *pbVar4;
+  byte *pbVar3;
+  char acStack_124 [256];
+  int local_24;
+
+  local_24 = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s uuid len = %d","BTSrv_unregSdpRfcommUuid",param_2);
+  }
+  memset(acStack_124,0,0xff);
+  if (0 < param_2) {
+    iVar1 = 0;
+    pbVar4 = param_1;
+    do {
+      pbVar3 = pbVar4 + 1;
+      iVar2 = sprintf(acStack_124 + iVar1,"%02X",(uint)*pbVar4);
+      iVar1 = iVar1 + iVar2;
+      pbVar4 = pbVar3;
+    } while (pbVar3 != param_1 + param_2);
+  }
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","uuid:%s",acStack_124);
+  }
+  cmd_write((BTAddr_ *)0x0,"SU",acStack_124);
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_getLocalOobData(uchar *param_1,uchar *param_2,uchar *param_3,undefined4 *param_4)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  int iVar4;
+  uint uVar5;
+  timeval local_3c;
+  timespec local_34;
+  int local_2c;
+
+  local_2c = __stack_chk_guard;
+  iVar4 = is_log_enable();
+  if ((iVar4 != 0) && (iVar4 = get_log_level(), 1 < iVar4)) {
+    __android_log_print(4,"goc-ipc","%s","BTSrv_getLocalOobData");
+  }
+  cmd_write((BTAddr_ *)0x0,"LO",(char *)0x0);
+  pthread_mutex_lock((pthread_mutex_t *)mutex);
+  gettimeofday(&local_3c,(__timezone_ptr_t)0x0);
+  local_34.tv_sec = local_3c.tv_sec + 10;
+  local_34.tv_nsec = local_3c.tv_usec * 1000;
+  pthread_cond_timedwait((pthread_cond_t *)cond,(pthread_mutex_t *)mutex,&local_34);
+  iVar4 = is_log_enable();
+  if ((iVar4 != 0) && (iVar4 = get_log_level(), 1 < iVar4)) {
+    uVar5 = get_time();
+    __android_log_print(4,"goc-ipc","wait for bt end...%d",uVar5 / 1000);
+  }
+  pthread_mutex_unlock((pthread_mutex_t *)mutex);
+  iVar4 = is_log_enable();
+  if ((iVar4 != 0) && (iVar4 = get_log_level(), 1 < iVar4)) {
+    __android_log_print(4,"goc-ipc","spb rev oob data");
+  }
+  uVar3 = g_local_oob_data._12_4_;
+  uVar2 = g_local_oob_data._4_4_;
+  uVar1 = g_local_oob_data._0_4_;
+  if (param_1 != (uchar *)0x0) {
+    *(undefined4 *)(param_1 + 8) = g_local_oob_data._8_4_;
+    *(undefined4 *)param_1 = uVar1;
+    *(undefined4 *)(param_1 + 4) = uVar2;
+    *(undefined4 *)(param_1 + 0xc) = uVar3;
+    spb_print_hex("c192:",param_1,0x10);
+  }
+  uVar3 = g_local_oob_data._28_4_;
+  uVar2 = g_local_oob_data._20_4_;
+  uVar1 = g_local_oob_data._16_4_;
+  if (param_2 != (uchar *)0x0) {
+    *(undefined4 *)(param_2 + 8) = g_local_oob_data._24_4_;
+    *(undefined4 *)param_2 = uVar1;
+    *(undefined4 *)(param_2 + 4) = uVar2;
+    *(undefined4 *)(param_2 + 0xc) = uVar3;
+    spb_print_hex("r192:",param_2,0x10);
+  }
+  uVar3 = g_local_oob_data._44_4_;
+  uVar2 = g_local_oob_data._36_4_;
+  uVar1 = g_local_oob_data._32_4_;
+  if (param_3 != (uchar *)0x0) {
+    *(undefined4 *)(param_3 + 8) = g_local_oob_data._40_4_;
+    *(undefined4 *)param_3 = uVar1;
+    *(undefined4 *)(param_3 + 4) = uVar2;
+    *(undefined4 *)(param_3 + 0xc) = uVar3;
+    spb_print_hex("c256:",param_3,0x10);
+  }
+  uVar3 = g_local_oob_data._60_4_;
+  uVar2 = g_local_oob_data._56_4_;
+  uVar1 = g_local_oob_data._52_4_;
+  if (param_4 != (undefined4 *)0x0) {
+    *param_4 = g_local_oob_data._48_4_;
+    param_4[1] = uVar1;
+    param_4[2] = uVar2;
+    param_4[3] = uVar3;
+    spb_print_hex("r256:",param_3,0x10);
+  }
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_GetPhoneCurrentTime(BTAddr_ *param_1)
+
+{
+  char local_30 [20];
+  int local_1c;
+
+  local_1c = __stack_chk_guard;
+  if (param_1 != (BTAddr_ *)0x0) {
+    local_30[0] = '\0';
+    local_30[1] = '\0';
+    local_30[2] = '\0';
+    local_30[3] = '\0';
+    local_30[4] = '\0';
+    local_30[5] = '\0';
+    local_30[6] = '\0';
+    local_30[7] = '\0';
+    local_30[8] = '\0';
+    local_30[9] = '\0';
+    local_30[10] = '\0';
+    local_30[0xb] = '\0';
+    local_30[0xc] = '\0';
+    local_30[0xd] = '\0';
+    local_30[0xe] = '\0';
+    local_30[0xf] = '\0';
+    local_30[0x10] = '\0';
+    local_30[0x11] = '\0';
+    local_30[0x12] = '\0';
+    local_30[0x13] = '\0';
+    BTAddr_t_to_str(param_1,local_30);
+    cmd_write(param_1,"CK",local_30);
+  }
+  if (local_1c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BleGattMgr_regGattUuid(int param_1,uchar *param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  char local_78 [92];
+  int local_1c;
+
+  local_1c = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s uuid len = %d","BleGattMgr_regGattUuid",param_3);
+  }
+  local_78[0] = '\0';
+  local_78[1] = '\0';
+  local_78[2] = '\0';
+  local_78[3] = '\0';
+  local_78[4] = '\0';
+  local_78[5] = '\0';
+  local_78[6] = '\0';
+  local_78[7] = '\0';
+  local_78[8] = '\0';
+  local_78[9] = '\0';
+  local_78[10] = '\0';
+  local_78[0xb] = '\0';
+  local_78[0xc] = '\0';
+  local_78[0xd] = '\0';
+  local_78[0xe] = '\0';
+  local_78[0xf] = '\0';
+  local_78[0x10] = '\0';
+  local_78[0x11] = '\0';
+  local_78[0x12] = '\0';
+  local_78[0x13] = '\0';
+  local_78[0x14] = '\0';
+  local_78[0x15] = '\0';
+  local_78[0x16] = '\0';
+  local_78[0x17] = '\0';
+  local_78[0x18] = '\0';
+  local_78[0x19] = '\0';
+  local_78[0x1a] = '\0';
+  local_78[0x1b] = '\0';
+  local_78[0x1c] = '\0';
+  local_78[0x1d] = '\0';
+  local_78[0x1e] = '\0';
+  local_78[0x1f] = '\0';
+  local_78[0x20] = '\0';
+  local_78[0x21] = '\0';
+  local_78[0x22] = '\0';
+  local_78[0x23] = '\0';
+  local_78[0x24] = '\0';
+  local_78[0x25] = '\0';
+  local_78[0x26] = '\0';
+  local_78[0x27] = '\0';
+  local_78[0x28] = '\0';
+  local_78[0x29] = '\0';
+  local_78[0x2a] = '\0';
+  local_78[0x2b] = '\0';
+  local_78[0x2c] = '\0';
+  local_78[0x2d] = '\0';
+  local_78[0x2e] = '\0';
+  local_78[0x2f] = '\0';
+  local_78[0x30] = '\0';
+  local_78[0x31] = '\0';
+  local_78[0x32] = '\0';
+  local_78[0x33] = '\0';
+  local_78[0x34] = '\0';
+  local_78[0x35] = '\0';
+  local_78[0x36] = '\0';
+  local_78[0x37] = '\0';
+  local_78[0x38] = '\0';
+  local_78[0x39] = '\0';
+  local_78[0x3a] = '\0';
+  local_78[0x3b] = '\0';
+  local_78[0x3c] = '\0';
+  local_78[0x3d] = '\0';
+  local_78[0x3e] = '\0';
+  local_78[0x3f] = '\0';
+  local_78[0x40] = '\0';
+  local_78[0x41] = '\0';
+  local_78[0x42] = '\0';
+  local_78[0x43] = '\0';
+  local_78[0x44] = '\0';
+  local_78[0x45] = '\0';
+  local_78[0x46] = '\0';
+  local_78[0x47] = '\0';
+  local_78[0x48] = '\0';
+  local_78[0x49] = '\0';
+  local_78[0x4a] = '\0';
+  local_78[0x4b] = '\0';
+  local_78[0x4c] = '\0';
+  local_78[0x4d] = '\0';
+  local_78[0x4e] = '\0';
+  local_78[0x4f] = '\0';
+  local_78[0x50] = '\0';
+  local_78[0x51] = '\0';
+  local_78[0x52] = '\0';
+  local_78[0x53] = '\0';
+  local_78[0x54] = '\0';
+  local_78[0x55] = '\0';
+  local_78[0x56] = '\0';
+  local_78[0x57] = '\0';
+  local_78[0x58] = '\0';
+  local_78[0x59] = '\0';
+  uuid_to_str(param_2,local_78);
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","uuid:%s",local_78);
+  }
+  snprintf(local_78 + 0x28,0x32,"%d,%s%d",0,local_78,param_1);
+  cmd_write((BTAddr_ *)0x0,"LC",local_78 + 0x28);
+  if (local_1c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_GattregGattUuid(undefined4 param_1,uchar *param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  char acStack_78 [92];
+  int iStack_1c;
+
+  iStack_1c = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s uuid len = %d","BleGattMgr_regGattUuid",param_3);
+  }
+  acStack_78[0] = '\0';
+  acStack_78[1] = '\0';
+  acStack_78[2] = '\0';
+  acStack_78[3] = '\0';
+  acStack_78[4] = '\0';
+  acStack_78[5] = '\0';
+  acStack_78[6] = '\0';
+  acStack_78[7] = '\0';
+  acStack_78[8] = '\0';
+  acStack_78[9] = '\0';
+  acStack_78[10] = '\0';
+  acStack_78[0xb] = '\0';
+  acStack_78[0xc] = '\0';
+  acStack_78[0xd] = '\0';
+  acStack_78[0xe] = '\0';
+  acStack_78[0xf] = '\0';
+  acStack_78[0x10] = '\0';
+  acStack_78[0x11] = '\0';
+  acStack_78[0x12] = '\0';
+  acStack_78[0x13] = '\0';
+  acStack_78[0x14] = '\0';
+  acStack_78[0x15] = '\0';
+  acStack_78[0x16] = '\0';
+  acStack_78[0x17] = '\0';
+  acStack_78[0x18] = '\0';
+  acStack_78[0x19] = '\0';
+  acStack_78[0x1a] = '\0';
+  acStack_78[0x1b] = '\0';
+  acStack_78[0x1c] = '\0';
+  acStack_78[0x1d] = '\0';
+  acStack_78[0x1e] = '\0';
+  acStack_78[0x1f] = '\0';
+  acStack_78[0x20] = '\0';
+  acStack_78[0x21] = '\0';
+  acStack_78[0x22] = '\0';
+  acStack_78[0x23] = '\0';
+  acStack_78[0x24] = '\0';
+  acStack_78[0x25] = '\0';
+  acStack_78[0x26] = '\0';
+  acStack_78[0x27] = '\0';
+  acStack_78[0x28] = '\0';
+  acStack_78[0x29] = '\0';
+  acStack_78[0x2a] = '\0';
+  acStack_78[0x2b] = '\0';
+  acStack_78[0x2c] = '\0';
+  acStack_78[0x2d] = '\0';
+  acStack_78[0x2e] = '\0';
+  acStack_78[0x2f] = '\0';
+  acStack_78[0x30] = '\0';
+  acStack_78[0x31] = '\0';
+  acStack_78[0x32] = '\0';
+  acStack_78[0x33] = '\0';
+  acStack_78[0x34] = '\0';
+  acStack_78[0x35] = '\0';
+  acStack_78[0x36] = '\0';
+  acStack_78[0x37] = '\0';
+  acStack_78[0x38] = '\0';
+  acStack_78[0x39] = '\0';
+  acStack_78[0x3a] = '\0';
+  acStack_78[0x3b] = '\0';
+  acStack_78[0x3c] = '\0';
+  acStack_78[0x3d] = '\0';
+  acStack_78[0x3e] = '\0';
+  acStack_78[0x3f] = '\0';
+  acStack_78[0x40] = '\0';
+  acStack_78[0x41] = '\0';
+  acStack_78[0x42] = '\0';
+  acStack_78[0x43] = '\0';
+  acStack_78[0x44] = '\0';
+  acStack_78[0x45] = '\0';
+  acStack_78[0x46] = '\0';
+  acStack_78[0x47] = '\0';
+  acStack_78[0x48] = '\0';
+  acStack_78[0x49] = '\0';
+  acStack_78[0x4a] = '\0';
+  acStack_78[0x4b] = '\0';
+  acStack_78[0x4c] = '\0';
+  acStack_78[0x4d] = '\0';
+  acStack_78[0x4e] = '\0';
+  acStack_78[0x4f] = '\0';
+  acStack_78[0x50] = '\0';
+  acStack_78[0x51] = '\0';
+  acStack_78[0x52] = '\0';
+  acStack_78[0x53] = '\0';
+  acStack_78[0x54] = '\0';
+  acStack_78[0x55] = '\0';
+  acStack_78[0x56] = '\0';
+  acStack_78[0x57] = '\0';
+  acStack_78[0x58] = '\0';
+  acStack_78[0x59] = '\0';
+  uuid_to_str(param_2,acStack_78);
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","uuid:%s",acStack_78);
+  }
+  snprintf(acStack_78 + 0x28,0x32,"%d,%s%d",0,acStack_78,param_1);
+  cmd_write((BTAddr_ *)0x0,"LC",acStack_78 + 0x28);
+  if (iStack_1c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BleGattMgr_unregGattUuid(int param_1)
+
+{
+  int iVar1;
+  char local_40 [36];
+  int local_1c;
+
+  local_1c = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s","BleGattMgr_unregGattUuid");
+  }
+  local_40[0] = '\0';
+  local_40[1] = '\0';
+  local_40[2] = '\0';
+  local_40[3] = '\0';
+  local_40[4] = '\0';
+  local_40[5] = '\0';
+  local_40[6] = '\0';
+  local_40[7] = '\0';
+  local_40[8] = '\0';
+  local_40[9] = '\0';
+  local_40[10] = '\0';
+  local_40[0xb] = '\0';
+  local_40[0xc] = '\0';
+  local_40[0xd] = '\0';
+  local_40[0xe] = '\0';
+  local_40[0xf] = '\0';
+  local_40[0x10] = '\0';
+  local_40[0x11] = '\0';
+  local_40[0x12] = '\0';
+  local_40[0x13] = '\0';
+  local_40[0x14] = '\0';
+  local_40[0x15] = '\0';
+  local_40[0x16] = '\0';
+  local_40[0x17] = '\0';
+  local_40[0x18] = '\0';
+  local_40[0x19] = '\0';
+  local_40[0x1a] = '\0';
+  local_40[0x1b] = '\0';
+  local_40[0x1c] = '\0';
+  local_40[0x1d] = '\0';
+  local_40[0x1e] = '\0';
+  local_40[0x1f] = '\0';
+  local_40[0x20] = '\0';
+  local_40[0x21] = '\0';
+  snprintf(local_40,0x22,"%d,%d",10,param_1);
+  cmd_write((BTAddr_ *)0x0,"LC",local_40);
+  if (local_1c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_GattunregGattUuid(undefined4 param_1)
+
+{
+  int iVar1;
+  char acStack_40 [36];
+  int iStack_1c;
+
+  iStack_1c = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s","BleGattMgr_unregGattUuid");
+  }
+  acStack_40[0] = '\0';
+  acStack_40[1] = '\0';
+  acStack_40[2] = '\0';
+  acStack_40[3] = '\0';
+  acStack_40[4] = '\0';
+  acStack_40[5] = '\0';
+  acStack_40[6] = '\0';
+  acStack_40[7] = '\0';
+  acStack_40[8] = '\0';
+  acStack_40[9] = '\0';
+  acStack_40[10] = '\0';
+  acStack_40[0xb] = '\0';
+  acStack_40[0xc] = '\0';
+  acStack_40[0xd] = '\0';
+  acStack_40[0xe] = '\0';
+  acStack_40[0xf] = '\0';
+  acStack_40[0x10] = '\0';
+  acStack_40[0x11] = '\0';
+  acStack_40[0x12] = '\0';
+  acStack_40[0x13] = '\0';
+  acStack_40[0x14] = '\0';
+  acStack_40[0x15] = '\0';
+  acStack_40[0x16] = '\0';
+  acStack_40[0x17] = '\0';
+  acStack_40[0x18] = '\0';
+  acStack_40[0x19] = '\0';
+  acStack_40[0x1a] = '\0';
+  acStack_40[0x1b] = '\0';
+  acStack_40[0x1c] = '\0';
+  acStack_40[0x1d] = '\0';
+  acStack_40[0x1e] = '\0';
+  acStack_40[0x1f] = '\0';
+  acStack_40[0x20] = '\0';
+  acStack_40[0x21] = '\0';
+  snprintf(acStack_40,0x22,"%d,%d",10,param_1);
+  cmd_write((BTAddr_ *)0x0,"LC",acStack_40);
+  if (iStack_1c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BleGattMgr_StartDiscovery(void)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","BleGattMgr_StartDiscovery");
+  }
+  cmd_write((BTAddr_ *)0x0,"LS","1");
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BleGattMgr_CancelDiscovery(void)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","BleGattMgr_CancelDiscovery");
+  }
+  cmd_write((BTAddr_ *)0x0,"LS","0");
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BleGattMgr_Connect(int param_1,BTAddr_ *param_2,undefined4 param_3,int param_4)
+
+{
+  int iVar1;
+  char local_58 [16];
+  char local_48 [36];
+  int local_24;
+
+  local_24 = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s","BleGattMgr_Connect");
+  }
+  local_48[0] = '\0';
+  local_48[1] = '\0';
+  local_48[2] = '\0';
+  local_48[3] = '\0';
+  local_48[4] = '\0';
+  local_48[5] = '\0';
+  local_48[6] = '\0';
+  local_48[7] = '\0';
+  local_48[8] = '\0';
+  local_48[9] = '\0';
+  local_48[10] = '\0';
+  local_48[0xb] = '\0';
+  local_48[0xc] = '\0';
+  local_48[0xd] = '\0';
+  local_48[0xe] = '\0';
+  local_48[0xf] = '\0';
+  local_48[0x10] = '\0';
+  local_48[0x11] = '\0';
+  local_48[0x12] = '\0';
+  local_48[0x13] = '\0';
+  local_48[0x14] = '\0';
+  local_48[0x15] = '\0';
+  local_48[0x16] = '\0';
+  local_48[0x17] = '\0';
+  local_48[0x18] = '\0';
+  local_48[0x19] = '\0';
+  local_48[0x1a] = '\0';
+  local_48[0x1b] = '\0';
+  local_48[0x1c] = '\0';
+  local_48[0x1d] = '\0';
+  local_48[0x1e] = '\0';
+  local_48[0x1f] = '\0';
+  local_48[0x20] = '\0';
+  local_48[0x21] = '\0';
+  local_58[0] = '\0';
+  local_58[1] = '\0';
+  local_58[2] = '\0';
+  local_58[3] = '\0';
+  local_58[4] = '\0';
+  local_58[5] = '\0';
+  local_58[6] = '\0';
+  local_58[7] = '\0';
+  local_58[8] = '\0';
+  local_58[9] = '\0';
+  local_58[10] = '\0';
+  local_58[0xb] = '\0';
+  local_58[0xc] = '\0';
+  local_58[0xd] = '\0';
+  BTAddr_t_to_str(param_2,local_58);
+  snprintf(local_48,0x22,"%d,%s,%d,%d",1,local_58,param_1,param_4);
+  cmd_write((BTAddr_ *)0x0,"LC",(char *)0x0);
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BleGattMgr_Disconnect(int param_1,BTAddr_ *param_2,int param_3)
+
+{
+  int iVar1;
+  char local_6c [72];
+  int local_24;
+
+  local_24 = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s data gattId = %d","BleGattMgr_Disconnect",param_1);
+  }
+  local_6c[0x14] = '\0';
+  local_6c[0x15] = '\0';
+  local_6c[0x16] = '\0';
+  local_6c[0x17] = '\0';
+  local_6c[0x18] = '\0';
+  local_6c[0x19] = '\0';
+  local_6c[0x1a] = '\0';
+  local_6c[0x1b] = '\0';
+  local_6c[0x1c] = '\0';
+  local_6c[0x1d] = '\0';
+  local_6c[0x1e] = '\0';
+  local_6c[0x1f] = '\0';
+  local_6c[0x20] = '\0';
+  local_6c[0x21] = '\0';
+  local_6c[0x22] = '\0';
+  local_6c[0x23] = '\0';
+  local_6c[0x24] = '\0';
+  local_6c[0x25] = '\0';
+  local_6c[0x26] = '\0';
+  local_6c[0x27] = '\0';
+  local_6c[0x28] = '\0';
+  local_6c[0x29] = '\0';
+  local_6c[0x2a] = '\0';
+  local_6c[0x2b] = '\0';
+  local_6c[0x2c] = '\0';
+  local_6c[0x2d] = '\0';
+  local_6c[0x2e] = '\0';
+  local_6c[0x2f] = '\0';
+  local_6c[0x30] = '\0';
+  local_6c[0x31] = '\0';
+  local_6c[0x32] = '\0';
+  local_6c[0x33] = '\0';
+  local_6c[0x34] = '\0';
+  local_6c[0x35] = '\0';
+  local_6c[0x36] = '\0';
+  local_6c[0x37] = '\0';
+  local_6c[0x38] = '\0';
+  local_6c[0x39] = '\0';
+  local_6c[0x3a] = '\0';
+  local_6c[0x3b] = '\0';
+  local_6c[0x3c] = '\0';
+  local_6c[0x3d] = '\0';
+  local_6c[0x3e] = '\0';
+  local_6c[0x3f] = '\0';
+  local_6c[0x40] = '\0';
+  local_6c[0x41] = '\0';
+  local_6c[0x42] = '\0';
+  local_6c[0x43] = '\0';
+  local_6c[0x44] = '\0';
+  local_6c[0x45] = '\0';
+  local_6c[0] = '\0';
+  local_6c[1] = '\0';
+  local_6c[2] = '\0';
+  local_6c[3] = '\0';
+  local_6c[4] = '\0';
+  local_6c[5] = '\0';
+  local_6c[6] = '\0';
+  local_6c[7] = '\0';
+  local_6c[8] = '\0';
+  local_6c[9] = '\0';
+  local_6c[10] = '\0';
+  local_6c[0xb] = '\0';
+  local_6c[0xc] = '\0';
+  local_6c[0xd] = '\0';
+  local_6c[0xe] = '\0';
+  local_6c[0xf] = '\0';
+  local_6c[0x10] = '\0';
+  local_6c[0x11] = '\0';
+  local_6c[0x12] = '\0';
+  local_6c[0x13] = '\0';
+  BTAddr_t_to_str(param_2,local_6c);
+  snprintf(local_6c + 0x14,0x32,"%d,%d,%s,%d",9,param_1,local_6c,param_3);
+  cmd_write((BTAddr_ *)0x0,"LC",local_6c + 0x14);
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BleGattMgr_addPrimaryService(int param_1,byte *param_2,int param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  byte *pbVar4;
+  byte *pbVar3;
+  char local_150 [36];
+  char acStack_12c [256];
+  int local_2c;
+
+  local_2c = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s uuid len = %d","BleGattMgr_addPrimaryService",param_3);
+  }
+  iVar1 = 0;
+  local_150[4] = '\0';
+  local_150[5] = '\0';
+  local_150[6] = '\0';
+  local_150[7] = '\0';
+  local_150[8] = '\0';
+  local_150[9] = '\0';
+  local_150[10] = '\0';
+  local_150[0xb] = '\0';
+  local_150[0xc] = '\0';
+  local_150[0xd] = '\0';
+  local_150[0xe] = '\0';
+  local_150[0xf] = '\0';
+  local_150[0x10] = '\0';
+  local_150[0x11] = '\0';
+  local_150[0x12] = '\0';
+  local_150[0x13] = '\0';
+  local_150[0x14] = '\0';
+  local_150[0x15] = '\0';
+  local_150[0x16] = '\0';
+  local_150[0x17] = '\0';
+  local_150[0x18] = '\0';
+  local_150[0x19] = '\0';
+  local_150[0x1a] = '\0';
+  local_150[0x1b] = '\0';
+  local_150[0x1c] = '\0';
+  local_150[0x1d] = '\0';
+  local_150[0x1e] = '\0';
+  local_150[0x1f] = '\0';
+  local_150[0x20] = 0;
+  local_150[0] = '\0';
+  local_150[1] = '\0';
+  local_150[2] = '\0';
+  local_150[3] = '\0';
+  memset(acStack_12c,0,0x100);
+  if (0 < param_3) {
+    pbVar4 = param_2;
+    do {
+      pbVar3 = pbVar4 + 1;
+      iVar2 = sprintf(local_150 + iVar1,"%02X",(uint)*pbVar4);
+      iVar1 = iVar1 + iVar2;
+      pbVar4 = pbVar3;
+    } while (pbVar3 != param_2 + param_3);
+  }
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","uuid:%s",local_150);
+  }
+  if (param_3 == 2) {
+    iVar1 = 1;
+  }
+  else if (param_3 == 4) {
+    iVar1 = 2;
+  }
+  else if (param_3 == 0x10) {
+    iVar1 = 3;
+  }
+  else {
+    iVar1 = 0;
+  }
+  sprintf(acStack_12c,"%d,%d,%d,%s",0xc,param_1,iVar1,local_150);
+  cmd_write((BTAddr_ *)0x0,"LC",acStack_12c);
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_GattaddPrimaryService(void)
+
+{
+  BleGattMgr_addPrimaryService();
+  return;
+}
+
+void BleGattMgr_addCharacService
+               (int param_1,byte *param_2,int param_3,int param_4,byte *param_5,ushort param_6)
+
+{
+  int iVar1;
+  int iVar2;
+  char *param7;
+  size_t __size;
+  byte *pbVar3;
+  uint param6;
+  byte *pbVar4;
+  int local_164;
+  undefined4 local_150;
+  undefined4 local_14c;
+  undefined4 local_148;
+  undefined4 local_144;
+  undefined4 local_140;
+  undefined4 local_13c;
+  undefined4 local_138;
+  undefined4 local_134;
+  undefined1 local_130;
+  char acStack_12c [256];
+  int local_2c;
+
+  param6 = (uint)param_6;
+  local_2c = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s uuid len = %d","BleGattMgr_addCharacService",param_3);
+  }
+  iVar1 = 0;
+  local_14c = 0;
+  local_148 = 0;
+  local_144 = 0;
+  local_140 = 0;
+  local_13c = 0;
+  local_138 = 0;
+  local_134 = 0;
+  local_130 = 0;
+  local_150 = 0;
+  memset(acStack_12c,0,0x100);
+  if (0 < param_3) {
+    pbVar3 = param_2;
+    do {
+      pbVar4 = pbVar3 + 1;
+      iVar2 = sprintf((char *)((int)&local_150 + iVar1),"%02X",(uint)*pbVar3);
+      iVar1 = iVar1 + iVar2;
+      pbVar3 = pbVar4;
+    } while (pbVar4 != param_2 + param_3);
+  }
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","uuid:%s",&local_150);
+  }
+  if (param_3 == 2) {
+    local_164 = 1;
+  }
+  else if (param_3 == 4) {
+    local_164 = 2;
+  }
+  else if (param_3 == 0x10) {
+    local_164 = 3;
+  }
+  else {
+    local_164 = 0;
+  }
+  __size = param6 * 2 + 1;
+  param7 = malloc(__size);
+  memset(param7,0,__size);
+  if (param6 != 0) {
+    iVar1 = 0;
+    pbVar3 = param_5;
+    do {
+      pbVar4 = pbVar3 + 1;
+      iVar2 = sprintf(param7 + iVar1,"%02X",(uint)*pbVar3);
+      iVar1 = iVar1 + iVar2;
+      pbVar3 = pbVar4;
+    } while (pbVar4 != param_5 + param6);
+  }
+  sprintf(acStack_12c,"%d,%d,%d,%d,%d,%s,%s",0xd,param_1,local_164,param_4,param6,param7,
+          (char *)&local_150);
+  free(param7);
+  cmd_write((BTAddr_ *)0x0,"LC",acStack_12c);
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_GattaddCharacService
+               (undefined4 param_1,byte *param_2,int param_3,undefined4 param_4,byte *param_5,
+               uint param_6)
+
+{
+  int iVar1;
+  int iVar2;
+  void *__s;
+  size_t __size;
+  byte *pbVar3;
+  byte *pbVar4;
+  undefined4 uStack_164;
+  undefined4 auStack_150 [8];
+  undefined1 uStack_130;
+  char acStack_12c [256];
+  int iStack_2c;
+
+  param_6 = param_6 & 0xffff;
+  iStack_2c = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s uuid len = %d","BleGattMgr_addCharacService",param_3);
+  }
+  iVar1 = 0;
+  auStack_150[1] = 0;
+  auStack_150[2] = 0;
+  auStack_150[3] = 0;
+  auStack_150[4] = 0;
+  auStack_150[5] = 0;
+  auStack_150[6] = 0;
+  auStack_150[7] = 0;
+  uStack_130 = 0;
+  auStack_150[0] = 0;
+  memset(acStack_12c,0,0x100);
+  if (0 < param_3) {
+    pbVar3 = param_2;
+    do {
+      pbVar4 = pbVar3 + 1;
+      iVar2 = sprintf((char *)((int)auStack_150 + iVar1),"%02X",(uint)*pbVar3);
+      iVar1 = iVar1 + iVar2;
+      pbVar3 = pbVar4;
+    } while (pbVar4 != param_2 + param_3);
+  }
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","uuid:%s",auStack_150);
+  }
+  if (param_3 == 2) {
+    uStack_164 = 1;
+  }
+  else if (param_3 == 4) {
+    uStack_164 = 2;
+  }
+  else if (param_3 == 0x10) {
+    uStack_164 = 3;
+  }
+  else {
+    uStack_164 = 0;
+  }
+  __size = param_6 * 2 + 1;
+  __s = malloc(__size);
+  memset(__s,0,__size);
+  if (param_6 != 0) {
+    iVar1 = 0;
+    pbVar3 = param_5;
+    do {
+      pbVar4 = pbVar3 + 1;
+      iVar2 = sprintf((char *)((int)__s + iVar1),"%02X",(uint)*pbVar3);
+      iVar1 = iVar1 + iVar2;
+      pbVar3 = pbVar4;
+    } while (pbVar4 != param_5 + param_6);
+  }
+  sprintf(acStack_12c,"%d,%d,%d,%d,%d,%s,%s",0xd,param_1,uStack_164,param_4,param_6,__s,auStack_150)
+  ;
+  free(__s);
+  cmd_write((BTAddr_ *)0x0,"LC",acStack_12c);
+  if (iStack_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BleGattMgr_addDescripService
+               (int param_1,byte *param_2,int param_3,int param_4,byte *param_5,ushort param_6)
+
+{
+  int iVar1;
+  int iVar2;
+  char *param7;
+  size_t __size;
+  byte *pbVar3;
+  uint param6;
+  byte *pbVar4;
+  int local_164;
+  undefined4 local_150;
+  undefined4 local_14c;
+  undefined4 local_148;
+  undefined4 local_144;
+  undefined4 local_140;
+  undefined4 local_13c;
+  undefined4 local_138;
+  undefined4 local_134;
+  undefined1 local_130;
+  char acStack_12c [256];
+  int local_2c;
+
+  param6 = (uint)param_6;
+  local_2c = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s uuid len = %d","BleGattMgr_addDescripService",param_3);
+  }
+  iVar1 = 0;
+  local_14c = 0;
+  local_148 = 0;
+  local_144 = 0;
+  local_140 = 0;
+  local_13c = 0;
+  local_138 = 0;
+  local_134 = 0;
+  local_130 = 0;
+  local_150 = 0;
+  memset(acStack_12c,0,0x100);
+  if (0 < param_3) {
+    pbVar3 = param_2;
+    do {
+      pbVar4 = pbVar3 + 1;
+      iVar2 = sprintf((char *)((int)&local_150 + iVar1),"%02X",(uint)*pbVar3);
+      iVar1 = iVar1 + iVar2;
+      pbVar3 = pbVar4;
+    } while (pbVar4 != param_2 + param_3);
+  }
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","uuid:%s",&local_150);
+  }
+  if (param_3 == 2) {
+    local_164 = 1;
+  }
+  else if (param_3 == 4) {
+    local_164 = 2;
+  }
+  else if (param_3 == 0x10) {
+    local_164 = 3;
+  }
+  else {
+    local_164 = 0;
+  }
+  __size = param6 * 2 + 1;
+  param7 = malloc(__size);
+  memset(param7,0,__size);
+  if (param6 != 0) {
+    iVar1 = 0;
+    pbVar3 = param_5;
+    do {
+      pbVar4 = pbVar3 + 1;
+      iVar2 = sprintf(param7 + iVar1,"%02X",(uint)*pbVar3);
+      iVar1 = iVar1 + iVar2;
+      pbVar3 = pbVar4;
+    } while (pbVar4 != param_5 + param6);
+  }
+  sprintf(acStack_12c,"%d,%d,%d,%d,%d,%s,%s",0xe,param_1,local_164,param_4,param6,param7,
+          (char *)&local_150);
+  free(param7);
+  cmd_write((BTAddr_ *)0x0,"LC",acStack_12c);
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_GattaddDescripService
+               (undefined4 param_1,byte *param_2,int param_3,undefined4 param_4,byte *param_5,
+               uint param_6)
+
+{
+  int iVar1;
+  int iVar2;
+  void *__s;
+  size_t __size;
+  byte *pbVar3;
+  byte *pbVar4;
+  undefined4 uStack_164;
+  undefined4 auStack_150 [8];
+  undefined1 uStack_130;
+  char acStack_12c [256];
+  int iStack_2c;
+
+  param_6 = param_6 & 0xffff;
+  iStack_2c = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s uuid len = %d","BleGattMgr_addDescripService",param_3);
+  }
+  iVar1 = 0;
+  auStack_150[1] = 0;
+  auStack_150[2] = 0;
+  auStack_150[3] = 0;
+  auStack_150[4] = 0;
+  auStack_150[5] = 0;
+  auStack_150[6] = 0;
+  auStack_150[7] = 0;
+  uStack_130 = 0;
+  auStack_150[0] = 0;
+  memset(acStack_12c,0,0x100);
+  if (0 < param_3) {
+    pbVar3 = param_2;
+    do {
+      pbVar4 = pbVar3 + 1;
+      iVar2 = sprintf((char *)((int)auStack_150 + iVar1),"%02X",(uint)*pbVar3);
+      iVar1 = iVar1 + iVar2;
+      pbVar3 = pbVar4;
+    } while (pbVar4 != param_2 + param_3);
+  }
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","uuid:%s",auStack_150);
+  }
+  if (param_3 == 2) {
+    uStack_164 = 1;
+  }
+  else if (param_3 == 4) {
+    uStack_164 = 2;
+  }
+  else if (param_3 == 0x10) {
+    uStack_164 = 3;
+  }
+  else {
+    uStack_164 = 0;
+  }
+  __size = param_6 * 2 + 1;
+  __s = malloc(__size);
+  memset(__s,0,__size);
+  if (param_6 != 0) {
+    iVar1 = 0;
+    pbVar3 = param_5;
+    do {
+      pbVar4 = pbVar3 + 1;
+      iVar2 = sprintf((char *)((int)__s + iVar1),"%02X",(uint)*pbVar3);
+      iVar1 = iVar1 + iVar2;
+      pbVar3 = pbVar4;
+    } while (pbVar4 != param_5 + param_6);
+  }
+  sprintf(acStack_12c,"%d,%d,%d,%d,%d,%s,%s",0xe,param_1,uStack_164,param_4,param_6,__s,auStack_150)
+  ;
+  free(__s);
+  cmd_write((BTAddr_ *)0x0,"LC",acStack_12c);
+  if (iStack_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BleGattMgr_addAllService(int param_1)
+
+{
+  int iVar1;
+  char local_50 [52];
+  int local_1c;
+
+  local_1c = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s gattId = %d","BleGattMgr_addAllService",param_1);
+  }
+  local_50[0] = '\0';
+  local_50[1] = '\0';
+  local_50[2] = '\0';
+  local_50[3] = '\0';
+  local_50[4] = '\0';
+  local_50[5] = '\0';
+  local_50[6] = '\0';
+  local_50[7] = '\0';
+  local_50[8] = '\0';
+  local_50[9] = '\0';
+  local_50[10] = '\0';
+  local_50[0xb] = '\0';
+  local_50[0xc] = '\0';
+  local_50[0xd] = '\0';
+  local_50[0xe] = '\0';
+  local_50[0xf] = '\0';
+  local_50[0x10] = '\0';
+  local_50[0x11] = '\0';
+  local_50[0x12] = '\0';
+  local_50[0x13] = '\0';
+  local_50[0x14] = '\0';
+  local_50[0x15] = '\0';
+  local_50[0x16] = '\0';
+  local_50[0x17] = '\0';
+  local_50[0x18] = '\0';
+  local_50[0x19] = '\0';
+  local_50[0x1a] = '\0';
+  local_50[0x1b] = '\0';
+  local_50[0x1c] = '\0';
+  local_50[0x1d] = '\0';
+  local_50[0x1e] = '\0';
+  local_50[0x1f] = '\0';
+  local_50[0x20] = '\0';
+  local_50[0x21] = '\0';
+  local_50[0x22] = '\0';
+  local_50[0x23] = '\0';
+  local_50[0x24] = '\0';
+  local_50[0x25] = '\0';
+  local_50[0x26] = '\0';
+  local_50[0x27] = '\0';
+  local_50[0x28] = '\0';
+  local_50[0x29] = '\0';
+  local_50[0x2a] = '\0';
+  local_50[0x2b] = '\0';
+  local_50[0x2c] = '\0';
+  local_50[0x2d] = '\0';
+  local_50[0x2e] = '\0';
+  local_50[0x2f] = '\0';
+  local_50[0x30] = '\0';
+  local_50[0x31] = '\0';
+  sprintf(local_50,"%d,%d",0xf,param_1);
+  cmd_write((BTAddr_ *)0x0,"LC",local_50);
+  if (local_1c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_GattaddAllService(undefined4 param_1)
+
+{
+  int iVar1;
+  char acStack_50 [52];
+  int iStack_1c;
+
+  iStack_1c = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s gattId = %d","BleGattMgr_addAllService",param_1);
+  }
+  acStack_50[0] = '\0';
+  acStack_50[1] = '\0';
+  acStack_50[2] = '\0';
+  acStack_50[3] = '\0';
+  acStack_50[4] = '\0';
+  acStack_50[5] = '\0';
+  acStack_50[6] = '\0';
+  acStack_50[7] = '\0';
+  acStack_50[8] = '\0';
+  acStack_50[9] = '\0';
+  acStack_50[10] = '\0';
+  acStack_50[0xb] = '\0';
+  acStack_50[0xc] = '\0';
+  acStack_50[0xd] = '\0';
+  acStack_50[0xe] = '\0';
+  acStack_50[0xf] = '\0';
+  acStack_50[0x10] = '\0';
+  acStack_50[0x11] = '\0';
+  acStack_50[0x12] = '\0';
+  acStack_50[0x13] = '\0';
+  acStack_50[0x14] = '\0';
+  acStack_50[0x15] = '\0';
+  acStack_50[0x16] = '\0';
+  acStack_50[0x17] = '\0';
+  acStack_50[0x18] = '\0';
+  acStack_50[0x19] = '\0';
+  acStack_50[0x1a] = '\0';
+  acStack_50[0x1b] = '\0';
+  acStack_50[0x1c] = '\0';
+  acStack_50[0x1d] = '\0';
+  acStack_50[0x1e] = '\0';
+  acStack_50[0x1f] = '\0';
+  acStack_50[0x20] = '\0';
+  acStack_50[0x21] = '\0';
+  acStack_50[0x22] = '\0';
+  acStack_50[0x23] = '\0';
+  acStack_50[0x24] = '\0';
+  acStack_50[0x25] = '\0';
+  acStack_50[0x26] = '\0';
+  acStack_50[0x27] = '\0';
+  acStack_50[0x28] = '\0';
+  acStack_50[0x29] = '\0';
+  acStack_50[0x2a] = '\0';
+  acStack_50[0x2b] = '\0';
+  acStack_50[0x2c] = '\0';
+  acStack_50[0x2d] = '\0';
+  acStack_50[0x2e] = '\0';
+  acStack_50[0x2f] = '\0';
+  acStack_50[0x30] = '\0';
+  acStack_50[0x31] = '\0';
+  sprintf(acStack_50,"%d,%d",0xf,param_1);
+  cmd_write((BTAddr_ *)0x0,"LC",acStack_50);
+  if (iStack_1c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BleGattMgr_SetEventMask(int param_1,int param_2)
+
+{
+  int iVar1;
+  char local_50 [52];
+  int local_1c;
+
+  local_1c = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s gattId = %d","BleGattMgr_SetEventMask",param_1);
+  }
+  local_50[0] = '\0';
+  local_50[1] = '\0';
+  local_50[2] = '\0';
+  local_50[3] = '\0';
+  local_50[4] = '\0';
+  local_50[5] = '\0';
+  local_50[6] = '\0';
+  local_50[7] = '\0';
+  local_50[8] = '\0';
+  local_50[9] = '\0';
+  local_50[10] = '\0';
+  local_50[0xb] = '\0';
+  local_50[0xc] = '\0';
+  local_50[0xd] = '\0';
+  local_50[0xe] = '\0';
+  local_50[0xf] = '\0';
+  local_50[0x10] = '\0';
+  local_50[0x11] = '\0';
+  local_50[0x12] = '\0';
+  local_50[0x13] = '\0';
+  local_50[0x14] = '\0';
+  local_50[0x15] = '\0';
+  local_50[0x16] = '\0';
+  local_50[0x17] = '\0';
+  local_50[0x18] = '\0';
+  local_50[0x19] = '\0';
+  local_50[0x1a] = '\0';
+  local_50[0x1b] = '\0';
+  local_50[0x1c] = '\0';
+  local_50[0x1d] = '\0';
+  local_50[0x1e] = '\0';
+  local_50[0x1f] = '\0';
+  local_50[0x20] = '\0';
+  local_50[0x21] = '\0';
+  local_50[0x22] = '\0';
+  local_50[0x23] = '\0';
+  local_50[0x24] = '\0';
+  local_50[0x25] = '\0';
+  local_50[0x26] = '\0';
+  local_50[0x27] = '\0';
+  local_50[0x28] = '\0';
+  local_50[0x29] = '\0';
+  local_50[0x2a] = '\0';
+  local_50[0x2b] = '\0';
+  local_50[0x2c] = '\0';
+  local_50[0x2d] = '\0';
+  local_50[0x2e] = '\0';
+  local_50[0x2f] = '\0';
+  local_50[0x30] = '\0';
+  local_50[0x31] = '\0';
+  snprintf(local_50,0x32,"%d,%d,%d",0xb,param_1,param_2);
+  cmd_write((BTAddr_ *)0x0,"LC",local_50);
+  if (local_1c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSrv_GattSetEventMask(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  char acStack_50 [52];
+  int iStack_1c;
+
+  iStack_1c = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s gattId = %d","BleGattMgr_SetEventMask",param_1);
+  }
+  acStack_50[0] = '\0';
+  acStack_50[1] = '\0';
+  acStack_50[2] = '\0';
+  acStack_50[3] = '\0';
+  acStack_50[4] = '\0';
+  acStack_50[5] = '\0';
+  acStack_50[6] = '\0';
+  acStack_50[7] = '\0';
+  acStack_50[8] = '\0';
+  acStack_50[9] = '\0';
+  acStack_50[10] = '\0';
+  acStack_50[0xb] = '\0';
+  acStack_50[0xc] = '\0';
+  acStack_50[0xd] = '\0';
+  acStack_50[0xe] = '\0';
+  acStack_50[0xf] = '\0';
+  acStack_50[0x10] = '\0';
+  acStack_50[0x11] = '\0';
+  acStack_50[0x12] = '\0';
+  acStack_50[0x13] = '\0';
+  acStack_50[0x14] = '\0';
+  acStack_50[0x15] = '\0';
+  acStack_50[0x16] = '\0';
+  acStack_50[0x17] = '\0';
+  acStack_50[0x18] = '\0';
+  acStack_50[0x19] = '\0';
+  acStack_50[0x1a] = '\0';
+  acStack_50[0x1b] = '\0';
+  acStack_50[0x1c] = '\0';
+  acStack_50[0x1d] = '\0';
+  acStack_50[0x1e] = '\0';
+  acStack_50[0x1f] = '\0';
+  acStack_50[0x20] = '\0';
+  acStack_50[0x21] = '\0';
+  acStack_50[0x22] = '\0';
+  acStack_50[0x23] = '\0';
+  acStack_50[0x24] = '\0';
+  acStack_50[0x25] = '\0';
+  acStack_50[0x26] = '\0';
+  acStack_50[0x27] = '\0';
+  acStack_50[0x28] = '\0';
+  acStack_50[0x29] = '\0';
+  acStack_50[0x2a] = '\0';
+  acStack_50[0x2b] = '\0';
+  acStack_50[0x2c] = '\0';
+  acStack_50[0x2d] = '\0';
+  acStack_50[0x2e] = '\0';
+  acStack_50[0x2f] = '\0';
+  acStack_50[0x30] = '\0';
+  acStack_50[0x31] = '\0';
+  snprintf(acStack_50,0x32,"%d,%d,%d",0xb,param_1,param_2);
+  cmd_write((BTAddr_ *)0x0,"LC",acStack_50);
+  if (iStack_1c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BleGattMgr_WriteData
+               (int param_1,int param_2,int param_3,int param_4,byte *param_5,ushort param_6)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  byte *pbVar5;
+  byte *pbVar4;
+  uint param8;
+  char acStack_468 [60];
+  char acStack_42c [1024];
+  int local_2c;
+
+  param8 = (uint)param_6;
+  local_2c = __stack_chk_guard;
+  memset(acStack_468,0,0x3c);
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s data len = %d","BleGattMgr_WriteData",param8);
+  }
+  snprintf(acStack_468,0x3c,"%d,%d,%d,%d,%d,%d",0x10,param_1,param_2,param_3,param_4,param8);
+  memset(acStack_42c,0,0x400);
+  if (param8 + 0xf == 0x200 || (param8 + 0xf) * 2 < 0x400) {
+    iVar1 = sprintf(acStack_42c,"%s,",acStack_468);
+    if (param8 != 0) {
+      pbVar5 = param_5;
+      do {
+        pbVar4 = pbVar5 + 1;
+        iVar3 = sprintf(acStack_42c + iVar1,"%02X",(uint)*pbVar5);
+        iVar1 = iVar1 + iVar3;
+        pbVar5 = pbVar4;
+      } while (pbVar4 != param_5 + param8);
+    }
+    cmd_write((BTAddr_ *)0x0,"LC",acStack_42c);
+    uVar2 = 0;
+  }
+  else {
+    iVar1 = is_log_enable();
+    if ((iVar1 != 0) && (iVar1 = get_log_level(), 0 < iVar1)) {
+      __android_log_print(6,"goc-ipc","%s buffer overflow","BleGattMgr_WriteData");
+    }
+    uVar2 = 3;
+  }
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar2);
+  }
+  return;
+}
+
+void BTSrv_GattWriteData(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4
+                        ,byte *param_5,uint param_6)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  byte *pbVar5;
+  byte *pbVar4;
+  char acStack_468 [60];
+  char acStack_42c [1024];
+  int iStack_2c;
+
+  param_6 = param_6 & 0xffff;
+  iStack_2c = __stack_chk_guard;
+  memset(acStack_468,0,0x3c);
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s data len = %d","BleGattMgr_WriteData",param_6);
+  }
+  snprintf(acStack_468,0x3c,"%d,%d,%d,%d,%d,%d",0x10,param_1,param_2,param_3,param_4,param_6);
+  memset(acStack_42c,0,0x400);
+  if (param_6 + 0xf == 0x200 || (param_6 + 0xf) * 2 < 0x400) {
+    iVar1 = sprintf(acStack_42c,"%s,",acStack_468);
+    if (param_6 != 0) {
+      pbVar5 = param_5;
+      do {
+        pbVar4 = pbVar5 + 1;
+        iVar3 = sprintf(acStack_42c + iVar1,"%02X",(uint)*pbVar5);
+        iVar1 = iVar1 + iVar3;
+        pbVar5 = pbVar4;
+      } while (pbVar4 != param_5 + param_6);
+    }
+    cmd_write((BTAddr_ *)0x0,"LC",acStack_42c);
+    uVar2 = 0;
+  }
+  else {
+    iVar1 = is_log_enable();
+    if ((iVar1 != 0) && (iVar1 = get_log_level(), 0 < iVar1)) {
+      __android_log_print(6,"goc-ipc","%s buffer overflow","BleGattMgr_WriteData");
+    }
+    uVar2 = 3;
+  }
+  if (iStack_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar2);
+  }
+  return;
+}
+
+void BTSrv_GattDisconnect(int param_1,BTAddr_ *param_2,int param_3)
+
+{
+  int iVar1;
+  char local_6c [72];
+  int local_24;
+
+  local_24 = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s data gattId = %d","BTSrv_GattDisconnect",param_1);
+  }
+  local_6c[0x14] = '\0';
+  local_6c[0x15] = '\0';
+  local_6c[0x16] = '\0';
+  local_6c[0x17] = '\0';
+  local_6c[0x18] = '\0';
+  local_6c[0x19] = '\0';
+  local_6c[0x1a] = '\0';
+  local_6c[0x1b] = '\0';
+  local_6c[0x1c] = '\0';
+  local_6c[0x1d] = '\0';
+  local_6c[0x1e] = '\0';
+  local_6c[0x1f] = '\0';
+  local_6c[0x20] = '\0';
+  local_6c[0x21] = '\0';
+  local_6c[0x22] = '\0';
+  local_6c[0x23] = '\0';
+  local_6c[0x24] = '\0';
+  local_6c[0x25] = '\0';
+  local_6c[0x26] = '\0';
+  local_6c[0x27] = '\0';
+  local_6c[0x28] = '\0';
+  local_6c[0x29] = '\0';
+  local_6c[0x2a] = '\0';
+  local_6c[0x2b] = '\0';
+  local_6c[0x2c] = '\0';
+  local_6c[0x2d] = '\0';
+  local_6c[0x2e] = '\0';
+  local_6c[0x2f] = '\0';
+  local_6c[0x30] = '\0';
+  local_6c[0x31] = '\0';
+  local_6c[0x32] = '\0';
+  local_6c[0x33] = '\0';
+  local_6c[0x34] = '\0';
+  local_6c[0x35] = '\0';
+  local_6c[0x36] = '\0';
+  local_6c[0x37] = '\0';
+  local_6c[0x38] = '\0';
+  local_6c[0x39] = '\0';
+  local_6c[0x3a] = '\0';
+  local_6c[0x3b] = '\0';
+  local_6c[0x3c] = '\0';
+  local_6c[0x3d] = '\0';
+  local_6c[0x3e] = '\0';
+  local_6c[0x3f] = '\0';
+  local_6c[0x40] = '\0';
+  local_6c[0x41] = '\0';
+  local_6c[0x42] = '\0';
+  local_6c[0x43] = '\0';
+  local_6c[0x44] = '\0';
+  local_6c[0x45] = '\0';
+  local_6c[0] = '\0';
+  local_6c[1] = '\0';
+  local_6c[2] = '\0';
+  local_6c[3] = '\0';
+  local_6c[4] = '\0';
+  local_6c[5] = '\0';
+  local_6c[6] = '\0';
+  local_6c[7] = '\0';
+  local_6c[8] = '\0';
+  local_6c[9] = '\0';
+  local_6c[10] = '\0';
+  local_6c[0xb] = '\0';
+  local_6c[0xc] = '\0';
+  local_6c[0xd] = '\0';
+  local_6c[0xe] = '\0';
+  local_6c[0xf] = '\0';
+  local_6c[0x10] = '\0';
+  local_6c[0x11] = '\0';
+  local_6c[0x12] = '\0';
+  local_6c[0x13] = '\0';
+  BTAddr_t_to_str(param_2,local_6c);
+  snprintf(local_6c + 0x14,0x32,"%d,%d,%s,%d",9,param_1,local_6c,param_3);
+  cmd_write((BTAddr_ *)0x0,"LC",local_6c + 0x14);
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BleGattMgr_SetAdvertiseData(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  char *param5;
+  byte *pbVar3;
+  char acStack_32e [258];
+  char acStack_22c [512];
+  int local_2c;
+
+  local_2c = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s gattId = %d","BleGattMgr_SetAdvertiseData",param_1);
+  }
+  param5 = acStack_32e + 2;
+  memset(acStack_22c,0,0x200);
+  memset(param5,0,0x100);
+  iVar1 = 0;
+  if (param_4 != 0) {
+    iVar1 = (int)(short)param_4;
+    pbVar3 = (byte *)(param_3 + -1);
+    iVar2 = 2;
+    do {
+      pbVar3 = pbVar3 + 1;
+      sprintf(param5 + iVar2 + -2,"%02X",(uint)*pbVar3);
+      if (iVar2 == iVar1 * 2) break;
+      iVar2 = iVar2 + 2;
+    } while (iVar2 != 0x102);
+  }
+  snprintf(acStack_22c,0x200,"%d%02d%s",3,iVar1 << 1,param5);
+  cmd_write((BTAddr_ *)0x0,"LE",acStack_22c);
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BleGattMgr_SetAdvertiseParam(undefined4 param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  char local_50 [52];
+  int local_1c;
+
+  local_1c = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s gattId = %d","BleGattMgr_SetAdvertiseParam",param_1);
+  }
+  local_50[0] = '\0';
+  local_50[1] = '\0';
+  local_50[2] = '\0';
+  local_50[3] = '\0';
+  local_50[4] = '\0';
+  local_50[5] = '\0';
+  local_50[6] = '\0';
+  local_50[7] = '\0';
+  local_50[8] = '\0';
+  local_50[9] = '\0';
+  local_50[10] = '\0';
+  local_50[0xb] = '\0';
+  local_50[0xc] = '\0';
+  local_50[0xd] = '\0';
+  local_50[0xe] = '\0';
+  local_50[0xf] = '\0';
+  local_50[0x10] = '\0';
+  local_50[0x11] = '\0';
+  local_50[0x12] = '\0';
+  local_50[0x13] = '\0';
+  local_50[0x14] = '\0';
+  local_50[0x15] = '\0';
+  local_50[0x16] = '\0';
+  local_50[0x17] = '\0';
+  local_50[0x18] = '\0';
+  local_50[0x19] = '\0';
+  local_50[0x1a] = '\0';
+  local_50[0x1b] = '\0';
+  local_50[0x1c] = '\0';
+  local_50[0x1d] = '\0';
+  local_50[0x1e] = '\0';
+  local_50[0x1f] = '\0';
+  local_50[0x20] = '\0';
+  local_50[0x21] = '\0';
+  local_50[0x22] = '\0';
+  local_50[0x23] = '\0';
+  local_50[0x24] = '\0';
+  local_50[0x25] = '\0';
+  local_50[0x26] = '\0';
+  local_50[0x27] = '\0';
+  local_50[0x28] = '\0';
+  local_50[0x29] = '\0';
+  local_50[0x2a] = '\0';
+  local_50[0x2b] = '\0';
+  local_50[0x2c] = '\0';
+  local_50[0x2d] = '\0';
+  local_50[0x2e] = '\0';
+  local_50[0x2f] = '\0';
+  local_50[0x30] = '\0';
+  local_50[0x31] = '\0';
+  snprintf(local_50,0x32,"%d%08d%08d",1,param_2,param_3);
+  cmd_write((BTAddr_ *)0x0,"LE",local_50);
+  if (local_1c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BleGattMgr_SetAdvertiseStart
+               (undefined4 param_1,undefined4 param_2,int param_3,int param_4,int param_5,
+               byte param_6)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  byte *pbVar4;
+  undefined4 local_43c;
+  undefined1 auStack_438 [256];
+  char acStack_338 [256];
+  char acStack_238 [524];
+  int local_2c;
+
+  uVar2 = (uint)param_6;
+  local_2c = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s gattId = %d","BleGattMgr_SetAdvertiseStart",param_1);
+  }
+  memset(acStack_238,0,0x20a);
+  memset(auStack_438,0,0x100);
+  memset(acStack_338,0,0x100);
+  if (param_4 == 0) {
+    if (uVar2 == 0) {
+      local_43c = 0;
+      goto LAB_0002017c;
+    }
+    local_43c = 0;
+  }
+  else {
+    local_43c = (int)(short)param_4;
+    pbVar4 = (byte *)(param_3 + -1);
+    iVar1 = 2;
+    iVar3 = local_43c * 2;
+    do {
+      pbVar4 = pbVar4 + 1;
+      sprintf(auStack_438 + iVar1 + -2,"%02X",(uint)*pbVar4);
+      if (iVar1 == iVar3) break;
+      iVar1 = iVar1 + 2;
+    } while (iVar1 != 0x102);
+    if (uVar2 == 0) goto LAB_0002017c;
+  }
+  iVar1 = 0;
+  pbVar4 = (byte *)(param_5 + -1);
+  do {
+    iVar3 = iVar1 * 2;
+    pbVar4 = pbVar4 + 1;
+    iVar1 = iVar1 + 1;
+    sprintf(acStack_338 + iVar3,"%02X",(uint)*pbVar4);
+    if ((int)uVar2 <= iVar1) break;
+  } while (iVar1 != 0x80);
+LAB_0002017c:
+  snprintf(acStack_238,0x20a,"%d%02x%s%02x%s",1,local_43c << 1,auStack_438,uVar2 << 1,acStack_338);
+  cmd_write((BTAddr_ *)0x0,"LA",acStack_238);
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BleGattMgr_SetAdvertiseStop(undefined4 param_1)
+
+{
+  int iVar1;
+  char local_50 [52];
+  int local_1c;
+
+  local_1c = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s gattId = %d","BleGattMgr_SetAdvertiseStop",param_1);
+  }
+  local_50[0] = '\0';
+  local_50[1] = '\0';
+  local_50[2] = '\0';
+  local_50[3] = '\0';
+  local_50[4] = '\0';
+  local_50[5] = '\0';
+  local_50[6] = '\0';
+  local_50[7] = '\0';
+  local_50[8] = '\0';
+  local_50[9] = '\0';
+  local_50[10] = '\0';
+  local_50[0xb] = '\0';
+  local_50[0xc] = '\0';
+  local_50[0xd] = '\0';
+  local_50[0xe] = '\0';
+  local_50[0xf] = '\0';
+  local_50[0x10] = '\0';
+  local_50[0x11] = '\0';
+  local_50[0x12] = '\0';
+  local_50[0x13] = '\0';
+  local_50[0x14] = '\0';
+  local_50[0x15] = '\0';
+  local_50[0x16] = '\0';
+  local_50[0x17] = '\0';
+  local_50[0x18] = '\0';
+  local_50[0x19] = '\0';
+  local_50[0x1a] = '\0';
+  local_50[0x1b] = '\0';
+  local_50[0x1c] = '\0';
+  local_50[0x1d] = '\0';
+  local_50[0x1e] = '\0';
+  local_50[0x1f] = '\0';
+  local_50[0x20] = '\0';
+  local_50[0x21] = '\0';
+  local_50[0x22] = '\0';
+  local_50[0x23] = '\0';
+  local_50[0x24] = '\0';
+  local_50[0x25] = '\0';
+  local_50[0x26] = '\0';
+  local_50[0x27] = '\0';
+  local_50[0x28] = '\0';
+  local_50[0x29] = '\0';
+  local_50[0x2a] = '\0';
+  local_50[0x2b] = '\0';
+  local_50[0x2c] = '\0';
+  local_50[0x2d] = '\0';
+  local_50[0x2e] = '\0';
+  local_50[0x2f] = '\0';
+  local_50[0x30] = '\0';
+  local_50[0x31] = '\0';
+  sprintf(local_50,"%d",0);
+  cmd_write((BTAddr_ *)0x0,"LA",local_50);
+  if (local_1c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+undefined4 BleGattMgr_AncsStart(void)
+
+{
+  char local_48 [52];
+  int local_14;
+
+  local_48[0] = '\0';
+  local_48[1] = '\0';
+  local_48[2] = '\0';
+  local_48[3] = '\0';
+  local_48[4] = '\0';
+  local_48[5] = '\0';
+  local_48[6] = '\0';
+  local_48[7] = '\0';
+  local_14 = __stack_chk_guard;
+  local_48[8] = '\0';
+  local_48[9] = '\0';
+  local_48[10] = '\0';
+  local_48[0xb] = '\0';
+  local_48[0xc] = '\0';
+  local_48[0xd] = '\0';
+  local_48[0xe] = '\0';
+  local_48[0xf] = '\0';
+  local_48[0x10] = '\0';
+  local_48[0x11] = '\0';
+  local_48[0x12] = '\0';
+  local_48[0x13] = '\0';
+  local_48[0x14] = '\0';
+  local_48[0x15] = '\0';
+  local_48[0x16] = '\0';
+  local_48[0x17] = '\0';
+  local_48[0x18] = '\0';
+  local_48[0x19] = '\0';
+  local_48[0x1a] = '\0';
+  local_48[0x1b] = '\0';
+  local_48[0x1c] = '\0';
+  local_48[0x1d] = '\0';
+  local_48[0x1e] = '\0';
+  local_48[0x1f] = '\0';
+  local_48[0x20] = '\0';
+  local_48[0x21] = '\0';
+  local_48[0x22] = '\0';
+  local_48[0x23] = '\0';
+  local_48[0x24] = '\0';
+  local_48[0x25] = '\0';
+  local_48[0x26] = '\0';
+  local_48[0x27] = '\0';
+  local_48[0x28] = '\0';
+  local_48[0x29] = '\0';
+  local_48[0x2a] = '\0';
+  local_48[0x2b] = '\0';
+  local_48[0x2c] = '\0';
+  local_48[0x2d] = '\0';
+  local_48[0x2e] = '\0';
+  local_48[0x2f] = '\0';
+  local_48[0x30] = '\0';
+  local_48[0x31] = '\0';
+  sprintf(local_48,"%d",0);
+  cmd_write((BTAddr_ *)0x0,"AS",(char *)0x0);
+  if (local_14 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return 0;
+}
+
+undefined4 BleGattMgr_AncsStop(void)
+
+{
+  char local_48 [52];
+  int local_14;
+
+  local_48[0] = '\0';
+  local_48[1] = '\0';
+  local_48[2] = '\0';
+  local_48[3] = '\0';
+  local_48[4] = '\0';
+  local_48[5] = '\0';
+  local_48[6] = '\0';
+  local_48[7] = '\0';
+  local_14 = __stack_chk_guard;
+  local_48[8] = '\0';
+  local_48[9] = '\0';
+  local_48[10] = '\0';
+  local_48[0xb] = '\0';
+  local_48[0xc] = '\0';
+  local_48[0xd] = '\0';
+  local_48[0xe] = '\0';
+  local_48[0xf] = '\0';
+  local_48[0x10] = '\0';
+  local_48[0x11] = '\0';
+  local_48[0x12] = '\0';
+  local_48[0x13] = '\0';
+  local_48[0x14] = '\0';
+  local_48[0x15] = '\0';
+  local_48[0x16] = '\0';
+  local_48[0x17] = '\0';
+  local_48[0x18] = '\0';
+  local_48[0x19] = '\0';
+  local_48[0x1a] = '\0';
+  local_48[0x1b] = '\0';
+  local_48[0x1c] = '\0';
+  local_48[0x1d] = '\0';
+  local_48[0x1e] = '\0';
+  local_48[0x1f] = '\0';
+  local_48[0x20] = '\0';
+  local_48[0x21] = '\0';
+  local_48[0x22] = '\0';
+  local_48[0x23] = '\0';
+  local_48[0x24] = '\0';
+  local_48[0x25] = '\0';
+  local_48[0x26] = '\0';
+  local_48[0x27] = '\0';
+  local_48[0x28] = '\0';
+  local_48[0x29] = '\0';
+  local_48[0x2a] = '\0';
+  local_48[0x2b] = '\0';
+  local_48[0x2c] = '\0';
+  local_48[0x2d] = '\0';
+  local_48[0x2e] = '\0';
+  local_48[0x2f] = '\0';
+  local_48[0x30] = '\0';
+  local_48[0x31] = '\0';
+  sprintf(local_48,"%d",0);
+  cmd_write((BTAddr_ *)0x0,"AO",(char *)0x0);
+  if (local_14 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return 0;
+}
+
+undefined4 BleGattMgr_AncsDisconnect(BTAddr_ *param_1)
+
+{
+  char local_30 [20];
+  int local_1c;
+
+  local_30[0] = '\0';
+  local_30[1] = '\0';
+  local_30[2] = '\0';
+  local_30[3] = '\0';
+  local_30[4] = '\0';
+  local_30[5] = '\0';
+  local_30[6] = '\0';
+  local_30[7] = '\0';
+  local_1c = __stack_chk_guard;
+  local_30[8] = '\0';
+  local_30[9] = '\0';
+  local_30[10] = '\0';
+  local_30[0xb] = '\0';
+  local_30[0xc] = '\0';
+  local_30[0xd] = '\0';
+  local_30[0xe] = '\0';
+  local_30[0xf] = '\0';
+  local_30[0x10] = '\0';
+  local_30[0x11] = '\0';
+  local_30[0x12] = '\0';
+  local_30[0x13] = '\0';
+  BTAddr_t_to_str(param_1,local_30);
+  cmd_write((BTAddr_ *)0x0,"AN",local_30);
+  if (local_1c != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return 0;
+}
+
+void sendAdvCmd(int param_1,void *param_2)
+
+{
+  uint param4;
+  uint param5;
+  int iVar1;
+  size_t param4_00;
+  uint in_fpscr;
+  double dVar2;
+  double dVar3;
+  char acStack_118 [252];
+  int local_1c;
+
+  local_1c = __stack_chk_guard;
+  memset(acStack_118,0,0xfa);
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","sendAdvCmd cmd:%d",param_1);
+  }
+  if (param_1 == 1) {
+    dVar2 = (double)VectorSignedToFloat(*(undefined4 *)((int)param_2 + 0x18),
+                                        (byte)(in_fpscr >> 0x16) & 3);
+    dVar3 = (double)VectorSignedToFloat(*(undefined4 *)((int)param_2 + 0x1c),
+                                        (byte)(in_fpscr >> 0x16) & 3);
+    param4 = (uint)(longlong)(dVar2 / 0.625);
+    param5 = (uint)(longlong)(dVar3 / 0.625);
+    iVar1 = is_log_enable();
+    if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+      __android_log_print(4,"goc-ipc",&DAT_0002b764,param4,param5);
+    }
+    snprintf(acStack_118,0xfa,"%d%08x%08x",1,param4,param5);
+  }
+  else if (param_1 == 2) {
+    snprintf(acStack_118,0xfa,"%d%d",2,*(undefined4 *)param_2);
+  }
+  else if (param_1 == 3) {
+    param4_00 = strlen(param_2);
+    snprintf(acStack_118,0xfa,"%d%02x%s",3,param4_00,param_2);
+  }
+  cmd_write((BTAddr_ *)0x0,"LE",acStack_118);
+  if (local_1c != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void BleSetParam(undefined4 *param_1)
+
+{
+  byte *pbVar1;
+  int iVar2;
+  int iVar3;
+  char *__s;
+  undefined4 uVar4;
+  size_t sVar5;
+
+  iVar2 = __stack_chk_guard;
+  iVar3 = is_log_enable();
+  if ((iVar3 != 0) && (iVar3 = get_log_level(), 1 < iVar3)) {
+    __android_log_print(4,"goc-ipc",&DAT_0002b78c,"BleSetParam");
+  }
+  if (ble_param._36_4_ != 0) {
+    iVar3 = is_log_enable();
+    if ((iVar3 != 0) && (iVar3 = get_log_level(), 1 < iVar3)) {
+      __android_log_print(4,"goc-ipc","free pre adv");
+    }
+    free((void *)ble_param._36_4_);
+  }
+  ble_param._0_4_ = *param_1;
+  ble_param._4_4_ = param_1[1];
+  ble_param._8_4_ = param_1[2];
+  ble_param._12_4_ = param_1[3];
+  ble_param._16_4_ = param_1[4];
+  ble_param._20_4_ = param_1[5];
+  ble_param._24_4_ = param_1[6];
+  ble_param._28_4_ = param_1[7];
+  ble_param._32_4_ = param_1[8];
+  ble_param._36_4_ = param_1[9];
+  ble_param._40_4_ = param_1[10];
+  iVar3 = is_log_enable();
+  if ((iVar3 != 0) && (iVar3 = get_log_level(), 1 < iVar3)) {
+    __android_log_print(4,"goc-ipc","adb len:%d",ble_param._40_4_);
+  }
+  uVar4 = ble_param._40_4_;
+  sVar5 = ble_param._40_4_ * 2 + 1;
+  __s = malloc(sVar5);
+  ble_param._36_4_ = __s;
+  if (__s == (char *)0x0) {
+    iVar3 = is_log_enable();
+    if ((iVar3 != 0) && (iVar3 = get_log_level(), 1 < iVar3)) {
+      __android_log_print(4,"goc-ipc","le adv malloc err");
+    }
+    uVar4 = 0xffffffff;
+  }
+  else {
+    memset(__s,0,sVar5);
+    if (0 < (int)uVar4) {
+      iVar3 = 0;
+      while( true ) {
+        sVar5 = strlen(__s);
+        pbVar1 = (byte *)(param_1[9] + iVar3);
+        iVar3 = iVar3 + 1;
+        sprintf(__s + sVar5,"%02x",(uint)*pbVar1);
+        if ((int)ble_param._40_4_ <= iVar3) break;
+        __s = (char *)ble_param._36_4_;
+      }
+    }
+    iVar3 = is_log_enable();
+    if ((iVar3 != 0) && (iVar3 = get_log_level(), 1 < iVar3)) {
+      __android_log_print(4,"goc-ipc","adv data:%s",ble_param._36_4_);
+    }
+    sendAdvCmd(1,param_1);
+    iVar3 = is_log_enable();
+    if ((iVar3 == 0) || (iVar3 = get_log_level(), iVar3 < 2)) {
+      uVar4 = 0;
+    }
+    else {
+      __android_log_print(4,"goc-ipc",&DAT_0002b7cc,"BleSetParam");
+      uVar4 = 0;
+    }
+  }
+  if (iVar2 != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar4);
+  }
+  return;
+}
+
+void sendAdvdata(int param_1,char *param_2,int param_3,char *param_4,int param_5)
+
+{
+  int iVar1;
+  size_t sVar2;
+  char acStack_128 [252];
+  int local_2c;
+
+  local_2c = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","sendAdvCmd enable:%d,advdata:%s",param_1,param_2);
+  }
+  memset(acStack_128,0,0xfa);
+  if (param_3 < 1) {
+    sprintf(acStack_128,"%1d%02x",param_1,param_3 & 0xff);
+  }
+  else {
+    sprintf(acStack_128,"%1d%02x%s",param_1,param_3 & 0xff,param_2);
+  }
+  if (param_5 < 1) {
+    sVar2 = strlen(acStack_128);
+    sprintf(acStack_128 + sVar2,"%02x",param_5 & 0xff);
+  }
+  else {
+    sVar2 = strlen(acStack_128);
+    sprintf(acStack_128 + sVar2,"%02x%s",param_5 & 0xff,param_4);
+  }
+  cmd_write((BTAddr_ *)0x0,"LA",acStack_128);
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void BleStartAdv(byte *param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  size_t sVar3;
+  byte *pbVar4;
+  byte *pbVar5;
+  char acStack_68 [68];
+  int local_24;
+
+  local_24 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s advLen:%d","BleStartAdv",param_2);
+  }
+  uVar1 = ble_param._36_4_;
+  if (param_1 == (byte *)0x0 || param_2 == 0) {
+    if (ble_param._36_4_ == 0) {
+      iVar2 = is_log_enable();
+      if ((iVar2 != 0) && (iVar2 = get_log_level(), 0 < iVar2)) {
+        __android_log_print(6,"goc-ipc","ble start err,data is null");
+      }
+    }
+    else {
+      sVar3 = strlen((char *)ble_param._36_4_);
+      sendAdvdata(1,(char *)uVar1,sVar3,(char *)0x0,0);
+    }
+  }
+  else {
+    spb_print_hex("advdata:",param_1,param_2);
+    memset(acStack_68,0,0x41);
+    if (0 < param_2) {
+      pbVar4 = param_1;
+      do {
+        sVar3 = strlen(acStack_68);
+        pbVar5 = pbVar4 + 1;
+        sprintf(acStack_68 + sVar3,"%02x",(uint)*pbVar4);
+        pbVar4 = pbVar5;
+      } while (pbVar5 != param_1 + param_2);
+    }
+    sVar3 = strlen(acStack_68);
+    sendAdvdata(1,acStack_68,sVar3,(char *)0x0,0);
+  }
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BleStopAdv(void)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s","BleStopAdv");
+  }
+  sendAdvdata(0,(char *)ble_param._36_4_,ble_param._40_4_,(char *)0x0,0);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void spp_socket_open(undefined4 param_1,undefined4 param_2,undefined1 param_3)
+
+{
+  int __fd;
+  int iVar1;
+  int *piVar2;
+  char *pcVar3;
+  size_t __n;
+  undefined1 local_b1;
+  undefined4 local_b0;
+  undefined4 uStack_ac;
+  undefined1 local_a8 [18];
+  char local_96 [94];
+  char local_38 [20];
+  int local_24;
+
+  local_24 = __stack_chk_guard;
+  local_b1 = param_3;
+  local_b0 = param_1;
+  uStack_ac = param_2;
+  __fd = socket(1,1,0);
+  if (__fd < 0) {
+    iVar1 = is_log_enable();
+    if ((iVar1 != 0) && (iVar1 = get_log_level(), 0 < iVar1)) {
+      __android_log_print(6,"goc-ipc","cmd create fail");
+    }
+  }
+  else {
+    memset((sockaddr *)local_a8,0,0x6e);
+    local_a8._0_2_ = 1;
+    local_a8[2] = '/';
+    local_a8[3] = 'd';
+    local_a8[4] = 'e';
+    local_a8[5] = 'v';
+    local_a8[6] = '/';
+    local_a8[7] = 's';
+    local_a8[8] = 'o';
+    local_a8[9] = 'c';
+    local_a8[10] = 'k';
+    local_a8[0xb] = 'e';
+    local_a8[0xc] = 't';
+    local_a8[0xd] = '/';
+    builtin_strncpy(local_96,"spp",4);
+    local_a8[0xe] = 'g';
+    local_a8[0xf] = 'o';
+    local_a8[0x10] = 'c';
+    local_a8[0x11] = '_';
+    iVar1 = is_log_enable();
+    if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+      __android_log_print(4,"goc-ipc","spp_socket_open ipc start connect socket");
+    }
+    while (iVar1 = connect(__fd,(sockaddr *)local_a8,0x6e), iVar1 == -1) {
+      iVar1 = is_log_enable();
+      if ((iVar1 != 0) && (iVar1 = get_log_level(), 0 < iVar1)) {
+        piVar2 = __errno_location();
+        pcVar3 = strerror(*piVar2);
+        __android_log_print(6,"goc-ipc","connect cmd error:%s\n",pcVar3);
+      }
+      usleep(100000);
+    }
+    local_38[0] = '\0';
+    local_38[1] = '\0';
+    local_38[2] = '\0';
+    local_38[3] = '\0';
+    local_38[4] = '\0';
+    local_38[5] = '\0';
+    local_38[6] = '\0';
+    local_38[7] = '\0';
+    local_38[8] = '\0';
+    local_38[9] = '\0';
+    local_38[10] = '\0';
+    local_38[0xb] = '\0';
+    local_38[0xc] = '\0';
+    local_38[0xd] = '\0';
+    local_38[0xe] = '\0';
+    local_38[0xf] = '\0';
+    local_38[0x10] = '\0';
+    local_38[0x11] = '\0';
+    local_38[0x12] = '\0';
+    local_38[0x13] = '\0';
+    iVar1 = BTAddr_t_to_str((BTAddr_ *)&local_b0,local_38);
+    if (iVar1 == 0) {
+      iVar1 = is_log_enable();
+      if ((iVar1 != 0) && (iVar1 = get_log_level(), 0 < iVar1)) {
+        __android_log_print(6,"goc-ipc","socket addr err");
+      }
+    }
+    else {
+      iVar1 = is_log_enable();
+      if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+        __android_log_print(4,"goc-ipc","snd addr to socket:%s",local_38);
+      }
+      write(__fd,"===========1",0xc);
+      __n = strlen(local_38);
+      write(__fd,local_38,__n);
+      write(__fd,&local_b1,1);
+      iVar1 = is_log_enable();
+      if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+        __android_log_print(4,"goc-ipc","connect socket suc ch:0x%x",local_b1);
+      }
+    }
+  }
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail(__fd);
+  }
+  return;
+}
+
+void spp_app_socket_thread(void *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  size_t __size;
+  int *piVar3;
+  undefined4 uVar4;
+  int iVar5;
+  char *pcVar6;
+  long lVar7;
+  uint uVar8;
+  void **ppvVar9;
+  uint uVar10;
+  undefined4 uVar11;
+  char *pcVar12;
+  uint uVar13;
+  int iVar14;
+  bool bVar15;
+  undefined4 local_53c;
+  timeval local_538;
+  int local_530;
+  undefined2 local_52c;
+  void *local_528;
+  fd_set local_524;
+  char acStack_4a4 [132];
+  uchar auStack_420 [1012];
+  undefined4 local_2c;
+
+  local_2c = __stack_chk_guard;
+  iVar1 = is_log_enable(param_1);
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    lVar7 = syscall(0xe0);
+    __android_log_print(4,"goc-ipc","%s thread tid=%d\n","spp_app_socket_thread",lVar7);
+  }
+  prctl(0xf,"spp_app_socket_thread");
+  local_53c = 0;
+  do {
+    do {
+      while( true ) {
+        ppvVar9 = &local_528;
+        do {
+          ppvVar9 = ppvVar9 + 1;
+          *ppvVar9 = (void *)0x0;
+        } while (ppvVar9 != (void **)(local_524.fds_bits + 0x1f));
+        iVar1 = 0;
+        uVar13 = 0xffffffff;
+        pcVar12 = spp_device + 8;
+        do {
+          if ((*pcVar12 != '\0') && (-1 < *(int *)(pcVar12 + -4))) {
+            iVar2 = fcntl(*(int *)(pcVar12 + -4),3,&local_53c);
+            if (iVar2 < 0) {
+              iVar2 = is_log_enable();
+              if ((iVar2 != 0) && (iVar2 = get_log_level(), 0 < iVar2)) {
+                piVar3 = __errno_location();
+                pcVar6 = strerror(*piVar3);
+                __android_log_print(6,"goc-ipc",
+                                    "%s(%d): socket error,close and then connect socket err:%s\n",
+                                    "spp_app_socket_thread",0x188f,pcVar6);
+              }
+              close(*(int *)(pcVar12 + -4));
+              uVar4 = spp_socket_open(*(undefined4 *)(spp_device + iVar1 * 0x104 + 9),
+                                      *(undefined2 *)(spp_device + iVar1 * 0x104 + 0xd),pcVar12[-8])
+              ;
+              *(undefined4 *)(pcVar12 + -4) = uVar4;
+            }
+            else {
+              uVar10 = *(uint *)(pcVar12 + -4);
+              bVar15 = uVar13 < uVar10;
+              if ((int)uVar13 < (int)uVar10) {
+                uVar13 = uVar10;
+              }
+              uVar8 = uVar10 + 0x1f & (int)uVar10 >> 0x20;
+              if (bVar15) {
+                uVar8 = uVar10;
+              }
+              local_524.fds_bits[(int)uVar8 >> 5] =
+                   local_524.fds_bits[(int)uVar8 >> 5] | 1 << ((int)uVar10 % 0x20 & 0xffU);
+            }
+          }
+          iVar1 = iVar1 + 1;
+          pcVar12 = pcVar12 + 0x104;
+        } while (iVar1 != 8);
+        if (uVar13 != 0xffffffff) break;
+        usleep(1000);
+      }
+      iVar2 = 0;
+      local_538.tv_usec = 0;
+      local_538.tv_sec = 1;
+      iVar1 = select(uVar13 + 1,&local_524,(fd_set *)0x0,(fd_set *)0x0,&local_538);
+    } while (iVar1 < 1);
+    iVar1 = 0x53355;
+    do {
+      uVar13 = *(uint *)(iVar1 + -5);
+      if (uVar13 != 0xffffffff) {
+        uVar10 = uVar13 + 0x1f & (int)uVar13 >> 0x20;
+        if (((int)uVar13 >> 0x1e & 1U) == 0) {
+          uVar10 = uVar13;
+        }
+        if ((local_524.fds_bits[(int)uVar10 >> 5] >> ((int)uVar13 % 0x20 & 0xffU)) << 0x1f < 0) {
+          __size = read(uVar13,auStack_420,0x3f4);
+          if (__size == 0) {
+            usleep(5000);
+            piVar3 = __errno_location();
+            if (*piVar3 == 0) {
+              iVar14 = get_time();
+              if (DAT_0004901c == 0) {
+                DAT_00049020 = DAT_00049020 + 1;
+                DAT_0004901c = iVar14;
+              }
+              else {
+                DAT_00049020 = DAT_00049020 + 1;
+                if (0 < iVar14 - DAT_0004901c) {
+                  iVar5 = is_log_enable();
+                  if ((iVar5 != 0) && (iVar5 = get_log_level(), 1 < iVar5)) {
+                    uVar11 = 1;
+                    uVar4 = FUN_00029380(DAT_00049020,iVar14 - DAT_0004901c);
+                    __android_log_print(4,"goc-ipc","%s %ld B/s len:%d","readfail:",uVar4,uVar11);
+                  }
+                  DAT_00049020 = 0;
+                  DAT_0004901c = iVar14;
+                }
+              }
+            }
+            else {
+              close(*(int *)(iVar1 + -5));
+              *(undefined4 *)(iVar1 + -5) = 0xffffffff;
+              if ((*piVar3 != 0x6f) && (*(char *)(iVar1 + -1) != '\0')) {
+                iVar14 = is_log_enable();
+                if ((iVar14 != 0) && (iVar14 = get_log_level(), 0 < iVar14)) {
+                  pcVar12 = strerror(*piVar3);
+                  __android_log_print(6,"goc-ipc","errno != ECONNREFUSED index:%d,reson:%s",iVar2,
+                                      pcVar12);
+                }
+                if (*piVar3 != 9) goto LAB_00020dfa;
+                iVar14 = is_log_enable();
+                if ((iVar14 != 0) && (iVar14 = get_log_level(), 0 < iVar14)) {
+                  __android_log_print(6,"goc-ipc","bad file descriptor ,destroy");
+                }
+              }
+            }
+          }
+          else if ((int)__size < 0) {
+            piVar3 = __errno_location();
+            if (*piVar3 != 4 && *piVar3 != 0xb) {
+              iVar14 = is_log_enable();
+              if ((iVar14 != 0) && (iVar14 = get_log_level(), 0 < iVar14)) {
+                uVar11 = *(undefined4 *)(iVar1 + -5);
+                uVar4 = *(undefined4 *)(iVar1 + -9);
+                pcVar12 = strerror(*piVar3);
+                __android_log_print(6,"goc-ipc",
+                                    "spp_socket_on_data socket:%d spp_id:%d count:%d error:%s",
+                                    uVar11,uVar4,__size,pcVar12);
+              }
+              usleep(10000);
+              iVar14 = is_log_enable();
+              if ((iVar14 != 0) && (iVar14 = get_log_level(), 0 < iVar14)) {
+                pcVar12 = strerror(*piVar3);
+                __android_log_print(6,"goc-ipc","read fail2:%s",pcVar12);
+              }
+              close(*(int *)(iVar1 + -5));
+LAB_00020dfa:
+              uVar4 = spp_socket_open(*(undefined4 *)(spp_device + iVar2 * 0x104 + 9),
+                                      *(undefined2 *)(spp_device + iVar2 * 0x104 + 0xd),
+                                      *(undefined1 *)(iVar1 + -9));
+              *(undefined4 *)(iVar1 + -5) = uVar4;
+            }
+          }
+          else {
+            iVar14 = *(int *)(iVar1 + -9);
+            local_52c = (undefined2)__size;
+            local_530 = iVar14;
+            local_528 = malloc(__size);
+            if (local_528 != (void *)0x0) {
+              memcpy(local_528,auStack_420,__size);
+              memset(acStack_4a4,0,0x81);
+              snprintf(acStack_4a4,0x81,"Send2Ap[%d]:",iVar14);
+              spb_print_hex(acStack_4a4,auStack_420,__size);
+              pthread_mutex_lock((pthread_mutex_t *)rfcomm_socket_mutex);
+              if (DAT_00048fbc == (code *)0x0) {
+                iVar14 = is_log_enable();
+                if ((iVar14 != 0) && (iVar14 = get_log_level(), 0 < iVar14)) {
+                  __android_log_print(6,"goc-ipc","unkown rfcommand callback");
+                }
+              }
+              else {
+                (*DAT_00048fbc)(iVar1,4,&local_530);
+              }
+              pthread_mutex_unlock((pthread_mutex_t *)rfcomm_socket_mutex);
+              free(local_528);
+            }
+          }
+        }
+      }
+      iVar2 = iVar2 + 1;
+      iVar1 = iVar1 + 0x104;
+    } while (iVar2 != 8);
+  } while( true );
+}
+
+void spp_socket_stop(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","serial_cmd_stop");
+  }
+  if (param_1 < 0) {
+    if (iVar1 == __stack_chk_guard) {
+      return;
+    }
+  }
+  else if (iVar1 == __stack_chk_guard) {
+    close(param_1);
+    return;
+  }
+
+  __stack_chk_fail();
+}
+
+void start_success(void)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined1 *puVar3;
+
+  iVar1 = __stack_chk_guard;
+  puVar3 = spp_device + 9;
+  do {
+    iVar2 = is_log_enable();
+    if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+      __android_log_print(4,"goc-ipc","init spp device");
+    }
+    *(undefined4 *)(puVar3 + -9) = 0xffffffff;
+    if (-1 < *(int *)(puVar3 + -5)) {
+      spp_socket_stop(*(int *)(puVar3 + -5));
+      *(undefined4 *)(puVar3 + -5) = 0xffffffff;
+      puVar3[0xf7] = 0;
+      *puVar3 = 0;
+      puVar3[1] = 0;
+      puVar3[2] = 0;
+      puVar3[3] = 0;
+      puVar3[4] = 0;
+      puVar3[5] = 0;
+    }
+    puVar3[-1] = 0;
+    puVar3 = puVar3 + 0x104;
+  } while (puVar3 != (undefined1 *)((int)&number_result + 1));
+  pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+  DAT_00048fe0 = 0;
+  clear_discover_info_list();
+  clear_dev_uuid_list();
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+  return;
+}
+
+void FUN_000211c0(void)
+
+{
+  byte bVar1;
+  byte bVar2;
+  bool bVar3;
+  code *pcVar4;
+  undefined4 *puVar5;
+  long *plVar6;
+  undefined1 uVar7;
+  char cVar8;
+  undefined2 uVar9;
+  int iVar10;
+  char *pcVar11;
+  pthread_mutex_t *ppVar12;
+  size_t sVar13;
+  undefined1 *puVar14;
+  long lVar15;
+  uint *puVar16;
+  char **ppcVar17;
+  size_t sVar18;
+  long lVar19;
+  int *piVar20;
+  size_t sVar21;
+  undefined2 *puVar22;
+  uint *puVar23;
+  int iVar24;
+  undefined4 uVar25;
+  uint uVar26;
+  undefined4 uVar27;
+  byte *pbVar28;
+  char *pcVar29;
+  pthread_mutex_t *ppVar30;
+  int iVar31;
+  long lVar32;
+  undefined4 *puVar33;
+  size_t sVar34;
+  BTAddr_ *pBVar35;
+  long *plVar36;
+  char *pcVar37;
+  undefined1 *puVar38;
+  char *pcVar39;
+  void *pvVar40;
+  byte *__s;
+  pthread_mutex_t *ppVar41;
+  undefined1 *puVar42;
+  int *piVar43;
+  longlong lVar44;
+  pthread_mutex_t *local_788;
+  char *local_784;
+  pthread_mutex_t *local_780;
+  char *local_77c;
+  uint local_778;
+  uint local_774;
+  uint local_770;
+  int local_76c;
+  undefined4 *local_6a0;
+  undefined4 *local_69c;
+  undefined4 *local_698;
+  undefined4 *local_694;
+  undefined4 *local_690;
+  char *local_68c;
+  char *local_688;
+  undefined4 *local_684;
+  char *local_680;
+  char *local_67c;
+  char *local_678;
+  char *local_674;
+  undefined4 *local_670;
+  undefined4 *local_66c;
+  undefined4 *local_668;
+  undefined4 *local_664;
+  char *local_660;
+  char *local_65c;
+  pthread_mutex_t *local_658;
+  undefined4 *local_654;
+  char *local_650;
+  char *local_64c;
+  pthread_mutex_t *local_648;
+  char *local_644;
+  char *local_640;
+  pthread_mutex_t *local_63c;
+  undefined4 *local_638;
+  pthread_mutex_t *local_634;
+  char **local_630;
+  char *local_62c;
+  byte *local_628;
+  pthread_mutex_t *local_624;
+  pthread_mutex_t *local_620;
+  pthread_mutex_t *local_61c;
+  undefined4 local_618;
+  undefined2 local_614;
+  undefined1 *local_610;
+  uint *local_60c;
+  undefined4 local_608;
+  pthread_mutex_t *local_604;
+  undefined1 *local_600;
+  char *local_5fc;
+  undefined2 uStack_5f8;
+  char *local_5f4;
+  undefined4 local_5f0;
+  undefined1 auStack_5d3 [3];
+  pthread_mutex_t *local_5d0;
+  undefined4 local_5cc;
+  undefined4 local_5c8;
+  pthread_mutex_t local_5c4;
+  long lStack_5a4;
+  int local_5a0;
+  uint local_59c;
+  pthread_mutex_t *local_598;
+  undefined1 auStack_4b8 [256];
+  undefined1 auStack_3b8 [512];
+  undefined2 local_1b8;
+  undefined1 local_1b6;
+  uint local_1b4;
+  undefined1 local_1b0;
+  undefined4 local_1ac;
+  undefined1 local_1a8;
+  undefined4 local_1a4;
+  undefined1 local_1a0;
+  undefined4 local_19c;
+  undefined1 local_198;
+  undefined4 local_194;
+  undefined1 local_190;
+  undefined4 local_18c;
+  undefined1 local_188;
+  char *local_184;
+  undefined1 local_180;
+  undefined4 local_17c;
+  undefined4 local_170;
+  uint uStack_16c;
+  undefined1 local_164 [24];
+  undefined4 uStack_14c;
+  undefined1 local_144 [24];
+  uint local_12c [11];
+  pthread_mutex_t apStack_100 [8];
+  int local_2c;
+
+  ppVar41 = (pthread_mutex_t *)&__stack_chk_guard;
+  local_2c = __stack_chk_guard;
+  iVar10 = printf_filter(&DAT_00049024,false);
+  if (((iVar10 != 0) && (iVar10 = is_log_enable(), iVar10 != 0)) &&
+     (iVar10 = get_log_level(), 1 < iVar10)) {
+    local_788 = (pthread_mutex_t *)bt_version;
+    __android_log_print(4,"goc-ipc","APRev: [%s] ,version: %s",&DAT_00049024);
+  }
+  pcVar11 = (char *)start_with(&DAT_00049024,"DR");
+  if (pcVar11 == (char *)0x0) {
+    pcVar11 = (char *)start_with(&DAT_00049024,"IS");
+    if (pcVar11 == (char *)0x0) {
+      pcVar11 = (char *)start_with(&DAT_00049024,"II");
+      if (pcVar11 == (char *)0x0) {
+        ppVar12 = (pthread_mutex_t *)start_with(&DAT_00049024,"MW");
+        if (ppVar12 == (pthread_mutex_t *)0x0) {
+          iVar10 = start_with(&DAT_00049024,"OK");
+          if (iVar10 == 0) {
+            pcVar11 = (char *)start_with(&DAT_00049024,"DB");
+            if (pcVar11 == (char *)0x0) {
+              pcVar11 = (char *)start_with(&DAT_00049024,"MN");
+              if (pcVar11 == (char *)0x0) {
+                pcVar11 = (char *)start_with(&DAT_00049024,"DP");
+                if (pcVar11 != (char *)0x0) {
+                  pcVar37 = pcVar11 + 0xc;
+                  str_to_BTAddr_t(pcVar11,(BTAddr_ *)&local_5f4);
+                  sVar13 = strlen(pcVar37);
+                  ppVar41 = (pthread_mutex_t *)(sVar13 >> 1);
+                  puVar14 = malloc((size_t)ppVar41);
+                  memset(puVar14,0,(size_t)ppVar41);
+                  for (puVar38 = puVar14; (int)puVar38 - (int)puVar14 < (int)ppVar41;
+                      puVar38 = puVar38 + 1) {
+                    uVar7 = str_to_int(pcVar37,2);
+                    pcVar37 = pcVar37 + 2;
+                    *puVar38 = uVar7;
+                  }
+                  iVar10 = is_log_enable();
+                  if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                    local_788 = ppVar41;
+                    __android_log_print(4,"goc-ipc","new single uuid:%s,uuidlen:%d",pcVar11);
+                  }
+                  memset(local_5c4.__size + 6,0,0xf1);
+                  local_5c4.__data.__lock = (int)local_5f4;
+                  local_5c4.__data.__count._0_2_ = (undefined2)local_5f0;
+                  memcpy(local_5c4.__size + 7,puVar14,(size_t)ppVar41);
+                  local_5c4.__size[6] = (char)ppVar41;
+                  memcpy(&local_788,&local_5c4.__data.__nusers,0xe7);
+                  update_uuid_into_uuidlist
+                            (local_5c4.__data.__lock,
+                             CONCAT13(local_5c4.__size[7],
+                                      CONCAT12(local_5c4.__size[6],local_5c4.__data.__count._0_2_)),
+                             local_5c4.__data.__owner,local_5c4.__data.__kind);
+                  if (local_2c == __stack_chk_guard) {
+                    free(puVar14);
+                    return;
+                  }
+                  goto LAB_00021634;
+                }
+                pcVar11 = (char *)start_with(&DAT_00049024,"LO");
+                if (pcVar11 == (char *)0x0) {
+                  pcVar11 = (char *)start_with(&DAT_00049024,"SF");
+                  if (pcVar11 == (char *)0x0) {
+                    iVar10 = start_with(&DAT_00049024,"SB");
+                    if (iVar10 == 0) {
+                      pcVar11 = (char *)start_with(&DAT_00049024,"AC");
+                      if (pcVar11 == (char *)0x0) {
+                        puVar16 = (uint *)start_with(&DAT_00049024,"AD");
+                        if (puVar16 == (uint *)0x0) {
+                          iVar10 = start_with(&DAT_00049024,"SH");
+                          if (iVar10 == 0) {
+                            pcVar11 = (char *)start_with(&DAT_00049024,"PR");
+                            if (pcVar11 == (char *)0x0) {
+                              pcVar11 = (char *)start_with(&DAT_00049024,"PO");
+                              if (pcVar11 == (char *)0x0) {
+                                ppcVar17 = (char **)start_with(&DAT_00049024,"XM");
+                                local_630 = ppcVar17;
+                                if (ppcVar17 == (char **)0x0) {
+                                  puVar16 = (uint *)start_with(&DAT_00049024,"PK");
+                                  ppcVar17 = local_630;
+                                  if (puVar16 == (uint *)0x0) {
+                                    pcVar11 = (char *)start_with(&DAT_00049024,"MM");
+                                    if (pcVar11 == (char *)0x0) {
+                                      pcVar11 = (char *)start_with(&DAT_00049024,"IV");
+                                      if (pcVar11 == (char *)0x0) {
+                                        pbVar28 = (byte *)start_with(&DAT_00049024,"VE");
+                                        if (pbVar28 == (byte *)0x0) {
+                                          iVar10 = start_with(&DAT_00049024,"FA");
+                                          if (iVar10 == 0) {
+                                            pcVar11 = (char *)start_with(&DAT_00049024,"SM");
+                                            if (pcVar11 == (char *)0x0) {
+                                              iVar10 = start_with(&DAT_00049024,"RE");
+                                              if (iVar10 == 0) {
+                                                pcVar11 = (char *)start_with(&DAT_00049024,"CN");
+                                                if (pcVar11 == (char *)0x0) {
+                                                  iVar10 = start_with(&DAT_00049024,"OP");
+                                                  if (iVar10 == 0) {
+                                                    iVar10 = start_with(&DAT_00049024,"SG");
+                                                    if ((iVar10 == 0) &&
+                                                       (iVar10 = start_with(&DAT_00049024,"VG"),
+                                                       iVar10 == 0)) {
+                                                      pcVar11 = (char *)start_with(&DAT_00049024,
+                                                                                   "IB");
+                                                      if (pcVar11 == (char *)0x0) {
+                                                        piVar20 = (int *)start_with(&DAT_00049024,
+                                                                                    "IA");
+                                                        if (piVar20 == (int *)0x0) {
+                                                          pcVar11 = (char *)start_with(&DAT_00049024
+                                                                                       ,"IY");
+                                                          if (pcVar11 == (char *)0x0) {
+                                                            uVar25 = start_with(&DAT_00049024,"PX");
+                                                            if ((char *)uVar25 == (char *)0x0) {
+                                                              uVar27 = start_with(&DAT_00049024,"MH"
+                                                                                 );
+                                                              if ((char *)uVar27 == (char *)0x0) {
+                                                                pcVar11 = (char *)start_with(&
+                                                  DAT_00049024,"MY");
+                                                  if (pcVar11 == (char *)0x0) {
+                                                    iVar10 = start_with(&DAT_00049024,"MB");
+                                                    if (iVar10 == 0) {
+                                                      piVar20 = (int *)start_with(&DAT_00049024,"FQ"
+                                                                                 );
+                                                      if (piVar20 == (int *)0x0) {
+                                                        puVar16 = (uint *)start_with(&DAT_00049024,
+                                                                                     "FP");
+                                                        if (puVar16 == (uint *)0x0) {
+                                                          puVar16 = (uint *)start_with(&DAT_00049024
+                                                                                       ,"FS");
+                                                          if (puVar16 == (uint *)0x0) {
+                                                            iVar10 = start_with(&DAT_00049024,"FC");
+                                                            if (iVar10 == 0) {
+                                                              iVar10 = start_with(&DAT_00049024,"FD"
+                                                                                 );
+                                                              if (iVar10 == 0) {
+                                                                puVar16 = (uint *)start_with(&
+                                                  DAT_00049024,"FR");
+                                                  if (puVar16 == (uint *)0x0) {
+                                                    puVar16 = (uint *)start_with(&DAT_00049024,"FM")
+                                                    ;
+                                                    if (puVar16 == (uint *)0x0) {
+                                                      puVar16 = (uint *)start_with(&DAT_00049024,
+                                                                                   "FJ");
+                                                      if (puVar16 == (uint *)0x0) {
+                                                        puVar16 = (uint *)start_with(&DAT_00049024,
+                                                                                     "FK");
+                                                        if (puVar16 == (uint *)0x0) {
+                                                          puVar16 = (uint *)start_with(&DAT_00049024
+                                                                                       ,"FT");
+                                                          if (puVar16 == (uint *)0x0) {
+                                                            iVar10 = start_with(&DAT_00049024,"MA");
+                                                            if (iVar10 == 0) {
+                                                              pbVar28 = (byte *)start_with(&
+                                                  DAT_00049024,"DS");
+                                                  if (pbVar28 == (byte *)0x0) {
+                                                    pcVar11 = (char *)start_with(&DAT_00049024,"MI")
+                                                    ;
+                                                    if (pcVar11 == (char *)0x0) {
+                                                      pcVar11 = (char *)start_with(&DAT_00049024,
+                                                                                   "MP");
+                                                      if (pcVar11 == (char *)0x0) {
+                                                        puVar16 = (uint *)start_with(&DAT_00049024,
+                                                                                     "FU");
+                                                        if (puVar16 == (uint *)0x0) {
+                                                          pbVar28 = (byte *)start_with(&DAT_00049024
+                                                                                       ,"MQ");
+                                                          if (pbVar28 == (byte *)0x0) {
+                                                            pcVar11 = (char *)start_with(&
+                                                  DAT_00049024,"FV");
+                                                  if (pcVar11 == (char *)0x0) {
+                                                    pcVar11 = (char *)start_with(&DAT_00049024,"ML")
+                                                    ;
+                                                    if (pcVar11 == (char *)0x0) {
+                                                      pcVar11 = (char *)start_with(&DAT_00049024,
+                                                                                   "MU");
+                                                      if (pcVar11 == (char *)0x0) {
+                                                        iVar10 = start_with(&DAT_00049024,"FI");
+                                                        if (iVar10 == 0) {
+                                                          iVar10 = start_with(&DAT_00049024,"T1");
+                                                          if (iVar10 == 0) {
+                                                            iVar10 = start_with(&DAT_00049024,"T0");
+                                                            if (iVar10 == 0) {
+                                                              puVar22 = (undefined2 *)
+                                                                        start_with(&DAT_00049024,
+                                                                                   "PS");
+                                                              if (puVar22 == (undefined2 *)0x0) {
+                                                                pcVar11 = (char *)start_with(&
+                                                  DAT_00049024,"IC");
+                                                  if (pcVar11 == (char *)0x0) {
+                                                    pcVar11 = (char *)start_with(&DAT_00049024,"ID")
+                                                    ;
+                                                    if (pcVar11 == (char *)0x0) {
+                                                      pcVar11 = (char *)start_with(&DAT_00049024,
+                                                                                   "IG");
+                                                      if (pcVar11 == (char *)0x0) {
+                                                        iVar10 = start_with(&DAT_00049024,"IF");
+                                                        if (iVar10 == 0) {
+                                                          iVar10 = start_with(&DAT_00049024,"IE");
+                                                          if (iVar10 == 0) {
+                                                            iVar10 = start_with(&DAT_00049024,"IH");
+                                                            if (iVar10 == 0) {
+                                                              iVar10 = start_with(&DAT_00049024,"IT"
+                                                                                 );
+                                                              if (iVar10 == 0) {
+                                                                iVar10 = start_with(&DAT_00049024,
+                                                                                    "IN");
+                                                                if (iVar10 == 0) {
+                                                                  pcVar11 = (char *)start_with(&
+                                                  DAT_00049024,"IK");
+                                                  if (pcVar11 == (char *)0x0) {
+                                                    local_630 = (char **)start_with(&DAT_00049024,
+                                                                                    "AL");
+                                                    if (local_630 == (char **)0x0) {
+                                                      pcVar11 = (char *)start_with(&DAT_00049024,
+                                                                                   "CK");
+                                                      if (pcVar11 == (char *)0x0) {
+                                                        iVar10 = start_with(&DAT_00049024,"GP");
+                                                        if (iVar10 == 0) {
+                                                          pcVar11 = (char *)start_with(&DAT_00049024
+                                                                                       ,"PA");
+                                                          if (pcVar11 == (char *)0x0) {
+                                                            iVar10 = start_with(&DAT_00049024,"VS");
+                                                            if (iVar10 == 0) {
+                                                              iVar10 = start_with(&DAT_00049024,"VD"
+                                                                                 );
+                                                              if (iVar10 == 0) {
+                                                                pcVar11 = (char *)start_with(&
+                                                  DAT_00049024,"PF");
+                                                  if (pcVar11 == (char *)0x0) {
+                                                    puVar16 = (uint *)start_with(&DAT_00049024,"PB")
+                                                    ;
+                                                    pvVar40 = number_result._4_4_;
+                                                    if (puVar16 == (uint *)0x0) {
+                                                      puVar23 = (uint *)start_with(&DAT_00049024,
+                                                                                   "PC");
+                                                      if (puVar23 == (uint *)0x0) {
+                                                        iVar10 = start_with(&DAT_00049024,"PG");
+                                                        if (iVar10 == 0) {
+                                                          pcVar11 = (char *)start_with(&DAT_00049024
+                                                                                       ,"PD");
+                                                          ppVar12 = calllog_index;
+                                                          if (pcVar11 == (char *)0x0) {
+                                                            iVar10 = start_with(&DAT_00049024,"PE");
+                                                            if (iVar10 == 0) {
+                                                              iVar10 = start_with(&DAT_00049024,"PH"
+                                                                                 );
+                                                              if (iVar10 == 0) {
+                                                                iVar10 = start_with(&DAT_00049024,
+                                                                                    "NC");
+                                                                if (((iVar10 == 0) &&
+                                                                    (iVar10 = start_with(&
+                                                  DAT_00049024,"NA"), iVar10 == 0)) &&
+                                                  (iVar10 = start_with(&DAT_00049024,"NS"),
+                                                  iVar10 == 0)) {
+                                                    puVar16 = (uint *)start_with(&DAT_00049024,"SV")
+                                                    ;
+                                                    if (puVar16 == (uint *)0x0) {
+                                                      puVar23 = (uint *)start_with(&DAT_00049024,
+                                                                                   "SU");
+                                                      if (puVar23 == (uint *)0x0) {
+                                                        pcVar11 = (char *)start_with(&DAT_00049024,
+                                                                                     "SS");
+                                                        if (pcVar11 == (char *)0x0) {
+                                                          iVar10 = start_with(&DAT_00049024,"SI");
+                                                          if (iVar10 == 0) {
+                                                            iVar10 = start_with(&DAT_00049024,"RG");
+                                                            if (iVar10 == 0) {
+                                                              iVar10 = start_with(&DAT_00049024,"UG"
+                                                                                 );
+                                                              if (iVar10 == 0) {
+                                                                iVar10 = start_with(&DAT_00049024,
+                                                                                    "US");
+                                                                if (iVar10 == 0) {
+                                                                  pcVar11 = (char *)start_with(&
+                                                  DAT_00049024,"UD");
+                                                  if (pcVar11 == (char *)0x0) {
+                                                    iVar10 = start_with(&DAT_00049024,"UE");
+                                                    if (iVar10 == 0) {
+                                                      pcVar11 = (char *)start_with(&DAT_00049024,
+                                                                                   "HS");
+                                                      if (pcVar11 == (char *)0x0) {
+                                                        pcVar11 = (char *)start_with(&DAT_00049024,
+                                                                                     "HA");
+                                                        if (pcVar11 == (char *)0x0) {
+                                                          pcVar11 = (char *)start_with(&DAT_00049024
+                                                                                       ,"HB");
+                                                          if (pcVar11 == (char *)0x0) {
+                                                            pcVar11 = (char *)start_with(&
+                                                  DAT_00049024,"LR");
+                                                  if (pcVar11 == (char *)0x0) {
+                                                    pcVar11 = (char *)start_with(&DAT_00049024,"LP")
+                                                    ;
+                                                    if (pcVar11 == (char *)0x0) {
+                                                      pbVar28 = (byte *)start_with(&DAT_00049024,
+                                                                                   "XD");
+                                                      if (pbVar28 == (byte *)0x0) {
+                                                        pcVar11 = (char *)start_with(&DAT_00049024,
+                                                                                     "LV");
+                                                        if (pcVar11 == (char *)0x0) {
+                                                          pcVar11 = (char *)start_with(&DAT_00049024
+                                                                                       ,"AN");
+                                                          if (pcVar11 == (char *)0x0) {
+                                                            pcVar11 = (char *)start_with(&
+                                                  DAT_00049024,"AS");
+                                                  if (pcVar11 == (char *)0x0) {
+                                                    pcVar11 = (char *)start_with(&DAT_00049024,"AF")
+                                                    ;
+                                                    if (pcVar11 == (char *)0x0) {
+                                                      pcVar11 = (char *)start_with(&DAT_00049024,
+                                                                                   "AI");
+                                                      if (pcVar11 == (char *)0x0) {
+                                                        pcVar11 = (char *)start_with(&DAT_00049024,
+                                                                                     "AO");
+                                                        if (pcVar11 == (char *)0x0) {
+                                                          iVar10 = is_log_enable();
+                                                          if ((iVar10 != 0) &&
+                                                             (iVar10 = get_log_level(), 0 < iVar10))
+                                                          {
+                                                            __android_log_print(6,"goc-ipc",
+
+                                                  "Unsupported Command:[%s]",&DAT_00049024);
+                                                  }
+                                                  }
+                                                  else {
+                                                    gatt_command_callback_unregister_ancs(pcVar11);
+                                                  }
+                                                  }
+                                                  else {
+                                                    gatt_command_callback_register_ancs(pcVar11);
+                                                  }
+                                                  }
+                                                  else {
+                                                    gatt_command_callback_disconnected_ancs(pcVar11)
+                                                    ;
+                                                  }
+                                                  }
+                                                  else {
+                                                    gatt_command_callback_connected_ancs(pcVar11);
+                                                  }
+                                                  }
+                                                  else {
+                                                    gatt_command_callback_ancs_dataind(pcVar11);
+                                                  }
+                                                  }
+                                                  else {
+                                                    iVar10 = is_log_enable();
+                                                    if ((iVar10 != 0) &&
+                                                       (iVar10 = get_log_level(), 1 < iVar10)) {
+                                                      __android_log_print(4,"goc-ipc",
+                                                                          "IND_LE_ADV_POWER:%s",
+                                                                          pcVar11);
+                                                    }
+                                                    lVar15 = strtol(pcVar11,(char **)0x0,10);
+                                                    DAT_00048ff0 = (undefined1)lVar15;
+                                                    iVar10 = is_log_enable();
+                                                    if ((iVar10 != 0) &&
+                                                       (iVar10 = get_log_level(), 1 < iVar10)) {
+                                                      __android_log_print(4,"goc-ipc",
+                                                                          "local_adv_power:%d",
+                                                                          DAT_00048ff0);
+                                                    }
+                                                  }
+                                                  }
+                                                  else {
+                                                    set_log_level(*pbVar28 - 0x30);
+                                                  }
+                                                  }
+                                                  else {
+                                                    gatt_command_searchresault_callback(pcVar11);
+                                                  }
+                                                  }
+                                                  else {
+                                                    gatt_command_callback_cmd(pcVar11);
+                                                  }
+                                                  }
+                                                  else {
+                                                    str_to_BTAddr_t(pcVar11,(BTAddr_ *)
+                                                                            &local_5c4.__data);
+                                                    iVar10 = is_disconnected_by_addr_and_profile
+                                                                       ((BTAddr_ *)&local_5c4.__data
+                                                                        ,0x100);
+                                                    if (iVar10 == 1) {
+                                                      cmd_write((BTAddr_ *)0x0,"HA",pcVar11);
+                                                    }
+                                                    else {
+                                                      sVar13 = strlen(pcVar11);
+                                                      if (0xc < sVar13) {
+                                                        pcVar37 = strstr(pcVar11 + 0xc,"BleKeyboard"
+                                                                        );
+                                                        if (((pcVar37 != (char *)0x0) &&
+                                                            (iVar10 = is_log_enable(), iVar10 != 0))
+                                                           && (iVar10 = get_log_level(), 1 < iVar10)
+                                                           ) {
+                                                          __android_log_print(4,"goc-ipc",
+                                                                              "hid connect:%s",
+                                                                              pcVar11 + 0xc);
+                                                        }
+                                                      }
+                                                      if (DAT_00048fe8 != (code *)0x0) {
+                                                        (*DAT_00048fe8)(&local_5c4,4,2);
+                                                      }
+                                                    }
+                                                  }
+                                                  }
+                                                  else if (DAT_00048fe8 != (code *)0x0) {
+                                                    str_to_BTAddr_t(pcVar11,(BTAddr_ *)
+                                                                            &local_5c4.__data);
+                                                    sVar13 = strlen(pcVar11);
+                                                    if (0xc < sVar13) {
+                                                      pcVar37 = strstr(pcVar11 + 0xc,"BleKeyboard");
+                                                      if (((pcVar37 != (char *)0x0) &&
+                                                          (iVar10 = is_log_enable(), iVar10 != 0))
+                                                         && (iVar10 = get_log_level(), 1 < iVar10))
+                                                      {
+                                                        __android_log_print(4,"goc-ipc",
+                                                                            "hid disconnect:%s",
+                                                                            pcVar11 + 0xc);
+                                                      }
+                                                    }
+                                                    (*DAT_00048fe8)(&local_5c4,4,0);
+                                                  }
+                                                  }
+                                                  else if (DAT_00048fa8 != 0) {
+                                                    pcVar11[0xc] = '\0';
+                                                    str_to_BTAddr_t(pcVar11,(BTAddr_ *)
+                                                                            &local_5c4.__data);
+                                                  }
+                                                  }
+                                                  }
+                                                  else {
+                                                    iVar10 = is_log_enable();
+                                                    if ((iVar10 != 0) &&
+                                                       (iVar10 = get_log_level(), 1 < iVar10)) {
+                                                      local_788 = (pthread_mutex_t *)strlen(pcVar11)
+                                                      ;
+                                                      __android_log_print(4,"goc-ipc","%s : %d",
+                                                                          pcVar11);
+                                                    }
+                                                  }
+                                                  }
+                                                  else {
+                                                    iVar31 = is_log_enable();
+                                                    if ((iVar31 != 0) &&
+                                                       (iVar31 = get_log_level(), 1 < iVar31)) {
+                                                      __android_log_print(4,"goc-ipc","%s",iVar10);
+                                                    }
+                                                  }
+                                                  }
+                                                  }
+                                                  else {
+                                                    memset(&local_60c,0,0x10);
+                                                    local_604 = (pthread_mutex_t *)0x10;
+                                                    local_600 = malloc(0x10);
+                                                    iVar31 = 0;
+                                                    do {
+                                                      puVar38 = local_600;
+                                                      uVar7 = str_to_int((char *)(iVar10 + iVar31 *
+                                                  2),2);
+                                                  puVar38[iVar31] = uVar7;
+                                                  iVar31 = iVar31 + 1;
+                                                  } while (iVar31 != 0x10);
+                                                  local_144._20_4_ =
+                                                       CONCAT22(local_144._22_2_,
+                                                                *(undefined2 *)(iVar10 + 0x20)) &
+                                                       0xff00ffff;
+                                                  local_608 = (pthread_mutex_t *)
+                                                              str_to_int(local_144 + 0x14,2);
+                                                  local_60c = (uint *)0x0;
+                                                  puVar38 = spp_device + 0xf;
+                                                  do {
+                                                    if ((puVar38[-7] == '\0') &&
+                                                       (*(int *)(puVar38 + -0xf) != -1)) {
+                                                      puVar14 = local_600 + 0x10;
+                                                      *(__pthread_mutex_s **)(puVar38 + -0xf) =
+                                                           &local_608->__data;
+                                                      *(undefined4 *)(puVar38 + -0xb) = 0xffffffff;
+                                                      puVar38[-7] = 0;
+                                                      puVar38[0xf1] = 1;
+                                                      puVar42 = puVar38;
+                                                      do {
+                                                        puVar14 = puVar14 + -1;
+                                                        puVar42 = puVar42 + 1;
+                                                        *puVar42 = *puVar14;
+                                                      } while (puVar14 != local_600);
+                                                    }
+                                                    puVar38 = puVar38 + 0x104;
+                                                  } while (puVar38 !=
+                                                           (undefined1 *)((int)&number_result + 7));
+                                                  if (DAT_00048fbc == (code *)0x0) {
+                                                    iVar10 = is_log_enable();
+                                                    if ((iVar10 != 0) &&
+                                                       (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                      __android_log_print(6,"goc-ipc",
+
+                                                  "unkown rfcommand callback");
+                                                  }
+                                                  }
+                                                  else {
+                                                    (*DAT_00048fbc)(0,5,&local_60c);
+                                                  }
+                                                  free(local_600);
+                                                  }
+                                                  }
+                                                  }
+                                                  else {
+                                                    local_624 = (pthread_mutex_t *)0x10;
+                                                    memset(&local_60c,0,0x10);
+                                                    local_620 = (pthread_mutex_t *)(pcVar11 + 0xe);
+                                                    local_144._20_4_ =
+                                                         CONCAT22(local_144._22_2_,
+                                                                  *(undefined2 *)(pcVar11 + 0xc)) &
+                                                         0xff00ffff;
+                                                    local_61c = (pthread_mutex_t *)
+                                                                str_to_int(local_144 + 0x14,2);
+                                                    pcVar11[0xc] = '\0';
+                                                    str_to_BTAddr_t(pcVar11,(BTAddr_ *)
+                                                                            &local_5c4.__data);
+                                                    local_604 = local_624;
+                                                    local_608 = local_61c;
+                                                    local_60c = puVar23;
+                                                    local_600 = malloc((size_t)local_624);
+                                                    iVar10 = 0;
+                                                    ppVar12 = local_620;
+                                                    do {
+                                                      puVar38 = local_600;
+                                                      uVar7 = str_to_int(ppVar12->__size,2);
+                                                      puVar38[iVar10] = uVar7;
+                                                      iVar10 = iVar10 + 1;
+                                                      ppVar12 = (pthread_mutex_t *)
+                                                                ((int)ppVar12->__size + 2);
+                                                    } while (iVar10 != 0x10);
+                                                    iVar10 = 0;
+                                                    local_620 = (pthread_mutex_t *)0x2c67c;
+                                                    current_spp_status = 0;
+                                                    puVar38 = spp_device + 0xf;
+                                                    do {
+                                                      iVar31 = is_log_enable();
+                                                      if ((iVar31 != 0) &&
+                                                         (iVar31 = get_log_level(), 1 < iVar31)) {
+                                                        local_780 = local_61c;
+                                                        local_784 = *(char **)(puVar38 + -0xf);
+                                                        local_788 = (pthread_mutex_t *)
+                                                                    (uint)(byte)puVar38[-7];
+                                                        __android_log_print(4,"goc-ipc",local_620,
+                                                                            iVar10);
+                                                      }
+                                                      if ((puVar38[-7] != '\0') &&
+                                                         (local_61c ==
+                                                          *(pthread_mutex_t **)(puVar38 + -0xf))) {
+                                                        if (puVar38[0xf1] == '\0') {
+                                                          *(undefined4 *)(puVar38 + -0xf) =
+                                                               0xffffffff;
+                                                        }
+                                                        spp_socket_stop(*(int *)(puVar38 + -0xb));
+                                                        puVar38[-7] = 0;
+                                                        *(undefined4 *)(puVar38 + -0xb) = 0xffffffff
+                                                        ;
+                                                        memset(puVar38,0,0xf1);
+                                                        memset(puVar38 + -6,0,6);
+                                                      }
+                                                      iVar10 = iVar10 + 1;
+                                                      puVar38 = puVar38 + 0x104;
+                                                    } while (iVar10 != 8);
+                                                    if (DAT_00048fbc == (code *)0x0) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+
+                                                  "unkown rfcommand callback");
+                                                  }
+                                                  }
+                                                  else {
+                                                    (*DAT_00048fbc)(&local_5c4,3,&local_60c);
+                                                  }
+                                                  }
+                                                  }
+                                                  else {
+                                                    memset(&local_60c,0,0x10);
+                                                    *(char *)(puVar23 + 3) = '\0';
+                                                    local_620 = (pthread_mutex_t *)
+                                                                ((int)puVar23 + 0xe);
+                                                    local_144._20_4_ =
+                                                         CONCAT22(local_144._22_2_,(short)puVar23[3]
+                                                                 ) & 0xff00ffff;
+                                                    local_61c = (pthread_mutex_t *)
+                                                                str_to_int(local_144 + 0x14,2);
+                                                    str_to_BTAddr_t((char *)puVar23,
+                                                                    (BTAddr_ *)&local_5c4.__data);
+                                                    local_604 = (pthread_mutex_t *)0x10;
+                                                    local_608 = local_61c;
+                                                    local_60c = puVar16;
+                                                    local_600 = malloc(0x10);
+                                                    iVar10 = 0;
+                                                    ppVar12 = local_620;
+                                                    do {
+                                                      puVar38 = local_600;
+                                                      uVar7 = str_to_int(ppVar12->__size,2);
+                                                      puVar38[iVar10] = uVar7;
+                                                      iVar10 = iVar10 + 1;
+                                                      ppVar12 = (pthread_mutex_t *)
+                                                                ((int)ppVar12->__size + 2);
+                                                    } while (iVar10 != 0x10);
+                                                    iVar10 = 0;
+                                                    local_620 = (pthread_mutex_t *)0x2c67c;
+                                                    local_624 = (pthread_mutex_t *)0x29660;
+                                                    puVar38 = spp_device + 0x10;
+                                                    local_628 = (byte *)&DAT_00048fa0;
+                                                    local_62c = "unkown rfcommand callback";
+                                                    local_630 = (char **)0x29660;
+                                                    do {
+                                                      iVar31 = is_log_enable();
+                                                      if ((iVar31 != 0) &&
+                                                         (iVar31 = get_log_level(), 1 < iVar31)) {
+                                                        local_780 = local_61c;
+                                                        local_784 = *(char **)(puVar38 + -0x10);
+                                                        local_788 = (pthread_mutex_t *)
+                                                                    (uint)(byte)puVar38[-8];
+                                                        __android_log_print(4,local_624,local_620,
+                                                                            iVar10);
+                                                      }
+                                                      if (((puVar38[-8] != '\0') &&
+                                                          (iVar31 = memcmp(puVar38,local_600,0x10),
+                                                          iVar31 == 0)) &&
+                                                         (local_608 ==
+                                                          *(pthread_mutex_t **)(puVar38 + -0x10))) {
+                                                        *(undefined4 *)(puVar38 + -0x10) =
+                                                             0xffffffff;
+                                                        local_634 = (pthread_mutex_t *)0xffffffff;
+                                                        spp_socket_stop(*(int *)(puVar38 + -0xc));
+                                                        puVar38[-8] = 0;
+                                                        *(__pthread_mutex_s **)(puVar38 + -0xc) =
+                                                             &local_634->__data;
+                                                        memset(puVar38 + -1,0,0xf1);
+                                                        memset(puVar38 + -7,0,6);
+                                                        current_spp_status = 0;
+                                                        if (*(code **)(local_628 + 0x1c) ==
+                                                            (code *)0x0) {
+                                                          iVar31 = is_log_enable();
+                                                          if ((iVar31 != 0) &&
+                                                             (iVar31 = get_log_level(), 0 < iVar31))
+                                                          {
+                                                            __android_log_print(6,local_630,
+                                                                                local_62c);
+                                                          }
+                                                        }
+                                                        else {
+                                                          (**(code **)(local_628 + 0x1c))
+                                                                    (&local_5c4,3,&local_60c);
+                                                        }
+                                                      }
+                                                      iVar10 = iVar10 + 1;
+                                                      puVar38 = puVar38 + 0x104;
+                                                    } while (iVar10 != 8);
+                                                  }
+                                                  }
+                                                  else {
+                                                    local_164._0_4_ =
+                                                         CONCAT22(local_164._2_2_,(short)puVar16[3])
+                                                         & 0xff00ffff;
+                                                    ppVar12 = (pthread_mutex_t *)
+                                                              str_to_int(local_164,2);
+                                                    *(char *)(puVar16 + 3) = '\0';
+                                                    str_to_BTAddr_t((char *)puVar16,
+                                                                    (BTAddr_ *)&local_5f4);
+                                                    iVar10 = is_disconnected_by_addr_and_profile
+                                                                       ((BTAddr_ *)&local_5f4,0x80);
+                                                    if (iVar10 != 1) {
+                                                      local_61c = (pthread_mutex_t *)0x10;
+                                                      memset(&local_60c,0,0x10);
+                                                      local_604 = local_61c;
+                                                      local_608 = ppVar12;
+                                                      local_600 = malloc((size_t)local_61c);
+                                                      local_61c = (pthread_mutex_t *)
+                                                                  &__stack_chk_guard;
+                                                      iVar10 = 0;
+                                                      pcVar11 = (char *)((int)puVar16 + 0xe);
+                                                      do {
+                                                        puVar38 = local_600;
+                                                        uVar7 = str_to_int(pcVar11,2);
+                                                        ppVar41 = local_61c;
+                                                        puVar38[iVar10] = uVar7;
+                                                        iVar10 = iVar10 + 1;
+                                                        pcVar11 = pcVar11 + 2;
+                                                      } while (iVar10 != 0x10);
+                                                      if ((pthread_mutex_t *)0xf < local_604) {
+                                                        local_61c = (pthread_mutex_t *)
+                                                                    (local_144 + 0x14);
+                                                        ppVar30 = local_61c;
+                                                        piVar20 = &DAT_0002a6a4;
+                                                        do {
+                                                          piVar43 = piVar20 + 4;
+                                                          uVar26 = piVar20[1];
+                                                          iVar10 = piVar20[2];
+                                                          iVar31 = piVar20[3];
+                                                          (ppVar30->__data).__lock = *piVar20;
+                                                          (ppVar30->__data).__count = uVar26;
+                                                          (ppVar30->__data).__owner = iVar10;
+                                                          (ppVar30->__data).__kind = iVar31;
+                                                          ppVar30 = (pthread_mutex_t *)
+                                                                    &(ppVar30->__data).__nusers;
+                                                          piVar20 = piVar43;
+                                                        } while (piVar43 != (int *)0x2a6d4);
+                                                        local_164._12_4_ = 0;
+                                                        local_164._16_4_ = 0xdefacade;
+                                                        local_164._20_4_ = -0x50213522;
+                                                        uStack_14c = 0xfecacade;
+                                                        iVar10 = memcmp(local_600,local_164 + 0xc,
+                                                                        0x10);
+                                                        if (iVar10 == 0) {
+                                                          iVar10 = is_log_enable();
+                                                          if ((iVar10 != 0) &&
+                                                             (iVar10 = get_log_level(), 1 < iVar10))
+                                                          {
+                                                            __android_log_print(4,"goc-ipc",
+                                                                                "connected cp uuid")
+                                                            ;
+                                                          }
+                                                          memset(local_144,0,0x14);
+                                                          BTAddr_t_to_str((BTAddr_ *)&local_5f4,
+                                                                          local_144);
+                                                          sVar13 = strlen(local_144);
+                                                          builtin_strncpy(local_144 + sVar13,"IAP2",
+                                                                          5);
+                                                          cmd_write((BTAddr_ *)&local_5f4,"RI",
+                                                                    local_144);
+                                                          memset(local_5c4.__size + 6,0,0xf1);
+                                                          local_5c4.__data.__lock = (int)local_5f4;
+                                                          local_5c4.__data.__count._0_2_ =
+                                                               (undefined2)local_5f0;
+                                                          piVar20 = (int *)(local_5c4.__size + 7);
+                                                          do {
+                                                            piVar43 = &(local_61c->__data).__lock;
+                                                            uVar26 = (local_61c->__data).__count;
+                                                            iVar10 = (local_61c->__data).__owner;
+                                                            iVar31 = (local_61c->__data).__kind;
+                                                            puVar16 = &(local_61c->__data).__nusers;
+                                                            local_61c = (pthread_mutex_t *)
+                                                                        &(local_61c->__data).
+                                                                         __nusers;
+                                                            *piVar20 = *piVar43;
+                                                            piVar20[1] = uVar26;
+                                                            piVar20[2] = iVar10;
+                                                            piVar20[3] = iVar31;
+                                                            piVar20 = piVar20 + 4;
+                                                          } while ((pthread_mutex_t *)puVar16 !=
+                                                                   apStack_100);
+                                                          local_5c4.__size[6] = '0';
+                                                          local_61c = apStack_100;
+                                                          memcpy(&local_788,
+                                                                 &local_5c4.__data.__nusers,0xe7);
+                                                          update_uuid_into_uuidlist
+                                                                    (local_5c4.__data.__lock,
+                                                                     CONCAT13(local_5c4.__size[7],
+                                                                              CONCAT12(local_5c4.
+                                                                                       __size[6],
+                                                                                       local_5c4.
+                                                                                       __data.
+                                                  __count._0_2_)),local_5c4.__data.__owner,
+                                                  local_5c4.__data.__kind);
+                                                  }
+                                                  }
+                                                  iVar10 = 0;
+LAB_000262fe:
+                                                  iVar31 = iVar10 * 0x104;
+                                                  if (local_608 !=
+                                                      *(pthread_mutex_t **)(spp_device + iVar31))
+                                                  goto code_r0x00026310;
+                                                  if (spp_device[iVar31 + 8] == '\0') {
+                                                    puVar14 = spp_device + iVar31 + 0xf;
+                                                    puVar38 = local_600 + 0x10;
+                                                    do {
+                                                      puVar38 = puVar38 + -1;
+                                                      puVar14 = puVar14 + 1;
+                                                      *puVar14 = *puVar38;
+                                                    } while (puVar38 != local_600);
+                                                    *(__pthread_mutex_s **)
+                                                     (spp_device + iVar10 * 0x104) =
+                                                         &ppVar12->__data;
+                                                    iVar31 = is_log_enable();
+                                                    if ((iVar31 != 0) &&
+                                                       (iVar31 = get_log_level(), 1 < iVar31)) {
+                                                      __android_log_print(4,"goc-ipc",
+
+                                                  "spp_connected handle:%d,will connect socket s",
+                                                  ppVar12);
+                                                  }
+                                                  uVar25 = spp_socket_open(local_5f4,local_5f0,
+                                                                           (uint)ppVar12 & 0xff);
+                                                  iVar10 = iVar10 * 0x104;
+                                                  *(undefined4 *)(spp_device + iVar10 + 4) = uVar25;
+                                                  spp_device[iVar10 + 8] = 1;
+                                                  *(undefined2 *)(spp_device + iVar10 + 0xd) =
+                                                       (undefined2)local_5f0;
+                                                  *(char **)(spp_device + iVar10 + 9) = local_5f4;
+                                                  current_spp_status = 2;
+                                                  }
+                                                  if (DAT_00048fbc == (code *)0x0) {
+                                                    iVar10 = is_log_enable();
+                                                    if ((iVar10 != 0) &&
+                                                       (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                      __android_log_print(6,"goc-ipc",
+
+                                                  "unkown rfcommand_callback");
+                                                  }
+                                                  }
+                                                  else {
+                                                    (*DAT_00048fbc)((BTAddr_ *)&local_5f4,2,
+                                                                    &local_60c);
+                                                  }
+                                                  if (local_600 != (undefined1 *)0x0) {
+                                                    free(local_600);
+                                                  }
+                                                  iVar10 = is_log_enable();
+                                                  if ((iVar10 != 0) &&
+                                                     (iVar10 = get_log_level(), 1 < iVar10)) {
+                                                    __android_log_print(4,"goc-ipc",
+                                                                        "alreay connected index=%d",
+                                                                        ppVar12);
+                                                  }
+                                                  goto LAB_00021220;
+                                                  }
+                                                  cmd_write((BTAddr_ *)0x0,"SH",(char *)puVar16);
+                                                  }
+                                                  }
+                                                  }
+                                                  else {
+                                                    memset(&local_60c,0,0xc);
+                                                    local_60c = (uint *)0x1;
+                                                    local_604 = g_calllog_record;
+                                                    local_608 = calllog_index;
+                                                    if (DAT_00048fac - 3U < 4) {
+                                                      DAT_00048fac = 0;
+                                                    }
+                                                    else {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+                                                                            "other downloading");
+                                                      }
+                                                    }
+                                                    if (DAT_00048fb8 == (code *)0x0) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+                                                                            "unkown phone_callback")
+                                                        ;
+                                                      }
+                                                    }
+                                                    else {
+                                                      (*DAT_00048fb8)(&current_remote_addr,7,
+                                                                      &local_60c);
+                                                    }
+                                                    calllog_index = (pthread_mutex_t *)0x0;
+                                                  }
+                                                  }
+                                                  else {
+                                                    iVar10 = is_log_enable();
+                                                    if ((iVar10 != 0) &&
+                                                       (iVar10 = get_log_level(), 1 < iVar10)) {
+                                                      __android_log_print(4,"goc-ipc",
+                                                                          "calllog: index[%d]",
+                                                                          calllog_index);
+                                                    }
+                                                    memset(&local_60c,0,0xc);
+                                                    local_60c = (uint *)0x1;
+                                                    local_608 = calllog_index;
+                                                    local_604 = g_calllog_record;
+                                                    if (DAT_00048fac - 3U < 4) {
+                                                      DAT_00048fac = 0;
+                                                    }
+                                                    else {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+                                                                            "other downloading");
+                                                      }
+                                                    }
+                                                    if (DAT_00048fb8 == (code *)0x0) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+                                                                            "unkown phone_callback")
+                                                        ;
+                                                      }
+                                                    }
+                                                    else {
+                                                      (*DAT_00048fb8)(&current_remote_addr,5,
+                                                                      &local_60c);
+                                                    }
+                                                    calllog_index = (pthread_mutex_t *)0x0;
+                                                  }
+                                                  }
+                                                  else {
+                                                    cVar8 = *pcVar11;
+                                                    if (calllog_index < allow_max_down_num) {
+                                                      local_61c = (pthread_mutex_t *)
+                                                                  strchr(pcVar11,0xff);
+                                                      if (local_61c == (pthread_mutex_t *)0x0) {
+                                                        iVar10 = is_log_enable();
+                                                        if ((iVar10 != 0) &&
+                                                           (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                          __android_log_print(6,"goc-ipc",
+                                                                              "err number index");
+                                                        }
+                                                      }
+                                                      else {
+                                                        pcVar29 = pcVar11 + 1;
+                                                        pcVar37 = (char *)((int)ppVar12 * 0x144 +
+                                                                          (int)g_calllog_record);
+                                                        if ((int)local_61c - (int)pcVar11 < 0x81) {
+                                                          sVar13 = ((int)local_61c - (int)pcVar11) -
+                                                                   1;
+                                                          memcpy(pcVar37 + 0x24,pcVar29,sVar13);
+                                                        }
+                                                        else {
+                                                          sVar13 = 0x80;
+                                                          memcpy(pcVar37 + 0x24,pcVar29,0x80);
+                                                        }
+                                                        pcVar39 = local_61c->__size + 1;
+                                                        memcpy(pcVar37 + 0xa4,pcVar29,sVar13);
+                                                        pcVar11 = strchr(pcVar39,0xff);
+                                                        if (pcVar11 == (char *)0x0) {
+                                                          iVar10 = is_log_enable();
+                                                          if ((iVar10 != 0) &&
+                                                             (iVar10 = get_log_level(), 0 < iVar10))
+                                                          {
+                                                            __android_log_print(6,"goc-ipc",
+                                                                                "err date index");
+                                                          }
+                                                        }
+                                                        else {
+                                                          sVar13 = (int)pcVar11 - (int)pcVar39;
+                                                          if (0x23 < (int)sVar13) {
+                                                            sVar13 = 0x24;
+                                                          }
+                                                          memcpy(pcVar37,pcVar39,sVar13);
+                                                          ppVar30 = calllog_index;
+                                                          ppVar12 = g_calllog_record;
+                                                          sVar13 = strlen(pcVar11 + 1);
+                                                          if (0x14 < sVar13) {
+                                                            sVar13 = 0x15;
+                                                          }
+                                                          memcpy((char *)((int)&ppVar12->__data +
+                                                                         (int)ppVar30 * 0x144 + 300)
+                                                                 ,pcVar11 + 1,sVar13);
+                                                          if (cVar8 == '5') {
+                                                            pcVar11 = (char *)((int)&ppVar12->__data
+                                                                              + (int)ppVar30 * 0x144
+                                                                                + 0x124);
+                                                            pcVar11[0] = '\x01';
+                                                            pcVar11[1] = '\0';
+                                                            pcVar11[2] = '\0';
+                                                            pcVar11[3] = '\0';
+                                                          }
+                                                          else if (cVar8 == '4') {
+                                                            pcVar11 = (char *)((int)&ppVar12->__data
+                                                                              + (int)ppVar30 * 0x144
+                                                                                + 0x124);
+                                                            pcVar11[0] = '\x02';
+                                                            pcVar11[1] = '\0';
+                                                            pcVar11[2] = '\0';
+                                                            pcVar11[3] = '\0';
+                                                          }
+                                                          else if (cVar8 == '6') {
+                                                            pcVar11 = (char *)((int)&ppVar12->__data
+                                                                              + (int)ppVar30 * 0x144
+                                                                                + 0x124);
+                                                            pcVar11[0] = '\x03';
+                                                            pcVar11[1] = '\0';
+                                                            pcVar11[2] = '\0';
+                                                            pcVar11[3] = '\0';
+                                                          }
+                                                          iVar10 = is_log_enable();
+                                                          if ((iVar10 != 0) &&
+                                                             (iVar10 = get_log_level(), 1 < iVar10))
+                                                          {
+                                                            local_780 = (pthread_mutex_t *)
+                                                                        ((int)calllog_index * 0x144
+                                                                        + (int)g_calllog_record);
+                                                            local_77c = (char *)((int)local_780 +
+                                                                                300);
+                                                            local_784 = (char *)((int)local_780 +
+                                                                                0x24);
+                                                            local_788 = *(pthread_mutex_t **)
+                                                                         ((int)local_780 + 0x124);
+                                                            __android_log_print(4,"goc-ipc",
+
+                                                  "calllog:%d [%d],[%s],[%s],[%s]");
+                                                  }
+                                                  calllog_index =
+                                                       (pthread_mutex_t *)
+                                                       (calllog_index->__size + 1);
+                                                  }
+                                                  }
+                                                  }
+                                                  else {
+                                                    iVar10 = is_log_enable();
+                                                    if ((iVar10 != 0) &&
+                                                       (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                      __android_log_print(6,"goc-ipc",
+
+                                                  "xxxxxxxx   max call log limit to %d xxxxxxx",
+                                                  allow_max_down_num);
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  else {
+                                                    memset(&local_5c4,0,300);
+                                                    local_60c = puVar23;
+                                                    local_608 = &local_5c4;
+                                                    if (DAT_00048fac - 1U < 2) {
+                                                      DAT_00048fac = 0;
+                                                    }
+                                                    else {
+                                                      iVar10 = is_log_enable();
+                                                      if (iVar10 != 0) {
+                                                        iVar10 = get_log_level();
+                                                        if (0 < iVar10) {
+                                                          __android_log_print(6,"goc-ipc",
+
+                                                  "other calllog downloading");
+                                                  }
+                                                  }
+                                                  }
+                                                  if (DAT_00048fb8 == (code *)0x0) {
+                                                    iVar10 = is_log_enable();
+                                                    if ((iVar10 != 0) &&
+                                                       (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                      __android_log_print(6,"goc-ipc",
+                                                                          "unkown phone_callback");
+                                                    }
+                                                  }
+                                                  else {
+                                                    (*DAT_00048fb8)(&current_remote_addr,7,
+                                                                    &local_60c);
+                                                  }
+                                                  phonebook_index = 0;
+                                                  }
+                                                  }
+                                                  else {
+                                                    memset(&local_5c4,0,300);
+                                                    local_60c = puVar16;
+                                                    local_608 = &local_5c4;
+                                                    if (DAT_00048fac - 1U < 2) {
+                                                      DAT_00048fac = 0;
+                                                    }
+                                                    else {
+                                                      iVar10 = is_log_enable();
+                                                      if (iVar10 != 0) {
+                                                        iVar10 = get_log_level();
+                                                        if (0 < iVar10) {
+                                                          __android_log_print(6,"goc-ipc",
+
+                                                  "other calllog downloading");
+                                                  }
+                                                  }
+                                                  }
+                                                  if (DAT_00048fb8 == (code *)0x0) {
+                                                    iVar10 = is_log_enable();
+                                                    if ((iVar10 != 0) &&
+                                                       (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                      __android_log_print(6,"goc-ipc",
+                                                                          "unkown phone_callback");
+                                                    }
+                                                  }
+                                                  else {
+                                                    (*DAT_00048fb8)(&current_remote_addr,1,
+                                                                    &local_60c);
+                                                  }
+                                                  phonebook_index = 0;
+                                                  if (number_result._4_4_ != (void *)0x0) {
+                                                    free(number_result._4_4_);
+                                                    number_result._4_4_ = (void *)0x0;
+                                                  }
+                                                  }
+                                                  }
+                                                  else {
+                                                    number_result._0_4_ = (uint)number_result + 1;
+                                                    number_result._4_4_ =
+                                                         malloc((uint)number_result * 300);
+                                                    if (((number_result._4_4_ == (void *)0x0) &&
+                                                        (iVar10 = is_log_enable(), iVar10 != 0)) &&
+                                                       (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                      __android_log_print(6,"goc-ipc",
+                                                                          "malloc error!!");
+                                                    }
+                                                    memset(number_result._4_4_,0,
+                                                           (uint)number_result * 300);
+                                                    if ((1 < (uint)number_result) &&
+                                                       (pvVar40 != (void *)0x0)) {
+                                                      memcpy(number_result._4_4_,pvVar40,
+                                                             ((uint)number_result - 1) * 300);
+                                                      free(pvVar40);
+                                                    }
+                                                    memset(&local_5c4,0,0x28);
+                                                    local_61c = (pthread_mutex_t *)
+                                                                (local_144 + 0x14);
+                                                    local_164._16_4_ = local_164._16_4_ & 0xffffff00
+                                                    ;
+                                                    local_144._4_4_ = local_144._4_4_ & 0xffffff00;
+                                                    local_12c[0] = local_12c[0] & 0xffffff00;
+                                                    local_144._20_4_ = *puVar16;
+                                                    local_164[0xf] = 0;
+                                                    local_164._12_3_ = *(uint3 *)((int)puVar16 + 5);
+                                                    local_144[3] = 0;
+                                                    local_144._0_3_ = (uint3)puVar16[2];
+                                                    local_620 = (pthread_mutex_t *)
+                                                                strtol(local_144,(char **)0x0,10);
+                                                    ppVar12 = (pthread_mutex_t *)
+                                                              strtol(local_164 + 0xc,(char **)0x0,10
+                                                                    );
+                                                    uVar26 = (uint)(byte)puVar16[1];
+                                                    if ((uVar26 == 0x30) ||
+                                                       (3 < (int)(uVar26 - 0x30))) {
+                                                      local_5a0 = 3;
+                                                    }
+                                                    else {
+                                                      local_5a0 = uVar26 - 0x31;
+                                                    }
+                                                    phonebook_index =
+                                                         strtol(local_61c->__size,(char **)0x0,10);
+                                                    local_61c = ppVar12;
+                                                    if (0x7e < (int)ppVar12) {
+                                                      local_61c = (pthread_mutex_t *)0x7f;
+                                                    }
+                                                    pvVar40 = (void *)((int)number_result._4_4_ +
+                                                                      (uint)number_result * 300 +
+                                                                      -300);
+                                                    *(long *)((int)pvVar40 + 0x128) =
+                                                         phonebook_index;
+                                                    memcpy((void *)((int)pvVar40 + 0x80),
+                                                           (char *)((int)puVar16 + 0xb),
+                                                           (size_t)local_61c);
+                                                    memcpy(pvVar40,(char *)((int)puVar16 + 0xb),
+                                                           (size_t)local_61c);
+                                                    ppVar30 = local_620;
+                                                    if (0x22 < (int)local_620) {
+                                                      ppVar30 = (pthread_mutex_t *)0x23;
+                                                    }
+                                                    memcpy(&local_5c4,
+                                                           ppVar12->__size + 0xb + (int)puVar16,
+                                                           (size_t)ppVar30);
+                                                    plVar6 = (long *)((int)number_result._4_4_ +
+                                                                     (uint)number_result * 300 +
+                                                                     -0x2c);
+                                                    ppVar12 = &local_5c4;
+                                                    do {
+                                                      ppVar30 = ppVar12;
+                                                      plVar36 = plVar6;
+                                                      lVar15 = (&ppVar30->__align)[1];
+                                                      lVar19 = (&ppVar30->__align)[2];
+                                                      lVar32 = (&ppVar30->__align)[3];
+                                                      *plVar36 = (ppVar30->__data).__lock;
+                                                      plVar36[1] = lVar15;
+                                                      plVar36[2] = lVar19;
+                                                      plVar36[3] = lVar32;
+                                                      plVar6 = plVar36 + 4;
+                                                      ppVar12 = (pthread_mutex_t *)
+                                                                (&ppVar30->__align + 4);
+                                                    } while (&ppVar30->__align + 4 != &lStack_5a4);
+                                                    lVar15 = (&ppVar30->__align)[5];
+                                                    plVar36[4] = (((pthread_mutex_t *)
+                                                                  (&ppVar30->__align + 4))->__data).
+                                                                 __lock;
+                                                    plVar36[5] = lVar15;
+                                                  }
+                                                  }
+                                                  else {
+                                                    local_60c = (uint *)strtol(pcVar11,(char **)0x0,
+                                                                               10);
+                                                    iVar10 = is_log_enable();
+                                                    if ((iVar10 != 0) &&
+                                                       (iVar10 = get_log_level(), 1 < iVar10)) {
+                                                      __android_log_print(4,"goc-ipc","phonesize:%d"
+                                                                          ,local_60c);
+                                                    }
+                                                    if (DAT_00048fb8 == (code *)0x0) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+                                                                            "unkown phone_callback")
+                                                        ;
+                                                      }
+                                                    }
+                                                    else {
+                                                      (*DAT_00048fb8)(&current_remote_addr,10,
+                                                                      &local_60c);
+                                                    }
+                                                  }
+                                                  }
+                                                  else if (DAT_00048fac - 1U < 2) {
+                                                    if (DAT_00048fb8 == (code *)0x0) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+                                                                            "unkown phone_callback")
+                                                        ;
+                                                      }
+                                                    }
+                                                    else {
+                                                      (*DAT_00048fb8)(&current_remote_addr,0,
+                                                                      &number_result);
+                                                    }
+                                                    if (number_result._4_4_ != (void *)0x0) {
+                                                      free(number_result._4_4_);
+                                                      number_result._4_4_ = (void *)0x0;
+                                                    }
+                                                  }
+                                                  }
+                                                  else {
+                                                    if (number_result._4_4_ != (void *)0x0) {
+                                                      free(number_result._4_4_);
+                                                      number_result._4_4_ = (void *)0x0;
+                                                    }
+                                                    number_result._0_4_ = 0;
+                                                  }
+                                                  }
+                                                  else {
+                                                    cVar8 = *pcVar11;
+                                                    if (cVar8 == '1') {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 1 < iVar10)) {
+                                                        __android_log_print(4,"goc-ipc",
+                                                                            "IND_SET_PHONE_BOOK 1");
+                                                      }
+                                                      DAT_00048fac = 1;
+                                                      phonebook_index = 0;
+                                                    }
+                                                    else if (cVar8 == '2') {
+                                                      DAT_00048fac = 2;
+                                                      phonebook_index = 0;
+                                                    }
+                                                    else if (cVar8 == '3') {
+                                                      DAT_00048fac = 3;
+                                                      calllog_index = (pthread_mutex_t *)0x0;
+                                                    }
+                                                    else if (cVar8 == '4') {
+                                                      DAT_00048fac = 4;
+                                                      calllog_index = (pthread_mutex_t *)0x0;
+                                                    }
+                                                    else if (cVar8 == '5') {
+                                                      DAT_00048fac = 5;
+                                                      calllog_index = (pthread_mutex_t *)0x0;
+                                                    }
+                                                    else if (cVar8 == '6') {
+                                                      DAT_00048fac = 6;
+                                                      calllog_index = (pthread_mutex_t *)0x0;
+                                                    }
+                                                  }
+                                                  }
+                                                  }
+                                                  else if (*pcVar11 != '\0') {
+                                                    if (DAT_00048fe4 == (code *)0x0)
+                                                    goto LAB_00021498;
+                                                    (*DAT_00048fe4)(&current_remote_addr,0x116,
+                                                                    pcVar11);
+                                                  }
+                                                  }
+                                                  else {
+                                                    local_634 = (pthread_mutex_t *)
+                                                                (*(byte *)local_630 - 0x30);
+                                                    if ((int)local_634 < 4) {
+                                                      local_624 = (pthread_mutex_t *)local_144;
+                                                      memset((pthread_mutex_t *)local_144,0,0xe);
+                                                      local_654 = &DAT_00048fa0;
+                                                      local_640 =
+                                                  "pair list addr(%s) current device addr(%s)";
+                                                  local_658 = (pthread_mutex_t *)&DAT_00048fc4;
+                                                  local_644 = "goc-ipc";
+                                                  local_64c = "current %d call hangup";
+                                                  local_650 = "goc-ipc";
+                                                  local_62c = pcVar11;
+                                                  BTAddr_t_to_str((BTAddr_ *)&current_remote_addr,
+                                                                  ((pthread_mutex_t *)local_144)->
+                                                                  __size);
+                                                  local_65c = "unkown phone_callback";
+                                                  puVar38 = paired_devices;
+                                                  local_660 = "goc-ipc";
+                                                  local_61c = (pthread_mutex_t *)paired_devices;
+                                                  local_664 = &DAT_00048fa0;
+                                                  printf_call_list("paired_devices",
+                                                                   (Goc_Device_Info *)paired_devices
+                                                                  );
+                                                  local_668 = &DAT_00048fa0;
+                                                  local_648 = (pthread_mutex_t *)&DAT_00048fc4;
+                                                  local_628 = (byte *)&bt_paired_devices_num;
+                                                  local_63c = (pthread_mutex_t *)&__stack_chk_guard;
+                                                  local_66c = &DAT_00048fa0;
+                                                  ppVar12 = (pthread_mutex_t *)&DAT_00048fa0;
+                                                  local_670 = &DAT_00048fa0;
+                                                  local_674 = "first call active callback to app";
+                                                  local_678 = "goc-ipc";
+                                                  local_67c =
+                                                  "current_call_list:%d,local_hfp_status:%d";
+                                                  local_680 = "goc-ipc";
+                                                  local_684 = &DAT_00048fa0;
+                                                  local_688 =
+                                                  "callState:%d,current_call_list:%d index:%d call_list_talking:%d"
+                                                  ;
+                                                  local_68c = "goc-ipc";
+                                                  local_690 = &DAT_00048fa0;
+                                                  local_638 = &DAT_00048fa0;
+                                                  local_694 = &DAT_00048fa0;
+                                                  local_698 = &DAT_00048fa0;
+                                                  local_69c = &DAT_00048fa0;
+                                                  local_6a0 = &DAT_00048fa0;
+                                                  bVar3 = false;
+                                                  for (; ppVar41 = local_63c,
+                                                      (int)local_62c <= *(int *)local_628;
+                                                      local_62c = local_62c + 1) {
+                                                    pcVar11 = local_144 + 0x14;
+                                                    memset(pcVar11,0,0xe);
+                                                    BTAddr_t_to_str((BTAddr_ *)puVar38,pcVar11);
+                                                    iVar10 = is_log_enable();
+                                                    if ((iVar10 != 0) &&
+                                                       (iVar10 = get_log_level(), 1 < iVar10)) {
+                                                      local_788 = local_624;
+                                                      __android_log_print(4,local_644,local_640,
+                                                                          pcVar11);
+                                                    }
+                                                    iVar10 = addr_equal((BTAddr_ *)
+                                                                        &current_remote_addr,
+                                                                        (BTAddr_ *)puVar38);
+                                                    ppVar41 = local_63c;
+                                                    puVar5 = local_670;
+                                                    if (iVar10 != 0) {
+                                                      if (local_634 != (pthread_mutex_t *)0x0) {
+                                                        pthread_mutex_lock((pthread_mutex_t *)
+                                                                           &DAT_00048fc4);
+                                                        ppVar12 = local_61c;
+                                                        iVar10 = (int)local_634 * 0xa0 +
+                                                                 (int)local_62c * 0x2c8;
+                                                        local_61c->__size[iVar10 + 0xe1] = '\x01';
+                                                        memset((void *)(iVar10 + 0x48 +
+                                                                       (int)&local_61c->__data),0,
+                                                               0x98);
+                                                        *(uint *)((int)&ppVar12->__data +
+                                                                 iVar10 + 0x4c) =
+                                                             *(byte *)((int)local_630 + 1) - 0x30;
+                                                        *(uint *)((int)&ppVar12->__data +
+                                                                 iVar10 + 0x48) =
+                                                             *(byte *)((int)local_630 + 2) - 0x30;
+                                                        ppVar12->__size[iVar10 + 0x58] =
+                                                             *(byte *)((int)local_630 + 3) - 0x30;
+                                                        sVar13 = strlen((char *)local_630);
+                                                        ppVar12 = local_61c;
+                                                        memcpy((void *)((int)&local_61c->__data +
+                                                                       iVar10 + 0x60),local_630 + 1,
+                                                               sVar13 - 4);
+                                                        pthread_mutex_unlock
+                                                                  ((pthread_mutex_t *)&DAT_00048fc4)
+                                                        ;
+                                                        printf_call_list("paired_devices",
+                                                                         (Goc_Device_Info *)
+                                                                         &ppVar12->__data);
+                                                        goto LAB_00021220;
+                                                      }
+                                                      iVar10 = 0;
+                                                      pcVar11 = (char *)0x0;
+                                                      pBVar35 = (BTAddr_ *)puVar38;
+                                                      local_620 = ppVar12;
+                                                      do {
+                                                        if ((pBVar35[0xe2] != (BTAddr_)0x0) &&
+                                                           (pBVar35[0xe1] == (BTAddr_)0x0)) {
+                                                          iVar31 = is_log_enable();
+                                                          if ((iVar31 != 0) &&
+                                                             (iVar31 = get_log_level(), 1 < iVar31))
+                                                          {
+                                                            __android_log_print(4,local_650,
+                                                                                local_64c,pcVar11);
+                                                          }
+                                                          ppVar41 = local_648;
+                                                          pthread_mutex_lock(local_648);
+                                                          pBVar35[0xe0] = (BTAddr_)0x0;
+                                                          memset(pBVar35 + 0x48,0,0x98);
+                                                          *(undefined4 *)(pBVar35 + 0x48) =
+                                                               0xffffffff;
+                                                          pthread_mutex_unlock(ppVar41);
+                                                        }
+                                                        ppVar41 = local_658;
+                                                        pthread_mutex_lock(local_658);
+                                                        pBVar35[0xe2] = pBVar35[0xe1];
+                                                        pthread_mutex_unlock(ppVar41);
+                                                        if (pBVar35[0xe1] != (BTAddr_)0x0) {
+                                                          iVar10 = iVar10 + 1;
+                                                          if (local_654[4] == 0) {
+                                                            iVar31 = is_log_enable();
+                                                            if ((iVar31 != 0) &&
+                                                               (iVar31 = get_log_level(), 0 < iVar31
+                                                               )) {
+                                                              __android_log_print(6,local_660,
+                                                                                  local_65c);
+                                                            }
+                                                          }
+                                                          else {
+                                                            iVar31 = is_log_enable();
+                                                            if ((iVar31 != 0) &&
+                                                               (iVar31 = get_log_level(), 0 < iVar31
+                                                               )) {
+                                                              local_780 = (pthread_mutex_t *)
+                                                                          (uint)(byte)pBVar35[0xe0];
+                                                              local_788 = *(pthread_mutex_t **)
+                                                                           (puVar38 + 0x40);
+                                                              local_784 = pcVar11;
+                                                              __android_log_print(6,local_68c,
+                                                                                  local_688,
+                                                                                  *(undefined4 *)
+                                                                                   (pBVar35 + 0x48))
+                                                              ;
+                                                            }
+                                                            ppVar12 = local_620;
+                                                            puVar33 = local_698;
+                                                            iVar31 = *(int *)(pBVar35 + 0x48);
+                                                            if (iVar31 != 0) {
+                                                              if (iVar31 == 2) {
+                                                                puVar33 = local_6a0;
+LAB_00025934:
+                                                                puVar33[8] = 4;
+                                                                (*(code *)puVar33[4])
+                                                                          (&current_remote_addr,
+                                                                           0x1000,0x1003);
+                                                              }
+                                                              else {
+                                                                if (iVar31 == 3) {
+                                                                  puVar33 = local_69c;
+                                                                  goto LAB_00025934;
+                                                                }
+                                                                if (iVar31 != 4) {
+                                                                  if (iVar31 == 5) {
+                                                                    *(undefined4 *)
+                                                                     ((int)local_620 + 0x20) = 5;
+                                                                    (*(code *)(local_620->__data).
+                                                                              __nusers)(&
+                                                  current_remote_addr,0x1000,0x1002);
+                                                  (*(code *)(ppVar12->__data).__nusers)
+                                                            (&current_remote_addr,0x1000,0x1009);
+                                                  }
+                                                  else if (iVar31 != 6) goto LAB_00025272;
+                                                  goto LAB_0002529c;
+                                                  }
+                                                  (*(code *)local_698[4])
+                                                            (&current_remote_addr,0x1000,0x1002);
+                                                  }
+                                                  (*(code *)puVar33[4])
+                                                            (&current_remote_addr,0x1000,0x1009);
+                                                  goto LAB_0002529c;
+                                                  }
+                                                  iVar31 = is_log_enable();
+                                                  if ((iVar31 != 0) &&
+                                                     (iVar31 = get_log_level(), 0 < iVar31)) {
+                                                    local_788 = (pthread_mutex_t *)local_684[8];
+                                                    __android_log_print(6,local_680,local_67c,
+                                                                        *(undefined4 *)
+                                                                         (puVar38 + 0x40));
+                                                  }
+                                                  pthread_mutex_lock((pthread_mutex_t *)
+                                                                     (local_664 + 9));
+                                                  *(uint *)(pBVar35 + 0x5c) =
+                                                       (uint)(*(int *)(puVar38 + 0x40) < 2);
+                                                  ppVar41 = (pthread_mutex_t *)(local_668 + 9);
+                                                  pthread_mutex_unlock(ppVar41);
+                                                  if (pBVar35[0xe0] == (BTAddr_)0x0) {
+                                                    pthread_mutex_lock(ppVar41);
+                                                    pBVar35[0xe0] = (BTAddr_)0x1;
+                                                    pthread_mutex_unlock(ppVar41);
+                                                    iVar31 = is_log_enable();
+                                                    if ((iVar31 != 0) &&
+                                                       (iVar31 = get_log_level(), 1 < iVar31)) {
+                                                      __android_log_print(4,local_678,local_674);
+                                                    }
+                                                    (*(code *)puVar5[4])
+                                                              (&current_remote_addr,0x1000,0x1004);
+                                                    (*(code *)puVar5[4])
+                                                              (&current_remote_addr,0x1000,0x1009);
+                                                  }
+                                                  local_66c[8] = 6;
+                                                  }
+                                                  }
+LAB_00025272:
+                                                  ppVar12 = local_620;
+                                                  puVar33 = local_694;
+                                                  pcVar11 = pcVar11 + 1;
+                                                  pBVar35 = pBVar35 + 0xa0;
+                                                  } while (pcVar11 != (char *)0x4);
+                                                  pBVar35 = (BTAddr_ *)puVar38;
+                                                  do {
+                                                    if ((pBVar35[0xe1] != (BTAddr_)0x0) &&
+                                                       (*(int *)(pBVar35 + 0x48) == 1)) {
+                                                      if (iVar10 < 2) {
+                                                        (*(code *)local_638[4])
+                                                                  (&current_remote_addr,0x1000,
+                                                                   0x1006);
+                                                        (*(code *)local_638[4])
+                                                                  (&current_remote_addr,0x1000,
+                                                                   0x1009);
+                                                      }
+                                                      else {
+                                                        (*(code *)puVar33[4])
+                                                                  (&current_remote_addr,0x1000,
+                                                                   0x1005);
+                                                        (*(code *)puVar33[4])
+                                                                  (&current_remote_addr,0x1000,
+                                                                   0x1009);
+                                                      }
+                                                    }
+                                                    pBVar35 = pBVar35 + 0xa0;
+                                                  } while (pBVar35 != (BTAddr_ *)(puVar38 + 0x280));
+LAB_0002529c:
+                                                  bVar3 = true;
+                                                  ppVar41 = (pthread_mutex_t *)(local_690 + 9);
+                                                  pthread_mutex_lock(ppVar41);
+                                                  *(BTAddr_ *)(puVar38 + 0xe1) = (BTAddr_)0x0;
+                                                  *(BTAddr_ *)(puVar38 + 0x181) = (BTAddr_)0x0;
+                                                  *(BTAddr_ *)(puVar38 + 0x221) = (BTAddr_)0x0;
+                                                  *(BTAddr_ *)(puVar38 + 0x2c1) = (BTAddr_)0x0;
+                                                  pthread_mutex_unlock(ppVar41);
+                                                  }
+                                                  puVar38 = puVar38 + 0x2c8;
+                                                  }
+                                                  printf_call_list("paired_devices",
+                                                                   (Goc_Device_Info *)
+                                                                   &local_61c->__data);
+                                                  if (((!bVar3) &&
+                                                      (iVar10 = is_log_enable(), iVar10 != 0)) &&
+                                                     (iVar10 = get_log_level(), 1 < iVar10)) {
+                                                    __android_log_print(4,"goc-ipc",
+
+                                                  "not find current device (%s)",local_624);
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  else {
+                                                    pthread_mutex_lock((pthread_mutex_t *)
+                                                                       &DAT_00048fc4);
+                                                    sVar13 = strlen(pcVar11);
+                                                    memcpy(current_phone_number,pcVar11,sVar13);
+                                                    pthread_mutex_unlock
+                                                              ((pthread_mutex_t *)&DAT_00048fc4);
+                                                  }
+                                                  }
+                                                  else {
+                                                    pthread_mutex_lock((pthread_mutex_t *)
+                                                                       &DAT_00048fc4);
+                                                    puVar38 = paired_devices;
+                                                    local_61c = (pthread_mutex_t *)paired_devices;
+                                                    local_628 = (byte *)&bt_paired_devices_num;
+                                                    for (iVar10 = 0;
+                                                        iVar10 <= (int)bt_paired_devices_num;
+                                                        iVar10 = iVar10 + 1) {
+                                                      iVar31 = addr_equal((BTAddr_ *)
+                                                                          &current_remote_addr,
+                                                                          (BTAddr_ *)puVar38);
+                                                      if (iVar31 != 0) {
+                                                        if (*(int *)(puVar38 + 0x40) < 1) {
+                                                          iVar31 = is_log_enable();
+                                                          if ((iVar31 != 0) &&
+                                                             (iVar31 = get_log_level(), 0 < iVar31))
+                                                          {
+                                                            __android_log_print(6,"goc-ipc",
+
+                                                  "current_call_list is err:%d",
+                                                  *(undefined4 *)(puVar38 + 0x40));
+                                                  }
+                                                  }
+                                                  else {
+                                                    *(int *)(puVar38 + 0x40) =
+                                                         *(int *)(puVar38 + 0x40) + -1;
+                                                  }
+                                                  }
+                                                  puVar38 = puVar38 + 0x2c8;
+                                                  }
+                                                  pthread_mutex_unlock
+                                                            ((pthread_mutex_t *)&DAT_00048fc4);
+                                                  if (DAT_00048fb0 == (code *)0x0)
+                                                  goto LAB_00022bf6;
+                                                  (*DAT_00048fb0)(&current_remote_addr,0x1000,0x1006
+                                                                 );
+                                                  (*DAT_00048fb0)(&current_remote_addr,0x1000,0x1009
+                                                                 );
+                                                  local_620 = (pthread_mutex_t *)0x2c384;
+                                                  local_624 = (pthread_mutex_t *)0x29660;
+                                                  for (iVar10 = 0; iVar10 <= *(int *)local_628;
+                                                      iVar10 = iVar10 + 1) {
+                                                    pBVar35 = (BTAddr_ *)
+                                                              (iVar10 * 0x2c8 + (int)local_61c);
+                                                    iVar31 = addr_equal((BTAddr_ *)
+                                                                        &current_remote_addr,pBVar35
+                                                                       );
+                                                    if (iVar31 != 0) {
+                                                      iVar31 = 0;
+                                                      do {
+                                                        if (pBVar35[0xe2] != (BTAddr_)0x0) {
+                                                          iVar24 = is_log_enable();
+                                                          if ((iVar24 != 0) &&
+                                                             (iVar24 = get_log_level(), 1 < iVar24))
+                                                          {
+                                                            __android_log_print(4,local_624,
+                                                                                local_620,iVar31);
+                                                          }
+                                                          pthread_mutex_lock((pthread_mutex_t *)
+                                                                             &DAT_00048fc4);
+                                                          pBVar35[0xe0] = (BTAddr_)0x0;
+                                                          pthread_mutex_unlock
+                                                                    ((pthread_mutex_t *)
+                                                                     &DAT_00048fc4);
+                                                          if (*(int *)(pBVar35 + 0x48) == 0) {
+                                                            (*DAT_00048fb0)(&current_remote_addr,
+                                                                            0x1000,0x1004);
+                                                            (*DAT_00048fb0)(&current_remote_addr,
+                                                                            0x1000,0x1009);
+                                                          }
+                                                        }
+                                                        iVar31 = iVar31 + 1;
+                                                        pBVar35 = pBVar35 + 0xa0;
+                                                      } while (iVar31 != 4);
+                                                    }
+                                                  }
+                                                  }
+                                                  }
+                                                  goto LAB_00021220;
+                                                  }
+                                                  pthread_mutex_lock((pthread_mutex_t *)
+                                                                     &DAT_00048fc4);
+                                                  puVar38 = paired_devices;
+                                                  for (iVar10 = 0;
+                                                      iVar10 <= (int)bt_paired_devices_num;
+                                                      iVar10 = iVar10 + 1) {
+                                                    iVar31 = addr_equal((BTAddr_ *)
+                                                                        &current_remote_addr,
+                                                                        (BTAddr_ *)puVar38);
+                                                    if (iVar31 != 0) {
+                                                      *(undefined4 *)(puVar38 + 0x40) = 2;
+                                                    }
+                                                    puVar38 = puVar38 + 0x2c8;
+                                                  }
+                                                  }
+                                                  else {
+                                                    pthread_mutex_lock((pthread_mutex_t *)
+                                                                       &DAT_00048fc4);
+                                                    puVar38 = paired_devices;
+                                                    for (iVar10 = 0;
+                                                        iVar10 <= (int)bt_paired_devices_num;
+                                                        iVar10 = iVar10 + 1) {
+                                                      iVar31 = addr_equal((BTAddr_ *)
+                                                                          &current_remote_addr,
+                                                                          (BTAddr_ *)puVar38);
+                                                      if (iVar31 != 0) {
+                                                        *(undefined4 *)(puVar38 + 0x40) = 2;
+                                                      }
+                                                      puVar38 = puVar38 + 0x2c8;
+                                                    }
+                                                  }
+                                                  pthread_mutex_unlock
+                                                            ((pthread_mutex_t *)&DAT_00048fc4);
+                                                  }
+                                                  else {
+                                                    pthread_mutex_lock((pthread_mutex_t *)
+                                                                       &DAT_00048fc4);
+                                                    puVar38 = paired_devices;
+                                                    local_61c = (pthread_mutex_t *)paired_devices;
+                                                    local_628 = (byte *)&bt_paired_devices_num;
+                                                    for (iVar10 = 0; ppVar12 = local_61c,
+                                                        iVar10 <= (int)bt_paired_devices_num;
+                                                        iVar10 = iVar10 + 1) {
+                                                      iVar31 = addr_equal((BTAddr_ *)
+                                                                          &current_remote_addr,
+                                                                          (BTAddr_ *)puVar38);
+                                                      if (iVar31 != 0) {
+                                                        *(undefined4 *)(puVar38 + 0x40) = 0;
+                                                      }
+                                                      puVar38 = puVar38 + 0x2c8;
+                                                    }
+                                                    DAT_00048fc0 = 3;
+                                                    local_61c = (pthread_mutex_t *)0x2c32c;
+                                                    puVar38 = (undefined1 *)((int)ppVar12 + 0x48);
+                                                    pthread_mutex_unlock
+                                                              ((pthread_mutex_t *)&DAT_00048fc4);
+                                                    local_620 = (pthread_mutex_t *)0x29660;
+                                                    for (iVar10 = 0; iVar10 <= *(int *)local_628;
+                                                        iVar10 = iVar10 + 1) {
+                                                      iVar31 = addr_equal((BTAddr_ *)
+                                                                          &current_remote_addr,
+                                                                          (BTAddr_ *)
+                                                                          (puVar38 + -0x48));
+                                                      if (iVar31 != 0) {
+                                                        iVar31 = 0;
+                                                        memset(puVar38,0,0x260);
+                                                        do {
+                                                          iVar24 = is_log_enable();
+                                                          if ((iVar24 != 0) &&
+                                                             (iVar24 = get_log_level(), 1 < iVar24))
+                                                          {
+                                                            __android_log_print(4,local_620,
+                                                                                local_61c,iVar31);
+                                                          }
+                                                          pthread_mutex_lock((pthread_mutex_t *)
+                                                                             &DAT_00048fc4);
+                                                          iVar24 = iVar31 * 0xa0;
+                                                          iVar31 = iVar31 + 1;
+                                                          *(undefined4 *)
+                                                           ((BTAddr_ *)(puVar38 + -0x48) +
+                                                           iVar24 + 0x48) = 0xffffffff;
+                                                          pthread_mutex_unlock
+                                                                    ((pthread_mutex_t *)
+                                                                     &DAT_00048fc4);
+                                                        } while (iVar31 != 4);
+                                                      }
+                                                      puVar38 = puVar38 + 0x2c8;
+                                                    }
+                                                    if (DAT_00048fb0 == (code *)0x0) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+                                                                            "unkown phone_callback")
+                                                        ;
+                                                      }
+                                                    }
+                                                    else {
+                                                      (*DAT_00048fb0)(&current_remote_addr,0x1000,
+                                                                      0x1001);
+                                                    }
+                                                    pthread_mutex_lock((pthread_mutex_t *)
+                                                                       &DAT_00048fc4);
+                                                    iVar10 = is_log_enable();
+                                                    if ((iVar10 != 0) &&
+                                                       (iVar10 = get_log_level(), 1 < iVar10)) {
+                                                      __android_log_print(4,"goc-ipc",
+                                                                          "hangup memset number:%s",
+                                                                          current_phone_number);
+                                                    }
+                                                    memset(current_phone_number,0,0x1e);
+                                                    DAT_00048fb4 = 0;
+                                                    pthread_mutex_unlock
+                                                              ((pthread_mutex_t *)&DAT_00048fc4);
+                                                  }
+                                                  }
+                                                  else {
+                                                    pthread_mutex_lock((pthread_mutex_t *)
+                                                                       &DAT_00048fc4);
+                                                    sVar13 = strlen(pcVar11);
+                                                    memcpy(current_phone_number,pcVar11,sVar13);
+                                                    pthread_mutex_unlock
+                                                              ((pthread_mutex_t *)&DAT_00048fc4);
+                                                  }
+                                                  }
+                                                  else {
+                                                    pthread_mutex_lock((pthread_mutex_t *)
+                                                                       &DAT_00048fc4);
+                                                    puVar38 = paired_devices;
+                                                    for (iVar10 = 0;
+                                                        iVar10 <= (int)bt_paired_devices_num;
+                                                        iVar10 = iVar10 + 1) {
+                                                      iVar31 = addr_equal((BTAddr_ *)
+                                                                          &current_remote_addr,
+                                                                          (BTAddr_ *)puVar38);
+                                                      if (iVar31 != 0) {
+                                                        *(int *)(puVar38 + 0x40) =
+                                                             *(int *)(puVar38 + 0x40) + 1;
+                                                      }
+                                                      puVar38 = puVar38 + 0x2c8;
+                                                    }
+                                                    sVar13 = strlen(pcVar11);
+                                                    memcpy(current_phone_number,pcVar11,sVar13);
+                                                    pthread_mutex_unlock
+                                                              ((pthread_mutex_t *)&DAT_00048fc4);
+                                                  }
+                                                  }
+                                                  else {
+                                                    pthread_mutex_lock((pthread_mutex_t *)
+                                                                       &DAT_00048fc4);
+                                                    puVar38 = paired_devices;
+                                                    for (iVar10 = 0;
+                                                        iVar10 <= (int)bt_paired_devices_num;
+                                                        iVar10 = iVar10 + 1) {
+                                                      iVar31 = addr_equal((BTAddr_ *)
+                                                                          &current_remote_addr,
+                                                                          (BTAddr_ *)puVar38);
+                                                      if (iVar31 != 0) {
+                                                        *(int *)(puVar38 + 0x40) =
+                                                             *(int *)(puVar38 + 0x40) + 1;
+                                                      }
+                                                      puVar38 = puVar38 + 0x2c8;
+                                                    }
+                                                    sVar13 = strlen(pcVar11);
+                                                    memcpy(current_phone_number,pcVar11,sVar13);
+                                                    pthread_mutex_unlock
+                                                              ((pthread_mutex_t *)&DAT_00048fc4);
+                                                  }
+                                                  }
+                                                  else {
+                                                    local_624 = (pthread_mutex_t *)local_144;
+                                                    local_61c = (pthread_mutex_t *)
+                                                                (local_144 + 0x14);
+                                                    local_144._0_4_ =
+                                                         CONCAT22(local_144._2_2_,*puVar22) &
+                                                         0xff00ffff;
+                                                    local_144._20_4_ =
+                                                         CONCAT22(local_144._22_2_,puVar22[1]) &
+                                                         0xff00ffff;
+                                                    sVar13 = strlen((char *)(puVar22 + 3));
+                                                    if (sVar13 < 3) {
+                                                      local_5c4.__data.__lock =
+                                                           (int)(char *)current_remote_addr;
+                                                      local_5c4.__data.__count._0_2_ =
+                                                           current_remote_addr._4_2_;
+                                                    }
+                                                    else {
+                                                      str_to_BTAddr_t((char *)(puVar22 + 3),
+                                                                      (BTAddr_ *)&local_5c4.__data);
+                                                    }
+                                                    lVar15 = strtol(local_624->__size,(char **)0x0,
+                                                                    10);
+                                                    lVar19 = strtol(local_61c->__size,(char **)0x0,
+                                                                    10);
+                                                    if (DAT_00048fb0 == (code *)0x0) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+                                                                            "unkown phone_callback")
+                                                        ;
+                                                      }
+                                                    }
+                                                    else {
+                                                      (*DAT_00048fb0)(&local_5c4,0x6000,lVar15);
+                                                    }
+                                                    if (DAT_00048fb0 == (code *)0x0) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+                                                                            "unkown phone_callback")
+                                                        ;
+                                                      }
+                                                    }
+                                                    else {
+                                                      (*DAT_00048fb0)(&local_5c4,0x7000,lVar19);
+                                                    }
+                                                  }
+                                                  }
+                                                  else {
+                                                    current_phone_audio_state = 0x8001;
+                                                    set_Sco_status((BTAddr_ *)&current_remote_addr,
+                                                                   '\x01');
+                                                    if (DAT_00048fb0 == (code *)0x0)
+                                                    goto LAB_00022bf6;
+                                                    (*DAT_00048fb0)(&current_remote_addr,0x8000,
+                                                                    0x8001);
+                                                  }
+                                                  }
+                                                  else {
+                                                    current_phone_audio_state = 0x8002;
+                                                    set_Sco_status((BTAddr_ *)&current_remote_addr,
+                                                                   '\0');
+                                                    if (DAT_00048fb0 == (code *)0x0) {
+LAB_00022bf6:
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+                                                                            "unkown phone_callback")
+                                                        ;
+                                                      }
+                                                    }
+                                                    else {
+                                                      (*DAT_00048fb0)(&current_remote_addr,0x8000,
+                                                                      0x8002);
+                                                    }
+                                                  }
+                                                  }
+                                                  }
+                                                  else {
+                                                    cVar8 = *pcVar11;
+                                                    if (cVar8 == '3') {
+                                                      local_60c = DAT_00048fa4;
+                                                      if (DAT_00048fa0 != (code *)0x0) {
+                                                        (*DAT_00048fa0)(&current_remote_addr,1);
+                                                      }
+                                                    }
+                                                    else if (cVar8 == '4') {
+                                                      local_60c = (uint *)0x3;
+                                                      if (DAT_00048fa0 != (code *)0x0) {
+                                                        (*DAT_00048fa0)(&current_remote_addr,1);
+                                                      }
+                                                    }
+                                                    else if ((cVar8 == '5') &&
+                                                            (local_60c = (uint *)0x4,
+                                                            DAT_00048fa0 != (code *)0x0)) {
+                                                      (*DAT_00048fa0)(&current_remote_addr,1);
+                                                    }
+                                                  }
+                                                  }
+                                                  else if ((*pcVar11 == '2') &&
+                                                          (iVar10 =
+                                                  is_disconnected_by_addr_and_profile
+                                                            ((BTAddr_ *)&current_remote_addr,2),
+                                                  iVar10 == 1)) {
+                                                    pcVar11 = local_144 + 0x14;
+                                                    memset(pcVar11,0,0xe);
+                                                    BTAddr_t_to_str((BTAddr_ *)&current_remote_addr,
+                                                                    pcVar11);
+                                                    cmd_write((BTAddr_ *)0x0,"DA",pcVar11);
+                                                  }
+                                                  }
+                                                  else {
+                                                    local_61c = (pthread_mutex_t *)
+                                                                (local_144 + 0x14);
+                                                    memset(local_61c,0,0x101);
+                                                    if (*pcVar11 == '\0') {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+                                                                            "not suppoer cover");
+                                                      }
+                                                    }
+                                                    else {
+                                                      snprintf(local_61c->__size,0x100,"%s",pcVar11)
+                                                      ;
+                                                    }
+                                                    if (DAT_00048fa0 == (code *)0x0) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+                                                                            "unkown audio_callback")
+                                                        ;
+                                                      }
+                                                    }
+                                                    else {
+                                                      (*DAT_00048fa0)(&current_remote_addr,0x12,
+                                                                      local_61c);
+                                                    }
+                                                  }
+                                                  }
+                                                  else {
+                                                    bVar2 = *pbVar28;
+                                                    iVar10 = 0;
+                                                    while (iVar10 < (int)(bVar2 - 0x30)) {
+                                                      bVar1 = pbVar28[1];
+                                                      iVar10 = iVar10 + 1;
+                                                      iVar31 = pbVar28[2] - 0x30;
+                                                      if (bVar1 == 0x33) {
+                                                        app_setting._8_4_ = iVar31;
+                                                      }
+                                                      else if (bVar1 == 0x34) {
+                                                        app_setting._12_4_ = iVar31;
+                                                      }
+                                                      else if (bVar1 == 0x32) {
+                                                        app_setting._4_4_ = iVar31;
+                                                      }
+                                                      pbVar28 = pbVar28 + 2;
+                                                    }
+                                                    if (DAT_00048fa0 == (code *)0x0) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+                                                                            "unkown audio_callback")
+                                                        ;
+                                                      }
+                                                    }
+                                                    else {
+                                                      (*DAT_00048fa0)(&current_remote_addr,2,
+                                                                      app_setting);
+                                                    }
+                                                  }
+                                                  }
+                                                  else {
+                                                    iVar10 = is_log_enable();
+                                                    if ((iVar10 != 0) &&
+                                                       (iVar10 = get_log_level(), 1 < iVar10)) {
+                                                      __android_log_print(4,"goc-ipc",
+
+                                                  "send track change ind to ap\n");
+                                                  }
+                                                  local_61c = (pthread_mutex_t *)(local_144 + 0x14);
+                                                  memset(local_61c,0,0x14);
+                                                  local_144._20_4_ = *puVar16;
+                                                  local_12c[0] = puVar16[1];
+                                                  memset(local_144,0,0xe);
+                                                  BTAddr_t_to_str((BTAddr_ *)&current_remote_addr,
+                                                                  local_144);
+                                                  iVar10 = is_log_enable();
+                                                  if ((iVar10 != 0) &&
+                                                     (iVar10 = get_log_level(), 1 < iVar10)) {
+                                                    __android_log_print(4,"goc-ipc",
+                                                                        "IND_TRACK_CHANGE addr:%s",
+                                                                        local_144);
+                                                  }
+                                                  if (DAT_00048fa0 == (code *)0x0) {
+                                                    iVar10 = is_log_enable();
+                                                    if ((iVar10 != 0) &&
+                                                       (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                      __android_log_print(6,"goc-ipc",
+                                                                          "unkown audio_callback");
+                                                    }
+                                                  }
+                                                  else {
+                                                    (*DAT_00048fa0)(&current_remote_addr,5,local_61c
+                                                                   );
+                                                  }
+                                                  }
+                                                  }
+                                                  else {
+                                                    local_624 = (pthread_mutex_t *)local_144;
+                                                    local_61c = (pthread_mutex_t *)
+                                                                (local_144 + 0x14);
+                                                    memset(local_624,0,0x14);
+                                                    memset((pthread_mutex_t *)(local_144 + 0x14),0,
+                                                           0x14);
+                                                    pcVar37 = strchr(pcVar11,0x2c);
+                                                    ppVar12 = local_61c;
+                                                    if (pcVar37 == (char *)0x0) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+                                                                            "music pos not ,");
+                                                      }
+                                                    }
+                                                    else {
+                                                      *pcVar37 = '\0';
+                                                      strcpy(local_61c->__size,pcVar11);
+                                                      ppVar30 = local_624;
+                                                      strcpy(local_624->__size,pcVar37 + 1);
+                                                      local_608 = (pthread_mutex_t *)
+                                                                  strtol(ppVar30->__size,
+                                                                         (char **)0x0,10);
+                                                      local_60c = (uint *)strtol(ppVar12->__size,
+                                                                                 (char **)0x0,10);
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 1 < iVar10)) {
+                                                        local_788 = local_608;
+                                                        __android_log_print(4,"goc-ipc",
+                                                                            "current [%d] total[%d]"
+                                                                            ,local_60c);
+                                                      }
+                                                      if (DAT_00048fa0 == (code *)0x0) {
+                                                        iVar10 = is_log_enable();
+                                                        if ((iVar10 != 0) &&
+                                                           (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                          __android_log_print(6,"goc-ipc",
+
+                                                  "unkown audio_callback");
+                                                  }
+                                                  }
+                                                  else {
+                                                    (*DAT_00048fa0)(&current_remote_addr,4,
+                                                                    &local_60c);
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  else {
+                                                    memset(&local_5c4,0,0x40c);
+                                                    pcVar37 = strchr(pcVar11,0xff);
+                                                    if (pcVar37 == (char *)0x0) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+                                                                            "ind info name err");
+                                                      }
+                                                    }
+                                                    else {
+                                                      sVar13 = (int)pcVar37 - (int)pcVar11;
+                                                      if (0xfe < sVar13) {
+                                                        sVar13 = 0xff;
+                                                      }
+                                                      memcpy(&local_5c4.__data.__kind,pcVar11,sVar13
+                                                            );
+                                                      pcVar11 = strchr(pcVar37 + 1,0xff);
+                                                      if (pcVar11 == (char *)0x0) {
+                                                        iVar10 = is_log_enable();
+                                                        if ((iVar10 != 0) &&
+                                                           (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                          __android_log_print(6,"goc-ipc",
+                                                                              "ind info artist err")
+                                                          ;
+                                                        }
+                                                      }
+                                                      else {
+                                                        pcVar29 = pcVar11 + (-1 - (int)pcVar37);
+                                                        if ((char *)0xfe < pcVar29) {
+                                                          pcVar29 = (char *)0xff;
+                                                        }
+                                                        memcpy(auStack_4b8,pcVar37 + 1,
+                                                               (size_t)pcVar29);
+                                                        pcVar37 = strchr(pcVar11 + 1,0xff);
+                                                        if (pcVar37 == (char *)0x0) {
+                                                          iVar10 = is_log_enable();
+                                                          if ((iVar10 != 0) &&
+                                                             (iVar10 = get_log_level(), 0 < iVar10))
+                                                          {
+                                                            __android_log_print(6,"goc-ipc",
+                                                                                "ind info album err"
+                                                                               );
+                                                          }
+                                                        }
+                                                        else {
+                                                          pcVar29 = pcVar37 + (-1 - (int)pcVar11);
+                                                          if ((char *)0xfe < pcVar29) {
+                                                            pcVar29 = (char *)0xff;
+                                                          }
+                                                          memcpy(auStack_3b8,pcVar11 + 1,
+                                                                 (size_t)pcVar29);
+                                                          pcVar11 = strchr(pcVar37 + 1,0xff);
+                                                          if (pcVar11 == (char *)0x0) {
+                                                            iVar10 = is_log_enable();
+                                                            if ((iVar10 != 0) &&
+                                                               (iVar10 = get_log_level(), 0 < iVar10
+                                                               )) {
+                                                              __android_log_print(6,"goc-ipc",
+
+                                                  "ind info playtime err");
+                                                  }
+                                                  }
+                                                  else {
+                                                    ppVar12 = (pthread_mutex_t *)(local_164 + 0xc);
+                                                    local_620 = ppVar12;
+                                                    memset(ppVar12,0,0x14);
+                                                    pcVar29 = pcVar11 + (-1 - (int)pcVar37);
+                                                    if ((char *)0x12 < pcVar29) {
+                                                      pcVar29 = (char *)0x13;
+                                                    }
+                                                    memcpy(ppVar12,pcVar37 + 1,(size_t)pcVar29);
+                                                    pcVar37 = strchr(pcVar11 + 1,0xff);
+                                                    if (pcVar37 == (char *)0x0) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+
+                                                  "ind info track index err");
+                                                  }
+                                                  }
+                                                  else {
+                                                    memset(local_144,0,0x14);
+                                                    pcVar29 = pcVar37 + (-1 - (int)pcVar11);
+                                                    pcVar39 = local_144 + 0x14;
+                                                    if ((char *)0x12 < pcVar29) {
+                                                      pcVar29 = (char *)0x13;
+                                                    }
+                                                    memcpy(local_144,pcVar11 + 1,(size_t)pcVar29);
+                                                    memset(pcVar39,0,0x14);
+                                                    sVar13 = strlen(pcVar37 + 1);
+                                                    if (0x12 < sVar13) {
+                                                      sVar13 = 0x13;
+                                                    }
+                                                    memcpy(pcVar39,pcVar37 + 1,sVar13);
+                                                    local_5c4.__data.__owner =
+                                                         strtol(local_620->__size,(char **)0x0,10);
+                                                    local_5c4.__align =
+                                                         strtol(local_144,(char **)0x0,10);
+                                                    lVar15 = strtol(pcVar39,(char **)0x0,10);
+                                                    local_5c4.__data.__count._0_2_ =
+                                                         (undefined2)lVar15;
+                                                    local_5c4.__size[6] =
+                                                         (char)((uint)lVar15 >> 0x10);
+                                                    local_5c4.__size[7] =
+                                                         (char)((uint)lVar15 >> 0x18);
+                                                    if (DAT_00048fa0 == (code *)0x0) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+                                                                            "unkown audio_callback")
+                                                        ;
+                                                      }
+                                                    }
+                                                    else {
+                                                      (*DAT_00048fa0)(&current_remote_addr,3,
+                                                                      &local_5c4);
+                                                    }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  else {
+                                                    local_60c = (uint *)(*pbVar28 - 0x30);
+                                                    if (DAT_00048fa0 == (code *)0x0) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+                                                                            "unkown audio_callback")
+                                                        ;
+                                                      }
+                                                    }
+                                                    else {
+                                                      (*DAT_00048fa0)(&current_remote_addr,0x11);
+                                                    }
+                                                  }
+                                                  }
+                                                  else {
+                                                    DAT_00048fa4 = puVar16;
+                                                    local_60c = puVar16;
+                                                    if (DAT_00048fa0 == (code *)0x0) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+                                                                            "unkown audio_callback")
+                                                        ;
+                                                      }
+                                                    }
+                                                    else {
+                                                      (*DAT_00048fa0)(&current_remote_addr,1);
+                                                    }
+                                                  }
+                                                  }
+                                                  else {
+                                                    local_60c = (uint *)CONCAT31(local_60c._1_3_,
+                                                                                 (char)*puVar16 ==
+                                                                                 '1');
+                                                    if (DAT_00048fa0 != (code *)0x0) {
+                                                      (*DAT_00048fa0)(&current_remote_addr,0xe);
+                                                    }
+                                                  }
+                                                  }
+                                                  else {
+                                                    memset(&local_60c,0,0xc);
+                                                    sVar13 = strlen((char *)puVar16);
+                                                    if (sVar13 < 0xc) {
+                                                      local_5c4.__data.__lock =
+                                                           (int)(char *)current_remote_addr;
+                                                      local_5c4.__data.__count._0_2_ =
+                                                           current_remote_addr._4_2_;
+                                                    }
+                                                    else {
+                                                      memset(local_144 + 0x14,0,0xd);
+                                                      local_144._20_4_ = *puVar16;
+                                                      local_12c[0] = puVar16[1];
+                                                      local_12c[1] = puVar16[2];
+                                                      str_to_BTAddr_t(local_144 + 0x14,
+                                                                      (BTAddr_ *)&local_5c4.__data);
+                                                    }
+                                                    local_60c = (uint *)0x1;
+                                                    local_608 = (pthread_mutex_t *)
+                                                                ((uint)local_608._2_2_ << 0x10);
+                                                    local_604 = (pthread_mutex_t *)folderinfo;
+                                                    iVar10 = is_log_enable();
+                                                    if ((iVar10 != 0) &&
+                                                       (iVar10 = get_log_level(), 1 < iVar10)) {
+                                                      __android_log_print(4,"goc-ipc",
+                                                                          "wNumberOfItems:%d",
+                                                                          (uint)local_608 & 0xffff);
+                                                    }
+                                                    if (DAT_00048fa0 == (code *)0x0) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+                                                                            "unkown audio_callback")
+                                                        ;
+                                                      }
+                                                    }
+                                                    else {
+                                                      (*DAT_00048fa0)(&local_5c4,8,&local_60c);
+                                                    }
+                                                    DAT_00049830 = (pthread_mutex_t *)0x0;
+                                                  }
+                                                  }
+                                                  else {
+                                                    memset(&local_618,0,0xc);
+                                                    sVar13 = strlen((char *)puVar16);
+                                                    if (sVar13 < 0xc) {
+                                                      local_5c4.__data.__lock =
+                                                           (int)(char *)current_remote_addr;
+                                                      local_5c4.__data.__count._0_2_ =
+                                                           current_remote_addr._4_2_;
+                                                    }
+                                                    else {
+                                                      memset(local_144 + 0x14,0,0xd);
+                                                      local_144._20_4_ = *puVar16;
+                                                      local_12c[0] = puVar16[1];
+                                                      local_12c[1] = puVar16[2];
+                                                      str_to_BTAddr_t(local_144 + 0x14,
+                                                                      (BTAddr_ *)&local_5c4.__data);
+                                                    }
+                                                    local_618 = 0;
+                                                    local_610 = folderinfo;
+                                                    local_614 = SUB42(DAT_00049830,0);
+                                                    iVar10 = is_log_enable();
+                                                    if ((iVar10 != 0) &&
+                                                       (iVar10 = get_log_level(), 1 < iVar10)) {
+                                                      __android_log_print(4,"goc-ipc",
+                                                                          "wNumberOfItems:%d",
+                                                                          local_614);
+                                                    }
+                                                    if ((DAT_00048fa0 == (code *)0x0) ||
+                                                       (DAT_00049830 == (pthread_mutex_t *)0x0)) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+
+                                                  "unkown audio_callback or current_folder_idx:%d",
+                                                  DAT_00049830);
+                                                  }
+                                                  }
+                                                  else {
+                                                    (*DAT_00048fa0)(&local_5c4,8,&local_618);
+                                                  }
+                                                  DAT_00049830 = (pthread_mutex_t *)0x0;
+                                                  memset(&local_60c,0,0xc);
+                                                  local_608 = (pthread_mutex_t *)
+                                                              CONCAT22(local_608._2_2_,
+                                                                       (short)DAT_00049834);
+                                                  local_604 = (pthread_mutex_t *)mediainfo;
+                                                  if ((DAT_00048fa0 == (code *)0x0) ||
+                                                     (DAT_00049834 == 0)) {
+                                                    iVar10 = is_log_enable();
+                                                    if ((iVar10 != 0) &&
+                                                       (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                      __android_log_print(6,"goc-ipc",
+
+                                                  "unkown audio_callback or current_media_idx:%d",
+                                                  DAT_00049830);
+                                                  }
+                                                  }
+                                                  else {
+                                                    (*DAT_00048fa0)(&local_5c4,9,&local_60c);
+                                                  }
+                                                  DAT_00049834 = 0;
+                                                  }
+                                                  }
+                                                  else {
+                                                    ppVar12 = (pthread_mutex_t *)(local_144 + 0x14);
+                                                    local_61c = ppVar12;
+                                                    memset(ppVar12,0,0xd);
+                                                    local_144._20_4_ = *puVar16;
+                                                    local_12c[0] = puVar16[1];
+                                                    local_12c[1] = puVar16[2];
+                                                    str_to_BTAddr_t(ppVar12->__size,
+                                                                    (BTAddr_ *)&local_5c4.__data);
+                                                    if (DAT_00049834 < 0x14) {
+                                                      iVar10 = DAT_00049834 * 0x164;
+                                                      memset(mediainfo + iVar10,0,0x164);
+                                                      local_1b0 = 0;
+                                                      local_1b4 = puVar16[3];
+                                                      lVar15 = strtol((char *)&local_1b4,
+                                                                      (char **)0x0,0x10);
+                                                      local_620 = (pthread_mutex_t *)&local_17c;
+                                                      *(short *)(mediainfo + iVar10 + 8) =
+                                                           (short)lVar15;
+                                                      memset(local_620,0,9);
+                                                      memset(&local_170,0,9);
+                                                      ppVar12 = local_620;
+                                                      uVar26 = puVar16[7];
+                                                      *(uint *)&local_620->__data = puVar16[6];
+                                                      *(uint *)((int)&local_620->__data + 4) =
+                                                           uVar26;
+                                                      local_170 = puVar16[4];
+                                                      uStack_16c = puVar16[5];
+                                                      local_620 = (pthread_mutex_t *)DAT_00049834;
+                                                      lVar44 = strtoq(ppVar12->__size,(char **)0x0,
+                                                                      0x10);
+                                                      iVar10 = (int)local_620 * 0x164;
+                                                      local_620 = (pthread_mutex_t *)DAT_00049834;
+                                                      *(int *)(mediainfo + iVar10 + 4) = (int)lVar44
+                                                      ;
+                                                      lVar44 = strtoq((char *)&local_170,
+                                                                      (char **)0x0,0x10);
+                                                      local_1b6 = 0;
+                                                      iVar10 = DAT_00049834 * 0x164;
+                                                      *(int *)(mediainfo + (int)local_620 * 0x164) =
+                                                           (int)lVar44;
+                                                      local_1b8 = (undefined2)puVar16[8];
+                                                      lVar15 = strtol((char *)&local_1b8,
+                                                                      (char **)0x0,0x10);
+                                                      *(long *)(mediainfo + iVar10 + 0xc) = lVar15;
+                                                      memset(local_164,0,9);
+                                                      local_164._0_4_ =
+                                                           *(uint *)((int)puVar16 + 0x22);
+                                                      local_620 = (pthread_mutex_t *)DAT_00049834;
+                                                      local_164._4_4_ =
+                                                           *(uint *)((int)puVar16 + 0x26);
+                                                      lVar44 = strtoq(local_164,(char **)0x0,0x10);
+                                                      *(int *)(mediainfo +
+                                                              (int)local_620 * 0x164 + 0x18) =
+                                                           (int)lVar44;
+                                                      memset(local_164 + 0xc,0,9);
+                                                      local_164._12_4_ =
+                                                           *(uint *)((int)puVar16 + 0x2a);
+                                                      local_620 = (pthread_mutex_t *)DAT_00049834;
+                                                      local_164._16_4_ =
+                                                           *(uint *)((int)puVar16 + 0x2e);
+                                                      lVar44 = strtoq(local_164 + 0xc,(char **)0x0,
+                                                                      0x10);
+                                                      *(int *)(mediainfo +
+                                                              (int)local_620 * 0x164 + 0x1c) =
+                                                           (int)lVar44;
+                                                      memset(local_144,0,9);
+                                                      local_144._0_4_ =
+                                                           ((_union_13 *)((int)puVar16 + 0x32))->
+                                                           __spins;
+                                                      local_620 = (pthread_mutex_t *)DAT_00049834;
+                                                      local_144._4_4_ =
+                                                           *(uint *)((int)puVar16 + 0x36);
+                                                      lVar44 = strtoq(local_144,(char **)0x0,0x10);
+                                                      local_1a8 = 0;
+                                                      iVar10 = DAT_00049834 * 0x164;
+                                                      *(int *)(mediainfo +
+                                                              (int)local_620 * 0x164 + 0x14) =
+                                                           (int)lVar44;
+                                                      local_1ac = *(undefined4 *)
+                                                                   ((int)puVar16 + 0x3a);
+                                                      lVar15 = strtol((char *)&local_1ac,
+                                                                      (char **)0x0,0x10);
+                                                      local_1a0 = 0;
+                                                      *(short *)(mediainfo + iVar10 + 0x10) =
+                                                           (short)lVar15;
+                                                      local_1a4 = *(undefined4 *)
+                                                                   ((int)puVar16 + 0x3e);
+                                                      sVar13 = strtol((char *)&local_1a4,
+                                                                      (char **)0x0,0x10);
+                                                      if (0 < (int)sVar13) {
+                                                        if (0x3e < (int)sVar13) {
+                                                          sVar13 = 0x3f;
+                                                        }
+                                                        memcpy(mediainfo +
+                                                               DAT_00049834 * 0x164 + 0x62,
+                                                               (void *)((int)puVar16 + 0x42),sVar13)
+                                                        ;
+                                                      }
+                                                      local_198 = 0;
+                                                      local_19c = *(undefined4 *)
+                                                                   ((int)puVar16 + sVar13 + 0x42);
+                                                      sVar34 = strtol((char *)&local_19c,
+                                                                      (char **)0x0,0x10);
+                                                      iVar10 = DAT_00049834 * 0x164;
+                                                      *(short *)(mediainfo + iVar10 + 0x20) =
+                                                           (short)sVar34;
+                                                      if (0 < (int)sVar34) {
+                                                        sVar18 = sVar34;
+                                                        if (0x3e < (int)sVar34) {
+                                                          sVar18 = 0x3f;
+                                                        }
+                                                        memcpy(mediainfo + iVar10 + 0x22,
+                                                               (void *)((int)puVar16 + sVar13 + 0x46
+                                                                       ),sVar18);
+                                                      }
+                                                      local_190 = 0;
+                                                      local_194 = *(undefined4 *)
+                                                                   ((int)puVar16 +
+                                                                   sVar13 + 0x46 + sVar34);
+                                                      sVar18 = strtol((char *)&local_194,
+                                                                      (char **)0x0,0x10);
+                                                      if (0 < (int)sVar18) {
+                                                        sVar21 = sVar18;
+                                                        if (0x3e < (int)sVar18) {
+                                                          sVar21 = 0x3f;
+                                                        }
+                                                        memcpy(mediainfo +
+                                                               DAT_00049834 * 0x164 + 0x122,
+                                                               (void *)(sVar34 + sVar13 + 0x4a +
+                                                                       (int)puVar16),sVar21);
+                                                      }
+                                                      local_188 = 0;
+                                                      local_18c = *(undefined4 *)
+                                                                   ((int)puVar16 +
+                                                                   sVar34 + sVar13 + 0x4a + sVar18);
+                                                      local_620 = (pthread_mutex_t *)
+                                                                  strtol((char *)&local_18c,
+                                                                         (char **)0x0,0x10);
+                                                      if (0 < (int)local_620) {
+                                                        ppVar12 = local_620;
+                                                        if (0x3e < (int)local_620) {
+                                                          ppVar12 = (pthread_mutex_t *)0x3f;
+                                                        }
+                                                        memcpy(mediainfo +
+                                                               DAT_00049834 * 0x164 + 0xa2,
+                                                               (void *)(sVar34 + sVar13 + 0x4e +
+                                                                        sVar18 + (int)puVar16),
+                                                               (size_t)ppVar12);
+                                                      }
+                                                      local_180 = 0;
+                                                      local_184 = *(char **)((int)puVar16 +
+                                                                            (int)(local_620->__size
+                                                                                 + sVar34 + sVar13 +
+                                                                                            0x4e +
+                                                                                   sVar18));
+                                                      sVar21 = strtol((char *)&local_184,
+                                                                      (char **)0x0,0x10);
+                                                      if (0 < (int)sVar21) {
+                                                        if (0x3e < (int)sVar21) {
+                                                          sVar21 = 0x3f;
+                                                        }
+                                                        memcpy(mediainfo +
+                                                               DAT_00049834 * 0x164 + 0xe2,
+                                                               local_620->__size +
+                                                               sVar13 + 0x52 + sVar34 + sVar18 +
+                                                               (int)puVar16,sVar21);
+                                                      }
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 1 < iVar10)) {
+                                                        iVar10 = DAT_00049834 * 0x164;
+                                                        local_784 = *(char **)(mediainfo + iVar10);
+                                                        local_780 = (pthread_mutex_t *)
+                                                                    (mediainfo + iVar10 + 0x22);
+                                                        local_77c = mediainfo + iVar10 + 0x62;
+                                                        local_788 = *(pthread_mutex_t **)
+                                                                     (mediainfo + iVar10 + 4);
+                                                        __android_log_print(4,"goc-ipc",
+
+                                                  "addr:\t%s \nuidLow:\t%08X\tuidHigh:\t\t%08X \nname:\t\t%s\ntitle:\t\t%s"
+                                                  ,local_61c);
+                                                  }
+                                                  DAT_00049834 = DAT_00049834 + 1;
+                                                  }
+                                                  }
+                                                  }
+                                                  else {
+                                                    pcVar11 = local_144 + 0x14;
+                                                    memset(pcVar11,0,0xd);
+                                                    local_144._20_4_ = *puVar16;
+                                                    local_12c[0] = puVar16[1];
+                                                    local_12c[1] = puVar16[2];
+                                                    str_to_BTAddr_t(pcVar11,(BTAddr_ *)
+                                                                            &local_5c4.__data);
+                                                    if ((int)DAT_00049830 < 0x14) {
+                                                      local_620 = (pthread_mutex_t *)
+                                                                  ((int)DAT_00049830 * 0x58);
+                                                      local_61c = (pthread_mutex_t *)
+                                                                  (folderinfo + (int)local_620);
+                                                      memset(local_61c,0,0x58);
+                                                      sVar13 = strlen((char *)puVar16);
+                                                      memcpy(folderinfo +
+                                                             (int)&local_620->__data + 0x16,
+                                                             (char *)((int)puVar16 + 0x2d),
+                                                             sVar13 - 0x2d);
+                                                      *(char *)((int)puVar16 + 0x2d) = '\0';
+                                                      lVar15 = strtol((char *)((int)puVar16 + 0x29),
+                                                                      (char **)0x0,0x10);
+                                                      iVar10 = (int)DAT_00049830 * 0x58;
+                                                      *(short *)((int)&local_61c->__data + 0x14) =
+                                                           (short)lVar15;
+                                                      local_620 = (pthread_mutex_t *)
+                                                                  (folderinfo + iVar10 + 0x10);
+                                                      folderinfo
+                                                      [(uint)*(ushort *)(folderinfo + iVar10 + 0x14)
+                                                       + iVar10 + 0x16] = 0;
+                                                      *(char *)((int)puVar16 + 0x29) = '\0';
+                                                      lVar15 = strtol((char *)((int)puVar16 + 0x25),
+                                                                      (char **)0x0,0x10);
+                                                      local_61c = DAT_00049830;
+                                                      *(short *)((int)&(local_620->__data).__lock +
+                                                                2) = (short)lVar15;
+                                                      *(char *)((int)puVar16 + 0x25) = '\0';
+                                                      lVar15 = strtol((char *)((int)puVar16 + 0x23),
+                                                                      (char **)0x0,0x10);
+                                                      iVar10 = (int)local_61c * 0x58;
+                                                      local_61c = DAT_00049830;
+                                                      folderinfo[iVar10 + 0x10] = (char)lVar15;
+                                                      *(char *)((int)puVar16 + 0x23) = '\0';
+                                                      lVar15 = strtol((char *)((int)puVar16 + 0x21),
+                                                                      (char **)0x0,0x10);
+                                                      iVar10 = (int)local_61c * 0x58;
+                                                      local_61c = DAT_00049830;
+                                                      *(long *)(folderinfo + iVar10 + 0xc) = lVar15;
+                                                      *(char *)((int)puVar16 + 0x21) = '\0';
+                                                      lVar44 = strtoq((char *)((int)puVar16 + 0x19),
+                                                                      (char **)0x0,0x10);
+                                                      iVar10 = (int)local_61c * 0x58;
+                                                      local_61c = DAT_00049830;
+                                                      *(int *)(folderinfo + iVar10 + 4) =
+                                                           (int)lVar44;
+                                                      *(char *)((int)puVar16 + 0x19) = '\0';
+                                                      lVar44 = strtoq((char *)((int)puVar16 + 0x11),
+                                                                      (char **)0x0,0x10);
+                                                      iVar10 = (int)local_61c * 0x58;
+                                                      local_61c = DAT_00049830;
+                                                      *(int *)(folderinfo + iVar10) = (int)lVar44;
+                                                      *(char *)((int)puVar16 + 0x11) = '\0';
+                                                      lVar15 = strtol((char *)((int)puVar16 + 0xd),
+                                                                      (char **)0x0,0x10);
+                                                      *(short *)(folderinfo +
+                                                                (int)local_61c * 0x58 + 8) =
+                                                           (short)lVar15;
+                                                      *(char *)((int)puVar16 + 0xd) = '\0';
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 1 < iVar10)) {
+                                                        iVar10 = (int)DAT_00049830 * 0x58;
+                                                        local_778 = *(uint *)(folderinfo + iVar10);
+                                                        local_76c = iVar10 + 0x52afa;
+                                                        local_770 = (uint)*(ushort *)
+                                                                           (folderinfo + iVar10 + 8)
+                                                        ;
+                                                        local_774 = *(uint *)(folderinfo +
+                                                                             iVar10 + 4);
+                                                        local_77c = *(char **)(folderinfo +
+                                                                              iVar10 + 0xc);
+                                                        local_780 = (pthread_mutex_t *)
+                                                                    (uint)(byte)folderinfo
+                                                                                [iVar10 + 0x10];
+                                                        local_784 = (char *)(uint)*(ushort *)
+                                                                                   (folderinfo +
+                                                                                   iVar10 + 0x12);
+                                                        local_788 = (pthread_mutex_t *)
+                                                                    (uint)*(ushort *)
+                                                                           (folderinfo +
+                                                                           iVar10 + 0x14);
+                                                        __android_log_print(4,"goc-ipc",
+
+                                                  "addr:\t\t%s\nwNameLength:\t\t%04X\nwCharacterSetId:\t%04X\nbIsPlayable:\t\t%02X\neFolderType:\t\t%02X\ndUidHigh:\t\t%08X\ndUidLow:\t\t%08X\nwUidCounter:\t\t%04X\nabName:\t\t%s\n"
+                                                  ,pcVar11);
+                                                  }
+                                                  DAT_00049830 = (pthread_mutex_t *)
+                                                                 (DAT_00049830->__size + 1);
+                                                  }
+                                                  }
+                                                  }
+                                                  else {
+                                                    local_60c = (uint *)((uint)local_60c &
+                                                                        0xffffff00);
+                                                    if (DAT_00048fa0 == (code *)0x0) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+                                                                            "unkown audio_callback")
+                                                        ;
+                                                      }
+                                                    }
+                                                    else {
+                                                      (*DAT_00048fa0)(&current_remote_addr,0xb);
+                                                    }
+                                                  }
+                                                  }
+                                                  else {
+                                                    local_60c = (uint *)CONCAT31(local_60c._1_3_,1);
+                                                    if (DAT_00048fa0 == (code *)0x0) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+                                                                            "unkown audio_callback")
+                                                        ;
+                                                      }
+                                                    }
+                                                    else {
+                                                      (*DAT_00048fa0)(&current_remote_addr,0xb,
+                                                                      &local_60c);
+                                                    }
+                                                  }
+                                                  }
+                                                  else {
+                                                    memset(local_144 + 0x14,0,0xd);
+                                                    local_144._20_4_ = *puVar16;
+                                                    local_12c[0] = puVar16[1];
+                                                    local_12c[1] = puVar16[2];
+                                                    lVar15 = strtol((char *)(puVar16 + 4),
+                                                                    (char **)0x0,10);
+                                                    local_60c = (uint *)CONCAT31(local_60c._1_3_,
+                                                                                 lVar15 == 0);
+                                                    *(undefined1 *)(puVar16 + 4) = 0;
+                                                    strtol((char *)(puVar16 + 3),(char **)0x0,0x10);
+                                                    if (DAT_00048fa0 == (code *)0x0) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+                                                                            "unkown audio_callback")
+                                                        ;
+                                                      }
+                                                    }
+                                                    else {
+                                                      (*DAT_00048fa0)(&local_5c4,0xd,&local_60c);
+                                                    }
+                                                  }
+                                                  }
+                                                  else {
+                                                    memset(&local_60c,0,0xc);
+                                                    sVar13 = strlen((char *)puVar16);
+                                                    if (sVar13 < 0xc) {
+                                                      local_5c4.__data.__lock =
+                                                           (int)(char *)current_remote_addr;
+                                                      local_5c4.__data.__count._0_2_ =
+                                                           current_remote_addr._4_2_;
+                                                    }
+                                                    else {
+                                                      memset(local_144 + 0x14,0,0xd);
+                                                      local_144._20_4_ = *puVar16;
+                                                      local_12c[0] = puVar16[1];
+                                                      local_12c[1] = puVar16[2];
+                                                      str_to_BTAddr_t(local_144 + 0x14,
+                                                                      (BTAddr_ *)&local_5c4.__data);
+                                                    }
+                                                    local_60c = (uint *)0x0;
+                                                    local_604 = (pthread_mutex_t *)playinfo;
+                                                    local_608 = (pthread_mutex_t *)
+                                                                CONCAT22(local_608._2_2_,
+                                                                         (short)DAT_0004982c);
+                                                    iVar10 = is_log_enable();
+                                                    if ((iVar10 != 0) &&
+                                                       (iVar10 = get_log_level(), 1 < iVar10)) {
+                                                      __android_log_print(4,"goc-ipc",
+                                                                          "wNumberOfItems:%d",
+                                                                          (uint)local_608 & 0xffff);
+                                                    }
+                                                    if (DAT_00048fa0 == (code *)0x0) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+                                                                            "unkown audio_callback")
+                                                        ;
+                                                      }
+                                                    }
+                                                    else {
+                                                      (*DAT_00048fa0)(&local_5c4,7,&local_60c);
+                                                    }
+                                                    DAT_0004982c = 0;
+                                                  }
+                                                  }
+                                                  else if (DAT_0004982c < 4) {
+                                                    local_61c = (pthread_mutex_t *)
+                                                                (local_144 + 0x14);
+                                                    local_620 = (pthread_mutex_t *)&DAT_00048fa0;
+                                                    local_624 = (pthread_mutex_t *)
+                                                                ((int)piVar20 + 0x3b);
+                                                    memset(playinfo + DAT_0004982c * 0x60,0,0x60);
+                                                    ppVar12 = local_61c;
+                                                    memset(local_61c,0,0xd);
+                                                    iVar10 = piVar20[2];
+                                                    uVar26 = piVar20[1];
+                                                    (ppVar12->__data).__lock = *piVar20;
+                                                    (ppVar12->__data).__count = uVar26;
+                                                    (ppVar12->__data).__owner = iVar10;
+                                                    str_to_BTAddr_t(ppVar12->__size,
+                                                                    (BTAddr_ *)&local_5c4.__data);
+                                                    iVar10 = DAT_0004982c;
+                                                    sVar13 = strlen((char *)piVar20);
+                                                    local_628 = (byte *)(iVar10 * 0x60);
+                                                    iVar31 = 0xf;
+                                                    memcpy(local_628 + 0x531e4,
+                                                           (char *)((int)piVar20 + 0x45),
+                                                           sVar13 - 0x45);
+                                                    *(char *)((int)piVar20 + 0x45) = '\0';
+                                                    lVar15 = strtol((char *)((int)piVar20 + 0x41),
+                                                                    (char **)0x0,0x10);
+                                                    iVar10 = DAT_0004982c * 0x60;
+                                                    *(short *)(local_628 + 0x531e2) = (short)lVar15;
+                                                    playinfo[iVar10 + (uint)*(ushort *)
+                                                                             (playinfo +
+                                                                             iVar10 + 0x1e) + 0x20]
+                                                         = 0;
+                                                    *(char *)((int)piVar20 + 0x41) = '\0';
+                                                    lVar15 = strtol((char *)((int)piVar20 + 0x3d),
+                                                                    (char **)0x0,0x10);
+                                                    *(short *)(playinfo + iVar10 + 0x1c) =
+                                                         (short)lVar15;
+                                                    *(char *)((int)piVar20 + 0x3d) = '\0';
+                                                    ppVar12 = local_624;
+                                                    do {
+                                                      iVar10 = *(int *)((int)local_620 + 0x88c);
+                                                      lVar15 = strtol(ppVar12->__size,(char **)0x0,
+                                                                      0x10);
+                                                      iVar10 = iVar10 * 0x60 + iVar31;
+                                                      iVar31 = iVar31 + -1;
+                                                      playinfo[iVar10 + 0xc] = (char)lVar15;
+                                                      ppVar12->__size[0] = '\0';
+                                                      ppVar12 = (pthread_mutex_t *)
+                                                                ((int)ppVar12 + -2);
+                                                    } while (iVar31 != -1);
+                                                    iVar31 = *(int *)((int)local_620 + 0x88c);
+                                                    lVar15 = strtol((char *)((int)piVar20 + 0x1b),
+                                                                    (char **)0x0,0x10);
+                                                    iVar10 = *(int *)((int)local_620 + 0x88c);
+                                                    *(long *)(playinfo + iVar31 * 0x60 + 8) = lVar15
+                                                    ;
+                                                    *(char *)((int)piVar20 + 0x1b) = '\0';
+                                                    lVar15 = strtol((char *)((int)piVar20 + 0x13),
+                                                                    (char **)0x0,0x10);
+                                                    *(long *)(playinfo + iVar10 * 0x60 + 4) = lVar15
+                                                    ;
+                                                    *(char *)((int)piVar20 + 0x13) = '\0';
+                                                    iVar31 = *(int *)((int)local_620 + 0x88c);
+                                                    lVar15 = strtol((char *)((int)piVar20 + 0x11),
+                                                                    (char **)0x0,0x10);
+                                                    iVar10 = *(int *)((int)local_620 + 0x88c);
+                                                    playinfo[iVar31 * 0x60 + 2] = (char)lVar15;
+                                                    *(char *)((int)piVar20 + 0x11) = '\0';
+                                                    lVar15 = strtol((char *)((int)piVar20 + 0xd),
+                                                                    (char **)0x0,0x10);
+                                                    *(short *)(playinfo + iVar10 * 0x60) =
+                                                         (short)lVar15;
+                                                    *(char *)((int)piVar20 + 0xd) = '\0';
+                                                    iVar10 = is_log_enable();
+                                                    if ((iVar10 != 0) &&
+                                                       (iVar10 = get_log_level(), 1 < iVar10)) {
+                                                      iVar10 = *(int *)((int)local_620 + 0x88c) *
+                                                               0x60;
+                                                      local_774 = (uint)*(ushort *)
+                                                                         (playinfo + iVar10);
+                                                      local_770 = iVar10 + 0x531e4;
+                                                      local_778 = (uint)(byte)playinfo[iVar10 + 2];
+                                                      local_77c = *(char **)(playinfo + iVar10 + 4);
+                                                      local_780 = *(pthread_mutex_t **)
+                                                                   (playinfo + iVar10 + 8);
+                                                      local_784 = (char *)(uint)*(ushort *)
+                                                                                 (playinfo +
+                                                                                 iVar10 + 0x1c);
+                                                      local_788 = (pthread_mutex_t *)
+                                                                  (uint)*(ushort *)
+                                                                         (playinfo + iVar10 + 0x1e);
+                                                      __android_log_print(4,"goc-ipc",
+
+                                                  "addr:%s\twNameLength:%04X\twCharacterSetId:%04X\tePlayStatus:%02X\tdPlayerSubType:\t%08X\tbMajorPlayerType:%02X\twPlayerId:%04X\nabName:%s\t"
+                                                  ,local_61c);
+                                                  }
+                                                  DAT_0004982c = DAT_0004982c + 1;
+                                                  }
+                                                  else {
+                                                    iVar10 = is_log_enable();
+                                                    if ((iVar10 != 0) &&
+                                                       (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                      __android_log_print(6,"goc-ipc",
+
+                                                  "current_player_idx too big :%d",DAT_0004982c);
+                                                  }
+                                                  }
+                                                  }
+                                                  else {
+                                                    local_60c = (uint *)0x1;
+                                                    DAT_00048fa4 = (uint *)0x1;
+                                                    if (DAT_00048fa0 == (code *)0x0) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+                                                                            "unkown audio_callback")
+                                                        ;
+                                                      }
+                                                    }
+                                                    else {
+                                                      (*DAT_00048fa0)(&current_remote_addr);
+                                                    }
+                                                  }
+                                                  }
+                                                  else {
+                                                    local_5c4.__data.__count._0_2_ = 0;
+                                                    local_5c4.__data.__lock = uVar27;
+                                                    sVar13 = strlen(pcVar11);
+                                                    if (sVar13 == 0xc) {
+                                                      str_to_BTAddr_t(pcVar11,(BTAddr_ *)
+                                                                              &local_5c4.__data);
+                                                    }
+                                                    DAT_00049828 = 0;
+                                                    if (DAT_00048fe8 == (code *)0x0) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+
+                                                  "unkown connection_callback");
+                                                  }
+                                                  }
+                                                  else {
+                                                    (*DAT_00048fe8)(&local_5c4,2);
+                                                  }
+                                                  }
+                                                  }
+                                                  else {
+                                                    local_5c4.__data.__count._0_2_ = 0;
+                                                    local_5c4.__data.__lock = uVar25;
+                                                    sVar13 = strlen((char *)uVar27);
+                                                    if (0xb < sVar13) {
+                                                      str_to_BTAddr_t((char *)uVar27,
+                                                                      (BTAddr_ *)&local_5c4.__data);
+                                                      iVar10 = is_disconnected_by_addr_and_profile
+                                                                         ((BTAddr_ *)
+                                                                          &local_5c4.__data,2);
+                                                      if (iVar10 == 1) {
+                                                        cmd_write((BTAddr_ *)0x0,"DA",(char *)uVar27
+                                                                 );
+                                                        goto LAB_00021220;
+                                                      }
+                                                    }
+                                                    DAT_00049828 = 2;
+                                                    if (DAT_00048fe8 == (code *)0x0) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+
+                                                  "unkown connection_callback");
+                                                  }
+                                                  }
+                                                  else {
+                                                    (*DAT_00048fe8)(&local_5c4,2);
+                                                  }
+                                                  }
+                                                  }
+                                                  else if (DAT_00048fe8 == (code *)0x0) {
+                                                    iVar10 = is_log_enable();
+                                                    if ((iVar10 != 0) &&
+                                                       (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                      __android_log_print(6,"goc-ipc",
+
+                                                  "unkown connection_callback");
+                                                  }
+                                                  }
+                                                  else {
+                                                    if (*(char *)uVar25 == '0') {
+                                                      uVar25 = 0;
+                                                    }
+                                                    else {
+                                                      uVar25 = 2;
+                                                    }
+                                                    (*DAT_00048fe8)(&current_remote_addr,1,uVar25);
+                                                  }
+                                                  }
+                                                  else {
+                                                    lVar15 = 0;
+                                                    local_5c4.__data.__lock = 0;
+                                                    local_5c4.__data.__count._0_2_ = 0;
+                                                    sVar13 = strlen(pcVar11);
+                                                    if (sVar13 == 0xe) {
+                                                      str_to_BTAddr_t(pcVar11 + 2,
+                                                                      (BTAddr_ *)&local_5c4.__data);
+                                                    }
+                                                    else {
+                                                      local_5c4.__data.__lock =
+                                                           (int)(char *)current_remote_addr;
+                                                      local_5c4.__data.__count._0_2_ =
+                                                           current_remote_addr._4_2_;
+                                                      lVar15 = strtol(pcVar11,(char **)0x0,10);
+                                                      if (lVar15 == 8) {
+                                                        if (DAT_00048fe4 == (code *)0x0) {
+                                                          iVar10 = is_log_enable();
+                                                          if ((iVar10 != 0) &&
+                                                             (iVar10 = get_log_level(), 0 < iVar10))
+                                                          {
+                                                            __android_log_print(6,"goc-ipc",
+
+                                                  "unkown server_callback");
+                                                  }
+                                                  }
+                                                  else {
+                                                    iVar10 = is_log_enable();
+                                                    if ((iVar10 != 0) &&
+                                                       (iVar10 = get_log_level(), 1 < iVar10)) {
+                                                      __android_log_print(4,"goc-ipc",
+                                                                          "snd link lost disconnect"
+                                                                         );
+                                                    }
+                                                    (*DAT_00048fe4)(&local_5c4,0x111,0);
+                                                  }
+                                                  goto LAB_00021220;
+                                                  }
+                                                  }
+                                                  iVar10 = is_log_enable();
+                                                  if ((iVar10 != 0) &&
+                                                     (iVar10 = get_log_level(), 1 < iVar10)) {
+                                                    __android_log_print(4,"goc-ipc",
+
+                                                  "this is normal disconnect reason:%d",lVar15);
+                                                  }
+                                                  }
+                                                  }
+                                                  else {
+                                                    local_61c = (pthread_mutex_t *)
+                                                                (local_144 + 0x14);
+                                                    memset(local_61c,0,0xd);
+                                                    local_5c4.__data.__lock = 0;
+                                                    local_5c4.__data.__count._0_2_ = 0;
+                                                    sVar13 = strlen((char *)piVar20);
+                                                    ppVar12 = local_61c;
+                                                    if (0xb < sVar13) {
+                                                      uVar26 = piVar20[1];
+                                                      iVar10 = piVar20[2];
+                                                      (local_61c->__data).__lock = *piVar20;
+                                                      (ppVar12->__data).__count = uVar26;
+                                                      (ppVar12->__data).__owner = iVar10;
+                                                    }
+                                                    sVar13 = strlen(local_61c->__size);
+                                                    if (sVar13 == 0xc) {
+                                                      str_to_BTAddr_t(local_61c->__size,
+                                                                      (BTAddr_ *)&local_5c4.__data);
+                                                    }
+                                                    else {
+                                                      local_5c4.__data.__lock =
+                                                           (int)(char *)current_remote_addr;
+                                                      local_5c4.__data.__count._0_2_ =
+                                                           current_remote_addr._4_2_;
+                                                    }
+                                                    DAT_00048fc0 = 1;
+                                                    DAT_00049824 = 0;
+                                                    set_Sco_status((BTAddr_ *)&local_5c4.__data,'\0'
+                                                                  );
+                                                    DAT_00048fac = 0;
+                                                    if (DAT_00048fe8 == (code *)0x0) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+
+                                                  "unkown connection_callback");
+                                                  }
+                                                  }
+                                                  else {
+                                                    (*DAT_00048fe8)(&local_5c4,0,0);
+                                                  }
+                                                  if (number_result._4_4_ != (void *)0x0) {
+                                                    free(number_result._4_4_);
+                                                    number_result._4_4_ = (void *)0x0;
+                                                  }
+                                                  iVar10 = is_device_connected_by_addr
+                                                                     ((BTAddr_ *)&local_5c4.__data);
+                                                  if (iVar10 == 0) {
+                                                    pthread_mutex_lock((pthread_mutex_t *)
+                                                                       &DAT_00048fc4);
+                                                    iVar10 = is_snd_acl_disconnect_by_addr
+                                                                       ((BTAddr_ *)&local_5c4.__data
+                                                                       );
+                                                    if (iVar10 == 0) {
+                                                      set_snd_acl_disconnect_by_addr
+                                                                ((BTAddr_ *)&local_5c4.__data,true);
+                                                      pthread_mutex_unlock
+                                                                ((pthread_mutex_t *)&DAT_00048fc4);
+                                                      if (DAT_00048fe4 == (code *)0x0) {
+                                                        iVar10 = is_log_enable();
+                                                        if ((iVar10 != 0) &&
+                                                           (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                          __android_log_print(6,"goc-ipc",
+
+                                                  "unkown server_callback");
+                                                  }
+                                                  }
+                                                  else {
+                                                    (*DAT_00048fe4)(&local_5c4,0x115,0);
+                                                  }
+                                                  }
+                                                  else {
+                                                    pthread_mutex_unlock
+                                                              ((pthread_mutex_t *)&DAT_00048fc4);
+                                                    iVar10 = is_log_enable();
+                                                    if ((iVar10 != 0) &&
+                                                       (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                      __android_log_print(6,"goc-ipc",
+
+                                                  "already snd acl disconnect");
+                                                  }
+                                                  }
+                                                  }
+                                                  else {
+                                                    iVar10 = is_log_enable();
+                                                    if ((iVar10 != 0) &&
+                                                       (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                      __android_log_print(6,"goc-ipc",
+                                                                          "all profile disconnect");
+                                                    }
+                                                  }
+                                                  }
+                                                  }
+                                                  else {
+                                                    sVar13 = strlen(pcVar11);
+                                                    if (sVar13 == 0xc) {
+                                                      str_to_BTAddr_t(pcVar11,(BTAddr_ *)
+                                                                              &current_remote_addr);
+                                                    }
+                                                    iVar10 = is_disconnected_by_addr_and_profile
+                                                                       ((BTAddr_ *)
+                                                                        &current_remote_addr,1);
+                                                    if (iVar10 == 1) {
+                                                      local_61c = (pthread_mutex_t *)
+                                                                  (local_144 + 0x14);
+                                                      memset(local_61c,0,0xe);
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 1 < iVar10)) {
+                                                        __android_log_print(4,"goc-ipc",
+
+                                                  "disconnect by black list");
+                                                  }
+                                                  ppVar12 = local_61c;
+                                                  BTAddr_t_to_str((BTAddr_ *)&current_remote_addr,
+                                                                  local_61c->__size);
+                                                  cmd_write((BTAddr_ *)0x0,"SE",ppVar12->__size);
+                                                  }
+                                                  else {
+                                                    DAT_00048fc0 = 3;
+                                                    DAT_00049824 = 2;
+                                                    if ((DAT_00048fe8 == (code *)0x0) ||
+                                                       ((*DAT_00048fe8)(&current_remote_addr,0),
+                                                       DAT_00048fe8 == (code *)0x0)) {
+                                                      iVar10 = is_log_enable();
+                                                      if ((iVar10 != 0) &&
+                                                         (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                        __android_log_print(6,"goc-ipc",
+
+                                                  "unkown connection_callback");
+                                                  }
+                                                  }
+                                                  else {
+                                                    (*DAT_00048fe8)(&current_remote_addr,1,0);
+                                                  }
+                                                  iVar10 = is_log_enable();
+                                                  if ((iVar10 != 0) &&
+                                                     (iVar10 = get_log_level(), 1 < iVar10)) {
+                                                    __android_log_print(4,"goc-ipc",
+                                                                        "send HF connected");
+                                                  }
+                                                  BTSrv_getDeviceUuid(&current_remote_addr,
+                                                                      &local_5c4);
+                                                  iVar10 = is_log_enable();
+                                                  if ((iVar10 != 0) &&
+                                                     (iVar10 = get_log_level(), 1 < iVar10)) {
+                                                    __android_log_print(4,"goc-ipc","pstUuid len:%d"
+                                                                        ,local_5c4.__data.__lock &
+                                                                         0xff);
+                                                  }
+                                                  pthread_mutex_lock((pthread_mutex_t *)
+                                                                     &DAT_00048fc4);
+                                                  set_snd_acl_disconnect_by_addr
+                                                            ((BTAddr_ *)&current_remote_addr,false);
+                                                  pthread_mutex_unlock
+                                                            ((pthread_mutex_t *)&DAT_00048fc4);
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  else {
+                                                    if (DAT_00048fb0 == (code *)0x0)
+                                                    goto LAB_00022bf6;
+                                                    (*DAT_00048fb0)(&current_remote_addr,0x9000,
+                                                                    0x9001);
+                                                  }
+                                                }
+                                                else {
+                                                  strcpy(local_sim_phone_number,pcVar11);
+                                                }
+                                              }
+                                            }
+                                            else {
+                                              sVar13 = strlen(pcVar11);
+                                              if (0xb < sVar13) {
+                                                str_to_BTAddr_t(pcVar11,(BTAddr_ *)&local_5c4.__data
+                                                               );
+                                              }
+                                              ppVar12 = (pthread_mutex_t *)(local_144 + 0x14);
+                                              local_61c = ppVar12;
+                                              memset(ppVar12,0,0xfa);
+                                              strncpy(ppVar12->__size,pcVar11 + 0xc,0xfa);
+                                              iVar10 = is_log_enable();
+                                              if ((iVar10 != 0) &&
+                                                 (iVar10 = get_log_level(), 1 < iVar10)) {
+                                                __android_log_print(4,"goc-ipc","remote info:%s",
+                                                                    local_61c);
+                                              }
+                                              if (DAT_00048fe4 == (code *)0x0) {
+                                                iVar10 = is_log_enable();
+                                                if ((iVar10 != 0) &&
+                                                   (iVar10 = get_log_level(), 0 < iVar10)) {
+                                                  __android_log_print(6,"goc-ipc",
+                                                                      "unkown server_callback");
+                                                }
+                                              }
+                                              else {
+                                                (*DAT_00048fe4)(&current_remote_addr,0x117,local_61c
+                                                               );
+                                              }
+                                            }
+                                          }
+                                        }
+                                        else {
+                                          iVar10 = is_log_enable();
+                                          if ((iVar10 != 0) &&
+                                             (iVar10 = get_log_level(), 1 < iVar10)) {
+                                            __android_log_print(4,"goc-ipc",
+                                                                "send pair listcount ind to ap\n");
+                                          }
+                                          pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+                                          vr_activate_flag = *pbVar28 - 0x30;
+                                          pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+                                          if (DAT_00048fb0 != (code *)0x0) {
+                                            uVar25 = 0x2001;
+                                            if (vr_activate_flag == 0) {
+                                              uVar25 = 0x2002;
+                                            }
+                                            (*DAT_00048fb0)(&current_remote_addr,0x2000,uVar25);
+                                          }
+                                        }
+                                      }
+                                      else {
+                                        sVar13 = strlen(pcVar11);
+                                        if (sVar13 == 0xc) {
+                                          str_to_BTAddr_t(pcVar11,(BTAddr_ *)&local_5c4.__data);
+                                        }
+                                        iVar10 = 0;
+                                        DAT_00048fc0 = 2;
+                                        DAT_00049824 = 1;
+                                        pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+                                        local_61c = (pthread_mutex_t *)paired_devices;
+                                        do {
+                                          pBVar35 = (BTAddr_ *)
+                                                    ((int)&(local_61c->__data).__lock + iVar10);
+                                          iVar31 = addr_equal((BTAddr_ *)&local_5c4.__data,pBVar35);
+                                          if (iVar31 != 0) {
+                                            *(undefined4 *)(pBVar35 + 0x2c) = 1;
+                                          }
+                                          iVar10 = iVar10 + 0x2c8;
+                                        } while (iVar10 != 0x3a68);
+                                        pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+                                        if (DAT_00048fe8 == (code *)0x0) {
+                                          iVar10 = is_log_enable();
+                                          if ((iVar10 != 0) &&
+                                             (iVar10 = get_log_level(), 0 < iVar10)) {
+                                            __android_log_print(6,"goc-ipc",
+                                                                "unkown connection_callback");
+                                          }
+                                        }
+                                        else {
+                                          (*DAT_00048fe8)(&local_5c4,0,1);
+                                        }
+                                      }
+                                    }
+                                    else {
+                                      pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+                                      memset(local_name,0,0x1e);
+                                      sVar13 = strlen(pcVar11);
+                                      if (0x1d < sVar13) {
+                                        sVar13 = 0x1e;
+                                      }
+                                      memcpy(local_name,pcVar11,sVar13);
+                                      pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+                                    }
+                                  }
+                                  else {
+                                    memset(local_144 + 0x14,(int)local_630,0xe);
+                                    local_144._20_4_ = *puVar16;
+                                    local_12c[0] = puVar16[1];
+                                    local_12c[1] = puVar16[2];
+                                    local_164._12_2_ = (short)ppcVar17;
+                                    local_164[0xc] = (char)puVar16[3];
+                                    local_630 = ppcVar17;
+                                    memset(local_144,(int)ppcVar17,7);
+                                    local_144._0_4_ = ((_union_13 *)((int)puVar16 + 0xd))->__spins;
+                                    local_144._4_2_ = *(undefined2 *)((int)puVar16 + 0x11);
+                                    str_to_BTAddr_t(local_144 + 0x14,(BTAddr_ *)&local_5f4);
+                                    ppcVar17 = local_630;
+                                    memset(&local_5c4,(int)local_630,0x30);
+                                    local_5c4.__data.__lock = (int)local_5f4;
+                                    local_5c4.__data.__count._0_2_ = (undefined2)local_5f0;
+                                    lVar15 = strtol(local_164 + 0xc,ppcVar17,10);
+                                    local_59c = (uint)(lVar15 != 4);
+                                    local_5a0 = 0x5a020c;
+                                    local_598 = (pthread_mutex_t *)strtol(local_144,ppcVar17,10);
+                                    iVar10 = is_log_enable();
+                                    if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                                      local_788 = local_598;
+                                      __android_log_print(4,"goc-ipc",
+
+                                                  "callback EVENT_SRV_PAIRING_REQUEST type:%d passkey:%06d"
+                                                  ,local_59c);
+                                    }
+                                    if (DAT_00048fe4 == (code *)0x0) {
+                                      iVar10 = is_log_enable();
+                                      if ((iVar10 != 0) && (iVar10 = get_log_level(), 0 < iVar10)) {
+                                        __android_log_print(6,"goc-ipc","unkown server_callback");
+                                      }
+                                    }
+                                    else {
+                                      (*DAT_00048fe4)((BTAddr_ *)&local_5f4,0x10d,&local_5c4);
+                                    }
+                                  }
+                                }
+                                else {
+                                  local_624 = (pthread_mutex_t *)local_144;
+                                  local_628 = (byte *)&local_17c;
+                                  local_61c = (pthread_mutex_t *)(local_144 + 0x14);
+                                  local_17c._0_2_ = 0;
+                                  local_17c._2_1_ = 0;
+                                  local_620 = (pthread_mutex_t *)(local_164 + 0xc);
+                                  memset(local_624,0,0xd);
+                                  local_62c = local_164;
+                                  memset(local_164,0,7);
+                                  memset(local_61c,0,0x1e);
+                                  local_170 = (uint)local_170._3_1_ << 0x18;
+                                  memset((pthread_mutex_t *)(local_164 + 0xc),0,9);
+                                  sVar13 = strlen((char *)ppcVar17);
+                                  ppVar12 = local_624;
+                                  pcVar11 = local_62c;
+                                  *local_628 = *(byte *)ppcVar17;
+                                  uVar25 = *(undefined4 *)((int)ppcVar17 + 5);
+                                  uVar27 = *(undefined4 *)((int)ppcVar17 + 9);
+                                  local_630 = ppcVar17;
+                                  (ppVar12->__data).__lock = *(undefined4 *)((int)ppcVar17 + 1);
+                                  *(undefined4 *)((int)&ppVar12->__data + 4) = uVar25;
+                                  *(undefined4 *)((int)&ppVar12->__data + 8) = uVar27;
+                                  *(undefined4 *)pcVar11 = *(undefined4 *)((int)ppcVar17 + 0xd);
+                                  *(undefined2 *)(pcVar11 + 4) =
+                                       *(undefined2 *)((int)ppcVar17 + 0x11);
+                                  local_170 = CONCAT22(local_170._2_2_,
+                                                       *(undefined2 *)((int)ppcVar17 + 0x13));
+                                  lVar15 = strtol((char *)&local_170,(char **)0x0,10);
+                                  iVar10 = (sVar13 - 0x15) + lVar15 * -4;
+                                  lVar15 = strtol((char *)&local_170,(char **)0x0,10);
+                                  if (lVar15 < 1) {
+                                    local_634 = (pthread_mutex_t *)0x0;
+                                  }
+                                  else {
+                                    lVar15 = strtol((char *)&local_170,(char **)0x0,10);
+                                    ppVar12 = malloc(lVar15 * 4 + 1);
+                                    local_634 = ppVar12;
+                                    lVar15 = strtol((char *)&local_170,(char **)0x0,10);
+                                    memset(ppVar12,0,lVar15 * 4 + 1);
+                                    lVar15 = strtol((char *)&local_170,(char **)0x0,10);
+                                    memcpy(ppVar12,(byte *)((int)local_630 + 0x15),lVar15 << 2);
+                                  }
+                                  sVar34 = iVar10 - 8;
+                                  iVar31 = sVar13 - sVar34;
+                                  pbVar28 = (byte *)((sVar13 - iVar10) + (int)local_630);
+                                  if (0x1c < (int)sVar34) {
+                                    sVar34 = 0x1d;
+                                  }
+                                  __s = (byte *)((int)local_630 + iVar31);
+                                  uVar26 = *(uint *)(pbVar28 + 4);
+                                  (local_620->__data).__lock = *(int *)pbVar28;
+                                  (local_620->__data).__count = uVar26;
+                                  if (__s == (byte *)0x0) {
+                                    iVar10 = is_log_enable();
+                                    if ((iVar10 == 0) || (iVar10 = get_log_level(), iVar10 < 2)) {
+                                      sVar13 = 0;
+                                    }
+                                    else {
+                                      __android_log_print(4,"goc-ipc","name is null\n");
+                                      sVar13 = 0;
+                                    }
+                                  }
+                                  else {
+                                    sVar18 = strlen((char *)__s);
+                                    sVar13 = 0;
+                                    if ((int)sVar34 <= (int)sVar18) {
+                                      sVar18 = sVar34;
+                                    }
+                                    while ((bVar2 = __s[sVar13], bVar2 != 0 &&
+                                           ((int)sVar13 < (int)sVar18))) {
+                                      if ((int)((uint)bVar2 << 0x18) < 0) {
+                                        if ((bVar2 & 0xf0) == 0xf0) {
+                                          if (((((int)sVar18 <= (int)(sVar13 + 3)) ||
+                                               (-1 < (char)__s[sVar13 + 1])) ||
+                                              (-1 < (char)__s[sVar13 + 2])) ||
+                                             (-1 < (char)__s[sVar13 + 3])) break;
+                                          sVar13 = sVar13 + 4;
+                                        }
+                                        else if ((bVar2 & 0xe0) == 0xe0) {
+                                          if ((((int)sVar18 <= (int)(sVar13 + 2)) ||
+                                              (-1 < (char)__s[sVar13 + 1])) ||
+                                             (-1 < (char)__s[sVar13 + 2])) break;
+                                          sVar13 = sVar13 + 3;
+                                        }
+                                        else {
+                                          if ((((bVar2 & 0xc0) != 0xc0) ||
+                                              ((int)sVar18 <= (int)(sVar13 + 1))) ||
+                                             (-1 < (char)__s[sVar13 + 1])) break;
+                                          sVar13 = sVar13 + 2;
+                                        }
+                                      }
+                                      else {
+                                        sVar13 = sVar13 + 1;
+                                      }
+                                    }
+                                  }
+                                  memcpy(local_61c,__s,sVar13);
+                                  ppVar12 = (pthread_mutex_t *)
+                                            strtol((char *)local_628,(char **)0x0,10);
+                                  if ((int)ppVar12 < (int)bt_paired_devices_num) {
+                                    iVar10 = is_log_enable();
+                                    if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                                      local_788 = bt_paired_devices_num;
+                                      __android_log_print(4,"goc-ipc",
+                                                          "idx:%d,bt_paired_devices_num:%d",ppVar12)
+                                      ;
+                                    }
+                                  }
+                                  else {
+                                    bt_paired_devices_num = ppVar12;
+                                  }
+                                  iVar10 = is_log_enable();
+                                  if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                                    __android_log_print(4,"goc-ipc",
+                                                        "++++++++++++++new dev+++++++++++++++++++++"
+                                                       );
+                                  }
+                                  iVar10 = is_log_enable();
+                                  if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                                    __android_log_print(4,"goc-ipc","idx :%s",local_628);
+                                  }
+                                  iVar10 = is_log_enable();
+                                  if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                                    __android_log_print(4,"goc-ipc","name:%s",local_61c);
+                                  }
+                                  iVar10 = is_log_enable();
+                                  if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                                    __android_log_print(4,"goc-ipc","addr:%s",local_624);
+                                  }
+                                  iVar10 = is_log_enable();
+                                  if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                                    local_788 = local_620;
+                                    __android_log_print(4,"goc-ipc","svccnt:%s,uid_connected:%s",
+                                                        &local_170);
+                                  }
+                                  local_5f4 = (char *)0x0;
+                                  local_5f0 = (uint)local_5f0._2_2_ << 0x10;
+                                  str_to_BTAddr_t(local_624->__size,(BTAddr_ *)&local_5f4);
+                                  lVar15 = strtol(local_62c,(char **)0x0,0x10);
+                                  iVar10 = is_log_enable();
+                                  if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                                    __android_log_print(4,"goc-ipc","cod:0x%06x",lVar15);
+                                  }
+                                  if ((lVar15 == 0x54c) &&
+                                     (lVar19 = strtol((char *)&local_170,(char **)0x0,10),
+                                     lVar19 == 1)) {
+                                    uVar9 = str_to_int(local_634->__size,4);
+                                    local_60c = (uint *)CONCAT22(local_60c._2_2_,uVar9);
+                                    iVar10 = is_log_enable();
+                                    if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                                      __android_log_print(4,"goc-ipc","keyboard :%04x",uVar9);
+                                    }
+                                    memset(local_5c4.__size + 6,0,0xf1);
+                                    local_5c4.__size[6] = '\x02';
+                                    local_5c4.__data.__lock = (int)local_5f4;
+                                    local_5c4.__data.__count._0_2_ = (undefined2)local_5f0;
+                                    local_5c4.__size[7] = (char)local_60c;
+                                    local_5c4.__size[8] = (char)((uint)local_60c >> 8);
+                                    memcpy(&local_788,&local_5c4.__data.__nusers,0xe7);
+                                    update_uuid_into_uuidlist
+                                              (local_5c4.__data.__lock,
+                                               CONCAT13(local_5c4.__size[7],
+                                                        CONCAT12(local_5c4.__size[6],
+                                                                 local_5c4.__data.__count._0_2_)),
+                                               local_5c4.__data.__owner,local_5c4.__data.__kind);
+                                  }
+                                  if (local_634 != (pthread_mutex_t *)0x0) {
+                                    free(local_634);
+                                  }
+                                  iVar10 = (int)ppVar12 * 0x2c8;
+                                  local_624 = (pthread_mutex_t *)(_paired_devices + iVar10);
+                                  pcVar11 = _paired_devices + iVar10 + 6;
+                                  memset(local_624,0,0x2c8);
+                                  ppVar30 = local_61c;
+                                  *(char **)(_paired_devices + iVar10) = local_5f4;
+                                  *(long *)((int)local_624 + 0x24) = lVar15;
+                                  *(short *)&(local_624->__data).__count = (short)local_5f0;
+                                  sVar13 = strlen(local_61c->__size);
+                                  if (0x1c < sVar13) {
+                                    sVar13 = 0x1d;
+                                  }
+                                  memcpy(pcVar11,ppVar30,sVar13);
+                                  sVar13 = strlen(pcVar11);
+                                  iVar31 = getsubstringlen(pcVar11,sVar13);
+                                  _paired_devices[iVar31 + iVar10 + 6] = 0;
+                                  iVar10 = is_log_enable();
+                                  if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                                    __android_log_print(4,"goc-ipc","paisr list name: %s",pcVar11);
+                                  }
+                                  iVar10 = (int)ppVar12 * 0x2c8;
+                                  *(undefined4 *)(_paired_devices + iVar10 + 0x28) = 2;
+                                  lVar15 = strtol(local_620->__size,(char **)0x0,0x10);
+                                  *(long *)(_paired_devices + iVar10 + 0x30) = lVar15;
+                                  uVar25 = 0;
+                                  if (lVar15 != 0) {
+                                    uVar25 = 2;
+                                  }
+                                  *(undefined4 *)(_paired_devices + iVar10 + 0x2c) = uVar25;
+                                  iVar31 = is_log_enable();
+                                  if ((iVar31 != 0) && (iVar31 = get_log_level(), 1 < iVar31)) {
+                                    local_788 = *(pthread_mutex_t **)
+                                                 (_paired_devices + iVar10 + 0x2c);
+                                    __android_log_print(4,"goc-ipc","profile_list:%x,state=%d",
+                                                        *(undefined4 *)
+                                                         (_paired_devices + iVar10 + 0x30));
+                                  }
+                                  iVar10 = is_log_enable();
+                                  if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                                    __android_log_print(4,"goc-ipc",
+                                                        "------------------------------------------"
+                                                       );
+                                  }
+                                }
+                              }
+                              else {
+                                pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+                                local_61c = (pthread_mutex_t *)paired_devices;
+                                printf_call_list("paired_devices",(Goc_Device_Info *)paired_devices)
+                                ;
+                                sync_call_list_to_device_info
+                                          ((Goc_Device_Info *)_paired_devices,
+                                           (Goc_Device_Info *)paired_devices);
+                                printf_call_list("_paired_devices",
+                                                 (Goc_Device_Info *)_paired_devices);
+                                clear_pairlist();
+                                bt_paired_devices_num =
+                                     (pthread_mutex_t *)strtol(pcVar11,(char **)0x0,10);
+                                iVar10 = is_log_enable();
+                                if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                                  __android_log_print(4,"goc-ipc","list count=%d",
+                                                      bt_paired_devices_num);
+                                }
+                                ppVar12 = local_61c;
+                                memcpy(local_61c,_paired_devices,0x3a68);
+                                printf_call_list("paired_devices",
+                                                 (Goc_Device_Info *)&ppVar12->__data);
+                                memset(_paired_devices,0,0x3a68);
+                                pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+                              }
+                            }
+                            else {
+                              sVar13 = strlen(pcVar11);
+                              if (0xc < sVar13) {
+                                local_61c = (pthread_mutex_t *)local_164;
+                                cVar8 = *pcVar11;
+                                memset(local_164 + 0xc,0,0xd);
+                                ppVar12 = local_61c;
+                                (local_61c->__data).__lock = 0;
+                                ppVar12->__size[4] = '\0';
+                                ppVar12->__size[5] = '\0';
+                                local_164._12_4_ = *(undefined4 *)(pcVar11 + 1);
+                                local_164._16_4_ = *(undefined4 *)(pcVar11 + 5);
+                                local_164._20_4_ = *(undefined4 *)(pcVar11 + 9);
+                                str_to_BTAddr_t(local_164 + 0xc,(BTAddr_ *)&local_5f4);
+                                if (cVar8 == '1') {
+                                  BTSrv_getDeviceUuid((BTAddr_ *)&local_5f4,&local_5c4);
+                                  if ((local_5c4.__data.__lock & 0xffU) != 0) {
+                                    local_144._0_4_ = -0x5415d6e6;
+                                    local_144._4_4_ = 0x88bc7301;
+                                    local_144._8_4_ = -0x1eb2bae4;
+                                    local_144._12_4_ = 0x2d8d2466;
+                                    iVar10 = memcmp(auStack_5d3 + (local_5c4.__data.__lock & 0xffU),
+                                                    local_144,0x10);
+                                    if (iVar10 == 0) {
+                                      pcVar11 = local_144 + 0x14;
+                                      memset(pcVar11,0,0x14);
+                                      BTAddr_t_to_str((BTAddr_ *)&local_5f4,pcVar11);
+                                      sVar13 = strlen(pcVar11);
+                                      builtin_strncpy(local_144 + sVar13 + 0x14,"IAP2",4);
+                                      *(undefined1 *)((int)local_12c + sVar13) = 0;
+                                      cmd_write((BTAddr_ *)&local_5f4,"RI",pcVar11);
+                                    }
+                                  }
+                                  if (DAT_00048fe4 == (code *)0x0) {
+                                    iVar10 = is_log_enable();
+                                    if ((iVar10 != 0) && (iVar10 = get_log_level(), 0 < iVar10)) {
+                                      __android_log_print(6,"goc-ipc","unkown server_callback");
+                                    }
+                                  }
+                                  else {
+                                    (*DAT_00048fe4)((BTAddr_ *)&local_5f4,0x108,0);
+                                  }
+                                }
+                                else if (cVar8 == '3') {
+                                  strtol(local_61c->__size,(char **)0x0,10);
+                                }
+                                else if (cVar8 == '0') {
+                                  pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+                                  puVar38 = paired_devices;
+                                  do {
+                                    iVar10 = addr_equal((BTAddr_ *)&local_5f4,(BTAddr_ *)puVar38);
+                                    if (iVar10 != 0) {
+                                      *(undefined4 *)(puVar38 + 0x28) = 0;
+                                      *(undefined4 *)(puVar38 + 0x2c) = 0;
+                                    }
+                                    puVar38 = puVar38 + 0x2c8;
+                                  } while ((BTAddr_ *)puVar38 != (BTAddr_ *)&bt_paired_devices_num);
+                                  pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+                                  if (DAT_00048fe4 == (code *)0x0) {
+LAB_000224fc:
+                                    iVar10 = is_log_enable();
+                                    if ((iVar10 != 0) && (iVar10 = get_log_level(), 0 < iVar10)) {
+                                      __android_log_print(6,"goc-ipc","unkown server_callback");
+                                    }
+                                  }
+                                  else {
+                                    (*DAT_00048fe4)((BTAddr_ *)&local_5f4,0x109,0);
+                                  }
+                                }
+                                else if (cVar8 == '2') {
+                                  pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+                                  puVar38 = paired_devices;
+                                  do {
+                                    iVar10 = addr_equal((BTAddr_ *)&local_5f4,(BTAddr_ *)puVar38);
+                                    if (iVar10 != 0) {
+                                      *(undefined4 *)(puVar38 + 0x28) = 0;
+                                      *(undefined4 *)(puVar38 + 0x2c) = 0;
+                                    }
+                                    puVar38 = puVar38 + 0x2c8;
+                                  } while ((BTAddr_ *)puVar38 != (BTAddr_ *)&bt_paired_devices_num);
+                                  pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+                                  if (DAT_00048fe4 == (code *)0x0) goto LAB_000224fc;
+                                  (*DAT_00048fe4)((BTAddr_ *)&local_5f4,0x109,0);
+                                }
+                              }
+                            }
+                          }
+                          else {
+                            pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+                            DAT_00048fe0 = 0;
+                            pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+                            if (DAT_00048fe4 == (code *)0x0) goto LAB_00021498;
+                            (*DAT_00048fe4)(0,0x107,0);
+                          }
+                        }
+                        else {
+                          sVar13 = strlen((char *)puVar16);
+                          if (sVar13 < 0xc) {
+                            if (DAT_00048fe4 == (code *)0x0) goto LAB_00021498;
+                            (*DAT_00048fe4)(0,0x115,0);
+                          }
+                          else {
+                            local_61c = (pthread_mutex_t *)(local_144 + 0x14);
+                            memset(local_61c,0,0xd);
+                            local_144._20_4_ = *puVar16;
+                            local_12c[0] = puVar16[1];
+                            local_12c[1] = puVar16[2];
+                            if ((char)puVar16[3] != '\0') {
+                              strtol((char *)(puVar16 + 3),(char **)0x0,10);
+                            }
+                            str_to_BTAddr_t(local_61c->__size,(BTAddr_ *)&local_5c4.__data);
+                            pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+                            iVar10 = is_snd_acl_disconnect_by_addr((BTAddr_ *)&local_5c4.__data);
+                            if (iVar10 == 0) {
+                              set_snd_acl_disconnect_by_addr((BTAddr_ *)&local_5c4.__data,true);
+                              pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+                              if (DAT_00048fe4 == (code *)0x0) {
+                                iVar10 = is_log_enable();
+                                if ((iVar10 != 0) && (iVar10 = get_log_level(), 0 < iVar10)) {
+                                  __android_log_print(6,"goc-ipc","unkown server_callback");
+                                }
+                              }
+                              else {
+                                (*DAT_00048fe4)(&local_5c4,0x115,0);
+                              }
+                            }
+                            else {
+                              pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+                              iVar10 = is_log_enable();
+                              if ((iVar10 != 0) && (iVar10 = get_log_level(), 0 < iVar10)) {
+                                __android_log_print(6,"goc-ipc","acl already snd disconnect");
+                              }
+                            }
+                          }
+                        }
+                      }
+                      else {
+                        sVar13 = strlen(pcVar11);
+                        if (0xb < sVar13) {
+                          str_to_BTAddr_t(pcVar11,(BTAddr_ *)&local_5c4.__data);
+                          if (DAT_00048fe4 != (code *)0x0) {
+                            (*DAT_00048fe4)(&local_5c4,0x114,0);
+                          }
+                        }
+                      }
+                    }
+                    else {
+                      pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+                      clear_discover_info_list();
+                      DAT_00048fe0 = 1;
+                      pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+                      if (DAT_00048fe4 == (code *)0x0) goto LAB_00021498;
+                      (*DAT_00048fe4)(0,0x106);
+                    }
+                  }
+                  else {
+                    local_620 = (pthread_mutex_t *)(local_164 + 0xc);
+                    local_61c = (pthread_mutex_t *)(local_144 + 0x14);
+                    local_62c = local_164;
+                    local_184 = (char *)((uint)local_184 & 0xff000000);
+                    memset(local_620,0,0xd);
+                    local_628 = (byte *)&local_17c;
+                    memset(local_62c,0,7);
+                    memset(local_61c,0,0x7f);
+                    pbVar28 = local_628;
+                    local_170 = (uint)(local_170._2_2_ >> 8) << 0x18;
+                    pbVar28[0] = 0;
+                    pbVar28[1] = 0;
+                    pbVar28[2] = 0;
+                    pcVar37 = local_62c;
+                    local_624 = (pthread_mutex_t *)(pcVar11 + 0x14);
+                    local_184 = (char *)CONCAT22(local_184._2_2_,*(undefined2 *)pcVar11);
+                    local_164._12_4_ = *(undefined4 *)(pcVar11 + 2);
+                    local_164._16_4_ = *(undefined4 *)(pcVar11 + 6);
+                    local_164._20_4_ = *(undefined4 *)(pcVar11 + 10);
+                    local_630 = &local_184;
+                    *(undefined4 *)local_62c = *(undefined4 *)(pcVar11 + 0xe);
+                    *(undefined2 *)(pcVar37 + 4) = *(undefined2 *)(pcVar11 + 0x12);
+                    *(undefined2 *)local_628 = *(undefined2 *)local_624->__size;
+                    local_170 = CONCAT22(local_170._2_2_,*(undefined2 *)(pcVar11 + 0x16));
+                    local_624 = (pthread_mutex_t *)strtol((char *)&local_170,(char **)0x0,10);
+                    lVar15 = strtol((char *)local_630,(char **)0x0,10);
+                    pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+                    DAT_00048fe0 = 1;
+                    pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+                    if (lVar15 < 0x65) {
+                      iVar10 = str_to_BTAddr_t(local_620->__size,(BTAddr_ *)&local_5fc);
+                      if (iVar10 == 0) {
+                        iVar10 = is_log_enable();
+                        if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                          __android_log_print(4,"goc-ipc","err addr convert");
+                        }
+                      }
+                      else {
+                        memset((pthread_mutex_t *)local_144,0,0x14);
+                        BTAddr_t_to_str((BTAddr_ *)&local_5fc,((pthread_mutex_t *)local_144)->__size
+                                       );
+                        iVar10 = is_log_enable();
+                        if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                          local_788 = (pthread_mutex_t *)local_144;
+                          __android_log_print(4,"goc-ipc","addr:%s,tmp_addr:%s",local_620);
+                        }
+                        iVar10 = is_log_enable();
+                        if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                          __android_log_print(4,"goc-ipc","data:[%s]",pcVar11);
+                        }
+                        memset(&local_5c4,0,0xf7);
+                        if (local_624 == (pthread_mutex_t *)0x0) {
+                          iVar10 = 0x18;
+                        }
+                        else {
+                          iVar10 = is_log_enable();
+                          if (iVar10 != 0) {
+                            iVar10 = get_log_level();
+                            if (1 < iVar10) {
+                              local_788 = (pthread_mutex_t *)(pcVar11 + 0x18);
+                              __android_log_print(4,"goc-ipc","addr cnt:%d, uuid:%s",local_624);
+                            }
+                          }
+                          pcVar37 = pcVar11 + 0x18;
+                          local_634 = (pthread_mutex_t *)&__stack_chk_guard;
+                          iVar10 = (int)local_624 * 0x10;
+                          iVar31 = 0;
+                          while( true ) {
+                            ppVar41 = local_634;
+                            if (iVar10 <= iVar31) break;
+                            cVar8 = str_to_int(pcVar37,2);
+                            pcVar37 = pcVar37 + 2;
+                            local_5c4.__size[iVar31 + 7] = cVar8;
+                            iVar31 = iVar31 + 1;
+                          }
+                          local_5c4.__size[6] = (char)iVar10;
+                          str_to_BTAddr_t(local_620->__size,(BTAddr_ *)&local_5c4.__data);
+                          iVar10 = (int)local_624 * 0x20;
+                          memcpy(&local_788,&local_5c4.__data.__nusers,0xe7);
+                          iVar10 = iVar10 + 0x18;
+                          update_uuid_into_uuidlist
+                                    (local_5c4.__data.__lock,
+                                     CONCAT13(local_5c4.__size[7],
+                                              CONCAT12(local_5c4.__size[6],
+                                                       local_5c4.__data.__count._0_2_)),
+                                     local_5c4.__data.__owner,local_5c4.__data.__kind);
+                        }
+                        iVar31 = get_discover_info_by_addr((BTAddr_ *)&local_5fc);
+                        if (iVar31 == 0) {
+                          iVar31 = is_log_enable();
+                          if ((iVar31 != 0) && (iVar31 = get_log_level(), 1 < iVar31)) {
+                            __android_log_print(4,"goc-ipc",
+                                                "++++++++++++++discover dev+++++++++++++++++++++");
+                          }
+                          iVar31 = is_log_enable();
+                          if ((iVar31 != 0) && (iVar31 = get_log_level(), 1 < iVar31)) {
+                            __android_log_print(4,"goc-ipc","discover svc_cnt=%d",local_624);
+                          }
+                          iVar31 = is_log_enable();
+                          if ((iVar31 != 0) && (iVar31 = get_log_level(), 1 < iVar31)) {
+                            local_788 = (pthread_mutex_t *)strlen(pcVar11);
+                            __android_log_print(4,"goc-ipc","name pos:%d,len:%d",iVar10);
+                          }
+                          sVar13 = strlen(pcVar11);
+                          ppVar12 = local_61c;
+                          sVar13 = sVar13 - iVar10;
+                          if (0x7e < sVar13) {
+                            sVar13 = 0x7f;
+                          }
+                          memcpy(local_61c,pcVar11 + iVar10,sVar13);
+                          if (ppVar12->__size[0] == '\0') {
+                            iVar10 = is_log_enable();
+                            if ((iVar10 != 0) && (iVar10 = get_log_level(), 0 < iVar10)) {
+                              __android_log_print(6,"goc-ipc","name is null");
+                            }
+                          }
+                          else {
+                            memset((BTDeviceInfo_ *)&local_5f4,0,0x30);
+                            local_5f4 = local_5fc;
+                            local_5f0 = CONCAT22(local_5f0._2_2_,uStack_5f8);
+                            local_5d0 = (pthread_mutex_t *)strtol(local_62c,(char **)0x0,0x10);
+                            iVar10 = is_log_enable();
+                            if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                              __android_log_print(4,"goc-ipc","idx :%s",local_630);
+                            }
+                            iVar10 = is_log_enable();
+                            if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                              __android_log_print(4,"goc-ipc","name:%s",local_61c);
+                            }
+                            iVar10 = is_log_enable();
+                            if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                              __android_log_print(4,"goc-ipc","addr:%s",local_620);
+                            }
+                            iVar10 = is_log_enable();
+                            if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                              local_788 = local_5d0;
+                              __android_log_print(4,"goc-ipc","cod:%s i:0x%x",local_62c);
+                            }
+                            iVar10 = is_log_enable();
+                            if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                              __android_log_print(4,"goc-ipc","rssi:%s",local_628);
+                            }
+                            iVar10 = is_log_enable();
+                            if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                              __android_log_print(4,"goc-ipc","svccnt:%s",&local_170);
+                            }
+                            iVar10 = is_log_enable();
+                            if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                              __android_log_print(4,"goc-ipc",
+                                                  "------------------------------------------");
+                            }
+                            ppVar12 = local_61c;
+                            sVar13 = strlen(local_61c->__size);
+                            pcVar11 = (char *)((int)&local_5f0 + 2);
+                            if (0x1c < sVar13) {
+                              sVar13 = 0x1d;
+                            }
+                            memcpy(pcVar11,ppVar12,sVar13);
+                            sVar13 = strlen(pcVar11);
+                            iVar10 = getsubstringlen(pcVar11,sVar13);
+                            auStack_5d3[iVar10 + -0x1b] = 0;
+                            local_5cc = 0;
+                            local_5c8 = 0;
+                            update_discover_info_to_list((BTDeviceInfo_ *)&local_5f4);
+                            if (DAT_00048fe4 == (code *)0x0) {
+                              iVar10 = is_log_enable();
+                              if ((iVar10 != 0) && (iVar10 = get_log_level(), 0 < iVar10)) {
+                                __android_log_print(6,"goc-ipc","unkown server_callback");
+                              }
+                            }
+                            else {
+                              (*DAT_00048fe4)((BTDeviceInfo_ *)&local_5f4,0x10b,0);
+                            }
+                          }
+                        }
+                        else {
+                          iVar10 = is_log_enable();
+                          if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                            local_788 = local_624;
+                            __android_log_print(4,"goc-ipc",
+                                                "the same addr not callback repeat i:%d,cnt:%d",0);
+                          }
+                        }
+                      }
+                    }
+                    else {
+                      iVar10 = is_log_enable();
+                      if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                        __android_log_print(4,"goc-ipc","%s callback less than 50 devices",
+                                            "on_at_command");
+                      }
+                    }
+                  }
+                }
+                else {
+                  pcVar37 = strchr(pcVar11,0x2c);
+                  if (pcVar37 != (char *)0x0) {
+                    iVar10 = 0;
+                    *pcVar37 = '\0';
+                    sVar13 = strlen(pcVar11);
+                    if (sVar13 == 0x20) {
+                      do {
+                        uVar7 = str_to_int(pcVar11 + iVar10,2);
+                        iVar31 = iVar10 >> 1;
+                        iVar10 = iVar10 + 2;
+                        g_local_oob_data[iVar31] = uVar7;
+                      } while (iVar10 != 0x20);
+                    }
+                    pcVar11 = strchr(pcVar37 + 1,0x2c);
+                    if (pcVar11 != (char *)0x0) {
+                      iVar10 = 0;
+                      *pcVar11 = '\0';
+                      sVar13 = strlen(pcVar37 + 1);
+                      if (sVar13 == 0x20) {
+                        do {
+                          uVar7 = str_to_int(pcVar37 + iVar10 + 1,2);
+                          iVar31 = iVar10 >> 1;
+                          iVar10 = iVar10 + 2;
+                          g_local_oob_data[iVar31 + 0x10] = uVar7;
+                        } while (iVar10 != 0x20);
+                      }
+                      pcVar37 = strchr(pcVar11 + 1,0x2c);
+                      if (pcVar37 != (char *)0x0) {
+                        iVar10 = 0;
+                        *pcVar37 = '\0';
+                        sVar13 = strlen(pcVar11 + 1);
+                        if (sVar13 == 0x20) {
+                          do {
+                            uVar7 = str_to_int(pcVar11 + iVar10 + 1,2);
+                            iVar31 = iVar10 >> 1;
+                            iVar10 = iVar10 + 2;
+                            g_local_oob_data[iVar31 + 0x20] = uVar7;
+                          } while (iVar10 != 0x20);
+                        }
+                        sVar13 = strlen(pcVar37 + 1);
+                        if (sVar13 == 0x20) {
+                          iVar10 = 0;
+                          do {
+                            uVar7 = str_to_int(pcVar37 + iVar10 + 1,2);
+                            iVar31 = iVar10 >> 1;
+                            iVar10 = iVar10 + 2;
+                            g_local_oob_data[iVar31 + 0x30] = uVar7;
+                          } while (iVar10 != 0x20);
+                        }
+                        iVar10 = is_log_enable();
+                        if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                          __android_log_print(4,"goc-ipc","rev oob cmd,wake up");
+                        }
+                        goto LAB_00021612;
+                      }
+                    }
+                  }
+                  iVar10 = is_log_enable();
+                  if ((iVar10 != 0) && (iVar10 = get_log_level(), 0 < iVar10)) {
+                    __android_log_print(6,"goc-ipc","ind local oob param err");
+                  }
+                }
+              }
+              else {
+                sVar13 = strlen(pcVar11);
+                memcpy(&local_pincode,pcVar11,sVar13);
+              }
+            }
+            else {
+              iVar10 = is_log_enable();
+              if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+                local_788 = DAT_0003e45c;
+                __android_log_print(4,"goc-ipc","IND_LOCAL_ADDRESS:%s,bt_power_status:%d",pcVar11);
+              }
+              str_to_BTAddr_t(pcVar11,(BTAddr_ *)&local_addr);
+              if (DAT_0003e45c != (pthread_mutex_t *)0x0) {
+LAB_00021612:
+                pthread_mutex_lock((pthread_mutex_t *)mutex);
+                pthread_cond_signal((pthread_cond_t *)cond);
+                pthread_mutex_unlock((pthread_mutex_t *)mutex);
+              }
+            }
+          }
+        }
+        else {
+          local_788 = ppVar12;
+          snprintf(bt_version,0x33,"%s%s",&DAT_0002ba50);
+        }
+      }
+      else {
+        local_60c = (uint *)strtol(pcVar11,(char **)0x0,10);
+        pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+        DAT_00048fdc = local_60c;
+        pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+        iVar10 = is_log_enable();
+        if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+          __android_log_print(4,"goc-ipc","current_pair_mode:%d",DAT_00048fdc);
+        }
+        if (DAT_00048fe4 != (code *)0x0) {
+          (*DAT_00048fe4)(0,0x10a,&local_60c);
+        }
+      }
+    }
+    else {
+      iVar10 = is_log_enable();
+      if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+        local_788 = (pthread_mutex_t *)bt_version;
+        __android_log_print(4,"goc-ipc","data:%s %s",pcVar11);
+      }
+      pthread_mutex_lock((pthread_mutex_t *)&DAT_00048fc4);
+      DAT_00048fe0 = 0;
+      pthread_mutex_unlock((pthread_mutex_t *)&DAT_00048fc4);
+      cVar8 = *pcVar11;
+      if (cVar8 == '1') {
+        if (DAT_0003e45c == (pthread_mutex_t *)0x0) {
+          iVar10 = is_log_enable();
+          if ((iVar10 != 0) && (iVar10 = get_log_level(), 0 < iVar10)) {
+            __android_log_print(6,"goc-ipc","already snd bt on cbk,cancle bt on");
+          }
+        }
+        else {
+          iVar10 = is_log_enable();
+          if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+            __android_log_print(4,"goc-ipc","started");
+          }
+          DAT_0003e45c = (pthread_mutex_t *)0x0;
+          pthread_mutex_lock((pthread_mutex_t *)mutex);
+          pthread_cond_signal((pthread_cond_t *)cond);
+          pthread_mutex_unlock((pthread_mutex_t *)mutex);
+          start_success();
+          time((time_t *)&local_60c);
+          pcVar11 = ctime((time_t *)&local_60c);
+          iVar10 = is_log_enable();
+          if ((iVar10 != 0) && (iVar10 = get_log_level(), 0 < iVar10)) {
+            __android_log_print(6,"goc-ipc","server_callback EVENT_SRV_BT_ON time:%s",pcVar11);
+          }
+          if (DAT_00048fe4 == (code *)0x0) goto LAB_00021498;
+          (*DAT_00048fe4)(&local_addr,0x101,0);
+        }
+      }
+      else if (cVar8 == '2') {
+        if (DAT_0003e45c == (pthread_mutex_t *)0x0) {
+          iVar10 = is_log_enable();
+          if ((iVar10 != 0) && (iVar10 = get_log_level(), 0 < iVar10)) {
+            __android_log_print(6,"goc-ipc","already snd bt on cbk");
+          }
+        }
+        else {
+          iVar10 = is_log_enable();
+          if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+            __android_log_print(4,"goc-ipc","start ing");
+          }
+          start_initing();
+          if (DAT_00048fe4 == (code *)0x0) goto LAB_00021498;
+          (*DAT_00048fe4)(&local_addr,0x102,0);
+        }
+      }
+      else if (cVar8 == '3') {
+        DAT_0003e45c = (pthread_mutex_t *)0x2;
+        if (DAT_00048fe4 == (code *)0x0) {
+LAB_00021498:
+          iVar10 = is_log_enable();
+          if ((iVar10 != 0) && (iVar10 = get_log_level(), 0 < iVar10)) {
+            __android_log_print(6,"goc-ipc","unkown server_callback");
+          }
+        }
+        else {
+          (*DAT_00048fe4)(&local_addr,0x103,0);
+        }
+      }
+      else if (cVar8 == '4') {
+        if (DAT_00048fe4 == (code *)0x0) goto LAB_00021498;
+        (*DAT_00048fe4)(&local_addr,0x112,0);
+      }
+      else if (cVar8 == '0') {
+        DAT_0003e45c = (pthread_mutex_t *)0x3;
+        if (DAT_00048fe4 == (code *)0x0) {
+          iVar10 = is_log_enable();
+          if ((iVar10 != 0) && (iVar10 = get_log_level(), 0 < iVar10)) {
+            __android_log_print(6,"goc-ipc","unkown server_callback");
+          }
+        }
+        else {
+          (*DAT_00048fe4)(&local_addr,0x104,0);
+        }
+        iVar10 = is_log_enable();
+        if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+          __android_log_print(4,"goc-ipc","closed");
+        }
+      }
+    }
+  }
+  else {
+    iVar10 = is_log_enable();
+    if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+      __android_log_print(4,"goc-ipc","current_remote_addr:%s",pcVar11);
+    }
+    str_to_BTAddr_t(pcVar11,(BTAddr_ *)&current_remote_addr);
+  }
+  goto LAB_00021220;
+code_r0x00026310:
+  iVar10 = iVar10 + 1;
+  if (iVar10 == 8) goto code_r0x0002631a;
+  goto LAB_000262fe;
+code_r0x0002631a:
+  pcVar11 = spp_device + 8;
+  iVar10 = 0;
+LAB_00026322:
+  if ((*pcVar11 != '\0') || (pcVar11[0xf8] != '\0')) goto LAB_00026330;
+  puVar38 = local_600 + 0x10;
+  puVar14 = spp_device + iVar10 * 0x104 + 0xf;
+  do {
+    puVar38 = puVar38 + -1;
+    puVar14 = puVar14 + 1;
+    *puVar14 = *puVar38;
+  } while (puVar38 != local_600);
+  local_61c = (pthread_mutex_t *)rfcomm_socket_mutex;
+  pthread_mutex_lock((pthread_mutex_t *)rfcomm_socket_mutex);
+  *(__pthread_mutex_s **)(spp_device + iVar10 * 0x104) = &ppVar12->__data;
+  iVar31 = is_log_enable();
+  if ((iVar31 != 0) && (iVar31 = get_log_level(), 1 < iVar31)) {
+    __android_log_print(4,"goc-ipc","spp_connected handle:%d,will connect socket x",ppVar12);
+  }
+  uVar25 = spp_socket_open(local_5f4,local_5f0,(uint)ppVar12 & 0xff);
+  pcVar4 = DAT_00048fbc;
+  iVar10 = iVar10 * 0x104;
+  *(undefined4 *)(spp_device + iVar10 + 4) = uVar25;
+  spp_device[iVar10 + 8] = 1;
+  *(undefined2 *)(spp_device + iVar10 + 0xd) = (undefined2)local_5f0;
+  *(char **)(spp_device + iVar10 + 9) = local_5f4;
+  current_spp_status = 2;
+  if (pcVar4 == (code *)0x0) {
+    iVar10 = is_log_enable();
+    if ((iVar10 != 0) && (iVar10 = get_log_level(), 0 < iVar10)) {
+      __android_log_print(6,"goc-ipc","unkown rfcommand callback");
+    }
+  }
+  else {
+    iVar10 = is_log_enable();
+    if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+      __android_log_print(4,"goc-ipc","update EVENT_RFCOMM_CONNECT");
+    }
+    (*DAT_00048fbc)((BTAddr_ *)&local_5f4,2,&local_60c);
+  }
+  pthread_mutex_unlock(local_61c);
+  if (local_600 != (undefined1 *)0x0) {
+    free(local_600);
+  }
+  goto LAB_00021220;
+LAB_00026330:
+  iVar10 = iVar10 + 1;
+  pcVar11 = pcVar11 + 0x104;
+  if (iVar10 == 8) goto code_r0x0002633e;
+  goto LAB_00026322;
+code_r0x0002633e:
+  iVar10 = is_log_enable();
+  if ((iVar10 != 0) && (iVar10 = get_log_level(), 1 < iVar10)) {
+    __android_log_print(4,"goc-ipc","the spp can connect less then 3 device");
+  }
+  pcVar11 = local_144 + 0x14;
+  memset(pcVar11,0,0x21);
+  sprintf(pcVar11,"%d",(int)ppVar12);
+  cmd_write((BTAddr_ *)0x0,"SH",pcVar11);
+LAB_00021220:
+  if (local_2c == (ppVar41->__data).__lock) {
+    return;
+  }
+LAB_00021634:
+
+  __stack_chk_fail();
+}
+
+void on_char(char param_1)
+
+{
+  char *pcVar1;
+  undefined1 *puVar2;
+  int iVar3;
+
+  iVar3 = __stack_chk_guard;
+  if (DAT_00049838 == 0x7fe) {
+    DAT_00049838 = 0;
+  }
+  else if (param_1 == '\r' || param_1 == '\n') {
+    if (DAT_00049838 != 0) {
+      puVar2 = &DAT_00049024 + DAT_00049838;
+      DAT_00049838 = DAT_00049838 + 1;
+      *puVar2 = 0;
+      FUN_000211c0();
+      DAT_00049838 = 0;
+    }
+  }
+  else {
+    pcVar1 = &DAT_00049024 + DAT_00049838;
+    DAT_00049838 = DAT_00049838 + 1;
+    *pcVar1 = param_1;
+  }
+  if (iVar3 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void spp_socket_write(BTAddr_ *param_1,uint param_2,void *param_3,int param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  int __fd;
+  char *pcVar3;
+  int iVar4;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = 0;
+  if (param_2 != 0) {
+    iVar2 = param_4;
+  }
+  if (((param_2 != 0 && param_4 != 0) && -1 < iVar2) &&
+     (param_1 != (BTAddr_ *)0x0 && param_3 != (void *)0x0)) {
+    iVar2 = 0;
+    pcVar3 = spp_device + 8;
+    do {
+      if ((*pcVar3 != '\0') && (param_2 == 0xffffffff || param_2 == *(uint *)(pcVar3 + -8))) {
+        __fd = *(int *)(spp_device + iVar2 * 0x104 + 4);
+        if (-1 < __fd) goto LAB_00027214;
+        iVar4 = 0x14;
+        goto LAB_000271f6;
+      }
+      iVar2 = iVar2 + 1;
+      pcVar3 = pcVar3 + 0x104;
+    } while (iVar2 != 8);
+    __fd = -1;
+  }
+  else {
+    __fd = -2;
+  }
+  goto LAB_000271cc;
+LAB_00027214:
+  if (iVar1 == __stack_chk_guard) {
+    write(__fd,param_3,param_4);
+    return;
+  }
+  goto LAB_00027232;
+  while (iVar4 = iVar4 + -1, iVar4 != 0) {
+LAB_000271f6:
+    usleep(100000);
+    __fd = *(int *)(spp_device + iVar2 * 0x104 + 4);
+    if (-1 < __fd) goto LAB_00027214;
+  }
+  __fd = 0;
+LAB_000271cc:
+  if (iVar1 == __stack_chk_guard) {
+    return;
+  }
+LAB_00027232:
+
+  __stack_chk_fail(__fd);
+}
+
+void BTRfcommMgr_sendData(BTAddr_ *param_1,uint param_2,uchar *param_3,int param_4)
+
+{
+  int iVar1;
+  char local_40 [20];
+  int local_2c;
+
+  local_2c = __stack_chk_guard;
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","%s data len = %d handle = %d","BTRfcommMgr_sendData",param_4,
+                        param_2);
+  }
+  local_40[0] = '\0';
+  local_40[1] = '\0';
+  local_40[2] = '\0';
+  local_40[3] = '\0';
+  local_40[4] = '\0';
+  local_40[5] = '\0';
+  local_40[6] = '\0';
+  local_40[7] = '\0';
+  local_40[8] = '\0';
+  local_40[9] = '\0';
+  local_40[10] = '\0';
+  local_40[0xb] = '\0';
+  local_40[0xc] = '\0';
+  local_40[0xd] = '\0';
+  local_40[0xe] = '\0';
+  local_40[0xf] = '\0';
+  local_40[0x10] = '\0';
+  local_40[0x11] = '\0';
+  local_40[0x12] = '\0';
+  local_40[0x13] = '\0';
+  snprintf(local_40,0x14,"Send2Sdk[%d]:",param_2);
+  spb_print_hex(local_40,param_3,param_4);
+  spp_socket_write(param_1,param_2,param_3,param_4);
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTSppMgr_sendData(BTAddr_ *param_1,void *param_2,int param_3)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s data len = %d","BTSppMgr_sendData",param_3);
+  }
+  spp_socket_write(param_1,0xffffffff,param_2,param_3);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTPhoneMgr_setPlayRingtoneMode(undefined4 param_1)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s unimpletement mode=%d","BTPhoneMgr_setPlayRingtoneMode",
+                        param_1);
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void BTPhoneMgr_setRingtonePath(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  int iVar2;
+
+  iVar1 = __stack_chk_guard;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","%s filePath %s length=%d; unimpletement",
+                        "BTPhoneMgr_setRingtonePath",param_1,param_2);
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(0);
+  }
+  return;
+}
+
+void ad_iterator_init(ad_context *param_1,uchar param_2,uchar *param_3)
+
+{
+  int iVar1;
+
+  param_1[5] = (ad_context)param_2;
+  param_1[4] = (ad_context)0x0;
+  iVar1 = __stack_chk_guard;
+  *(uchar **)param_1 = param_3;
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void ad_iterator_has_more(ad_context *param_1)
+
+{
+  return;
+}
+
+void ad_iterator_next(ad_context *param_1)
+
+{
+  uint uVar1;
+
+  uVar1 = (uint)*(byte *)(*(int *)param_1 + (uint)(byte)param_1[4]) + (byte)param_1[4] + 1;
+  if (0xfe < uVar1) {
+    uVar1 = 0xff;
+  }
+  param_1[4] = SUB41(uVar1,0);
+  return;
+}
+
+void ad_iterator_get_data_len(ad_context *param_1)
+
+{
+  return;
+}
+
+void reverse_bytes(uchar *param_1,uchar *param_2,int param_3)
+
+{
+  int iVar1;
+  uchar *puVar2;
+  uchar *puVar3;
+
+  iVar1 = __stack_chk_guard;
+  if (0 < param_3) {
+    puVar2 = param_1 + -1;
+    puVar3 = param_2 + param_3;
+    do {
+      puVar2 = puVar2 + 1;
+      puVar3 = puVar3 + -1;
+      *puVar3 = *puVar2;
+    } while (puVar3 != param_2);
+  }
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void reverse_24(uchar *param_1,uchar *param_2)
+
+{
+  int iVar1;
+  uchar *puVar2;
+  uchar *puVar3;
+
+  iVar1 = __stack_chk_guard;
+  puVar2 = param_1 + -1;
+  puVar3 = param_2 + 3;
+  do {
+    puVar2 = puVar2 + 1;
+    puVar3 = puVar3 + -1;
+    *puVar3 = *puVar2;
+  } while (puVar3 != param_2);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void reverse_48(uchar *param_1,uchar *param_2)
+
+{
+  int iVar1;
+  uchar *puVar2;
+  uchar *puVar3;
+
+  iVar1 = __stack_chk_guard;
+  puVar2 = param_1 + -1;
+  puVar3 = param_2 + 6;
+  do {
+    puVar2 = puVar2 + 1;
+    puVar3 = puVar3 + -1;
+    *puVar3 = *puVar2;
+  } while (puVar3 != param_2);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void reverse_56(uchar *param_1,uchar *param_2)
+
+{
+  int iVar1;
+  uchar *puVar2;
+  uchar *puVar3;
+
+  iVar1 = __stack_chk_guard;
+  puVar2 = param_1 + -1;
+  puVar3 = param_2 + 7;
+  do {
+    puVar2 = puVar2 + 1;
+    puVar3 = puVar3 + -1;
+    *puVar3 = *puVar2;
+  } while (puVar3 != param_2);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void reverse_64(uchar *param_1,uchar *param_2)
+
+{
+  int iVar1;
+  uchar *puVar2;
+  uchar *puVar3;
+
+  iVar1 = __stack_chk_guard;
+  puVar2 = param_1 + -1;
+  puVar3 = param_2 + 8;
+  do {
+    puVar2 = puVar2 + 1;
+    puVar3 = puVar3 + -1;
+    *puVar3 = *puVar2;
+  } while (puVar3 != param_2);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void reverse_128(uchar *param_1,uchar *param_2)
+
+{
+  int iVar1;
+  uchar *puVar2;
+  uchar *puVar3;
+
+  iVar1 = __stack_chk_guard;
+  puVar2 = param_1 + -1;
+  puVar3 = param_2 + 0x10;
+  do {
+    puVar2 = puVar2 + 1;
+    puVar3 = puVar3 + -1;
+    *puVar3 = *puVar2;
+  } while (puVar3 != param_2);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void reverse_256(uchar *param_1,uchar *param_2)
+
+{
+  int iVar1;
+  uchar *puVar2;
+  uchar *puVar3;
+
+  iVar1 = __stack_chk_guard;
+  puVar2 = param_1 + -1;
+  puVar3 = param_2 + 0x20;
+  do {
+    puVar2 = puVar2 + 1;
+    puVar3 = puVar3 + -1;
+    *puVar3 = *puVar2;
+  } while (puVar3 != param_2);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void reverse_bd_addr(uchar *param_1,uchar *param_2)
+
+{
+  int iVar1;
+  uchar *puVar2;
+  uchar *puVar3;
+
+  iVar1 = __stack_chk_guard;
+  puVar2 = param_1 + -1;
+  puVar3 = param_2 + 6;
+  do {
+    puVar2 = puVar2 + 1;
+    puVar3 = puVar3 + -1;
+    *puVar3 = *puVar2;
+  } while (puVar3 != param_2);
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void ad_iterator_get_data_type(ad_context *param_1)
+
+{
+  return;
+}
+
+void ad_iterator_get_data(ad_context *param_1)
+
+{
+  return;
+}
+
+void little_endian_read_16(uchar *param_1,int param_2)
+
+{
+  return;
+}
+
+void little_endian_read_24(uchar *param_1,int param_2)
+
+{
+  return;
+}
+
+void little_endian_read_32(uchar *param_1,int param_2)
+
+{
+  return;
+}
+
+void advertisdatahandle(undefined4 param_1,undefined4 param_2,uchar *param_3,uchar param_4,
+                       int param_5)
+
+{
+  int iVar1;
+  uint uVar2;
+  size_t __n;
+  uchar *__src;
+  undefined4 uVar3;
+  size_t sVar4;
+  int iVar5;
+  ad_context aaStack_b4 [8];
+  char acStack_ac [128];
+  int local_2c;
+
+  local_2c = __stack_chk_guard;
+  ad_iterator_init(aaStack_b4,param_4,param_3);
+  do {
+    iVar1 = ad_iterator_has_more(aaStack_b4);
+    if (iVar1 == 0) {
+      if (local_2c != __stack_chk_guard) {
+
+        __stack_chk_fail();
+      }
+      return;
+    }
+    uVar2 = ad_iterator_get_data_type(aaStack_b4);
+    __n = ad_iterator_get_data_len(aaStack_b4);
+    __src = (uchar *)ad_iterator_get_data(aaStack_b4);
+    if (uVar2 == 10) {
+      iVar1 = is_log_enable();
+      if ((iVar1 != 0) && (iVar1 = get_log_level(), 0 < iVar1)) {
+        __android_log_print(6,"goc-ipc","txPower:%d dBm",(int)(char)*__src);
+      }
+    }
+    else if (uVar2 < 0xb) {
+      if (uVar2 < 6) {
+        if (uVar2 < 4) {
+          if (uVar2 == 0) goto LAB_000279e8;
+          if (2 < uVar2) {
+            uVar3 = little_endian_read_16(__src,0);
+            iVar1 = is_log_enable();
+            if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+              __android_log_print(4,"goc-ipc","find_service:0x%x",uVar3);
+            }
+          }
+        }
+        else {
+          memset(acStack_ac,0,0x80);
+          iVar1 = 0;
+          if (__n != 0) {
+            do {
+              sVar4 = strlen(acStack_ac);
+              iVar5 = iVar1 + 4;
+              uVar2 = little_endian_read_32(__src,iVar1);
+              sprintf(acStack_ac + sVar4,"%04X ",uVar2);
+              iVar1 = iVar5;
+            } while (iVar5 < (int)__n);
+          }
+          iVar1 = is_log_enable();
+          if ((iVar1 != 0) && (iVar1 = get_log_level(), 0 < iVar1)) {
+            __android_log_print(6,"goc-ipc","uuid32\t   :%s",acStack_ac);
+          }
+        }
+      }
+      else if ((7 < uVar2) && (param_5 != 0)) {
+        memcpy((void *)(param_5 + 6),__src,__n);
+        iVar1 = is_log_enable();
+        if ((iVar1 != 0) && (iVar1 = get_log_level(), 0 < iVar1)) {
+          __android_log_print(6,"goc-ipc","name:%s",(void *)(param_5 + 6));
+        }
+      }
+    }
+    else if (uVar2 < 0x19) {
+      if (uVar2 < 0x17) {
+        if (uVar2 == 0x12) {
+          iVar1 = is_log_enable();
+          if ((iVar1 != 0) && (iVar1 = get_log_level(), 0 < iVar1)) {
+            iVar1 = little_endian_read_16(__src,0);
+            iVar5 = little_endian_read_16(__src,2);
+            __android_log_print(6,"goc-ipc","Connection Interval Min = %u ms, Max = %u ms",
+                                iVar1 * 5 >> 2,iVar5 * 5 >> 2);
+          }
+        }
+        else {
+          if (uVar2 < 0x12) {
+LAB_000279e8:
+            iVar1 = is_log_enable();
+          }
+          else {
+            if (0x13 < uVar2) goto LAB_00027862;
+            iVar1 = is_log_enable();
+          }
+          if ((iVar1 != 0) && (iVar1 = get_log_level(), 0 < iVar1)) {
+            __android_log_print(6,"goc-ipc","Unknown Advertising Data Type");
+          }
+        }
+      }
+      else {
+        iVar1 = is_log_enable();
+        if ((iVar1 != 0) && (iVar1 = get_log_level(), 0 < iVar1)) {
+          __android_log_print(6,"goc-ipc","ignor addr");
+        }
+      }
+    }
+    else if (uVar2 == 0x1a) {
+      iVar1 = is_log_enable();
+      if ((iVar1 != 0) && (iVar1 = get_log_level(), 0 < iVar1)) {
+        iVar1 = little_endian_read_16(__src,0);
+        __android_log_print(6,"goc-ipc","%u ms",iVar1 * 5 >> 3);
+      }
+    }
+    else if (uVar2 < 0x1a) {
+      iVar1 = is_log_enable();
+      if ((iVar1 != 0) && (iVar1 = get_log_level(), 0 < iVar1)) {
+        uVar3 = little_endian_read_16(__src,0);
+        __android_log_print(6,"goc-ipc","Appearance:%02X",uVar3);
+      }
+    }
+    else if ((uVar2 != 0x3d) && (uVar2 != 0xff)) goto LAB_000279e8;
+LAB_00027862:
+    ad_iterator_next(aaStack_b4);
+  } while( true );
+}
+
+void uuid_to_str(uchar *param_1,char *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+
+  iVar1 = __stack_chk_guard;
+  if (param_2 == (char *)0x0) {
+    iVar3 = is_log_enable();
+    if ((iVar3 != 0) && (iVar3 = get_log_level(), 0 < iVar3)) {
+      __android_log_print(6,"goc-ipc","uuid_to_str:str==NULL\n");
+      uVar2 = 0;
+      goto LAB_00027b72;
+    }
+  }
+  else {
+    if (param_1 != (uchar *)0x0) {
+      sprintf(param_2,"%02x%02x%02x%02x-%02x%02x-%02x%02x-%02x%02x-%02x%02x%02x%02x%02x%02x",
+              (uint)*param_1,(uint)param_1[1],(uint)param_1[2],(uint)param_1[3],(uint)param_1[4],
+              (uint)param_1[5],(uint)param_1[6],(uint)param_1[7],(uint)param_1[8],(uint)param_1[9],
+              (uint)param_1[10],(uint)param_1[0xb],(uint)param_1[0xc],(uint)param_1[0xd],
+              (uint)param_1[0xe],(uint)param_1[0xf]);
+      uVar2 = 1;
+      goto LAB_00027b72;
+    }
+    iVar3 = is_log_enable();
+    if ((iVar3 != 0) && (iVar3 = get_log_level(), 0 < iVar3)) {
+      __android_log_print(6,"goc-ipc","uuid_to_str:uuid128==NULL\n");
+      uVar2 = 0;
+      goto LAB_00027b72;
+    }
+  }
+  uVar2 = 0;
+LAB_00027b72:
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar2);
+  }
+  return;
+}
+
+void str_to_uuid(uchar *param_1,char *param_2)
+
+{
+  int iVar1;
+  uchar uVar2;
+  size_t sVar3;
+  int iVar4;
+  undefined4 uVar5;
+
+  iVar1 = __stack_chk_guard;
+  if (param_2 == (char *)0x0) {
+    iVar4 = is_log_enable();
+    if ((iVar4 != 0) && (iVar4 = get_log_level(), 0 < iVar4)) {
+      __android_log_print(6,"goc-ipc","str_to_uuid:str==NULL\n");
+      uVar5 = 0;
+      goto LAB_00027c20;
+    }
+  }
+  else {
+    if (((param_1 == (uchar *)0x0) && (iVar4 = is_log_enable(), iVar4 != 0)) &&
+       (iVar4 = get_log_level(), 0 < iVar4)) {
+      __android_log_print(6,"goc-ipc","str_to_uuid:uuid128==NULL\n");
+    }
+    sVar3 = strlen(param_2);
+    if (sVar3 == 0x24) {
+      uVar2 = str_to_int(param_2,2);
+      *param_1 = uVar2;
+      uVar2 = str_to_int(param_2 + 2,2);
+      param_1[1] = uVar2;
+      uVar2 = str_to_int(param_2 + 4,2);
+      param_1[2] = uVar2;
+      uVar2 = str_to_int(param_2 + 6,2);
+      param_1[3] = uVar2;
+      uVar2 = str_to_int(param_2 + 9,2);
+      param_1[4] = uVar2;
+      uVar2 = str_to_int(param_2 + 0xb,2);
+      param_1[5] = uVar2;
+      uVar2 = str_to_int(param_2 + 0xe,2);
+      param_1[6] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x10,2);
+      param_1[7] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x13,2);
+      param_1[8] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x15,2);
+      param_1[9] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x18,2);
+      param_1[10] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x1a,2);
+      param_1[0xb] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x1c,2);
+      param_1[0xc] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x1e,2);
+      param_1[0xd] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x20,2);
+      param_1[0xe] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x22,2);
+      param_1[0xf] = uVar2;
+      iVar4 = is_log_enable();
+      if ((iVar4 == 0) || (iVar4 = get_log_level(), iVar4 < 2)) {
+        uVar5 = 1;
+      }
+      else {
+        __android_log_print(4,"goc-ipc",
+                            "%02x%02x%02x%02x-%02x%02x-%02x%02x-%02x%02x-%02x%02x%02x%02x%02x%02x",
+                            *param_1,param_1[1],param_1[2],param_1[3],param_1[4],param_1[5],
+                            param_1[6],param_1[7],param_1[8],param_1[9],param_1[10],param_1[0xb],
+                            param_1[0xc],param_1[0xd],param_1[0xe],param_1[0xf]);
+        uVar5 = 1;
+      }
+      goto LAB_00027c20;
+    }
+    iVar4 = is_log_enable();
+    if ((iVar4 != 0) && (iVar4 = get_log_level(), 0 < iVar4)) {
+      __android_log_print(6,"goc-ipc","str_to_uuid:str:%s invalid\n",param_2);
+    }
+  }
+  uVar5 = 0;
+LAB_00027c20:
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar5);
+  }
+  return;
+}
+
+void str_to_uuid_full(uchar *param_1,char *param_2)
+
+{
+  int iVar1;
+  uchar uVar2;
+  size_t sVar3;
+  int iVar4;
+  undefined4 uVar5;
+
+  iVar1 = __stack_chk_guard;
+  if (param_2 == (char *)0x0) {
+    iVar4 = is_log_enable();
+    if ((iVar4 != 0) && (iVar4 = get_log_level(), 0 < iVar4)) {
+      __android_log_print(6,"goc-ipc","str_to_uuid_full:str==NULL\n");
+      uVar5 = 0;
+      goto LAB_00027e2c;
+    }
+  }
+  else {
+    if (((param_1 == (uchar *)0x0) && (iVar4 = is_log_enable(), iVar4 != 0)) &&
+       (iVar4 = get_log_level(), 0 < iVar4)) {
+      __android_log_print(6,"goc-ipc","str_to_uuid_full:uuid128==NULL\n");
+    }
+    sVar3 = strlen(param_2);
+    if (sVar3 == 0x20) {
+      uVar2 = str_to_int(param_2,2);
+      *param_1 = uVar2;
+      uVar2 = str_to_int(param_2 + 2,2);
+      param_1[1] = uVar2;
+      uVar2 = str_to_int(param_2 + 4,2);
+      param_1[2] = uVar2;
+      uVar2 = str_to_int(param_2 + 6,2);
+      param_1[3] = uVar2;
+      uVar2 = str_to_int(param_2 + 8,2);
+      param_1[4] = uVar2;
+      uVar2 = str_to_int(param_2 + 10,2);
+      param_1[5] = uVar2;
+      uVar2 = str_to_int(param_2 + 0xc,2);
+      param_1[6] = uVar2;
+      uVar2 = str_to_int(param_2 + 0xe,2);
+      param_1[7] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x10,2);
+      param_1[8] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x12,2);
+      param_1[9] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x14,2);
+      param_1[10] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x16,2);
+      param_1[0xb] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x18,2);
+      param_1[0xc] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x1a,2);
+      param_1[0xd] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x1c,2);
+      param_1[0xe] = uVar2;
+      uVar2 = str_to_int(param_2 + 0x1e,2);
+      param_1[0xf] = uVar2;
+      iVar4 = is_log_enable();
+      if ((iVar4 == 0) || (iVar4 = get_log_level(), iVar4 < 2)) {
+        uVar5 = 1;
+      }
+      else {
+        __android_log_print(4,"goc-ipc",
+                            "%02x%02x%02x%02x-%02x%02x-%02x%02x-%02x%02x-%02x%02x%02x%02x%02x%02x",
+                            *param_1,param_1[1],param_1[2],param_1[3],param_1[4],param_1[5],
+                            param_1[6],param_1[7],param_1[8],param_1[9],param_1[10],param_1[0xb],
+                            param_1[0xc],param_1[0xd],param_1[0xe],param_1[0xf]);
+        uVar5 = 1;
+      }
+      goto LAB_00027e2c;
+    }
+    iVar4 = is_log_enable();
+    if ((iVar4 != 0) && (iVar4 = get_log_level(), 0 < iVar4)) {
+      sVar3 = strlen(param_2);
+      __android_log_print(6,"goc-ipc","str_to_uuid_full:str:%s invalid %ld byte\n",param_2,sVar3);
+    }
+  }
+  uVar5 = 0;
+LAB_00027e2c:
+  if (iVar1 != __stack_chk_guard) {
+
+    __stack_chk_fail(uVar5);
+  }
+  return;
+}
+
+void gatt_command_callback_unregister(char *param_1)
+
+{
+  undefined4 local_3c;
+  long local_38;
+  undefined4 local_34;
+  undefined4 *local_30;
+  undefined4 local_2c;
+  undefined4 local_28;
+  undefined4 local_24;
+  undefined4 local_20;
+  int local_1c;
+
+  local_2c = 0;
+  local_28 = 0;
+  local_1c = __stack_chk_guard;
+  local_24 = 0;
+  local_20 = 0;
+  local_3c = 0;
+  local_38 = strtol(param_1,(char **)0x0,10);
+  local_30 = &local_2c;
+  local_34 = 0x10;
+  if (gatt_callback != (code *)0x0) {
+    (*gatt_callback)(0,1,&local_3c);
+  }
+  if (local_1c != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void gatt_command_callback_connected(char *param_1)
+
+{
+  char *pcVar1;
+  int iVar2;
+  BTAddr_ aBStack_78 [8];
+  long local_70;
+  long local_6c;
+  undefined4 local_68;
+  undefined1 local_64;
+  int local_24;
+
+  local_68 = 0;
+  local_24 = __stack_chk_guard;
+  pcVar1 = strtok(param_1,",");
+  local_70 = strtol(pcVar1,(char **)0x0,10);
+  pcVar1 = strtok((char *)0x0,",");
+  local_6c = strtol(pcVar1,(char **)0x0,10);
+  pcVar1 = strtok((char *)0x0,",");
+  str_to_BTAddr_t(pcVar1,aBStack_78);
+  local_64 = 0;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","connectind");
+  }
+  if (gatt_callback != (code *)0x0) {
+    (*gatt_callback)(aBStack_78,2,&local_70);
+  }
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void gatt_command_callback_disconnected(char *param_1)
+
+{
+  char *pcVar1;
+  int iVar2;
+  BTAddr_ aBStack_80 [8];
+  long local_78;
+  long local_74;
+  undefined4 local_70;
+  undefined1 local_6c;
+  undefined4 local_2c;
+  undefined2 local_28;
+  int local_24;
+
+  local_70 = 0;
+  local_24 = __stack_chk_guard;
+  pcVar1 = strtok(param_1,",");
+  local_78 = strtol(pcVar1,(char **)0x0,10);
+  pcVar1 = strtok((char *)0x0,",");
+  local_74 = strtol(pcVar1,(char **)0x0,10);
+  pcVar1 = strtok((char *)0x0,",");
+  str_to_BTAddr_t(pcVar1,aBStack_80);
+  local_6c = 0;
+  iVar2 = is_log_enable();
+  if ((iVar2 != 0) && (iVar2 = get_log_level(), 1 < iVar2)) {
+    __android_log_print(4,"goc-ipc","disconnectind");
+  }
+  if (gatt_callback != (code *)0x0) {
+    (*gatt_callback)(aBStack_80,3,&local_78);
+  }
+  local_2c = 0xe0ff1605;
+  local_28 = 0x100;
+  BleStartAdv(&local_2c,6);
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void gatt_command_callback_serviceind(char *param_1)
+
+{
+  undefined1 uVar1;
+  char *pcVar2;
+  uint uVar3;
+  int iVar4;
+  long lVar5;
+  size_t sVar6;
+  long local_58;
+  uint local_54;
+  undefined1 *local_50;
+  undefined1 auStack_4c [8];
+  undefined4 local_44;
+  undefined2 local_40;
+  uchar local_3e;
+  undefined1 local_3d;
+  undefined4 local_30;
+  uint local_2c;
+  undefined2 local_28;
+  int local_24;
+
+  local_58 = 0;
+  local_54 = 0;
+  local_24 = __stack_chk_guard;
+  local_50 = (undefined1 *)0x0;
+  pcVar2 = strtok(param_1,",");
+  local_54 = strtol(pcVar2,(char **)0x0,10);
+  pcVar2 = strtok((char *)0x0,",");
+  uVar3 = strtol(pcVar2,(char **)0x0,10);
+  if ((uVar3 & 0xffff) == 0xff) {
+    local_58 = 2;
+    if (gatt_callback != (code *)0x0) {
+      (*gatt_callback)(0,4,&local_58);
+    }
+    goto LAB_00028256;
+  }
+  if ((uVar3 & 0xffff) == 0) {
+    local_58 = 5;
+    if (gatt_callback != (code *)0x0) {
+      (*gatt_callback)(0,4,&local_58);
+    }
+    goto LAB_00028256;
+  }
+  pcVar2 = strtok((char *)0x0,",");
+  local_58 = strtol(pcVar2,(char **)0x0,10);
+  if (local_58 == 0) {
+    local_40 = (undefined2)uVar3;
+    local_44 = local_54;
+    pcVar2 = strtok((char *)0x0,",");
+    sVar6 = strlen(pcVar2);
+    if (sVar6 == 4) {
+      local_3d = str_to_int(pcVar2,2);
+      local_3e = str_to_int(pcVar2 + 2,2);
+      local_2c = 2;
+    }
+    else {
+      str_to_uuid_full(&local_3e,pcVar2);
+      local_2c = 0x10;
+    }
+    pcVar2 = strtok((char *)0x0,",");
+    lVar5 = strtol(pcVar2,(char **)0x0,10);
+    local_28 = (undefined2)lVar5;
+    pcVar2 = strtok((char *)0x0,",");
+    strtol(pcVar2,(char **)0x0,10);
+    local_50 = auStack_4c;
+  }
+  else {
+    if (local_58 == 3) {
+      pcVar2 = strtok((char *)0x0,",");
+      lVar5 = strtol(pcVar2,(char **)0x0,10);
+      local_44 = CONCAT22(local_44._2_2_,(short)lVar5);
+      pcVar2 = strtok((char *)0x0,",");
+      lVar5 = strtol(pcVar2,(char **)0x0,10);
+      local_44._0_3_ = CONCAT12((char)lVar5,(undefined2)local_44);
+      pcVar2 = strtok((char *)0x0,",");
+      sVar6 = strlen(pcVar2);
+      if (sVar6 == 4) {
+        uVar1 = str_to_int(pcVar2,2);
+        local_40 = CONCAT11(local_40._1_1_,uVar1);
+        uVar1 = str_to_int(pcVar2 + 2,2);
+        local_44 = CONCAT13(uVar1,(undefined3)local_44);
+        local_30 = 2;
+      }
+      else {
+        str_to_uuid_full((uchar *)((int)&local_44 + 3),pcVar2);
+        local_30 = 0x10;
+      }
+      pcVar2 = strtok((char *)0x0,",");
+      lVar5 = strtol(pcVar2,(char **)0x0,10);
+      local_2c = CONCAT22(local_2c._2_2_,(short)lVar5);
+      iVar4 = is_log_enable();
+      if ((iVar4 != 0) && (iVar4 = get_log_level(), 1 < iVar4)) {
+        __android_log_print(4,"goc-ipc",
+                            "EVENT_CHARAC_SERVICE declarationHandle:0x%x property:0x%x valueHandle:0x%x"
+                            ,local_44 & 0xffff,local_44 >> 0x10 & 0xff,local_2c & 0xffff);
+      }
+    }
+    else {
+      if (local_58 != 4) goto LAB_000282a0;
+      pcVar2 = strtok((char *)0x0,",");
+      lVar5 = strtol(pcVar2,(char **)0x0,10);
+      local_30 = CONCAT22(local_30._2_2_,(short)lVar5);
+      pcVar2 = strtok((char *)0x0,",");
+      sVar6 = strlen(pcVar2);
+      if (sVar6 == 4) {
+        uVar1 = str_to_int(pcVar2,2);
+        local_44._0_2_ = CONCAT11(uVar1,(uchar)local_44);
+        str_to_int(pcVar2 + 2,2);
+      }
+      else {
+        str_to_uuid_full((uchar *)&local_44,pcVar2);
+      }
+    }
+    local_50 = auStack_4c;
+  }
+LAB_000282a0:
+  iVar4 = is_log_enable();
+  if ((iVar4 != 0) && (iVar4 = get_log_level(), 1 < iVar4)) {
+    if (local_58 == 0) {
+      pcVar2 = "EVENT_PRIMARY_SERVICE";
+    }
+    else {
+      pcVar2 = "EVENT_CHARAC_SERVICE";
+    }
+    __android_log_print(4,"goc-ipc","serviceind type:%s",pcVar2);
+  }
+  if (gatt_callback != (code *)0x0) {
+    (*gatt_callback)(0,4,&local_58);
+  }
+LAB_00028256:
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void gatt_command_callback_dataind(char *param_1)
+
+{
+  uchar uVar1;
+  char *pcVar2;
+  long lVar3;
+  uchar *__ptr;
+  uint __size;
+  int iVar4;
+  uchar *puVar5;
+  long local_4c;
+  long local_48;
+  undefined2 local_44;
+  long local_40;
+  ushort local_3c;
+  uchar *local_38;
+  BTAddr_ aBStack_34 [8];
+  int local_2c;
+
+  local_2c = __stack_chk_guard;
+  pcVar2 = strtok(param_1,",");
+  local_4c = strtol(pcVar2,(char **)0x0,10);
+  pcVar2 = strtok((char *)0x0,",");
+  local_48 = strtol(pcVar2,(char **)0x0,10);
+  pcVar2 = strtok((char *)0x0,",");
+  str_to_BTAddr_t(pcVar2,aBStack_34);
+  pcVar2 = strtok((char *)0x0,",");
+  lVar3 = strtol(pcVar2,(char **)0x0,10);
+  local_44 = (undefined2)lVar3;
+  pcVar2 = strtok((char *)0x0,",");
+  lVar3 = strtol(pcVar2,(char **)0x0,10);
+  local_3c = (ushort)lVar3;
+  pcVar2 = strtok((char *)0x0,",");
+  __size = (uint)local_3c;
+  __ptr = malloc(__size);
+  if (__ptr == (uchar *)0x0) {
+    if (local_2c == __stack_chk_guard) {
+      return;
+    }
+  }
+  else {
+    if (__size != 0) {
+      puVar5 = __ptr + -1;
+      iVar4 = 0;
+      do {
+        uVar1 = str_to_int(pcVar2,2);
+        iVar4 = iVar4 + 1;
+        puVar5 = puVar5 + 1;
+        *puVar5 = uVar1;
+        pcVar2 = pcVar2 + 2;
+      } while (iVar4 < (int)(uint)local_3c);
+    }
+    pcVar2 = strtok((char *)0x0,",");
+    local_40 = strtol(pcVar2,(char **)0x0,10);
+    local_38 = __ptr;
+    iVar4 = is_log_enable();
+    if ((iVar4 != 0) && (iVar4 = get_log_level(), 0 < iVar4)) {
+      if (local_40 == 0) {
+        pcVar2 = "e_data_write_ind:";
+      }
+      else {
+        pcVar2 = "e_data_notify_ind";
+      }
+      __android_log_print(6,"goc-ipc","%s",pcVar2);
+    }
+    spb_print_hex("data:",local_38,(uint)local_3c);
+    if (gatt_callback != (code *)0x0) {
+      (*gatt_callback)(aBStack_34,5,&local_4c);
+    }
+    if (local_2c == __stack_chk_guard) {
+      free(__ptr);
+      return;
+    }
+  }
+
+  __stack_chk_fail();
+}
+
+void gatt_command_callback_remote_gatt_mtu(char *param_1)
+
+{
+  char *pcVar1;
+  long lVar2;
+  int iVar3;
+  long local_30;
+  long local_2c;
+  undefined2 local_28;
+  BTAddr_ aBStack_24 [8];
+  int local_1c;
+
+  local_1c = __stack_chk_guard;
+  pcVar1 = strtok(param_1,",");
+  local_30 = strtol(pcVar1,(char **)0x0,10);
+  pcVar1 = strtok((char *)0x0,",");
+  local_2c = strtol(pcVar1,(char **)0x0,10);
+  pcVar1 = strtok((char *)0x0,",");
+  str_to_BTAddr_t(pcVar1,aBStack_24);
+  pcVar1 = strtok((char *)0x0,",");
+  lVar2 = strtol(pcVar1,(char **)0x0,10);
+  local_28 = (undefined2)lVar2;
+  iVar3 = is_log_enable();
+  if ((iVar3 != 0) && (iVar3 = get_log_level(), 1 < iVar3)) {
+    __android_log_print(4,"goc-ipc","mtu change");
+  }
+  if (gatt_callback != (code *)0x0) {
+    (*gatt_callback)(aBStack_24,0xe,&local_30);
+  }
+  if (local_1c != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void gatt_command_callback_register_ancs(char *param_1)
+
+{
+  long local_18;
+  int local_14;
+
+  local_14 = __stack_chk_guard;
+  local_18 = strtol(param_1,(char **)0x0,10);
+  if (gatt_callback != (code *)0x0) {
+    (*gatt_callback)(0,9,&local_18);
+  }
+  if (local_14 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void gatt_command_callback_unregister_ancs(char *param_1)
+
+{
+  long local_18;
+  int local_14;
+
+  local_14 = __stack_chk_guard;
+  local_18 = strtol(param_1,(char **)0x0,10);
+  if (gatt_callback != (code *)0x0) {
+    (*gatt_callback)(0,10,&local_18);
+  }
+  if (local_14 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void gatt_command_callback_connected_ancs(char *param_1)
+
+{
+  size_t __n;
+  BTAddr_ aBStack_7c [8];
+  undefined1 auStack_74 [64];
+  undefined4 local_34;
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  int local_24;
+
+  uStack_30 = *(undefined4 *)(param_1 + 4);
+  local_34 = *(undefined4 *)param_1;
+  uStack_2c = *(undefined4 *)(param_1 + 8);
+  local_24 = __stack_chk_guard;
+  str_to_BTAddr_t((char *)&local_34,aBStack_7c);
+  __n = strlen(param_1 + 0xc);
+  memcpy(auStack_74,param_1 + 0xc,__n);
+  auStack_74[__n] = 0;
+  if (gatt_callback != (code *)0x0) {
+    (*gatt_callback)(aBStack_7c,0xb,auStack_74);
+  }
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void gatt_command_callback_disconnected_ancs(char *param_1)
+
+{
+  BTAddr_ aBStack_24 [8];
+  int local_1c;
+
+  local_1c = __stack_chk_guard;
+  str_to_BTAddr_t(param_1,aBStack_24);
+  if (gatt_callback != (code *)0x0) {
+    (*gatt_callback)(aBStack_24,0xc,0);
+  }
+  if (local_1c != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void gatt_command_callback_ancs_dataind(char *param_1)
+
+{
+  int iVar1;
+  size_t sVar2;
+  uint uVar3;
+  size_t sVar4;
+  int iVar5;
+  BTAddr_ aBStack_5d8 [8];
+  ushort local_5d0;
+  undefined1 auStack_5ce [125];
+  undefined1 local_551 [256];
+  undefined1 local_451 [1024];
+  undefined1 local_51 [21];
+  undefined4 local_3c;
+  undefined4 uStack_38;
+  undefined4 uStack_34;
+  int local_2c;
+
+  local_3c = *(undefined4 *)param_1;
+  uStack_38 = *(undefined4 *)(param_1 + 4);
+  uStack_34 = *(undefined4 *)(param_1 + 8);
+  local_2c = __stack_chk_guard;
+  str_to_BTAddr_t((char *)&local_3c,aBStack_5d8);
+  memset(&local_5d0,0,0x594);
+  local_5d0 = str_to_int(param_1 + 0xc,3);
+  iVar1 = is_log_enable();
+  if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+    __android_log_print(4,"goc-ipc","datalen:%d",local_5d0);
+  }
+  if (local_5d0 == 0) goto LAB_000289bc;
+  sVar2 = str_to_int(param_1 + 0xf,2);
+  iVar1 = is_log_enable();
+  if ((iVar1 == 0) || (iVar1 = get_log_level(), iVar1 < 2)) {
+    uVar3 = (uint)local_5d0;
+    if (uVar3 < 3) goto LAB_000289e6;
+LAB_00028874:
+    sVar4 = sVar2;
+    if (0x7c < (int)sVar2) {
+      sVar4 = 0x7d;
+    }
+    memcpy(auStack_5ce,param_1 + 0x11,sVar4);
+    auStack_5ce[sVar4] = 0;
+    iVar1 = is_log_enable();
+    if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+      __android_log_print(4,"goc-ipc","gattDevice.Msgtype:%s",auStack_5ce);
+    }
+    if ((int)(uint)local_5d0 < (int)(sVar2 + 3)) goto LAB_000289bc;
+    sVar4 = str_to_int(param_1 + sVar2 + 0x11,2);
+    iVar1 = is_log_enable();
+    if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+      __android_log_print(4,"goc-ipc","Msgtitle_len :%d ",sVar4);
+    }
+    uVar3 = (uint)local_5d0;
+    iVar5 = sVar2 + 5;
+    iVar1 = sVar2 + 0x13;
+    if ((int)uVar3 < iVar5) {
+      sVar2 = 0;
+    }
+    else {
+      sVar2 = sVar4;
+      if (0xff < (int)sVar4) {
+        sVar2 = 0x100;
+      }
+      memcpy(local_551,param_1 + iVar1,sVar2);
+      local_551[sVar2] = 0;
+      iVar5 = is_log_enable();
+      if ((iVar5 != 0) && (iVar5 = get_log_level(), 1 < iVar5)) {
+        __android_log_print(4,"goc-ipc","gattDevice.Msgtitle:%s",local_551);
+      }
+      iVar5 = iVar1 + sVar4;
+      if ((int)(uint)local_5d0 < iVar5 + -0xe) goto LAB_000289bc;
+      sVar2 = str_to_int(param_1 + iVar5,3);
+      iVar1 = is_log_enable();
+      if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+        __android_log_print(4,"goc-ipc","Msgdata_len :%d ",sVar2);
+      }
+      uVar3 = (uint)local_5d0;
+      iVar1 = iVar5 + 3;
+      if ((int)uVar3 < iVar5 + -0xb) {
+        sVar2 = 0;
+        goto LAB_000289f4;
+      }
+      sVar4 = sVar2;
+      if (0x3ff < (int)sVar2) {
+        sVar4 = 0x400;
+      }
+      memcpy(local_451,param_1 + iVar1,sVar4);
+      local_451[sVar4] = 0;
+      iVar5 = is_log_enable();
+      if ((iVar5 != 0) && (iVar5 = get_log_level(), 1 < iVar5)) {
+        __android_log_print(4,"goc-ipc","gattDevice.MsgData:%s",local_451);
+      }
+      iVar5 = sVar2 + iVar1;
+      if ((int)(uint)local_5d0 < iVar5 + -0xe) goto LAB_000289bc;
+      sVar2 = str_to_int(param_1 + iVar5,2);
+      iVar1 = is_log_enable();
+      if ((iVar1 != 0) && (iVar1 = get_log_level(), 1 < iVar1)) {
+        __android_log_print(4,"goc-ipc","Msgdate_len :%d ",sVar2);
+      }
+      uVar3 = (uint)local_5d0;
+      iVar1 = iVar5 + 2;
+      iVar5 = iVar5 + -0xc;
+    }
+    if ((int)uVar3 < iVar5) goto LAB_000289f4;
+LAB_00028994:
+    if (0x13 < (int)sVar2) {
+      sVar2 = 0x14;
+    }
+    memcpy(local_51,param_1 + iVar1,sVar2);
+    local_51[sVar2] = 0;
+    iVar1 = is_log_enable();
+  }
+  else {
+    __android_log_print(4,"goc-ipc","Msgtype_len :%d ",sVar2);
+    uVar3 = (uint)local_5d0;
+    if (2 < uVar3) goto LAB_00028874;
+LAB_000289e6:
+    iVar1 = 0x11;
+    sVar2 = 0;
+    if (2 < uVar3) goto LAB_00028994;
+LAB_000289f4:
+    if ((int)sVar2 < 1 || iVar1 - 0xfU != uVar3) goto LAB_000289bc;
+    if (0x13 < (int)sVar2) {
+      sVar2 = 0x14;
+    }
+    memcpy(local_51,"000000000000000",sVar2);
+    local_51[sVar2] = 0;
+    local_5d0 = (short)uVar3 + 0xf;
+    iVar1 = is_log_enable();
+  }
+  if (iVar1 != 0) {
+    iVar1 = get_log_level();
+    if (1 < iVar1) {
+      __android_log_print(4,"goc-ipc","gattDevice.MsgDate:%s",local_51);
+    }
+  }
+LAB_000289bc:
+  if (gatt_callback != (code *)0x0) {
+    (*gatt_callback)(aBStack_5d8,0xd,&local_5d0);
+  }
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void gatt_command_searchresault_callback(char *param_1)
+
+{
+  char cVar1;
+  undefined1 uVar2;
+  undefined1 uVar3;
+  char cVar4;
+  undefined1 uVar5;
+  undefined1 uVar6;
+  byte bVar7;
+  short sVar8;
+  char *pcVar9;
+  uint uVar10;
+  uint uVar11;
+  char *pcVar12;
+  int iVar13;
+  uint uVar14;
+  int iVar15;
+  char *pcVar16;
+  uint local_100;
+  undefined4 local_f4;
+  undefined2 local_f0;
+  short local_ec;
+  char local_ea;
+  undefined4 local_e9;
+  undefined2 local_e5;
+  undefined1 local_e3;
+  undefined1 local_e2;
+  undefined1 local_e1;
+  undefined1 local_e0;
+  undefined1 local_c1;
+  undefined1 auStack_c0 [64];
+  undefined4 local_80;
+  undefined4 local_7c;
+  undefined4 local_78;
+  undefined1 local_74;
+  char cStack_71;
+  undefined4 local_70 [2];
+  undefined2 local_68;
+  int local_2c;
+
+  cVar1 = *param_1;
+  local_2c = __stack_chk_guard;
+  if (cVar1 == '2') {
+    pcVar12 = strtok(param_1 + 1,",");
+    strtol(pcVar12,(char **)0x0,10);
+    pcVar12 = strtok((char *)0x0,",");
+    strtol(pcVar12,(char **)0x0,10);
+    pcVar12 = strtok((char *)0x0,",");
+    iVar15 = is_log_enable();
+    if ((iVar15 != 0) && (iVar15 = get_log_level(), 1 < iVar15)) {
+      __android_log_print(4,"goc-ipc","scanner id:%s",pcVar12);
+    }
+  }
+  else if (cVar1 == '3') {
+    local_70[0] = 0;
+    local_70[1] = 0;
+    local_68 = 0;
+    pcVar12 = strchr(param_1 + 1,0x2c);
+    if (pcVar12 == (char *)0x0) {
+      iVar15 = is_log_enable();
+      if ((iVar15 != 0) && (iVar15 = get_log_level(), 0 < iVar15)) {
+        __android_log_print(6,"goc-ipc","SCAN_CMD_SCAN_FILTER_ENABLE is null");
+      }
+    }
+    else {
+      pcVar9 = memcpy(local_70,param_1 + 1,(size_t)(pcVar12 + (-1 - (int)param_1)));
+      uVar14 = strtol(pcVar9,(char **)0x0,10);
+      uVar10 = strtol(param_1 + (int)(pcVar12 + (1 - (int)param_1)),(char **)0x0,10);
+      iVar15 = is_log_enable();
+      if ((iVar15 != 0) && (iVar15 = get_log_level(), 1 < iVar15)) {
+        __android_log_print(4,"goc-ipc","client_if:%d,action:%d",uVar14 & 0xff,uVar10 & 0xff);
+      }
+    }
+  }
+  else if (cVar1 == '4') {
+    local_70[0] = 0;
+    local_70[1] = 0;
+    local_68 = 0;
+    pcVar12 = strchr(param_1 + 1,0x2c);
+    if (pcVar12 == (char *)0x0) {
+      iVar15 = is_log_enable();
+      if ((iVar15 != 0) && (iVar15 = get_log_level(), 0 < iVar15)) {
+        __android_log_print(6,"goc-ipc","SCAN_CMD_SCAN_FILTER_PARAM is null");
+      }
+    }
+    else {
+      pcVar16 = pcVar12 + (1 - (int)param_1);
+      memcpy(local_70,param_1 + 1,(size_t)(pcVar12 + (-1 - (int)param_1)));
+      uVar14 = strtol((char *)local_70,(char **)0x0,10);
+      pcVar9 = strchr(param_1 + (int)pcVar16,0x2c);
+      if (pcVar9 == (char *)0x0) {
+        iVar15 = is_log_enable();
+        if ((iVar15 != 0) && (iVar15 = get_log_level(), 0 < iVar15)) {
+          __android_log_print(6,"goc-ipc","SCAN_CMD_SCAN_FILTER_PARAM avbl_space is null");
+        }
+      }
+      else {
+        local_70[0] = 0;
+        local_70[1] = 0;
+        local_68 = 0;
+        memcpy(local_70,param_1 + (int)pcVar16,(size_t)(pcVar9 + (-(int)pcVar16 - (int)param_1)));
+        strtol((char *)local_70,(char **)0x0,10);
+        pcVar12 = pcVar12 + (int)(pcVar9 + (-(int)pcVar16 - (int)param_1) + (2 - (int)param_1));
+        pcVar9 = strchr(param_1 + (int)pcVar12,0x2c);
+        if (pcVar9 == (char *)0x0) {
+          iVar15 = is_log_enable();
+          if ((iVar15 != 0) && (iVar15 = get_log_level(), 0 < iVar15)) {
+            __android_log_print(6,"goc-ipc","SCAN_CMD_SCAN_FILTER_PARAM action is null");
+          }
+        }
+        else {
+          local_70[0] = 0;
+          local_70[1] = 0;
+          local_68 = 0;
+          memcpy(local_70,param_1 + (int)pcVar12,(size_t)(pcVar9 + (-(int)pcVar12 - (int)param_1)));
+          uVar10 = strtol((char *)local_70,(char **)0x0,10);
+          uVar11 = strtol(param_1 + (int)(pcVar12 + 1 +
+                                         (int)(pcVar9 + (-(int)pcVar12 - (int)param_1))),
+                          (char **)0x0,10);
+          iVar15 = is_log_enable();
+          if ((iVar15 != 0) && (iVar15 = get_log_level(), 1 < iVar15)) {
+            __android_log_print(4,"goc-ipc","client_if:%d,action:%d,status:%d",uVar14 & 0xff,
+                                uVar10 & 0xff,uVar11 & 0xff);
+          }
+        }
+      }
+    }
+  }
+  else if (cVar1 == '5') {
+    local_70[0] = 0;
+    local_70[1] = 0;
+    local_68 = 0;
+    pcVar12 = strchr(param_1 + 1,0x2c);
+    if (pcVar12 == (char *)0x0) {
+      iVar15 = is_log_enable();
+      if ((iVar15 != 0) && (iVar15 = get_log_level(), 0 < iVar15)) {
+        __android_log_print(6,"goc-ipc","SCAN_CMD_SCAN_PARAM is null");
+      }
+    }
+    else {
+      pcVar12 = memcpy(local_70,param_1 + 1,(size_t)(pcVar12 + (-1 - (int)param_1)));
+      uVar14 = strtol(pcVar12,(char **)0x0,10);
+      iVar15 = is_log_enable();
+      if ((iVar15 != 0) && (iVar15 = get_log_level(), 1 < iVar15)) {
+        __android_log_print(4,"goc-ipc","client_if:%d",uVar14 & 0xff);
+      }
+    }
+  }
+  else if (cVar1 == '6') {
+    if ((param_1[1] == '1') && (gatt_callback != (code *)0x0)) {
+      (*gatt_callback)(0,6);
+    }
+  }
+  else if (cVar1 == '7') {
+    memset(local_70,0,0x41);
+    pcVar12 = strtok(param_1 + 1,",");
+    if (pcVar12 != (char *)0x0) {
+      iVar15 = 0;
+      sVar8 = 0;
+      local_100 = 0;
+      uVar6 = 0;
+      uVar5 = 0;
+      uVar3 = 0;
+      uVar2 = 0;
+      cVar1 = '\0';
+      do {
+        if (iVar15 == 0) {
+          sVar8 = str_to_int(pcVar12,4);
+        }
+        else if (iVar15 == 1) {
+          cVar1 = str_to_int(pcVar12,2);
+        }
+        else if (iVar15 == 2) {
+          local_74 = 0;
+          local_80 = *(undefined4 *)pcVar12;
+          local_7c = *(undefined4 *)(pcVar12 + 4);
+          local_78 = *(undefined4 *)(pcVar12 + 8);
+          iVar13 = str_to_BTAddr_t((char *)&local_80,(BTAddr_ *)&local_f4);
+          if (iVar13 == 0) {
+            iVar15 = is_log_enable();
+            if ((iVar15 != 0) && (iVar15 = get_log_level(), 1 < iVar15)) {
+              __android_log_print(4,"goc-ipc","err addr convert");
+            }
+            goto LAB_00028bf4;
+          }
+        }
+        else if (iVar15 == 3) {
+          uVar2 = str_to_int(pcVar12,2);
+        }
+        else if (iVar15 == 4) {
+          uVar3 = str_to_int(pcVar12,2);
+        }
+        else if (iVar15 == 5) {
+          str_to_int(pcVar12,2);
+        }
+        else if (iVar15 == 6) {
+          uVar5 = str_to_int(pcVar12,2);
+        }
+        else if (iVar15 == 7) {
+          uVar6 = str_to_int(pcVar12,2);
+        }
+        else if (iVar15 == 8) {
+          str_to_int(pcVar12,4);
+        }
+        else if (iVar15 == 9) {
+          bVar7 = str_to_int(pcVar12,2);
+          local_100 = (uint)bVar7;
+        }
+        else if ((iVar15 == 10) && (local_100 != 0)) {
+          pcVar9 = &cStack_71;
+          do {
+            cVar4 = str_to_int(pcVar12,2);
+            pcVar9 = pcVar9 + 1;
+            *pcVar9 = cVar4;
+            pcVar12 = pcVar12 + 2;
+          } while (pcVar9 != (char *)((local_100 - 1) + (int)local_70));
+        }
+        pcVar12 = strtok((char *)0x0,",");
+        iVar15 = iVar15 + 1;
+      } while (pcVar12 != (char *)0x0);
+      if (cVar1 != '\0' || sVar8 != 0) {
+        memset(&local_ec,0,0x6c);
+        uVar14 = local_100;
+        if (0x3f < local_100) {
+          uVar14 = 0x40;
+        }
+        local_e9 = local_f4;
+        local_e5 = local_f0;
+        local_ea = cVar1;
+        local_e3 = uVar5;
+        local_e2 = uVar6;
+        memcpy(auStack_c0,local_70,uVar14);
+        local_c1 = (undefined1)local_100;
+        local_ec = sVar8;
+        local_e1 = uVar2;
+        local_e0 = uVar3;
+        if (gatt_callback != (code *)0x0) {
+          (*gatt_callback)(&local_f4,8,&local_ec);
+        }
+        goto LAB_00028bf4;
+      }
+    }
+    if (gatt_callback == (code *)0x0) {
+      iVar15 = is_log_enable();
+      if ((iVar15 != 0) && (iVar15 = get_log_level(), 1 < iVar15)) {
+        __android_log_print(4,"goc-ipc","gatt_callback is null");
+      }
+    }
+    else {
+      (*gatt_callback)(0,7);
+    }
+  }
+LAB_00028bf4:
+  if (local_2c != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void ble_registe_demo(void)
+
+{
+  return;
+}
+
+void ble_add_service(int param_1)
+
+{
+  return;
+}
+
+void gatt_command_callback_register(char *param_1)
+
+{
+  char *pcVar1;
+  undefined4 local_3c;
+  long local_38;
+  undefined4 local_34;
+  uchar *local_30;
+  uchar local_2c [16];
+  int local_1c;
+
+  local_2c[0] = '\0';
+  local_2c[1] = '\0';
+  local_2c[2] = '\0';
+  local_2c[3] = '\0';
+  local_2c[4] = '\0';
+  local_2c[5] = '\0';
+  local_2c[6] = '\0';
+  local_2c[7] = '\0';
+  local_1c = __stack_chk_guard;
+  local_2c[8] = '\0';
+  local_2c[9] = '\0';
+  local_2c[10] = '\0';
+  local_2c[0xb] = '\0';
+  local_2c[0xc] = '\0';
+  local_2c[0xd] = '\0';
+  local_2c[0xe] = '\0';
+  local_2c[0xf] = '\0';
+  local_3c = 0;
+  pcVar1 = strtok(param_1,",");
+  local_38 = strtol(pcVar1,(char **)0x0,10);
+  pcVar1 = strtok((char *)0x0,",");
+  strtol(pcVar1,(char **)0x0,10);
+  pcVar1 = strtok((char *)0x0,",");
+  str_to_uuid(local_2c,pcVar1);
+  local_34 = 0x10;
+  local_30 = local_2c;
+  if (gatt_callback != (code *)0x0) {
+    (*gatt_callback)(0,0,&local_3c);
+  }
+  ble_add_service(local_38);
+  if (local_1c != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+void gatt_command_callback_cmd(char *param_1)
+
+{
+  char *pcVar1;
+  long lVar2;
+  char local_28 [4];
+  int local_24;
+
+  local_28[0] = '\0';
+  local_28[1] = '\0';
+  local_28[2] = '\0';
+  local_28[3] = '\0';
+  local_24 = __stack_chk_guard;
+  pcVar1 = strchr(param_1,0x2c);
+  memcpy(local_28,param_1,(int)pcVar1 - (int)param_1);
+  pcVar1 = pcVar1 + 1;
+  lVar2 = strtol(local_28,(char **)0x0,10);
+  switch(lVar2) {
+  case 0:
+    gatt_command_callback_register(pcVar1);
+    break;
+  case 1:
+    gatt_command_callback_connected(pcVar1);
+    ble_connected = 1;
+    break;
+  case 3:
+    gatt_command_callback_serviceind(pcVar1);
+    break;
+  case 8:
+    gatt_command_callback_dataind(pcVar1);
+    break;
+  case 9:
+    gatt_command_callback_disconnected(pcVar1);
+    ble_connected = 0;
+    break;
+  case 10:
+    gatt_command_callback_unregister(pcVar1);
+    break;
+  case 0x11:
+    gatt_command_callback_remote_gatt_mtu(pcVar1);
+  }
+  if (local_24 != __stack_chk_guard) {
+
+    __stack_chk_fail();
+  }
+  return;
+}
+
+ulonglong FUN_00029380(uint param_1,uint param_2)
+
+{
+  uint uVar1;
+  ulonglong uVar2;
+
+  if (param_2 - 1 == 0) {
+    return CONCAT44(param_2,param_1);
+  }
+  if (param_2 == 0) {
+    uVar1 = raise(8);
+    return (ulonglong)uVar1;
+  }
+  if (param_1 <= param_2) {
+    return CONCAT44(param_2,(uint)(param_1 == param_2));
+  }
+  if ((param_2 & param_2 - 1) == 0) {
+    return CONCAT44(param_2,param_1 >> (0x1fU - LZCOUNT(param_2) & 0xff));
+  }
+
+
+  uVar2 = (*(code *)(&UNK_000293b8 + (0x1f - (LZCOUNT(param_2) - LZCOUNT(param_1))) * 0x10))
+                    (param_1,param_2,0);
+  return uVar2;
+}
+
+void _fini(void)
+
+{
+  return;
+}
