@@ -56,8 +56,6 @@ constexpr char offline_wallpaper_path[] = "/media/flash/userdata/.zeehomb-offlin
 constexpr int power_position_midline_offset = 94;
 constexpr char vehicle_route[] = "AE5VehicleSettings";
 constexpr int single_card = 128;
-constexpr unsigned mcu_instance_plt = 0x94284;
-constexpr unsigned mcu_common_send = 0x3f4d4;
 constexpr unsigned mcu_cfcp_offset = 0x101538;
 
 // SW.1.01.15 configListItem and FirstBaseWidget layouts are fixed by the input hash.
@@ -268,12 +266,23 @@ struct LoadedSymbolQuery {
     void *result;
 };
 
+const char *library_name(const char *path) {
+    const char *slash = std::strrchr(path, '/');
+    return slash ? slash + 1 : path;
+}
+
+// EasyConnect also defines BaseWidget and DashTheme01, with a smaller theme layout.
+bool dashboard_widget(QObject *object, const char *type) {
+    Dl_info owner{};
+    return object && object->inherits(type)
+        && dladdr(*reinterpret_cast<void **>(object), &owner) && owner.dli_fname
+        && !std::strcmp(library_name(owner.dli_fname), "libdashclustoractivity.so");
+}
+
 int loaded_symbol_callback(struct dl_phdr_info *info, size_t, void *data) {
     auto *query = static_cast<LoadedSymbolQuery *>(data);
     if (!info->dlpi_name || !info->dlpi_name[0]) return 0;
-    const char *slash = std::strrchr(info->dlpi_name, '/');
-    const char *base = slash ? slash + 1 : info->dlpi_name;
-    if (std::strcmp(base, query->library)) return 0;
+    if (std::strcmp(library_name(info->dlpi_name), query->library)) return 0;
     void *library = dlopen(info->dlpi_name, RTLD_LAZY | RTLD_NOLOAD);
     if (!library) return 0;
     query->result = dlsym(library, query->symbol);
@@ -365,20 +374,23 @@ unsigned battery_config() {
     return (range << 23) | (volts << 16) | capacity;
 }
 
-bool send_battery_config(QWidget *widget, unsigned config) {
-    Dl_info activity_info;
-    if (!dladdr(*reinterpret_cast<void **>(widget), &activity_info)) return false;
+char *mcu_module(QWidget *widget) {
+    if (!widget) return nullptr;
     using GetModule = void *(*)(void);
     auto get_module = reinterpret_cast<GetModule>(
-        reinterpret_cast<uintptr_t>(activity_info.dli_fbase) + mcu_instance_plt);
-    void *module = get_module();
-    if (!module || !*reinterpret_cast<void **>(static_cast<char *>(module) + mcu_cfcp_offset)) return false;
+        loaded_library_symbol("libmcucommodule.so", "_ZN12MCUCOMModule11getInstanceEv"));
+    auto *module = get_module ? static_cast<char *>(get_module()) : nullptr;
+    if (!module || !*reinterpret_cast<void **>(module + mcu_cfcp_offset)) return nullptr;
+    return module;
+}
 
-    Dl_info module_info;
-    if (!dladdr(*reinterpret_cast<void **>(module), &module_info)) return false;
+bool send_battery_config(QWidget *widget, unsigned config) {
+    auto *module = mcu_module(widget);
+    if (!module) return false;
     using CommonSend = int (*)(void *, std::vector<unsigned char>);
     auto common_send = reinterpret_cast<CommonSend>(
-        reinterpret_cast<uintptr_t>(module_info.dli_fbase) + mcu_common_send + 1);
+        loaded_library_symbol("libmcucommodule.so", "_ZN12MCUCOMModule22mcucom_set_common_sendESt6vectorIhSaIhEE"));
+    if (!common_send) return false;
     std::vector<unsigned char> payload(6);
     payload[0] = 'W';
     payload[1] = 'S';
@@ -402,20 +414,6 @@ struct PowerState {
     int gear = -1;
     unsigned short speed = 0xffff;
 };
-
-const char *mcu_module(QWidget *widget) {
-    if (!widget) return nullptr;
-    Dl_info info;
-    if (!dladdr(*reinterpret_cast<void **>(widget), &info)) return nullptr;
-    using GetModule = void *(*)(void);
-    auto get_module = reinterpret_cast<GetModule>(
-        reinterpret_cast<uintptr_t>(info.dli_fbase) + mcu_instance_plt);
-    void *module = get_module();
-    if (!module || !*reinterpret_cast<void **>(static_cast<char *>(module) + mcu_cfcp_offset)) {
-        return nullptr;
-    }
-    return static_cast<const char *>(module);
-}
 
 PowerState read_power_state(QWidget *widget) {
     PowerState state;
@@ -878,7 +876,7 @@ protected:
             }
             return true;
         }
-        if (event->type() == QEvent::Show && object->inherits("BaseWidget")) {
+        if (event->type() == QEvent::Show && dashboard_widget(object, "BaseWidget")) {
             meter = static_cast<QWidget *>(object);
             ensure_power_badge();
             update_power_badge();
@@ -1149,7 +1147,7 @@ private:
     void ensure_power_badge() {
         if (!meter) return;
         auto *theme = *reinterpret_cast<QWidget **>(reinterpret_cast<char *>(meter.data()) + 0x44);
-        if (!theme || !theme->inherits("DashTheme01")) return;
+        if (!dashboard_widget(theme, "DashTheme01")) return;
         // SW.1.01.15 stores DrawSportMode here, with its QGraphicsItem base at +8.
         auto *object = *reinterpret_cast<QObject **>(reinterpret_cast<char *>(theme) + 0x688);
         if (!object) return;

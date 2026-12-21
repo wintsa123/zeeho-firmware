@@ -1,5 +1,8 @@
 #include <QWidget>
 #include <QByteArray>
+#include <QEventLoop>
+#include <QShowEvent>
+#include <QTimer>
 #include <cassert>
 #include <cstdint>
 #include <cstring>
@@ -115,7 +118,46 @@ int fail_listener(void *, unsigned short &port) {
     return -3;
 }
 
-int main() {
+extern "C" int __system_properties_init() { return 0; }
+
+static void switch_views(int argc, char **argv) {
+    QApplication app(argc, argv);
+    assert(dlopen("libae5settings.so", RTLD_LAZY | RTLD_NOLOAD));
+    for (auto name : {"liblog.so", "libmcucommodule.so", "libeasyconnectmodule.so",
+                      "libnipcmodule.so", "libbt936module.so", "libdashclustormodule.so"})
+        assert(dlopen(name, RTLD_LAZY | RTLD_GLOBAL));
+    auto make = [](const char *library, const char *constructor) {
+        auto *handle = dlopen(library, RTLD_LAZY | RTLD_LOCAL);
+        assert(handle);
+        auto init = reinterpret_cast<void (*)(void *, QWidget *)>(dlsym(handle, constructor));
+        assert(init);
+        auto *widget = static_cast<QWidget *>(::operator new(0x264));
+        init(widget, nullptr);
+        assert(widget->inherits("BaseWidget"));
+        return widget;
+    };
+    auto *dash = make("libdashclustoractivity.so", "_ZN10BaseWidgetC1EP7QWidget");
+    for (int round = 0; round < 3; ++round) {
+        auto *cast = make("libcfeasyconnect.so", "_ZN9MyClusterC1EP7QWidget");
+        for (auto *widget : {dash, cast}) {
+            QShowEvent show;
+            QApplication::sendEvent(widget, &show);
+            // The wrong MCU call happens on the next 250 ms settings tick.
+            QEventLoop loop;
+            QTimer::singleShot(600, &loop, SLOT(quit()));
+            loop.exec();
+        }
+        delete cast;
+    }
+    delete dash;
+    std::puts("PASS dashboard and EasyConnect show events across three projection sessions");
+}
+
+int main(int argc, char **argv) {
+    if (argc == 2 && !std::strcmp(argv[1], "widgets")) {
+        switch_views(argc, argv);
+        return 0;
+    }
     alignas(8) unsigned char wifi[128] = {};
     assert(ae5_open_wifi(wifi) == -3 && attempts == 2);
     std::puts("PASS projection service startup failure retries only once");

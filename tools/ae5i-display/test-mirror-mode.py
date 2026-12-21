@@ -36,6 +36,15 @@ def main():
         gcc / 'crtend.o', startup / 'crtn.o')
     run(tools / 'qemu-arm', '-L', firmware / 'rootfs', '-E', f'LD_LIBRARY_PATH={qt}:{sdk}:{system}',
         stage / 'mirror-mode-test')
+    app = firmware / 'spapp/lib'
+    preload = ('libae5settings.so:libappframework.so.1:libexesvc.so.1:libsysset.so.1:'
+               'libcomwidgets.so.1:libcomviews.so.1:libinfomodule.so:liblut8res.so.1')
+    run(tools / 'qemu-arm', '-L', firmware / 'rootfs',
+        '-E', f'LD_LIBRARY_PATH={qt}:{sdk}:{system}:{app}:{app}/module:{app}/module/default:'
+              f'{app}/activity:{app}/activity/default',
+        '-E', f'LD_PRELOAD={preload}', '-E', 'QT_QPA_PLATFORM=offscreen',
+        '-E', f'QT_QPA_PLATFORM_PLUGIN_PATH={firmware}/spsdk/qt/plugins/platforms',
+        stage / 'mirror-mode-test', 'widgets')
 
 
 if __name__ == '__main__':

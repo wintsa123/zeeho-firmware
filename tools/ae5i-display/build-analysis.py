@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build WS.2.75 from WS.2.74 with synchronous roll sampling at 2 Hz while moving."""
+"""Build WS.2.76 from WS.2.75 with separate dashboard and projection widgets."""
 import argparse
 from pathlib import Path
 import runpy
@@ -8,8 +8,8 @@ import tempfile
 from build import HERE, OLD as SOFTWARE_VERSION, VERSION, run, squash_settings
 from firmware import Firmware, atomic_bytes, digest, read_source, write_json
 
-BASELINE = 'e788f3a4bb497e61571bb31d9b55f8237c2053c1476067516a909cd33a61e033'
-OLD = b'WS.2.74'
+BASELINE = '75d4785354d32ca51c6d5e25764a18ee0a148f1592df4278751877abb54eddf0'
+OLD = b'WS.2.75'
 
 
 def main():
@@ -24,9 +24,9 @@ def main():
         parser.error('Output must be a new .BIN with no existing report')
     base = read_source(args.source)
     if digest(base.data, 'sha256') != BASELINE or base.data[0x40:0x80] != SOFTWARE_VERSION.ljust(64, b'\0'):
-        parser.error('Source does not match the archived WS.2.74 firmware')
+        parser.error('Source does not match the archived WS.2.75 firmware')
     if not base.verify(deep=True)['ok']:
-        raise ValueError('WS.2.74 verification failed')
+        raise ValueError('WS.2.75 verification failed')
     if b'CustomerVersion="' + SOFTWARE_VERSION + b'"' not in base.payload('version_info'):
         raise ValueError('Unexpected package software version')
     projection = runpy.run_path(str(HERE / 'build-projection.py'))
@@ -37,6 +37,8 @@ def main():
         raise ValueError('Missing first-frame wait')
     if b'_ZN11CarbitECSDK11WifiManager15openWifiServiceEv' not in menu:
         raise ValueError('Missing projection service retry')
+    if b'_ZN12MCUCOMModule11getInstanceEv' not in menu or b'libdashclustoractivity.so' not in menu:
+        raise ValueError('Missing dashboard widget isolation or MCU lookup')
     if b'_ZN12MCUCOMModule23qmi8658_read_sensordataEv' not in menu or b'/qmi8610/sensordata' in menu:
         raise ValueError('Settings must reuse the OEM roll readings')
     if b'_ZN12MCUCOMModule12peridic_taskEv' in menu:
@@ -91,6 +93,7 @@ def main():
             'instrument_software_version': SOFTWARE_VERSION.decode(),
             'mirror_first_data_timeout_s': 12,
             'mirror_legacy_status_reply': True, 'mirror_wifi_retry_ms': 250,
+            'mirror_widget_isolation': True,
             'base_speed_refresh_ms': 150,
             'mcu_mot_line_ending': 'CRLF',
             'source_sha256': BASELINE, 'source_version': OLD.decode(),
