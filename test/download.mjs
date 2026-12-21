@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises';
 
 const source = await readFile(new URL('../functions/download/[file].js', import.meta.url), 'utf8');
 const { onRequest } = await import(`data:text/javascript;base64,${Buffer.from(source).toString('base64')}`);
-const file = 'GEMINI_PACK_WS.2.76.BIN';
+const file = 'GEMINI_PACK_WS.2.77.BIN';
 const invoke = (name = file, options = {}) => onRequest({
   request: new Request(`https://zeeho-firmware.pages.dev/download/${name}`, options),
   params: { file: name },
@@ -11,7 +11,7 @@ const invoke = (name = file, options = {}) => onRequest({
 let calls = 0;
 globalThis.fetch = async (url, options) => {
   calls++;
-  assert.equal(url, `https://github.com/wintsa123/zeeho-firmware/releases/download/ae5-ws-2.76/${file}`);
+  assert.equal(url, `https://github.com/wintsa123/zeeho-firmware/releases/download/ae5-ws-2.77/${file}`);
   assert.equal(options.redirect, 'follow');
   assert.equal(options.headers.get('Authorization'), null);
   if (options.method === 'HEAD') return new Response(null, { headers: { 'Content-Length': '128094208' } });
@@ -45,10 +45,12 @@ const html = await readFile(new URL('../docs/index.html', import.meta.url), 'utf
 assert(!html.includes('zeeho-3d-models'));
 assert(html.includes('WS.2.66 已下架'));
 assert(!html.includes('GEMINI_PACK_WS.2.66.BIN') && !html.includes('ae5-ws-2.66'));
-const current = html.split('id="ws276"')[1].split('</article>')[0];
-assert(current.includes(file) && current.includes('确认投屏和按键恢复正常'));
-assert(current.includes('修复进入投屏') && current.includes('黑屏') && current.includes('返回键偶发无响应'));
-assert(!current.includes('待测试'));
+const current = html.split('id="ws277"')[1].split('</article>')[0];
+assert(current.includes(file) && current.includes('已解决解除 P 挡后方向键、确认键和返回键无响应的问题'));
+assert(current.includes('实时功率显示') && current.includes('尚未实车验证'));
+assert(html.indexOf('id="ws277"') < html.indexOf('id="ws276"'));
+const previous = html.split('id="ws276"')[1].split('</article>')[0];
+assert(previous.includes('修复进入投屏') && previous.includes('黑屏') && previous.includes('升级至 WS.2.77'));
 assert(html.indexOf('id="ws276"') < html.indexOf('id="ws275"'));
 assert(html.indexOf('id="ws275"') < html.indexOf('id="ws267"'));
 const recovery = html.split('id="ws266"')[1].split('</article>')[0];
@@ -56,7 +58,7 @@ assert(recovery.includes('10 分钟') && !recovery.includes('href='));
 assert(html.includes('AE3 系列 · T507') && html.includes('AE4 Max MY25') && !html.includes('<nav'));
 let assetUrl;
 globalThis.fetch = async url => { assetUrl = url; return new Response('asset'); };
-for (const version of ['2.76', '2.75', '2.67', '2.37']) {
+for (const version of ['2.77', '2.76', '2.75', '2.67', '2.37']) {
   const binary = `GEMINI_PACK_WS.${version}.BIN`;
   assert(html.includes(`https://zeeho-firmware.pages.dev/download/${binary}"`));
   for (const suffix of ['', '.report.json', '.sha256']) {
@@ -66,14 +68,14 @@ for (const version of ['2.76', '2.75', '2.67', '2.37']) {
     if (!suffix) assert(html.includes(assetUrl));
   }
 }
-assert.equal((html.match(/<a class="download"/g) || []).length, 7);
-assert.equal((html.match(/class="fallback"/g) || []).length, 7);
+assert.equal((html.match(/<a class="download"/g) || []).length, 8);
+assert.equal((html.match(/class="fallback"/g) || []).length, 8);
 const stock = {
   'SW.1.01.15': [['AE5', 'AE5I', 'AE5IPRO'], 128094208, 'instrument-firmware-baselines'],
   'SW.1.00.65': [['AE4MAXMY25', 'AE4MAXMY2025'], 121705472, 'ae4max-my25-sw-1.00.65'],
   'SW.1.03.91': [['AE3', 'AE3PRO', 'AE3I'], 106783094, 'ae3-sw-1.03.91'],
 };
-for (const [source, versions] of [['stock', Object.keys(stock)], ['ws', ['WS.2.76', 'WS.2.75', 'WS.2.67', 'WS.2.37']]]) {
+for (const [source, versions] of [['stock', Object.keys(stock)], ['ws', ['WS.2.77', 'WS.2.76', 'WS.2.75', 'WS.2.67', 'WS.2.37']]]) {
   const feed = JSON.parse(await readFile(new URL(`../docs/subscriptions/${source}.json`, import.meta.url), 'utf8'));
   assert.ok(feed.name);
   assert.ok(html.includes(`data-subscription="${source}"`));
@@ -84,6 +86,10 @@ for (const [source, versions] of [['stock', Object.keys(stock)], ['ws', ['WS.2.7
     assert.equal(pkg.size, size);
     assert.equal(pkg.localOnly ?? false, pkg.version === 'SW.1.03.91');
     assert.ok(pkg.notes && pkg.testStatus);
+    if (pkg.version === 'WS.2.77') {
+      assert.equal(pkg.name, file);
+      assert(current.includes(pkg.notes) && current.includes(pkg.testStatus) && current.includes(pkg.sha256));
+    }
     assert.match(pkg.sha256, /^[a-f0-9]{64}$/);
     assert.ok(html.includes(pkg.sha256));
     assert.equal(pkg.url, `https://zeeho-firmware.pages.dev/download/${pkg.name}`);
