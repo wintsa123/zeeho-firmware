@@ -12,7 +12,7 @@ from collections import Counter, defaultdict
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT  # 扁平化：反编译正文（elf/archives/firmware/wireless）与元数据就在分支根，不再有中间层
 MARK = '<!-- index_readmes.py -->'
-HAND = {ROOT / 'notes', ROOT / 'notes' / 'tools'}  # 手写页：生成器不覆盖，只校验链接
+HAND = {ROOT / 'notes', ROOT / 'notes' / 'tools', ROOT / 'tools'}  # 手写页：生成器不覆盖，只校验链接
 FLOW = ('resolved', 'conditional', 'partial', 'unresolved', 'misidentified')
 ROLES = {
     'GD32_APP': ('采集输入、调度任务、处理车辆信号', '0x80112dc 0x8020204 0x8041988'),
@@ -367,6 +367,8 @@ def generate():
             rows.append([f'[{cell(label)}]({d.name}/README.md)',cell(roles.get(d, GROUP.get(d.name, '原厂反编译'))),
                          *[str(stats[d][key]) for key in FIELDS]])
         lines.insert(5,table(['目录','职责或入口线索',*LABELS],rows))
+        if folder == ROOT:
+            lines.insert(4, '**[一键构建](tools/README.md)** 在 Debian 12 x86_64 上运行 `./build.sh`，交叉编译只读版本模块并打入原厂镜像。支持独立解包、重打包和完整性校验。')
         pages[folder] = lines
     return pages
 
@@ -394,7 +396,7 @@ def main():
     pages = generate()
     dirs = set()
     for path, sub, files in os.walk(ROOT):
-        sub[:] = [d for d in sub if d not in ('.git','__pycache__') and Path(path)/d not in HAND]
+        sub[:] = [d for d in sub if d not in ('.git','__pycache__') and Path(path)/d not in HAND and Path(path)/d != ROOT/'build']
         dirs.add(Path(path))
     require(dirs == pages.keys(), dirs ^ pages.keys())
     changes = {}
