@@ -104,7 +104,10 @@ for (const [source, versions] of [['stock', Object.keys(stock)], ['ws', ['WS.2.9
     assert.ok(pkg.notes && pkg.testStatus);
     if (pkg.version === 'WS.2.90') {
       const latest = html.split('id="ws290"')[1].split('</article>')[0];
-      assert(latest.includes(pkg.testStatus) && latest.includes(pkg.sha256) && latest.includes('蓝牙 OTA'));
+      assert(pkg.notes.startsWith('新增蓝牙ota链路，蓝牙ota服务随开机启动。\n\n'));
+      const text = latest.replace(/<[^>]+>/g, '');
+      for (const line of [pkg.notes, pkg.testStatus].join('\n').split('\n').filter(Boolean)) assert(text.includes(line));
+      assert(latest.includes(pkg.sha256));
     }
     if (pkg.version === 'WS.2.81') {
       assert.equal(pkg.name, file);

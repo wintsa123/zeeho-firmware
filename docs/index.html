@@ -41,12 +41,19 @@
       <h2 id="ws290-title">WS.2.90 测试版</h2>
       <p class="filename">GEMINI_PACK_WS.2.90.BIN</p>
       <p class="size">122.2 MiB · 原厂软件基线 SW.1.01.15</p>
+      <p class="status">新增蓝牙ota链路，蓝牙ota服务随开机启动。</p>
       <ul class="changes">
-        <li>蓝牙 OTA 随开机启动。Android Next 选择「第三方 · WS」后，可在刷写页选择蓝牙。手机确认一次，传完自动发出安装指令，无需仪表按键。配对由系统处理，仪表不再复查配对列表。请移除不可信的配对。首次安装请走原有 Wi-Fi 通道。</li>
-        <li>停车时捏刹车并单击定速键请求 R，松开刹车会保持请求。再次按定速键、重新捏刹车、升降挡或按 P 撤销，以控制器反馈为准。保留原有 BACK 操作，行驶中勿长按 BACK。</li>
-        <li>更新倾角显示、骑行统计及智能转向灯回位观察功能。智能回位默认关闭，灯光仍由原厂控制。</li>
+        <li>
+          <p><strong>进入 R 挡</strong>｜停车后捏住刹车，单击定速键。松开刹车后仍保持倒车请求。</p>
+          <p><strong>退出 R 挡</strong>｜再按定速键、重新捏刹车、升降挡或按 P 键，任一操作均可撤销请求。</p>
+          <p>实际挡位以控制器反馈为准。保留原有 BACK 操作，行驶中请勿长按 BACK。</p>
+        </li>
+        <li>
+          <p>更新倾角显示和骑行统计。</p>
+          <p>新增转向灯智能回位观察功能，默认关闭。转向灯仍由原厂控制。</p>
+        </li>
       </ul>
-      <p class="notice">台架测试版，尚未实车验证。定速键反馈位及退挡行为待确认，请先固定车辆并架空驱动轮验证，暂勿上路使用。从 WS.2.81 升级涉及 GD32，刷写期间保持供电。</p>
+      <p class="notice"><strong>台架测试版，尚未实车验证。</strong><br>定速键信号和退挡行为待确认。请先固定车辆并架空驱动轮验证，暂勿上路使用。<br>从 WS.2.81 升级涉及 GD32，刷写期间请保持供电。</p>
       <div class="downloads">
         <a class="download" href="https://zeeho-firmware.pages.dev/download/GEMINI_PACK_WS.2.90.BIN" target="_blank" rel="noopener">Cloudflare 下载</a>
         <a class="fallback" href="https://github.com/wintsa123/zeeho-firmware/releases/download/ae5-ws-2.90/GEMINI_PACK_WS.2.90.BIN" target="_blank" rel="noopener">GitHub 下载</a>
