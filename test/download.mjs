@@ -45,6 +45,8 @@ const html = await readFile(new URL('../docs/index.html', import.meta.url), 'utf
 assert(!html.includes('zeeho-3d-models'));
 assert(html.includes('WS.2.66 已下架'));
 assert(!html.includes('GEMINI_PACK_WS.2.66.BIN') && !html.includes('ae5-ws-2.66'));
+assert(html.indexOf('id="ws290"') < html.indexOf('id="ws281"'));
+assert(html.includes('https://cdn.jsdelivr.net/gh/wintsa123/zeeho-firmware@gh-pages/docs/subscriptions/'));
 const current = html.split('id="ws281"')[1].split('</article>')[0];
 assert(current.includes(file) && current.includes('巡航设定速度和投屏顶部车速') && current.includes('25 km/h'));
 assert(current.includes('已知问题') && current.includes('CarWithin') && current.includes('正式投屏失败'));
@@ -72,7 +74,7 @@ assert(recovery.includes('10 分钟') && !recovery.includes('href='));
 assert(html.includes('AE3 系列 · T507') && html.includes('AE4 Max MY25') && !html.includes('<nav'));
 let assetUrl;
 globalThis.fetch = async url => { assetUrl = url; return new Response('asset'); };
-for (const version of ['2.81', '2.80', '2.78', '2.77', '2.76', '2.75', '2.67', '2.37']) {
+for (const version of ['2.90', '2.81', '2.80', '2.78', '2.77', '2.76', '2.75', '2.67', '2.37']) {
   const binary = `GEMINI_PACK_WS.${version}.BIN`;
   assert(html.includes(`https://zeeho-firmware.pages.dev/download/${binary}"`));
   for (const suffix of ['', '.report.json', '.sha256']) {
@@ -82,14 +84,14 @@ for (const version of ['2.81', '2.80', '2.78', '2.77', '2.76', '2.75', '2.67', '
     if (!suffix) assert(html.includes(assetUrl));
   }
 }
-assert.equal((html.match(/<a class="download"/g) || []).length, 11);
-assert.equal((html.match(/class="fallback"/g) || []).length, 11);
+assert.equal((html.match(/<a class="download"/g) || []).length, 12);
+assert.equal((html.match(/class="fallback"/g) || []).length, 12);
 const stock = {
   'SW.1.01.15': [['AE5', 'AE5I', 'AE5IPRO'], 128094208, 'instrument-firmware-baselines'],
   'SW.1.00.65': [['AE4MAXMY25', 'AE4MAXMY2025'], 121705472, 'ae4max-my25-sw-1.00.65'],
   'SW.1.03.91': [['AE3', 'AE3PRO', 'AE3I'], 106783094, 'ae3-sw-1.03.91'],
 };
-for (const [source, versions] of [['stock', Object.keys(stock)], ['ws', ['WS.2.81', 'WS.2.80', 'WS.2.78', 'WS.2.77', 'WS.2.76', 'WS.2.75', 'WS.2.67', 'WS.2.37']]]) {
+for (const [source, versions] of [['stock', Object.keys(stock)], ['ws', ['WS.2.90', 'WS.2.81', 'WS.2.80', 'WS.2.78', 'WS.2.77', 'WS.2.76', 'WS.2.75', 'WS.2.67', 'WS.2.37']]]) {
   const feed = JSON.parse(await readFile(new URL(`../docs/subscriptions/${source}.json`, import.meta.url), 'utf8'));
   assert.ok(feed.name);
   assert.ok(html.includes(`data-subscription="${source}"`));
@@ -100,6 +102,10 @@ for (const [source, versions] of [['stock', Object.keys(stock)], ['ws', ['WS.2.8
     assert.equal(pkg.size, size);
     assert.equal(pkg.localOnly ?? false, pkg.version === 'SW.1.03.91');
     assert.ok(pkg.notes && pkg.testStatus);
+    if (pkg.version === 'WS.2.90') {
+      const latest = html.split('id="ws290"')[1].split('</article>')[0];
+      assert(latest.includes(pkg.testStatus) && latest.includes(pkg.sha256) && latest.includes('蓝牙 OTA'));
+    }
     if (pkg.version === 'WS.2.81') {
       assert.equal(pkg.name, file);
       for (const line of pkg.notes.split('\n').filter(Boolean)) assert(current.includes(line.replace(/^\d+\. /, '')));

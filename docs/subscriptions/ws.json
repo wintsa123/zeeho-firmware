@@ -7,6 +7,20 @@
         "AE5I",
         "AE5IPRO"
       ],
+      "version": "WS.2.90",
+      "name": "GEMINI_PACK_WS.2.90.BIN",
+      "size": 128094208,
+      "sha256": "fa59d58802268fca0d78839111c76b8e153fb03e79f7c80dd2ad3442a3a811f4",
+      "url": "https://zeeho-firmware.pages.dev/download/GEMINI_PACK_WS.2.90.BIN",
+      "notes": "蓝牙 OTA 随开机启动。Android Next 选择「第三方 · WS」后，可在刷写页选择蓝牙。手机确认一次，传完自动发出安装指令，无需仪表按键。配对由系统处理，仪表不再复查配对列表。请移除不可信的配对。首次安装请走原有 Wi-Fi 通道。\n停车时捏刹车并单击定速键请求 R，松开刹车会保持请求。再次按定速键、重新捏刹车、升降挡或按 P 撤销，以控制器反馈为准。保留原有 BACK 操作，行驶中勿长按 BACK。\n更新倾角显示、骑行统计及智能转向灯回位观察功能。智能回位默认关闭，灯光仍由原厂控制。",
+      "testStatus": "台架测试版，尚未实车验证。定速键反馈位及退挡行为待确认，请先固定车辆并架空驱动轮验证，暂勿上路使用。从 WS.2.81 升级涉及 GD32，刷写期间保持供电。"
+    },
+    {
+      "models": [
+        "AE5",
+        "AE5I",
+        "AE5IPRO"
+      ],
       "version": "WS.2.81",
       "name": "GEMINI_PACK_WS.2.81.BIN",
       "size": 128094208,
