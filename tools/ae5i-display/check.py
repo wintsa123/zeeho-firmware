@@ -22,7 +22,7 @@ TAG = 0x5a485350
 ACTIVITY = 0x10000000
 MCU = 0x20000000
 FLAG = b'/media/flash/userdata/.zeehomb-raw-speed\0'
-VERSION = b'WS.2.81'
+VERSION = b'WS.2.90'
 BASE_HASH = '6b57a8bc24e6bf05854d1b1bef457c6df8aa3b4f44fce00060edfb8351555909'
 AUDIO_TEMP = b'/media/flash/userdata/.zeehomb-audio.tmp\0'
 AUDIO_ZIP = b'/media/flash/userdata/cfmoto_audio.zip\0'
@@ -895,6 +895,90 @@ def brake_back(records):
     print('  brake + BACK 400 ms, BACK alone 800 ms, release and timeout: PASS')
 
 
+def brake_cruise(records):
+    board = BatteryRange(records)
+    cpu = board.cpu
+    cpu.mem_map(0x40011000, 0x1000)
+    cpu.hook_add(UC_HOOK_CODE, board.skip_board_io, begin=0x080308ac, end=0x080308ac)
+    rx, tx = board.word(0x0805bf30), board.word(0x0805bea8)
+    cpu.mem_write(0x20005550, bytes([9]))
+
+    def sample(expected=0, key=False, brakes=1, mode=1, gear=3, speed=0, wheel=True, invalid=False,
+               cancel=None, stand=False, gap=50, ready=True):
+        frame = bytearray(64)
+        frame[:2] = speed.to_bytes(2, 'big')
+        frame[3] = wheel << 5
+        frame[0x19] = stand << 5
+        frame[0x1a] = brakes | mode << 5
+        frame[0x1e] = (gear << 2) | ready << 1
+        frame[0x27] = key << 3
+        cpu.mem_write(board.buffer, bytes(frame))
+        board.call(rx, board.buffer, len(frame), invalid)
+        word(cpu, 0x2000e498, board.word(0x2000e498) + gap)
+        word(cpu, 0x40011c08, 0 if cancel == 'BACK' else 0x8000)
+        word(cpu, 0x40011408, 0 if cancel == 'P' else 16)
+        cpu.mem_write(0x200004b5, bytes([cancel != '-', cancel != '+']))
+        board.call(0x08041db0)
+        board.call(tx, board.buffer)
+        assert (cpu.mem_read(board.buffer + 14, 1)[0] >> 1) & 3 == expected
+        assert (cpu.mem_read(0x20006a46, 1)[0] & 12) == (4 if gear == 1 and ready and not invalid else 0)
+
+    def enter(brakes=1):
+        sample(brakes=brakes)
+        sample(key=True, brakes=brakes)
+        sample(key=True, brakes=brakes)
+        sample(2, brakes=brakes)
+
+    for bad in (dict(brakes=0), dict(gear=0), dict(speed=1), dict(wheel=False), dict(stand=True),
+                dict(invalid=True), dict(ready=False), dict(cancel='P'), dict(mode=3)):
+        sample(**bad)
+        sample(key=True, **bad)
+        sample(**bad)
+    sample(brakes=0)
+    sample(key=True, brakes=0)
+    sample(key=True)
+    sample()
+    for _ in range(15):
+        sample(key=True)
+    sample()
+    sample(key=True)
+    sample(brakes=0)
+    sample()
+    for cancel in (dict(brakes=2, gear=1), dict(cancel='+', gear=1), dict(cancel='-', gear=1),
+                   dict(cancel='P', gear=1), dict(cancel='BACK', gear=1), dict(gear=0),
+                   dict(gear=1, mode=2), dict(gear=1, mode=0), dict(gear=1, invalid=True),
+                   dict(gear=1, wheel=False), dict(gear=1, gap=200), dict(gear=3)):
+        enter(2)
+        sample(2, brakes=2, gear=1)
+        sample(2, brakes=0, gear=1, speed=12)
+        sample(**cancel)
+        sample(gear=1)
+    for brakes in (0, 1):
+        enter()
+        sample(2, gear=1, brakes=brakes)
+        sample(key=True, gear=1, brakes=brakes)
+        sample(key=True, brakes=brakes)
+        sample(brakes=brakes)
+        sample(brakes=brakes)
+    enter()
+    sample(key=True)
+    sample()
+    enter()
+    sample(gear=1, brakes=3)
+    enter()
+    for _ in range(19):
+        sample(2, brakes=0)
+    sample(brakes=0)
+    sample(gear=1, brakes=0)
+    enter()
+    cpu.mem_write(0x20005550, bytes([8]))
+    cpu.emu_start(0x08047d67, 0x08047d6a, count=100)
+    assert cpu.reg_read(UC_ARM_REG_R0) == 8 and cpu.mem_read(0x200011cf, 1)[0] == 0
+    cpu.mem_write(0x20005550, bytes([9]))
+    sample()
+    print('  brake + cruise, controller R, brake/+/−/P/cruise re-press, mode, power, timeout and interlocks: PASS')
+
+
 def seat_messages(cpu):
     messages = []
     word(cpu, ACTIVITY + 0x2122c60, MCU + 0x33119)
@@ -916,7 +1000,7 @@ def seat_messages(cpu):
 def seat_latch(records, request):
     board = BatteryRange(records)
     cpu = board.cpu
-    assert board.receive and board.word(0x08011344) == 0x2000e8c8
+    assert board.receive and board.word(0x08011344) == 0x2000e960
     assert board.word(0x0805be08) == 0x08045665
     outputs = []
 
@@ -1559,29 +1643,36 @@ def main():
     assert report['p2p_startup'] == {'system_manages_wifi': True,
                                      'direct_receiver_thread': True, 'listen_address_reuse': True}
     assert report['mirror_suppresses_local_custom_keys'] is True
-    if report['source_sha256'] == '6b18b4a61ef0d8d1f4a594382fe59958ad0fca8f87bdfc7f61279eec09c846ce':
+    if report['source_sha256'] == 'ac3c48e08bab451aeadee3ee5cc1f63fe771e0d5d7d0015636dce00be75474dc':
         assert report['mirror_first_data_timeout_s'] == 12
         assert report['mirror_legacy_status_reply'] and report['mirror_wifi_retry_ms'] == 250
-        assert report["source_version"] == "WS.2.80"
+        assert report["source_version"] == "WS.2.89"
         assert report["mirror_widget_isolation"] is True
         assert report["windowless_power_display"] is True
         assert report['changed_files'] == {
-            'spsdk.': ['/lib/libae5settings.so'],
-            'spapp.': ['/lib/activity/default/libdashclustoractivity.so', '/lib/activity/libcfeasyconnect.so']}
+            'spsdk.': ['/lib/libae5settings.so']}
+        assert report['bluetooth_ota'] == {'transport': 'SPP', 'format': 'GEMINI_PACK.BIN',
+                                           'protocol': 'WSOTA1', 'ack_bytes': 262144, 'startup': 'Launcher',
+                                           'local_confirmation': False, 'install_command': 'INSTALL',
+                                           'pairing_recheck': False, 'backend': 'libapis Upgrade'}
+        assert 'cruise_press' in report['brake_cruise']['release']
+        assert report['brake_cruise']['stationary_only'] and report['brake_cruise']['max_press_samples'] == 10
+        assert report['turn_assist']['default'] is False
+        assert report['turn_assist']['mode'] == 'observe' and report['turn_assist']['lamp_control'] == 'OEM'
         assert report['raw_speed_displays'] == ['dashboard', 'projection', 'ccs_target', 'acc_target']
         assert report['brake_back']['hold_ms'] == 400 and report['brake_back']['back_only_ms'] == 800
         assert report['seat_long_press']['physical_key_required']
-        assert report["ride_analysis"]["sample_interval_ms"] == 500
-        assert report["ride_analysis"]["extra_sensor_reads"] is True
+        assert report["ride_analysis"]["sample_interval_ms"] == 1000
+        assert report["ride_analysis"]["extra_sensor_reads"] is False
         assert report["ride_analysis"]["oem_interval_ms"] == 1000
-        assert report["ride_analysis"]["midpoint_while_moving"] is True
+        assert report["ride_analysis"]["midpoint_while_moving"] is False
         assert report["ride_analysis"]["background_midpoint_while_moving"] is False
         assert report["ride_analysis"]["background_primary"] is False
-        assert report["ride_analysis"]["midpoint_start_slack_ms"] == 250
+        assert report["ride_analysis"]["sample_source"] == report["turn_assist"]["live_lean_source"] == "GD32 attitude roll / WL"
         assert report["ride_analysis"]["ride_state_at_read_start"] is True
         assert report["ride_analysis"]["flush_interval_s"] == 60
         assert report["ride_analysis"]["background_writes"] and report["ride_analysis"]["flush_on_park"]
-        expected_partitions = {'spsdk.', 'spapp.'}
+        expected_partitions = {'spsdk.'}
     elif report['source_sha256'] == '3dfcbf8c07852efaea1d1d77d7dff1aaf591ff33e2e58fcaa56a0406314fed30':
         expected_partitions = {'spsdk.'}
     elif report['source_sha256'] in ('2960957ecb322a89bd8c83a9affa88c4e5113b4f7d7672d1ccbe24ddd27d502f',
@@ -1624,6 +1715,19 @@ def main():
     settings = sdk.get('lib/libae5settings.so').open().read()
     assert settings[:7] == b'\x7fELF\x01\x01\x01' and struct.unpack_from('<HH', settings, 16) == (3, 40)
     assert '魔改版本：'.encode() + VERSION in settings
+    assert '蓝牙 OTA'.encode('utf-16-le') in settings
+    assert b'UNPAIRED' not in settings
+    assert b'WSOTA1 INSTALL ' in settings and b'INSTALLING ' in settings
+    assert 'SET  确认升级'.encode('utf-16-le') not in settings
+    assert b'READY AE5I ' + VERSION in settings
+    assert b'init.svc.bluetooth_server;' in init and b'service bluetooth_server ' in init
+    bt = app.get('lib/module/libbluetoothmodule.so').open().read()
+    apis = app.get('lib/libapis.so.1.0.0').open().read()
+    assert bt[0x3ec48:0x3ec58] == bytes.fromhex('0000110100001000800000805f9b34fb')
+    rfcomm = b'_ZThn8_N18btServiceRfcommCbk11BTRfcommCBKEPN4spbt7_BTAddrENS0_17BTRfcommEventTypeEPv'
+    assert rfcomm in bt and rfcomm in settings
+    for symbol in (b'_ZN7Upgrade16verifyUpdateFileEv', b'_ZN7Upgrade11upgradePackEv'):
+        assert symbol in apis and symbol in settings
     assert b'QGraphicsObject' in settings and b'QGraphicsProxyWidget' not in settings
     assert b'_ZN12MCUCOMModule23qmi8658_read_sensordataEv' in settings
     assert b'_ZN12MCUCOMModule12peridic_taskEv' not in settings
@@ -1636,7 +1740,7 @@ def main():
     assert 'menu_entry(QString::fromUtf8("实时功率数字"), QString::fromLatin1(vehicle_route))' in vehicle_page
     assert 'menu_entry(QString::fromUtf8("功率单位"), QString::fromLatin1(vehicle_route))' in vehicle_page
     assert '电池参数' not in vehicle_page and '精准续航' not in vehicle_page
-    assert 'void open_battery_page(QWidget *host)' in menu_source
+    assert 'void open_parameters(QWidget *host, bool for_turn)' in menu_source
     assert 'new QWidget(host->parentWidget())' in menu_source
     assert 'battery_page_->setGeometry(host->geometry())' in menu_source
     assert 'battery_host_' in menu_source and 'void refresh_moto(QWidget *moto)' in menu_source
@@ -1646,7 +1750,7 @@ def main():
     assert 'list.prepend(precise);' in menu_source and 'list.prepend(battery);' in menu_source
     assert 'battery.style = 2;' in menu_source and 'precise.style = 2;' in menu_source
     assert '_ZN7MotoSet13RightOperatorE14QSharedPointerI14OperatorWidgetE' in menu_source
-    assert 'void close_battery_page()' in menu_source and '保存并返回' in menu_source
+    assert 'void close_battery_page(bool reset_turn = false)' in menu_source and '保存并返回' in menu_source
     assert 'battery_page_->hide()' in menu_source and '恢复原车数据' in menu_source
     assert 'battery_edit_page_' in menu_source and '上下调整数字' in menu_source
     assert 'new QComboBox' not in menu_source and 'new QLineEdit' not in menu_source
@@ -1693,13 +1797,20 @@ def main():
         assert '{%s, %s}' % (capacity, preset) in menu_source
     assert 'ae5BatteryScooter' in menu_source and 'battery_capacity_text_ + QStringLiteral(" Ah")' in menu_source
     assert 'battery_page_lines_' in menu_source
-    assert 'controls[i]->setFixedSize(180, 40);' in menu_source
+    assert 'value->setFixedSize(180, 40);' in menu_source
     assert 'option.rect.adjusted(352, -4, -8, -4)' in menu_source
     assert 'Qt::AlignCenter, value);' in menu_source
     assert 'QString::fromUtf8("容量")' in menu_source
     for label in ('电压', '容量', '预设续航'):
         assert label.encode() in settings
+    for removed in ('观察测试', '仅记录', '转向灯仍由原车控制', '转向灯由原车控制'):
+        assert all(removed.encode(enc) not in settings for enc in ('utf-8', 'utf-16-le'))
+    assert '上键增加，下键减少'.encode('utf-16-le') in settings
+    assert 'LongMotoPic/ESS开启.png'.encode('utf-16-le') in settings
     gd32 = firmware.payload('GD32_APP')
+    assert hashlib.sha256(gd32).hexdigest() == 'dd63d865b1bf76190820c42c4556374c5533f87397598aa1e130420b5c4ecfa5'
+    assert '极限压弯'.encode() in settings and '机械压弯'.encode() not in settings
+    assert 'midpoint' not in menu_source
     for name in ('GD32_APP', 'FLASH_DRIVER'):
         records = firmware.payload(name).rstrip(b'\0')
         assert records.endswith(b'\r\n'), name
@@ -1734,6 +1845,7 @@ def main():
     speed_tiers(mcucom, activity, gd32)
     battery_range(gd32)
     brake_back(gd32)
+    brake_cruise(gd32)
     card_paint(activity)
     seat_latch(gd32, default_gestures(activity))
     custom_key(activity)

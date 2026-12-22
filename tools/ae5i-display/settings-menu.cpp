@@ -1,6 +1,13 @@
 #include "ride-analysis.h"
+#include "turn-settings.h"
 #include <QCoreApplication>
 #include <QDateTime>
+#include <QCryptographicHash>
+#include <QTemporaryFile>
+#include <algorithm>
+#include <iterator>
+#include <QMutex>
+#include <QWaitCondition>
 #include <QAbstractItemDelegate>
 #include <QColor>
 #include <QByteArray>
@@ -41,6 +48,8 @@
 #include <unistd.h>
 #include <vector>
 
+#include "turn-illustration.h"
+
 class OperatorWidget;
 
 namespace {
@@ -48,6 +57,27 @@ namespace {
 using OperatorPtr = QSharedPointer<OperatorWidget>;
 using RightOperator = void (*)(QWidget *, OperatorPtr);
 constexpr char card_path[] = "/media/flash/userdata/.zeehomb-speed-card";
+constexpr char turn_path[] = "/media/flash/userdata/.zeehomb-turn";
+constexpr TurnSettings turn_default = {(BOTH << 1) | (6 << 3), 40, (3 << 4) | 3, 10};
+static_assert(sizeof(TurnSettings) == 4, "WT payload");
+
+TurnSettings load_turn() {
+    int fd = open(turn_path, O_RDONLY | O_NOFOLLOW | O_CLOEXEC);
+    if (fd < 0) return turn_default;
+    TurnSettings value;
+    char extra;
+    const bool ok = read(fd, &value, sizeof(value)) == sizeof(value) && read(fd, &extra, 1) == 0;
+    close(fd);
+    if (ok && valid_turn(value)) {
+        if (!(value.flags >> 3)) { // WS.2.82 stored no tilt thresholds.
+            value.flags |= turn_lean(value) << 3;
+            value.ticks |= turn_upright(value) << 4;
+        }
+        return value;
+    }
+    return turn_default;
+}
+
 constexpr char battery_path[] = "/media/flash/userdata/.zeehomb-battery";
 constexpr char power_path[] = "/media/flash/userdata/.zeehomb-power-display";
 constexpr char power_position_path[] = "/media/flash/userdata/.zeehomb-power-position";
@@ -384,7 +414,7 @@ char *mcu_module(QWidget *widget) {
     return module;
 }
 
-bool send_battery_config(QWidget *widget, unsigned config) {
+bool send_config(QWidget *widget, char tag, unsigned config) {
     auto *module = mcu_module(widget);
     if (!module) return false;
     using CommonSend = int (*)(void *, std::vector<unsigned char>);
@@ -393,7 +423,7 @@ bool send_battery_config(QWidget *widget, unsigned config) {
     if (!common_send) return false;
     std::vector<unsigned char> payload(6);
     payload[0] = 'W';
-    payload[1] = 'S';
+    payload[1] = tag;
     payload[2] = static_cast<unsigned char>(config);
     payload[3] = static_cast<unsigned char>(config >> 8);
     payload[4] = static_cast<unsigned char>(config >> 16);
@@ -501,6 +531,8 @@ public:
     }
 };
 
+#include "bluetooth-ota.inc"
+
 class Settings;
 Settings *settings;
 
@@ -510,20 +542,21 @@ public:
         lean_history.load();
         trip_lean_history.load();
         QObject::connect(app, &QCoreApplication::aboutToQuit, this, [this] { flush_history(false, true); });
-        midpoint.setSingleShot(true);
-        midpoint.setTimerType(Qt::PreciseTimer);
-        QObject::connect(&midpoint, &QTimer::timeout, this, [this] {
-            if (RideAnalysis::midpoint_on_time(midpoint_due, monotonic_ms()))
-                read_lean(mcu_module(meter), false);
-        });
         app->installEventFilter(this);
         auto *timer = new QTimer(this);
         QObject::connect(timer, &QTimer::timeout, this, [this] {
             const auto state = read_power_state(meter);
+            bluetooth.poll(meter);
+            // Dismiss even a failed or timed-out transfer screen when leaving P.
+            if (bluetooth.page && bluetooth.page->isVisible() && (!state.valid || state.gear != 1 || state.speed))
+                bluetooth.page->hide();
             trim_trip_history();
             flush_history(state.valid && state.gear == 1);
             if (analysis_canvas && analysis_canvas->isVisible()) analysis_canvas->update();
+            if (lean_page && lean_page->canvas->isVisible() && monotonic_ms() - live_time > 1600)
+                lean_page->reading(TurnIllustration::unavailable);
             sync_battery();
+            if (++turn_ticks >= 8) sync_turn();
             sync_mirror_bars();
             update_power_badge();
             update_power_preview();
@@ -535,27 +568,16 @@ public:
 
     ~Settings() override { settings = nullptr; writer.wait(ULONG_MAX); }
 
-    RideAnalysis::OemAngles read_lean(const char *module, bool primary) {
-        const auto state = RideAnalysis::ride_state(module);
-        const auto reader = angle_reader();
-        if (!reader || (!primary && !state.speed)) return RideAnalysis::unavailable;
-        if (primary) midpoint_due = monotonic_ms() + RideAnalysis::midpoint_ms;
+    void read_lean(const char *module) {
+        const auto sample = RideAnalysis::gd32_lean(module, lean_sequence, TurnIllustration::unavailable);
+        live_time = monotonic_ms();
+        live_angle = sample.left_degrees;
+        if (lean_page && lean_page->canvas->isVisible()) lean_page->reading(live_angle);
+        const int angle = qAbs(live_angle);
+        if (!sample.speed || angle > 70) return;
         const unsigned timestamp = std::time(nullptr);
-        const auto angles = reader(module);
-        if (primary) {
-            // Never queue a catch-up read if the OEM read already ran past the midpoint.
-            const auto delay = midpoint_due - monotonic_ms();
-            if (delay > 0) midpoint.start(int(delay));
-            else midpoint.stop();
-        }
-        record_lean(RideAnalysis::ride_sample(angles, state, timestamp));
-        return angles;
-    }
-
-    void record_lean(const RideAnalysis::LeanSample &sample) {
-        if (!sample.timestamp) return;
-        lean_history.sample(QDateTime::fromTime_t(sample.timestamp).date(), sample.angle, true, sample.speed);
-        trip_lean_history.sample(sample.timestamp, sample.angle);
+        lean_history.sample(QDateTime::fromTime_t(timestamp).date(), angle, true, sample.speed);
+        trip_lean_history.sample(timestamp, angle);
     }
 
     void flush_history(bool parked, bool quitting = false) {
@@ -685,7 +707,7 @@ public:
             active ? lean_history.months.value(analysis_month, -1) : -1};
         const int scales[5] = {10000, 200, 30, 30, 70};
         const QString names[5] = {QString::fromUtf8("总里程"), QString::fromUtf8("极速"),
-            QString::fromUtf8("急加速"), QString::fromUtf8("急减速"), QString::fromUtf8("机械压弯")};
+            QString::fromUtf8("急加速"), QString::fromUtf8("急减速"), QString::fromUtf8("极限压弯")};
         const QString units[5] = {QStringLiteral(" km"), QStringLiteral(" km/h"),
             QString::fromUtf8(" 次"), QString::fromUtf8(" 次"), QString::fromUtf8("°")};
         const QPoint center(302, 280);
@@ -783,6 +805,7 @@ public:
             entries(vehicle).append(menu_entry(QString::fromUtf8("功率单位"), QString::fromLatin1(vehicle_route)));
             entries(vehicle).append(menu_entry(QString::fromUtf8("功率位置"), QString::fromLatin1(vehicle_route)));
             entries(vehicle).append(menu_entry(QString::fromUtf8("离线壁纸"), QString::fromLatin1(vehicle_route)));
+            entries(vehicle).append(menu_entry(QStringLiteral("蓝牙 OTA"), QString::fromLatin1(vehicle_route)));
             vehicle->setGeometry(menu->rect());
             initialize(vehicle, vehicle);
             install_car_delegate(vehicle);
@@ -812,7 +835,14 @@ public:
             moto, "_ZN15FirstBaseWidget12SetTitleDataEi7QStringb");
         if (!title) return;
         title(moto, 0, QString::fromUtf8("电池参数"), true);
-        title(moto, 1, QString::fromUtf8("精准续航"), true);
+        title(moto, 1, QString::fromUtf8("智能转向灯回位"), true);
+        title(moto, 2, QString::fromUtf8("回位参数设定"), true);
+        title(moto, 3, QStringLiteral("车身倾斜角度显示"), true);
+        title(moto, 4, QString::fromUtf8("精准续航"), true);
+        if (auto *view = table(moto)) {
+            view->setProperty("ae5TurnEnabled", bool(turn.flags & TURN_ON));
+            view->setRowHidden(2, !(turn.flags & TURN_ON));
+        }
         install_moto_delegate(moto);
         connect_moto_art(moto);
         update_moto_art(moto, table(moto) ? table(moto)->currentIndex().row() : -1);
@@ -824,10 +854,30 @@ public:
     void activate_moto(QWidget *moto, int row) {
         if (!moto) return;
         if (row == 0) {
-            open_battery_page(moto);
+            open_parameters(moto, false);
             return;
         }
         if (row == 1) {
+            TurnSettings next = turn;
+            next.flags ^= TURN_ON;
+            moto->setProperty("ae5TurnError", !save_turn(next));
+            refresh_moto(moto);
+        } else if (row == 2 && (turn.flags & TURN_ON)) {
+            open_parameters(moto, true);
+        } else if (row == 3) {
+            if (!lean_page) {
+                lean_page = new TurnIllustration(moto->parentWidget());
+                lean_page->canvas->setObjectName(QStringLiteral("ae5LiveLean"));
+                lean_page->canvas->setFocusPolicy(Qt::StrongFocus);
+            }
+            battery_host_ = moto;
+            lean_page->canvas->setGeometry(moto->geometry());
+            lean_page->reading(monotonic_ms() - live_time <= 1600 ? live_angle : TurnIllustration::unavailable);
+            moto->hide();
+            lean_page->canvas->show();
+            lean_page->canvas->raise();
+            lean_page->canvas->setFocus();
+        } else if (row == 4) {
             save_precise_range(!precise_range_enabled());
             refresh_moto(moto);
         }
@@ -835,6 +885,21 @@ public:
 
 protected:
     bool eventFilter(QObject *object, QEvent *event) override {
+        if (bluetooth.page && bluetooth.page->isVisible() &&
+                (event->type() == QEvent::KeyPress || event->type() == QEvent::KeyRelease)) {
+            auto *key = static_cast<QKeyEvent *>(event);
+            const int code = key->key();
+            const bool back = code == 0x110022e || code == Qt::Key_Left || code == Qt::Key_Back;
+            const bool confirm = code == 0x1100226 || code == 0x1100236 ||
+                                 code == Qt::Key_Right || code == Qt::Key_Return || code == Qt::Key_Enter;
+            if (!back && !confirm && code != 0x1100227 && code != 0x110022b &&
+                    code != Qt::Key_Up && code != Qt::Key_Down) return false;
+            if (event->type() == QEvent::KeyPress && !key->isAutoRepeat()) {
+                consumed_key = code;
+                if (back) bluetooth.stop();
+            } else if (event->type() == QEvent::KeyRelease) consumed_key = 0;
+            return true;
+        }
         if (object == analysis_canvas && event->type() == QEvent::Paint) {
             QPainter painter(analysis_canvas);
             paint_analysis(painter, true);
@@ -898,6 +963,7 @@ protected:
             meter = static_cast<QWidget *>(object);
             update_power_badge();
             sync_battery();
+            sync_turn();
         }
         if (event->type() == QEvent::Show && object->inherits("MotoSet")) {
             refresh_moto(static_cast<QWidget *>(object));
@@ -954,7 +1020,7 @@ protected:
             refresh_battery_editor();
             return true;
         }
-        if (battery_page_ && battery_page_->isVisible()) {
+        if ((battery_page_ && battery_page_->isVisible()) || (lean_page && lean_page->canvas->isVisible())) {
             if (event->type() == QEvent::KeyRelease &&
                 static_cast<QKeyEvent *>(event)->key() == consumed_key) {
                 consumed_key = 0;
@@ -972,10 +1038,34 @@ protected:
             const bool back = code == 0x110022e || code == Qt::Key_Back;
             if (!up && !down && !confirm && !right && !left && !back) return false;
             consumed_key = code;
-            if (back) {
+            if (lean_page && lean_page->canvas->isVisible()) {
+                if (back || left) close_battery_page();
+                return true;
+            }
+            if (turn_page && key->isAutoRepeat() && !up && !down) return true;
+            if (turn_editing) {
+                if (up || down) adjust_turn(up);
+                else {
+                    if (back || left) draft = turn_before_edit;
+                    turn_editing = false;
+                }
+            } else if (back || (turn_page && left)) {
                 close_battery_page();
             } else if (up || down) {
-                battery_page_row_ = (battery_page_row_ + (down ? 1 : 4)) % 5;
+                const int rows = turn_page ? 8 : 5;
+                battery_page_row_ = (battery_page_row_ + (down ? 1 : rows - 1)) % rows;
+            } else if (turn_page) {
+                if (battery_page_row_ == 3) {
+                    draft.flags = (draft.flags & ~6) | (((turn_mode(draft) + 1) % 4) << 1);
+                } else if (battery_page_row_ < 6) {
+                    turn_before_edit = draft;
+                    turn_editing = true;
+                } else {
+                    const bool reset = battery_page_row_ == 7;
+                    if (save_turn(reset ? turn_default : draft)) close_battery_page(reset);
+                    else turn_help->setText(QStringLiteral("保存失败，请重试"));
+                    return true;
+                }
             } else if (battery_page_row_ == 0) {
                 battery_volts_ = battery_volts_ == 48 ? 60 : battery_volts_ == 60 ? 72 : 48;
             } else if (battery_page_row_ == 1) {
@@ -1087,6 +1177,12 @@ protected:
             } else if (row == 4) {
                 position = power_position();
                 editing_power_position = true;
+            } else if (row == 6) {
+                if (!key->isAutoRepeat()) {
+                    if (ota_parked(mcu_module(meter))) bluetooth.open(vehicle);
+                    else hint->setText(QStringLiteral("请停车挂 P 挡，电量至少 20%"));
+                }
+                return true;
             } else if (row == 5) {
                 const bool enabled = !offline_wallpaper_enabled();
                 if (!save_offline_wallpaper(enabled)) {
@@ -1112,6 +1208,7 @@ protected:
     }
 
 private:
+    BluetoothOta bluetooth;
     QPointer<QWidget> vehicle, battery_host_, ota_dialog;
     QPointer<QLabel> hint;
     QPointer<PowerBadge> power_badge_;
@@ -1123,9 +1220,16 @@ private:
     QPointer<QGraphicsOpacityEffect> card_preview_opacity_;
     QPointer<QLabel> version_label_;
     QPointer<QWidget> battery_page_, battery_edit_page_;
-    QPointer<QWidget> battery_page_lines_[5];
-    QPointer<QLabel> battery_page_rows_[5];
-    QPointer<QLabel> battery_voltage_, battery_capacity_, battery_range_;
+    QPointer<QWidget> battery_page_lines_[8];
+    QPointer<QLabel> battery_page_rows_[8], parameter_values[6];
+    QPointer<TurnIllustration> turn_art, lean_page;
+    int live_angle = TurnIllustration::unavailable;
+    qint64 live_time = 0;
+    QPointer<QLabel> parameter_title, parameter_art, turn_help, parameter_hint;
+    TurnSettings turn = load_turn(), draft;
+    bool turn_page = false, turn_editing = false;
+    TurnSettings turn_before_edit;
+    unsigned turn_ticks = 0;
     QPointer<QLabel> battery_edit_title_, battery_edit_hint_, battery_edit_unit_, battery_edit_digits_[3];
     int battery_page_row_ = 0;
     int battery_volts_ = 72;
@@ -1143,8 +1247,7 @@ public:
     RideAnalysis::TripLeanHistory trip_lean_history;
 private:
     unsigned last_trip_check = 0;
-    QTimer midpoint;
-    qint64 midpoint_due = 0;
+    unsigned lean_sequence = ~0u;
     RideWriter writer;
     QElapsedTimer flush_age;
     bool writing = false;
@@ -1230,72 +1333,131 @@ private:
         if (config == last_battery_config) {
             if (!config || ++battery_sync_ticks < 8) return;
         }
-        if (send_battery_config(meter, config)) {
+        if (send_config(meter, 'S', config)) {
             last_battery_config = config;
             battery_sync_ticks = 0;
         }
     }
 
-    void open_battery_page(QWidget *host) {
+    void sync_turn() {
+        unsigned config;
+        memcpy(&config, &turn, sizeof(config));
+        if (send_config(meter, 'T', config)) turn_ticks = 0;
+    }
+
+    bool save_turn(TurnSettings next) {
+        if (!valid_turn(next)) return false;
+        QSaveFile file(QString::fromLatin1(turn_path));
+        if (!file.open(QIODevice::WriteOnly)
+                || file.write(reinterpret_cast<const char *>(&next), sizeof(next)) != sizeof(next)
+                || !file.commit() || !sync_userdata_directory()) return false;
+        turn = next;
+        sync_turn();
+        return true;
+    }
+
+    void adjust_turn(bool up) {
+        auto step = [up](int current, int low, int high, int amount) {
+            if (up) return current == high ? low : current + amount;
+            return current == low ? high : current - amount;
+        };
+        switch (battery_page_row_) {
+        case 0: {
+            const int minimum = qMax(4, int(turn_upright(draft)) + 1);
+            draft.flags = (draft.flags & 7) | (step(turn_lean(draft), minimum, 30, 1) << 3);
+            break;
+        }
+        case 1: draft.angle = step(draft.angle, 20, 90, 5); break;
+        case 2: {
+            const int maximum = qMin(10, int(turn_lean(draft)) - 1);
+            draft.ticks = (draft.ticks & 15) | (step(turn_upright(draft), 1, maximum, 1) << 4);
+            break;
+        }
+        case 4: draft.ticks = (draft.ticks & 0xf0) | step(turn_half_seconds(draft), 2, 10, 1); break;
+        case 5: draft.metres = step(draft.metres, 5, 50, 5); break;
+        }
+    }
+
+    void open_parameters(QWidget *host, bool for_turn) {
         if (!host) return;
+        turn_page = for_turn;
+        turn_editing = false;
+        draft = turn;
         if (!battery_page_) {
             battery_page_ = new QWidget(host->parentWidget());
             battery_page_->setObjectName(QStringLiteral("ae5BatterySettings"));
             battery_page_->setFocusPolicy(Qt::StrongFocus);
             battery_page_->setStyleSheet(QStringLiteral("background:#000;color:#fff"));
-            auto *title = new QLabel(QString::fromUtf8("电池参数"), battery_page_);
-            title->setGeometry(16, 54, 900, 68);
-            title->setStyleSheet(QStringLiteral("font-size:54px;font-weight:bold;color:#fff;background:transparent"));
-            battery_voltage_ = new QLabel(battery_page_);
-            battery_voltage_->setAlignment(Qt::AlignCenter);
-            battery_capacity_ = new QLabel(battery_page_);
-            battery_capacity_->setAlignment(Qt::AlignCenter);
-            battery_range_ = new QLabel(battery_page_);
-            battery_range_->setAlignment(Qt::AlignCenter);
-            QWidget *controls[] = {battery_voltage_, battery_capacity_, battery_range_, nullptr, nullptr};
-            const QString labels[] = {QString::fromUtf8("电压"), QString::fromUtf8("容量"),
-                                      QString::fromUtf8("预设续航 km"), QString::fromUtf8("保存并返回"),
-                                      QString::fromUtf8("恢复原车数据")};
-            for (int i = 0; i < 5; ++i) {
+            parameter_title = new QLabel(battery_page_);
+            parameter_title->setGeometry(16, 54, 980, 64);
+            parameter_title->setStyleSheet(QStringLiteral("font-size:54px;font-weight:bold;color:#fff;background:transparent"));
+            for (int i = 0; i < 8; ++i) {
                 auto *line = new QWidget(battery_page_);
                 battery_page_lines_[i] = line;
                 line->setAttribute(Qt::WA_StyledBackground, true);
-                line->setGeometry(16, 120 + i * 64, 540, 54);
                 auto *line_layout = new QHBoxLayout(line);
                 line_layout->setContentsMargins(12, 0, 8, 0);
                 line_layout->setSpacing(0);
                 auto *row = new QLabel(line);
                 battery_page_rows_[i] = row;
-                row->setText(labels[i]);
                 row->setAlignment(Qt::AlignLeft | Qt::AlignVCenter);
                 row->setStyleSheet(QStringLiteral("font-size:28px;color:#fff;background:transparent"));
                 line_layout->addWidget(row, 1);
-                if (controls[i]) {
-                    controls[i]->setFixedSize(180, 40);
-                    line_layout->addWidget(controls[i], 0, Qt::AlignVCenter);
+                if (i < 6) {
+                    auto *value = new QLabel(line);
+                    parameter_values[i] = value;
+                    value->setAlignment(Qt::AlignCenter);
+                    value->setFixedSize(180, 40);
+                    line_layout->addWidget(value, 0, Qt::AlignVCenter);
                 }
             }
-            vehicle_image_label(battery_page_, "ae5BatteryScooter", QRect(556, 132, 512, 412),
-                                QStringLiteral(":/res/AE4iMenu/LongMotoPic/che.png"));
-            auto *hint = new QLabel(QString::fromUtf8("上下选择，SET 编辑/保存，BACK 返回"), battery_page_);
-            hint->setGeometry(16, 518, 1000, 38);
-            hint->setStyleSheet(QStringLiteral("font-size:22px;color:#fff;background:#000"));
+            parameter_art = vehicle_image_label(battery_page_, "ae5BatteryScooter", QRect(556, 132, 512, 412),
+                                                QStringLiteral(":/res/AE4iMenu/LongMotoPic/che.png"));
+            turn_art = new TurnIllustration(battery_page_);
+            turn_art->canvas->setGeometry(565, 108, 450, 302);
+            turn_help = new QLabel(battery_page_);
+            turn_help->setGeometry(600, 124, 408, 366);
+            turn_help->setWordWrap(true);
+            turn_help->setStyleSheet(QStringLiteral("font-size:28px;color:#fff"));
+            parameter_hint = new QLabel(battery_page_);
+            parameter_hint->setGeometry(16, 518, 1000, 38);
+            parameter_hint->setStyleSheet(QStringLiteral("font-size:22px;color:#fff;background:#000"));
         }
-        const QByteArray previous = current_battery();
-        if (!previous.isEmpty()) {
-            battery_volts_ = (previous[0] - '0') * 10 + previous[1] - '0';
-            const int capacity = previous.mid(2, 3).toInt();
-            const int range = previous.size() == 8 ? previous.mid(5, 3).toInt() : 0;
-            battery_capacity_text_ = QString::number(capacity);
-            battery_range_text_ = range > 0 ? QString::number(range) : QString();
-            if (battery_range_text_.isEmpty()) {
-                const int preset = preset_range_for_capacity(capacity);
-                if (preset > 0) battery_range_text_ = QString::number(preset);
+        const QString battery_labels[] = {QString::fromUtf8("电压"), QString::fromUtf8("容量"),
+            QString::fromUtf8("预设续航 km"), QString::fromUtf8("保存并返回"), QString::fromUtf8("恢复原车数据")};
+        const QString turn_labels[] = {QStringLiteral("触发倾斜角度"), QStringLiteral("触发转弯角度"),
+            QStringLiteral("恢复直立角度"), QStringLiteral("回位条件"), QStringLiteral("直行时间"),
+            QStringLiteral("直行距离"), QStringLiteral("保存并返回"), QStringLiteral("恢复默认设置")};
+        for (int i = 0; i < 8; ++i) {
+            auto *line = battery_page_lines_[i].data();
+            line->setVisible(turn_page || i < 5);
+            if (!turn_page && i >= 5) continue;
+            line->setGeometry(16, 120 + i * (turn_page ? 49 : 64), 540, turn_page ? 45 : 54);
+            battery_page_rows_[i]->setText(turn_page ? turn_labels[i] : battery_labels[i]);
+            if (i < 6) parameter_values[i]->setVisible(turn_page || i < 3);
+        }
+        parameter_title->setText(turn_page ? QStringLiteral("回位参数设定") : QStringLiteral("电池参数"));
+        if (!turn_page) parameter_hint->setText(QStringLiteral("上下选择，SET 编辑/保存，BACK 返回"));
+        parameter_art->setVisible(!turn_page);
+        turn_help->setVisible(turn_page);
+        turn_art->canvas->hide();
+        if (!turn_page) {
+            const QByteArray previous = current_battery();
+            if (!previous.isEmpty()) {
+                battery_volts_ = (previous[0] - '0') * 10 + previous[1] - '0';
+                const int capacity = previous.mid(2, 3).toInt();
+                const int range = previous.size() == 8 ? previous.mid(5, 3).toInt() : 0;
+                battery_capacity_text_ = QString::number(capacity);
+                battery_range_text_ = range > 0 ? QString::number(range) : QString();
+                if (battery_range_text_.isEmpty()) {
+                    const int preset = preset_range_for_capacity(capacity);
+                    if (preset > 0) battery_range_text_ = QString::number(preset);
+                }
+            } else {
+                battery_volts_ = 72;
+                battery_capacity_text_.clear();
+                battery_range_text_.clear();
             }
-        } else {
-            battery_volts_ = 72;
-            battery_capacity_text_.clear();
-            battery_range_text_.clear();
         }
         battery_page_row_ = 0;
         battery_host_ = host;
@@ -1309,9 +1471,10 @@ private:
         refresh_battery_page();
     }
 
-    void close_battery_page() {
+    void close_battery_page(bool reset_turn = false) {
         if (battery_edit_page_) battery_edit_page_->hide();
         if (battery_page_) battery_page_->hide();
+        if (lean_page) lean_page->canvas->hide();
         QWidget *host = battery_host_.data();
         battery_host_.clear();
         if (host) {
@@ -1319,6 +1482,11 @@ private:
             host->raise();
             host->setFocus();
             refresh_host(host);
+            // Reset hides the parameter row. Restore the OEM selection on the visible switch.
+            if (reset_turn && host->inherits("MotoSet")) {
+                auto select = native_symbol<void (*)(QWidget *, int)>(host, "_ZN15FirstBaseWidget12SetSelectRowEi");
+                if (select) select(host, 1);
+            }
         }
     }
 
@@ -1331,12 +1499,45 @@ private:
     void refresh_battery_page() {
         if (!battery_page_) return;
         battery_page_->setFocusPolicy(Qt::StrongFocus);
-        battery_voltage_->setText(QString::number(battery_volts_) + QStringLiteral(" V"));
-        battery_capacity_->setText(battery_capacity_text_.isEmpty()
-            ? QString::fromUtf8("输入容量 Ah") : battery_capacity_text_ + QStringLiteral(" Ah"));
-        battery_range_->setText(battery_range_text_.isEmpty()
-            ? QString::fromUtf8("留空自动估算") : battery_range_text_);
-        for (int i = 0; i < 5; ++i) {
+        if (turn_page) {
+            parameter_hint->setText(turn_editing
+                ? QStringLiteral("上键增加，下键减少，SET 确认，BACK 撤销本项　｜　选「保存并返回」写入")
+                : battery_page_row_ == 3 ? QStringLiteral("上下选择，SET 切换回位条件，BACK 放弃修改")
+                : battery_page_row_ >= 6 ? QStringLiteral("上下选择，SET 执行，BACK 放弃修改")
+                : QStringLiteral("上下选择，SET 进入调整，BACK 放弃修改"));
+            const QString modes[] = {QStringLiteral("仅按时间"), QStringLiteral("仅按距离"),
+                                     QStringLiteral("两项均满足"), QStringLiteral("任一项满足")};
+            const QString conditions[] = {QStringLiteral("直行时间达标即可回位。"), QStringLiteral("直行距离达标即可回位。"),
+                QStringLiteral("直行时间和距离都达标后回位。"), QStringLiteral("直行时间或距离有一项达标即可回位。")};
+            const QString help[] = {
+                QStringLiteral("向打灯侧压弯到此角度，\n即可识别变道或转弯。"),
+                QStringLiteral("沿打灯方向转过此角度，\n小倾角转弯也能识别。"),
+                QStringLiteral("左右倾角都在此范围内，\n且方向稳定，才开始计量。"),
+                conditions[turn_mode(draft)], QStringLiteral("直行时开始计时。\n停车或再转弯会重新计时。\n\n1～5 秒，每次 0.5 秒"),
+                QStringLiteral("按轮速累计直行距离。\n停车或再转弯会重新计量。\n\n5～50 米，每次 5 米"),
+                QStringLiteral("保存并返回车辆设置。\n下次开机继续使用。"),
+                QStringLiteral("关闭智能回位并恢复默认值。\n\n倾斜 6° 或转弯 40°\n回正至 3° 以内\n直行 1.5 秒且达到 10 米")};
+            const unsigned degrees[] = {turn_lean(draft), draft.angle, turn_upright(draft)};
+            for (int i = 0; i < 3; ++i)
+                parameter_values[i]->setText(QString::number(degrees[i]) + QStringLiteral("°"));
+            parameter_values[3]->setText(modes[turn_mode(draft)]);
+            parameter_values[4]->setText(QString::number(turn_half_seconds(draft) * 0.5, 'f', 1) + QStringLiteral(" 秒"));
+            parameter_values[5]->setText(QString::number(draft.metres) + QStringLiteral(" 米"));
+            const bool illustrated = battery_page_row_ < 3;
+            if (illustrated)
+                turn_art->illustrate(TurnIllustration::View(battery_page_row_), degrees[battery_page_row_]);
+            turn_art->canvas->setVisible(illustrated);
+            turn_help->setGeometry(571, illustrated ? 410 : 124, 438, illustrated ? 94 : 366);
+            turn_help->setAlignment(Qt::AlignCenter);
+            turn_help->setText(help[battery_page_row_]);
+        } else {
+            parameter_values[0]->setText(QString::number(battery_volts_) + QStringLiteral(" V"));
+            parameter_values[1]->setText(battery_capacity_text_.isEmpty()
+                ? QString::fromUtf8("输入容量 Ah") : battery_capacity_text_ + QStringLiteral(" Ah"));
+            parameter_values[2]->setText(battery_range_text_.isEmpty()
+                ? QString::fromUtf8("留空自动估算") : battery_range_text_);
+        }
+        for (int i = 0; i < (turn_page ? 8 : 5); ++i) {
             const bool selected = i == battery_page_row_;
             QWidget *line = battery_page_lines_[i];
             if (line) {
@@ -1348,14 +1549,13 @@ private:
                 ? QStringLiteral("font-size:28px;font-weight:bold;color:#000;background:transparent")
                 : QStringLiteral("font-size:28px;color:#fff;background:transparent");
             battery_page_rows_[i]->setStyleSheet(style);
-            QWidget *control = i == 0 ? static_cast<QWidget *>(battery_voltage_.data())
-                : i == 1 ? static_cast<QWidget *>(battery_capacity_.data())
-                : i == 2 ? static_cast<QWidget *>(battery_range_.data()) : nullptr;
-            if (!control) continue;
-            const bool empty = (i == 1 && battery_capacity_text_.isEmpty())
-                || (i == 2 && battery_range_text_.isEmpty());
-            control->setStyleSheet(selected
-                ? QStringLiteral("font-size:28px;color:#fff;background:#00141b;border-radius:8px")
+            if (i >= (turn_page ? 6 : 3)) continue;
+            auto *control = parameter_values[i].data();
+            const bool empty = !turn_page && ((i == 1 && battery_capacity_text_.isEmpty())
+                || (i == 2 && battery_range_text_.isEmpty()));
+            control->setStyleSheet(selected && turn_editing
+                ? QStringLiteral("font-size:28px;font-weight:bold;color:#00141b;background:#00ffae;border:2px solid #00141b;border-radius:8px")
+                : selected ? QStringLiteral("font-size:28px;color:#fff;background:#00141b;border-radius:8px")
                 : empty ? QStringLiteral("font-size:28px;color:#888;background:transparent")
                         : QStringLiteral("font-size:28px;color:#fff;background:transparent"));
         }
@@ -1491,6 +1691,7 @@ private:
         title(vehicle, 3, QString::fromUtf8("功率单位"), true);
         title(vehicle, 4, QString::fromUtf8("功率位置"), true);
         title(vehicle, 5, QString::fromUtf8("离线壁纸"), true);
+        title(vehicle, 6, QStringLiteral("蓝牙 OTA"), true);
         if (auto *view = table(vehicle)) {
             view->setProperty("ae5CarValue0", count);
             view->setProperty("ae5CarValue1", percent);
@@ -1529,10 +1730,23 @@ public:
                const QModelIndex &index) const override {
         if (base_) base_->paint(painter, option, index);
         const int row = index.row();
-        if (row > 1) return;
+        if (row > 4) return;
+        if (row == 2 || row == 3) {
+            const int x = option.rect.right() - 24, y = option.rect.center().y();
+            painter->save();
+            painter->setRenderHint(QPainter::Antialiasing);
+            painter->setPen(QPen(option.state & QStyle::State_Selected ? Qt::black : Qt::white,
+                                 4, Qt::SolidLine, Qt::RoundCap));
+            painter->drawLine(x - 5, y - 10, x + 5, y);
+            painter->drawLine(x + 5, y, x - 5, y + 10);
+            painter->restore();
+            return;
+        }
+        const bool enabled = row == 1 ? parent()->property("ae5TurnEnabled").toBool()
+                                       : row == 4 && precise_range_enabled();
         const QString value = row == 0
             ? (current_battery().isEmpty() ? QString::fromUtf8("默认") : QString::fromUtf8("自定义"))
-            : precise_range_enabled() ? QString::fromUtf8("开启") : QString::fromUtf8("关闭");
+            : enabled ? QString::fromUtf8("开启") : QString::fromUtf8("关闭");
         QFont font = option.font;
         font.setFamily(QStringLiteral("Alibaba PuHuiTi"));
         font.setPixelSize(30);
@@ -1627,7 +1841,17 @@ QLabel *vehicle_image_label(QWidget *parent, const char *name, const QRect &geom
 
 void update_moto_art(QWidget *moto, int row) {
     if (!moto) return;
-    const bool show = row == 0 || row == 1;
+    const bool show = row >= 0 && row <= 4;
+    auto *notice = moto->findChild<QLabel *>(QStringLiteral("ae5TurnNotice"));
+    const bool save_failed = row == 1 && moto->property("ae5TurnError").toBool();
+    if (!notice && save_failed) {
+        notice = new QLabel(QStringLiteral("保存失败，请重试"), moto);
+        notice->setObjectName(QStringLiteral("ae5TurnNotice"));
+        notice->setGeometry(566, 66, 448, 72);
+        notice->setAlignment(Qt::AlignCenter);
+        notice->setStyleSheet(QStringLiteral("background:#000;color:#faef51;font-size:25px"));
+    }
+    if (notice) notice->setVisible(save_failed);
     if (!show && !moto->property("ae5MotoArtCreated").toBool()) return;
     auto *scooter = vehicle_image_label(moto, "ae5MotoScooter", QRect(556, 132, 512, 412),
                                         QStringLiteral(":/res/AE4iMenu/LongMotoPic/che.png"));
@@ -1636,7 +1860,8 @@ void update_moto_art(QWidget *moto, int row) {
                                           ? QStringLiteral(":/res/AE4iMenu/ic_energy_nor.png")
                                           : QStringLiteral(":/res/AE4iMenu/ic_energy_sel.png"));
     scooter->setVisible(show);
-    badge->setVisible(show);
+    badge->setVisible(row == 0 || row == 4);
+    if (notice) notice->raise();
     moto->setProperty("ae5MotoArtCreated", true);
 }
 
@@ -1805,7 +2030,13 @@ void ae5_settings_list(QWidget *widget, QWidget *parent) {
             auto precise = menu_entry(QString::fromUtf8("精准续航"));
             precise.style = 2;
             precise.state = 0;
+            auto turn = menu_entry(QStringLiteral("智能转向灯回位"));
+            turn.style = 2;
+            turn.state = 0;
             list.prepend(precise);
+            list.prepend(menu_entry(QStringLiteral("车身倾斜角度显示")));
+            list.prepend(menu_entry(QStringLiteral("回位参数设定")));
+            list.prepend(turn);
             list.prepend(battery);
             widget->setProperty("ae5MotoRows", true);
         }
@@ -1875,7 +2106,7 @@ extern "C" void ae5_moto_confirm(QWidget *, OperatorPtr)
 void ae5_moto_confirm(QWidget *widget, OperatorPtr previous) {
     if (widget && widget->inherits("MotoSet") && settings) {
         const int row = table(widget)->currentIndex().row();
-        if (row == 0 || row == 1) {
+        if (row >= 0 && row <= 4) {
             settings->activate_moto(widget, row);
             return;
         }
@@ -1886,6 +2117,17 @@ void ae5_moto_confirm(QWidget *widget, OperatorPtr previous) {
 }
 
 #include "mirror-mode.inc"
+
+// SW15 registers the secondary BTCBK_Rfcomm vtable (this + 8) when Bluetooth becomes available.
+extern "C" void ae5_rfcomm(void *, const char *, int, const void *)
+    asm("_ZThn8_N18btServiceRfcommCbk11BTRfcommCBKEPN4spbt7_BTAddrENS0_17BTRfcommEventTypeEPv");
+void ae5_rfcomm(void *self, const char *address, int event, const void *packet) {
+    if (spp_input().receive(self, address, event, packet)) return;
+    static const auto original = reinterpret_cast<decltype(&ae5_rfcomm)>(loaded_library_symbol(
+        "libbluetoothmodule.so",
+        "_ZThn8_N18btServiceRfcommCbk11BTRfcommCBKEPN4spbt7_BTAddrENS0_17BTRfcommEventTypeEPv"));
+    if (original) original(self, address, event, packet);
+}
 
 extern "C" void ae5_wallpaper_update(void *, int, bool)
     asm("_ZN13platformtheme22slots_Wallpaper_updateEib");
@@ -1910,12 +2152,12 @@ extern "C" RideAnalysis::OemAngles ae5_read_angles(const char *)
 RideAnalysis::OemAngles ae5_read_angles(const char *module) {
     const auto original = angle_reader();
     if (!original) return RideAnalysis::unavailable;
-    // Only the SW15 periodic call site participates in ride statistics. Leave calibration alone.
+    // Use the stock 1 Hz call as a clock. Always return the original result to SW15.
     const auto caller = reinterpret_cast<uintptr_t>(__builtin_return_address(0)) & ~uintptr_t(1);
     const auto reader = reinterpret_cast<uintptr_t>(original) & ~uintptr_t(1);
     if (caller - reader == 0x4dc1a - 0x31ba8 && settings
             && QThread::currentThread() == settings->thread())
-        return settings->read_lean(module, true);
+        settings->read_lean(module);
     return original(module);
 }
 

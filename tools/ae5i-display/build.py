@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the AE5I WS.2.81 firmware from the exact supported OEM image."""
+"""Build the AE5I WS.2.90 firmware from the exact supported OEM image."""
 import argparse
 import hashlib
 import io
@@ -13,7 +13,7 @@ import tempfile
 
 BASE_HASH = 'a4598bba7975f3fe5040a6bd5470c00e84aff5697249adc30dfd6264a82cb7e1'
 OLD = b'SW.1.01.15'
-VERSION = b'WS.2.81'
+VERSION = b'WS.2.90'
 HERE = Path(__file__).resolve().parent
 DASH = 'lib/activity/default/libdashclustoractivity.so'
 MIRROR = 'lib/activity/libcfeasyconnect.so'
@@ -266,7 +266,71 @@ class Builder:
         updated = self.gd32_records(records, {
             site: (thumb_branch(site, 0x0801b628, link=True), thumb_branch(site, entry, link=True)),
         })
-        self.gd32_addition = (0x0805c930 if maximum_size else start, start + len(payload))
+        if start + len(payload) != 0x0805cc34:
+            raise ValueError('Unexpected GD32 reverse layout')
+        return self.gd32_turn(append_s3_record(updated, start, payload), maximum_size or len(records),
+                              0x0805c930 if maximum_size else start)
+
+    def gd32_turn(self, records, maximum_size=None, addition_start=0x0805cc34):
+        start, state = 0x0805cc34, 0x2000e8c8
+        # SW15 uses software floating point, including in its IMU task.
+        payload, elf = self.compile(['gd32-turn.c'], start, {
+            'wt': state, 'seat_rx': 0x0805ca61, 'qmi_read': 0x080348f1, 'qmi_sample': 0x08035379,
+            'factory_log': 0x080206f1, 'factory_lights': 0x080473d9,
+            'atan2f': 0x0804cef1, 'sqrtf': 0x0804cc11, 'sinf': 0x0804cb01, 'cosf': 0x0804ca9d,
+            '__aeabi_fadd': 0x08010909, '__aeabi_fsub': 0x08010905, '__aeabi_fmul': 0x08010b19,
+            '__aeabi_fdiv': 0x08010c81, '__aeabi_f2iz': 0x08010ea5, '__aeabi_i2f': 0x08010a71,
+            '__aeabi_ui2f': 0x08010a69, '__aeabi_fcmplt': 0x08010e55, '__aeabi_fcmple': 0x08010e69,
+            '__aeabi_fcmpgt': 0x08010e91, '__aeabi_fcmpge': 0x08010e7d,
+        }, mcu=True, defines=('-fno-pie', '-mno-unaligned-access', '-mfloat-abi=soft'))
+        payload += bytes(-len(payload) % 4)
+        if start + len(payload) > 0x08064930:
+            raise ValueError('GD32 turn observer overlaps the factory trailer')
+        entries = self.entries(elf)
+        # Replace the archived observer in place. Never install a second layer of hooks.
+        prior = {}
+        if hashlib.sha256(records).hexdigest() == '5f1fafe5c15814615bfe70fa4e8a8bdb06270bc6b31fc030122a8b9cba8dda2b':
+            maximum_size = len(records)
+            addition_start = 0x0805da54
+            prior = {'turn_sample': 0x0805d8d0, 'turn_read': 0x0805d868, 'turn_lights': 0x0805d994}
+            records = records[:records.index(b'S3F50805CC34')] + records[records.index(b'S31508064930'):]
+            if start + len(payload) <= addition_start:
+                raise ValueError('Expected an extended WS.2.85 observer')
+        edits = {addr: (struct.pack('<I', state + (144 if prior else 0)), struct.pack('<I', state + 144))
+                 for addr in (0x08011344, 0x0804ca84)}
+        edits[0x08053970] = (struct.pack('<I', 0x0805d7d1 if prior else 0x0805ca61), struct.pack('<I', entries['turn_rx'] | 1))
+        for site, old, name in (
+                (0x08035398, 0x080348f0, 'turn_read'), (0x08035128, 0x080348f0, 'turn_read'),
+                (0x08033fda, 0x08035378, 'turn_sample'),
+                (0x08047faa, 0x080473d8, 'turn_lights'), (0x08047a96, 0x080473d8, 'turn_lights'),
+                (0x08047e72, 0x080473d8, 'turn_lights'), (0x08047e92, 0x080473d8, 'turn_lights')):
+            edits[site] = (thumb_branch(site, prior.get(name, old), link=True), thumb_branch(site, entries[name], link=True))
+        updated = self.gd32_records(records, edits)
+        if start + len(payload) != 0x0805dac4:
+            raise ValueError('Unexpected WS.2.86 observer layout')
+        return self.gd32_cruise(append_s3_record(updated, start, payload), maximum_size or len(records),
+                                addition_start)
+
+    def gd32_cruise(self, records, maximum_size=None, addition_start=0x0805dac4):
+        start, state = 0x0805dac4, 0x2000e958
+        payload, elf = self.compile(['gd32-cruise.c'], start, {
+            'cruise': state, 'power_state': 0x08021585, 'input': 0x0803c0d9,
+            'vehicle_frame_invalid': 0x0801b629, 'cruise_button': 0x0801b7b1,
+            'brake_a': 0x0801b6d9, 'brake_b': 0x0801b6e5, 'drive_mode': 0x0801b709,
+            'gear': 0x0801b739, 'gear_valid': 0x0801b72d, 'request': 0x0801c1fd,
+            'back_ticks': 0x2000e6fc,
+        }, mcu=True, defines=('-fno-pie', '-mno-unaligned-access'))
+        payload += bytes(-len(payload) % 4)
+        if start + len(payload) > 0x08064930:
+            raise ValueError('GD32 cruise helper overlaps the factory trailer')
+        entries = self.entries(elf)
+        edits = {addr: (struct.pack('<I', state), struct.pack('<I', state + 8))
+                 for addr in (0x08011344, 0x0804ca84)}
+        for site, old, name in ((0x08047d66, 0x08021584, 'cruise_power'),
+                                (0x08041dc2, 0x0803c0d8, 'reverse_input')):
+            edits[site] = (thumb_branch(site, old, link=True), thumb_branch(site, entries[name], link=True))
+        updated = self.gd32_records(records, edits)
+        self.gd32_addition = (addition_start, start + len(payload))
         return fit_srecords(append_s3_record(updated, start, payload), maximum_size or len(records))
 
     def settings_menu(self, source, output, qtlib, sdklib, syslib):

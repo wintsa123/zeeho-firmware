@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Build WS.2.81 from WS.2.80 with matching cruise and projection speed displays."""
+"""Build WS.2.90 from WS.2.89 with phone-triggered Bluetooth OTA."""
 import argparse
 from pathlib import Path
 import runpy
 import tempfile
 
-from build import Builder, DASH, HERE, MIRROR, OLD as SOFTWARE_VERSION, VERSION, run, squash_settings
+from build import HERE, OLD as SOFTWARE_VERSION, VERSION
 from firmware import Firmware, atomic_bytes, digest, read_source, write_json
 
-BASELINE = '6b18b4a61ef0d8d1f4a594382fe59958ad0fca8f87bdfc7f61279eec09c846ce'
-OLD = b'WS.2.80'
+BASELINE = 'ac3c48e08bab451aeadee3ee5cc1f63fe771e0d5d7d0015636dce00be75474dc'
+OLD = b'WS.2.89'
 
 
 def main():
@@ -24,10 +24,12 @@ def main():
         parser.error('Output must be a new .BIN with no existing report')
     base = read_source(args.source)
     if digest(base.data, 'sha256') != BASELINE or base.data[0x40:0x80] != SOFTWARE_VERSION.ljust(64, b'\0'):
-        parser.error('Source does not match the archived WS.2.80 firmware')
+        parser.error('Source does not match the archived WS.2.89 firmware')
     if not base.verify(deep=True)['ok']:
-        raise ValueError('WS.2.80 verification failed')
-    if b'CustomerVersion="' + SOFTWARE_VERSION + b'"' not in base.payload('version_info'):
+        raise ValueError('WS.2.89 verification failed')
+    if (len(base.data) != 128094208 or base.by_name['version_info']['offset'] != 126422016
+            or not base.payload('version_info').startswith(
+                b'CustomerVersion="' + SOFTWARE_VERSION + b'"\nCustomerPcode="AE5I"\n')):
         raise ValueError('Unexpected package software version')
     projection = runpy.run_path(str(HERE / 'build-projection.py'))
     menu = projection['check_arm'](args.menu, 3)
@@ -42,33 +44,28 @@ def main():
     if b'QGraphicsObject' not in menu or b'QGraphicsProxyWidget' in menu:
         raise ValueError('The dashboard power display must not create a proxy window')
     if b'_ZN12MCUCOMModule23qmi8658_read_sensordataEv' not in menu or b'/qmi8610/sensordata' in menu:
-        raise ValueError('Settings must reuse the OEM roll readings')
+        raise ValueError('Keep the OEM one-second IMU call and avoid direct sensor reads')
     if b'_ZN12MCUCOMModule12peridic_taskEv' in menu:
         raise ValueError('The original synchronous periodic task must remain in control')
-    expected_files = {'spsdk.': {'/lib/libae5settings.so'}, 'spapp.': {'/' + DASH, '/' + MIRROR}}
-    with tempfile.TemporaryDirectory(prefix='ae5-ride-') as directory:
+    if not all(symbol in menu for symbol in (
+            b'_ZThn8_N18btServiceRfcommCbk11BTRfcommCBKEPN4spbt7_BTAddrENS0_17BTRfcommEventTypeEPv',
+            b'WSOTA1 INSTALL ', b'INSTALLING ', b'_ZN7Upgrade16verifyUpdateFileEv', b'_ZN7Upgrade11upgradePackEv')):
+        raise ValueError('Missing SPP receiver or Wi-Fi OTA handoff')
+    if b'.zeehomb-turn' not in menu:
+        raise ValueError('Missing WT settings')
+    for marker in ('上键增加，下键减少', 'LongMotoPic/ESS开启.png'):
+        if marker.encode('utf-16-le') not in menu:
+            raise ValueError(f'Missing settings marker {marker}')
+    expected_files = {'spsdk.': {'/lib/libae5settings.so'}}
+
+    def update_sdk(tree):
+        if b'export SP_CONFIG_MODEL_CUSTOMER_VERSION ' + SOFTWARE_VERSION + b'\n' not in (tree / 'sdkinfo.rc').read_bytes():
+            raise ValueError('Unexpected instrument software version')
+        (tree / 'lib/libae5settings.so').write_bytes(menu)
+
+    with tempfile.TemporaryDirectory(prefix='ae5-ws-') as directory:
         scratch = Path(directory)
-        builder = Builder(args.squashfs_bin, scratch, None, None)
-        replacements = {}
-        for part in expected_files:
-            source = scratch / (part + 'source')
-            source.write_bytes(base.payload(part))
-            tree = scratch / part.rstrip('.')
-            run(args.squashfs_bin / 'unsquashfs', '-processors', '2', '-no-progress',
-                '-no-xattrs', '-d', tree, source, umask=0)
-            if part == 'spsdk.':
-                (tree / 'lib/libae5settings.so').write_bytes(menu)
-                if b'export SP_CONFIG_MODEL_CUSTOMER_VERSION ' + SOFTWARE_VERSION + b'\n' not in (tree / 'sdkinfo.rc').read_bytes():
-                    raise ValueError('Unexpected instrument software version')
-            else:
-                runpy.run_path(str(HERE / 'build-mirror.py'))['rebuild_displays'](tree, builder)
-            image = scratch / (part + 'updated')
-            run(args.squashfs_bin / 'mksquashfs', tree, image, '-comp', 'lzo',
-                '-Xalgorithm', 'lzo1x_999', '-Xcompression-level', '9', '-b', '65536',
-                '-no-exports', '-all-root', '-no-xattrs', '-noappend', '-always-use-fragments',
-                '-nopad', '-mkfs-time', squash_settings(source), '-processors', '4',
-                '-no-progress', '-exit-on-error')
-            replacements[part] = image
+        replacements = {'spsdk.': projection['pack'](base, scratch, 'spsdk.', args.squashfs_bin, update_sdk)}
         candidate = scratch / 'candidate.BIN'
         report = base.build({name: {'path': str(path), 'sha256': digest(path.read_bytes(), 'sha256')}
                              for name, path in replacements.items()}, candidate, expected_sha=BASELINE)
@@ -92,6 +89,11 @@ def main():
             'p2p_startup', 'mirror_suppresses_local_custom_keys', 'offline_wallpaper',
             'removed_interfaces', 'compatibility_note')}
         write_json(str(args.output) + '.report.json', {**inherited,
+            'turn_assist': {'parameter_editor': 'SET / UP / DOWN / BACK', 'rear_view': 'LongMotoPic',
+                            'mode': 'observe', 'default': False, 'lamp_control': 'OEM', 'cfcp': 'WT',
+                            'triggers': ['signed_lean', 'heading'], 'lean_degrees': 6,
+                            'upright_degrees': 3, 'live_lean_source': 'GD32 attitude roll / WL',
+                            'max_sample_gap_ms': 500, 'axis_verified_on_vehicle': False},
             'model': 'AE5I', 'version': VERSION.decode(), 'sha256': sha,
             'instrument_software_version': SOFTWARE_VERSION.decode(),
             'mirror_first_data_timeout_s': 12,
@@ -100,6 +102,13 @@ def main():
             'windowless_power_display': True,
             'seat_long_press': {'physical_key_required': True, 'default_hold_ms': 800,
                                 'stationary_only': True, 'oem_owner_preserved': True},
+            'brake_cruise': {'stationary_only': True, 'max_press_samples': 10,
+                             'release': ['brake_edge', 'mode_keys', 'drive_mode_change', 'park', 'cruise_press'],
+                             'controller_button_verified_on_vehicle': False},
+            'bluetooth_ota': {'transport': 'SPP', 'format': 'GEMINI_PACK.BIN',
+                              'protocol': 'WSOTA1', 'ack_bytes': 262144, 'startup': 'Launcher',
+                              'local_confirmation': False, 'install_command': 'INSTALL',
+                              'pairing_recheck': False, 'backend': 'libapis Upgrade'},
             'brake_back': {'hold_ms': 400, 'back_only_ms': 800, 'brake_signal_verified_on_vehicle': False},
             'base_speed_refresh_ms': 150,
             'raw_speed_displays': ['dashboard', 'projection', 'ccs_target', 'acc_target'],
@@ -114,12 +123,12 @@ def main():
             'verification': verification, 'vehicle_tested': False,
             'ride_analysis': {'cloud_cache': '/media/flash/userdata/rideData.txt',
                               'local_lean': '/media/flash/userdata/.zeehomb-ride-analysis.json',
-                              'sample_source': 'MCUCOMModule::peridic_task',
-                              'extra_sensor_reads': True,
-                              'oem_interval_ms': 1000, 'midpoint_while_moving': True,
+                              'sample_source': 'GD32 attitude roll / WL', 'cfcp_property': '0x2170951d',
+                              'extra_sensor_reads': False,
+                              'oem_interval_ms': 1000, 'midpoint_while_moving': False,
                               'background_midpoint_while_moving': False, 'background_primary': False,
-                              'midpoint_start_slack_ms': 250, 'ride_state_at_read_start': True,
-                              'sample_interval_ms': 500, 'maximum_angle_degrees': 70,
+                              'ride_state_at_read_start': True,
+                              'sample_interval_ms': 1000, 'maximum_angle_degrees': 70,
                               'flush_interval_s': 60, 'flush_on_park': True, 'background_writes': True,
                               'scales': [1000, 200, 30, 30, 70],
                               'radar_center': [302, 280],

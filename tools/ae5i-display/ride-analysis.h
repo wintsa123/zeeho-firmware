@@ -1,6 +1,7 @@
 #ifndef AE5_RIDE_ANALYSIS_H
 #define AE5_RIDE_ANALYSIS_H
 
+#include "lean-report.h"
 #include <QDate>
 #include <QFile>
 #include <QJsonDocument>
@@ -47,52 +48,30 @@ bool valid_records(const QByteArray &bytes) {
     return true;
 }
 
-int lean_angle(double roll, int offset) {
-    if (!std::isfinite(roll) || offset < -180 || offset > 180) return -1;
-    const double angle = std::fabs(std::remainder(roll - offset, 360.0));
-    return angle <= 70.0 ? static_cast<int>(angle) : -1;
-}
-
-// SW15 returns these seven words by value. An empty read can also return all zeroes.
+// SW15 still needs the original seven-word result for calibration and fall detection.
 struct OemAngles {
     int pitch, roll, yaw, reserved[3], status;
 };
 static_assert(sizeof(OemAngles) == 28, "SW15 QMI8658 result layout");
-
-struct LeanSample {
-    unsigned timestamp;
-    unsigned short speed;
-    short angle;
-};
-
-struct RideState {
-    unsigned short speed;
-    int offset;
-};
-
-// Capture the riding conditions before a synchronous read can span a stop or shift to P.
-RideState ride_state(const char *module) {
-    if (!module) return {};
-    const auto gear = static_cast<unsigned char>(module[0x2c]);
-    const auto speed = field<unsigned short>(module, 0xc);
-    if (gear < 2 || gear > 6 || !speed || speed == 0xffff) return {};
-    return {speed, module[0x148c] & 2 ? field<short>(module, 0x148e) : 0};
-}
-
-constexpr int midpoint_ms = 500;
-constexpr int midpoint_slack_ms = 250;
 constexpr OemAngles unavailable = {0, 0, 0, {}, -1};
 
-bool midpoint_on_time(qint64 due, qint64 now) {
-    return due > 0 && now >= due && now - due < midpoint_slack_ms;
-}
+struct LeanSample {
+    int left_degrees;
+    unsigned short speed;
+};
 
-LeanSample ride_sample(const OemAngles &result, RideState state, unsigned timestamp) {
-    if (!state.speed || result.status || (!result.pitch && !result.roll && !result.yaw)
-            || result.roll < -180 || result.roll > 180) return {};
-    const int angle = lean_angle(result.roll, state.offset);
-    if (angle < 0) return {};
-    return {timestamp, state.speed, static_cast<short>(angle)};
+LeanSample gd32_lean(const char *module, unsigned &previous, int missing) {
+    if (!module) return {missing, 0};
+    const auto word = field<unsigned>(module, 0x28 + LEAN_OFFSET);
+    // A cached report must not turn into a new peak if the rider starts moving later.
+    if ((word & 0xffff) != LEAN_TAG || (word & 0xfe0000) == previous) return {missing, 0};
+    previous = word & 0xfe0000;
+    const int right = static_cast<signed char>(word >> 24);
+    if (right < -90 || right > 90) return {missing, 0};
+    const auto gear = static_cast<unsigned char>(module[0x2c]);
+    const auto speed = field<unsigned short>(module, 0xc);
+    const bool riding = (word & LEAN_MOVING) && gear >= 2 && gear <= 6 && speed != 0xffff;
+    return {-right, static_cast<unsigned short>(riding ? speed : 0)};
 }
 
 class LeanHistory {
