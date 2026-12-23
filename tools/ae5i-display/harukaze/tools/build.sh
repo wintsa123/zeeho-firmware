@@ -1,5 +1,5 @@
 #!/bin/bash
-# HaruKaze 0.9.0, WS.2.92. Link to the instrument's own Qt and glibc.
+# HaruKaze 0.9.0, WS.2.93. Link to the instrument's own Qt and glibc.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 bin=$1
@@ -8,6 +8,9 @@ sdk=$3
 sys=$4/lib
 out=$5
 mkdir -p "$out"
+# Use an independent RFC vector before building the paired client and daemon.
+cc -O2 -Iinclude tools/test-ed25519.c -o "$out/test-ed25519"
+"$out/test-ed25519"
 cc=$bin/arm-linux-gnueabihf-gcc-12
 cxx=$bin/arm-linux-gnueabihf-g++-12
 gcc=$(dirname "$("$cc" -print-libgcc-file-name)")

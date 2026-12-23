@@ -1,4 +1,4 @@
-/* WS.2.92 QEMU guest only. Exercise the booted hkd with an ephemeral test key. */
+/* WS.2.93 QEMU guest only. Exercise the booted hkd with an ephemeral test key. */
 #define _POSIX_C_SOURCE 200809L
 #include "tweetnacl_ed25519.h"
 

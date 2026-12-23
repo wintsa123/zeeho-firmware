@@ -140,9 +140,9 @@ static size_t hk_sha512_blocks(uint8_t *x, const uint8_t *m, size_t n) {
             for (int j = 0; j < 8; ++j) b[j] = a[j];
             t = a[7] + (hk_rotr64(a[4], 14) ^ hk_rotr64(a[4], 18) ^ hk_rotr64(a[4], 41))
               + ((a[4] & a[5]) ^ (~a[4] & a[6])) + hk_K512[i] + w[i & 15];
-            a[7] = t + (hk_rotr64(a[0], 28) ^ hk_rotr64(a[0], 34) ^ hk_rotr64(a[0], 39))
+            b[7] = t + (hk_rotr64(a[0], 28) ^ hk_rotr64(a[0], 34) ^ hk_rotr64(a[0], 39))
                  + ((a[0] & a[1]) ^ (a[0] & a[2]) ^ (a[1] & a[2]));
-            a[3] = b[3] + t;
+            b[3] += t;
             for (int j = 0; j < 8; ++j) a[(j + 1) & 7] = b[j];
             if ((i & 15) == 15) {
                 for (int j = 0; j < 16; ++j) {

@@ -21,7 +21,7 @@ sys.path.insert(0, str(HERE.parent))
 from ae5 import check_versions, verified
 
 HK = HERE / 'harukaze'
-VERSION = 'WS.2.92'
+VERSION = 'WS.2.93'
 BASE = '94fa7b75bfcef2f7cf9a8f314055a05f095cc2913cad279710f67c0cdc50711a'
 DONOR = '584471d2d8117031baa88e5481701af09868956d751a7d9bb40702e8806e971a'
 DASH_SHA = 'f8ee6b460ccd87f889da8fe07420365cb257107e2e329133a861ea696cbecfc5'
@@ -106,7 +106,7 @@ def check_elf(path):
     return dict(sha256=sha(data), glibc_max='.'.join(map(str, maximum)), interpreter=interp, abi='ARM EABI5 hard-float')
 
 
-def check_image(base, built):
+def check_image(base, built, version=VERSION):
     check_versions(built)
     if sha(base.data) != BASE or not built.verify(deep=True)['ok']:
         raise ValueError('Invalid baseline or output')
@@ -131,7 +131,7 @@ def check_image(base, built):
     if (sha(read(DASH)) != DASH_SHA or read('/appinfo.rc') != appinfo(get(base, 'spapp.', 'appinfo.rc'))
             or read('/harukaze/bootstrap.sh') != (HK / 'tools/bootstrap.sh').read_bytes()
             or any(read(icon) != (HK / 'art' / Path(icon).name).read_bytes() for icon in ICONS)
-            or get(built, 'spsdk.', SETTINGS) != updated_settings(get(base, 'spsdk.', SETTINGS))):
+            or get(built, 'spsdk.', SETTINGS) != updated_settings(get(base, 'spsdk.', SETTINGS), version)):
         raise ValueError('Unexpected dashboard, startup, icons or WS settings')
     key = read('/harukaze/owner.pub')
     if not re.fullmatch(b'[0-9a-f]{64}\n', key) or not int(key, 16):
@@ -151,8 +151,8 @@ def check_image(base, built):
                 dashboard_sha256=DASH_SHA, donor_sha256=DONOR, payload_sha256=sha(payload), public_key_sha256=sha(key))
 
 
-def updated_settings(data):
-    return projection['substitute'](data, b'WS.2.91', VERSION.encode(), 2)
+def updated_settings(data, version=VERSION):
+    return projection['substitute'](data, b'WS.2.91', version.encode(), 2)
 
 
 def main():
@@ -164,7 +164,7 @@ def main():
     args = parser.parse_args()
     report = Path(str(args.output) + '.report.json')
     if args.output.name != f'GEMINI_PACK_{VERSION}.BIN' or args.output.exists() or report.exists():
-        parser.error('Provide a new GEMINI_PACK_WS.2.92.BIN and report path')
+        parser.error('Provide a new GEMINI_PACK_WS.2.93.BIN and report path')
     key = public_key(args.public_key)
     base = verified(args.source)
     meta = json.loads(Path(str(args.source) + '.report.json').read_text())
@@ -176,7 +176,7 @@ def main():
         parser.error('Expected HaruKaze v1.1-AE5-7 AE5I donor')
     donor = get(upstream, 'spapp.', DASH)
     tools = args.toolchain.resolve()
-    with tempfile.TemporaryDirectory(prefix='ws292-') as directory:
+    with tempfile.TemporaryDirectory(prefix='ws293-') as directory:
         work = Path(directory)
         out = work / 'out'
         root = work / 'rootfs'

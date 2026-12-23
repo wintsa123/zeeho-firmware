@@ -1635,7 +1635,7 @@ def main():
     srecord_extension_checks()
     raw_image = args.image.read_bytes()
     report = json.loads(Path(str(args.image) + '.report.json').read_text('utf-8'))
-    assert report['version'] in (VERSION.decode(), 'WS.2.92')
+    assert report['version'] in (VERSION.decode(), 'WS.2.92', 'WS.2.93')
     display_version = report['version'].encode()
     assert report['sha256'] == hashlib.sha256(raw_image).hexdigest()
     assert report['mirror_bitrate_bps'] == 0x600000
@@ -1645,7 +1645,7 @@ def main():
                                      'direct_receiver_thread': True, 'listen_address_reuse': True}
     assert report['mirror_suppresses_local_custom_keys'] is True
     if report['source_sha256'] == '94fa7b75bfcef2f7cf9a8f314055a05f095cc2913cad279710f67c0cdc50711a':
-        assert report['source_version'] == 'WS.2.91' and report['version'] == 'WS.2.92'
+        assert report['source_version'] == 'WS.2.91' and report['version'] in ('WS.2.92', 'WS.2.93')
         expected_partitions = {'spsdk.', 'spapp.'}
     elif report['source_sha256'] == 'fa59d58802268fca0d78839111c76b8e153fb03e79f7c80dd2ad3442a3a811f4':
         assert report['mirror_first_data_timeout_s'] == 12
