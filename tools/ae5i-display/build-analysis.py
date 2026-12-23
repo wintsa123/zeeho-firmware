@@ -1,21 +1,22 @@
 #!/usr/bin/env python3
-"""Build WS.2.90 from WS.2.89 with phone-triggered Bluetooth OTA."""
+"""Build WS.2.91 from WS.2.90 with road-relative lean reporting."""
 import argparse
 from pathlib import Path
 import runpy
 import tempfile
 
-from build import HERE, OLD as SOFTWARE_VERSION, VERSION
+from build import BASE_HASH, Builder, HERE, OLD as SOFTWARE_VERSION, VERSION
 from firmware import Firmware, atomic_bytes, digest, read_source, write_json
 
-BASELINE = 'ac3c48e08bab451aeadee3ee5cc1f63fe771e0d5d7d0015636dce00be75474dc'
-OLD = b'WS.2.89'
+BASELINE = 'fa59d58802268fca0d78839111c76b8e153fb03e79f7c80dd2ad3442a3a811f4'
+OLD = b'WS.2.90'
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('source', type=Path)
     parser.add_argument('output', type=Path)
+    parser.add_argument('--stock', required=True, type=Path, help='SW.1.01.15 image for the GD32 rebuild')
     parser.add_argument('--menu', required=True, type=Path)
     parser.add_argument('--squashfs-bin', required=True, type=Path)
     args = parser.parse_args()
@@ -24,9 +25,9 @@ def main():
         parser.error('Output must be a new .BIN with no existing report')
     base = read_source(args.source)
     if digest(base.data, 'sha256') != BASELINE or base.data[0x40:0x80] != SOFTWARE_VERSION.ljust(64, b'\0'):
-        parser.error('Source does not match the archived WS.2.89 firmware')
+        parser.error('Source does not match the archived WS.2.90 firmware')
     if not base.verify(deep=True)['ok']:
-        raise ValueError('WS.2.89 verification failed')
+        raise ValueError('WS.2.90 verification failed')
     if (len(base.data) != 128094208 or base.by_name['version_info']['offset'] != 126422016
             or not base.payload('version_info').startswith(
                 b'CustomerVersion="' + SOFTWARE_VERSION + b'"\nCustomerPcode="AE5I"\n')):
@@ -53,7 +54,7 @@ def main():
         raise ValueError('Missing SPP receiver or Wi-Fi OTA handoff')
     if b'.zeehomb-turn' not in menu:
         raise ValueError('Missing WT settings')
-    for marker in ('上键增加，下键减少', 'LongMotoPic/ESS开启.png'):
+    for marker in ('重置平面', '上键增加，下键减少', 'LongMotoPic/ESS开启.png'):
         if marker.encode('utf-16-le') not in menu:
             raise ValueError(f'Missing settings marker {marker}')
     expected_files = {'spsdk.': {'/lib/libae5settings.so'}}
@@ -65,10 +66,20 @@ def main():
 
     with tempfile.TemporaryDirectory(prefix='ae5-ws-') as directory:
         scratch = Path(directory)
-        replacements = {'spsdk.': projection['pack'](base, scratch, 'spsdk.', args.squashfs_bin, update_sdk)}
+        stock = read_source(args.stock)
+        if digest(stock.data, 'sha256') != BASE_HASH:
+            raise ValueError('Unexpected SW.1.01.15 rebuild source')
+        builder = Builder(args.squashfs_bin.resolve(), scratch, None, None)
+        gd32 = scratch / 'gd32'
+        gd32.write_bytes(builder.gd32(stock.payload('GD32_APP')))
+        # WS.2.90 already covers the first part of the SW15 extension.
+        extension = (0x0805dc80, builder.gd32_addition[1])
+        replacements = {'GD32_APP': gd32,
+                        'spsdk.': projection['pack'](base, scratch, 'spsdk.', args.squashfs_bin, update_sdk)}
         candidate = scratch / 'candidate.BIN'
         report = base.build({name: {'path': str(path), 'sha256': digest(path.read_bytes(), 'sha256')}
-                             for name, path in replacements.items()}, candidate, expected_sha=BASELINE)
+                             for name, path in replacements.items()}, candidate, expected_sha=BASELINE,
+                            allowed_srecord_additions={'GD32_APP': [extension]})
         output = bytearray(candidate.read_bytes())
         if output[0x40:0x80] != SOFTWARE_VERSION.ljust(64, b'\0'):
             raise ValueError('Package software version changed')
@@ -89,10 +100,13 @@ def main():
             'p2p_startup', 'mirror_suppresses_local_custom_keys', 'offline_wallpaper',
             'removed_interfaces', 'compatibility_note')}
         write_json(str(args.output) + '.report.json', {**inherited,
+            'road_plane': {'min_speed_kmh': 5, 'stable_ms': 3000, 'window_ms': 5000,
+                           'min_sample_interval_ms': 200, 'max_change_deg_s': 1,
+                           'heading_and_roll_below_deg_s': 4, 'manual_zero': 'live page only'},
             'turn_assist': {'parameter_editor': 'SET / UP / DOWN / BACK', 'rear_view': 'LongMotoPic',
                             'mode': 'observe', 'default': False, 'lamp_control': 'OEM', 'cfcp': 'WT',
-                            'triggers': ['signed_lean', 'heading'], 'lean_degrees': 6,
-                            'upright_degrees': 3, 'live_lean_source': 'GD32 attitude roll / WL',
+                            'triggers': ['raw_signed_lean', 'heading'], 'lean_degrees': 6,
+                            'upright_degrees': 3, 'live_lean_source': 'GD32 road-relative roll / WL',
                             'max_sample_gap_ms': 500, 'axis_verified_on_vehicle': False},
             'model': 'AE5I', 'version': VERSION.decode(), 'sha256': sha,
             'instrument_software_version': SOFTWARE_VERSION.decode(),
@@ -123,7 +137,7 @@ def main():
             'verification': verification, 'vehicle_tested': False,
             'ride_analysis': {'cloud_cache': '/media/flash/userdata/rideData.txt',
                               'local_lean': '/media/flash/userdata/.zeehomb-ride-analysis.json',
-                              'sample_source': 'GD32 attitude roll / WL', 'cfcp_property': '0x2170951d',
+                              'sample_source': 'GD32 road-relative roll / WL', 'cfcp_property': '0x2170951d',
                               'extra_sensor_reads': False,
                               'oem_interval_ms': 1000, 'midpoint_while_moving': False,
                               'background_midpoint_while_moving': False, 'background_primary': False,

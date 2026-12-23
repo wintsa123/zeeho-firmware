@@ -127,7 +127,7 @@ class Bench:
 
 def tests(b, stock=None):
     def reset(flags=5, angle=40, ticks=3, metres=10, time=0, cm=0, trigger=6, upright=3, **start):
-        b.cpu.mem_write(0x2000e8c8, bytes(144))
+        b.cpu.mem_write(0x2000e8c8, bytes(352))
         b.call(0x08047e72, 1, STACK + 64)
         b.write(0x20007892, 1)
         b.time, b.cm = time, cm
@@ -252,6 +252,69 @@ def tests(b, stock=None):
     b.tick(roll=-20)
     expect('lean')
     print('PASS custom lean/return edges, heading trigger waits for upright, legacy 6/3 defaults')
+
+    def reported():
+        packet = b.vehicle_info2()
+        assert packet[16:18] == b'WL', packet
+        return int.from_bytes(packet[19:20], 'little', signed=True)
+
+    reset(flags=4)
+    run(60, dt=100)
+    assert reported() == 0
+    for bank in (-8, 8):
+        reset(flags=4, lean=bank, time=0xfffff000)
+        run(12, dt=250, speed=49, lean=bank)
+        assert reported() == bank
+        run(13, dt=250, speed=50, lean=bank)
+        assert reported() == bank
+        for second in range(1, 9):
+            run(4, dt=250, speed=50, lean=bank)
+            assert abs(reported()) == 8 - second
+        b.tick(roll=50, dt=500)
+        for yaw in (20, -20):
+            run(14, yaw=yaw, lean=bank + 25, lateral=0.45)
+            assert reported() == 25
+        b.tick(roll=-42, dt=500)
+        run(13, dt=250, lean=bank + 4)
+        assert reported() == 4
+        run(4, dt=250, lean=bank + 4)
+        assert reported() == 3
+        b.fail = 0x35
+        b.tick()
+        assert b.vehicle_info2()[16:20] == bytes(4)
+        b.fail = 0
+        b.tick(speed=0, lean=bank + 4)
+        run(13, dt=250, lean=bank + 4)
+        assert reported() == 3
+        b.call(0x08047e72, 1, STACK + 64)
+        b.tick(speed=0, lean=bank)
+        assert reported() == bank
+    print('PASS level, signed banks, speed threshold, 3 s warmup, 1 deg/s, consecutive bends, failure and reset')
+
+    reset(flags=4)
+    run(110, dt=50)
+    b.tick(roll=3, dt=500, lateral=0.7)
+    run(3, dt=250)
+    assert reported() == 2  # A short bump cannot pull the five-second median.
+    b.tick(roll=-3, dt=500)
+    assert reported() == 0
+    run(4, roll=2, dt=500)
+    assert reported() == 4
+    run(12, dt=500)
+    assert reported() == 0
+    reset(key='R', lean=4)
+    run(16, dt=500)
+    assert reported() == 0 and abs(last('r') - 4) < 0.1
+    b.tick(roll=6, dt=500)
+    expect('lean')
+    assert reported() == 3
+    b.tick(roll=-6, dt=500)
+    assert reported() == 0 and abs(last('r') - 4) < 0.1
+    expect('lean')
+    b.tick(roll=-4, dt=500)
+    assert reported() == -2
+    expect('lean', 'straight')
+    print('PASS transient bump, sliding median, raw lamp trigger and upright thresholds with corrected WL')
 
     for mode, distance_first, count in ((0, True, 4), (1, False, 5), (2, True, 4),
                                         (2, False, 5), (3, True, 2), (3, False, 4)):

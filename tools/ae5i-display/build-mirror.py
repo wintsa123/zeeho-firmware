@@ -34,7 +34,10 @@ def patch_projection(tree, builder):
     patch(data, 0x70860, bytes.fromhex('00207047'), thumb_branch(0x70860, 0x41078))
     ui.write_bytes(data)
     rebuild_displays(tree, builder)
-    dash = tree / DASH
+    patch_theme_bars(tree / DASH)
+
+
+def patch_theme_bars(dash):
     data = bytearray(dash.read_bytes())
     # Only the six verified DashTheme04 bar calls, preserving existing WS patches.
     for offset, before, after in (

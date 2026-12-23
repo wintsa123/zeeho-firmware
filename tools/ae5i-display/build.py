@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the AE5I WS.2.90 firmware from the exact supported OEM image."""
+"""Build the AE5I WS.2.91 firmware from the exact supported OEM image."""
 import argparse
 import hashlib
 import io
@@ -13,7 +13,7 @@ import tempfile
 
 BASE_HASH = 'a4598bba7975f3fe5040a6bd5470c00e84aff5697249adc30dfd6264a82cb7e1'
 OLD = b'SW.1.01.15'
-VERSION = b'WS.2.90'
+VERSION = b'WS.2.91'
 HERE = Path(__file__).resolve().parent
 DASH = 'lib/activity/default/libdashclustoractivity.so'
 MIRROR = 'lib/activity/libcfeasyconnect.so'
@@ -296,7 +296,8 @@ class Builder:
             records = records[:records.index(b'S3F50805CC34')] + records[records.index(b'S31508064930'):]
             if start + len(payload) <= addition_start:
                 raise ValueError('Expected an extended WS.2.85 observer')
-        edits = {addr: (struct.pack('<I', state + (144 if prior else 0)), struct.pack('<I', state + 144))
+        cruise_state = state + 352  # sizeof(struct Observer), aligned for the following heap.
+        edits = {addr: (struct.pack('<I', state + (144 if prior else 0)), struct.pack('<I', cruise_state))
                  for addr in (0x08011344, 0x0804ca84)}
         edits[0x08053970] = (struct.pack('<I', 0x0805d7d1 if prior else 0x0805ca61), struct.pack('<I', entries['turn_rx'] | 1))
         for site, old, name in (
@@ -306,13 +307,12 @@ class Builder:
                 (0x08047e72, 0x080473d8, 'turn_lights'), (0x08047e92, 0x080473d8, 'turn_lights')):
             edits[site] = (thumb_branch(site, prior.get(name, old), link=True), thumb_branch(site, entries[name], link=True))
         updated = self.gd32_records(records, edits)
-        if start + len(payload) != 0x0805dac4:
-            raise ValueError('Unexpected WS.2.86 observer layout')
+        cruise_start = start + len(payload)
         return self.gd32_cruise(append_s3_record(updated, start, payload), maximum_size or len(records),
-                                addition_start)
+                                addition_start, start=cruise_start, state=cruise_state)
 
-    def gd32_cruise(self, records, maximum_size=None, addition_start=0x0805dac4):
-        start, state = 0x0805dac4, 0x2000e958
+    def gd32_cruise(self, records, maximum_size=None, addition_start=0x0805dac4, *,
+                    start=0x0805dac4, state=0x2000e958):
         payload, elf = self.compile(['gd32-cruise.c'], start, {
             'cruise': state, 'power_state': 0x08021585, 'input': 0x0803c0d9,
             'vehicle_frame_invalid': 0x0801b629, 'cruise_button': 0x0801b7b1,
@@ -453,7 +453,7 @@ class Builder:
         if card_state_size:
             # Switch only the GOT slot that connects the 500 ms timer. Direct OEM calls stay intact.
             patch(data, 0x8a5bc, bytes.fromhex('b84e120215871700'), bytes.fromhex('b84e120217000000'))
-            patch(data, 0x2114eb8, bytes(4), struct.pack('<I', entries['speed_card_timer_hook'] | 1))
+            patch(data, gap_end + 0x2124eb8 - state[2], bytes(4), struct.pack('<I', entries['speed_card_timer_hook'] | 1))
         if display_jump:
             # Replace only the saturated branch. The original 25 constant is unique to it.
             patch(data, 0xe77aa, bytes.fromhex('9fed530ae0e7'), bytes.fromhex('534b7b441847'))
@@ -462,10 +462,22 @@ class Builder:
         if speed_tier:
             speed_refresh(path)
 
-    def speed_displays(self, tree):
+    def dashboard(self, tree):
+        self.elf(tree / DASH, ['activity.S', 'speed-display-50.S', 'cards.S', 'cards.c', 'key-activity.c'], {
+            'mcu_instance_plt': 0x94284, 'mcu_info_plt': 0x97bc0,
+            'use_display_units': 0xe7773, 'use_stock_conversion': 0xe775b,
+            'original_blink': 0xe7091, 'activity_base': 0, 'original_widget_event_continue': 0x16c999,
+            'tier3_divide': 0xe77c9, 'tier3_high': 0xe781d, 'tier3_zero': 0xe7851,
+        }, [(0x16c98c, '0b8970b5082b86b006460c46', 'custom_key_event')], display_jump=True, card_state_size=348,
+            speed_tier=True, extend_file_gap=True)
+        remove_energy_limits(tree / DASH)
+
+    def speed_displays(self, tree, *, dash_only=False):
         # Both libraries have their own BaseWidget. Resume at the original unit conversion.
         clamp = 'c37ac3f3c103022b1dd1192ca8bf1924'
         for path, ccs, acc in ((DASH, 0xf5e9a, 0xf95e6), (MIRROR, 0x624aa, 0x65bf6)):
+            if dash_only and path == MIRROR:
+                continue
             symbols = {'ccs_units': ccs + 0x11, 'acc_units': acc + 0x11}
             hooks = [(ccs, clamp, 'ccs_speed'), (acc, clamp, 'acc_speed')]
             sources = ['cruise-speed.S']
@@ -542,14 +554,7 @@ def main():
                     'original_rx_continue': 0x36cf3, 'original_getter_continue': 0x315ab,
                     'original_compare': 0x89b28,
                 }, [(0x36cee, 'b14b7b44', 'store_wheel_sample'), (0x315a4, '70b501f10c04', 'read_vehicle_info')], writable=True)
-                builder.elf(tree / DASH, ['activity.S', 'speed-display-50.S', 'cards.S', 'cards.c', 'key-activity.c'], {
-                    'mcu_instance_plt': 0x94284, 'mcu_info_plt': 0x97bc0,
-                    'use_display_units': 0xe7773, 'use_stock_conversion': 0xe775b,
-                    'original_blink': 0xe7091, 'activity_base': 0, 'original_widget_event_continue': 0x16c999,
-                    'tier3_divide': 0xe77c9, 'tier3_high': 0xe781d, 'tier3_zero': 0xe7851,
-                }, [(0x16c98c, '0b8970b5082b86b006460c46', 'custom_key_event')], display_jump=True, card_state_size=348,
-                    speed_tier=True)
-                remove_energy_limits(tree / DASH)
+                builder.dashboard(tree)
                 builder.speed_displays(tree)
             image = temp / (part + 'patched')
             run(args.squashfs_bin / 'mksquashfs', tree, image, '-comp', 'lzo', '-Xalgorithm', 'lzo1x_999',

@@ -396,14 +396,18 @@ def unexpected_permission_changes(old,new,allowed_added_files=(),allowed_removed
     for change in permission_changes(old,new):
         path=change['path'];before=change['before'];after=change['after']
         expected,entry=(added,after) if before is None else (removed,before if after is None else None)
+        mode=stat.S_IFREG|0o755
+        if before is None and isinstance(allowed_added_files,dict):
+            mode=allowed_added_files.get(path,0)
         if (path in expected and entry is not None
-                and entry['type']==stat.S_IFREG and entry['mode']==oct(stat.S_IFREG|0o755)
+                and mode in (stat.S_IFREG|0o755,stat.S_IFREG|0o644,stat.S_IFDIR|0o755)
+                and entry['type']==stat.S_IFMT(mode) and entry['mode']==oct(mode)
                 and entry['uid']==0 and entry['gid']==0 and entry['link'] is None
                 and entry['rdev'] is None and entry['hardlinks']==[path]):
             expected.remove(path)
         else:
             unexpected.append(change)
-    unexpected.extend(dict(path=path,before=None,after='expected executable file was not added')
+    unexpected.extend(dict(path=path,before=None,after='expected entry was not added')
                       for path in sorted(added))
     unexpected.extend(dict(path=path,before='expected executable file was not removed',after=None)
                       for path in sorted(removed))

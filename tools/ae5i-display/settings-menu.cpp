@@ -572,7 +572,8 @@ public:
         const auto sample = RideAnalysis::gd32_lean(module, lean_sequence, TurnIllustration::unavailable);
         live_time = monotonic_ms();
         live_angle = sample.left_degrees;
-        if (lean_page && lean_page->canvas->isVisible()) lean_page->reading(live_angle);
+        if (lean_page && lean_page->canvas->isVisible())
+            lean_page->reading(live_angle == TurnIllustration::unavailable ? live_angle : live_angle - display_zero);
         const int angle = qAbs(live_angle);
         if (!sample.speed || angle > 70) return;
         const unsigned timestamp = std::time(nullptr);
@@ -885,6 +886,8 @@ public:
 
 protected:
     bool eventFilter(QObject *object, QEvent *event) override {
+        if (event->type() == QEvent::Hide && lean_page && object == lean_page->canvas)
+            display_zero = 0;
         if (bluetooth.page && bluetooth.page->isVisible() &&
                 (event->type() == QEvent::KeyPress || event->type() == QEvent::KeyRelease)) {
             auto *key = static_cast<QKeyEvent *>(event);
@@ -1040,6 +1043,11 @@ protected:
             consumed_key = code;
             if (lean_page && lean_page->canvas->isVisible()) {
                 if (back || left) close_battery_page();
+                else if ((confirm || right) && !key->isAutoRepeat() &&
+                         live_angle != TurnIllustration::unavailable && monotonic_ms() - live_time <= 1600) {
+                    display_zero = live_angle;
+                    lean_page->reading(0);
+                }
                 return true;
             }
             if (turn_page && key->isAutoRepeat() && !up && !down) return true;
@@ -1224,6 +1232,7 @@ private:
     QPointer<QLabel> battery_page_rows_[8], parameter_values[6];
     QPointer<TurnIllustration> turn_art, lean_page;
     int live_angle = TurnIllustration::unavailable;
+    int display_zero = 0;
     qint64 live_time = 0;
     QPointer<QLabel> parameter_title, parameter_art, turn_help, parameter_hint;
     TurnSettings turn = load_turn(), draft;

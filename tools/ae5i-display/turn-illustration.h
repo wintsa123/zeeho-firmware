@@ -156,6 +156,7 @@ private:
                                                 : QStringLiteral("--°"), 118, Qt::white);
         label(p, QRect(645, 386, 360, 48), QStringLiteral("车尾视角"), 24, grey);
         label(p, QRect(10, 516, 218, 40), QStringLiteral("按「BACK」返回"), 22, Qt::white);
+        label(p, QRect(580, 516, 425, 40), QStringLiteral("按确认键或右键重置平面"), 22, mint);
         return true;
     }
 };

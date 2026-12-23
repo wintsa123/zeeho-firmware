@@ -13,6 +13,12 @@ typedef struct {
     Vector accel, gyro;
     unsigned time, error;
 } Sample;
+enum { MIN_ROAD_SPEED = 50, STRAIGHT_MD_PER_MS = 4 }; // Wheel speed in 0.1 km/h.
+enum { ROAD_INTERVAL_MS = 200, ROAD_WINDOW_MS = 5000, ROAD_COUNT = ROAD_WINDOW_MS / ROAD_INTERVAL_MS };
+typedef struct {
+    unsigned time;
+    int roll;
+} RoadSample;
 enum { WAIT, TURNED, STRAIGHT, PREDICTED, FALLBACK };
 enum { OK, READ, CAL, GAP, FROZEN, WHEEL, GRAVITY, TILT };
 
@@ -29,8 +35,11 @@ extern struct Observer {
     float heading, delta, total;
     unsigned direction, started, phase, since, origin, bending, delayed, moving;
     int roll;
+    RoadSample road[ROAD_COUNT];
+    unsigned count, straight_since;
+    int baseline;
 } wt;
-_Static_assert(sizeof(wt) == 140, "GD32 observer BSS");
+_Static_assert(sizeof(wt) == 352, "GD32 observer BSS");
 
 extern void seat_rx(const unsigned char *, unsigned);
 extern int qmi_read(unsigned, unsigned char *, unsigned);
@@ -81,6 +90,37 @@ static float norm2(Vector v) {
     return v.x*v.x + v.y*v.y + v.z*v.z;
 }
 
+// Keep at most one candidate per 200 ms, but qualify every IMU update.
+static void learn_road_plane(unsigned now, unsigned dt, int roll) {
+    while (wt.count && now - wt.road[0].time >= ROAD_WINDOW_MS) {
+        --wt.count;
+        for (unsigned i = 0; i < wt.count; ++i) wt.road[i] = wt.road[i + 1];
+    }
+    if (!wt.count) wt.straight_since = now;
+    if (!wt.count || now - wt.road[wt.count - 1].time >= ROAD_INTERVAL_MS)
+        wt.road[wt.count++] = (RoadSample){now, roll};
+    unsigned stable = now - wt.straight_since;
+    if (stable <= 3000) return;
+
+    int sorted[ROAD_COUNT];
+    for (unsigned i = 0; i < wt.count; ++i) {
+        int value = wt.road[i].roll;
+        unsigned j = i;
+        while (j && value < sorted[j - 1]) {
+            sorted[j] = sorted[j - 1];
+            --j;
+        }
+        sorted[j] = value;
+    }
+    int target = (sorted[(wt.count - 1) / 2] + sorted[wt.count / 2]) / 2;
+    // One millidegree per millisecond, including initial acquisition and resumption.
+    int change = target - wt.baseline;
+    int limit = stable - 3000 < dt ? (int)(stable - 3000) : (int)dt;
+    if (change > limit) change = limit;
+    if (change < -limit) change = -limit;
+    wt.baseline += change;
+}
+
 static unsigned attitude(Sample s, unsigned dt, unsigned speed) {
     Vector a = s.accel, g = s.gyro;
     float rate = sqrtf(norm2(g)), gravity2 = norm2(a);
@@ -114,7 +154,7 @@ static unsigned attitude(Sample s, unsigned dt, unsigned speed) {
     wt.heading = heading;
     wt.delta = delta;
     // Compare in millidegrees to keep exact 4 deg/s samples out of the straight interval.
-    wt.bending = !rest && (int)(__builtin_fabsf(delta)*1000 + 0.5f) >= 4*(int)dt;
+    wt.bending = !rest && (int)(__builtin_fabsf(delta)*1000 + 0.5f) >= STRAIGHT_MD_PER_MS * (int)dt;
     // Positive rotation about forward tilts the top of the vehicle to the right.
     float roll = DEG * atan2f(2*(q.w*q.x + q.y*q.z), 1 - 2*(q.x*q.x + q.y*q.y));
     int md = (int)(roll*1000 + (roll < 0 ? -0.5f : 0.5f));
@@ -122,6 +162,11 @@ static unsigned attitude(Sample s, unsigned dt, unsigned speed) {
     wt.lean_crossed = !speed ? 0 :
         md <= -threshold && wt.roll > -threshold ? 1 :
         md >= threshold && wt.roll < threshold ? 2 : 0;
+    // Use heading before the lamp-specific upright test so a steady bank can be learned.
+    if (speed >= MIN_ROAD_SPEED && !wt.bending && __builtin_abs(md) <= 90000 &&
+            __builtin_abs(md - wt.roll) < STRAIGHT_MD_PER_MS * (int)dt)
+        learn_road_plane(s.time, dt, md);
+    else wt.count = 0;
     wt.roll = md;
     if (speed && __builtin_abs(md) > (int)turn_upright(wt.config.value)*1000) wt.bending = 1;
     wt.ready = 1;
@@ -190,6 +235,8 @@ static __attribute__((noinline)) void poll(unsigned reset) {
     volatile unsigned *report = (volatile unsigned *)(0x20006970 + LEAN_OFFSET);
     if (reset) {
         wt.ready = 0;
+        wt.count = 0;
+        wt.baseline = 0;
         *report = 0;
         return;
     }
@@ -214,11 +261,13 @@ static __attribute__((noinline)) void poll(unsigned reset) {
     }
     if (error) wt.ready = 0;
     else if (!wt.ready) error = GRAVITY;
+    if (error || speed < MIN_ROAD_SPEED) wt.count = 0;
 
     // A changing sequence makes the stock sender refresh an unchanged angle, even at rest.
-    if (error || __builtin_abs(wt.roll) > 90000) *report = 0;
+    int corrected = wt.roll - wt.baseline;
+    if (error || __builtin_abs(wt.roll) > 90000 || __builtin_abs(corrected) > 90000) *report = 0;
     else if (fresh) {
-        int degrees = (wt.roll + (wt.roll < 0 ? -500 : 500)) / 1000;
+        int degrees = (corrected + (corrected < 0 ? -500 : 500)) / 1000;
         *report = LEAN_TAG | ((seq & 254u) << 16) | (speed ? LEAN_MOVING : 0)
                 | ((unsigned)degrees << 24);
     }

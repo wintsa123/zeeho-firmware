@@ -22,7 +22,7 @@ TAG = 0x5a485350
 ACTIVITY = 0x10000000
 MCU = 0x20000000
 FLAG = b'/media/flash/userdata/.zeehomb-raw-speed\0'
-VERSION = b'WS.2.90'
+VERSION = b'WS.2.91'
 BASE_HASH = '6b57a8bc24e6bf05854d1b1bef457c6df8aa3b4f44fce00060edfb8351555909'
 AUDIO_TEMP = b'/media/flash/userdata/.zeehomb-audio.tmp\0'
 AUDIO_ZIP = b'/media/flash/userdata/cfmoto_audio.zip\0'
@@ -1000,7 +1000,7 @@ def seat_messages(cpu):
 def seat_latch(records, request):
     board = BatteryRange(records)
     cpu = board.cpu
-    assert board.receive and board.word(0x08011344) == 0x2000e960
+    assert board.receive and board.word(0x08011344) == 0x2000ea30
     assert board.word(0x0805be08) == 0x08045665
     outputs = []
 
@@ -1635,7 +1635,8 @@ def main():
     srecord_extension_checks()
     raw_image = args.image.read_bytes()
     report = json.loads(Path(str(args.image) + '.report.json').read_text('utf-8'))
-    assert report['version'] == VERSION.decode()
+    assert report['version'] in (VERSION.decode(), 'WS.2.92')
+    display_version = report['version'].encode()
     assert report['sha256'] == hashlib.sha256(raw_image).hexdigest()
     assert report['mirror_bitrate_bps'] == 0x600000
     assert report['mirror_fps'] == 0
@@ -1643,10 +1644,13 @@ def main():
     assert report['p2p_startup'] == {'system_manages_wifi': True,
                                      'direct_receiver_thread': True, 'listen_address_reuse': True}
     assert report['mirror_suppresses_local_custom_keys'] is True
-    if report['source_sha256'] == 'ac3c48e08bab451aeadee3ee5cc1f63fe771e0d5d7d0015636dce00be75474dc':
+    if report['source_sha256'] == '94fa7b75bfcef2f7cf9a8f314055a05f095cc2913cad279710f67c0cdc50711a':
+        assert report['source_version'] == 'WS.2.91' and report['version'] == 'WS.2.92'
+        expected_partitions = {'spsdk.', 'spapp.'}
+    elif report['source_sha256'] == 'fa59d58802268fca0d78839111c76b8e153fb03e79f7c80dd2ad3442a3a811f4':
         assert report['mirror_first_data_timeout_s'] == 12
         assert report['mirror_legacy_status_reply'] and report['mirror_wifi_retry_ms'] == 250
-        assert report["source_version"] == "WS.2.89"
+        assert report["source_version"] == "WS.2.90"
         assert report["mirror_widget_isolation"] is True
         assert report["windowless_power_display"] is True
         assert report['changed_files'] == {
@@ -1668,11 +1672,11 @@ def main():
         assert report["ride_analysis"]["midpoint_while_moving"] is False
         assert report["ride_analysis"]["background_midpoint_while_moving"] is False
         assert report["ride_analysis"]["background_primary"] is False
-        assert report["ride_analysis"]["sample_source"] == report["turn_assist"]["live_lean_source"] == "GD32 attitude roll / WL"
+        assert report["ride_analysis"]["sample_source"] == report["turn_assist"]["live_lean_source"] == "GD32 road-relative roll / WL"
         assert report["ride_analysis"]["ride_state_at_read_start"] is True
         assert report["ride_analysis"]["flush_interval_s"] == 60
         assert report["ride_analysis"]["background_writes"] and report["ride_analysis"]["flush_on_park"]
-        expected_partitions = {'spsdk.'}
+        expected_partitions = {'spsdk.', 'GD32_APP'}
     elif report['source_sha256'] == '3dfcbf8c07852efaea1d1d77d7dff1aaf591ff33e2e58fcaa56a0406314fed30':
         expected_partitions = {'spsdk.'}
     elif report['source_sha256'] in ('2960957ecb322a89bd8c83a9affa88c4e5113b4f7d7672d1ccbe24ddd27d502f',
@@ -1714,12 +1718,13 @@ def main():
     verify_network_startup(init)
     settings = sdk.get('lib/libae5settings.so').open().read()
     assert settings[:7] == b'\x7fELF\x01\x01\x01' and struct.unpack_from('<HH', settings, 16) == (3, 40)
-    assert '魔改版本：'.encode() + VERSION in settings
+    assert '魔改版本：'.encode() + display_version in settings
+    assert '重置平面'.encode('utf-16-le') in settings
     assert '蓝牙 OTA'.encode('utf-16-le') in settings
     assert b'UNPAIRED' not in settings
     assert b'WSOTA1 INSTALL ' in settings and b'INSTALLING ' in settings
     assert 'SET  确认升级'.encode('utf-16-le') not in settings
-    assert b'READY AE5I ' + VERSION in settings
+    assert b'READY AE5I ' + display_version in settings
     assert b'init.svc.bluetooth_server;' in init and b'service bluetooth_server ' in init
     bt = app.get('lib/module/libbluetoothmodule.so').open().read()
     apis = app.get('lib/libapis.so.1.0.0').open().read()
@@ -1808,7 +1813,7 @@ def main():
     assert '上键增加，下键减少'.encode('utf-16-le') in settings
     assert 'LongMotoPic/ESS开启.png'.encode('utf-16-le') in settings
     gd32 = firmware.payload('GD32_APP')
-    assert hashlib.sha256(gd32).hexdigest() == 'dd63d865b1bf76190820c42c4556374c5533f87397598aa1e130420b5c4ecfa5'
+    assert hashlib.sha256(gd32).hexdigest() == '61fa9f8f5e529b57d15a16999e7eb42aa453bf31ecd32cc9911706f077278c5b'
     assert '极限压弯'.encode() in settings and '机械压弯'.encode() not in settings
     assert 'midpoint' not in menu_source
     for name in ('GD32_APP', 'FLASH_DRIVER'):

@@ -25,7 +25,7 @@ int main(int argc, char **argv) {
     settings->activate_moto(&moto, 2);
     auto *page = root.findChild<QWidget *>(QStringLiteral("ae5BatterySettings"));
     assert(page && page->isVisible());
-    auto tap = [page](int code) {
+    auto tap = [&page](int code) {
         for (auto type : {QEvent::KeyPress, QEvent::KeyRelease}) {
             QKeyEvent event(type, code, Qt::NoModifier);
             QApplication::sendEvent(page, &event);
@@ -65,5 +65,48 @@ int main(int argc, char **argv) {
     tap(up);
     tap(set);
     assert(moto.isVisible() && !(load_turn().flags & TURN_ON));
+    settings->activate_moto(&moto, 3);
+    page = root.findChild<QWidget *>(QStringLiteral("ae5LiveLean"));
+    assert(page && page->isVisible());
+    char module[0x40] = {};
+    module[0x2c] = 2;
+    module[0xc] = 100;
+    unsigned sequence = 0;
+    auto sample = [&](int right) {
+        const unsigned word = LEAN_TAG | LEAN_MOVING | (++sequence << 17) | (unsigned(right) << 24);
+        std::memcpy(module + 0x38, &word, sizeof(word));
+        settings->read_lean(module);
+    };
+    auto dial = [&page] { return page->grab(QRect(645, 172, 360, 211)).toImage(); };
+    tap(set);
+    sample(0);
+    const auto zero = dial();
+    sample(12);
+    const auto twelve = dial();
+    assert(twelve != zero);
+    tap(set);
+    assert(dial() == zero);
+    sample(24);
+    assert(dial() == twelve);
+    tap(Qt::Key_Right);
+    assert(dial() == zero);
+    settings->read_lean(nullptr);
+    tap(set);
+    assert(dial() != zero);
+    sample(36);
+    assert(dial() == twelve);
+    QThread::msleep(1650);
+    tap(set);
+    sample(36);
+    assert(dial() == twelve);
+    const unsigned now = std::time(nullptr);
+    assert(settings->trip_lean_history.maximum(now - 60, now) == 36);
+    tap(back);
+    assert(!page->isVisible());
+    settings->activate_moto(&moto, 3);
+    sample(12);
+    assert(dial() == twelve);
+    tap(back);
+    std::puts("PASS live SET/right reset, missing and stale data, unshifted trip peak and exit");
     std::puts("PASS default off, enable, restore off, five SET editors, bidirectional steps, per-field undo, mode switch and page discard");
 }
