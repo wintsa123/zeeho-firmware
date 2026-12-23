@@ -37,7 +37,7 @@ class BatteryRange:
         self.receive = None
         if (self.word(0x08053964) == 0x21709703
                 and self.word(0x08011344) == self.word(0x0804ca84) in (
-                    self.config + 4, self.config + 12, 0x2000e950, 0x2000e958, 0x2000e960, 0x2000ea30)):
+                    self.config + 4, self.config + 12, 0x2000e950, 0x2000e958, 0x2000e960, 0x2000ea30, 0x2000ea40, 0x2000ea48)):
             self.receive = self.word(0x08053970)
         self.report = self.word(0x08053570)
         self.cpu.mem_write(0x200058ec, b'\x01')

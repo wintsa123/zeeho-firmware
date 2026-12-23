@@ -66,8 +66,7 @@ enum {
 };
 
 constexpr int kZeeLinkLongPressMs     = 2000;
-constexpr int kZeeLinkExitHoldMs      = 5000;
-constexpr int kRawExitHoldMs          = 5000;
+constexpr int kDoubleBackMs = 330;
 constexpr int kRawSetCallbackWindowMs = 250;
 
 static const char *kShellBinUser = "/media/flash/userdata/harukaze/bin/hk-shell";
@@ -89,7 +88,6 @@ constexpr ZeeLinkKey kZeeLinkKeys[] = {
     {0x1100227, 'u', 'U', kZeeLinkLongPressMs},
     {0x110022b, 'd', 'D', kZeeLinkLongPressMs},
     {0x1100226, 's', 'L', kZeeLinkLongPressMs},
-    {0x110022e, 'R', 'X', kZeeLinkExitHoldMs},
 };
 
 struct RawKeyDef { int qtKey; char press; char release; };
@@ -97,7 +95,6 @@ constexpr RawKeyDef kRawKeys[] = {
     {0x1100227, 'U', 'u'},
     {0x110022b, 'D', 'd'},
     {0x1100226, 'S', 's'},
-    {0x110022e, 'B', 'b'},
     {0x110023e, '<', ','}, // AE7 joystick Left
     {0x110023c, '>', '.'}, // AE7 joystick Right
 };
@@ -146,6 +143,8 @@ public:
     explicit HkBridgeWidget(QWidget *parent)
         : QWidget(parent)
     {
+        setObjectName(QString::fromLatin1("ae5StorePage"));
+        fnHeld_.invalidate();
         setGeometry(0, 0, kScreenW, kScreenH);
         setFocusPolicy(Qt::NoFocus);
         setAutoFillBackground(false);
@@ -175,6 +174,8 @@ public:
             return true;
         }
 
+        if (op == OpBack) return shortBack();
+        cancelBack();
         if (snap_.input_mode == HK_INPUT_ZEELINK) {
             if (op == OpUp) writeKeyFifo("zeelink-widget", 'U');
             else if (op == OpDown) writeKeyFifo("zeelink-widget", 'D');
@@ -195,16 +196,10 @@ public:
             if (age <= static_cast<uint64_t>(kRawSetCallbackWindowMs)) return true;
         }
 
-        if (op == OpBack) {
-            if (snap_.flags & HK_FLAG_AT_ROOT) {
-                return false; // Wait-free synchronous exit to native instrument cluster
-            }
-            writeKeyFifo(activeTargetId(), 'B');
+        if (snap_.active_pid == snap_.shell_pid) {
+            if (op == OpSetLong) return true;
+            sendMenu(op == OpUp || op == OpLeft ? 'U' : 'D');
             return true;
-        }
-
-        if (op == OpLeft && (snap_.flags & HK_FLAG_AT_ROOT)) {
-            return true; // Physical Left at root stays on HaruKaze
         }
 
         char ch = 0;
@@ -218,23 +213,36 @@ public:
         return true;
     }
 
+    void sendMenu(char ch)
+    {
+        motionUntil_ = hk_monotonic_ms() + 380;
+        syncTimerRate();
+        writeKeyFifo(HK_SHELL_IPC_ID, ch);
+    }
+
+    bool shortBack()
+    {
+        if (snap_.active_pid == snap_.shell_pid && (snap_.flags & HK_FLAG_AT_ROOT)) {
+            sendMenu('U');
+        } else if (backTimer_ && backTarget_ == snap_.active_pid) {
+            releaseHeldKeys();
+            sendMenu('B');
+        } else {
+            cancelBack();
+            backTarget_ = snap_.active_pid;
+            backTimer_ = startTimer(kDoubleBackMs, Qt::PreciseTimer);
+        }
+        return true;
+    }
+
     bool handleLongBack()
     {
-        if (!isVisible()) return false;
         refreshBridgeSnapshot();
-        if (isShellHealthy()) {
-            if (snap_.input_mode == HK_INPUT_ZEELINK || snap_.input_mode == HK_INPUT_RAWKEY) {
-                return true; // 5s hold handled by dedicated timers
-            }
-            if (snap_.flags & HK_FLAG_NO_LONGBACK_EXIT) {
-                return true; // Foreground child app owns Back; never kill/exit on a 600 ms hold
-            }
-        }
-        // Non-blocking async stop/reset notification; never wait in Launcher!
-        if (!sendCtlByte('K') && snap_.shell_pid > 0) {
-            ::kill(snap_.shell_pid, SIGUSR2);
-        }
-        return false; // Direct exit to native cluster
+        releaseHeldKeys();
+        if (!isShellHealthy() || snap_.active_pid <= 0 || snap_.active_pid == snap_.shell_pid)
+            return false; // The host closes the store.
+        sendMenu('X');
+        return true;
     }
 
 protected:
@@ -261,7 +269,7 @@ protected:
         syncTimerRate();
         // Defer first paint to the event loop so Launcher's showEvent chain finishes
         // turning off top-bar warning lamps before the backing store is flushed.
-        update(0, kSafeTop, kScreenW, kSafeH);
+        update();
 
         startupStage_ = 0;
         if (startupTimer_) killTimer(startupTimer_);
@@ -284,11 +292,32 @@ protected:
         if (!isVisible() || (event->type() != QEvent::KeyPress && event->type() != QEvent::KeyRelease)) {
             return QWidget::eventFilter(watched, event);
         }
-        if (!isShellHealthy()) {
-            return QWidget::eventFilter(watched, event);
-        }
-
         const QKeyEvent *key = static_cast<const QKeyEvent *>(event);
+        if (key->key() == 0x1100236) {
+            if (key->isAutoRepeat()) return true;
+            refreshBridgeSnapshot();
+            if (event->type() == QEvent::KeyPress) {
+                if (!fnHeld_.isValid()) {
+                    fnHeld_.start();
+                    fnTarget_ = snap_.active_pid;
+                }
+            } else if (fnHeld_.isValid()) {
+                const bool hold = fnHeld_.elapsed() >= 600;
+                fnHeld_.invalidate();
+                if (!isShellHealthy()) requestShellWake(true);
+                else if (fnTarget_ == snap_.active_pid) {
+                    cancelBack();
+                    if (snap_.active_pid == snap_.shell_pid) sendMenu(hold ? 'L' : 'S');
+                    else if (snap_.input_mode == HK_INPUT_RAWKEY) {
+                        writeKeyFifo(activeTargetId(), 'S');
+                        writeKeyFifo(activeTargetId(), 's');
+                    } else writeKeyFifo(activeTargetId(), 'S');
+                }
+            }
+            return true;
+        }
+        if (!isShellHealthy()) return QWidget::eventFilter(watched, event);
+        // BACK always reaches the host's short/long callbacks, including raw-key apps.
         if (snap_.input_mode == HK_INPUT_RAWKEY) {
             const RawKeyDef *rk = nullptr;
             for (size_t i = 0; i < sizeof(kRawKeys) / sizeof(kRawKeys[0]); ++i) {
@@ -298,14 +327,8 @@ protected:
             if (!key->isAutoRepeat()) {
                 const char *id = activeTargetId();
                 if (event->type() == QEvent::KeyPress) {
-                    if (rk->press == 'B') {
-                        stopRawExitTimer();
-                        rawExitPid_ = snap_.active_pid;
-                        rawExitTimer_ = startTimer(kRawExitHoldMs, Qt::PreciseTimer);
-                    }
                     writeKeyFifo(id, rk->press);
                 } else {
-                    if (rk->press == 'B') stopRawExitTimer();
                     if (rk->press == 'S') {
                         rawSetReleasePending_ = true;
                         rawSetReleaseAtMs_ = hk_monotonic_ms();
@@ -327,8 +350,7 @@ protected:
             if (!key->isAutoRepeat()) {
                 if (event->type() == QEvent::KeyRelease && heldKey_ == layout) {
                     const qint64 dur = keyElapsed_.elapsed();
-                    const char action = dur >= layout->holdMs ? layout->hold :
-                        (layout->hold == 'X' && dur >= kZeeLinkLongPressMs) ? 'H' : layout->tap;
+                    const char action = dur >= layout->holdMs ? layout->hold : layout->tap;
                     stopZeeLinkKeyTimer();
                     heldKey_ = nullptr;
                     writeKeyFifo("zeelink-widget", action);
@@ -355,9 +377,9 @@ protected:
         hk_wall::bridgeHelper().onTick(this, isVisible(), snap_.active_ipc_id);
                 readActiveFb(false);
                 fbNeedFullPaint_ = true;
-                // Async central safe viewport update only; avoid synchronous backing-store
+                // Defer the full update to avoid a synchronous backing-store
                 // flush while Launcher top-bar lamps are still settling.
-                update(0, kSafeTop, kScreenW, kSafeH);
+                update();
                 if (++startupStage_ < kStartupBlitCount) return;
             }
             killTimer(startupTimer_);
@@ -375,13 +397,16 @@ protected:
             return;
         }
 
-        if (event->timerId() == rawExitTimer_) {
-            const int32_t target = rawExitPid_;
-            stopRawExitTimer();
-            if (isShellHealthy() && snap_.input_mode == HK_INPUT_RAWKEY && snap_.active_pid == target) {
-                writeKeyFifo(activeTargetId(), '!');
-                if (!sendCtlByte('K') && snap_.shell_pid > 0) ::kill(snap_.shell_pid, SIGUSR2);
-            }
+        if (event->timerId() == backTimer_) {
+            const int32_t target = backTarget_;
+            cancelBack();
+            refreshBridgeSnapshot();
+            if (!isVisible() || !isShellHealthy() || target != snap_.active_pid) return;
+            if (target == snap_.shell_pid) sendMenu('U');
+            else if (snap_.input_mode == HK_INPUT_RAWKEY) {
+                writeKeyFifo(activeTargetId(), 'B');
+                writeKeyFifo(activeTargetId(), 'b');
+            } else writeKeyFifo(activeTargetId(), snap_.input_mode == HK_INPUT_ZEELINK ? 'R' : 'B');
             return;
         }
 
@@ -436,14 +461,14 @@ protected:
             } else {
                 for (int i = 0; i < fbDirtyRects_.size(); ++i) {
                     const QRect &r = fbDirtyRects_.at(i);
-                    fbPendingDirty_ += QRect(r.x(), kSafeTop + r.y(), r.width(), r.height());
+                    fbPendingDirty_ += r.translated(0, frameTop());
                 }
             }
         }
 
         bool selfHeal = false;
         if (fbMap_ && (snap_.flags & HK_FLAG_OPAQUE_FAST_BLIT) &&
-            fbW_ == kScreenW && fbH_ == kSafeH && nowMs - lastFullRepaintMs_ >= 1000ULL) {
+            fullWidthFrame() && nowMs - lastFullRepaintMs_ >= 1000ULL) {
             selfHeal = true;
             lastFullRepaintMs_ = nowMs;
         }
@@ -473,7 +498,7 @@ protected:
     {
         paintInFlight_ = false;
         if (isShellHealthy() && shellFrameBusy(activeTargetId())) {
-            // Never blit a half-written shell frame (zero-copy path): keep the previous
+            // Never blit a half-written shell frame: keep the previous
             // backing-store content and repaint on the next poll.
             fbNeedFullPaint_ = true;
             paintDeferred_ = true;
@@ -492,10 +517,27 @@ protected:
             }
 
             const bool opaqueFastBlit = fbMap_ && (snap_.flags & HK_FLAG_OPAQUE_FAST_BLIT) &&
-                                        fbW_ == kScreenW && fbH_ == kSafeH;
-            const QImage srcImg = opaqueFastBlit
-                ? QImage(fbMap_ + 16, fbW_, fbH_, fbW_ * 4, QImage::Format_RGB32)
-                : fbCache_;
+                                        fullWidthFrame();
+            QImage srcImg;
+            if (opaqueFastBlit && shmMap_ && std::strcmp(activeTargetId(), HK_SHELL_IPC_ID) == 0) {
+                // A new slide frame can arrive during the blit. Only present one complete sequence.
+                const uint32_t seq = shmMap_->fb_write_seq;
+                __sync_synchronize();
+                if (fbCache_.format() != QImage::Format_RGB32 || fbCache_.height() != fbH_ || fbCache_.width() != fbW_)
+                    fbCache_ = QImage(fbW_, fbH_, QImage::Format_RGB32);
+                if (!(seq & 1u) && !fbCache_.isNull())
+                    std::memcpy(fbCache_.bits(), fbMap_ + 16, size_t(fbW_) * fbH_ * 4);
+                __sync_synchronize();
+                if ((seq & 1u) || seq != shmMap_->fb_write_seq || fbCache_.isNull()) {
+                    fbNeedFullPaint_ = paintDeferred_ = true;
+                    return;
+                }
+                srcImg = fbCache_;
+            } else {
+                srcImg = opaqueFastBlit
+                    ? QImage(fbMap_ + 16, fbW_, fbH_, fbW_ * 4, QImage::Format_RGB32)
+                    : fbCache_;
+            }
 
             if (!srcImg.isNull()) {
                 bool fullBlit = fbNeedFullPaint_ || !fbDirtyValid_ || !opaqueFastBlit;
@@ -504,38 +546,24 @@ protected:
                     fullBlit = true;
                 }
 
+                const int top = frameTop();
                 if (fullBlit) {
-                    p.fillRect(0, 0, kScreenW, kSafeTop, Qt::black);
-                    p.fillRect(0, kSafeBot, kScreenW, kScreenH - kSafeBot, Qt::black);
-                    if (opaqueFastBlit) {
-                        p.setCompositionMode(QPainter::CompositionMode_Source);
-                    } else {
-                        p.fillRect(0, kSafeTop, kScreenW, kSafeH, Qt::black);
-                    }
-                    p.drawImage(0, kSafeTop, srcImg);
+                    if (top || !opaqueFastBlit) p.fillRect(rect(), Qt::black);
+                    if (opaqueFastBlit) p.setCompositionMode(QPainter::CompositionMode_Source);
+                    p.drawImage(0, top, srcImg);
                     fbNeedFullPaint_ = false;
                     fbPendingDirty_ = QRegion();
                 } else {
                     const QRegion scheduled = event ? event->region() : QRegion();
-                    if (!scheduled.isEmpty()) {
-                        const QRect br = scheduled.boundingRect();
-                        if (br.top() < kSafeTop) p.fillRect(0, 0, kScreenW, kSafeTop, Qt::black);
-                        if (br.bottom() >= kSafeBot) p.fillRect(0, kSafeBot, kScreenW, kScreenH - kSafeBot, Qt::black);
-                    }
                     p.setCompositionMode(QPainter::CompositionMode_Source);
                     if (scheduled.isEmpty()) {
-                        for (int i = 0; i < fbDirtyRects_.size(); ++i) {
-                            const QRect &r = fbDirtyRects_.at(i);
-                            p.drawImage(QRect(r.x(), kSafeTop + r.y(), r.width(), r.height()), srcImg, r);
-                        }
+                        for (const QRect &r : fbDirtyRects_) p.drawImage(r.translated(0, top), srcImg, r);
                         fbPendingDirty_ = QRegion();
                     } else {
-                        const QRegion safe(0, kSafeTop, kScreenW, kSafeH);
-                        const QVector<QRect> sq = scheduled.intersected(safe).rects();
-                        for (int i = 0; i < sq.size(); ++i) {
-                            const QRect &wr = sq.at(i);
-                            p.drawImage(wr, srcImg, QRect(wr.x(), wr.y() - kSafeTop, wr.width(), wr.height()));
-                        }
+                        const QRegion view(0, top, fbW_, fbH_);
+                        if (top && !scheduled.subtracted(view).isEmpty()) p.fillRect(rect(), Qt::black);
+                        for (const QRect &wr : scheduled.intersected(view).rects())
+                            p.drawImage(wr, srcImg, wr.translated(0, -top));
                         fbPendingDirty_ -= scheduled;
                     }
                 }
@@ -551,11 +579,15 @@ protected:
             faultFont.setPixelSize(14);
             p.setFont(faultFont);
             p.drawText(QRect(0, kSafeTop, kScreenW, kSafeH), Qt::AlignCenter,
-                       QString::fromUtf8("HaruKaze 独立服务未就绪（已与仪表隔离） · 按 Set 启动 / 按 Back 返回仪表"));
+                       QString::fromUtf8("应用商店暂未就绪，按自定义键重试或长按 BACK 退出"));
         }
     }
 
 private:
+    // Existing 456-line apps and the hardware video plane keep their original coordinates.
+    int frameTop() const { return fbH_ <= kSafeH ? kSafeTop : (kScreenH - fbH_) / 2; }
+    bool fullWidthFrame() const { return fbW_ == kScreenW && (fbH_ == kSafeH || fbH_ == kScreenH); }
+
     const char *activeTargetId() const
     {
         return snap_.active_ipc_id[0] ? snap_.active_ipc_id : HK_SHELL_IPC_ID;
@@ -704,7 +736,8 @@ private:
         heldKey_ = nullptr;
         rawSetReleasePending_ = false;
         rawSetReleaseAtMs_ = 0;
-        stopRawExitTimer();
+        cancelBack();
+        fnHeld_.invalidate();
         if (snap_.input_mode == HK_INPUT_RAWKEY && snap_.active_ipc_id[0]) {
             writeKeyFifo(snap_.active_ipc_id, '!');
         }
@@ -720,10 +753,9 @@ private:
             filterInstalled_ = false;
         }
         if (videoPaintMode_) setVideoAperturePaint(false);
-        resetFbCache(); // Return ~1.86 MB mmap immediately while riding
-        if (notifyShellHide) {
-            sendCtlByte('H');
-        }
+        resetFbCache();
+        if (notifyShellHide && !sendCtlByte('H') && isShellHealthy())
+            ::kill(snap_.shell_pid, SIGHUP);
     }
 
     void setVideoAperturePaint(bool on)
@@ -739,11 +771,13 @@ private:
         keyTargetPid_ = -1;
     }
 
-    void stopRawExitTimer()
+    void cancelBack()
     {
-        if (rawExitTimer_) { killTimer(rawExitTimer_); rawExitTimer_ = 0; }
-        rawExitPid_ = -1;
+        if (backTimer_) { killTimer(backTimer_); backTimer_ = 0; }
+        backTarget_ = -1;
     }
+
+    uint64_t motionUntil_ = 0;
 
     void syncTimerRate()
     {
@@ -751,6 +785,8 @@ private:
         if (isShellHealthy()) {
             if (snap_.flags & HK_FLAG_FPS60) target = kFps60TimerMs;
             else if (snap_.input_mode == HK_INPUT_RAWKEY) target = kRawKeyTimerMs;
+            else if (snap_.active_pid == snap_.shell_pid && hk_monotonic_ms() < motionUntil_)
+                target = kBootTimerMs;
             else if (snap_.poll_interval_ms >= 16 && snap_.poll_interval_ms <= 500)
                 target = static_cast<int>(snap_.poll_interval_ms);
             else target = kIdleTimerMs;
@@ -801,7 +837,7 @@ private:
     bool ensureFbMapped(const char *id, int32_t pid)
     {
         if (fbMap_ && fbMapPid_ == pid && std::strcmp(fbMapId_, id) == 0) return true;
-        unmapFb();
+        resetFbCache();
         if (!id || !id[0] || pid <= 0) return false;
         char path[128];
         std::snprintf(path, sizeof(path), "/tmp/hk-%s.fb", id);
@@ -809,7 +845,7 @@ private:
         if (fd < 0) return false;
         struct stat st;
         if (::fstat(fd, &st) != 0 || !S_ISREG(st.st_mode) || st.st_size < 16 ||
-            st.st_size > 16 + qint64(kScreenW) * kSafeH * 4 + 4096) {
+            st.st_size > 16 + qint64(kScreenW) * kScreenH * 4 + 4096) {
             ::close(fd);
             return false;
         }
@@ -819,7 +855,7 @@ private:
             return false;
         }
         const quint32 w = hdr[1], h = hdr[2];
-        if (w == 0 || h == 0 || w > kScreenW || h > kSafeH ||
+        if (w == 0 || h == 0 || w > kScreenW || h > kScreenH ||
             size_t(st.st_size) < 16 + size_t(w) * size_t(h) * 4) {
             ::close(fd);
             return false;
@@ -879,9 +915,9 @@ private:
         const int n = d.count < kDirtyMaxRects ? int(d.count) : int(kDirtyMaxRects);
         for (int i = 0; i < n; ++i) {
             const int x = d.r[i].x, y = d.r[i].y, w = d.r[i].w, h = d.r[i].h;
-            if (w <= 0 || h <= 0 || x >= kScreenW || y >= kSafeH) continue;
-            const int cw = (w < kScreenW - x) ? w : (kScreenW - x);
-            const int ch = (h < kSafeH - y) ? h : (kSafeH - y);
+            if (w <= 0 || h <= 0 || x >= fbW_ || y >= fbH_) continue;
+            const int cw = qMin(w, fbW_ - x);
+            const int ch = qMin(h, fbH_ - y);
             fbDirtyRects_.push_back(QRect(x, y, cw, ch));
         }
         fbDirtyValid_ = true;
@@ -918,10 +954,14 @@ private:
         const volatile quint32 *hdr = reinterpret_cast<const volatile quint32 *>(fbMap_);
         const quint32 magic = hdr[0], w = hdr[1], h = hdr[2], rawFrame = hdr[3];
         __sync_synchronize();
-        if (magic != kFbMagic || w == 0 || h == 0 || w > kScreenW || h > kSafeH) return 0;
+        if (magic != kFbMagic || w == 0 || h == 0 || w > kScreenW || h > kScreenH) return 0;
         const size_t want = size_t(w) * size_t(h) * 4;
         if (fbMapSize_ < 16 + want) { unmapFb(); return 0; }
 
+        if (fbW_ != int(w) || fbH_ != int(h)) {
+            fbFrame_ = fbCacheFrame_ = 0;
+            fbNeedFullPaint_ = true;
+        }
         fbW_ = int(w);
         fbH_ = int(h);
         const quint32 frame = rawFrame ? rawFrame : 1;
@@ -938,7 +978,7 @@ private:
 
         loadDirtySidecar(id, pid, frame);
 
-        if (loadPixels && (snap_.flags & HK_FLAG_OPAQUE_FAST_BLIT) && w == kScreenW && h == kSafeH) {
+        if (loadPixels && (snap_.flags & HK_FLAG_OPAQUE_FAST_BLIT) && fullWidthFrame()) {
             fbCacheFrame_ = frame;
             return frame; // Zero-copy RGB32 directly from fbMap_ + 16
         }
@@ -1015,8 +1055,10 @@ private:
 
     bool rawSetReleasePending_ = false;
     uint64_t rawSetReleaseAtMs_ = 0;
-    int rawExitTimer_ = 0;
-    int32_t rawExitPid_ = -1;
+    QElapsedTimer fnHeld_;
+    int32_t fnTarget_ = -1;
+    int backTimer_ = 0;
+    int32_t backTarget_ = -1;
 
     int keyHoldTimer_ = 0;
     int32_t keyTargetPid_ = -1;

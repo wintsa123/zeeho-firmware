@@ -1,4 +1,4 @@
-// SW15 observer. Only the factory routine owns lamp outputs and cancellation.
+// SW15 observer. Factory turn direction and cancellation remain unchanged.
 #include "turn-settings.h"
 #include "lean-report.h"
 #define BYTE(a) (*(volatile unsigned char *)(a))
@@ -38,17 +38,41 @@ extern struct Observer {
     RoadSample road[ROAD_COUNT];
     unsigned count, straight_since;
     int baseline;
+    volatile unsigned flash_received;
+    volatile unsigned char level, lit;
+    unsigned char fault, pulse;
+    unsigned edge, pause;
 } wt;
-_Static_assert(sizeof(wt) == 352, "GD32 observer BSS");
+_Static_assert(sizeof(wt) == 368, "GD32 observer BSS");
 
 extern void seat_rx(const unsigned char *, unsigned);
 extern int qmi_read(unsigned, unsigned char *, unsigned);
 extern int qmi_sample(Vector *, Vector *);
 extern unsigned factory_lights(unsigned, void *, void *, void *);
+extern void lamp_output(unsigned channel, unsigned value);
+extern void lamp_diagnostics(void);
+extern void rear_diagnostics(unsigned sample);
+extern unsigned read_adc(unsigned channel);
+extern unsigned vehicle_frame_invalid(void);
 extern void factory_log(unsigned, const char *, const char *, unsigned, const char *, ...);
 extern float sqrtf(float), sinf(float), cosf(float), atan2f(float, float);
 
+extern volatile unsigned back_allowed_until;
+extern volatile unsigned char store_held;
+
 void turn_rx(const unsigned char *data, unsigned size) {
+    if (size == 6 && data[0] == 'W' && data[1] == 'A' &&
+        data[2] <= 1 && !data[3] && !data[4] && !data[5]) {
+        unsigned deadline = WORD(0x2000e498) + 350;
+        if (data[2]) store_held = 1; // Also cover a press while the reverse task is asleep.
+        back_allowed_until = data[2] ? 0 : (deadline ? deadline : 1);
+        return;
+    }
+    if (size >= 2 && data[0] == 'W' && data[1] == 'F') {
+        wt.level = size == 6 && valid_flash_rate(data[2]) && !data[3] && !data[4] && !data[5] ? data[2] : 0;
+        wt.flash_received = WORD(0x2000e498);
+        return;
+    }
     if (size < 2 || data[0] != 'W' || data[1] != 'T') {
         seat_rx(data, size);
         return;
@@ -321,7 +345,50 @@ static __attribute__((noinline)) void poll(unsigned reset) {
     if (fresh && wt.phase < PREDICTED) observe(s, speed, dt);
 }
 
+// SW15 channels 1/3 are rear only. Keep the original front, dashboard and audio requests.
+static unsigned brake_flash(void) {
+    unsigned level = wt.level;
+    if (!level && !wt.lit && !wt.pause) return 0;
+    unsigned now = HALF(0x20006c28);
+    unsigned elapsed = (now + 40000 - wt.edge) % 40000;
+    int braking = BYTE(0x20005550) == 9 && !vehicle_frame_invalid() &&
+        (BYTE(0x2000128c) == 1 || BYTE(0x200012ad) == 1);
+    if (!braking) wt.fault = 0;
+    else if (BYTE(0x2000e655) || BYTE(0x2000e657)) wt.fault = 1;
+    int allowed = braking && level && !wt.fault && WORD(0x2000e498) - wt.flash_received <= 5000 &&
+        !BYTE(0x2000e6d4) && !BYTE(0x2000e678) && !BYTE(0x2000e56e) && !BYTE(0x2000e626) &&
+        !BYTE(0x2000e65a) && !BYTE(0x2000e65b);
+    // SW15's 40000-tick timer uses 80 ticks normally, 40 for fast blink and 25 for alerts.
+    if (wt.lit) {
+        if (allowed && elapsed < wt.pulse) return 1;
+        wt.edge = now;
+        return 0;
+    }
+    // Preserve the dark interval even across repeated brake pulls and setting changes.
+    if (elapsed < wt.pause) return 0;
+    wt.pause = 0;
+    if (!allowed) return 0;
+    unsigned half = level == 10 ? 40 : 150 - level * 10;
+    wt.pulse = half > 80 ? 80 : half;
+    wt.pause = 2 * half - wt.pulse;
+    wt.edge = now;
+    return 1;
+}
+
+void rear_output(unsigned channel, unsigned value) {
+    if (channel == 1) wt.lit = brake_flash();
+    lamp_output(channel, wt.lit ? 1 : value);
+}
+
+// The idle diagnostic path would skip rear current sampling during the extra pulses.
+void check_lamps(void) {
+    if (wt.lit && !BYTE(0x2000e658) && BYTE(0x20005550) == 9)
+        rear_diagnostics(read_adc(4));
+    else lamp_diagnostics();
+}
+
 unsigned turn_lights(unsigned reset, void *direction, void *find, void *status) {
+    if (reset) wt.pause = wt.lit = wt.fault = 0;
     unsigned result = factory_lights(reset, direction, find, status);
     poll(reset);
     return result;

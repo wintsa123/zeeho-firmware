@@ -17,12 +17,23 @@ int main(int argc, char **argv) {
     root.resize(1024, 600);
     moto.setGeometry(root.rect());
     root.show();
+    assert(load_brake() == 7);
+    settings->activate_moto(&moto, 6);
+    assert(load_brake() == 7);
+    settings->activate_moto(&moto, 5);
+    assert(load_brake() == (brake_on | 7));
+    for (int rate : {8, 9, 10, 1, 2, 3, 4}) {
+        settings->activate_moto(&moto, 6);
+        assert(load_brake() == (brake_on | rate));
+    }
+    settings->activate_moto(&moto, 5);
+    assert(load_brake() == 4);
     assert(!(load_turn().flags & TURN_ON));
-    settings->activate_moto(&moto, 2);
+    settings->activate_moto(&moto, 3);
     assert(!root.findChild<QWidget *>(QStringLiteral("ae5BatterySettings")));
-    settings->activate_moto(&moto, 1);
-    assert(load_turn().flags & TURN_ON);
     settings->activate_moto(&moto, 2);
+    assert(load_turn().flags & TURN_ON);
+    settings->activate_moto(&moto, 3);
     auto *page = root.findChild<QWidget *>(QStringLiteral("ae5BatterySettings"));
     assert(page && page->isVisible());
     auto tap = [&page](int code) {
@@ -60,12 +71,12 @@ int main(int argc, char **argv) {
     }
     tap(back);
     assert(!page->isVisible() && moto.isVisible());
-    settings->activate_moto(&moto, 2);
+    settings->activate_moto(&moto, 3);
     for (auto value : before) assert(has(QString::fromUtf8(value)));
     tap(up);
     tap(set);
     assert(moto.isVisible() && !(load_turn().flags & TURN_ON));
-    settings->activate_moto(&moto, 3);
+    settings->activate_moto(&moto, 4);
     page = root.findChild<QWidget *>(QStringLiteral("ae5LiveLean"));
     assert(page && page->isVisible());
     char module[0x40] = {};
@@ -103,7 +114,7 @@ int main(int argc, char **argv) {
     assert(settings->trip_lean_history.maximum(now - 60, now) == 36);
     tap(back);
     assert(!page->isVisible());
-    settings->activate_moto(&moto, 3);
+    settings->activate_moto(&moto, 4);
     sample(12);
     assert(dial() == twelve);
     tap(back);

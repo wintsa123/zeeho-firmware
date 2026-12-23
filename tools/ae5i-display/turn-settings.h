@@ -18,3 +18,6 @@ static inline int valid_turn(TurnSettings s) {
         && turn_half_seconds(s) >= 2 && turn_half_seconds(s) <= 10
         && s.metres >= 5 && s.metres <= 50 && s.metres % 5 == 0;
 }
+
+// WF carries the selected speed level. Zero disables rear flashing.
+static inline int valid_flash_rate(unsigned rate) { return rate >= 1 && rate <= 10; }

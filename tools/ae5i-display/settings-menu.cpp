@@ -13,6 +13,7 @@
 #include <QByteArray>
 #include <QKeyEvent>
 #include <QGraphicsObject>
+#include <QGraphicsTextItem>
 #include <QGraphicsOpacityEffect>
 #include <QLabel>
 #include <QList>
@@ -57,6 +58,18 @@ namespace {
 using OperatorPtr = QSharedPointer<OperatorWidget>;
 using RightOperator = void (*)(QWidget *, OperatorPtr);
 constexpr char card_path[] = "/media/flash/userdata/.zeehomb-speed-card";
+constexpr char brake_path[] = "/media/flash/userdata/.zeehomb-brake-flash";
+constexpr unsigned char brake_on = 0x80;
+
+unsigned char load_brake() {
+    int fd = open(brake_path, O_RDONLY | O_NOFOLLOW | O_CLOEXEC);
+    if (fd < 0) return 7;
+    unsigned char data[2];
+    const bool ok = read(fd, data, sizeof(data)) == 1 && valid_flash_rate(data[0] & 127);
+    close(fd);
+    return ok ? data[0] : 7;
+}
+
 constexpr char turn_path[] = "/media/flash/userdata/.zeehomb-turn";
 constexpr TurnSettings turn_default = {(BOTH << 1) | (6 << 3), 40, (3 << 4) | 3, 10};
 static_assert(sizeof(TurnSettings) == 4, "WT payload");
@@ -555,6 +568,8 @@ public:
             if (analysis_canvas && analysis_canvas->isVisible()) analysis_canvas->update();
             if (lean_page && lean_page->canvas->isVisible() && monotonic_ms() - live_time > 1600)
                 lean_page->reading(TurnIllustration::unavailable);
+            // The MCU samples physical BACK independently. Refresh only the current page's grant.
+            send_config(meter, 'A', store_page && store_page->isVisible());
             sync_battery();
             if (++turn_ticks >= 8) sync_turn();
             sync_mirror_bars();
@@ -564,7 +579,7 @@ public:
         timer->start(250);
     }
 
-    QPointer<QWidget> meter, wifi_page;
+    QPointer<QWidget> meter, wifi_page, store_page;
 
     ~Settings() override { settings = nullptr; writer.wait(ULONG_MAX); }
 
@@ -835,14 +850,18 @@ public:
         auto title = native_symbol<void (*)(QWidget *, int, QString, bool)>(
             moto, "_ZN15FirstBaseWidget12SetTitleDataEi7QStringb");
         if (!title) return;
-        title(moto, 0, QString::fromUtf8("电池参数"), true);
-        title(moto, 1, QString::fromUtf8("智能转向灯回位"), true);
-        title(moto, 2, QString::fromUtf8("回位参数设定"), true);
-        title(moto, 3, QStringLiteral("车身倾斜角度显示"), true);
-        title(moto, 4, QString::fromUtf8("精准续航"), true);
+        title(moto, 0, QString::fromUtf8("精准续航"), true);
+        title(moto, 1, QString::fromUtf8("电池参数"), true);
+        title(moto, 2, QString::fromUtf8("智能转向灯回位"), true);
+        title(moto, 3, QString::fromUtf8("回位参数设定"), true);
+        title(moto, 4, QStringLiteral("车身倾斜角度显示"), true);
+        title(moto, 5, QStringLiteral("刹车灯调整"), true);
+        title(moto, 6, QStringLiteral("双闪频率"), true);
         if (auto *view = table(moto)) {
+            view->setProperty("ae5Brake", int(brake));
+            view->setRowHidden(6, !(brake & brake_on));
             view->setProperty("ae5TurnEnabled", bool(turn.flags & TURN_ON));
-            view->setRowHidden(2, !(turn.flags & TURN_ON));
+            view->setRowHidden(3, !(turn.flags & TURN_ON));
         }
         install_moto_delegate(moto);
         connect_moto_art(moto);
@@ -854,18 +873,18 @@ public:
 
     void activate_moto(QWidget *moto, int row) {
         if (!moto) return;
-        if (row == 0) {
+        if (row == 1) {
             open_parameters(moto, false);
             return;
         }
-        if (row == 1) {
+        if (row == 2) {
             TurnSettings next = turn;
             next.flags ^= TURN_ON;
             moto->setProperty("ae5TurnError", !save_turn(next));
             refresh_moto(moto);
-        } else if (row == 2 && (turn.flags & TURN_ON)) {
+        } else if (row == 3 && (turn.flags & TURN_ON)) {
             open_parameters(moto, true);
-        } else if (row == 3) {
+        } else if (row == 4) {
             if (!lean_page) {
                 lean_page = new TurnIllustration(moto->parentWidget());
                 lean_page->canvas->setObjectName(QStringLiteral("ae5LiveLean"));
@@ -878,14 +897,46 @@ public:
             lean_page->canvas->show();
             lean_page->canvas->raise();
             lean_page->canvas->setFocus();
-        } else if (row == 4) {
+        } else if (row == 0) {
             save_precise_range(!precise_range_enabled());
+            refresh_moto(moto);
+        } else if (row == 5 || (row == 6 && (brake & brake_on))) {
+            const unsigned char next = row == 5 ? brake ^ brake_on
+                : brake_on | ((brake & 127) % 10 + 1);
+            QSaveFile file(QString::fromLatin1(brake_path));
+            const bool saved = file.open(QIODevice::WriteOnly) && file.putChar(next)
+                && file.commit() && sync_userdata_directory();
+            moto->setProperty("ae5BrakeError", saved ? -1 : row);
+            if (saved) {
+                brake = next;
+                sync_brake();
+            }
             refresh_moto(moto);
         }
     }
 
 protected:
     bool eventFilter(QObject *object, QEvent *event) override {
+        if (event->type() == QEvent::Show && object->isWidgetType() &&
+            object->objectName() == QStringLiteral("ae5StorePage")) {
+            store_page = static_cast<QWidget *>(object);
+            send_config(meter, 'A', 1);
+            // Cancel any pending dashboard single/double/hold before FN changes owner.
+            Dl_info info{};
+            if (dashboard_widget(meter, "BaseWidget") &&
+                dladdr(*reinterpret_cast<void **>(meter.data()), &info)) {
+                // SW15 get_key_activity() returns the last 28 bytes of the WS dashboard BSS.
+                auto *keys = reinterpret_cast<unsigned *>(static_cast<char *>(info.dli_fbase) + 0x21276dc);
+                if (keys[0] == reinterpret_cast<quintptr>(meter.data())) {
+                    if (keys[1]) meter->killTimer(keys[1]);
+                    keys[1] = keys[2] = 0;
+                }
+            }
+        }
+        if (event->type() == QEvent::Hide && object == store_page) {
+            store_page.clear();
+            send_config(meter, 'A', 0);
+        }
         if (event->type() == QEvent::Hide && lean_page && object == lean_page->canvas)
             display_zero = 0;
         if (bluetooth.page && bluetooth.page->isVisible() &&
@@ -1236,6 +1287,7 @@ private:
     qint64 live_time = 0;
     QPointer<QLabel> parameter_title, parameter_art, turn_help, parameter_hint;
     TurnSettings turn = load_turn(), draft;
+    unsigned char brake = load_brake();
     bool turn_page = false, turn_editing = false;
     TurnSettings turn_before_edit;
     unsigned turn_ticks = 0;
@@ -1270,10 +1322,30 @@ private:
     unsigned last_battery_config = ~0u;
     unsigned battery_sync_ticks = 0;
 
+    QPointer<QGraphicsTextItem> store_prompt_;
+    QGraphicsPixmapItem *store_icon_ = nullptr;
+
     void update_power_badge() {
         if (!meter) return;
         auto *theme = *reinterpret_cast<QWidget **>(reinterpret_cast<char *>(meter.data()) + 0x44);
         if (!dashboard_widget(theme, "DashTheme01")) return;
+        // The toolbar reuses this text item for every tab. Its children follow visibility and position.
+        auto *prompt = *reinterpret_cast<QGraphicsTextItem **>(reinterpret_cast<char *>(theme) + 0x690);
+        if (prompt && prompt->isVisible()) {
+            if (prompt->toPlainText() == QStringLiteral("SET  应用商店"))
+                prompt->setPlainText(QStringLiteral("按 SET 进入应用商店"));
+            const bool store = prompt->toPlainText() == QStringLiteral("按 SET 进入应用商店");
+            if (store && store_prompt_ != prompt) {
+                store_prompt_ = prompt;
+                store_icon_ = new QGraphicsPixmapItem(QPixmap(QStringLiteral("/application/res/AE4i/store_hero.png")), prompt);
+            }
+            if (store) {
+                const qreal center = prompt->QGraphicsTextItem::boundingRect().center().x();
+                prompt->setX(201 - center);
+                store_icon_->setPos(center - 72, -150);
+            }
+            if (store_prompt_ == prompt) store_icon_->setVisible(store);
+        }
         // SW.1.01.15 stores DrawSportMode here, with its QGraphicsItem base at +8.
         auto *object = *reinterpret_cast<QObject **>(reinterpret_cast<char *>(theme) + 0x688);
         if (!object) return;
@@ -1348,7 +1420,12 @@ private:
         }
     }
 
+    void sync_brake() {
+        send_config(meter, 'F', brake & brake_on ? brake & 127 : 0);
+    }
+
     void sync_turn() {
+        sync_brake();
         unsigned config;
         memcpy(&config, &turn, sizeof(config));
         if (send_config(meter, 'T', config)) turn_ticks = 0;
@@ -1494,7 +1571,7 @@ private:
             // Reset hides the parameter row. Restore the OEM selection on the visible switch.
             if (reset_turn && host->inherits("MotoSet")) {
                 auto select = native_symbol<void (*)(QWidget *, int)>(host, "_ZN15FirstBaseWidget12SetSelectRowEi");
-                if (select) select(host, 1);
+                if (select) select(host, 2);
             }
         }
     }
@@ -1739,8 +1816,8 @@ public:
                const QModelIndex &index) const override {
         if (base_) base_->paint(painter, option, index);
         const int row = index.row();
-        if (row > 4) return;
-        if (row == 2 || row == 3) {
+        if (row > 6) return;
+        if (row == 3 || row == 4) {
             const int x = option.rect.right() - 24, y = option.rect.center().y();
             painter->save();
             painter->setRenderHint(QPainter::Antialiasing);
@@ -1751,9 +1828,13 @@ public:
             painter->restore();
             return;
         }
-        const bool enabled = row == 1 ? parent()->property("ae5TurnEnabled").toBool()
-                                       : row == 4 && precise_range_enabled();
-        const QString value = row == 0
+        const bool enabled = row == 2 ? parent()->property("ae5TurnEnabled").toBool()
+                                       : row == 0 && precise_range_enabled();
+        const int brake = parent()->property("ae5Brake").toInt();
+        const QString value = row == 5
+            ? (brake & brake_on ? QStringLiteral("双闪同步") : QStringLiteral("默认"))
+            : row == 6 ? QString::number(brake & 127)
+            : row == 1
             ? (current_battery().isEmpty() ? QString::fromUtf8("默认") : QString::fromUtf8("自定义"))
             : enabled ? QString::fromUtf8("开启") : QString::fromUtf8("关闭");
         QFont font = option.font;
@@ -1850,9 +1931,10 @@ QLabel *vehicle_image_label(QWidget *parent, const char *name, const QRect &geom
 
 void update_moto_art(QWidget *moto, int row) {
     if (!moto) return;
-    const bool show = row >= 0 && row <= 4;
+    const bool show = row >= 0 && row <= 6;
     auto *notice = moto->findChild<QLabel *>(QStringLiteral("ae5TurnNotice"));
-    const bool save_failed = row == 1 && moto->property("ae5TurnError").toBool();
+    const bool save_failed = (row == 2 && moto->property("ae5TurnError").toBool())
+        || (row >= 5 && row == moto->property("ae5BrakeError").toInt());
     if (!notice && save_failed) {
         notice = new QLabel(QStringLiteral("保存失败，请重试"), moto);
         notice->setObjectName(QStringLiteral("ae5TurnNotice"));
@@ -1865,11 +1947,11 @@ void update_moto_art(QWidget *moto, int row) {
     auto *scooter = vehicle_image_label(moto, "ae5MotoScooter", QRect(556, 132, 512, 412),
                                         QStringLiteral(":/res/AE4iMenu/LongMotoPic/che.png"));
     auto *badge = vehicle_image_label(moto, "ae5MotoBadge", QRect(824, 140, 72, 72),
-                                      row == 0
+                                      row == 1
                                           ? QStringLiteral(":/res/AE4iMenu/ic_energy_nor.png")
                                           : QStringLiteral(":/res/AE4iMenu/ic_energy_sel.png"));
     scooter->setVisible(show);
-    badge->setVisible(row == 0 || row == 4);
+    badge->setVisible(row == 1 || row == 0);
     if (notice) notice->raise();
     moto->setProperty("ae5MotoArtCreated", true);
 }
@@ -2042,11 +2124,17 @@ void ae5_settings_list(QWidget *widget, QWidget *parent) {
             auto turn = menu_entry(QStringLiteral("智能转向灯回位"));
             turn.style = 2;
             turn.state = 0;
-            list.prepend(precise);
+            auto flash = menu_entry(QStringLiteral("双闪频率"));
+            auto brake = menu_entry(QStringLiteral("刹车灯调整"));
+            flash.style = brake.style = 2;
+            flash.state = brake.state = 0;
+            list.prepend(flash);
+            list.prepend(brake);
             list.prepend(menu_entry(QStringLiteral("车身倾斜角度显示")));
             list.prepend(menu_entry(QStringLiteral("回位参数设定")));
             list.prepend(turn);
             list.prepend(battery);
+            list.prepend(precise);
             widget->setProperty("ae5MotoRows", true);
         }
     } else if (widget->inherits("SystemSet") && widget->objectName() != QStringLiteral("ae5VehicleSettings")) {
@@ -2115,7 +2203,7 @@ extern "C" void ae5_moto_confirm(QWidget *, OperatorPtr)
 void ae5_moto_confirm(QWidget *widget, OperatorPtr previous) {
     if (widget && widget->inherits("MotoSet") && settings) {
         const int row = table(widget)->currentIndex().row();
-        if (row >= 0 && row <= 4) {
+        if (row >= 0 && row <= 6) {
             settings->activate_moto(widget, row);
             return;
         }

@@ -858,6 +858,28 @@ def brake_back(records):
             assert ((cpu.mem_read(board.buffer + 14, 1)[0] >> 1) & 3) == expected
             assert (cpu.mem_read(0x20006a46, 1)[0] & 12) == 0  # Wait for controller feedback.
 
+    if board.word(0x08011344) == 0x2000ea48:
+        dashboard, store = b'WA'+bytes(4), b'WA'+bytes([1,0,0,0])
+        for brakes in (0,1,2,3):
+            feedback(brakes)
+            samples(1, 0, down=False)
+            samples(22, 0)  # No dashboard grant at boot or on communication loss.
+            board.configure(dashboard)
+            samples(20, 0)  # Cannot use an already-held exit to enter reverse.
+            samples(1, 0, down=False)
+            samples(4, 0)
+            board.configure(store)
+            board.configure(b'WA'+bytes([0,1,0,0]))
+            samples(20, 0)
+            board.configure(dashboard)
+            samples(20, 0)
+            samples(1, 0, down=False)
+            word(cpu, 0x2000e498, board.word(0x2000e498) + 351)
+            samples(20, 0)
+            samples(1, 0, down=False)
+        board.configure(dashboard)
+        print('  store BACK inhibit, timeout, malformed messages and re-arm after release: PASS')
+
     for brakes in (0, 1, 2, 3):
         feedback(brakes)
         samples(1, 0, down=False)
@@ -928,6 +950,18 @@ def brake_cruise(records):
         sample(key=True, brakes=brakes)
         sample(key=True, brakes=brakes)
         sample(2, brakes=brakes)
+
+    if board.word(0x08011344) == 0x2000ea48:
+        # Store and foreground apps share WA1. Refresh it even while R is active.
+        store = b'WA' + bytes([1, 0, 0, 0])
+        for brakes in (1, 2, 3):
+            board.configure(store)
+            enter(brakes)
+            board.configure(store)
+            sample(2, brakes=0, gear=1)
+            sample(gear=1, key=True, brakes=0)
+            sample(brakes=0)
+        print('  store/app brake + cruise, R feedback and cancellation: PASS')
 
     for bad in (dict(brakes=0), dict(gear=0), dict(speed=1), dict(wheel=False), dict(stand=True),
                 dict(invalid=True), dict(ready=False), dict(cancel='P'), dict(mode=3)):
@@ -1000,7 +1034,7 @@ def seat_messages(cpu):
 def seat_latch(records, request):
     board = BatteryRange(records)
     cpu = board.cpu
-    assert board.receive and board.word(0x08011344) == 0x2000ea30
+    assert board.receive and board.word(0x08011344) in (0x2000ea30, 0x2000ea40, 0x2000ea48)
     assert board.word(0x0805be08) == 0x08045665
     outputs = []
 
@@ -1351,7 +1385,7 @@ def tier3_run(cpu, activity, mcucom, packed, widget, flag, start):
     return value, register, pc
 
 
-def speed_tiers(mcucom, activity, gd32):
+def speed_tiers(mcucom, activity, gd32, version):
     """WS.2.34: the tier 3 clamp honours the marker file, and without it the stock mapping is
     reproduced for every input."""
     widget = STACK + 0x800
@@ -1379,7 +1413,7 @@ def speed_tiers(mcucom, activity, gd32):
         assert value == expected, (speed, raw, valid, value, expected)
         if expected != tier3_stock(speed):
             assert register == 's0', (speed, register)  # 越界/无样本时回落到原厂档
-    print(f'  tier 3 raw speed display ({VERSION.decode()}): PASS')
+    print(f'  tier 3 raw speed display ({version.decode()}): PASS')
 
 
 def default_gestures(activity):
@@ -1635,7 +1669,7 @@ def main():
     srecord_extension_checks()
     raw_image = args.image.read_bytes()
     report = json.loads(Path(str(args.image) + '.report.json').read_text('utf-8'))
-    assert report['version'] in (VERSION.decode(), 'WS.2.92', 'WS.2.93')
+    assert report['version'] in (VERSION.decode(), 'WS.2.92', 'WS.2.93', 'WS.2.94', 'WS.2.95', 'WS.2.96', 'WS.2.97', 'WS.2.98', 'WS.2.99', 'WS.3.00')
     display_version = report['version'].encode()
     assert report['sha256'] == hashlib.sha256(raw_image).hexdigest()
     assert report['mirror_bitrate_bps'] == 0x600000
@@ -1647,6 +1681,45 @@ def main():
     if report['source_sha256'] == '94fa7b75bfcef2f7cf9a8f314055a05f095cc2913cad279710f67c0cdc50711a':
         assert report['source_version'] == 'WS.2.91' and report['version'] in ('WS.2.92', 'WS.2.93')
         expected_partitions = {'spsdk.', 'spapp.'}
+    elif report['version'] == 'WS.3.00':
+        assert report['source_version'] == 'WS.2.99'
+        assert report['source_sha256'] == 'f46574758adecc4234377b58817ff6188cc23b17632589882300c4052fdaf4a1'
+        assert report['store_viewport'] == [1024, 600]
+        assert report['store_keys']['app_long_back'] == 'close_foreground'
+        assert report['store_keys']['app_double_back'] == 'background'
+        expected_partitions = {'spsdk.', 'spapp.'}
+    elif report['version'] == 'WS.2.99':
+        assert report['source_version'] == 'WS.2.98'
+        assert report['source_sha256'] == '6ab25e679cf7a36adba320bdb7a0c62ef54bd4186ce89889896bc351c4b39732'
+        assert report['store_keys']['app_long_back'] == 'close_foreground'
+        assert report['store_keys']['app_double_back'] == 'background'
+        expected_partitions = {'spsdk.', 'spapp.'}
+    elif report['version'] == 'WS.2.98':
+        assert report['source_version'] == 'WS.2.97'
+        assert report['source_sha256'] == '915650bba5da7ce006ad7b386b66e1ed28a3326f757295ca2955630438c71e91'
+        assert report['brake_flash']['min_off_ticks'] == 40
+        expected_partitions = {'spsdk.', 'spapp.', 'GD32_APP'}
+    elif report['version'] == 'WS.2.97':
+        assert report['source_version'] == 'WS.2.96'
+        assert report['source_sha256'] == 'ea8bb1f5ee3ea36d86a8025cf556b8e8325fdc933e47bf6af9a03f514cd1c99b'
+        assert report['brake_flash']['min_off_ticks'] == 40
+        expected_partitions = {'spsdk.', 'spapp.'}
+    elif report['version'] == 'WS.2.96':
+        assert report['source_version'] == 'WS.2.95'
+        assert report['source_sha256'] == '1d3e42472dd285a002d2774dc71d6dc88d0f89fbb6848a454a91b0a9b777839a'
+        assert report['brake_flash']['min_off_ticks'] == 40
+        expected_partitions = {'spsdk.', 'spapp.'}
+    elif report['version'] in ('WS.2.94', 'WS.2.95'):
+        if report['version'] == 'WS.2.95':
+            assert report['source_version'] == 'WS.2.94'
+            assert report['source_sha256'] == '6bc8fa7f827febc098b84cd0412c083793dcf973c261d028ae04a17f92f6806a'
+            assert report['brake_flash']['min_off_ticks'] == 40
+        else:
+            assert report['source_version'] == 'WS.2.93'
+            assert report['source_sha256'] == '20e452949b431d90eff921271c01bf3ff659d629df5a14a888230e95a0502d85'
+        assert report['changed_files'] == {'spsdk.': ['/lib/libae5settings.so']}
+        assert report['brake_flash']['default'] is False and report['brake_flash']['levels'] == 10
+        expected_partitions = {'spsdk.', 'GD32_APP'}
     elif report['source_sha256'] == 'fa59d58802268fca0d78839111c76b8e153fb03e79f7c80dd2ad3442a3a811f4':
         assert report['mirror_first_data_timeout_s'] == 12
         assert report['mirror_legacy_status_reply'] and report['mirror_wifi_retry_ms'] == 250
@@ -1752,7 +1825,7 @@ def main():
     assert 'void activate_moto(QWidget *moto, int row)' in menu_source
     assert 'auto battery = menu_entry(QString::fromUtf8("电池参数"));' in menu_source
     assert 'auto precise = menu_entry(QString::fromUtf8("精准续航"));' in menu_source
-    assert 'list.prepend(precise);' in menu_source and 'list.prepend(battery);' in menu_source
+    assert 'list.prepend(battery);\n            list.prepend(precise);' in menu_source
     assert 'battery.style = 2;' in menu_source and 'precise.style = 2;' in menu_source
     assert '_ZN7MotoSet13RightOperatorE14QSharedPointerI14OperatorWidgetE' in menu_source
     assert 'void close_battery_page(bool reset_turn = false)' in menu_source and '保存并返回' in menu_source
@@ -1813,7 +1886,55 @@ def main():
     assert '上键增加，下键减少'.encode('utf-16-le') in settings
     assert 'LongMotoPic/ESS开启.png'.encode('utf-16-le') in settings
     gd32 = firmware.payload('GD32_APP')
-    assert hashlib.sha256(gd32).hexdigest() == '61fa9f8f5e529b57d15a16999e7eb42aa453bf31ecd32cc9911706f077278c5b'
+    if display_version in (b'WS.2.96', b'WS.2.97', b'WS.2.98', b'WS.2.99', b'WS.3.00'):
+        import tarfile
+        dash = app.get('lib/activity/default/libdashclustoractivity.so').open().read()
+        assert dash.count('SET  应用商店'.encode()) == 2
+        assert b'HaruKaze' not in dash[0x21069c0:0x2106ad4]
+        assert '应用商店'.encode('utf-16-le') in settings
+        art = Path(__file__).parent / 'harukaze/art'
+        if display_version in (b'WS.2.97', b'WS.2.98', b'WS.2.99', b'WS.3.00'):
+            assert app.get('res/AE4i/store_wave.png').open().read() == (art / 'store_wave.png').read_bytes()
+        for icon in ('store_tools.png', 'store_hero.png', 'tabbar_harukaze_nor.png', 'tabbar_harukaze_sel.png'):
+            src = (icon.replace('store_hero', 'store_relief') if display_version in (b'WS.2.97', b'WS.2.98', b'WS.2.99', b'WS.3.00')
+                   else icon.replace('tabbar_harukaze_', 'store_tab_'))
+            assert app.get('res/AE4i/' + icon).open().read() == (art / src).read_bytes()
+        with tarfile.open(fileobj=io.BytesIO(app.get('harukaze/payload.tar.xz').open().read()), mode='r:xz') as tar:
+            shell = tar.extractfile('hk-install').read()
+            if display_version == b'WS.3.00':
+                assert b'HK_SAFE_H=600' in shell and b'HK_SAFE_H=456' in shell
+                assert b'store_scene%1.jpg' in shell
+                for i in range(4):
+                    name = f'store_scene{i}.jpg'
+                    assert app.get('res/AE4i/' + name).open().read() == (art / name).read_bytes()
+                assert sorted(tar.getnames()) == ['hk-install', 'hkd', 'libharukaze.so']
+                assert all(b'rig.demo' not in tar.extractfile(name).read() for name in tar.getnames())
+            elif display_version in (b'WS.2.97', b'WS.2.98', b'WS.2.99'):
+                assert b'store_wave.png' in shell
+            if display_version in (b'WS.2.99', b'WS.3.00'):
+                assert '长按 BACK 关闭应用'.encode() in shell
+            if display_version in (b'WS.2.98', b'WS.2.99', b'WS.3.00'):
+                assert '双击 BACK 返回'.encode() in shell and '长按 BACK 退出'.encode() in shell
+                assert b'ae5StorePage' in tar.extractfile('libharukaze.so').read()
+                assert '按 SET 进入应用商店'.encode('utf-16-le') in settings
+                assert hashlib.sha256(dash).hexdigest() == 'f8ccc4d69981b6492b83ffbf08e1b74f59d757301b5567bd0428471f0eeb5d07'
+                assert 0x2106cb2 + struct.unpack_from('<I', dash, 0x2106cb8)[0] == 0x21276dc
+            assert '应用安装'.encode() in shell and '应用商店'.encode() in shell
+            assert b'HaruKaze' not in shell and b'HaruKaze' not in tar.extractfile('libharukaze.so').read()
+    if display_version in (b'WS.2.94', b'WS.2.95', b'WS.2.96', b'WS.2.97', b'WS.2.98', b'WS.2.99', b'WS.3.00'):
+        for label in ('刹车灯调整', '双闪同步', '双闪频率'):
+            assert label.encode('utf-16-le') in settings
+        assert hashlib.sha256(gd32).hexdigest() == {
+            b'WS.2.94': 'dd3f7b93c93b5d17cef94db3c47fd09ad11af423185a7a5f2d1d4b0c22feca3d',
+            b'WS.3.00': '2e60c502efe5402a34042678151bf2e160d6facad80292ad440ff38cc6332fa6',
+            b'WS.2.99': '2e60c502efe5402a34042678151bf2e160d6facad80292ad440ff38cc6332fa6',
+            b'WS.2.98': '2e60c502efe5402a34042678151bf2e160d6facad80292ad440ff38cc6332fa6',
+            b'WS.2.97': '8419983a3c4ea28fbf2c0dccfb4e3af39e7bf796971723a6a046698c52ec7e88',
+            b'WS.2.96': '8419983a3c4ea28fbf2c0dccfb4e3af39e7bf796971723a6a046698c52ec7e88',
+            b'WS.2.95': '8419983a3c4ea28fbf2c0dccfb4e3af39e7bf796971723a6a046698c52ec7e88',
+        }[display_version]
+    else:
+        assert hashlib.sha256(gd32).hexdigest() == '61fa9f8f5e529b57d15a16999e7eb42aa453bf31ecd32cc9911706f077278c5b'
     assert '极限压弯'.encode() in settings and '机械压弯'.encode() not in settings
     assert 'midpoint' not in menu_source
     for name in ('GD32_APP', 'FLASH_DRIVER'):
@@ -1847,7 +1968,7 @@ def main():
     assert hashlib.sha256(server).hexdigest() == report['p2p_server_sha256'] == \
         '0fc13d046c74a9acd9acc06d8ad4cf98b2baa547e5f85ef20bcdff6132cd84eb'
     assert b'/zeehomb-display/' not in server and b'AE5I WS.' not in server
-    speed_tiers(mcucom, activity, gd32)
+    speed_tiers(mcucom, activity, gd32, display_version)
     battery_range(gd32)
     brake_back(gd32)
     brake_cruise(gd32)

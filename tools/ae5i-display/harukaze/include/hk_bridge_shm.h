@@ -21,17 +21,17 @@ extern "C" {
 
 enum HkInputMode {
     HK_INPUT_OPERATOR = 0, /* Standard U/D/S/L/B/</> single-byte FIFO */
-    HK_INPUT_RAWKEY   = 1, /* Press/Release pairs + AE7 Left/Right + 5s Back hold */
-    HK_INPUT_ZEELINK  = 2  /* ZeeLink 2s/5s timed hold semantics */
+    HK_INPUT_RAWKEY   = 1, /* Press/Release pairs + AE7 Left/Right */
+    HK_INPUT_ZEELINK  = 2  /* ZeeLink tap and hold events */
 };
 
 enum HkBridgeFlags {
     HK_FLAG_SHELL_READY      = 1u << 0, /* hk-shell has published its first frame */
-    HK_FLAG_AT_ROOT          = 1u << 1, /* Short Back should return 0 to exit to cluster */
+    HK_FLAG_AT_ROOT          = 1u << 1, /* Short Back selects the previous tile */
     HK_FLAG_FPS60            = 1u << 2, /* 16 ms polling opt-in */
-    HK_FLAG_OPAQUE_FAST_BLIT = 1u << 3, /* Zero-copy RGB32 1024x456 opaque blit */
+    HK_FLAG_OPAQUE_FAST_BLIT = 1u << 3, /* Opaque RGB32 at 1024x600 or legacy 1024x456 */
     HK_FLAG_VIDEO_APERTURE   = 1u << 4, /* ZeeLink hardware VPP transparent aperture */
-    HK_FLAG_NO_LONGBACK_EXIT = 1u << 5  /* Foreground child app: Launcher long-Back must not kill/exit */
+    HK_FLAG_NO_LONGBACK_EXIT = 1u << 5  /* Legacy bit reserved for ABI compatibility */
 };
 
 /* 256-byte lock-free shared control block written by hk-shell, read-only mapped by Launcher.

@@ -1,15 +1,21 @@
 #!/usr/bin/env python3
-"""Build WS.2.91 from WS.2.90 with road-relative lean reporting."""
+"""Build WS.2.95 from WS.2.94 with optional rear brake flashing."""
 import argparse
 from pathlib import Path
 import runpy
+import struct
+import sys
 import tempfile
 
-from build import BASE_HASH, Builder, HERE, OLD as SOFTWARE_VERSION, VERSION
+from build import BASE_HASH, Builder, HERE, OLD as SOFTWARE_VERSION
 from firmware import Firmware, atomic_bytes, digest, read_source, write_json
 
-BASELINE = 'fa59d58802268fca0d78839111c76b8e153fb03e79f7c80dd2ad3442a3a811f4'
-OLD = b'WS.2.90'
+sys.path.insert(0, str(HERE.parent))
+from ae5 import check_versions
+
+BASELINE = '6bc8fa7f827febc098b84cd0412c083793dcf973c261d028ae04a17f92f6806a'
+OLD = b'WS.2.94'
+VERSION = b"WS.2.95"
 
 
 def main():
@@ -25,9 +31,10 @@ def main():
         parser.error('Output must be a new .BIN with no existing report')
     base = read_source(args.source)
     if digest(base.data, 'sha256') != BASELINE or base.data[0x40:0x80] != SOFTWARE_VERSION.ljust(64, b'\0'):
-        parser.error('Source does not match the archived WS.2.90 firmware')
+        parser.error('Source does not match the archived WS.2.94 firmware')
+    check_versions(base)
     if not base.verify(deep=True)['ok']:
-        raise ValueError('WS.2.90 verification failed')
+        raise ValueError('WS.2.94 verification failed')
     if (len(base.data) != 128094208 or base.by_name['version_info']['offset'] != 126422016
             or not base.payload('version_info').startswith(
                 b'CustomerVersion="' + SOFTWARE_VERSION + b'"\nCustomerPcode="AE5I"\n')):
@@ -54,7 +61,7 @@ def main():
         raise ValueError('Missing SPP receiver or Wi-Fi OTA handoff')
     if b'.zeehomb-turn' not in menu:
         raise ValueError('Missing WT settings')
-    for marker in ('重置平面', '上键增加，下键减少', 'LongMotoPic/ESS开启.png'):
+    for marker in ('重置平面', '上键增加，下键减少', 'LongMotoPic/ESS开启.png', '刹车灯调整', '双闪同步', '双闪频率'):
         if marker.encode('utf-16-le') not in menu:
             raise ValueError(f'Missing settings marker {marker}')
     expected_files = {'spsdk.': {'/lib/libae5settings.so'}}
@@ -72,8 +79,8 @@ def main():
         builder = Builder(args.squashfs_bin.resolve(), scratch, None, None)
         gd32 = scratch / 'gd32'
         gd32.write_bytes(builder.gd32(stock.payload('GD32_APP')))
-        # WS.2.90 already covers the first part of the SW15 extension.
-        extension = (0x0805dc80, builder.gd32_addition[1])
+        # WS.2.94 already covers the first part of the SW15 extension.
+        extension = (0x0805e0a4, builder.gd32_addition[1])
         replacements = {'GD32_APP': gd32,
                         'spsdk.': projection['pack'](base, scratch, 'spsdk.', args.squashfs_bin, update_sdk)}
         candidate = scratch / 'candidate.BIN'
@@ -84,6 +91,7 @@ def main():
         if output[0x40:0x80] != SOFTWARE_VERSION.ljust(64, b'\0'):
             raise ValueError('Package software version changed')
         built = Firmware(output)
+        check_versions(built)
         changed = {name for name in built.by_name if built.payload(name) != base.payload(name)}
         files = {part: projection['changed_files'](base, built, part) for part in expected_files}
         verification = built.verify(deep=True)
@@ -98,8 +106,15 @@ def main():
         inherited = {key: previous[key] for key in (
             'mirror_bitrate_bps', 'mirror_fps', 'p2p_interface', 'p2p_server_sha256',
             'p2p_startup', 'mirror_suppresses_local_custom_keys', 'offline_wallpaper',
-            'removed_interfaces', 'compatibility_note')}
+            'removed_interfaces', 'compatibility_note', 'harukaze')}
+        data = built.payload('spsdk.')
+        used, = struct.unpack_from('<Q', data, 40)
+        inherited['harukaze']['partitions']['spsdk.'] = dict(
+            sha256=digest(data, 'sha256'), used=used, free=len(data)-used, slot=len(data))
         write_json(str(args.output) + '.report.json', {**inherited,
+            'brake_flash': {'default': False, 'levels': 10, 'initial_level': 7,
+                            'rear_channels': [1, 3], 'cfcp': 'WF', 'timeout_ms': 5000,
+                            'max_on_ticks': 80, 'min_off_ticks': 40},
             'road_plane': {'min_speed_kmh': 5, 'stable_ms': 3000, 'window_ms': 5000,
                            'min_sample_interval_ms': 200, 'max_change_deg_s': 1,
                            'heading_and_roll_below_deg_s': 4, 'manual_zero': 'live page only'},

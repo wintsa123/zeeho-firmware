@@ -15,7 +15,7 @@ cc=$bin/arm-linux-gnueabihf-gcc-12
 cxx=$bin/arm-linux-gnueabihf-g++-12
 gcc=$(dirname "$("$cc" -print-libgcc-file-name)")
 crt=$6
-flags=(-mcpu=cortex-a7 -mthumb -Os -ffunction-sections -fdata-sections -fPIC -Iinclude -include ws_glibc.h)
+flags=(-march=armv7-a -mfpu=vfpv3-d16 -mthumb -Os -ffunction-sections -fdata-sections -fPIC -Iinclude -include ws_glibc.h)
 qtflags=(-std=gnu++11 -DQT_POINTER_SIZE=4 -DQT_ARCH_ARM -DQT_NO_WHEELEVENT -DQT_NO_CONTEXTMENU
          -DQT_COORD_TYPE=float -DQT_WIDGETS_LIB -DQT_GUI_LIB -DQT_CORE_LIB
          -isystem "$qt" -isystem "$qt/QtCore" -isystem "$qt/QtGui" -isystem "$qt/QtWidgets")

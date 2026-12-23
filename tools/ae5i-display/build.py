@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the AE5I WS.2.91 firmware from the exact supported OEM image."""
+"""Build the AE5I WS.3.00 firmware from the exact supported OEM image."""
 import argparse
 import hashlib
 import io
@@ -13,7 +13,7 @@ import tempfile
 
 BASE_HASH = 'a4598bba7975f3fe5040a6bd5470c00e84aff5697249adc30dfd6264a82cb7e1'
 OLD = b'SW.1.01.15'
-VERSION = b'WS.2.91'
+VERSION = b'WS.3.00'
 HERE = Path(__file__).resolve().parent
 DASH = 'lib/activity/default/libdashclustoractivity.so'
 MIRROR = 'lib/activity/libcfeasyconnect.so'
@@ -275,8 +275,11 @@ class Builder:
         start, state = 0x0805cc34, 0x2000e8c8
         # SW15 uses software floating point, including in its IMU task.
         payload, elf = self.compile(['gd32-turn.c'], start, {
+            'back_allowed_until': state + 376, 'store_held': state + 380,
             'wt': state, 'seat_rx': 0x0805ca61, 'qmi_read': 0x080348f1, 'qmi_sample': 0x08035379,
             'factory_log': 0x080206f1, 'factory_lights': 0x080473d9,
+            'lamp_output': 0x0804717d, 'vehicle_frame_invalid': 0x0801b629,
+            'lamp_diagnostics': 0x08046fbd, 'rear_diagnostics': 0x08046d05, 'read_adc': 0x0803d1dd,
             'atan2f': 0x0804cef1, 'sqrtf': 0x0804cc11, 'sinf': 0x0804cb01, 'cosf': 0x0804ca9d,
             '__aeabi_fadd': 0x08010909, '__aeabi_fsub': 0x08010905, '__aeabi_fmul': 0x08010b19,
             '__aeabi_fdiv': 0x08010c81, '__aeabi_f2iz': 0x08010ea5, '__aeabi_i2f': 0x08010a71,
@@ -296,12 +299,14 @@ class Builder:
             records = records[:records.index(b'S3F50805CC34')] + records[records.index(b'S31508064930'):]
             if start + len(payload) <= addition_start:
                 raise ValueError('Expected an extended WS.2.85 observer')
-        cruise_state = state + 352  # sizeof(struct Observer), aligned for the following heap.
+        cruise_state = state + 368  # sizeof(struct Observer), aligned for the following heap.
         edits = {addr: (struct.pack('<I', state + (144 if prior else 0)), struct.pack('<I', cruise_state))
                  for addr in (0x08011344, 0x0804ca84)}
         edits[0x08053970] = (struct.pack('<I', 0x0805d7d1 if prior else 0x0805ca61), struct.pack('<I', entries['turn_rx'] | 1))
         for site, old, name in (
                 (0x08035398, 0x080348f0, 'turn_read'), (0x08035128, 0x080348f0, 'turn_read'),
+                (0x08047932, 0x0804717c, 'rear_output'), (0x0804794e, 0x0804717c, 'rear_output'),
+                (0x08032efe, 0x08046fbc, 'check_lamps'),
                 (0x08033fda, 0x08035378, 'turn_sample'),
                 (0x08047faa, 0x080473d8, 'turn_lights'), (0x08047a96, 0x080473d8, 'turn_lights'),
                 (0x08047e72, 0x080473d8, 'turn_lights'), (0x08047e92, 0x080473d8, 'turn_lights')):
@@ -314,6 +319,7 @@ class Builder:
     def gd32_cruise(self, records, maximum_size=None, addition_start=0x0805dac4, *,
                     start=0x0805dac4, state=0x2000e958):
         payload, elf = self.compile(['gd32-cruise.c'], start, {
+            'back_allowed_until': state + 8, 'store_held': state + 12,
             'cruise': state, 'power_state': 0x08021585, 'input': 0x0803c0d9,
             'vehicle_frame_invalid': 0x0801b629, 'cruise_button': 0x0801b7b1,
             'brake_a': 0x0801b6d9, 'brake_b': 0x0801b6e5, 'drive_mode': 0x0801b709,
@@ -324,7 +330,7 @@ class Builder:
         if start + len(payload) > 0x08064930:
             raise ValueError('GD32 cruise helper overlaps the factory trailer')
         entries = self.entries(elf)
-        edits = {addr: (struct.pack('<I', state), struct.pack('<I', state + 8))
+        edits = {addr: (struct.pack('<I', state), struct.pack('<I', state + 16))
                  for addr in (0x08011344, 0x0804ca84)}
         for site, old, name in ((0x08047d66, 0x08021584, 'cruise_power'),
                                 (0x08041dc2, 0x0803c0d8, 'reverse_input')):

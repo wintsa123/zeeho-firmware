@@ -125,9 +125,98 @@ class Bench:
         return [line.split()[1] for line in self.log if not line.startswith('WT imu')]
 
 
+def brake_lights(b):
+    dark = [(0, 0), (1, 0), (2, 0), (3, 0)]
+    rear = [(0, 0), (1, 1), (2, 0), (3, 1)]
+
+    def scan(tick, expected, **kw):
+        b.cpu.mem_write(0x20006c28, struct.pack('<H', tick % 40000))
+        b.tick(sample=False, dt=10, **kw)
+        assert b.outputs == expected, (tick, b.outputs, expected)
+
+    def configure(level):
+        b.configure(b'WF' + bytes([level, 0, 0, 0]))
+
+    b.write(0x20001438, 16)
+    b.write(0x2000128c, 1)
+    scan(0, dark)
+    for level in (0, 11, 255):
+        configure(level)
+        scan(0, dark)
+    for level in range(1, 11):
+        configure(level)
+        half = 40 if level == 10 else 150 - level * 10
+        start = 39970
+        for elapsed in range(0, 4 * half, 2):
+            lit = elapsed % (2 * half) < min(half, 80)
+            if level == 10:
+                # Align the factory fast-blink rising edge with the first brake pulse.
+                b.cpu.mem_write(0x20006c28, struct.pack('<H', 40 + elapsed))
+                b.call(0x0802ff60, indirect=True)
+                assert b.cpu.mem_read(0x20006c23, 1)[0] == lit
+            scan(start + elapsed, rear if lit else dark)
+            assert not any(b.cpu.mem_read(0x2000e6d4, 2)) and not any(b.cpu.mem_read(0x2000e658, 5))
+        b.write(0x2000128c, 0)
+        scan(start + 4 * half, dark)
+        b.write(0x2000128c, 1)
+    b.write(0x2000128c, 0)
+    b.write(0x200012ad, 1)
+    configure(10)
+    b.write(0x20001438, 0)
+    scan(600, dark)
+    b.write(0x20001438, 16)
+    scan(602, rear)
+    b.write(0x200012ad, 0)
+    scan(604, dark)
+    b.write(0x200012ad, 1)
+    scan(606, dark)
+    scan(642, dark)
+    scan(644, rear)
+    b.time += 5000
+    scan(656, dark)
+    configure(7)
+    scan(720, rear)
+    configure(0)
+    scan(722, dark)
+    configure(7)
+    scan(810, rear)
+    b.configure(b'WF\x07\x01\0\0')
+    scan(812, dark)
+    configure(7)
+    scan(900, rear)
+    b.write(0x20009b1d, 1)
+    b.word(0x20009b28, 700)
+    for _ in range(82):
+        b.call(0x08032efe)
+    assert b.cpu.mem_read(0x2000e654, 4) == bytes([0, 1, 0, 1])
+    scan(902, dark)
+    b.call(0x08032efe)
+    scan(1000, dark)
+    b.write(0x200012ad, 0)
+    scan(1002, dark)
+    b.write(0x200012ad, 1)
+    scan(1004, rear)
+    b.write(0x20006c20, 1)
+    scan(1006, [(0, 1), (1, 1), (2, 0), (3, 0)], key='L')
+    b.write(0x20006c20, 0)
+    scan(1100, dark)
+    scan(1102, rear, key='cancel')
+    b.write(0x20006c20, 1)
+    scan(1104, [(i, 1) for i in range(4)], key='hazard')
+    for warning in ('emergency', 'rcw'):
+        b.call(0x08047e72, 1, STACK + 64)
+        b.write(0x2000e56e, int(warning == 'emergency'))
+        b.write(0x20007ed4, int(warning == 'rcw'))
+        b.write(0x20001019, int(warning == 'rcw'))
+        for state in (0, 1, 0):
+            b.write(0x20006c25, state)
+            scan(1200, [(i, state) for i in range(4)])
+    print('PASS WF levels 1-10, level 10 matches OEM fast blink, rear only, timer wrap, repeated braking, timeout, ADC fault, OEM priority')
+
+
 def tests(b, stock=None):
     def reset(flags=5, angle=40, ticks=3, metres=10, time=0, cm=0, trigger=6, upright=3, **start):
-        b.cpu.mem_write(0x2000e8c8, bytes(352))
+        b.cpu.mem_write(0x2000e8c8, bytes(368))
         b.call(0x08047e72, 1, STACK + 64)
         b.write(0x20007892, 1)
         b.time, b.cm = time, cm
@@ -503,4 +592,6 @@ if __name__ == '__main__':
     parser.add_argument('--baseline', type=Path)
     args = parser.parse_args()
     b = Bench(read_source(args.image).payload('GD32_APP'), args.flash.read_bytes() if args.flash else None)
+    if b.word(0x08011344) in (0x2000ea40, 0x2000ea48):
+        brake_lights(Bench(read_source(args.image).payload('GD32_APP')))
     tests(b, Bench(read_source(args.baseline).payload('GD32_APP')) if args.baseline else None)

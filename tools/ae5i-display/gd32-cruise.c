@@ -14,6 +14,8 @@ extern unsigned gear(void);
 extern unsigned gear_valid(void);
 extern void request(unsigned);
 extern volatile unsigned short back_ticks;
+extern volatile unsigned back_allowed_until;
+extern volatile unsigned char store_held;
 
 enum { BLOCKED, ARMED, PRESSED, REQUESTED, REVERSE };
 extern struct Cruise {
@@ -38,6 +40,11 @@ unsigned cruise_power(void) {
 unsigned reverse_input(unsigned key) {
     unsigned back = input(key);
     unsigned now = WORD(0x2000e498);
+    // BACK is active low. A held exit must stay blocked through hide, timeout and key-up.
+    unsigned until = back_allowed_until;
+    if (back) store_held = 0;
+    else if (!until || (int)(until - now) <= 0) store_held = 1;
+    if (until && (int)(until - now) <= 0 && back_allowed_until == until) back_allowed_until = 0;
     unsigned gap = now - cruise.last;
     cruise.last = now;
     unsigned down = cruise_button();
@@ -85,5 +92,5 @@ unsigned reverse_input(unsigned key) {
         cruise.phase = ARMED;
         cruise.mode = mode;
     }
-    return back;
+    return store_held ? 1 : back;
 }
