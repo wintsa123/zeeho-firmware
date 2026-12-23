@@ -95,7 +95,7 @@ const char *kInstallerApp   = "/application/harukaze/bin/hk-install";
 enum {
     kScreenW = 1024,
     kScreenH = 600,
-    kColumns = 4, kSlideMs = 300, kPanelMs = 220,
+    kColumns = 4, kVisibleTiles = 8, kSlideMs = 260, kPanelMs = 220,
     kCardX = 318, kCardW = 388,
     kHkdPort = 10088,
     kIdleTickMs = 250,
@@ -105,6 +105,7 @@ enum {
 };
 
 enum FocusZone { Carousel, Detail, ZoneManage };
+enum StoreFocus { Tiles, OpenButton, MoreButton, HomeButton };
 enum Tool { Inbox, Transfer, Storage, Vehicle, Calibration, Charge, Wallpaper, Export, ToolCount };
 
 QString toolName(int tool)
@@ -439,10 +440,13 @@ void queryWifiDirectEndpoint(QString &ipOut, QString &ifaceOut)
     ::close(fd);
 }
 
-QString formatMb(quint64 bytes)
+QString capacity(quint64 bytes)
 {
-    const double mb = static_cast<double>(bytes) / (1024.0 * 1024.0);
-    return QString::number(mb, 'f', 1);
+    static const char *units[] = {"MB", "GB", "TB"};
+    double value = double(bytes) / (1024 * 1024);
+    int unit = 0;
+    while (value >= 1024 && unit < 2) { value /= 1024; ++unit; }
+    return QString::number(value, 'f', 1) + QLatin1Char(' ') + QLatin1String(units[unit]);
 }
 
 qint64 computeWatchSignature()
@@ -806,7 +810,10 @@ private:
         } else {
             // Shell menu surface is always opaque 1024x600 RGB32
             flags |= HK_FLAG_OPAQUE_FAST_BLIT;
-            if (zone_ == Carousel && !inboxOpen_) flags |= HK_FLAG_AT_ROOT;
+            if (zone_ == Carousel && !inboxOpen_) {
+                flags |= HK_FLAG_AT_ROOT;
+                if (returnHome_ && focus_ == HomeButton) flags |= HK_FLAG_RETURN_HOME;
+            }
         }
 
         const uint32_t nextSeq = (bridgeShm_->state_seq + 1u) | 1u;
@@ -859,7 +866,7 @@ private:
         stopMotion();
         // Re-render once only if the visible state differs, so the retained tail frame
         // is always the root view and wake can reuse it without a repaint.
-        if (moving || zone_ != Carousel || inboxOpen_ || !notice_.isEmpty()) {
+        if (moving || zone_ != Carousel || inboxOpen_ || focus_ != Tiles || !notice_.isEmpty()) {
             closePanel();
             notice_.clear();
             renderShellFrame(true);
@@ -880,7 +887,9 @@ private:
         bgAccumMs_ = 0;
         publishBridgeState(); // refresh heartbeat_ms immediately
         // Reuse the retained tail frame when nothing changed on disk and we are at the root.
-        const bool reuse = (zone_ == Carousel && !inboxOpen_) && (computeWatchSignature() == watchSig_);
+        const quint64 previous = diskAvail_, total = diskTotal_;
+        queryUserdataDisk(diskTotal_, diskUsed_, diskAvail_);
+        const bool reuse = (zone_ == Carousel && !inboxOpen_) && previous == diskAvail_ && total == diskTotal_ && (computeWatchSignature() == watchSig_);
         if (!reuse) {
             watchSig_ = -1; // next full tick reloads state
             renderShellFrame(true);
@@ -918,6 +927,7 @@ private:
         }
         if (g_sigHup) {
             g_sigHup = 0;
+            returnHome_ = false;
             if (activeForegroundAppIndex() >= 0) {
                 foregroundPid_ = -1;
                 renderShellFrame(true);
@@ -983,11 +993,12 @@ private:
                 if (activeForegroundAppIndex() >= 0) {
                     stopMotion();
                 } else if (zone_ != lastZone || wasInbox != inboxOpen_ || lastRow != row_) {
-                    const bool panel = zone_ != lastZone || wasInbox != inboxOpen_;
+                    const bool panel = zone_ != lastZone || wasInbox != inboxOpen_ ||
+                                       qAbs(lastRow - row_) > 1 || row_ / kVisibleTiles != lastRow / kVisibleTiles;
                     const float offset = slide_ * remaining();
                     stopMotion();
                     if (panel) previousPanel_ = backBuf_;
-                    else slide_ = qBound(-2.f, offset + (ch == 'U' || ch == '<' ? -1.f : 1.f), 2.f);
+                    else slide_ = offset + lastRow - row_;
                     motionClock_.start();
                     motionTimer_ = startTimer(33, Qt::PreciseTimer);
                 }
@@ -1002,6 +1013,8 @@ private:
     void closePanel()
     {
         zone_ = Carousel;
+        focus_ = Tiles;
+        returnHome_ = false;
         manageActions_.clear();
         if (inboxOpen_) row_ = apps_.size();
         inboxOpen_ = false;
@@ -1014,6 +1027,30 @@ private:
         notice_.clear();
         noticeIsWarn_ = false;
         noticeOk_ = true;
+        returnHome_ = false;
+        if (zone_ == Carousel && !inboxOpen_) {
+            if (ch == 'U' || ch == 'D') {
+                const bool down = ch == 'D';
+                if (focus_ == Tiles) focus_ = down ? OpenButton : HomeButton;
+                else if (focus_ == HomeButton) focus_ = down ? Tiles : OpenButton;
+                else focus_ = down ? HomeButton : Tiles;
+                return true;
+            }
+            if (ch == '<' || ch == '>') {
+                if (selectedApp() >= 0 && (focus_ == OpenButton || focus_ == MoreButton)) {
+                    focus_ = focus_ == OpenButton ? MoreButton : OpenButton;
+                    return true;
+                }
+                focus_ = Tiles;
+            } else if (ch == 'S' || ch == 'L') {
+                if (focus_ == HomeButton) {
+                    if (ch == 'S') returnHome_ = true;
+                    return true;
+                }
+                if (focus_ == MoreButton) ch = 'L';
+                focus_ = Tiles;
+            }
+        }
         if (ch == 'B') {
             if (zone_ == ZoneManage) {
                 zone_ = Carousel;
@@ -1279,6 +1316,10 @@ private:
                     ? QString::fromUtf8("框架已更新至 v%1，请重启仪表生效").arg(pendingRebootVer_)
                     : QString();
                 changed = true;
+            } else if (telemetryTick_ % 3 == 0 && zone_ == Carousel) {
+                const quint64 previous = diskAvail_, total = diskTotal_;
+                queryUserdataDisk(diskTotal_, diskUsed_, diskAvail_);
+                if (previous != diskAvail_ || total != diskTotal_) changed = true;
             } else if ((telemetryTick_ % 3 == 0) && zone_ == Detail) {
                 const quint64 prevAvail = diskAvail_;
                 const QString prevIface = p2pIface_;
@@ -1372,29 +1413,43 @@ private:
             p.setPen(Qt::white);
             p.drawText(QRect(784, 21, 100, 48), Qt::AlignVCenter, QString::fromUtf8("后台 %1").arg(running));
         }
+        const QString space = diskTotal_ ? QString::fromUtf8("可用 %1  /  %2").arg(capacity(diskAvail_), capacity(diskTotal_))
+                                         : QString::fromUtf8("存储空间暂不可用");
+        p.setPen(QColor(222, 231, 247));
+        p.drawText(QRect(442, 21, 286, 48), Qt::AlignRight | Qt::AlignVCenter, space);
+        const int barX = 710 - QFontMetrics(small).width(space) - 86;
+        if (diskTotal_) {
+            p.setPen(Qt::NoPen);
+            p.setBrush(QColor(255, 255, 255, 55));
+            p.drawRoundedRect(QRect(barX, 42, 86, 6), 3, 3);
+            p.setBrush(accent);
+            const int available = qRound(86.0 * diskAvail_ / diskTotal_);
+            if (available > 0) p.drawRoundedRect(QRect(barX, 42, available, 6), 3, 3);
+        }
+        p.setPen(Qt::white);
         if (!linkStatus_.isEmpty() && linkStatus_ != QString::fromUtf8("HaruLink 未连接"))
-            p.drawText(QRect(349, 21, 384, 48), Qt::AlignRight | Qt::AlignVCenter,
-                       QFontMetrics(small).elidedText(linkStatus_, Qt::ElideRight, 384));
+            p.drawText(QRect(216, 21, barX - 236, 48), Qt::AlignVCenter,
+                       QFontMetrics(small).elidedText(linkStatus_, Qt::ElideRight, barX - 236));
 
         const bool appSelected = selectedApp() >= 0;
         const QString action = appSelected ? (apps_[row_].running ? QString::fromUtf8("继续") : QString::fromUtf8("启动")) :
                                inboxOpen_ ? QString::fromUtf8("管理") : QString::fromUtf8("打开");
         QString selectedName, selectedStatus;
-        // The focused tile grows downwards, keeping the top edge of the row fixed.
-        const bool fits = count == 8 || count == 9;
-        const int first = count >= 8 ? -1 - int(std::ceil(offset)) : -row_;
-        const int pitch = fits ? 870 / count : 94;
-        for (int slot = first; slot < first + count + (fits ? 2 : 0); ++slot) {
-            const float d = slot + offset;
-            const float focus = qMax(0.f, 1.f - qAbs(d));
-            const int x = 70 + qRound(pitch * d + 37 * qBound(0.f, d, 1.f));
-            const int size = pitch - 16 + qRound(37 * focus);
-            if (x >= kScreenW) break;
-            if (x + size <= 0) continue;
-            if (fits && (d <= -1 || d >= count)) continue;
-            const int index = (row_ + slot + count) % count;
+        const auto outline = [&](const QRect &box, int radius) {
+            p.setBrush(Qt::NoBrush);
+            p.setPen(QPen(QColor(116, 202, 255, 88), 7));
+            p.drawRoundedRect(box, radius, radius);
+            p.setPen(QPen(QColor(246, 252, 255), 2));
+            p.drawRoundedRect(box, radius, radius);
+        };
+        const int first = row_ / kVisibleTiles * kVisibleTiles;
+        const int pitch = 114;
+        for (int index = first; index < qMin(count, first + kVisibleTiles); ++index) {
+            const int slot = index - row_;
+            const float focus = qMax(0.f, 1.f - qAbs(slot - offset));
+            const int x = 70 + pitch * (index - first);
             const int tool = index - apps_.size();
-            const QRect icon(x, 91, size, size);
+            const QRect icon(x, 93, 94, 94);
             QString label;
             QImage img;
             if (inboxOpen_) {
@@ -1422,7 +1477,6 @@ private:
             }
             if (!slot) selectedName = label;
             p.save();
-            if (fits) p.setOpacity(qMin(1.f, qMin(1 + d, count - d)));
             QPainterPath clip;
             clip.addRoundedRect(QRectF(icon), 14, 14);
             p.save();
@@ -1443,12 +1497,6 @@ private:
             p.setBrush(Qt::NoBrush);
             p.setPen(QPen(QColor(255, 255, 255, 52), 1));
             p.drawPath(clip);
-            if (focus > 0) {
-                p.setPen(QPen(QColor(149, 217, 255, qRound(67 * focus)), 6));
-                p.drawRoundedRect(icon.adjusted(-5, -5, 5, 5), 19, 19);
-                p.setPen(QPen(QColor(245, 251, 255, qRound(255 * focus)), 2));
-                p.drawRoundedRect(icon.adjusted(-5, -5, 5, 5), 19, 19);
-            }
             if (!inboxOpen_ && tool < 0 && apps_[index].running) {
                 p.setPen(QPen(QColor(8, 26, 46), 2));
                 p.setBrush(QColor(91, 246, 187));
@@ -1457,9 +1505,11 @@ private:
             p.restore();
         }
         if (count) {
+            if (focus_ == Tiles && zone_ == Carousel)
+                outline(QRect(65 + qRound(pitch * (row_ - first + offset)), 88, 104, 104), 19);
             p.save();
-            p.setOpacity(qMax(0.f, 1 - qAbs(offset)));
-            const int x = 68 + qRound(45 * offset);
+            p.setOpacity(previousPanel_.isNull() ? 1 - left : 1);
+            const int x = 68 + qRound(26 * left);
             p.setFont(small);
             p.setPen(QColor(212, 222, 238));
             p.drawText(QRect(x, 265, 510, 31), Qt::AlignVCenter,
@@ -1477,15 +1527,18 @@ private:
                        QFontMetrics(small).elidedText(selectedStatus, Qt::ElideRight, 516));
             const QRect button(x, 434, 192, 51);
             p.setPen(Qt::NoPen);
-            p.setBrush(QColor(247, 249, 252));
+            p.setBrush(focus_ == OpenButton ? QColor(248, 250, 255) : QColor(227, 237, 255, 49));
             p.drawRoundedRect(button, 26, 26);
             p.setFont(name);
-            p.setPen(QColor(13, 19, 30));
+            p.setPen(focus_ == OpenButton ? QColor(13, 19, 30) : QColor(Qt::white));
             p.drawText(button, Qt::AlignCenter, action);
+            if (focus_ == OpenButton) outline(button.adjusted(-5, -5, 5, 5), 30);
             if (appSelected) {
                 p.setPen(Qt::NoPen);
                 p.setBrush(QColor(231, 241, 255, 42));
                 p.drawEllipse(QRect(x + 207, 434, 51, 51));
+                if (focus_ == MoreButton) outline(QRect(x + 202, 429, 61, 61), 30);
+                p.setPen(Qt::NoPen);
                 p.setBrush(Qt::white);
                 for (int j = 0; j < 3; ++j) p.drawEllipse(QRect(x + 222 + j * 8, 457, 5, 5));
             }
@@ -1497,7 +1550,6 @@ private:
                        QString::fromUtf8("暂无安装包，请通过 HaruLink 发送应用"));
         }
         QString guide = count ? QString::fromUtf8("确认") : QString();
-        if (appSelected) guide += QString::fromUtf8("  ·  长按管理");
         if (zone_ != Carousel) {
             p.fillRect(backBuf_.rect(), QColor(2, 6, 17, 200));
             p.save();
@@ -1527,22 +1579,37 @@ private:
             message = QString::fromUtf8("已更新至 v%1，请重启仪表").arg(pendingRebootVer_);
         p.setFont(small);
         p.setPen(QColor(212, 228, 243));
-        auto hint = [&](int x, int w, const char *key, const QString &text) {
-            p.setPen(QPen(QColor(218, 232, 249, 113), 1));
-            p.setBrush(QColor(208, 236, 255, 12));
-            p.drawRoundedRect(QRect(x, 545, w, 30), 6, 6);
+        if (!guide.isEmpty()) {
+            p.setPen(QPen(QColor(218, 232, 249, 130), 1));
+            p.setBrush(QColor(208, 236, 255, 18));
+            p.drawRoundedRect(QRect(68, 541, 86, 32), 7, 7);
             p.setPen(Qt::white);
-            p.drawText(QRect(x, 544, w, 32), Qt::AlignCenter, QString::fromUtf8(key));
-            p.drawText(QRect(x + w + 10, 544, 200, 32), Qt::AlignVCenter, text);
-        };
-        if (zone_ != Detail && count) {
-            hint(64, 96, "BACK / 上", QString::fromUtf8(zone_ == Carousel ? "向左" : "上一项"));
-            hint(244, 83, "SET / 下", QString::fromUtf8(zone_ == Carousel ? "向右" : "下一项"));
+            p.drawText(QRect(68, 540, 86, 34), Qt::AlignCenter, QString::fromUtf8("自定义键"));
+            p.drawText(QRect(166, 540, 90, 34), Qt::AlignVCenter, guide);
         }
-        if (!guide.isEmpty()) hint(zone_ == Detail ? 64 : 416, 86, "自定义键", guide);
-        const QString exitGuide = zone_ == Carousel && !inboxOpen_ ? QString::fromUtf8("长按 BACK 退出")
-            : QString::fromUtf8("双击 BACK 返回     长按 BACK 退出");
-        p.drawText(QRect(650, 544, 310, 32), Qt::AlignRight | Qt::AlignVCenter, exitGuide);
+        if (zone_ == Carousel && !inboxOpen_) {
+            const QRect home(799, 533, 157, 46);
+            const bool active = focus_ == HomeButton;
+            p.setPen(Qt::NoPen);
+            p.setBrush(active ? QColor(248, 250, 255) : QColor(227, 237, 255, 43));
+            p.drawRoundedRect(home, 23, 23);
+            const QColor ink = active ? QColor(13, 19, 30) : QColor(Qt::white);
+            p.setPen(QPen(ink, 2, Qt::SolidLine, Qt::RoundCap, Qt::RoundJoin));
+            p.setBrush(Qt::NoBrush);
+            QPainterPath house;
+            house.moveTo(825, 556); house.lineTo(835, 547); house.lineTo(845, 556);
+            house.moveTo(828, 554); house.lineTo(828, 565); house.lineTo(833, 565);
+            house.lineTo(833, 559); house.lineTo(837, 559); house.lineTo(837, 565);
+            house.lineTo(842, 565); house.lineTo(842, 554);
+            p.drawPath(house);
+            p.setPen(ink);
+            p.drawText(QRect(857, 533, 97, 46), Qt::AlignVCenter, QString::fromUtf8("返回主页"));
+            if (active) outline(home.adjusted(-5, -5, 5, 5), 28);
+        } else {
+            p.setPen(Qt::white);
+            p.drawText(QRect(650, 540, 306, 34), Qt::AlignRight | Qt::AlignVCenter,
+                       QString::fromUtf8("双击 BACK 返回"));
+        }
         if (!message.isEmpty() && zone_ == ZoneManage)
             p.fillRect(QRect(62, 491, 900, 45), QColor(3, 15, 42, 245));
         p.setPen(noticeIsWarn_ || !noticeOk_ ? QColor(255,192,90) : accent);
@@ -1591,8 +1658,8 @@ private:
             return linkStatus_ + QString::fromUtf8("\n连接仪表 Wi-Fi Direct，使用 HaruLink 发送安装包。")
                  + (p2pIp_.isEmpty() ? QString() : QString::fromLatin1("\n%1:%2").arg(p2pIp_).arg(int(kHkdPort)));
         case Storage:
-            return diskTotal_ ? QString::fromUtf8("可用 %1 MB\n已使用 %2 MB，共 %3 MB")
-                .arg(formatMb(diskAvail_)).arg(formatMb(diskUsed_)).arg(formatMb(diskTotal_))
+            return diskTotal_ ? QString::fromUtf8("可用 %1\n已使用 %2，共 %3")
+                .arg(capacity(diskAvail_)).arg(capacity(diskUsed_)).arg(capacity(diskTotal_))
                 : QString::fromUtf8("存储空间暂不可用");
         case Vehicle: {
             HkVehicleShm v;
@@ -1771,6 +1838,7 @@ private:
     void refreshSelection()
     {
         stopMotion();
+        focus_ = Tiles;
         // A changed manifest must never redirect a pending management action to a different app.
         zone_ = Carousel;
         manageActions_.clear();
@@ -2189,6 +2257,8 @@ private:
     int telemetryTick_ = 0, clockMinute_ = -1;
 
     FocusZone zone_ = Carousel;
+    StoreFocus focus_ = Tiles;
+    bool returnHome_ = false;
     bool inboxOpen_ = false;
     QList<AppItem> apps_;
     QList<InboxPkg> inbox_;

@@ -198,7 +198,9 @@ public:
 
         if (snap_.active_pid == snap_.shell_pid) {
             if (op == OpSetLong) return true;
-            sendMenu(op == OpUp || op == OpLeft ? 'U' : 'D');
+            if (snap_.flags & HK_FLAG_AT_ROOT)
+                sendMenu(op == OpUp ? 'U' : op == OpDown ? 'D' : op == OpLeft ? '<' : '>');
+            else sendMenu(op == OpUp || op == OpLeft ? 'U' : 'D');
             return true;
         }
 
@@ -213,6 +215,21 @@ public:
         return true;
     }
 
+    void returnToDashboard()
+    {
+        QWidget *menu = parentWidget();
+        while (menu && !menu->inherits("Menu")) menu = menu->parentWidget();
+        if (!menu || !QMetaObject::invokeMethod(menu, "slot_keyLongRe") || isVisible()) return;
+
+        // SW15 leaves the toolbar on Store (5), two items below the default trip page (3).
+        for (QWidget *theme : window()->findChildren<QWidget *>()) {
+            if (!theme->inherits("DashTheme01") || !theme->isVisible()) continue;
+            QMetaObject::invokeMethod(theme, "slots_clickUp");
+            QMetaObject::invokeMethod(theme, "slots_clickUp");
+            break;
+        }
+    }
+
     void sendMenu(char ch)
     {
         motionUntil_ = hk_monotonic_ms() + 380;
@@ -223,7 +240,7 @@ public:
     bool shortBack()
     {
         if (snap_.active_pid == snap_.shell_pid && (snap_.flags & HK_FLAG_AT_ROOT)) {
-            sendMenu('U');
+            sendMenu('<');
         } else if (backTimer_ && backTarget_ == snap_.active_pid) {
             releaseHeldKeys();
             sendMenu('B');
@@ -239,8 +256,10 @@ public:
     {
         refreshBridgeSnapshot();
         releaseHeldKeys();
-        if (!isShellHealthy() || snap_.active_pid <= 0 || snap_.active_pid == snap_.shell_pid)
-            return false; // The host closes the store.
+        if (!isShellHealthy() || snap_.active_pid <= 0) return false;
+        // The confirmed Home action uses the same native long-BACK callback.
+        if (snap_.active_pid == snap_.shell_pid)
+            return (snap_.flags & HK_FLAG_AT_ROOT) && !(snap_.flags & HK_FLAG_RETURN_HOME);
         sendMenu('X');
         return true;
     }
@@ -434,6 +453,13 @@ protected:
             return;
         }
 
+        const bool home = (snap_.flags & HK_FLAG_RETURN_HOME) && snap_.active_pid == snap_.shell_pid;
+        const bool requested = home && !homeHandled_;
+        homeHandled_ = home;
+        if (requested) {
+            returnToDashboard();
+            return;
+        }
         if (faultShown_) {
             faultShown_ = false;
             fbNeedFullPaint_ = true;
@@ -1043,6 +1069,7 @@ private:
     uint64_t dirtyMissUntilMs_ = 0;
     char dirtyMissId_[64] = {0};
 
+    bool homeHandled_ = false;
     int pollTimer_ = 0;
     int pollIntervalMs_ = 0;
     int startupTimer_ = 0;

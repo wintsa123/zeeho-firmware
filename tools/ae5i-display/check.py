@@ -1669,7 +1669,7 @@ def main():
     srecord_extension_checks()
     raw_image = args.image.read_bytes()
     report = json.loads(Path(str(args.image) + '.report.json').read_text('utf-8'))
-    assert report['version'] in (VERSION.decode(), 'WS.2.92', 'WS.2.93', 'WS.2.94', 'WS.2.95', 'WS.2.96', 'WS.2.97', 'WS.2.98', 'WS.2.99', 'WS.3.00', 'WS.3.01')
+    assert report['version'] in (VERSION.decode(), 'WS.2.92', 'WS.2.93', 'WS.2.94', 'WS.2.95', 'WS.2.96', 'WS.2.97', 'WS.2.98', 'WS.2.99', 'WS.3.00', 'WS.3.01', 'WS.3.02', 'WS.3.03')
     display_version = report['version'].encode()
     assert report['sha256'] == hashlib.sha256(raw_image).hexdigest()
     assert report['mirror_bitrate_bps'] == 0x600000
@@ -1680,6 +1680,21 @@ def main():
     assert report['mirror_suppresses_local_custom_keys'] is True
     if report['source_sha256'] == '94fa7b75bfcef2f7cf9a8f314055a05f095cc2913cad279710f67c0cdc50711a':
         assert report['source_version'] == 'WS.2.91' and report['version'] in ('WS.2.92', 'WS.2.93')
+        expected_partitions = {'spsdk.', 'spapp.'}
+    elif report['version'] in ('WS.3.02', 'WS.3.03'):
+        if report['version'] == 'WS.3.03':
+            assert report['source_version'] == 'WS.3.02'
+            assert report['source_sha256'] == '12de4d6b617fa72b6c7136995184f9708b291005bbe18c10062eb0fb56942dce'
+            assert report['store_keys']['home_long_back'] == 'ignore'
+            assert report['store_keys']['app_brake_back'] == 'normal_back_no_reverse'
+        else:
+            assert report['source_version'] == 'WS.3.01'
+            assert report['source_sha256'] == '7074dab73f4b286c398f6455f808768e4a371812b0cf6a7ba4fdd862574c6c3e'
+        assert report['changed_files'] == {'spsdk.': ['/lib/libae5settings.so'],
+                                           'spapp.': ['/harukaze/payload.tar.xz']}
+        assert report['store_viewport'] == [1024, 600]
+        assert report['store_keys']['app_long_back'] == 'close_foreground'
+        assert report['store_keys']['app_double_back'] == 'background'
         expected_partitions = {'spsdk.', 'spapp.'}
     elif report['version'] == 'WS.3.01':
         assert report['source_version'] == 'WS.3.00'
@@ -1800,7 +1815,7 @@ def main():
     settings = sdk.get('lib/libae5settings.so').open().read()
     assert settings[:7] == b'\x7fELF\x01\x01\x01' and struct.unpack_from('<HH', settings, 16) == (3, 40)
     assert '魔改版本：'.encode() + display_version in settings
-    if display_version == b'WS.3.01':
+    if display_version in (b'WS.3.01', b'WS.3.02', b'WS.3.03'):
         assert hashlib.sha256(settings).hexdigest() == report['settings_sha256']
         assert 'ae5MenuEntrance'.encode('utf-16-le') in settings
         for symbol in (b'_ZN4Menu15slot_keyPressUpEv', b'_ZN4Menu17slot_keyPressDownEv',
@@ -1900,22 +1915,22 @@ def main():
     assert '上键增加，下键减少'.encode('utf-16-le') in settings
     assert 'LongMotoPic/ESS开启.png'.encode('utf-16-le') in settings
     gd32 = firmware.payload('GD32_APP')
-    if display_version in (b'WS.2.96', b'WS.2.97', b'WS.2.98', b'WS.2.99', b'WS.3.00', b'WS.3.01'):
+    if display_version in (b'WS.2.96', b'WS.2.97', b'WS.2.98', b'WS.2.99', b'WS.3.00', b'WS.3.01', b'WS.3.02', b'WS.3.03'):
         import tarfile
         dash = app.get('lib/activity/default/libdashclustoractivity.so').open().read()
         assert dash.count('SET  应用商店'.encode()) == 2
         assert b'HaruKaze' not in dash[0x21069c0:0x2106ad4]
         assert '应用商店'.encode('utf-16-le') in settings
         art = Path(__file__).parent / 'harukaze/art'
-        if display_version in (b'WS.2.97', b'WS.2.98', b'WS.2.99', b'WS.3.00', b'WS.3.01'):
+        if display_version in (b'WS.2.97', b'WS.2.98', b'WS.2.99', b'WS.3.00', b'WS.3.01', b'WS.3.02', b'WS.3.03'):
             assert app.get('res/AE4i/store_wave.png').open().read() == (art / 'store_wave.png').read_bytes()
         for icon in ('store_tools.png', 'store_hero.png', 'tabbar_harukaze_nor.png', 'tabbar_harukaze_sel.png'):
-            src = (icon.replace('store_hero', 'store_relief') if display_version in (b'WS.2.97', b'WS.2.98', b'WS.2.99', b'WS.3.00', b'WS.3.01')
+            src = (icon.replace('store_hero', 'store_relief') if display_version in (b'WS.2.97', b'WS.2.98', b'WS.2.99', b'WS.3.00', b'WS.3.01', b'WS.3.02', b'WS.3.03')
                    else icon.replace('tabbar_harukaze_', 'store_tab_'))
             assert app.get('res/AE4i/' + icon).open().read() == (art / src).read_bytes()
         with tarfile.open(fileobj=io.BytesIO(app.get('harukaze/payload.tar.xz').open().read()), mode='r:xz') as tar:
             shell = tar.extractfile('hk-install').read()
-            if display_version in (b'WS.3.00', b'WS.3.01'):
+            if display_version in (b'WS.3.00', b'WS.3.01', b'WS.3.02', b'WS.3.03'):
                 assert b'HK_SAFE_H=600' in shell and b'HK_SAFE_H=456' in shell
                 assert b'store_scene%1.jpg' in shell
                 for i in range(4):
@@ -1925,21 +1940,30 @@ def main():
                 assert all(b'rig.demo' not in tar.extractfile(name).read() for name in tar.getnames())
             elif display_version in (b'WS.2.97', b'WS.2.98', b'WS.2.99'):
                 assert b'store_wave.png' in shell
-            if display_version in (b'WS.2.99', b'WS.3.00', b'WS.3.01'):
+            if display_version in (b'WS.2.99', b'WS.3.00', b'WS.3.01', b'WS.3.02', b'WS.3.03'):
                 assert '长按 BACK 关闭应用'.encode() in shell
-            if display_version in (b'WS.2.98', b'WS.2.99', b'WS.3.00', b'WS.3.01'):
-                assert '双击 BACK 返回'.encode() in shell and '长按 BACK 退出'.encode() in shell
+            if display_version in (b'WS.2.98', b'WS.2.99', b'WS.3.00', b'WS.3.01', b'WS.3.02', b'WS.3.03'):
+                assert '双击 BACK 返回'.encode() in shell
+                if display_version in (b'WS.3.02', b'WS.3.03'):
+                    for label in ('返回主页', '自定义键', '可用 %1  /  %2'):
+                        assert label.encode() in shell
+                    for label in ('长按 BACK 退出', 'BACK / 上', 'SET / 下', '台架展示样例'):
+                        assert label.encode() not in shell
+                else:
+                    assert '长按 BACK 退出'.encode() in shell
                 assert b'ae5StorePage' in tar.extractfile('libharukaze.so').read()
                 assert '按 SET 进入应用商店'.encode('utf-16-le') in settings
                 assert hashlib.sha256(dash).hexdigest() == 'f8ccc4d69981b6492b83ffbf08e1b74f59d757301b5567bd0428471f0eeb5d07'
                 assert 0x2106cb2 + struct.unpack_from('<I', dash, 0x2106cb8)[0] == 0x21276dc
             assert '应用安装'.encode() in shell and '应用商店'.encode() in shell
             assert b'HaruKaze' not in shell and b'HaruKaze' not in tar.extractfile('libharukaze.so').read()
-    if display_version in (b'WS.2.94', b'WS.2.95', b'WS.2.96', b'WS.2.97', b'WS.2.98', b'WS.2.99', b'WS.3.00', b'WS.3.01'):
+    if display_version in (b'WS.2.94', b'WS.2.95', b'WS.2.96', b'WS.2.97', b'WS.2.98', b'WS.2.99', b'WS.3.00', b'WS.3.01', b'WS.3.02', b'WS.3.03'):
         for label in ('刹车灯调整', '双闪同步', '双闪频率'):
             assert label.encode('utf-16-le') in settings
         assert hashlib.sha256(gd32).hexdigest() == {
             b'WS.2.94': 'dd3f7b93c93b5d17cef94db3c47fd09ad11af423185a7a5f2d1d4b0c22feca3d',
+            b'WS.3.03': '2e60c502efe5402a34042678151bf2e160d6facad80292ad440ff38cc6332fa6',
+            b'WS.3.02': '2e60c502efe5402a34042678151bf2e160d6facad80292ad440ff38cc6332fa6',
             b'WS.3.01': '2e60c502efe5402a34042678151bf2e160d6facad80292ad440ff38cc6332fa6',
             b'WS.3.00': '2e60c502efe5402a34042678151bf2e160d6facad80292ad440ff38cc6332fa6',
             b'WS.2.99': '2e60c502efe5402a34042678151bf2e160d6facad80292ad440ff38cc6332fa6',

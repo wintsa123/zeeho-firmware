@@ -31,7 +31,8 @@ enum HkBridgeFlags {
     HK_FLAG_FPS60            = 1u << 2, /* 16 ms polling opt-in */
     HK_FLAG_OPAQUE_FAST_BLIT = 1u << 3, /* Opaque RGB32 at 1024x600 or legacy 1024x456 */
     HK_FLAG_VIDEO_APERTURE   = 1u << 4, /* ZeeLink hardware VPP transparent aperture */
-    HK_FLAG_NO_LONGBACK_EXIT = 1u << 5  /* Legacy bit reserved for ABI compatibility */
+    HK_FLAG_NO_LONGBACK_EXIT = 1u << 5, /* Legacy bit reserved for ABI compatibility */
+    HK_FLAG_RETURN_HOME      = 1u << 6
 };
 
 /* 256-byte lock-free shared control block written by hk-shell, read-only mapped by Launcher.
