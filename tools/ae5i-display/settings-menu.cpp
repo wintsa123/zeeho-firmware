@@ -567,7 +567,10 @@ public:
         QObject::connect(app, &QCoreApplication::aboutToQuit, this, [this] { flush_history(false, true); });
         app->installEventFilter(this);
         connect(&entrance_tick, &QTimer::timeout, this, [this] {
-            if (!entrance || !entrance->isVisible() || entrance_age.elapsed() >= 100) finish_entrance();
+            const int duration = row_delta ? row_ms : fade_ms + 7 * stagger_ms;
+            if (!entrance || !entrance->isVisible() ||
+                    (entrance_age.isValid() && entrance_age.elapsed() + frame_ms >= duration))
+                finish_entrance();
             else entrance->update();
         });
         auto *timer = new QTimer(this);
@@ -936,12 +939,33 @@ protected:
         if (type != QEvent::Show && type != QEvent::Hide && type != QEvent::KeyPress &&
             type != QEvent::KeyRelease && type != QEvent::Paint) return false;
         if (type == QEvent::Paint && object == entrance) {
-            if (!entrance_age.isValid()) {
-                entrance_age.start();
-                entrance_tick.start(25);
+            // The first SW15 page flush can take longer than the entire transition.
+            int elapsed = 0;
+            if (!entrance_tick.isActive()) {
+                // SW15 may show, hide and show MenuSet again before a single paint.
+                if (!row_delta) last_entry.start();
+                entrance_tick.start(frame_ms);
+            } else {
+                if (!entrance_age.isValid()) entrance_age.start();
+                elapsed = frame_ms + int(entrance_age.elapsed());
             }
-            const int remaining = qMax(0, 100 - int(entrance_age.elapsed()));
-            QPainter(entrance.data()).fillRect(entrance->rect(), QColor(0, 0, 0, remaining * remaining / 110));
+            QPainter painter(entrance.data());
+            if (row_delta) {
+                const int left = qMax(0, row_ms - elapsed);
+                const int y = row_delta * left * left / (row_ms * row_ms) - qMin(0, row_delta);
+                painter.setPen(Qt::NoPen);
+                painter.setBrush(QColor(255, 244, 80, qMin(255, left * 6)));
+                painter.drawRoundedRect(0, y, entrance->width(), entrance->height() - qAbs(row_delta), 3, 3);
+            } else {
+                // Reveal the title first, then the list. Leave the vehicle artwork alone.
+                for (int band = 0; band <= 7; ++band) {
+                    const int top = band ? 130 + (band - 1) * 66 : 0;
+                    const int bottom = band == 7 ? entrance->height() : 130 + band * 66;
+                    const int left = qBound(0, fade_ms + band * stagger_ms - elapsed, int(fade_ms));
+                    if (left) painter.fillRect(0, top, entrance->width(), bottom - top,
+                                               QColor(0, 0, 0, left * left / 76));
+                }
+            }
             return true;
         }
         if (type == QEvent::Paint && object != analysis_canvas && object != power_preview_graph_) return false;
@@ -1068,18 +1092,18 @@ protected:
                  object->inherits("VolumeSet") || object->inherits("AmbientLightSetting") ||
                  object->inherits("ZeehoSet"))) {
             finish_entrance();
-            // Keep a fast sequence of page changes free of repeated fades.
-            const bool animate = !last_entry.isValid() || last_entry.elapsed() >= 200;
-            last_entry.start();
-            if (animate) {
-                auto *page = static_cast<QWidget *>(object);
-                entrance = new QWidget(page);
-                entrance->setObjectName(QStringLiteral("ae5MenuEntrance"));
-                entrance->setAttribute(Qt::WA_TransparentForMouseEvents);
-                entrance->setGeometry(page->rect());
-                entrance_age.invalidate();
-                entrance->show();
+            auto *page = static_cast<QWidget *>(object);
+            auto *overlay = page->findChild<QWidget *>(QStringLiteral("ae5MenuEntrance"), Qt::FindDirectChildrenOnly);
+            if (!overlay) {
+                overlay = new QWidget(page);
+                overlay->setObjectName(QStringLiteral("ae5MenuEntrance"));
+                overlay->setAttribute(Qt::WA_TransparentForMouseEvents);
+                overlay->hide();
+                if (selection_menu(page)) watch_selection(page, overlay);
             }
+            if (!last_entry.isValid() || last_entry.elapsed() >= 200)
+                animate(overlay, QRect(0, 0, qMin(556, page->width()), page->height()), 0);
+            else last_entry.start();
         }
         if (battery_edit_page_ && battery_edit_page_->isVisible()) {
             if (event->type() == QEvent::KeyRelease &&
@@ -1267,7 +1291,8 @@ protected:
             const int count = entries(vehicle).size();
             const int next = current < 0 ? 0 : (current + (up ? count - 1 : 1)) % count;
             if (select) select(vehicle, next);
-            refresh();
+            hint->setText(browse_hint);
+            if (power_row(current) != power_row(next)) update_power_preview();
         } else {
             const int row = table(vehicle)->currentIndex().row();
             const int setting = card_setting();
@@ -1321,11 +1346,46 @@ private:
     QTimer entrance_tick;
     QElapsedTimer entrance_age, last_entry;
 
+    static constexpr int frame_ms = 16;
+    static constexpr int row_ms = 96;
+    static constexpr int fade_ms = 112;
+    static constexpr int stagger_ms = 8;
+    int row_delta = 0;
+
+    void watch_selection(QWidget *page, QWidget *overlay) {
+        auto *view = page->findChild<QTableView *>();
+        if (!view || !view->selectionModel()) return;
+        connect(view->selectionModel(), &QItemSelectionModel::currentRowChanged, overlay,
+                [this, view, page, overlay](const QModelIndex &next, const QModelIndex &prev) {
+            if (!view->isVisible() || !next.isValid() || !prev.isValid()) return;
+            // MenuSet restores its initial selection during Show, before the first frame.
+            if (entrance == overlay && !row_delta && !entrance_tick.isActive()) return;
+            finish_entrance();
+            auto *port = view->viewport();
+            const int y = view->rowViewportPosition(next.row());
+            const int old = view->rowViewportPosition(prev.row());
+            const int height = view->rowHeight(next.row());
+            // Skip wraparound and scrolling past the viewport edge.
+            if (height <= 26 || qAbs(old - y) != height || qMin(y, old) < 0 ||
+                    qMax(y, old) + height > port->height()) return;
+            const auto pos = port->mapTo(page, QPoint(-11, qMin(y, old) + 8));
+            animate(overlay, QRect(pos, QSize(6, height * 2 - 26)), old - y);
+        });
+    }
+
+    void animate(QWidget *overlay, const QRect &area, int delta) {
+        entrance = overlay;
+        row_delta = delta;
+        entrance_age.invalidate();
+        overlay->setGeometry(area);
+        overlay->raise();
+        overlay->show();
+    }
+
     void finish_entrance() {
         entrance_tick.stop();
         if (!entrance) return;
         entrance->hide();
-        entrance->deleteLater();
         entrance.clear();
     }
 
@@ -1427,10 +1487,16 @@ private:
         power_badge_->show();
     }
 
+    static bool power_row(int row) { return row >= 2 && row <= 4; }
+
+    QString browse_hint;
+    int preview_card = 101, preview_position = 10;
+    unsigned char preview_power = 1;
+
     void update_power_preview() {
         if (!vehicle || !vehicle->isVisible()) return;
         const int row = table(vehicle)->currentIndex().row();
-        const bool show = row >= 2 && row <= 4;
+        const bool show = power_row(row);
         if (!card_preview_) {
             card_preview_ = new QWidget(vehicle);
             card_preview_->setGeometry(556, 110, 468, 400);
@@ -1442,9 +1508,8 @@ private:
             card_preview_opacity_ = new QGraphicsOpacityEffect(card_preview_);
             card_preview_->setGraphicsEffect(card_preview_opacity_);
         }
-        const int card = card_setting();
-        card_preview_rear_->setVisible(!(card & single_card));
-        card_preview_opacity_->setOpacity((editing_opacity ? opacity : (card & 127) - 1) / 100.0);
+        card_preview_rear_->setVisible(!(preview_card & single_card));
+        card_preview_opacity_->setOpacity((editing_opacity ? opacity : (preview_card & 127) - 1) / 100.0);
         card_preview_->setVisible(!show);
         if (!show) {
             if (power_preview_) power_preview_->hide();
@@ -1459,11 +1524,9 @@ private:
             power_preview_graph_->setGeometry(176, 0, 272, 400);
         }
         power_preview_graph_->update();
-        const unsigned char setting = power_setting();
-        const int offset = editing_power_position ? position : power_position();
-        power_preview_badge_.setPower(423000, setting);
-        power_preview_badge_.setPos(12, 76 - offset);
-        power_preview_badge_.setVisible(setting & 1);
+        power_preview_badge_.setPower(423000, preview_power);
+        power_preview_badge_.setPos(12, 76 - preview_position);
+        power_preview_badge_.setVisible(preview_power & 1);
         power_preview_->show();
         power_preview_->raise();
     }
@@ -1827,6 +1890,9 @@ private:
         const QString percent = setting < 0 ? QString::fromUtf8("读取失败")
             : QString::number(editing_opacity ? opacity : (setting & 127) - 1) + '%';
         const unsigned char power_config = power_setting();
+        preview_card = setting;
+        preview_power = power_config;
+        preview_position = editing_power_position ? position : power_position();
         const QString power = power_config & 1
             ? QString::fromUtf8("开启") : QString::fromUtf8("关闭");
         if (auto *view = table(vehicle)) {
@@ -1834,19 +1900,18 @@ private:
             view->setProperty("ae5CarValue1", percent);
             view->setProperty("ae5CarValue2", power);
             view->setProperty("ae5CarValue3", power_config & 2 ? QStringLiteral("kW") : QStringLiteral("W"));
-            const int position = (editing_power_position ? this->position : power_position())
-                + power_position_midline_offset;
+            const int position = preview_position + power_position_midline_offset;
             view->setProperty("ae5CarValue4", (position > 0 ? QStringLiteral("+") : QString())
                               + QString::number(position));
             view->setProperty("ae5CarValue5", offline_wallpaper_enabled()
                               ? QString::fromUtf8("开启") : QString::fromUtf8("关闭"));
             view->viewport()->update();
         }
-        hint->setText(!feedback.isEmpty() ? feedback : setting < 0
-            ? QString::fromUtf8("读取失败，请重试")
+        browse_hint = setting < 0 ? QStringLiteral("读取失败，请重试") : QStringLiteral("上下选择，SET 修改，BACK 返回");
+        hint->setText(!feedback.isEmpty() ? feedback : setting < 0 ? browse_hint
             : editing_power_position ? QString::fromUtf8("横线为 0，正数向上，负数向下，SET 保存，BACK 取消")
             : editing_opacity ? QString::fromUtf8("上下调节透明度，SET 保存，BACK 取消")
-                              : QString::fromUtf8("上下选择，SET 修改，BACK 返回"));
+            : browse_hint);
         feedback.clear();
         hint->show();
         update_power_preview();

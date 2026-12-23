@@ -80,9 +80,12 @@ int main(int argc, char **argv) {
     assert(page && page->isVisible());
     auto *list = table(page);
     assert(list && list->model()->rowCount() == 7);
+    // Reopening SW15 settings can toggle visibility twice before the first paint.
+    page->hide();
+    page->show();
     QPointer<QWidget> fade = page->findChild<QWidget *>(QStringLiteral("ae5MenuEntrance"));
     assert(fade && fade->isVisible() && fade->testAttribute(Qt::WA_TransparentForMouseEvents));
-    assert(fade->focusPolicy() == Qt::NoFocus);
+    assert(fade->focusPolicy() == Qt::NoFocus && fade->width() == 556);
     app.processEvents();
     QObject::connect(list->model(), &QAbstractItemModel::dataChanged, &root, [&] { ++changes; });
     auto tap = [&](int code) {
@@ -92,16 +95,20 @@ int main(int argc, char **argv) {
         }
         app.processEvents();
     };
+    auto *card = page->findChild<QLabel *>(QStringLiteral("ae5CardFront"));
+    assert(card);
     for (int row = 0; row < 7; ++row) {
+        assert(card->isVisible() == (row < 2 || row > 4));
         assert(list->currentIndex().row() == row);
         tap(Qt::Key_Down);
+        if (!row) assert(fade->isVisible() && fade->width() == 6 && fade->x() >= 0);
     }
-    assert(!fade || !fade->isVisible());
+    assert(!fade->isVisible());
     assert(list->currentIndex().row() == 0);
     tap(Qt::Key_Up);
     assert(list->currentIndex().row() == 6 && changes == 0);
     tap(Qt::Key_Back);
-    assert(!page->isVisible());
+    assert(!page->isVisible() && !fade->isVisible());
     settings->open_vehicle(menu);
     app.processEvents();
     assert(page->isVisible() && list->currentIndex().row() == 0 && changes == 0);
@@ -113,9 +120,11 @@ int main(int argc, char **argv) {
     QThread::msleep(210);
     settings->open_vehicle(menu);
     app.processEvents();
+    assert(page->findChildren<QWidget *>(QStringLiteral("ae5MenuEntrance")).size() == 1);
+    assert(fade->isVisible() && fade->width() == 556);
     QElapsedTimer wait;
     wait.start();
-    while (wait.elapsed() < 160) {
+    while (wait.elapsed() < 220) {
         QThread::msleep(10);
         app.processEvents();
     }

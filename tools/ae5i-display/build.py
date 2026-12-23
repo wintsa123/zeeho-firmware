@@ -339,10 +339,10 @@ class Builder:
         self.gd32_addition = (addition_start, start + len(payload))
         return fit_srecords(append_s3_record(updated, start, payload), maximum_size or len(records))
 
-    def settings_menu(self, source, output, qtlib, sdklib, syslib):
+    def settings_menu(self, source, output, qtlib, sdklib, syslib, version=VERSION):
         obj = self.scratch / 'settings-menu.o'
         run(self.cross_cxx, '-std=c++11', '-Os', '-Wall', '-Wextra', '-fPIC', '-DQT_COORD_TYPE=float',
-            f'-DFIRMWARE_VERSION="{VERSION.decode()}"',
+            f'-DFIRMWARE_VERSION="{version.decode()}"',
             '-isystem', self.qt_headers, '-isystem', self.qt_headers / 'QtWidgets',
             '-isystem', self.qt_headers / 'QtGui', '-isystem', self.qt_headers / 'QtCore',
             '-c', source, '-o', obj)
