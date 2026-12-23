@@ -2,6 +2,16 @@
 
 # AE5i-25
 
+**WS.3.01 台架版** 在 WS.3.00 的基础上只更新设置库。主菜单、系统、车辆等列表在按下方向键时移动，松开时不重复移动。亮度和音量编辑沿用原厂操作。进入设置页时淡入 100 毫秒，按键可打断，200 毫秒内连续切页跳过淡入。车机页切换选项时不再重写固定标题。已通过离线台架测试，未实车验证。
+
+使用 [build-menu.py](tools/ae5i-display/build-menu.py) 从 WS.3.00 镜像及同名报告生成 WS.3.01。工具链目录需包含 ARM GCC 12、G++、链接器和 SquashFS 工具。沿用 SW15 的 Qt 头文件和解包文件系统。
+
+```sh
+python3 tools/ae5i-display/build-menu.py images/GEMINI_PACK_WS.3.00.BIN images/GEMINI_PACK_WS.3.01.BIN \
+    --toolchain "$ARM_BIN" --qt-headers "$QT_HEADERS" --filesystems "$SW15_FILESYSTEMS"
+python3 tools/ae5i-display/check.py images/GEMINI_PACK_WS.3.01.BIN
+```
+
 **WS.2.91 台架版** GD32 仅在有效行驶、连续稳定直行时缓慢学习路面横坡，更新实时倾角和后续骑行统计。倾角页按确认键或右键可临时将当前角度置零，离开页面后清除。转向灯判断仍使用原始横滚角。已通过 IMU 回放、固件完整性检查和离线仪表台架，尚未实车标定、道路验收或发布。
 
 **WS.2.90 公开测试版** 仪表与 Next 不再额外核对蓝牙配对状态。蓝牙 OTA 随开机启动。Android Next 在手机上确认一次后自动传输并请求刷写，无需进入 OTA Update 或操作仪表按键。保留 WS.2.87 组合倒车。详见[蓝牙协议](notes/ws290-bluetooth-ota.md)。尚未实车验证。

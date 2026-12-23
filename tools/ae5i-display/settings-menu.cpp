@@ -1,5 +1,6 @@
 #include "ride-analysis.h"
 #include "turn-settings.h"
+#include <QApplication>
 #include <QCoreApplication>
 #include <QDateTime>
 #include <QCryptographicHash>
@@ -546,6 +547,15 @@ public:
 
 #include "bluetooth-ota.inc"
 
+// These SW15 pages only move the selection on Up/Down. Editors change values directly.
+bool selection_menu(QObject *page) {
+    return page && (page->inherits("MenuSet") || page->inherits("SystemSet") ||
+        page->inherits("MotoSet") || page->inherits("RideSet") ||
+        page->inherits("DrivingAssistanceSet") || page->inherits("LockSet") ||
+        page->inherits("LanguageSet") || page->inherits("UnitSet") ||
+        page->inherits("TimeSet") || page->inherits("CustomButtons") || page->inherits("AmbientLight"));
+}
+
 class Settings;
 Settings *settings;
 
@@ -556,6 +566,10 @@ public:
         trip_lean_history.load();
         QObject::connect(app, &QCoreApplication::aboutToQuit, this, [this] { flush_history(false, true); });
         app->installEventFilter(this);
+        connect(&entrance_tick, &QTimer::timeout, this, [this] {
+            if (!entrance || !entrance->isVisible() || entrance_age.elapsed() >= 100) finish_entrance();
+            else entrance->update();
+        });
         auto *timer = new QTimer(this);
         QObject::connect(timer, &QTimer::timeout, this, [this] {
             const auto state = read_power_state(meter);
@@ -573,13 +587,14 @@ public:
             sync_battery();
             if (++turn_ticks >= 8) sync_turn();
             sync_mirror_bars();
-            update_power_badge();
-            update_power_preview();
+            update_power_badge(state);
+            if (power_preview_graph_ && power_preview_graph_->isVisible()) power_preview_graph_->update();
         });
         timer->start(250);
     }
 
     QPointer<QWidget> meter, wifi_page, store_page;
+    QPointer<QWidget> moved_up, moved_down;
 
     ~Settings() override { settings = nullptr; writer.wait(ULONG_MAX); }
 
@@ -917,6 +932,23 @@ public:
 
 protected:
     bool eventFilter(QObject *object, QEvent *event) override {
+        const auto type = event->type();
+        if (type != QEvent::Show && type != QEvent::Hide && type != QEvent::KeyPress &&
+            type != QEvent::KeyRelease && type != QEvent::Paint) return false;
+        if (type == QEvent::Paint && object == entrance) {
+            if (!entrance_age.isValid()) {
+                entrance_age.start();
+                entrance_tick.start(25);
+            }
+            const int remaining = qMax(0, 100 - int(entrance_age.elapsed()));
+            QPainter(entrance.data()).fillRect(entrance->rect(), QColor(0, 0, 0, remaining * remaining / 110));
+            return true;
+        }
+        if (type == QEvent::Paint && object != analysis_canvas && object != power_preview_graph_) return false;
+        if (entrance && (type == QEvent::KeyPress ||
+                (type == QEvent::Hide && object == entrance->parent()))) {
+            finish_entrance();
+        }
         if (event->type() == QEvent::Show && object->isWidgetType() &&
             object->objectName() == QStringLiteral("ae5StorePage")) {
             store_page = static_cast<QWidget *>(object);
@@ -1015,7 +1047,7 @@ protected:
         }
         if (event->type() == QEvent::Show && dashboard_widget(object, "BaseWidget")) {
             meter = static_cast<QWidget *>(object);
-            update_power_badge();
+            update_power_badge(read_power_state(meter));
             sync_battery();
             sync_turn();
         }
@@ -1030,6 +1062,24 @@ protected:
                 version_label_->setStyleSheet(QStringLiteral("background:#000;color:#fff;font-size:22px;border:0"));
             }
             version_label_->show();
+        }
+        if (type == QEvent::Show && dashboard_widget(object, "FirstBaseWidget") &&
+                (selection_menu(object) || object->inherits("SystemInfo") || object->inherits("LightSet") ||
+                 object->inherits("VolumeSet") || object->inherits("AmbientLightSetting") ||
+                 object->inherits("ZeehoSet"))) {
+            finish_entrance();
+            // Keep a fast sequence of page changes free of repeated fades.
+            const bool animate = !last_entry.isValid() || last_entry.elapsed() >= 200;
+            last_entry.start();
+            if (animate) {
+                auto *page = static_cast<QWidget *>(object);
+                entrance = new QWidget(page);
+                entrance->setObjectName(QStringLiteral("ae5MenuEntrance"));
+                entrance->setAttribute(Qt::WA_TransparentForMouseEvents);
+                entrance->setGeometry(page->rect());
+                entrance_age.invalidate();
+                entrance->show();
+            }
         }
         if (battery_edit_page_ && battery_edit_page_->isVisible()) {
             if (event->type() == QEvent::KeyRelease &&
@@ -1259,7 +1309,7 @@ protected:
                 feedback = row == 2
                     ? (value & 1 ? QString::fromUtf8("实时功率数字已开启") : QString::fromUtf8("实时功率数字已关闭"))
                     : (value & 2 ? QString::fromUtf8("功率单位已设为 kW") : QString::fromUtf8("功率单位已设为 W"));
-                update_power_badge();
+                update_power_badge(read_power_state(meter));
             }
             refresh();
         }
@@ -1267,6 +1317,18 @@ protected:
     }
 
 private:
+    QPointer<QWidget> entrance;
+    QTimer entrance_tick;
+    QElapsedTimer entrance_age, last_entry;
+
+    void finish_entrance() {
+        entrance_tick.stop();
+        if (!entrance) return;
+        entrance->hide();
+        entrance->deleteLater();
+        entrance.clear();
+    }
+
     BluetoothOta bluetooth;
     QPointer<QWidget> vehicle, battery_host_, ota_dialog;
     QPointer<QLabel> hint;
@@ -1325,7 +1387,7 @@ private:
     QPointer<QGraphicsTextItem> store_prompt_;
     QGraphicsPixmapItem *store_icon_ = nullptr;
 
-    void update_power_badge() {
+    void update_power_badge(const PowerState &state) {
         if (!meter) return;
         auto *theme = *reinterpret_cast<QWidget **>(reinterpret_cast<char *>(meter.data()) + 0x44);
         if (!dashboard_widget(theme, "DashTheme01")) return;
@@ -1354,10 +1416,9 @@ private:
             delete power_badge_.data();
             power_badge_ = new PowerBadge(graph);
         }
-        const PowerState state = read_power_state(meter);
         const bool riding = state.valid && state.gear >= 2 && state.gear <= 6;
-        const unsigned char setting = power_setting();
-        if (!(setting & 1) || !riding) {
+        const unsigned char setting = riding ? power_setting() : 0;
+        if (!(setting & 1)) {
             power_badge_->hide();
             return;
         }
@@ -1761,9 +1822,6 @@ private:
 
     void refresh() {
         const int setting = card_setting();
-        auto title = native_symbol<void (*)(QWidget *, int, QString, bool)>(
-            vehicle, "_ZN15FirstBaseWidget12SetTitleDataEi7QStringb");
-        if (!title) return;
         const QString count = setting < 0 ? QString::fromUtf8("读取失败")
             : setting & single_card ? QString::fromUtf8("单卡") : QString::fromUtf8("双卡");
         const QString percent = setting < 0 ? QString::fromUtf8("读取失败")
@@ -1771,13 +1829,6 @@ private:
         const unsigned char power_config = power_setting();
         const QString power = power_config & 1
             ? QString::fromUtf8("开启") : QString::fromUtf8("关闭");
-        title(vehicle, 0, QString::fromUtf8("速度卡"), true);
-        title(vehicle, 1, QString::fromUtf8("透明度"), true);
-        title(vehicle, 2, QString::fromUtf8("实时功率数字"), true);
-        title(vehicle, 3, QString::fromUtf8("功率单位"), true);
-        title(vehicle, 4, QString::fromUtf8("功率位置"), true);
-        title(vehicle, 5, QString::fromUtf8("离线壁纸"), true);
-        title(vehicle, 6, QStringLiteral("蓝牙 OTA"), true);
         if (auto *view = table(vehicle)) {
             view->setProperty("ae5CarValue0", count);
             view->setProperty("ae5CarValue1", percent);
@@ -1791,9 +1842,6 @@ private:
                               ? QString::fromUtf8("开启") : QString::fromUtf8("关闭"));
             view->viewport()->update();
         }
-        auto select = native_symbol<void (*)(QWidget *)>(
-            vehicle, "_ZN15FirstBaseWidget15UpdateSelectRowEv");
-        if (select) select(vehicle);
         hint->setText(!feedback.isEmpty() ? feedback : setting < 0
             ? QString::fromUtf8("读取失败，请重试")
             : editing_power_position ? QString::fromUtf8("横线为 0，正数向上，负数向下，SET 保存，BACK 取消")
@@ -1921,8 +1969,8 @@ QLabel *vehicle_image_label(QWidget *parent, const char *name, const QRect &geom
     label->setFixedSize(geometry.size());
     label->move(geometry.topLeft());
     label->setAlignment(Qt::AlignCenter);
-    label->setStyleSheet(QStringLiteral("background:transparent;border:0;image:url(%1)")
-                             .arg(resource));
+    const auto style = QStringLiteral("background:transparent;border:0;image:url(%1)").arg(resource);
+    if (label->styleSheet() != style) label->setStyleSheet(style);
     label->clearMask();
     label->show();
     label->raise();
@@ -2033,6 +2081,45 @@ void ae5_trip_data(QWidget *widget, QPainter *painter) {
     }
     painter->restore();
 }
+
+// Keep the OEM press/hold timers. Only move the short-click selection to key-down.
+void menu_direction(QWidget *menu, bool up, bool pressed) {
+    using Slot = void (*)(QWidget *);
+    if (settings) {
+        auto &moved = up ? settings->moved_up : settings->moved_down;
+        const bool duplicate = !pressed && moved == menu;
+        moved.clear();
+        if (duplicate) return;
+    }
+    if (pressed) {
+        auto press = native_symbol<Slot>(menu, up ? "_ZN4Menu15slot_keyPressUpEv" : "_ZN4Menu17slot_keyPressDownEv");
+        if (press) press(menu);
+        if (!settings) return;
+    }
+    auto click = native_symbol<Slot>(menu, up ? "_ZN4Menu10slot_keyUpEv" : "_ZN4Menu10slot_keyDoEv");
+    if (!click) return;
+    if (!pressed) return click(menu);
+    // SW15 Menu::SetOperatorFlag and SetCurrentWidget own these two fields.
+    auto *data = reinterpret_cast<char *>(menu);
+    if (!data[0x82] || !menu->isVisible() || !menu->isEnabled() || QApplication::activeModalWidget() ||
+            QApplication::activePopupWidget()) return;
+    auto *meter = reinterpret_cast<const unsigned char *>(settings->meter.data());
+    if (meter && (meter[0x1b8] || meter[0x21c] || meter[0x23c])) return;
+    auto *page = *reinterpret_cast<QWidget **>(data + 0x20);
+    if (!selection_menu(page) || !page->isVisible() || !page->isEnabled() ||
+            page->objectName() == QStringLiteral("ae5VehicleSettings")) return;
+    (up ? settings->moved_up : settings->moved_down) = menu;
+    click(menu);
+}
+
+extern "C" void ae5_press_up(QWidget *) asm("_ZN4Menu15slot_keyPressUpEv");
+extern "C" void ae5_press_down(QWidget *) asm("_ZN4Menu17slot_keyPressDownEv");
+extern "C" void ae5_click_up(QWidget *) asm("_ZN4Menu10slot_keyUpEv");
+extern "C" void ae5_click_down(QWidget *) asm("_ZN4Menu10slot_keyDoEv");
+void ae5_press_up(QWidget *menu) { menu_direction(menu, true, true); }
+void ae5_press_down(QWidget *menu) { menu_direction(menu, false, true); }
+void ae5_click_up(QWidget *menu) { menu_direction(menu, true, false); }
+void ae5_click_down(QWidget *menu) { menu_direction(menu, false, false); }
 
 extern "C" void ae5_settings_paint(QWidget *, QPaintEvent *)
     asm("_ZN15FirstBaseWidget10paintEventEP11QPaintEvent");
