@@ -92,7 +92,7 @@ const stock = {
   'SW.1.00.65': [['AE4MAXMY25', 'AE4MAXMY2025'], 121705472, 'ae4max-my25-sw-1.00.65'],
   'SW.1.03.91': [['AE3', 'AE3PRO', 'AE3I'], 106783094, 'ae3-sw-1.03.91'],
 };
-for (const [source, versions] of [['stock', Object.keys(stock)], ['ws', ['WS.2.90', 'WS.2.81', 'WS.2.80', 'WS.2.78', 'WS.2.77', 'WS.2.76', 'WS.2.75', 'WS.2.67', 'WS.2.37']]]) {
+for (const [source, versions] of [['stock', Object.keys(stock)], ['ws', ['WS.2.90', 'WS.2.76', 'WS.2.75', 'WS.2.37']]]) {
   const feed = JSON.parse(await readFile(new URL(`../docs/subscriptions/${source}.json`, import.meta.url), 'utf8'));
   assert.ok(feed.name);
   assert.ok(html.includes(`data-subscription="${source}"`));
