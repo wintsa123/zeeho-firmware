@@ -84,10 +84,11 @@ for (const version of ['2.90', '2.81', '2.80', '2.78', '2.77', '2.76', '2.75', '
     if (!suffix) assert(html.includes(assetUrl));
   }
 }
-assert.equal((html.match(/<a class="download"/g) || []).length, 12);
-assert.equal((html.match(/class="fallback"/g) || []).length, 12);
+assert.equal((html.match(/<a class="download"/g) || []).length, 13);
+assert.equal((html.match(/class="fallback"/g) || []).length, 13);
 const stock = {
   'SW.1.01.15': [['AE5', 'AE5I', 'AE5IPRO'], 128094208, 'instrument-firmware-baselines'],
+  'SW.1.00.88': [['AE4MAXMY25', 'AE4MAXMY2025'], 126167040, 'ae4max-my25-sw-1.00.88'],
   'SW.1.00.65': [['AE4MAXMY25', 'AE4MAXMY2025'], 121705472, 'ae4max-my25-sw-1.00.65'],
   'SW.1.03.91': [['AE3', 'AE3PRO', 'AE3I'], 106783094, 'ae3-sw-1.03.91'],
 };

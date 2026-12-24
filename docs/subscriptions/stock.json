@@ -20,6 +20,19 @@
         "AE4MAXMY25",
         "AE4MAXMY2025"
       ],
+      "version": "SW.1.00.88",
+      "name": "GEMINI_PACK_SW.1.00.88.BIN",
+      "size": 126167040,
+      "sha256": "ad8bb42eef0f3d919294db52182480c3bff7e2f94e7c324a0c5d0d199c3fc0ae",
+      "url": "https://zeeho-firmware.pages.dev/download/GEMINI_PACK_SW.1.00.88.BIN",
+      "notes": "仅适用于 AE4 Max MY25。由本地提供的原厂包更新，已核对外层 MD5 和 19 个分区 MD5。",
+      "testStatus": "本地包结构与分区校验通过，未实车验证。"
+    },
+    {
+      "models": [
+        "AE4MAXMY25",
+        "AE4MAXMY2025"
+      ],
       "version": "SW.1.00.65",
       "name": "GEMINI_PACK_SW.1.00.65.BIN",
       "size": 121705472,

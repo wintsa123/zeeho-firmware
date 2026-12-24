@@ -29,6 +29,8 @@ const assets = new Map([
   ['GEMINI_PACK_SW.1.01.15.BIN', 'instrument-firmware-baselines'],
   ['GEMINI_PACK_SW.1.01.15.BIN.report.json', 'instrument-firmware-baselines'],
   ['GEMINI_PACK_SW.1.01.15.BIN.sha256', 'instrument-firmware-baselines'],
+  ['GEMINI_PACK_SW.1.00.88.BIN', 'ae4max-my25-sw-1.00.88'],
+  ['GEMINI_PACK_SW.1.00.88.BIN.sha256', 'ae4max-my25-sw-1.00.88'],
   ['GEMINI_PACK_SW.1.00.65.BIN', 'ae4max-my25-sw-1.00.65'],
   ['GEMINI_PACK_SW.1.00.65.BIN.sha256', 'ae4max-my25-sw-1.00.65'],
   ['AE3_SW.1.03.91_DASH.zip', 'ae3-sw-1.03.91'],
